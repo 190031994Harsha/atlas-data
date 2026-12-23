@@ -138,7 +138,8 @@ EMAIL_OK = re.compile(r"(?i)^(?:noreply@anthropic\.com|builder@bharatatlas\.inva
                       r"(?:\d+\+)?github-actions(?:\[bot\])?@users\.noreply\.github\.com|noreply@github\.com|.*@\d+(?:\.\d+)*[\w.-]*)$")
 OFFICE = re.compile(r"(?i)@(?:[\w-]+\.)*(?:gov|mil|int|europa\.eu|gov\.in|nic\.in|res\.in|gdacs\.org)$")     # public desks of authorities, for example inside a feed
 # Ten digits starting with 6 to 9, but no OpenStreetMap id (n9876543210), no decimals, no part of a longer code.
-MOBILE = re.compile(r"(?<![\w.:/=-])(?:\+?91[ -]?|0)?[6-9]\d{4}[ -]?\d{5}(?![\w.]|-\d)")
+# Five and five digits with a blank between count only if they stand alone: tables are full of such pairs.
+MOBILE = re.compile(r"(?<![\w.:/=-])(?<!\d )(?:\+?91[ -]?|0)?[6-9]\d{4}[ -]?\d{5}(?![\w.]|-\d| {1,3}\d)")
 KEYS = {
     "GitHub token": re.compile(r"\bgh[pousr]_[A-Za-z0-9]{30,}|\bgithub_pat_\w{40,}"), "Anthropic key": re.compile(r"\bsk-ant-[\w-]{20,}"),
     "AWS key": re.compile(r"\b(?:AKIA|ASIA)[A-Z0-9]{16}\b"), "Google key": re.compile(r"\bAIza[\w-]{35}\b"), "ArcGIS key": re.compile(r"\bAAP[KT][\w.-]{40,}"),

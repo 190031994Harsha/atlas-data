@@ -102,7 +102,7 @@ def forbidden(root: Path, out: Path, r: cc.Report) -> None:
             n += 1
             if not (g := labels.hit(t)):
                 continue
-            unit = ident[:2] in {"s:", "d:", "m:", "v:", "t:"} or "/units/" in rel
+            unit = ident[:2] in {"s:", "d:", "m:", "v:", "t:"} or "/units/" in rel or rel.endswith("travel/places.json")       # lists of settlements
             if g == "military" and (unit or cc.forgiven(g, "places" if unit else "", box)) or cc.forgiven(g, "", box):
                 continue
             seen[("soon", f"text mentions the group {g}: read by hand") if key in PROSE or len(t) > 120 else ("stop", f"name of the forbidden group {g}")] += 1
@@ -508,7 +508,7 @@ def source_list(root: Path, r: cc.Report, src: dict) -> None:
             r.add("soon", "out/catalog.json", "layer without attribution")
         if n := sum(s not in src for s in c.get("sources", [])):
             r.add("soon", "out/catalog.json", "layer with an unknown source", n)
-        if not c["path"].startswith("tiles/") and not any((root / "out" / x).exists() for x in (c["path"], re.sub(r"^data/", "", c["path"]))) and not re.search(r"[*{]|^https?:", c["path"]):
+        if not c["path"].startswith(("tiles/", "live/")) and not any((root / "out" / x).exists() for x in (c["path"], re.sub(r"^data/", "", c["path"]))) and not re.search(r"[*{]|^https?:", c["path"]):
             r.add("soon", "out/catalog.json", "layer whose file does not exist")
 
 
