@@ -1,5 +1,4 @@
 {
- "leave_out": [],
  "not": {},
  "places": [
   {
@@ -157,17 +156,6 @@
    ]
   },
   {
-   "id": "y:ramayapatnam",
-   "name": {
-    "en": "Ramayapatnam port",
-    "te": "రామాయపట్నం ఓడరేవు"
-   },
-   "at": [
-    80.05,
-    15.02
-   ]
-  },
-  {
    "id": "y:mulapeta",
    "name": {
     "en": "Mulapeta port",
@@ -218,30 +206,8 @@
     "te": "కొమరగిరి, కాకినాడ దగ్గర"
    },
    "at": [
-    82.3,
-    17.07
-   ]
-  },
-  {
-   "id": "y:guntur-edge",
-   "name": {
-    "en": "Edge of Guntur",
-    "te": "గుంటూరు శివారు"
-   },
-   "at": [
-    80.42,
-    16.34
-   ]
-  },
-  {
-   "id": "y:anantapur-edge",
-   "name": {
-    "en": "Edge of Anantapur",
-    "te": "అనంతపురం శివారు"
-   },
-   "at": [
-    77.61,
-    14.65
+    82.31,
+    17.055
    ]
   },
   {
@@ -254,6 +220,165 @@
     80.56,
     16.43
    ]
+  },
+  {
+   "id": "y:chilakaluripet",
+   "name": {
+    "en": "Chilakaluripet bypass",
+    "te": "చిలకలూరిపేట బైపాస్"
+   },
+   "at": [
+    80.147,
+    16.082
+   ]
   }
+ ],
+ "aim": {
+  "p:kurnool-airport-city": [
+   78.17,
+   15.713
+  ],
+  "p:kotipalli-narsapur-line": [
+   82.044,
+   16.692
+  ],
+  "p:ranasthalam-elevated-road": [
+   83.688,
+   18.203
+  ],
+  "p:blr-vijayawada-1": [
+   77.722,
+   13.88
+  ],
+  "p:blr-vijayawada-2": [
+   77.843,
+   13.997
+  ],
+  "p:blr-vijayawada-4": [
+   78.209,
+   14.302
+  ],
+  "p:blr-vijayawada-6": [
+   78.592,
+   14.627
+  ],
+  "p:blr-vijayawada-7": [
+   78.77,
+   14.816
+  ],
+  "p:blr-vijayawada-10": [
+   79.275,
+   15.193
+  ],
+  "p:blr-vijayawada-11": [
+   79.498,
+   15.364
+  ],
+  "p:blr-vijayawada-12": [
+   79.664,
+   15.508
+  ],
+  "p:blr-vijayawada-14": [
+   80.049,
+   15.837
+  ],
+  "p:raipur-vizag-2": [
+   83.26,
+   18.367
+  ],
+  "p:raipur-vizag-3": [
+   83.265,
+   18.147
+  ],
+  "p:mydukur-badvel-road": [
+   79.061,
+   14.75
+  ],
+  "p:anandapuram-anakapalli-road": [
+   83.205,
+   17.832
+  ],
+  "p:vijayawada-bypass-3": [
+   80.566,
+   16.549
+  ],
+  "p:chillakuru-turpukanupur-road": [
+   79.873,
+   14.119
+  ],
+  "p:blr-chennai-expressway-2-2": [
+   78.61,
+   13.105
+  ],
+  "p:blr-chennai-expressway-3-1": [
+   79.127,
+   13.097
+  ],
+  "p:polavaram-hydro": [
+   81.665,
+   17.285
+  ],
+  "p:ramayapatnam-port": [
+   80.055,
+   15.02
+  ],
+  "p:juvvaladinne-fishing-harbour": [
+   80.084,
+   14.806
+  ],
+  "p:uppada-fishing-harbour": [
+   82.347,
+   17.093
+  ]
+ },
+ "keep": [
+  "p:kadapa-airport-terminal",
+  "p:vijayawada-airport-terminal",
+  "p:rajahmundry-airport-terminal",
+  "p:kurnool-airport-city",
+  "p:kotipalli-narsapur-line",
+  "p:gooty-pendakallu-doubling",
+  "p:pamarru-akividu-road",
+  "p:gorantla-hindupur-road",
+  "p:puttaparthi-kodur-road",
+  "p:kondamodu-perecherla-road",
+  "p:chaparathipalem-lambasingi-road",
+  "p:paderu-bypass",
+  "p:ranasthalam-elevated-road",
+  "p:nandigama-kanchikacherla-bypass",
+  "p:blr-vijayawada-1",
+  "p:blr-vijayawada-2",
+  "p:blr-vijayawada-3",
+  "p:blr-vijayawada-4",
+  "p:blr-vijayawada-6",
+  "p:blr-vijayawada-7",
+  "p:blr-vijayawada-10",
+  "p:blr-vijayawada-11",
+  "p:blr-vijayawada-12",
+  "p:blr-vijayawada-14",
+  "p:raipur-vizag-2",
+  "p:raipur-vizag-3",
+  "p:mydukur-badvel-road",
+  "p:pileru-kalur-road",
+  "p:sabbavaram-sheelanagar-road",
+  "p:anandapuram-anakapalli-road",
+  "p:vijayawada-bypass-3",
+  "p:chillakuru-turpukanupur-road",
+  "p:naidupeta-turpukanupur-road",
+  "p:khammam-devarapalle-3",
+  "p:blr-chennai-expressway-2-2",
+  "p:blr-chennai-expressway-2-3",
+  "p:blr-chennai-expressway-3-1",
+  "p:renigunta-naidupeta-road",
+  "p:polavaram",
+  "p:polavaram-hydro",
+  "p:machilipatnam-port",
+  "p:ramayapatnam-port",
+  "p:juvvaladinne-fishing-harbour",
+  "p:uppada-fishing-harbour",
+  "p:amaravati-government-complex",
+  "p:amaravati-seed-area",
+  "p:amaravati-capital-city",
+  "p:sri-city-phase-2"
  ]
 }

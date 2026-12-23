@@ -21,6 +21,7 @@ ROOT = Path(__file__).resolve().parents[2]
 YEARS = (2017, 2019, 2021, 2023, 2025, 2026)
 W, H, M = 512, 384, 10.0                     # pixels and metres of one pixel on the ground
 CLEAR = 0.99                                 # share of the cut-out without cloud, shadow or missing data
+VEIL = 700                                   # blue of the darkest tenth above the clearest year (reflectance x 10000)
 LIMIT = 25_000                               # bytes of a picture
 
 
@@ -36,14 +37,16 @@ def ground(at): a, b, c, d = box(at); return shapely.box(*im.lonlat(a, b), *im.l
 def places() -> list[dict]:
     own = json.loads((ROOT / "pipelines/space/places.json").read_text(encoding="utf-8"))
     out = [{"id": p["id"], "at": p["at"], "name": p["name"]} for p in own["places"]]
-    leave = set(own["leave_out"])
+    keep = set(own["keep"])          # looked at by eye: the work can be seen in the picture. A new project needs a look before it comes in.
     for r in json.loads((ROOT / "out/projects/index.json").read_text(encoding="utf-8")):
         if r.get("at") and r["position"] != "district": out.append({"id": r["id"], "at": r["at"], "name": r["name"], "near": r["position"] != "exact"})
     seen = {}
     for p in out:
-        if p["id"] not in leave: seen.setdefault(p["id"], p)
+        if p["id"] in keep or p["id"].startswith("y:"): seen.setdefault(p["id"], p)
     for i, names in own["not"].items():          # scenes with a cloud that the scene classification missed, found by eye
         if i in seen: seen[i]["not"] = names
+    for i, at in own["aim"].items():             # the cut-out moved so that the work itself is in it; the pin stays where it is
+        if i in seen: seen[i]["aim"] = at
     return list(seen.values())
 
 
@@ -110,7 +113,8 @@ def choose(options: dict[int, list[dict]]) -> dict[int, dict]:
     least = min(s["haze"] for l in years.values() for s in l)
     cost = lambda s, d: abs(doy(s["day"]) - d) + 200 * (1 - s["clear"]) + s["cloud"] / 10 + max(0, s["haze"] - least - 100) / 8
     best = min(range(5, 90), key=lambda d: sum(min(cost(s, d) for s in l) for l in years.values()))
-    return {y: min(l, key=lambda s: cost(s, best)) for y, l in years.items()}
+    chosen = {y: min(l, key=lambda s: cost(s, best)) for y, l in years.items()}
+    return {y: s for y, s in chosen.items() if s["haze"] < least + VEIL}      # a veil over the land: better no picture
 
 
 def move(a, ref, most=2):
@@ -123,7 +127,7 @@ def move(a, ref, most=2):
 
 
 def row(place, folder):
-    b, g = box(place["at"]), ground(place["at"])
+    b, g = box(place.get("aim", place["at"])), ground(place.get("aim", place["at"]))
     squares = im.squares(g)
     near4 = ThreadPoolExecutor(3)
     def options(year):
@@ -158,7 +162,7 @@ def allowed(rows, pbf):
     from pipelines.common.osm_filter import cut_areas
     from pipelines.common.no_label import NoLabel
     rules = NoLabel(); areas = cut_areas(pbf)              # in memory only
-    return [r for r in rows if rules.name_ok(r["name"]["en"]) and not len(areas.tree.query(ground(r["at"]), predicate="intersects"))]
+    return [r for r in rows if rules.name_ok(r["name"]["en"]) and not len(areas.tree.query(ground(r.get("aim", r["at"])), predicate="intersects"))]
 
 
 def make(out, pbf, only):
