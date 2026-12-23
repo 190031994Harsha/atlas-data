@@ -58,8 +58,18 @@ async function take(view, place) {
   await context.close();
 }
 let next = 0;
-const worker = async () => { while (next < views.length) { const place = next++; await take(views[place], place); } };
+const worker = async () => { while (next < views.length) { const place = next++; const view = views[place];
+  // A view that hangs (software 3D can block for minutes) must not hold up the others.
+  const limit = 100_000 + (view.wait ?? 9000);
+  let timer;
+  const late = new Promise((r) => { timer = setTimeout(() => r('late'), limit); });
+  if (await Promise.race([take(view, place).catch((e) => String(e)), late]) === 'late' && !report[place]) {
+    report[place] = { name: view.name, ready: false, errors: [`gave up after ${limit / 1000} s`] };
+    console.log(view.name, 'GAVE UP');
+  }
+  clearTimeout(timer);
+} };
 await Promise.all(Array.from({ length: Number(process.env.SHOTS_SIDE_BY_SIDE ?? (views.some((v) => v.alone) ? 1 : 2)) }, worker));
 writeFileSync(join(out, 'report.json'), JSON.stringify(report, null, 1));
-await browser.close();
-server.close();
+await Promise.race([browser.close(), new Promise((r) => setTimeout(r, 5000))]);
+process.exit(0);
