@@ -25,7 +25,7 @@ jobs:
           sed -i 's/if (layer.isEmpty() || layer.equals(Boundaries.LAYER_NAME))/if (layer.equals("never"))/' $B && grep -q '"never"' $B
           (cd work/basemaps/tiles && mvn -q -B -DskipTests -Dspotless.check.skip=true package)
           mkdir -p work/basemaps/tiles/data/sources
-          osmium tags-filter -i -R work/ap.osm.pbf r/boundary=administrative w/boundary=administrative -o work/basemaps/tiles/data/sources/ap.osm.pbf
+          cp work/ap.osm.pbf work/basemaps/tiles/data/sources/ap.osm.pbf
           cp work/area.geojson work/basemaps/tiles/
           cd work/basemaps/tiles
           java -Xmx12g -jar target/*-with-deps.jar --area=ap --download --clip=area.geojson --maxzoom=15 --output=base.pmtiles --force 2>&1 | grep -vE '^\s*$|%' | tail -60
