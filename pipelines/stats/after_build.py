@@ -7,6 +7,7 @@ python pipelines/stats/after_build.py          needs only the published files
    district fact says so. Both sides were read again in the books on 23 December 2026: neither was read wrongly, the two books of the same office differ.
    Example: Ananthapuramu, primary health centres: 45 in the abstract and in table 2.1 of the handbook, 54 in table 2.3 of the same handbook.
 3. The mandals in WRONG_SCHOOLS lose their school figures, in the unit file and in the matrix. The district keeps its figure.
+4. The mandals in WRONG_LAND lose the shares of sown and irrigated land.
 """
 import json, re
 from pathlib import Path
@@ -17,6 +18,9 @@ HB = "src:des-handbooks-2024"
 # Guntur volume: page 274 prints 68 high schools for Medikonduru and 90 for Phirangipuram, page 275 only 167 and 108 teachers in them. So the source looks wrong there.
 WRONG_SCHOOLS = {"Medikonduru", "Phirangipuram"}
 SCHOOL_KEYS = {"schools", "schools_high", "schools_rate", "schools_high_rate"}
+# Parvathipuram Manyam volume: tables 5.2 and 5.4 swap the land of these two mandals, and the book does not say which is right.
+WRONG_LAND = {"Kurupam", "Palakonda"}
+LAND_KEYS = {"sown_share", "irrigated_share"}
 COUNTS = ["bank_branches", "pensions", "schools", "colleges_junior", "health_centres", "ration_cards", "anganwadis"]
 SUM = "The figures of all mandals of today's district, printed in the District Handbooks 2024, added together."
 SCHOOLS = "Primary, upper primary and high schools, printed in three tables of the District Handbook 2024, added together."
@@ -48,11 +52,13 @@ def main():
         if p.read_text("utf-8") != s:
             p.write_text(s, "utf-8"); return 1
         return 0
-    changed, kids, noted, out = 0, {}, [], []
+    changed, kids, noted, out, land = 0, {}, [], [], []
     for u in json.loads((OUT / "units/mandals.json").read_text("utf-8"))["units"]:
         c = u["id"][2:]; d = read("mandal", c)
         if u["name"]["en"] in WRONG_SCHOOLS and u["parent"] == "d:506":
             d["facts"] = [f for f in d["facts"] if f["key"] not in SCHOOL_KEYS]; out.append(u["id"])
+        if u["name"]["en"] in WRONG_LAND and u["parent"] == "d:743":
+            d["facts"] = [f for f in d["facts"] if f["key"] not in LAND_KEYS]; land.append(u["id"])
         for f in d["facts"]:
             if f["key"] == "schools" and f["source"] == HB:
                 f["kind"], f["method"] = "estimated", SCHOOLS
@@ -70,11 +76,11 @@ def main():
                 if far:
                     noted.append(f"{d['name']['en']} {k} {f['value']:g} / mandals {s:g}")
         changed += write("district", c, d)
-    assert len(out) == len(WRONG_SCHOOLS), out
+    assert len(out) == len(WRONG_SCHOOLS) and len(land) == len(WRONG_LAND), (out, land)
     p = OUT / "stats/matrix/mandal.json"; old = p.read_text("utf-8"); t = json.loads(old)
     for i, k in enumerate(t["metrics"]):
-        if k in SCHOOL_KEYS:
-            for c in out:
+        if k in SCHOOL_KEYS or k in LAND_KEYS:
+            for c in out if k in SCHOOL_KEYS else land:
                 t["values"][t["units"].index(c)][i] = None
     new = json.dumps(t, ensure_ascii=False, separators=(",", ":"))
     if new != old:

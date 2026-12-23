@@ -88,7 +88,7 @@ METRICS = [
     M("hospital_beds", "health", "Beds in government hospitals", "ప్రభుత్వ ఆసుపత్రి పడకలు", "beds", "2024-03-31", ABS, "none", "0", period=Y24),
     M("police_stations", "safety", "Police stations", "పోలీస్ స్టేషన్లు", "stations", "2024-03-31", HB, "none", "0", period=Y24),
     M("rainfall", "land", "Rain in the year", "వార్షిక వర్షపాతం", "mm", "2024-05-31", ABS, "none", "0", period=("June 2023 to May 2024", "జూన్ 2023 నుండి మే 2024 వరకు")),
-    M("rainfall_change", "land", "Rain compared with normal", "సాధారణంతో పోలిస్తే వర్షపాతం", "%", "2024-05-31", ABS, "none", "0", period=("June 2023 to May 2024", "జూన్ 2023 నుండి మే 2024 వరకు"),
+    M("rainfall_change", "land", "Rain above (+) or below (−) normal", "సాధారణం కంటే వర్షం ఎక్కువ (+), తక్కువ (−)", "%", "2024-05-31", ABS, "none", "0", period=("June 2023 to May 2024", "జూన్ 2023 నుండి మే 2024 వరకు"),
       method="Actual rain of the year divided by the normal rain printed beside it, minus 100 per cent."),
     M("groundwater_depth", "land", "Depth of ground water", "భూగర్భ జలాల లోతు", "m", "2023-11-30", HB, "low", "0.0", period=("November 2023", "నవంబర్ 2023"), note=("Metres below the ground, average of the wells", "")),
     M("forest_share", "land", "Forest", "అటవీ విస్తీర్ణం", "%", "2024-03-31", ABS, "none", "0.0", period=Y24, method="Forest area divided by the geographical area, both from the land-use table."),
@@ -113,7 +113,7 @@ PER_10000 = {"schools": ("Schools", "పాఠశాలలు"), "schools_high":
 _by = {m.key: m for m in METRICS}
 for _k, (_en, _te) in PER_10000.items():
     _m = _by[_k]
-    METRICS.insert(METRICS.index(_m) + 1, M(_k + "_rate", _m.group, f"{_en} per 10,000 people", f"10,000 మందికి {_te}", "per 10,000", _m.as_of, _m.source,
+    METRICS.insert(METRICS.index(_m) + 1, M(_k + "_rate", _m.group, f"{_en} per 10,000 people of 2011", f"2011 జనాభాలో 10,000 మందికి {_te}", "per 10,000", _m.as_of, _m.source,
         "high" if _k in ("schools", "schools_high", "anganwadis", "bank_branches", "health_centres") else "none", "0" if _k in ("pensions", "ration_cards", "vehicles") else "0.0", "estimated",
         (_m.period[0] + ", people of 2011", _m.period[1] + ", 2011 జనాభా"), method=f"Count of {_m.period[0]} divided by the population of Census 2011 in today's borders, times 10,000. There is no newer count of people for every mandal."))
 for _m in METRICS:  # the contract: everything we work out ourselves is `estimated` and says how
