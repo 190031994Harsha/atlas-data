@@ -17,7 +17,7 @@ jobs:
           mkdir -p work && cd work
           curl -sSfL --retry 4 --retry-delay 20 -m 2400 -A "bharat-atlas-build/0.1" -o india.osm.pbf https://download.geofabrik.de/asia/india-latest.osm.pbf
           # the military, nuclear and space areas stay in until the filter has cleared what lies inside them
-          osmium tags-filter india.osm.pbf w/highway=motorway,trunk,primary w/railway=rail w/waterway=river wr/natural=water n/place=city,town \
+          osmium tags-filter india.osm.pbf w/highway=motorway,trunk,primary w/railway=rail w/waterway=river wr/natural=water n/place=city,town r/boundary=administrative \
             wr/landuse=military nwr/military nwr/aeroway=spaceport,launchpad wr/landuse=spaceport wr/plant:source=nuclear nwr/resource=uranium nwr/mineral=uranium -o some.osm.pbf
           rm india.osm.pbf; ls -la
           cd .. && python -m pipelines.common.osm_filter work/some.osm.pbf work/clean.osm.pbf

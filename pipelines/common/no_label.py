@@ -70,6 +70,19 @@ def _word(w: str) -> str:
     return re.escape(w)
 
 
+# Rivers that are a border as well often carry the name of the border. Such a name may contradict the outline of the Survey of India.
+_LANDS = r"(?:india|bharat|pakistan|bangladesh|nepal|bhutan|china|tibet|myanmar|burma|sri lanka|afghanistan)"
+BORDER_NAME = re.compile(r"\bline of (?:actual )?control\b|\bLoC\b|\bLAC\b|\bceasefire line\b|\b(?:international|state|national) (?:border|boundary)\b|\bborder(?:line)?\b|\bboundary\b|\bradcliffe\b|\bmc ?mahon\b|\bdurand\b|"
+                         + _LANDS + r"\s*(?:[-–—/]|and|to)\s*" + _LANDS, re.I)
+
+
+def without_border_names(tags: Mapping[str, str]) -> dict[str, str]:
+    """For everything but roads, settlements and buildings ("Boundary Road" is a road): a name that is a border goes, the feature stays."""
+    if "highway" in tags or "place" in tags or "building" in tags or "amenity" in tags or "shop" in tags:
+        return dict(tags)
+    return {k: v for k, v in tags.items() if not (NAME_KEYS.match(k) and BORDER_NAME.search(v))}
+
+
 def without_contacts(tags: Mapping[str, str]) -> dict[str, str]:
     """Drops telephone and mail tags, and every name that contains a number or an address."""
     return {k: v for k, v in tags.items() if k.split(":")[0] not in {"phone", "contact", "email", "fax", "mobile", "whatsapp"} and not (NAME_KEYS.match(k) and CONTACT.search(v))}
