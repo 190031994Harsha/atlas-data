@@ -9,12 +9,14 @@ from pathlib import Path
 import numpy as np, pyarrow.parquet as pq, shapely
 
 
-def fill_heights(x, y, h):
-    """0 means 'no coverage': median of the neighbours in growing squares (about 200 m, 1 km, 5 km, all)."""
+def fill_heights(x, y, h, area=None):
+    """0 means no usable measurement (mostly small buildings that the height raster did not see): median of the neighbours
+    of the same size class in growing squares (about 200 m, 1 km, 5 km, all)."""
     h = h.copy(); est = h <= 0; todo = est.copy()
+    size = np.zeros(len(x), "i8") if area is None else np.digitize(area, [25, 50, 100, 250])
     for step in (0.002, 0.01, 0.05, 90.0):
         if not todo.any(): break
-        key = np.floor(x / step).astype("i8") * 1_000_000 + np.floor(y / step).astype("i8")
+        key = np.floor(x / step).astype("i8") * 1_000_000 + np.floor(y / step).astype("i8"); key = key * 8 + size
         want = np.unique(key[todo]); src = np.flatnonzero(~est & np.isin(key, want))
         order = src[np.argsort(key[src], kind="stable")]
         ks, start, cnt = np.unique(key[order], return_index=True, return_counts=True)
@@ -37,7 +39,7 @@ def main():
     with open(o.out, "w", encoding="utf-8") as f:
         for part in o.parts:
             c = pq.read_table(part); x, y = c["x"].to_numpy(), c["y"].to_numpy()
-            ho = c["ho"].to_numpy(); h, est = fill_heights(x, y, c["h"].to_numpy())
+            ho = c["ho"].to_numpy(); h, est = fill_heights(x, y, c["h"].to_numpy(), c["area"].to_numpy())
             # averages make tall buildings too low: a mapped height or floor count wins (order 03, point 9)
             use = np.isfinite(ho); h = np.where(use, ho, h); est &= ~use; tag_n += int(use.sum()); dm = np.clip(np.round(h * 10), 15, 3000).astype(int)
             area, t, n = c["area"].to_numpy(), c["t"].to_numpy(), c["n"].to_pylist(); a5 = round_area(area)
