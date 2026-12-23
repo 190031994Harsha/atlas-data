@@ -1,0 +1,42 @@
+[
+ {
+  "n": 0,
+  "url": "https://apspdcl.in/company-profile.php",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 53840,
+  "text": 8486
+ },
+ {
+  "n": 1,
+  "url": "https://apcpdcl.in/company-profile.php",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 58597,
+  "text": 8037
+ },
+ {
+  "n": 2,
+  "url": "https://westgodavari.ap.gov.in/apepdcl/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 143973,
+  "text": 4242
+ },
+ {
+  "n": 3,
+  "url": "https://kakinada.ap.gov.in/departments/apepdcl/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 139794,
+  "text": 7944
+ },
+ {
+  "n": 4,
+  "url": "https://apcpdcl.in/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 103866,
+  "text": 12171
+ }
+]
