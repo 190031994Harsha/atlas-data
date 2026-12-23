@@ -35,7 +35,7 @@ mkdirSync(out, { recursive: true });
 const browser = await chromium.launch({ args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] });
 const report = [];
 const views = JSON.parse(readFileSync(viewsFile, 'utf8'));
-// Two pictures at a time. For measuring speed use SHOTS_SIDE_BY_SIDE=1.
+// Two pictures at a time; one at a time if a view says "alone": true (for measuring speed) or with SHOTS_SIDE_BY_SIDE=1.
 async function take(view, place) {
   const context = await browser.newContext({ viewport: { width: view.width ?? 1280, height: view.height ?? 800 }, colorScheme: view.dark ? 'dark' : 'light', isMobile: (view.width ?? 1280) < 600, hasTouch: (view.width ?? 1280) < 600 });
   const page = await context.newPage();
@@ -59,7 +59,7 @@ async function take(view, place) {
 }
 let next = 0;
 const worker = async () => { while (next < views.length) { const place = next++; await take(views[place], place); } };
-await Promise.all(Array.from({ length: Number(process.env.SHOTS_SIDE_BY_SIDE ?? 2) }, worker));
+await Promise.all(Array.from({ length: Number(process.env.SHOTS_SIDE_BY_SIDE ?? (views.some((v) => v.alone) ? 1 : 2)) }, worker));
 writeFileSync(join(out, 'report.json'), JSON.stringify(report, null, 1));
 await browser.close();
 server.close();
