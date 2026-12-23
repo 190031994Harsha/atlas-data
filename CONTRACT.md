@@ -199,3 +199,4 @@ other than the Survey of India outline; text or pictures copied from newspapers 
   Files are read when the panel or a card opens, not at the start. A key that exists already is ignored. `kind` defaults to `estimated`; then write `method` (one plain sentence).
   Only rates can colour the map. Known rate units: `%, women, girls, INR, people/km2, km/100 km2, kWh, mm, m, km, min, deaths, per 10,000, per 1,000, score`. For another unit give `unit_label` {en, te} and `rate: true`.
   `group`: `people, money, work, learning, health, services, land, safety`. Schema: `extra-stats`, checked by `tools/validate.py`.
+  `extra/index.json` conflicts in every merge: take either side, then run `python tools/extras.py`, which writes it anew from the files in the folder.
