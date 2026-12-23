@@ -1,37 +1,26 @@
 #!/usr/bin/env bash
-# Columns and small samples of the outline files and of OpenStreetMap relations, so that units.py can be written offline.
+# Attributes, middle points and areas of the LGD outlines of the state (no outlines), outlines of the states (Survey of India).
 set -uo pipefail
-mkdir -p look work; pip install -q py7zr geopandas pyarrow osmium shapely; sudo apt-get install -y -qq osmium-tool >/dev/null
-gh release view lgd-latest -R ramSeraph/opendata --json assets --jq '.assets[].name' | grep 08Dec2026 | grep -E 'urban|coverage|gp_map|invalid|tlb' > look/names.txt
-for n in urban_local_bodies statewise_ulbs_coverage; do gh release download lgd-latest -R ramSeraph/opendata -p "$n.08Dec2026.csv.7z" -D work/lgd --clobber; done
+mkdir -p look work; pip install -q geopandas pyarrow shapely pyogrio
 R=ramSeraph/indian_admin_boundaries
-gh release download subdistricts -R $R -p LGD_Subdistricts.parquet -D work & gh release download states -R $R -p SOI_States.parquet -p LGD_States.parquet -D work &
-gh release download urban -R $R -p SBM_ULBs.parquet -D work & gh release download villages -R $R -p LGD_Villages.parquet -D work &
-curl -sSfL -m 600 -A "bharat-atlas-build/0.1" -o work/s.osm.pbf https://download.geofabrik.de/asia/india/southern-zone-latest.osm.pbf & wait
-python - <<'P' > look/report.txt 2>&1
-import csv, glob, json, py7zr, pyarrow.parquet as pq, pyarrow.dataset as ds, pyarrow.compute as pc
-for f in glob.glob("work/lgd/*.7z"): py7zr.SevenZipFile(f).extractall("work/lgd")
-for f in glob.glob("work/lgd/**/*.csv", recursive=True):
-    rows = list(csv.reader(open(f, encoding="utf-8-sig"))); ap = [r for r in rows[1:] if any("andhra pradesh" in c.lower() for c in r)]
-    print(f, len(rows), len(ap), rows[0]); csv.writer(open("look/" + f.split("/")[-1], "w", newline="", encoding="utf-8")).writerows([rows[0]] + ap)
-for f in sorted(glob.glob("work/*.parquet")):
-    t = pq.ParquetFile(f); names = [c for c in t.schema_arrow.names if c.lower() not in ("geometry", "geom", "bbox")]
-    print("\n==", f, t.metadata.num_rows, t.schema_arrow.names)
-    print(json.dumps(t.read_row_group(0, columns=names).slice(0, 2).to_pylist(), default=str, ensure_ascii=False))
-    d = ds.dataset(f)
-    if "States" in f: print(json.dumps(d.to_table(columns=names).to_pylist(), default=str, ensure_ascii=False)); continue
-    tab = d.to_table(columns=names)
-    for c in names:
-        v = tab[c].combine_chunks()
-        if str(v.type) in ("string", "large_string"):
-            hit = pc.sum(pc.match_substring(pc.utf8_lower(v), "andhra")).as_py() or 0
-            if hit: print("column", c, "andhra rows", hit)
+gh release download subdistricts -R $R -p LGD_Subdistricts.parquet -D work & gh release download states -R $R -p SOI_States.parquet -D work &
+gh release download urban -R $R -p SBM_ULBs.parquet -D work & gh release download villages -R $R -p LGD_Villages.parquet -D work & wait
+python - <<'P'
+import geopandas as gpd, pandas as pd, shapely, json
+import pyarrow.dataset as ds
+def ap(path, col, val):
+    t = ds.dataset(path).to_table(filter=ds.field(col) == val).to_pandas()
+    return gpd.GeoDataFrame(t.drop(columns=["geometry", "bbox"]), geometry=shapely.make_valid(shapely.from_wkb(t["geometry"])), crs=4326)
+for name, f, col, val in [("sub", "LGD_Subdistricts", "state_lgd", 28), ("vil", "LGD_Villages", "state_lgd", 28), ("ulb", "SBM_ULBs", "stcode", "28")]:
+    g = ap(f"work/{f}.parquet", col, val); m = g.to_crs(7755)
+    p = g.representative_point()
+    t = pd.DataFrame(g.drop(columns="geometry")); t["km2"] = (m.area / 1e6).round(3); t["lon"] = p.x.round(5); t["lat"] = p.y.round(5)
+    drop = [c for c in t if c.lower().startswith(("shape", "st_", "objectid", "test", "remark", "stname", "stnm"))]
+    t.drop(columns=drop).to_csv(f"look/{name}.csv", index=False)
+    u = m.union_all(); print(name, len(g), "sum", round(t.km2.sum(), 1), "union", round(u.area / 1e6, 1), g.total_bounds.round(3))
+s = gpd.read_parquet("work/SOI_States.parquet").drop(columns="bbox", errors="ignore")
+print(s.crs, s.to_crs(7755).assign(km2=lambda d: d.area / 1e6)[["STATE", "km2"]].to_string())
+s["geometry"] = s.geometry.simplify(0.002)
+s[["STATE", "State_LGD", "geometry"]].to_file("look/soi_states.geojson", driver="GeoJSON", COORDINATE_PRECISION=4)
 P
-osmium tags-filter -R work/s.osm.pbf r/boundary=administrative -o work/rel.osm.pbf
-python - <<'P' > look/relations.tsv
-import osmium
-for o in osmium.FileProcessor("work/rel.osm.pbf", osmium.osm.RELATION):
-    t = {x.k: x.v for x in o.tags}
-    if t.get("admin_level") in ("4", "5", "6") : print(o.id, json.dumps(t, ensure_ascii=False) if False else "\t".join(f"{k}={v}" for k, v in t.items() if k in ("name", "name:en", "name:te", "admin_level", "wikidata", "ref:LGD", "start_date", "ISO3166-2") or "lgd" in k.lower()), sep="\t")
-P
-osmium tags-count work/rel.osm.pbf admin_level 'admin_level=*' > look/levels.txt
+ls -la look
