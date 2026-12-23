@@ -31,7 +31,7 @@ ENRICH = {
             {"topic": L("First promised date", "మొదటి గడువు"), "views": [
                 {"text": L("MoSPI report of January 2025 gives March 2020"), "source": "src:mospi-2025-01"},
                 {"text": L("MoSPI report of October 2026 gives April 2022"), "source": MO}]}],
-        problems=[{"text": L("The state's survey of 2024-25 reports 23% progress when land acquisition and resettlement are considered, far behind the construction work."), "source": SES}]),
+        problems=[{"text": L("The state's survey of 2024-25 reports 23% progress \"considering land acquisition and rehabilitation and resettlement\"; it does not explain the figure further."), "source": SES}]),
     "thotapalli-barrage": dict(name_te="తోటపల్లి బ్యారేజీ", today=L("95.88% complete by the MoSPI report of October 2026; first promised for December 2019."),
         disagree=[{"topic": L("How much is done", "ఎంత పూర్తయింది"), "views": [{"text": L("MoSPI: 95.88% (October 2026)"), "source": MO},
                   {"text": L("State survey: main project 84.77%, Gajapathinagaram branch canal 43.90% (December 2024)"), "source": SES}]}]),
