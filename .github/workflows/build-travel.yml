@@ -1,9 +1,27 @@
-# Placeholder, so that `gh workflow run build-travel.yml --ref b/<builder>` works: GitHub only starts workflows by hand
-# whose file name exists on main. The builder replaces this file on the own branch.
+# Steps of the travel builder that need open internet. Each task is a script in pipelines/travel/jobs/ that writes to work/out.
+#   gh workflow run build-travel.yml --ref b/travel -f task=osm.sh [-f arg="..."]     then fetch the artifact `travel-<task>` through REST
 name: build-travel
-on: { workflow_dispatch: {} }
+run-name: travel ${{ inputs.task }}
+on:
+  workflow_dispatch:
+    inputs:
+      task: { description: "file in pipelines/travel/jobs", default: osm.sh }
+      arg: { description: "arguments of the script", default: "" }
 permissions: { contents: read }
 jobs:
-  placeholder:
+  run:
     runs-on: ubuntu-latest
-    steps: [{ run: "echo placeholder" }]
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v7
+      - name: Run
+        env: { TASK: "${{ inputs.task }}", ARG: "${{ inputs.arg }}" }
+        run: |
+          set -euo pipefail
+          [[ "$TASK" =~ ^[a-z0-9_-]+\.(sh|py)$ ]]
+          mkdir -p work/out
+          case "$TASK" in *.sh) bash "pipelines/travel/jobs/$TASK" $ARG ;; *.py) python3 "pipelines/travel/jobs/$TASK" $ARG ;; esac
+          ls -la work/out
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with: { name: "travel-${{ inputs.task }}", path: work/out, retention-days: 5, compression-level: 1 }

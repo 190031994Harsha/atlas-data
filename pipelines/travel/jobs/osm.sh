@@ -1,0 +1,22 @@
+#!/usr/bin/env bash
+# Main roads, travel places and outlines from OpenStreetMap: Andhra Pradesh and the neighbours, so that routes may cross the state line.
+set -euo pipefail
+sudo apt-get install -y -qq osmium-tool >/dev/null
+mkdir -p work/raw && cd work/raw
+AGENT="bharat-atlas-travel/0.1"
+for s in andhra_pradesh telangana odisha chhattisgarh karnataka tamil_nadu; do
+  curl -fsSL --retry 3 --max-time 900 -A "$AGENT" -o $s.osm.pbf "https://download.openstreetmap.fr/extracts/asia/india/$s-latest.osm.pbf"
+  ls -la $s.osm.pbf; osmium fileinfo $s.osm.pbf | grep -i -E "timestamp|bounds" || true
+  osmium extract -s complete_ways -b 76.4,12.3,85.2,19.7 $s.osm.pbf -o cut-$s.osm.pbf
+  sleep 3
+done
+osmium merge cut-*.osm.pbf -o all.osm.pbf
+R=motorway,trunk,primary,secondary,tertiary,motorway_link,trunk_link,primary_link,secondary_link,tertiary_link
+osmium tags-filter all.osm.pbf w/highway=$R,construction,proposed w/construction n/barrier n/highway=toll_gantry,mountain_pass,crossing,traffic_signals r/type=restriction -o ../out/roads.osm.pbf
+osmium tags-filter all.osm.pbf \
+  nwr/amenity=fuel,charging_station,hospital,clinic,police,restaurant,fast_food,cafe,food_court,toilets,bus_station,ferry_terminal \
+  nwr/highway=rest_area,services nwr/barrier=toll_booth nwr/railway=station,halt nwr/tourism nwr/historic nwr/natural=peak,waterfall,cave_entrance,beach \
+  nwr/waterway=waterfall,dam nwr/leisure=nature_reserve,park nwr/boundary=protected_area,national_park nwr/mountain_pass nwr/place=city,town,village,suburb,island \
+  nwr/amenity=place_of_worship nwr/landuse=military nwr/military nwr/healthcare=hospital nwr/route=ferry -o ../out/places.osm.pbf
+osmium tags-filter all.osm.pbf r/boundary=administrative -o adm0.osm.pbf
+osmium tags-filter adm0.osm.pbf r/admin_level=4,5 -o ../out/adm.osm.pbf
