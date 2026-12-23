@@ -1,0 +1,26 @@
+[
+ {
+  "n": 0,
+  "url": "https://en.wikipedia.org/wiki/Srisailam_Dam",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 269707,
+  "text": 27411
+ },
+ {
+  "n": 1,
+  "url": "https://en.wikipedia.org/wiki/Gooty_Fort",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 113728,
+  "text": 7052
+ },
+ {
+  "n": 2,
+  "url": "https://en.wikipedia.org/wiki/Dowleswaram_Barrage",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 187543,
+  "text": 16301
+ }
+]
