@@ -1,0 +1,110 @@
+ Geographic information - Metadata
+ ISO 19115:2003/19139
+
+
+
+
+ Data identification
+                          Longterm yearly average of Potential photovoltaic electricity production – India -
+  Title                   Global Solar Atlas 2.0
+  Date                    2019-10
+  Date type               Publication
+                          Longterm yearly average of potential photovoltaic electricity production (PVOUT)
+  Abstract                in kWh/kWp, covering the period 1999-2018
+                          Assessment of PV power production potential for a free standing PV power plant
+  Purpose                 with modules mounted at optimum tilt to maximize monthly PV production
+  Unique resource
+  identifier              8bcda9a7-f53a-53e7-1791-3be04db290f7
+                          This data layer represents an output from the Solargis global solar model. It has
+                          been delivered for the Global Solar Atlas (https://globalsolaratlas.info/), online
+                          platform funded by the Energy Sector Management Assistance Program
+  Supplemental            (ESMAP), a multi-donor trust fund administered by The World Bank, under a
+  information             global initiative on Renewable Energy Resource Mapping.
+                          Solar resource data, PVOUT, Potential photovoltaic electricity production,
+  Keywords                Long-term average, Solargis, World Bank, ESMAP, Global Solar Atlas
+                          Copyright: PV power potential data © 2019 Solargis. The data is published in
+                          Global Solar Atlas under a Creative Commons 4.0 Attribution International
+                          license, CC BY 4.0 with the following mandatory and binding addition:
+                          Any and all disputes arising under this License that cannot be settled amicably
+                          shall be submitted to mediation in accordance with the WIPO Mediation Rules 3
+                          in effect at the time the work was published. If the request for mediation is not
+                          resolved within forty-five (45) days of the request, either You or the Licensor
+                          may, pursuant to a notice of arbitration communicated by reasonable means to
+                          the other party refer the dispute to final and binding arbitration to be conducted
+                          in accordance with UNCITRAL Arbitration Rules as then in force. The arbitral
+                          tribunal shall consist of a sole arbitrator and the language of the proceedings
+                          shall be English unless otherwise agreed. The place of arbitration shall be where
+                          the Licensor has its headquarters. The arbitral proceedings shall be conducted
+                          remotely (e.g., via telephone conference or written submissions) whenever
+  Legal constrains        practicable, or held at the World Bank headquarters in Washington DC.
+
+
+ 1. Point of contact
+  Organisation name       THE WORLD BANK
+  Email                   energydata@worldbankgroup.org
+  Website                 www.esmap.org/RE_Mapping
+  Role                    Owner
+
+
+ 2. Point of contact
+  Organisation name       Solargis
+  Email                   company@solargis.com
+  Website                 solargis.com
+
+
+Page 1
+ Geographic information - Metadata
+ ISO 19115:2003/19139
+
+
+
+
+  Role                    Originator
+
+
+  Topic category          Climatology, meteorology, atmosphere
+
+
+
+
+Page 2
+ Geographic information - Metadata
+ ISO 19115:2003/19139
+
+
+
+
+ Extent
+ Geographic bounding box
+  West bound              66.0
+  East bound              98.0
+  South bound             6.0
+  North bound             38.0
+
+
+ Spatial resolution
+  Units                   arc-sec
+  Distance                30.0
+
+
+ Lineage
+  Statement               Potential photovoltaic electricity production is calculated by Solargis algorithms
+                          PVOUT calculated by Solargis algorithms and data. Main inputs: Global
+  Description             irradiation at optimum tilt (GTI) and air temperature (TEMP)
+
+
+  File identifier         86531716-4bb0-a80d-bf96-59478f6485f1
+  Metadata language       eng
+  Character set           UTF8
+
+
+ Metadata author
+  Organisation name       Solargis
+  Role                    Originator
+  Date stamp              2019-10-20T00:59:30
+
+
+
+
+Page 3
+
