@@ -1,0 +1,34 @@
+[
+ {
+  "n": 0,
+  "url": "https://tiles.maps.eox.at/",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 25177,
+  "text": 6561
+ },
+ {
+  "n": 1,
+  "url": "https://cloudless.eox.at/",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 46254,
+  "text": 4629
+ },
+ {
+  "n": 2,
+  "url": "https://s2maps.eu/",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 25848,
+  "text": 1667
+ },
+ {
+  "n": 3,
+  "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "status": 200,
+  "type": "text/html",
+  "bytes": 37946,
+  "text": 5832
+ }
+]
