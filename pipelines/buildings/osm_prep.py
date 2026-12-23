@@ -56,7 +56,7 @@ def public_name(t: dict, k: int, rules: NoLabel) -> str | None:
     if t.get("landuse") == "industrial" and not t.get("name"): return None
     if k == 7 and not (t.get("amenity") == "hospital" or t.get("building") == "hospital" or t.get("healthcare") == "hospital"): return None
     n = (t.get("name:en") or t.get("name") or "").strip()
-    if not 3 <= len(n) <= 80 or PERSON.search(n) or re.search(r"\d{6}", n): return None
+    if not 3 <= len(n) <= 80 or PERSON.search(n) or re.search(r"\d{6}|#", n): return None
     return n if rules.name_ok(n) else None
 
 
