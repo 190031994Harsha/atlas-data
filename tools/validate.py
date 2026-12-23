@@ -19,6 +19,8 @@ RULES = [  # (glob, schema)
 ]
 PERSONAL = re.compile(r"(?<!\d)(?:\+91[- ]?)?[6-9]\d{9}(?!\d)")  # Indian mobile numbers
 
+OSM_ID = re.compile(r'"(?:o:[nwr]\d+|ov:[0-9a-f]{8}(?:-[0-9a-f]{4}){3}-[0-9a-f]{12})(?=")')  # ids of places (contract, section 1) can hold ten digits in a row; nothing else is excused
+
 
 def load_sources() -> dict[str, dict]:
     path = ROOT / "sources.csv"
@@ -86,7 +88,7 @@ def main() -> int:
         if f.stat().st_size > MAX_BYTES:
             bad.append(f"{rel}: {f.stat().st_size} bytes, limit is {MAX_BYTES}")
         raw = f.read_text(encoding="utf-8")
-        if PERSONAL.search(raw):
+        if PERSONAL.search(OSM_ID.sub('"', raw)):
             bad.append(f"{rel}: looks like a mobile number")
         data = json.loads(raw)
         for s in set(used_sources(data)):

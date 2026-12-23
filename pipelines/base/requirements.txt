@@ -1,0 +1,11 @@
+osmium
+shapely
+numpy
+pyproj
+pyyaml
+pmtiles
+pytest
+py7zr
+mapbox-vector-tile
+geopandas
+pyarrow

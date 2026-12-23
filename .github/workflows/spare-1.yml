@@ -1,9 +1,12 @@
-# Placeholder, so that `gh workflow run spare-1.yml --ref b/<builder>` works: GitHub only starts workflows by hand
-# whose file name exists on main. The builder replaces this file on the own branch.
+# Base builder: reads public pages and hands their text over on try/base-pages.
 name: spare-1
-on: { workflow_dispatch: {} }
-permissions: { contents: read }
+on: { workflow_dispatch: { inputs: { urls: { description: "addresses, separated by spaces", required: true } } } }
+permissions: { contents: write }
 jobs:
-  placeholder:
+  pages:
     runs-on: ubuntu-latest
-    steps: [{ run: "echo placeholder" }]
+    timeout-minutes: 15
+    env: { GH_TOKEN: "${{ github.token }}", URLS: "${{ inputs.urls }}" }
+    steps:
+      - uses: actions/checkout@v7
+      - run: python3 tools/fetch.py pages $URLS && rm -f pages/*.bin && bash pipelines/common/handover.sh pages try/base-pages
