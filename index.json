@@ -1,0 +1,31 @@
+[
+ {
+  "n": 0,
+  "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/mar/doc2026317826901.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 258358,
+  "text": 7664
+ },
+ {
+  "n": 1,
+  "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2024/aug/doc202482364201.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 207992,
+  "text": 2105
+ },
+ {
+  "n": 2,
+  "url": "https://eparlib.nic.in/bitstream/123456789/2980756/1/AU273_XC6PQj.pdf",
+  "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+ },
+ {
+  "n": 3,
+  "url": "https://rsdebate.nic.in/bitstream/123456789/736556/1/PQ_259_14032023_U1460_p120_p137.pdf",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 280353,
+  "text": 455
+ }
+]
