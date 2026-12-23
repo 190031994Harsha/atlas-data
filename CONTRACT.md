@@ -192,3 +192,6 @@ other than the Survey of India outline; text or pictures copied from newspapers 
   `h` height in decimetres if mapped. Points only, no names, no lines of the power network. App id `scenery`.
 - 2026-12-23, merge job, cleaned extract and tiles: a named road, railway or area that touches a cleared area anywhere has no name (settlements, districts and waters keep theirs); `addr:*` values with a telephone number are left out;
   names that contradict the outline of India are left out.
+- 2026-12-23, home, `roof/sun.json`: `{as_of, period, source, kind, unit, method, mandals: {"m:..": kWh per kWp and year}, districts, state}`; free-standing panels at the best tilt, no shade; mean over the box of the mandal, not its outline.
+- 2026-12-23, home, `roof/rules.json`: `area_per_kw {low, high}`, `subsidy {rows, conditions}`, `tariff {period, slabs [{from, to, value}], fixed, notes}`, `companies`; each figure with value, unit, as_of, source, url, kind.
+- 2026-12-23, home, `stats/extra/roof.json`, villages in `stats/extra/roof/<district code>.json`: metrics `roof_ha`, `roof_solar_mw`, `roof_solar_gwh`, all `estimated`.

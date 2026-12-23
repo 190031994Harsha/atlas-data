@@ -1,0 +1,228 @@
+{
+ "as_of": "2026-12-23",
+ "note": {
+  "en": "Figures from pages opened on 23 December 2026. No official page gives the share of a roof that can be used; the app names its own assumption.",
+  "te": "2026 డిసెంబర్ 23న తెరిచి చూసిన పేజీల్లోని సంఖ్యలు. పైకప్పులో ఎంత భాగం వాడవచ్చో ఏ అధికారిక పేజీలోనూ దొరకలేదు; యాప్ తన సొంత అంచనాను పేర్కొంటుంది."
+ },
+ "area_per_kw": {
+  "low": {
+   "value": 10,
+   "unit": "m2/kWp",
+   "as_of": "2022-04-28",
+   "source": "src:mnre-rooftop-faq-2022",
+   "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2022/apr/doc202242850101.pdf",
+   "kind": "official"
+  },
+  "high": {
+   "value": 12,
+   "unit": "m2/kWp",
+   "as_of": "2022-04-28",
+   "source": "src:mnre-rooftop-faq-2022",
+   "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2022/apr/doc202242850101.pdf",
+   "kind": "official"
+  }
+ },
+ "subsidy": {
+  "rows": [
+   {
+    "label": {
+     "en": "1 kW",
+     "te": "1 kW"
+    },
+    "value": 30000,
+    "unit": "INR",
+    "as_of": "2024-02-29",
+    "source": "src:pib-surya-ghar-2024",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2010130",
+    "kind": "official"
+   },
+   {
+    "label": {
+     "en": "2 kW",
+     "te": "2 kW"
+    },
+    "value": 60000,
+    "unit": "INR",
+    "as_of": "2024-02-29",
+    "source": "src:pib-surya-ghar-2024",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2010130",
+    "kind": "official"
+   },
+   {
+    "label": {
+     "en": "3 kW or more",
+     "te": "3 kW లేదా ఎక్కువ"
+    },
+    "value": 78000,
+    "unit": "INR",
+    "as_of": "2024-02-29",
+    "source": "src:pib-surya-ghar-2024",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2010130",
+    "kind": "official"
+   },
+   {
+    "label": {
+     "en": "Housing society, for common facilities: for each kW, up to 3 kW a home and 500 kW in all",
+     "te": "హౌసింగ్ సొసైటీ, ఉమ్మడి సౌకర్యాలకు: ఒక్కో kWకు; ఇంటికి 3 kW వరకు, మొత్తం 500 kW వరకు"
+    },
+    "value": 18000,
+    "unit": "INR/kWp",
+    "as_of": "2024-08",
+    "source": "src:mnre-solar-schemes-2024",
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2024/aug/doc202487368301.pdf",
+    "kind": "official"
+   }
+  ],
+  "conditions": [
+   {
+    "text": {
+     "en": "Government help is for homes with a household electricity connection and stops at 3 kW; a larger plant gets no more.",
+     "te": "ప్రభుత్వ సాయం గృహ కరెంటు కనెక్షన్ ఉన్న ఇళ్లకే, అదీ 3 kW వరకే; అంతకంటే పెద్దదానికి అదనపు సాయం లేదు."
+    },
+    "as_of": "2024-08",
+    "source": "src:mnre-solar-schemes-2024",
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2024/aug/doc202487368301.pdf",
+    "kind": "official"
+   }
+  ]
+ },
+ "tariff": {
+  "as_of": "2026-04-01",
+  "source": "src:aperc-tariff-2026-27",
+  "url": "https://www.apspdcl.in/files/regulatory/Tariff%20Order%20for%20the%20year%202026-27.pdf",
+  "kind": "official",
+  "period": {
+   "en": "1 April 2026 to 31 March 2027, whole state",
+   "te": "1 ఏప్రిల్ 2026 నుండి 31 మార్చి 2027 వరకు, రాష్ట్రమంతటా"
+  },
+  "category": "I (A) Domestic, LT",
+  "page": "172 and 176",
+  "slabs": [
+   {
+    "from": 0,
+    "to": 30,
+    "value": 1.9,
+    "unit": "INR/kWh",
+    "as_of": "2026-04-01",
+    "source": "src:aperc-tariff-2026-27",
+    "url": "https://www.apspdcl.in/files/regulatory/Tariff%20Order%20for%20the%20year%202026-27.pdf",
+    "kind": "official"
+   },
+   {
+    "from": 31,
+    "to": 75,
+    "value": 3.0,
+    "unit": "INR/kWh",
+    "as_of": "2026-04-01",
+    "source": "src:aperc-tariff-2026-27",
+    "url": "https://www.apspdcl.in/files/regulatory/Tariff%20Order%20for%20the%20year%202026-27.pdf",
+    "kind": "official"
+   },
+   {
+    "from": 76,
+    "to": 125,
+    "value": 4.5,
+    "unit": "INR/kWh",
+    "as_of": "2026-04-01",
+    "source": "src:aperc-tariff-2026-27",
+    "url": "https://www.apspdcl.in/files/regulatory/Tariff%20Order%20for%20the%20year%202026-27.pdf",
+    "kind": "official"
+   },
+   {
+    "from": 126,
+    "to": 225,
+    "value": 6.0,
+    "unit": "INR/kWh",
+    "as_of": "2026-04-01",
+    "source": "src:aperc-tariff-2026-27",
+    "url": "https://www.apspdcl.in/files/regulatory/Tariff%20Order%20for%20the%20year%202026-27.pdf",
+    "kind": "official"
+   },
+   {
+    "from": 226,
+    "to": 400,
+    "value": 8.75,
+    "unit": "INR/kWh",
+    "as_of": "2026-04-01",
+    "source": "src:aperc-tariff-2026-27",
+    "url": "https://www.apspdcl.in/files/regulatory/Tariff%20Order%20for%20the%20year%202026-27.pdf",
+    "kind": "official"
+   },
+   {
+    "from": 401,
+    "to": null,
+    "value": 9.75,
+    "unit": "INR/kWh",
+    "as_of": "2026-04-01",
+    "source": "src:aperc-tariff-2026-27",
+    "url": "https://www.apspdcl.in/files/regulatory/Tariff%20Order%20for%20the%20year%202026-27.pdf",
+    "kind": "official"
+   }
+  ],
+  "fixed": {
+   "value": 10,
+   "unit": "INR/kW/month",
+   "as_of": "2026-04-01",
+   "source": "src:aperc-tariff-2026-27",
+   "url": "https://www.apspdcl.in/files/regulatory/Tariff%20Order%20for%20the%20year%202026-27.pdf",
+   "kind": "official"
+  },
+  "notes": [
+   {
+    "text": {
+     "en": "Each step has its own price: the first 30 units stay at the first price even if you use more. A fixed charge of ₹10 a month for each kW of your connection, the electricity duty and later adjustments come on top.",
+     "te": "ఒక్కో మెట్టుకు వేరే ధర: ఎక్కువ వాడినా మొదటి 30 యూనిట్లకు మొదటి ధరే ఉంటుంది. వీటికి తోడు మీ కనెక్షన్‌లోని ఒక్కో kWకు నెలకు ₹10 స్థిర ఛార్జీ, విద్యుత్ సుంకం, తర్వాత వచ్చే సర్దుబాట్లు కలుస్తాయి."
+    },
+    "as_of": "2026-04-01",
+    "source": "src:aperc-tariff-2026-27",
+    "url": "https://www.apspdcl.in/files/regulatory/Tariff%20Order%20for%20the%20year%202026-27.pdf",
+    "kind": "official"
+   }
+  ]
+ },
+ "companies": [
+  {
+   "name": {
+    "en": "Southern Power Distribution Company of A.P. (APSPDCL)",
+    "te": "ఏపీ దక్షిణ విద్యుత్ పంపిణీ సంస్థ (APSPDCL)"
+   },
+   "area": {
+    "en": "Anantapur, Annamayya, Chittoor, Kadapa, Kurnool, Nandyal, Nellore, Sri Sathya Sai, Tirupati",
+    "te": "అనంతపురం, అన్నమయ్య, చిత్తూరు, కడప, కర్నూలు, నంద్యాల, నెల్లూరు, శ్రీ సత్యసాయి, తిరుపతి"
+   },
+   "address": {
+    "en": "19-13-65/A, Srinivasapuram, Tiruchanoor Road, Tirupati 517 503"
+   },
+   "site": "https://www.apspdcl.in/",
+   "url": "https://www.apspdcl.in/",
+   "as_of": "2026-12-23",
+   "source": "src:ap-discom-contacts"
+  },
+  {
+   "name": {
+    "en": "Andhra Pradesh Central Power Distribution Corporation (APCPDCL)",
+    "te": "ఏపీ మధ్య విద్యుత్ పంపిణీ సంస్థ (APCPDCL)"
+   },
+   "address": {
+    "en": "Corporate Office, beside Polytechnic College, ITI Road, Vijayawada 520 008"
+   },
+   "site": "https://www.apcpdcl.in/",
+   "url": "https://www.apcpdcl.in/",
+   "as_of": "2026-12-23",
+   "source": "src:ap-discom-contacts"
+  },
+  {
+   "name": {
+    "en": "Eastern Power Distribution Company of A.P. (APEPDCL)",
+    "te": "ఏపీ తూర్పు విద్యుత్ పంపిణీ సంస్థ (APEPDCL)"
+   },
+   "address": {
+    "en": "Corporate Office, P&T Colony, Seethammadhara, Visakhapatnam"
+   },
+   "site": "https://www.apeasternpower.com/",
+   "url": "https://eastgodavari.ap.gov.in/public-utility/eastern-power-distribution-company-of-ap-ltd/",
+   "as_of": "2026-12-23",
+   "source": "src:ap-discom-contacts"
+  }
+ ]
+}
