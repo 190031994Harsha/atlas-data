@@ -1,0 +1,58 @@
+[
+ {
+  "n": 0,
+  "url": "https://docs.tomtom.com/pricing",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 264368,
+  "text": 8078
+ },
+ {
+  "n": 1,
+  "url": "https://developer.tomtom.com/terms-and-conditions",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 30489,
+  "text": 322
+ },
+ {
+  "n": 2,
+  "url": "https://docs.tomtom.com/legal/terms-and-conditions",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 30489,
+  "text": 322
+ },
+ {
+  "n": 3,
+  "url": "https://docs.tomtom.com/platform/documentation/my-tomtom/api-key-management",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 92027,
+  "text": 4311
+ },
+ {
+  "n": 4,
+  "url": "https://docs.tomtom.com/traffic-api/documentation/traffic-flow/vector-flow-tiles",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 222898,
+  "text": 21614
+ },
+ {
+  "n": 5,
+  "url": "https://docs.tomtom.com/traffic-api/documentation/traffic-flow/raster-flow-tiles",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 149412,
+  "text": 11683
+ },
+ {
+  "n": 6,
+  "url": "https://docs.tomtom.com/traffic-api/documentation/traffic-flow/flow-segment-data",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 148370,
+  "text": 12318
+ }
+]

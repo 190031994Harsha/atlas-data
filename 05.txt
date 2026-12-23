@@ -1,0 +1,23 @@
+Raster Flow Tiles | Traffic API Docs
+Traffic Incidents
+Traffic Incidents service
+Incident Details
+Incident Viewport
+Raster Incident Tiles
+Vector Incident Tiles
+Incident Details (Deprecated)
+Raster Flow Tiles
+Vector Flow Tiles
+Raster Flow Tiles
+The TomTom Traffic Raster Flow Tile service serves 256 x 256 pixel or 512 x 512 pixel tiles showing traffic flow. All tiles use the same grid system. Because the traffic tiles use transparent images, they can be layered on top of map tiles to create a compound display. The Raster Flow tiles use colo
+Style relative-delay displays relative speeds only
+Style reduced-sensitivity displays relative speeds, but
+The following table lists HTTP request headers of particular interest to clients of the Raster Flow Tiles API endpoint. Note: There are no required headers in this endpoint.
+The Raster Flow Tiles API endpoint for a valid single request returns a response in PNG format. See: Style examples for more.
+The Raster Flow Tiles API endpoint, for an invalid single request, returns a response body in XML or JSON format. By default the error response is returned in XML format. In order to obtain an error response in JSON format, the Accept request header with a proper value must be used. The types of the
+429
+The following table lists HTTP response headers of particular interest to clients of the Raster Flow Tiles API endpoint.
+Cache-Control
+Contains directives for a caching mechanism.
+Values: private , no-cache ,
+no-store , max-age=0 ,
