@@ -22,7 +22,7 @@ COAST = {
     "GUNTUR": ("Guntur", "గుంటూరు", 80.75, 15.72, ["Bapatla"]), "PRAKASAM": ("Prakasam", "ప్రకాశం", 80.28, 15.42, ["Prakasam", "Bapatla"]),
     "NELLORE": ("Nellore", "నెల్లూరు", 80.30, 14.50, ["Sri Potti Sriramulu Nellore", "Tirupati"]),
 }
-KINDS = {"SWELL SURGE": ("Swell surge", "ఉప్పెన అలలు"), "HIGH WAVE": ("High waves", "ఎత్తైన అలలు")}
+KINDS = {"SWELL SURGE": ("Swell surge", "అలల ఉధృతి"), "HIGH WAVE": ("High waves", "ఎత్తైన అలలు")}
 
 
 def waves() -> list:
