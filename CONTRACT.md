@@ -232,3 +232,5 @@ other than the Survey of India outline; text or pictures copied from newspapers 
   by kind, for "What can I reach from here?".
 - 2026-12-23, reach, `out/stats/extra/reach.json`: minutes of the middle village and share of village people beyond 30 and 60 minutes, by mandal and district, `estimated`.
 - 2026-12-23, reach, `out/reach/places-<district code>.json`: places of care for everybody who needs them, district and 30 km around: `kinds` {`care` (government hospital or community health centre), `hospital`, `health_centre`: [[lon, lat, en, te]]}.
+- 2026-12-23, finder, `out/stats/extra/finder.json` (height, sea, airport, heat, normal rain, children of 2011, highway, station; mandals and towns) and `finder-minutes.json` (stand-in for `reach.json`, not in `index.json`): the form of the extra files, plus
+  `airports` {code: name} and `nearest_airport` {unit id: code}.
