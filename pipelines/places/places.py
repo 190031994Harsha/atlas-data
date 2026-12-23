@@ -30,6 +30,10 @@ LEISURE = {"park": ("park", 5), "garden": ("park", 6), "nature_reserve": ("park"
 NATURAL = {"beach": ("beach", 3), "peak": ("sight", 6), "cave_entrance": ("sight", 4), "water": ("water", 6), "spring": ("water", 7)}
 
 
+# Places that everybody knows and whose entry in OpenStreetMap carries no sign of it. Looked at one by one.
+KNOWN = {"o:w1413444562": 2}      # the Kanaka Durga temple on the hill at Vijayawada
+
+
 def osm_kind(t: dict[str, str]) -> tuple[str, int] | None:
     """Category of the contract and first rank (0 most important, 9 least)."""
     if t.get("disused") == "yes" or t.get("abandoned") == "yes": return None
@@ -69,6 +73,7 @@ OV_RANK = {"health": 7, "food": 8, "shop": 9, "worship": 7, "school": 8, "colleg
 LIKE = {"college": "school", "museum": "sight", "viewpoint": "sight", "market": "shop", "water": "sight", "beach": "sight", "park": "sight", "charger": "fuel"}   # kinds that are easily confused
 PERSON = re.compile(r"^\s*(dr|adv|advocate|ca|prof|mr|mrs|ms|smt|sri\s+\w+\s+garu)\b[.\s]", re.I)     # a person, not a place
 JUNK = re.compile(r"https?:|www\.|@|\d{7,}|[\U0001F300-\U0001FAFF]")
+DOCTOR = re.compile(r"^\s*dr\b(?!.*\b(hospitals?|clinic|nursing|care|cent(?:re|er)|college|school|university|statue|park|museum|bhavan|stadium|library|colony|circle|road|hall|temple|station|dental|eye|diagnostics?|medical|laborator\w+)\b)", re.I)     # a doctor's own name, not a place
 INDIC = re.compile(r"[\u0c00-\u0c7f]")
 ELSEWHERE = re.compile(r",\s*(goa|kerala|tamil ?nadu|karnataka|telangana|odisha|maharashtra|delhi|hyderabad|chennai|bangalore|bengaluru|mumbai|kolkata|india)\s*$", re.I)
 GRID = 111_320.0
@@ -110,9 +115,11 @@ def from_osm(path: str) -> list[dict]:
         en, te = names(tags)
         en, te = ('' if JUNK.search(x) or CONTACT.search(x) else x for x in (en, te))      # numbers of telephones, addresses of web pages
         if not en and not te: continue
+        if DOCTOR.search(en): continue
         if tags.get("amenity") == "hospital" and (tags.get("emergency") == "yes" or tags.get("beds") or "wikidata" in tags): r = 5
         if "wikidata" in tags or "wikipedia" in tags:
-            r = max(0, min(r - 2, 3) if k in ("sight", "worship", "museum", "park", "beach", "water", "college", "airport", "port", "rail") else r - 1)
+            r = max(0, min(r - 2, 3) if k in ("sight", "worship", "museum", "park", "beach", "water", "college", "airport", "port") else r if k == "rail" else r - 1)
+        r = KNOWN.get(oid, r)
         rows.append({"id": oid, "k": k, "en": en, "te": te, "r": r, "at": at})
     return rows
 

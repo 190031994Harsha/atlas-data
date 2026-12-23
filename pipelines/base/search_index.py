@@ -1,7 +1,7 @@
 """Search index in small files. python -m pipelines.base.search_index PLACES.ndjson[.gz]
 
 out/search/top.json: states, districts, mandals, towns. out/search/<two letters of the sound key>.json: villages and places up to rank 6.
-Row: [id, en, te, lon, lat, rank, parent, other names]. Rank 0 = most important. The app folds names with the same rules (fold.ts).
+Row: [id, en, te, lon, lat, rank, parent, other names]. A ninth field 1: the place of this village is not known, the point is the middle of its mandal. Rank 0 = most important. The app folds names with the same rules (fold.ts).
 """
 import gzip, json, re, sys
 from collections import Counter, defaultdict
@@ -23,6 +23,7 @@ rows, top = [], []
 def row(u, rank):
     en, te = u["name"].get("en", ""), u["name"].get("te", "")
     r = [u["id"], en, te, round(u["centre"][0], 4), round(u["centre"][1], 4), rank, u.get("parent") or "", ALSO.get(en, "")]
+    if u.get("approximate"): r.append(1)
     while r[-1] == "": r.pop()
     return r
 
@@ -32,6 +33,9 @@ def units(name): return json.loads((ROOT / "units" / name).read_text(encoding="u
 
 top += [row(u, 1) for u in units("states.json")] + [row(u, 0) for u in units("districts.json")] + [row(u, 1) for u in units("towns.json")] + [row(u, 2) for u in units("mandals.json")]
 for f in sorted((ROOT / "units/villages").glob("*.json")): rows += [row(u, 4) for u in json.loads(f.read_text(encoding="utf-8"))["units"]]
+# The capital is not in the directory of municipal bodies. Name and point from OpenStreetMap (node 8434044218, place=city, capital=4), read on 2026-12-23.
+capital = ["o:n8434044218", "Amaravati", "అమరావతి", 80.5154, 16.511, 0, "d:506", "Capital|రాజధాని"]
+top.append(capital)
 rules, p = NoLabel(), Path(sys.argv[1])
 for line in (gzip.open(p, "rt", encoding="utf-8") if p.suffix == ".gz" else p.open(encoding="utf-8")):
     f = json.loads(line); a = f["properties"]
@@ -52,7 +56,7 @@ dump = lambda name, x: (out / name).write_text(json.dumps(x, ensure_ascii=False,
 dump("top.json", {"rows": top})
 # the same rows by the last two characters of the id: a link that names only a village or a place finds it
 by_id = defaultdict(list)
-for r in rows: by_id[r[0][-2:]].append(r)
+for r in rows + [capital]: by_id[r[0][-2:]].append(r)
 (out / "id").mkdir(exist_ok=True)
 for k, r in by_id.items(): dump(f"id/{k}.json", {"rows": sorted(r)})
 for k, r in shards.items(): dump(f"{k}.json", {"rows": sorted(r, key=lambda x: (x[5], x[1]))})
