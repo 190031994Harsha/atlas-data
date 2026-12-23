@@ -167,6 +167,7 @@ def allowed(rows, pbf):
     from pipelines.common.osm_filter import cut_areas
     from pipelines.common.no_label import NoLabel
     rules = NoLabel(); areas = cut_areas(pbf)              # in memory only
+    if not len(areas): raise SystemExit("the filter found nothing at all: the extract is not usable")
     return [r for r in rows if rules.name_ok(r["name"]["en"]) and not len(areas.tree.query(ground(r.get("aim", r["at"])), predicate="intersects"))]
 
 
