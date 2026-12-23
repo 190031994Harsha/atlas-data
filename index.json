@@ -1,0 +1,77 @@
+[
+ {
+  "n": 0,
+  "url": "https://hindubooks.org/templesofindia/the_aalayas_of_andhra_pradesh/mangalagiri/page9.htm",
+  "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+ },
+ {
+  "n": 1,
+  "url": "https://hindubooks.org/templesofindia/vishnu_mayam_jagat/narasimhavatar_kshetras/andhra_pradesh/page22.htm",
+  "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+ },
+ {
+  "n": 2,
+  "url": "https://hindupad.com/mangalagiri-lakshmi-narasimha-swamy-temple/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 101768,
+  "text": 6027
+ },
+ {
+  "n": 3,
+  "url": "https://www.templepurohit.com/?p=10728",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 153389,
+  "text": 12195
+ },
+ {
+  "n": 4,
+  "url": "https://temple.dinamalar.com/en/new_en.php?id=1616",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 79433,
+  "text": 9874
+ },
+ {
+  "n": 5,
+  "url": "https://ibiblio.org/lighthouse/inap.htm",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 59898,
+  "text": 32522
+ },
+ {
+  "n": 6,
+  "url": "https://hindupad.com/kotappakonda-temple-lord-shiva-temple-in-kotappakonda/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 106537,
+  "text": 7816
+ },
+ {
+  "n": 7,
+  "url": "https://hindubooks.org/templesofindia/the_aalayas_of_andhra_pradesh/kotappakonda/page2.htm",
+  "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+ },
+ {
+  "n": 8,
+  "url": "https://www.wikiwand.com/en/Lakshmi_Narasimha_Temple,_Mangalagiri",
+  "error": "http 403"
+ },
+ {
+  "n": 9,
+  "url": "https://structurae.net/en/structures/nagarjuna-sagar-dam",
+  "error": "http 403"
+ },
+ {
+  "n": 10,
+  "url": "https://bhaktikalpa.com/india_temple_details.aspx?id=4727",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f"
+ },
+ {
+  "n": 11,
+  "url": "https://veludharan.blogspot.com/2025/05/lakshmi-narasimha-temple-mangalagiri.html",
+  "error": "http 429"
+ }
+]
