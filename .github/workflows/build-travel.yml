@@ -1,5 +1,6 @@
 # Steps of the travel builder that need open internet. Each task is a script in pipelines/travel/jobs/ that writes to work/out.
-#   gh workflow run build-travel.yml --ref b/travel -f task=osm.sh [-f arg="..."]     then fetch the artifact `travel-<task>` through REST
+#   gh workflow run build-travel.yml --ref b/travel -f task=osm.sh [-f arg="..."]     the result is the only commit of the branch `try/travel-<task>`
+# (cloud sessions cannot reach the storage of artifacts, but they can fetch a branch)
 name: build-travel
 run-name: travel ${{ inputs.task }}
 on:
@@ -7,7 +8,7 @@ on:
     inputs:
       task: { description: "file in pipelines/travel/jobs", default: osm.sh }
       arg: { description: "arguments of the script", default: "" }
-permissions: { contents: read }
+permissions: { contents: write }
 jobs:
   run:
     runs-on: ubuntu-latest
@@ -22,6 +23,11 @@ jobs:
           mkdir -p work/out
           case "$TASK" in *.sh) bash "pipelines/travel/jobs/$TASK" $ARG ;; *.py) python3 "pipelines/travel/jobs/$TASK" $ARG ;; esac
           ls -la work/out
-      - uses: actions/upload-artifact@v7
+      - name: Hand over
         if: always()
-        with: { name: "travel-${{ inputs.task }}", path: work/out, retention-days: 5, compression-level: 1 }
+        env: { TASK: "${{ inputs.task }}", GH_TOKEN: "${{ github.token }}" }
+        run: |
+          set -euo pipefail
+          cd work/out && git init -q -b out && git config user.name "Bharat Atlas" && git config user.email "builder@bharatatlas.invalid"
+          git add -A && git commit -qm "Result of $TASK"
+          git -c http.extraheader="AUTHORIZATION: basic $(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)" push -q -f "https://github.com/$GITHUB_REPOSITORY" "out:refs/heads/try/travel-${TASK%.*}"
