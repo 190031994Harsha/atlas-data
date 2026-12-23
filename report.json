@@ -1,0 +1,24 @@
+[
+ {
+  "name": "dusk",
+  "ready": true,
+  "readyMs": 1506,
+  "megabytes": 9.51,
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Error: Bad response code: 404\n    at FetchSource.<anonymous> (http://localhost:4173/assets/index-C18yizJG.js:976:13250)\n    at Generator.next (<anonymous>)\n    at a (http://localhost:4173/assets/index-C18yizJG.js:976:6425)",
+   "Error"
+  ]
+ },
+ {
+  "name": "stands",
+  "ready": true,
+  "readyMs": 2665,
+  "megabytes": 5.22,
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Error: Bad response code: 404\n    at FetchSource.<anonymous> (http://localhost:4173/assets/index-C18yizJG.js:976:13250)\n    at Generator.next (<anonymous>)\n    at a (http://localhost:4173/assets/index-C18yizJG.js:976:6425)",
+   "Error"
+  ]
+ }
+]
