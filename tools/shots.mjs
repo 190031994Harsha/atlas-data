@@ -20,6 +20,7 @@ const server = createServer((req, res) => {
     if (range) {
       const start = Number(range[1]);
       const end = Math.min(range[2] ? Number(range[2]) : size - 1, size - 1);
+      if (start > end) return void res.writeHead(416, { 'content-range': `bytes */${size}` }).end();      // asked behind the end of the file
       res.writeHead(206, { ...head, 'content-range': `bytes ${start}-${end}/${size}`, 'content-length': end - start + 1 });
       createReadStream(file, { start, end }).pipe(res);
     } else {
@@ -27,7 +28,7 @@ const server = createServer((req, res) => {
       createReadStream(file).pipe(res);
     }
   } catch {
-    res.writeHead(404).end();
+    if (!res.headersSent) res.writeHead(404); res.end();
   }
 }).listen(4173);
 
