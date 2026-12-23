@@ -131,7 +131,7 @@ other than the Survey of India outline; text or pictures copied from newspapers 
 (builders write here: date, builder, field, meaning)
 - 2026-12-23, buildings, `buildings.pmtiles` layer `b`: `e` = 1 if the height is the median of neighbours of similar size (no usable measurement there; about a fifth of all, mostly small buildings); missing otherwise.
   `t`, `y`, `n` are missing when unknown (read a missing `t` as 0; a missing `y` means "not clear", show such a building in every year).
-  `a` is rounded in steps (5 m2 below 100, 10 below 300, 50 below 1,000, 100 below 5,000, then 500). At zoom 13 only buildings of 60 m2 and more.
+  `a` is rounded in steps (5 m2 below 100, 10 below 300, 50 below 1,000, 100 below 5,000, then 500). At zoom 13 only buildings of 150 m2 and more.
   Licence of the file: ODbL (Google offers its data under CC BY 4.0 or ODbL; types and names come from OpenStreetMap).
 - 2026-12-23, buildings, `buildings-sample.pmtiles`: the same format, only Vijayawada and Amaravati (80.46,16.47 to 80.70,16.56).
 - 2026-12-23, base: `units/*.json` are `{"as_of", "source", "method", "units": [...]}`; a unit has `id, name {en, te}, parent, centre, bbox, area_km2, headquarters {en, te}`. Extra
@@ -148,6 +148,9 @@ other than the Survey of India outline; text or pictures copied from newspapers 
 - 2026-12-23, buildings, `towns/index.json`: list, largest first (124 urban bodies, `t:x-amaravati`, `t:x-tirumala`): `id, name, type, district, at, view {center, zoom, pitch, bearing}, area_km2,
   bbox, outline` (id of the municipal outline in `units.pmtiles`; the two `t:x-` ids have none), `file, buildings, facts` (population only).
 - 2026-12-23, buildings, `towns/<code>.json`: the same plus all `facts`; `floors` (share of buildings by floors, estimated from height), `tall` (buildings of 18 m and more), `types_known` (counts, only where
-  OpenStreetMap knows the use), `types_known_share`, `first_seen` (buildings by first year), `palette {date, roof[], ground[]}` with `{hex, share}` from Sentinel-2 (a town without large roofs has no `roof`).
+  OpenStreetMap knows the use), `types_known_share`, `first_seen` (buildings by first year), `palette {date, large_roof[], ground[], pixels, method}` with `{hex, share}` from Sentinel-2 (`large_roof` is the tone of sheds and halls from 400 m2, use it only for industry and large buildings; missing if there are none).
   `area_kind`: `built-up` = connected built-up area drawn by us, `circle` = 8 km around the centre. Numbers belong to that area, NOT to the municipal limit; say so when showing them.
 - 2026-12-23, buildings, `towns/areas.geojson`: these areas. `towns/fixes.json`: published floors and heights of tall buildings (`status` built or approved; `at` list of points or null).
+- 2026-12-23, buildings, `built.pmtiles`, zoom 6 to 12, layer `c`: points in the middle of cells (48 by 48 in a tile, about 200 m at zoom 12): `a`, `b`, `c` buildings of 2023 already seen in 2016, 2019, 2023 (rounded),
+  `r` roofed share of the cell in percent, `q` = 1 where the first year is not trustworthy (then a = b = c; draw no change). Buildings without a clear year count in all three years, so 2016 looks a little too full.
+- 2026-12-23, buildings, `towns/houses/{districts,mandals,towns,villages-<district code>}.json`: `columns` and `rows`: `id, b2016, b2019, b2023, share_no_year, roof_ha, no_change`. Say "first seen in pictures of", never "built in".

@@ -4,11 +4,12 @@ name: build-buildings
 run-name: build-buildings ${{ inputs.mode }}
 on:
   workflow_dispatch:
-    inputs: { mode: { description: "sample or state", default: sample } }
+    inputs: { mode: { description: "sample, state, finish (tiles again from the kept work files) or houses (counts per unit, overview layer)", default: sample } }
 permissions: { contents: write }
 env: { SRC: "https://github.com/ramSeraph/indian_buildings/releases/download/GOBI-2023", GH_TOKEN: "${{ github.token }}" }
 jobs:
   tippecanoe:
+    if: inputs.mode != 'houses'
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     steps:
@@ -21,6 +22,7 @@ jobs:
           git clone -q --depth 1 https://github.com/felt/tippecanoe && make -s -C tippecanoe -j4 >/dev/null 2>&1
           mkdir -p tippecanoe-bin && cp tippecanoe/tippecanoe tippecanoe/tile-join tippecanoe-bin/
   part:
+    if: inputs.mode == 'sample' || inputs.mode == 'state'
     runs-on: ubuntu-24.04
     timeout-minutes: 120
     strategy:
@@ -78,3 +80,49 @@ jobs:
           for p in years/*.parquet; do cp $p parts/$(basename $p .parquet).years.parquet; done
           gh release view buildings-work >/dev/null 2>&1 || gh release create buildings-work --prerelease --title "Work files: buildings" --notes "Google Open Buildings (ODbL option) with types and names from OpenStreetMap contributors (ODbL). Input of later build steps." --target main
           gh release upload buildings-work parts/*.parquet counts.json --clobber
+  finish:
+    if: inputs.mode == 'finish'
+    needs: tippecanoe
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/cache@v4
+        with: { path: tippecanoe-bin, key: tippecanoe-2.79 }
+      - run: pip install -q pyarrow numpy shapely pyyaml mapbox-vector-tile pmtiles
+      - run: |
+          export PATH="$PWD/tippecanoe-bin:$PATH"; gh release download buildings-work -D parts -p '*.parquet'; mkdir years
+          for p in parts/*.years.parquet; do mv $p years/$(basename $p .years.parquet).parquet; done
+          python pipelines/buildings/clean_parts.py parts/*.parquet; gh release upload buildings-work parts/*.parquet --clobber
+          time python pipelines/buildings/lines.py b.geojsonl parts/*.parquet --years years
+          time bash pipelines/buildings/tiles.sh b.geojsonl buildings.pmtiles
+          python pipelines/buildings/check_tiles.py buildings.pmtiles 0.02
+          gh release upload tiles buildings.pmtiles --clobber
+  houses:
+    if: inputs.mode == 'houses'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with: { python-version: "3.13" }
+      - run: pip install -q -r pipelines/base/requirements.txt pyarrow numpy shapely && sudo apt-get install -y -qq tippecanoe >/dev/null
+      - name: Outlines of villages and towns, as the base builder makes them (not published here)
+        run: |
+          mkdir -p work/lgd
+          gh release download tiles -p ap.osm.pbf -D work &
+          gh release download buildings-work -D parts -p '*.parquet' &
+          gh release download villages -R ramSeraph/indian_admin_boundaries -p LGD_Villages.parquet -D work &
+          gh release download urban -R ramSeraph/indian_admin_boundaries -p SBM_ULBs.parquet -D work &
+          for n in districts subdistricts villages urban_local_bodies statewise_ulbs_coverage; do gh release download lgd-latest -R ramSeraph/opendata -p "$n.08Dec2026.csv.7z" -D work/lgd; done
+          wait
+          python -c "import glob, py7zr; [py7zr.SevenZipFile(f).extractall('work/lgd') for f in glob.glob('work/lgd/*.7z')]"
+          find work/lgd -name '*.csv' -mindepth 2 -exec mv {} work/lgd/ \;
+          python -u -m pipelines.base.units work > units.log 2>&1 || (tail -5 units.log; exit 1)
+          git checkout -q out/units
+      - run: time python pipelines/buildings/houses.py parts work hand
+      - run: |
+          tippecanoe -q -P -f -o built.pmtiles -l c -Z6 -z12 -r1 --no-tile-size-limit --no-feature-limit -T a:int -T b:int -T c:int -T r:int -T q:int \
+            -N "Buildings per cell 2016, 2019, 2023" -A "Google Open Buildings (CC BY 4.0)" hand/built.geojsonl
+          ls -l built.pmtiles; rm hand/built.geojsonl; gh release upload tiles built.pmtiles --clobber
+          bash pipelines/common/handover.sh hand try/buildings-houses

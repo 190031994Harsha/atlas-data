@@ -6,7 +6,7 @@ from osm_prep import metres, NoLabel, kind, public_name
 from part import join, known_heights
 from lines import fill_heights, round_area
 r = NoLabel()
-for n, ok in [("Surgeon Dr.Invented Person", False), ("Dr Invented Hospital", False), ("Invented General Hospital", True), ("Invented House", False), ("Invented Naval Hospital", False)]:
+for n, ok in [("Surgeon Dr.Invented Person", False), ("Dr Invented Hospital", False), ("Invented General Hospital", True), ("Invented House", False), ("Invented Naval Hospital", False), ("Invented APSP Hospital", False)]:
     assert (public_name({"amenity": "hospital", "name": n}, 7, r) is not None) == ok, n
 assert kind({"amenity": "school", "building": "yes"}) == (6, True)
 g = np.array([shapely.box(0, 0, .0001, .0001), shapely.box(.001, 0, .0012, .0002), shapely.box(.002, 0, .0021, .0001)])

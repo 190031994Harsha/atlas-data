@@ -4,9 +4,14 @@ python pipelines/buildings/lines.py OUT.geojsonl PART.parquet [PART ...] [--year
 h decimetres, a square metres (rounded in steps, saves space), t type, y first year seen, n name, e=1 height estimated from neighbours.
 """
 from __future__ import annotations
-import argparse, json
+import argparse, json, sys
 from pathlib import Path
 import numpy as np, pyarrow.parquet as pq, shapely
+
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+from pipelines.buildings.names import Names  # noqa: E402
+AREA13 = 150      # square metres: smaller buildings only from zoom 14
 
 
 def fill_heights(x, y, h, area=None):
@@ -35,7 +40,7 @@ def round_area(a):
 
 def main():
     p = argparse.ArgumentParser(); p.add_argument("out"); p.add_argument("parts", nargs="+"); p.add_argument("--years")
-    o = p.parse_args(); total = est_n = tag_n = gap_n = 0
+    o = p.parse_args(); total = est_n = tag_n = gap_n = 0; names = Names()
     with open(o.out, "w", encoding="utf-8") as f:
         for part in o.parts:
             c = pq.read_table(part); x, y = c["x"].to_numpy(), c["y"].to_numpy()
@@ -46,7 +51,7 @@ def main():
             h, est = fill_heights(x, y, h0, c["area"].to_numpy())
             # averages make tall buildings too low: a mapped height or floor count wins (order 03, point 9)
             use = np.isfinite(ho); h = np.where(use, ho, h); est &= ~use; tag_n += int(use.sum()); dm = np.clip(np.round(h * 10), 15, 3000).astype(int)
-            area, t, n = c["area"].to_numpy(), c["t"].to_numpy(), c["n"].to_pylist(); a5 = round_area(area)
+            area, t, n = c["area"].to_numpy(), c["t"].to_numpy(), [v if v and names.ok(v) else None for v in c["n"].to_pylist()]; a5 = round_area(area)
             yr = yt["y"].to_numpy() if yt is not None else np.zeros(len(x), int)
             w = c["wkb"]; rows = len(x); total += rows; est_n += int(est.sum())
             for s in range(0, rows, 200_000):
@@ -58,7 +63,7 @@ def main():
                     if yr[j]: pr += f',"y":{yr[j]}'
                     if est[j]: pr += ',"e":1'
                     if n[j]: pr += ',"n":' + json.dumps(n[j], ensure_ascii=False)
-                    z = ',"tippecanoe":{"minzoom":14}' if area[j] < 60 and not n[j] else ""
+                    z = ',"tippecanoe":{"minzoom":14}' if area[j] < AREA13 and not n[j] else ""
                     buf.append(f'{{"type":"Feature"{z},"properties":{{{pr}}},"geometry":{g}}}\n')
                 f.writelines(buf)
     print("buildings:", total, "| gaps filled from the yearly raster:", gap_n, "| height from neighbours:", est_n, "| height from OpenStreetMap tags:", tag_n)

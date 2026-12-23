@@ -13,13 +13,15 @@ import numpy as np, pyarrow.parquet as pq, shapely
 from scipy import ndimage as nd
 
 HERE = Path(__file__).parent
+_c = HERE.parent / "buildings/unclear_mandals.json"
+UNCLEAR = set(json.loads(_c.read_text())["mandals"]) if _c.exists() else set()     # first year seen is not trustworthy there
 SEEDS = json.loads((HERE / "seeds.json").read_text("utf-8"))
 _u = HERE.parents[1] / "out/units/towns.json"
 if _u.exists():     # one spelling in the whole atlas: the units list decides
-    _n = {u["id"]: u["name"] for u in json.loads(_u.read_text("utf-8"))["units"]}
+    _n = {u["id"]: u["name"] | {"mandal": u.get("mandal")} for u in json.loads(_u.read_text("utf-8"))["units"]}
     for _t in SEEDS: _t.update(_n.get(_t["id"], {}))
 EXTRA = [  # not in the directory of urban bodies, but wanted by the plan
-    {"id": "t:x-amaravati", "en": "Amaravati (capital city)", "te": "అమరావతి (రాజధాని నగరం)", "type": "capital city", "district": "d:506", "at": [80.515, 16.511], "pop2011": None, "circle_km": 8},
+    {"id": "t:x-amaravati", "en": "Amaravati (capital city)", "te": "అమరావతి (రాజధాని నగరం)", "type": "capital city", "district": "d:506", "mandal": "m:x", "at": [80.515, 16.511], "pop2011": None, "circle_km": 8},
     {"id": "t:x-tirumala", "en": "Tirumala", "te": "తిరుమల", "type": "temple town", "district": "d:752", "at": [79.352, 13.687], "pop2011": 7741, "census2011": "596010", "basis2011": "census-town", "cap_km": 3},
 ]
 CELL = 100.0  # metres
@@ -129,9 +131,11 @@ def palette(box, blds, pts, area):
         ndvi = (n - r_) / np.maximum(n + r_, 1e-3); ndwi = (g - n) / np.maximum(g + n, 1e-3)
         lin = np.stack([r_, g, b], -1); top = np.percentile(lin[good], 99); rgb = 255 * np.clip(lin / max(top, .25), 0, 1) ** (1 / 1.8)
         roof = good & (m > .95); ground = good & (m < .02) & (ndvi < .22) & (ndwi < 0)
-        out = {"date": f["properties"]["datetime"][:10]}
-        for name, k in (("roof", roof), ("ground", ground)):
+        out = {"date": f["properties"]["datetime"][:10], "method": "Sentinel-2, 10 m, dry season. large_roof: pixels wholly inside roofs of 400 m2 and more, so sheds and halls, not houses. "
+               "ground: pixels without building, green or water."}
+        for name, k in (("large_roof", roof), ("ground", ground)):
             v = rgb[k]
+            out.setdefault("pixels", {})[name] = int(len(v))
             if len(v) >= 40: out[name] = kmeans(v[np.random.default_rng(1).choice(len(v), min(len(v), 20000), replace=False)], 4)
         # 30 random buildings (60 m2 and more) against the picture: not green, not water. Control: 300 random points of the town area away from buildings.
         def ok(P):
@@ -183,7 +187,7 @@ def main():
         old, new = int((yr == 2016).sum()), int((yr > 2016).sum()); src = ["src:google-buildings-2023", "src:google-buildings-temporal"]
         where = f"within {t['circle_km']} km of the centre" if "circle_km" in t else "in the connected built-up area, not in the municipal limit"
         facts = [{"key": "buildings", "value": n, "unit": "buildings", "as_of": "2023", "kind": "measured", "source": src[0], "note": {"en": f"Buildings seen by satellite {where}"}, "method": None}]
-        if old + new > 200:
+        if old + new > 200 and t.get('mandal') not in UNCLEAR:
             facts.append({"key": "buildings_growth_since_2016", "value": round(100 * new / old, 1), "unit": "percent", "as_of": "2023", "kind": "estimated", "source": src[1],
                           "note": {"en": "Demolished buildings are not counted, so this is a little too high"},
                           "method": "Of the buildings of 2023: those first seen after 2016, divided by those already seen in 2016. Yearly satellite estimates, buildings without a clear first year left out."})

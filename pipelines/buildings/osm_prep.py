@@ -13,6 +13,7 @@ import osmium, osmium.filter, shapely
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
 from pipelines.common.no_label import NoLabel  # noqa: E402
+from pipelines.buildings.names import MORE  # noqa: E402
 
 
 WORSHIP = {"temple", "church", "mosque", "cathedral", "chapel", "shrine", "gurdwara", "religious", "monastery"}
@@ -57,7 +58,7 @@ def public_name(t: dict, k: int, rules: NoLabel) -> str | None:
     if k == 7 and not (t.get("amenity") == "hospital" or t.get("building") == "hospital" or t.get("healthcare") == "hospital"): return None
     n = (t.get("name:en") or t.get("name") or "").strip()
     if not 3 <= len(n) <= 80 or PERSON.search(n) or re.search(r"\d{6}|#", n): return None
-    return n if rules.name_ok(n) else None
+    return n if rules.name_ok(n) and not MORE.search(n) else None
 
 
 KEYS = ("building", "amenity", "healthcare", "railway", "aeroway", "office", "shop", "tourism", "landuse", "man_made", "industrial",
