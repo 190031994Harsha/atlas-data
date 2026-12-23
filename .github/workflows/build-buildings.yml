@@ -1,9 +1,131 @@
-# Placeholder, so that `gh workflow run build-buildings.yml --ref b/<builder>` works: GitHub only starts workflows by hand
-# whose file name exists on main. The builder replaces this file on the own branch.
+# Buildings of the state: footprints and heights from Google Open Buildings (GOBI-2023), type and name joined from OpenStreetMap.
+# The OpenStreetMap work file stays on the machine: it is never uploaded.
 name: build-buildings
-on: { workflow_dispatch: {} }
-permissions: { contents: read }
+run-name: build-buildings ${{ inputs.mode }}
+on:
+  workflow_dispatch:
+    inputs: { mode: { description: "sample, state, finish (tiles again from the kept work files) or houses (counts per unit, overview layer)", default: sample } }
+permissions: { contents: write }
+env: { SRC: "https://github.com/ramSeraph/indian_buildings/releases/download/GOBI-2023", GH_TOKEN: "${{ github.token }}" }
 jobs:
-  placeholder:
-    runs-on: ubuntu-latest
-    steps: [{ run: "echo placeholder" }]
+  tippecanoe:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - id: c
+        uses: actions/cache@v4
+        with: { path: tippecanoe-bin, key: tippecanoe-2.79 }
+      - if: steps.c.outputs.cache-hit != 'true'
+        run: |
+          sudo apt-get install -y -qq libsqlite3-dev zlib1g-dev >/dev/null
+          git clone -q --depth 1 https://github.com/felt/tippecanoe && make -s -C tippecanoe -j4 >/dev/null 2>&1
+          mkdir -p tippecanoe-bin && cp tippecanoe/tippecanoe tippecanoe/tile-join tippecanoe-bin/
+  part:
+    if: inputs.mode == 'sample' || inputs.mode == 'state'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix: { part: "${{ fromJSON(inputs.mode == 'sample' && '[\"010001\"]' || '[\"000101\",\"000110\",\"000111\",\"010000\",\"010001\",\"010011\",\"010100\"]') }}" }
+    steps:
+      - uses: actions/checkout@v7
+      - run: pip install -q pyarrow numpy shapely osmium pyyaml
+      - run: |
+          curl -sSfL --retry 4 -o osm.pbf https://download.openstreetmap.fr/extracts/asia/india/andhra_pradesh-latest.osm.pbf &
+          curl -sSfL --retry 4 -o src.parquet "$SRC/google-open-buildings-india-2023.${{ matrix.part }}.parquet" & wait; ls -l
+      - run: time python pipelines/buildings/osm_prep.py osm.pbf osm.pkl
+      - run: |
+          mkdir -p parts
+          time python pipelines/buildings/part.py src.parquet osm.pbf osm.pkl parts/${{ matrix.part }}.parquet ${{ inputs.mode == 'sample' && '--box 80.46,16.47,80.70,16.56' || '' }}
+      - uses: actions/upload-artifact@v7
+        with: { name: "part-${{ matrix.part }}", path: parts, retention-days: 7, compression-level: 0 }
+  year:
+    needs: part
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    strategy: { fail-fast: false, matrix: { year: [2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023] } }
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/download-artifact@v7
+        with: { pattern: "part-*", path: parts, merge-multiple: true }
+      - run: pip install -q pyarrow numpy rasterio pyproj
+      - run: python pipelines/buildings/years.py sample ${{ matrix.year }} yr parts/*.parquet
+      - uses: actions/upload-artifact@v7
+        with: { name: "year-${{ matrix.year }}", path: yr, retention-days: 7, compression-level: 0 }
+  tiles:
+    needs: [tippecanoe, part, year]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/cache@v4
+        with: { path: tippecanoe-bin, key: tippecanoe-2.79 }
+      - uses: actions/download-artifact@v7
+        with: { pattern: "part-*", path: parts, merge-multiple: true }
+      - uses: actions/download-artifact@v7
+        with: { pattern: "year-*", path: yr, merge-multiple: true }
+      - run: pip install -q pyarrow numpy shapely
+      - run: |
+          export PATH="$PWD/tippecanoe-bin:$PATH"; name=${{ inputs.mode == 'sample' && 'buildings-sample' || 'buildings' }}
+          python -W ignore pipelines/buildings/years.py join yr years parts/*.parquet
+          time python pipelines/buildings/lines.py b.geojsonl parts/*.parquet --years years; df -h . | tail -1
+          time bash pipelines/buildings/tiles.sh b.geojsonl $name.pmtiles
+          gh release view tiles >/dev/null 2>&1 || gh release create tiles --title "Tile files" --notes "Newest tile files, made by the workflows." --target main
+          gh release upload tiles $name.pmtiles --clobber
+          python pipelines/buildings/counts.py counts.json parts/*.parquet --years years
+      - name: Keep the work files for later steps (towns, checks)
+        if: inputs.mode == 'state'
+        run: |
+          for p in years/*.parquet; do cp $p parts/$(basename $p .parquet).years.parquet; done
+          gh release view buildings-work >/dev/null 2>&1 || gh release create buildings-work --prerelease --title "Work files: buildings" --notes "Google Open Buildings (ODbL option) with types and names from OpenStreetMap contributors (ODbL). Input of later build steps." --target main
+          gh release upload buildings-work parts/*.parquet counts.json --clobber
+  finish:
+    if: inputs.mode == 'finish'
+    needs: tippecanoe
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/cache@v4
+        with: { path: tippecanoe-bin, key: tippecanoe-2.79 }
+      - run: pip install -q pyarrow numpy shapely pyyaml mapbox-vector-tile pmtiles
+      - run: |
+          export PATH="$PWD/tippecanoe-bin:$PATH"; gh release download buildings-work -D parts -p '*.parquet'; mkdir years
+          for p in parts/*.years.parquet; do mv $p years/$(basename $p .years.parquet).parquet; done
+          python pipelines/buildings/clean_parts.py parts/*.parquet; gh release upload buildings-work parts/*.parquet --clobber
+          time python pipelines/buildings/lines.py b.geojsonl parts/*.parquet --years years
+          time bash pipelines/buildings/tiles.sh b.geojsonl buildings.pmtiles
+          python pipelines/buildings/check_tiles.py buildings.pmtiles 0.02
+          gh release upload tiles buildings.pmtiles --clobber
+  houses:
+    if: inputs.mode == 'houses'
+    needs: tippecanoe
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/cache@v4
+        with: { path: tippecanoe-bin, key: tippecanoe-2.79 }
+      - uses: actions/setup-python@v7
+        with: { python-version: "3.13" }
+      - run: pip install -q -r pipelines/base/requirements.txt pyarrow numpy shapely mapbox-vector-tile pmtiles
+      - name: Outlines of villages and towns, as the base builder makes them (not published here)
+        run: |
+          mkdir -p work/lgd
+          gh release download tiles -p ap.osm.pbf -D work &
+          gh release download buildings-work -D parts -p '*.parquet' &
+          gh release download villages -R ramSeraph/indian_admin_boundaries -p LGD_Villages.parquet -D work &
+          gh release download urban -R ramSeraph/indian_admin_boundaries -p SBM_ULBs.parquet -D work &
+          for n in districts subdistricts villages urban_local_bodies statewise_ulbs_coverage; do gh release download lgd-latest -R ramSeraph/opendata -p "$n.08Dec2026.csv.7z" -D work/lgd; done
+          wait
+          python -c "import glob, py7zr; [py7zr.SevenZipFile(f).extractall('work/lgd') for f in glob.glob('work/lgd/*.7z')]"
+          find work/lgd -name '*.csv' -mindepth 2 -exec mv {} work/lgd/ \;
+          python -u -m pipelines.base.units work > units.log 2>&1 || (tail -5 units.log; exit 1)
+          git checkout -q out/units
+      - run: time python pipelines/buildings/houses.py parts work hand
+      - run: |
+          wc -l hand/built.geojsonl
+          ./tippecanoe-bin/tippecanoe -q -P -f -o built.pmtiles -l c -Z6 -z12 -r1 -B6 --no-tile-size-limit --no-feature-limit -T a:int -T b:int -T c:int -T r:int -T q:int \
+            -N "Buildings per cell 2016, 2019, 2023" -A "Google Open Buildings (CC BY 4.0)" hand/built.geojsonl
+          ls -l built.pmtiles; python pipelines/buildings/count_features.py built.pmtiles $(wc -l < hand/built.geojsonl); rm hand/built.geojsonl; gh release upload tiles built.pmtiles --clobber
+          bash pipelines/common/handover.sh hand try/buildings-houses

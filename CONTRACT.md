@@ -129,6 +129,11 @@ other than the Survey of India outline; text or pictures copied from newspapers 
 
 ## Additions
 (builders write here: date, builder, field, meaning)
+- 2026-12-23, buildings, `buildings.pmtiles` layer `b`: `e` = 1 if the height is the median of neighbours of similar size (no usable measurement there; about a fifth of all, mostly small buildings); missing otherwise.
+  `t`, `y`, `n` are missing when unknown (read a missing `t` as 0; a missing `y` means "not clear", show such a building in every year).
+  `a` is rounded in steps (5 m2 below 100, 10 below 300, 50 below 1,000, 100 below 5,000, then 500). At zoom 13 only buildings of 150 m2 and more.
+  Licence of the file: ODbL (Google offers its data under CC BY 4.0 or ODbL; types and names come from OpenStreetMap).
+- 2026-12-23, buildings, `buildings-sample.pmtiles`: the same format, only Vijayawada and Amaravati (80.46,16.47 to 80.70,16.56).
 - 2026-12-23, base: `units/*.json` are `{"as_of", "source", "method", "units": [...]}`; a unit has `id, name {en, te}, parent, centre, bbox, area_km2, headquarters {en, te}`. Extra
   optional fields: `mandals`, `villages` (counts), `type` (`state`, `ut`; for towns the kind of municipal body), `mandal` (of a town), `note {en, te}`,
   `outline` (id of the unit whose outline is shared: 14 city or hill mandals share 5 outlines and have no `area_km2` of their own),
@@ -140,3 +145,14 @@ other than the Survey of India outline; text or pictures copied from newspapers 
   empty fields at the end left out. A builder with own things to find (projects) writes `search/projects.json` in the same form; the search box reads it.
 - 2026-12-23, base: `ap.osm.pbf` in the release `tiles`: cleaned OpenStreetMap extract (state plus 30 km, no-label rules applied, no telephone numbers), ODbL. Use this, never a raw extract.
 - 2026-12-23, base: `imagery.pmtiles`: own picture mosaic, WebP, 512 px, zoom 7 to 11; the full file to zoom 13 is `imagery-<year>.pmtiles` in the release `imagery`.
+- 2026-12-23, buildings, `towns/index.json`: list, largest first (124 urban bodies, `t:x-amaravati`, `t:x-tirumala`): `id, name, type, district, at, view {center, zoom, pitch, bearing}, area_km2,
+  bbox, outline` (id of the municipal outline in `units.pmtiles`; the two `t:x-` ids have none), `file, buildings, facts` (population only).
+- 2026-12-23, buildings, `towns/<code>.json`: the same plus all `facts`; `floors` (share of buildings by floors, estimated from height), `tall` (buildings of 18 m and more), `types_known` (counts, only where
+  OpenStreetMap knows the use), `types_known_share`, `first_seen` (buildings by first year), `palette {date, large_roof[], ground[], pixels, method}` with `{hex, share}` from Sentinel-2 (`large_roof` is the tone of sheds and halls from 400 m2, use it only for industry and large buildings; missing if there are none).
+  `area_kind`: `built-up` = connected built-up area drawn by us, `circle` = 8 km around the centre. Numbers belong to that area, NOT to the municipal limit; say so when showing them.
+- 2026-12-23, buildings, `towns/areas.geojson`: these areas. `towns/fixes.json`: published floors and heights of tall buildings (`status` built or approved; `at` list of points or null).
+- 2026-12-23, buildings, `built.pmtiles`, zoom 6 to 12, layer `c`: points in the middle of cells (48 by 48 in a tile, about 200 m at zoom 12): `a`, `b`, `c` buildings of 2023 already seen in 2016, 2019, 2023 (rounded),
+  `r` roofed share of the cell in percent, `q` = 1 where the first year is not trustworthy (then a = b = c; draw no change). Buildings without a clear year count in all three years, so 2016 looks a little too full.
+- 2026-12-23, buildings, `towns/houses/{districts,mandals,towns,villages-<district code>}.json`: `columns` and `rows`: `id, b2016, b2019, b2023, share_no_year, roof_ha, no_change`. Say "first seen in pictures of", never "built in".
+- 2026-12-23, 16:36 UTC, buildings, sizes in the release `tiles`, all measured, MB: base 247.1, buildings 270.0, buildings-sample 3.9, built 11.0, imagery 52.5, imagery-towns 58.9, india 16.3, people 5.9,
+  places 9.0, scenery 4.2, trees 16.6, units 21.8. Together 717 of 850. (`ap.osm.pbf` and `area.geojson` are inputs, not tiles.)
