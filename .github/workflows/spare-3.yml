@@ -3,7 +3,7 @@
 name: spare-3
 on:
   workflow_dispatch:
-    inputs: { urls: { description: "addresses, separated by spaces (at most 12)", required: true } }
+    inputs: { urls: { description: "addresses, separated by spaces (at most 12)", required: true }, files: { description: "yes = keep the files themselves (open licences only)", default: "no" } }
 permissions: { contents: write }
 jobs:
   pages:
@@ -14,9 +14,10 @@ jobs:
       - run: sudo apt-get install -y -qq poppler-utils >/dev/null
       - env: { URLS: "${{ inputs.urls }}" }
         run: python3 tools/fetch.py pages $URLS || true
-      - run: |
-          cd pages && find . -type f ! -name '*.txt' ! -name '*.json' ! -name '*.md' -delete
-          find . -size +600k -exec truncate -s 600k {} +
+      - env: { FILES: "${{ inputs.files }}" }
+        run: |
+          cd pages
+          if [ "$FILES" != "yes" ]; then find . -type f ! -name '*.txt' ! -name '*.json' ! -name '*.md' -delete; find . -size +600k -exec truncate -s 600k {} +; fi
           git init -q -b try/photos-pages && git add -A
           git -c user.name="Bharat Atlas" -c user.email="builder@bharatatlas.invalid" commit -qm "Page texts for reading, throw-away"
           git push -qf "https://x-access-token:${{ github.token }}@github.com/$GITHUB_REPOSITORY.git" try/photos-pages
