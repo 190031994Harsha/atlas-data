@@ -314,7 +314,9 @@ def sums(root: Path, out: Path, r: cc.Report, u: dict) -> None:
             if v and d in below:
                 done += 1
                 if (not gaps[d] and abs(below[d] / v - 1) > 0.02) or below[d] > v * 1.02:
-                    r.add("soon", "out/stats", f"{key}: mandals add up to {'more' if below[d] > v else 'less'} than their district")
+                    note = next((x.get("note", {}).get("en", "") for x in (cc.read_json(out / f"stats/unit/district/{d[2:]}.json") or {}).get("facts", []) if x.get("key") == key), "")
+                    told = f"add up to {below[d]:.0f}." in note.replace(",", "")  # the card says so itself, with the right sum
+                    r.add("small" if told else "soon", "out/stats", f"{key}: mandals add up to {'more' if below[d] > v else 'less'} than their district")
     r.note("sums compared", done)
     # matrix and card must show the same number
     for level, t in table.items():
