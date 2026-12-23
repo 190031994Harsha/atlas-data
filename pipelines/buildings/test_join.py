@@ -2,15 +2,11 @@
 import sys; from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 import numpy as np, shapely
-from osm_prep import Rules, kind, public_name
+from osm_prep import NoLabel, kind, public_name
 from part import join
 from lines import fill_heights, round_area
-r = Rules()
-for t, want in [({"amenity": "fuel", "name": "Invented Pump"}, None), ({"place": "suburb", "name": "Defence Navy Colony"}, None),
-                ({"landuse": "military"}, "cut"), ({"man_made": "storage_tank", "content": "water"}, None), ({"man_made": "storage_tank"}, "drop"),
-                ({"building": "yes", "name": "Invented Naval Yard"}, "cut"), ({"highway": "residential", "name": "Army Road"}, None)]:
-    assert r.action(t) == want, t
-for n, ok in [("Surgeon Dr.Invented Person", False), ("Dr Invented Hospital", False), ("Invented General Hospital", True), ("Invented House", False)]:
+r = NoLabel()
+for n, ok in [("Surgeon Dr.Invented Person", False), ("Dr Invented Hospital", False), ("Invented General Hospital", True), ("Invented House", False), ("Invented Naval Hospital", False)]:
     assert (public_name({"amenity": "hospital", "name": n}, 7, r) is not None) == ok, n
 assert kind({"amenity": "school", "building": "yes"}) == (6, True)
 g = np.array([shapely.box(0, 0, .0001, .0001), shapely.box(.001, 0, .0012, .0002), shapely.box(.002, 0, .0021, .0001)])

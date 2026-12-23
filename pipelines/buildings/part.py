@@ -1,12 +1,14 @@
 """Buildings of one source part that lie in the state (or a box), without the no-label areas, with type and public name.
 
-python pipelines/buildings/part.py IN.parquet OSM.pkl OUT.parquet [--box w,s,e,n]
+python pipelines/buildings/part.py IN.parquet OSM.pbf OSM.pkl OUT.parquet [--box w,s,e,n]
 """
 from __future__ import annotations
-import argparse, pickle
+import argparse, pickle, sys
 from concurrent.futures import ProcessPoolExecutor
+from pathlib import Path
 import numpy as np, pyarrow as pa, pyarrow.parquet as pq, shapely
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
 M_LAT = 110_640.0    # metres per degree at 16 degrees north
 def m_lon(lat): return 111_320.0 * np.cos(np.radians(lat))
 
@@ -75,7 +77,7 @@ def join(geo, x, y, area, marks):
 
 
 def main():
-    a = argparse.ArgumentParser(); a.add_argument("src"); a.add_argument("osm"); a.add_argument("dst"); a.add_argument("--box")
+    a = argparse.ArgumentParser(); a.add_argument("src"); a.add_argument("pbf"); a.add_argument("osm"); a.add_argument("dst"); a.add_argument("--box")
     o = a.parse_args()
     osm = pickle.load(open(o.osm, "rb"))
     state = osm["state"]
@@ -87,9 +89,9 @@ def main():
     if not got: raise SystemExit("nothing of this part lies inside")
     x, y, h, conf, wkb = (np.concatenate(c) for c in zip(*got))
     geo = shapely.from_wkb(wkb); bad = ~shapely.is_valid(geo); geo[bad] = shapely.make_valid(geo[bad])
-    keep = np.ones(len(geo), bool)
-    if osm["cuts"]:
-        keep[np.unique(shapely.STRtree(geo).query(osm["cuts"], predicate="intersects")[1])] = False
+    from pipelines.common.osm_filter import cut_areas
+    keep = np.ones(len(geo), bool); areas = cut_areas(o.pbf)            # in memory only; never printed or written
+    if len(areas): keep[np.unique(shapely.STRtree(geo).query(areas.polygons, predicate="intersects")[1])] = False
     x, y, h, conf, geo = x[keep], y[keep], h[keep], conf[keep], geo[keep]
     area = shapely.area(geo) * M_LAT * m_lon(y)
     frame = shapely.box(x.min() - .01, y.min() - .01, x.max() + .01, y.max() + .01)

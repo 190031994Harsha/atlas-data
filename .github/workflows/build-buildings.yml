@@ -35,7 +35,7 @@ jobs:
       - run: time python pipelines/buildings/osm_prep.py osm.pbf osm.pkl
       - run: |
           mkdir -p parts
-          time python pipelines/buildings/part.py src.parquet osm.pkl parts/${{ matrix.part }}.parquet ${{ inputs.mode == 'sample' && '--box 80.46,16.47,80.70,16.56' || '' }}
+          time python pipelines/buildings/part.py src.parquet osm.pbf osm.pkl parts/${{ matrix.part }}.parquet ${{ inputs.mode == 'sample' && '--box 80.46,16.47,80.70,16.56' || '' }}
       - uses: actions/upload-artifact@v7
         with: { name: "part-${{ matrix.part }}", path: parts, retention-days: 7, compression-level: 0 }
   year:
