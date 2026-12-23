@@ -1,0 +1,18 @@
+# Reads public pages for a builder whose own machine has no open internet.
+# gh workflow run fetch.yml --ref main -f urls="https://a https://b"     then fetch the artifact `pages` through REST
+name: fetch
+on:
+  workflow_dispatch:
+    inputs: { urls: { description: "addresses, separated by spaces (at most 12)", required: true } }
+permissions: { contents: read }
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - run: sudo apt-get install -y -qq poppler-utils >/dev/null
+      - env: { URLS: "${{ inputs.urls }}" }
+        run: python3 tools/fetch.py pages $URLS
+      - uses: actions/upload-artifact@v7
+        with: { name: pages, path: pages, retention-days: 3 }

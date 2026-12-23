@@ -1,0 +1,9 @@
+# Placeholder, so that `gh workflow run build-places.yml --ref b/<builder>` works: GitHub only starts workflows by hand
+# whose file name exists on main. The builder replaces this file on the own branch.
+name: build-places
+on: { workflow_dispatch: {} }
+permissions: { contents: read }
+jobs:
+  placeholder:
+    runs-on: ubuntu-latest
+    steps: [{ run: "echo placeholder" }]

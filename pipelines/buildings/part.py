@@ -35,14 +35,18 @@ def _group(i: int):
             np.array(col.to_pylist(), dtype=object))
 
 
+INST = (6, 7, 8, 9, 11)
+
+
 def join(geo, x, y, area, marks):
     """Type and name per building. Weak marks first, strong ones overwrite them."""
     typ, name = np.zeros(len(geo), np.uint8), np.full(len(geo), None, object)
     tree = shapely.STRtree(geo); cx = shapely.points(x, y)
     ctree = shapely.STRtree(cx)
-    def rank(m):   # shop points < areas such as school grounds < institutions as points < the building's own tags
+    def rank(m):   # shop points < areas such as school grounds < plain use of the building < institution as a point < institution as the building
         _, is_area, own, k, _n = m
-        return 3 if own else 2 if (not is_area and k in (6, 7, 8, 9, 11)) else 1 if is_area else 0
+        if k in INST: return 4 if own else 3 if not is_area else 1
+        return 2 if own else 1 if is_area else 0
     for g, is_area, own, k, n in sorted(marks, key=lambda m: (rank(m), -m[0].area)):
         if is_area:
             hit = ctree.query(g, predicate="contains")
@@ -50,16 +54,21 @@ def join(geo, x, y, area, marks):
             if own and not len(hit):                                   # small outline, centre just outside
                 hit = tree.query(g.representative_point(), predicate="intersects")
             if not len(hit): continue
+            if own and k not in INST: hit = hit[~np.isin(typ[hit], INST)]   # 'house' does not undo 'school'
+            if not len(hit): continue
+            name[hit[typ[hit] != k]] = None                                 # a name goes with its type
             typ[hit] = k
             if n: name[hit[np.argmax(area[hit])]] = n
         else:
             hit = tree.query(g, predicate="intersects")
             if not len(hit):
-                far = 20 if k in (6, 7, 8, 9, 11) else 8
+                far = 20 if k in INST else 8
                 hit = tree.query_nearest(g, max_distance=far / M_LAT)
             if not len(hit): continue
             i = hit[0]
             if typ[i] and k in (3, 4) and typ[i] not in (3, 4): continue   # a shop inside a hospital does not make it a shop
+            if k not in INST and typ[i] in INST: continue
+            if typ[i] != k: name[i] = None
             typ[i] = k
             if n: name[i] = n
     return typ, name

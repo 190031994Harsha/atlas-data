@@ -84,6 +84,10 @@ def kind(t: dict) -> tuple[int, bool]:
     return 0, False
 
 
+# a practitioner or resident named on the map is a private person
+PERSON = re.compile(r"(?i)\b(dr|mr|mrs|ms|smt|prof|advocate|surgeon|physician|residence|house of|m\.?b\.?b\.?s)\b|\bhouse$")
+
+
 def public_name(t: dict, k: int, rules: Rules) -> str | None:
     """Names of institutions only; never of small practices or shops, which often carry a person's name."""
     big = t.get("shop") in ("mall", "department_store") or t.get("tourism") == "hotel" or t.get("amenity") == "cinema"
@@ -91,7 +95,7 @@ def public_name(t: dict, k: int, rules: Rules) -> str | None:
     if t.get("landuse") == "industrial" and not t.get("name"): return None
     if k == 7 and not (t.get("amenity") == "hospital" or t.get("building") == "hospital" or t.get("healthcare") == "hospital"): return None
     n = (t.get("name:en") or t.get("name") or "").strip()
-    if not 3 <= len(n) <= 80 or re.match(r"(?i)\s*(dr|mr|mrs|smt|sri\.? \w+ house)\b", n) or re.search(r"\d{6}", n): return None
+    if not 3 <= len(n) <= 80 or PERSON.search(n) or re.search(r"\d{6}", n): return None
     return n if rules.name_ok(n) else None
 
 
