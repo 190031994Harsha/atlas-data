@@ -1,0 +1,86 @@
+"""All names here are invented. Never put a real site into this file."""
+import pytest
+from pipelines.common.no_label import NoLabel
+
+R = NoLabel()
+DROP = [
+    {"landuse": "military"}, {"military": "office", "name": "Blue Hill Office"}, {"building": "barracks"},
+    {"aeroway": "aerodrome", "aerodrome:type": "military/public", "name": "Lemon Field"},
+    {"name": "Lemon Hill Army Camp", "amenity": "school"}, {"name": "INS Mangotree", "building": "yes"},
+    {"name": "Air-Force Station Lemon"}, {"name": "AIRFORCE gate"}, {"place": "locality", "name": "Lemon Naval Base"},
+    {"highway": "bus_stop", "name": "Lemon Naval Gate"}, {"amenity": "bank", "operator": "Lemon Navy Trust"},
+    {"name:te": "నిమ్మ నౌకాదళ కేంద్రం"}, {"name": "Lemon Cantt"},
+    {"place": "village", "landuse": "military", "name": "Lemon"},
+    {"man_made": "radar"}, {"man_made": "tower", "tower:type": "radar"}, {"tourism": "attraction", "name": "Lemon Radar"},
+    {"man_made": "storage_tank"}, {"man_made": "storage_tank", "content": "oil"}, {"industrial": "oil"},
+    {"name": "Lemon LPG Bottling Plant", "landuse": "industrial"}, {"name": "Lemon Oil Terminal"},
+    {"name": "Lemon Explosives Pvt Ltd"},
+    {"power": "plant", "plant:source": "nuclear"}, {"name": "Lemon Atomic Power Project"},
+    {"name": "Lemon Uranium Mine", "landuse": "quarry"}, {"resource": "uranium"},
+    {"name": "Lemon Space Centre"}, {"aeroway": "launchpad"}, {"name": "ISRO Lemon"},
+    {"name": "Intelligence Bureau, Lemon"}, {"barrier": "border_fence"},
+]
+KEEP = [
+    {"amenity": "fuel", "name": "Lemon Petrol Pump", "brand": "Lemon Oil"}, {"amenity": "fuel", "name": "Lemon Fuel Depot"},
+    {"place": "suburb", "name": "Defence Colony"}, {"place": "neighbourhood", "name": "Lemon Navy Colony"},
+    {"highway": "residential", "name": "Old Cantonment Road"}, {"highway": "primary", "name": "Navy Road"},
+    {"man_made": "water_tower", "name": "Lemon Tank"}, {"man_made": "storage_tank", "content": "water"},
+    {"railway": "station", "name": "Lemon Cantonment"}, {"railway": "station", "name": "Lemon Town"},
+    {"amenity": "hospital", "name": "Salvation Army Hospital"}, {"amenity": "restaurant", "name": "Lemon Military Hotel"},
+    {"shop": "gas", "name": "Lemon LPG Storage and Sale"}, {"name": "Navyuga Lemon Office"}, {"name": "Inspection Bungalow"},
+    {"name": "Insight School"}, {"military": "no", "name": "Lemon Fort"}, {"shop": "books", "name": "Lemon Magazine Shop"},
+    {"aeroway": "aerodrome", "aerodrome": "international", "name": "Lemon Airport"}, {"power": "plant", "plant:source": "solar"},
+    {"name": "Harmony School"}, {"amenity": "place_of_worship", "name": "Lemon Temple"}, {"industrial": "food"},
+]
+
+
+@pytest.mark.parametrize("tags", DROP, ids=str)
+def test_dropped(tags):
+    assert R.clean(tags) is None
+
+
+@pytest.mark.parametrize("tags", KEEP, ids=str)
+def test_kept(tags):
+    assert R.clean(tags) == tags
+
+
+def test_cut_only_for_cut_groups():
+    assert R.verdict({"landuse": "military"}).cut
+    assert not R.verdict({"industrial": "oil"}).cut
+
+
+def test_strip():
+    assert R.clean({"aeroway": "runway", "ref": "09/27", "surface:strength": "9", "pcn": "50"}) == {"aeroway": "runway", "ref": "09/27"}
+    assert R.clean({"amenity": "laboratory", "name": "Lemon Lab", "biosafety": "3"}) == {"amenity": "laboratory", "name": "Lemon Lab"}
+    assert R.clean({"amenity": "laboratory", "name": "Lemon BSL-4 Lab"}) == {"amenity": "laboratory"}
+
+
+def test_plain_names():
+    assert R.name_ok("Lemon Town") and not R.name_ok("Lemon Missile Works")
+    assert R.name_ok("Lemon Cantonment", place="town") and not R.name_ok("Lemon Cantonment")
+    assert list(R.keep([{"n": "Lemon"}, {"n": "Lemon Ordnance Factory"}], name=lambda r: r["n"])) == [{"n": "Lemon"}]
+
+
+def test_osm_file(tmp_path):
+    osmium = pytest.importorskip("osmium")
+    from pipelines.common.osm_filter import cut_areas, leaks, run
+    xml = ['<osm version="0.6">']
+    pts = {1: (0, 0), 2: (.02, 0), 3: (.02, .02), 4: (0, .02), 5: (.01, .01), 6: (.05, .05), 7: (-.02, .011), 8: (.012, .011),
+           9: (.005, .005), 10: (.006, .005), 11: (.006, .006), 12: (.04, .011), 13: (.013, .011), 14: (.011, .011), 15: (.07, .07), 16: (.07, .071), 17: (.071, .07)}
+    names = {5: "Lemon Shop", 6: "Melon Shop"}
+    for i, (x, y) in pts.items():
+        t = f'<tag k="shop" v="yes"/><tag k="name" v="{names[i]}"/>' if i in names else ""
+        xml.append(f'<node id="{i}" version="1" lon="{80 + x}" lat="{16 + y}">{t}</node>')
+    ways = {1: ([1, 2, 3, 4, 1], {"landuse": "military"}), 2: ([9, 10, 11, 9], {"building": "yes"}), 3: ([15, 16, 17, 15], {"building": "yes"}),
+            4: ([14, 8, 13, 12], {"highway": "primary", "name": "Through Road", "ref": "LM 1"}), 5: ([9, 5, 11], {"highway": "service", "name": "Inner Road"}),
+            6: ([6, 15], {"highway": "service", "name": "Outer Road"})}
+    for i, (refs, tags) in ways.items():
+        xml.append(f'<way id="{i}" version="1">' + "".join(f'<nd ref="{r}"/>' for r in refs) + "".join(f'<tag k="{k}" v="{v}"/>' for k, v in tags.items()) + "</way>")
+    src, dst = tmp_path / "a.osm", tmp_path / "b.osm.pbf"
+    src.write_text("\n".join(xml + ["</osm>"]))
+    assert len(cut_areas(src)) == 1
+    run(str(src), str(dst))
+    got = {(o.type_str(), o.id): {t.k: t.v for t in o.tags} for o in osmium.FileProcessor(str(dst)) if len(o.tags)}
+    assert got == {("n", 6): {"shop": "yes", "name": "Melon Shop"}, ("w", 3): {"building": "yes"},
+                   ("w", 4): {"highway": "primary", "ref": "LM 1"}, ("w", 6): {"highway": "service", "name": "Outer Road"}}
+    assert not leaks(dst)
