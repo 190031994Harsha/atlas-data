@@ -1,0 +1,121 @@
+[
+{
+"name": "01-phone-open",
+"query": "?q=1",
+"hash": "",
+"wait": 15000,
+"width": 390,
+"height": 844
+},
+{
+"name": "02-phone-day-home",
+"query": "?q=1",
+"hash": "#v=5.6/15.9/80.2/0/0&h=10",
+"wait": 9000,
+"width": 390,
+"height": 844
+},
+{
+"name": "03-phone-tours-te",
+"query": "?q=1",
+"hash": "#v=6/16/80.5/0/0&h=10&lang=te",
+"eval": "atlas.openPanel('tours')",
+"wait": 9000,
+"width": 390,
+"height": 844
+},
+{
+"name": "04-phone-village-card",
+"query": "?q=1",
+"hash": "#v=13/16.6046/81.9010/0/0&h=10&s=v:587787",
+"wait": 14000,
+"width": 390,
+"height": 844
+},
+{
+"name": "05-phone-landmark-card-te",
+"query": "?q=1",
+"hash": "#v=16/16.5154/80.6065/0/55&h=10&s=l:kanaka-durga&lang=te",
+"wait": 22000,
+"width": 390,
+"height": 844
+},
+{
+"name": "06-kanaka-durga",
+"query": "?q=2",
+"hash": "#v=16.8/16.5154/80.6065/30/62&h=16",
+"wait": 24000
+},
+{
+"name": "07-anantapur-clock-tower",
+"query": "?q=2",
+"hash": "#v=17.5/14.6811/77.5962/0/62&h=10",
+"wait": 24000
+},
+{
+"name": "08-tirumala-temple",
+"query": "?q=2",
+"hash": "#v=17/13.6832/79.3474/20/60&h=10",
+"wait": 24000
+},
+{
+"name": "09-lepakshi",
+"query": "?q=2",
+"hash": "#v=17/13.8030/77.6115/0/60&h=16",
+"wait": 24000
+},
+{
+"name": "10-walk-vja",
+"query": "?q=2",
+"hash": "#v=16.5/16.5125/80.6330/60/60&h=10",
+"eval": "new Promise(r=>setTimeout(()=>r((()=>{const b=[...document.querySelectorAll('button')].find(x=>/walk|\u0c28\u0c21/i.test((x.getAttribute('aria-label')||'')+(x.title||'')+x.textContent));if(b)b.click();return !!b})()),12000))",
+"wait": 20000
+},
+{
+"name": "11-phone-walk-vja",
+"query": "?q=1",
+"hash": "#v=16.5/16.5125/80.6330/60/55&h=10",
+"eval": "new Promise(r=>setTimeout(()=>r((()=>{const b=[...document.querySelectorAll('button')].find(x=>/walk|\u0c28\u0c21/i.test((x.getAttribute('aria-label')||'')+(x.title||'')+x.textContent));if(b)b.click();return !!b})()),12000))",
+"wait": 20000,
+"width": 390,
+"height": 844
+},
+{
+"name": "12-then-now-amaravati",
+"query": "?q=2",
+"hash": "#v=13/16.515/80.515/0/0&h=10",
+"eval": "new Promise(r=>setTimeout(()=>r((()=>{const b=[...document.querySelectorAll('button')].find(x=>/then and now|space|\u0c05\u0c2a\u0c4d\u0c2a\u0c41\u0c21\u0c41/i.test((x.getAttribute('aria-label')||'')+(x.title||'')+x.textContent));if(b)b.click();return !!b})()),6000))",
+"wait": 14000
+},
+{
+"name": "13-desk-contents-vizag",
+"query": "?q=2",
+"hash": "#v=15.8/17.7135/83.3235/-60/60&h=16",
+"wait": 24000
+},
+{
+"name": "14-desk-tours",
+"query": "?q=2",
+"hash": "#v=7/16/80.5/0/0&h=10",
+"eval": "atlas.openPanel('tours')",
+"wait": 9000
+},
+{
+"name": "15-phone-building-card",
+"query": "?q=1",
+"hash": "#v=17.5/16.5165/80.6215/0/0&h=10",
+"click": [
+195,
+400
+],
+"wait": 20000,
+"width": 390,
+"height": 844
+},
+{
+"name": "16-year-2019-amaravati",
+"query": "?q=2",
+"hash": "#v=13/16.515/80.515/0/0&h=10&y=2019",
+"wait": 12000
+}
+]
