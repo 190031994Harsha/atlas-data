@@ -1,0 +1,53 @@
+[
+ {
+  "n": 0,
+  "url": "https://apeasternpower.com/",
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "n": 1,
+  "url": "https://www.apeasternpower.com/contactUs",
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "n": 2,
+  "url": "https://apspdcl.in/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 114101,
+  "text": 10688
+ },
+ {
+  "n": 3,
+  "url": "https://apspdcl.in/aboutus.jsp",
+  "error": "http 404"
+ },
+ {
+  "n": 4,
+  "url": "https://apcpdcl.in/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 103866,
+  "text": 12171
+ },
+ {
+  "n": 5,
+  "url": "https://apcpdcl.in/about-us/",
+  "error": "http 404"
+ },
+ {
+  "n": 6,
+  "url": "https://apeasternpower.com/aboutUs",
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "n": 7,
+  "url": "https://aperc.gov.in/",
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "n": 8,
+  "url": "https://energy.ap.gov.in/",
+  "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+ }
+]
