@@ -102,7 +102,7 @@
   "id": "travel-places",
   "type": "json",
   "path": "data/travel/places.json",
-  "bytes": 1376564,
+  "bytes": 41110,
   "attribution": "OpenStreetMap contributors (ODbL 1.0)",
   "sources": [
    "src:osm"
@@ -120,6 +120,17 @@
    "src:wikidata",
    "src:wikipedia",
    "src:commons"
+  ],
+  "built_at": "2026-12-23"
+ },
+ {
+  "id": "travel-bus",
+  "type": "json",
+  "path": "data/travel/bus.json",
+  "bytes": 1761,
+  "attribution": "Mobility Database, feed mdb-3050 (single figures)",
+  "sources": [
+   "src:apsrtc-gtfs"
   ],
   "built_at": "2026-12-23"
  },

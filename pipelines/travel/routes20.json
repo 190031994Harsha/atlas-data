@@ -17,4 +17,10 @@
 ["Vijayawada","Machilipatnam",80.6193,16.5098,81.1303,16.1875],
 ["Kurnool","Anantapur",78.0373,15.8281,77.6006,14.6819],
 ["Vijayawada","Hyderabad",80.6193,16.5098,78.4867,17.3850],
-["Parvathipuram","Srikakulam",83.4253,18.7833,83.8938,18.2969]]
+["Parvathipuram","Srikakulam",83.4253,18.7833,83.8938,18.2969],
+["Hyderabad","Vijayawada",78.4867,17.3850,80.6193,16.5098],
+["Hyderabad","Kurnool",78.4867,17.3850,78.0373,15.8281],
+["Bengaluru","Tirupati",77.5946,12.9716,79.4192,13.6288],
+["Bengaluru","Kurnool",77.5946,12.9716,78.0373,15.8281],
+["Chennai","Tirupati",80.2707,13.0827,79.4192,13.6288],
+["Chennai","Vijayawada",80.2707,13.0827,80.6193,16.5098]]
