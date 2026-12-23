@@ -1,0 +1,1 @@
+import{d as e}from"./index-qNrdxcB4.js";import{u as t}from"./follow-DdeR7Zr4.js";import{n}from"./words-DMPAYWNM.js";function r(r,i){let a=t(r,i);e(e=>({notes:[...e.notes,(a?n.starOn:n.starOff)[e.lang]]}))}export{r as press};

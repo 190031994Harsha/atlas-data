@@ -1,0 +1,8 @@
+[{"name":"home-ph","query":"?q=1","hash":"#v=5.6/15.9/80.7/0/0&h=10","width":390,"height":844,"wait":14000},
+{"name":"badges-d","query":"?q=2","hash":"#v=6.9/15.9/80.4/0/0&h=10","width":1280,"height":800,"wait":14000},
+{"name":"google-ph","query":"?q=1","hash":"#s=p:raiden-infotech-india&h=10","width":390,"height":844,"wait":14000},
+{"name":"bhogapuram-dark","query":"?q=1","hash":"#s=p:bhogapuram-airport&h=10","width":390,"height":844,"wait":14000,"dark":true},
+{"name":"check-ph","query":"?q=0","hash":"#v=6/15.9/80.7/0/0&h=10","width":390,"height":844,"wait":9000,"eval":"window.atlas.openPanel('check')"},
+{"name":"changed-ph","query":"?q=0","hash":"#v=6/15.9/80.7/0/0&h=10","width":390,"height":844,"wait":9000,"eval":"window.atlas.openPanel('changed')"},
+{"name":"invest-d","query":"?q=2","hash":"#v=6.6/15.9/80.7/0/0&h=10","width":1280,"height":800,"wait":14000,"eval":"window.atlas.openPanel('invest')"},
+{"name":"kurnool","query":"?q=1","hash":"#s=d:511&h=10","width":390,"height":844,"wait":14000}]
