@@ -2,7 +2,7 @@
 import unittest
 from unittest import mock
 from . import common
-from .feeds import air, alerts, cyclones, tirumala, weather
+from .feeds import air, alerts, cyclones, news, tirumala, weather
 from .no_label import name_ok
 from .places import PLACES
 
@@ -50,6 +50,16 @@ class Parsers(unittest.TestCase):
     def test_no_label_words(self):
         for bad in ("Naval show on the beach", "New radar for the state", "ISRO to launch"): self.assertFalse(name_ok(bad))
         for good in ("Navya wins a medal in Guntur", "Rain likely in Nellore", "Collector visits school"): self.assertTrue(name_ok(good))
+
+    def test_headlines(self):
+        def line(title, url="https://example.org/x", lang=""):
+            row = [""] * 27; row[1], row[3], row[4], row[25], row[26] = "20261223144500", "example.org", url, lang, f"<PAGE_TITLE>{title}</PAGE_TITLE>"; return row
+        e = news.entry(line("New bus station opens in Vizag next week , says minister | Example News"), False)
+        self.assertEqual((e["title"]["en"], e["place"]), ("New bus station opens in Vizag next week, says minister", "visakhapatnam"))
+        self.assertIsNone(news.entry(line("New bus station opens in Pune next week"), False))
+        self.assertIsNone(news.entry(line("Man arrested in Guntur after a quarrel in the market"), False))
+        self.assertIsNone(news.entry(line("Naval parade in Vizag draws a large crowd"), False))
+        self.assertEqual(news.entry(line("విజయవాడలో కొత్త గ్రంథాలయం ప్రారంభం", lang="srclc:tel;eng:Moses"), True)["place"], "vijayawada")
 
     def test_air_index(self):
         self.assertEqual([air.sub_index(v, air.PM25) for v in (30, 60, 90, 120, 250, 999)], [50, 100, 200, 300, 400, 500])
