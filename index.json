@@ -1,0 +1,18 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.nrsc.gov.in/nrscnew/2022_Floods.php",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 160416,
+  "text": 9371
+ },
+ {
+  "n": 1,
+  "url": "https://konaseema.ap.gov.in/disaster-management/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 130128,
+  "text": 4436
+ }
+]
