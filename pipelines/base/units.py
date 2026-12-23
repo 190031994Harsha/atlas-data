@@ -80,7 +80,7 @@ def box(g) -> list[float]:
 
 
 def text(en: str, te: str | None, own: bool = False) -> dict:
-    te = (te or "").split(";")[0].strip() or (TE.get(en) if own else None)
+    te = re.split("[;,(]", te or "")[0].strip() or (TE.get(en) if own else None)
     if own and te and en.endswith(" Rural") and not re.search("గ్రామీణ|రూరల్", te): te += " రూరల్"      # not the city itself
     return {"en": en, **({"te": te} if te else {})}
 
