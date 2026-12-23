@@ -1,13 +1,28 @@
-# space: puts the finished map of changes (branch try/space-hand) into the release `tiles`.
+# repair: writes places.pmtiles and base.pmtiles of the release `tiles` again without the features of rules/no_label.yaml, group fuel_storage. Prints only counts.
 name: spare-3
 on: { workflow_dispatch: {} }
 permissions: { contents: write }
 jobs:
-  upload:
+  strip:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 20
     env: { GH_TOKEN: "${{ github.token }}" }
     steps:
       - uses: actions/checkout@v7
-        with: { ref: try/space-hand }
-      - run: test "$(stat -c %s change.pmtiles)" -lt 4000000 && gh release upload tiles change.pmtiles --clobber
+      - uses: actions/setup-python@v7
+        with: { python-version: "3.13" }
+      - run: pip install -q -r requirements.txt pmtiles mapbox-vector-tile
+      - name: Strip, check, then replace
+        run: |
+          set -euo pipefail
+          mkdir old new report
+          for x in places:p base:pois; do
+            f="${x%%:*}.pmtiles"
+            gh release download tiles --repo "$GITHUB_REPOSITORY" --dir old --pattern "$f"
+            python3 tools/strip_tiles.py "old/$f" "new/$f" "${x##*:}"
+            # a second pass must find nothing
+            python3 tools/strip_tiles.py "new/$f" again.pmtiles "${x##*:}" | tee pass2.txt
+            grep -q ' 0 features dropped' pass2.txt
+          done
+          python3 tools/check_tiles.py new --full --out report > check.txt 2>&1 || { echo "check failed, nothing replaced"; exit 1; }
+          gh release upload tiles new/places.pmtiles new/base.pmtiles --repo "$GITHUB_REPOSITORY" --clobber
