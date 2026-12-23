@@ -10,7 +10,7 @@ from pathlib import Path
 import shapely
 from shapely.geometry import shape
 from shapely.ops import transform
-from pipelines.safety.common import ROOT, cut_track, km, kmh, storm_name
+from pipelines.safety.common import ROOT, cut_track, km, kmh, storm_name, strength
 
 SINCE, NEAR, KEEP = 1975, 150, 400
 TOWNS = {"Visakhapatnam": (83.30, 17.70), "Kakinada": (82.24, 16.96), "Amalapuram": (82.00, 16.58), "Machilipatnam": (81.14, 16.18), "Bapatla": (80.47, 15.90), "Repalle": (80.83, 16.02), "Nellore": (79.99, 14.44), "Srikakulam": (83.90, 18.30)}
@@ -37,7 +37,9 @@ def main(src: str, out: str, check: str) -> None:
         keep = cut_track(pts, [shapely.Point(q).distance(land) for q in xy], KEEP) or pts
         points = [[round(float(p["LON"]), 2), round(float(p["LAT"]), 2), p["ISO_TIME"][:10], kmh(p["NEWDELHI_WIND"])] for p in keep]
         year = int(pts[0]["ISO_TIME"][:4])
-        rows.append({"id": sid, "name": storm_name(pts[0]["NAME"]), "year": year, "start": pts[0]["ISO_TIME"][:10], "km": round(d), "points": points,
+        kind, by = strength([p["NEWDELHI_WIND"] for p in keep], [p["USA_WIND"] for p in keep])
+        top = max((q[3] or 0 for q in points), default=0)
+        rows.append({"id": sid, "name": storm_name(pts[0]["NAME"]), "year": year, "start": pts[0]["ISO_TIME"][:10], "km": round(d), "kind": kind, "kind_by": by, "top_kmh": top or None, "points": points,
                      **({"provisional": True} if "PROV" in pts[0]["TRACK_TYPE"].upper() else {})})
         wd, us = ([kmh(p[c]) or 0 for p in keep] for c in ("NEWDELHI_WIND", "USA_WIND"))
         cover[f"{year // 5 * 5}: imd {'yes' if max(wd) else 'no'}, usa {'yes' if max(us) else 'no'}"] += 1

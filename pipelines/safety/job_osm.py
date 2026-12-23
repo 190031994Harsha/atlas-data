@@ -17,6 +17,7 @@ for o in osmium.FileProcessor(src).with_locations().with_areas().with_filter(osm
     s, t = o.type_str(), {x.k: x.v for x in o.tags}
     if s == "r": continue
     if any(k.startswith(("disused:", "abandoned:", "demolished:")) for k in t) or t.get("disused") == "yes" or t.get("abandoned") == "yes": continue
+    if t.get("building") in ("proposed", "construction") or "proposed" in t: continue       # not there yet
     k = "fire" if t.get("amenity") == "fire_station" else "shelter" if is_shelter(t) else None
     if not k or rules.verdict(t).drop: continue
     if s == "n": p = [(o.location.lon, o.location.lat)]

@@ -8,8 +8,8 @@ KM_LAT = 110.65                                  # one degree of latitude at 16 
 KM_LON = 111.32 * math.cos(math.radians(16.0))   # one degree of longitude there; at most 2 percent wrong inside the state
 KNOT = 1.852
 
-SHELTER = re.compile(r"\b(?:cyclone|flood|tsunami|tufan|toofan|thufan)\b.{0,25}\b(?:shelter|centre|center|building|bhavan)\b|\bshelter\b.{0,15}\bcyclone\b|\bmpcs\b|"
-                     r"(?:తుఫాన|తుపాన|తూఫాన|వరద).{0,20}(?:షెల్టర్|ఆశ్రయ|రక్షిత|సహాయ|కేంద్ర|భవన)", re.I)
+# "Cyclone Warning Centre" or "Cyclone Building" is not said to be a shelter, so it is not in the list.
+SHELTER = re.compile(r"\b(?:cyclone|flood|tsunami|tufan|toofan|thufan)\b.{0,25}\bshelter\b|\bshelter\b.{0,15}\bcyclone\b|\bmpcs\b|(?:తుఫాన|తుపాన|తూఫాన|వరద).{0,20}(?:షెల్టర్|ఆశ్రయ|రక్షిత)", re.I)
 
 
 def km(lon: float, lat: float) -> tuple[float, float]:
@@ -32,7 +32,7 @@ def cut_track(points: list, dist: list[float], limit: float) -> list:
 
 
 def storm_name(raw: str) -> str | None:
-    n = raw.strip()
+    n = raw.strip().split(":")[0]                 # a storm with two names in two seas keeps the one it had here
     return None if not n or n.upper() in ("NOT_NAMED", "UNNAMED", "NONAME") or re.search(r"\d", n) else n.replace("_", " ").title()
 
 
@@ -40,3 +40,11 @@ def kmh(knots: str) -> int | None:
     """Knots to km/h, rounded to 5: the bulletins give steps of 5 knots, more digits would pretend too much."""
     k = knots.strip()
     return int(5 * round(float(k) * KNOT / 5)) if k and float(k) > 0 else None
+
+
+def strength(imd_knots: list[str], usa_knots: list[str]) -> tuple[str, str | None]:
+    """"cyclone" from 34 knots (the limit of the India Meteorological Department), else "depression"; who measured it. Without any wind: "unknown"."""
+    for who, column in (("imd", imd_knots), ("usa", usa_knots)):
+        k = [float(x) for x in column if x.strip() and float(x) > 0]
+        if k: return ("cyclone" if max(k) >= 34 else "depression"), who
+    return "unknown", None
