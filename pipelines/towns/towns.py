@@ -32,7 +32,8 @@ def load(folder: Path):
     T = [pq.read_table(p, columns=["x", "y", "area", "h", "t", "ho"]) for p in P]
     c = {k: np.concatenate([t[k].to_numpy() for t in T]) for k in ("x", "y", "area", "h", "t")}
     ho = np.concatenate([t["ho"].to_numpy() for t in T]); c["h"] = np.where(np.isfinite(ho), ho, c["h"])
-    c["yr"] = np.concatenate([pq.read_table(folder / f"{p.stem}.years.parquet")["y"].to_numpy() for p in P]).astype(int)
+    Y = [pq.read_table(folder / f"{p.stem}.years.parquet") for p in P]; c["yr"] = np.concatenate([t["y"].to_numpy() for t in Y]).astype(int)
+    if "h" in Y[0].schema.names: c["h"] = np.where(c["h"] > 0, c["h"], np.concatenate([t["h"].to_numpy() for t in Y]))
     return P, c
 
 
@@ -116,7 +117,8 @@ def palette(box, blds, P):
                 with rasterio.open(A[k]["href"]) as r:
                     w = from_bounds(*transform_bounds(4326, r.crs, *box), r.transform).round_offsets().round_lengths()
                     B.append(r.read(1, window=w, boundless=True, fill_value=0).astype("f4")); tr, crs = r.window_transform(w), r.crs
-        off = A["red"].get("raster:bands", [{}])[0].get("offset", 0) or 0
+        # the bucket has already taken the offset off most scenes; doing it twice makes everything black
+        off = 0 if f["properties"].get("earthsearch:boa_offset_applied") else A["red"].get("raster:bands", [{}])[0].get("offset", 0) or 0
         b, g, r_, n = ((v * 1e-4 + off) for v in B); good = B[2] > 0
         if good.mean() < .98: continue
         from pyproj import Transformer

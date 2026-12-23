@@ -1,7 +1,7 @@
 """Building presence of one year at the place of every building, from Google's yearly 2.5D rasters (4 m overview, read over HTTP).
 
 python pipelines/buildings/years.py sample YEAR OUTDIR PART.parquet [...]   -> OUTDIR/<part>.<year>.npz (p presence 0..200, h decimetres; 255 / 65535 = none)
-python pipelines/buildings/years.py join INDIR OUTDIR PART.parquet [...]    -> OUTDIR/<part>.parquet with y (0 = not clear)
+python pipelines/buildings/years.py join INDIR OUTDIR PART.parquet [...]    -> OUTDIR/<part>.parquet with y (0 = not clear) and h (metres in the raster of 2023, else 2022; 0 = none)
 """
 from __future__ import annotations
 import json, sys, time, urllib.request
@@ -11,6 +11,7 @@ from pathlib import Path
 import numpy as np, pyarrow as pa, pyarrow.parquet as pq
 
 YEARS = range(2016, 2024)
+CENTRE = 1.055      # the pixel in the middle is that much higher than the average over the footprint (median of 222,000 buildings, Vijayawada)
 WEB = "https://storage.googleapis.com/"
 
 
@@ -90,7 +91,9 @@ def join(src: Path, out: Path, parts: list[str]):
     out.mkdir(parents=True, exist_ok=True); tot = Counter()
     for part in parts:
         P = np.stack([np.load(src / f"{Path(part).stem}.{y}.npz")["p"] for y in YEARS]).astype("f4"); P[P == 255] = np.nan
-        y = first_seen(P / 200); pq.write_table(pa.table({"y": y.astype("u2")}), out / Path(part).name)
+        H = [np.load(src / f"{Path(part).stem}.{y}.npz")["h"].astype("f4") / 10 for y in (2023, 2022)]
+        H = [np.where((v > 1.5) & (v < 150), v / CENTRE, 0) for v in H]; h = np.where(H[0] > 0, H[0], H[1])
+        y = first_seen(P / 200); pq.write_table(pa.table({"y": y.astype("u2"), "h": h.astype("f4")}), out / Path(part).name)
         tot.update(dict(zip(*map(lambda v: v.tolist(), np.unique(y, return_counts=True)))))
     n = sum(tot.values()); print({k: f"{v} ({100 * v / n:.1f}%)" for k, v in sorted(tot.items())})
 

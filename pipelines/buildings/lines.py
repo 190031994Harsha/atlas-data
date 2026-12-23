@@ -35,15 +35,19 @@ def round_area(a):
 
 def main():
     p = argparse.ArgumentParser(); p.add_argument("out"); p.add_argument("parts", nargs="+"); p.add_argument("--years")
-    o = p.parse_args(); total = est_n = tag_n = 0
+    o = p.parse_args(); total = est_n = tag_n = gap_n = 0
     with open(o.out, "w", encoding="utf-8") as f:
         for part in o.parts:
             c = pq.read_table(part); x, y = c["x"].to_numpy(), c["y"].to_numpy()
-            ho = c["ho"].to_numpy(); h, est = fill_heights(x, y, c["h"].to_numpy(), c["area"].to_numpy())
+            yt = pq.read_table(Path(o.years) / Path(part).name) if o.years else None
+            ho, h0 = c["ho"].to_numpy(), c["h"].to_numpy()
+            if yt is not None:                       # holes of the joined source: Google's yearly raster itself often has a value
+                gap = (h0 <= 0) & (yt["h"].to_numpy() > 0); h0 = np.where(gap, yt["h"].to_numpy(), h0); gap_n += int(gap.sum())
+            h, est = fill_heights(x, y, h0, c["area"].to_numpy())
             # averages make tall buildings too low: a mapped height or floor count wins (order 03, point 9)
             use = np.isfinite(ho); h = np.where(use, ho, h); est &= ~use; tag_n += int(use.sum()); dm = np.clip(np.round(h * 10), 15, 3000).astype(int)
             area, t, n = c["area"].to_numpy(), c["t"].to_numpy(), c["n"].to_pylist(); a5 = round_area(area)
-            yr = pq.read_table(Path(o.years) / Path(part).name)["y"].to_numpy() if o.years else np.zeros(len(x), int)
+            yr = yt["y"].to_numpy() if yt is not None else np.zeros(len(x), int)
             w = c["wkb"]; rows = len(x); total += rows; est_n += int(est.sum())
             for s in range(0, rows, 200_000):
                 js = shapely.to_geojson(shapely.from_wkb(w.slice(s, 200_000).to_pylist())); buf = []
@@ -57,7 +61,7 @@ def main():
                     z = ',"tippecanoe":{"minzoom":14}' if area[j] < 60 and not n[j] else ""
                     buf.append(f'{{"type":"Feature"{z},"properties":{{{pr}}},"geometry":{g}}}\n')
                 f.writelines(buf)
-    print("buildings:", total, "| height from neighbours:", est_n, "| height from OpenStreetMap tags:", tag_n)
+    print("buildings:", total, "| gaps filled from the yearly raster:", gap_n, "| height from neighbours:", est_n, "| height from OpenStreetMap tags:", tag_n)
 
 
 if __name__ == "__main__":
