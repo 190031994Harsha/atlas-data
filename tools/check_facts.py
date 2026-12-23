@@ -15,8 +15,8 @@ import check_common as cc
 
 TODAY = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=5.5))).date().isoformat()
 AP, DISTRICTS, MANDALS = "s:28", 28, 688
-SUM_UNITS = re.compile(r"^(?:people|persons?|households?|houses?|families|crore(?: rupees)?|₹ ?crore|rs crore|inr crore|lakh(?: rupees)?|ha|hectares?|km2|sq ?km|km|number|count|villages?|"
-                       r"schools?|colleges?|hospitals?|vehicles?|tonnes?|births|deaths|cases|spots|accounts?|cards?|pensions?)$", re.I)
+SUM_UNITS = re.compile(r"^(?:people|persons?|households?|houses?|families|crore(?: (?:rupees|INR))?|₹ ?crore|rs crore|inr crore|lakh(?: rupees)?|ha|hectares?|km2|sq ?km|km|number|count|villages?|"
+                       r"schools?|colleges?|hospitals?|vehicles?|tonnes?|births|deaths|cases|spots|accounts?|cards?|pensions?|centres?|branches|beds|stations?|trees|connections?)$", re.I)
 NO_SUM = re.compile(r"per_|_per|rate|share|percent|pct|ratio|density|avg|average|mean|median|index|score|rank|depth|income_person|growth", re.I)
 OVER_100 = re.compile(r"growth|change|intensity|ratio|enrol|coverage_of_target|achiev|of_normal|deviation|capacity|index", re.I)
 FORECAST = re.compile(r"project(?:ion|ed)|forecast|estimate[ds]? for|advance estimate|target|planned|అంచనా", re.I)
@@ -220,6 +220,8 @@ def facts(root: Path, out: Path, r: cc.Report, src: dict) -> list[tuple[str, str
                 r.add("soon", rel, "impossible year")
             if d.get("kind") == "official" and re.search(r"\bour own|\bwe (?:estimate|calculate|assume)", note, re.I):
                 r.add("soon", rel, "marked official, but the note says it is our own calculation")
+            if d.get("kind") == "official" and re.search(r"worked out|\bsum of|calculated|divided by|interpolat|scaled|grouped", str(d.get("method") or ""), re.I):
+                r.add("small", rel, "marked official, but the method is a calculation of ours: say so in the card, or use estimated")
             if d.get("kind") in {"official", "measured"} and PRESS_HOST.search(src.get(d["source"], {}).get("url", "")):
                 r.add("soon", rel, "marked official or measured, but the source is a press report")
             if isinstance(v, (int, float)) and not isinstance(v, bool):
@@ -266,13 +268,15 @@ def sums(root: Path, out: Path, r: cc.Report, u: dict) -> None:
                 r.add("stop", f"out/stats/matrix/{level}.json", str(e))
     known = {x["id"] for rows in u.values() for x in rows if "id" in x}
     parent = {m["id"]: m.get("parent") for m in u["mandals"]}
+    for f in (out / "stats/unit/mandal").glob("*.json") if not parent else ():       # the unit list is not there yet
+        d = cc.read_json(f); parent[d["id"]] = d.get("parent")
     ds = {d["id"] for d in u["districts"] if d.get("parent", AP) == AP}
     for level, t in table.items():
         f = f"out/stats/matrix/{level}.json"
         for key, col in t.items():
             if key not in metrics:
                 r.add("soon", f, f"metric {key} is not in metrics.json")
-            if known and (n := len(set(col) - known)):
+            if any(x.startswith(("d:" if level == "district" else "m:" if level == "mandal" else "s:")) for x in known) and (n := len(set(col) - known)):
                 r.add("soon", f, "values for units that do not exist", n)
             unit = str(metrics.get(key, {}).get("unit", ""))
             vals = [v for v in col.values() if v is not None]
@@ -307,7 +311,7 @@ def sums(root: Path, out: Path, r: cc.Report, u: dict) -> None:
             if v and d in below:
                 done += 1
                 if (not gaps[d] and abs(below[d] / v - 1) > 0.02) or below[d] > v * 1.02:
-                    r.add("soon", "out/stats", f"{key}: mandals do not add up to their district")
+                    r.add("soon", "out/stats", f"{key}: mandals add up to {'more' if below[d] > v else 'less'} than their district")
     r.note("sums compared", done)
     # matrix and card must show the same number
     for level, t in table.items():
@@ -405,7 +409,7 @@ def doubles(index: list[dict], f: str, r: cc.Report) -> None:
 
 def position(p: dict, f: str, r: cc.Report, shapes: dict, centre: dict, known: set) -> None:
     at, pos, d = p.get("at"), p.get("position"), p.get("district")
-    if d and known and d not in known:
+    if d and any(x.startswith("d:") for x in known) and d not in known:
         r.add("soon", f, "district does not exist in the unit list")
     if pos == "district" and at and at != centre.get(d):
         r.add("small", f, "position is only the district, but a point is given")
@@ -473,7 +477,7 @@ def problems(out: Path, r: cc.Report, u: dict) -> None:
     known = {x["id"] for rows in u.values() for x in rows if "id" in x}
     for p in rows_of(data) if data else []:
         f = "out/problems/index.json"
-        if known and any(a not in known and a[:2] in {"s:", "d:", "m:"} for a in p.get("area") or []):
+        if any(a not in known and a[:2] in {x[:2] for x in known} for a in p.get("area") or []):
             r.add("soon", f, "area with a unit that does not exist")
         if not p.get("area") and not p.get("shape") and not p.get("at"):
             r.add("small", f, "problem without an area")
