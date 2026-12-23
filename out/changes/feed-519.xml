@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+ <id>urn:bharat-atlas:changes:519</id>
+ <title>Bharat Atlas: what changed, Srikakulam | భారత్ అట్లాస్: ఏం మారింది, శ్రీకాకుళం</title>
+ <updated>2026-12-23T00:00:00+05:30</updated>
+ <author>
+  <name>Bharat Atlas</name>
+ </author>
+ <link rel="self" type="application/atom+xml" href="feed-519.xml" />
+ <link rel="alternate" type="text/html" href="../../#s=d:519" />
+ <entry>
+  <id>urn:bharat-atlas:change:ranasthalam-elevated-road:moved_on:2026-10</id>
+  <title>Ranasthalam: elevated road, NH-16: work 39.1% → 44.25% | రణస్థలం: ఎలివేటెడ్ రహదారి, ఎన్‌హెచ్-16: పని 39.1% → 44.25%</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:ranasthalam-elevated-road" />
+  <link rel="via" href="https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf" title="Flash report on central sector projects, October 2026" />
+  <content type="text">October 2026: work 39.1% → 44.25%. Compared with September 2026. Source: Flash report on central sector projects, October 2026, Ministry of Statistics and Programme Implementation.
+2026 అక్టోబర్: పని 39.1% → 44.25%. పోల్చినది: 2026 సెప్టెంబర్. మూలం: Flash report on central sector projects, October 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:ranasthalam-elevated-road:moved_on:2026-07</id>
+  <title>Ranasthalam: elevated road, NH-16: work 35.63% → 39.1% | రణస్థలం: ఎలివేటెడ్ రహదారి, ఎన్‌హెచ్-16: పని 35.63% → 39.1%</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:ranasthalam-elevated-road" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1787656864174_db1695c9-b038-4c20-964f-8cf5f2cdda5f_FlashReport_July_2026_.pdf" title="Flash report on central sector projects, July 2026" />
+  <content type="text">July 2026: work 35.63% → 39.1%. Compared with June 2026. Source: Flash report on central sector projects, July 2026, Ministry of Statistics and Programme Implementation.
+2026 జూలై: పని 35.63% → 39.1%. పోల్చినది: 2026 జూన్. మూలం: Flash report on central sector projects, July 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:ranasthalam-elevated-road:moved_on:2026-06</id>
+  <title>Ranasthalam: elevated road, NH-16: work 34.6% → 35.63% | రణస్థలం: ఎలివేటెడ్ రహదారి, ఎన్‌హెచ్-16: పని 34.6% → 35.63%</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:ranasthalam-elevated-road" />
+  <link rel="via" href="https://paimana-proj.mospi.gov.in/ReportPage/ViewPdf?id=1321&amp;path=Content%5CArchiveReport%5Cflash%5C2026-27/FlashReport_June_2026.pdf" title="Flash report on central sector projects, June 2026" />
+  <content type="text">June 2026: work 34.6% → 35.63%. Compared with May 2026. Source: Flash report on central sector projects, June 2026, Ministry of Statistics and Programme Implementation.
+2026 జూన్: పని 34.6% → 35.63%. పోల్చినది: 2026 మే. మూలం: Flash report on central sector projects, June 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:ranasthalam-elevated-road:date_later:2026-05</id>
+  <title>Ranasthalam: elevated road, NH-16: date still ahead moved later still, March 2027 → August 2027 | రణస్థలం: ఎలివేటెడ్ రహదారి, ఎన్‌హెచ్-16: ఇంకా గడువు మిగిలి ఉండగానే మరింత పొడిగించారు, 2027 మార్చి → 2027 ఆగస్టు</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="date_later" />
+  <link rel="alternate" type="text/html" href="../../#s=p:ranasthalam-elevated-road" />
+  <link rel="via" href="https://paimana-proj.mospi.gov.in/ReportPage/ViewPdf?id=1320&amp;path=Content%5CArchiveReport%5Cflash%5C2026-27/FlashReport_May2026.pdf" title="Flash report on central sector projects, May 2026" />
+  <content type="text">May 2026: date still ahead moved later still, March 2027 → August 2027. Compared with April 2026. Source: Flash report on central sector projects, May 2026, Ministry of Statistics and Programme Implementation.
+2026 మే: ఇంకా గడువు మిగిలి ఉండగానే మరింత పొడిగించారు, 2027 మార్చి → 2027 ఆగస్టు. పోల్చినది: 2026 ఏప్రిల్. మూలం: Flash report on central sector projects, May 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:ranasthalam-elevated-road:moved_on:2026-05</id>
+  <title>Ranasthalam: elevated road, NH-16: work 34.5% → 34.6% | రణస్థలం: ఎలివేటెడ్ రహదారి, ఎన్‌హెచ్-16: పని 34.5% → 34.6%</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:ranasthalam-elevated-road" />
+  <link rel="via" href="https://paimana-proj.mospi.gov.in/ReportPage/ViewPdf?id=1320&amp;path=Content%5CArchiveReport%5Cflash%5C2026-27/FlashReport_May2026.pdf" title="Flash report on central sector projects, May 2026" />
+  <content type="text">May 2026: work 34.5% → 34.6%. Compared with April 2026. Source: Flash report on central sector projects, May 2026, Ministry of Statistics and Programme Implementation.
+2026 మే: పని 34.5% → 34.6%. పోల్చినది: 2026 ఏప్రిల్. మూలం: Flash report on central sector projects, May 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:ranasthalam-elevated-road:moved_on:2026-04</id>
+  <title>Ranasthalam: elevated road, NH-16: work 31% → 34.5% | రణస్థలం: ఎలివేటెడ్ రహదారి, ఎన్‌హెచ్-16: పని 31% → 34.5%</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:ranasthalam-elevated-road" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1779688125413_332125c5-1fb9-4d23-87ca-dd89fc14cd15_Flash_Report_April_2026.pdf" title="Flash report on central sector projects, April 2026" />
+  <content type="text">April 2026: work 31% → 34.5%. Compared with March 2026. Source: Flash report on central sector projects, April 2026, Ministry of Statistics and Programme Implementation.
+2026 ఏప్రిల్: పని 31% → 34.5%. పోల్చినది: 2026 మార్చి. మూలం: Flash report on central sector projects, April 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:narasannapeta-odisha-road:date_renewed:2026-03</id>
+  <title>Odisha border to Narasannapeta, NH-326A: date due by the month of the report moved to a later month, March 2021 → October 2025 | ఒడిశా సరిహద్దు–నరసన్నపేట రహదారి, ఎన్‌హెచ్-326ఏ: నివేదిక నెలలోపు ఉన్న గడువును తర్వాతి నెలకు మార్చారు, 2021 మార్చి → 2025 అక్టోబర్</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="date_renewed" />
+  <link rel="alternate" type="text/html" href="../../#s=p:narasannapeta-odisha-road" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1777023713556_6e42b5c9-26c0-4301-8b74-7a12428cc83d_FlashReport_March_2026.pdf" title="Flash report on central sector projects, March 2026" />
+  <content type="text">March 2026: date due by the month of the report moved to a later month, March 2021 → October 2025. Compared with February 2026. Source: Flash report on central sector projects, March 2026, Ministry of Statistics and Programme Implementation.
+2026 మార్చి: నివేదిక నెలలోపు ఉన్న గడువును తర్వాతి నెలకు మార్చారు, 2021 మార్చి → 2025 అక్టోబర్. పోల్చినది: 2026 ఫిబ్రవరి. మూలం: Flash report on central sector projects, March 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:ranasthalam-elevated-road:moved_on:2026-03</id>
+  <title>Ranasthalam: elevated road, NH-16: work 26% → 31% | రణస్థలం: ఎలివేటెడ్ రహదారి, ఎన్‌హెచ్-16: పని 26% → 31%</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:ranasthalam-elevated-road" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1777023713556_6e42b5c9-26c0-4301-8b74-7a12428cc83d_FlashReport_March_2026.pdf" title="Flash report on central sector projects, March 2026" />
+  <content type="text">March 2026: work 26% → 31%. Compared with February 2026. Source: Flash report on central sector projects, March 2026, Ministry of Statistics and Programme Implementation.
+2026 మార్చి: పని 26% → 31%. పోల్చినది: 2026 ఫిబ్రవరి. మూలం: Flash report on central sector projects, March 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+</feed>

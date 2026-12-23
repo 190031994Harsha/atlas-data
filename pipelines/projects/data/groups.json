@@ -1,0 +1,13 @@
+{
+"blr-vijayawada": {"name": {"en": "Bengaluru–Vijayawada expressway", "te": "బెంగళూరు–విజయవాడ ఎక్స్‌ప్రెస్‌వే"}, "match": "blr-vijayawada-\\d+"},
+"raipur-vizag": {"name": {"en": "Raipur–Visakhapatnam highway", "te": "రాయ్‌పూర్–విశాఖపట్నం రహదారి"}, "match": "raipur-vizag-\\d+"},
+"blr-chennai": {"name": {"en": "Bengaluru–Chennai Expressway", "te": "బెంగళూరు–చెన్నై ఎక్స్‌ప్రెస్‌వే"}, "match": "blr-chennai-expressway-\\d-\\d"},
+"khammam-vijayawada": {"name": {"en": "Khammam–Vijayawada highway", "te": "ఖమ్మం–విజయవాడ రహదారి"}, "match": "khammam-vijayawada-\\d"},
+"nh-516e": {"name": {"en": "NH-516E: Koyyuru to Paderu", "te": "NH-516E: కొయ్యూరు–పాడేరు"}, "match": "paderu-bypass|lambasingi-paderu-road|chaparathipalem-lambasingi-road|koyyuru-chaparathipalem-road"},
+"nh-167k": {"name": {"en": "NH-167K: Sangameswaram to Jammalamadugu", "te": "NH-167K: సంగమేశ్వరం–జమ్మలమడుగు"}, "match": "jammalamadugu-road-1|nandyal-road-167k|atmakur-nandyal-road"},
+"nh-716": {"name": {"en": "NH-716: Kadapa to Renigunta, four lanes", "te": "NH-716: కడప–రేణిగుంట, నాలుగు వరుసలు"}, "match": "kadapa-orampadu-road|orampadu-renigunta-road"},
+"nh-544d": {"name": {"en": "NH-544D: Anantapur to Bugga, four lanes", "te": "NH-544D: అనంతపురం–బుగ్గ, నాలుగు వరుసలు"}, "match": "anantapur-muchukota-road|muchukota-bugga-road"},
+"nh-71": {"name": {"en": "NH-71: Madanapalle to Kalur, four lanes", "te": "NH-71: మదనపల్లె–కాలూరు, నాలుగు వరుసలు"}, "match": "pileru-kalur-road|madanapalle-pileru-road"},
+"nh-216": {"name": {"en": "NH-216: Dindi to Machavaram", "te": "NH-216: దిండి–మాచవరం"}, "match": "dindi-digamarru-losari-road|losari-machavaram-road"},
+"nh-44-underpasses": {"name": {"en": "NH-44: underpasses, km 212 to 438", "te": "NH-44: అండర్‌పాస్‌లు, కి.మీ. 212–438"}, "match": "nhai-\\d+-nh-44-underpasses-.*"}
+}

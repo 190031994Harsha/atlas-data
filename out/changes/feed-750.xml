@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+ <id>urn:bharat-atlas:changes:750</id>
+ <title>Bharat Atlas: what changed, Bapatla | భారత్ అట్లాస్: ఏం మారింది, బాపట్ల</title>
+ <updated>2026-12-23T00:00:00+05:30</updated>
+ <author>
+  <name>Bharat Atlas</name>
+ </author>
+ <link rel="self" type="application/atom+xml" href="feed-750.xml" />
+ <link rel="alternate" type="text/html" href="../../#s=d:750" />
+</feed>

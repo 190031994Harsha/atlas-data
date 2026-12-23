@@ -9,7 +9,7 @@ import yaml
 RULES = yaml.safe_load((Path(__file__).resolve().parents[2] / "rules/no_label.yaml").read_text("utf-8"))
 _pats = [re.compile(r"\b" + re.escape(w) + r"\b", re.I) for g in RULES["groups"] if g["action"] != "strip" for w in g.get("name_words", [])]
 _pats += [re.compile(w) for g in RULES["groups"] if g["action"] != "strip" for w in g.get("name_regex", [])]
-_pats.append(re.compile(r"defen[cs]e|military|\bstrategic\b|\bLPG\b|\bLNG\b|storage tank|\btanks? with\b|tankage|substation|\bPOL\b", re.I))
+_pats.append(re.compile(r"defen[cs]e|military|\bstrategic\b|\bLPG\b|\bLNG\b|storage tank|\btanks? with\b|tankage|substation|\bPOL\b|\bfuel[ -](farm|hydrant|tank)", re.I))
 
 
 def ok(name: str) -> bool:

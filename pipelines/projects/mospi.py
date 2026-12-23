@@ -20,12 +20,14 @@ def value(t):
 
 def day(t):
     m = DATE.match(t)
-    return f"{m[2]}-{m[1]}" if m else None
+    return f"{m[2]}-{m[1]}" if m and int(m[2]) >= 1950 else None  # "01/1900" stands for a missing date
 
 
 def read(path):
     doc, rows = pymupdf.open(path), []
     first = max(i for i, p in enumerate(doc) if re.search(r"Table \d+: All Ongoing Projects", p.get_text()))
+    xs = sorted(w[0] for i in range(first, len(doc)) for w in doc[i].get_text("words") if DATE.match(w[4]))
+    middle = (xs[len(xs) // 20] + xs[-len(xs) // 20]) / 2  # between the two columns of dates
     for i in range(first, len(doc)):
         page = doc[i]
         words = [(w[0], (w[1] + w[3]) / 2, w[2], w[4]) for w in page.get_text("words")]
@@ -47,13 +49,15 @@ def read(path):
             up = sorted([w for w in near if w[1] < y - 1.5], key=lambda w: w[0])
             dn = sorted([w for w in near if w[1] > y + 1.5], key=lambda w: w[0])
             mid = sorted([w for w in words if abs(w[1] - y) < 3 and w[0] > left_date + 100 and NUM.match(w[3])], key=lambda w: w[0])
-            du = [day(w[3]) for w in up if DATE.match(w[3])]
-            dd = [day(w[3]) if DATE.match(w[3]) else None for w in dn if DATE.match(w[3]) or w[3] == "(-)"]
+            # dates by column: approval and (start) stand left of `middle`, the original date and (revised) right of it. July 2025 prints no start and no brackets.
+            ds = sorted([w for w in words if abs(w[1] - y) < 14 and DATE.match(w[3])], key=lambda w: w[1])
+            one, two = [w[3] for w in ds if w[0] < middle], [w[3] for w in ds if w[0] >= middle]
+            plain, bracket = (lambda c: [t for t in c if t[0] != "("]), (lambda c: [t for t in c if t[0] == "("])
+            pick = lambda c, k=0: day(c[k]) if len(c) > k else None  # noqa: E731
             cu = [value(w[3]) for w in up if NUM.match(w[3]) and not DATE.match(w[3])]
             cd = [value(w[3]) for w in dn if NUM.match(w[3]) and not DATE.match(w[3])]
             row = {"n": int(s[3]), "code": c[3].strip("()"), "page": i + 1,
-                   "approved": du[0] if du else None, "doc": du[1] if len(du) > 1 else None,
-                   "start": dd[0] if dd else None, "doc_revised": dd[1] if len(dd) > 1 else None,
+                   "approved": pick(plain(one)), "doc": pick(plain(two)), "start": pick(bracket(one)), "doc_revised": pick(bracket(two)) or pick(plain(two), 1),
                    "cost": cu[-1] if cu else None, "cost_revised": cd[-1] if cd else None,
                    "spent": value(mid[-2][3]) if len(mid) > 1 else None, "percent": value(mid[-1][3]) if mid else None}
             rows.append(row)
