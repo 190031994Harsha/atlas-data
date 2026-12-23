@@ -1,0 +1,27 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.apspdcl.in/regulatory/TO_2026-27.pdf",
+  "error": "http 404"
+ },
+ {
+  "n": 1,
+  "url": "https://apspdcl.in/regulatory/TO_2025-26.pdf",
+  "error": "http 404"
+ },
+ {
+  "n": 2,
+  "url": "https://apspdcl.in/tariff.php",
+  "error": "http 404"
+ },
+ {
+  "n": 3,
+  "url": "https://apcpdcl.in/tariff.php",
+  "error": "http 404"
+ },
+ {
+  "n": 4,
+  "url": "https://apcpdcl.in/regulatory/TO_2026-27.pdf",
+  "error": "http 404"
+ }
+]
