@@ -250,3 +250,7 @@ other than the Survey of India outline; text or pictures copied from newspapers 
   The place of a day is `list[d mod length]`, d = days since 1 January 1970 in India. Do not change the order of a list after the start: everybody's puzzle would change.
 - 2026-12-23, play, `out/play/state.json`: light district outlines and five rivers, 1/1000 degree, first point then steps (`pipelines/play/state.py`). `out/play/school/<district code>.json`: mandal outlines, rivers and neighbours for the printed sheet.
 - 2026-12-23, play, `out/tours/index.json`: `steps` (count) and `minutes` (estimate) besides `id, title, text`; written by `pipelines/play/tours.py`.
+- 2026-12-23, report, `report/index.json`: `as_of`; `districts` (`id, en, te, hq` headquarters, `o` rings simplified to 150 m); `offices` (from `pipelines/report/data/`, only confirmed ways: `id, name, ways
+  {way: call|portal|mail|visit|app, value, steps}, pages {url, kind: official|press}, checked_on`); `power` (district id: ids of the electricity companies that name the district themselves; missing = not confirmed).
+- 2026-12-23, report, `report/area/<district code>.json`: `mandals [[en, te]]`, `villages [[en, te, lon, lat, number of the mandal]]` (only with a known position), `towns {id, en, te, at, m, corp, o}`,
+  `roads {number: [line]}` (national and state highways, 12 m). Rings and lines are flat whole numbers of 1e-5 degree: first point, then differences. From OpenStreetMap (ODbL) and LGD.
