@@ -1,0 +1,232 @@
+[
+ {
+  "name": "01-globe",
+  "ready": true,
+  "readyMs": 4013,
+  "megabytes": 5.72,
+  "kilobytes": {
+   "localhost:4173": 5196,
+   "gibs.earthdata.nasa.gov": 526
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "05-state-phone-te",
+  "ready": true,
+  "readyMs": 4685,
+  "megabytes": 5.82,
+  "kilobytes": {
+   "localhost:4173": 5669,
+   "gibs.earthdata.nasa.gov": 151
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "STATS {\"drawn\":8,\"triangles\":5800,\"bytes\":162456,\"z\":6.2,\"p\":45,\"terrain\":true}"
+  ]
+ },
+ {
+  "name": "09-vizag-night",
+  "ready": true,
+  "readyMs": 6490,
+  "megabytes": 8.25,
+  "kilobytes": {
+   "localhost:4173": 5884,
+   "gibs.earthdata.nasa.gov": 49,
+   "tiles.maps.eox.at": 435,
+   "tiles.mapterhorn.com": 1880
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "13-tirumala-mini",
+  "ready": false,
+  "errors": [
+   "gave up after 112 s"
+  ]
+ },
+ {
+  "name": "02-india",
+  "ready": true,
+  "readyMs": 6035,
+  "megabytes": 5.51,
+  "kilobytes": {
+   "localhost:4173": 5244,
+   "gibs.earthdata.nasa.gov": 271
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "06-vijayawada-q2",
+  "ready": true,
+  "readyMs": 5531,
+  "megabytes": 14.15,
+  "kilobytes": {
+   "localhost:4173": 13864,
+   "tiles.mapterhorn.com": 126,
+   "gibs.earthdata.nasa.gov": 11,
+   "tiles.maps.eox.at": 54,
+   "thumb.wikimedia.org": 91,
+   "commons.wikimedia.org": 0
+  },
+  "errors": [
+   "module did not start base Error: no answer within 3 s\n    at http://localhost:4173/assets/index-AY21SaO1.js:976:9059",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "10-drive-phone",
+  "ready": true,
+  "readyMs": 48727,
+  "megabytes": 4.77,
+  "kilobytes": {
+   "localhost:4173": 4500,
+   "gibs.earthdata.nasa.gov": 275
+  },
+  "errors": [
+   "module did not start base Error: no answer within 3 s\n    at http://localhost:4173/assets/index-AY21SaO1.js:976:9059",
+   "eval: Error: page.evaluate: ReferenceError: atlasTravel is not defined\n    at eval (eval at evaluate (:377:30), <anonymous>:1:1)\n    at eval (<anonymous>)\n    at UtilityScript.evaluate (<anonymous>:377:30)\n",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "14-krishna-q0",
+  "ready": true,
+  "readyMs": 7236,
+  "megabytes": 5.78,
+  "kilobytes": {
+   "localhost:4173": 5059,
+   "gibs.earthdata.nasa.gov": 39,
+   "tiles.maps.eox.at": 209,
+   "tiles.mapterhorn.com": 468
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "STATS {\"drawn\":9,\"triangles\":6939,\"bytes\":216306,\"z\":9,\"p\":50,\"terrain\":true}"
+  ]
+ },
+ {
+  "name": "03-state",
+  "ready": true,
+  "readyMs": 8791,
+  "megabytes": 6.67,
+  "kilobytes": {
+   "localhost:4173": 6272,
+   "gibs.earthdata.nasa.gov": 395,
+   "tiles.mapterhorn.com": 0
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 ()",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "STATS {\"drawn\":24,\"triangles\":15484,\"bytes\":416558,\"z\":6.4,\"p\":45,\"terrain\":true}"
+  ]
+ },
+ {
+  "name": "07-amaravati-today",
+  "ready": true,
+  "readyMs": 5441,
+  "megabytes": 7.04,
+  "kilobytes": {
+   "localhost:4173": 5721,
+   "gibs.earthdata.nasa.gov": 26,
+   "tiles.maps.eox.at": 396,
+   "tiles.mapterhorn.com": 898
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "11-plan-phone-te",
+  "ready": true,
+  "readyMs": 2656,
+  "megabytes": 10.77,
+  "kilobytes": {
+   "localhost:4173": 8214,
+   "gibs.earthdata.nasa.gov": 2554
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "15-vja-town-far",
+  "ready": true,
+  "readyMs": 5872,
+  "megabytes": 7.25,
+  "kilobytes": {
+   "localhost:4173": 5772,
+   "gibs.earthdata.nasa.gov": 26,
+   "tiles.maps.eox.at": 422,
+   "tiles.mapterhorn.com": 1026
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "STATS {\"drawn\":6,\"triangles\":5022,\"bytes\":131596,\"z\":12.3,\"p\":58,\"terrain\":true}"
+  ]
+ },
+ {
+  "name": "04-first-phone",
+  "ready": true,
+  "readyMs": 5435,
+  "megabytes": 7.15,
+  "kilobytes": {
+   "localhost:4173": 4533,
+   "gibs.earthdata.nasa.gov": 2619
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "08-amaravati-2035",
+  "ready": true,
+  "readyMs": 4153,
+  "megabytes": 7.04,
+  "kilobytes": {
+   "localhost:4173": 5721,
+   "gibs.earthdata.nasa.gov": 26,
+   "tiles.maps.eox.at": 396,
+   "tiles.mapterhorn.com": 898
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "12-street-touch-phone",
+  "ready": true,
+  "readyMs": 5377,
+  "megabytes": 8.38,
+  "kilobytes": {
+   "localhost:4173": 8224,
+   "tiles.mapterhorn.com": 126,
+   "gibs.earthdata.nasa.gov": 11,
+   "tiles.maps.eox.at": 20
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "16-konaseema-q0",
+  "ready": true,
+  "readyMs": 10825,
+  "megabytes": 4.88,
+  "kilobytes": {
+   "localhost:4173": 4699,
+   "tiles.mapterhorn.com": 158,
+   "gibs.earthdata.nasa.gov": 5,
+   "tiles.maps.eox.at": 21
+  },
+  "errors": [
+   "module did not start base Error: no answer within 3 s\n    at http://localhost:4173/assets/index-AY21SaO1.js:976:9059",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ }
+]
