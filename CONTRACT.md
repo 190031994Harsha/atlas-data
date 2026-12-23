@@ -192,3 +192,7 @@ other than the Survey of India outline; text or pictures copied from newspapers 
   `h` height in decimetres if mapped. Points only, no names, no lines of the power network. App id `scenery`.
 - 2026-12-23, merge job, cleaned extract and tiles: a named road, railway or area that touches a cleared area anywhere has no name (settlements, districts and waters keep theirs); `addr:*` values with a telephone number are left out;
   names that contradict the outline of India are left out.
+- 2026-12-23, report, `report/index.json`: `as_of`; `districts` (`id, en, te, hq` headquarters, `o` rings simplified to 150 m); `offices` (from `pipelines/report/data/`, only confirmed ways: `id, name, ways
+  {way: call|portal|mail|visit|app, value, steps}, pages {url, kind: official|press}, checked_on`); `power` (district id: ids of the electricity companies that name the district themselves; missing = not confirmed).
+- 2026-12-23, report, `report/area/<district code>.json`: `mandals [[en, te]]`, `villages [[en, te, lon, lat, number of the mandal]]` (only with a known position), `towns {id, en, te, at, m, corp, o}`,
+  `roads {number: [line]}` (national and state highways, 12 m). Rings and lines are flat whole numbers of 1e-5 degree: first point, then differences. From OpenStreetMap (ODbL) and LGD.
