@@ -113,10 +113,27 @@ def facts_test(tmp: Path) -> None:
     expect("package 3 and 4 are not called the same", sum("project twice" in l for l in lines) == 1)
 
 
+def cut_test(tmp: Path) -> None:
+    try:
+        import osmium  # noqa: F401
+    except ImportError:
+        print("skip forbidden areas: osmium is not installed"); return
+    import check_cut
+    first = sum(4 ** i for i in range(14)); w, s, e, n = pm.tile_box(14, 0, 0); half = (e - w) / 2
+    xml = '<osm version="0.6">' + "".join(f'<node id="{i + k}" version="1" lon="{x}" lat="{y}"/>' for i, dx in ((1, 0), (11, 1)) for k, (x, y) in enumerate(
+        [(w + dx, s), (w + half + dx, s), (w + half + dx, n), (w + dx, n)])) + "".join(f'<way id="{i}" version="1">' + "".join(f'<nd ref="{i + k}"/>' for k in (0, 1, 2, 3, 0)) + f"{t}</way>"
+        for i, t in ((1, '<tag k="landuse" v="military"/>'), (11, '<tag k="landuse" v="residential"/>'))) + "</osm>"
+    (tmp / "a.osm").write_text(xml)
+    for name, l, want in (("buildings.pmtiles", layer("b", [({"h": 60}, 3)]), True), ("places.pmtiles", layer("p", [({"en": "Lemon Shop"}, 1)]), True), ("trees.pmtiles", layer("t", [({"h": 60}, 1)]), False)):
+        d = tmp / name[:4]; d.mkdir(); archive(d / name, {first: l}, (14, 14), {})
+        r = cc.Report("c"); check_cut.run(tmp / "a.osm", d, r, tmp / "nothing")
+        expect(f"{name}: {'left over inside a forbidden area is found' if want else 'trees alone are no finding'}", any(k[0] == "stop" for k in r.rows) == want)
+
+
 if __name__ == "__main__":
     t = Path(tempfile.mkdtemp())
     try:
-        (t / "tiles").mkdir(); tiles_test(t / "tiles"); privacy_test(); facts_test(t)
+        (t / "tiles").mkdir(); tiles_test(t / "tiles"); privacy_test(); facts_test(t); (t / "cut").mkdir(); cut_test(t / "cut")
     finally:
         shutil.rmtree(t)
     print("RESULT:", f"{len(FAILED)} missed" if FAILED else "every planted error was found"); sys.exit(bool(FAILED))
