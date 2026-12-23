@@ -60,11 +60,12 @@ def main() -> int:
                 if result:
                     old[name] = result
                     (a.folder / f"{name}.json").write_text(json.dumps(result, ensure_ascii=False, separators=(",", ":")), "utf-8")
-                if row["status"] == "kept" and before.get("status") in ("ok", "partly"):
-                    row = {**before, "kept": True}
+                kept = row["status"] == "kept"
+                if kept:
+                    row = {**before, "status": before.get("status", "ok"), "kept": True}
                 file = old.get(name)
                 row |= {"checked_at": iso(now()), "last_good": file["fetched_at"] if file else None, "valid_until": file["valid_until"] if file else None}
-                row["failed_in_a_row"] = before.get("failed_in_a_row", 0) + 1 if row["status"] == "failed" else 0
+                row["failed_in_a_row"] = before.get("failed_in_a_row", 0) + (not kept) if row["status"] == "failed" else 0
                 rows[name] = row; print(f"{name:10}", {k: v for k, v in row.items() if k not in ("checked_at", "valid_until")}, flush=True)
     runs = ([iso(now())] + health.get("runs", []))[:96]
     health = {"run_at": iso(now()), "runs": runs, "feeds": dict(sorted(rows.items()))}

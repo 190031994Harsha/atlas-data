@@ -26,8 +26,8 @@ def patterns() -> list:
 def run(old: dict) -> dict:
     query = urllib.parse.quote(f"({' OR '.join(WORDS)}) (sourcelang:english OR sourcelang:telugu)")
     data = fetch_json(f"https://api.gdeltproject.org/api/v2/doc/doc?query={query}&mode=artlist&maxrecords=150&format=json&timespan=24h&sort=datedesc", timeout=40, pause=6)
-    if "articles" not in data:
-        raise FeedError("gdelt: no list in the answer")
+    if not data.get("articles"):  # there is always something in 24 hours: an empty list means the index did not answer properly
+        raise FeedError("gdelt: empty answer")
     looks = patterns(); seen: set[str] = set(); items = []; left_out = 0
     for a in data["articles"]:
         title = re.sub(r"\s+", " ", html.unescape(a.get("title", ""))).strip(); title = re.sub(r"\s+([,.:;!?])", r"\1", title)
