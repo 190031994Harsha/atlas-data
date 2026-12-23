@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <title>Page not found: Bharat Atlas</title>
+    <style>
+      :root { color-scheme: light dark; }
+      body { margin: 0; min-height: 100dvh; display: grid; place-content: center start; padding: 24px clamp(24px, 12vw, 160px); background: light-dark(#fbfcfa, #131b1d); color: light-dark(#15201f, #e9efec); font: 18px/1.55 system-ui, 'Noto Sans Telugu', sans-serif; }
+      h1 { font-size: clamp(34px, 7vw, 64px); line-height: 1.1; margin: 0 0 12px; max-width: 14ch; }
+      p { margin: 0 0 8px; max-width: 46ch; }
+      a { color: light-dark(#0b5d77, #83c9dd); font-weight: 600; }
+    </style>
+  </head>
+  <body>
+    <h1>This page is off the map</h1>
+    <p>The address does not lead anywhere. It may have a typing mistake, or the page has moved.</p>
+    <p lang="te">ఈ పేజీ దొరకలేదు.</p>
+    <p><a id="home" href="/">Open the atlas</a></p>
+    <script>
+      // On GitHub Pages the site lives in a folder with the name of the repository.
+      if (/\.github\.io$/.test(location.hostname)) document.getElementById('home').href = '/' + location.pathname.split('/')[1] + '/';
+    </script>
+  </body>
+</html>
