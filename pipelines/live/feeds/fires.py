@@ -1,7 +1,7 @@
 """Heat points seen by satellite in the last 24 hours, inside Andhra Pradesh only. NASA FIRMS, NOAA-20 and NOAA-21."""
 from __future__ import annotations
 import csv, datetime as dt, io
-from ..common import AP_BOX, FeedError, feed, fetch, iso, units
+from ..common import AP_BOX, FeedError, feed, fetch, have_outline, in_andhra, iso, units
 
 NAME = "fires"
 EVERY = 55
@@ -24,7 +24,7 @@ def table(path: str) -> list[dict]:
 
 
 def run(old: dict) -> dict:
-    if not units().rows:
+    if not have_outline():
         raise FeedError("fires: outline of the state is not published yet")
     items, failed = [], []
     for satellite, path in FILES.items():
@@ -36,12 +36,13 @@ def run(old: dict) -> dict:
             x, y = float(r["longitude"]), float(r["latitude"])
             if not (AP_BOX[0] <= x <= AP_BOX[2] and AP_BOX[1] <= y <= AP_BOX[3]):
                 continue
-            unit = units().at(x, y); sure = SURE.get(r["confidence"].strip().lower(), 0)
-            if not unit or sure < 2:
+            sure = SURE.get(r["confidence"].strip().lower(), 0)
+            if sure < 2 or not in_andhra(x, y):
                 continue
+            unit = units().at(x, y)
             time = dt.datetime.strptime(f"{r['acq_date']} {int(r['acq_time']):04d}", "%Y-%m-%d %H%M").replace(tzinfo=dt.timezone.utc)
             items.append({"id": f"f:{satellite[-2:]}:{x:.4f},{y:.4f},{r['acq_time']}", "time": iso(time), "level": 1, "at": [round(x, 4), round(y, 4)],
-                          "units": [unit], "frp": round(float(r["frp"]), 1), "sat": satellite, "sure": "high" if sure == 3 else "nominal", "night": r["daynight"] == "N"})
+                          "units": [unit] if unit else [], "frp": round(float(r["frp"]), 1), "sat": satellite, "sure": "high" if sure == 3 else "nominal", "night": r["daynight"] == "N"})
     if len(failed) == len(FILES):
         raise FeedError("; ".join(failed))
     items.sort(key=lambda i: i["time"], reverse=True)

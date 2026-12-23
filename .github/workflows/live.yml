@@ -20,6 +20,9 @@ jobs:
         run: |
           mkdir -p work/live
           if git fetch -q --depth 1 origin live 2>/dev/null; then git archive FETCH_HEAD live | tar -x -C work; fi
+      - name: Outlines of the base builder, until they are on main
+        run: |
+          if [ ! -f out/units/districts.geojson ] && git fetch -q --depth 1 origin b/base 2>/dev/null; then git checkout -q FETCH_HEAD -- out/units || echo "no outlines yet"; fi
       - uses: actions/setup-python@v7
         with: { python-version: "3.13" }
       - run: pip install -q -r requirements.txt

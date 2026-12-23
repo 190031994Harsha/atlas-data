@@ -33,6 +33,7 @@ def one(module, old: dict, force: bool) -> tuple[str, dict | None, dict]:
         if len(json.dumps(result, ensure_ascii=False).encode()) > MAX_BYTES:
             raise FeedError("file too large")
         row = {"status": "partly" if result.get("missing") else "ok", "items": len(result["items"])}
+        if "found" in result: row["found"] = result["found"]
         if result.get("missing"): row["why"] = "; ".join(result["missing"])[:300]
     except FeedError as e:
         result, row = None, {"status": "failed", "why": str(e)[:300]}

@@ -172,3 +172,21 @@ def inside_india(x: float, y: float) -> bool:
         rings = [f["geometry"] for f in (data["features"] if "features" in data else [data])]
         _india = {"areas": [g for g in rings if g and g["type"] in ("Polygon", "MultiPolygon")]}
     return any(in_geometry(x, y, g) for g in _india["areas"])
+
+
+_state: list | None = None
+
+
+def in_andhra(x: float, y: float) -> bool:
+    """Inside the state: outline of the Survey of India (out/units/states.geojson, s:28), otherwise the districts."""
+    global _state
+    if _state is None:
+        path = ROOT / "out/units/states.geojson"
+        data = json.loads(path.read_text("utf-8")) if path.exists() else {"features": []}
+        _state = [f["geometry"] for f in data["features"] if f["properties"].get("id") == "s:28"]
+    return any(in_geometry(x, y, g) for g in _state) if _state else units().at(x, y) is not None
+
+
+def have_outline() -> bool:
+    in_andhra(80.6, 16.5)
+    return bool(_state or units().rows)

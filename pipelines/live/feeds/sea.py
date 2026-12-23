@@ -37,7 +37,7 @@ def waves() -> list:
         if c["wave_height"] is None or not ahead:
             continue
         top = max(ahead); unit = unit_named(district)
-        out.append({"id": f"s:{pid}", "title": {"en": f"Sea {en}", "te": te}, "time": iso(dt.datetime.fromisoformat(c["time"]).replace(tzinfo=dt.timezone.utc)),
+        out.append({"id": f"sea:{pid}", "title": {"en": f"Sea {en}", "te": te}, "time": iso(dt.datetime.fromisoformat(c["time"]).replace(tzinfo=dt.timezone.utc)),
                     "level": 3 if top >= 4 else 2 if top >= 2.5 else 1, "at": [x, y], "units": [unit] if unit else [], "kind": "model",
                     "height": c["wave_height"], "period": c["wave_period"], "from": c["wave_direction"], "swell": c["swell_wave_height"],
                     "water": c["sea_surface_temperature"], "top48": top, "url": "https://open-meteo.com/en/docs/marine-weather-api"})

@@ -24,7 +24,7 @@ def patterns() -> list:
 
 
 def run(old: dict) -> dict:
-    query = urllib.parse.quote(f"({' OR '.join(WORDS)}) sourcecountry:IN")
+    query = urllib.parse.quote(f"({' OR '.join(WORDS)}) (sourcelang:english OR sourcelang:telugu)")
     data = fetch_json(f"https://api.gdeltproject.org/api/v2/doc/doc?query={query}&mode=artlist&maxrecords=150&format=json&timespan=24h&sort=datedesc", timeout=40, pause=6)
     if "articles" not in data:
         raise FeedError("gdelt: no list in the answer")
@@ -49,4 +49,4 @@ def run(old: dict) -> dict:
             p = hits[0]; unit = unit_named(p[5]); entry |= {"at": [p[3], p[4]], "place": p[0], "units": [unit] if unit else []}
         items.append(entry)
     return feed(NAME, "src:gdelt", "Headlines found by the GDELT Project (gdeltproject.org); the texts belong to the publishers", items[:60], 6,
-                url="https://www.gdeltproject.org/")
+                url="https://www.gdeltproject.org/", found=len(data["articles"]), left_out=left_out)
