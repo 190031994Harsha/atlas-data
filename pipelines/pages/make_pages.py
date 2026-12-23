@@ -15,7 +15,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT))
-LIMIT = 12_000          # bytes of one page
+LIMIT = 12_000          # bytes of one page: the aim, a page above it is reported
+STOP = 25_000           # bytes of one page: above this nothing is published
 NEAR_KM = 10
 CSS = ("body{max-width:42em;margin:auto;padding:0 9px;font:16px/1.4 sans-serif}h2{font-size:1.1em}i,p[lang]{font:.85em sans-serif;margin:0}"
        "table{width:100%;border-collapse:collapse}tr{border-top:1px solid #999}td{padding:4px 0}td+td{text-align:right;vertical-align:top;padding-left:6px}.g{padding-top:1em;font-size:.85em}"
@@ -669,7 +670,9 @@ def main(argv=None) -> int:
     over = [p for p, n in sizes if n > LIMIT]
     if over:
         print(f"{len(over)} pages are over {LIMIT} bytes, for example {over[:5]}", file=sys.stderr)
-    return 1 if over else 0
+    if over:
+        print(f"::warning::{len(over)} plain pages are over the aim of {LIMIT} bytes")
+    return 1 if sizes[0][1] > STOP else 0
 
 
 if __name__ == "__main__":

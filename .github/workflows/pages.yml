@@ -40,6 +40,7 @@ jobs:
           python3 data/tools/catalog.py
           cp -r data/out/. _site/data/
           gh release download tiles --repo "$GITHUB_REPOSITORY" --dir tiles --pattern '*.pmtiles' || echo "no tiles yet"
+          rm -f tiles/imagery-2018.pmtiles tiles/imagery-2021.pmtiles   # the app does not use them (28 MB)
           rm -f tiles/skyline.pmtiles      # held back by merge 2 until tools/check_cut.py is clean for it (docs/HANDOFF.md of the private repository)
           for f in tiles/*.pmtiles; do [ -e "$f" ] || continue; python3 code/tools/pieces.py "$f" _site/tiles --size 20000000 | tee "$f.json"; done
           python3 - <<'PY'
