@@ -31,8 +31,18 @@ jobs:
           P
           timeout 600 python w.py
       - run: |
-          curl -sL -m 60 -A "atlas-pipeline/1.0" https://davidmegginson.github.io/ourairports-data/airports.csv | python3 -c "
-          import csv,sys
-          for r in csv.DictReader(sys.stdin):
-              if r['iata_code'] in ('HYD','BLR','MAA'): print(r['iata_code'], r['latitude_deg'], r['longitude_deg'], r['scheduled_service'], r['name'], sep=',')" > clim/airports.csv
+          cat > t.py <<'P'
+          import json, subprocess, sys
+          from pathlib import Path
+          out = {}
+          for i, r in enumerate(json.load(open("pages/index.json"))):
+              f = Path(f"pages/{i:02d}.txt")
+              if not f.exists(): continue
+              L = [" ".join(x.split()) for x in f.read_text("utf-8", "replace").splitlines()]; L = [x for x in L if x]
+              out[r["url"]] = [L[j:j + 14] for j, x in enumerate(L) if x.startswith(("Mean daily maximum", "Average rainfall", "Climate data for"))]
+          json.dump(out, open("clim/stations.json", "w"), indent=0)
+          P
+          W=https://en.wikipedia.org/wiki
+          python3 tools/fetch.py pages $W/Rentachintala $W/Anantapur $W/Tirupati $W/Kurnool $W/Visakhapatnam $W/Vijayawada $W/Tuni $W/Machilipatnam $W/Nellore $W/Kakinada
+          python3 t.py
           bash pipelines/common/handover.sh clim try/finder-climate
