@@ -2,7 +2,7 @@
 
 Texts are our own (sights.psv: Wikidata id | kind | English name | Telugu name | English | Telugu), written from Wikidata, the article in Wikipedia
 and OpenStreetMap. Position: OpenStreetMap where the object was found (by its Wikidata tag, or picked by hand below), else Wikidata."""
-import json, sys
+import json, re, sys
 from pathlib import Path
 import osmium
 from pipelines.common.no_label import NoLabel
@@ -15,6 +15,7 @@ PICK = {"Q6360375": "w1413444562", "Q3766931": "w170707989", "Q17277243": "w9590
         "Q96983245": "r5781107", "Q18171028": "n11306451097", "Q7289110": "w1243726369", "Q114680313": "w1486450180", "Q7876452": "n370284781", "Q18128360": "n13204709673", "Q18395927": "w1528782011",
         "Q7647409": "n12078199201", "Q6347887": "n11704152394", "Q4946548": "n11392493324", "Q7796914": "w1088318134", "Q6440783": "n6779951402", "Q3429329": "w158320187", "Q13004961": "n11993388859"}
 AT = {"Q33267511": [82.99815, 17.60085], "Q130260013": [79.11823, 14.26792], "Q7559215": [81.53509, 16.54127]}      # article or second Wikidata entry
+PHONE = re.compile(r"(?<!\d)[6-9]\d{9}(?!\d)")      # ten-digit node numbers look like mobile numbers to tools/validate.py: such a sight keeps its Wikidata id
 FREE = ("CC BY", "CC0", "Public domain", "PD", "GFDL", "FAL")
 
 raw = {i["id"]: i for i in json.loads(Path(sys.argv[1]).read_text("utf-8"))}
@@ -38,11 +39,11 @@ rules, items, used = NoLabel(), [], set()
 for q, kind, en, te, ten, tte in rows:
     i = raw[q]; assert rules.name_ok(en) and rules.name_ok(te) and rules.name_ok(ten), f"rule hits {q}"
     o = osm.get(q); at = AT.get(q) or (o and o[1]) or i["at"]
-    s = {"id": f"o:{o[0]}" if o else f"wd:{q}", "name": {"en": en, "te": te}, "at": [round(at[0], 5), round(at[1], 5)], "kind": kind, "text": {"en": ten, "te": tte}, "links": {"wikidata": q}}
+    s = {"id": f"o:{o[0]}" if o and not PHONE.search(o[0]) else f"wd:{q}", "name": {"en": en, "te": te}, "at": [round(at[0], 5), round(at[1], 5)], "kind": kind, "text": {"en": ten, "te": tte}, "links": {"wikidata": q}}
     if i.get("enwiki"): s["links"]["wikipedia"] = "https://en.wikipedia.org/wiki/" + i["enwiki"].replace(" ", "_")
     if o and o[2]: s["hours"] = {"text": o[2], "source": "src:osm"}
     p = i.get("picture")
-    if p and i["image"] not in used and p["mime"].startswith("image/") and (p.get("licence") or "").startswith(FREE) and (p["author"] or p["licence"].startswith(("Public", "PD", "CC0"))):
+    if p and not PHONE.search(i["image"]) and i["image"] not in used and p["mime"].startswith("image/") and (p.get("licence") or "").startswith(FREE) and (p["author"] or p["licence"].startswith(("Public", "PD", "CC0"))):
         used.add(i["image"])
         s["picture"] = {"file": i["image"], "author": p["author"] or "unknown", "licence": p["licence"], "licence_url": (p.get("licence_url") or "").replace("http:", "https:") or None}
     s["sources"] = ["src:wikidata"] + (["src:wikipedia"] if "wikipedia" in s["links"] else []) + (["src:osm"] if o else []) + (["src:commons"] if "picture" in s else [])

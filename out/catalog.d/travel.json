@@ -113,7 +113,7 @@
   "id": "travel-sights",
   "type": "json",
   "path": "data/travel/sights.json",
-  "bytes": 107044,
+  "bytes": 106863,
   "attribution": "OpenStreetMap contributors (ODbL 1.0); Wikidata (CC0); pictures: Wikimedia Commons, author and licence beside each picture",
   "sources": [
    "src:osm",
@@ -127,7 +127,7 @@
   "id": "travel-trips",
   "type": "json",
   "path": "data/travel/trips.json",
-  "bytes": 7029,
+  "bytes": 7027,
   "attribution": "OpenStreetMap contributors (ODbL 1.0)",
   "sources": [
    "src:osm",
