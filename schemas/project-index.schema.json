@@ -1,0 +1,129 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "project-index",
+ "type": "array",
+ "items": {
+  "type": "object",
+  "required": [
+   "id",
+   "name",
+   "kind",
+   "status",
+   "position",
+   "confidence"
+  ],
+  "properties": {
+   "id": {
+    "type": "string",
+    "pattern": "^p:"
+   },
+   "name": {
+    "type": "object",
+    "properties": {
+     "en": {
+      "type": "string"
+     },
+     "te": {
+      "type": "string"
+     }
+    },
+    "additionalProperties": false,
+    "minProperties": 1
+   },
+   "kind": {
+    "enum": [
+     "dam",
+     "canal",
+     "water",
+     "port",
+     "airport",
+     "road",
+     "rail",
+     "metro",
+     "city",
+     "housing",
+     "industry",
+     "datacentre",
+     "it",
+     "energy",
+     "health",
+     "education",
+     "tourism",
+     "farm",
+     "other"
+    ]
+   },
+   "status": {
+    "enum": [
+     "announced",
+     "approved",
+     "preparation",
+     "construction",
+     "partly_operating",
+     "operating",
+     "stalled",
+     "cancelled"
+    ]
+   },
+   "at": {
+    "anyOf": [
+     {
+      "type": "array",
+      "items": {
+       "type": "number"
+      },
+      "minItems": 2,
+      "maxItems": 2
+     },
+     {
+      "type": "null"
+     }
+    ]
+   },
+   "position": {
+    "enum": [
+     "exact",
+     "approximate",
+     "district"
+    ]
+   },
+   "district": {
+    "type": [
+     "string",
+     "null"
+    ]
+   },
+   "percent": {
+    "type": [
+     "number",
+     "null"
+    ]
+   },
+   "crore": {
+    "type": [
+     "number",
+     "null"
+    ]
+   },
+   "target": {
+    "type": [
+     "string",
+     "null"
+    ]
+   },
+   "late_months": {
+    "type": [
+     "integer",
+     "null"
+    ]
+   },
+   "confidence": {
+    "enum": [
+     "high",
+     "medium",
+     "low"
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,43 @@
+# Puts the preview together: app (branch site) + small files (out/) + tile files (release "tiles") and publishes it.
+name: pages
+on:
+  push: { branches: [site] }
+  workflow_dispatch: {}
+permissions: { contents: read, pages: write, id-token: write }
+concurrency: { group: pages, cancel-in-progress: true }
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    environment: { name: github-pages, url: "${{ steps.deploy.outputs.page_url }}" }
+    steps:
+      - uses: actions/checkout@v7
+        with: { ref: main, path: data }
+      - uses: actions/checkout@v7
+        with: { ref: site, path: _site }
+      - name: Add small files and tiles
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          set -euo pipefail
+          rm -rf _site/.git && mkdir -p _site/data _site/tiles tiles
+          python3 data/tools/catalog.py
+          cp -r data/out/. _site/data/
+          gh release download tiles --repo "$GITHUB_REPOSITORY" --dir tiles --pattern '*.pmtiles' || echo "no tiles yet"
+          for f in tiles/*.pmtiles; do [ -e "$f" ] || continue; python3 data/tools/pieces.py "$f" _site/tiles --size 20000000 | tee "$f.json"; done
+          python3 - <<'PY'
+          import json, glob, os
+          p = "_site/data/catalog.json"; c = json.load(open(p))
+          pieces = {os.path.basename(f)[:-5]: json.load(open(f)) for f in glob.glob("tiles/*.pmtiles.json")}
+          for item in c["files"]:
+              name = os.path.basename(item["path"])
+              if name in pieces: item["pieces"] = pieces[name]; item["bytes"] = pieces[name]["total"]
+          json.dump(c, open(p, "w"), ensure_ascii=False, separators=(",", ":"))
+          PY
+          touch _site/.nojekyll
+          printf 'User-agent: *\nDisallow: /\n' > _site/robots.txt
+          du -sh _site; test "$(du -sm _site | cut -f1)" -lt 1000
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with: { path: _site }
+      - id: deploy
+        uses: actions/deploy-pages@v5
