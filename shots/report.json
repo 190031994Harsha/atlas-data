@@ -1,0 +1,46 @@
+[
+ {
+  "name": "op-ph",
+  "ready": true,
+  "readyMs": 269,
+  "megabytes": 4.08,
+  "kilobytes": {
+   "localhost:4173": 1439,
+   "gibs.earthdata.nasa.gov": 2641
+  },
+  "errors": []
+ },
+ {
+  "name": "op-ph-day",
+  "ready": true,
+  "readyMs": 347,
+  "megabytes": 3.3,
+  "kilobytes": {
+   "localhost:4173": 1439,
+   "gibs.earthdata.nasa.gov": 1860
+  },
+  "errors": []
+ },
+ {
+  "name": "globe",
+  "ready": true,
+  "readyMs": 429,
+  "megabytes": 1.67,
+  "kilobytes": {
+   "localhost:4173": 1494,
+   "gibs.earthdata.nasa.gov": 178
+  },
+  "errors": []
+ },
+ {
+  "name": "op-early",
+  "ready": true,
+  "readyMs": 317,
+  "megabytes": 1.77,
+  "kilobytes": {
+   "localhost:4173": 1440,
+   "gibs.earthdata.nasa.gov": 335
+  },
+  "errors": []
+ }
+]
