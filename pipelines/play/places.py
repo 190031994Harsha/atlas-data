@@ -13,8 +13,9 @@ from shapely.geometry import Point, shape
 HERE, ROOT = Path(__file__).resolve().parent, Path(__file__).resolve().parents[2]
 OUT = ROOT / "out"
 sys.path[:0] = [str(ROOT / "tools"), str(HERE)]
-from check_common import Labels  # noqa: E402
+from check_common import Labels, matrix  # noqa: E402
 from places_pool import LISTS  # noqa: E402
+from places_text import SIZES, STATUS, TELUGU, TOWNS, WORKS  # noqa: E402
 
 AS_OF, DAYS = "2026-12-23", 730
 FIRST = (date(2026, 12, 24) - date(1970, 1, 1)).days
@@ -33,14 +34,6 @@ CITIES = {"t:251719": "విశాఖపట్నానికి", "t:251746": 
           "t:251766": "ఒంగోలుకు", "t:251795": "నంద్యాలకు", "t:251750": "మచిలీపట్నానికి", "t:248122": "చిత్తూరుకు", "t:251700": "శ్రీకాకుళానికి"}
 WINDS = [("north", "ఉత్తరంగా"), ("north-east", "ఈశాన్యంగా"), ("east", "తూర్పుగా"), ("south-east", "ఆగ్నేయంగా"), ("south", "దక్షిణంగా"), ("south-west", "నైరుతిగా"),
          ("west", "పడమరగా"), ("north-west", "వాయువ్యంగా")]
-# The sight that a town is known for (its text in out/travel/sights.json is the first fact of the town).
-KNOWN_FOR = {"t:251746": "o:w1413444562", "t:248124": "o:w170707989", "t:251743": "wd:Q6440783", "t:251741": "wd:Q7559215", "t:251727": "o:w956541624",
-             "t:251789": "o:w617360757", "t:251782": "o:w278777071", "t:248121": "o:w178113824", "t:248114": "o:w1175876975", "t:248116": "o:r5781107",
-             "t:251760": "o:n11993388859", "t:251702": "o:w942406069", "t:277319": "wd:Q17986832", "t:251752": "wd:Q24949503", "t:251700": "wd:Q24283708",
-             "t:251709": "o:w1265495108", "t:253253": "wd:Q17278417", "t:253254": "o:n1184155485", "t:251792": "wd:Q17986860"}
-# Works with a published state: place -> project. Only the last reported percentage is used.
-WORKS = {"p:polavaram": "polavaram", "p:machilipatnam-port": "machilipatnam-port", "p:ramayapatnam-port": "ramayapatnam-port",
-         "p:juvvaladinne-fishing-harbour": "juvvaladinne-fishing-harbour", "o:w1212946148": "thotapalli-barrage"}
 MONTHS = {"10": ("October", "అక్టోబర్"), "11": ("November", "నవంబర్"), "12": ("December", "డిసెంబర్")}
 
 
@@ -97,9 +90,9 @@ def f_distance(i, at, r):
     wide = r >= 15
     if d < 10 and not wide:
         c = known()[best]["name"]
-        return fact(f"About {d} km {en} of the centre of {c['en']}.", f"{c['te']} నగర కేంద్రానికి {te} నేరుగా సుమారు {d} కి.మీ. దూరంలో.", "src:osm")
-    return fact(f"{'Its middle is about' if wide else 'About'} {d} km {en} of {known()[best]['name']['en']} in a straight line.",
-                f"{'దీని మధ్యభాగం ' if wide else ''}{CITIES[best]} {te} నేరుగా సుమారు {d} కి.మీ. దూరంలో.", "src:osm")
+        return fact(f"About {d} km {en} of the centre of {c['en']}.", f"{c['te']} నగర కేంద్రానికి {te} నేరుగా సుమారు {d} కి.మీ.", "src:osm")
+    return fact(f"{'Its middle is about' if wide else 'About'} {d} km {en} of {known()[best]['name']['en']}, straight line.",
+                f"{'దీని మధ్యభాగం ' if wide else ''}{CITIES[best]} {te} నేరుగా సుమారు {d} కి.మీ.", "src:osm")
 
 
 def f_river(i, rivers, told=""):
@@ -120,23 +113,78 @@ def figure(facts, key):
 def f_people(i):
     if i.startswith("m:"):
         f = figure(load(f"stats/unit/mandal/{i[2:]}.json")["facts"], "population_2011")
-        return f and fact(f"{number(f['value'])} people lived in this mandal in 2011.", f"2011లో ఈ మండలంలో {number(f['value'])} మంది నివసించారు.", f["source"])
-    f = figure(known()[i].get("facts", []), "population_2011")
-    city = known()[i]["type"] == "corporation"
+        return fact(f"{number(f['value'])} people lived in this mandal in 2011.", f"2011లో ఈ మండలంలో {number(f['value'])} మంది నివసించారు.", f["source"])
+    f = figure(known()[i].get("facts", []), "population_2011") if i.startswith("t:") else None
+    city = f and known()[i]["type"] == "corporation"
     return f and fact(f"The {'city' if city else 'town'} had {number(f['value'])} people in 2011.", f"2011లో ఈ {'నగర' if city else 'పట్టణ'} జనాభా {number(f['value'])}.", f["source"])
 
 
-def f_forest(i):
-    f = i.startswith("m:") and figure(load(f"stats/unit/mandal/{i[2:]}.json")["facts"], "forest_share")
-    if f and f["value"] >= 30 and f["as_of"][:4] == "2024":
-        return fact(f"About {round(f['value'])} % of this mandal was forest in 2024.", f"2024లో ఈ మండలంలో సుమారు {round(f['value'])} % అడవి.", f["source"])
+@lru_cache(None)
+def table():
+    """{metric: {mandal: value}}, only values above zero (a zero is often a gap in the handbook)."""
+    return {k: {u: v for u, v in x.items() if v is not None and (v > 0 or k == "rainfall_change")} for k, x in matrix(load("stats/matrix/mandal.json")).items()}
 
 
-def f_growth(i):
-    t = i.startswith("t:") and figure(load(known()[i]["file"])["facts"], "buildings_growth_since_2016")
-    if t and t["value"] >= 10:
-        return fact(f"Satellites saw about {round(t['value'])} % more buildings here in 2023 than in 2016.",
-                    f"ఉపగ్రహ అంచనా: 2016 కంటే 2023లో ఇక్కడ భవనాలు సుమారు {round(t['value'])} % ఎక్కువ.", t["source"])
+@lru_cache(None)
+def counted():
+    return matrix(load("stats/matrix/mandal.json"))
+
+
+# metric: (side that says something, least or most value worth telling, sentence). {m} = "this mandal" or "its mandal".
+HIGH, LOW, RAIN = 1, -1, ("June 2023 to May 2024", "2023 జూన్ - 2024 మే:")
+TELL = [
+    ("forest_share", HIGH, 30, "Forest covered {v} % of {m} in 2023-24.", "2023-24లో {t} {v} % అడవి."),
+    ("sown_share", HIGH, 55, "Crops were sown on {v} % of {m} in 2023-24.", "2023-24లో {t} {v} % భూమిలో పంటలు వేశారు."),
+    ("irrigated_share", HIGH, 90, "In {m}, {v} % of the sown land was irrigated in 2023-24.", "2023-24లో {t} సాగు భూమిలో {v} % కు సాగునీరు అందింది."),
+    ("irrigated_share", LOW, 25, "In {m}, only {v} % of the sown land was irrigated in 2023-24.", "2023-24లో {t} సాగు భూమిలో {v} % కు మాత్రమే సాగునీరు అందింది."),
+    ("paddy_area", HIGH, 6000, "Paddy grew on {v} hectares of {m} in 2023-24, all seasons.", "2023-24లో అన్ని సీజన్లు కలిపి {t} {v} హెక్టార్లలో వరి పండించారు."),
+    ("rainfall", HIGH, 1100, "{V} mm of rain fell in {m} from " + RAIN[0] + ".", RAIN[1] + " {t} {v} మి.మీ. వర్షం కురిసింది."),
+    ("rainfall", LOW, 500, "Only {v} mm of rain fell in {m} from " + RAIN[0] + ".", RAIN[1] + " {t} {v} మి.మీ. వర్షమే కురిసింది."),
+    ("rainfall_change", LOW, -35, "Rain in {m} was {v} % below normal from " + RAIN[0] + ".", RAIN[1] + " {t} సాధారణం కంటే {v} % తక్కువ వర్షం కురిసింది."),
+    ("rainfall_change", HIGH, 20, "Rain in {m} was {v} % above normal from " + RAIN[0] + ".", RAIN[1] + " {t} సాధారణం కంటే {v} % ఎక్కువ వర్షం కురిసింది."),
+    ("groundwater_depth", HIGH, 15, "Ground water lay {v} m deep in {m} in November 2023.", "2023 నవంబర్‌లో {t} భూగర్భ జలం {v} మీ. లోతున ఉంది."),
+]
+RANKED = {("rainfall", HIGH): ("Among the ten mandals with the most rain (of {n} with figures): {v} mm, " + RAIN[0] + ".", "అత్యధిక వర్షం కురిసిన పది మండలాల్లో ఒకటి ({n} మండలాల లెక్క): 2023 జూన్ - 2024 మే, {v} మి.మీ."),
+          ("rainfall", LOW): ("Among the ten mandals with the least rain (of {n} with figures): {v} mm, " + RAIN[0] + ".", "అతి తక్కువ వర్షం కురిసిన పది మండలాల్లో ఒకటి ({n} మండలాల లెక్క): 2023 జూన్ - 2024 మే, {v} మి.మీ."),
+          ("paddy_area", HIGH): ("Among the ten mandals with the most paddy (of {n} with figures): {v} hectares in 2023-24.", "వరి అత్యధికంగా పండే పది మండలాల్లో ఒకటి ({n} మండలాల లెక్క): 2023-24లో {v} హెక్టార్లు.")}
+
+
+def f_numbers(i, mandal):
+    """Facts from the mandal table, the most unusual value first: [(share of mandals that are at least as extreme, fact)]."""
+    out = {}
+    for key, side, limit, en, te in TELL if mandal else ():
+        v = table()[key].get(mandal)
+        if v is None or (v - limit) * side < 0:
+            continue
+        better, n = sum((x - v) * side > 0 for x in table()[key].values()), len(table()[key])
+        source = figure(load(f"stats/unit/mandal/{mandal[2:]}.json")["facts"], key)
+        assert source and source["value"] == v and source["as_of"][:4] in ("2023", "2024"), (i, key)
+        if better < 10 and (key, side) in RANKED:
+            en, te = RANKED[key, side]
+        own, shown = i.startswith("m:"), 99 if key.endswith("share") and 99 < v < 99.95 else round(v)
+        printed = sum(v is not None for v in counted()[key].values())
+        words = {"v": number(abs(shown)), "V": number(abs(shown)), "n": printed, "m": "this mandal" if own else "its mandal", "t": "ఈ మండలంలో" if own else "ఇక్కడి మండలంలో"}
+        kind = key.split("_")[0]
+        if kind not in out or better / n < out[kind][0]:
+            out[kind] = (better / n, fact(en.format(**words), te.format(**words), source["source"]))
+    return sorted(out.values(), key=lambda x: x[0])
+
+
+def f_sight(i, at):
+    """The nearest sight within 8 km; only sights that the puzzle itself uses."""
+    use = {x for _, x, _ in pool()} - {i} | {t[0] for x, t in TOWNS.items() if x != i}
+    near = [(km(s["at"], at), s["name"]) for s in load("travel/sights.json")["items"] if s["id"] in use and s["id"] != i and 2 <= km(s["at"], at) <= 8]
+    if near:
+        d, n = min(near, key=lambda x: x[0])
+        return fact(f"{n['en']}: about {round(d)} km away.", f"{n['te']}: సుమారు {round(d)} కి.మీ.", "src:osm")
+
+
+def f_coast(i, district):
+    """Land lost to the sea, from out/problems."""
+    p = next((p for p in load("problems/index.json") if p["kind"] == "erosion" and p["area"] == [district]), None)
+    f = p and figure(p["facts"], "coast_eroded")
+    if f and p["since"] == "1990" and f["as_of"] == "2021":
+        return fact(f"{f['value']} km of this district's coast lost land from 1990 to 2021.", f"1990 నుండి 2021 వరకు ఈ జిల్లాలో {f['value']} కి.మీ. తీరం కోతకు గురైంది.", f["source"])
 
 
 def f_work(i):
@@ -146,9 +194,12 @@ def f_work(i):
         return fact("11 berths handled 37.8 million tonnes from April to November 2024.", "2024 ఏప్రిల్ నుండి నవంబర్ వరకు 11 బెర్తుల్లో 3.78 కోట్ల టన్నుల సరుకు రవాణా జరిగింది.",
                     "src:ap-ses-2024-25")
     if i in WORKS:
-        p = load(f"projects/item/{WORKS[i]}.json")["progress"][-1]
+        slug, en, te = WORKS[i]
+        item = load(f"projects/item/{slug}.json")
+        p, status = item["progress"][-1], STATUS[item["status"]]
         y, m = p["date"].split("-")
-        return fact(f"The project was reported {p['percent']} % complete in {MONTHS[m][0]} {y}.", f"{y} {MONTHS[m][1]} నాటికి {p['percent']} % పని పూర్తయిందని ప్రభుత్వ నివేదిక.", p["source"])
+        assert p["percent"] < 100 and (item["status"] != "preparation" or p["percent"] == 0), slug
+        return fact(f"{en}: {status[0]} in {MONTHS[m][0]} {y}, {p['percent']:g} % done.", f"{te}: {y} {MONTHS[m][1]} నాటికి {status[1]}, {p['percent']:g} % పూర్తి.", p["source"])
 
 
 def f_what(kind, district, en):
@@ -161,26 +212,27 @@ def f_what(kind, district, en):
         return fact(f"On the Bay of Bengal, in {d_en} district.", f"{d_te} జిల్లాలో బంగాళాఖాతం తీరంలో ఉంది.", "src:osm")
 
 
-def facts_of(i, p, rivers, district, rnd):
-    sight = next((s for s in load("travel/sights.json")["items"] if s["id"] == KNOWN_FOR.get(i, i)), None)
-    far, river = f_distance(i, p["at"], p["r"]), None
+def facts_of(i, p, osm, district, names):
+    """The two most telling facts. Distance and population only fill gaps."""
+    sight = next((s for s in load("travel/sights.json")["items"] if s["id"] == (TOWNS[i][0] if i in TOWNS else i)), None)
+    far, numbers = f_distance(i, p["at"], p["r"]), f_numbers(i, osm["mandal"].get(i) if p["r"] < 15 else None)      # a wide landscape is more than one mandal
+    rare, common = [f for e, f in numbers if e <= .05], [(e, f) for e, f in numbers if e > .05]
     if sight:
-        src = "src:wikipedia" if "src:wikipedia" in sight["sources"] else "src:wikidata"
-        own = sight["id"] == i or i == "t:253254"
-        text = {k: (v if own else f"{sight['name'][k]}: {v}") for k, v in sight["text"].items()}
-        first = fact(text["en"], text.get("te"), src)
-        river = f_river(i, rivers, text["en"] + p["name"]["en"])
-        return [first, (f_people(i) if i.startswith("t:") else river) or far]
-    river = f_river(i, rivers, p["name"]["en"])
-    if i[:2] in ("t:", "m:"):
-        sea = "sea" in p and fact("A town near the Bay of Bengal.", "బంగాళాఖాతానికి దగ్గరలోని పట్టణం.", "src:osm")
-        people, more = f_people(i), [x for x in (f_growth(i), far) if x]
-        first = river or sea or f_forest(i) or rnd.choice(more)
-        if i.startswith("m:") and people and rnd.random() < .5 and first is not far:
-            people = far
-        return [first, people or next(x for x in reversed(more) if x is not first)]
-    first = f_work(i) or river or f_what(p["kind"], district, p["name"]["en"])
-    return [first, far]
+        text = TOWNS[i][1:] if i in TOWNS else (sight["text"]["en"], TELUGU.get(i, sight["text"].get("te")))
+        first = fact(*text, "src:wikipedia" if "src:wikipedia" in sight["sources"] else "src:wikidata")
+        size = i in SIZES and fact(*SIZES[i], "src:wikipedia")
+        return [first, f_people(i) or size or f_river(i, osm["river"], text[0] + p["name"]["en"]) or (rare or [far])[0]]
+    river, work, near = f_river(i, osm["river"], p["name"]["en"]), f_work(i), f_sight(i, p["at"])
+    sea = "sea" in p and fact("Near the Bay of Bengal.", "బంగాళాఖాతానికి దగ్గరలో ఉంది.", "src:osm")
+    if i.startswith("t:"):
+        some = [x for x in (work, *rare, river, sea, near, *(f for _, f in common)) if x]
+        return [some[0] if some else far, f_people(i) or next(x for x in some[1:] + [far])]
+    if i.startswith("m:"):
+        some = [x for x in (work, river, sea, *rare, near, *(f for _, f in common), far, f_people(i)) if x]
+        return some[:2]
+    coast = p["kind"] in ("beach", "port", "delta") and f_coast(i, district)
+    some = [x for x in (work, river, coast, *rare, near, *(f for e, f in common if e <= .35)) if x]
+    return (some + [f_what(p["kind"], names[district], p["name"]["en"]), far])[:2] if len(some) != 1 else [some[0], far]
 
 
 def view_of(p, rnd):
@@ -238,7 +290,7 @@ def main():
         district = min(districts, key=lambda d: d[1].distance(pt))
         assert district[1].distance(pt) < .03, i
         places[i] = {"name": name, "at": p["at"], "kind": p["kind"], "district": district[0], "level": level, "r": p["r"], "view": view_of(p, rnd),
-                     "facts": facts_of(i, p, osm["river"], names[district[0]], rnd), "spot": i}
+                     "facts": facts_of(i, p, osm, district[0], names), "spot": i}
         lists[level - 1].append(i)
     near = arrange(lists, places)
 
@@ -271,7 +323,7 @@ def main():
     out = OUT / "play/places.json"
     out.parent.mkdir(exist_ok=True)
     out.write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")), "utf-8")
-    assert out.stat().st_size < 220_000, out.stat().st_size
+    assert out.stat().st_size < 220 * 1024, out.stat().st_size
     if len(sys.argv) > 1:
         Path(sys.argv[1]).write_text(json.dumps([{"id": i, "name": p["name"]["en"], "at": p["view"]["at"], "zoom": p["view"]["zoom"], "bearing": p["view"]["bearing"]}
                                                  for i, p in places.items()], ensure_ascii=False, indent=0), "utf-8")

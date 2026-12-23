@@ -1,5 +1,5 @@
 """Reads two things from OpenStreetMap (our own `base.pmtiles`, zoom 11) that `out/` does not hold: where the main settlement of a mandal stands,
-and which named river is near a place. Result: `places_osm.json`, read by places.py.   python pipelines/play/places_osm.py base.pmtiles
+and which named river is near a place and (from our own `units.pmtiles`) in which mandal it lies. Result: `places_osm.json`, read by places.py.   python pipelines/play/places_osm.py base.pmtiles units.pmtiles
 Needs: pmtiles, mapbox_vector_tile, shapely."""
 import gzip, json, math, re, sys
 from pathlib import Path
@@ -24,7 +24,24 @@ def key(s):
     return re.sub(r"[^a-z]", "", s.lower()).replace("th", "t").replace("ee", "i").replace("oo", "u").replace("aa", "a")
 
 
-def main(path):
+def mandals(path, at):
+    """Place -> mandal, by the outlines in `units.pmtiles`; left out where several mandals share one outline."""
+    reader, out = Reader(MmapSource(open(path, "rb"))), {}
+    for i, (lon, lat) in at.items():
+        x, y = tile(lon, lat)
+        raw = reader.get(Z, x, y)
+        layer = raw and mapbox_vector_tile.decode(gzip.decompress(raw) if raw[:2] == b"\x1f\x8b" else raw, default_options={"y_coord_down": True}).get("mandal")
+        if layer:
+            fx = (lon + 180) / 360 * N - x
+            fy = (1 - math.asinh(math.tan(math.radians(lat))) / math.pi) / 2 * N - y
+            pt = Point(fx * layer["extent"], fy * layer["extent"])
+            hit = next((f["properties"] for f in layer["features"] if shape(f["geometry"]).buffer(0).contains(pt)), None)
+            if hit and not hit.get("with"):
+                out[i] = hit["id"]
+    return out
+
+
+def main(path, units):
     reader, rivers, names, towns = Reader(MmapSource(open(path, "rb"))), [], [], {}
     (x0, y1), (x1, y0) = tile(76.7, 12.5), tile(84.9, 19.2)
     for x in range(x0, x1 + 1):
@@ -59,9 +76,10 @@ def main(path):
         if near and min(near)[0] < 2.5:
             d, n = min(near)
             out["river"][i] = ["Godavari" if n == "branch" and pt.y > 16.93 else n, round(d, 1)]      # above the barrage it is one river
+    out["mandal"] = {i: i for i in ids if i.startswith("m:")} | mandals(units, {i: at[i]["at"] for i in ids if not i.startswith("m:")})
     (Path(__file__).parent / "places_osm.json").write_text(json.dumps(out, separators=(",", ":")), "utf-8")
     print(len(out["at"]), "mandal towns,", len(out["river"]), "places near a named river")
 
 
 if __name__ == "__main__":
-    main(sys.argv[1])
+    main(*sys.argv[1:3])
