@@ -1,0 +1,2 @@
+ {'fire': 49, 'shelter': 4}
+Counter({'fire: amenity=fire_station': 37, 'fire: amenity=fire_station,building=yes': 10, 'shelter: amenity=refugee_site': 2, 'shelter: amenity=shelter': 1, 'fire: amenity=fire_station,building=service': 1, 'shelter: building=public': 1, 'fire: amenity=fire_station,building=fire_station': 1})

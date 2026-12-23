@@ -1,0 +1,3250 @@
+{
+"run": "2026-12-23",
+"cover": [
+[
+"1975: imd no, usa no",
+8
+],
+[
+"1975: imd no, usa yes",
+7
+],
+[
+"1980: imd no, usa no",
+1
+],
+[
+"1980: imd no, usa yes",
+1
+],
+[
+"1980: imd yes, usa no",
+3
+],
+[
+"1980: imd yes, usa yes",
+5
+],
+[
+"1985: imd yes, usa no",
+8
+],
+[
+"1985: imd yes, usa yes",
+7
+],
+[
+"1990: imd no, usa yes",
+2
+],
+[
+"1990: imd yes, usa no",
+6
+],
+[
+"1990: imd yes, usa yes",
+5
+],
+[
+"1995: imd no, usa yes",
+1
+],
+[
+"1995: imd yes, usa no",
+7
+],
+[
+"1995: imd yes, usa yes",
+8
+],
+[
+"2000: imd yes, usa no",
+6
+],
+[
+"2000: imd yes, usa yes",
+3
+],
+[
+"2005: imd no, usa yes",
+3
+],
+[
+"2005: imd yes, usa no",
+2
+],
+[
+"2005: imd yes, usa yes",
+7
+],
+[
+"2010: imd no, usa yes",
+1
+],
+[
+"2010: imd yes, usa no",
+3
+],
+[
+"2010: imd yes, usa yes",
+8
+],
+[
+"2015: imd yes, usa no",
+6
+],
+[
+"2015: imd yes, usa yes",
+7
+],
+[
+"2020: imd yes, usa no",
+7
+],
+[
+"2020: imd yes, usa yes",
+8
+],
+[
+"2025: imd no, usa yes",
+4
+],
+[
+"2025: imd yes, usa no",
+2
+],
+[
+"2025: imd yes, usa yes",
+3
+]
+],
+"storms": [
+{
+"id": "1975177N19087",
+"name": "UNNAMED",
+"start": "1975-06-25",
+"end": "1975-06-29",
+"agency": " ",
+"nature": [
+"MX",
+"TS"
+],
+"imd_max": 0,
+"usa_max": 0,
+"towns_km": {
+"Visakhapatnam": 323,
+"Kakinada": 461,
+"Amalapuram": 503,
+"Machilipatnam": 605,
+"Bapatla": 683,
+"Repalle": 642,
+"Nellore": 813,
+"Srikakulam": 242
+}
+},
+{
+"id": "1975290N15083",
+"name": "UNNAMED",
+"start": "1975-10-17",
+"end": "1975-10-18",
+"agency": " ",
+"nature": [
+"MX",
+"TS"
+],
+"imd_max": 0,
+"usa_max": 0,
+"towns_km": {
+"Visakhapatnam": 345,
+"Kakinada": 221,
+"Amalapuram": 172,
+"Machilipatnam": 92,
+"Bapatla": 30,
+"Repalle": 58,
+"Nellore": 137,
+"Srikakulam": 427
+}
+},
+{
+"id": "1975299N11085",
+"name": "UNNAMED",
+"start": "1975-10-26",
+"end": "1975-10-27",
+"agency": " ",
+"nature": [
+"MX",
+"TS"
+],
+"imd_max": 0,
+"usa_max": 0,
+"towns_km": {
+"Visakhapatnam": 560,
+"Kakinada": 439,
+"Amalapuram": 391,
+"Machilipatnam": 318,
+"Bapatla": 277,
+"Repalle": 294,
+"Nellore": 123,
+"Srikakulam": 649
+}
+},
+{
+"id": "1975305N15085",
+"name": "UNNAMED",
+"start": "1975-11-01",
+"end": "1975-11-03",
+"agency": " ",
+"nature": [
+"MX",
+"TS"
+],
+"imd_max": 0,
+"usa_max": 0,
+"towns_km": {
+"Visakhapatnam": 232,
+"Kakinada": 165,
+"Amalapuram": 134,
+"Machilipatnam": 124,
+"Bapatla": 129,
+"Repalle": 125,
+"Nellore": 81,
+"Srikakulam": 304
+}
+},
+{
+"id": "1976289N09086",
+"name": "UNNAMED",
+"start": "1976-10-15",
+"end": "1976-10-21",
+"agency": " ",
+"nature": [
+"MX",
+"TS"
+],
+"imd_max": 0,
+"usa_max": 0,
+"towns_km": {
+"Visakhapatnam": 194,
+"Kakinada": 186,
+"Amalapuram": 160,
+"Machilipatnam": 166,
+"Bapatla": 173,
+"Repalle": 163,
+"Nellore": 118,
+"Srikakulam": 221
+}
+},
+{
+"id": "1976308N13088",
+"name": "UNNAMED",
+"start": "1976-11-03",
+"end": "1976-11-07",
+"agency": " ",
+"nature": [
+"MX",
+"TS"
+],
+"imd_max": 0,
+"usa_max": 0,
+"towns_km": {
+"Visakhapatnam": 213,
+"Kakinada": 94,
+"Amalapuram": 45,
+"Machilipatnam": 21,
+"Bapatla": 66,
+"Repalle": 45,
+"Nellore": 234,
+"Srikakulam": 300
+}
+},
+{
+"id": "1976320N11087",
+"name": "UNNAMED",
+"start": "1976-11-15",
+"end": "1976-11-17",
+"agency": " ",
+"nature": [
+"MX",
+"TS"
+],
+"imd_max": 0,
+"usa_max": 0,
+"towns_km": {
+"Visakhapatnam": 423,
+"Kakinada": 302,
+"Amalapuram": 254,
+"Machilipatnam": 178,
+"Bapatla": 129,
+"Repalle": 150,
+"Nellore": 39,
+"Srikakulam": 512
+}
+},
+{
+"id": "1976328N08090",
+"name": "UNNAMED",
+"start": "1976-11-22",
+"end": "1976-11-30",
+"agency": " ",
+"nature": [
+"MX",
+"TS"
+],
+"imd_max": 0,
+"usa_max": 0,
+"towns_km": {
+"Visakhapatnam": 107,
+"Kakinada": 64,
+"Amalapuram": 33,
+"Machilipatnam": 21,
+"Bapatla": 32,
+"Repalle": 21,
+"Nellore": 33,
+"Srikakulam": 156
+}
+},
+{
+"id": "1977300N13092",
+"name": "UNNAMED",
+"start": "1977-10-27",
+"end": "1977-11-04",
+"agency": " ",
+"nature": [
+"TS"
+],
+"imd_max": 0,
+"usa_max": 75,
+"towns_km": {
+"Visakhapatnam": 343,
+"Kakinada": 261,
+"Amalapuram": 219,
+"Machilipatnam": 157,
+"Bapatla": 112,
+"Repalle": 133,
+"Nellore": 56,
+"Srikakulam": 412
+}
+},
+{
+"id": "1977318N06093",
+"name": "UNNAMED",
+"start": "1977-11-14",
+"end": "1977-11-20",
+"agency": " ",
+"nature": [
+"TS"
+],
+"imd_max": 0,
+"usa_max": 205,
+"towns_km": {
+"Visakhapatnam": 330,
+"Kakinada": 201,
+"Amalapuram": 163,
+"Machilipatnam": 61,
+"Bapatla": 17,
+"Repalle": 23,
+"Nellore": 130,
+"Srikakulam": 385
+}
+},
+{
+"id": "1978307N10082",
+"name": "UNNAMED",
+"start": "1978-11-03",
+"end": "1978-11-13",
+"agency": " ",
+"nature": [
+"TS"
+],
+"imd_max": 0,
+"usa_max": 45,
+"towns_km": {
+"Visakhapatnam": 675,
+"Kakinada": 559,
+"Amalapuram": 512,
+"Machilipatnam": 453,
+"Bapatla": 420,
+"Repalle": 434,
+"Nellore": 259,
+"Srikakulam": 762
+}
+},
+{
+"id": "1979126N07090",
+"name": "UNNAMED",
+"start": "1979-05-05",
+"end": "1979-05-13",
+"agency": " ",
+"nature": [
+"TS"
+],
+"imd_max": 0,
+"usa_max": 155,
+"towns_km": {
+"Visakhapatnam": 400,
+"Kakinada": 283,
+"Amalapuram": 250,
+"Machilipatnam": 153,
+"Bapatla": 75,
+"Repalle": 116,
+"Nellore": 44,
+"Srikakulam": 476
+}
+},
+{
+"id": "1979264N10087",
+"name": "UNNAMED",
+"start": "1979-09-21",
+"end": "1979-09-23",
+"agency": " ",
+"nature": [
+"TS"
+],
+"imd_max": 0,
+"usa_max": 45,
+"towns_km": {
+"Visakhapatnam": 249,
+"Kakinada": 150,
+"Amalapuram": 108,
+"Machilipatnam": 112,
+"Bapatla": 167,
+"Repalle": 134,
+"Nellore": 250,
+"Srikakulam": 331
+}
+},
+{
+"id": "1979300N06095",
+"name": "UNNAMED",
+"start": "1979-10-27",
+"end": "1979-11-01",
+"agency": " ",
+"nature": [
+"TS"
+],
+"imd_max": 0,
+"usa_max": 65,
+"towns_km": {
+"Visakhapatnam": 494,
+"Kakinada": 437,
+"Amalapuram": 407,
+"Machilipatnam": 385,
+"Bapatla": 380,
+"Repalle": 378,
+"Nellore": 215,
+"Srikakulam": 546
+}
+},
+{
+"id": "1979327N08088",
+"name": "UNNAMED",
+"start": "1979-11-23",
+"end": "1979-11-25",
+"agency": " ",
+"nature": [
+"TS"
+],
+"imd_max": 0,
+"usa_max": 55,
+"towns_km": {
+"Visakhapatnam": 531,
+"Kakinada": 403,
+"Amalapuram": 353,
+"Machilipatnam": 271,
+"Bapatla": 214,
+"Repalle": 242,
+"Nellore": 46,
+"Srikakulam": 621
+}
+},
+{
+"id": "1980290N10088",
+"name": "UNNAMED",
+"start": "1980-10-16",
+"end": "1980-10-19",
+"agency": " ",
+"nature": [
+"TS"
+],
+"imd_max": 0,
+"usa_max": 0,
+"towns_km": {
+"Visakhapatnam": 238,
+"Kakinada": 102,
+"Amalapuram": 53,
+"Machilipatnam": 31,
+"Bapatla": 109,
+"Repalle": 68,
+"Nellore": 245,
+"Srikakulam": 331
+}
+},
+{
+"id": "1982120N11083",
+"name": "UNNAMED",
+"start": "1982-04-30",
+"end": "1982-05-05",
+"agency": " ",
+"nature": [
+"DS",
+"TS"
+],
+"imd_max": 155,
+"usa_max": 165,
+"towns_km": {
+"Visakhapatnam": 158,
+"Kakinada": 155,
+"Amalapuram": 145,
+"Machilipatnam": 184,
+"Bapatla": 234,
+"Repalle": 205,
+"Nellore": 229,
+"Srikakulam": 203
+}
+},
+{
+"id": "1982199N18088",
+"name": "UNNAMED",
+"start": "1982-07-18",
+"end": "1982-07-20",
+"agency": "newdelhi",
+"nature": [
+"TS"
+],
+"imd_max": 55,
+"usa_max": 0,
+"towns_km": {
+"Visakhapatnam": 269,
+"Kakinada": 408,
+"Amalapuram": 455,
+"Machilipatnam": 553,
+"Bapatla": 627,
+"Repalle": 589,
+"Nellore": 775,
+"Srikakulam": 177
+}
+},
+{
+"id": "1982287N13091",
+"name": "UNNAMED",
+"start": "1982-10-13",
+"end": "1982-10-16",
+"agency": " ",
+"nature": [
+"NR",
+"TS"
+],
+"imd_max": 100,
+"usa_max": 95,
+"towns_km": {
+"Visakhapatnam": 161,
+"Kakinada": 38,
+"Amalapuram": 9,
+"Machilipatnam": 94,
+"Bapatla": 148,
+"Repalle": 128,
+"Nellore": 317,
+"Srikakulam": 244
+}
+},
+{
+"id": "1982290N09084",
+"name": "UNNAMED",
+"start": "1982-10-16",
+"end": "1982-10-21",
+"agency": "newdelhi",
+"nature": [
+"MX",
+"TS"
+],
+"imd_max": 100,
+"usa_max": 95,
+"towns_km": {
+"Visakhapatnam": 424,
+"Kakinada": 365,
+"Amalapuram": 320,
+"Machilipatnam": 219,
+"Bapatla": 144,
+"Repalle": 182,
+"Nellore": 10,
+"Srikakulam": 430
+}
+},
+{
+"id": "1983175N18087",
+"name": "UNNAMED",
+"start": "1983-06-24",
+"end": "1983-06-27",
+"agency": "newdelhi",
+"nature": [
+"TS"
+],
+"imd_max": 55,
+"usa_max": 0,
+"towns_km": {
+"Visakhapatnam": 231,
+"Kakinada": 356,
+"Amalapuram": 405,
+"Machilipatnam": 491,
+"Bapatla": 558,
+"Repalle": 525,
+"Nellore": 720,
+"Srikakulam": 146
+}
+},
+{
+"id": "1983274N18089",
+"name": "UNNAMED",
+"start": "1983-10-01",
+"end": "1983-10-04",
+"agency": " ",
+"nature": [
+"TS"
+],
+"imd_max": 0,
+"usa_max": 95,
+"towns_km": {
+"Visakhapatnam": 46,
+"Kakinada": 160,
+"Amalapuram": 209,
+"Machilipatnam": 285,
+"Bapatla": 348,
+"Repalle": 316,
+"Nellore": 513,
+"Srikakulam": 33
+}
+},
+{
+"id": "1984213N20089",
+"name": "UNNAMED",
+"start": "1984-07-31",
+"end": "1984-08-07",
+"agency": "newdelhi",
+"nature": [
+"TS"
+],
+"imd_max": 45,
+"usa_max": 0,
+"towns_km": {
+"Visakhapatnam": 354,
+"Kakinada": 479,
+"Amalapuram": 528,
+"Machilipatnam": 612,
+"Bapatla": 670,
+"Repalle": 641,
+"Nellore": 838,
+"Srikakulam": 268
+}
+},
+{
+"id": "1984314N09088",
+"name": "UNNAMED",
+"start": "1984-11-09",
+"end": "1984-11-15",
+"agency": " ",
+"nature": [
+"NR",
+"TS"
+],
+"imd_max": 215,
+"usa_max": 155,
+"towns_km": {
+"Visakhapatnam": 518,
+"Kakinada": 384,
+"Amalapuram": 335,
+"Machilipatnam": 251,
+"Bapatla": 201,
+"Repalle": 223,
+"Nellore": 39,
+"Srikakulam": 611
+}
+},
+{
+"id": "1984332N08086",
+"name": "UNNAMED",
+"start": "1984-11-27",
+"end": "1984-12-08",
+"agency": " ",
+"nature": [
+"TS"
+],
+"imd_max": 215,
+"usa_max": 140,
+"towns_km": {
+"Visakhapatnam": 799,
+"Kakinada": 681,
+"Amalapuram": 632,
+"Machilipatnam": 554,
+"Bapatla": 503,
+"Repalle": 526,
+"Nellore": 333,
+"Srikakulam": 880
+}
+},
+{
+"id": "1985274N14084",
+"name": "UNNAMED",
+"start": "1985-10-01",
+"end": "1985-10-02",
+"agency": "newdelhi",
+"nature": [
+"TS"
+],
+"imd_max": 45,
+"usa_max": 0,
+"towns_km": {
+"Visakhapatnam": 370,
+"Kakinada": 239,
+"Amalapuram": 189,
+"Machilipatnam": 101,
+"Bapatla": 44,
+"Repalle": 68,
+"Nellore": 128,
+"Srikakulam": 462
+}
+},
+{
+"id": "1985282N12090",
+"name": "UNNAMED",
+"start": "1985-10-08",
+"end": "1985-10-13",
+"agency": " ",
+"nature": [
+"TS"
+],
+"imd_max": 85,
+"usa_max": 95,
+"towns_km": {
+"Visakhapatnam": 14,
+"Kakinada": 149,
+"Amalapuram": 198,
+"Machilipatnam": 291,
+"Bapatla": 364,
+"Repalle": 327,
+"Nellore": 514,
+"Srikakulam": 78
+}
+},
+{
+"id": "1985316N13081",
+"name": "UNNAMED",
+"start": "1985-11-12",
+"end": "1985-11-12",
+"agency": "newdelhi",
+"nature": [
+"TS"
+],
+"imd_max": 45,
+"usa_max": 0,
+"towns_km": {
+"Visakhapatnam": 626,
+"Kakinada": 511,
+"Amalapuram": 464,
+"Machilipatnam": 407,
+"Bapatla": 376,
+"Repalle": 389,
+"Nellore": 215,
+"Srikakulam": 713
+}
+},
+{
+"id": "1985317N12082",
+"name": "UNNAMED",
+"start": "1985-11-13",
+"end": "1985-11-18",
+"agency": " ",
+"nature": [
+"TS"
+],
+"imd_max": 65,
+"usa_max": 100,
+"towns_km": {
+"Visakhapatnam": 323,
+"Kakinada": 197,
+"Amalapuram": 175,
+"Machilipatnam": 111,
+"Bapatla": 67,
+"Repalle": 94,
+"Nellore": 35,
+"Srikakulam": 405
+}
+},
+{
+"id": "1985343N04090",
+"name": "UNNAMED",
+"start": "1985-12-09",
+"end": "1985-12-14",
+"agency": " ",
+"nature": [
+"TS"
+],
+"imd_max": 65,
+"usa_max": 95,
+"towns_km": {
+"Visakhapatnam": 501,
+"Kakinada": 362,
+"Amalapuram": 315,
+"Machilipatnam": 217,
+"Bapatla": 147,
+"Repalle": 181,
+"Nellore": 2,
+"Srikakulam": 593
+}
+},
+{
+"id": "1986223N18088",
+"name": "UNNAMED",
+"start": "1986-08-10",
+"end": "1986-08-12",
+"agency": "newdelhi",
+"nature": [
+"TS"
+],
+"imd_max": 45,
+"usa_max": 0,
+"towns_km": {
+"Visakhapatnam": 133,
+"Kakinada": 268,
+"Amalapuram": 310,
+"Machilipatnam": 412,
+"Bapatla": 490,
+"Repalle": 450,
+"Nellore": 623,
+"Srikakulam": 72
+}
+},
+{
+"id": "1986308N11090",
+"name": "UNNAMED",
+"start": "1986-11-04",
+"end": "1986-11-09",
+"agency": " ",
+"nature": [
+"DS",
+"NR",
+"TS"
+],
+"imd_max": 55,
+"usa_max": 0,
+"towns_km": {
+"Visakhapatnam": 119,
+"Kakinada": 140,
+"Amalapuram": 126,
+"Machilipatnam": 97,
+"Bapatla": 68,
+"Repalle": 80,
+"Nellore": 49,
+"Srikakulam": 119
+}
+},
+{
+"id": "1987287N12089",
+"name": "UNNAMED",
+"start": "1987-10-14",
+"end": "1987-10-19",
+"agency": " ",
+"nature": [
+"TS"
+],
+"imd_max": 85,
+"usa_max": 85,
+"towns_km": {
+"Visakhapatnam": 291,
+"Kakinada": 157,
+"Amalapuram": 108,
+"Machilipatnam": 25,
+"Bapatla": 39,
+"Repalle": 8,
+"Nellore": 204,
+"Srikakulam": 383
+}
+},
+{
+"id": "1987303N06088",
+"name": "UNNAMED",
+"start": "1987-10-30",
+"end": "1987-11-03",
+"agency": " ",
+"nature": [
+"TS"
+],
+"imd_max": 100,
+"usa_max": 100,
+"towns_km": {
+"Visakhapatnam": 432,
+"Kakinada": 313,
+"Amalapuram": 264,
+"Machilipatnam": 195,
+"Bapatla": 146,
+"Repalle": 169,
+"Nellore": 23,
+"Srikakulam": 498
+}
+},
+{
+"id": "1987312N09095",
+"name": "UNNAMED",
+"start": "1987-11-08",
+"end": "1987-11-13",
+"agency": " ",
+"nature": [
+"TS"
+],
+"imd_max": 100,
+"usa_max": 95,
+"towns_km": {
+"Visakhapatnam": 333,
+"Kakinada": 197,
+"Amalapuram": 148,
+"Machilipatnam": 56,
+"Bapatla": 14,
+"Repalle": 21,
+"Nellore": 171,
+"Srikakulam": 421
+}
+},
+{
+"id": "1988199N18086",
+"name": "UNNAMED",
+"start": "1988-07-17",
+"end": "1988-07-17",
+"agency": "newdelhi",
+"nature": [
+"TS"
+],
+"imd_max": 45,
+"usa_max": 0,
+"towns_km": {
+"Visakhapatnam": 291,
+"Kakinada": 418,
+"Amalapuram": 456,
+"Machilipatnam": 558,
+"Bapatla": 636,
+"Repalle": 595,
+"Nellore": 754,
+"Srikakulam": 225
+}
+},
+{
+"id": "1988275N18085",
+"name": "UNNAMED",
+"start": "1988-10-01",
+"end": "1988-10-01",
+"agency": "newdelhi",
+"nature": [
+"TS"
+],
+"imd_max": 55,
+"usa_max": 0,
+"towns_km": {
+"Visakhapatnam": 130,
+"Kakinada": 249,
+"Amalapuram": 286,
+"Machilipatnam": 388,
+"Bapatla": 466,
+"Repalle": 425,
+"Nellore": 590,
+"Srikakulam": 109
+}
+},
+{
+"id": "1989203N18086",
+"name": "UNNAMED",
+"start": "1989-07-22",
+"end": "1989-07-25",
+"agency": "newdelhi",
+"nature": [
+"TS"
+],
+"imd_max": 85,
+"usa_max": 0,
+"towns_km": {
+"Visakhapatnam": 62,
+"Kakinada": 171,
+"Amalapuram": 218,
+"Machilipatnam": 282,
+"Bapatla": 329,
+"Repalle": 307,
+"Nellore": 498,
+"Srikakulam": 16
+}
+},
+{
+"id": "1989228N17086",
+"name": "UNNAMED",
+"start": "1989-08-16",
+"end": "1989-08-17",
+"agency": "newdelhi",
+"nature": [
+"TS"
+],
+"imd_max": 55,
+"usa_max": 0,
+"towns_km": {
+"Visakhapatnam": 123,
+"Kakinada": 262,
+"Amalapuram": 309,
+"Machilipatnam": 405,
+"Bapatla": 474,
+"Repalle": 440,
+"Nellore": 604,
+"Srikakulam": 31
+}
+},
+{
+"id": "1989305N07105",
+"name": "GAY",
+"start": "1989-10-31",
+"end": "1989-11-10",
+"agency": "tokyo",
+"nature": [
+"TS"
+],
+"imd_max": 215,
+"usa_max": 260,
+"towns_km": {
+"Visakhapatnam": 343,
+"Kakinada": 261,
+"Amalapuram": 216,
+"Machilipatnam": 155,
+"Bapatla": 122,
+"Repalle": 135,
+"Nellore": 45,
+"Srikakulam": 409
+}
+},
+{
+"id": "1990124N09088",
+"name": "UNNAMED",
+"start": "1990-05-03",
+"end": "1990-05-11",
+"agency": " ",
+"nature": [
+"NR"
+],
+"imd_max": 235,
+"usa_max": 230,
+"towns_km": {
+"Visakhapatnam": 324,
+"Kakinada": 185,
+"Amalapuram": 137,
+"Machilipatnam": 44,
+"Bapatla": 25,
+"Repalle": 12,
+"Nellore": 108,
+"Srikakulam": 416
+}
+},
+{
+"id": "1990226N19088",
+"name": "UNNAMED",
+"start": "1990-08-14",
+"end": "1990-08-17",
+"agency": "newdelhi",
+"nature": [
+"NR"
+],
+"imd_max": 50,
+"usa_max": 0,
+"towns_km": {
+"Visakhapatnam": 268,
+"Kakinada": 402,
+"Amalapuram": 451,
+"Machilipatnam": 539,
+"Bapatla": 603,
+"Repalle": 571,
+"Nellore": 767,
+"Srikakulam": 177
+}
+},
+{
+"id": "1990232N22089",
+"name": "UNNAMED",
+"start": "1990-08-20",
+"end": "1990-08-24",
+"agency": "newdelhi",
+"nature": [
+"NR"
+],
+"imd_max": 50,
+"usa_max": 0,
+"towns_km": {
+"Visakhapatnam": 310,
+"Kakinada": 400,
+"Amalapuram": 447,
+"Machilipatnam": 518,
+"Bapatla": 574,
+"Repalle": 547,
+"Nellore": 743,
+"Srikakulam": 243
+}
+},
+{
+"id": "1990304N08092",
+"name": "UNNAMED",
+"start": "1990-10-30",
+"end": "1990-11-04",
+"agency": " ",
+"nature": [
+"NR"
+],
+"imd_max": 60,
+"usa_max": 55,
+"towns_km": {
+"Visakhapatnam": 96,
+"Kakinada": 213,
+"Amalapuram": 249,
+"Machilipatnam": 350,
+"Bapatla": 428,
+"Repalle": 387,
+"Nellore": 547,
+"Srikakulam": 39
+}
+},
+{
+"id": "1990318N14082",
+"name": "UNNAMED",
+"start": "1990-11-14",
+"end": "1990-11-15",
+"agency": "newdelhi",
+"nature": [
+"NR"
+],
+"imd_max": 50,
+"usa_max": 0,
+"towns_km": {
+"Visakhapatnam": 432,
+"Kakinada": 329,
+"Amalapuram": 285,
+"Machilipatnam": 222,
+"Bapatla": 163,
+"Repalle": 190,
+"Nellore": 6,
+"Srikakulam": 517
+}
+},
+{
+"id": "1990320N15076",
+"name": "UNNAMED",
+"start": "1990-11-16",
+"end": "1990-11-18",
+"agency": "newdelhi",
+"nature": [
+"NR"
+],
+"imd_max": 50,
+"usa_max": 0,
+"towns_km": {
+"Visakhapatnam": 907,
+"Kakinada": 771,
+"Amalapuram": 733,
+"Machilipatnam": 632,
+"Bapatla": 554,
+"Repalle": 595,
+"Nellore": 481,
+"Srikakulam": 992
+}
+},
+{
+"id": "1991264N15084",
+"name": "UNNAMED",
+"start": "1991-09-21",
+"end": "1991-09-22",
+"agency": "newdelhi",
+"nature": [
+"NR"
+],
+"imd_max": 45,
+"usa_max": 0,
+"towns_km": {
+"Visakhapatnam": 205,
+"Kakinada": 77,
+"Amalapuram": 29,
+"Machilipatnam": 51,
+"Bapatla": 118,
+"Repalle": 84,
+"Nellore": 279,
+"Srikakulam": 292
+}
+},
+{
+"id": "1991301N10083",
+"name": "UNNAMED",
+"start": "1991-10-28",
+"end": "1991-10-30",
+"agency": "newdelhi",
+"nature": [
+"NR"
+],
+"imd_max": 45,
+"usa_max": 0,
+"towns_km": {
+"Visakhapatnam": 694,
+"Kakinada": 569,
+"Amalapuram": 520,
+"Machilipatnam": 443,
+"Bapatla": 384,
+"Repalle": 415,
+"Nellore": 221,
+"Srikakulam": 784
+}
+},
+{
+"id": "1991313N10095",
+"name": "UNNAMED",
+"start": "1991-11-09",
+"end": "1991-11-16",
+"agency": " ",
+"nature": [
+"NR"
+],
+"imd_max": 85,
+"usa_max": 75,
+"towns_km": {
+"Visakhapatnam": 719,
+"Kakinada": 644,
+"Amalapuram": 606,
+"Machilipatnam": 536,
+"Bapatla": 477,
+"Repalle": 505,
+"Nellore": 309,
+"Srikakulam": 779
+}
+},
+{
+"id": "1992273N12077",
+"name": "UNNAMED",
+"start": "1992-09-29",
+"end": "1992-10-04",
+"agency": " ",
+"nature": [
+"NR"
+],
+"imd_max": 0,
+"usa_max": 30,
+"towns_km": {
+"Visakhapatnam": 900,
+"Kakinada": 762,
+"Amalapuram": 714,
+"Machilipatnam": 619,
+"Bapatla": 549,
+"Repalle": 584,
+"Nellore": 395,
+"Srikakulam": 992
+}
+},
+{
+"id": "1992279N10097",
+"name": "UNNAMED",
+"start": "1992-10-04",
+"end": "1992-10-09",
+"agency": " ",
+"nature": [
+"NR"
+],
+"imd_max": 0,
+"usa_max": 85,
+"towns_km": {
+"Visakhapatnam": 269,
+"Kakinada": 131,
+"Amalapuram": 83,
+"Machilipatnam": 15,
+"Bapatla": 91,
+"Repalle": 52,
+"Nellore": 236,
+"Srikakulam": 362
+}
+},
+{
+"id": "1993331N07108",
+"name": "UNNAMED",
+"start": "1993-11-27",
+"end": "1993-12-05",
+"agency": " ",
+"nature": [
+"NR"
+],
+"imd_max": 165,
+"usa_max": 140,
+"towns_km": {
+"Visakhapatnam": 818,
+"Kakinada": 688,
+"Amalapuram": 639,
+"Machilipatnam": 551,
+"Bapatla": 490,
+"Repalle": 520,
+"Nellore": 323,
+"Srikakulam": 908
+}
+},
+{
+"id": "1994302N11086",
+"name": "UNNAMED",
+"start": "1994-10-28",
+"end": "1994-10-31",
+"agency": " ",
+"nature": [
+"NR"
+],
+"imd_max": 110,
+"usa_max": 85,
+"towns_km": {
+"Visakhapatnam": 611,
+"Kakinada": 476,
+"Amalapuram": 427,
+"Machilipatnam": 332,
+"Bapatla": 255,
+"Repalle": 295,
+"Nellore": 112,
+"Srikakulam": 703
+}
+},
+{
+"id": "1995126N11081",
+"name": "UNNAMED",
+"start": "1995-05-05",
+"end": "1995-05-06",
+"agency": "newdelhi",
+"nature": [
+"NR"
+],
+"imd_max": 55,
+"usa_max": 0,
+"towns_km": {
+"Visakhapatnam": 749,
+"Kakinada": 621,
+"Amalapuram": 572,
+"Machilipatnam": 487,
+"Bapatla": 428,
+"Repalle": 456,
+"Nellore": 259,
+"Srikakulam": 836
+}
+},
+{
+"id": "1995128N15082",
+"name": "UNNAMED",
+"start": "1995-05-08",
+"end": "1995-05-10",
+"agency": "newdelhi",
+"nature": [
+"NR"
+],
+"imd_max": 55,
+"usa_max": 0,
+"towns_km": {
+"Visakhapatnam": 86,
+"Kakinada": 28,
+"Amalapuram": 54,
+"Machilipatnam": 85,
+"Bapatla": 105,
+"Repalle": 85,
+"Nellore": 162,
+"Srikakulam": 88
+}
+},
+{
+"id": "1995310N09096",
+"name": "UNNAMED",
+"start": "1995-11-05",
+"end": "1995-11-10",
+"agency": " ",
+"nature": [
+"NR"
+],
+"imd_max": 145,
+"usa_max": 130,
+"towns_km": {
+"Visakhapatnam": 108,
+"Kakinada": 238,
+"Amalapuram": 276,
+"Machilipatnam": 377,
+"Bapatla": 455,
+"Repalle": 414,
+"Nellore": 567,
+"Srikakulam": 37
+}
+},
+{
+"id": "1996163N08088",
+"name": "UNNAMED",
+"start": "1996-06-11",
+"end": "1996-06-18",
+"agency": " ",
+"nature": [
+"NR",
+"TS"
+],
+"imd_max": 85,
+"usa_max": 85,
+"towns_km": {
+"Visakhapatnam": 31,
+"Kakinada": 72,
+"Amalapuram": 75,
+"Machilipatnam": 111,
+"Bapatla": 150,
+"Repalle": 126,
+"Nellore": 125,
+"Srikakulam": 62
+}
+},
+{
+"id": "1996275N15082",
+"name": "UNNAMED",
+"start": "1996-10-01",
+"end": "1996-10-02",
+"agency": "newdelhi",
+"nature": [
+"TS"
+],
+"imd_max": 45,
+"usa_max": 0,
+"towns_km": {
+"Visakhapatnam": 330,
+"Kakinada": 218,
+"Amalapuram": 175,
+"Machilipatnam": 131,
+"Bapatla": 98,
+"Repalle": 113,
+"Nellore": 62,
+"Srikakulam": 418
+}
+},
+{
+"id": "1996288N09092",
+"name": "UNNAMED",
+"start": "1996-10-14",
+"end": "1996-11-02",
+"agency": " ",
+"nature": [
+"NR",
+"TS"
+],
+"imd_max": 0,
+"usa_max": 35,
+"towns_km": {
+"Visakhapatnam": 478,
+"Kakinada": 394,
+"Amalapuram": 352,
+"Machilipatnam": 324,
+"Bapatla": 322,
+"Repalle": 320,
+"Nellore": 159,
+"Srikakulam": 553
+}
+},
+{
+"id": "1996306N15097",
+"name": "UNNAMED",
+"start": "1996-11-01",
+"end": "1996-11-07",
+"agency": " ",
+"nature": [
+"NR",
+"TS"
+],
+"imd_max": 145,
+"usa_max": 215,
+"towns_km": {
+"Visakhapatnam": 158,
+"Kakinada": 35,
+"Amalapuram": 14,
+"Machilipatnam": 88,
+"Bapatla": 140,
+"Repalle": 115,
+"Nellore": 309,
+"Srikakulam": 244
+}
+},
+{
+"id": "1996332N09092",
+"name": "UNNAMED",
+"start": "1996-11-26",
+"end": "1996-12-07",
+"agency": " ",
+"nature": [
+"NR",
+"TS"
+],
+"imd_max": 120,
+"usa_max": 140,
+"towns_km": {
+"Visakhapatnam": 335,
+"Kakinada": 222,
+"Amalapuram": 176,
+"Machilipatnam": 148,
+"Bapatla": 172,
+"Repalle": 153,
+"Nellore": 135,
+"Srikakulam": 421
+}
+},
+{
+"id": "1997240N20087",
+"name": "UNNAMED",
+"start": "1997-08-28",
+"end": "1997-08-30",
+"agency": "newdelhi",
+"nature": [
+"TS"
+],
+"imd_max": 45,
+"usa_max": 0,
+"towns_km": {
+"Visakhapatnam": 351,
+"Kakinada": 491,
+"Amalapuram": 536,
+"Machilipatnam": 637,
+"Bapatla": 713,
+"Repalle": 674,
+"Nellore": 853,
+"Srikakulam": 261
+}
+},
+{
+"id": "1997263N14084",
+"name": "UNNAMED",
+"start": "1997-09-19",
+"end": "1997-09-27",
+"agency": " ",
+"nature": [
+"NR",
+"TS"
+],
+"imd_max": 65,
+"usa_max": 100,
+"towns_km": {
+"Visakhapatnam": 61,
+"Kakinada": 55,
+"Amalapuram": 47,
+"Machilipatnam": 135,
+"Bapatla": 207,
+"Repalle": 168,
+"Nellore": 293,
+"Srikakulam": 74
+}
+},
+{
+"id": "1998165N18088",
+"name": "UNNAMED",
+"start": "1998-06-13",
+"end": "1998-06-15",
+"agency": "newdelhi",
+"nature": [
+"NR",
+"TS"
+],
+"imd_max": 55,
+"usa_max": 0,
+"towns_km": {
+"Visakhapatnam": 28,
+"Kakinada": 93,
+"Amalapuram": 142,
+"Machilipatnam": 227,
+"Bapatla": 295,
+"Repalle": 261,
+"Nellore": 456,
+"Srikakulam": 89
+}
+},
+{
+"id": "1998287N16083",
+"name": "UNNAMED",
+"start": "1998-10-13",
+"end": "1998-10-15",
+"agency": "newdelhi",
+"nature": [
+"TS"
+],
+"imd_max": 55,
+"usa_max": 0,
+"towns_km": {
+"Visakhapatnam": 208,
+"Kakinada": 79,
+"Amalapuram": 54,
+"Machilipatnam": 39,
+"Bapatla": 111,
+"Repalle": 72,
+"Nellore": 236,
+"Srikakulam": 291
+}
+},
+{
+"id": "1998317N11087",
+"name": "UNNAMED",
+"start": "1998-11-13",
+"end": "1998-11-16",
+"agency": " ",
+"nature": [
+"NR",
+"TS"
+],
+"imd_max": 145,
+"usa_max": 155,
+"towns_km": {
+"Visakhapatnam": 39,
+"Kakinada": 99,
+"Amalapuram": 141,
+"Machilipatnam": 243,
+"Bapatla": 321,
+"Repalle": 280,
+"Nellore": 442,
+"Srikakulam": 125
+}
+},
+{
+"id": "1999168N19086",
+"name": "UNNAMED",
+"start": "1999-06-17",
+"end": "1999-06-18",
+"agency": "newdelhi",
+"nature": [
+"TS"
+],
+"imd_max": 55,
+"usa_max": 0,
+"towns_km": {
+"Visakhapatnam": 213,
+"Kakinada": 336,
+"Amalapuram": 385,
+"Machilipatnam": 467,
+"Bapatla": 527,
+"Repalle": 498,
+"Nellore": 694,
+"Srikakulam": 129
+}
+},
+{
+"id": "1999288N15093",
+"name": "UNNAMED",
+"start": "1999-10-15",
+"end": "1999-10-19",
+"agency": " ",
+"nature": [
+"NR",
+"TS"
+],
+"imd_max": 165,
+"usa_max": 220,
+"towns_km": {
+"Visakhapatnam": 185,
+"Kakinada": 317,
+"Amalapuram": 357,
+"Machilipatnam": 460,
+"Bapatla": 538,
+"Repalle": 497,
+"Nellore": 665,
+"Srikakulam": 108
+}
+},
+{
+"id": "1999298N12099",
+"name": "UNNAMED",
+"start": "1999-10-25",
+"end": "1999-11-03",
+"agency": " ",
+"nature": [
+"NR",
+"TS"
+],
+"imd_max": 260,
+"usa_max": 260,
+"towns_km": {
+"Visakhapatnam": 183,
+"Kakinada": 155,
+"Amalapuram": 153,
+"Machilipatnam": 232,
+"Bapatla": 303,
+"Repalle": 264,
+"Nellore": 394,
+"Srikakulam": 135
+}
+},
+{
+"id": "2000236N17084",
+"name": "UNNAMED",
+"start": "2000-08-23",
+"end": "2000-08-24",
+"agency": "newdelhi",
+"nature": [
+"TS"
+],
+"imd_max": 45,
+"usa_max": 0,
+"towns_km": {
+"Visakhapatnam": 124,
+"Kakinada": 16,
+"Amalapuram": 51,
+"Machilipatnam": 150,
+"Bapatla": 216,
+"Repalle": 186,
+"Nellore": 352,
+"Srikakulam": 204
+}
+},
+{
+"id": "2000331N09092",
+"name": "UNNAMED",
+"start": "2000-11-26",
+"end": "2000-12-06",
+"agency": "newdelhi",
+"nature": [
+"TS"
+],
+"imd_max": 190,
+"usa_max": 120,
+"towns_km": {
+"Visakhapatnam": 675,
+"Kakinada": 604,
+"Amalapuram": 562,
+"Machilipatnam": 513,
+"Bapatla": 476,
+"Repalle": 491,
+"Nellore": 314,
+"Srikakulam": 744
+}
+},
+{
+"id": "2001288N13084",
+"name": "UNNAMED",
+"start": "2001-10-14",
+"end": "2001-10-16",
+"agency": "newdelhi",
+"nature": [
+"TS"
+],
+"imd_max": 65,
+"usa_max": 0,
+"towns_km": {
+"Visakhapatnam": 465,
+"Kakinada": 377,
+"Amalapuram": 328,
+"Machilipatnam": 251,
+"Bapatla": 182,
+"Repalle": 219,
+"Nellore": 49,
+"Srikakulam": 531
+}
+},
+{
+"id": "2002295N14082",
+"name": "UNNAMED",
+"start": "2002-10-22",
+"end": "2002-10-23",
+"agency": "newdelhi",
+"nature": [
+"TS"
+],
+"imd_max": 45,
+"usa_max": 0,
+"towns_km": {
+"Visakhapatnam": 442,
+"Kakinada": 326,
+"Amalapuram": 280,
+"Machilipatnam": 233,
+"Bapatla": 228,
+"Repalle": 224,
+"Nellore": 166,
+"Srikakulam": 531
+}
+},
+{
+"id": "2003279N17084",
+"name": "UNNAMED",
+"start": "2003-10-06",
+"end": "2003-10-09",
+"agency": "newdelhi",
+"nature": [
+"TS"
+],
+"imd_max": 45,
+"usa_max": 0,
+"towns_km": {
+"Visakhapatnam": 67,
+"Kakinada": 188,
+"Amalapuram": 214,
+"Machilipatnam": 308,
+"Bapatla": 384,
+"Repalle": 343,
+"Nellore": 486,
+"Srikakulam": 19
+}
+},
+{
+"id": "2003295N09101",
+"name": "UNNAMED",
+"start": "2003-10-21",
+"end": "2003-10-28",
+"agency": " ",
+"nature": [
+"TS"
+],
+"imd_max": 55,
+"usa_max": 65,
+"towns_km": {
+"Visakhapatnam": 92,
+"Kakinada": 229,
+"Amalapuram": 277,
+"Machilipatnam": 369,
+"Bapatla": 441,
+"Repalle": 404,
+"Nellore": 590,
+"Srikakulam": 0
+}
+},
+{
+"id": "2003345N05092",
+"name": "UNNAMED",
+"start": "2003-12-11",
+"end": "2003-12-16",
+"agency": " ",
+"nature": [
+"TS"
+],
+"imd_max": 100,
+"usa_max": 100,
+"towns_km": {
+"Visakhapatnam": 171,
+"Kakinada": 98,
+"Amalapuram": 96,
+"Machilipatnam": 7,
+"Bapatla": 57,
+"Repalle": 21,
+"Nellore": 139,
+"Srikakulam": 245
+}
+},
+{
+"id": "2004163N15090",
+"name": "UNNAMED",
+"start": "2004-06-11",
+"end": "2004-06-14",
+"agency": "newdelhi",
+"nature": [
+"TS"
+],
+"imd_max": 55,
+"usa_max": 0,
+"towns_km": {
+"Visakhapatnam": 252,
+"Kakinada": 388,
+"Amalapuram": 431,
+"Machilipatnam": 533,
+"Bapatla": 610,
+"Repalle": 570,
+"Nellore": 741,
+"Srikakulam": 173
+}
+},
+{
+"id": "2004276N12087",
+"name": "UNNAMED",
+"start": "2004-10-02",
+"end": "2004-10-04",
+"agency": "newdelhi",
+"nature": [
+"TS"
+],
+"imd_max": 45,
+"usa_max": 0,
+"towns_km": {
+"Visakhapatnam": 7,
+"Kakinada": 62,
+"Amalapuram": 107,
+"Machilipatnam": 202,
+"Bapatla": 279,
+"Repalle": 238,
+"Nellore": 389,
+"Srikakulam": 35
+}
+},
+{
+"id": "2005260N20091",
+"name": "UNNAMED",
+"start": "2005-09-17",
+"end": "2005-09-21",
+"agency": "newdelhi",
+"nature": [
+"TS"
+],
+"imd_max": 65,
+"usa_max": 0,
+"towns_km": {
+"Visakhapatnam": 89,
+"Kakinada": 189,
+"Amalapuram": 238,
+"Machilipatnam": 312,
+"Bapatla": 343,
+"Repalle": 330,
+"Nellore": 505,
+"Srikakulam": 22
+}
+},
+{
+"id": "2005274N17086",
+"name": "UNNAMED",
+"start": "2005-10-01",
+"end": "2005-10-03",
+"agency": " ",
+"nature": [
+"DS",
+"TS"
+],
+"imd_max": 0,
+"usa_max": 75,
+"towns_km": {
+"Visakhapatnam": 268,
+"Kakinada": 390,
+"Amalapuram": 425,
+"Machilipatnam": 526,
+"Bapatla": 604,
+"Repalle": 563,
+"Nellore": 712,
+"Srikakulam": 203
+}
+},
+{
+"id": "2005298N12088",
+"name": "UNNAMED",
+"start": "2005-10-25",
+"end": "2005-10-29",
+"agency": " ",
+"nature": [
+"DS",
+"MX",
+"TS"
+],
+"imd_max": 55,
+"usa_max": 65,
+"towns_km": {
+"Visakhapatnam": 383,
+"Kakinada": 251,
+"Amalapuram": 202,
+"Machilipatnam": 113,
+"Bapatla": 56,
+"Repalle": 82,
+"Nellore": 109,
+"Srikakulam": 474
+}
+},
+{
+"id": "2005330N09096",
+"name": "BAAZ",
+"start": "2005-11-26",
+"end": "2005-12-04",
+"agency": " ",
+"nature": [
+"DS",
+"TS"
+],
+"imd_max": 65,
+"usa_max": 85,
+"towns_km": {
+"Visakhapatnam": 543,
+"Kakinada": 467,
+"Amalapuram": 432,
+"Machilipatnam": 382,
+"Bapatla": 343,
+"Repalle": 359,
+"Nellore": 187,
+"Srikakulam": 609
+}
+},
+{
+"id": "2006182N20088",
+"name": "UNNAMED",
+"start": "2006-06-30",
+"end": "2006-07-05",
+"agency": " ",
+"nature": [
+"DS",
+"MX",
+"NR",
+"TS"
+],
+"imd_max": 55,
+"usa_max": 65,
+"towns_km": {
+"Visakhapatnam": 355,
+"Kakinada": 447,
+"Amalapuram": 489,
+"Machilipatnam": 541,
+"Bapatla": 588,
+"Repalle": 565,
+"Nellore": 757,
+"Srikakulam": 265
+}
+},
+{
+"id": "2006214N20088",
+"name": "UNNAMED",
+"start": "2006-08-02",
+"end": "2006-08-05",
+"agency": "newdelhi",
+"nature": [
+"TS"
+],
+"imd_max": 55,
+"usa_max": 0,
+"towns_km": {
+"Visakhapatnam": 199,
+"Kakinada": 293,
+"Amalapuram": 340,
+"Machilipatnam": 418,
+"Bapatla": 482,
+"Repalle": 450,
+"Nellore": 646,
+"Srikakulam": 133
+}
+},
+{
+"id": "2006271N18089",
+"name": "UNNAMED",
+"start": "2006-09-28",
+"end": "2006-09-30",
+"agency": " ",
+"nature": [
+"DS",
+"MX",
+"TS"
+],
+"imd_max": 45,
+"usa_max": 65,
+"towns_km": {
+"Visakhapatnam": 166,
+"Kakinada": 275,
+"Amalapuram": 323,
+"Machilipatnam": 398,
+"Bapatla": 461,
+"Repalle": 429,
+"Nellore": 626,
+"Srikakulam": 100
+}
+},
+{
+"id": "2006300N07078",
+"name": "UNNAMED",
+"start": "2006-10-27",
+"end": "2006-10-30",
+"agency": " ",
+"nature": [
+"DS",
+"MX",
+"TS"
+],
+"imd_max": 65,
+"usa_max": 100,
+"towns_km": {
+"Visakhapatnam": 386,
+"Kakinada": 247,
+"Amalapuram": 200,
+"Machilipatnam": 102,
+"Bapatla": 31,
+"Repalle": 65,
+"Nellore": 55,
+"Srikakulam": 478
+}
+},
+{
+"id": "2007172N15088",
+"name": "UNNAMED",
+"start": "2007-06-20",
+"end": "2007-06-27",
+"agency": " ",
+"nature": [
+"DS",
+"TS"
+],
+"imd_max": 0,
+"usa_max": 55,
+"towns_km": {
+"Visakhapatnam": 200,
+"Kakinada": 129,
+"Amalapuram": 91,
+"Machilipatnam": 71,
+"Bapatla": 61,
+"Repalle": 67,
+"Nellore": 98,
+"Srikakulam": 266
+}
+},
+{
+"id": "2007178N18089",
+"name": "UNNAMED",
+"start": "2007-06-27",
+"end": "2007-06-30",
+"agency": " ",
+"nature": [
+"DS",
+"TS"
+],
+"imd_max": 0,
+"usa_max": 85,
+"towns_km": {
+"Visakhapatnam": 326,
+"Kakinada": 461,
+"Amalapuram": 503,
+"Machilipatnam": 603,
+"Bapatla": 672,
+"Repalle": 637,
+"Nellore": 785,
+"Srikakulam": 234
+}
+},
+{
+"id": "2008317N11089",
+"name": "KHAI-MUK",
+"start": "2008-11-11",
+"end": "2008-11-16",
+"agency": " ",
+"nature": [
+"DS",
+"TS"
+],
+"imd_max": 75,
+"usa_max": 85,
+"towns_km": {
+"Visakhapatnam": 365,
+"Kakinada": 281,
+"Amalapuram": 234,
+"Machilipatnam": 163,
+"Bapatla": 113,
+"Repalle": 137,
+"Nellore": 56,
+"Srikakulam": 433
+}
+},
+{
+"id": "2008329N09082",
+"name": "NISHA",
+"start": "2008-11-24",
+"end": "2008-11-28",
+"agency": " ",
+"nature": [
+"DS",
+"TS"
+],
+"imd_max": 85,
+"usa_max": 95,
+"towns_km": {
+"Visakhapatnam": 784,
+"Kakinada": 657,
+"Amalapuram": 607,
+"Machilipatnam": 530,
+"Bapatla": 477,
+"Repalle": 502,
+"Nellore": 307,
+"Srikakulam": 875
+}
+},
+{
+"id": "2010137N10090",
+"name": "LAILA",
+"start": "2010-05-16",
+"end": "2010-05-21",
+"agency": " ",
+"nature": [
+"DS",
+"TS"
+],
+"imd_max": 100,
+"usa_max": 120,
+"towns_km": {
+"Visakhapatnam": 164,
+"Kakinada": 40,
+"Amalapuram": 56,
+"Machilipatnam": 35,
+"Bapatla": 3,
+"Repalle": 16,
+"Nellore": 112,
+"Srikakulam": 252
+}
+},
+{
+"id": "2010280N17085",
+"name": "UNNAMED",
+"start": "2010-10-07",
+"end": "2010-10-08",
+"agency": "newdelhi",
+"nature": [
+"TS"
+],
+"imd_max": 45,
+"usa_max": 0,
+"towns_km": {
+"Visakhapatnam": 130,
+"Kakinada": 242,
+"Amalapuram": 268,
+"Machilipatnam": 361,
+"Bapatla": 436,
+"Repalle": 396,
+"Nellore": 534,
+"Srikakulam": 88
+}
+},
+{
+"id": "2010286N18090",
+"name": "UNNAMED",
+"start": "2010-10-13",
+"end": "2010-10-16",
+"agency": "newdelhi",
+"nature": [
+"TS"
+],
+"imd_max": 55,
+"usa_max": 0,
+"towns_km": {
+"Visakhapatnam": 162,
+"Kakinada": 294,
+"Amalapuram": 343,
+"Machilipatnam": 437,
+"Bapatla": 510,
+"Repalle": 473,
+"Nellore": 662,
+"Srikakulam": 74
+}
+},
+{
+"id": "2010305N06105",
+"name": "JAL",
+"start": "2010-10-31",
+"end": "2010-11-08",
+"agency": " ",
+"nature": [
+"DS",
+"TS"
+],
+"imd_max": 110,
+"usa_max": 85,
+"towns_km": {
+"Visakhapatnam": 571,
+"Kakinada": 455,
+"Amalapuram": 408,
+"Machilipatnam": 325,
+"Bapatla": 252,
+"Repalle": 288,
+"Nellore": 107,
+"Srikakulam": 659
+}
+},
+{
+"id": "2010341N14082",
+"name": "UNNAMED",
+"start": "2010-12-07",
+"end": "2010-12-08",
+"agency": "newdelhi",
+"nature": [
+"TS"
+],
+"imd_max": 45,
+"usa_max": 0,
+"towns_km": {
+"Visakhapatnam": 346,
+"Kakinada": 209,
+"Amalapuram": 160,
+"Machilipatnam": 69,
+"Bapatla": 6,
+"Repalle": 34,
+"Nellore": 159,
+"Srikakulam": 439
+}
+},
+{
+"id": "2011360N09088",
+"name": "THANE",
+"start": "2011-12-25",
+"end": "2011-12-30",
+"agency": "newdelhi",
+"nature": [
+"TS"
+],
+"imd_max": 140,
+"usa_max": 165,
+"towns_km": {
+"Visakhapatnam": 598,
+"Kakinada": 539,
+"Amalapuram": 504,
+"Machilipatnam": 463,
+"Bapatla": 441,
+"Repalle": 448,
+"Nellore": 294,
+"Srikakulam": 655
+}
+},
+{
+"id": "2012301N11087",
+"name": "NILAM",
+"start": "2012-10-27",
+"end": "2012-11-01",
+"agency": " ",
+"nature": [
+"DS",
+"TS"
+],
+"imd_max": 85,
+"usa_max": 95,
+"towns_km": {
+"Visakhapatnam": 667,
+"Kakinada": 539,
+"Amalapuram": 490,
+"Machilipatnam": 408,
+"Bapatla": 348,
+"Repalle": 377,
+"Nellore": 180,
+"Srikakulam": 757
+}
+},
+{
+"id": "2012321N14090",
+"name": "UNNAMED",
+"start": "2012-11-16",
+"end": "2012-11-23",
+"agency": " ",
+"nature": [
+"DS",
+"MX",
+"TS"
+],
+"imd_max": 0,
+"usa_max": 45,
+"towns_km": {
+"Visakhapatnam": 305,
+"Kakinada": 301,
+"Amalapuram": 284,
+"Machilipatnam": 322,
+"Bapatla": 332,
+"Repalle": 341,
+"Nellore": 179,
+"Srikakulam": 349
+}
+},
+{
+"id": "2013281N12098",
+"name": "PHAILIN",
+"start": "2013-10-07",
+"end": "2013-10-14",
+"agency": " ",
+"nature": [
+"DS",
+"TS"
+],
+"imd_max": 215,
+"usa_max": 260,
+"towns_km": {
+"Visakhapatnam": 231,
+"Kakinada": 371,
+"Amalapuram": 415,
+"Machilipatnam": 516,
+"Bapatla": 593,
+"Repalle": 554,
+"Nellore": 730,
+"Srikakulam": 146
+}
+},
+{
+"id": "2013322N13090",
+"name": "HELEN",
+"start": "2013-11-18",
+"end": "2013-11-23",
+"agency": " ",
+"nature": [
+"DS",
+"TS"
+],
+"imd_max": 100,
+"usa_max": 130,
+"towns_km": {
+"Visakhapatnam": 180,
+"Kakinada": 88,
+"Amalapuram": 42,
+"Machilipatnam": 18,
+"Bapatla": 2,
+"Repalle": 20,
+"Nellore": 171,
+"Srikakulam": 262
+}
+},
+{
+"id": "2013324N07103",
+"name": "LEHAR",
+"start": "2013-11-19",
+"end": "2013-11-29",
+"agency": " ",
+"nature": [
+"DS",
+"TS"
+],
+"imd_max": 100,
+"usa_max": 120,
+"towns_km": {
+"Visakhapatnam": 295,
+"Kakinada": 184,
+"Amalapuram": 136,
+"Machilipatnam": 75,
+"Bapatla": 55,
+"Repalle": 60,
+"Nellore": 106,
+"Srikakulam": 383
+}
+},
+{
+"id": "2014279N11096",
+"name": "HUDHUD",
+"start": "2014-10-06",
+"end": "2014-10-14",
+"agency": " ",
+"nature": [
+"DS",
+"TS"
+],
+"imd_max": 185,
+"usa_max": 215,
+"towns_km": {
+"Visakhapatnam": 3,
+"Kakinada": 129,
+"Amalapuram": 178,
+"Machilipatnam": 269,
+"Bapatla": 341,
+"Repalle": 304,
+"Nellore": 496,
+"Srikakulam": 93
+}
+},
+{
+"id": "2015171N18086",
+"name": "UNNAMED",
+"start": "2015-06-20",
+"end": "2015-06-21",
+"agency": "newdelhi",
+"nature": [
+"TS"
+],
+"imd_max": 45,
+"usa_max": 0,
+"towns_km": {
+"Visakhapatnam": 273,
+"Kakinada": 413,
+"Amalapuram": 456,
+"Machilipatnam": 555,
+"Bapatla": 626,
+"Repalle": 590,
+"Nellore": 754,
+"Srikakulam": 183
+}
+},
+{
+"id": "2015259N20084",
+"name": "UNNAMED",
+"start": "2015-09-16",
+"end": "2015-09-19",
+"agency": "newdelhi",
+"nature": [
+"TS"
+],
+"imd_max": 55,
+"usa_max": 0,
+"towns_km": {
+"Visakhapatnam": 211,
+"Kakinada": 322,
+"Amalapuram": 371,
+"Machilipatnam": 455,
+"Bapatla": 465,
+"Repalle": 463,
+"Nellore": 617,
+"Srikakulam": 150
+}
+},
+{
+"id": "2015312N11084",
+"name": "UNNAMED",
+"start": "2015-11-08",
+"end": "2015-11-10",
+"agency": "newdelhi",
+"nature": [
+"TS"
+],
+"imd_max": 55,
+"usa_max": 0,
+"towns_km": {
+"Visakhapatnam": 690,
+"Kakinada": 563,
+"Amalapuram": 514,
+"Machilipatnam": 439,
+"Bapatla": 392,
+"Repalle": 413,
+"Nellore": 226,
+"Srikakulam": 781
+}
+},
+{
+"id": "2016138N10081",
+"name": "ROANU",
+"start": "2016-05-17",
+"end": "2016-05-22",
+"agency": " ",
+"nature": [
+"DS",
+"MX",
+"TS"
+],
+"imd_max": 85,
+"usa_max": 100,
+"towns_km": {
+"Visakhapatnam": 77,
+"Kakinada": 104,
+"Amalapuram": 98,
+"Machilipatnam": 112,
+"Bapatla": 148,
+"Repalle": 124,
+"Nellore": 140,
+"Srikakulam": 77
+}
+},
+{
+"id": "2016295N13089",
+"name": "KYANT",
+"start": "2016-10-21",
+"end": "2016-10-29",
+"agency": "newdelhi",
+"nature": [
+"DS",
+"TS"
+],
+"imd_max": 75,
+"usa_max": 55,
+"towns_km": {
+"Visakhapatnam": 235,
+"Kakinada": 201,
+"Amalapuram": 175,
+"Machilipatnam": 173,
+"Bapatla": 195,
+"Repalle": 177,
+"Nellore": 119,
+"Srikakulam": 293
+}
+},
+{
+"id": "2016341N08092",
+"name": "VARDAH",
+"start": "2016-12-06",
+"end": "2016-12-19",
+"agency": " ",
+"nature": [
+"DS",
+"MX",
+"TS"
+],
+"imd_max": 130,
+"usa_max": 155,
+"towns_km": {
+"Visakhapatnam": 498,
+"Kakinada": 417,
+"Amalapuram": 374,
+"Machilipatnam": 330,
+"Bapatla": 299,
+"Repalle": 312,
+"Nellore": 141,
+"Srikakulam": 569
+}
+},
+{
+"id": "2017199N19086",
+"name": "UNNAMED",
+"start": "2017-07-18",
+"end": "2017-07-19",
+"agency": "newdelhi",
+"nature": [
+"TS"
+],
+"imd_max": 45,
+"usa_max": 0,
+"towns_km": {
+"Visakhapatnam": 308,
+"Kakinada": 448,
+"Amalapuram": 495,
+"Machilipatnam": 594,
+"Bapatla": 670,
+"Repalle": 631,
+"Nellore": 813,
+"Srikakulam": 217
+}
+},
+{
+"id": "2017319N15083",
+"name": "UNNAMED",
+"start": "2017-11-15",
+"end": "2017-11-17",
+"agency": "newdelhi",
+"nature": [
+"TS"
+],
+"imd_max": 45,
+"usa_max": 0,
+"towns_km": {
+"Visakhapatnam": 87,
+"Kakinada": 139,
+"Amalapuram": 140,
+"Machilipatnam": 211,
+"Bapatla": 274,
+"Repalle": 239,
+"Nellore": 328,
+"Srikakulam": 79
+}
+},
+{
+"id": "2018227N20086",
+"name": "UNNAMED",
+"start": "2018-08-15",
+"end": "2018-08-17",
+"agency": "newdelhi",
+"nature": [
+"TS"
+],
+"imd_max": 45,
+"usa_max": 0,
+"towns_km": {
+"Visakhapatnam": 294,
+"Kakinada": 388,
+"Amalapuram": 432,
+"Machilipatnam": 485,
+"Bapatla": 523,
+"Repalle": 506,
+"Nellore": 690,
+"Srikakulam": 220
+}
+},
+{
+"id": "2018263N17089",
+"name": "DAYE",
+"start": "2018-09-19",
+"end": "2018-09-22",
+"agency": "newdelhi",
+"nature": [
+"TS"
+],
+"imd_max": 65,
+"usa_max": 65,
+"towns_km": {
+"Visakhapatnam": 221,
+"Kakinada": 342,
+"Amalapuram": 389,
+"Machilipatnam": 458,
+"Bapatla": 512,
+"Repalle": 486,
+"Nellore": 681,
+"Srikakulam": 133
+}
+},
+{
+"id": "2018281N14088",
+"name": "TITLI",
+"start": "2018-10-08",
+"end": "2018-10-12",
+"agency": " ",
+"nature": [
+"DS",
+"MX",
+"TS"
+],
+"imd_max": 150,
+"usa_max": 195,
+"towns_km": {
+"Visakhapatnam": 158,
+"Kakinada": 293,
+"Amalapuram": 341,
+"Machilipatnam": 437,
+"Bapatla": 511,
+"Repalle": 473,
+"Nellore": 660,
+"Srikakulam": 70
+}
+},
+{
+"id": "2018347N07089",
+"name": "PHETHAI",
+"start": "2018-12-13",
+"end": "2018-12-17",
+"agency": "newdelhi",
+"nature": [
+"TS"
+],
+"imd_max": 100,
+"usa_max": 100,
+"towns_km": {
+"Visakhapatnam": 55,
+"Kakinada": 30,
+"Amalapuram": 33,
+"Machilipatnam": 124,
+"Bapatla": 196,
+"Repalle": 157,
+"Nellore": 258,
+"Srikakulam": 130
+}
+},
+{
+"id": "2019116N02090",
+"name": "FANI",
+"start": "2019-04-25",
+"end": "2019-05-04",
+"agency": " ",
+"nature": [
+"TS"
+],
+"imd_max": 215,
+"usa_max": 280,
+"towns_km": {
+"Visakhapatnam": 161,
+"Kakinada": 273,
+"Amalapuram": 274,
+"Machilipatnam": 345,
+"Bapatla": 404,
+"Repalle": 371,
+"Nellore": 430,
+"Srikakulam": 114
+}
+},
+{
+"id": "2020285N15087",
+"name": "UNNAMED",
+"start": "2020-10-11",
+"end": "2020-10-14",
+"agency": "newdelhi",
+"nature": [
+"TS"
+],
+"imd_max": 55,
+"usa_max": 0,
+"towns_km": {
+"Visakhapatnam": 118,
+"Kakinada": 1,
+"Amalapuram": 48,
+"Machilipatnam": 128,
+"Bapatla": 174,
+"Repalle": 153,
+"Nellore": 343,
+"Srikakulam": 204
+}
+},
+{
+"id": "2020327N08086",
+"name": "NIVAR",
+"start": "2020-11-22",
+"end": "2020-11-27",
+"agency": " ",
+"nature": [
+"DS",
+"TS"
+],
+"imd_max": 120,
+"usa_max": 130,
+"towns_km": {
+"Visakhapatnam": 454,
+"Kakinada": 315,
+"Amalapuram": 268,
+"Machilipatnam": 172,
+"Bapatla": 107,
+"Repalle": 137,
+"Nellore": 43,
+"Srikakulam": 547
+}
+},
+{
+"id": "2021267N18094",
+"name": "GULAB:SHAHEEN-GU",
+"start": "2021-09-23",
+"end": "2021-10-04",
+"agency": " ",
+"nature": [
+"DS",
+"MX",
+"TS"
+],
+"imd_max": 85,
+"usa_max": 75,
+"towns_km": {
+"Visakhapatnam": 63,
+"Kakinada": 137,
+"Amalapuram": 181,
+"Machilipatnam": 251,
+"Bapatla": 301,
+"Repalle": 282,
+"Nellore": 468,
+"Srikakulam": 0
+}
+},
+{
+"id": "2021312N07090",
+"name": "UNNAMED",
+"start": "2021-11-08",
+"end": "2021-11-11",
+"agency": " ",
+"nature": [
+"DS",
+"TS"
+],
+"imd_max": 45,
+"usa_max": 75,
+"towns_km": {
+"Visakhapatnam": 605,
+"Kakinada": 485,
+"Amalapuram": 438,
+"Machilipatnam": 369,
+"Bapatla": 323,
+"Repalle": 343,
+"Nellore": 160,
+"Srikakulam": 693
+}
+},
+{
+"id": "2021322N11082",
+"name": "UNNAMED",
+"start": "2021-11-18",
+"end": "2021-11-19",
+"agency": "newdelhi",
+"nature": [
+"TS"
+],
+"imd_max": 45,
+"usa_max": 0,
+"towns_km": {
+"Visakhapatnam": 674,
+"Kakinada": 544,
+"Amalapuram": 495,
+"Machilipatnam": 415,
+"Bapatla": 364,
+"Repalle": 387,
+"Nellore": 195,
+"Srikakulam": 765
+}
+},
+{
+"id": "2021335N08096",
+"name": "JAWAD",
+"start": "2021-11-30",
+"end": "2021-12-06",
+"agency": " ",
+"nature": [
+"DS",
+"MX",
+"TS"
+],
+"imd_max": 75,
+"usa_max": 65,
+"towns_km": {
+"Visakhapatnam": 204,
+"Kakinada": 287,
+"Amalapuram": 303,
+"Machilipatnam": 392,
+"Bapatla": 463,
+"Repalle": 425,
+"Nellore": 538,
+"Srikakulam": 185
+}
+},
+{
+"id": "2022126N07095",
+"name": "ASANI",
+"start": "2022-05-05",
+"end": "2022-05-13",
+"agency": " ",
+"nature": [
+"DS",
+"TS"
+],
+"imd_max": 100,
+"usa_max": 120,
+"towns_km": {
+"Visakhapatnam": 265,
+"Kakinada": 132,
+"Amalapuram": 84,
+"Machilipatnam": 16,
+"Bapatla": 18,
+"Repalle": 15,
+"Nellore": 44,
+"Srikakulam": 349
+}
+},
+{
+"id": "2022254N20085",
+"name": "UNNAMED",
+"start": "2022-09-11",
+"end": "2022-09-12",
+"agency": "newdelhi",
+"nature": [
+"TS"
+],
+"imd_max": 45,
+"usa_max": 0,
+"towns_km": {
+"Visakhapatnam": 230,
+"Kakinada": 325,
+"Amalapuram": 367,
+"Machilipatnam": 416,
+"Bapatla": 462,
+"Repalle": 439,
+"Nellore": 631,
+"Srikakulam": 152
+}
+},
+{
+"id": "2022324N10086",
+"name": "UNNAMED",
+"start": "2022-11-20",
+"end": "2022-11-22",
+"agency": "newdelhi",
+"nature": [
+"TS"
+],
+"imd_max": 45,
+"usa_max": 0,
+"towns_km": {
+"Visakhapatnam": 544,
+"Kakinada": 436,
+"Amalapuram": 390,
+"Machilipatnam": 342,
+"Bapatla": 325,
+"Repalle": 329,
+"Nellore": 212,
+"Srikakulam": 624
+}
+},
+{
+"id": "2022338N05100",
+"name": "MANDOUS",
+"start": "2022-12-04",
+"end": "2022-12-10",
+"agency": " ",
+"nature": [
+"DS",
+"TS"
+],
+"imd_max": 95,
+"usa_max": 100,
+"towns_km": {
+"Visakhapatnam": 641,
+"Kakinada": 514,
+"Amalapuram": 465,
+"Machilipatnam": 390,
+"Bapatla": 345,
+"Repalle": 365,
+"Nellore": 181,
+"Srikakulam": 732
+}
+},
+{
+"id": "2023334N08088",
+"name": "MICHAUNG",
+"start": "2023-11-30",
+"end": "2023-12-06",
+"agency": " ",
+"nature": [
+"DS",
+"MX",
+"TS"
+],
+"imd_max": 100,
+"usa_max": 120,
+"towns_km": {
+"Visakhapatnam": 245,
+"Kakinada": 174,
+"Amalapuram": 170,
+"Machilipatnam": 93,
+"Bapatla": 29,
+"Repalle": 65,
+"Nellore": 28,
+"Srikakulam": 300
+}
+},
+{
+"id": "2024201N19086",
+"name": "UNNAMED",
+"start": "2024-07-19",
+"end": "2024-07-20",
+"agency": "newdelhi",
+"nature": [
+"TS"
+],
+"imd_max": 45,
+"usa_max": 0,
+"towns_km": {
+"Visakhapatnam": 315,
+"Kakinada": 454,
+"Amalapuram": 502,
+"Machilipatnam": 600,
+"Bapatla": 675,
+"Repalle": 636,
+"Nellore": 821,
+"Srikakulam": 223
+}
+},
+{
+"id": "2024244N18085",
+"name": "UNNAMED",
+"start": "2024-08-31",
+"end": "2024-09-02",
+"agency": "newdelhi",
+"nature": [
+"TS"
+],
+"imd_max": 45,
+"usa_max": 0,
+"towns_km": {
+"Visakhapatnam": 70,
+"Kakinada": 188,
+"Amalapuram": 235,
+"Machilipatnam": 296,
+"Bapatla": 347,
+"Repalle": 321,
+"Nellore": 516,
+"Srikakulam": 15
+}
+},
+{
+"id": "2024290N11084",
+"name": "UNNAMED",
+"start": "2024-10-15",
+"end": "2024-10-16",
+"agency": "newdelhi",
+"nature": [
+"TS"
+],
+"imd_max": 45,
+"usa_max": 0,
+"towns_km": {
+"Visakhapatnam": 546,
+"Kakinada": 423,
+"Amalapuram": 375,
+"Machilipatnam": 310,
+"Bapatla": 279,
+"Repalle": 290,
+"Nellore": 144,
+"Srikakulam": 634
+}
+},
+{
+"id": "2024329N04089",
+"name": "FENGAL",
+"start": "2024-11-23",
+"end": "2024-12-04",
+"agency": " ",
+"nature": [
+"DS",
+"TS"
+],
+"imd_max": 85,
+"usa_max": 85,
+"towns_km": {
+"Visakhapatnam": 624,
+"Kakinada": 514,
+"Amalapuram": 469,
+"Machilipatnam": 418,
+"Bapatla": 391,
+"Repalle": 401,
+"Nellore": 243,
+"Srikakulam": 710
+}
+},
+{
+"id": "2025231N19085",
+"name": "UNNAMED",
+"start": "2025-08-18",
+"end": "2025-08-19",
+"agency": "newdelhi",
+"nature": [
+"TS"
+],
+"imd_max": 35,
+"usa_max": 0,
+"towns_km": {
+"Visakhapatnam": 224,
+"Kakinada": 355,
+"Amalapuram": 403,
+"Machilipatnam": 482,
+"Bapatla": 545,
+"Repalle": 514,
+"Nellore": 710,
+"Srikakulam": 132
+}
+},
+{
+"id": "2025270N19086",
+"name": "UNNAMED",
+"start": "2025-09-26",
+"end": "2025-09-28",
+"agency": "newdelhi",
+"nature": [
+"TS"
+],
+"imd_max": 45,
+"usa_max": 0,
+"towns_km": {
+"Visakhapatnam": 177,
+"Kakinada": 271,
+"Amalapuram": 317,
+"Machilipatnam": 383,
+"Bapatla": 434,
+"Repalle": 410,
+"Nellore": 604,
+"Srikakulam": 111
+}
+},
+{
+"id": "2025274N15087",
+"name": "UNNAMED",
+"start": "2025-09-30",
+"end": "2025-10-03",
+"agency": " ",
+"nature": [
+"TS"
+],
+"imd_max": 55,
+"usa_max": 85,
+"towns_km": {
+"Visakhapatnam": 235,
+"Kakinada": 371,
+"Amalapuram": 408,
+"Machilipatnam": 510,
+"Bapatla": 588,
+"Repalle": 547,
+"Nellore": 669,
+"Srikakulam": 146
+}
+},
+{
+"id": "2025298N11089",
+"name": "MONTHA",
+"start": "2025-10-25",
+"end": "2025-10-30",
+"agency": "newdelhi",
+"nature": [
+"DS",
+"MX",
+"TS"
+],
+"imd_max": 95,
+"usa_max": 95,
+"towns_km": {
+"Visakhapatnam": 202,
+"Kakinada": 69,
+"Amalapuram": 43,
+"Machilipatnam": 51,
+"Bapatla": 129,
+"Repalle": 88,
+"Nellore": 267,
+"Srikakulam": 291
+}
+},
+{
+"id": "2025331N06082",
+"name": "DITWAH",
+"start": "2025-11-26",
+"end": "2025-12-03",
+"agency": "newdelhi",
+"nature": [
+"DS",
+"MX",
+"TS"
+],
+"imd_max": 75,
+"usa_max": 65,
+"towns_km": {
+"Visakhapatnam": 580,
+"Kakinada": 461,
+"Amalapuram": 413,
+"Machilipatnam": 353,
+"Bapatla": 324,
+"Repalle": 334,
+"Nellore": 187,
+"Srikakulam": 669
+}
+},
+{
+"id": "2026266N18085",
+"name": "UNNAMED",
+"start": "2026-09-22",
+"end": "2026-09-24",
+"agency": " ",
+"nature": [
+"NR"
+],
+"imd_max": 0,
+"usa_max": 85,
+"towns_km": {
+"Visakhapatnam": 44,
+"Kakinada": 182,
+"Amalapuram": 227,
+"Machilipatnam": 327,
+"Bapatla": 405,
+"Repalle": 365,
+"Nellore": 544,
+"Srikakulam": 31
+}
+},
+{
+"id": "2026299N16089",
+"name": "ARNAB",
+"start": "2026-10-26",
+"end": "2026-10-29",
+"agency": " ",
+"nature": [
+"NR"
+],
+"imd_max": 0,
+"usa_max": 220,
+"towns_km": {
+"Visakhapatnam": 155,
+"Kakinada": 47,
+"Amalapuram": 20,
+"Machilipatnam": 37,
+"Bapatla": 114,
+"Repalle": 74,
+"Nellore": 264,
+"Srikakulam": 214
+}
+},
+{
+"id": "2026305N12087",
+"name": "MURASU",
+"start": "2026-11-01",
+"end": "2026-11-03",
+"agency": " ",
+"nature": [
+"NR"
+],
+"imd_max": 0,
+"usa_max": 155,
+"towns_km": {
+"Visakhapatnam": 393,
+"Kakinada": 253,
+"Amalapuram": 211,
+"Machilipatnam": 109,
+"Bapatla": 31,
+"Repalle": 72,
+"Nellore": 71,
+"Srikakulam": 483
+}
+},
+{
+"id": "2026321N11087",
+"name": "AKVAN",
+"start": "2026-11-16",
+"end": "2026-11-20",
+"agency": " ",
+"nature": [
+"NR"
+],
+"imd_max": 0,
+"usa_max": 65,
+"towns_km": {
+"Visakhapatnam": 101,
+"Kakinada": 239,
+"Amalapuram": 281,
+"Machilipatnam": 383,
+"Bapatla": 461,
+"Repalle": 420,
+"Nellore": 580,
+"Srikakulam": 14
+}
+}
+]
+}
