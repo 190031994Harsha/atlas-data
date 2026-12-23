@@ -1,0 +1,30 @@
+[
+ {
+  "n": 0,
+  "url": "https://aperc.gov.in/admin/upload/PressNoteRSTFY202627English.pdf",
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "n": 1,
+  "url": "https://aperc.gov.in/admin/upload/PublicNoticeregardingReleaseofTariffOrderFY202627.pdf",
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "n": 2,
+  "url": "https://aperc.gov.in/page/Tariff_Orders/Current_year_orders",
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "n": 3,
+  "url": "https://aperc.gov.in/admin/upload/SalientpointsofRSTOFY202526inEnglish.pdf",
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "n": 4,
+  "url": "https://mercomindia.com/andhra-pradesh-retains-existing-power-tariffs-for-fy-2027",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 62947,
+  "text": 2148
+ }
+]
