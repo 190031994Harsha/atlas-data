@@ -1,0 +1,535 @@
+{
+ "not": {
+  "y:komaragiri": [
+   "2026-01-14"
+  ],
+  "p:khammam-devarapalle-3": [
+   "2017-02-10"
+  ],
+  "p:chaparathipalem-lambasingi-road": [
+   "2017-01-31",
+   "2019-01-16"
+  ],
+  "y:velagapudi": [
+   "2023-02-09"
+  ],
+  "y:neerukonda": [
+   "2023-02-09"
+  ],
+  "p:amaravati-capital-city": [
+   "2023-02-09"
+  ],
+  "p:amaravati-government-complex": [
+   "2023-02-09"
+  ],
+  "p:uppada-fishing-harbour": [
+   "2026-01-14"
+  ],
+  "p:pamarru-akividu-road": [
+   "2017-02-10",
+   "2021-03-11",
+   "2025-03-15"
+  ],
+  "y:mangalagiri": [
+   "2019-02-10",
+   "2019-02-25"
+  ],
+  "p:polavaram-hydro": [
+   "2019-03-27",
+   "2021-03-06"
+  ],
+  "p:blr-vijayawada-6": [
+   "2017-02-23",
+   "2019-02-23"
+  ],
+  "y:talaricheruvu": [
+   "2025-02-21"
+  ]
+ },
+ "places": [
+  {
+   "id": "y:velagapudi",
+   "name": {
+    "en": "Amaravati, Velagapudi",
+    "te": "అమరావతి, వెలగపూడి"
+   },
+   "at": [
+    80.515,
+    16.519
+   ]
+  },
+  {
+   "id": "y:neerukonda",
+   "name": {
+    "en": "Universities at Neerukonda",
+    "te": "నీరుకొండ విశ్వవిద్యాలయాలు"
+   },
+   "at": [
+    80.5,
+    16.48
+   ]
+  },
+  {
+   "id": "y:gollapudi",
+   "name": {
+    "en": "New Krishna bridge near Gollapudi",
+    "te": "గొల్లపూడి దగ్గర కొత్త కృష్ణా వంతెన"
+   },
+   "at": [
+    80.558,
+    16.545
+   ]
+  },
+  {
+   "id": "y:bhogapuram",
+   "name": {
+    "en": "Bhogapuram airport",
+    "te": "భోగాపురం విమానాశ్రయం"
+   },
+   "at": [
+    83.50389,
+    17.97611
+   ]
+  },
+  {
+   "id": "y:jakkampudi",
+   "name": {
+    "en": "Bypass at Jakkampudi, Vijayawada",
+    "te": "జక్కంపూడి దగ్గర బైపాస్, విజయవాడ"
+   },
+   "at": [
+    80.6,
+    16.56
+   ]
+  },
+  {
+   "id": "y:gandikota",
+   "name": {
+    "en": "Gandikota reservoir",
+    "te": "గండికోట జలాశయం"
+   },
+   "at": [
+    78.31,
+    14.85
+   ]
+  },
+  {
+   "id": "y:pulichintala",
+   "name": {
+    "en": "Pulichintala dam",
+    "te": "పులిచింతల ఆనకట్ట"
+   },
+   "at": [
+    80.05,
+    16.77
+   ]
+  },
+  {
+   "id": "y:hiramandalam",
+   "name": {
+    "en": "Hiramandalam reservoir",
+    "te": "హిరమండలం జలాశయం"
+   },
+   "at": [
+    83.935,
+    18.67
+   ]
+  },
+  {
+   "id": "y:kia",
+   "name": {
+    "en": "Car factory near Penukonda",
+    "te": "పెనుకొండ దగ్గర కార్ల కర్మాగారం"
+   },
+   "at": [
+    77.617,
+    14.165
+   ]
+  },
+  {
+   "id": "y:sri-city",
+   "name": {
+    "en": "Sri City",
+    "te": "శ్రీసిటీ"
+   },
+   "at": [
+    80.01,
+    13.557
+   ]
+  },
+  {
+   "id": "y:kolimigundla",
+   "name": {
+    "en": "Kolimigundla: new works in 2026",
+    "te": "కొలిమిగుండ్ల: 2026లో కొత్త నిర్మాణాలు"
+   },
+   "at": [
+    78.082,
+    15.068
+   ]
+  },
+  {
+   "id": "y:pinnapuram",
+   "name": {
+    "en": "Pinnapuram pumped storage",
+    "te": "పిన్నాపురం పంప్డ్ స్టోరేజీ"
+   },
+   "at": [
+    78.26,
+    15.61
+   ]
+  },
+  {
+   "id": "y:gani",
+   "name": {
+    "en": "Solar park at Gani",
+    "te": "గని సౌర పార్కు"
+   },
+   "at": [
+    78.28,
+    15.67
+   ]
+  },
+  {
+   "id": "y:np-kunta",
+   "name": {
+    "en": "Solar park at N P Kunta",
+    "te": "ఎన్ పి కుంట సౌర పార్కు"
+   },
+   "at": [
+    78.418,
+    14.025
+   ]
+  },
+  {
+   "id": "y:talaricheruvu",
+   "name": {
+    "en": "Solar park at Talaricheruvu",
+    "te": "తలారిచెరువు సౌర పార్కు"
+   },
+   "at": [
+    78.05,
+    14.95
+   ]
+  },
+  {
+   "id": "y:mulapeta",
+   "name": {
+    "en": "Mulapeta port",
+    "te": "మూలపేట ఓడరేవు"
+   },
+   "at": [
+    84.325,
+    18.535
+   ]
+  },
+  {
+   "id": "y:yerpedu",
+   "name": {
+    "en": "IIT and IISER, Yerpedu",
+    "te": "ఐఐటీ, ఐసర్, ఏర్పేడు"
+   },
+   "at": [
+    79.59,
+    13.72
+   ]
+  },
+  {
+   "id": "y:renigunta",
+   "name": {
+    "en": "Renigunta: airport and electronics factories",
+    "te": "రేణిగుంట: విమానాశ్రయం, ఎలక్ట్రానిక్స్ కర్మాగారాలు"
+   },
+   "at": [
+    79.54,
+    13.63
+   ]
+  },
+  {
+   "id": "y:komaragiri",
+   "name": {
+    "en": "Komaragiri, near Kakinada",
+    "te": "కొమరగిరి, కాకినాడ దగ్గర"
+   },
+   "at": [
+    82.31,
+    17.055
+   ]
+  },
+  {
+   "id": "y:mangalagiri",
+   "name": {
+    "en": "Mangalagiri and the new bypass",
+    "te": "మంగళగిరి, కొత్త బైపాస్"
+   },
+   "at": [
+    80.56,
+    16.43
+   ]
+  },
+  {
+   "id": "y:chilakaluripet",
+   "name": {
+    "en": "Chilakaluripet bypass",
+    "te": "చిలకలూరిపేట బైపాస్"
+   },
+   "at": [
+    80.147,
+    16.082
+   ]
+  }
+ ],
+ "aim": {
+  "p:kurnool-airport-city": [
+   78.17,
+   15.713
+  ],
+  "p:kotipalli-narsapur-line": [
+   82.044,
+   16.692
+  ],
+  "p:blr-vijayawada-1": [
+   77.722,
+   13.88
+  ],
+  "p:blr-vijayawada-2": [
+   77.843,
+   13.997
+  ],
+  "p:blr-vijayawada-6": [
+   78.592,
+   14.627
+  ],
+  "p:blr-vijayawada-7": [
+   78.77,
+   14.816
+  ],
+  "p:blr-vijayawada-10": [
+   79.275,
+   15.193
+  ],
+  "p:blr-vijayawada-11": [
+   79.498,
+   15.364
+  ],
+  "p:blr-vijayawada-12": [
+   79.664,
+   15.508
+  ],
+  "p:blr-vijayawada-14": [
+   80.049,
+   15.837
+  ],
+  "p:raipur-vizag-2": [
+   83.26,
+   18.367
+  ],
+  "p:raipur-vizag-3": [
+   83.265,
+   18.147
+  ],
+  "p:mydukur-badvel-road": [
+   79.061,
+   14.75
+  ],
+  "p:anandapuram-anakapalli-road": [
+   83.205,
+   17.832
+  ],
+  "p:vijayawada-bypass-3": [
+   80.566,
+   16.549
+  ],
+  "p:chillakuru-turpukanupur-road": [
+   79.873,
+   14.119
+  ],
+  "p:blr-chennai-expressway-2-2": [
+   78.61,
+   13.105
+  ],
+  "p:blr-chennai-expressway-3-1": [
+   79.127,
+   13.097
+  ],
+  "p:polavaram-hydro": [
+   81.665,
+   17.285
+  ],
+  "p:ramayapatnam-port": [
+   80.055,
+   15.02
+  ],
+  "p:juvvaladinne-fishing-harbour": [
+   80.084,
+   14.806
+  ],
+  "p:uppada-fishing-harbour": [
+   82.347,
+   17.093
+  ],
+  "p:kia-penukonda": [
+   77.617,
+   14.165
+  ],
+  "p:pinnapuram-pumped-storage-greenko": [
+   78.262,
+   15.605
+  ],
+  "p:kurnool-ultra-mega-solar-park": [
+   78.28,
+   15.67
+  ],
+  "p:iit-tirupati": [
+   79.59,
+   13.717
+  ],
+  "p:sri-city": [
+   80.01,
+   13.557
+  ]
+ },
+ "keep": [
+  "p:kadapa-airport-terminal",
+  "p:vijayawada-airport-terminal",
+  "p:rajahmundry-airport-terminal",
+  "p:kurnool-airport-city",
+  "p:kotipalli-narsapur-line",
+  "p:pamarru-akividu-road",
+  "p:gorantla-hindupur-road",
+  "p:puttaparthi-kodur-road",
+  "p:chaparathipalem-lambasingi-road",
+  "p:nandigama-kanchikacherla-bypass",
+  "p:blr-vijayawada-1",
+  "p:blr-vijayawada-2",
+  "p:blr-vijayawada-3",
+  "p:blr-vijayawada-6",
+  "p:blr-vijayawada-7",
+  "p:blr-vijayawada-10",
+  "p:blr-vijayawada-11",
+  "p:blr-vijayawada-12",
+  "p:blr-vijayawada-14",
+  "p:raipur-vizag-2",
+  "p:raipur-vizag-3",
+  "p:mydukur-badvel-road",
+  "p:pileru-kalur-road",
+  "p:sabbavaram-sheelanagar-road",
+  "p:anandapuram-anakapalli-road",
+  "p:vijayawada-bypass-3",
+  "p:chillakuru-turpukanupur-road",
+  "p:naidupeta-turpukanupur-road",
+  "p:khammam-devarapalle-3",
+  "p:blr-chennai-expressway-2-2",
+  "p:blr-chennai-expressway-2-3",
+  "p:blr-chennai-expressway-3-1",
+  "p:renigunta-naidupeta-road",
+  "p:polavaram",
+  "p:polavaram-hydro",
+  "p:machilipatnam-port",
+  "p:ramayapatnam-port",
+  "p:juvvaladinne-fishing-harbour",
+  "p:uppada-fishing-harbour",
+  "p:amaravati-government-complex",
+  "p:amaravati-seed-area",
+  "p:amaravati-capital-city",
+  "p:sri-city-phase-2"
+ ],
+ "new": [
+  {
+   "id": "p:bhogapuram-airport",
+   "at": [
+    83.50389,
+    17.97611
+   ],
+   "name": {
+    "en": "Alluri Sitarama Raju International Airport, Bhogapuram",
+    "te": "అల్లూరి సీతారామరాజు అంతర్జాతీయ విమానాశ్రయం, భోగాపురం"
+   },
+   "near": true
+  },
+  {
+   "id": "p:kia-penukonda",
+   "at": [
+    77.596,
+    14.085
+   ],
+   "name": {
+    "en": "Kia car factory, Penukonda",
+    "te": "Kia కార్ల ఫ్యాక్టరీ, పెనుకొండ"
+   },
+   "near": true
+  },
+  {
+   "id": "p:pinnapuram-pumped-storage-greenko",
+   "at": [
+    78.26699,
+    15.58796
+   ],
+   "name": {
+    "en": "Pinnapuram pumped storage and wind-solar complex",
+    "te": "పిన్నాపురం పంప్డ్ స్టోరేజ్, పవన-సౌర సముదాయం"
+   },
+   "near": true
+  },
+  {
+   "id": "p:kurnool-ultra-mega-solar-park",
+   "at": [
+    78.28375,
+    15.68152
+   ],
+   "name": {
+    "en": "Kurnool Ultra Mega Solar Park",
+    "te": "కర్నూలు అల్ట్రా మెగా సోలార్ పార్క్"
+   },
+   "near": true
+  },
+  {
+   "id": "p:sri-city",
+   "at": [
+    80.02949,
+    13.55767
+   ],
+   "name": {
+    "en": "Sri City industrial town",
+    "te": "శ్రీసిటీ పారిశ్రామిక పట్టణం"
+   },
+   "near": true
+  },
+  {
+   "id": "p:iit-tirupati",
+   "at": [
+    79.59528,
+    13.71444
+   ],
+   "name": {
+    "en": "Indian Institute of Technology Tirupati",
+    "te": "ఐఐటీ తిరుపతి"
+   },
+   "near": true
+  },
+  {
+   "id": "p:iim-visakhapatnam",
+   "at": [
+    83.3622,
+    17.8814
+   ],
+   "name": {
+    "en": "Indian Institute of Management Visakhapatnam",
+    "te": "ఐఐఎం విశాఖపట్నం"
+   },
+   "near": true
+  },
+  {
+   "id": "p:amaravati-seed-access-road",
+   "at": [
+    80.58,
+    16.4957
+   ],
+   "name": {
+    "en": "Seed Access Road (E-3) with the Undavalli steel bridges",
+    "te": "సీడ్ యాక్సెస్ రోడ్డు (E-3), ఉండవల్లి ఉక్కు వంతెనలతో"
+   },
+   "near": true
+  }
+ ]
+}
