@@ -1,0 +1,3 @@
+[{"name":"clouds-q1","query":"?q=1","hash":"#v=3.6/17/84/0/0&h=12","width":390,"height":844,"wait":14000,"eval":"window.atlas.setToggle('live-clouds',true)"},
+{"name":"clouds-q2","query":"?q=2","hash":"#v=3.6/17/84/0/0&h=12","width":390,"height":844,"wait":14000,"eval":"window.atlas.setToggle('live-clouds',true)"},
+{"name":"plain-q1","query":"?q=1","hash":"#v=3.6/17/84/0/0&h=12","width":390,"height":844,"wait":14000}]

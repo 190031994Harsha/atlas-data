@@ -1,0 +1,1 @@
+var e={id:`numbers`,order:20,start(e){}};export{e as default};

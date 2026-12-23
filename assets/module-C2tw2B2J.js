@@ -1,0 +1,1 @@
+var e={id:`capture`,order:60,start(e){}};export{e as default};
