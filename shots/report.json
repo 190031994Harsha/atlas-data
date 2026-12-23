@@ -1,0 +1,52 @@
+[
+ {
+  "name": "r-income",
+  "ready": true,
+  "readyMs": 1580,
+  "megabytes": 3.77,
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Error: Bad response code: 404\n    at FetchSource.<anonymous> (http://localhost:4173/assets/index-DzCRiewQ.js:975:221002)\n    at Generator.next (<anonymous>)\n    at a (http://localhost:4173/assets/index-DzCRiewQ.js:975:214177)"
+  ]
+ },
+ {
+  "name": "r-columns",
+  "ready": true,
+  "readyMs": 1591,
+  "megabytes": 4.01,
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Error: Bad response code: 404\n    at FetchSource.<anonymous> (http://localhost:4173/assets/index-DzCRiewQ.js:975:221002)\n    at Generator.next (<anonymous>)\n    at a (http://localhost:4173/assets/index-DzCRiewQ.js:975:214177)"
+  ]
+ },
+ {
+  "name": "r-dots",
+  "ready": true,
+  "readyMs": 1548,
+  "megabytes": 4.57,
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Error: Bad response code: 404\n    at FetchSource.<anonymous> (http://localhost:4173/assets/index-DzCRiewQ.js:975:221002)\n    at Generator.next (<anonymous>)\n    at a (http://localhost:4173/assets/index-DzCRiewQ.js:975:214177)",
+   "Failed to load resource: net::ERR_CONNECTION_RESET",
+   "fa: AJAXError: Failed to fetch (0): https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/8/115/186.jpg\n    at ha (http://localhost:4173/assets/index-DzCRiewQ.js:2:31230)\n    at async s (http://localhost:4173/assets/index-DzCRiewQ.js:3:26463)",
+   "fa: AJAXError: Failed to fetch (0): https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/8/117/185.jpg\n    at ha (http://localhost:4173/assets/index-DzCRiewQ.js:2:31230)\n    at async s (http://localhost:4173/assets/index-DzCRiewQ.js:3:26463)",
+   "fa: AJAXError: Failed to fetch (0): https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/8/114/186.jpg\n    at ha (http://localhost:4173/assets/index-DzCRiewQ.js:2:31230)\n    at async s (http://localhost:4173/assets/index-DzCRiewQ.js:3:26463)",
+   "fa: AJAXError: Failed to fetch (0): https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/8/115/184.jpg\n    at ha (http://localhost:4173/assets/index-DzCRiewQ.js:2:31230)\n    at async s (http://localhost:4173/assets/index-DzCRiewQ.js:3:26463)",
+   "fa: AJAXError: Failed to fetch (0): https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/8/117/186.jpg\n    at ha (http://localhost:4173/assets/index-DzCRiewQ.js:2:31230)\n    at async s (http://localhost:4173/assets/index-DzCRiewQ.js:3:26463)",
+   "fa: AJAXError: Failed to fetch (0): https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/8/116/186.jpg\n    at ha (http://localhost:4173/assets/index-DzCRiewQ.js:2:31230)\n    at async s (http://localhost:4173/assets/index-DzCRiewQ.js:3:26463)",
+   "fa: AJAXError: Failed to fetch (0): https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/8/116/185.jpg\n    at ha (http://localhost:4173/assets/index-DzCRiewQ.js:2:31230)\n    at async s (http://localhost:4173/assets/index-DzCRiewQ.js:3:26463)",
+   "fa: AJAXError: Failed to fetch (0): https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/8/116/187.jpg\n    at ha (http://localhost:4173/assets/index-DzCRiewQ.js:2:31230)\n    at async s (http://localhost:4173/assets/index-DzCRiewQ.js:3:26463)",
+   "fa: AJAXError: Failed to fetch (0): https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/8/115/183.jpg\n    at ha (http://localhost:4173/assets/index-DzCRiewQ.js:2:31230)\n    at async s (http://localhost:4173/assets/index-DzCRiewQ.js:3:26463)"
+  ]
+ },
+ {
+  "name": "r-dots-town",
+  "ready": true,
+  "readyMs": 1736,
+  "megabytes": 3.69,
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Error: Bad response code: 404\n    at FetchSource.<anonymous> (http://localhost:4173/assets/index-DzCRiewQ.js:975:221002)\n    at Generator.next (<anonymous>)\n    at a (http://localhost:4173/assets/index-DzCRiewQ.js:975:214177)"
+  ]
+ }
+]
