@@ -77,7 +77,7 @@ def view(t, X, Y, h, area):
     """Look at the densest square of 400 m near the centre."""
     lon, lat = t["at"]; near = np.hypot(X, Y) < 1800
     if near.sum() < 50: return [lon, lat]
-    g, _, _ = np.histogram2d(Y[near], X[near], bins=36, range=[[-1800, 1800]] * 2, weights=(area * np.maximum(h, 3))[near])
+    g, _, _ = np.histogram2d(Y[near], X[near], bins=36, range=[[-1800, 1800]] * 2, weights=(np.minimum(area, 400) * np.clip(h, 3, 25))[near])     # capped, so that a few huge sheds do not win
     i, j = np.unravel_index(np.argmax(nd.uniform_filter(g, 5, mode="constant")), g.shape)
     return [round(lon + (-1750 + 100 * j) / (111_320 * math.cos(math.radians(lat))), 5), round(lat + (-1750 + 100 * i) / 110_640, 5)]
 
@@ -102,7 +102,7 @@ def stac(box):
             time.sleep(4 * (k + 1))
 
 
-def palette(box, blds, P):
+def palette(box, blds, pts, area):
     """Roof and ground tones of the dry season from Sentinel-2 (10 m): roofs = pixels lying fully on large roofs, ground = no building, no green, no water."""
     import rasterio
     from rasterio.features import rasterize
@@ -133,6 +133,14 @@ def palette(box, blds, P):
         for name, k in (("roof", roof), ("ground", ground)):
             v = rgb[k]
             if len(v) >= 40: out[name] = kmeans(v[np.random.default_rng(1).choice(len(v), min(len(v), 20000), replace=False)], 4)
+        # 30 random buildings (60 m2 and more) against the picture: not green, not water. Control: 300 random points of the town area away from buildings.
+        def ok(P):
+            x, y = T(P[:, 0], P[:, 1]); c, r = ~tr * (np.asarray(x), np.asarray(y)); c, r = c.astype(int), r.astype(int); q = (c >= 0) & (r >= 0) & (c < W) & (r < H)
+            return (ndvi[r[q], c[q]] < .3) & (ndwi[r[q], c[q]] < .0)
+        rng = np.random.default_rng(11); inb = pts[(pts[:, 0] > box[0]) & (pts[:, 0] < box[2]) & (pts[:, 1] > box[1]) & (pts[:, 1] < box[3])]
+        a = ok(inb[rng.permutation(len(inb))[:30]]); C = np.c_[rng.uniform(box[0], box[2], 4000), rng.uniform(box[1], box[3], 4000)]
+        C = C[shapely.contains_xy(area, C[:, 0], C[:, 1])]; far = shapely.STRtree(shapely.points(inb)).query_nearest(shapely.points(C), return_distance=True, all_matches=False)[1] > .00025
+        b = ok(C[far][:300]); out["_check"] = [int(a.sum()), len(a), int(b.sum()), len(b)]
         return out
     return None
 
@@ -159,12 +167,15 @@ def main():
         S = json.loads(Path(o.states).read_text("utf-8"))["features"]
         ap = next(shapely.make_valid(shapely.geometry.shape(f["geometry"])) for f in S if f["properties"].get("id") == "s:28")
         raw = people(ap); scale = STATE_2026 / raw; print("WorldPop state sum", round(raw), "factor", round(scale, 4), flush=True)
+    def big_pts(k): i = R[k][2]; i = i[c["area"][i] >= 60]; return np.c_[c["x"][i], c["y"][i]]
     def colours(k):
         if o.no_pictures: return None
         w, s, e, n = R[k][0].bounds; x, y = (w + e) / 2, (s + n) / 2; d = .06; box = [max(w, x - d), max(s, y - d), min(e, x + d), min(n, y + d)]
-        try: return palette(box, list(shapely.from_wkb(big[k])) if big[k] else [], None)
+        try: return palette(box, list(shapely.from_wkb(big[k])) if big[k] else [], big_pts(k), R[k][0])
         except Exception as err: print("no picture:", towns[k]["en"], type(err).__name__, str(err)[:100]); return None
     with ThreadPoolExecutor(3) as ex: pal = list(ex.map(colours, range(len(towns))))
+    chk = {t["en"]: q.pop("_check") for t, q in zip(towns, pal) if q}; tot = np.sum(list(chk.values()), 0) if chk else [0] * 4
+    print("picture check: buildings on built or bare ground", tot[0], "of", tot[1], "| control points", tot[2], "of", tot[3]); (out.parent / "picture_check.json").write_text(json.dumps(chk, ensure_ascii=False), "utf-8")
     index, feats = [], []
     for t, (geo, km2, idx, X, Y), pl in zip(towns, R, pal):
         a, h, ty, yr = c["area"][idx], c["h"][idx], c["t"][idx], c["yr"][idx]; ok = h > 0; n = len(idx); code = t["id"][2:]
