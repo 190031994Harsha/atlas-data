@@ -1,12 +1,16 @@
-# Base builder: reads public pages and hands their text over on try/base-pages.
+# Telugu names of villages: raw rows from Wikidata, handed back on the public branch try/telugu-out.
+# gh workflow run spare-1.yml --ref <branch>; then see pipelines/base/telugu_names.py
 name: spare-1
-on: { workflow_dispatch: { inputs: { urls: { description: "addresses, separated by spaces", required: true } } } }
+on: { workflow_dispatch: {} }
 permissions: { contents: write }
 jobs:
-  pages:
+  telugu:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
-    env: { GH_TOKEN: "${{ github.token }}", URLS: "${{ inputs.urls }}" }
+    timeout-minutes: 30
+    env: { GH_TOKEN: "${{ github.token }}" }
     steps:
       - uses: actions/checkout@v7
-      - run: python3 tools/fetch.py pages $URLS && rm -f pages/*.bin && bash pipelines/common/handover.sh pages try/base-pages
+      - run: pip install -q pyyaml
+      - run: mkdir -p hand && set -o pipefail && timeout 25m python3 -u -m pipelines.base.telugu_names fetch hand 2>&1 | tee hand/report.txt
+      - if: always()
+        run: bash pipelines/common/handover.sh hand try/telugu-out

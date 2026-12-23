@@ -20,6 +20,7 @@ import pyarrow.dataset as ds
 import shapely
 from shapely.geometry import mapping
 from pipelines.base.fold import fold
+from pipelines.base.telugu_names import names as more_telugu
 
 W, OUT = Path(sys.argv[1]), Path(__file__).resolve().parents[2] / "out/units"
 AS_OF = "2026-12-08"
@@ -181,19 +182,25 @@ for m in sorted(M, key=int):
     units_m.append(u)
     if lead == m:
         both = {"with": ",".join(f"m:{x}" for x in SHARED[m])} if m in SHARED else {}
-        nm = text(*SHARED_NAME[m]) if m in SHARED else u["name"]
+        nm = {k: v for k, v in zip(("en", "te"), SHARED_NAME[m]) if v} if m in SHARED else u["name"]
         feats["mandal"].append(({"id": f"m:{m}", **nm, "p": u["parent"], "a": area_m[m], **both}, g))
 
 # ---- villages --------------------------------------------------------------------------------------------------------------------------
 drawn = {c: shapely.union_all(list(g)) for c, g in t[t.code.isin(V)].groupby("code").geometry}
 area_v = dict(zip(drawn, km2(drawn.values())))
-villages, stat = [], Counter()
+# numbers, second names and the words for a bird sanctuary or a dig that stand in the name of the place on the map
+NOT_THE_VILLAGE = re.compile(r"\s*(?:@.*|[-–]?\s*\d+|పక్షుల సంరక్షణ కేంద్రం|పురాతత్వ స్థలం)\s*$")
+villages, stat, more = [], Counter(), more_telugu()      # more: names from Wikidata, only where the two sources here have none
 for c, r in V.items():
     m = r["Sub-District Code"]; g = drawn.get(c); wide = fine[group.get(m, m)]
+    # A few codes of the source sit on another village of the same name, or on half a mandal: then better no outline than a wrong one.
+    if g is not None and (g.distance(wide) > 0.04 or g.area > wide.area): g = None; stat["outline of another place left out"] += 1
     s = settlement(r["Village Name (In English)"], g.buffer(0.004) if g is not None else wide)
     local = r["Village Name (In Local)"].strip()
     te = local if re.search(r"[\u0c00-\u0c7f]", local) else (s or {}).get("te")
+    te = NOT_THE_VILLAGE.sub("", te or "").strip() or None
     name = text(tidy(r["Village Name (In English)"]), re.sub(r"\s+", " ", te) if te else None)
+    if "te" not in name and f"v:{c}" in more: name["te"] = more[f"v:{c}"]; stat["of these from Wikidata"] += 1
     u = {"id": f"v:{c}", "name": name, "parent": f"m:{m}"}
     if s: u["centre"] = [round(s["at"].x, 5), round(s["at"].y, 5)]
     elif g is not None: u["centre"] = inner(g)
@@ -201,7 +208,7 @@ for c, r in V.items():
     if g is not None:
         u["area_km2"] = area_v[c]; stat["with outline"] += 1
         feats["village"].append(({"id": u["id"], **name, "p": u["parent"], "a": area_v[c]}, g))
-    if te: stat["with Telugu name"] += 1
+    if "te" in name: stat["with Telugu name"] += 1
     villages.append((district_of[m], u))
 print("villages:", dict(stat))
 
@@ -222,11 +229,13 @@ for r in read("urban_local_bodies"):
     s = settlement(seek, zone, kinds=("city", "town")) or settlement(en, zone, kinds=("city", "town")) or settlement(en, zone)
     census = r["Census 2011 Code"].strip()
     cand = [g for k, u, g in zip(sbm.key, sbm.ulbcode, sbm.geometry) if (census not in ("", "0") and str(u) == census) or (k == fold(en) and (zone is None or g.intersects(zone)))]
+    if s: cand = [g for g in cand if g.distance(s["at"]) < 0.02]      # the source names a small area 27 km away "DHONE"
     src = "sbm"
     if not cand and census not in ("", "0"): cand, src = t[t.code == census].geometry.tolist(), "lgd"
     if not cand:
         near = t[(t.vilnam_soi.map(lambda n: fold(tidy(str(n)))) == fold(en)) & (t.code.astype(int) > 800000)]
         cand, src = [g for g in near.geometry if zone is None or g.intersects(zone)], "lgd"
+    if s: cand = [g for g in cand if g.distance(s["at"]) < 0.02]
     g = shapely.union_all(cand) if cand else None
     u = {"id": f"t:{c}", "name": text(TOWN.get(en, en), TE.get(TOWN.get(en, en)) or (s or {}).get("te")), "type": KIND.get(r["Localbody Type Code"], KIND["5"])}
     # a city can reach into two districts: it belongs where its middle lies, or to the district of its own name

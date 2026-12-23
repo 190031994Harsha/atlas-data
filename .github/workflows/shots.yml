@@ -25,7 +25,9 @@ jobs:
         with: { ref: "${{ inputs.data }}", path: data }
       - uses: actions/setup-node@v7
         with: { node-version: 24 }
-      - run: npm install --no-save --no-audit --no-fund playwright@1.66.1 && npx playwright install --with-deps --only-shell chromium
+      # The libraries the browser needs are on the machine already; their server (--with-deps) hangs now and then and held all pictures for 20 minutes.
+      - run: npm install --no-save --no-audit --no-fund playwright@1.66.1 && for i in 1 2 3; do timeout 90 npx playwright install --only-shell chromium && break; done
+        timeout-minutes: 5
       - name: Add data and tiles
         env: { GH_TOKEN: "${{ github.token }}" }
         run: |
@@ -46,7 +48,7 @@ jobs:
         with: { name: "part-${{ matrix.part }}", path: shots, retention-days: 2 }
   collect:
     needs: shots
-    if: always()
+    if: ${{ !cancelled() }}
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
