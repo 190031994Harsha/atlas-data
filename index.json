@@ -1,0 +1,26 @@
+[
+ {
+  "n": 0,
+  "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2022/apr/doc202242850101.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 452684,
+  "text": 7696
+ },
+ {
+  "n": 1,
+  "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2010130",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 102162,
+  "text": 12126
+ },
+ {
+  "n": 2,
+  "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2024/aug/doc202487368301.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 212571,
+  "text": 5079
+ }
+]
