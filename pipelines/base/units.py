@@ -20,6 +20,7 @@ import pyarrow.dataset as ds
 import shapely
 from shapely.geometry import mapping
 from pipelines.base.fold import fold
+from pipelines.base.telugu_names import names as more_telugu
 
 W, OUT = Path(sys.argv[1]), Path(__file__).resolve().parents[2] / "out/units"
 AS_OF = "2026-12-08"
@@ -187,13 +188,14 @@ for m in sorted(M, key=int):
 # ---- villages --------------------------------------------------------------------------------------------------------------------------
 drawn = {c: shapely.union_all(list(g)) for c, g in t[t.code.isin(V)].groupby("code").geometry}
 area_v = dict(zip(drawn, km2(drawn.values())))
-villages, stat = [], Counter()
+villages, stat, more = [], Counter(), more_telugu()      # more: names from Wikidata, only where the two sources here have none
 for c, r in V.items():
     m = r["Sub-District Code"]; g = drawn.get(c); wide = fine[group.get(m, m)]
     s = settlement(r["Village Name (In English)"], g.buffer(0.004) if g is not None else wide)
     local = r["Village Name (In Local)"].strip()
     te = local if re.search(r"[\u0c00-\u0c7f]", local) else (s or {}).get("te")
     name = text(tidy(r["Village Name (In English)"]), re.sub(r"\s+", " ", te) if te else None)
+    if "te" not in name and f"v:{c}" in more: name["te"] = more[f"v:{c}"]; stat["of these from Wikidata"] += 1
     u = {"id": f"v:{c}", "name": name, "parent": f"m:{m}"}
     if s: u["centre"] = [round(s["at"].x, 5), round(s["at"].y, 5)]
     elif g is not None: u["centre"] = inner(g)
@@ -201,7 +203,7 @@ for c, r in V.items():
     if g is not None:
         u["area_km2"] = area_v[c]; stat["with outline"] += 1
         feats["village"].append(({"id": u["id"], **name, "p": u["parent"], "a": area_v[c]}, g))
-    if te: stat["with Telugu name"] += 1
+    if "te" in name: stat["with Telugu name"] += 1
     villages.append((district_of[m], u))
 print("villages:", dict(stat))
 

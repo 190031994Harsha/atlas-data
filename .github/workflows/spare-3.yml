@@ -1,4 +1,4 @@
-# Telugu names of villages: raw rows from Wikidata and Telugu Wikipedia, handed back on the public branch try/telugu-out.
+# Telugu names of villages: raw rows from Wikidata, handed back on the public branch try/telugu-out.
 # gh workflow run spare-3.yml --ref <branch>; then see pipelines/base/telugu_names.py
 name: spare-3
 on: { workflow_dispatch: {} }
@@ -10,6 +10,7 @@ jobs:
     env: { GH_TOKEN: "${{ github.token }}" }
     steps:
       - uses: actions/checkout@v7
-      - run: mkdir -p hand && set -o pipefail && timeout 25m python3 -u pipelines/base/telugu_names.py fetch hand 2>&1 | tee hand/report.txt
+      - run: pip install -q pyyaml
+      - run: mkdir -p hand && set -o pipefail && timeout 25m python3 -u -m pipelines.base.telugu_names fetch hand 2>&1 | tee hand/report.txt
       - if: always()
         run: bash pipelines/common/handover.sh hand try/telugu-out
