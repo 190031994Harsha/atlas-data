@@ -1,0 +1,88 @@
+[
+ {
+  "name": "a-plan-te",
+  "ready": true,
+  "readyMs": 2052,
+  "megabytes": 9.66,
+  "kilobytes": {
+   "localhost:4173": 7633,
+   "gibs.earthdata.nasa.gov": 2025
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "e-tirumala-foot",
+  "ready": true,
+  "readyMs": 2159,
+  "megabytes": 7.89,
+  "kilobytes": {
+   "localhost:4173": 7328,
+   "gibs.earthdata.nasa.gov": 192,
+   "tiles.mapterhorn.com": 257,
+   "tiles.maps.eox.at": 118
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "b-plan-low",
+  "ready": true,
+  "readyMs": 4976,
+  "megabytes": 9.46,
+  "kilobytes": {
+   "localhost:4173": 8299,
+   "gibs.earthdata.nasa.gov": 1159
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "f-araku-night-te",
+  "ready": true,
+  "readyMs": 4753,
+  "megabytes": 9.37,
+  "kilobytes": {
+   "localhost:4173": 8126,
+   "gibs.earthdata.nasa.gov": 736,
+   "tiles.mapterhorn.com": 445,
+   "tiles.maps.eox.at": 59
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "c-guntur-end",
+  "ready": true,
+  "readyMs": 2461,
+  "megabytes": 9.56,
+  "kilobytes": {
+   "localhost:4173": 8943,
+   "gibs.earthdata.nasa.gov": 453,
+   "tiles.mapterhorn.com": 152,
+   "tiles.maps.eox.at": 10
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "d-kurnool-te",
+  "ready": true,
+  "readyMs": 1907,
+  "megabytes": 8.32,
+  "kilobytes": {
+   "localhost:4173": 7748,
+   "gibs.earthdata.nasa.gov": 218,
+   "tiles.mapterhorn.com": 314,
+   "tiles.maps.eox.at": 40
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ }
+]
