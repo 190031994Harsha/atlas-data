@@ -1,0 +1,26 @@
+[
+ {
+  "n": 0,
+  "url": "https://mercomindia.com/andhra-pradesh-retains-existing-power-tariffs-for-fy-2027",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 62947,
+  "text": 2148
+ },
+ {
+  "n": 1,
+  "url": "https://apcpdcl.in/arrfilings/252026/ARR-Brief-Note.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 177102,
+  "text": 14981
+ },
+ {
+  "n": 2,
+  "url": "https://mercomindia.com/andhra-pradesh-retains-last-years-electricity-tariffs-for-fy-2026",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 62349,
+  "text": 2033
+ }
+]
