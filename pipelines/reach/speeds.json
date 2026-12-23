@@ -1,0 +1,4 @@
+{"what": "Average km/h of a car on level, dry road without traffic jams: open country, fully built-up; then the same for a divided or wide road. The first five rows are the table of the route planner in the app (a test there compares both). The rows below are our own for small roads.",
+ "main": {"motorway": [85, 65, 92, 74], "trunk": [54, 24, 75, 55], "primary": [47, 20, 60, 34], "secondary": [41, 18, 50, 27], "tertiary": [33, 16, 42, 21]},
+ "small": {"unclassified": [25, 14], "residential": [18, 12], "road": [18, 12], "living_street": [12, 10], "service": [14, 11], "track": [10, 9]},
+ "link_top": 28, "unpaved_top": 22, "unpaved_small_top": 14, "lane_to_road": 10}
