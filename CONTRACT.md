@@ -145,3 +145,11 @@ other than the Survey of India outline; text or pictures copied from newspapers 
   `a` is rounded in steps (5 m2 below 100, 10 below 300, 50 below 1,000, 100 below 5,000, then 500). At zoom 13 only buildings of 60 m2 and more.
   Licence of the file: ODbL (Google offers its data under CC BY 4.0 or ODbL; types and names come from OpenStreetMap).
 - 2026-12-23, buildings, `buildings-sample.pmtiles`: the same format, only Vijayawada and Amaravati (80.46,16.47 to 80.70,16.56).
+
+- 2026-12-23, numbers, `stats/metrics.json`: optional `period` {en, te} (what a legend writes beside the colours, for example "2025-26, first advance
+  estimate"), `kind`, `method`, `scope` (`"india"`: the metric belongs to `matrix/state.json`, its key starts with `s_`). `levels: []` = card only.
+- 2026-12-23, numbers, `stats/unit/village/<mandal code>.json`: all villages of one mandal as a table instead of facts: `village_metrics` (keys of
+  `metrics.json`, where unit, date, source and kind are) and `villages` {village code: values in the same order, `null` = no data}; `facts` is empty.
+- 2026-12-23, numbers, `stats/metrics.json`: optional `sources_by_level` {level: [source ids]} where a level has other sources than `source`.
+- 2026-12-23, numbers, `stats/years/<level>.json`: `{"years": [...], "units": [...], "values": [[...]], "source", "kind", "method"}`: population through time.
+- 2026-12-23, numbers, `stats/unit/<level>/<code>.json`: a figure of a district whose borders changed carries the old borders in its `note`.
