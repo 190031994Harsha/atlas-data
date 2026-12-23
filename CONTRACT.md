@@ -192,3 +192,5 @@ other than the Survey of India outline; text or pictures copied from newspapers 
   `h` height in decimetres if mapped. Points only, no names, no lines of the power network. App id `scenery`.
 - 2026-12-23, merge job, cleaned extract and tiles: a named road, railway or area that touches a cleared area anywhere has no name (settlements, districts and waters keep theirs); `addr:*` values with a telephone number are left out;
   names that contradict the outline of India are left out.
+- 2026-12-23, ask, `out/ask/near/<what>.json` (beach, airport, port, college, post, hotel, market, park, museum) and `out/ask/near/<what>/<floor lon>_<floor lat>.json` (temple, school, bank, shop): `{"source", "as_of", "rows": [[lon, lat, en, te, id]]}`;
+  `out/ask/near/index.json`: `{<what>: {cells: [...] or null, count, source, sources, as_of}}`. From the open map, not complete: say "the nearest that the map knows". `out/ask/alias.json`: `{"rows": [[everyday or old name, id]]}`.
