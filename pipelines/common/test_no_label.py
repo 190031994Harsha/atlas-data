@@ -82,6 +82,14 @@ def test_names_go_when_a_part_touches(tmp_path):
     assert got == {2: {"leisure": "park"}, 3: {"highway": "service"}, 4: {"waterway": "river", "name": "Lemon River"}, 5: {"highway": "service", "name": "Far Lane"}}
 
 
+def test_border_names():
+    from pipelines.common.no_label import without_border_names as f
+    for name in ("Line of Control", "Lemon Line of Actual Control", "Bangladesh - India", "India–Nepal", "International Boundary", "LoC"):
+        assert f({"waterway": "river", "name": name, "name:en": name}) == {"waterway": "river"}
+    for tags in ({"highway": "primary", "name": "Boundary Road"}, {"waterway": "river", "name": "Lemon River"}, {"place": "village", "name": "Borderpalle"}):
+        assert f(tags) == tags
+
+
 def test_plain_names():
     assert R.name_ok("Lemon Town") and not R.name_ok("Lemon Missile Works")
     assert R.name_ok("Lemon Cantonment", place="town") and not R.name_ok("Lemon Cantonment")

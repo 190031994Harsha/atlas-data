@@ -7,6 +7,7 @@ from collections import Counter
 from pathlib import Path
 import osmium, osmium.filter
 import shapely
+from pipelines.common.no_label import BORDER_NAME, without_border_names
 from shapely.geometry import mapping
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -28,6 +29,8 @@ def clip(g):
 
 
 def names(t):
+    if "boundary" in t or "admin_level" in t or "border_type" in t: return {}      # a river that is a border: its name may be that of the border
+    t = without_border_names({**{k: v for k, v in t.items() if k != "place"}})
     en = t.get("name:en") or (t.get("name") if re.search("[A-Za-z]", t.get("name", "")) else None)
     return {k: v for k, v in {"en": en, "te": t.get("name:te")}.items() if v}
 
@@ -39,6 +42,8 @@ def feature(layer, minzoom, props, g):
     return json.dumps({"type": "Feature", "tippecanoe": {"layer": layer, "minzoom": minzoom}, "properties": props, "geometry": mapping(shapely.set_precision(g, 1e-5))}, ensure_ascii=False) + "\n"
 
 
+border_ways = {m.ref for r in osmium.FileProcessor(sys.argv[1], osmium.osm.RELATION) if r.tags.get("boundary") for m in r.members if m.type == "w"}
+print("ways that are a border:", len(border_ways))
 with open(out / "india.ndjson", "w", encoding="utf-8") as f:
     for o in osmium.FileProcessor(sys.argv[1]).with_areas(osmium.filter.KeyFilter("natural", "water")).with_filter(osmium.filter.KeyFilter("highway", "railway", "waterway", "natural", "place")):
         t = {x.k: x.v for x in o.tags}; line = None
@@ -58,7 +63,11 @@ with open(out / "india.ndjson", "w", encoding="utf-8") as f:
                 elif t.get("railway") == "rail" and "service" not in t and t.get("usage") not in ("industrial", "military", "tourism"):
                     line = feature("rails", 5 if t.get("usage") == "main" else 7, {"k": "rail"}, shapely.from_wkb(make.create_linestring(o)))
                 elif t.get("waterway") == "river":
-                    line = feature("water", 6, {"k": "river", **names(t)}, shapely.from_wkb(make.create_linestring(o)))
+                    line = feature("water", 6, {"k": "river", **({} if o.id in border_ways else names(t))}, shapely.from_wkb(make.create_linestring(o)))
         except RuntimeError: count["broken geometry"] += 1
         if line: f.write(line)
 print(dict(count))
+left = 0
+for line in open(out / "india.ndjson", encoding="utf-8"):
+    a = json.loads(line)["properties"]; left += any(BORDER_NAME.search(a.get(k, "")) for k in ("en", "te"))
+print("names of borders left:", left); sys.exit(1 if left else 0)

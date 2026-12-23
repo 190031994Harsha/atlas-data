@@ -9,7 +9,7 @@ import argparse, gzip, sys
 from collections import Counter
 from concurrent.futures import ProcessPoolExecutor
 from pmtiles.reader import MmapSource, Reader, all_tiles
-from .no_label import NoLabel
+from .no_label import BORDER_NAME, NoLabel
 
 FORBIDDEN_KINDS = {"military", "naval_base", "barracks", "bunker", "range", "danger_area", "launchpad", "spaceport", "radar", "ammunition", "storage_tank", "airfield"}
 
@@ -88,6 +88,9 @@ def check(chunk):
         count["tiles"] += 1
         for name, keys, values, feats in layers(tile):
             count[f"layer {name}"] += len(feats)
+            if name not in {"roads", "places", "pois", "p", "village", "mandal", "town"}:
+                border = {i for i, v in enumerate(values) if isinstance(v, str) and BORDER_NAME.search(v)}
+                if border: bad["names of borders"] += len(border)
             suspect = {i for i, v in enumerate(values) if isinstance(v, str) and (v in FORBIDDEN_KINDS or not RULES.name_ok(v))}
             if not suspect:
                 continue
