@@ -199,3 +199,4 @@ other than the Survey of India outline; text or pictures copied from newspapers 
 - 2026-12-23, reach, `out/reach/far.json`: `rows` [[id, lon, lat, people 2011, minutes to a government hospital, mandal, district]] from 30 minutes, `farthest` {district: 30 rows}. `out/reach/inside.json`: villages with people, and places
   by kind, for "What can I reach from here?".
 - 2026-12-23, reach, `out/stats/extra/reach.json`: minutes of the middle village and share of village people beyond 30 and 60 minutes, by mandal and district, `estimated`.
+- 2026-12-23, reach, `out/reach/places-<district code>.json`: places of care for everybody who needs them, district and 30 km around: `kinds` {`care` (government hospital or community health centre), `hospital`, `health_centre`: [[lon, lat, en, te]]}.

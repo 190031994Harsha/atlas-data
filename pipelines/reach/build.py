@@ -108,6 +108,12 @@ for k in ("care", "hospital", "college_degree", "station"):
         if verdict(k)[0] == "partly": inside["partly"][k] = verdict(k)[1]
 print("inside", write(OUT / "inside.json", inside))
 
+# one list of places of care for everybody who needs it (safety): the district and 30 km around it
+for d, u in districts.items():
+    w0, s0, e0, n0 = u["bbox"]
+    write(OUT / f"places-{d[2:]}.json", {"district": d, "as_of": day, "sources": sources, "kinds": {k: [[round(p[0], 5), round(p[1], 5), p[2] or "", p[3] or ""] for p in places[k] if w0 - .28 <= p[0] <= e0 + .28 and s0 - .27 <= p[1] <= n0 + .27]
+                                                 for k in ("care", "hospital", "health_centre") if k in places}})
+
 # metrics: middle village, share of village people farther away
 def table(level):
     vals = []
