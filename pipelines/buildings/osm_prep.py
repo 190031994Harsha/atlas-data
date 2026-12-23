@@ -71,7 +71,9 @@ def metres(t: dict) -> float:
         m = re.fullmatch(r"\s*(\d+(?:\.\d+)?)\s*m?\s*", v or ""); return float(m[1]) if m else 0.0
     h, f = num(t.get("height") or t.get("building:height")), num(t.get("building:levels"))
     h = h if 2.5 <= h <= 200 else 0.0
-    return h or (f * 3.0 + 1.0 if 1 <= f <= 50 else 0.0)
+    f = f if 1 <= f <= 50 else 0.0
+    if h and kind(t)[0] != 8 and (h > f * 6 + 10 if f else h > 60): h = 0.0     # typing errors such as one floor with 100 m
+    return h or (f * 3.0 + 1.0 if f else 0.0)
 
 
 def main(src: str, dst: str) -> None:
