@@ -1,0 +1,15 @@
+# Heights for the view from far (pipelines/solid/land.py) into the release `tiles`. About three minutes.
+name: build-land
+on:
+  workflow_dispatch: {}
+  push: { branches: [c/solid], paths: [pipelines/solid/land.py] }
+permissions: { contents: write }
+jobs:
+  land:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env: { GH_TOKEN: "${{ github.token }}" }
+    steps:
+      - uses: actions/checkout@v7
+      - run: pip install -q numpy pillow pmtiles && python3 pipelines/solid/land.py land-far.pmtiles && ls -l land-far.pmtiles
+      - run: gh release upload tiles land-far.pmtiles --clobber

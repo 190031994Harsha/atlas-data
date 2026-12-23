@@ -192,6 +192,8 @@ other than the Survey of India outline; text or pictures copied from newspapers 
   `h` height in decimetres if mapped. Points only, no names, no lines of the power network. App id `scenery`.
 - 2026-12-23, merge job, cleaned extract and tiles: a named road, railway or area that touches a cleared area anywhere has no name (settlements, districts and waters keep theirs); `addr:*` values with a telephone number are left out;
   names that contradict the outline of India are left out.
+- 2026-12-23, solid: `skyline.pmtiles` (release `tiles`, zoom 7 to 13), layer `s`: towns and dense villages as square cells, added up from `buildings.pmtiles`: `r` roof share of the cell in percent,
+  `h` height in decimetres (half the mean by roof area, half the height below which 85 % of the roof area lies), `n` buildings. A picture from far, not a count: thin cells and small places are left out, more of them the farther away. App id `skyline`.
 - 2026-12-23, finish-facts, **`stats/extra/<name>.json`: metrics of any builder that appear in Numbers by themselves** (map colours, legend, ranking, "Compare", card). List the file in `stats/extra/index.json` = `["reach.json", ...]`.
   Form: `{"metrics": [entries as in stats/metrics.json], "matrix": {"district": {"units": ["d:502"], "values": [[1, null]]}, "mandal": {...}, "state": {...}, "town": {...}, "village:<district code>": {...}}, "note": {en, te}}`.
   Columns follow the order of `metrics`, or an own list `metrics: [keys]` inside the table. Instead of a table a string may stand: the path of a file beside it with the same table including `metrics` (use this for villages: `"village:744": "reach/744.json"`), so
