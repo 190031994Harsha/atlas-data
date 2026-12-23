@@ -1,0 +1,258 @@
+[
+ {
+  "name": "vjw-day",
+  "ready": true,
+  "readyMs": 7670,
+  "megabytes": 7.94,
+  "kilobytes": {
+   "localhost:4173": 7693,
+   "tiles.mapterhorn.com": 204,
+   "gibs.earthdata.nasa.gov": 11,
+   "tiles.maps.eox.at": 37
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "vzg-dusk",
+  "ready": true,
+  "readyMs": 12632,
+  "megabytes": 6.72,
+  "kilobytes": {
+   "localhost:4173": 6442,
+   "tiles.mapterhorn.com": 244,
+   "gibs.earthdata.nasa.gov": 6,
+   "tiles.maps.eox.at": 32
+  },
+  "errors": [
+   "module did not start base Error: no answer within 3 s\n    at http://localhost:4173/assets/index-ZQFpfsVk.js:976:27240",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "knl-day",
+  "ready": true,
+  "readyMs": 4614,
+  "megabytes": 9.68,
+  "kilobytes": {
+   "localhost:4173": 9291,
+   "tiles.mapterhorn.com": 314,
+   "gibs.earthdata.nasa.gov": 13,
+   "tiles.maps.eox.at": 62
+  },
+  "errors": [
+   "module did not start base Error: no answer within 3 s\n    at http://localhost:4173/assets/index-ZQFpfsVk.js:976:27240",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "delta",
+  "ready": true,
+  "readyMs": 14204,
+  "megabytes": 3.44,
+  "kilobytes": {
+   "localhost:4173": 3107,
+   "tiles.mapterhorn.com": 307,
+   "gibs.earthdata.nasa.gov": 5,
+   "tiles.maps.eox.at": 19
+  },
+  "errors": [
+   "module did not start base Error: no answer within 3 s\n    at http://localhost:4173/assets/index-ZQFpfsVk.js:976:27240",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "vjw-dusk",
+  "ready": true,
+  "readyMs": 9865,
+  "megabytes": 12.82,
+  "kilobytes": {
+   "localhost:4173": 12567,
+   "tiles.mapterhorn.com": 204,
+   "gibs.earthdata.nasa.gov": 11,
+   "tiles.maps.eox.at": 37
+  },
+  "errors": [
+   "module did not start base Error: no answer within 3 s\n    at http://localhost:4173/assets/index-ZQFpfsVk.js:976:27240",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "picture: TimeoutError: page.screenshot: Timeout 90000ms exceeded.\nCall log:\n  - taking page screenshot\n  - waiting for fonts to load...\n  - fonts loaded\n"
+  ]
+ },
+ {
+  "name": "vzg-night",
+  "ready": true,
+  "readyMs": 9811,
+  "megabytes": 6.72,
+  "kilobytes": {
+   "localhost:4173": 6442,
+   "tiles.mapterhorn.com": 244,
+   "gibs.earthdata.nasa.gov": 6,
+   "tiles.maps.eox.at": 32
+  },
+  "errors": [
+   "module did not start base Error: no answer within 3 s\n    at http://localhost:4173/assets/index-ZQFpfsVk.js:976:27240",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "picture: TimeoutError: page.screenshot: Timeout 90000ms exceeded.\nCall log:\n  - taking page screenshot\n  - waiting for fonts to load...\n  - fonts loaded\n"
+  ]
+ },
+ {
+  "name": "knl-night",
+  "ready": true,
+  "readyMs": 6194,
+  "megabytes": 8.95,
+  "kilobytes": {
+   "localhost:4173": 8575,
+   "tiles.mapterhorn.com": 314,
+   "gibs.earthdata.nasa.gov": 13,
+   "tiles.maps.eox.at": 48
+  },
+  "errors": [
+   "module did not start base Error: no answer within 3 s\n    at http://localhost:4173/assets/index-ZQFpfsVk.js:976:27240",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "phone1",
+  "ready": true,
+  "readyMs": 6292,
+  "megabytes": 7.25,
+  "kilobytes": {
+   "localhost:4173": 7016,
+   "tiles.mapterhorn.com": 204,
+   "gibs.earthdata.nasa.gov": 11,
+   "tiles.maps.eox.at": 20
+  },
+  "errors": [
+   "module did not start base Error: no answer within 3 s\n    at http://localhost:4173/assets/index-ZQFpfsVk.js:976:27240",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "vjw-night",
+  "ready": true,
+  "readyMs": 12689,
+  "megabytes": 12.82,
+  "kilobytes": {
+   "localhost:4173": 12567,
+   "tiles.mapterhorn.com": 204,
+   "gibs.earthdata.nasa.gov": 11,
+   "tiles.maps.eox.at": 37
+  },
+  "errors": [
+   "module did not start base Error: no answer within 3 s\n    at http://localhost:4173/assets/index-ZQFpfsVk.js:976:27240",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "picture: TimeoutError: page.screenshot: Timeout 90000ms exceeded.\nCall log:\n  - taking page screenshot\n  - waiting for fonts to load...\n  - fonts loaded\n"
+  ]
+ },
+ {
+  "name": "tpt-day",
+  "ready": true,
+  "readyMs": 12615,
+  "megabytes": 13.67,
+  "kilobytes": {
+   "localhost:4173": 13363,
+   "tiles.mapterhorn.com": 256,
+   "gibs.earthdata.nasa.gov": 14,
+   "tiles.maps.eox.at": 34
+  },
+  "errors": [
+   "module did not start base Error: no answer within 3 s\n    at http://localhost:4173/assets/index-ZQFpfsVk.js:976:27240",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "picture: TimeoutError: page.screenshot: Timeout 90000ms exceeded.\nCall log:\n  - taking page screenshot\n  - waiting for fonts to load...\n  - fonts loaded\n"
+  ]
+ },
+ {
+  "name": "small-day",
+  "ready": true,
+  "readyMs": 17864,
+  "megabytes": 4.32,
+  "kilobytes": {
+   "localhost:4173": 3854,
+   "tiles.mapterhorn.com": 413,
+   "gibs.earthdata.nasa.gov": 14,
+   "tiles.maps.eox.at": 36
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "phone1-te",
+  "ready": true,
+  "readyMs": 18039,
+  "megabytes": 4.36,
+  "kilobytes": {
+   "localhost:4173": 4093,
+   "tiles.mapterhorn.com": 244,
+   "gibs.earthdata.nasa.gov": 6,
+   "tiles.maps.eox.at": 22
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "vzg-day",
+  "ready": true,
+  "readyMs": 7566,
+  "megabytes": 6.72,
+  "kilobytes": {
+   "localhost:4173": 6442,
+   "tiles.mapterhorn.com": 244,
+   "gibs.earthdata.nasa.gov": 6,
+   "tiles.maps.eox.at": 32
+  },
+  "errors": [
+   "module did not start base Error: no answer within 3 s\n    at http://localhost:4173/assets/index-ZQFpfsVk.js:976:27240",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "tpt-night",
+  "ready": true,
+  "readyMs": 7437,
+  "megabytes": 13.34,
+  "kilobytes": {
+   "localhost:4173": 13036,
+   "tiles.mapterhorn.com": 256,
+   "gibs.earthdata.nasa.gov": 14,
+   "tiles.maps.eox.at": 34
+  },
+  "errors": [
+   "module did not start base Error: no answer within 3 s\n    at http://localhost:4173/assets/index-ZQFpfsVk.js:976:27240",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "small-dusk",
+  "ready": true,
+  "readyMs": 5618,
+  "megabytes": 5.85,
+  "kilobytes": {
+   "localhost:4173": 5387,
+   "tiles.mapterhorn.com": 413,
+   "gibs.earthdata.nasa.gov": 14,
+   "tiles.maps.eox.at": 36
+  },
+  "errors": [
+   "module did not start base Error: no answer within 3 s\n    at http://localhost:4173/assets/index-ZQFpfsVk.js:976:27240",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "handover",
+  "ready": true,
+  "readyMs": 5507,
+  "megabytes": 6.16,
+  "kilobytes": {
+   "localhost:4173": 5845,
+   "tiles.mapterhorn.com": 204,
+   "gibs.earthdata.nasa.gov": 11,
+   "tiles.maps.eox.at": 97
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ }
+]
