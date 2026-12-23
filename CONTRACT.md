@@ -192,3 +192,15 @@ other than the Survey of India outline; text or pictures copied from newspapers 
   `h` height in decimetres if mapped. Points only, no names, no lines of the power network. App id `scenery`.
 - 2026-12-23, merge job, cleaned extract and tiles: a named road, railway or area that touches a cleared area anywhere has no name (settlements, districts and waters keep theirs); `addr:*` values with a telephone number are left out;
   names that contradict the outline of India are left out.
+- 2026-12-23, finish-facts, **`stats/extra/<name>.json`: metrics of any builder that appear in Numbers by themselves** (map colours, legend, ranking, "Compare", card). List the file in `stats/extra/index.json` = `["reach.json", ...]`.
+  Form: `{"metrics": [entries as in stats/metrics.json], "matrix": {"district": {"units": ["d:502"], "values": [[1, null]]}, "mandal": {...}, "state": {...}, "town": {...}, "village:<district code>": {...}}, "note": {en, te}}`.
+  Columns follow the order of `metrics`, or an own list `metrics: [keys]` inside the table. Instead of a table a string may stand: the path of a file beside it with the same table including `metrics` (use this for villages: `"village:744": "reach/744.json"`), so
+  that only the needed district is loaded. Keep the main file below 150 KB. `null` = no data. `levels` of a metric names every level that has a table. The `note` of the file is used for metrics without their own.
+  Files are read when the panel or a card opens, not at the start. A key that exists already is ignored. `kind` defaults to `estimated`; then write `method` (one plain sentence).
+  Only rates can colour the map. Known rate units: `%, women, girls, INR, people/km2, km/100 km2, kWh, mm, m, km, min, deaths, per 10,000, per 1,000, score`. For another unit give `unit_label` {en, te} and `rate: true`.
+  `group`: `people, money, work, learning, health, services, land, safety`. Schema: `extra-stats`, checked by `tools/validate.py`.
+  `extra/index.json` conflicts in every merge: take either side, then run `python tools/extras.py`, which writes it anew from the files in the folder.
+- 2026-12-23, finish-facts, `out/problems/index.json`: optional `rule_te` (the rule of the level in Telugu; one rule for each kind, table `RULES` in `pipelines/projects/problems.py`) and `period` {en, te} (the years the entry speaks of; first line of its row).
+  Levels of different kinds cannot be compared: colour no map by them.
+  Also optional: `main` (key of the fact shown in the row), `by` {district id: number} and `level_by` {district id: level} for the card of a district, `only` [district ids] (a state-wide entry is shown only in cards of these districts, for example the coast), `unnamed: true` (it is not known to us which mandals are meant).
+- 2026-12-23, finish-facts, `stats/state_facts.json`: `{"unit": "s:28", "lines": [{"text": {en, te}, "values": [{value, unit, as_of}], "as_of", "kind", "sources"}]}`: dated lines for the state card; `**` in the text marks the main number.

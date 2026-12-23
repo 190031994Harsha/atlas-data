@@ -34,7 +34,7 @@ OWN = "Share worked out from the counts of the same source."
 G = "Sum of the village figures of Census 2011, grouped by today's borders."
 
 METRICS = [
-    M("population", "people", "Population (projection)", "జనాభా (అంచనా)", "people", "2025-10-01", DDP, format="0",
+    M("population", "people", "Population (state projection)", "జనాభా (రాష్ట్ర ప్రభుత్వ అంచనా)", "people", "2025-10-01", DDP, format="0",
       period=("1 October 2025, state projection", "1 అక్టోబర్ 2025, రాష్ట్ర అంచనా")),
     M("population_estimate", "people", "Population (our estimate)", "జనాభా (మా అంచనా)", "people", "2025-10-01", WP, kind="estimated",
       period=("2026 raster, scaled to 1 October 2025", "2026 రాస్టర్, 1 అక్టోబర్ 2025కు సరిచేసినది"),
@@ -88,7 +88,7 @@ METRICS = [
     M("hospital_beds", "health", "Beds in government hospitals", "ప్రభుత్వ ఆసుపత్రి పడకలు", "beds", "2024-03-31", ABS, "none", "0", period=Y24),
     M("police_stations", "safety", "Police stations", "పోలీస్ స్టేషన్లు", "stations", "2024-03-31", HB, "none", "0", period=Y24),
     M("rainfall", "land", "Rain in the year", "వార్షిక వర్షపాతం", "mm", "2024-05-31", ABS, "none", "0", period=("June 2023 to May 2024", "జూన్ 2023 నుండి మే 2024 వరకు")),
-    M("rainfall_change", "land", "Rain compared with normal", "సాధారణంతో పోలిస్తే వర్షపాతం", "%", "2024-05-31", ABS, "none", "0", period=("June 2023 to May 2024", "జూన్ 2023 నుండి మే 2024 వరకు"),
+    M("rainfall_change", "land", "Rain above (+) or below (−) normal", "సాధారణం కంటే వర్షం ఎక్కువ (+), తక్కువ (−)", "%", "2024-05-31", ABS, "none", "0", period=("June 2023 to May 2024", "జూన్ 2023 నుండి మే 2024 వరకు"),
       method="Actual rain of the year divided by the normal rain printed beside it, minus 100 per cent."),
     M("groundwater_depth", "land", "Depth of ground water", "భూగర్భ జలాల లోతు", "m", "2023-11-30", HB, "low", "0.0", period=("November 2023", "నవంబర్ 2023"), note=("Metres below the ground, average of the wells", "")),
     M("forest_share", "land", "Forest", "అటవీ విస్తీర్ణం", "%", "2024-03-31", ABS, "none", "0.0", period=Y24, method="Forest area divided by the geographical area, both from the land-use table."),
@@ -101,8 +101,8 @@ METRICS = [
     M("km_highway", "services", "To the nearest national highway", "సమీప జాతీయ రహదారికి", "km", "2026-12-23", OSM, "low", "0.0", kind="estimated", period=("Straight line, OpenStreetMap", "సరళ రేఖ దూరం, OpenStreetMap"),
       method="Straight line from the middle of the village to the nearest road with a national highway number in OpenStreetMap."),
 ]
-SAME_EN = "The state's projection assumes nearly the same growth in every district since 2011 (about 8.2 %)."
-SAME_TE = "రాష్ట్ర అంచనాలో 2011 నుండి అన్ని జిల్లాలకు దాదాపు ఒకే వృద్ధి (సుమారు 8.2 %) తీసుకున్నారు."
+SAME_EN = "The state's population projection assumes nearly the same growth in every district since 2011 (about 8.2 %)."
+SAME_TE = "రాష్ట్ర జనాభా అంచనాలో 2011 నుండి అన్ని జిల్లాలకు దాదాపు ఒకే వృద్ధి (సుమారు 8.2 %) తీసుకున్నారు."
 for _m in METRICS:
     if _m.key in ("population", "density", "income_per_person", "population_estimate"):
         _m.note = ((_m.note[0] + " " + SAME_EN).strip(), (_m.note[1] + " " + SAME_TE).strip())
@@ -113,7 +113,7 @@ PER_10000 = {"schools": ("Schools", "పాఠశాలలు"), "schools_high":
 _by = {m.key: m for m in METRICS}
 for _k, (_en, _te) in PER_10000.items():
     _m = _by[_k]
-    METRICS.insert(METRICS.index(_m) + 1, M(_k + "_rate", _m.group, f"{_en} per 10,000 people", f"10,000 మందికి {_te}", "per 10,000", _m.as_of, _m.source,
+    METRICS.insert(METRICS.index(_m) + 1, M(_k + "_rate", _m.group, f"{_en} per 10,000 people of 2011", f"2011 జనాభాలో 10,000 మందికి {_te}", "per 10,000", _m.as_of, _m.source,
         "high" if _k in ("schools", "schools_high", "anganwadis", "bank_branches", "health_centres") else "none", "0" if _k in ("pensions", "ration_cards", "vehicles") else "0.0", "estimated",
         (_m.period[0] + ", people of 2011", _m.period[1] + ", 2011 జనాభా"), method=f"Count of {_m.period[0]} divided by the population of Census 2011 in today's borders, times 10,000. There is no newer count of people for every mandal."))
 for _m in METRICS:  # the contract: everything we work out ourselves is `estimated` and says how
@@ -121,8 +121,8 @@ for _m in METRICS:  # the contract: everything we work out ourselves is `estimat
         _m.kind = "estimated"
 # state level (all of India); same keys where the meaning is the same
 STATE = [
-    M("s_population", "people", "Population (projection)", "జనాభా (అంచనా)", "people", "2026-07-01", PROJ, period=("1 July 2026, official projection of 2019", "1 జూలై 2026, 2019 అధికారిక అంచనా")),
-    M("s_population_change", "people", "Expected change 2026 to 2036", "2026 నుండి 2036 వరకు అంచనా మార్పు", "%", "2036-07-01", PROJ, format="0.0", period=("Official projection of 2019", "2019 అధికారిక అంచనా"),
+    M("s_population", "people", "Population (official projection)", "జనాభా (అధికారిక అంచనా)", "people", "2026-07-01", PROJ, period=("1 July 2026, official projection of 2019", "1 జూలై 2026, 2019లో వేసిన అధికారిక అంచనా")),
+    M("s_population_change", "people", "Expected change 2026 to 2036", "2026 నుండి 2036 వరకు అంచనా మార్పు", "%", "2036-07-01", PROJ, format="0.0", period=("Official projection of 2019", "2019లో వేసిన అధికారిక అంచనా"),
       method="Projected population of 1 July 2036 divided by that of 1 July 2026, minus 100 per cent."),
     M("s_income_per_person", "money", "Income per person and year", "తలసరి వార్షిక ఆదాయం", "INR", "2025-03-31", RBI, "high", "inr",
       period=("2024-25, current prices, base year 2011-12", "2024-25, ప్రస్తుత ధరలు, ఆధార సంవత్సరం 2011-12"), note=("Net state domestic product per person, as published on 31 July 2026", "")),
