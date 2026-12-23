@@ -1,5 +1,5 @@
 """Heights for the view from far: land-far.pmtiles, zoom 0 to 6, South Asia. The same heights as Mapterhorn (Copernicus GLO-30), only rounded
-(32 m up to zoom 4, 16 m at zoom 5, 8 m at zoom 6) and with a flat sea, so that a phone loads a fraction of the bytes. From zoom 7 on the app takes the original files.
+(64 m up to zoom 4, 32 m at zoom 5, 16 m at zoom 6: a point on the screen or less) and with a flat sea, so that a phone loads a fraction of the bytes. From zoom 7 on the app takes the original files.
 python pipelines/solid/land.py OUT.pmtiles"""
 import io, math, sys, time, urllib.request
 import numpy as np
@@ -43,7 +43,7 @@ def main(path: str) -> None:
                         raise
                     continue
                 before += len(data)
-                found[zxy_to_tileid(z, x, y)] = coarse(data, 32 if z < 5 else 16 if z < 6 else 8)
+                found[zxy_to_tileid(z, x, y)] = coarse(data, 64 if z < 5 else 32 if z < 6 else 16)
                 time.sleep(0.05)
     with open(path, "wb") as f:
         w = Writer(f)
