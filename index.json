@@ -1,0 +1,92 @@
+[
+ {
+  "n": 0,
+  "url": "https://lighthouse.nic.in/vishakhapatnam/vakalapudi-lighthouse",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 45295,
+  "text": 3544
+ },
+ {
+  "n": 1,
+  "url": "https://dgll.nic.in/DGLL-light-house-location/about-vishakhapatnam/vakalapudi-lighthouse",
+  "error": "TimeoutError: The read operation timed out"
+ },
+ {
+  "n": 2,
+  "url": "https://theprint.in/india/modernising-dowleswaram-barrage-with-117-new-gates-at-rs-150-crore-andhra-cm/2985627/",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 1853,
+  "text": 84
+ },
+ {
+  "n": 3,
+  "url": "https://nwda.gov.in/upload/uploadfiles/files/Chapter%206.pdf",
+  "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
+ },
+ {
+  "n": 4,
+  "url": "https://en.wikipedia.org/wiki/Lakshmi_Narasimha_Temple,_Antarvedi",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 175241,
+  "text": 13625
+ },
+ {
+  "n": 5,
+  "url": "https://eastgodavari.ap.gov.in/?p=8403",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 138830,
+  "text": 16432
+ },
+ {
+  "n": 6,
+  "url": "https://en.wikipedia.org/wiki/Raghavendra_Math_(Mantralayam)",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 141397,
+  "text": 11425
+ },
+ {
+  "n": 7,
+  "url": "https://eastgodavari.ap.gov.in/?p=212374",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 139099,
+  "text": 3468
+ },
+ {
+  "n": 8,
+  "url": "https://utsav.gov.in/view-darshan/mantralayam-temple",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 27609,
+  "text": 3191
+ },
+ {
+  "n": 9,
+  "url": "https://ibiblio.org/lighthouse/inap.htm",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 59898,
+  "text": 32522
+ },
+ {
+  "n": 10,
+  "url": "https://www.utsav.gov.in/view-darshan/annavaram",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 27299,
+  "text": 3102
+ },
+ {
+  "n": 11,
+  "url": "https://thedivineindia.com/amp/7611.html",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 79389,
+  "text": 13643
+ }
+]
