@@ -1,0 +1,92 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.thehansindia.com/news/national/commercial-flight-operations-set-to-commence-from-andhras-bhogapuram-airport-1110250",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 918069,
+  "text": 7223
+ },
+ {
+  "n": 1,
+  "url": "https://assets.thehansindia.com/news/cities/visakhapatnam/bhogapuram-airport-begins-commercial-ops-1110445",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 913918,
+  "text": 6765
+ },
+ {
+  "n": 2,
+  "url": "https://www.ap7am.com/en/133781/commercial-flight-operations-begin-at-andhras-bhogapuram-as-visakhapatnam-airport-slips-into-history",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 215103,
+  "text": 10882
+ },
+ {
+  "n": 3,
+  "url": "https://en.wikipedia.org/wiki/Alluri_Sitarama_Raju_International_Airport",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 384787,
+  "text": 32966
+ },
+ {
+  "n": 4,
+  "url": "https://en.wikipedia.org/wiki/Kadapa_Airport",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 266294,
+  "text": 23584
+ },
+ {
+  "n": 5,
+  "url": "https://en.wikipedia.org/wiki/Kurnool_Airport",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 300313,
+  "text": 27414
+ },
+ {
+  "n": 6,
+  "url": "https://en.wikipedia.org/wiki/Rajahmundry_Airport",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 300319,
+  "text": 26254
+ },
+ {
+  "n": 7,
+  "url": "https://en.wikipedia.org/wiki/Tirupati_Airport",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 351762,
+  "text": 29917
+ },
+ {
+  "n": 8,
+  "url": "https://en.wikipedia.org/wiki/Vijayawada_Airport",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 402279,
+  "text": 34161
+ },
+ {
+  "n": 9,
+  "url": "https://en.wikipedia.org/wiki/List_of_airports_in_Andhra_Pradesh",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 216360,
+  "text": 15935
+ },
+ {
+  "n": 10,
+  "url": "https://www.goindigo.in/domestic-flights/flights-from-kurnool.html",
+  "error": "TimeoutError: The read operation timed out"
+ },
+ {
+  "n": 11,
+  "url": "https://www.goindigo.in/domestic-flights/flights-from-kadapa.html",
+  "error": "TimeoutError: The read operation timed out"
+ }
+]
