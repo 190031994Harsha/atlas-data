@@ -141,3 +141,5 @@ other than the Survey of India outline; text or pictures copied from newspapers 
   `air` {index (CPCB scale), model true or false, pm2_5_24h, pm10_24h}; `rivers` {flow m³/s, days, peak2, peak5}; `sea` {kind model or alert, height, period, top48};
   `cyclones` {track, past, cone, nearest_km, official}; `quakes` {mag, depth_km, ap}; `fires` {frp MW, sat, sure}; `tirumala` {day, pilgrims, wait_h}; `news` {site, lang, place}.
   An item may carry `by`: the source id if the feed joins two sources.
+- 2026-12-23, live: `live/history/alerts-YYYY-MM.json` {month, source, items: [{id, event, title, units, from, until, level, url}]} = every official warning seen, and `live/history/daily-YYYY-MM.json`
+  {fires: {date: {district: heat points}}, rivers: {date: {site id: m³/s, model}}}, Indian days. Rows are only added. Heat points are not proof of a fire: say "heat points" and name no cause.
