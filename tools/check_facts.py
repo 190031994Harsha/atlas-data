@@ -105,6 +105,9 @@ def forbidden(root: Path, out: Path, r: cc.Report) -> None:
             unit = ident[:2] in {"s:", "d:", "m:", "v:", "t:"} or "/units/" in rel or rel.endswith("travel/places.json")       # lists of settlements
             if g == "military" and (unit or cc.forgiven(g, "places" if unit else "", box)) or cc.forgiven(g, "", box):
                 continue
+            if "/search/" in rel and g == "military" and not labels.hit(re.sub(r"(?i)\b(?:cantonment|cantt)\b", " ", t)):
+                seen[("small", "name with 'cantonment' in the search list: allowed for a railway station, a town or a road only, look it up")] += 1
+                continue
             seen[("soon", f"text mentions the group {g}: read by hand") if key in PROSE or len(t) > 120 else ("stop", f"name of the forbidden group {g}")] += 1
         for (lv, what), c in seen.items():
             r.add(lv, rel, what, c)
@@ -147,11 +150,11 @@ def units(out: Path, r: cc.Report) -> dict:
         s = sum(area[d["id"]] for d in ds)
         if abs(s / area[AP] - 1) > 0.01:
             r.add("soon", "out/units", f"district areas add up to {s:.0f} km2, the state has {area[AP]:.0f}")
-    per = defaultdict(float)
+    per, gaps = defaultdict(float), {m.get("parent") for m in ms if m["id"] not in area}       # city mandals can share one outline and have no area
     for m in ms:
         per[m.get("parent")] += area.get(m["id"], 0)
     for d in ds:
-        if per[d["id"]] and d["id"] in area and abs(per[d["id"]] / area[d["id"]] - 1) > 0.03:
+        if d["id"] not in gaps and per[d["id"]] and d["id"] in area and abs(per[d["id"]] / area[d["id"]] - 1) > 0.03:
             r.add("soon", "out/units", "mandal areas differ from the district area by more than 3 %")
     return u
 
