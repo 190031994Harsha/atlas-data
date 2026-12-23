@@ -1,24 +1,33 @@
-# Base builder: pictures of a trial build, handed over on try/base-shots (this builder's machine cannot fetch artifacts).
+# Pictures for messages: one for each mandal and district (pipelines/pages/make_previews.py), as previews.zip in the release `tiles`.
+# The file keeps its name because only workflows that exist on main can be started: gh workflow run spare-2.yml --ref c/village
 name: spare-2
-on: { workflow_dispatch: { inputs: { all: { description: "yes = data of main and every tile file", default: "no" } } } }
+on: { workflow_dispatch: {} }
 permissions: { contents: write }
+concurrency: { group: previews, cancel-in-progress: true }
 jobs:
-  shots:
+  previews:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 30
     env: { GH_TOKEN: "${{ github.token }}" }
     steps:
       - uses: actions/checkout@v7
-      - uses: actions/checkout@v7
-        with: { ref: try/base-app, path: _site }
-      - uses: actions/setup-node@v7
-        with: { node-version: 24 }
-      - run: npm install --no-save --no-audit --no-fund playwright@1.66.1 && npx playwright install --with-deps --only-shell chromium
-      - run: |
-          mkdir -p _site/data _site/tiles
-          if [ "${{ inputs.all }}" = yes ]; then git fetch -q --depth 1 origin main; git checkout -q FETCH_HEAD -- out; fi
-          python3 tools/catalog.py; cp -r out/. _site/data/
-          if [ "${{ inputs.all }}" = yes ]; then gh release download tiles -p '*.pmtiles' -D _site/tiles; exit 0; fi
-          for f in base units places india imagery imagery-towns; do gh release download tiles -p $f.pmtiles -D _site/tiles || echo "no $f"; done
-      - run: node tools/shots.mjs _site _site/views.json shots
-      - run: bash pipelines/common/handover.sh shots try/base-shots
+      - name: Install
+        run: |
+          python3 -m venv "$RUNNER_TEMP/venv" && echo "$RUNNER_TEMP/venv/bin" >> "$GITHUB_PATH"
+          "$RUNNER_TEMP/venv/bin/pip" install --quiet pmtiles mapbox-vector-tile shapely numpy pillow
+          "$RUNNER_TEMP/venv/bin/python" -c "from PIL import features; assert features.check('raqm')"
+      - name: Tiles
+        run: |
+          mkdir -p work
+          for f in imagery units; do gh release download tiles --repo "$GITHUB_REPOSITORY" --pattern "$f.pmtiles" --dir work; done
+          ls -l work
+      - name: Draw
+        run: python pipelines/pages/make_previews.py work/previews --imagery work/imagery.pmtiles --units work/units.pmtiles
+      - name: Check sizes
+        run: |
+          set -euo pipefail
+          test "$(ls work/previews/*.jpg | wc -l)" -ge 688
+          test -z "$(find work/previews -name '*.jpg' -size +29999c)"
+          test "$(stat -c %s work/previews/previews.zip)" -lt 20000000
+      - name: Upload
+        run: gh release upload tiles work/previews/previews.zip --repo "$GITHUB_REPOSITORY" --clobber
