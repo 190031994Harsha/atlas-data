@@ -1,0 +1,254 @@
+[
+ {
+  "id": "krishna-srisailam",
+  "river": {
+   "en": "Krishna",
+   "te": "కృష్ణా"
+  },
+  "place": {
+   "en": "Srisailam",
+   "te": "శ్రీశైలం"
+  },
+  "at": [
+   78.9,
+   16.09
+  ],
+  "cell": [
+   78.875,
+   16.125
+  ],
+  "peak2": 12466,
+  "peak5": 19402
+ },
+ {
+  "id": "krishna-nagarjunasagar",
+  "river": {
+   "en": "Krishna",
+   "te": "కృష్ణా"
+  },
+  "place": {
+   "en": "Nagarjuna Sagar",
+   "te": "నాగార్జున సాగర్"
+  },
+  "at": [
+   79.31,
+   16.58
+  ],
+  "cell": [
+   79.325,
+   16.575
+  ],
+  "peak2": 12335,
+  "peak5": 19564
+ },
+ {
+  "id": "krishna-vijayawada",
+  "river": {
+   "en": "Krishna",
+   "te": "కృష్ణా"
+  },
+  "place": {
+   "en": "Vijayawada",
+   "te": "విజయవాడ"
+  },
+  "at": [
+   80.61,
+   16.51
+  ],
+  "cell": [
+   80.625,
+   16.475
+  ],
+  "peak2": 12652,
+  "peak5": 19652
+ },
+ {
+  "id": "godavari-polavaram",
+  "river": {
+   "en": "Godavari",
+   "te": "గోదావరి"
+  },
+  "place": {
+   "en": "Polavaram",
+   "te": "పోలవరం"
+  },
+  "at": [
+   81.65,
+   17.26
+  ],
+  "cell": [
+   81.625,
+   17.275
+  ],
+  "peak2": 34594,
+  "peak5": 44618
+ },
+ {
+  "id": "godavari-rajamahendravaram",
+  "river": {
+   "en": "Godavari",
+   "te": "గోదావరి"
+  },
+  "place": {
+   "en": "Rajamahendravaram",
+   "te": "రాజమహేంద్రవరం"
+  },
+  "at": [
+   81.77,
+   16.98
+  ],
+  "cell": [
+   81.725,
+   16.975
+  ],
+  "peak2": 34714,
+  "peak5": 44514
+ },
+ {
+  "id": "penna-kadapa",
+  "river": {
+   "en": "Penna",
+   "te": "పెన్నా"
+  },
+  "place": {
+   "en": "Chennur near Kadapa",
+   "te": "కడప దగ్గర చెన్నూరు"
+  },
+  "at": [
+   78.8,
+   14.57
+  ],
+  "cell": [
+   78.775,
+   14.575
+  ],
+  "peak2": 769,
+  "peak5": 1897
+ },
+ {
+  "id": "penna-somasila",
+  "river": {
+   "en": "Penna",
+   "te": "పెన్నా"
+  },
+  "place": {
+   "en": "Somasila",
+   "te": "సోమశిల"
+  },
+  "at": [
+   79.3,
+   14.49
+  ],
+  "cell": [
+   79.275,
+   14.475
+  ],
+  "peak2": 2019,
+  "peak5": 3741
+ },
+ {
+  "id": "penna-nellore",
+  "river": {
+   "en": "Penna",
+   "te": "పెన్నా"
+  },
+  "place": {
+   "en": "Nellore",
+   "te": "నెల్లూరు"
+  },
+  "at": [
+   79.98,
+   14.47
+  ],
+  "cell": [
+   79.975,
+   14.475
+  ],
+  "peak2": 2371,
+  "peak5": 3998
+ },
+ {
+  "id": "vamsadhara-gotta",
+  "river": {
+   "en": "Vamsadhara",
+   "te": "వంశధార"
+  },
+  "place": {
+   "en": "Gotta",
+   "te": "గొట్టా"
+  },
+  "at": [
+   83.97,
+   18.69
+  ],
+  "cell": [
+   83.925,
+   18.675
+  ],
+  "peak2": 1759,
+  "peak5": 3173
+ },
+ {
+  "id": "vamsadhara-kalingapatnam",
+  "river": {
+   "en": "Vamsadhara",
+   "te": "వంశధార"
+  },
+  "place": {
+   "en": "Kalingapatnam",
+   "te": "కళింగపట్నం"
+  },
+  "at": [
+   84.1,
+   18.35
+  ],
+  "cell": [
+   84.075,
+   18.325
+  ],
+  "peak2": 1804,
+  "peak5": 3010
+ },
+ {
+  "id": "nagavali-thotapalli",
+  "river": {
+   "en": "Nagavali",
+   "te": "నాగావళి"
+  },
+  "place": {
+   "en": "Thotapalli",
+   "te": "తోటపల్లి"
+  },
+  "at": [
+   83.5,
+   18.79
+  ],
+  "cell": [
+   83.475,
+   18.725
+  ],
+  "peak2": 1588,
+  "peak5": 2200
+ },
+ {
+  "id": "nagavali-srikakulam",
+  "river": {
+   "en": "Nagavali",
+   "te": "నాగావళి"
+  },
+  "place": {
+   "en": "Srikakulam",
+   "te": "శ్రీకాకుళం"
+  },
+  "at": [
+   83.9,
+   18.3
+  ],
+  "cell": [
+   83.875,
+   18.225
+  ],
+  "peak2": 2597,
+  "peak5": 3626
+ }
+]
