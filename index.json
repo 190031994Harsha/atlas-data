@@ -1,0 +1,98 @@
+[
+ {
+  "n": 0,
+  "url": "https://en.wikipedia.org/wiki/Godavari_River",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 829897,
+  "text": 93879
+ },
+ {
+  "n": 1,
+  "url": "https://en.wikipedia.org/wiki/Dowleswaram_Barrage",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 187542,
+  "text": 16301
+ },
+ {
+  "n": 2,
+  "url": "https://en.wikipedia.org/wiki/Coringa_Wildlife_Sanctuary",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 153070,
+  "text": 12185
+ },
+ {
+  "n": 3,
+  "url": "https://en.wikipedia.org/wiki/Krishna_River",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 549047,
+  "text": 52649
+ },
+ {
+  "n": 4,
+  "url": "https://en.wikipedia.org/wiki/Nagarjuna_Sagar_Dam",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 387790,
+  "text": 39326
+ },
+ {
+  "n": 5,
+  "url": "https://en.wikipedia.org/wiki/Undavalli_Caves",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 182207,
+  "text": 13098
+ },
+ {
+  "n": 6,
+  "url": "https://en.wikipedia.org/wiki/Borra_Caves",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 160682,
+  "text": 12547
+ },
+ {
+  "n": 7,
+  "url": "https://en.wikipedia.org/wiki/Araku_Valley",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 155943,
+  "text": 10607
+ },
+ {
+  "n": 8,
+  "url": "https://en.wikipedia.org/wiki/Cyclone_Michaung",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 336039,
+  "text": 27619
+ },
+ {
+  "n": 9,
+  "url": "https://en.wikipedia.org/wiki/Amaravati_Stupa",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 291721,
+  "text": 33224
+ },
+ {
+  "n": 10,
+  "url": "https://en.wikipedia.org/wiki/Bhattiprolu",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 155771,
+  "text": 11997
+ },
+ {
+  "n": 11,
+  "url": "https://en.wikipedia.org/wiki/Thotlakonda",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 120058,
+  "text": 10105
+ }
+]
