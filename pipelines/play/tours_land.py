@@ -159,7 +159,7 @@ crops = tour("crops", ("What Andhra grows", "ఆంధ్రాలో ఏం ప
     step([77.95, 15.7], 10.5, 45, 0, ("Not where you think", "మీరు అనుకున్న చోట కాదు"),
          ("Guntur is famous for chillies. But in 2024-25 Kurnool district had the most land under them, 23.66% of the state's chilli fields.",
           "మిర్చి అంటే గుంటూరు గుర్తొస్తుంది. కానీ 2024-25లో ఎక్కువ మిర్చి సాగు కర్నూలు జిల్లాలో, రాష్ట్రంలోని మిర్చి పొలాల్లో 23.66%."), [CROP, WIKI]),
-    step([77.2, 14.75], 10.6, 45, -20, ("Groundnut in red soil", "ఎర్ర నేలలో వేరుశనగ"),
+    step([77.45, 14.6], 10.6, 45, -20, ("Groundnut in red soil", "ఎర్ర నేలలో వేరుశనగ"),
          ("Red-brown land with green dots: this is Anantapur. Five districts, this one among them, held 87.5% of the state's groundnut land in 2024-25.",
           "ఎర్రని నేల, మధ్యలో ఆకుపచ్చ చుక్కలు: ఇది అనంతపురం. 2024-25లో రాష్ట్రంలోని వేరుశనగ సాగులో 87.5% ఐదు జిల్లాల్లోనే ఉంది; వాటిలో ఇది ఒకటి."), [CROP]),
     step([81.55, 16.6], 11, 45, 10, ("The winner is paddy", "గెలిచింది వరి"),
