@@ -106,7 +106,7 @@ OWN = [
       today=L("Three berths being built, one for coal and two for general cargo: 22.57% in November 2024. " + OLD, "మూడు బెర్తుల నిర్మాణం. 2024 నవంబర్ నాటికి 22.57%."),
       future={**L("16 million tonnes a year when complete. " + PORT_FUTURE, "పూర్తయితే ఏడాదికి 1.6 కోట్ల టన్నులు."), "source": SES}),
     P("krishnapatnam-port-phase-2", "Krishnapatnam port, phase 2", "కృష్ణపట్నం పోర్టు, రెండో దశ", "port", "Sri Potti Sri Ramulu Nellore", [80.1428, 14.2428], "exact", "partly_operating", "2024-11",
-      money=[money(6000, "estimate", "2024-11")], timeline=[line("2004-09-17", "approved", "Concession agreement signed"), line("2009-03-20", "milestone", "First ships handled", "కార్యకలాపాలు ప్రారంభం")],
+      money=[money(6000, "estimate", "2024-11")], timeline=[line("2004-09-17", "approved", "Concession agreement signed"), line("2009-03-20", "completed", "Commercial operations begin", "కార్యకలాపాలు ప్రారంభం")],
       today=L("11 berths working, 37.8 million tonnes handled from April to November 2024. More berths are being built.", "11 బెర్తులు పనిచేస్తున్నాయి; మరిన్ని నిర్మాణంలో ఉన్నాయి.")),
     P("juvvaladinne-fishing-harbour", "Juvvaladinne fishing harbour", "జువ్వలదిన్నె ఫిషింగ్ హార్బర్", "port", "Sri Potti Sri Ramulu Nellore", "Juvvaladinne@Sri Potti", "approximate", "construction", "2024-11", progress=[prog("2024-11", 86.35)],
       timeline=[line("2021-03-18", "started", "Contract for four harbours signed (₹1,204.56 crore, 24 months)")], target=dict(date="2023-03", first_target="2023-03", source=SES)),

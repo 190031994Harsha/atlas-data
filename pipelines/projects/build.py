@@ -266,7 +266,7 @@ if __name__ == "__main__":
         crore = next((m["crore"] for w in ("revised", "sanctioned", "estimate", "announced") for m in mo if m["what"] == w), None)
         start = next((x["date"] for x in e["timeline"] if x["type"] == "started"), None)
         row = {"id": e["id"], "name": e["name"], "kind": e["kind"], "status": e["status"], "at": e["at"], "position": e["position"], "district": e["district"], "percent": pr[-1]["percent"] if pr else None, "crore": crore,
-               "target": t.get("date"), "late_months": e.get("late_months"), "confidence": e["confidence"], "sec": e["sec"], "as_of": e["status_as_of"], "start": start, "first": t.get("first_target"), "word": e.get("word"), "flag": e.get("flag"), "passed": e.get("passed") or None}
+               "target": t.get("date"), "late_months": e.get("late_months"), "confidence": e["confidence"], "sec": e["sec"], "as_of": e["status_as_of"], "start": start, "done": next((x["date"] for x in e["timeline"] if x["type"] == "completed"), None), "first": t.get("first_target"), "word": e.get("word"), "flag": e.get("flag"), "passed": e.get("passed") or None}
         index.append({k: v for k, v in row.items() if v is not None or k in ("at", "district")})
     dump(OUT / "index.json", index)
 
