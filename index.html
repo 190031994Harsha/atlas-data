@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#060c17" />
+    <meta name="robots" content="noindex" />
+    <meta name="description" content="India in 3D, with Andhra Pradesh in depth: people, projects, problems, live events and plans, each with its source. Independent, not a government site." />
+    <title>Bharat Atlas</title>
+    <script>
+      // ?lang=te works here as on the other pages; the map itself keeps the language behind the #.
+      (function (asked) {
+        if (asked && !/[#&]lang=/.test(location.hash)) history.replaceState(history.state, '', (location.hash || '#') + (location.hash.length > 1 ? '&' : '') + 'lang=' + asked);
+      })((/[?&]lang=(te|en)\b/.exec(location.search) || [])[1]);
+      // ?embed=1: the map alone, for other pages. Decided before anything is drawn; src/modules/open/embed.ts does the rest.
+      if (/[?&]embed=1(&|$)/.test(location.search)) (function (root) {
+        root.dataset.embed = '';
+        function clean() {
+          var p = new URLSearchParams(location.hash.slice(1)), log = Math.log2;
+          p.delete('t');
+          var on = (p.get('l') || '').split(',').filter(function (l) { return l && l !== 'live-radar' && l !== 'live-sea'; });
+          if (on.length) p.set('l', on.join()); else p.delete('l');
+          // No flight at the start: without a view the whole of Andhra Pradesh.
+          if (!p.get('v') && !p.get('s')) p.set('v', Math.max(3, Math.min(7, log(innerWidth / 13.5), log(innerHeight / 11))).toFixed(2) + '/15.9/80.7');
+          history.replaceState(history.state, '', '#' + decodeURIComponent(p));
+        }
+        try { clean(); } catch (e) { /* a broken address: the map starts by itself */ }
+        addEventListener('hashchange', function () { try { clean(); } catch (e) { /* as above */ } });
+        // Until the map knows its manners the wheel belongs to the page around it. A click opens nothing: there are no cards here.
+        addEventListener('wheel', function (e) { if (!root.dataset.embed && !e.ctrlKey && !e.metaKey) e.stopImmediatePropagation(); }, { capture: true, passive: true });
+        addEventListener('click', function (e) { if (e.target instanceof HTMLCanvasElement) e.stopImmediatePropagation(); }, true);
+      })(document.documentElement);
+    </script>
+    <style>#skip:not(:focus){clip-path:inset(50%);white-space:nowrap;width:1px;height:1px;min-height:0;padding:0;position:absolute;overflow:hidden}#skip:focus{z-index:10;background:var(--paper);max-width:calc(100vw - 20px);color:var(--ink);box-shadow:var(--shadow);position:fixed;top:10px;left:10px}html:not([data-embed]) #embed-line,html[data-embed] :is(#ui,#skip,.map-buttons,.maplibregl-ctrl-geolocate,.maplibregl-ctrl-compass,.maplibregl-ctrl-attrib-button){display:none!important}html[data-embed],html[data-embed] body{overscroll-behavior:auto}html[data-embed] .maplibregl-ctrl-group:has(.maplibregl-ctrl-geolocate){display:none}html[data-embed] .maplibregl-canvas-container,html[data-embed] .maplibregl-canvas{touch-action:pan-x pan-y!important}html[data-embed] #map .maplibregl-ctrl-bottom-right{right:0;bottom:0!important}html[data-embed] #map .maplibregl-ctrl-group{margin:0 8px 8px 0}html[data-embed] #map .maplibregl-ctrl-group button:is(.maplibregl-ctrl-zoom-in,.maplibregl-ctrl-zoom-out){width:44px!important;height:44px!important;display:block!important}html[data-embed] #map .maplibregl-ctrl-attrib{max-width:100vw;min-height:0;margin:0;padding:3px 8px;font-size:12px;line-height:1.4}html[data-embed] #map .maplibregl-ctrl-attrib-inner{display:block!important}#embed-line{z-index:1;background:var(--paper);border:1px solid var(--line-strong);max-width:calc(100vw - 16px);box-shadow:var(--shadow);border-radius:2px;margin:0;position:fixed;top:8px;left:8px}#embed-line a{flex-wrap:wrap;align-items:center;column-gap:10px;min-height:44px;padding:4px 12px;font-size:14.5px;line-height:1.3;display:flex}#embed-line b{color:var(--ink);font-size:16px;font-weight:600}</style>
+    <link rel="icon" href="./icons/mark.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./icons/180.png" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="preload" href="./assets/anek-latin-DIELiJej.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preconnect" href="https://gibs.earthdata.nasa.gov" crossorigin />
+    <script type="module" crossorigin src="./assets/index-CdOt3IpL.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/rolldown-runtime-BLXQ4ufn.js">
+    <link rel="modulepreload" crossorigin href="./assets/words-v-QaMNA4.js">
+    <link rel="modulepreload" crossorigin href="./assets/quality-CyA1ICsN.js">
+    <link rel="modulepreload" crossorigin href="./assets/sources-BB3mU3h0.js">
+    <link rel="stylesheet" crossorigin href="./assets/words-Dced-KFE.css">
+    <link rel="stylesheet" crossorigin href="./assets/index-Bp8PX4d-.css">
+  </head>
+  <body>
+    <button id="skip" type="button" onclick="window.atlas && atlas.openPanel('view')">Skip the map: read this view as a list</button>
+    <p id="embed-line"><a href="./" target="_blank" rel="noopener"><b>Bharat Atlas</b> <span>Open the full atlas</span></a></p>
+    <script>
+      if ('embed' in document.documentElement.dataset) (function (link) {
+        var kept = null;
+        try { kept = localStorage.getItem('lang'); } catch (e) { /* storage refused: the address and the browser decide */ }
+        var asked = new URLSearchParams(location.hash.slice(1)).get('lang');
+        var te = asked ? asked === 'te' : kept ? kept === 'te' : navigator.language.indexOf('te') === 0;
+        link.href = location.pathname + location.hash;
+        if (te) { document.documentElement.lang = 'te'; link.innerHTML = '<b>భారత్ అట్లాస్</b> <span>పూర్తి అట్లాస్ తెరవండి</span>'; }
+      })(document.querySelector('#embed-line a'));
+    </script>
+    <div id="map" role="region" aria-label="Map"></div>
+    <div id="ui"></div>
+    <noscript><p style="color:#fff;padding:24px">This atlas needs JavaScript. <a href="./about.html" style="color:#fff">About Bharat Atlas</a></p></noscript>
+  </body>
+</html>

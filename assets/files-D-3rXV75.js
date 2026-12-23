@@ -1,0 +1,1 @@
+import{i as e,n as t}from"./index-CdOt3IpL.js";function n(n){return new e(n.pieces?new t(n.url,n.pieces.size,n.pieces.total):n.url)}async function r(e,...t){for(let n of t){let t=await e.data.file(n);if(!t||t.type!==`pmtiles`)continue;let r=await e.data.tiles(n);if(r)return{url:r.replace(/^pmtiles:\/\//,``),pieces:t.pieces,maxzoom:t.maxzoom??14}}return null}export{n,r as t};
