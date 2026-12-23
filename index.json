@@ -1,0 +1,33 @@
+[
+ {
+  "n": 0,
+  "url": "https://internal.imd.gov.in/press_release/20260611_pr_5069.pdf",
+  "error": "http 404"
+ },
+ {
+  "n": 1,
+  "url": "https://internal.imd.gov.in/press_release/20260630_pr_5105.pdf",
+  "error": "http 404"
+ },
+ {
+  "n": 2,
+  "url": "https://rsmcnewdelhi.imd.gov.in/dos-and-dont-does.php",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 26246,
+  "text": 6943
+ },
+ {
+  "n": 3,
+  "url": "https://mausam.imd.gov.in/chennai/mcdata/dos&donts.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 3028236,
+  "text": 58409
+ },
+ {
+  "n": 4,
+  "url": "https://mausam.imd.gov.in/Forecast/mcmarq/mcmarq_data/dos-donts-ts2025.pdf",
+  "error": "http 404"
+ }
+]
