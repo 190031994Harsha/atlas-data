@@ -78,6 +78,17 @@
    ]
   },
   {
+   "id": "y:bhogapuram",
+   "name": {
+    "en": "Bhogapuram airport",
+    "te": "భోగాపురం విమానాశ్రయం"
+   },
+   "at": [
+    83.50389,
+    17.97611
+   ]
+  },
+  {
    "id": "y:jakkampudi",
    "name": {
     "en": "Bypass at Jakkampudi, Vijayawada",
@@ -495,18 +506,6 @@
    "near": true
   },
   {
-   "id": "p:nit-andhra-pradesh",
-   "at": [
-    81.526,
-    16.815
-   ],
-   "name": {
-    "en": "National Institute of Technology Andhra Pradesh",
-    "te": "ఎన్ఐటీ ఆంధ్రప్రదేశ్"
-   },
-   "near": true
-  },
-  {
    "id": "p:iim-visakhapatnam",
    "at": [
     83.3622,
@@ -527,162 +526,6 @@
    "name": {
     "en": "Seed Access Road (E-3) with the Undavalli steel bridges",
     "te": "సీడ్ యాక్సెస్ రోడ్డు (E-3), ఉండవల్లి ఉక్కు వంతెనలతో"
-   },
-   "near": true
-  },
-  {
-   "id": "p:ibm-quantum-computer-amaravati",
-   "at": [
-    80.51472,
-    16.54194
-   ],
-   "name": {
-    "en": "IBM quantum computer and Quantum Computing Centre, Amaravati",
-    "te": "IBM క్వాంటమ్ కంప్యూటర్, క్వాంటమ్ కంప్యూటింగ్ సెంటర్, అమరావతి"
-   },
-   "near": true
-  },
-  {
-   "id": "p:aiims-mangalagiri",
-   "at": [
-    80.55,
-    16.43
-   ],
-   "name": {
-    "en": "AIIMS Mangalagiri",
-    "te": "ఎయిమ్స్ మంగళగిరి"
-   },
-   "near": true
-  },
-  {
-   "id": "p:paderu-medical-college",
-   "at": [
-    82.6667,
-    18.0833
-   ],
-   "name": {
-    "en": "Government Medical College, Paderu",
-    "te": "ప్రభుత్వ మెడికల్ కాలేజీ, పాడేరు"
-   },
-   "near": true
-  },
-  {
-   "id": "p:rajamahendravaram-medical-college",
-   "at": [
-    81.7784,
-    17.00912
-   ],
-   "name": {
-    "en": "Government Medical College, Rajamahendravaram",
-    "te": "ప్రభుత్వ మెడికల్ కాలేజీ, రాజమహేంద్రవరం"
-   },
-   "near": true
-  },
-  {
-   "id": "p:piduguralla-medical-college",
-   "at": [
-    79.88917,
-    16.48037
-   ],
-   "name": {
-    "en": "Government Medical College, Piduguralla",
-    "te": "ప్రభుత్వ మెడికల్ కాలేజీ, పిడుగురాళ్ల"
-   },
-   "near": true
-  },
-  {
-   "id": "p:nandyal-medical-college",
-   "at": [
-    78.48,
-    15.48
-   ],
-   "name": {
-    "en": "Government Medical College, Nandyal",
-    "te": "ప్రభుత్వ మెడికల్ కాలేజీ, నంద్యాల"
-   },
-   "near": true
-  },
-  {
-   "id": "p:machilipatnam-medical-college",
-   "at": [
-    81.13021,
-    16.18128
-   ],
-   "name": {
-    "en": "Government Medical College, Machilipatnam",
-    "te": "ప్రభుత్వ మెడికల్ కాలేజీ, మచిలీపట్నం"
-   },
-   "near": true
-  },
-  {
-   "id": "p:vizianagaram-medical-college",
-   "at": [
-    83.406,
-    18.1159
-   ],
-   "name": {
-    "en": "Government Medical College, Vizianagaram",
-    "te": "ప్రభుత్వ మెడికల్ కాలేజీ, విజయనగరం"
-   },
-   "near": true
-  },
-  {
-   "id": "p:palasa-kidney-hospital",
-   "at": [
-    84.40783,
-    18.7731
-   ],
-   "name": {
-    "en": "Kidney Research Centre and Super Speciality Hospital, Palasa (Uddanam)",
-    "te": "కిడ్నీ పరిశోధన కేంద్రం, సూపర్ స్పెషాలిటీ ఆసుపత్రి, పలాస (ఉద్దానం)"
-   },
-   "near": true
-  },
-  {
-   "id": "p:premier-energies-naidupeta",
-   "at": [
-    79.9,
-    13.9
-   ],
-   "name": {
-    "en": "Premier Energies solar cell and wafer works, Naidupeta",
-    "te": "Premier Energies సోలార్ సెల్, వేఫర్ ఫ్యాక్టరీలు, నాయుడుపేట"
-   },
-   "near": true
-  },
-  {
-   "id": "p:berger-paints-hindupur",
-   "at": [
-    77.49,
-    13.83
-   ],
-   "name": {
-    "en": "Berger Paints new factory, Hindupur",
-    "te": "Berger Paints కొత్త ఫ్యాక్టరీ, హిందూపురం"
-   },
-   "near": true
-  },
-  {
-   "id": "p:akhanda-godavari",
-   "at": [
-    81.75583,
-    17.00739
-   ],
-   "name": {
-    "en": "Akhanda Godavari riverfront, Rajamahendravaram",
-    "te": "అఖండ గోదావరి నదీతీరం, రాజమహేంద్రవరం"
-   },
-   "near": true
-  },
-  {
-   "id": "p:dixon-tirupati",
-   "at": [
-    79.4236,
-    13.6355
-   ],
-   "name": {
-    "en": "Dixon home appliance factories, Tirupati",
-    "te": "Dixon గృహోపకరణాల ఫ్యాక్టరీలు, తిరుపతి"
    },
    "near": true
   }
