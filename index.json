@@ -1,0 +1,98 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2296048",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 156051,
+  "text": 38241
+ },
+ {
+  "n": 1,
+  "url": "https://tirupati.ap.gov.in/helpline/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 142474,
+  "text": 5244
+ },
+ {
+  "n": 2,
+  "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2310140",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 107732,
+  "text": 14608
+ },
+ {
+  "n": 3,
+  "url": "https://apsdmagis.ap.gov.in/weather-watch/portal-home.html",
+  "status": 200,
+  "type": "text/html",
+  "bytes": 64887,
+  "text": 9522
+ },
+ {
+  "n": 4,
+  "url": "https://mausam.imd.gov.in/chennai/mcdata/dos&donts.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 3028236,
+  "text": 58409
+ },
+ {
+  "n": 5,
+  "url": "https://mausam.imd.gov.in/srinagar/img/dos_donts.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 526099,
+  "text": 19201
+ },
+ {
+  "n": 6,
+  "url": "https://www.nidm.mha.gov.in/PDF/IEC/Dosnewnidm.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 3803063,
+  "text": 25291
+ },
+ {
+  "n": 7,
+  "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2022/apr/doc202242850101.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 452684,
+  "text": 7696
+ },
+ {
+  "n": 8,
+  "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2010130",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 102161,
+  "text": 12126
+ },
+ {
+  "n": 9,
+  "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2024/aug/doc202487368301.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 212571,
+  "text": 5079
+ },
+ {
+  "n": 10,
+  "url": "https://www.apspdcl.in/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 114105,
+  "text": 10688
+ },
+ {
+  "n": 11,
+  "url": "https://www.apcpdcl.in/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 103866,
+  "text": 12171
+ }
+]
