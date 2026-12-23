@@ -1,0 +1,30 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.apspdcl.in/regulatory/TO_2025-26.pdf",
+  "error": "http 404"
+ },
+ {
+  "n": 1,
+  "url": "https://apcpdcl.in/regulatory/TO_2025-26.pdf",
+  "error": "http 404"
+ },
+ {
+  "n": 2,
+  "url": "https://apcpdcl.in/contact-us.php",
+  "error": "http 404"
+ },
+ {
+  "n": 3,
+  "url": "https://apcpdcl.in/contactus.php",
+  "error": "http 404"
+ },
+ {
+  "n": 4,
+  "url": "https://powerfoundation.org.in/assets/downloads/60.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 686717,
+  "text": 45773
+ }
+]
