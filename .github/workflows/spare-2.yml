@@ -16,6 +16,6 @@ jobs:
       - run: npm install --no-save --no-audit --no-fund playwright@1.66.1 && npx playwright install --with-deps --only-shell chromium
       - run: |
           mkdir -p _site/data _site/tiles; python3 tools/catalog.py; cp -r out/. _site/data/
-          for f in base units places india imagery; do gh release download tiles -p $f.pmtiles -D _site/tiles || echo "no $f"; done
+          for f in base units places india imagery imagery-towns; do gh release download tiles -p $f.pmtiles -D _site/tiles || echo "no $f"; done
       - run: node tools/shots.mjs _site _site/views.json shots
       - run: bash pipelines/common/handover.sh shots try/base-shots
