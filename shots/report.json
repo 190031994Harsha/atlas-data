@@ -1,0 +1,50 @@
+[
+ {
+  "name": "s6",
+  "ready": true,
+  "readyMs": 1525,
+  "megabytes": 5.4,
+  "kilobytes": {
+   "localhost:4173": 5030,
+   "gibs.earthdata.nasa.gov": 373
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "STATS 23 :india-river 104850/3.1; :india-highway 63027/2.6; :units-district-line 24974/1.3; :earth 16303/7.5; :solid-minis 14868/46.3; other 13225/40.5; :night 11374/5.2; :state-line 7520/1.7; :units-state-line 6148/2.3; :shading 5687/2.7; :india-names 4651/15.0; :units-india-edge 3385/2.3; :units-i"
+  ]
+ },
+ {
+  "name": "s11",
+  "ready": true,
+  "readyMs": 1954,
+  "megabytes": 5.84,
+  "kilobytes": {
+   "localhost:4173": 4427,
+   "gibs.earthdata.nasa.gov": 35,
+   "tiles.maps.eox.at": 390,
+   "tiles.mapterhorn.com": 984
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "STATS 51 :base-major-edge 16498/1.4; :sentinel2016 13422/6.2; other 11285/13.7; :base-major 9007/1.3; :solid-skyline 6894/7.4; :own-pictures 6070/2.8; :units-mandal-line 5762/1.3; :shading 3591/1.7; :projects-pin 2738/39.5; :solid-minis 2668/6.7; :units-district-line 1948/1.3; :units-mandal-name 182"
+  ]
+ },
+ {
+  "name": "s13",
+  "ready": true,
+  "readyMs": 4900,
+  "megabytes": 6.64,
+  "kilobytes": {
+   "localhost:4173": 5350,
+   "gibs.earthdata.nasa.gov": 26,
+   "tiles.maps.eox.at": 216,
+   "thumb.wikimedia.org": 202,
+   "commons.wikimedia.org": 0,
+   "tiles.mapterhorn.com": 849
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "STATS 24 :towns-blocks 80912/6.5; :base-minor 29958/2.1; :solid-skyline 29715/10.3; :towns-flat 26726/1.6; :base-minor-edge 21406/1.6; other 15380/16.6; :places 6981/8.5; :base-major-edge 6522/2.3; :base-major 6522/2.3; :towns-deep 5918/3.7; :solid-minis 5330/10.5; :base-label-small 3580/5.8; :units"
+  ]
+ }
+]
