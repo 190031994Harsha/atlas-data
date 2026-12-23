@@ -20,5 +20,10 @@ jobs:
           curl -sS -f -m 600 -A "bharat-atlas-reader/0.1" -o work/ni.csv "$B/v04r01/access/csv/ibtracs.NI.list.v04r01.csv"
           ls -l work/ni.csv | tee -a hand/versions.txt
           python pipelines/safety/tracks.py work/ni.csv hand/tracks.json hand/check.json | tee hand/tracks.log
+      - run: |
+          sudo apt-get install -y -qq poppler-utils >/dev/null
+          curl -sS -f -m 900 -A "bharat-atlas-reader/0.1" -o work/normals.pdf "https://imdpune.gov.in/library/public/1981-2010%20CLIM%20NORMALS%20(STATWISE).pdf"
+          pdftotext -layout work/normals.pdf work/normals.txt; ls -l work/normals.pdf
+          python pipelines/safety/job_heat.py work/normals.txt hand/heat.txt
       - if: always()
         run: bash pipelines/common/handover.sh hand try/home-safety-out
