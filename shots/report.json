@@ -1,0 +1,44 @@
+[
+ {
+  "name": "clouds-q1",
+  "ready": true,
+  "readyMs": 1255,
+  "megabytes": 4.53,
+  "kilobytes": {
+   "localhost:4173": 3466,
+   "gibs.earthdata.nasa.gov": 1067
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Error: Bad response code: 404\n    at FetchSource.<anonymous> (http://localhost:4173/assets/index-BJwFcOXo.js:975:213786)\n    at Generator.next (<anonymous>)\n    at a (http://localhost:4173/assets/index-BJwFcOXo.js:975:206961)"
+  ]
+ },
+ {
+  "name": "clouds-q2",
+  "ready": true,
+  "readyMs": 1378,
+  "megabytes": 5.09,
+  "kilobytes": {
+   "localhost:4173": 3466,
+   "gibs.earthdata.nasa.gov": 1627
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Error: Bad response code: 404\n    at FetchSource.<anonymous> (http://localhost:4173/assets/index-BJwFcOXo.js:975:213786)\n    at Generator.next (<anonymous>)\n    at a (http://localhost:4173/assets/index-BJwFcOXo.js:975:206961)"
+  ]
+ },
+ {
+  "name": "plain-q1",
+  "ready": true,
+  "readyMs": 1665,
+  "megabytes": 3.84,
+  "kilobytes": {
+   "localhost:4173": 3466,
+   "gibs.earthdata.nasa.gov": 377
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Error: Bad response code: 404\n    at FetchSource.<anonymous> (http://localhost:4173/assets/index-BJwFcOXo.js:975:213786)\n    at Generator.next (<anonymous>)\n    at a (http://localhost:4173/assets/index-BJwFcOXo.js:975:206961)"
+  ]
+ }
+]
