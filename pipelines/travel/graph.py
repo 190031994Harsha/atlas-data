@@ -14,6 +14,7 @@ import numpy as np
 import osmium
 import shapely
 from shapely import wkb
+from pipelines.common.no_label import NoLabel
 
 CLASSES = ["motorway", "trunk", "primary", "secondary", "tertiary"]
 FAR = {"motorway", "trunk", "primary"}                  # outside the state plus 30 km only these
@@ -115,6 +116,85 @@ def closed(t: dict) -> bool:
     return False
 
 
+def kmh(s: str | None) -> int:
+    """Speed limit as mapped: a plain number, or one with its unit. Words such as "signals" or "IN:urban" count as not mapped."""
+    m = re.fullmatch(r"(\d{1,3})\s*(km/?h|kph|mph)?", (s or "").strip().lower())
+    v = round(int(m.group(1)) * (1.609 if m.group(2) == "mph" else 1)) if m else 0
+    return v if 5 <= v <= 130 else 0
+
+
+def amount(s: str | None, low: float, high: float) -> int:
+    """Height or width in centimetres, weight in 10 kg; 0 = not mapped or not readable. Other units than metres and tonnes are left out."""
+    m = re.fullmatch(r"(\d{1,3}(?:\.\d+)?)\s*(?:m|t)?", (s or "").strip().lower())
+    v = float(m.group(1)) if m else 0
+    return round(v * 100) if low <= v <= high else 0
+
+
+HEIGHT, WEIGHT, WIDTH, NOLORRY, NOBUS, TUNNEL = range(6)               # kinds in the column `limits`
+NOT_THROUGH = {"no", "private", "destination", "delivery", "permit"}
+def limits_of(t: dict) -> tuple:
+    out = [(HEIGHT, amount(t.get("maxheight") or t.get("maxheight:physical"), 1.5, 9)), (WEIGHT, amount(t.get("maxweight"), 0.5, 100)),
+           (WIDTH, amount(t.get("maxwidth") or t.get("maxwidth:physical"), 1, 10)), (NOLORRY, int(t.get("hgv") in NOT_THROUGH or t.get("goods") == "no")),
+           (NOBUS, int(any(t.get(k) in NOT_THROUGH for k in ("bus", "psv", "tourist_bus", "coach")))), (TUNNEL, int(t.get("tunnel", "no") not in ("no", "culvert")))]
+    return tuple(x for x in out if x[1])
+
+
+def signs(s: str | None, rules: NoLabel) -> str:
+    """`destination` of a road as on the sign: Latin names only, at most three. It is no name key of the no-label filter, so every part is checked here."""
+    parts = [text(p) for p in re.split(r"[;|]", s or "")]
+    parts = [p for p in dict.fromkeys(parts) if p and not re.search(r"[^\x00-\u024f]", p) and not re.search(r"\d{6}|@", p)]
+    return " / ".join(parts[:3]) if all(rules.name_ok(p) for p in parts) and rules.name_ok(s) else ""
+
+
+ARROWS = {"left", "slight_left", "sharp_left", "through", "right", "slight_right", "sharp_right", "reverse", "merge_to_left", "merge_to_right", "none", ""}
+def arrows(s: str | None) -> str:
+    lanes = [";".join(a for a in l.strip().split(";")) for l in (s or "").split("|")]
+    ok = 1 < len(lanes) < 9 and all(a in ARROWS for l in lanes for a in l.split(";")) and any(l not in ("", "none") for l in lanes)
+    return "|".join("" if l == "none" else l for l in lanes) if ok else ""
+
+
+def divided(pieces, where) -> np.ndarray:
+    """One-way pieces that have a one-way road in the opposite direction within 45 m beside them, at two of three places."""
+    idx = [i for i, p in enumerate(pieces) if p[1][1] and not p[1][2] & (F_ROUND | F_LINK)]
+    k = np.array([math.cos(math.radians(16)), 1]) * 111_195.0
+    lines = [shapely.linestrings(np.array([where[r] for r in pieces[i][0]]) * k) for i in idx]
+    tree = shapely.STRtree(lines); out = np.zeros(len(pieces), bool)
+    def way(l, d):
+        a, b = shapely.get_coordinates(shapely.line_interpolate_point(l, [max(0, d - 10), min(l.length, d + 10)])); return b - a
+    for n, l in enumerate(lines):
+        hit = 0
+        for f in (0.25, 0.5, 0.75):
+            pt = shapely.line_interpolate_point(l, f, normalized=True); u = way(l, l.length * f)
+            for m in tree.query(pt, predicate="dwithin", distance=45):
+                if m != n:
+                    v = way(lines[m], shapely.line_locate_point(lines[m], pt))
+                    if u @ v < -0.8 * np.hypot(*u) * np.hypot(*v): hit += 1; break
+        out[idx[n]] = hit > 1
+    return out
+
+
+SMALL = {"unclassified", "residential", "living_street", "service", "road"}
+def small_exit(t: dict) -> bool:
+    """A small road that counts as an exit of a roundabout; it is not in the graph itself."""
+    return t.get("highway") in SMALL and not closed(t) and t.get("service") not in ("driveway", "parking_aisle", "emergency_access")
+
+
+def bends_of(xy: np.ndarray) -> tuple[int, int]:
+    """Bends (60 degrees within 120 m) and hairpins (130 degrees) of a line, as countBends in the app does."""
+    k = np.array([math.cos(math.radians(xy[0, 1])), 1]) * 111_195.0; l = shapely.linestrings(xy * k)
+    if l.length < 60: return 0, 0
+    p = shapely.get_coordinates(shapely.line_interpolate_point(l, np.arange(0, l.length, 20))); d = np.diff(p, axis=0)
+    a = np.degrees(np.arctan2(d[:, 0], d[:, 1])); t = (np.diff(a) + 540) % 360 - 180
+    bends = pins = i = 0
+    while i < len(t):
+        c = np.cumsum(t[i:i + 7]); j = int(np.abs(c).argmax()); best = c[j]
+        if abs(best) < 60: i += 1; continue
+        bends += 1; e = i + j; q = e + 1; more = best
+        while q < len(t) and q < e + 5 and np.sign(t[q]) == np.sign(best) and abs(t[q]) > 6: more += t[q]; q += 1
+        pins += abs(more) >= 130; i = q
+    return bends, int(pins)
+
+
 def simplify(xy: np.ndarray, tol: float) -> np.ndarray:
     return shapely.get_coordinates(shapely.simplify(shapely.linestrings(xy), tol, preserve_topology=False))
 
@@ -145,16 +225,26 @@ def main(src: Path, work: Path, out: Path) -> None:
     shapely.prepare(near)
     where, blocked, gate = {}, set(), set()
     ways, restrict = [], []
+    small = set()                                                           # points from which a small road can be entered
+    rules, posts, lane_at, sign_at = NoLabel(), {}, {}, {}                  # posts: point -> (kind, value); the other two: directed (point, point) -> text
     stamp = osmium.io.Reader(str(src / "roads.osm.pbf")).header().get("osmosis_replication_timestamp")
     for o in osmium.FileProcessor(str(src / "roads.osm.pbf")).with_locations():
         k = o.type_str()
         if k == "n":
             t = o.tags
             b = t.get("barrier")
+            if t.get("railway") == "level_crossing": posts[o.id] = (0, 0)
+            elif b == "height_restrictor" or t.get("maxheight"):
+                if v := amount(t.get("maxheight"), 1.5, 9): posts[o.id] = (1, v)
+            elif t.get("maxwidth") and b:
+                if v := amount(t.get("maxwidth"), 1, 10): posts[o.id] = (2, v)
             if b in ("bollard", "block", "jersey_barrier", "debris", "chain", "log") and t.get("motor_vehicle") != "yes" and t.get("access") != "yes": blocked.add(o.id)
             elif b in ("gate", "lift_gate", "swing_gate") and closed({x.k: x.v for x in t}): blocked.add(o.id)
         elif k == "w":
             t = {x.k: x.v for x in o.tags}; hw = t.get("highway", ""); c = hw.removesuffix("_link")
+            if small_exit(t):
+                d, refs = oneway(t), [n.ref for n in o.nodes]
+                small.update(refs[:-1] if d > 0 else refs[1:] if d < 0 else refs); continue
             if c not in CLASSES or closed(t) or t.get("construction") in ("yes",) or t.get("impassable") == "yes" or t.get("area") == "yes": continue
             nodes = [(n.ref, n.lon, n.lat) for n in o.nodes if n.location.valid()]
             if len(nodes) < 2: continue
@@ -171,7 +261,14 @@ def main(src: Path, work: Path, out: Path) -> None:
             name = (ref_of(t.get("ref")), text(t.get("name:en") or t.get("name")), text(t.get("name:te")))
             if re.search(r"[\u0c00-\u0c7f]", name[1]): name = (name[0], "", name[2] or name[1])
             elif re.search(r"[^\x00-\u024f]", name[1]): name = (name[0], "", name[2])
-            ways.append((o.id, refs, CLASSES.index(c), abs(d), fl, lanes_of(t), name))
+            limits = limits_of(t)
+            speed = kmh(t.get("maxspeed") or (t.get("maxspeed:forward") if d else None))
+            ways.append((o.id, refs, CLASSES.index(c), abs(d), fl, lanes_of(t), name, speed, limits))
+            for tag, make, into in (("turn:lanes", arrows, lane_at), ("destination", lambda v: signs(v, rules), sign_at)):
+                go = make(t.get(tag + ":forward") or (t.get(tag) if d else None)); back = make(t.get(tag + ":backward")) if not d else ""
+                for u, v in zip(refs, refs[1:]):
+                    if go: into[u, v] = go
+                    if back: into[v, u] = back
         else:
             t = o.tags
             kind = t.get("restriction") or t.get("restriction:motorcar") or ""
@@ -234,6 +331,7 @@ def main(src: Path, work: Path, out: Path) -> None:
         x, y = where[p[0][len(p[0]) // 2]]
         return hilbert(int((x - BOX[0]) / (BOX[2] - BOX[0]) * 65000) & 65535, int((y - BOX[1]) / (BOX[3] - BOX[1]) * 65000) & 65535)
     pieces.sort(key=key)
+    dual = divided(pieces, where)
 
     dem = Dem(work / "dem"); built, bx, by = built_up(work / "wc")
     E = len(pieces); info = []; spl, sph, own = [], [], []
@@ -261,16 +359,31 @@ def main(src: Path, work: Path, out: Path) -> None:
     nh = {r: float(np.mean(v)) for r, v in nh.items()}
 
     names, core, shapes, km = {}, defaultdict(list), [], defaultdict(float)
+    turns, towards, last, found = {}, {}, defaultdict(int), defaultdict(int)
+    def sparse(k, number, *v):
+        core[k] += [number - last[k], *v]; last[k] = number; found[k] += 1
     prev = (0, 0); xy_nodes = np.array([where[r] for r in nid])
     q = np.round(xy_nodes * 1e5).astype(int)
     points = 0
     for i, (p, h) in enumerate(zip(pieces, smooth)):
-        refs, (cls, one, fl, lanes, name), *_ = p; xy, L, n = info[i]
+        refs, (cls, one, fl, lanes, name, speed, limits), *_ = p; fl |= F_DUAL if dual[i] else 0; xy, L, n = info[i]
         a_, b_ = nh[refs[0]], nh[refs[-1]]
         h = (h + np.linspace(a_ - h[0], b_ - h[-1], len(h)))[::4] if n > 1 else np.array([a_, b_])
         g = np.round(h * 5).astype(int); dg = np.diff(g) / 5
         for k, v in (("a", nid[refs[0]]), ("b", nid[refs[-1]]), ("len", round(L)), ("cls", cls | one << 3 | min(lanes, 8) << 4), ("flags", fl), ("urban", round(urban[i] * 100)),
                      ("up", round(dg[dg > 0].sum())), ("down", round(-dg[dg < 0].sum())), ("name", names.setdefault(name, len(names)))): core[k].append(v)
+        core["speed"].append(speed)
+        for kind, v in limits: sparse("limits", i, kind, v); found["limit", kind] += 1
+        curl = bends_of(xy)
+        if sum(curl) and not fl & F_ROUND: sparse("bends", i, *curl)
+        along = np.r_[0, np.cumsum(metres(xy[:-1, 0], xy[:-1, 1], xy[1:, 0], xy[1:, 1]))]
+        for n_, r in enumerate(refs):                                       # position in thousandths from a to b
+            if r in posts: sparse("posts", i, round(along[n_] / max(L, 0.1) * 1000), *posts[r]); found["post", posts[r][0]] += 1
+            if fl & F_ROUND and r in small and 0 < n_ < len(refs) - 1: sparse("posts", i, round(along[n_] / max(L, 0.1) * 1000), 3, 0); found["post", 3] += 1
+        for way, (enter, leave) in enumerate((((refs[0], refs[1]), (refs[-2], refs[-1])), ((refs[-1], refs[-2]), (refs[1], refs[0])))):
+            if way and one: continue
+            if leave in lane_at: sparse("turns", i * 2 + way, turns.setdefault(lane_at[leave], len(turns)))
+            if enter in sign_at: sparse("signs", i * 2 + way, towards.setdefault(sign_at[enter], len(towards)))
         s = simplify(xy, 0.00005); points += len(s)
         c = np.round(s * 1e5).astype(int); c[0], c[-1] = q[nid[refs[0]]], q[nid[refs[-1]]]
         dd = np.diff(c, axis=0)
@@ -294,9 +407,10 @@ def main(src: Path, work: Path, out: Path) -> None:
     cols = [("nodes", varint(dq.ravel()))]
     for k in ("a", "b"): cols.append((k, varint(np.diff(np.r_[0, core[k]]))))
     for k in ("len", "name", "up", "down", "ban"): cols.append((k, varint(core[k])))
-    for k in ("cls", "flags", "urban"): cols.append((k, bytes(core[k])))
+    for k in ("limits", "posts", "turns", "signs", "bends"): cols.append((k, varint(core[k])))
+    for k in ("cls", "flags", "urban", "speed"): cols.append((k, bytes(core[k])))
     head = {"v": 1, "osm": stamp, "nodes": len(nid), "edges": E, "bans": len(ban), "files": files, "step": STEP, "classes": CLASSES,
-            "km": {k: round(v) for k, v in km.items()}, "names": [list(n) for n in names], "cols": [[k, len(b)] for k, b in cols]}
+            "km": {k: round(v) for k, v in km.items()}, "names": [list(n) for n in names], "turns": list(turns), "signs": list(towards), "cols": [[k, len(b)] for k, b in cols]}
     hb = json.dumps(head, ensure_ascii=False, separators=(",", ":")).encode()
     out.mkdir(parents=True, exist_ok=True)
     z = lambda b: gzip.compress(b, 9, mtime=0)
@@ -306,6 +420,8 @@ def main(src: Path, work: Path, out: Path) -> None:
         part = shapes[files[k]:files[k + 1]]
         body = varint([len(x) for x in part]) + b"".join(part)
         f = out / f"roads-shape-{k:02d}.bin"; f.write_bytes(z(body)); total += f.stat().st_size
+    print({"dual km": round(sum(info[i][1] for i in range(E) if dual[i]) / 1000), "speed km": round(sum(info[i][1] for i in range(E) if core["speed"][i]) / 1000),
+           **{str(k): v for k, v in sorted(found.items(), key=str)}, "columns": {k: len(z(b)) for k, b in cols}})
     print({"nodes": len(nid), "edges": E, "bans": len(ban), "points": points, "names": len(names), "km": head["km"], "core": (out / "roads-core.bin").stat().st_size, "all bytes": total})
 
 
