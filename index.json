@@ -1,0 +1,28 @@
+[
+ {
+  "n": 0,
+  "url": "https://eparlib.sansad.in/bitstream/123456789/958400/1/AU2500.pdf",
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "n": 1,
+  "url": "https://eparlib.nic.in/bitstream/123456789/959578/1/AU3455.pdf",
+  "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+ },
+ {
+  "n": 2,
+  "url": "https://mospi.gov.in/sites/default/files/announcements/Awareness%20of%20National%20emegency.....pdf?download=1",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 1990062,
+  "text": 4402
+ },
+ {
+  "n": 3,
+  "url": "https://www.indianbureaucracy.com/mha-erss-dial-112-is-now-operational-in-27-states-uts/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 250659,
+  "text": 7325
+ }
+]
