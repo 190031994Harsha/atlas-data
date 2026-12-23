@@ -75,7 +75,7 @@ jobs:
     if: github.event_name == 'workflow_dispatch' && contains(fromJSON('["all","pictures"]'), inputs.what)
     runs-on: ubuntu-latest
     timeout-minutes: 40
-    strategy: { fail-fast: false, matrix: { part: [0, 1, 2, 3, 4] } }
+    strategy: { fail-fast: false, matrix: { part: [0, 1, 2, 3, 4, 5, 6, 7] } }
     steps:
       - uses: actions/checkout@v7
       - uses: actions/checkout@v7
@@ -93,7 +93,7 @@ jobs:
           mkdir -p _site/data _site/tiles
           python3 data/tools/catalog.py && cp -r data/out/. _site/data/
           gh release download tiles --repo "$GITHUB_REPOSITORY" --dir _site/tiles --pattern '*.pmtiles' || echo "no tiles yet"
-          python3 -c "import json; v = json.load(open('views/views.json')); json.dump(v[${{ matrix.part }}::5], open('part.json', 'w'))"
+          python3 -c "import json; v = json.load(open('views/views.json')); json.dump(v[${{ matrix.part }}::8], open('part.json', 'w'))"
       - run: node tools/shots.mjs _site part.json shots && mv shots/report.json shots/report-${{ matrix.part }}.json
       - uses: actions/upload-artifact@v7
         if: always()
