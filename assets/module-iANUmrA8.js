@@ -1,0 +1,1 @@
+var e={id:`towns`,order:10,start(e){}};export{e as default};

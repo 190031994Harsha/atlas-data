@@ -1,0 +1,4 @@
+[{"name":"r-income","hash":"#v=6.5/15.9/80.7/0/0&h=12","query":"?q=2","wait":12000,"eval":"atlasNumbers.show('income_per_person');atlas.openPanel('numbers')"},
+{"name":"r-columns","hash":"#v=6.7/15.2/80.5/0/58&h=12","query":"?q=2","wait":14000,"eval":"atlasNumbers.show('income_per_person',{columns:true})"},
+{"name":"r-dots","hash":"#v=7.3/16.3/80.8/0/0&h=12","query":"?q=2","wait":12000,"eval":"atlas.setToggle('people-dots',true)"},
+{"name":"r-dots-town","hash":"#v=12.2/16.51/80.63/0/0&h=12","query":"?q=1","width":390,"height":844,"wait":12000,"eval":"atlas.setToggle('people-dots',true)"}]
