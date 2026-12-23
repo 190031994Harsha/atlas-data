@@ -101,6 +101,7 @@ def facts_test(tmp: Path) -> None:
     w("out/projects/index.json", [p("a", "Lemon Harbour"), p("b", "Lemon Harbour Project"), p("c", "Melon Road Package 3", at=[80.123, 15.123]), p("d", "Melon Road Package 4", at=[70.123, 15.123]), p("e", "Far", at=[15.5, 70.5]), p("f", "Paper", status="announced", percent=40, at=[70.2511, 15.2511])])
     w("out/projects/item/a.json", p("a", "Lemon Harbour") | {"status": "operating", "status_as_of": "2030-01", "updated": "2026-12-23", "today": {"en": "The TDP says it is world-class."}, "timeline": [{"date": "2029-01", "type": "completed", "text": {"en": "x"}, "source": "src:press"}],
       "progress": [{"date": "2026-10", "percent": 86, "source": "src:press"}], "money": [{"crore": 550, "what": "announced", "as_of": "2020", "source": "src:press"}, {"crore": 55000, "what": "revised", "as_of": "2026", "source": "src:press"}]})
+    (out / "search").mkdir(); w("out/search/l.json", [["o:n1", "Lemon Naval Dockyard"], ["v:12", "Lemon Cantonment"], {"id": "o:n2", "en": "Lemon Army Camp"}, {"id": "o:n3", "en": "Lemon Shop", "k": "shop"}])
     r = cc.Report("f"); check_facts.run(root, r); lines = [f"{a} {b} {c}" for a, b, c in r.rows]
     has = lambda *x: any(all(s in l for s in x) for l in lines)
     for what, parts in {"area of districts and state": ("district areas add up",), "districts do not add up to the state": ("population: districts add up to 280",), "share over 100 in the matrix": ("matrix/district", "outside 0 to 100"),
@@ -109,6 +110,7 @@ def facts_test(tmp: Path) -> None:
         "marked exact but centre": ("centre of the district",), "list and page differ": ("list and full page differ (status)",), "newest progress": ("not the newest one",), "factor of ten": ("factor of ten",), "completed in the future": ("'completed' in the future",),
         "status in the future": ("status is dated",), "party name": ("political party",), "praise": ("word of praise",), "high confidence from the press": ("confidence is high",), "India cut short": ("stop", "parts of India")}.items():
         expect(what, has(*parts))
+    expect("forbidden names in short fields and rows, but not the village", r.rows[("stop", "out/search/l.json", "name of the forbidden group military")] == 2)
     expect("a marked projection is no error", r.rows[("soon", "out/stats/unit/state/28.json", "date in the future, but neither planned nor marked as a projection")] == 1)
     expect("package 3 and 4 are not called the same", sum("project twice" in l for l in lines) == 1)
 

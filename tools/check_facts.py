@@ -75,6 +75,47 @@ def rows_of(data) -> list[dict]:
     return []
 
 
+def strings(node, box=None, key="", place=""):
+    """Every text in a JSON tree: (key, text, the object around it, id of the nearest object that has one)."""
+    if isinstance(node, dict):
+        place = str(node.get("id") or (node.get("properties") or {}).get("id") or place) if not isinstance(node.get("properties"), list) else place
+        for k, v in node.items():
+            if k not in {"coordinates", "url", "source", "sources", "geometry"}:
+                yield from strings(v, node, k if k not in {"en", "te"} or not key else key, place)
+    elif isinstance(node, list):
+        ident = next((x for x in node[:4] if isinstance(x, str) and re.match(r"^(?:[a-z]{1,2}):", x)), place)      # rows of the search index
+        for v in node:
+            yield from strings(v, box, key, ident)
+    elif isinstance(node, str) and node:
+        yield key, node, box or {}, place
+
+
+PROSE = {"text", "today", "future", "note", "method", "rule", "description", "attribution", "hint", "summary", "quote", "licence", "terms_note", "legend"}
+
+
+def forbidden(root: Path, out: Path, r: cc.Report) -> None:
+    """Names of places that no Indian map may show, in ANY field. The validator looks only at fields called `name`."""
+    labels, n = cc.Labels(root if (root / "rules/no_label.yaml").is_file() else cc.ROOT), 0
+    for p in sorted([*out.rglob("*.json"), *out.rglob("*.geojson")]):
+        rel, seen = str(p.relative_to(root)), Counter()
+        for key, t, box, ident in strings(cc.read_json(p)):
+            n += 1
+            if not (g := labels.hit(t)):
+                continue
+            unit = ident[:2] in {"s:", "d:", "m:", "v:", "t:"} or "/units/" in rel
+            if g == "military" and (unit or cc.forgiven(g, "places" if unit else "", box)) or cc.forgiven(g, "", box):
+                continue
+            seen[("soon", f"text mentions the group {g}: read by hand") if key in PROSE or len(t) > 120 else ("stop", f"name of the forbidden group {g}")] += 1
+        for (lv, what), c in seen.items():
+            r.add(lv, rel, what, c)
+    r.note("texts compared with the no-label list", n)
+
+
+def label(x: dict) -> str:
+    """English name of a unit, in whichever of the two usual forms."""
+    return str(x.get("en") or (x["name"].get("en") if isinstance(x.get("name"), dict) else x.get("name")) or "")
+
+
 # ---- units ---------------------------------------------------------------------------------------------------------
 def units(out: Path, r: cc.Report) -> dict:
     u = {k: rows_of(have(out, f"units/{k}.json") or []) for k in ("states", "districts", "mandals", "towns")}
@@ -91,7 +132,7 @@ def units(out: Path, r: cc.Report) -> dict:
         for i, n in Counter(x.get("id") for x in rows).items():
             if n > 1:
                 r.add("soon", f, "the same id twice")
-        for n in (n for (p, e), n in Counter((x.get("parent"), text_of({"en": (x.get("name") or {}).get("en")} if isinstance(x.get("name"), dict) else x.get("name"))) for x in rows).items() if n > 1 and e and e != "None"):
+        for n in (n for (p, e), n in Counter((x.get("parent"), label(x)) for x in rows).items() if n > 1 and e):
             r.add("small", f, "the same name twice under one parent")
         for x in rows:
             c, b = x.get("centre") or x.get("center"), x.get("bbox")
@@ -99,7 +140,7 @@ def units(out: Path, r: cc.Report) -> dict:
                 r.add("soon", f, "centre lies outside its own box")
             if "area_km2" in x and not (x["area_km2"] or 0) > 0:
                 r.add("soon", f, "area is zero or missing")
-            if not text_of(x.get("name")) and not x.get("en"):
+            if not label(x):
                 r.add("soon", f, "unit without a name")
     area = {x["id"]: x["area_km2"] for rows in u.values() for x in rows if x.get("id") and x.get("area_km2")}
     if ds and all(d["id"] in area for d in ds) and AP in area:
@@ -467,6 +508,7 @@ def run(root: Path, r: cc.Report) -> list:
     u = units(out, r)
     shapes = borders(root, out, r)
     found = facts(root, out, r, src)
+    forbidden(root, out, r)
     r.note("facts read", len(found)); r.note("kinds of facts", dict(Counter(d.get("kind") for _, _, d in found)))
     sums(root, out, r, u); projects(root, out, r, src, shapes, u); problems(out, r, u)
     if SKIPPED:
