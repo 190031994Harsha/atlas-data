@@ -10,7 +10,7 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v7
-      - run: mkdir result && sudo apt-get install -y -qq poppler-utils >/dev/null
+      - run: mkdir result
       - env: { RUN: "${{ inputs.run }}", GH_TOKEN: "${{ github.token }}" }
         run: bash -c "$RUN" 2>&1 | tee result/log.txt
       - if: always()
