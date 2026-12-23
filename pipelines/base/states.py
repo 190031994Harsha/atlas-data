@@ -79,6 +79,8 @@ def main(outline: str, states: str) -> None:
     dump("india.geojson", {"type": "FeatureCollection", "features": [{"type": "Feature", "properties": {"id": "in", "en": "India", "te": "భారతదేశం", "source": "src:soi-outline"}, "geometry": mapping(whole)}]})
     inner = shapely.line_merge(shapely.difference(shapely.union_all([g.boundary for g in geo]), whole.boundary.buffer(0.0008)))
     dump("state_lines.geojson", {"type": "FeatureCollection", "features": [{"type": "Feature", "properties": {"source": "src:soi-states"}, "geometry": mapping(shapely.set_precision(inner.simplify(0.008), 1e-3))}]})
+    ap = geo[keys.index(28)]
+    dump("ap.geojson", {"type": "FeatureCollection", "features": [{"type": "Feature", "properties": {"id": "s:28", "source": "src:soi-states"}, "geometry": mapping(polygons(shapely.set_precision(ap.simplify(0.002), 1e-3)))}]})
     dump("states.json", {"as_of": AS_OF, "source": "src:soi-states", "headquarters_source": "src:wikipedia-units", "method": "Area measured from the simplified outline of the Survey of India, equal-area projection; can differ from the official figure.", "units": units})
     rest = shapely.symmetric_difference(shapely.union_all(geo + [disputed]), whole)
     print(len(units), "states and territories;", round(area.sum()), "km2; difference to the outline", round(km([rest]).iloc[0]), "km2")

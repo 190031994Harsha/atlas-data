@@ -157,20 +157,22 @@ def block(year, area_file, X, Y, out):
     print("written", done)
 
 
+def smaller(parent, kids):
+    big = Image.new("RGBA", (PX * 2, PX * 2))
+    for (x, y), data in kids: big.paste(Image.open(io.BytesIO(data)).convert("RGBA"), ((x & 1) * PX, (y & 1) * PX))
+    im = np.asarray(big, np.float32); a = im[..., 3:]; s = im.reshape(PX, 2, PX, 2, 4)
+    w = s[..., 3:].sum((1, 3)); rgb = (s[..., :3] * s[..., 3:]).sum((1, 3)) / np.maximum(w, 1)
+    b = io.BytesIO(); alpha = np.where(w > 0, 255, 0).astype(np.uint8); rgb = (rgb + .5).astype(np.uint8)
+    (Image.fromarray(rgb) if alpha.all() else Image.fromarray(np.dstack([rgb, alpha]))).save(b, "WEBP", quality=76, method=4)
+    return parent, b.getvalue()
+
+
 def join(year, folder, target, maxzoom):
     from pmtiles.tile import Compression, TileType, zxy_to_tileid
     from pmtiles.writer import Writer
     level = {tuple(map(int, f.stem.split("_")[1:])): f.read_bytes() for f in folder.rglob(f"{Z}_*.webp")}
     print("tiles at zoom", Z, len(level)); assert level
     lon = [tile_box(Z, *t).bounds for t in level]; box = [min(b[0] for b in lon), min(b[1] for b in lon), max(b[2] for b in lon), max(b[3] for b in lon)]
-    def smaller(parent, kids):
-        big = Image.new("RGBA", (PX * 2, PX * 2))
-        for (x, y), data in kids: big.paste(Image.open(io.BytesIO(data)).convert("RGBA"), ((x & 1) * PX, (y & 1) * PX))
-        im = np.asarray(big, np.float32); a = im[..., 3:]; s = im.reshape(PX, 2, PX, 2, 4)
-        w = s[..., 3:].sum((1, 3)); rgb = (s[..., :3] * s[..., 3:]).sum((1, 3)) / np.maximum(w, 1)
-        b = io.BytesIO(); alpha = np.where(w > 0, 255, 0).astype(np.uint8); rgb = (rgb + .5).astype(np.uint8)
-        (Image.fromarray(rgb) if alpha.all() else Image.fromarray(np.dstack([rgb, alpha]))).save(b, "WEBP", quality=76, method=4)
-        return parent, b.getvalue()
     every = {}
     for z in range(Z, TOP - 1, -1):
         if z <= maxzoom: every |= {zxy_to_tileid(z, x, y): d for (x, y), d in level.items()}
@@ -186,8 +188,42 @@ def join(year, folder, target, maxzoom):
     print(target, os.path.getsize(target) // 1_000_000, "MB")
 
 
+FIRST = [("Amaravati and Vijayawada", (80.35, 16.36, 80.80, 16.68)), ("Visakhapatnam", (83.08, 17.58, 83.44, 17.92)), ("Tirupati and Tirumala", (79.27, 13.55, 79.56, 13.75))]
+
+
+def towns(year, folder, target, towns_json, limit_mb):
+    """Zoom 12 and 13 for the towns only: named areas first, then cities, then the other towns, while the file stays below the limit."""
+    from pmtiles.tile import Compression, TileType, zxy_to_tileid
+    from pmtiles.writer import Writer
+    have = {tuple(map(int, f.stem.split("_")[1:])): f for f in folder.rglob(f"{Z}_*.webp")}
+    units = json.loads(Path(towns_json).read_text(encoding="utf-8"))["units"]
+    units.sort(key=lambda u: ("orporation" not in u["type"]["en"], -u.get("area_km2", 0) if "orporation" in u["type"]["en"] else u["id"]))
+    wish = FIRST + [(u["name"]["en"], (u["bbox"][0] - .01, u["bbox"][1] - .01, u["bbox"][2] + .01, u["bbox"][3] + .01)) for u in units]
+    every, used, size, names, boxes = {}, set(), 0, [], []
+    for name, box in wish:
+        add = {}
+        for (px, py) in {(x >> 1, y >> 1) for x, y in tiles_over(shapely.box(*box), Z)} - used:
+            kids = [((x, y), have[(x, y)].read_bytes()) for x in (px * 2, px * 2 + 1) for y in (py * 2, py * 2 + 1) if (x, y) in have]
+            if not kids: continue
+            add[(px, py)] = kids
+        more = sum(len(d) for kids in add.values() for _, d in kids) * 1.25
+        if size + more > limit_mb * 1e6: continue
+        size += more; used |= set(add); names.append(name); boxes.append([round(b, 3) for b in box])
+        for parent, kids in add.items():
+            every[zxy_to_tileid(Z - 1, *parent)] = smaller(parent, kids)[1]
+            for t, d in kids: every[zxy_to_tileid(Z, *t)] = d
+    with open(target, "wb") as f:
+        w = Writer(f)
+        for i in sorted(every): w.write_tile(i, every[i])
+        w.finalize({"tile_type": TileType.WEBP, "tile_compression": Compression.NONE, "min_lon_e7": int(min(b[0] for b in boxes) * 1e7), "min_lat_e7": int(min(b[1] for b in boxes) * 1e7), "max_lon_e7": int(max(b[2] for b in boxes) * 1e7),
+                    "max_lat_e7": int(max(b[3] for b in boxes) * 1e7), "center_zoom": 12, "center_lon_e7": int(80.6e7), "center_lat_e7": int(16.5e7)}, {"name": f"Sentinel-2 dry season {year}, towns", "attribution": f"Contains modified Copernicus Sentinel data {year}"})
+    print(len(names), "areas,", len(every), "tiles,", os.path.getsize(target) // 1_000_000, "MB; left out:", len(wish) - len(names))
+    print("in:", ", ".join(names))
+
+
 if __name__ == "__main__":
     what, year = sys.argv[1], int(sys.argv[2])
     if what == "plan": print(json.dumps([f"{x} {y}" for x, y in tiles_over(area(sys.argv[3]), 8)]))
     elif what == "block": block(year, sys.argv[3], int(sys.argv[4]), int(sys.argv[5]), Path(sys.argv[6]))
+    elif what == "towns": towns(year, Path(sys.argv[3]), sys.argv[4], sys.argv[5], float(sys.argv[6]))
     else: join(year, Path(sys.argv[3]), sys.argv[4], int(sys.argv[5]) if len(sys.argv) > 5 else Z)
