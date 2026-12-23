@@ -18,7 +18,7 @@
   "id": "reach-index",
   "type": "json",
   "path": "data/reach/index.json",
-  "bytes": 49997,
+  "bytes": 50848,
   "attribution": "OpenStreetMap contributors (ODbL 1.0); Government of India, Open Government Data licence",
   "sources": [
    "src:osm",
@@ -831,7 +831,7 @@
   "id": "stats-extra-reach",
   "type": "json",
   "path": "data/stats/extra/reach.json",
-  "bytes": 45734,
+  "bytes": 48220,
   "attribution": "OpenStreetMap contributors (ODbL 1.0); Government of India, Open Government Data licence",
   "sources": [
    "src:osm",
