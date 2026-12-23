@@ -1,0 +1,7 @@
+[
+ {"id":"india-outline","type":"geojson","path":"data/units/india.geojson","attribution":"Outline: Survey of India","sources":["src:soi-outline"],"built_at":"2026-12-23"},
+ {"id":"states","type":"geojson","path":"data/units/states.geojson","attribution":"Survey of India","sources":["src:soi-states"],"built_at":"2026-12-23"},
+ {"id":"state-lines","type":"geojson","path":"data/units/state_lines.geojson","attribution":"Survey of India","sources":["src:soi-states"],"built_at":"2026-12-23"},
+ {"id":"base","type":"pmtiles","path":"tiles/base.pmtiles","minzoom":0,"maxzoom":15,"attribution":"© OpenStreetMap","sources":["src:osm"],"built_at":"2026-12-23"},
+ {"id":"units","type":"pmtiles","path":"tiles/units.pmtiles","minzoom":4,"maxzoom":13,"attribution":"© OpenStreetMap; LGD","sources":["src:osm","src:lgd","src:lgd-boundaries"],"built_at":"2026-12-23"}
+]
