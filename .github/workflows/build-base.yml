@@ -1,9 +1,35 @@
-# Placeholder, so that `gh workflow run build-base.yml --ref b/<builder>` works: GitHub only starts workflows by hand
-# whose file name exists on main. The builder replaces this file on the own branch.
+# Base map of Andhra Pradesh plus 30 km: OpenStreetMap, cleaned with the no-label rules, then Planetiler with the Protomaps profile.
 name: build-base
 on: { workflow_dispatch: {} }
-permissions: { contents: read }
+permissions: { contents: write }
 jobs:
-  placeholder:
+  base:
     runs-on: ubuntu-latest
-    steps: [{ run: "echo placeholder" }]
+    timeout-minutes: 120
+    env: { GH_TOKEN: "${{ github.token }}" }
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with: { python-version: "3.13" }
+      - uses: actions/setup-java@v5
+        with: { distribution: temurin, java-version: "21" }
+      - run: pip install -q -r pipelines/base/requirements.txt && sudo apt-get install -y -qq osmium-tool >/dev/null && python -m pytest -q pipelines/common
+      - run: bash pipelines/base/osm.sh
+      - name: Filtered data for the other builders
+        run: gh release upload tiles work/ap.osm.pbf --clobber
+      - name: Tiles
+        run: |
+          set -euo pipefail
+          git clone -q --depth 1 https://github.com/protomaps/basemaps work/basemaps
+          B=work/basemaps/tiles/src/main/java/com/protomaps/basemap/Basemap.java
+          sed -i 's/if (layer.isEmpty() || layer.equals(Boundaries.LAYER_NAME))/if (layer.equals("never"))/' $B && grep -q '"never"' $B
+          (cd work/basemaps/tiles && mvn -q -B -DskipTests -Dspotless.check.skip=true package)
+          mkdir -p work/basemaps/tiles/data/sources
+          osmium tags-filter -i -R work/ap.osm.pbf r/boundary=administrative w/boundary=administrative -o work/basemaps/tiles/data/sources/ap.osm.pbf
+          cp work/area.geojson work/basemaps/tiles/
+          cd work/basemaps/tiles
+          java -Xmx12g -jar target/*-with-deps.jar --area=ap --download --clip=area.geojson --maxzoom=15 --output=base.pmtiles --force 2>&1 | grep -vE '^\s*$|%' | tail -60
+          mv base.pmtiles ../../base.pmtiles
+          ls -la ../../base.pmtiles
+      - run: python -m pipelines.common.tiles_check work/base.pmtiles --forbid-layer boundaries
+      - run: gh release upload tiles work/base.pmtiles --clobber
