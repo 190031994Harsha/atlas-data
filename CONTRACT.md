@@ -161,3 +161,15 @@ other than the Survey of India outline; text or pictures copied from newspapers 
 - 2026-12-23, projects, `out/projects/capital/`: `areas, roads, theme_cities, plots, allotments, lines, water` (`plots`: `fsi`, `m2`, `floor_m2`, `h` possible height in metres by the rules).
 - 2026-12-23, projects, `out/problems/index.json` rows: `at` (pin, optional), `rule` (why this level), `sources`. `out/problems/clearances.json`: environmental clearance proposals by district.
 - 2026-12-23, projects, `out/tours/<id>.json`: `id, title, text, steps[{view: {at, zoom, pitch, bearing}, title, text, year, layers: {id: true}, spot, sources[]}]`, list in `out/tours/index.json`.
+- 2026-12-23, live, section 8: branch `live` also holds `live/health.json` (`run_at`, `runs`, `feeds.<name>.{status,why,last_good,failed_in_a_row}`;
+  status `ok`, `partly`, `failed`). Feeds: `alerts, weather, air, cyclones, fires, quakes, rivers, sea, tirumala, news`. Fields may be missing or `null`.
+  `level`: 1 notice, 2 be careful, 3 danger. Only `alerts` and `sea` items of `kind: alert` are official; other levels are our own thresholds on model data.
+- 2026-12-23, live, `weather` items (40 places, id `w:<slug>`, `at`): `now` {t, feels °C; humidity, cloud %; rain mm in 15 min; wind, gust km/h; from degrees; sight m; code WMO;
+  day}, `hours` {start; t, rain, chance, code: one value per hour, 48 hours}, `days` [{date, code, max, min, rain, chance, gust}].
+- 2026-12-23, live, `weather` items, `fx` for the deep-town view, all 0 to 1, take the nearest place: `wet` = wet ground, 1 - exp(-(rain of now + 0.6, 0.35, 0.15 of the last 3
+  hours in mm)); `rain` = falling rain, 1 = 10 mm/h or more; `haze` = 0 at 20 km sight or PM2.5 of 30, 1 at 1 km sight or PM2.5 of 250; `cloud` = cloud cover; `wind` = 1 at
+  60 km/h (direction in `now.from`). `haze`, `cloud`, `wind` can be missing.
+- 2026-12-23, live, others: `alerts` {from, until, shape (MultiPolygon or null), area, severity, certainty}, top level `ended` = last warnings that are over, never show them as current;
+  `air` {index (CPCB scale), model true or false, pm2_5_24h, pm10_24h}; `rivers` {flow m³/s, days, peak2, peak5}; `sea` {kind model or alert, height, period, top48};
+  `cyclones` {track, past, cone, nearest_km, official}; `quakes` {mag, depth_km, ap}; `fires` {frp MW, sat, sure}; `tirumala` {day, pilgrims, wait_h}; `news` {site, lang, place}.
+  An item may carry `by`: the source id if the feed joins two sources.

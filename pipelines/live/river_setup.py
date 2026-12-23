@@ -29,7 +29,7 @@ API = "https://flood-api.open-meteo.com/v1/flood?daily=river_discharge&latitude=
 
 def ask(points, more):
     url = API.format(",".join(f"{y:.3f}" for _, y in points), ",".join(f"{x:.3f}" for x, _ in points)) + more
-    d = fetch_json(url, timeout=60, limit=20_000_000, tries=3, pause=3)
+    d = fetch_json(url, timeout=30, limit=20_000_000, tries=4, pause=2)
     return d if isinstance(d, list) else [d]
 
 
@@ -54,7 +54,7 @@ def main(out: str, only: list[str]) -> None:
         got = ask([cells[s[0]][1:] for s in SITES], f"&start_date={year}-07-01&end_date={year}-11-30")
         for s, d in zip(SITES, got):
             peaks[s[0]].append(max(v for v in d["daily"]["river_discharge"] if v is not None))
-        time.sleep(6)
+        print(year, flush=True); time.sleep(3)
     result = []
     for sid, ren, rte, pen, pte, x, y in SITES:
         p = sorted(peaks[sid])

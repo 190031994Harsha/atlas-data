@@ -1,12 +1,22 @@
-# Base builder: reads public pages and hands their text over on try/base-pages.
+# Working aid of the builder `live` (not for main): runs one script and hands the result over on the branch try/live-out.
 name: spare-1
-on: { workflow_dispatch: { inputs: { urls: { description: "addresses, separated by spaces", required: true } } } }
+on:
+  workflow_dispatch:
+    inputs:
+      run: { description: "command that writes into ./result", required: true }
+      to: { description: "branch try/... for the result", default: "try/live-out" }
 permissions: { contents: write }
 jobs:
-  pages:
+  go:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
-    env: { GH_TOKEN: "${{ github.token }}", URLS: "${{ inputs.urls }}" }
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v7
-      - run: python3 tools/fetch.py pages $URLS && rm -f pages/*.bin && bash pipelines/common/handover.sh pages try/base-pages
+      - run: mkdir result
+      - env: { RUN: "${{ inputs.run }}", GH_TOKEN: "${{ github.token }}" }
+        run: bash -c "$RUN" 2>&1 | tee result/log.txt
+      - if: always()
+        run: |
+          cd result && git init -q -b out && git config user.name "Bharat Atlas" && git config user.email "builder@bharatatlas.invalid"
+          git add -A && git commit -qm "work output"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/$GITHUB_REPOSITORY.git" out:refs/heads/${{ inputs.to }}
