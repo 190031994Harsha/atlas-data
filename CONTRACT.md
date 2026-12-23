@@ -244,3 +244,5 @@ other than the Survey of India outline; text or pictures copied from newspapers 
 - 2026-12-23, home, `safety/past.json` items: {kind, year, units, text, value?, unit?, date?, as_of, source, url}; `as_of` = state of the source, `date` = day of the temperature.
 - 2026-12-23, village: `pipelines/pages/make_pages.py` writes plain pages `places/`, `d/<code>/`, `m/<code>/`, `t/<code>/`, `v/<code>/` into the finished site (never into git); `previews.zip` in the release `tiles` = `<code>.jpg`,
   600 x 315, for each mandal and district (18 MB). 8 villages lie more than 4.5 km outside the box of their own mandal (outline of a namesake): the pages and the story treat them as `approximate`.
+- 2026-12-23, ask, `out/ask/near/<what>.json` (beach, airport, port, college, post, hotel, market, park, museum) and `out/ask/near/<what>/<floor lon>_<floor lat>.json` (temple, school, bank, shop): `{"source", "as_of", "rows": [[lon, lat, en, te, id]]}`;
+  `out/ask/near/index.json`: `{<what>: {cells: [...] or null, count, source, sources, as_of}}`. From the open map, not complete: say "the nearest that the map knows". `out/ask/alias.json`: `{"rows": [[everyday or old name, id]]}`.
