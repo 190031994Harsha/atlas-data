@@ -17,7 +17,6 @@ jobs:
       - run: pip install -q numpy scipy mapbox-vector-tile pmtiles pytest && python -m pytest -q pipelines/solid
       - if: steps.c.outputs.cache-hit != 'true'
         run: gh release download tiles -p buildings.pmtiles && time python pipelines/solid/grid.py buildings.pmtiles grid.npz && ls -l grid.npz
-      - uses: actions/upload-artifact@v7
-        with: { name: solid-grid, path: grid.npz, retention-days: 3 }
+      - run: python pipelines/solid/skyline.py grid.npz skyline.pmtiles && ls -l skyline.pmtiles && python pipelines/solid/look.py grid.npz
       - if: inputs.publish == 'yes'
-        run: python pipelines/solid/skyline.py grid.npz skyline.pmtiles && ls -l skyline.pmtiles && gh release upload tiles skyline.pmtiles --clobber
+        run: gh release upload tiles skyline.pmtiles --clobber
