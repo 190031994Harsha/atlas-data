@@ -1,0 +1,9 @@
+{
+ "check": "privacy",
+ "facts": {
+  "words of the owner known": "yes",
+  "atlas-data: files read": 3567
+ },
+ "totals": {},
+ "findings": []
+}

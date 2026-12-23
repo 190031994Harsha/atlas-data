@@ -1,0 +1,4160 @@
+{
+ "check": "facts",
+ "facts": {
+  "texts compared with the no-label list": 586930,
+  "facts read": 24345,
+  "kinds of facts": {
+   "official": 8201,
+   "measured": 131,
+   "estimated": 16001,
+   "reported": 4,
+   "planned": 8
+  },
+  "sums compared": 253,
+  "projects": {
+   "construction": 210,
+   "preparation": 17,
+   "partly_operating": 2,
+   "announced": 697,
+   "approved": 6,
+   "stalled": 17,
+   "operating": 2
+  },
+  "projects with a full page": 951,
+  "not there yet, so not tested": "official outline for comparison (private repository beside this one)"
+ },
+ "totals": {
+  "soon": 23,
+  "small": 879
+ },
+ "findings": [
+  {
+   "level": "soon",
+   "file": "out/projects/index.json",
+   "what": "the same project twice (same name, same amount or place)",
+   "count": 1
+  },
+  {
+   "level": "soon",
+   "file": "out/stats",
+   "what": "bank_branches: mandals add up to less than their district",
+   "count": 4
+  },
+  {
+   "level": "soon",
+   "file": "out/stats",
+   "what": "bank_branches: mandals add up to more than their district",
+   "count": 3
+  },
+  {
+   "level": "soon",
+   "file": "out/stats",
+   "what": "colleges_junior: mandals add up to less than their district",
+   "count": 3
+  },
+  {
+   "level": "soon",
+   "file": "out/stats",
+   "what": "colleges_junior: mandals add up to more than their district",
+   "count": 4
+  },
+  {
+   "level": "soon",
+   "file": "out/stats",
+   "what": "health_centres: mandals add up to less than their district",
+   "count": 1
+  },
+  {
+   "level": "soon",
+   "file": "out/stats",
+   "what": "health_centres: mandals add up to more than their district",
+   "count": 3
+  },
+  {
+   "level": "soon",
+   "file": "out/stats",
+   "what": "pensions: mandals add up to less than their district",
+   "count": 2
+  },
+  {
+   "level": "soon",
+   "file": "out/stats",
+   "what": "schools: mandals add up to less than their district",
+   "count": 1
+  },
+  {
+   "level": "soon",
+   "file": "out/units/towns.json",
+   "what": "centre lies outside its own box",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/index.json",
+   "what": "perhaps the same project twice (similar name in one district)",
+   "count": 19
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/akola-dhone-doubling.json",
+   "what": "progress falls by more than 5 points in one source: new count or reading error?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/alavalapadu-lift.json",
+   "what": "status is older than 18 months: does the card say so?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/anandapuram-anakapalli-road.json",
+   "what": "100 % done, but the status is not operating: read the source again",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/aravetipalli-psp.json",
+   "what": "status is older than 18 months: does the card say so?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/biyyaputhippa-fishing-harbour.json",
+   "what": "status is older than 18 months: does the card say so?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/budagatlapalem-fishing-harbour.json",
+   "what": "status is older than 18 months: does the card say so?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/bulk-drug-park.json",
+   "what": "status is older than 18 months: does the card say so?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/cbr-right-canal.json",
+   "what": "status is older than 18 months: does the card say so?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/chakrayapeta-lift.json",
+   "what": "status is older than 18 months: does the card say so?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/chennai-tada-road.json",
+   "what": "100 % done, but the status is not operating: read the source again",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/chintalapudi-lift.json",
+   "what": "status is older than 18 months: does the card say so?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/dagadarthi-airport.json",
+   "what": "status is older than 18 months: does the card say so?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/damuluru-barrage.json",
+   "what": "status is older than 18 months: does the card say so?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/deenepalli-psp.json",
+   "what": "status is older than 18 months: does the card say so?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/dindi-digamarru-losari-road.json",
+   "what": "100 % done, but the status is not operating: read the source again",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/gadikota-psp.json",
+   "what": "status is older than 18 months: does the card say so?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/galeru-nagari-1.json",
+   "what": "status is older than 18 months: does the card say so?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/galeru-nagari-2.json",
+   "what": "status is older than 18 months: does the card say so?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/galivedu-lift.json",
+   "what": "status is older than 18 months: does the card say so?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/gandikota-tunnel.json",
+   "what": "status is older than 18 months: does the card say so?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/gnss-canal-56.json",
+   "what": "status is older than 18 months: does the card say so?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/godavari-delta.json",
+   "what": "status is older than 18 months: does the card say so?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/gooty-pendakallu-doubling.json",
+   "what": "progress falls by more than 5 points in one source: new count or reading error?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/gundlakamma-reservoir.json",
+   "what": "status is older than 18 months: does the card say so?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/guntur-channel.json",
+   "what": "status is older than 18 months: does the card say so?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/guru-raghavendra-lift.json",
+   "what": "status is older than 18 months: does the card say so?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/handri-neeva-1.json",
+   "what": "status is older than 18 months: does the card say so?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/handri-neeva-2.json",
+   "what": "status is older than 18 months: does the card say so?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/janjhavathi-reservoir.json",
+   "what": "status is older than 18 months: does the card say so?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/joladarasi-reservoir.json",
+   "what": "status is older than 18 months: does the card say so?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/juvvaladinne-fishing-harbour.json",
+   "what": "status is older than 18 months: does the card say so?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/kakinada-gateway-port.json",
+   "what": "status is older than 18 months: does the card say so?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/kamalapadu-psp.json",
+   "what": "status is older than 18 months: does the card say so?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/kanpur-canal.json",
+   "what": "status is older than 18 months: does the card say so?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/korisapadu-lift.json",
+   "what": "status is older than 18 months: does the card say so?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/kothapatnam-fishing-harbour.json",
+   "what": "status is older than 18 months: does the card say so?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/kotipalli-narsapur-line.json",
+   "what": "progress falls by more than 5 points in one source: new count or reading error?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/krishna-barrage-12.json",
+   "what": "status is older than 18 months: does the card say so?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/krishna-barrage-62.json",
+   "what": "status is older than 18 months: does the card say so?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/krishna-delta.json",
+   "what": "status is older than 18 months: does the card say so?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/krishnapatnam-port-phase-2.json",
+   "what": "status is older than 18 months: does the card say so?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/kundu-lift.json",
+   "what": "status is older than 18 months: does the card say so?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/kuppam-airport.json",
+   "what": "status is older than 18 months: does the card say so?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/kurnool-airport-city.json",
+   "what": "status is older than 18 months: does the card say so?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/kurnool-flood-banks.json",
+   "what": "status is older than 18 months: does the card say so?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/machilipatnam-fishing-harbour.json",
+   "what": "status is older than 18 months: does the card say so?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/machilipatnam-port.json",
+   "what": "status is older than 18 months: does the card say so?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/madduvalasa-stage-2.json",
+   "what": "status is older than 18 months: does the card say so?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/mahendratanaya-reservoir.json",
+   "what": "status is older than 18 months: does the card say so?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/mallavalli-food-park.json",
+   "what": "status is older than 18 months: does the card say so?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/mulapeta-port.json",
+   "what": "status is older than 18 months: does the card say so?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/nadikude-srikalahasti-line.json",
+   "what": "progress falls by more than 5 points in one source: new count or reading error?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/nagarjunasagar-airport.json",
+   "what": "status is older than 18 months: does the card say so?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/nandyal-flood-banks.json",
+   "what": "status is older than 18 months: does the card say so?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/narasannapeta-odisha-road.json",
+   "what": "100 % done, but the status is not operating: read the source again",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/nellore-barrage.json",
+   "what": "status is older than 18 months: does the card say so?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/nh-205-balance.json",
+   "what": "100 % done, but the status is not operating: read the source again",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/nizampatnam-fishing-harbour.json",
+   "what": "status is older than 18 months: does the card say so?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/ongole-airport.json",
+   "what": "status is older than 18 months: does the card say so?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/owk-gandikota-canal.json",
+   "what": "status is older than 18 months: does the card say so?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/pabr-stage-2.json",
+   "what": "status is older than 18 months: does the card say so?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/paleru-reservoir.json",
+   "what": "status is older than 18 months: does the card say so?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/palnadu-lift.json",
+   "what": "status is older than 18 months: does the card say so?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/pbc-modernisation.json",
+   "what": "status is older than 18 months: does the card say so?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/pennar-delta.json",
+   "what": "status is older than 18 months: does the card say so?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/polavaram-hydro.json",
+   "what": "status is older than 18 months: does the card say so?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/prakasam-barrage-seaplane.json",
+   "what": "status is older than 18 months: does the card say so?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/pudimadaka-fishing-harbour.json",
+   "what": "status is older than 18 months: does the card say so?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/pushkara-lift.json",
+   "what": "status is older than 18 months: does the card say so?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/rajoli-reservoir.json",
+   "what": "status is older than 18 months: does the card say so?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/rajupalem-psp.json",
+   "what": "status is older than 18 months: does the card say so?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/ramayapatnam-port.json",
+   "what": "status is older than 18 months: does the card say so?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/rayadurg-tumakuru-line.json",
+   "what": "progress falls by more than 5 points in one source: new count or reading error?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/rayalaseema-lift.json",
+   "what": "status is older than 18 months: does the card say so?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/rds-right-canal.json",
+   "what": "status is older than 18 months: does the card say so?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/renigunta-gooty-bypass-lines.json",
+   "what": "progress falls by more than 5 points in one source: new count or reading error?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/sangam-barrage.json",
+   "what": "status is older than 18 months: does the card say so?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/siddapuram-lift.json",
+   "what": "status is older than 18 months: does the card say so?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/somasila-high-canal-1.json",
+   "what": "status is older than 18 months: does the card say so?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/somasila-high-canal-2.json",
+   "what": "status is older than 18 months: does the card say so?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/somasila-project.json",
+   "what": "status is older than 18 months: does the card say so?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/somasila-swarnamukhi-link.json",
+   "what": "status is older than 18 months: does the card say so?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/srbc-gorakallu.json",
+   "what": "status is older than 18 months: does the card say so?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/srbc-lining-1.json",
+   "what": "status is older than 18 months: does the card say so?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/srbc-lining-2.json",
+   "what": "status is older than 18 months: does the card say so?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/srikakulam-airport.json",
+   "what": "status is older than 18 months: does the card say so?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/tadepalligudem-airport.json",
+   "what": "status is older than 18 months: does the card say so?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/tadipudi-lift.json",
+   "what": "status is older than 18 months: does the card say so?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/tarakarama-sagar.json",
+   "what": "status is older than 18 months: does the card say so?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/telugu-ganga.json",
+   "what": "status is older than 18 months: does the card say so?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/thotapalli-old-canal.json",
+   "what": "status is older than 18 months: does the card say so?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/tungabhadra-high-canal.json",
+   "what": "status is older than 18 months: does the card say so?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/tungabhadra-low-canal.json",
+   "what": "status is older than 18 months: does the card say so?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/tuni-annavaram-airport.json",
+   "what": "status is older than 18 months: does the card say so?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/uppada-fishing-harbour.json",
+   "what": "status is older than 18 months: does the card say so?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/upper-sileru-psp.json",
+   "what": "status is older than 18 months: does the card say so?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/uttarandhra-sujala-sravanthi.json",
+   "what": "status is older than 18 months: does the card say so?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/vamsadhara-nagavali-banks.json",
+   "what": "status is older than 18 months: does the card say so?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/vamsadhara-stage-2.json",
+   "what": "status is older than 18 months: does the card say so?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/varikapudisela-lift-1.json",
+   "what": "status is older than 18 months: does the card say so?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/varikapudisela-lift-2.json",
+   "what": "status is older than 18 months: does the card say so?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/vedadri-lift.json",
+   "what": "status is older than 18 months: does the card say so?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/vedavathi-lift.json",
+   "what": "status is older than 18 months: does the card say so?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/veligonda.json",
+   "what": "status is older than 18 months: does the card say so?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/venkatanagaram-lift.json",
+   "what": "status is older than 18 months: does the card say so?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/vizianagaram-titlagarh-third-line.json",
+   "what": "progress falls by more than 5 points in one source: new count or reading error?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/vodarevu-fishing-harbour.json",
+   "what": "status is older than 18 months: does the card say so?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/yaganti-psp.json",
+   "what": "status is older than 18 months: does the card say so?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/yeleru-delta.json",
+   "what": "status is older than 18 months: does the card say so?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/projects/item/yeleru-tandava-link.json",
+   "what": "status is older than 18 months: does the card say so?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/search/ba.json",
+   "what": "name with 'cantonment' in the search list: allowed for a railway station, a town or a road only, look it up",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/search/ca.json",
+   "what": "name with 'cantonment' in the search list: allowed for a railway station, a town or a road only, look it up",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/search/id/07.json",
+   "what": "name with 'cantonment' in the search list: allowed for a railway station, a town or a road only, look it up",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/search/id/90.json",
+   "what": "name with 'cantonment' in the search list: allowed for a railway station, a town or a road only, look it up",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/search/ve.json",
+   "what": "name with 'cantonment' in the search list: allowed for a railway station, a town or a road only, look it up",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/district/520.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/district/523.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/district/753.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4731.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4732.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4769.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4770.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4771.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4772.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4773.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4774.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4776.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4777.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4778.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4779.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4781.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4782.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4785.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4786.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4787.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4788.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4790.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4791.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4792.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4794.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4795.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4796.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4797.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4798.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4799.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4800.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4801.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4802.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4803.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4804.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4805.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4807.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4808.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4809.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4810.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4811.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4813.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4814.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4815.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4818.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4819.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4820.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4821.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4822.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4823.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4824.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4826.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4827.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4828.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4829.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4830.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4831.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4832.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4833.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4835.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4838.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4839.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4840.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4841.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4842.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4843.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4845.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4846.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4848.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4851.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4852.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4853.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4854.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4855.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4856.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4857.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4858.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4859.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4860.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4863.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4864.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4873.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4874.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4875.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4876.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4877.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4878.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4882.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4883.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4884.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4885.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4887.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4888.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4889.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4891.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 6
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4893.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 3
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4894.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4896.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4897.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4898.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4899.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4900.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4901.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4902.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4903.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4904.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4905.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4906.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4907.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4908.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4909.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4910.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4911.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4912.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4913.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4914.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 3
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4915.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4916.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4917.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 3
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4918.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4919.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4920.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4921.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4922.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4923.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4924.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4925.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4926.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4927.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4928.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4929.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4930.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 3
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4931.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4932.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4933.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4934.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4935.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4936.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4937.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4938.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4939.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4940.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4941.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4942.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4943.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4944.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4945.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4946.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4947.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4948.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4949.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4950.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4951.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4952.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 4
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4953.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4954.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4956.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4957.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4958.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4959.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4960.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4962.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4963.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4964.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4965.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4967.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4968.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4969.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4970.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4971.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4973.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4974.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4975.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4976.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4977.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4978.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4979.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4980.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4981.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4982.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4983.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4985.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4986.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4989.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4990.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4992.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4993.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4994.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4995.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4996.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4998.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/4999.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5000.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5001.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5002.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5004.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5005.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5006.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5007.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5008.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5010.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5012.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5013.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5014.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5015.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5016.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5017.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5018.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5019.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5020.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5021.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5022.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5023.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5024.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5025.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 3
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5026.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 3
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5027.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5028.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5029.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5030.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5031.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 3
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5032.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5033.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 3
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5035.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5036.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 5
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5037.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 3
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5038.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5039.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5041.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5042.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5043.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5044.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5045.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5046.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5048.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5049.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5050.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5051.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5052.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5053.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5055.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5056.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5057.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5058.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5059.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5060.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5061.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5063.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5064.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 3
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5065.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5066.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5067.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5068.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5069.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5070.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5071.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5072.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5073.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5074.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5075.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5076.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5077.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5078.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5079.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5080.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5081.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5082.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5083.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5084.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5085.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5086.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5087.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5088.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5089.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5090.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5091.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5092.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5094.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5095.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5097.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5098.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5099.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5100.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5101.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5102.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5103.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5104.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5105.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5106.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5107.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5108.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5109.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5110.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5111.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5112.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5113.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5114.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5116.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5118.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5119.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5121.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5122.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5125.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5126.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5127.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5128.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5129.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5130.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5131.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5132.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5134.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5135.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5137.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5138.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5140.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5141.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5142.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5143.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5144.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5145.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5147.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5148.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5149.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5150.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5151.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5152.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5153.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5154.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5155.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5156.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5157.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5159.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5160.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5161.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5162.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5163.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5164.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5165.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5166.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5167.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5168.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5169.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5170.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5171.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5172.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5173.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5174.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5175.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5176.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5178.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5179.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5180.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5181.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5182.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5183.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5185.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5186.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5188.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5189.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5191.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5192.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5193.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5195.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5196.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5197.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5199.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5201.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5202.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5203.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5204.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5205.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5206.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5207.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5208.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5209.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5212.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5213.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5217.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5218.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5220.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5221.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5222.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5224.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5225.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5227.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5228.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5229.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5232.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5233.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5234.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5235.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5236.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5237.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5238.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5240.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5241.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5242.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5244.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5245.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5247.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5249.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5250.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5251.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5252.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5253.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5255.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5256.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5257.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5258.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5259.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5260.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5261.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5262.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5263.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5265.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5266.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5267.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5268.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5269.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5270.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5272.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5273.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5274.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5275.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5276.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5277.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5278.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5280.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5281.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5282.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5283.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5285.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5286.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5287.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5290.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5291.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5292.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5293.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5294.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5296.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5297.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5298.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5299.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5300.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5301.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5302.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5303.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5304.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5306.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5307.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5308.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5311.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5312.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5313.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5314.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5315.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5316.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5317.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5318.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5319.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5320.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5322.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5323.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5324.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5325.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5326.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5327.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5328.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5329.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5330.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5331.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 3
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5332.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5333.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5334.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5335.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5337.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5338.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5339.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5340.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5341.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5342.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5344.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5345.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5346.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 3
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5347.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5348.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5349.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5350.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5351.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5352.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5353.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 3
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5354.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5355.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5356.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5358.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5359.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5360.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5361.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5362.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5365.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5366.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5367.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5368.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5369.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5370.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5371.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5372.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5373.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5374.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5375.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5377.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5379.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5380.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5381.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5382.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5384.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5385.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5387.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5388.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5389.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5390.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5391.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5393.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5394.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5395.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5396.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5397.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5398.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5399.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5401.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5402.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5403.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5404.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5405.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5408.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5409.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5410.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5411.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5412.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5413.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5414.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5416.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5418.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5419.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5420.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5423.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5424.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5425.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5426.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5428.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5429.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5430.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5431.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/5432.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/6538.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/6833.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/6863.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/6864.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/6865.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/7182.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/7183.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "out/stats/unit/mandal/7562.json",
+   "what": "value is exactly 0: real zero or missing?",
+   "count": 1
+  }
+ ]
+}

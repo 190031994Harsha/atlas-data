@@ -1,0 +1,32 @@
+{
+ "check": "pictures",
+ "facts": {
+  "views wanted / pictures there": "40 / 40",
+  "ready, slowest": "13-rajamahendravaram, 24.2 s",
+  "loaded, largest": "34-araku, 7.7 MB"
+ },
+ "totals": {
+  "soon": 2,
+  "small": 1
+ },
+ "findings": [
+  {
+   "level": "soon",
+   "file": "13 views, first 05-vizianagaram",
+   "what": "error: module did not start base Error: no answer within 3 s at http://localhost:4173/assets/index-72_gWef4.js:976:27",
+   "count": 1
+  },
+  {
+   "level": "soon",
+   "file": "2 views, first 15-eluru",
+   "what": "error: module did not start towns Error: no answer within 10 s at http://localhost:4173/assets/index-72_gWef4.js:976:",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "40 views, first 01-globe",
+   "what": "error: Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "count": 1
+  }
+ ]
+}

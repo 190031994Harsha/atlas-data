@@ -1,0 +1,153 @@
+[
+ {
+  "name": "02-india",
+  "ready": true,
+  "readyMs": 3338,
+  "megabytes": 4.89,
+  "kilobytes": {
+   "localhost:4173": 4297,
+   "gibs.earthdata.nasa.gov": 589
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "06-parvathipuram",
+  "ready": true,
+  "readyMs": 6941,
+  "megabytes": 4.66,
+  "kilobytes": {
+   "localhost:4173": 4042,
+   "gibs.earthdata.nasa.gov": 14,
+   "tiles.maps.eox.at": 113,
+   "tiles.mapterhorn.com": 495
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "10-anakapalli",
+  "ready": true,
+  "readyMs": 7653,
+  "megabytes": 4.38,
+  "kilobytes": {
+   "localhost:4173": 3998,
+   "tiles.mapterhorn.com": 324,
+   "gibs.earthdata.nasa.gov": 6,
+   "tiles.maps.eox.at": 56
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "14-bhimavaram",
+  "ready": true,
+  "readyMs": 4557,
+  "megabytes": 4.17,
+  "kilobytes": {
+   "localhost:4173": 3850,
+   "tiles.mapterhorn.com": 245,
+   "gibs.earthdata.nasa.gov": 11,
+   "tiles.maps.eox.at": 62
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "18-guntur",
+  "ready": true,
+  "readyMs": 8297,
+  "megabytes": 7.22,
+  "kilobytes": {
+   "localhost:4173": 6763,
+   "gibs.earthdata.nasa.gov": 11,
+   "tiles.maps.eox.at": 142,
+   "tiles.mapterhorn.com": 302
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "22-markapuram",
+  "ready": true,
+  "readyMs": 12162,
+  "megabytes": 4.67,
+  "kilobytes": {
+   "localhost:4173": 4049,
+   "tiles.mapterhorn.com": 513,
+   "gibs.earthdata.nasa.gov": 14,
+   "tiles.maps.eox.at": 92
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "26-ananthapuramu",
+  "ready": true,
+  "readyMs": 6152,
+  "megabytes": 5.71,
+  "kilobytes": {
+   "localhost:4173": 5127,
+   "gibs.earthdata.nasa.gov": 14,
+   "tiles.maps.eox.at": 179,
+   "tiles.mapterhorn.com": 390
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "30-chittoor",
+  "ready": true,
+  "readyMs": 12391,
+  "megabytes": 6.66,
+  "kilobytes": {
+   "localhost:4173": 5689,
+   "gibs.earthdata.nasa.gov": 14,
+   "tiles.maps.eox.at": 171,
+   "tiles.mapterhorn.com": 790
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "34-araku",
+  "ready": true,
+  "readyMs": 20951,
+  "megabytes": 7.7,
+  "kilobytes": {
+   "localhost:4173": 4243,
+   "gibs.earthdata.nasa.gov": 29,
+   "tiles.maps.eox.at": 603,
+   "tiles.mapterhorn.com": 2825
+  },
+  "errors": [
+   "module did not start base Error: no answer within 3 s\n    at http://localhost:4173/assets/index-72_gWef4.js:976:27242",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "38-phone-telugu-vijayawada",
+  "ready": true,
+  "readyMs": 13797,
+  "megabytes": 4.53,
+  "kilobytes": {
+   "localhost:4173": 4199,
+   "tiles.mapterhorn.com": 203,
+   "gibs.earthdata.nasa.gov": 11,
+   "tiles.maps.eox.at": 53,
+   "thumb.wikimedia.org": 66,
+   "commons.wikimedia.org": 0
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ }
+]

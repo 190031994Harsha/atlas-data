@@ -1,0 +1,162 @@
+[
+ {
+  "name": "01-globe",
+  "ready": true,
+  "readyMs": 5415,
+  "megabytes": 4.99,
+  "kilobytes": {
+   "localhost:4173": 4249,
+   "gibs.earthdata.nasa.gov": 737
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "05-vizianagaram",
+  "ready": true,
+  "readyMs": 5409,
+  "megabytes": 6.49,
+  "kilobytes": {
+   "localhost:4173": 5862,
+   "gibs.earthdata.nasa.gov": 14,
+   "tiles.maps.eox.at": 149,
+   "commons.wikimedia.org": 0,
+   "tiles.mapterhorn.com": 432,
+   "thumb.wikimedia.org": 36
+  },
+  "errors": [
+   "module did not start base Error: no answer within 3 s\n    at http://localhost:4173/assets/index-72_gWef4.js:976:27242",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "09-visakhapatnam",
+  "ready": true,
+  "readyMs": 11485,
+  "megabytes": 6.55,
+  "kilobytes": {
+   "localhost:4173": 5913,
+   "gibs.earthdata.nasa.gov": 6,
+   "tiles.maps.eox.at": 137,
+   "tiles.mapterhorn.com": 410,
+   "commons.wikimedia.org": 0,
+   "thumb.wikimedia.org": 84
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "13-rajamahendravaram",
+  "ready": true,
+  "readyMs": 24156,
+  "megabytes": 6,
+  "kilobytes": {
+   "localhost:4173": 5431,
+   "gibs.earthdata.nasa.gov": 14,
+   "tiles.maps.eox.at": 125,
+   "tiles.mapterhorn.com": 358,
+   "commons.wikimedia.org": 0,
+   "thumb.wikimedia.org": 71
+  },
+  "errors": [
+   "module did not start base Error: no answer within 3 s\n    at http://localhost:4173/assets/index-72_gWef4.js:976:27242",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "17-vijayawada",
+  "ready": true,
+  "readyMs": 11989,
+  "megabytes": 6.27,
+  "kilobytes": {
+   "localhost:4173": 5715,
+   "tiles.mapterhorn.com": 274,
+   "gibs.earthdata.nasa.gov": 11,
+   "tiles.maps.eox.at": 68,
+   "commons.wikimedia.org": 0,
+   "thumb.wikimedia.org": 206
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "21-ongole",
+  "ready": true,
+  "readyMs": 7113,
+  "megabytes": 4.96,
+  "kilobytes": {
+   "localhost:4173": 4563,
+   "tiles.mapterhorn.com": 272,
+   "gibs.earthdata.nasa.gov": 14,
+   "tiles.maps.eox.at": 107
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "25-nandyal",
+  "ready": true,
+  "readyMs": 3883,
+  "megabytes": 4.66,
+  "kilobytes": {
+   "localhost:4173": 4276,
+   "tiles.mapterhorn.com": 303,
+   "gibs.earthdata.nasa.gov": 13,
+   "tiles.maps.eox.at": 67
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "29-madanapalle",
+  "ready": true,
+  "readyMs": 5397,
+  "megabytes": 4.92,
+  "kilobytes": {
+   "localhost:4173": 4210,
+   "tiles.mapterhorn.com": 566,
+   "gibs.earthdata.nasa.gov": 14,
+   "tiles.maps.eox.at": 125
+  },
+  "errors": [
+   "module did not start base Error: no answer within 3 s\n    at http://localhost:4173/assets/index-72_gWef4.js:976:27242",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "33-amaravati-2035",
+  "ready": true,
+  "readyMs": 5954,
+  "megabytes": 6.12,
+  "kilobytes": {
+   "localhost:4173": 4429,
+   "gibs.earthdata.nasa.gov": 26,
+   "tiles.maps.eox.at": 318,
+   "commons.wikimedia.org": 0,
+   "thumb.wikimedia.org": 280,
+   "tiles.mapterhorn.com": 1064
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "37-phone-state",
+  "ready": true,
+  "readyMs": 21338,
+  "megabytes": 5,
+  "kilobytes": {
+   "localhost:4173": 4937,
+   "gibs.earthdata.nasa.gov": 62
+  },
+  "errors": [
+   "module did not start base Error: no answer within 3 s\n    at http://localhost:4173/assets/index-72_gWef4.js:976:27242",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ }
+]
