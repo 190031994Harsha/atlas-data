@@ -1,0 +1,36 @@
+[
+ {
+  "n": 0,
+  "url": "https://nidm.gov.in/PDF/IEC/Dosnewnidm.pdf",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f"
+ },
+ {
+  "n": 1,
+  "url": "https://mausam.imd.gov.in/srinagar/img/dos_donts.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 526099,
+  "text": 19201
+ },
+ {
+  "n": 2,
+  "url": "https://nidm.gov.in/PDF/IEC/DOS_B_24.pdf",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f"
+ },
+ {
+  "n": 3,
+  "url": "https://kakinada.ap.gov.in/disaster-management/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 133572,
+  "text": 5123
+ },
+ {
+  "n": 4,
+  "url": "https://tirupati.ap.gov.in/disaster-management/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 142349,
+  "text": 6064
+ }
+]
