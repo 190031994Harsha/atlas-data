@@ -2,7 +2,8 @@
 # Main roads, travel places and outlines from OpenStreetMap: Andhra Pradesh and the neighbours, so that routes may cross the state line.
 set -euo pipefail
 sudo apt-get install -y -qq osmium-tool >/dev/null
-mkdir -p work/raw && cd work/raw
+mkdir -p work/raw work/out && cd work/raw
+OUT="${OUT:-../out}" # graph.sh sets another folder, so that only its own files are handed over
 AGENT="bharat-atlas-travel/0.1"
 for s in andhra_pradesh telangana odisha chhattisgarh karnataka tamil_nadu; do
   curl -fsSL --retry 3 --max-time 900 -A "$AGENT" -o $s.osm.pbf "https://download.openstreetmap.fr/extracts/asia/india/$s-latest.osm.pbf"
@@ -17,20 +18,19 @@ R=motorway,trunk,primary,secondary,tertiary,motorway_link,trunk_link,primary_lin
 osmium tags-filter all.osm.pbf nwr/highway=$R,construction,proposed,rest_area,services,toll_gantry,mountain_pass,traffic_signals w/construction n/barrier \
   r/type=restriction wr/name wr/landuse=military,spaceport nwr/military nwr/aeroway nwr/man_made wr/building=military,bunker,barracks wr/industrial wr/resource wr/mineral \
   nwr/generator:source=nuclear nwr/plant:source=nuclear \
-  nwr/amenity nwr/railway=station,halt nwr/tourism nwr/historic nwr/natural nwr/waterway=waterfall,dam nwr/leisure nwr/boundary nwr/mountain_pass \
+  nwr/amenity nwr/railway=station,halt,level_crossing nwr/tourism nwr/historic nwr/natural nwr/waterway=waterfall,dam nwr/leisure nwr/boundary nwr/mountain_pass \
   nwr/place nwr/healthcare nwr/route=ferry -o raw-all.osm.pbf
 # The extracts are cut at slightly different minutes, so an object can be there in two versions: keep the newest.
 osmium time-filter -F osh.pbf raw-all.osm.pbf -o newest.osm.pbf -f pbf && mv newest.osm.pbf raw-all.osm.pbf
 ls -la raw-all.osm.pbf
 cd ../.. && pip install -q osmium shapely numpy pyyaml
-git fetch -q --depth 1 origin b/base && git checkout -q FETCH_HEAD -- pipelines/common pipelines/__init__.py
 python3 -m pipelines.common.osm_filter work/raw/raw-all.osm.pbf work/raw/clean.osm.pbf
 cd work/raw && mv clean.osm.pbf all.osm.pbf
-osmium tags-filter all.osm.pbf w/highway=$R,construction,proposed w/construction n/barrier n/highway=toll_gantry,mountain_pass,crossing,traffic_signals r/type=restriction -o ../out/roads.osm.pbf
+osmium tags-filter all.osm.pbf w/highway=$R,construction,proposed w/construction n/barrier n/highway=toll_gantry,mountain_pass,crossing,traffic_signals n/railway=level_crossing r/type=restriction -o "$OUT"/roads.osm.pbf
 osmium tags-filter all.osm.pbf \
   nwr/amenity=fuel,charging_station,hospital,clinic,police,restaurant,fast_food,cafe,food_court,toilets,bus_station,ferry_terminal \
   nwr/highway=rest_area,services nwr/barrier=toll_booth nwr/railway=station,halt nwr/tourism nwr/historic nwr/natural=peak,waterfall,cave_entrance,beach \
   nwr/waterway=waterfall,dam nwr/leisure=nature_reserve,park nwr/boundary=protected_area,national_park nwr/mountain_pass nwr/place=city,town,village,suburb,island \
-  nwr/amenity=place_of_worship nwr/healthcare=hospital nwr/route=ferry -o ../out/places.osm.pbf
+  nwr/amenity=place_of_worship nwr/healthcare=hospital nwr/route=ferry -o "$OUT"/places.osm.pbf
 osmium tags-filter all.osm.pbf r/boundary=administrative -o adm0.osm.pbf
-osmium tags-filter adm0.osm.pbf r/admin_level=4,5 -o ../out/adm.osm.pbf
+osmium tags-filter adm0.osm.pbf r/admin_level=4,5 -o "$OUT"/adm.osm.pbf
