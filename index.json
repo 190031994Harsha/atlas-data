@@ -1,0 +1,26 @@
+[
+ {
+  "n": 0,
+  "url": "https://mausam.imd.gov.in/imd_latest/contents/do%27s.php",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 24852,
+  "text": 2225
+ },
+ {
+  "n": 1,
+  "url": "https://mausam.imd.gov.in/chennai/mcdata/dos&donts.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 3028236,
+  "text": 58409
+ },
+ {
+  "n": 2,
+  "url": "https://rsmcnewdelhi.imd.gov.in/dos-and-dont-does.php",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 26246,
+  "text": 6943
+ }
+]
