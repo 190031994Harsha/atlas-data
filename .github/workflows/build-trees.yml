@@ -5,7 +5,7 @@ name: build-trees
 run-name: build-trees ${{ inputs.mode }}
 on:
   workflow_dispatch:
-    inputs: { mode: { description: "towns or trees", default: towns }, first: { description: "trees: only the first N towns (0 = all)", default: "0" } }
+    inputs: { mode: { description: "towns, trees or pages", default: towns }, first: { description: "trees: only the first N towns (0 = all)", default: "0" }, urls: { description: "pages: addresses", default: "" }, words: { description: "pages: only lines with these words (regex)", default: "" } }
 permissions: { contents: write }
 env: { GH_TOKEN: "${{ github.token }}" }
 jobs:
@@ -40,3 +40,16 @@ jobs:
           ./tippecanoe-bin/tippecanoe -q -P -f -o trees.pmtiles -l t -Z13 -z14 -r1 --no-tile-size-limit --no-feature-limit -T h:int \
             -N "Trees" -A "Canopy height v2: Meta and World Resources Institute (CC BY 4.0)" trees.geojsonl
           ls -l trees.pmtiles; gh release upload tiles trees.pmtiles --clobber
+  pages:      # single facts from public pages: only short lines that match, never whole articles
+    if: inputs.mode == 'pages'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - run: sudo apt-get install -y -qq poppler-utils >/dev/null
+      - env: { URLS: "${{ inputs.urls }}", WORDS: "${{ inputs.words }}" }
+        run: |
+          python3 tools/fetch.py pages $URLS
+          mkdir hand; cp pages/index.json hand/
+          for f in pages/*.txt; do grep -niE "$WORDS" "$f" | cut -c1-320 | head -60 > hand/$(basename $f) || true; done
+          bash pipelines/common/handover.sh hand try/buildings-pages
