@@ -60,10 +60,13 @@ def area_of(t, all_, c, order):
         if not k: raise SystemExit(f"no built-up area at {t['en']}")
         size = nd.sum(built, lab, range(1, k + 1)); near = nd.minimum(d, lab, range(1, k + 1))
         best = 1 + int(np.argmax(np.where(near < max(1500, R * .35), size, 0)))
-        rr, cc = np.nonzero(lab == best); h = CELL / 2
+        parts = [best]
+        if (t["pop2011"] or 0) >= 1_000_000:                # hills and water cut the two largest cities into pieces: all pieces of 0.5 km2 and more
+            parts += [i + 1 for i in range(k) if size[i] >= 50 and i + 1 != best]
+        rr, cc = np.nonzero(np.isin(lab, parts)); h = CELL / 2
         g = shapely.union_all(shapely.box(q[cc] - h, q[rr] - h, q[cc] + h, q[rr] + h)).buffer(150).buffer(-100).simplify(40)
-        if g.geom_type == "MultiPolygon": g = max(g.geoms, key=lambda p: p.area)
-        g = shapely.Polygon(g.exterior, [r for r in g.interiors if shapely.Polygon(r).area > 250_000])
+        G = [shapely.Polygon(q.exterior, [r for r in q.interiors if shapely.Polygon(r).area > 250_000]) for q in shapely.get_parts(g)]
+        g = max(G, key=lambda q: q.area) if len(parts) == 1 else shapely.MultiPolygon([q for q in G if q.area > 300_000])
     inside = shapely.contains_xy(g, X, Y); idx = idx[inside]
     geo = shapely.transform(g, lambda p: np.c_[np.round(p[:, 0] / kx + lon, 5), np.round(p[:, 1] / ky + lat, 5)])
     return geo, g.area / 1e6, idx, X[inside], Y[inside]
