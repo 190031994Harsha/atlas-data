@@ -1,0 +1,92 @@
+[
+ {
+  "n": 0,
+  "url": "https://eastgodavari.ap.gov.in/lord-sri-veera-venkata-satya-narayana-swamy-vari-devasthanam-annavaram/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 133780,
+  "text": 5234
+ },
+ {
+  "n": 1,
+  "url": "https://en.wikipedia.org/wiki/Satyanarayana_Temple,_Annavaram",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 190630,
+  "text": 12741
+ },
+ {
+  "n": 2,
+  "url": "https://eastgodavari.ap.gov.in/?p=8103",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 130448,
+  "text": 7820
+ },
+ {
+  "n": 3,
+  "url": "https://apsrtc.ap.gov.in/fp_draksharamam.php",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 1742,
+  "text": 768
+ },
+ {
+  "n": 4,
+  "url": "https://en.wikipedia.org/wiki/Draksharamam",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 222035,
+  "text": 17790
+ },
+ {
+  "n": 5,
+  "url": "https://en.wikipedia.org/wiki/Kumararama",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 198346,
+  "text": 17105
+ },
+ {
+  "n": 6,
+  "url": "https://nwda.gov.in/upload/uploadfiles/files/Salient%20Features(3).pdf",
+  "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
+ },
+ {
+  "n": 7,
+  "url": "https://en.wikipedia.org/wiki/Dowleswaram_Barrage",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 187542,
+  "text": 16301
+ },
+ {
+  "n": 8,
+  "url": "https://konaseema.ap.gov.in/tourist-place/antarvedi/",
+  "error": "http 404"
+ },
+ {
+  "n": 9,
+  "url": "https://en.wikipedia.org/wiki/Antarvedi",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 122819,
+  "text": 11455
+ },
+ {
+  "n": 10,
+  "url": "https://kurnool.ap.gov.in/tourist-place/mantralayam/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 132506,
+  "text": 3784
+ },
+ {
+  "n": 11,
+  "url": "https://en.wikipedia.org/wiki/Mantralayam",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 129484,
+  "text": 8450
+ }
+]
