@@ -50,7 +50,7 @@ jobs:
       - run: sudo apt-get install -y -qq poppler-utils >/dev/null
       - env: { URLS: "${{ inputs.urls }}", WORDS: "${{ inputs.words }}" }
         run: |
+          pip install -q pyyaml
           python3 tools/fetch.py pages $URLS
-          mkdir hand; cp pages/index.json hand/
-          for f in pages/*.txt; do grep -niE "$WORDS" "$f" | cut -c1-320 | head -60 > hand/$(basename $f) || true; done
+          python3 pipelines/towns/lines_of_pages.py pages hand "$WORDS"
           bash pipelines/common/handover.sh hand try/buildings-pages
