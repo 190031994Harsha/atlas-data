@@ -65,7 +65,7 @@ def alerts() -> list:
         if dt.datetime.now(IST) - time > dt.timedelta(days=3):
             continue
         en, te, x, y, districts = coast; watch = "WATCH" in r["Alert"].upper()
-        out.append({"id": f"incois:{r['OBJECTID']}:{r['Issue Date']}", "title": {"en": f"{kind[0]} {'watch' if watch else 'alert'}: coast of {en}", "te": f"{te} తీరం: {kind[1]}"},
+        out.append({"id": f"incois:{en.lower().replace(' ', '-')}:{'swell' if kind is KINDS['SWELL SURGE'] else 'high'}:{time.date()}", "title": {"en": f"{kind[0]} {'watch' if watch else 'alert'}: coast of {en}", "te": f"{te} తీరం: {kind[1]}"},
                     "text": {"en": r["Message"].strip()}, "time": time.date().isoformat(), "level": {"red": 3, "orange": 2}.get(color, 1), "at": [x, y],
                     "units": [u for u in map(unit_named, districts) if u], "kind": "alert", "color": color, "by": "src:incois",
                     "url": "https://incois.gov.in/site/services/hwassa.jsp"})
