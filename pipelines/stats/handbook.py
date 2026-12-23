@@ -26,6 +26,7 @@ ALIAS = {k: v for v, ks in {
     "Gummalakshmipuram": ["GL Puram", "G.L.Puram"], "T.Narasapuram": ["T,N.S. Puram"], "Kanaganipalli": ["Kanaganapalle", "Kanaganapalli"], "Kumara Venkata Bhupala Puram": ["K.V.B.Puram", "KVB Puram"], "Brahmamgarimattam": ["B.Mattam"], "Sri Avadhutha Kasinayana": ["SAKN"],
     "Chinthakommadinne": ["C.K.Dinne"], "Veerapunayunipalle": ["V.N.Palli"], "Jammalamadugu": ["J.madugu"], "Ganguvarisigadam": ["G.Sigadam", "G.Singadam"],
     "Laxminarasupeta": ["L.N.Peta"], "Tadepalligudem": ["T.P. Gudem"], "Visakhapatnam (Rural)": ["Visakha Rural"], "Regidi Amadalavalasa": ["R.Amadalavalasa", "Regidi", "R. Amadalavalasa", "R.Amudalavalasa"], "U.Kothapalli": ["Kothapalle", "Kothapalli"]}.items() for k in ks}
+SCANS = {"Prakasam"}
 ALIAS_IN = {"R.Amadalavalasa": "Vizianagaram", "Pamarru": "DRBRAmbedkarKonaseema", "Kothapalle": "Kakinada", "Kothapalli": "Kakinada", "Ungutur": "Eluru"}
 # key, usual table numbers, title, column heading, heading must not contain, how to combine (titles and headings are compared without spaces)
 SPECS = [
@@ -50,7 +51,7 @@ SPECS = [
     ("colleges_junior", "17.7", r"wisejuniorcolleges", r"(wise.*|^)total$", r"staff|students", "sum"),
     ("police_stations", "19.1", r"policestations", r"^policestations$", r"", "sum"),
     ("crimes", "19.2", r"cognizablecrimes", r"^total$", r"", "sum"),
-    ("ration_cards", "20.8", r"publicdistribution", r"rationcards.*total$", r"", "sum"),
+    ("ration_cards", "20.8", r"publicdistribution", r"rationcards.*total$|^total$", r"", "sum"),
     ("pensions", "20.14", r"sanctionofpensions", r"^total(pensions)?$", r"", "sum"),
     ("paddy_area", "5.4", r"areaundermajorprincipalcrops", r"^(paddy|rice).*total$", r"irrigated", "sum"),
     ("roads_km", "12.6 13.1", r"lengthofroads", r"total$|totallength", r"", "sum"),
@@ -182,6 +183,8 @@ def main(src, census, out):
                 frags.append((p["page"], no, re.sub(r"\s", "", title.lower()), [re.sub(r"\s", "", h) for h in head], rows[first:], col))
 
         got = result.setdefault(vol, {})
+        # The recogniser misses many single zeros. In a scanned volume an empty cell counts as zero, and then only an exact sum is accepted.
+        scan = vol in SCANS
         for key, nos, tpat, hpat, neg, how in SPECS:
             other = [t for k, n, t, *_ in SPECS if t != tpat]
             vals, city, total, seen, bad = {}, {}, None, [], None
@@ -191,7 +194,7 @@ def main(src, census, out):
                 if not numbers:
                     return False
                 if how == "sum":
-                    return abs(sum(numbers) - printed) <= max(1, 0.001 * printed)
+                    return abs(sum(numbers) - printed) <= (1 if scan else max(1, 0.001 * printed)) and (sum(numbers) > 0 or not scan)
                 mean = sum(numbers) / len(numbers)
                 return abs(mean - printed) <= 0.03 * abs(mean) + 0.05 or abs(sum(numbers) - printed) <= 0.01 * abs(printed)
             for page, no, ti, head, rows, col in frags:
@@ -204,7 +207,7 @@ def main(src, census, out):
                 if not js:
                     continue
                 if len(js) > 1:
-                    js = js[:1] if how != "sum" or key in ("hb_pop2011", "land_total", "hospitals", "irrigated_net") else js
+                    js = js[:1] if how != "sum" or key in ("hb_pop2011", "land_total", "hospitals", "irrigated_net", "schools_primary", "schools_upper_primary", "schools_high", "colleges_junior") else js
                     if len(js) > 1:
                         bad = f"several columns fit on page {page}"; continue
                 j = js[0]; seen.append(page); here, last, label_of = set(), None, {}
@@ -212,6 +215,8 @@ def main(src, census, out):
                     lab = next((w for c in r[:col + 1] if c and number(c) is None and (w := who(c)) in ("total", "sub")), None)
                     w = lab or (who(r[col]) if r[col] else None)
                     v = number(r[j]) if j < len(r) else None
+                    if scan and v is None and not (r[j] or "") and w not in ("total", "sub", None) and how == "sum":
+                        v = 0.0
                     if w == "total":
                         total = v if v is not None else total
                     elif w == "sub" and v is not None and block:

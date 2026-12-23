@@ -7,6 +7,7 @@ NUM = re.compile(r"^-?[\d,.]*\d[\d,.]*$|^-+$")
 
 def fix(t):
     t = t.strip()
+    t = re.sub(r"(?<=[A-Za-z])!", "l", t)
     u = re.sub(r"[oOQ]", "0", t) if re.fullmatch(r"[\doOQ,.\-lI|]+", t) else t
     u = re.sub(r"[lI|]", "1", u) if re.fullmatch(r"[\d,.\-lI|]+", u) else u
     return u
@@ -26,7 +27,7 @@ def grid(page):
             rows.append([y, [w]])
     def is_data(ws):
         return sum(bool(NUM.match(w[1])) for w in ws) >= 2 and any(re.search(r"[A-Za-z]{3}", w[1]) for w in ws)
-    good = [is_data(ws) and not re.search(r"(?i)table|census|wise|20\d\d|number", " ".join(w[1] for w in ws)) for _, ws in rows]
+    good = [is_data(ws) and not re.search(r"(?i)table|census|wise|\b20\d\d-|number", " ".join(w[1] for w in ws)) for _, ws in rows]
     first = next((i for i in range(len(rows) - 3) if good[i] and sum(good[i:i + 4]) >= 3), None)
     if first is None:
         return None, words
@@ -56,7 +57,7 @@ def grid(page):
         if sum(bool(re.fullmatch(r"\(?\d{1,2}\)?", w[1])) for w in ws) >= 2:
             continue
         for b, t, _s in sorted(ws, key=lambda w: w[0][0]):
-            if b[2] < nx + 30:
+            if b[2] < nx + 30 or re.search(r"(?i)^table|wise|census|^\(?in |2023|year", t) or b[2] - b[0] > 0.5 * page["w"]:
                 continue
             hit = [j for j, m in enumerate(mid) if b[0] - 0.15 * gap <= m <= b[2] + 0.15 * gap] or ([col(b)] if col(b) is not None else [])
             for j in hit:
