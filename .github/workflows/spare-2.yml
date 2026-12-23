@@ -1,24 +1,12 @@
-# Base builder: pictures of a trial build, handed over on try/base-shots (this builder's machine cannot fetch artifacts).
+# space: middle and spread of the colours of each EOX year over the same tiles, so that the years can be evened out. Only numbers are handed over (try/space-tones).
 name: spare-2
-on: { workflow_dispatch: { inputs: { all: { description: "yes = data of main and every tile file", default: "no" } } } }
+on: { workflow_dispatch: {} }
 permissions: { contents: write }
 jobs:
-  shots:
+  tones:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 10
     env: { GH_TOKEN: "${{ github.token }}" }
     steps:
       - uses: actions/checkout@v7
-      - uses: actions/checkout@v7
-        with: { ref: try/base-app, path: _site }
-      - uses: actions/setup-node@v7
-        with: { node-version: 24 }
-      - run: npm install --no-save --no-audit --no-fund playwright@1.66.1 && npx playwright install --with-deps --only-shell chromium
-      - run: |
-          mkdir -p _site/data _site/tiles
-          if [ "${{ inputs.all }}" = yes ]; then git fetch -q --depth 1 origin main; git checkout -q FETCH_HEAD -- out; fi
-          python3 tools/catalog.py; cp -r out/. _site/data/
-          if [ "${{ inputs.all }}" = yes ]; then gh release download tiles -p '*.pmtiles' -D _site/tiles; exit 0; fi
-          for f in base units places india imagery imagery-towns; do gh release download tiles -p $f.pmtiles -D _site/tiles || echo "no $f"; done
-      - run: node tools/shots.mjs _site _site/views.json shots
-      - run: bash pipelines/common/handover.sh shots try/base-shots
+      - run: pip install -q pillow numpy && python -m pipelines.space.tones && bash pipelines/common/handover.sh hand try/space-tones
