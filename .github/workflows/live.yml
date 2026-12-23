@@ -1,9 +1,49 @@
-# Placeholder, so that `gh workflow run live.yml --ref b/<builder>` works: GitHub only starts workflows by hand
-# whose file name exists on main. The builder replaces this file on the own branch.
+# Live feeds: every 30 minutes, written to the branch `live` as one commit that is replaced each time (no growing history).
+# By hand: gh workflow run live.yml --ref main [-f only=weather,air] [-f force=yes]
+# A temporary home: later the same job runs as a Cloudflare worker (see the private repository, api/src/cron).
 name: live
-on: { workflow_dispatch: {} }
-permissions: { contents: read }
+on:
+  schedule: [{ cron: "7,37 * * * *" }]
+  workflow_dispatch:
+    inputs:
+      only: { description: "feeds, separated by commas (empty = all)", default: "" }
+      force: { description: "yes = fetch even if the last file is recent", default: "no" }
+permissions: { contents: write }
+concurrency: { group: live, cancel-in-progress: false }
 jobs:
-  placeholder:
+  live:
     runs-on: ubuntu-latest
-    steps: [{ run: "echo placeholder" }]
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v7
+      - name: Last good files
+        run: |
+          # The branch also holds the history. If it exists but cannot be read, stop: an empty start would wipe the history.
+          mkdir -p work/live
+          code=0; git ls-remote --exit-code --heads origin live >/dev/null || code=$?
+          if [ "$code" = 0 ]; then git fetch -q --depth 1 origin live && git archive FETCH_HEAD live | tar -x -C work
+          elif [ "$code" != 2 ]; then echo "the branch live could not be read"; exit 1; fi
+      - name: Outlines of the base builder, until they are on main
+        run: |
+          if [ ! -f out/units/districts.geojson ] && git fetch -q --depth 1 origin b/base 2>/dev/null; then git checkout -q FETCH_HEAD -- out/units || echo "no outlines yet"; fi
+      - uses: actions/setup-python@v7
+        with: { python-version: "3.13" }
+      - run: pip install -q -r requirements.txt
+      - name: Fetch the feeds
+        id: feeds
+        env:
+          DATA_GOV_IN_KEY: ${{ secrets.DATA_GOV_IN_KEY }}
+          ONLY: ${{ inputs.only }}
+          FORCE: ${{ inputs.force }}
+        run: |
+          args=(); if [ -n "$ONLY" ]; then args+=(--only "$ONLY"); fi; if [ "$FORCE" = "yes" ]; then args+=(--force); fi
+          python -m pipelines.live.run work/live "${args[@]}"
+      - name: Replace the branch
+        if: success()
+        run: |
+          test -s work/live/health.json
+          cd work && rm -rf .git && git init -q -b live
+          git config user.name "Bharat Atlas" && git config user.email "builder@bharatatlas.invalid"
+          printf '# Live files\nWritten by the workflow `live` every 30 minutes. One commit, replaced each time. Do not edit.\n' > README.md
+          git add README.md live && git commit -q -m "Live files $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/$GITHUB_REPOSITORY.git" live:live
