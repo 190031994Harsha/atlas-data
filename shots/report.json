@@ -1,0 +1,65 @@
+[
+ {
+  "name": "roof-te-q0",
+  "ready": true,
+  "readyMs": 1704,
+  "megabytes": 5.48,
+  "kilobytes": {
+   "localhost:4173": 5457,
+   "commons.wikimedia.org": 0,
+   "thumb.wikimedia.org": 23
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "tap 150 260 mandal {\"parent\":\"d:749\",\"area_km2\":53.57,\"group\":[\"m:5010\",\"m:6863\",\"m:6864\",\"m:6865\"]}",
+   "tap 230 290 mandal {\"parent\":\"d:749\",\"area_km2\":53.57,\"group\":[\"m:5010\",\"m:6863\",\"m:6864\",\"m:6865\"]}",
+   "tap 120 330 building {\"area\":30,\"height\":3.6,\"guessed\":true,\"published\":false,\"year\":null,\"type\":0}"
+  ]
+ },
+ {
+  "name": "roof-en-q1",
+  "ready": true,
+  "readyMs": 2761,
+  "megabytes": 7.09,
+  "kilobytes": {
+   "localhost:4173": 6858,
+   "tiles.mapterhorn.com": 204,
+   "gibs.earthdata.nasa.gov": 11,
+   "tiles.maps.eox.at": 20
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "tap 150 260 building {\"area\":664.8275705290434,\"height\":5.6,\"guessed\":false,\"published\":false,\"year\":2016,\"type\":0}"
+  ]
+ },
+ {
+  "name": "village-te-q0",
+  "ready": true,
+  "readyMs": 1710,
+  "megabytes": 4.46,
+  "kilobytes": {
+   "localhost:4173": 4460
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "tap 150 260 building {\"area\":300,\"height\":10.4,\"guessed\":false,\"published\":false,\"year\":2016,\"type\":0}"
+  ]
+ },
+ {
+  "name": "roof-en-q2",
+  "ready": true,
+  "readyMs": 3567,
+  "megabytes": 8.79,
+  "kilobytes": {
+   "localhost:4173": 8559,
+   "tiles.mapterhorn.com": 204,
+   "gibs.earthdata.nasa.gov": 11,
+   "tiles.maps.eox.at": 20
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "tap 150 260 mandal {\"parent\":\"d:749\",\"area_km2\":53.57,\"group\":[\"m:5010\",\"m:6863\",\"m:6864\",\"m:6865\"]}",
+   "tap 230 290 building {\"area\":456.98699867725963,\"height\":9,\"guessed\":false,\"published\":false,\"year\":2016,\"type\":0}"
+  ]
+ }
+]
