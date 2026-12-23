@@ -1,0 +1,26 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2296048",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 156049,
+  "text": 38241
+ },
+ {
+  "n": 1,
+  "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2310140",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 107730,
+  "text": 14608
+ },
+ {
+  "n": 2,
+  "url": "https://mausam.imd.gov.in/srinagar/img/dos_donts.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 526099,
+  "text": 19201
+ }
+]
