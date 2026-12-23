@@ -1,0 +1,92 @@
+[
+ {
+  "n": 0,
+  "url": "https://srikakulam.ap.gov.in/helpline/",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 1,
+  "url": "https://vizianagaram.ap.gov.in/helpline/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 128492,
+  "text": 4080
+ },
+ {
+  "n": 2,
+  "url": "https://visakhapatnam.ap.gov.in/helpline/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 135162,
+  "text": 3132
+ },
+ {
+  "n": 3,
+  "url": "https://eluru.ap.gov.in/helpline/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 132552,
+  "text": 3176
+ },
+ {
+  "n": 4,
+  "url": "https://eastgodavari.ap.gov.in/helpline/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 125120,
+  "text": 2836
+ },
+ {
+  "n": 5,
+  "url": "https://krishna.ap.gov.in/helpline/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 146377,
+  "text": 4829
+ },
+ {
+  "n": 6,
+  "url": "https://ntr.ap.gov.in/helpline/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 124351,
+  "text": 2592
+ },
+ {
+  "n": 7,
+  "url": "https://guntur.ap.gov.in/helpline/",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 8,
+  "url": "https://bapatla.ap.gov.in/helpline/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 135340,
+  "text": 3012
+ },
+ {
+  "n": 9,
+  "url": "https://palnadu.ap.gov.in/helpline/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 129454,
+  "text": 2751
+ },
+ {
+  "n": 10,
+  "url": "https://prakasam.ap.gov.in/helpline/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 124120,
+  "text": 2725
+ },
+ {
+  "n": 11,
+  "url": "https://www.india.gov.in/overview-apepdcl",
+  "status": 200,
+  "type": "text/html",
+  "bytes": 126714,
+  "text": 1359
+ }
+]
