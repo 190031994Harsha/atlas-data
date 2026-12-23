@@ -80,6 +80,7 @@ def main(src: str, dst: str) -> None:
                 if t.get("name:en", t.get("name")) == "Andhra Pradesh": out["state"] = g
             else: out["districts"].append((t.get("name:en") or t.get("name"), g))
             continue
+        if not kind(t)[0]: continue                   # cheap test first
         t = rules.clean(t)
         if t is None: continue
         k, own = kind(t)

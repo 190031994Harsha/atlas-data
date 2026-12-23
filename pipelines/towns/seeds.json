@@ -1,0 +1,1738 @@
+[
+{
+"id": "t:251719",
+"en": "Visakhapatnam",
+"te": "విశాఖపట్నం",
+"type": "corporation",
+"district": "d:520",
+"at": [
+83.2921,
+17.6936
+],
+"pop2011": 1728128,
+"census2011": "802947",
+"basis2011": "municipal"
+},
+{
+"id": "t:251746",
+"en": "Vijayawada",
+"te": "విజయవాడ",
+"type": "corporation",
+"district": "d:749",
+"at": [
+80.6238,
+16.5192
+],
+"pop2011": 1034358,
+"census2011": "802969",
+"basis2011": "municipal"
+},
+{
+"id": "t:251757",
+"en": "Guntur",
+"te": "గుంటూరు",
+"type": "corporation",
+"district": "d:506",
+"at": [
+80.4542,
+16.2915
+],
+"pop2011": 647508,
+"census2011": "802981",
+"basis2011": "municipal"
+},
+{
+"id": "t:251772",
+"en": "Nellore",
+"te": "నెల్లూరు",
+"type": "corporation",
+"district": "d:515",
+"at": [
+79.9874,
+14.4494
+],
+"pop2011": 499575,
+"census2011": "802991",
+"basis2011": "municipal"
+},
+{
+"id": "t:251789",
+"en": "Kurnool",
+"te": "కర్నూలు",
+"type": "corporation",
+"district": "d:511",
+"at": [
+78.0425,
+15.8309
+],
+"pop2011": 430214,
+"census2011": "803002",
+"basis2011": "municipal"
+},
+{
+"id": "t:251782",
+"en": "Kadapa",
+"te": "కడప",
+"type": "corporation",
+"district": "d:504",
+"at": [
+78.8217,
+14.4753
+],
+"pop2011": 343054,
+"census2011": "802998",
+"basis2011": "municipal"
+},
+{
+"id": "t:251725",
+"en": "Rajamahendravaram",
+"te": "రాజమహేంద్రవరం",
+"type": "corporation",
+"district": "d:505",
+"at": [
+81.7805,
+17.005
+],
+"pop2011": 341831,
+"census2011": "802952",
+"basis2011": "municipal"
+},
+{
+"id": "t:251731",
+"en": "Kakinada",
+"te": "కాకినాడ",
+"type": "corporation",
+"district": "d:746",
+"at": [
+82.2351,
+16.9437
+],
+"pop2011": 312538,
+"census2011": "802955",
+"basis2011": "municipal"
+},
+{
+"id": "t:248121",
+"en": "Tirupati",
+"te": "తిరుపతి",
+"type": "corporation",
+"district": "d:752",
+"at": [
+79.4232,
+13.6316
+],
+"pop2011": 287482,
+"census2011": "803014",
+"basis2011": "municipal"
+},
+{
+"id": "t:248112",
+"en": "Anantapur",
+"te": "అనంతపురం",
+"type": "corporation",
+"district": "d:502",
+"at": [
+77.6065,
+14.6783
+],
+"pop2011": 261004,
+"census2011": "803009",
+"basis2011": "municipal"
+},
+{
+"id": "t:251709",
+"en": "Vizianagaram",
+"te": "విజయనగరం",
+"type": "corporation",
+"district": "d:521",
+"at": [
+83.4114,
+18.1141
+],
+"pop2011": 228025,
+"census2011": "802946",
+"basis2011": "municipal"
+},
+{
+"id": "t:251766",
+"en": "Ongole",
+"te": "ఒంగోలు",
+"type": "corporation",
+"district": "d:517",
+"at": [
+80.0499,
+15.5059
+],
+"pop2011": 204746,
+"census2011": "802988",
+"basis2011": "municipal"
+},
+{
+"id": "t:251739",
+"en": "Eluru",
+"te": "ఏలూరు",
+"type": "corporation",
+"district": "d:748",
+"at": [
+81.1154,
+16.7104
+],
+"pop2011": 203780,
+"census2011": "802962",
+"basis2011": "municipal"
+},
+{
+"id": "t:251795",
+"en": "Nandyal",
+"te": "నంద్యాల",
+"type": "municipality",
+"district": "d:755",
+"at": [
+78.4807,
+15.4736
+],
+"pop2011": 200516,
+"census2011": "803004",
+"basis2011": "municipal"
+},
+{
+"id": "t:251750",
+"en": "Machilipatnam",
+"te": "మచిలీపట్నం",
+"type": "corporation",
+"district": "d:510",
+"at": [
+81.1348,
+16.1817
+],
+"pop2011": 169892,
+"census2011": "802972",
+"basis2011": "municipal"
+},
+{
+"id": "t:251792",
+"en": "Adoni",
+"te": "ఆదోని",
+"type": "municipality",
+"district": "d:511",
+"at": [
+77.2724,
+15.6261
+],
+"pop2011": 166344,
+"census2011": "803003",
+"basis2011": "municipal"
+},
+{
+"id": "t:251758",
+"en": "Tenali",
+"te": "తెనాలి",
+"type": "municipality",
+"district": "d:506",
+"at": [
+80.6464,
+16.2378
+],
+"pop2011": 164937,
+"census2011": "802982",
+"basis2011": "municipal"
+},
+{
+"id": "t:251778",
+"en": "Proddatur",
+"te": "ప్రొద్దుటూరు",
+"type": "municipality",
+"district": "d:504",
+"at": [
+78.5502,
+14.7556
+],
+"pop2011": 162717,
+"census2011": "802995",
+"basis2011": "municipal"
+},
+{
+"id": "t:248122",
+"en": "Chittoor",
+"te": "చిత్తూరు",
+"type": "corporation",
+"district": "d:503",
+"at": [
+79.0973,
+13.2161
+],
+"pop2011": 153756,
+"census2011": "803019",
+"basis2011": "municipal"
+},
+{
+"id": "t:248118",
+"en": "Hindupur",
+"te": "హిందూపురం",
+"type": "municipality",
+"district": "d:754",
+"at": [
+77.4926,
+13.8306
+],
+"pop2011": 151677,
+"census2011": "803012",
+"basis2011": "municipal"
+},
+{
+"id": "t:251741",
+"en": "Bhimavaram",
+"te": "భీమవరం",
+"type": "municipality",
+"district": "d:523",
+"at": [
+81.5273,
+16.5428
+],
+"pop2011": 142184,
+"census2011": "802964",
+"basis2011": "municipal"
+},
+{
+"id": "t:248119",
+"en": "Madanapalle",
+"te": "మదనపల్లె",
+"type": "municipality",
+"district": "d:753",
+"at": [
+78.5015,
+13.5558
+],
+"pop2011": 136414,
+"census2011": "803015",
+"basis2011": "municipal"
+},
+{
+"id": "t:251752",
+"en": "Mangalagiri Tadepalli",
+"te": "మంగళగిరి తాడేపల్లి",
+"type": "corporation",
+"district": "d:506",
+"at": [
+80.5688,
+16.4318
+],
+"pop2011": 128019,
+"census2011": "802976+802975",
+"basis2011": "merged"
+},
+{
+"id": "t:248113",
+"en": "Guntakal",
+"te": "గుంతకల్లు",
+"type": "municipality",
+"district": "d:502",
+"at": [
+77.3769,
+15.163
+],
+"pop2011": 126270,
+"census2011": "803007",
+"basis2011": "municipal"
+},
+{
+"id": "t:251700",
+"en": "Srikakulam",
+"te": "శ్రీకాకుళం",
+"type": "corporation",
+"district": "d:519",
+"at": [
+83.8939,
+18.2949
+],
+"pop2011": 125939,
+"census2011": "802942",
+"basis2011": "municipal"
+},
+{
+"id": "t:248115",
+"en": "Dharmavaram",
+"te": "ధర్మవరం",
+"type": "municipality",
+"district": "d:754",
+"at": [
+77.7208,
+14.4138
+],
+"pop2011": 121874,
+"census2011": "803010",
+"basis2011": "municipal"
+},
+{
+"id": "t:251747",
+"en": "Gudivada",
+"te": "గుడివాడ",
+"type": "municipality",
+"district": "d:510",
+"at": [
+80.9937,
+16.433
+],
+"pop2011": 118167,
+"census2011": "802970",
+"basis2011": "municipal"
+},
+{
+"id": "t:251755",
+"en": "Narasaraopet",
+"te": "నరసరావుపేట",
+"type": "municipality",
+"district": "d:751",
+"at": [
+80.0473,
+16.2389
+],
+"pop2011": 116250,
+"census2011": "802979",
+"basis2011": "municipal"
+},
+{
+"id": "t:248114",
+"en": "Tadipatri",
+"te": "తాడిపత్రి",
+"type": "municipality",
+"district": "d:502",
+"at": [
+78.0097,
+14.907
+],
+"pop2011": 108171,
+"census2011": "803008",
+"basis2011": "municipal"
+},
+{
+"id": "t:251738",
+"en": "Tadepalligudem",
+"te": "తాడేపల్లిగూడెం",
+"type": "municipality",
+"district": "d:523",
+"at": [
+81.5297,
+16.8165
+],
+"pop2011": 103906,
+"census2011": "802961",
+"basis2011": "municipal"
+},
+{
+"id": "t:251756",
+"en": "Chilakaluripet",
+"te": "చిలకలూరిపేట",
+"type": "municipality",
+"district": "d:751",
+"at": [
+80.1659,
+16.095
+],
+"pop2011": 101398,
+"census2011": "802980",
+"basis2011": "municipal"
+},
+{
+"id": "t:251787",
+"en": "Yemmiganur",
+"te": "ఎమ్మిగనూరు",
+"type": "municipality",
+"district": "d:511",
+"at": [
+77.4819,
+15.7681
+],
+"pop2011": 95149,
+"census2011": "803001",
+"basis2011": "municipal"
+},
+{
+"id": "t:251786",
+"en": "Rayachoti",
+"te": "రాయచోటి",
+"type": "municipality",
+"district": "d:753",
+"at": [
+78.751,
+14.0555
+],
+"pop2011": 91234,
+"census2011": "802999",
+"basis2011": "municipal"
+},
+{
+"id": "t:248116",
+"en": "Kadiri",
+"te": "కదిరి",
+"type": "municipality",
+"district": "d:754",
+"at": [
+78.1611,
+14.1082
+],
+"pop2011": 89429,
+"census2011": "803011",
+"basis2011": "municipal"
+},
+{
+"id": "t:251763",
+"en": "Chirala",
+"te": "చీరాల",
+"type": "municipality",
+"district": "d:750",
+"at": [
+80.3637,
+15.8362
+],
+"pop2011": 87200,
+"census2011": "802987",
+"basis2011": "municipal"
+},
+{
+"id": "t:251770",
+"en": "Kavali",
+"te": "కావలి",
+"type": "municipality",
+"district": "d:515",
+"at": [
+79.9927,
+14.9136
+],
+"pop2011": 82336,
+"census2011": "802990",
+"basis2011": "municipal"
+},
+{
+"id": "t:248124",
+"en": "Srikalahasti",
+"te": "శ్రీకాళహస్తి",
+"type": "municipality",
+"district": "d:752",
+"at": [
+79.7002,
+13.7518
+],
+"pop2011": 80056,
+"census2011": "803013",
+"basis2011": "municipal"
+},
+{
+"id": "t:251740",
+"en": "Tanuku",
+"te": "తణుకు",
+"type": "municipality",
+"district": "d:523",
+"at": [
+81.676,
+16.7529
+],
+"pop2011": 72348,
+"census2011": "802963",
+"basis2011": "municipal"
+},
+{
+"id": "t:251762",
+"en": "Markapur",
+"te": "మార్కాపురం",
+"type": "municipality",
+"district": "d:790",
+"at": [
+79.2699,
+15.7407
+],
+"pop2011": 71092,
+"census2011": "802986",
+"basis2011": "municipal"
+},
+{
+"id": "t:251760",
+"en": "Bapatla",
+"te": "బాపట్ల",
+"type": "municipality",
+"district": "d:750",
+"at": [
+80.4681,
+15.9053
+],
+"pop2011": 70777,
+"census2011": "802984",
+"basis2011": "municipal"
+},
+{
+"id": "t:248111",
+"en": "Badvel",
+"te": "బద్వేలు",
+"type": "municipality",
+"district": "d:504",
+"at": [
+79.061,
+14.7434
+],
+"pop2011": 70626,
+"census2011": "802994",
+"basis2011": "municipal"
+},
+{
+"id": "t:253101",
+"en": "Pulivendula",
+"te": "పులివెందుల",
+"type": "municipality",
+"district": "d:504",
+"at": [
+78.2266,
+14.4229
+],
+"pop2011": 65706,
+"census2011": "802997",
+"basis2011": "municipal"
+},
+{
+"id": "t:253167",
+"en": "Piduguralla",
+"te": "పిడుగురాళ్ల",
+"type": "municipality",
+"district": "d:751",
+"at": [
+79.8857,
+16.4822
+],
+"pop2011": 63103,
+"census2011": "802974",
+"basis2011": "municipal"
+},
+{
+"id": "t:248125",
+"en": "Nagari",
+"te": "నగరి",
+"type": "municipality",
+"district": "d:503",
+"at": [
+79.5853,
+13.3206
+],
+"pop2011": 62253,
+"census2011": "803016",
+"basis2011": "municipal"
+},
+{
+"id": "t:248117",
+"en": "Rayadurg",
+"te": "రాయదుర్గం",
+"type": "municipality",
+"district": "d:502",
+"at": [
+76.85,
+14.6999
+],
+"pop2011": 61749,
+"census2011": "803006",
+"basis2011": "municipal"
+},
+{
+"id": "t:251743",
+"en": "Palakollu",
+"te": "పాలకొల్లు",
+"type": "municipality",
+"district": "d:523",
+"at": [
+81.7253,
+16.518
+],
+"pop2011": 61284,
+"census2011": "802966",
+"basis2011": "municipal"
+},
+{
+"id": "t:263068",
+"en": "Gudur",
+"te": "గూడూరు",
+"type": "municipality",
+"district": "d:515",
+"at": [
+79.8475,
+14.1456
+],
+"pop2011": 60625,
+"census2011": "802992",
+"basis2011": "municipal"
+},
+{
+"id": "t:251759",
+"en": "Ponnuru",
+"te": "పొన్నూరు",
+"type": "municipality",
+"district": "d:506",
+"at": [
+80.5522,
+16.0684
+],
+"pop2011": 59913,
+"census2011": "802983",
+"basis2011": "municipal"
+},
+{
+"id": "t:251754",
+"en": "Vinukonda",
+"te": "వినుకొండ",
+"type": "municipality",
+"district": "d:751",
+"at": [
+79.7421,
+16.0522
+],
+"pop2011": 59725,
+"census2011": "802978",
+"basis2011": "municipal"
+},
+{
+"id": "t:253169",
+"en": "Dhone",
+"te": "డోన్",
+"type": "municipality",
+"district": "d:755",
+"at": [
+77.8718,
+15.397
+],
+"pop2011": 59272,
+"census2011": "803005",
+"basis2011": "municipal"
+},
+{
+"id": "t:251742",
+"en": "Narasapuram",
+"te": "నరసాపురం",
+"type": "municipality",
+"district": "d:523",
+"at": [
+81.7015,
+16.4386
+],
+"pop2011": 58770,
+"census2011": "802965",
+"basis2011": "municipal"
+},
+{
+"id": "t:251745",
+"en": "Nuzvid",
+"te": "నూజివీడు",
+"type": "municipality",
+"district": "d:748",
+"at": [
+80.8476,
+16.7907
+],
+"pop2011": 58590,
+"census2011": "802968",
+"basis2011": "municipal"
+},
+{
+"id": "t:251695",
+"en": "Palasa Kasibugga",
+"te": "పలాస కాశిబుగ్గ",
+"type": "municipality",
+"district": "d:519",
+"at": [
+84.4097,
+18.7719
+],
+"pop2011": 57507,
+"census2011": "802938",
+"basis2011": "municipal"
+},
+{
+"id": "t:251751",
+"en": "Macherla",
+"te": "మాచెర్ల",
+"type": "municipality",
+"district": "d:751",
+"at": [
+79.4366,
+16.4764
+],
+"pop2011": 57290,
+"census2011": "802973",
+"basis2011": "municipal"
+},
+{
+"id": "t:251768",
+"en": "Kandukur",
+"te": "కందుకూరు",
+"type": "municipality",
+"district": "d:517",
+"at": [
+79.9071,
+15.213
+],
+"pop2011": 57246,
+"census2011": "802989",
+"basis2011": "municipal"
+},
+{
+"id": "t:251727",
+"en": "Samarlakota",
+"te": "సామర్లకోట",
+"type": "municipality",
+"district": "d:746",
+"at": [
+82.1711,
+17.0509
+],
+"pop2011": 56864,
+"census2011": "802953",
+"basis2011": "municipal"
+},
+{
+"id": "t:251702",
+"en": "Bobbili",
+"te": "బొబ్బిలి",
+"type": "municipality",
+"district": "d:521",
+"at": [
+83.3523,
+18.5748
+],
+"pop2011": 56819,
+"census2011": "802944",
+"basis2011": "municipal"
+},
+{
+"id": "t:251753",
+"en": "Sattenapalle",
+"te": "సత్తెనపల్లి",
+"type": "municipality",
+"district": "d:751",
+"at": [
+80.1489,
+16.3925
+],
+"pop2011": 56721,
+"census2011": "802977",
+"basis2011": "municipal"
+},
+{
+"id": "t:248120",
+"en": "Punganur",
+"te": "పుంగనూరు",
+"type": "municipality",
+"district": "d:753",
+"at": [
+78.573,
+13.3641
+],
+"pop2011": 54746,
+"census2011": "803018",
+"basis2011": "municipal"
+},
+{
+"id": "t:248126",
+"en": "Puttur",
+"te": "పుత్తూరు",
+"type": "municipality",
+"district": "d:752",
+"at": [
+79.5522,
+13.4381
+],
+"pop2011": 54092,
+"census2011": "803017",
+"basis2011": "municipal"
+},
+{
+"id": "t:251701",
+"en": "Parvathipuram",
+"te": "పార్వతీపురం",
+"type": "municipality",
+"district": "d:743",
+"at": [
+83.4279,
+18.7832
+],
+"pop2011": 53844,
+"census2011": "802943",
+"basis2011": "municipal"
+},
+{
+"id": "t:251732",
+"en": "Mandapeta",
+"te": "మండపేట",
+"type": "municipality",
+"district": "d:505",
+"at": [
+81.9301,
+16.8635
+],
+"pop2011": 53633,
+"census2011": "802956",
+"basis2011": "municipal"
+},
+{
+"id": "t:277319",
+"en": "Jaggayyapeta",
+"te": "జగ్గయ్యపేట",
+"type": "municipality",
+"district": "d:749",
+"at": [
+80.0986,
+16.893
+],
+"pop2011": 53530,
+"census2011": "802967",
+"basis2011": "municipal"
+},
+{
+"id": "t:251722",
+"en": "Tuni",
+"te": "తుని",
+"type": "municipality",
+"district": "d:746",
+"at": [
+82.5468,
+17.3615
+],
+"pop2011": 53425,
+"census2011": "802950",
+"basis2011": "municipal"
+},
+{
+"id": "t:251735",
+"en": "Amalapuram",
+"te": "అమలాపురం",
+"type": "municipality",
+"district": "d:747",
+"at": [
+82.0033,
+16.5777
+],
+"pop2011": 53231,
+"census2011": "802958",
+"basis2011": "municipal"
+},
+{
+"id": "t:251728",
+"en": "Pithapuram",
+"te": "పిఠాపురం",
+"type": "municipality",
+"district": "d:746",
+"at": [
+82.2543,
+17.1133
+],
+"pop2011": 52360,
+"census2011": "802954",
+"basis2011": "municipal"
+},
+{
+"id": "t:251774",
+"en": "Venkatagiri",
+"te": "వెంకటగిరి",
+"type": "municipality",
+"district": "d:752",
+"at": [
+79.5809,
+13.9576
+],
+"pop2011": 51708,
+"census2011": "802993",
+"basis2011": "municipal"
+},
+{
+"id": "t:248123",
+"en": "Palamaner",
+"te": "పలమనేరు",
+"type": "municipality",
+"district": "d:503",
+"at": [
+78.7477,
+13.2004
+],
+"pop2011": 51163,
+"census2011": "803020",
+"basis2011": "municipal"
+},
+{
+"id": "t:251761",
+"en": "Repalle",
+"te": "రేపల్లె",
+"type": "municipality",
+"district": "d:750",
+"at": [
+80.8315,
+16.0193
+],
+"pop2011": 50866,
+"census2011": "802985",
+"basis2011": "municipal"
+},
+{
+"id": "t:251703",
+"en": "Salur",
+"te": "సాలూరు",
+"type": "municipality",
+"district": "d:743",
+"at": [
+83.205,
+18.5176
+],
+"pop2011": 49500,
+"census2011": "802945",
+"basis2011": "municipal"
+},
+{
+"id": "t:251724",
+"en": "Peddapuram",
+"te": "పెద్దాపురం",
+"type": "municipality",
+"district": "d:746",
+"at": [
+82.1433,
+17.0757
+],
+"pop2011": 49477,
+"census2011": "802951",
+"basis2011": "municipal"
+},
+{
+"id": "t:257906",
+"en": "Jangareddygudem",
+"te": "జంగారెడ్డిగూడెం",
+"type": "municipality",
+"district": "d:748",
+"at": [
+81.296,
+17.1238
+],
+"pop2011": 48994,
+"census2011": "588177",
+"basis2011": "village"
+},
+{
+"id": "t:251797",
+"en": "Gooty",
+"te": "గుత్తి",
+"type": "municipality",
+"district": "d:502",
+"at": [
+77.636,
+15.1228
+],
+"pop2011": 48658,
+"census2011": "594760",
+"basis2011": "census-town"
+},
+{
+"id": "t:257868",
+"en": "Addanki",
+"te": "అద్దంకి",
+"type": "municipality",
+"district": "d:517",
+"at": [
+79.9738,
+15.811
+],
+"pop2011": 48022,
+"census2011": "590769+590777",
+"basis2011": "village"
+},
+{
+"id": "t:253102",
+"en": "Rajampet",
+"te": "రాజంపేట",
+"type": "municipality",
+"district": "d:504",
+"at": [
+79.1586,
+14.1936
+],
+"pop2011": 47220,
+"census2011": "803000",
+"basis2011": "municipal"
+},
+{
+"id": "t:253273",
+"en": "Nandikotkur",
+"te": "నందికొట్కూరు",
+"type": "municipality",
+"district": "d:755",
+"at": [
+78.27,
+15.8562
+],
+"pop2011": 46953,
+"census2011": "593932",
+"basis2011": "village"
+},
+{
+"id": "t:254923",
+"en": "Vuyyuru",
+"te": "ఉయ్యూరు",
+"type": "nagar panchayat",
+"district": "d:510",
+"at": [
+80.8426,
+16.365
+],
+"pop2011": 46490,
+"census2011": "589560",
+"basis2011": "village"
+},
+{
+"id": "t:251780",
+"en": "Jammalamadugu",
+"te": "జమ్మలమడుగు",
+"type": "nagar panchayat",
+"district": "d:504",
+"at": [
+78.3822,
+14.8473
+],
+"pop2011": 46069,
+"census2011": "802996",
+"basis2011": "municipal"
+},
+{
+"id": "t:253270",
+"en": "Atmakur (Nandyal)",
+"te": "ఆత్మకూరు",
+"type": "municipality",
+"district": "d:755",
+"at": [
+78.5818,
+15.8845
+],
+"pop2011": 45703,
+"census2011": "593982",
+"basis2011": "village"
+},
+{
+"id": "t:254922",
+"en": "Nandigama",
+"te": "నందిగామ",
+"type": "municipality",
+"district": "d:749",
+"at": [
+80.2855,
+16.7735
+],
+"pop2011": 44359,
+"census2011": "588883",
+"basis2011": "village"
+},
+{
+"id": "t:251737",
+"en": "Nidadavole",
+"te": "నిడదవోలు",
+"type": "municipality",
+"district": "d:505",
+"at": [
+81.6732,
+16.91
+],
+"pop2011": 43809,
+"census2011": "802960",
+"basis2011": "municipal"
+},
+{
+"id": "t:251733",
+"en": "Ramachandrapuram",
+"te": "రామచంద్రాపురం",
+"type": "municipality",
+"district": "d:747",
+"at": [
+82.0311,
+16.8339
+],
+"pop2011": 43657,
+"census2011": "802957",
+"basis2011": "municipal"
+},
+{
+"id": "t:251698",
+"en": "Rajam",
+"te": "రాజాం",
+"type": "municipality",
+"district": "d:521",
+"at": [
+83.6565,
+18.4498
+],
+"pop2011": 42197,
+"census2011": "802940",
+"basis2011": "municipal"
+},
+{
+"id": "t:251699",
+"en": "Amadalavalasa",
+"te": "ఆమదాలవలస",
+"type": "municipality",
+"district": "d:519",
+"at": [
+83.8993,
+18.4111
+],
+"pop2011": 39799,
+"census2011": "802941",
+"basis2011": "municipal"
+},
+{
+"id": "t:251736",
+"en": "Kovvur",
+"te": "కొవ్వూరు",
+"type": "municipality",
+"district": "d:505",
+"at": [
+81.7314,
+17.0177
+],
+"pop2011": 39667,
+"census2011": "802959",
+"basis2011": "municipal"
+},
+{
+"id": "t:296260",
+"en": "Bethamcherla",
+"te": "బేతంచెర్ల",
+"type": "nagar panchayat",
+"district": "d:755",
+"at": [
+78.1471,
+15.4517
+],
+"pop2011": 38994,
+"census2011": "594245",
+"basis2011": "census-town"
+},
+{
+"id": "t:253295",
+"en": "Kanigiri",
+"te": "కనిగిరి",
+"type": "municipality",
+"district": "d:790",
+"at": [
+79.5067,
+15.4067
+],
+"pop2011": 37420,
+"census2011": "591289",
+"basis2011": "census-town"
+},
+{
+"id": "t:251696",
+"en": "Ichchapuram",
+"te": "ఇచ్చాపురం",
+"type": "municipality",
+"district": "d:519",
+"at": [
+84.6887,
+19.1127
+],
+"pop2011": 36493,
+"census2011": "802939",
+"basis2011": "municipal"
+},
+{
+"id": "t:257869",
+"en": "Giddalur",
+"te": "గిద్దలూరు",
+"type": "nagar panchayat",
+"district": "d:790",
+"at": [
+78.9265,
+15.3784
+],
+"pop2011": 35150,
+"census2011": "591202",
+"basis2011": "census-town"
+},
+{
+"id": "t:251716",
+"en": "Narsipatnam",
+"te": "నర్సీపట్నం",
+"type": "municipality",
+"district": "d:744",
+"at": [
+82.6124,
+17.6712
+],
+"pop2011": 33757,
+"census2011": "585801",
+"basis2011": "census-town"
+},
+{
+"id": "t:296263",
+"en": "Darsi",
+"te": "దర్శి",
+"type": "nagar panchayat",
+"district": "d:517",
+"at": [
+79.6777,
+15.7695
+],
+"pop2011": 33418,
+"census2011": "590817",
+"basis2011": "village"
+},
+{
+"id": "t:296264",
+"en": "Kondapalli",
+"te": "కొండపల్లి",
+"type": "municipality",
+"district": "d:749",
+"at": [
+80.5429,
+16.6207
+],
+"pop2011": 33373,
+"census2011": "589205",
+"basis2011": "census-town"
+},
+{
+"id": "t:277317",
+"en": "Yeleswaram",
+"te": "ఏలేశ్వరం",
+"type": "nagar panchayat",
+"district": "d:746",
+"at": [
+82.1052,
+17.2873
+],
+"pop2011": 32957,
+"census2011": "587062",
+"basis2011": "village"
+},
+{
+"id": "t:251781",
+"en": "Yerraguntla",
+"te": "యర్రగుంట్ల",
+"type": "nagar panchayat",
+"district": "d:504",
+"at": [
+78.5395,
+14.6372
+],
+"pop2011": 32574,
+"census2011": "593289",
+"basis2011": "census-town"
+},
+{
+"id": "t:251799",
+"en": "Kalyandurg",
+"te": "కల్యాణదుర్గం",
+"type": "municipality",
+"district": "d:502",
+"at": [
+77.112,
+14.5518
+],
+"pop2011": 32328,
+"census2011": "594956",
+"basis2011": "census-town"
+},
+{
+"id": "t:299716",
+"en": "Podili",
+"te": "పొదిలి",
+"type": "nagar panchayat",
+"district": "d:790",
+"at": [
+79.6115,
+15.606
+],
+"pop2011": 31145,
+"census2011": "590988",
+"basis2011": "census-town"
+},
+{
+"id": "t:251749",
+"en": "Pedana",
+"te": "పెడన",
+"type": "municipality",
+"district": "d:510",
+"at": [
+81.1522,
+16.2608
+],
+"pop2011": 30721,
+"census2011": "802971",
+"basis2011": "municipal"
+},
+{
+"id": "t:253274",
+"en": "Chimakurthy",
+"te": "చీమకుర్తి",
+"type": "municipality",
+"district": "d:517",
+"at": [
+79.8664,
+15.5851
+],
+"pop2011": 30279,
+"census2011": "591081",
+"basis2011": "village"
+},
+{
+"id": "t:253272",
+"en": "Allagadda",
+"te": "ఆళ్లగడ్డ",
+"type": "municipality",
+"district": "d:755",
+"at": [
+78.5125,
+15.1333
+],
+"pop2011": 29789,
+"census2011": "594542",
+"basis2011": "village"
+},
+{
+"id": "t:258033",
+"en": "Atmakur (Nellore)",
+"te": "ఆత్మకూరు",
+"type": "municipality",
+"district": "d:515",
+"at": [
+79.6226,
+14.6161
+],
+"pop2011": 29419,
+"census2011": "591825",
+"basis2011": "village"
+},
+{
+"id": "t:253227",
+"en": "Sullurpeta",
+"te": "సూళ్లూరుపేట",
+"type": "municipality",
+"district": "d:752",
+"at": [
+80.0207,
+13.7013
+],
+"pop2011": 27504,
+"census2011": "592766",
+"basis2011": "census-town"
+},
+{
+"id": "t:296250",
+"en": "Penukonda",
+"te": "పెనుకొండ",
+"type": "nagar panchayat",
+"district": "d:754",
+"at": [
+77.5967,
+14.0847
+],
+"pop2011": 27382,
+"census2011": "595435",
+"basis2011": "village"
+},
+{
+"id": "t:258054",
+"en": "Yelamanchili",
+"te": "ఎలమంచిలి",
+"type": "municipality",
+"district": "d:744",
+"at": [
+82.854,
+17.55
+],
+"pop2011": 27265,
+"census2011": "586424",
+"basis2011": "census-town"
+},
+{
+"id": "t:253252",
+"en": "Pamidi",
+"te": "పామిడి",
+"type": "nagar panchayat",
+"district": "d:502",
+"at": [
+77.5928,
+14.945
+],
+"pop2011": 26886,
+"census2011": "594864",
+"basis2011": "village"
+},
+{
+"id": "t:299714",
+"en": "B. Kothakota",
+"te": "బి. కొత్తకోట",
+"type": "nagar panchayat",
+"district": "d:753",
+"at": [
+78.2641,
+13.6584
+],
+"pop2011": 26191,
+"census2011": "596122",
+"basis2011": "village"
+},
+{
+"id": "t:296262",
+"en": "Gurajala",
+"te": "గురజాల",
+"type": "nagar panchayat",
+"district": "d:751",
+"at": [
+79.6368,
+16.5589
+],
+"pop2011": 26190,
+"census2011": "589846",
+"basis2011": "village"
+},
+{
+"id": "t:299715",
+"en": "Chintalapudi",
+"te": "చింతలపూడి",
+"type": "nagar panchayat",
+"district": "d:748",
+"at": [
+80.9849,
+17.0687
+],
+"pop2011": 25952,
+"census2011": "587947",
+"basis2011": "village"
+},
+{
+"id": "t:253297",
+"en": "Mydukur",
+"te": "మైదుకూరు",
+"type": "municipality",
+"district": "d:504",
+"at": [
+78.7315,
+14.7258
+],
+"pop2011": 24843,
+"census2011": "592933",
+"basis2011": "village"
+},
+{
+"id": "t:296256",
+"en": "Akividu",
+"te": "ఆకివీడు",
+"type": "nagar panchayat",
+"district": "d:523",
+"at": [
+81.3733,
+16.5821
+],
+"pop2011": 24506,
+"census2011": "588598",
+"basis2011": "village"
+},
+{
+"id": "t:277316",
+"en": "Gollaprolu",
+"te": "గొల్లప్రోలు",
+"type": "nagar panchayat",
+"district": "d:746",
+"at": [
+82.2866,
+17.156
+],
+"pop2011": 23882,
+"census2011": "587337",
+"basis2011": "village"
+},
+{
+"id": "t:277315",
+"en": "Mummidivaram",
+"te": "ముమ్మిడివరం",
+"type": "nagar panchayat",
+"district": "d:747",
+"at": [
+82.1079,
+16.6442
+],
+"pop2011": 23732,
+"census2011": "587758",
+"basis2011": "village"
+},
+{
+"id": "t:251773",
+"en": "Gudur (Kurnool)",
+"te": "గూడూరు",
+"type": "nagar panchayat",
+"district": "d:511",
+"at": [
+77.8062,
+15.7761
+],
+"pop2011": 22270,
+"census2011": "593877",
+"basis2011": "village"
+},
+{
+"id": "t:296257",
+"en": "Kuppam",
+"te": "కుప్పం",
+"type": "municipality",
+"district": "d:503",
+"at": [
+78.3443,
+12.7452
+],
+"pop2011": 21963,
+"census2011": "596973",
+"basis2011": "census-town"
+},
+{
+"id": "t:253253",
+"en": "Madakasira",
+"te": "మడకశిర",
+"type": "nagar panchayat",
+"district": "d:754",
+"at": [
+77.2726,
+13.9405
+],
+"pop2011": 21464,
+"census2011": "595357",
+"basis2011": "village"
+},
+{
+"id": "t:257967",
+"en": "Palakonda",
+"te": "పాలకొండ",
+"type": "nagar panchayat",
+"district": "d:743",
+"at": [
+83.756,
+18.6037
+],
+"pop2011": 20760,
+"census2011": "580777",
+"basis2011": "census-town"
+},
+{
+"id": "t:296259",
+"en": "Kamalapuram",
+"te": "కమలాపురం",
+"type": "nagar panchayat",
+"district": "d:504",
+"at": [
+78.6704,
+14.5963
+],
+"pop2011": 20623,
+"census2011": "593294",
+"basis2011": "village"
+},
+{
+"id": "t:251711",
+"en": "Nellimarla",
+"te": "నెల్లిమర్ల",
+"type": "nagar panchayat",
+"district": "d:521",
+"at": [
+83.4473,
+18.1626
+],
+"pop2011": 20498,
+"census2011": "583164",
+"basis2011": "census-town"
+},
+{
+"id": "t:296261",
+"en": "Dachepalli",
+"te": "దాచేపల్లి",
+"type": "nagar panchayat",
+"district": "d:751",
+"at": [
+79.7364,
+16.5932
+],
+"pop2011": 19042,
+"census2011": "589856",
+"basis2011": "village"
+},
+{
+"id": "t:254924",
+"en": "Tiruvuru",
+"te": "తిరువూరు",
+"type": "nagar panchayat",
+"district": "d:749",
+"at": [
+80.6107,
+17.1133
+],
+"pop2011": 18567,
+"census2011": "588980",
+"basis2011": "census-town"
+},
+{
+"id": "t:253254",
+"en": "Puttaparthi",
+"te": "పుట్టపర్తి",
+"type": "municipality",
+"district": "d:754",
+"at": [
+77.8125,
+14.1637
+],
+"pop2011": 15088,
+"census2011": "595448",
+"basis2011": "village"
+},
+{
+"id": "t:299713",
+"en": "Alluru",
+"te": "అల్లూరు",
+"type": "nagar panchayat",
+"district": "d:515",
+"at": [
+80.0536,
+14.6834
+],
+"pop2011": 11656,
+"census2011": "591878",
+"basis2011": "village"
+},
+{
+"id": "t:296328",
+"en": "Buchireddypalem",
+"te": "బుచ్చిరెడ్డిపాలెం",
+"type": "nagar panchayat",
+"district": "d:515",
+"at": [
+79.8805,
+14.5375
+],
+"pop2011": null,
+"census2011": null,
+"basis2011": null
+},
+{
+"id": "t:257831",
+"en": "Naidupeta",
+"te": "నాయుడుపేట",
+"type": "municipality",
+"district": "d:752",
+"at": [
+79.8965,
+13.9091
+],
+"pop2011": null,
+"census2011": null,
+"basis2011": null
+},
+{
+"id": "t:299612",
+"en": "YSR Tadigadapa",
+"te": "వైఎస్సార్ తాడిగడప",
+"type": "municipality",
+"district": "d:510",
+"at": [
+80.7001,
+16.4722
+],
+"pop2011": null,
+"census2011": null,
+"basis2011": null
+}
+]
