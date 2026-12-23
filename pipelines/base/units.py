@@ -41,7 +41,10 @@ TE = {"Kadapa": "కడప", "Rajamahendravaram": "రాజమహేంద్�
       "Machilipatnam North": "మచిలీపట్నం ఉత్తర", "Machilipatnam South": "మచిలీపట్నం దక్షిణ", "Gopalapatnam": "గోపాలపట్నం", "Seethammadhara": "సీతమ్మధార", "Maharanipeta": "మహారాణిపేట", "Mulagada": "ములగాడ",
       "Vijayawada Central": "విజయవాడ సెంట్రల్", "Vijayawada East": "విజయవాడ తూర్పు", "Vijayawada North": "విజయవాడ ఉత్తర", "Vijayawada West": "విజయవాడ పశ్చిమ", "Nellore Urban": "నెల్లూరు అర్బన్", "Kurnool Urban": "కర్నూలు అర్బన్",
       "Nandyal Urban": "నంద్యాల అర్బన్", "Anantapur Urban": "అనంతపురం అర్బన్", "Chittoor Urban": "చిత్తూరు అర్బన్", "Eluru Urban": "ఏలూరు అర్బన్", "Ongole Urban": "ఒంగోలు అర్బన్", "Vizianagaram Urban": "విజయనగరం అర్బన్",
-      "Adoni-2": "ఆదోని-2"}      # where OpenStreetMap has no Telugu name of the unit; common spellings
+      "Adoni-2": "ఆదోని-2", "Gurthedu": "గుర్తేడు"}      # where OpenStreetMap has no Telugu name of the unit; common spellings
+
+
+SEEK = {"B Kothakota": "Beerongi Kothakota", "Kalyandurg": "Kalyandurgam", "Naidupeta": "Nayudupeta", "Sullurupeta": "Sullurpeta"}      # spelling of the same town in OpenStreetMap, looked at one by one
 
 
 def read(name: str) -> list[dict]:
@@ -213,7 +216,8 @@ for r in read("urban_local_bodies"):
     where = cover[c].most_common(1)[0][0] if cover[c] else (None, None)
     d = where[0] if where[0] in dist else None
     zone = dist[d].buffer(0.02) if d else None
-    s = settlement(en, zone, kinds=("city", "town")) or settlement(en, zone)
+    seek = SEEK.get(en) or TOWN.get(en, en)
+    s = settlement(seek, zone, kinds=("city", "town")) or settlement(en, zone, kinds=("city", "town")) or settlement(en, zone)
     census = r["Census 2011 Code"].strip()
     cand = [g for k, u, g in zip(sbm.key, sbm.ulbcode, sbm.geometry) if (census not in ("", "0") and str(u) == census) or (k == fold(en) and (zone is None or g.intersects(zone)))]
     src = "sbm"
