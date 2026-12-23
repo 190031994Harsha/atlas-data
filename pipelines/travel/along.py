@@ -1,4 +1,5 @@
-"""Places a traveller needs, from the cleaned OpenStreetMap file, for the state and 25 km around it.
+"""Places a traveller needs, from the cleaned OpenStreetMap file: everywhere in the state and 25 km around it, farther out only beside the big roads
+of the road graph (so that a way from Hyderabad, Bengaluru or Chennai is not empty).
 
     PYTHONPATH=. python pipelines/travel/along.py work/osm out/travel
 Writes out/travel/along/<kind>.json: {"kind", "source", "as_of", "fields", "items": [[lon, lat, English, Telugu, detail], ...]}
@@ -13,6 +14,8 @@ from pipelines.common.no_label import NoLabel
 from graph import state_area
 
 RULES = NoLabel()
+BIG = {"motorway", "trunk", "primary"}
+FAR = {"toll": 60, "fuel": 250, "charger": 800, "hospital": 700, "police": 500, "food": 150, "rest": 200, "station": 1500}     # metres beside a big road, outside the state
 KINDS = ["toll", "fuel", "charger", "hospital", "police", "food", "rest", "station", "bus"]
 
 
@@ -64,6 +67,12 @@ def detail(kind: str, t: dict) -> str:
 def main(src: Path, out: Path) -> None:
     near = state_area(src / "adm.osm.pbf").buffer(0.225); shapely.prepare(near)
     rows = defaultdict(list)
+    lines = []
+    for w in osmium.FileProcessor(str(src / "roads.osm.pbf")).with_locations().with_filter(osmium.filter.KeyFilter("highway")):
+        if w.is_way() and w.tags["highway"] in BIG:
+            p = [(n.lon, n.lat) for n in w.nodes if n.location.valid()]
+            if len(p) > 1 and not shapely.contains_xy(near, *p[len(p) // 2]): lines.append(shapely.linestrings(p))
+    tree = shapely.STRtree(lines); print(len(lines), "big roads outside")
     for o in osmium.FileProcessor(str(src / "places.osm.pbf")).with_locations().with_areas():
         s = o.type_str()
         if s == "r": continue
@@ -80,7 +89,7 @@ def main(src: Path, out: Path) -> None:
             if not pts or (len(pts) > 3 and pts[0] == pts[-1]): continue       # closed ways come again as areas
             x, y = np.mean(pts, axis=0)
         else: continue
-        if not shapely.contains_xy(near, x, y): continue
+        if not shapely.contains_xy(near, x, y) and (k not in FAR or not len(tree.query(shapely.points(x, y), predicate="dwithin", distance=FAR[k] / 109_000))): continue
         en, te = names(t)
         if k == "hospital" and OTHER_CARE.search(en): continue
         if not en and not te and k not in ("toll", "fuel", "charger", "rest"): continue

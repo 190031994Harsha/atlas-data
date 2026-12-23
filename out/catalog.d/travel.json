@@ -14,7 +14,7 @@
   "id": "travel-along-charger",
   "type": "json",
   "path": "data/travel/along/charger.json",
-  "bytes": 1465,
+  "bytes": 4215,
   "attribution": "OpenStreetMap contributors (ODbL 1.0)",
   "sources": [
    "src:osm"
@@ -25,7 +25,7 @@
   "id": "travel-along-food",
   "type": "json",
   "path": "data/travel/along/food.json",
-  "bytes": 105288,
+  "bytes": 332289,
   "attribution": "OpenStreetMap contributors (ODbL 1.0)",
   "sources": [
    "src:osm"
@@ -36,7 +36,7 @@
   "id": "travel-along-fuel",
   "type": "json",
   "path": "data/travel/along/fuel.json",
-  "bytes": 112212,
+  "bytes": 196879,
   "attribution": "OpenStreetMap contributors (ODbL 1.0)",
   "sources": [
    "src:osm"
@@ -47,7 +47,7 @@
   "id": "travel-along-hospital",
   "type": "json",
   "path": "data/travel/along/hospital.json",
-  "bytes": 238036,
+  "bytes": 455584,
   "attribution": "OpenStreetMap contributors (ODbL 1.0)",
   "sources": [
    "src:osm"
@@ -58,7 +58,7 @@
   "id": "travel-along-police",
   "type": "json",
   "path": "data/travel/along/police.json",
-  "bytes": 13431,
+  "bytes": 34146,
   "attribution": "OpenStreetMap contributors (ODbL 1.0)",
   "sources": [
    "src:osm"
@@ -69,7 +69,7 @@
   "id": "travel-along-rest",
   "type": "json",
   "path": "data/travel/along/rest.json",
-  "bytes": 18002,
+  "bytes": 36269,
   "attribution": "OpenStreetMap contributors (ODbL 1.0)",
   "sources": [
    "src:osm"
@@ -80,7 +80,7 @@
   "id": "travel-along-station",
   "type": "json",
   "path": "data/travel/along/station.json",
-  "bytes": 28981,
+  "bytes": 46455,
   "attribution": "OpenStreetMap contributors (ODbL 1.0)",
   "sources": [
    "src:osm"
@@ -91,7 +91,7 @@
   "id": "travel-along-toll",
   "type": "json",
   "path": "data/travel/along/toll.json",
-  "bytes": 3882,
+  "bytes": 7376,
   "attribution": "OpenStreetMap contributors (ODbL 1.0)",
   "sources": [
    "src:osm"
@@ -131,6 +131,18 @@
   "attribution": "Mobility Database, feed mdb-3050 (single figures)",
   "sources": [
    "src:apsrtc-gtfs"
+  ],
+  "built_at": "2026-12-23"
+ },
+ {
+  "id": "travel-limits",
+  "type": "json",
+  "path": "data/travel/limits.json",
+  "bytes": 2506,
+  "attribution": "as named at each entry",
+  "sources": [
+   "src:deccan-chronicle",
+   "src:air-news"
   ],
   "built_at": "2026-12-23"
  },
