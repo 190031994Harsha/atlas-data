@@ -74,6 +74,8 @@ def _inside(tags: dict[str, str]) -> dict[str, str] | None:
     """What remains of a feature that lies in a cleared area: only land, water and through roads, without names."""
     if tags.get("boundary") == "administrative" and "admin_level" in tags:
         return tags                                     # a district line is not a feature of the place
+    if tags.get("place") in {"city", "town"}:
+        return {k: v for k, v in tags.items() if k in {"place", "population", "capital", "wikidata"} or k == "name" or k.startswith("name:")}   # a city is not a feature of the area its middle happens to lie in
     keep = (tags.get("highway") in KEPT_ROADS or (tags.get("railway") == "rail" and "service" not in tags)
             or tags.get("natural") in {"water", "coastline", "beach", "wetland"} or tags.get("waterway") in {"river", "stream", "canal"})
     if not keep:

@@ -76,6 +76,13 @@ def test_plain_names():
     assert list(R.keep([{"n": "Lemon"}, {"n": "Lemon Ordnance Factory"}], name=lambda r: r["n"])) == [{"n": "Lemon"}]
 
 
+def test_city_inside_an_area_keeps_its_name():
+    pytest.importorskip("osmium")
+    from pipelines.common.osm_filter import _inside
+    assert _inside({"place": "city", "name": "Lemon", "name:te": "నిమ్మ", "description": "x"}) == {"place": "city", "name": "Lemon", "name:te": "నిమ్మ"}
+    assert _inside({"place": "locality", "name": "Lemon"}) is None and _inside({"shop": "yes", "name": "Lemon"}) is None
+
+
 def test_osm_file(tmp_path):
     osmium = pytest.importorskip("osmium")
     from pipelines.common.osm_filter import cut_areas, leaks, run
