@@ -54,13 +54,14 @@ def read(name: str) -> list[dict]:
 
 
 def tidy(name: str) -> str:
-    n = re.sub(r"\((ct|og|r|u|part|bit\.?\s?\d*|rural|urban|r\) \(part|m|nm)\)", " ", name.strip(), flags=re.I)
+    n = re.sub(r"\((rural|urban)\)", r" \1", name.strip(), flags=re.I)       # "Vijayawada (Rural)" is another mandal than the city
+    n = re.sub(r"\((ct|og|r|u|part|bit\.?\s?\d*|m|nm)\)", " ", n, flags=re.I)
     n = re.sub(r"\s*@\s*", " / ", re.sub(r"\s+", " ", n)).strip(" -,/")
     return n.title() if n.isupper() and len(n) > 4 else (n or name.strip())
 
 
 def km2(gs) -> list[float]:
-    return [round(a / 1e6, 2) for a in gpd.GeoSeries(list(gs), crs=4326).to_crs(7755).area]
+    return [round(a / 1e6, 2) for a in gpd.GeoSeries(list(gs), crs=4326).to_crs(6933).area]
 
 
 def poly(g):
@@ -79,7 +80,8 @@ def box(g) -> list[float]:
 
 
 def text(en: str, te: str | None, own: bool = False) -> dict:
-    te = (te or "").split(";")[0].strip() or (TE.get(en) if own else None)
+    te = re.split("[;,(]", te or "")[0].strip() or (TE.get(en) if own else None)
+    if own and te and en.endswith(" Rural") and not re.search("గ్రామీణ|రూరల్", te): te += " రూరల్"      # not the city itself
     return {"en": en, **({"te": te} if te else {})}
 
 
@@ -247,6 +249,7 @@ for r in read("urban_local_bodies"):
 print("towns:", len(towns), dict(tstat), "Telugu", sum("te" in u["name"] for u in towns))
 
 # ---- write -----------------------------------------------------------------------------------------------------------------------------
+STATE_KM2 = next(u["area_km2"] for u in json.loads((OUT / "states.json").read_text(encoding="utf-8"))["units"] if u["id"] == "s:28")
 METHOD = "Area measured from the outline in the map, equal-area projection; can differ from the official figure."
 def dump(path: Path, x): path.parent.mkdir(parents=True, exist_ok=True); path.write_text(json.dumps(x, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
 dump(OUT / "districts.json", {"as_of": AS_OF, "source": "src:lgd", "outline_source": "src:osm", "headquarters_source": "src:wikipedia-units", "method": METHOD, "units": units_d})
@@ -261,7 +264,7 @@ for level, minzoom in (("district", 4), ("mandal", 6), ("village", 10), ("town",
         for props, g in feats[level]:
             f.write(json.dumps({"type": "Feature", "tippecanoe": {"layer": level, "minzoom": minzoom}, "properties": {k: v for k, v in props.items() if v is not None}, "geometry": mapping(shapely.set_precision(g, 1e-6))}, ensure_ascii=False) + "\n")
     print(level, len(feats[level]), "outlines")
-total, state = sum(area_d.values()), 159974.2        # Survey of India / LGD outline of the state, measured the same way
+total, state = sum(area_d.values()), STATE_KM2        # Survey of India / LGD outline of the state, measured the same way
 print(f"districts together {total:.0f} km2, state outline {state:.0f} km2, difference {100 * (total / state - 1):.2f}%")
 print("mandals together", round(sum(area_m.values())), "km2")
 assert len(units_d) == 28 and len(units_m) == 688 and abs(total / state - 1) < 0.01

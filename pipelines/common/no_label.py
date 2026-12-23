@@ -35,6 +35,9 @@ NAME_KEYS = re.compile(r"^(?:(?:[a-z]+_)?name(?:_\d+)?|operator|owner|brand|netw
 MORE_WORDS = {
     "military": ["cantt", "military", "defence establishment", "defense research", "defence area", "defense area",
                  "air base", "airbase", "aerostat", "firing range", "integrated test range", "army base",
+                 # armed police units: the rule file names some of them (CRPF, BSF, commando), so the others count as well
+                 "base camp", "battalion", "special force", "special forces", "special party", "armed police", "armed reserve", "police camp", "police lines", "paramilitary", "para military",
+                 "బెటాలియన్", "సాయుధ దళం", "बटालियन",
                  "సైనిక స్థావరం", "నౌకాదళం", "నౌకాదళ", "నావికాదళం", "నావికాదళ", "వైమానిక దళం", "వైమానిక దళ", "వైమానికదళ", "ఆర్మీ", "నేవీ",
                  "ఎయిర్ ఫోర్స్", "ఎయిర్‌ఫోర్స్", "నేవల్", "క్షిపణి", "కంటోన్మెంట్", "नौसेना", "वायु सेना", "वायुसेना", "थल सेना", "छावनी"],
     "radar": ["రాడార్", "रडार"],
@@ -44,7 +47,8 @@ MORE_WORDS = {
     "agencies": ["cabinet secretariat", "r&aw"],
 }
 # Names that only look like it. The phrase is taken out before the words are searched.
-FALSE_FRIENDS = re.compile(r"\bsalvation army\b|సాల్వేషన్ ఆర్మీ|\bex[- ]?military\b|\bmilitary hotel\b|\bmilitary (?:mess )?restaurant\b", re.I)
+MORE_REGEX = {"military": [r"\b(?:CISF|ITBP|NSG|APSP|TSSP)\b"]}
+FALSE_FRIENDS = re.compile(r"\bbase camp (?:restaurant|cafe|resort|hotel|dhaba|trek\w*)\b|\b(?:restaurant|cafe|resort|hotel) base camp\b|\bsalvation army\b|సాల్వేషన్ ఆర్మీ|\bex[- ]?military\b|\bmilitary hotel\b|\bmilitary (?:mess )?restaurant\b", re.I)
 # Private data that map contributors sometimes write into a name: telephone numbers and mail addresses.
 CONTACT = re.compile(r"(?<!\d)\+?\d(?:[\s\-./]?\d){8,}(?!\d)|[\w.+-]+@[\w-]+\.\w+")
 T = TypeVar("T")
@@ -80,7 +84,7 @@ class _Group:
         self.attributes: list[str] = raw.get("attributes", [])
         words = list(raw.get("name_words", [])) + MORE_WORDS.get(self.id, [])
         self.words = re.compile("|".join(_word(w) for w in sorted(words, key=len, reverse=True)), re.I) if words else None
-        self.regex = [re.compile(p) for p in raw.get("name_regex", [])]
+        self.regex = [re.compile(p) for p in raw.get("name_regex", []) + MORE_REGEX.get(raw["id"], [])]
 
     @staticmethod
     def _norm(cond: dict) -> dict:

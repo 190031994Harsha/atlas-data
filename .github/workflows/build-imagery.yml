@@ -28,7 +28,7 @@ jobs:
         with: { name: "${{ env.name }}", path: out, retention-days: 3, compression-level: 0, if-no-files-found: ignore }
   join:
     needs: square
-    if: always() && needs.square.result != 'cancelled'
+    if: ${{ !cancelled() }}
     runs-on: ubuntu-latest
     timeout-minutes: 90
     steps:

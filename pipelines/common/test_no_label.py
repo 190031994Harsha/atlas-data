@@ -11,6 +11,7 @@ DROP = [
     {"highway": "bus_stop", "name": "Lemon Naval Gate"}, {"amenity": "bank", "operator": "Lemon Navy Trust"},
     {"name:te": "నిమ్మ నౌకాదళ కేంద్రం"}, {"name": "Lemon Cantt"},
     {"place": "village", "landuse": "military", "name": "Lemon"},
+    {"name": "Lemon Hill Base Camp"}, {"name": "9th Battalion Lemon", "amenity": "police"}, {"name": "Lemon Special Forces Office"}, {"name": "Lemon CISF Quarters"}, {"name": "Lemon Police Camp Ground"},
     {"man_made": "radar"}, {"man_made": "tower", "tower:type": "radar"}, {"tourism": "attraction", "name": "Lemon Radar"},
     {"man_made": "storage_tank"}, {"man_made": "storage_tank", "content": "oil"}, {"industrial": "oil"},
     {"name": "Lemon LPG Bottling Plant", "landuse": "industrial"}, {"name": "Lemon Oil Terminal"},
@@ -30,7 +31,7 @@ KEEP = [
     {"shop": "gas", "name": "Lemon LPG Storage and Sale"}, {"name": "Navyuga Lemon Office"}, {"name": "Inspection Bungalow"},
     {"name": "Insight School"}, {"military": "no", "name": "Lemon Fort"}, {"shop": "books", "name": "Lemon Magazine Shop"},
     {"aeroway": "aerodrome", "aerodrome": "international", "name": "Lemon Airport"}, {"power": "plant", "plant:source": "solar"},
-    {"name": "Harmony School"}, {"amenity": "place_of_worship", "name": "Lemon Temple"}, {"industrial": "food"},
+    {"name": "Harmony School"}, {"name": "Base Camp Restaurant", "amenity": "restaurant"}, {"name": "Lemon Police Station", "amenity": "police"}, {"name": "Lemon Special School"}, {"amenity": "place_of_worship", "name": "Lemon Temple"}, {"industrial": "food"},
 ]
 
 

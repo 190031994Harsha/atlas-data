@@ -83,8 +83,31 @@ def scenes(square: str, year: int) -> list[dict]:
     for o in {s["orbit"] for s in found}:
         mine = sorted((s for s in found if s["orbit"] == o), key=lambda s: s["cloud"])
         limit = next((c for c in (2, 8, 25, 60) if sum(s["cloud"] <= c for s in mine) >= 2), 101)
-        use += [s for s in mine if s["cloud"] <= limit][:SCENES_PER_ORBIT]
+        mine = [s for s in mine if s["cloud"] <= limit][:SCENES_PER_ORBIT * 2]
+        with ThreadPoolExecutor(8) as pool: list(pool.map(level, mine))
+        good = [s for s in mine if s["lost"] < 0.02] or sorted(mine, key=lambda s: s["lost"])[:1]
+        use += good[:SCENES_PER_ORBIT]
     return use
+
+
+DARK = np.array([300, 480, 330])        # usual darkest land (5 of 100 points) in red, green, blue
+
+
+def level(scene) -> None:
+    """The air correction of the provider goes wrong on coastal squares (blue near zero) and leaves haze on others. The darkest land is
+    nearly the same everywhere: what differs by more than 60 from it is taken off. `lost`: share of land points cut off at zero."""
+    import rasterio
+    scene["level"], scene["lost"] = np.zeros(3, int), 1.0
+    try:
+        got = []
+        for name in ("SCL", "B04", "B03", "B02"):
+            with rasterio.open(scene["path"] + name + ".tif") as d: got.append(d.read(1, out_shape=(343, 343)))
+    except Exception: return
+    land = np.isin(got[0], (4, 5)) & (got[1] > 0)
+    if land.sum() < 300: scene["lost"] = 0.0; return
+    v = np.stack(got[1:])[:, land].astype(int) - scene["shift"]
+    diff = np.percentile(v, 5, axis=1) - DARK
+    scene["level"] = (np.sign(diff) * np.maximum(np.abs(diff) - 60, 0)).astype(int); scene["lost"] = float((v <= 5).any(0).mean())
 
 
 def read(scene, box, size):
@@ -107,7 +130,7 @@ def read(scene, box, size):
             # the edge of clouds as well
             from scipy.ndimage import binary_dilation
             ok &= ~binary_dilation(np.isin(bands[0][::8, ::8], (3, 8, 9)), iterations=2).repeat(8, 0).repeat(8, 1)[:size, :size]
-    rgb = np.stack(bands[1:]).astype(np.int32) - scene["shift"]
+    rgb = np.stack(bands[1:]).astype(np.int32) - scene["shift"] - scene["level"][:, None, None]
     ok &= bands[1] > 0
     return np.where(ok, np.clip(rgb, 1, 32000), 32767).astype(np.int16)
 
@@ -131,9 +154,29 @@ def mosaic(use, z, x, y, n):
     return out, k > 0
 
 
+def near_land(z, x, y, n) -> np.ndarray:
+    """255 on land and up to about 2 km out to sea, then softly to 0: waves, haze and sun glint differ from day to day and would show as squares."""
+    from pyproj import Transformer
+    from rasterio.features import rasterize
+    from rasterio.transform import from_bounds
+    from scipy.ndimage import uniform_filter
+    g = json.loads((Path(__file__).resolve().parents[2] / "out/units/india.geojson").read_text())["features"][0]["geometry"]
+    here = tile_box(z, x, y).buffer(0.2)
+    land = shapely.intersection(shapely.make_valid(shapely.from_geojson(json.dumps(g))), here).buffer(0.022)
+    if land.contains(tile_box(z, x, y).buffer(0.02)): return np.full((n, n), 255, np.uint8)
+    if land.is_empty: return np.zeros((n, n), np.uint8)
+    to = Transformer.from_crs(4326, 3857, always_xy=True)
+    land = shapely.transform(land, lambda c: np.column_stack(to.transform(c[:, 0], c[:, 1])))
+    m = n // 4
+    mask = rasterize([land], out_shape=(m, m), transform=from_bounds(*bounds3857(z, x, y), m, m), fill=0, default_value=255).astype(np.float32)
+    # the outside of the square is unknown to the filter: soft edge only inwards from the coast line, same width everywhere
+    w = max(3, int(1500 / ((bounds3857(z, x, y)[2] - bounds3857(z, x, y)[0]) / m)))
+    return uniform_filter(mask, w, mode="nearest").repeat(4, 0).repeat(4, 1).astype(np.uint8)[:n, :n]
+
+
 def save(img: np.ndarray, ok: np.ndarray, path: Path):
     a = np.moveaxis(img, 0, -1)
-    im = Image.fromarray(a) if ok.all() else Image.fromarray(np.dstack([a, ok.astype(np.uint8) * 255]))
+    im = Image.fromarray(a) if (ok == 255).all() else Image.fromarray(np.dstack([a, ok]))
     im.save(path, "WEBP", quality=74, method=4)
 
 
@@ -149,7 +192,7 @@ def block(year, area_file, X, Y, out):
             if not mine: continue
             raw, ok = mosaic(use, 10, bx, by, PX * 8)
             if raw is None: continue
-            img = tone(raw)
+            img = tone(raw); ok = np.where(ok, near_land(10, bx, by, PX * 8), 0).astype(np.uint8)
             for x, y in mine:
                 r, c = (y - by * 8) * PX, (x - bx * 8) * PX
                 o = ok[r:r + PX, c:c + PX]
@@ -162,8 +205,8 @@ def smaller(parent, kids):
     for (x, y), data in kids: big.paste(Image.open(io.BytesIO(data)).convert("RGBA"), ((x & 1) * PX, (y & 1) * PX))
     im = np.asarray(big, np.float32); a = im[..., 3:]; s = im.reshape(PX, 2, PX, 2, 4)
     w = s[..., 3:].sum((1, 3)); rgb = (s[..., :3] * s[..., 3:]).sum((1, 3)) / np.maximum(w, 1)
-    b = io.BytesIO(); alpha = np.where(w > 0, 255, 0).astype(np.uint8); rgb = (rgb + .5).astype(np.uint8)
-    (Image.fromarray(rgb) if alpha.all() else Image.fromarray(np.dstack([rgb, alpha]))).save(b, "WEBP", quality=76, method=4)
+    b = io.BytesIO(); alpha = (w[..., 0] / 4 + .5).astype(np.uint8); rgb = (rgb + .5).astype(np.uint8)
+    (Image.fromarray(rgb) if (alpha == 255).all() else Image.fromarray(np.dstack([rgb, alpha]))).save(b, "WEBP", quality=76, method=4)
     return parent, b.getvalue()
 
 
@@ -219,6 +262,7 @@ def towns(year, folder, target, towns_json, limit_mb):
                     "max_lat_e7": int(max(b[3] for b in boxes) * 1e7), "center_zoom": 12, "center_lon_e7": int(80.6e7), "center_lat_e7": int(16.5e7)}, {"name": f"Sentinel-2 dry season {year}, towns", "attribution": f"Contains modified Copernicus Sentinel data {year}"})
     print(len(names), "areas,", len(every), "tiles,", os.path.getsize(target) // 1_000_000, "MB; left out:", len(wish) - len(names))
     print("in:", ", ".join(names))
+    Path("hand").mkdir(exist_ok=True); Path("hand/boxes.json").write_text(json.dumps(boxes))
 
 
 if __name__ == "__main__":

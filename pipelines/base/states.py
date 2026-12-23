@@ -63,7 +63,7 @@ def main(outline: str, states: str) -> None:
     simple = shapely.coverage_simplify(geo, 0.004, simplify_boundary=False)
     geo = [polygons(shapely.set_precision(g, 1e-4)) for g in simple]
     whole = polygons(shapely.set_precision(india, 1e-4))
-    km = lambda gs: gpd.GeoSeries(gs, crs=4326).to_crs(7755).area / 1e6
+    km = lambda gs: gpd.GeoSeries(gs, crs=4326).to_crs(6933).area / 1e6
     area = km(geo)
     feats, units = [], []
     for c, g, a in zip(keys, geo, area):
