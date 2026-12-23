@@ -1,0 +1,68 @@
+[
+ {
+  "n": 0,
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=coordinates&format=jsonfm&titles=File:Barah_Shaheed_Darga_Nellore_entrance.jpg|File:Barah_shaheed_Darga,_nellore_front_gate.jpg",
+  "error": "robots.txt says no"
+ },
+ {
+  "n": 1,
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&list=geosearch&gsnamespace=6&gslimit=60&format=jsonfm&gsradius=700&gscoord=14.4368|79.9636",
+  "error": "robots.txt says no"
+ },
+ {
+  "n": 2,
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&list=geosearch&gsnamespace=6&gslimit=60&format=jsonfm&gsradius=300&gscoord=14.4658|79.9857",
+  "error": "robots.txt says no"
+ },
+ {
+  "n": 3,
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&list=geosearch&gsnamespace=6&gslimit=60&format=jsonfm&gsradius=1000&gscoord=15.905|80.468",
+  "error": "robots.txt says no"
+ },
+ {
+  "n": 4,
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&list=geosearch&gsnamespace=6&gslimit=60&format=jsonfm&gsradius=500&gscoord=15.7832|80.306",
+  "error": "robots.txt says no"
+ },
+ {
+  "n": 5,
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&list=geosearch&gsnamespace=6&gslimit=60&format=jsonfm&gsradius=2500&gscoord=15.505|80.048",
+  "error": "robots.txt says no"
+ },
+ {
+  "n": 6,
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&list=geosearch&gsnamespace=6&gslimit=60&format=jsonfm&gsradius=400&gscoord=15.7389|79.2715",
+  "error": "robots.txt says no"
+ },
+ {
+  "n": 7,
+  "url": "https://commons.wikimedia.org/wiki/Category:Ongole",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 102816,
+  "text": 5732
+ },
+ {
+  "n": 8,
+  "url": "https://commons.wikimedia.org/wiki/Category:Bapatla",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 97050,
+  "text": 5025
+ },
+ {
+  "n": 9,
+  "url": "https://en.wikipedia.org/wiki/Jewett_Memorial_Baptist_Church",
+  "error": "http 404"
+ },
+ {
+  "n": 10,
+  "url": "https://spsnellore.ap.gov.in/?p=46179",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 11,
+  "url": "https://en.wikipedia.org/wiki/Udayagiri_Fort,_Andhra_Pradesh",
+  "error": "http 404"
+ }
+]
