@@ -1,0 +1,56 @@
+[
+ {
+  "n": 0,
+  "url": "https://apspdcl.in/company-profile.php",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 53840,
+  "text": 8486
+ },
+ {
+  "n": 1,
+  "url": "https://apspdcl.in/contact-us.php",
+  "error": "http 404"
+ },
+ {
+  "n": 2,
+  "url": "https://www.apspdcl.in/rti/RTI41b-CorporateOfiice.pdf",
+  "error": "http 404"
+ },
+ {
+  "n": 3,
+  "url": "https://tirupati.ap.gov.in/apspdcl/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 150800,
+  "text": 10603
+ },
+ {
+  "n": 4,
+  "url": "https://apcpdcl.in/contact-us",
+  "error": "http 404"
+ },
+ {
+  "n": 5,
+  "url": "https://www.apcpdcl.in/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 103866,
+  "text": 12171
+ },
+ {
+  "n": 6,
+  "url": "https://apeasternpower.com/contactus",
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "n": 7,
+  "url": "https://www.apeasternpower.com/aboutUs",
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "n": 8,
+  "url": "https://energy.ap.gov.in/",
+  "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+ }
+]
