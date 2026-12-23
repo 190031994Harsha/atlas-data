@@ -1,0 +1,36 @@
+# Pictures of a trial build, taken on a GitHub machine with open internet.
+# 1. Put the built app (content of app/dist) on a branch `try/<your name>` of this repository, with a file `views.json` beside index.html.
+# 2. gh workflow run shots.yml --ref main -f branch=try/<your name> [-f data=<branch with your out/ folder>]
+# 3. Fetch the artifact `shots` of that run through the REST interface and look at the pictures.
+name: shots
+run-name: shots ${{ inputs.branch }}
+on:
+  workflow_dispatch:
+    inputs:
+      branch: { description: "branch with the built app and views.json", required: true }
+      data: { description: "branch whose out/ folder is used", default: main }
+      tiles: { description: "add the tile files (slower)", default: "yes" }
+permissions: { contents: read }
+jobs:
+  shots:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7
+        with: { ref: "${{ inputs.branch }}", path: _site }
+      - uses: actions/checkout@v7
+        with: { ref: "${{ inputs.data }}", path: data }
+      - uses: actions/setup-node@v7
+        with: { node-version: 24 }
+      - run: npm install --no-save --no-audit --no-fund playwright@1.66.1 && npx playwright install --with-deps --only-shell chromium
+      - name: Add data and tiles
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          set -euo pipefail
+          mkdir -p _site/data _site/tiles
+          python3 data/tools/catalog.py && cp -r data/out/. _site/data/
+          if [ "${{ inputs.tiles }}" = "yes" ]; then gh release download tiles --repo "$GITHUB_REPOSITORY" --dir _site/tiles --pattern '*.pmtiles' || echo "no tiles yet"; fi
+      - run: node tools/shots.mjs _site _site/views.json shots
+      - uses: actions/upload-artifact@v7
+        with: { name: shots, path: shots, retention-days: 5 }

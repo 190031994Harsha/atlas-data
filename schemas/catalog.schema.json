@@ -1,0 +1,82 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "catalog",
+ "type": "object",
+ "required": [
+  "built_at",
+  "files"
+ ],
+ "properties": {
+  "built_at": {
+   "type": "string"
+  },
+  "files": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "id",
+     "type",
+     "path",
+     "attribution",
+     "sources"
+    ],
+    "properties": {
+     "id": {
+      "type": "string"
+     },
+     "type": {
+      "enum": [
+       "pmtiles",
+       "geojson",
+       "json",
+       "raster"
+      ]
+     },
+     "path": {
+      "type": "string"
+     },
+     "minzoom": {
+      "type": "integer"
+     },
+     "maxzoom": {
+      "type": "integer"
+     },
+     "bytes": {
+      "type": "integer"
+     },
+     "pieces": {
+      "type": "object",
+      "properties": {
+       "size": {
+        "type": "integer"
+       },
+       "count": {
+        "type": "integer"
+       },
+       "total": {
+        "type": "integer"
+       }
+      }
+     },
+     "attribution": {
+      "type": "string"
+     },
+     "sources": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "pattern": "^src:[a-z0-9-]+$"
+      }
+     },
+     "built_at": {
+      "type": "string"
+     },
+     "builder": {
+      "type": "string"
+     }
+    }
+   }
+  }
+ }
+}

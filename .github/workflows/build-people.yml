@@ -1,0 +1,79 @@
+# People and numbers (builder `numbers`).  what=probe lists/fetches open inputs, what=pages reads public pages, what=people builds people.pmtiles.
+name: build-people
+on:
+  workflow_dispatch:
+    inputs:
+      what: { description: "probe, pages or people", default: probe }
+      urls: { description: "for pages: up to 12 addresses", default: "" }
+permissions: { contents: read }
+jobs:
+  probe:
+    if: inputs.what == 'probe'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions: { contents: write }
+    env: { GH_TOKEN: "${{ github.token }}" }
+    steps:
+      - run: |
+          mkdir -p lgd && cd lgd
+          gh api "repos/ramSeraph/opendata/releases/tags/lgd-latest" --jq '.assets[]|[.name,.size]|@tsv' > assets.tsv || true
+          gh api "repos/ramSeraph/indian_admin_boundaries/releases?per_page=50" --jq '.[]|.tag_name as $t|.assets[]|[$t,.name,.size]|@tsv' > boundaries.tsv || true
+          for t in states districts subdistricts villages urban_local_bodies urban_bodies statewise_ulbs_coverage pri_local_bodies villages_by_blocks; do
+            grep -i "^$t" assets.tsv | grep -v -i changes | cut -f1 | while read f; do timeout 300 gh release download lgd-latest -R ramSeraph/opendata -p "$f" --clobber || true; sleep 1; done
+          done
+          ls -la
+      # cloud machines cannot read artifacts (their host is closed), so open inputs travel on the branch try/numbers
+      - run: |
+          cd lgd && git init -q . && git add -A && git -c user.name="Bharat Atlas" -c user.email="builder@bharatatlas.invalid" commit -qm "Open directory of units, for the numbers builder"
+          git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:refs/heads/try/numbers
+  pages:
+    if: inputs.what == 'pages'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions: { contents: write }
+    env: { GH_TOKEN: "${{ github.token }}", URLS: "${{ inputs.urls }}" }
+    steps:
+      - uses: actions/checkout@v7
+      - run: sudo apt-get install -y -qq poppler-utils >/dev/null
+      - run: |
+          python3 tools/fetch.py pages $URLS
+          find pages -name '*.bin' -size +3M -delete
+          cd pages && git init -q . && git add -A && git -c user.name="Bharat Atlas" -c user.email="builder@bharatatlas.invalid" commit -qm "Pages for the numbers builder"
+          git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:refs/heads/try/numbers
+  people:
+    if: inputs.what == 'people'
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    permissions: { contents: write }
+    env: { GH_TOKEN: "${{ github.token }}", GDAL_DISABLE_READDIR_ON_OPEN: EMPTY_DIR }
+    steps:
+      - uses: actions/checkout@v7
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq tippecanoe p7zip-full >/dev/null
+          pip install -q numpy pyarrow rasterio shapely scipy pandas pmtiles
+      - name: inputs
+        run: |
+          mkdir -p work && cd work
+          R=ramSeraph/indian_admin_boundaries
+          gh release download villages -R $R -p LGD_Villages.parquet
+          gh release download subdistricts -R $R -p LGD_Subdistricts.parquet
+          gh release download lgd-latest -R ramSeraph/opendata -p villages.08Dec2026.csv.7z
+          7z x -y villages.08Dec2026.csv.7z >/dev/null && mv villages.08Dec2026.csv villages.csv
+          D=https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2026/IND/v1/100m/constrained/
+          F=$(curl -s -A bharat-atlas-builder/0.1 $D | grep -o 'href="[^"]*\.tif"' | head -1 | cut -d'"' -f2); echo "file $F"
+          curl -s -f -L -A bharat-atlas-builder/0.1 --max-time 2400 -o worldpop.tif "$D$F"; ls -la
+      - run: timeout 3000 python pipelines/stats/people.py work
+      - name: tiles
+        run: |
+          cd work
+          tippecanoe -q -o people.pmtiles -l d -Z3 -z12 -r1 --no-feature-limit --no-tile-size-limit --force --no-tile-stats \
+            -n "People" -A "WorldPop (CC BY 4.0), scaled to the state projection" dots.geojsonl
+          ls -la people.pmtiles
+          pmtiles-show people.pmtiles 2>/dev/null | head -20 || true
+          gh release upload tiles people.pmtiles -R "$GITHUB_REPOSITORY" --clobber
+      - name: hand over the sums
+        if: always()
+        run: |
+          mkdir -p hand; cp work/people.json hand/ || true; stat -c %s work/people.pmtiles > hand/bytes.txt || true; cd hand || exit 1
+          git init -q . && git add -A && git -c user.name="Bharat Atlas" -c user.email="builder@bharatatlas.invalid" commit -qm "Population of mandals from rasters"
+          git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:refs/heads/try/numbers-people

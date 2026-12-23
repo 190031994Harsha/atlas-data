@@ -1,0 +1,85 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "metrics",
+ "type": "array",
+ "items": {
+  "type": "object",
+  "required": [
+   "key",
+   "label",
+   "unit",
+   "group",
+   "levels",
+   "as_of",
+   "source",
+   "better"
+  ],
+  "properties": {
+   "key": {
+    "type": "string"
+   },
+   "label": {
+    "type": "object",
+    "properties": {
+     "en": {
+      "type": "string"
+     },
+     "te": {
+      "type": "string"
+     }
+    },
+    "additionalProperties": false,
+    "minProperties": 1
+   },
+   "unit": {
+    "type": "string"
+   },
+   "group": {
+    "type": "string"
+   },
+   "levels": {
+    "type": "array",
+    "items": {
+     "enum": [
+      "state",
+      "district",
+      "mandal",
+      "village",
+      "town"
+     ]
+    }
+   },
+   "as_of": {
+    "type": "string",
+    "pattern": "^\\d{4}(-\\d{2}(-\\d{2})?)?$"
+   },
+   "source": {
+    "type": "string",
+    "pattern": "^src:[a-z0-9-]+$"
+   },
+   "better": {
+    "enum": [
+     "high",
+     "low",
+     "none"
+    ]
+   },
+   "format": {
+    "type": "string"
+   },
+   "note": {
+    "type": "object",
+    "properties": {
+     "en": {
+      "type": "string"
+     },
+     "te": {
+      "type": "string"
+     }
+    },
+    "additionalProperties": false,
+    "minProperties": 1
+   }
+  }
+ }
+}

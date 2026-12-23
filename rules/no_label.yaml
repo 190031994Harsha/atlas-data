@@ -1,0 +1,80 @@
+# Things that no Indian map may label.
+# Source: Department of Science and Technology, "List of Features/Installations and their sensitive attributes"
+# (para 8(iii)(a) of the geospatial guidelines of 15 February 2021), 51 numbered entries.
+# https://dst.gov.in/geospatial
+#
+# HOW IT IS USED
+#   drop      remove the feature completely (geometry, name, every attribute) before anything is published
+#   cut       polygon features of this group also remove every named feature and every building inside them
+#   strip     keep the feature, remove the listed attributes
+# The rules are generic tags and words. Never add a list of real sites, coordinates or polygons to this public file.
+# A feature that this file removes is never mentioned in any output, log, commit message or issue by name or place.
+#
+# FOOTNOTE OF THE OFFICIAL LIST: a name may be shown if the owner of the place publishes it itself.
+# Such a case needs an entry under `exceptions` with the owner's own page. Name only, no other attribute.
+version: 2026-12-23
+groups:
+  - id: military
+    entries: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 16, 17, 19, 29, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 46]
+    action: cut
+    osm_any:
+      - {military: "*"}
+      - {landuse: military}
+      - {building: [military, bunker, barracks]}
+      - {"aerodrome:type": military}
+      - {aerodrome: military}
+      - {operator:type: military}
+    name_words: ["army", "air force", "airforce", "naval", "navy", "coast guard", "defence research", "drdo", "missile",
+                 "cantonment", "regiment", "ammunition", "ordnance", "armoury", "torpedo", "submarine base", "commando"]
+    name_regex: ['\bINS [A-Z][a-z]+', '\bIAF\b', '\bCRPF\b', '\bBSF\b', '\bSFC\b']
+    ignore_when: [{place: "*"}, {highway: "*"}, {railway: station}]   # a colony or road name is not an installation
+  - id: radar
+    entries: [12, 34]
+    action: drop
+    osm_any: [{man_made: radar}, {radar: "*"}, {"tower:type": radar}]
+    name_words: ["radar"]
+  - id: fuel_storage
+    entries: [13, 14, 15, 36]
+    action: drop
+    osm_any:
+      - {man_made: storage_tank, content: ["!water", "!wastewater", "!sewage"]}
+      - {man_made: gasometer}
+      - {industrial: [oil, gas, fuel, oil_storage, gas_storage, depot, terminal]}
+    name_words: ["lpg bottling", "lpg terminal", "lng terminal", "petroleum depot", "oil depot", "oil terminal",
+                 "fuel depot", "tank farm", "lpg storage", "pol depot"]
+    ignore_when: [{amenity: fuel}, {shop: gas}]                        # ordinary petrol pumps and cylinder shops stay
+  - id: explosives
+    entries: [16, 17]
+    action: drop
+    name_words: ["explosive", "explosives", "magazine house", "detonator"]
+  - id: nuclear
+    entries: [27, 28]
+    action: cut
+    osm_any: [{"generator:source": nuclear}, {"plant:source": nuclear}, {resource: uranium}, {mineral: uranium}]
+    name_words: ["nuclear", "atomic", "uranium", "heavy water", "thorium", "zirconium"]
+    name_regex: ['\bNPCIL\b', '\bBARC\b', '\bUCIL\b']
+  - id: space
+    entries: [25, 26]
+    action: cut
+    osm_any: [{aeroway: [spaceport, launchpad]}, {landuse: spaceport}]
+    name_words: ["space centre", "space center", "spaceport", "space port", "launch pad", "rocket launch"]
+    name_regex: ['\bSDSC\b', '\bSHAR\b', '\bISRO\b']
+  - id: agencies
+    entries: [20, 21, 22, 23, 24]
+    action: drop
+    name_words: ["aviation research centre", "intelligence bureau", "national security council", "research and analysis wing"]
+  - id: high_risk_labs
+    entries: [18]
+    action: strip
+    attributes: [biosafety, bsl, description]
+    name_regex: ['\bBSL[- ]?[34]\b', '(?i)bio ?safety level']
+  - id: airfield_details
+    entries: [31]
+    action: strip
+    attributes: [surface:strength, pcn, load_class, runway:strength]
+  - id: border_works
+    entries: [30, 45, 47, 48, 49, 50, 51]
+    action: drop
+    osm_any: [{barrier: border_fence}, {"fence_type": border}]
+    note: The other entries concern a 25 km strip along land borders. Outside Andhra Pradesh the atlas shows only small-scale maps.
+exceptions: []      # {name, osm_id, owner_url, checked_on}

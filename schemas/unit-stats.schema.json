@@ -1,0 +1,126 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "unit-stats",
+ "type": "object",
+ "required": [
+  "id",
+  "name",
+  "facts"
+ ],
+ "properties": {
+  "id": {
+   "type": "string",
+   "pattern": "^[sdmvt]:\\d+$"
+  },
+  "name": {
+   "type": "object",
+   "properties": {
+    "en": {
+     "type": "string"
+    },
+    "te": {
+     "type": "string"
+    }
+   },
+   "additionalProperties": false,
+   "minProperties": 1
+  },
+  "parent": {
+   "type": [
+    "string",
+    "null"
+   ]
+  },
+  "facts": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "key",
+     "value",
+     "unit",
+     "as_of",
+     "kind",
+     "source"
+    ],
+    "properties": {
+     "key": {
+      "type": "string",
+      "pattern": "^[a-z0-9_]+$"
+     },
+     "value": {
+      "type": [
+       "number",
+       "string",
+       "boolean"
+      ]
+     },
+     "unit": {
+      "type": "string"
+     },
+     "as_of": {
+      "type": "string",
+      "pattern": "^\\d{4}(-\\d{2}(-\\d{2})?)?$"
+     },
+     "kind": {
+      "enum": [
+       "measured",
+       "official",
+       "reported",
+       "estimated",
+       "planned"
+      ]
+     },
+     "source": {
+      "type": "string",
+      "pattern": "^src:[a-z0-9-]+$"
+     },
+     "note": {
+      "anyOf": [
+       {
+        "type": "object",
+        "properties": {
+         "en": {
+          "type": "string"
+         },
+         "te": {
+          "type": "string"
+         }
+        },
+        "additionalProperties": false,
+        "minProperties": 1
+       },
+       {
+        "type": "null"
+       }
+      ]
+     },
+     "method": {
+      "type": [
+       "string",
+       "null"
+      ]
+     }
+    },
+    "if": {
+     "properties": {
+      "kind": {
+       "const": "estimated"
+      }
+     }
+    },
+    "then": {
+     "required": [
+      "method"
+     ],
+     "properties": {
+      "method": {
+       "type": "string",
+       "minLength": 10
+      }
+     }
+    }
+   }
+  }
+ }
+}

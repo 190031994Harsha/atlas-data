@@ -1,0 +1,366 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "project",
+ "type": "object",
+ "required": [
+  "id",
+  "name",
+  "kind",
+  "status",
+  "status_as_of",
+  "position",
+  "timeline",
+  "confidence",
+  "updated"
+ ],
+ "properties": {
+  "id": {
+   "type": "string",
+   "pattern": "^p:[a-z0-9-]+$"
+  },
+  "name": {
+   "type": "object",
+   "properties": {
+    "en": {
+     "type": "string"
+    },
+    "te": {
+     "type": "string"
+    }
+   },
+   "additionalProperties": false,
+   "minProperties": 1
+  },
+  "kind": {
+   "enum": [
+    "dam",
+    "canal",
+    "water",
+    "port",
+    "airport",
+    "road",
+    "rail",
+    "metro",
+    "city",
+    "housing",
+    "industry",
+    "datacentre",
+    "it",
+    "energy",
+    "health",
+    "education",
+    "tourism",
+    "farm",
+    "other"
+   ]
+  },
+  "district": {
+   "type": [
+    "string",
+    "null"
+   ]
+  },
+  "mandal": {
+   "type": [
+    "string",
+    "null"
+   ]
+  },
+  "at": {
+   "anyOf": [
+    {
+     "type": "array",
+     "items": {
+      "type": "number"
+     },
+     "minItems": 2,
+     "maxItems": 2
+    },
+    {
+     "type": "null"
+    }
+   ]
+  },
+  "position": {
+   "enum": [
+    "exact",
+    "approximate",
+    "district"
+   ]
+  },
+  "status": {
+   "enum": [
+    "announced",
+    "approved",
+    "preparation",
+    "construction",
+    "partly_operating",
+    "operating",
+    "stalled",
+    "cancelled"
+   ]
+  },
+  "status_as_of": {
+   "type": "string",
+   "pattern": "^\\d{4}(-\\d{2}(-\\d{2})?)?$"
+  },
+  "progress": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "date",
+     "percent",
+     "source"
+    ],
+    "properties": {
+     "date": {
+      "type": "string",
+      "pattern": "^\\d{4}(-\\d{2}(-\\d{2})?)?$"
+     },
+     "percent": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100
+     },
+     "what": {
+      "type": "object",
+      "properties": {
+       "en": {
+        "type": "string"
+       },
+       "te": {
+        "type": "string"
+       }
+      },
+      "additionalProperties": false,
+      "minProperties": 1
+     },
+     "source": {
+      "type": "string",
+      "pattern": "^src:[a-z0-9-]+$"
+     }
+    }
+   }
+  },
+  "money": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "crore",
+     "what",
+     "as_of",
+     "source"
+    ],
+    "properties": {
+     "crore": {
+      "type": "number",
+      "exclusiveMinimum": 0
+     },
+     "what": {
+      "enum": [
+       "announced",
+       "sanctioned",
+       "revised",
+       "spent",
+       "estimate"
+      ]
+     },
+     "as_of": {
+      "type": "string",
+      "pattern": "^\\d{4}(-\\d{2}(-\\d{2})?)?$"
+     },
+     "source": {
+      "type": "string",
+      "pattern": "^src:[a-z0-9-]+$"
+     }
+    }
+   }
+  },
+  "jobs": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "value",
+     "what",
+     "source"
+    ]
+   }
+  },
+  "timeline": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "date",
+     "type",
+     "text",
+     "source"
+    ],
+    "properties": {
+     "date": {
+      "type": "string",
+      "pattern": "^\\d{4}(-\\d{2}(-\\d{2})?)?$"
+     },
+     "type": {
+      "enum": [
+       "announced",
+       "approved",
+       "started",
+       "milestone",
+       "target",
+       "completed",
+       "delayed",
+       "stopped",
+       "other"
+      ]
+     },
+     "text": {
+      "type": "object",
+      "properties": {
+       "en": {
+        "type": "string"
+       },
+       "te": {
+        "type": "string"
+       }
+      },
+      "additionalProperties": false,
+      "minProperties": 1
+     },
+     "source": {
+      "type": "string",
+      "pattern": "^src:[a-z0-9-]+$"
+     }
+    }
+   }
+  },
+  "target": {
+   "anyOf": [
+    {
+     "type": "null"
+    },
+    {
+     "type": "object",
+     "required": [
+      "date",
+      "source"
+     ],
+     "properties": {
+      "date": {
+       "type": "string",
+       "pattern": "^\\d{4}(-\\d{2}(-\\d{2})?)?$"
+      },
+      "first_target": {
+       "anyOf": [
+        {
+         "type": "string",
+         "pattern": "^\\d{4}(-\\d{2}(-\\d{2})?)?$"
+        },
+        {
+         "type": "null"
+        }
+       ]
+      },
+      "source": {
+       "type": "string",
+       "pattern": "^src:[a-z0-9-]+$"
+      }
+     }
+    }
+   ]
+  },
+  "today": {
+   "type": "object",
+   "properties": {
+    "en": {
+     "type": "string"
+    },
+    "te": {
+     "type": "string"
+    }
+   },
+   "additionalProperties": false,
+   "minProperties": 1
+  },
+  "future": {
+   "type": "object",
+   "required": [
+    "source"
+   ],
+   "properties": {
+    "en": {
+     "type": "string"
+    },
+    "te": {
+     "type": "string"
+    },
+    "source": {
+     "type": "string",
+     "pattern": "^src:[a-z0-9-]+$"
+    }
+   }
+  },
+  "problems": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "text",
+     "source"
+    ]
+   }
+  },
+  "disagree": {
+   "type": "array"
+  },
+  "promoter": {
+   "type": "string"
+  },
+  "shape": {},
+  "model": {
+   "type": [
+    "string",
+    "null"
+   ]
+  },
+  "confidence": {
+   "enum": [
+    "high",
+    "medium",
+    "low"
+   ]
+  },
+  "updated": {
+   "type": "string",
+   "pattern": "^\\d{4}(-\\d{2}(-\\d{2})?)?$"
+  }
+ },
+ "if": {
+  "properties": {
+   "position": {
+    "enum": [
+     "exact",
+     "approximate"
+    ]
+   }
+  }
+ },
+ "then": {
+  "required": [
+   "at"
+  ],
+  "properties": {
+   "at": {
+    "type": "array",
+    "items": {
+     "type": "number"
+    },
+    "minItems": 2,
+    "maxItems": 2
+   }
+  }
+ }
+}
