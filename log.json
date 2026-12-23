@@ -1,0 +1,33 @@
+[
+{
+"url": "https://www.apspdcl.in/robots.txt",
+"bytes": 339,
+"seconds": 1
+},
+{
+"robots": true
+},
+{
+"url": "https://www.apspdcl.in/files/regulatory/Tariff%20Order%20for%20the%20year%202026-27.pdf",
+"bytes": 101964753,
+"seconds": 15
+},
+{
+"url": "https://www.apspdcl.in/",
+"bytes": 114105,
+"seconds": 1
+},
+{
+"url": "https://visakhapatnam.ap.gov.in/apepdcl/",
+"error": "<urlopen error [Errno -2] Name or service not known>"
+},
+{
+"url": "https://visakhapatnam.ap.gov.in/public-utility/apepdcl/",
+"bytes": 136892,
+"seconds": 2
+},
+{
+"url": "https://www.apcpdcl.in/company-profile.jsp",
+"error": "HTTP Error 404: Not Found"
+}
+]
