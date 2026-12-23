@@ -1,0 +1,62 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.nativeplanet.com/nellore/attractions/sri-ranganathaswamy-temple",
+  "error": "http 410"
+ },
+ {
+  "n": 1,
+  "url": "https://hindutemples-india.blogspot.com/2023/08/bhavanarayana-temple-bapatla-andhra-pradesh.html",
+  "error": "http 429"
+ },
+ {
+  "n": 2,
+  "url": "https://assets.thehansindia.com/andhra-pradesh/a-historic-marvel-on-the-brink-of-collapse-948669",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 918514,
+  "text": 8937
+ },
+ {
+  "n": 3,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/decades-old-belief-stalls-restoration-of-western-rajagopuram-at-the-shrine-1933775",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 368865,
+  "text": 3911
+ },
+ {
+  "n": 4,
+  "url": "https://web.archive.org/web/20151208234401/http://www.kostalife.com/heritage/chandavaram-foothold-of-buddhist-mahastupa-in-andhra/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 80048,
+  "text": 5671
+ },
+ {
+  "n": 5,
+  "url": "https://incredibleindia.gov.in/en/andhra-pradesh/anantapur/bugga-ramalingeswara-swamy-temple",
+  "status": 200,
+  "type": "text/html;charset=utf-8",
+  "bytes": 456059,
+  "text": 20671
+ },
+ {
+  "n": 6,
+  "url": "https://apheritage.blogspot.com/2014/10/sri-chenna-kesava-swamy-temple.html",
+  "error": "http 429"
+ },
+ {
+  "n": 7,
+  "url": "https://hindutemples-india.blogspot.com/2022/05/ranganatha-temple-nellore-temple.html",
+  "error": "http 429"
+ },
+ {
+  "n": 8,
+  "url": "https://www.apnisanskriti.com/temple/sri-ranganathaswamy-temple-nellore-andhra-pradesh-2329",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 105872,
+  "text": 10981
+ }
+]
