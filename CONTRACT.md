@@ -129,3 +129,8 @@ other than the Survey of India outline; text or pictures copied from newspapers 
 
 ## Additions
 (builders write here: date, builder, field, meaning)
+- 2026-12-23, buildings, `buildings.pmtiles` layer `b`: `e` = 1 if the height is the median of the neighbours (no measurement there); missing otherwise.
+  `t`, `y`, `n` are missing when unknown (read a missing `t` as 0; a missing `y` means "not clear", show such a building in every year).
+  `a` is rounded in steps (5 m2 below 100, 10 below 300, 50 below 1,000, 100 below 5,000, then 500). At zoom 13 only buildings of 60 m2 and more.
+  Licence of the file: ODbL (Google offers its data under CC BY 4.0 or ODbL; types and names come from OpenStreetMap).
+- 2026-12-23, buildings, `buildings-sample.pmtiles`: the same format, only Vijayawada and Amaravati (80.46,16.47 to 80.70,16.56).
