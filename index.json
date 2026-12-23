@@ -1,0 +1,86 @@
+[
+ {
+  "n": 0,
+  "url": "https://en.wikipedia.org/wiki/Gandikota",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 178895,
+  "text": 15140
+ },
+ {
+  "n": 1,
+  "url": "https://en.wikipedia.org/wiki/Penukonda_Fort",
+  "error": "http 404"
+ },
+ {
+  "n": 2,
+  "url": "https://en.wikipedia.org/wiki/Gooty_Fort",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 114097,
+  "text": 7052
+ },
+ {
+  "n": 3,
+  "url": "https://en.wikipedia.org/wiki/Udayagiri_Fort,_Nellore",
+  "error": "http 404"
+ },
+ {
+  "n": 4,
+  "url": "https://en.wikipedia.org/wiki/Konda_Reddy_Fort",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 108858,
+  "text": 6081
+ },
+ {
+  "n": 5,
+  "url": "https://en.wikipedia.org/wiki/Chandragiri_Fort",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 56325,
+  "text": 2453
+ },
+ {
+  "n": 6,
+  "url": "https://en.wikipedia.org/wiki/Ameen_Peer_Dargah",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 94687,
+  "text": 4991
+ },
+ {
+  "n": 7,
+  "url": "https://en.wikipedia.org/wiki/Gunadala_Matha_Shrine",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 138507,
+  "text": 12213
+ },
+ {
+  "n": 8,
+  "url": "https://en.wikipedia.org/wiki/Shahi_Jamia_Masjid,_Adoni",
+  "error": "http 404"
+ },
+ {
+  "n": 9,
+  "url": "https://en.wikipedia.org/wiki/Krishnapatnam_Port",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 214516,
+  "text": 17762
+ },
+ {
+  "n": 10,
+  "url": "https://en.wikipedia.org/wiki/Visakhapatnam_Port",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 164722,
+  "text": 12165
+ },
+ {
+  "n": 11,
+  "url": "https://en.wikipedia.org/wiki/Cumbum_Lake",
+  "error": "http 404"
+ }
+]
