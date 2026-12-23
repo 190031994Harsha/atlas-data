@@ -1,0 +1,68 @@
+[
+ {
+  "n": 0,
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&list=geosearch&gscoord=14.082%7C77.594&gsradius=900&gsnamespace=6&gslimit=60&format=json",
+  "error": "robots.txt says no"
+ },
+ {
+  "n": 1,
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&list=geosearch&gscoord=13.7768%7C78.5861&gsradius=700&gsnamespace=6&gslimit=60&format=json",
+  "error": "robots.txt says no"
+ },
+ {
+  "n": 2,
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&list=geosearch&gscoord=13.555%7C78.4985&gsradius=900&gsnamespace=6&gslimit=60&format=json",
+  "error": "robots.txt says no"
+ },
+ {
+  "n": 3,
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&list=geosearch&gscoord=13.217%7C79.1&gsradius=1500&gsnamespace=6&gslimit=60&format=json",
+  "error": "robots.txt says no"
+ },
+ {
+  "n": 4,
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&list=geosearch&gscoord=13.277%7C79.0338&gsradius=500&gsnamespace=6&gslimit=60&format=json",
+  "error": "robots.txt says no"
+ },
+ {
+  "n": 5,
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&list=geosearch&gscoord=13.7494%7C79.6983&gsradius=500&gsnamespace=6&gslimit=60&format=json",
+  "error": "robots.txt says no"
+ },
+ {
+  "n": 6,
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&list=geosearch&gscoord=13.62994%7C79.41675&gsradius=300&gsnamespace=6&gslimit=60&format=json",
+  "error": "robots.txt says no"
+ },
+ {
+  "n": 7,
+  "url": "https://commons.wikimedia.org/wiki/Category:Gagan_Mahal,_Penukonda",
+  "error": "http 404"
+ },
+ {
+  "n": 8,
+  "url": "https://www.incredibleindia.gov.in/en/andhra-pradesh/sri-sathya-sai/penukonda-fort",
+  "error": "http 404"
+ },
+ {
+  "n": 9,
+  "url": "https://annamayya.ap.gov.in/tourist-places/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 122543,
+  "text": 2878
+ },
+ {
+  "n": 10,
+  "url": "https://btcollege.ac.in/",
+  "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+ },
+ {
+  "n": 11,
+  "url": "https://tirupati.ap.gov.in/tourist-places/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 207333,
+  "text": 6807
+ }
+]
