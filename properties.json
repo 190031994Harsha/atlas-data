@@ -1,0 +1,93 @@
+{
+"Indian census area code": [
+[
+"P5578",
+"Indian census area code (2011)",
+"code used for an area for calculations in the 2011 census of India"
+],
+[
+"P3213",
+"Indian census area code (2001)",
+"code for an area of India used for the 2001 census of India"
+],
+[
+"P6503",
+"Indian census area code (1991)",
+"code used for an area for calculations in the 1991 census of India"
+]
+],
+"Local Government Directory": [
+[
+"P12746",
+"LGD District Code",
+"code used for Districts by the Local Government Directory, a website run by the Government of India, which maintains directory of rural and urban local governments in India and their political territorial entities."
+],
+[
+"P12747",
+"LGD State or UT Code",
+"code used for States and Union Territories by the Local Government Directory, a website run by the Government of India, which maintains directory of rural and urban local governments in India and their political territorial entities."
+],
+[
+"P12745",
+"LGD Village Code",
+"code used for Villages by the Local Government Directory, a website run by the Government of India, which maintains directory of rural and urban local governments in India and their political territorial entities"
+],
+[
+"P12748",
+"LGD Subdistrict Code",
+"code used for Subdistricts by the Local Government Directory, a website run by the Government of India, which maintains directory of rural and urban local governments in India and their political territorial entities."
+]
+],
+"LGD": [
+[
+"P6425",
+"LGD local body code",
+"code used for local government bodies by the Local Government Directory, a website run by the Government of India, which maintains directory of rural and urban local governments in India and their political territorial entities"
+],
+[
+"P5116",
+"LGDB game ID",
+"identifier for a game in the Linux Game Database"
+],
+[
+"P5119",
+"LGDB game engine ID",
+"identifier for a game engine in the Linux Game Database"
+],
+[
+"P5117",
+"LGDB emulator ID",
+"identifier for an emulator in the Linux Game Database"
+],
+[
+"P5118",
+"LGDB tool ID",
+"identifier for a software tool in the Linux Game Database"
+],
+[
+"P15107",
+"LGD Ward Code",
+"unique identifier for a ward of an Urban Local Body (ULB) or Panchayati Raj Institution (PRI) in India, assigned by the Local Government Directory (LGD)"
+],
+[
+"P12717",
+"LGD Block Code",
+"code used for Community Development Blocks by the Local Government Directory, a website run by the Government of India, which maintains directory of rural and urban local governments in India and their political territorial entities."
+],
+[
+"P12746",
+"LGD District Code",
+"code used for Districts by the Local Government Directory, a website run by the Government of India, which maintains directory of rural and urban local governments in India and their political territorial entities."
+],
+[
+"P12747",
+"LGD State or UT Code",
+"code used for States and Union Territories by the Local Government Directory, a website run by the Government of India, which maintains directory of rural and urban local governments in India and their political territorial entities."
+],
+[
+"P12745",
+"LGD Village Code",
+"code used for Villages by the Local Government Directory, a website run by the Government of India, which maintains directory of rural and urban local governments in India and their political territorial entities"
+]
+]
+}
