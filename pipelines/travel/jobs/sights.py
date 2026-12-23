@@ -6,11 +6,11 @@ OUT = Path("work/out"); D = Path("pipelines/travel"); AGENT = "bharat-atlas-trav
 
 
 def api(host, **q):
-    q |= {"format": "json", "formatversion": "2", "maxlag": "5"}
+    q |= {"format": "json", "formatversion": "2"}      # few reads, one at a time; `maxlag` would wait for the query service, which reads do not touch
     for i in range(4):
         try:
             r = json.load(urllib.request.urlopen(urllib.request.Request(f"https://{host}/w/api.php?" + urllib.parse.urlencode(q), headers={"User-Agent": AGENT}), timeout=60))
-            time.sleep(0.4)
+            time.sleep(1)
             if "error" not in r: return r
             print(host, r["error"].get("code"))
         except Exception as e:  # noqa: BLE001
