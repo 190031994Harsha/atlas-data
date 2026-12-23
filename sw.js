@@ -1,0 +1,32 @@
+// Offline shell: keeps the app itself, never map tiles, data or live feeds. The build fills in version and file list.
+const CACHE = 'atlas-' + "1ruzb8d";
+const FILES = ["./","./assets/check-ByFmpAMH.js","./assets/index-C1PL0BPR.js","./assets/Area-DYcwtnTa.js","./assets/Card-DcNYRfEE.js","./assets/CardStory-e8pDmKlE.js","./assets/Copy-DZ66GQ12.js","./assets/Demo-BsO7AYs4.js","./assets/Examples-C-8-UG_5.js","./assets/Farthest-Cck6WYtl.js","./assets/Legend-CjFN-wal.js","./assets/Mic-C2d8uCeW.js","./assets/Minutes-P0laoCSs.js","./assets/Money-DkaPqzE-.js","./assets/NowLine-iIiDTeQl.js","./assets/Panel-BAP-_5dU.js","./assets/Panel-CC8-5Jtt.js","./assets/Panel-DPGrA3jX.js","./assets/Panel-DZUBn-h_.js","./assets/Panel-KlJCndNU.js","./assets/School-H_3esBsE.js","./assets/Start-PapiFFRQ.js","./assets/StateStory-Cmr783Iw.js","./assets/Talk-AsK4a4eA.js","./assets/Use-h9W3CnE0.js","./assets/View-BT14gXWr.js","./assets/Wrong-B_OEgLKg.js","./assets/address-GIOSxF9O.js","./assets/answer-Bjb36o9m.js","./assets/base-quqNiWZu.js","./assets/bits-6J3t8oek.js","./assets/bits-DpmczzJ5.js","./assets/calc-CcXg3RqA.js","./assets/capital-BP_B3rnC.js","./assets/card-CU5eD5dX.js","./assets/card-CqzQF9IC.js","./assets/card-ElHguND7.js","./assets/card-gtDh1oOA.js","./assets/changed-DJCRJFVS.js","./assets/check-D4z8DsQ2.js","./assets/curtain-BunpgMa4.js","./assets/data-B38Ahilw.js","./assets/decode-J1NeMF9D.js","./assets/details-BA4COZ15.js","./assets/embed-DxrKd8u9.js","./assets/engine-CGl15H5F.js","./assets/feeds-y_TTqK3G.js","./assets/files-CxzT4HIs.js","./assets/film-ormyJ_qA.js","./assets/finder-u9pOSEBV.js","./assets/fold-BNBBgLlc.js","./assets/follow-eCIuGocW.js","./assets/frame-CwznMIfA.js","./assets/greeting-BpH2USqa.js","./assets/india-gHtb4DR5.js","./assets/invest-BvqN0l_1.js","./assets/late-C_m5Om-7.js","./assets/layer-8VmHyn__.js","./assets/list-BmuWY35z.js","./assets/model-CZQlhpio.js","./assets/module-BM4gqxby.js","./assets/module-BZOpTXv4.js","./assets/module-BjtxXClC.js","./assets/module-By1G_JMK.js","./assets/module-CTAveFRg.js","./assets/module-CeWlpnnw.js","./assets/module-Che9uIxo.js","./assets/module-CiAcK2_T.js","./assets/module-Cj5RIyUf.js","./assets/module-Cjk-21Ae.js","./assets/module-Cu-FQs8G.js","./assets/module-CxJDgYG0.js","./assets/module-D3JofPSS.js","./assets/module-DLtsiR0s.js","./assets/module-DLuduYC_.js","./assets/module-Dmbq6ao2.js","./assets/module-DpD-OcV1.js","./assets/module-FAXrD9yh.js","./assets/module-M6rSZpLH.js","./assets/module-be6cia2E.js","./assets/module-msCWYXAI.js","./assets/module-ngOmAKtE.js","./assets/moneyWords-DlHVqB3r.js","./assets/open-BpEpQ6hE.js","./assets/page-nr8gLtrt.js","./assets/panel-CakwWQHg.js","./assets/parse-C1w4EQuK.js","./assets/parts-Cq_BGr_6.js","./assets/pick-DiPgKtpm.js","./assets/pictures-DpChkI2j.js","./assets/pins-CFZfVdb7.js","./assets/press-1puwv_IK.js","./assets/print-CjPSKrMu.js","./assets/profile-CNy31AXe.js","./assets/quality-Bq-Hvdmr.js","./assets/read-BKO167Zg.js","./assets/ruler-CrkOC95I.js","./assets/sources-DRCxLUMa.js","./assets/speak-CoYwPiL5.js","./assets/star-BCw-9-LL.js","./assets/start-D4Fl1d1J.js","./assets/start-DIHHHRWj.js","./assets/start-Dg-KzVMB.js","./assets/start-GtPE99WN.js","./assets/start-fb1e__9v.js","./assets/state-C5NRrV8U.js","./assets/store-BUcVMzLW.js","./assets/store-C7AP2n1H.js","./assets/store-DCxpRlkQ.js","./assets/story-BO--m6JB.js","./assets/story-BjzcLWqr.js","./assets/tabs-BtrpVExi.js","./assets/takes-BApDEQRx.js","./assets/today-BMMBl_CW.js","./assets/tomtom-BOXtk-7G.js","./assets/tourVoice-BnAOu4i3.js","./assets/traffic-DBLJZt6-.js","./assets/units-M956Hznt.js","./assets/useStory-C3HYdur1.js","./assets/words-BppxzQHP.js","./assets/words-CBajyyQG.js","./assets/words-CvwbHjFR.js","./assets/words-D7zPXj6S.js","./assets/words-DG8bSuyV.js","./assets/words-LPEF6uWE.js","./assets/words-TPgYriGm.js","./assets/words-ZDKMwDCg.js","./assets/words-u4SWJAyb.js","./assets/Area-CJhjtERu.css","./assets/Minutes-CIw0-k0E.css","./assets/Panel-B1bQsdwl.css","./assets/Panel-DPeIrZCP.css","./assets/School-Bf9GjxUC.css","./assets/anek-latin-DIELiJej.woff2","./assets/anek-telugu-bold-VkXZt0Xj.woff2","./assets/anek-telugu-regular-B9mpmNYt.woff2","./assets/bits-CDHbBpfa.css","./assets/card-CNu-4YyW.css","./assets/check-DE1aLBU4.css","./assets/curtain-cis7BAzx.css","./assets/finder-DYUd_1hX.css","./assets/frame-BTK_kW4E.css","./assets/gaps-08pqQXFj.css","./assets/groundWorker-CFO47J-h.js","./assets/index-Bp8PX4d-.css","./assets/module-CFz_b7Ih.css","./assets/module-COWZU_bm.css","./assets/module-CxWlcpLw.css","./assets/module-D8twmTlC.css","./assets/module-DYYe86LV.css","./assets/module-DbRvvUC2.css","./assets/module-DxMPj-42.css","./assets/open-4PT4zi9r.css","./assets/open-DVPkZt0X.css","./assets/print-DYO0sB79.css","./assets/start-BrDiW4_l.css","./assets/start-CjrvlDHK.css","./assets/start-Deko-grD.css","./assets/style-Cnjong0J.css","./assets/tourVoice-CA3D-NFi.css","./assets/useStory-DIZdQLRY.css","./assets/words-C--ENs_0.css","./assets/worker-D36qiEQD.js","./assets/worker-DSxDkFAz.js","./assets/worker-DkVK8kB7.js","./assets/worker-csadUee0.js","./about.html","./check.html","./downloads.html","./index.html","./privacy.html","./sure.html","./icons/mark.svg","./manifest.webmanifest"];
+
+self.addEventListener('install', (event) => {
+  event.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES)).then(() => self.skipWaiting()));
+});
+
+self.addEventListener('activate', (event) => {
+  event.waitUntil(
+    caches.keys()
+      .then((keys) => Promise.all(keys.filter((k) => k.startsWith('atlas-') && k !== CACHE).map((k) => caches.delete(k))))
+      .then(() => self.clients.claim()),
+  );
+});
+
+self.addEventListener('fetch', (event) => {
+  const { request } = event;
+  const url = new URL(request.url);
+  if (request.method !== 'GET' || url.origin !== location.origin) return;
+  if (request.mode === 'navigate') {
+    // Newest page first; the kept one only without internet.
+    event.respondWith(
+      fetch(request).catch(async () => {
+        const cache = await caches.open(CACHE);
+        return (await cache.match(request, { ignoreSearch: true, ignoreVary: true })) ?? (await cache.match('./', { ignoreVary: true })) ?? Response.error();
+      }),
+    );
+  } else if (/\/(assets|icons)\/[^/]+$/.test(url.pathname)) {
+    event.respondWith(caches.match(request, { ignoreVary: true }).then((kept) => kept ?? fetch(request)));
+  }
+});

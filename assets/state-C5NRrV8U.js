@@ -1,0 +1,1 @@
+import{m as e}from"./index-C1PL0BPR.js";import{i as t}from"./parts-Cq_BGr_6.js";var n=e(()=>({filter:t,changedIn:``})),r=e=>n.setState(t=>({filter:{...t.filter,...e}}));export{n,r as t};
