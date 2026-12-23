@@ -172,11 +172,16 @@ def check(target: str, r: cc.Report, offline: bool) -> None:
         v.page.wait_for_timeout(500)
         if v.ready and v.page.evaluate("!!window.atlas?.map?.isMoving()"): r.add("soon", "less motion", "the map still flies although the visitor asked for less motion")
         v.close()
-        visitor(b, base, r, offline)
+        hosts += visitor(b, base, r, offline)
         b.close()
     address(base, r)
     own = urlsplit(base).hostname
     r.note("outside servers", ", ".join(sorted(h for h in hosts if h != own and h != "-")) or "none")
+    # The builders' own list of outside servers, as soon as there is one (outside.json: rows with `host`), wins over the checker's.
+    listed = None if re.match(r"https?://", target) else next((cc.read_json(q) for q in (Path(target) / "outside.json", Path(target) / "data/outside.json") if q.is_file()), None)
+    if listed is not None:
+        known = {str(x.get("host", "")) for x in (listed if isinstance(listed, list) else next((v for v in listed.values() if isinstance(v, list)), []))}
+        for h in sorted(set(hosts) - known - {own, "-"}): r.add("stop", "outside servers", f"{h} is asked, but is not on the list of the privacy page")
     for h in sorted(set(hosts) - KNOWN_HOSTS - {own, "-"}): r.add("small", "outside servers", f"{h} is not on the checker's list: look whether it belongs here")
 
 
@@ -184,7 +189,7 @@ SLOW_PHONE = {"offline": False, "latency": 400, "downloadThroughput": 1_000_000 
 ROUTERS = re.compile(r"valhalla|osrm|graphhopper|openrouteservice|/route\b", re.I)
 
 
-def visitor(b, base: str, r: cc.Report, offline: bool, village: str = "మంగళగిరిపాడు") -> None:
+def visitor(b, base: str, r: cc.Report, offline: bool, village: str = "మంగళగిరిపాడు") -> Counter:
     """Somebody from Andhra with an old phone, in Telugu: finds the own village, passes the link on, looks at a project, asks for a route.
     The processor is slowed six times, the network is 1 Mbit/s with 400 ms delay. A step that cannot be done is a finding, not a crash."""
     what, limit = "visitor, slow phone, Telugu", 25_000
@@ -219,7 +224,7 @@ def visitor(b, base: str, r: cc.Report, offline: bool, village: str = "మంగ
         return first.inner_text()
 
     if not step("the page gets ready", lambda: pg.wait_for_function("document.documentElement.dataset.ready === 'yes'", timeout=60_000)):
-        v.close(); return
+        v.close(); return v.hosts
     ready = time.time() - t
     if step("open the search", lambda: panel("^వెతుకు$|^Search$|Find your place|మీ ఊరు")):
         step("'bezawada' finds Vijayawada", lambda: find("bezawada"))
@@ -251,6 +256,7 @@ def visitor(b, base: str, r: cc.Report, offline: bool, village: str = "మంగ
     if mb > 6: r.add("soon", what, f"{mb:.1f} MB for one short visit, wanted 6 MB")
     for e, n in v.errors.items(): r.add("soon", what, f"error: {e}", n)
     v.close()
+    return v.hosts
 
 
 def address(base: str, r: cc.Report) -> None:

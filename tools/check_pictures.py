@@ -31,10 +31,13 @@ def run(folder: Path, views: Path | None, r: cc.Report, sheets: bool = True) -> 
         same[small.resize((24, 15)).tobytes()].append(n)
     for g in same.values():
         if len(g) > 1: r.add("soon", ", ".join(g), "these views give the same picture")
+    errors = defaultdict(list)
     for x in report:
         if not x["ready"]: r.add("soon", x["name"], "page did not get ready")
         for e in x["errors"]:
-            r.add("small" if "Failed to load resource" in e else "soon", x["name"], f"error: {e[:120]}")
+            errors[(" ".join(e.split())[:110])].append(x["name"])
+    for e, names in errors.items():      # one line for each kind of error
+        r.add("small" if "Failed to load resource" in e else "soon", f"{len(names)} views, first {names[0]}", f"error: {e}")
     if report:
         r.note("ready, slowest", "%s, %.1f s" % max(((x["name"], x["readyMs"] / 1000) for x in report), key=lambda t: t[1]))
         r.note("loaded, largest", "%s, %.1f MB" % max(((x["name"], x["megabytes"]) for x in report), key=lambda t: t[1]))
