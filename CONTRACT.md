@@ -173,3 +173,5 @@ other than the Survey of India outline; text or pictures copied from newspapers 
   `air` {index (CPCB scale), model true or false, pm2_5_24h, pm10_24h}; `rivers` {flow m³/s, days, peak2, peak5}; `sea` {kind model or alert, height, period, top48};
   `cyclones` {track, past, cone, nearest_km, official}; `quakes` {mag, depth_km, ap}; `fires` {frp MW, sat, sure}; `tirumala` {day, pilgrims, wait_h}; `news` {site, lang, place}.
   An item may carry `by`: the source id if the feed joins two sources.
+- 2026-12-23, travel: `out/travel/` also holds `roads-core.bin`, `roads-shape-NN.bin` (main-road graph, gzip, format in `pipelines/travel/README.md`), `along/<kind>.json`
+  (rows `[lon, lat, English, Telugu, detail]`), `places.json`, `sights.json`, `trips.json`. Sights without an OpenStreetMap object have the id `wd:<Wikidata id>`.
