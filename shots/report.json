@@ -1,0 +1,81 @@
+[
+ {
+  "name": "home",
+  "ready": true,
+  "readyMs": 2307,
+  "megabytes": 9.74,
+  "kilobytes": {
+   "localhost:4173": 6175,
+   "gibs.earthdata.nasa.gov": 3223,
+   "tiles.mapterhorn.com": 187,
+   "tiles.maps.eox.at": 152
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "film-13",
+  "ready": true,
+  "readyMs": 1973,
+  "megabytes": 11.51,
+  "kilobytes": {
+   "localhost:4173": 7074,
+   "gibs.earthdata.nasa.gov": 3001,
+   "tiles.mapterhorn.com": 1006,
+   "tiles.maps.eox.at": 426,
+   "": 0
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "card",
+  "ready": true,
+  "readyMs": 793,
+  "megabytes": 12.06,
+  "kilobytes": {
+   "localhost:4173": 7634,
+   "gibs.earthdata.nasa.gov": 3192,
+   "tiles.mapterhorn.com": 809,
+   "tiles.maps.eox.at": 421,
+   "": 0
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "film-3",
+  "ready": true,
+  "readyMs": 910,
+  "megabytes": 13.19,
+  "kilobytes": {
+   "localhost:4173": 8540,
+   "gibs.earthdata.nasa.gov": 3153,
+   "tiles.mapterhorn.com": 882,
+   "tiles.maps.eox.at": 611,
+   "": 0
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "film-7",
+  "ready": true,
+  "readyMs": 1065,
+  "megabytes": 13.56,
+  "kilobytes": {
+   "localhost:4173": 7901,
+   "gibs.earthdata.nasa.gov": 3332,
+   "tiles.maps.eox.at": 483,
+   "tiles.mapterhorn.com": 1844,
+   "": 0
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ }
+]
