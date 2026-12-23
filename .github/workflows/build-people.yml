@@ -3,7 +3,7 @@ name: build-people
 on:
   workflow_dispatch:
     inputs:
-      what: { description: "probe, pages or people", default: probe }
+      what: { description: "probe, pages, near or people", default: probe }
       urls: { description: "for pages: up to 12 addresses", default: "" }
 permissions: { contents: read }
 jobs:
@@ -77,3 +77,18 @@ jobs:
           mkdir -p hand; cp work/people.json hand/ || true; stat -c %s work/people.pmtiles > hand/bytes.txt || true; cd hand || exit 1
           git init -q . && git add -A && git -c user.name="Bharat Atlas" -c user.email="builder@bharatatlas.invalid" commit -qm "Population of mandals from rasters"
           git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:refs/heads/try/numbers-people
+  near:
+    if: inputs.what == 'near'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions: { contents: write }
+    env: { GH_TOKEN: "${{ github.token }}" }
+    steps:
+      - uses: actions/checkout@v7
+      - run: pip install -q osmium numpy scipy
+      - run: |
+          gh release download tiles -R "$GITHUB_REPOSITORY" -p ap.osm.pbf -D work
+          git fetch -q --depth 1 origin try/base-units && git archive FETCH_HEAD units/villages | tar x -C work
+          mkdir -p hand && python pipelines/stats/near.py work/ap.osm.pbf work/units/villages hand/near.json | tee hand/near.txt
+          cd hand && git init -q . && git add -A && git -c user.name="Bharat Atlas" -c user.email="builder@bharatatlas.invalid" commit -qm "Distances of villages"
+          git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:refs/heads/try/numbers-near
