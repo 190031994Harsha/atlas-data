@@ -227,6 +227,11 @@ for r in read("urban_local_bodies"):
         cand, src = [g for g in near.geometry if zone is None or g.intersects(zone)], "lgd"
     g = shapely.union_all(cand) if cand else None
     u = {"id": f"t:{c}", "name": text(TOWN.get(en, en), TE.get(TOWN.get(en, en)) or (s or {}).get("te")), "type": KIND.get(r["Localbody Type Code"], KIND["5"])}
+    # a city can reach into two districts: it belongs where its middle lies, or to the district of its own name
+    spot = s["at"] if s else (shapely.Point(inner(g)) if g is not None else None)
+    own = [x for x in cover[c] if x[0] in dist and fold(D[x[0]]["District Name(In English)"]) == fold(en)]
+    lies = [x for x in cover[c] if spot is not None and x[0] in dist and dist[x[0]].contains(spot)]
+    if own or lies: where = (own or lies)[0]; d = where[0]
     if d: u["parent"] = f"d:{d}"
     if where[1] in M: u["mandal"] = f"m:{where[1]}"
     if s: u["centre"] = [round(s["at"].x, 5), round(s["at"].y, 5)]

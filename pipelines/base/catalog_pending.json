@@ -1,18 +1,5 @@
 [
  {
-  "id": "imagery",
-  "path": "tiles/imagery.pmtiles",
-  "minzoom": 7,
-  "maxzoom": 11,
-  "type": "pmtiles",
-  "attribution": "Contains modified Copernicus Sentinel data 2026",
-  "sources": [
-   "src:sentinel-2"
-  ],
-  "built_at": "2026-12-23",
-  "year": 2026
- },
- {
   "id": "imagery-towns",
   "path": "tiles/imagery-towns.pmtiles",
   "minzoom": 12,

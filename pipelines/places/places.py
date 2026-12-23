@@ -70,6 +70,7 @@ LIKE = {"college": "school", "museum": "sight", "viewpoint": "sight", "market": 
 PERSON = re.compile(r"^\s*(dr|adv|advocate|ca|prof|mr|mrs|ms|smt|sri\s+\w+\s+garu)\b[.\s]", re.I)     # a person, not a place
 JUNK = re.compile(r"https?:|www\.|@|\d{7,}|[\U0001F300-\U0001FAFF]")
 INDIC = re.compile(r"[\u0c00-\u0c7f]")
+ELSEWHERE = re.compile(r",\s*(goa|kerala|tamil ?nadu|karnataka|telangana|odisha|maharashtra|delhi|hyderabad|chennai|bangalore|bengaluru|mumbai|kolkata|india)\s*$", re.I)
 GRID = 111_320.0
 
 
@@ -148,7 +149,8 @@ def main(ap: str, raw: str, overture: str, out: str) -> None:
         k = OV_KIND.get(row["basic_category"] or "")
         name = re.sub(r"\s+", " ", (row["names"] or {}).get("primary") or "").strip()
         if not k: count["left out: kind not used"] += 1; continue
-        if (row["confidence"] or 0) < 0.6 or row["operating_status"] in ("permanently_closed", "temporarily_closed"): count["left out: not sure enough or closed"] += 1; continue
+        # sights, parks and beaches are often put at the wrong spot ("..., Goa" in Vijayawada): only sure ones
+        if (row["confidence"] or 0) < (0.85 if k in ("sight", "park", "beach", "museum", "airport", "rail") else 0.6) or ELSEWHERE.search(name) or row["operating_status"] in ("permanently_closed", "temporarily_closed"): count["left out: not sure enough or closed"] += 1; continue
         if len(name) < 3 or len(name) > 70 or JUNK.search(name) or CONTACT.search(name) or PERSON.search(name): count["left out: name of a person, too short or no name"] += 1; continue
         context = {"fuel": {"amenity": "fuel"}, "rail": {"railway": "station"}}.get(k, {})
         if no or not rules.name_ok(name, **context): continue        # not counted
