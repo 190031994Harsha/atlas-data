@@ -1,0 +1,30 @@
+[
+ {
+  "n": 0,
+  "url": "https://ndma.gov.in/Natural-Hazards/Heat-Wave/Dos-Donts",
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "n": 1,
+  "url": "https://ndma.gov.in/Resources/awareness/heatwave",
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "n": 2,
+  "url": "https://mausam.imd.gov.in/Forecast/mcmarq/mcmarq_data/dos-donts-ts2025.pdf",
+  "error": "http 404"
+ },
+ {
+  "n": 3,
+  "url": "https://sachet.ndma.gov.in/DosDont",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 95670,
+  "text": 1485
+ },
+ {
+  "n": 4,
+  "url": "https://ndma.gov.in/Resources/awareness/lightning",
+  "error": "URLError: <urlopen error timed out>"
+ }
+]
