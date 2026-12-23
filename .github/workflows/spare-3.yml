@@ -1,4 +1,4 @@
-# repair: writes places.pmtiles and base.pmtiles of the release `tiles` again without the features of rules/no_label.yaml, group fuel_storage. Prints only counts.
+# repair: writes places, base and buildings.pmtiles of the release `tiles` again without the features of rules/no_label.yaml, group fuel_storage. Prints only counts.
 name: spare-3
 on: { workflow_dispatch: {} }
 permissions: { contents: write }
@@ -16,7 +16,7 @@ jobs:
         run: |
           set -euo pipefail
           mkdir old new report
-          for x in places:p base:pois; do
+          for x in places:p base:pois buildings:b; do
             f="${x%%:*}.pmtiles"
             gh release download tiles --repo "$GITHUB_REPOSITORY" --dir old --pattern "$f"
             python3 tools/strip_tiles.py "old/$f" "new/$f" "${x##*:}"
@@ -25,4 +25,4 @@ jobs:
             grep -q ' 0 features dropped' pass2.txt
           done
           python3 tools/check_tiles.py new --full --out report > check.txt 2>&1 || { echo "check failed, nothing replaced"; exit 1; }
-          gh release upload tiles new/places.pmtiles new/base.pmtiles --repo "$GITHUB_REPOSITORY" --clobber
+          gh release upload tiles new/places.pmtiles new/base.pmtiles new/buildings.pmtiles --repo "$GITHUB_REPOSITORY" --clobber
