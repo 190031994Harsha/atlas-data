@@ -1,0 +1,313 @@
+"""Main-road graph for the route planner in the browser.
+
+    python pipelines/travel/graph.py work/osm work out/travel
+
+Reads  work/osm/roads.osm.pbf, adm.osm.pbf (already without anything on rules/no_label.yaml),
+       work/dem/*.tif (Copernicus GLO-30), work/wc/*.tif (ESA WorldCover 2021)
+Writes out/travel/roads-core.bin and roads-shape-NN.bin, all gzip.  Format: pipelines/travel/README.md
+"""
+from __future__ import annotations
+import gzip, json, math, re, struct, sys
+from collections import defaultdict
+from pathlib import Path
+import numpy as np
+import osmium
+import shapely
+from shapely import wkb
+
+CLASSES = ["motorway", "trunk", "primary", "secondary", "tertiary"]
+FAR = {"motorway", "trunk", "primary"}                  # outside the state plus 30 km only these
+BOX = (76.4, 12.3, 85.2, 19.7)
+STEP = 100.0                                            # metres between two heights
+F_DUAL, F_TOLL, F_ROUND, F_LINK, F_BRIDGE, F_UNPAVED, F_NOBIKE, F_NOFOOT = (1 << i for i in range(8))
+SHAPE_FILES = 16
+
+
+def metres(lon1, lat1, lon2, lat2):
+    k = np.cos(np.radians((lat1 + lat2) / 2))
+    return np.hypot((lon2 - lon1) * k, lat2 - lat1) * 111_195.0
+
+
+def state_area(path: Path):
+    make = osmium.geom.WKBFactory()
+    for a in osmium.FileProcessor(str(path)).with_areas():
+        if a.is_area() and a.tags.get("admin_level") == "4" and a.tags.get("ISO3166-2") == "IN-AP":
+            g = wkb.loads(make.create_multipolygon(a), hex=True)
+            return g
+    raise SystemExit("no outline of the state")
+
+
+class Dem:
+    """Copernicus GLO-30, one tile at a time."""
+    def __init__(self, folder: Path):
+        self.folder, self.cache = folder, {}
+
+    def tile(self, la, lo):
+        if (la, lo) not in self.cache:
+            import rasterio
+            f = self.folder / f"Copernicus_DSM_COG_10_N{la:02d}_00_E{lo:03d}_00_DEM.tif"
+            self.cache[la, lo] = rasterio.open(f).read(1).astype(np.float32) if f.exists() else None
+        return self.cache[la, lo]
+
+    def at(self, lon, lat):
+        out = np.zeros(len(lon), np.float32)
+        la, lo = np.floor(lat).astype(int), np.floor(lon).astype(int)
+        for a, o in {*zip(la.tolist(), lo.tolist())}:
+            t = self.tile(a, o); m = (la == a) & (lo == o)
+            if t is None:
+                continue
+            h, w = t.shape
+            y = np.clip((a + 1 - lat[m]) * h - 0.5, 0, h - 1.001); x = np.clip((lon[m] - o) * w - 0.5, 0, w - 1.001)
+            i, j = y.astype(int), x.astype(int); fy, fx = y - i, x - j
+            out[m] = (t[i, j] * (1 - fy) + t[i + 1, j] * fy) * (1 - fx) + (t[i, j + 1] * (1 - fy) + t[i + 1, j + 1] * fy) * fx
+        return out
+
+
+def built_up(folder: Path) -> tuple[np.ndarray, float, float]:
+    """Share of built-up land in cells of 1/1200 degree (about 90 m), averaged over 3 x 3 cells."""
+    cache = folder.parent / "built.npy"
+    x0, y1 = 75.0, 21.0
+    if not cache.exists():
+        import rasterio
+        from rasterio.windows import Window
+        from scipy.ndimage import uniform_filter
+        big = np.zeros((int((21 - 12) * 1200), int((87 - 75) * 1200)), np.float32)
+        for f in sorted(folder.glob("*.tif")):
+            la, lo = int(f.stem[1:3]), int(f.stem[4:7])
+            with rasterio.open(f) as r:
+                for row in range(0, 36000, 1500):
+                    a = (r.read(1, window=Window(0, row, 36000, 1500)) == 50)
+                    m = a.reshape(150, 10, 3600, 10).mean((1, 3), dtype=np.float32)
+                    y, x = int((y1 - la - 3) * 1200) + row // 10, int((lo - x0) * 1200)
+                    big[y:y + 150, x:x + 3600] = m
+        np.save(cache, uniform_filter(big, 3))
+    return np.load(cache, mmap_mode="r"), x0, y1
+
+
+def text(s: str | None) -> str:
+    return re.sub(r"\s+", " ", s or "").strip()[:60]
+
+
+def ref_of(s: str | None) -> str:
+    """NH16;AH45 stays readable: at most two numbers, one spelling."""
+    parts = [re.sub(r"^(NH|SH|AH|NE|ME)[\s-]*(\w+)$", r"\1 \2", p.strip().upper()) for p in re.split(r"[;,/]", s or "") if p.strip()]
+    return " / ".join(dict.fromkeys(p for p in parts if not p.startswith("AH") and len(p) < 12))[:24]
+
+
+def lanes_of(t: dict) -> int:
+    m = re.match(r"\d+", t.get("lanes", ""))
+    return min(int(m.group()), 8) if m else 0
+
+
+def oneway(t: dict) -> int:
+    v = t.get("oneway")
+    if v in ("yes", "true", "1"): return 1
+    if v == "-1": return -1
+    if v in ("no", "false", "0"): return 0
+    return 1 if t.get("highway") == "motorway" or t.get("junction") in ("roundabout", "circular") else 0
+
+
+CLOSED = {"no", "private", "customers", "permit", "agricultural", "forestry", "delivery"}
+def closed(t: dict) -> bool:
+    for k in ("motorcar", "motor_vehicle", "vehicle", "access"):       # the most special word wins
+        if k in t:
+            return t[k] in CLOSED
+    return False
+
+
+def simplify(xy: np.ndarray, tol: float) -> np.ndarray:
+    return shapely.get_coordinates(shapely.simplify(shapely.linestrings(xy), tol, preserve_topology=False))
+
+
+def varint(values) -> bytes:
+    out = bytearray()
+    for v in values:
+        v = int(v); v = (v << 1) ^ (v >> 63)                             # zigzag
+        while v > 127: out.append(v & 127 | 128); v >>= 7
+        out.append(v)
+    return bytes(out)
+
+
+def hilbert(x, y, n=1 << 16):
+    d = 0; s = n // 2
+    while s:
+        rx = 1 if x & s else 0; ry = 1 if y & s else 0
+        d += s * s * ((3 * rx) ^ ry)
+        if not ry:
+            if rx: x, y = n - 1 - x, n - 1 - y
+            x, y = y, x
+        s //= 2
+    return d
+
+
+def main(src: Path, work: Path, out: Path) -> None:
+    state = state_area(src / "adm.osm.pbf"); near = state.buffer(0.27)     # about 30 km
+    shapely.prepare(near)
+    where, blocked, gate = {}, set(), set()
+    ways, restrict = [], []
+    stamp = osmium.io.Reader(str(src / "roads.osm.pbf")).header().get("osmosis_replication_timestamp")
+    for o in osmium.FileProcessor(str(src / "roads.osm.pbf")).with_locations():
+        k = o.type_str()
+        if k == "n":
+            t = o.tags
+            b = t.get("barrier")
+            if b in ("bollard", "block", "jersey_barrier", "debris", "chain", "log") and t.get("motor_vehicle") != "yes" and t.get("access") != "yes": blocked.add(o.id)
+            elif b in ("gate", "lift_gate", "swing_gate") and closed({x.k: x.v for x in t}): blocked.add(o.id)
+        elif k == "w":
+            t = {x.k: x.v for x in o.tags}; hw = t.get("highway", ""); c = hw.removesuffix("_link")
+            if c not in CLASSES or closed(t) or t.get("construction") in ("yes",) or t.get("impassable") == "yes" or t.get("area") == "yes": continue
+            nodes = [(n.ref, n.lon, n.lat) for n in o.nodes if n.location.valid()]
+            if len(nodes) < 2: continue
+            if c not in FAR:
+                m = nodes[len(nodes) // 2]
+                if not shapely.contains_xy(near, m[1], m[2]): continue
+            for r, x, y in nodes: where[r] = (x, y)
+            d = oneway(t); refs = [r for r, _, _ in nodes]
+            if d < 0: refs.reverse()
+            fl = (F_TOLL if t.get("toll") == "yes" else 0) | (F_ROUND if t.get("junction") in ("roundabout", "circular") else 0) | (F_LINK if hw != c else 0) \
+                | (F_BRIDGE if t.get("bridge", "no") != "no" or t.get("tunnel", "no") != "no" else 0) \
+                | (F_UNPAVED if t.get("surface") in ("unpaved", "gravel", "dirt", "earth", "ground", "compacted", "sand", "mud", "fine_gravel") else 0) \
+                | (F_NOBIKE if t.get("motorcycle") == "no" or hw.startswith("motorway") else 0) | (F_NOFOOT if t.get("foot") == "no" or hw.startswith("motorway") else 0)
+            name = (ref_of(t.get("ref")), text(t.get("name:en") or t.get("name")), text(t.get("name:te")))
+            if re.search(r"[\u0c00-\u0c7f]", name[1]): name = (name[0], "", name[2] or name[1])
+            elif re.search(r"[^\x00-\u024f]", name[1]): name = (name[0], "", name[2])
+            ways.append((o.id, refs, CLASSES.index(c), abs(d), fl, lanes_of(t), name))
+        else:
+            t = o.tags
+            kind = t.get("restriction") or t.get("restriction:motorcar") or ""
+            m = {x.role: (x.type, x.ref) for x in o.members}
+            if kind and m.get("via", ("w",))[0] == "n" and "from" in m and "to" in m and "motorcar" not in (t.get("except") or ""):
+                restrict.append((kind, m["from"][1], m["via"][1], m["to"][1]))
+    print(len(ways), "ways", len(where), "points")
+
+    # an edge = one piece of road between two points where something can change
+    use = defaultdict(int)
+    for _, refs, *_ in ways:
+        for i, r in enumerate(refs): use[r] += 2 if 0 < i < len(refs) - 1 else 1          # number of road arms at the point
+    # a point is joined through when exactly two pieces of the same kind meet there
+    ends = defaultdict(list)
+    for wi, (_, refs, *_a) in enumerate(ways): ends[refs[0]].append((wi, 0)); ends[refs[-1]].append((wi, 1))
+    must = {r for r, n in use.items() if n > 2} | {v for _, _, v, _ in restrict} | blocked
+    pieces = []                                                             # (refs, cls, one, flags, lanes, name, way ids at both ends)
+    for wid, refs, *a in ways:
+        s = 0
+        for i in range(1, len(refs)):
+            if i == len(refs) - 1 or refs[i] in must or refs[i] in refs[s:i]:
+                pieces.append((refs[s:i + 1], tuple(a), wid, wid)); s = i
+    at = defaultdict(list)
+    for i, p in enumerate(pieces): at[p[0][0]].append(i); at[p[0][-1]].append(i)
+    alive = [True] * len(pieces)
+    for r in [r for r, l in at.items() if len(l) == 2 and r not in must]:
+        i, j = at[r]
+        if i == j or not (alive[i] and alive[j]): continue
+        p, q = pieces[i], pieces[j]
+        # bridges may join: the flag then only marks the part, heights are bridged before
+        if p[1] != q[1]: continue
+        one = p[1][1]
+        a, b = p[0], q[0]; wa, wb = (p[2], p[3]), (q[2], q[3])
+        if a[-1] != r: a = a[::-1]; wa = wa[::-1]; fa = True
+        else: fa = False
+        if b[0] != r: b = b[::-1]; wb = wb[::-1]; fb = True
+        else: fb = False
+        if one:
+            if fa and fb: a, b = b[::-1], a[::-1]; wa, wb = wb[::-1], wa[::-1]
+            elif fa or fb: continue
+        if a[0] == b[-1]: continue
+        alive[j] = False; pieces[i] = (a + b[1:], p[1], wa[0], wb[1])
+        far = b[-1] if not (one and fa and fb) else None
+        for e in {a[0], b[-1]}: at[e] = [i if x == j else x for x in at[e]]
+    pieces = [p for p, l in zip(pieces, alive) if l and not ({p[0][0], p[0][-1]} & blocked)]
+    print(len(pieces), "pieces")
+
+    # keep what can be reached from everywhere (largest strongly connected part)
+    from scipy.sparse import coo_matrix
+    from scipy.sparse.csgraph import connected_components
+    ids = {r: i for i, r in enumerate({x for p in pieces for x in (p[0][0], p[0][-1])})}
+    a = np.array([ids[p[0][0]] for p in pieces]); b = np.array([ids[p[0][-1]] for p in pieces]); one = np.array([p[1][1] for p in pieces])
+    row, col = np.r_[a, b[one == 0]], np.r_[b, a[one == 0]]
+    _, lab = connected_components(coo_matrix((np.ones(len(row)), (row, col)), shape=(len(ids),) * 2), directed=True, connection="strong")
+    main_ = np.bincount(lab).argmax(); keep = (lab[a] == main_) & (lab[b] == main_)
+    print("kept", int(keep.sum()), "of", len(pieces)); pieces = [p for p, k in zip(pieces, keep) if k]
+
+    # order along a space-filling curve, so that one file of shapes covers one region
+    def key(p):
+        x, y = where[p[0][len(p[0]) // 2]]
+        return hilbert(int((x - BOX[0]) / (BOX[2] - BOX[0]) * 65000) & 65535, int((y - BOX[1]) / (BOX[3] - BOX[1]) * 65000) & 65535)
+    pieces.sort(key=key)
+
+    dem = Dem(work / "dem"); built, bx, by = built_up(work / "wc")
+    E = len(pieces); info = []; spl, sph, own = [], [], []
+    for i, (refs, at_, *_r) in enumerate(pieces):
+        xy = np.array([where[r] for r in refs]); d = metres(xy[:-1, 0], xy[:-1, 1], xy[1:, 0], xy[1:, 1]); L = float(d.sum())
+        n = max(1, round(L / STEP)); c = np.r_[0, np.cumsum(d)]; s = np.linspace(0, L, n * 4 + 1)   # every 25 m for smoothing
+        spl.append(np.interp(s, c, xy[:, 0])); sph.append(np.interp(s, c, xy[:, 1])); own.append(len(s)); info.append((xy, L, n))
+    lon, lat = np.concatenate(spl), np.concatenate(sph); H = dem.at(lon, lat); dem.cache.clear()
+    iy, ix = ((by - lat) * 1200).astype(int), ((lon - bx) * 1200).astype(int); B = np.asarray(built)[np.clip(iy, 0, built.shape[0] - 1), np.clip(ix, 0, built.shape[1] - 1)]
+    off = np.r_[0, np.cumsum(own)]
+    from scipy.ndimage import gaussian_filter1d, percentile_filter
+    smooth, urban = [], []
+    for i in range(E):
+        h = H[off[i]:off[i + 1]].astype(float); _, L, n = info[i]
+        if pieces[i][1][2] & F_BRIDGE: h = np.linspace(h[0], h[-1], len(h))
+        else:
+            # surface model: trees and houses stick out, so take a low middle value over 200 m, then a soft curve
+            h = percentile_filter(h, 40, size=9, mode="nearest"); h = gaussian_filter1d(h, 5, mode="nearest")
+        smooth.append(h); urban.append(float(B[off[i]:off[i + 1]].mean()))
+    nid = {}
+    for p in pieces:
+        for r in (p[0][0], p[0][-1]): nid.setdefault(r, len(nid))
+    nh = defaultdict(list)
+    for p, h in zip(pieces, smooth): nh[p[0][0]].append(h[0]); nh[p[0][-1]].append(h[-1])
+    nh = {r: float(np.mean(v)) for r, v in nh.items()}
+
+    names, core, shapes, km = {}, defaultdict(list), [], defaultdict(float)
+    prev = (0, 0); xy_nodes = np.array([where[r] for r in nid])
+    q = np.round(xy_nodes * 1e5).astype(int)
+    points = 0
+    for i, (p, h) in enumerate(zip(pieces, smooth)):
+        refs, (cls, one, fl, lanes, name), *_ = p; xy, L, n = info[i]
+        a_, b_ = nh[refs[0]], nh[refs[-1]]
+        h = (h + np.linspace(a_ - h[0], b_ - h[-1], len(h)))[::4] if n > 1 else np.array([a_, b_])
+        g = np.round(h * 5).astype(int); dg = np.diff(g) / 5
+        for k, v in (("a", nid[refs[0]]), ("b", nid[refs[-1]]), ("len", round(L)), ("cls", cls | one << 3 | min(lanes, 8) << 4), ("flags", fl), ("urban", round(urban[i] * 100)),
+                     ("up", round(dg[dg > 0].sum())), ("down", round(-dg[dg < 0].sum())), ("name", names.setdefault(name, len(names)))): core[k].append(v)
+        s = simplify(xy, 0.00005); points += len(s)
+        c = np.round(s * 1e5).astype(int); c[0], c[-1] = q[nid[refs[0]]], q[nid[refs[-1]]]
+        dd = np.diff(c, axis=0)
+        shapes.append(varint([len(c)]) + varint(dd[:-1].ravel()) + varint([g[0]]) + varint(np.diff(g)))
+        km[CLASSES[cls]] += L / 1000
+    # forbidden turns: (edge, node, edge)
+    byway = defaultdict(list)
+    for i, p in enumerate(pieces):
+        byway[p[2], p[0][0]].append(i); byway[p[3], p[0][-1]].append(i)
+    ban = []
+    for kind, f, via, to in restrict:
+        if via not in nid: continue
+        A, Z = byway.get((f, via), []), byway.get((to, via), [])
+        if len(A) != 1 or len(Z) != 1: continue
+        if kind.startswith("no_"): ban.append((A[0], nid[via], Z[0]))
+        elif kind.startswith("only_"):
+            ban += [(A[0], nid[via], e) for e in {x for (w, n_), l in byway.items() if n_ == via for x in l} if e not in (Z[0], A[0])]
+    core["ban"] = [x for t in ban for x in t]
+    dq = np.diff(np.vstack([[0, 0], q]), axis=0)
+    files = [int(round(E * k / SHAPE_FILES)) for k in range(SHAPE_FILES + 1)]
+    cols = [("nodes", varint(dq.ravel()))]
+    for k in ("a", "b"): cols.append((k, varint(np.diff(np.r_[0, core[k]]))))
+    for k in ("len", "name", "up", "down", "ban"): cols.append((k, varint(core[k])))
+    for k in ("cls", "flags", "urban"): cols.append((k, bytes(core[k])))
+    head = {"v": 1, "osm": stamp, "nodes": len(nid), "edges": E, "bans": len(ban), "files": files, "step": STEP, "classes": CLASSES,
+            "km": {k: round(v) for k, v in km.items()}, "names": [list(n) for n in names], "cols": [[k, len(b)] for k, b in cols]}
+    hb = json.dumps(head, ensure_ascii=False, separators=(",", ":")).encode()
+    out.mkdir(parents=True, exist_ok=True)
+    z = lambda b: gzip.compress(b, 9, mtime=0)
+    (out / "roads-core.bin").write_bytes(z(struct.pack("<I", len(hb)) + hb + b"".join(b for _, b in cols)))
+    total = (out / "roads-core.bin").stat().st_size
+    for k in range(SHAPE_FILES):
+        part = shapes[files[k]:files[k + 1]]
+        body = varint([len(x) for x in part]) + b"".join(part)
+        f = out / f"roads-shape-{k:02d}.bin"; f.write_bytes(z(body)); total += f.stat().st_size
+    print({"nodes": len(nid), "edges": E, "bans": len(ban), "points": points, "names": len(names), "km": head["km"], "core": (out / "roads-core.bin").stat().st_size, "all bytes": total})
+
+
+if __name__ == "__main__":
+    main(*map(Path, sys.argv[1:4]))

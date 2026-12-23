@@ -19,6 +19,8 @@ osmium tags-filter all.osm.pbf nwr/highway=$R,construction,proposed,rest_area,se
   nwr/generator:source=nuclear nwr/plant:source=nuclear \
   nwr/amenity nwr/railway=station,halt nwr/tourism nwr/historic nwr/natural nwr/waterway=waterfall,dam nwr/leisure nwr/boundary nwr/mountain_pass \
   nwr/place nwr/healthcare nwr/route=ferry -o raw-all.osm.pbf
+# The extracts are cut at slightly different minutes, so an object can be there in two versions: keep the newest.
+osmium time-filter -F osh.pbf raw-all.osm.pbf -o newest.osm.pbf -f pbf && mv newest.osm.pbf raw-all.osm.pbf
 ls -la raw-all.osm.pbf
 cd ../.. && pip install -q osmium shapely numpy pyyaml
 git fetch -q --depth 1 origin b/base && git checkout -q FETCH_HEAD -- pipelines/common pipelines/__init__.py
