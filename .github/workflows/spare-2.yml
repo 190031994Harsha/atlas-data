@@ -1,15 +1,14 @@
-# Roof check: yearly solar yield per mandal from the Global Solar Atlas (pipelines/roof/sun.py), handed back on try/home-roof-out.
 name: spare-2
 on: { workflow_dispatch: {} }
 permissions: { contents: write }
 jobs:
-  sun:
+  tariff:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 15
     env: { GH_TOKEN: "${{ github.token }}" }
     steps:
       - uses: actions/checkout@v7
-      - run: sudo apt-get install -y -qq poppler-utils >/dev/null; pip install -q rasterio numpy shapely
-      - run: python3 pipelines/roof/sun.py hand work
+      - run: sudo apt-get install -y -qq poppler-utils >/dev/null
+      - run: python3 tmp-roof/tariff.py
       - if: always()
-        run: bash pipelines/common/handover.sh hand try/home-roof-out
+        run: bash pipelines/common/handover.sh hand try/home-roof-tariff
