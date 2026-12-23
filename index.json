@@ -1,0 +1,34 @@
+[
+ {
+  "n": 0,
+  "url": "https://docs.tomtom.com/platform/documentation/my-tomtom/freemium-and-pay-as-you-grow-faqs",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 93216,
+  "text": 6157
+ },
+ {
+  "n": 1,
+  "url": "https://docs.tomtom.com/platform/documentation/api-best-practices/api-key-management-best-practices",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 104515,
+  "text": 8267
+ },
+ {
+  "n": 2,
+  "url": "https://docs.tomtom.com/traffic-api/documentation/product-information/market-coverage",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 102557,
+  "text": 3925
+ },
+ {
+  "n": 3,
+  "url": "https://docs.tomtom.com/platform/documentation/api-best-practices/qps-limits",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 85888,
+  "text": 1956
+ }
+]

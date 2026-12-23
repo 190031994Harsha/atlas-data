@@ -1,0 +1,26 @@
+Freemium and Pay as you grow FAQs | Platform and tools Docs
+Plans, balance and top-ups
+Freemium and Pay as you grow FAQs
+QPS limits
+Freemium and Pay as you grow FAQs
+Answers to common questions from customers on the Freemium and Pay as you grow plans about
+using MyTomTom. For the full description of plans, balance and payments, see
+Plans, balance and top-ups .
+Balance and payments
+Where can I find my current balance?
+Open the user menu and, under Account , click Balance overview . The Prepaid balance card shows your remaining balance, and the Prepaid balance history chart shows your daily usage and balance. The balance is available on Pay as you grow plans. See Check your prepaid balance .
+How long is my prepaid balance valid?
+Your prepaid balance is valid for one year from purchase.
+I paid, but my balance has not been topped up. What should I do?
+Open Invoices in the user menu and check the status of the order. Your balance is topped up when the order is Completed . If the order stays in Processing for a long time, raise a request in the TomTom Help Center and include the order number.
+If the payment fails, you see a message with the order number and the reason, and your balance is not topped up. You can try again: you will not be charged twice. If your bank shows a charge for the failed order, or the problem persists, raise a request in the TomTom Help Center and include the orde
+When you buy a package with Recurring payments switched on, your card is charged for the same package amount each time your balance drops to the threshold you chose, or below. The threshold must be at least 10 and at most 50% of the package amount. See Automatic top-ups .
+Each automatic top-up is a separate charge. If your usage is high compared to the package amount, your balance can reach the threshold again soon after a top-up, which triggers another charge. Check your usage on the Prepaid balance history chart. If you think a charge is wrong, raise a request in t
+Free monthly allowance
+Where can I see how much of my free allowance I have used?
+Go to Analytics > API Usage & Performance . The Free monthly API Usage card shows your most used APIs. Click Show all usage to see all of them.
+What happens when I use up my free allowance?
+On the Freemium plan, further requests to that API are blocked until the allowance renews. To keep using the API, upgrade to Pay as you grow by buying a prepaid package: you keep the free allowance, and usage above it is paid from your prepaid balance. See Upgrade from Freemium to Pay as you grow .
+No. Analytics shows requests, QPS breaches and errors. To see how your prepaid balance changes over time, use the Prepaid balance history chart on the Balance overview page.
+Balance and payments
+Free monthly allowance

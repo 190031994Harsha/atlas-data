@@ -1,0 +1,20 @@
+Plans, balance and top-ups
+Freemium and Pay as you grow FAQs
+QPS limits
+Limit the scope of your API Key
+per domain and per product.
+Domain Whitelisting
+If your API key is used in a web page (for example, with the web tomtom SDK), you should define a domain whitelist
+Set a Domain Whitelist for your API Key
+Set a comma separated list of domains to whitelist (wildcard * can be used)
+This feature relies on Cross-Origin Resource Sharing CORS header to limit the domain that can access our APIs using
+Apply Rate Limiting
+We enforce a default rate limit on API Keys. You may also want to refine it and make it closer to your real
+You can contact our sales if you want to opt-in for custom rate limiting.
+We limit the API Key propagation
+We limit the propagation of the API key. Only the API Gateway and its security components see the API key.
+Limit the scope of your API Key
+Domain Whitelisting
+Set a Domain Whitelist for your API Key
+Apply Rate Limiting
+We limit the API Key propagation
