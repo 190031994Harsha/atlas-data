@@ -1,0 +1,60 @@
+// Takes pictures of a built app on a GitHub machine (open internet, software 3D).
+// node tools/shots.mjs SITE_FOLDER VIEWS.json OUT_FOLDER
+// VIEWS.json: [{"name":"vizag","hash":"#v=11.4/17.72/83.30/-60/65","query":"?q=2","width":1280,"height":800,"wait":9000,
+//               "dark":false,"click":[640,400],"eval":"window.atlas.openPanel('layers')"}]
+import { createServer } from 'node:http';
+import { createReadStream, mkdirSync, readFileSync, statSync, writeFileSync } from 'node:fs';
+import { extname, join, normalize } from 'node:path';
+import { chromium } from 'playwright';
+
+const [site, viewsFile, out] = process.argv.slice(2);
+const types = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.geojson': 'application/json', '.svg': 'image/svg+xml', '.webp': 'image/webp', '.png': 'image/png', '.woff2': 'font/woff2', '.wasm': 'application/wasm', '.webmanifest': 'application/manifest+json' };
+const server = createServer((req, res) => {
+  const path = join(site, normalize(decodeURIComponent(new URL(req.url, 'http://x').pathname)).replace(/^([/\\]?\.\.)+/, ''));
+  let file = path;
+  try {
+    if (statSync(file).isDirectory()) file = join(file, 'index.html');
+    const { size } = statSync(file);
+    const head = { 'content-type': types[extname(file)] ?? 'application/octet-stream', 'accept-ranges': 'bytes' };
+    const range = /bytes=(\d+)-(\d*)/.exec(req.headers.range ?? '');
+    if (range) {
+      const start = Number(range[1]);
+      const end = Math.min(range[2] ? Number(range[2]) : size - 1, size - 1);
+      res.writeHead(206, { ...head, 'content-range': `bytes ${start}-${end}/${size}`, 'content-length': end - start + 1 });
+      createReadStream(file, { start, end }).pipe(res);
+    } else {
+      res.writeHead(200, { ...head, 'content-length': size });
+      createReadStream(file).pipe(res);
+    }
+  } catch {
+    res.writeHead(404).end();
+  }
+}).listen(4173);
+
+mkdirSync(out, { recursive: true });
+const browser = await chromium.launch({ args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] });
+const report = [];
+for (const view of JSON.parse(readFileSync(viewsFile, 'utf8'))) {
+  const context = await browser.newContext({ viewport: { width: view.width ?? 1280, height: view.height ?? 800 }, colorScheme: view.dark ? 'dark' : 'light', isMobile: (view.width ?? 1280) < 600, hasTouch: (view.width ?? 1280) < 600 });
+  const page = await context.newPage();
+  const errors = [];
+  let bytes = 0;
+  page.on('pageerror', (e) => errors.push(String(e).slice(0, 300)));
+  page.on('console', (m) => m.type() === 'error' && errors.push(m.text().slice(0, 300)));
+  page.on('requestfinished', async (r) => { const s = await r.sizes().catch(() => null); if (s) bytes += s.responseBodySize; });
+  const t = Date.now();
+  let ready = true;
+  await page.goto(`http://localhost:4173/${view.query ?? ''}${view.hash ?? ''}`).catch((e) => errors.push(String(e)));
+  await page.waitForFunction(() => document.documentElement.dataset.ready === 'yes', null, { timeout: 60_000 }).catch(() => { ready = false; });
+  const readyMs = Date.now() - t;
+  if (view.eval) await page.evaluate(view.eval).catch((e) => errors.push(`eval: ${String(e).slice(0, 200)}`));
+  if (view.click) await page.mouse.click(...view.click);
+  await page.waitForTimeout(view.wait ?? 9000);
+  await page.screenshot({ path: join(out, `${view.name}.jpg`), type: 'jpeg', quality: 82, timeout: 90_000 }).catch((e) => errors.push(`picture: ${String(e).slice(0, 200)}`));
+  report.push({ name: view.name, ready, readyMs, megabytes: Math.round(bytes / 1e4) / 100, errors: [...new Set(errors)].slice(0, 12) });
+  console.log(view.name, ready ? 'ready' : 'NOT READY', readyMs, 'ms', errors.length, 'errors');
+  await context.close();
+}
+writeFileSync(join(out, 'report.json'), JSON.stringify(report, null, 1));
+await browser.close();
+server.close();
