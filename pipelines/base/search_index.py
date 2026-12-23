@@ -7,7 +7,7 @@ import gzip, json, re, sys
 from collections import Counter, defaultdict
 from pathlib import Path
 from pipelines.base.fold import fold
-from pipelines.common.no_label import NoLabel
+from pipelines.common.no_label import CONTACT, NoLabel
 
 ROOT = Path(__file__).resolve().parents[2] / "out"
 ALSO = {"Visakhapatnam": "Vizag|Waltair|Vizagapatam", "Vijayawada": "Bezawada|బెజవాడ", "Rajamahendravaram": "Rajahmundry|Rajamundry|రాజమండ్రి", "YSR Kadapa": "Kadapa|Cuddapah", "Kadapa": "Cuddapah",
@@ -36,6 +36,7 @@ rules, p = NoLabel(), Path(sys.argv[1])
 for line in (gzip.open(p, "rt", encoding="utf-8") if p.suffix == ".gz" else p.open(encoding="utf-8")):
     f = json.loads(line); a = f["properties"]
     if a["r"] > RANK_KEEP or a["k"] in ("bus", "bank", "fuel"): continue
+    if CONTACT.search(a.get("en", "")) or CONTACT.search(a.get("te", "")): continue      # a telephone number in a name
     if not rules.name_ok(a.get("en"), railway="station" if a["k"] == "rail" else ""): continue
     rows.append(row({"id": a["id"], "name": a, "centre": f["geometry"]["coordinates"]}, min(9, a["r"] + 2)))
 shards = defaultdict(list)

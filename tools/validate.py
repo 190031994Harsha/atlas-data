@@ -19,7 +19,7 @@ RULES = [  # (glob, schema)
 ]
 PERSONAL = re.compile(r"(?<!\d)(?:\+91[- ]?)?[6-9]\d{9}(?!\d)")  # Indian mobile numbers
 
-OSM_ID = re.compile(r'"o:[nwr]\d+')  # ids of OpenStreetMap (contract, section 1) can have ten digits; nothing else is excused
+OSM_ID = re.compile(r'"(?:o:[nwr]\d+|ov:[0-9a-f]{8}(?:-[0-9a-f]{4}){3}-[0-9a-f]{12})(?=")')  # ids of places (contract, section 1) can hold ten digits in a row; nothing else is excused
 
 
 def load_sources() -> dict[str, dict]:
