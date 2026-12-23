@@ -87,6 +87,7 @@
      "district"
     ]
    },
+   "districts": {"type": "array", "items": {"type": "string", "pattern": "^d:[0-9]+$"}, "minItems": 2},
    "district": {
     "type": [
      "string",

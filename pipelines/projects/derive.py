@@ -212,7 +212,7 @@ def index_row(e):
     first_of = lambda k: next((x["date"] for x in e["timeline"] if x["type"] == k), None)  # noqa: E731
     row = {"id": e["id"], "name": e["name"], "kind": e["kind"], "status": e["status"], "at": e["at"], "position": e["position"], "district": e["district"], "percent": pr[-1]["percent"] if pr else None, "crore": c and c["crore"],
            "target": t.get("date"), "late_months": e.get("late_months"), "confidence": e["confidence"], "sec": e["sec"], "as_of": e["status_as_of"], "start": first_of("started"), "done": e.get("completed_on") if e.get("completed") else first_of("completed"), "completed": e.get("completed"), "first": t.get("first_target"),
-           "word": e.get("word"), "flag": e.get("flag"), "passed": e.get("passed"), "checked": e.get("checked"), "group": e.get("group"), "also": e.get("also") or None}
+           "word": e.get("word"), "flag": e.get("flag"), "passed": e.get("passed"), "checked": e.get("checked"), "group": e.get("group"), "districts": e.get("districts"), "also": e.get("also") or None}
     return {k: v for k, v in row.items() if v is not None or k in ("at", "district")}
 
 

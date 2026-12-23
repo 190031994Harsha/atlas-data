@@ -38,8 +38,8 @@ SAME = {
     "am-green-ammonia-kakinada": ("l", "am-green-ammonia-india"), "am-ai-data-centre-amanam": ("l", "am-ai-factory"), "asip-chip-packaging-visakhapatnam": ("l", "advanced-system-in-package-technologies"),
     "ail-dixon-kopparthi": ("l", "ail-dixon-technologies"), "reliance-compressed-biogas-andhra-pradesh": ("l", "reliance-industries-2"), "google-ai-hub-visakhapatnam": ("l", "raiden-infotech-india"), "raymond-apparel-raptadu": ("l", "silverspark-apparel-raymond-group"), "gandikota-2-pumped-storage-adani": ("l", "adani-hydro-energy-eleven"),
 }
-NAME = {"raiden-infotech-india": ("Google AI hub (Raiden Infotech India)", "గూగుల్ ఏఐ హబ్ (Raiden Infotech India)")}
-ALSO = {"google-ai-hub-visakhapatnam": ["Google", "గూగుల్"], "aiims-mangalagiri": ["AIIMS", "ఎయిమ్స్"], "vijayawada-metro": ["metro", "మెట్రో"], "visakhapatnam-metro": ["Vizag metro", "metro", "మెట్రో"],
+NAME = {"reliance-industries": ("Reliance AI data centre, Bhogapuram", "రిలయన్స్ ఏఐ డేటా సెంటర్, భోగాపురం"), "tata-consultancy-services-2": ("TCS campus, Visakhapatnam", "టీసీఎస్ క్యాంపస్, విశాఖపట్నం"), "data-centre-holdings-india": ("RMZ and Colt data centre, Jagannadhapuram (Data Centre Holdings India)", "RMZ, Colt డేటా సెంటర్, జగన్నాథపురం (Data Centre Holdings India)"), "raiden-infotech-india": ("Google AI hub (Raiden Infotech India)", "గూగుల్ ఏఐ హబ్ (Raiden Infotech India)")}
+ALSO = {"reliance-data-centre-bhogapuram": ["Reliance", "రిలయన్స్"], "google-ai-hub-visakhapatnam": ["Google", "గూగుల్"], "aiims-mangalagiri": ["AIIMS", "ఎయిమ్స్"], "vijayawada-metro": ["metro", "మెట్రో"], "visakhapatnam-metro": ["Vizag metro", "metro", "మెట్రో"],
         "visakhapatnam-steel-plant": ["Vizag Steel", "RINL", "వైజాగ్ స్టీల్", "ఉక్కు కర్మాగారం"], "bhogapuram-airport": ["Bhogapuram airport", "Vizag airport", "భోగాపురం విమానాశ్రయం"], "tcs-campus-rushikonda": ["TCS", "టీసీఎస్"]}
 
 # status that the second reader found better supported; None = keep what we have (only text and facts are added)
@@ -105,6 +105,8 @@ FLAG = set("""bhogapuram-airport visakhapatnam-metro vijayawada-metro visakhapat
     pinnapuram-pumped-storage-greenko south-coast-railway-zone kia-penukonda sri-city veligonda-project reliance-data-centre-bhogapuram kurnool-ultra-mega-solar-park""".split())
 COMPLETED = {"bhogapuram-airport": ("2026-08-17", "Scheduled flights begin", "షెడ్యూల్ విమానాలు మొదలు")}
 DISTRICTS = {"SPSR Nellore": "Sri Potti Sri Ramulu Nellore", "Anantapur": "Anantapuramu", "Dr. B. R. Ambedkar Konaseema": "Konaseema", "Sri Potti Sriramulu Nellore": "Sri Potti Sri Ramulu Nellore"}
+
+ALSO_THERE = {"handri-neeva-hnss": ["handri-neeva-1"], "galeru-nagari-gnss": ["galeru-nagari-2"]}  # other phases of the same work, same districts
 
 used = {}
 
@@ -207,6 +209,12 @@ def apply(items, api):
                 e.setdefault("also", [])
                 e["also"] = [*e["also"], x["name_en"]]
         n[way] += 1
+        named = [api.CODE[k] for k in (DISTRICTS.get(t, t) for t in re.split(r", | and ", re.sub(r" \(.*", "", x["district"]))) if k in api.CODE]
+        for y in [e, *(have["p:" + o] for o in ALSO_THERE.get(slug, ()))]:
+            if len(named) > 1:
+                y["districts"] = named
+            elif named and not y.get("district"):
+                y["district"] = named[0]
         if old in NAME:
             e["name"] = L(*NAME[old])
         if slug in ALSO:
@@ -267,6 +275,11 @@ def apply(items, api):
         e["timeline"] = [*e.get("timeline", []), *lines]
         e["disagree"] = [*(e.get("disagree") or []), *views]
         e["problems"] = [*(e.get("problems") or []), *troubles]
+    for ln in (HERE / "data/districts_by_name.tsv").read_text("utf-8").splitlines():  # the place in the title is in our units in this district only
+        id_, codes = ln.split("\t")
+        codes, e = ["d:" + c for c in codes.split(",")], have["p:" + id_]
+        if not e.get("district") and not e.get("districts"):
+            e.update({"districts": codes} if len(codes) > 1 else {"district": codes[0]})
     print("opened pages:", n, "| Telugu", sum(1 for v in te.values() if v.get("today")), "| sources", len(used))
     register()
 
