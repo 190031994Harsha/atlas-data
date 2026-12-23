@@ -1,23 +1,43 @@
-# Reads public pages for the photos builder and leaves the text on the throw-away branch `try/photos-pages`, because
-# the artifact store cannot be reached from a cloud session.   gh workflow run spare-3.yml --ref b/photos -f urls="https://a https://b"
+# Contact sheets of the free Commons pictures that `sights.json` names, so that somebody can look at every one before it is shown.
+# Result on the throw-away branch `try/photos-pages`.   gh workflow run spare-3.yml --ref b/photos -f data=b/travel
 name: spare-3
 on:
   workflow_dispatch:
-    inputs: { urls: { description: "addresses, separated by spaces (at most 12)", required: true }, files: { description: "yes = keep the files themselves (open licences only)", default: "no" } }
+    inputs: { data: { description: "branch with out/travel/sights.json", default: "main" } }
 permissions: { contents: write }
 jobs:
-  pages:
+  sheets:
     runs-on: ubuntu-latest
     timeout-minutes: 12
     steps:
       - uses: actions/checkout@v7
-      - run: sudo apt-get install -y -qq poppler-utils >/dev/null
-      - env: { URLS: "${{ inputs.urls }}" }
-        run: python3 tools/fetch.py pages $URLS || true
-      - env: { FILES: "${{ inputs.files }}" }
-        run: |
-          cd pages
-          if [ "$FILES" != "yes" ]; then find . -type f ! -name '*.txt' ! -name '*.json' ! -name '*.md' -delete; find . -size +600k -exec truncate -s 600k {} +; fi
-          git init -q -b try/photos-pages && git add -A
-          git -c user.name="Bharat Atlas" -c user.email="builder@bharatatlas.invalid" commit -qm "Page texts for reading, throw-away"
+        with: { ref: "${{ inputs.data }}" }
+      - run: pip install -q pillow
+      - run: |
+          cat > /tmp/sheet.py <<'P'
+          import io, json, os, time, urllib.parse, urllib.request
+          from PIL import Image, ImageDraw
+          items = [i for i in json.load(open("out/travel/sights.json"))["items"] if i.get("picture")]
+          os.makedirs("/tmp/out", exist_ok=True); log = []
+          W, H, N = 260, 215, 30
+          for s in range(0, len(items), N):
+              sheet = Image.new("RGB", (W * 6, H * 5), "white"); d = ImageDraw.Draw(sheet)
+              for k, it in enumerate(items[s:s + N]):
+                  p = it["picture"]; x, y = k % 6 * W, k // 6 * H
+                  try:
+                      u = "https://commons.wikimedia.org/wiki/Special:FilePath/" + urllib.parse.quote(p["file"].replace(" ", "_")) + "?width=250"
+                      with urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "bharat-atlas-reader/0.1", "Origin": "https://example.org"}), timeout=30) as r:
+                          final, cors, body = r.url, r.headers.get("access-control-allow-origin"), r.read(8_000_000)
+                      im = Image.open(io.BytesIO(body)).convert("RGB"); im.thumbnail((250, 180)); sheet.paste(im, (x + 5, y + 2))
+                      log.append({"n": s + k, "id": it["id"], "url": final, "cors": cors})
+                  except Exception as e:
+                      log.append({"n": s + k, "id": it["id"], "error": str(e)[:100]})
+                  d.text((x + 5, y + 184), f"{s + k} {p['file'][:34]}\n{p['author'][:20]}, {p['licence']}", fill="black"); time.sleep(0.7)
+              sheet.save(f"/tmp/out/sheet-{s // N}.jpg", quality=82)
+          json.dump(log, open("/tmp/out/log.json", "w"), indent=0)
+          P
+          python3 /tmp/sheet.py
+      - run: |
+          cd /tmp/out && git init -q -b try/photos-pages && git add -A
+          git -c user.name="Bharat Atlas" -c user.email="builder@bharatatlas.invalid" commit -qm "Contact sheets for looking, throw-away"
           git push -qf "https://x-access-token:${{ github.token }}@github.com/$GITHUB_REPOSITORY.git" try/photos-pages
