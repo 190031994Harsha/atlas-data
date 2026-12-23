@@ -1,9 +1,22 @@
-# Placeholder, so that `gh workflow run build-places.yml --ref b/<builder>` works: GitHub only starts workflows by hand
-# whose file name exists on main. The builder replaces this file on the own branch.
+# Places of interest: OpenStreetMap (cleaned), gaps filled from Overture. Result: places.pmtiles in the release, list for the search on try/base-places.
 name: build-places
 on: { workflow_dispatch: {} }
-permissions: { contents: read }
+permissions: { contents: write }
 jobs:
-  placeholder:
+  places:
     runs-on: ubuntu-latest
-    steps: [{ run: "echo placeholder" }]
+    timeout-minutes: 60
+    env: { GH_TOKEN: "${{ github.token }}" }
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with: { python-version: "3.13" }
+      - run: pip install -q -r pipelines/base/requirements.txt rapidfuzz scipy && sudo apt-get install -y -qq osmium-tool tippecanoe >/dev/null && tippecanoe --version
+      - run: RAW_ONLY=1 bash pipelines/base/osm.sh & python -m pipelines.places.overture /tmp/overture.parquet; wait %1
+      - run: gh release download tiles -p ap.osm.pbf -D work --clobber
+      - run: python -m pipelines.places.places work/ap.osm.pbf work/raw.osm.pbf /tmp/overture.parquet work/places.ndjson
+      - run: |
+          tippecanoe -q -o work/places.pmtiles -Z5 -z14 -r1 --no-tile-size-limit --no-feature-limit -P --attribution '© OpenStreetMap; Overture Maps' work/places.ndjson
+          ls -la work/places.pmtiles && python -m pipelines.common.tiles_check work/places.pmtiles
+      - run: gh release upload tiles work/places.pmtiles --clobber
+      - run: mkdir hand && gzip -9c work/places.ndjson > hand/places.ndjson.gz && bash pipelines/common/handover.sh hand try/base-places

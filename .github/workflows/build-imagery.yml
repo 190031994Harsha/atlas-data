@@ -1,9 +1,48 @@
-# Placeholder, so that `gh workflow run build-imagery.yml --ref b/<builder>` works: GitHub only starts workflows by hand
-# whose file name exists on main. The builder replaces this file on the own branch.
+# Own picture mosaic, Sentinel-2 dry season. One job per zoom 8 square. Small zooms go to the preview (tiles), the full file to the release `imagery`.
 name: build-imagery
-on: { workflow_dispatch: {} }
-permissions: { contents: read }
+run-name: imagery ${{ inputs.year }}
+on: { workflow_dispatch: { inputs: { year: { description: "year (January to March)", default: "2026" } } } }
+permissions: { contents: write }
+env: { GH_TOKEN: "${{ github.token }}", YEAR: "${{ inputs.year }}" }
 jobs:
-  placeholder:
+  plan:
     runs-on: ubuntu-latest
-    steps: [{ run: "echo placeholder" }]
+    outputs: { squares: "${{ steps.p.outputs.squares }}" }
+    steps:
+      - uses: actions/checkout@v7
+      - run: pip install -q numpy shapely pillow
+      - id: p
+        run: echo "squares=$(python -m pipelines.base.imagery plan $YEAR pipelines/base/area.geojson)" | tee -a "$GITHUB_OUTPUT"
+  square:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy: { fail-fast: false, max-parallel: 6, matrix: { xy: "${{ fromJson(needs.plan.outputs.squares) }}" } }
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with: { python-version: "3.13" }
+      - run: pip install -q numpy shapely pillow pyproj rasterio scipy && python -m pipelines.base.imagery block $YEAR pipelines/base/area.geojson ${{ matrix.xy }} out
+      - run: echo "name=part-$(echo '${{ matrix.xy }}' | tr ' ' '-')" >> "$GITHUB_ENV"
+      - uses: actions/upload-artifact@v7
+        with: { name: "${{ env.name }}", path: out, retention-days: 3, compression-level: 0, if-no-files-found: ignore }
+  join:
+    needs: square
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/download-artifact@v7
+        with: { pattern: part-*, path: parts }
+      - uses: actions/setup-python@v7
+        with: { python-version: "3.13" }
+      - run: pip install -q numpy shapely pillow pmtiles
+      - run: |
+          python -m pipelines.base.imagery join $YEAR parts imagery-$YEAR.pmtiles 13
+          gh release view imagery >/dev/null 2>&1 || gh release create imagery --title "Picture mosaics" --notes "Sentinel-2 dry season, zoom 7 to 13. Contains modified Copernicus Sentinel data."
+          gh release upload imagery imagery-$YEAR.pmtiles --clobber
+      - run: |
+          name=imagery-$YEAR-small; if [ "$YEAR" = 2026 ]; then name=imagery; fi
+          python -m pipelines.base.imagery join $YEAR parts $name.pmtiles 11
+          if [ "$YEAR" = 2026 ]; then gh release upload tiles $name.pmtiles --clobber; else gh release upload imagery $name.pmtiles --clobber; fi

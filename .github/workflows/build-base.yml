@@ -1,9 +1,53 @@
-# Placeholder, so that `gh workflow run build-base.yml --ref b/<builder>` works: GitHub only starts workflows by hand
-# whose file name exists on main. The builder replaces this file on the own branch.
+# Base map of Andhra Pradesh plus 30 km: OpenStreetMap, cleaned with the no-label rules, then Planetiler with the Protomaps profile.
 name: build-base
-on: { workflow_dispatch: {} }
-permissions: { contents: read }
+on:
+  workflow_dispatch:
+    inputs: { fresh: { description: "yes = fetch OpenStreetMap again, no = use the cleaned extract of the release", default: "yes" } }
+permissions: { contents: write }
+env: { GH_TOKEN: "${{ github.token }}" }
 jobs:
-  placeholder:
+  osm:
+    if: inputs.fresh != 'no'
     runs-on: ubuntu-latest
-    steps: [{ run: "echo placeholder" }]
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with: { python-version: "3.13" }
+      - run: pip install -q -r pipelines/base/requirements.txt && sudo apt-get install -y -qq osmium-tool >/dev/null && python -m pytest -q pipelines/common
+      - run: bash pipelines/base/osm.sh
+      - run: gh release upload tiles work/ap.osm.pbf work/area.geojson --clobber
+  tiles:
+    needs: osm
+    if: ${{ !cancelled() && needs.osm.result != 'failure' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with: { python-version: "3.13" }
+      - uses: actions/setup-java@v5
+        with: { distribution: temurin, java-version: "21" }
+      - run: pip install -q pmtiles pyyaml && gh release download tiles -p ap.osm.pbf -p area.geojson -D work
+      - name: Tiles
+        run: |
+          set -euo pipefail
+          git clone -q --depth 1 https://github.com/protomaps/basemaps work/basemaps
+          B=work/basemaps/tiles/src/main/java/com/protomaps/basemap/Basemap.java
+          sed -i 's/if (layer.isEmpty() || layer.equals(Boundaries.LAYER_NAME))/if (layer.equals("never"))/' $B && grep -q '"never"' $B
+          # names in Telugu, English and Hindi; the profile has no Telugu and two dozen languages that nobody needs here
+          python - <<'PY'
+          import re
+          p = "work/basemaps/tiles/src/main/java/com/protomaps/basemap/names/OsmNames.java"; s = open(p).read()
+          s, n = re.subn(r"ALLOWED_LANGS = new String\[\]\{.*?\};", 'ALLOWED_LANGS = new String[]{"te", "en", "hi"};', s, flags=re.S)
+          assert n == 1; open(p, "w").write(s)
+          PY
+          (cd work/basemaps/tiles && mvn -q -B -DskipTests -Dspotless.check.skip=true package)
+          mkdir -p work/basemaps/tiles/data/sources
+          mv work/ap.osm.pbf work/basemaps/tiles/data/sources/ap.osm.pbf; cp work/area.geojson work/basemaps/tiles/
+          cd work/basemaps/tiles
+          java -Xmx12g -jar target/*-with-deps.jar --area=ap --download --clip=area.geojson --maxzoom=15 --output=base.pmtiles --force 2>&1 | grep -vE '^\s*$|%' | tail -60
+          mv base.pmtiles ../../base.pmtiles
+          ls -la ../../base.pmtiles
+      - run: python -m pipelines.common.tiles_check work/base.pmtiles --forbid-layer boundaries
+      - run: gh release upload tiles work/base.pmtiles --clobber
