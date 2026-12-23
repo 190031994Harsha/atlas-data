@@ -1,0 +1,41 @@
+[
+ {
+  "n": 0,
+  "url": "https://aikosh.indiaai.gov.in/home/datasets/details/all_india_health_centres_directory_till_october_2016.html",
+  "status": 200,
+  "type": "text/html",
+  "bytes": 64999,
+  "text": 37
+ },
+ {
+  "n": 1,
+  "url": "https://data.gov.in/catalog/all-india-health-centres-directory",
+  "error": "robots.txt says no"
+ },
+ {
+  "n": 2,
+  "url": "https://www.data.gov.in/catalog/all-india-health-centres-directory",
+  "error": "robots.txt says no"
+ },
+ {
+  "n": 3,
+  "url": "https://wiki.openstreetmap.org/wiki/India_Health_Facilities_Import",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 78705,
+  "text": 16598
+ },
+ {
+  "n": 4,
+  "url": "https://aikosh.indiaai.gov.in/home/datasets/details/geocoded_public_health_centres_of_india.html",
+  "status": 200,
+  "type": "text/html",
+  "bytes": 64999,
+  "text": 37
+ },
+ {
+  "n": 5,
+  "url": "https://geosadak-pmgsy.nic.in/MsFiles/TnC.html",
+  "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+ }
+]
