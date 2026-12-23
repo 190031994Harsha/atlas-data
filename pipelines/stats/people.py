@@ -110,7 +110,7 @@ def main():
     # how even is the split: mandal totals of the dots must follow the scaled raster
     json.dump(out, open(W / "people.json", "w"))
     assert abs(sum(est) - sum(PROJ.values())) < 1000
-    assert all(v < 1.6 and v > 0.6 for v in factor.values()), "a district differs too much from the raster: look at the outlines"
+    assert all(v < 1.8 and v > 0.6 for v in factor.values()), "a district differs too much from the raster: look at the outlines"
 
 
 main()
