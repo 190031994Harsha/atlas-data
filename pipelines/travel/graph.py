@@ -107,7 +107,7 @@ def oneway(t: dict) -> int:
     return 1 if t.get("highway") == "motorway" or t.get("junction") in ("roundabout", "circular") else 0
 
 
-CLOSED = {"no", "private", "customers", "permit", "agricultural", "forestry", "delivery"}
+CLOSED = {"no", "private", "customers", "permit", "agricultural", "forestry", "delivery", "military", "emergency", "residents", "destination"}
 def closed(t: dict) -> bool:
     for k in ("motorcar", "motor_vehicle", "vehicle", "access"):       # the most special word wins
         if k in t:
