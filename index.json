@@ -1,0 +1,71 @@
+[
+ {
+  "n": 0,
+  "url": "https://srikakulam.ap.gov.in/departments/",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 1,
+  "url": "https://vizianagaram.ap.gov.in/departments/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 128028,
+  "text": 4028
+ },
+ {
+  "n": 2,
+  "url": "https://visakhapatnam.ap.gov.in/departments/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 135047,
+  "text": 3136
+ },
+ {
+  "n": 3,
+  "url": "https://eluru.ap.gov.in/departments/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 129745,
+  "text": 3063
+ },
+ {
+  "n": 4,
+  "url": "https://eastgodavari.ap.gov.in/departments/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 122248,
+  "text": 2663
+ },
+ {
+  "n": 5,
+  "url": "https://konaseema.ap.gov.in/departments/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 188010,
+  "text": 19103
+ },
+ {
+  "n": 6,
+  "url": "https://palnadu.ap.gov.in/departments/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 125555,
+  "text": 2675
+ },
+ {
+  "n": 7,
+  "url": "https://bapatla.ap.gov.in/departments/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 131441,
+  "text": 2936
+ },
+ {
+  "n": 8,
+  "url": "https://anakapalli.ap.gov.in/departments/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 126083,
+  "text": 2307
+ }
+]
