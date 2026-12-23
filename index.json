@@ -1,0 +1,98 @@
+[
+ {
+  "n": 0,
+  "url": "https://kurnool.ap.gov.in/tourist-place/gol-gummaz-kurnool/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 132290,
+  "text": 3459
+ },
+ {
+  "n": 1,
+  "url": "https://westgodavari.ap.gov.in/religioustourism/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 148445,
+  "text": 10216
+ },
+ {
+  "n": 2,
+  "url": "https://en.wikipedia.org/wiki/Paritala_Anjaneya_Temple",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 213674,
+  "text": 15738
+ },
+ {
+  "n": 3,
+  "url": "https://en.wikipedia.org/wiki/Gunadala_Matha_Shrine",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 138138,
+  "text": 12213
+ },
+ {
+  "n": 4,
+  "url": "https://en.wikipedia.org/wiki/Kondapalli_Fort",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 189160,
+  "text": 18183
+ },
+ {
+  "n": 5,
+  "url": "https://en.wikipedia.org/wiki/Somarama",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 167808,
+  "text": 12401
+ },
+ {
+  "n": 6,
+  "url": "https://en.wikipedia.org/wiki/Gandhi_Hill,_Vijayawada",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 108794,
+  "text": 5981
+ },
+ {
+  "n": 7,
+  "url": "https://www.hindu-blog.com/2016/06/bhimavaram-someswara-swamy-temple.html",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 170874,
+  "text": 14805
+ },
+ {
+  "n": 8,
+  "url": "https://mpositive.in/?p=16920",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 128285,
+  "text": 32944
+ },
+ {
+  "n": 9,
+  "url": "https://krishna.ap.gov.in/top-tourist-places/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 149047,
+  "text": 8219
+ },
+ {
+  "n": 10,
+  "url": "https://en.wikipedia.org/wiki/Eluru_Buddha_Park",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 122040,
+  "text": 7594
+ },
+ {
+  "n": 11,
+  "url": "https://ntr.ap.gov.in/?p=28146",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 124526,
+  "text": 5883
+ }
+]
