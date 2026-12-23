@@ -85,6 +85,8 @@ class Parsers(unittest.TestCase):
         self.assertIsNone(news.entry(line("New bus station opens in Pune next week"), False))
         self.assertIsNone(news.entry(line("Man arrested in Guntur after a quarrel in the market"), False))
         self.assertIsNone(news.entry(line("Naval parade in Vizag draws a large crowd"), False))
+        for slogan in ("ఏపీలో డబుల్‌ ఇంజిన్‌ సర్కార్‌.. ట్రిపుల్‌ ఇంజిన్‌ స్పీడ్‌తో దూసుకెళ్తోంది: సీఎం చంద్రబాబు", "ఏపీలో కొత్త పరిశ్రమలు వస్తాయి: మంత్రి ఒకరు"):
+            self.assertIsNone(news.entry(line(slogan, lang="srclc:tel;eng:Moses"), True))
         self.assertEqual(news.entry(line("విజయవాడలో కొత్త గ్రంథాలయం ప్రారంభం", lang="srclc:tel;eng:Moses"), True)["place"], "vijayawada")
 
     def test_a_file_that_is_not_there_yet_is_asked_for_again(self):
