@@ -1,0 +1,24 @@
+# Towns that stand up from far: buildings.pmtiles added up in squares -> skyline.pmtiles (pipelines/solid).
+# Goes into the release only after the independent test found nothing left inside areas that must be empty.
+name: build-skyline
+on: { workflow_dispatch: { inputs: { publish: { description: "yes = put skyline.pmtiles into the release", default: "no" } } } }
+permissions: { contents: write }
+jobs:
+  skyline:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    env: { GH_TOKEN: "${{ github.token }}" }
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with: { python-version: "3.13" }
+      - run: pip install -q -r requirements.txt numpy scipy shapely osmium mapbox-vector-tile pmtiles pytest && python -m pytest -q pipelines/solid
+      - run: |
+          gh release download tiles -p buildings.pmtiles --dir /tmp &
+          curl -sSfL --retry 3 --max-time 1500 -A "bharat-atlas-check/0.1" -o /tmp/ap.osm.pbf https://download.openstreetmap.fr/extracts/asia/india/andhra_pradesh-latest.osm.pbf
+          wait $!
+      - run: python pipelines/solid/grid.py /tmp/buildings.pmtiles grid.npz
+      - run: mkdir new && python pipelines/solid/skyline.py grid.npz new/skyline.pmtiles /tmp/ap.osm.pbf && ls -l new
+      - run: python tools/check_cut.py /tmp/ap.osm.pbf new --out report
+      - if: inputs.publish == 'yes'
+        run: gh release upload tiles new/skyline.pmtiles --clobber
