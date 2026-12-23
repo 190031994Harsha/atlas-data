@@ -170,8 +170,8 @@
   "notes": [
    {
     "text": {
-     "en": "Each step has its own price: the first 30 units stay at the first price even if you use more. A fixed charge of ₹10 a month for each kW of your connection, the electricity duty and later adjustments come on top.",
-     "te": "ఒక్కో మెట్టుకు వేరే ధర: ఎక్కువ వాడినా మొదటి 30 యూనిట్లకు మొదటి ధరే ఉంటుంది. వీటికి తోడు మీ కనెక్షన్‌లోని ఒక్కో kWకు నెలకు ₹10 స్థిర ఛార్జీ, విద్యుత్ సుంకం, తర్వాత వచ్చే సర్దుబాట్లు కలుస్తాయి."
+     "en": "Each step has its own price: the first 30 units stay at the first price even if you use more. A fixed charge of ₹10 a month for each kW, or part of a kW, of your connection, the electricity duty and later adjustments come on top.",
+     "te": "ఒక్కో మెట్టుకు వేరే ధర: ఎక్కువ వాడినా మొదటి 30 యూనిట్లకు మొదటి ధరే ఉంటుంది. వీటికి తోడు మీ కనెక్షన్‌లోని ఒక్కో kWకు లేదా అందులో భాగానికి నెలకు ₹10 స్థిర ఛార్జీ, విద్యుత్ సుంకం, తర్వాత వచ్చే సర్దుబాట్లు కలుస్తాయి."
     },
     "as_of": "2026-04-01",
     "source": "src:aperc-tariff-2026-27",
