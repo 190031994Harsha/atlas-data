@@ -22,7 +22,8 @@ jobs:
           F=$(curl -sSf --retry 3 -m 60 -A bharat-atlas-build/0.1 "$U" | grep -oE 'ind_pop_[A-Za-z0-9_]+\.tif' | sort -u | head -1); echo "$F"
           curl -sSf --retry 3 -m 1500 -A bharat-atlas-build/0.1 -o pop.tif "$U$F"; wait; ls -l parts pop.tif
       - run: time python pipelines/towns/towns.py parts out-towns --worldpop pop.tif --states out/units/states.geojson
-      - run: mkdir -p hand && cp -r out-towns hand/towns && cp parts/counts.json hand/ && bash pipelines/common/handover.sh hand try/buildings
+      - run: python pipelines/towns/check.py parts out-towns/areas.geojson check.json || echo '{}' > check.json
+      - run: mkdir -p hand && cp check.json hand/ && cp -r out-towns hand/towns && cp parts/counts.json hand/ && bash pipelines/common/handover.sh hand try/buildings
   trees:
     if: inputs.mode == 'trees'
     runs-on: ubuntu-24.04
