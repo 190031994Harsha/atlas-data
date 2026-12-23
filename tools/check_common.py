@@ -161,7 +161,7 @@ def personal(text: str, words: re.Pattern | None = None) -> Counter:
     mails = [m.group() for m in EMAIL.finditer(text) if not EMAIL_OK.match(m.group())]
     c["address of an authority"] = sum(bool(OFFICE.search(m)) and not re.match(r"[A-Za-z]+\.[A-Za-z]+@", m) for m in mails)      # first.last@ is a person
     c["e-mail address"] = len(mails) - c["address of an authority"]
-    c["mobile number"] = sum(not re.search(r"(?i)(?:id|key|slot|no|code|hash|version)[\"']?\s*[:=]\s*[\"']?$", text[max(0, m.start() - 14):m.start()]) for m in MOBILE.finditer(text))
+    c["mobile number"] = sum(not re.search(r"(?i)(?:id|key|slot|no|code|hash|version)[\"']?\s*[:=]\s*[\"']?$", text[max(0, m.start() - 14):m.start()]) and "9876543210" not in re.sub(r"\D", "", m.group()) for m in MOBILE.finditer(text))      # 98765 43210 is everybody's example number
     for kind, rx in KEYS.items():
         c[kind] = sum(1 for _ in rx.finditer(text))
     c["private path"] = sum(1 for _ in PRIVATE_PATH.finditer(text))

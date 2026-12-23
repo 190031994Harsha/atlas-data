@@ -79,7 +79,7 @@ def tiles_test(tmp: Path) -> None:
 
 
 def privacy_test() -> None:
-    c = cc.personal("mail lemon.person@post.test, builder@bharatatlas.invalid, call 98765 43210 or +91-9876543210; n9876543210 80.9876543210 id=9876543210 \"o:n7012345678\" C:\\Users\\lemon\\x /home/user/atlas/ sk-ant-" + "a" * 24)
+    c = cc.personal("mail lemon.person@post.test, builder@bharatatlas.invalid, call 81234 56780 or +91-8123456780, not 98765 43210; n9876543210 80.9876543210 id=9876543210 \"o:n7012345678\" C:\\Users\\lemon\\x /home/user/atlas/ sk-ant-" + "a" * 24)
     expect("one address, two numbers, one path, one key; map ids are no telephone numbers", (c["e-mail address"], c["mobile number"], c["private path"], c["Anthropic key"]) == (1, 2, 1, 1))
     expect("account of the owner in the private repository is allowed only in docs/", check_privacy.level("name or account of the owner", True, "docs/x.md") is None and check_privacy.level("name or account of the owner", True, "app/x.ts") == "soon" and check_privacy.level("name or account of the owner", False, "x") == "stop")
 
