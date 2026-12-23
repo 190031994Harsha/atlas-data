@@ -1,0 +1,34 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2296048",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 156049,
+  "text": 38241
+ },
+ {
+  "n": 1,
+  "url": "https://tirupati.ap.gov.in/helpline/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 142474,
+  "text": 5244
+ },
+ {
+  "n": 2,
+  "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2310140",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 107730,
+  "text": 14608
+ },
+ {
+  "n": 3,
+  "url": "https://apsdmagis.ap.gov.in/weather-watch/portal-home.html",
+  "status": 200,
+  "type": "text/html",
+  "bytes": 64887,
+  "text": 9522
+ }
+]
