@@ -14,6 +14,10 @@ from scipy import ndimage as nd
 
 HERE = Path(__file__).parent
 SEEDS = json.loads((HERE / "seeds.json").read_text("utf-8"))
+_u = HERE.parents[1] / "out/units/towns.json"
+if _u.exists():     # one spelling in the whole atlas: the units list decides
+    _n = {u["id"]: u["name"] for u in json.loads(_u.read_text("utf-8"))["units"]}
+    for _t in SEEDS: _t.update(_n.get(_t["id"], {}))
 EXTRA = [  # not in the directory of urban bodies, but wanted by the plan
     {"id": "t:x-amaravati", "en": "Amaravati (capital city)", "te": "అమరావతి (రాజధాని నగరం)", "type": "capital city", "district": "d:506", "at": [80.515, 16.511], "pop2011": None, "circle_km": 8},
     {"id": "t:x-tirumala", "en": "Tirumala", "te": "తిరుమల", "type": "temple town", "district": "d:752", "at": [79.352, 13.687], "pop2011": 7741, "census2011": "596010", "basis2011": "census-town", "cap_km": 3},
