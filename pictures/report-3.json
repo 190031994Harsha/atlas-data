@@ -1,0 +1,164 @@
+[
+ {
+  "name": "04-srikakulam",
+  "ready": true,
+  "readyMs": 12615,
+  "megabytes": 6.17,
+  "kilobytes": {
+   "localhost:4173": 5847,
+   "gibs.earthdata.nasa.gov": 14,
+   "tiles.maps.eox.at": 81,
+   "tiles.mapterhorn.com": 226
+  },
+  "errors": [
+   "module did not start base Error: no answer within 3 s\n    at http://localhost:4173/assets/index-V1IMWlaA.js:976:9059",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "08-rampachodavaram",
+  "ready": true,
+  "readyMs": 9221,
+  "megabytes": 5.85,
+  "kilobytes": {
+   "localhost:4173": 4866,
+   "gibs.earthdata.nasa.gov": 14,
+   "tiles.maps.eox.at": 99,
+   "tiles.mapterhorn.com": 847,
+   "thumb.wikimedia.org": 27
+  },
+  "errors": [
+   "module did not start base Error: no answer within 3 s\n    at http://localhost:4173/assets/index-V1IMWlaA.js:976:9059",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "12-amalapuram",
+  "ready": true,
+  "readyMs": 9746,
+  "megabytes": 5.75,
+  "kilobytes": {
+   "localhost:4173": 5264,
+   "gibs.earthdata.nasa.gov": 19,
+   "tiles.maps.eox.at": 95,
+   "tiles.mapterhorn.com": 369
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "16-machilipatnam",
+  "ready": true,
+  "readyMs": 10186,
+  "megabytes": 6.75,
+  "kilobytes": {
+   "localhost:4173": 6416,
+   "gibs.earthdata.nasa.gov": 11,
+   "tiles.maps.eox.at": 95,
+   "tiles.mapterhorn.com": 224
+  },
+  "errors": [
+   "module did not start base Error: no answer within 3 s\n    at http://localhost:4173/assets/index-V1IMWlaA.js:976:9059",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "module did not start towns Error: no answer within 10 s\n    at http://localhost:4173/assets/index-V1IMWlaA.js:976:9059"
+  ]
+ },
+ {
+  "name": "20-bapatla",
+  "ready": true,
+  "readyMs": 7943,
+  "megabytes": 5.23,
+  "kilobytes": {
+   "localhost:4173": 5036,
+   "gibs.earthdata.nasa.gov": 11,
+   "tiles.mapterhorn.com": 105,
+   "tiles.maps.eox.at": 53,
+   "thumb.wikimedia.org": 25
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "24-kurnool",
+  "ready": true,
+  "readyMs": 7823,
+  "megabytes": 7.5,
+  "kilobytes": {
+   "localhost:4173": 7017,
+   "gibs.earthdata.nasa.gov": 13,
+   "tiles.maps.eox.at": 140,
+   "tiles.mapterhorn.com": 302,
+   "thumb.wikimedia.org": 30
+  },
+  "errors": [
+   "module did not start base Error: no answer within 3 s\n    at http://localhost:4173/assets/index-V1IMWlaA.js:976:9059",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "28-kadapa",
+  "ready": true,
+  "readyMs": 10327,
+  "megabytes": 5.06,
+  "kilobytes": {
+   "localhost:4173": 4547,
+   "gibs.earthdata.nasa.gov": 15,
+   "tiles.maps.eox.at": 142,
+   "tiles.mapterhorn.com": 352
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "32-amaravati-today",
+  "ready": true,
+  "readyMs": 15175,
+  "megabytes": 6.75,
+  "kilobytes": {
+   "localhost:4173": 5479,
+   "gibs.earthdata.nasa.gov": 26,
+   "tiles.maps.eox.at": 301,
+   "tiles.mapterhorn.com": 821,
+   "thumb.wikimedia.org": 127
+  },
+  "errors": [
+   "module did not start base Error: no answer within 3 s\n    at http://localhost:4173/assets/index-V1IMWlaA.js:976:9059",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "36-visakhapatnam-night",
+  "ready": true,
+  "readyMs": 14016,
+  "megabytes": 7.25,
+  "kilobytes": {
+   "localhost:4173": 5988,
+   "gibs.earthdata.nasa.gov": 6,
+   "tiles.maps.eox.at": 282,
+   "tiles.mapterhorn.com": 822,
+   "thumb.wikimedia.org": 156
+  },
+  "errors": [
+   "module did not start base Error: no answer within 3 s\n    at http://localhost:4173/assets/index-V1IMWlaA.js:976:9059",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "40-state-telugu-dark",
+  "ready": true,
+  "readyMs": 17607,
+  "megabytes": 5.74,
+  "kilobytes": {
+   "localhost:4173": 5170,
+   "gibs.earthdata.nasa.gov": 268,
+   "tiles.maps.eox.at": 300
+  },
+  "errors": [
+   "module did not start base Error: no answer within 3 s\n    at http://localhost:4173/assets/index-V1IMWlaA.js:976:9059",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ }
+]

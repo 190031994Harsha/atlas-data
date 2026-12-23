@@ -1,0 +1,62 @@
+{
+ "check": "privacy",
+ "facts": {
+  "words of the owner known": "yes",
+  "data: files read": 4284,
+  "site: files read": 4300
+ },
+ "totals": {
+  "stop": 8,
+  "small": 4
+ },
+ "findings": [
+  {
+   "level": "stop",
+   "file": "data:out/report/index.json",
+   "what": "e-mail address",
+   "count": 1
+  },
+  {
+   "level": "stop",
+   "file": "data:pipelines/report/data/channels_2026-12-23.json",
+   "what": "e-mail address",
+   "count": 1
+  },
+  {
+   "level": "stop",
+   "file": "data:pipelines/report/data/channels_2026-12-23.json",
+   "what": "mobile number",
+   "count": 4
+  },
+  {
+   "level": "stop",
+   "file": "data:pipelines/travel/test_clean.py",
+   "what": "mobile number",
+   "count": 1
+  },
+  {
+   "level": "stop",
+   "file": "site:data/report/index.json",
+   "what": "e-mail address",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "data:out/report/index.json",
+   "what": "address of an authority",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "data:pipelines/report/data/channels_2026-12-23.json",
+   "what": "address of an authority",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "site:data/report/index.json",
+   "what": "address of an authority",
+   "count": 1
+  }
+ ]
+}

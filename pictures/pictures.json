@@ -1,0 +1,44 @@
+{
+ "check": "pictures",
+ "facts": {
+  "views wanted / pictures there": "40 / 40",
+  "ready, slowest": "31-tirupati, 34.9 s",
+  "loaded, largest": "34-araku, 8.8 MB"
+ },
+ "totals": {
+  "soon": 3,
+  "small": 2
+ },
+ "findings": [
+  {
+   "level": "soon",
+   "file": "25 views, first 05-vizianagaram",
+   "what": "error: module did not start base Error: no answer within 3 s at http://localhost:4173/assets/index-V1IMWlaA.js:976:90",
+   "count": 1
+  },
+  {
+   "level": "soon",
+   "file": "3 views, first 22-markapuram",
+   "what": "error: module did not start space Error: no answer within 10 s at http://localhost:4173/assets/index-V1IMWlaA.js:976:",
+   "count": 1
+  },
+  {
+   "level": "soon",
+   "file": "7 views, first 22-markapuram",
+   "what": "error: module did not start towns Error: no answer within 10 s at http://localhost:4173/assets/index-V1IMWlaA.js:976:",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "1 views, first 03-state",
+   "what": "error: Failed to load resource: the server responded with a status of 404 ()",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "38 views, first 01-globe",
+   "what": "error: Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "count": 1
+  }
+ ]
+}
