@@ -1,0 +1,42 @@
+[
+{
+"name": "q1",
+"query": "?q=1",
+"hash": "#v=11/17.72/83.2/0/60&h=12",
+"wait": 300,
+"eval": "(async()=>{const m=atlas.map;;await new Promise(r=>setTimeout(r,6000));let n=0,cpu=0;const old=m._render.bind(m);m._render=(...a)=>{const t=performance.now();const r=old(...a);cpu+=performance.now()-t;n++;return r};const spin=async()=>{n=0;cpu=0;const t=performance.now();await new Promise(r=>{m.once('moveend',r);m.easeTo({bearing:m.getBearing()+40,duration:6000})});return (n/(performance.now()-t)*1000).toFixed(1)+' fps, script '+(cpu/n).toFixed(1)+' ms a frame'};const a=await spin(),b=await spin();console.error('SPEED first',a,'| again',b)})()",
+"width": 390,
+"height": 844,
+"alone": true
+},
+{
+"name": "q2",
+"query": "?q=2",
+"hash": "#v=11/17.72/83.2/0/60&h=12",
+"wait": 300,
+"eval": "(async()=>{const m=atlas.map;;await new Promise(r=>setTimeout(r,6000));let n=0,cpu=0;const old=m._render.bind(m);m._render=(...a)=>{const t=performance.now();const r=old(...a);cpu+=performance.now()-t;n++;return r};const spin=async()=>{n=0;cpu=0;const t=performance.now();await new Promise(r=>{m.once('moveend',r);m.easeTo({bearing:m.getBearing()+40,duration:6000})});return (n/(performance.now()-t)*1000).toFixed(1)+' fps, script '+(cpu/n).toFixed(1)+' ms a frame'};const a=await spin(),b=await spin();console.error('SPEED first',a,'| again',b)})()",
+"width": 390,
+"height": 844,
+"alone": true
+},
+{
+"name": "q1-state",
+"query": "?q=1",
+"hash": "#v=6/16/80.5/0/20&h=12",
+"wait": 300,
+"eval": "(async()=>{const m=atlas.map;;await new Promise(r=>setTimeout(r,6000));let n=0,cpu=0;const old=m._render.bind(m);m._render=(...a)=>{const t=performance.now();const r=old(...a);cpu+=performance.now()-t;n++;return r};const spin=async()=>{n=0;cpu=0;const t=performance.now();await new Promise(r=>{m.once('moveend',r);m.easeTo({bearing:m.getBearing()+40,duration:6000})});return (n/(performance.now()-t)*1000).toFixed(1)+' fps, script '+(cpu/n).toFixed(1)+' ms a frame'};const a=await spin(),b=await spin();console.error('SPEED first',a,'| again',b)})()",
+"width": 390,
+"height": 844,
+"alone": true
+},
+{
+"name": "q3",
+"query": "?q=3",
+"hash": "#v=11/17.72/83.2/0/60&h=12",
+"wait": 300,
+"eval": "(async()=>{const m=atlas.map;;await new Promise(r=>setTimeout(r,6000));let n=0,cpu=0;const old=m._render.bind(m);m._render=(...a)=>{const t=performance.now();const r=old(...a);cpu+=performance.now()-t;n++;return r};const spin=async()=>{n=0;cpu=0;const t=performance.now();await new Promise(r=>{m.once('moveend',r);m.easeTo({bearing:m.getBearing()+40,duration:6000})});return (n/(performance.now()-t)*1000).toFixed(1)+' fps, script '+(cpu/n).toFixed(1)+' ms a frame'};const a=await spin(),b=await spin();console.error('SPEED first',a,'| again',b)})()",
+"width": 390,
+"height": 844,
+"alone": true
+}
+]

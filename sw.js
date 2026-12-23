@@ -1,0 +1,32 @@
+// Offline shell: keeps the app itself, never map tiles, data or live feeds. The build fills in version and file list.
+const CACHE = 'atlas-' + "10hkkae";
+const FILES = ["./","./assets/index-CWmnGJdg.js","./assets/module-3AE6CcG1.js","./assets/module-BMgNrO1z.js","./assets/module-BtGfxeOv.js","./assets/module-C2tw2B2J.js","./assets/module-DIionEeR.js","./assets/module-EvjUdFDc.js","./assets/module-iANUmrA8.js","./assets/module-v5gMRo5F.js","./assets/module-w8NhuwR_.js","./assets/page-BQeFIOeP.js","./assets/words-BBkZ_7zS.js","./assets/anek-latin-DIELiJej.woff2","./assets/anek-telugu-bold-VkXZt0Xj.woff2","./assets/anek-telugu-regular-B9mpmNYt.woff2","./assets/index-Bp8PX4d-.css","./assets/page-h3hls5Da.css","./assets/words-pH-x9QZB.css","./assets/worker-DkVK8kB7.js","./about.html","./index.html","./privacy.html","./icons/mark.svg","./manifest.webmanifest"];
+
+self.addEventListener('install', (event) => {
+  event.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES)).then(() => self.skipWaiting()));
+});
+
+self.addEventListener('activate', (event) => {
+  event.waitUntil(
+    caches.keys()
+      .then((keys) => Promise.all(keys.filter((k) => k.startsWith('atlas-') && k !== CACHE).map((k) => caches.delete(k))))
+      .then(() => self.clients.claim()),
+  );
+});
+
+self.addEventListener('fetch', (event) => {
+  const { request } = event;
+  const url = new URL(request.url);
+  if (request.method !== 'GET' || url.origin !== location.origin) return;
+  if (request.mode === 'navigate') {
+    // Newest page first; the kept one only without internet.
+    event.respondWith(
+      fetch(request).catch(async () => {
+        const cache = await caches.open(CACHE);
+        return (await cache.match(request, { ignoreSearch: true, ignoreVary: true })) ?? (await cache.match('./', { ignoreVary: true })) ?? Response.error();
+      }),
+    );
+  } else if (/\/(assets|icons)\/[^/]+$/.test(url.pathname)) {
+    event.respondWith(caches.match(request, { ignoreVary: true }).then((kept) => kept ?? fetch(request)));
+  }
+});
