@@ -1,0 +1,41 @@
+[
+ {
+  "n": 0,
+  "url": "https://dgll.nic.in/DGLL-light-house-location/about-kolkata/kalingapatnam-lighthouse",
+  "error": "TimeoutError: The read operation timed out"
+ },
+ {
+  "n": 1,
+  "url": "https://lighthouse.nic.in/lighthouses/kolkata/kalingapatnam-lighthouse",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 42420,
+  "text": 2857
+ },
+ {
+  "n": 2,
+  "url": "https://ibiblio.org/lighthouse/inap.htm",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 59898,
+  "text": 32522
+ },
+ {
+  "n": 3,
+  "url": "https://sarsonkekhet.in/2019/10/13/odisha-style-madhukeshwar-temple-at-mukhalingam/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 226243,
+  "text": 7083
+ },
+ {
+  "n": 4,
+  "url": "https://en.wikipedia.org/wiki/Srikurmam_temple",
+  "error": "http 404"
+ },
+ {
+  "n": 5,
+  "url": "https://www.incredibleindia.gov.in/en/andhra-pradesh/srikakulam/srikurmam-temple",
+  "error": "http 404"
+ }
+]
