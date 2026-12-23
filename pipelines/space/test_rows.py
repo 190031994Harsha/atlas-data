@@ -29,3 +29,12 @@ def test_shift_by_whole_pixels():
 def test_places_are_unique():
     ids = [p["id"] for p in rows.places()]
     assert len(ids) == len(set(ids)) and all(p["name"].get("en") for p in rows.places())
+
+
+def test_offset_that_was_already_taken_off(monkeypatch):
+    shade = {"SCL": 4, "B02": 520}
+    monkeypatch.setattr(rows, "window", lambda path, name, b, w, h: np.full((h, w), shade[name], np.uint16))
+    done = {"path": "", "shift": 1000}
+    assert rows.clear(done, None) == (1.0, 520.0) and done["shift"] == 0
+    shade["B02"] = 1520; open_ = {"path": "", "shift": 1000}
+    assert rows.clear(open_, None) == (1.0, 520.0) and open_["shift"] == 1000

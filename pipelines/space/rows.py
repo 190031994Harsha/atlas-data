@@ -92,10 +92,15 @@ def clear(scene, b):
     """Share of the cut-out without cloud, shadow or gap, and the haze: blue of the darkest tenth of it."""
     c = window(scene["path"], "SCL", b, W // 4, H // 4)
     if c is None: return 0.0, 0.0
-    ok = float((~np.isin(c, (0, 1, 3, 8, 9, 10))).mean())
+    good = ~np.isin(c, (0, 1, 3, 8, 9, 10))
+    ok = float(good.mean())
     if ok < CLEAR: return ok, 0.0
     blue = window(scene["path"], "B02", b, W // 4, H // 4)
-    return (0.0, 0.0) if blue is None else (ok, float(np.percentile(blue.astype(int) - scene["shift"], 10)))
+    if blue is None: return 0.0, 0.0
+    low = float(np.percentile(blue[good], 10))
+    # Some scenes of 2025 are already corrected although their description does not say so: land is never darker than nothing.
+    if low < scene["shift"]: scene["shift"] = 0
+    return ok, low - scene["shift"]
 
 
 def dark_land(a):
@@ -131,14 +136,14 @@ def row(place, folder):
     squares = im.squares(g)
     near4 = ThreadPoolExecutor(3)
     def options(year):
-        near = sorted((s for q in squares for s in scenes(q, year) if s["shape"].contains(g) and s["name"] not in place.get("not", ())), key=lambda s: s["cloud"])[:9]
-        for s, c in zip(near, near4.map(lambda s: clear(s, b), near)): s = dict(s); s["clear"], s["haze"] = c; yield s
+        near = sorted((dict(s) for q in squares for s in scenes(q, year) if s["shape"].contains(g) and s["name"] not in place.get("not", ())), key=lambda s: s["cloud"])[:9]
+        for s, c in zip(near, near4.map(lambda s: clear(s, b), near)): s["clear"], s["haze"] = c; yield s
     chosen = choose({y: [s for s in options(y) if s["clear"] >= CLEAR] for y in YEARS})
     raw = {}
     for y, s in chosen.items():
         pad = [window(s["path"], n, b) for n in ("B04", "B03", "B02")]
         if any(p is None for p in pad): continue
-        lev = once(_levels, s["path"], lambda: (im.level(t := {"path": s["path"], "shift": s["shift"]}), t)[1])
+        lev = once(_levels, (s["path"], s["shift"]), lambda: (im.level(t := {"path": s["path"], "shift": s["shift"]}), t)[1])
         raw[y] = np.stack(pad).astype(np.int32) - s["shift"] - lev["level"][:, None, None]
     if len(raw) < 4 or max(raw) < 2025: return None
     dark = {y: dark_land(a) for y, a in raw.items()}; known = [d for d in dark.values() if d is not None]
@@ -180,6 +185,7 @@ def make(out, pbf, only):
     with zipfile.ZipFile(out / "space.zip", "w", zipfile.ZIP_STORED) as z:
         for f in sorted(pics.rglob("*.webp")): z.write(f, f.relative_to(pics))
     print(len(rows), "rows,", sum(len(r["shots"]) for r in rows), "pictures,", (out / "space.zip").stat().st_size // 1000, "KB")
+    if len(rows) < len(todo) * 0.7: raise SystemExit("too many rows without pictures: nothing is handed over")
 
 
 def sheet(out, folder, each=7):
