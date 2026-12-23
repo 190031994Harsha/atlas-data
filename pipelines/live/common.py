@@ -118,6 +118,21 @@ def _plain(name: str) -> str:
     return "".join(c for c in name.lower() if c.isalnum())
 
 
+_mandals: list | None = None
+
+
+def mandal_named(name: str, near: list | None = None) -> dict | None:
+    """Unit of out/units/mandals.json for an English name; with `near` (points) the one that lies there, because some names exist twice."""
+    global _mandals
+    if _mandals is None:
+        path = ROOT / "out/units/mandals.json"
+        _mandals = json.loads(path.read_text("utf-8"))["units"] if path.exists() else []
+    hits = [u for u in _mandals if _plain(u["name"]["en"]) == _plain(name)]
+    if near:
+        hits = [u for u in hits if any(km(*p, *u["centre"]) < 40 for p in near)]
+    return hits[0] if len(hits) == 1 else None
+
+
 ALIASES = {"nellore": "sripottisriramulunellore", "spsrnellore": "sripottisriramulunellore", "kadapa": "ysrkadapa", "ysr": "ysrkadapa",
            "konaseema": "drbrambedkarkonaseema", "anantapur": "ananthapuramu", "ntr": "ntr", "manyam": "parvathipurammanyam", "parvathipuram": "parvathipurammanyam",
            "alluri": "allurisitharamaraju", "markapur": "markapuram", "anakapalle": "anakapalli", "sathyasai": "srisathyasai"}

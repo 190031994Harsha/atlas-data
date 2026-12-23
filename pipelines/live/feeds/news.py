@@ -100,13 +100,14 @@ def run(old: dict) -> dict:
             missing.append(str(e)); continue
         since = dt.datetime.fromisoformat(done[key].replace("Z", "+00:00")) if key in done else last - MOST_FILES * QUARTER
         t = max(since, last - MOST_FILES * QUARTER) + QUARTER
+        good = since
         while t <= last:
             try:
-                count, found = read(t.strftime("%Y%m%d%H%M%S"), telugu); seen += count; new += found
+                count, found = read(t.strftime("%Y%m%d%H%M%S"), telugu); seen += count; new += found; good = t
             except (FeedError, zipfile.BadZipFile) as e:
                 if "404" not in str(e): missing.append(f"{t:%H:%M}: {str(e)[:60]}")
             t += QUARTER
-        done[key] = iso(last)
+        done[key] = iso(good)  # the newest file is sometimes announced before it is there: it is asked for again next time
     if len(missing) == 2 and not done:
         raise FeedError("; ".join(missing))
     limit = iso(now() - dt.timedelta(hours=24)); keys: set[str] = set(); items = []

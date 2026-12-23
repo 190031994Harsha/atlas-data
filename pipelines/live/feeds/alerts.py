@@ -3,7 +3,7 @@
 from __future__ import annotations
 import datetime as dt, re
 import xml.etree.ElementTree as ET
-from ..common import FeedError, feed, fetch, iso, now, units
+from ..common import FeedError, feed, fetch, iso, mandal_named, now, units
 
 NAME = "alerts"
 EVERY = 0
@@ -74,6 +74,19 @@ def tidy(area: str) -> str:
     return re.sub(r"\s+", " ", re.sub(r"\b[a-z]{2,4}-([a-z])", lambda m: m[1].upper(), area)).strip(" ,.")
 
 
+def telugu_title(entry: dict, centres: list) -> str | None:
+    """Event and place in Telugu from our own unit names: the mandals if every one of them is known, otherwise the districts."""
+    event = EVENTS.get(entry["event"].lower())
+    if not event:
+        return None
+    names = [n.strip() for n in re.split(r",|;", re.sub(r"\b(?:mandals?|districts?)\b\.?", "", entry["area"], flags=re.I)) if n.strip()]
+    found = [mandal_named(n, centres) for n in names]
+    if found and all(found):
+        return f"{event}: {', '.join(u['name']['te'] for u in found)} {'మండలాలు' if len(found) > 1 else 'మండలం'}"
+    districts = [names["te"] for unit, names, *_ in units().rows if unit in entry.get("units", []) and names.get("te")]
+    return f"{event}: {', '.join(districts)} {'జిల్లాలు' if len(districts) > 1 else 'జిల్లా'}" if districts else event
+
+
 def read(identifier: str) -> dict | None:
     root = ET.fromstring(fetch(f"{BASE}FetchXMLFile?identifier={identifier}", limit=2_000_000))
     if child(root, "status") != "Actual" or child(root, "msgType") == "Cancel":
@@ -101,7 +114,7 @@ def run(old: dict) -> dict:
         raise FeedError("sachet: unexpected page")
     ids = list(dict.fromkeys(re.findall(r"identifier=(\d+)", page)))
     before = old.get("alerts") or {}
-    known = {i["id"]: i for i in before.get("items", []) + before.get("ended", [])}
+    known = {i["id"]: i for i in before.get("items", []) + before.get("ended", []) if "event" in i}
     items, ended, failed = [], [], []
     for identifier in ids[:MAX_NEW]:
         entry = known.get(f"sachet:{identifier}")
@@ -112,13 +125,16 @@ def run(old: dict) -> dict:
                 failed.append(f"{identifier}: {str(e)[:80]}"); continue
         if not entry:
             continue
-        if dt.datetime.fromisoformat(entry["until"].replace("Z", "+00:00")) <= now():
-            ended.append({k: entry[k] for k in ("id", "title", "time", "from", "until", "level", "url") if k in entry}); continue
-        if "shape" not in entry:
+        over = dt.datetime.fromisoformat(entry["until"].replace("Z", "+00:00")) <= now()
+        if f"sachet:{identifier}" not in known or (not over and not entry.get("shape")):  # an area that could not be read is asked for again
             rings = shapes(identifier); centres = [middle(r) for r in rings]
             entry["shape"] = {"type": "MultiPolygon", "coordinates": [[r] for r in rings]} if rings else None
             if centres: entry["at"] = max(zip(rings, centres), key=lambda p: len(p[0]))[1]
             entry["units"] = sorted({u for c in centres for u in [units().at(*c)] if u})
+            te = telugu_title(entry, centres)
+            if te: entry["title"]["te"] = te
+        if over:
+            ended.append({k: entry[k] for k in ("id", "title", "event", "units", "time", "from", "until", "level", "url") if k in entry}); continue
         items.append(entry)
     if failed and not items and not ended:
         raise FeedError("sachet: no warning could be read; " + failed[0])
