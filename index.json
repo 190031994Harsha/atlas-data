@@ -1,0 +1,83 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/naidu-to-do-bhoomi-puja-tomorrow-to-replace-117-sir-arthur-cotton-barrage-gates-1970194",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 76664,
+  "text": 3898
+ },
+ {
+  "n": 1,
+  "url": "https://myoksha.com/antarvedi-lakshmi-narasimha-temple/",
+  "error": "URLError: <urlopen error [Errno 111] Connection refused>"
+ },
+ {
+  "n": 2,
+  "url": "https://www.tirthayatra.org/antarvedi-narasimha-temple/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 96970,
+  "text": 12285
+ },
+ {
+  "n": 3,
+  "url": "https://eastgodavari.ap.gov.in/?p=8743",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 133780,
+  "text": 5234
+ },
+ {
+  "n": 4,
+  "url": "https://trawell.in/andhra/rajahmundry/dowleswaram-barrage",
+  "status": 200,
+  "type": "text/html;charset=ISO-8859-1",
+  "bytes": 89401,
+  "text": 8590
+ },
+ {
+  "n": 5,
+  "url": "https://en.wikipedia.org/wiki/Annavaram",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 143142,
+  "text": 11245
+ },
+ {
+  "n": 6,
+  "url": "https://myoksha.com/draksharamam/",
+  "error": "URLError: <urlopen error [Errno 111] Connection refused>"
+ },
+ {
+  "n": 7,
+  "url": "https://en.wikipedia.org/wiki/Chinchinada",
+  "error": "http 404"
+ },
+ {
+  "n": 8,
+  "url": "https://en.wikipedia.org/wiki/Sir_Arthur_Cotton_Museum",
+  "error": "http 404"
+ },
+ {
+  "n": 9,
+  "url": "https://en.wikipedia.org/wiki/Raghavendra_Tirtha",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 216716,
+  "text": 18322
+ },
+ {
+  "n": 10,
+  "url": "https://guides.travel.sygic.com/production/en/Mantralayam",
+  "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+ },
+ {
+  "n": 11,
+  "url": "https://sea-seek.com/en/Vakalapudi-Lighthouse-Andhra-Pradesh-NE-India-",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 20500,
+  "text": 3753
+ }
+]
