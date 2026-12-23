@@ -11,11 +11,22 @@ OUT = Path(__file__).resolve().parents[2] / "out"
 SRC, DST = OUT / "towns/houses", OUT / "stats/extra"
 
 
+# In `towns/houses/mandals.json` all buildings of a town count in ONE mandal. Where the town spreads over several mandals (it has more people than that
+# mandal, or the neighbours have no row) the figures of these mandals are wrong, so they are left out; the town and the villages have their own rows.
+SPLIT = {"Anantapur Rural", "Anantapur Urban", "Badvel", "Gopavaram", "Kadapa", "Chinthakommadinne", "Guntur East", "Guntur West", "Mangalagiri", "Tadepalle", "Tadepalli", "Kakinada Rural", "Kakinada Urban",
+         "Kallur", "Kurnool Rural", "Kurnool Urban", "Nellore Rural", "Nellore Urban", "Rajamahendravaram Rural", "Rajamahendravaram Urban", "Srikakulam", "Etcherla", "Tirupati Rural", "Tirupati Urban",
+         "Vijayawada Central", "Vijayawada East", "Vijayawada North", "Vijayawada West", "Vijayawada Rural", "Bheemunipatnam", "Pendurthi", "Visakhapatnam Rural", "Gajuwaka", "Pedagantyada", "Gopalapatnam", "Mulagada",
+         "Seethammadhara", "Maharanipeta", "Anakapalle", "Anakapalli", "Parawada", "Vizianagaram Rural", "Vizianagaram Urban", "Atmakur", "Rampachodavaram"}
+
+
 def table(name):
     d = json.loads((SRC / name).read_text("utf-8"))
+    out = {u["id"] for u in json.loads((OUT / "units/mandals.json").read_text("utf-8"))["units"] if u["name"]["en"] in SPLIT}
     units, values = [], []
     for row in d["rows"]:
         r = dict(zip(d["columns"], row))
+        if r["id"] in out:
+            continue
         ok = not r["no_change"] and r["share_no_year"] <= .4 and r["b2016"] >= 50
         units.append(r["id"])
         values.append([r["b2023"], round(100 * (r["b2023"] - r["b2016"]) / r["b2016"], 1) if ok else None])
