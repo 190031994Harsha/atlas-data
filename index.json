@@ -1,0 +1,57 @@
+[
+ {
+  "n": 0,
+  "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2024/aug/doc202487368301.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 212571,
+  "text": 5079
+ },
+ {
+  "n": 1,
+  "url": "https://mnre.gov.in/grid-connected-solar-rooftop-programme/",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 4547,
+  "text": 4
+ },
+ {
+  "n": 2,
+  "url": "https://mnre.gov.in/en/notice/clarification-in-the-operational-guidelines-for-implementation-of-pm-surya-ghar-muft-bijli-yojana-for-the-component-cfa-to-residential-consumers/",
+  "error": "http 404"
+ },
+ {
+  "n": 3,
+  "url": "https://cdnbbsr.s3waas.gov.in/s3716e1b8c6cd17b771da77391355749f3/uploads/2024/09/20240909674764282.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 686522,
+  "text": 26577
+ },
+ {
+  "n": 4,
+  "url": "https://mnre.gov.in/static/uploads/2026/11/80f5d6e5efb892ac55998a309e7a63c4.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 40617295,
+  "text": 390167
+ },
+ {
+  "n": 5,
+  "url": "https://eparlib.nic.in/bitstream/123456789/2978624/1/AU1505_vQD5GI.pdf",
+  "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+ },
+ {
+  "n": 6,
+  "url": "https://solarrooftop.gov.in/faqs",
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "n": 7,
+  "url": "https://mnre.gov.in/solar-energy/grid-connected",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 4742,
+  "text": 4
+ }
+]
