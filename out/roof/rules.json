@@ -76,8 +76,8 @@
   "conditions": [
    {
     "text": {
-     "en": "Government help is for homes with a household electricity connection and stops at 3 kW; a larger plant gets no more.",
-     "te": "ప్రభుత్వ సాయం గృహ కరెంటు కనెక్షన్ ఉన్న ఇళ్లకే, అదీ 3 kW వరకే; అంతకంటే పెద్దదానికి అదనపు సాయం లేదు."
+     "en": "The government subsidy is for homes with a household electricity connection and stops at 3 kW; a larger plant gets no more.",
+     "te": "ప్రభుత్వ సబ్సిడీ గృహ కరెంటు కనెక్షన్ ఉన్న ఇళ్లకే, అదీ 3 kW వరకే; అంతకంటే పెద్దదానికి అదనపు సబ్సిడీ లేదు."
     },
     "as_of": "2024-08",
     "source": "src:mnre-solar-schemes-2024",
