@@ -1,0 +1,1267 @@
+[
+{
+"id": "arasavalli",
+"group": 1,
+"at": [
+83.91306,
+18.28813
+],
+"commons": [
+"Arasavalli Sun Temple"
+],
+"wiki": [
+"Arasavalli Sun Temple"
+],
+"osm": "arasavalli",
+"radius": 200
+},
+{
+"id": "srimukhalingam",
+"group": 1,
+"at": [
+83.96335,
+18.59494
+],
+"commons": [
+"Srimukhalingam temple"
+],
+"wiki": [
+"Srimukhalingam"
+],
+"osm": "mukhalinga",
+"radius": 200
+},
+{
+"id": "kalingapatnam-lighthouse",
+"group": 1,
+"at": [
+84.12174,
+18.34041
+],
+"commons": [
+"Kalingapatnam lighthouse"
+],
+"wiki": [
+"Kalingapatnam",
+"Kalingapatnam Lighthouse"
+],
+"osm": "kalingapatnam.*light",
+"radius": 200
+},
+{
+"id": "salihundam",
+"group": 1,
+"at": [
+84.04491,
+18.33373
+],
+"commons": [
+"Salihundam"
+],
+"wiki": [
+"Salihundam"
+],
+"osm": "salihundam",
+"radius": 200
+},
+{
+"id": "thotapalli-barrage",
+"group": 1,
+"at": null,
+"commons": [
+"Thotapalli barrage"
+],
+"wiki": [
+"Thotapalli Barrage",
+"Thotapalli Reservoir"
+],
+"osm": "thotapal",
+"radius": 500
+},
+{
+"id": "jhanjavathi-dam",
+"group": 1,
+"at": null,
+"commons": [
+"Janjhavathi rubber dam"
+],
+"wiki": [
+"Janjhavathi Reservoir",
+"Jhanjavati Dam"
+],
+"osm": "jh?an[jz]h?av",
+"radius": 500
+},
+{
+"id": "manyam-parvathipuram",
+"group": 1,
+"at": [
+83.4256,
+18.7833
+],
+"commons": [
+"Parvathipuram Andhra Pradesh temple"
+],
+"wiki": [
+"Parvathipuram",
+"Parvathipuram Manyam district"
+],
+"osm": "parvathipuram",
+"radius": 300
+},
+{
+"id": "vizianagaram-fort",
+"group": 1,
+"at": [
+83.41215,
+18.11096
+],
+"commons": [
+"Vizianagaram fort"
+],
+"wiki": [
+"Vizianagaram Fort"
+],
+"osm": "vizianagaram.*fort",
+"radius": 300
+},
+{
+"id": "vizianagaram-clock-tower",
+"group": 1,
+"at": null,
+"commons": [
+"Vizianagaram clock tower Ganta Stambham"
+],
+"wiki": [
+"Vizianagaram"
+],
+"osm": "ganta ?st",
+"radius": 100
+},
+{
+"id": "ramanarayanam",
+"group": 1,
+"at": null,
+"commons": [
+"Ramanarayanam Vizianagaram"
+],
+"wiki": [
+"Ramanarayanam"
+],
+"osm": "rama ?narayanam",
+"radius": 300
+},
+{
+"id": "bobbili-fort",
+"group": 1,
+"at": [
+83.35774,
+18.5748
+],
+"commons": [
+"Bobbili fort"
+],
+"wiki": [
+"Bobbili Fort",
+"Bobbili"
+],
+"osm": "bobbili.*fort",
+"radius": 300
+},
+{
+"id": "simhachalam",
+"group": 2,
+"at": [
+83.25052,
+17.76633
+],
+"commons": [
+"Simhachalam temple gopuram"
+],
+"wiki": [
+"Varaha Lakshmi Narasimha temple, Simhachalam"
+],
+"osm": "simhachalam.*temple",
+"radius": 200
+},
+{
+"id": "ross-hill-church",
+"group": 2,
+"at": null,
+"commons": [
+"Ross Hill church Visakhapatnam"
+],
+"wiki": [
+"Ross Hill",
+"Ross Hill Church"
+],
+"osm": "ross hill",
+"radius": 200
+},
+{
+"id": "thotlakonda",
+"group": 2,
+"at": [
+83.40922,
+17.82852
+],
+"commons": [
+"Thotlakonda"
+],
+"wiki": [
+"Thotlakonda"
+],
+"osm": "thotlakonda",
+"radius": 250
+},
+{
+"id": "devipuram",
+"group": 2,
+"at": [
+83.08296,
+17.76537
+],
+"commons": [
+"Devipuram temple"
+],
+"wiki": [
+"Devipuram"
+],
+"osm": "devipuram",
+"radius": 250
+},
+{
+"id": "bojjannakonda",
+"group": 2,
+"at": [
+83.01485,
+17.70955
+],
+"commons": [
+"Bojjannakonda"
+],
+"wiki": [
+"Bojjannakonda"
+],
+"osm": "bojjanna",
+"radius": 250
+},
+{
+"id": "araku-museum",
+"group": 2,
+"at": [
+82.87862,
+18.32413
+],
+"commons": [
+"Araku tribal museum"
+],
+"wiki": [
+"Araku Valley",
+"Araku Tribal Museum"
+],
+"osm": "tribal museum",
+"radius": 150
+},
+{
+"id": "borra-caves",
+"group": 2,
+"at": [
+83.03926,
+18.28091
+],
+"commons": [
+"Borra caves entrance"
+],
+"wiki": [
+"Borra Caves"
+],
+"osm": "borra.*cave",
+"radius": 200
+},
+{
+"id": "annavaram",
+"group": 3,
+"at": [
+82.40258,
+17.28333
+],
+"commons": [
+"Annavaram temple"
+],
+"wiki": [
+"Annavaram Satyanarayana Temple",
+"Satyanarayana Temple, Annavaram"
+],
+"osm": "satyanarayana.*temple",
+"radius": 200
+},
+{
+"id": "samalkot",
+"group": 3,
+"at": [
+82.17132,
+17.04218
+],
+"commons": [
+"Kumararama Bhimesvara temple Samalkot"
+],
+"wiki": [
+"Kumararama"
+],
+"osm": "kumarar",
+"radius": 200
+},
+{
+"id": "kakinada-city",
+"group": 3,
+"at": [
+82.235,
+16.95
+],
+"commons": [
+"Kakinada city landmark",
+"Kakinada clock tower",
+"Kakinada town hall"
+],
+"wiki": [
+"Kakinada"
+],
+"osm": "clock tower",
+"radius": 150
+},
+{
+"id": "draksharamam",
+"group": 3,
+"at": [
+82.0633,
+16.792
+],
+"commons": [
+"Draksharama temple"
+],
+"wiki": [
+"Draksharama",
+"Bhimeswara Temple, Draksharama"
+],
+"osm": "draksh",
+"radius": 200
+},
+{
+"id": "antarvedi",
+"group": 3,
+"at": [
+81.73349,
+16.33409
+],
+"commons": [
+"Antarvedi temple"
+],
+"wiki": [
+"Antarvedi"
+],
+"osm": "antarvedi",
+"radius": 250
+},
+{
+"id": "dindi-bridge",
+"group": 3,
+"at": null,
+"commons": [
+"Dindi Chinchinada bridge"
+],
+"wiki": [
+"Dindi, Konaseema district",
+"Chinchinada"
+],
+"osm": "chinchinada.*bridge",
+"radius": 400
+},
+{
+"id": "dowleswaram-barrage",
+"group": 3,
+"at": [
+81.75615,
+16.93631
+],
+"commons": [
+"Dowleswaram barrage"
+],
+"wiki": [
+"Dowleswaram Barrage"
+],
+"osm": "barrage",
+"radius": 800
+},
+{
+"id": "pushkar-ghat",
+"group": 3,
+"at": null,
+"commons": [
+"Pushkar Ghat Rajahmundry",
+"Kotilingala ghat"
+],
+"wiki": [
+"Rajahmundry",
+"Kotilingala Ghat"
+],
+"osm": "kotilinga",
+"radius": 250
+},
+{
+"id": "bhimavaram-somarama",
+"group": 4,
+"at": [
+81.53509,
+16.54127
+],
+"commons": [
+"Somarama Bhimavaram"
+],
+"wiki": [
+"Somarama"
+],
+"osm": "somaram",
+"radius": 200
+},
+{
+"id": "palakollu",
+"group": 4,
+"at": [
+81.72731,
+16.51673
+],
+"commons": [
+"Ksheerarama Palakollu temple"
+],
+"wiki": [
+"Ksheerarama"
+],
+"osm": "ksh?eerar",
+"radius": 200
+},
+{
+"id": "eluru-buddha",
+"group": 4,
+"at": null,
+"commons": [
+"Eluru Buddha statue"
+],
+"wiki": [
+"Eluru"
+],
+"osm": "buddha",
+"radius": 200
+},
+{
+"id": "dwaraka-tirumala",
+"group": 4,
+"at": [
+81.25657,
+16.95453
+],
+"commons": [
+"Dwaraka Tirumala temple"
+],
+"wiki": [
+"Dwaraka Tirumala"
+],
+"osm": "venkateswara.*temple",
+"radius": 200
+},
+{
+"id": "kondapalli-fort",
+"group": 4,
+"at": [
+80.53039,
+16.62505
+],
+"commons": [
+"Kondapalli fort"
+],
+"wiki": [
+"Kondapalli Fort"
+],
+"osm": "kondapalli.*fort",
+"radius": 300
+},
+{
+"id": "ambedkar-statue",
+"group": 4,
+"at": [
+80.63145,
+16.50728
+],
+"commons": [
+"Statue of Social Justice Vijayawada"
+],
+"wiki": [
+"Statue of Social Justice"
+],
+"osm": "ambedkar.*(statue|smriti)",
+"radius": 250
+},
+{
+"id": "paritala-hanuman",
+"group": 4,
+"at": [
+80.42334,
+16.64694
+],
+"commons": [
+"Paritala Hanuman statue"
+],
+"wiki": [
+"Paritala Anjaneya Temple",
+"Hanuman statue, Paritala"
+],
+"osm": "paritala",
+"radius": 200
+},
+{
+"id": "gunadala",
+"group": 4,
+"at": [
+80.65889,
+16.5188
+],
+"commons": [
+"Gunadala church St Mary"
+],
+"wiki": [
+"Gunadala Matha Shrine",
+"St. Mary's Church, Gunadala"
+],
+"osm": "gunadala",
+"radius": 200
+},
+{
+"id": "jinnah-tower",
+"group": 5,
+"at": null,
+"commons": [
+"Jinnah Tower Guntur"
+],
+"wiki": [
+"Jinnah Tower"
+],
+"osm": "jinnah",
+"radius": 150
+},
+{
+"id": "undavalli-caves",
+"group": 5,
+"at": [
+80.5817,
+16.49667
+],
+"commons": [
+"Undavalli caves"
+],
+"wiki": [
+"Undavalli Caves"
+],
+"osm": "undavalli.*cave",
+"radius": 200
+},
+{
+"id": "mangalagiri",
+"group": 5,
+"at": [
+80.5701,
+16.43704
+],
+"commons": [
+"Mangalagiri temple gopuram"
+],
+"wiki": [
+"Lakshmi Narasimha Temple, Mangalagiri"
+],
+"osm": "narasimha",
+"radius": 200
+},
+{
+"id": "amareswara",
+"group": 5,
+"at": [
+80.3592,
+16.58106
+],
+"commons": [
+"Amareswara temple Amaravathi"
+],
+"wiki": [
+"Amararama",
+"Amareswara Temple"
+],
+"osm": "amareswara",
+"radius": 200
+},
+{
+"id": "amaravathi-stupa",
+"group": 5,
+"at": [
+80.35652,
+16.5757
+],
+"commons": [
+"Amaravati stupa"
+],
+"wiki": [
+"Amaravati Stupa"
+],
+"osm": "maha.*st(u|h)pa",
+"radius": 200
+},
+{
+"id": "kotappakonda",
+"group": 5,
+"at": [
+80.03542,
+16.14697
+],
+"commons": [
+"Kotappakonda temple"
+],
+"wiki": [
+"Kotappakonda"
+],
+"osm": "kotappa",
+"radius": 250
+},
+{
+"id": "nagarjuna-sagar-dam",
+"group": 5,
+"at": [
+79.31092,
+16.57345
+],
+"commons": [
+"Nagarjuna Sagar dam"
+],
+"wiki": [
+"Nagarjuna Sagar Dam"
+],
+"osm": "nagarjuna.*dam",
+"radius": 1000
+},
+{
+"id": "machilipatnam-lighthouse",
+"group": 5,
+"at": [
+81.2339,
+16.24824
+],
+"commons": [
+"Machilipatnam lighthouse"
+],
+"wiki": [
+"Machilipatnam Lighthouse",
+"Machilipatnam"
+],
+"osm": "light ?house",
+"radius": 200
+},
+{
+"id": "machilipatnam-clock-tower",
+"group": 5,
+"at": null,
+"commons": [
+"Machilipatnam clock tower",
+"Koneru centre Machilipatnam"
+],
+"wiki": [
+"Machilipatnam"
+],
+"osm": "clock tower",
+"radius": 150
+},
+{
+"id": "bapatla-bhavanarayana",
+"group": 6,
+"at": [
+80.46778,
+15.90566
+],
+"commons": [
+"Bhavanarayana temple Bapatla"
+],
+"wiki": [
+"Bhavanarayana Temple, Bapatla",
+"Bapatla"
+],
+"osm": "bhavanarayana",
+"radius": 200
+},
+{
+"id": "saraswata-niketanam",
+"group": 6,
+"at": [
+80.30611,
+15.78328
+],
+"commons": [
+"Saraswata Niketanam Vetapalem"
+],
+"wiki": [
+"Saraswata Niketanam"
+],
+"osm": "saraswat.*niketan",
+"radius": 200
+},
+{
+"id": "bhattiprolu",
+"group": 6,
+"at": [
+80.78082,
+16.09947
+],
+"commons": [
+"Bhattiprolu stupa"
+],
+"wiki": [
+"Bhattiprolu",
+"Bhattiprolu Stupa"
+],
+"osm": "stupa",
+"radius": 150
+},
+{
+"id": "ongole-city",
+"group": 6,
+"at": [
+80.05,
+15.505
+],
+"commons": [
+"Ongole city",
+"Ongole clock tower",
+"Ongole bull statue",
+"Ongole temple"
+],
+"wiki": [
+"Ongole"
+],
+"osm": "clock tower",
+"radius": 150
+},
+{
+"id": "chandavaram",
+"group": 6,
+"at": [
+79.42793,
+15.93324
+],
+"commons": [
+"Chandavaram stupa"
+],
+"wiki": [
+"Chandavaram Buddhist site",
+"Chandavaram"
+],
+"osm": "chandavaram",
+"radius": 250
+},
+{
+"id": "markapur-chennakesava",
+"group": 6,
+"at": null,
+"commons": [
+"Markapur Chennakesava temple"
+],
+"wiki": [
+"Markapuram",
+"Chennakesava Temple, Markapur"
+],
+"osm": "ch?h?ennakesava",
+"radius": 200
+},
+{
+"id": "cumbum-tank",
+"group": 6,
+"at": null,
+"commons": [
+"Cumbum tank",
+"Cumbum lake Andhra"
+],
+"wiki": [
+"Cumbum Tank",
+"Cumbum Lake"
+],
+"osm": "cumbum",
+"radius": 1000
+},
+{
+"id": "nellore-ranganatha",
+"group": 6,
+"at": null,
+"commons": [
+"Ranganathaswamy temple Nellore"
+],
+"wiki": [
+"Sri Ranganathaswamy Temple, Nellore",
+"Ranganatha Temple, Nellore"
+],
+"osm": "ranganath?a",
+"radius": 200
+},
+{
+"id": "udayagiri-fort",
+"group": 6,
+"at": [
+79.27498,
+14.86519
+],
+"commons": [
+"Udayagiri fort Nellore"
+],
+"wiki": [
+"Udayagiri Fort, Andhra Pradesh",
+"Udayagiri Fort"
+],
+"osm": "udayagiri",
+"radius": 400
+},
+{
+"id": "srikalahasti",
+"group": 7,
+"at": [
+79.69826,
+13.74939
+],
+"commons": [
+"Srikalahasti temple gopuram"
+],
+"wiki": [
+"Srikalahasteeswara temple",
+"Srikalahasti Temple"
+],
+"osm": "kalahasti.*temple",
+"radius": 300
+},
+{
+"id": "govindaraja",
+"group": 7,
+"at": [
+79.41675,
+13.62994
+],
+"commons": [
+"Govindaraja temple Tirupati gopuram"
+],
+"wiki": [
+"Govindaraja Temple, Tirupati"
+],
+"osm": "govindaraja",
+"radius": 200
+},
+{
+"id": "chandragiri-fort",
+"group": 7,
+"at": [
+79.30528,
+13.58303
+],
+"commons": [
+"Chandragiri fort Raja Mahal"
+],
+"wiki": [
+"Chandragiri Fort"
+],
+"osm": "(raja|rani) ?mahal",
+"radius": 300
+},
+{
+"id": "kanipakam",
+"group": 7,
+"at": [
+79.03356,
+13.27701
+],
+"commons": [
+"Kanipakam temple"
+],
+"wiki": [
+"Vinayaka Temple, Kanipakam"
+],
+"osm": "kanipakam",
+"radius": 200
+},
+{
+"id": "chittoor-city",
+"group": 7,
+"at": [
+79.1,
+13.215
+],
+"commons": [
+"Chittoor Andhra Pradesh town",
+"Chittoor clock tower Andhra"
+],
+"wiki": [
+"Chittoor"
+],
+"osm": "clock tower",
+"radius": 150
+},
+{
+"id": "madanapalle",
+"group": 7,
+"at": [
+78.503,
+13.55
+],
+"commons": [
+"Madanapalle",
+"Besant Theosophical College Madanapalle"
+],
+"wiki": [
+"Madanapalle",
+"Besant Theosophical College"
+],
+"osm": "theosophical",
+"radius": 200
+},
+{
+"id": "horsley-hills",
+"group": 7,
+"at": [
+78.39653,
+13.65087
+],
+"commons": [
+"Horsley Hills"
+],
+"wiki": [
+"Horsley Hills"
+],
+"osm": "horsley",
+"radius": 300
+},
+{
+"id": "gurramkonda-fort",
+"group": 7,
+"at": [
+78.58616,
+13.77444
+],
+"commons": [
+"Gurramkonda fort Rangin Mahal"
+],
+"wiki": [
+"Gurramkonda Fort",
+"Gurramkonda"
+],
+"osm": "(gurram|rangin|mahal)",
+"radius": 400
+},
+{
+"id": "ameen-peer-dargah",
+"group": 8,
+"at": [
+78.82348,
+14.48631
+],
+"commons": [
+"Ameen Peer Dargah Kadapa"
+],
+"wiki": [
+"Ameen Peer Dargah"
+],
+"osm": "dargah",
+"radius": 200
+},
+{
+"id": "vontimitta",
+"group": 8,
+"at": [
+79.02646,
+14.39382
+],
+"commons": [
+"Vontimitta Kodandarama temple"
+],
+"wiki": [
+"Kodandarama Temple, Vontimitta"
+],
+"osm": "kodanda",
+"radius": 200
+},
+{
+"id": "annamayya-statue",
+"group": 8,
+"at": null,
+"commons": [
+"Annamayya statue Tallapaka 108"
+],
+"wiki": [
+"Tallapaka",
+"Annamacharya"
+],
+"osm": "annama(yya|charya)",
+"radius": 250
+},
+{
+"id": "belum-caves",
+"group": 8,
+"at": [
+78.11167,
+15.10218
+],
+"commons": [
+"Belum caves Buddha statue"
+],
+"wiki": [
+"Belum Caves"
+],
+"osm": "belum",
+"radius": 300
+},
+{
+"id": "yaganti",
+"group": 8,
+"at": [
+78.13853,
+15.35073
+],
+"commons": [
+"Yaganti temple"
+],
+"wiki": [
+"Yaganti",
+"Yaganti Temple"
+],
+"osm": "yaganti",
+"radius": 200
+},
+{
+"id": "ahobilam",
+"group": 8,
+"at": [
+78.67394,
+15.13372
+],
+"commons": [
+"Ahobilam temple gopuram"
+],
+"wiki": [
+"Ahobilam"
+],
+"osm": "ahobila",
+"radius": 250
+},
+{
+"id": "mahanandi",
+"group": 8,
+"at": [
+78.62745,
+15.47116
+],
+"commons": [
+"Mahanandi temple"
+],
+"wiki": [
+"Mahanandi",
+"Mahanandiswara Temple"
+],
+"osm": "mahanandi",
+"radius": 200
+},
+{
+"id": "nandyal-city",
+"group": 8,
+"at": [
+78.483,
+15.478
+],
+"commons": [
+"Nandyal"
+],
+"wiki": [
+"Nandyal"
+],
+"osm": "nandi",
+"radius": 150
+},
+{
+"id": "konda-reddy-fort",
+"group": 9,
+"at": [
+78.04865,
+15.83379
+],
+"commons": [
+"Konda Reddy Fort Kurnool"
+],
+"wiki": [
+"Konda Reddy Fort"
+],
+"osm": "konda ?reddy",
+"radius": 200
+},
+{
+"id": "abdul-wahab-tomb",
+"group": 9,
+"at": [
+78.04656,
+15.82728
+],
+"commons": [
+"Abdul Wahab Khan tomb Kurnool Gol Gummaz"
+],
+"wiki": [
+"Kurnool",
+"Tomb of Abdul Wahab Khan"
+],
+"osm": "gol",
+"radius": 150
+},
+{
+"id": "mantralayam",
+"group": 9,
+"at": [
+77.42221,
+15.9426
+],
+"commons": [
+"Mantralayam temple Raghavendra"
+],
+"wiki": [
+"Mantralayam",
+"Raghavendra Math (Mantralayam)"
+],
+"osm": "raghavendra",
+"radius": 200
+},
+{
+"id": "orvakal-rock-garden",
+"group": 9,
+"at": [
+78.15177,
+15.69184
+],
+"commons": [
+"Orvakal rock garden"
+],
+"wiki": [
+"Orvakal Rock Garden",
+"Orvakal"
+],
+"osm": "(orv|orav).*rock",
+"radius": 300
+},
+{
+"id": "adoni-masjid",
+"group": 9,
+"at": [
+77.27697,
+15.64216
+],
+"commons": [
+"Adoni Jamia Masjid",
+"Adoni fort"
+],
+"wiki": [
+"Adoni"
+],
+"osm": "jam(i|a)+ ?masjid",
+"radius": 300
+},
+{
+"id": "tadipatri-chintala",
+"group": 9,
+"at": [
+78.01045,
+14.91116
+],
+"commons": [
+"Chintala Venkataramana temple Tadipatri"
+],
+"wiki": [
+"Chintala Venkataramana Temple, Tadipatri"
+],
+"osm": "chintala",
+"radius": 200
+},
+{
+"id": "gooty-fort",
+"group": 9,
+"at": [
+77.65093,
+15.11368
+],
+"commons": [
+"Gooty fort"
+],
+"wiki": [
+"Gooty Fort"
+],
+"osm": "gooty",
+"radius": 400
+},
+{
+"id": "anantapur-clock-tower",
+"group": 9,
+"at": null,
+"commons": [
+"Anantapur clock tower"
+],
+"wiki": [
+"Anantapur"
+],
+"osm": "clock tower",
+"radius": 150
+},
+{
+"id": "penukonda-fort",
+"group": 9,
+"at": [
+77.58345,
+14.07045
+],
+"commons": [
+"Penukonda fort gagan mahal"
+],
+"wiki": [
+"Penukonda Fort",
+"Penukonda"
+],
+"osm": "(gagan|penu)",
+"radius": 400
+},
+{
+"id": "puttaparthi",
+"group": 9,
+"at": [
+77.8125,
+14.16368
+],
+"commons": [
+"Puttaparthi Chaitanya Jyoti museum",
+"Prasanthi Nilayam Puttaparthi"
+],
+"wiki": [
+"Prasanthi Nilayam",
+"Puttaparthi"
+],
+"osm": "(chaitanya|hill ?view|prasanthi)",
+"radius": 300
+},
+{
+"id": "kadiri",
+"group": 9,
+"at": [
+78.15528,
+14.10962
+],
+"commons": [
+"Kadiri Narasimha temple gopuram"
+],
+"wiki": [
+"Kadiri",
+"Khadri Lakshmi Narasimha Temple, Kadiri"
+],
+"osm": "narasimha",
+"radius": 200
+}
+]
