@@ -154,3 +154,5 @@ other than the Survey of India outline; text or pictures copied from newspapers 
 - 2026-12-23, buildings, `built.pmtiles`, zoom 6 to 12, layer `c`: points in the middle of cells (48 by 48 in a tile, about 200 m at zoom 12): `a`, `b`, `c` buildings of 2023 already seen in 2016, 2019, 2023 (rounded),
   `r` roofed share of the cell in percent, `q` = 1 where the first year is not trustworthy (then a = b = c; draw no change). Buildings without a clear year count in all three years, so 2016 looks a little too full.
 - 2026-12-23, buildings, `towns/houses/{districts,mandals,towns,villages-<district code>}.json`: `columns` and `rows`: `id, b2016, b2019, b2023, share_no_year, roof_ha, no_change`. Say "first seen in pictures of", never "built in".
+- 2026-12-23, 16:36 UTC, buildings, sizes in the release `tiles`, all measured, MB: base 247.1, buildings 270.0, buildings-sample 3.9, built 11.0, imagery 52.5, imagery-towns 58.9, india 16.3, people 5.9,
+  places 9.0, scenery 4.2, trees 16.6, units 21.8. Together 717 of 850. (`ap.osm.pbf` and `area.geojson` are inputs, not tiles.)
