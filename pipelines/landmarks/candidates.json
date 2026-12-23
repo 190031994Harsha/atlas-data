@@ -1263,5 +1263,223 @@
 ],
 "osm": "narasimha",
 "radius": 200
+},
+{
+"id": "vakalapudi-lighthouse",
+"group": 3,
+"at": null,
+"commons": [
+"Vakalapudi lighthouse Kakinada"
+],
+"wiki": [
+"Vakalapudi Lighthouse",
+"Vakalapudi"
+],
+"osm": "vakalapudi",
+"radius": 200
+},
+{
+"id": "sarpavaram",
+"group": 3,
+"at": null,
+"commons": [
+"Sarpavaram Bhavanarayana temple Kakinada"
+],
+"wiki": [
+"Sarpavaram"
+],
+"osm": "bhavanarayana",
+"radius": 200
+},
+{
+"id": "ongole-chennakesava",
+"group": 6,
+"at": null,
+"commons": [
+"Ongole Chennakesava temple hill"
+],
+"wiki": [
+"Ongole"
+],
+"osm": "(kesava|ongole bull|bull)",
+"radius": 200
+},
+{
+"id": "srisailam-temple",
+"group": 8,
+"at": [
+78.86815,
+16.07407
+],
+"commons": [
+"Srisailam Mallikarjuna temple"
+],
+"wiki": [
+"Mallikarjuna Temple, Srisailam"
+],
+"osm": "mallikarjuna",
+"radius": 250
+},
+{
+"id": "barah-shaheed",
+"group": 6,
+"at": null,
+"commons": [
+"Barah Shaheed Dargah Nellore"
+],
+"wiki": [
+"Bara Shaheed Dargah",
+"Nellore"
+],
+"osm": "sh?ah?eed",
+"radius": 200
+},
+{
+"id": "gandhi-hill",
+"group": 4,
+"at": [
+80.61699,
+16.52026
+],
+"commons": [
+"Gandhi Hill Vijayawada stupa"
+],
+"wiki": [
+"Gandhi Hill, Vijayawada"
+],
+"osm": "gandhi hill",
+"radius": 200
+},
+{
+"id": "cotton-museum",
+"group": 3,
+"at": null,
+"commons": [
+"Sir Arthur Cotton Museum Dowleswaram",
+"Arthur Cotton statue"
+],
+"wiki": [
+"Arthur Cotton Museum",
+"Cotton Museum"
+],
+"osm": "cotton",
+"radius": 200
+},
+{
+"id": "alluri-memorial",
+"group": 2,
+"at": null,
+"commons": [
+"Alluri Sitarama Raju statue Rampachodavaram",
+"Alluri Sitarama Raju memorial Krishnadevipeta"
+],
+"wiki": [
+"Alluri Sitarama Raju",
+"Rampachodavaram"
+],
+"osm": "alluri",
+"radius": 150
+},
+{
+"id": "srikurmam",
+"group": 1,
+"at": [
+84.00649,
+18.26996
+],
+"commons": [
+"Srikurmam temple"
+],
+"wiki": [
+"Srikurmam"
+],
+"osm": "kurm(a|am|anatha)",
+"radius": 200
+},
+{
+"id": "penchalakona",
+"group": 6,
+"at": [
+79.41246,
+14.33799
+],
+"commons": [
+"Penchalakona temple"
+],
+"wiki": [
+"Penchalakona"
+],
+"osm": "penchal",
+"radius": 300
+},
+{
+"id": "bhupathipalem",
+"group": 2,
+"at": null,
+"commons": [
+"Bhupathipalem reservoir Rampachodavaram",
+"Maredumilli Andhra"
+],
+"wiki": [
+"Bhupathipalem Reservoir",
+"Maredumilli"
+],
+"osm": "bhupat",
+"radius": 500
+},
+{
+"id": "kuchipudi-natyaramam",
+"group": 5,
+"at": null,
+"commons": [
+"Kuchipudi village Andhra Siddhendra"
+],
+"wiki": [
+"Kuchipudi, Krishna district"
+],
+"osm": "(siddhendra|natya)",
+"radius": 200
+},
+{
+"id": "guntur-city",
+"group": 5,
+"at": null,
+"commons": [
+"Guntur medical college",
+"Guntur town hall"
+],
+"wiki": [
+"Guntur"
+],
+"osm": "(town hall|medical college)",
+"radius": 100
+},
+{
+"id": "nellore-city",
+"group": 6,
+"at": null,
+"commons": [
+"Nellore clock tower",
+"Nellore city"
+],
+"wiki": [
+"Nellore"
+],
+"osm": "clock tower",
+"radius": 150
+},
+{
+"id": "tirupati-railway",
+"group": 7,
+"at": null,
+"commons": [
+"Tirupati Alipiri Garuda statue",
+"Alipiri gate"
+],
+"wiki": [
+"Alipiri"
+],
+"osm": "(alipiri|garuda)",
+"radius": 200
 }
 ]
