@@ -1,6 +1,6 @@
 """Telugu names of villages from Wikidata (labels, CC0), joined by code, or by the exact name in the same mandal.
 
-    python -m pipelines.base.telugu_names fetch HAND            on a GitHub machine (workflow spare-3.yml): raw rows into the folder HAND
+    python -m pipelines.base.telugu_names fetch HAND            on a GitHub machine (workflow spare-1.yml): raw rows into the folder HAND
     python -m pipelines.base.telugu_names join HAND/wikidata.json    writes telugu_villages.json: id -> [name, source]
     python -m pipelines.base.telugu_names apply                 puts these names into out/units/villages and out/search
 

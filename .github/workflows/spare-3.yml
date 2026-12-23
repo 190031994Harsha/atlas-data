@@ -1,16 +1,18 @@
-# Telugu names of villages: raw rows from Wikidata, handed back on the public branch try/telugu-out.
-# gh workflow run spare-3.yml --ref <branch>; then see pipelines/base/telugu_names.py
+# Base builder: sharp pictures (zoom 12 and 13) of the towns only, from the finished squares of a mosaic run.
 name: spare-3
-on: { workflow_dispatch: {} }
-permissions: { contents: write }
+on: { workflow_dispatch: { inputs: { run: { description: "id of the build-imagery run", required: true }, year: { default: "2026" }, limit: { default: "55" } } } }
+permissions: { contents: write, actions: read }
 jobs:
-  telugu:
+  towns:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 40
     env: { GH_TOKEN: "${{ github.token }}" }
     steps:
       - uses: actions/checkout@v7
-      - run: pip install -q pyyaml
-      - run: mkdir -p hand && set -o pipefail && timeout 25m python3 -u -m pipelines.base.telugu_names fetch hand 2>&1 | tee hand/report.txt
-      - if: always()
-        run: bash pipelines/common/handover.sh hand try/telugu-out
+      - uses: actions/download-artifact@v7
+        with: { pattern: part-*, path: parts, run-id: "${{ inputs.run }}", github-token: "${{ github.token }}" }
+      - uses: actions/setup-python@v7
+        with: { python-version: "3.13" }
+      - run: pip install -q numpy shapely pillow pmtiles && python -m pipelines.base.imagery towns ${{ inputs.year }} parts imagery-towns.pmtiles out/units/towns.json ${{ inputs.limit }}
+      - run: gh release upload tiles imagery-towns.pmtiles --clobber
+      - run: bash pipelines/common/handover.sh hand try/base-boxes
