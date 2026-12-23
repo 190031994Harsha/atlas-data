@@ -1,0 +1,1 @@
+import{v as e}from"./index-Ctani-CC.js";import{i as t}from"./parts-B-wttJJ1.js";var n=e(()=>({filter:t,changedIn:``})),r=e=>n.setState(t=>({filter:{...t.filter,...e}}));export{n,r as t};

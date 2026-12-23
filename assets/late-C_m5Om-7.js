@@ -1,0 +1,1 @@
+function e(e,t,n=!1){let r=t===`te`;if(e<24)return r?`${n?`కనీసం `:``}${e} ${e===1?`నెల`:`నెలల`} ఆలస్యం`:`late by ${n?`at least `:``}${e} ${e===1?`month`:`months`}`;let i=Math.floor(e/12);return n?r?`కనీసం ${i} ఏళ్ల ఆలస్యం`:`late by at least ${i} years`:e%12?r?`${i} ఏళ్లకు పైగా ఆలస్యం`:`late by over ${i} years`:r?`${i} ఏళ్ల ఆలస్యం`:`late by ${i} years`}export{e as t};
