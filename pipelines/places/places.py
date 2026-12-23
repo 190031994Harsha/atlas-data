@@ -14,7 +14,7 @@ import shapely
 from rapidfuzz import fuzz
 from scipy.spatial import cKDTree
 from pipelines.base.fold import fold
-from pipelines.common.no_label import NoLabel
+from pipelines.common.no_label import CONTACT, NoLabel
 from pipelines.common.osm_filter import cut_areas
 
 AMENITY = {**dict.fromkeys("restaurant cafe fast_food food_court ice_cream bar pub biergarten".split(), ("food", 7)),
@@ -107,6 +107,7 @@ def from_osm(path: str) -> list[dict]:
         else: continue
         k, r = kind
         en, te = names(tags)
+        en, te = ('' if JUNK.search(x) or CONTACT.search(x) else x for x in (en, te))      # numbers of telephones, addresses of web pages
         if not en and not te: continue
         if "wikidata" in tags or "wikipedia" in tags:
             r = max(0, min(r - 2, 3) if k in ("sight", "worship", "museum", "park", "beach", "water", "college", "airport", "port", "rail") else r - 1)
@@ -147,7 +148,7 @@ def main(ap: str, raw: str, overture: str, out: str) -> None:
         name = re.sub(r"\s+", " ", (row["names"] or {}).get("primary") or "").strip()
         if not k: count["left out: kind not used"] += 1; continue
         if (row["confidence"] or 0) < 0.6 or row["operating_status"] in ("permanently_closed", "temporarily_closed"): count["left out: not sure enough or closed"] += 1; continue
-        if len(name) < 3 or len(name) > 70 or JUNK.search(name) or PERSON.search(name): count["left out: name of a person, too short or no name"] += 1; continue
+        if len(name) < 3 or len(name) > 70 or JUNK.search(name) or CONTACT.search(name) or PERSON.search(name): count["left out: name of a person, too short or no name"] += 1; continue
         context = {"fuel": {"amenity": "fuel"}, "rail": {"railway": "station"}}.get(k, {})
         if no or not rules.name_ok(name, **context): continue        # not counted
         te = name if INDIC.search(name) else ""

@@ -55,6 +55,12 @@ def test_strip():
     assert R.clean({"amenity": "laboratory", "name": "Lemon BSL-4 Lab"}) == {"amenity": "laboratory"}
 
 
+def test_contacts():
+    from pipelines.common.no_label import without_contacts
+    assert without_contacts({"shop": "yes", "name": "Lemon Shop 98765 43210", "phone": "1", "contact:email": "a"}) == {"shop": "yes"}
+    assert without_contacts({"name": "Lemon Shop 24/7", "ref": "1234567890"}) == {"name": "Lemon Shop 24/7", "ref": "1234567890"}
+
+
 def test_plain_names():
     assert R.name_ok("Lemon Town") and not R.name_ok("Lemon Missile Works")
     assert R.name_ok("Lemon Cantonment", place="town") and not R.name_ok("Lemon Cantonment")

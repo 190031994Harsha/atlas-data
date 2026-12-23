@@ -1,6 +1,6 @@
 """Search index in small files. python -m pipelines.base.search_index PLACES.ndjson[.gz]
 
-out/search/top.json: states, districts, mandals, towns. out/search/<two letters of the sound key>.json: villages and places up to rank 7.
+out/search/top.json: states, districts, mandals, towns. out/search/<two letters of the sound key>.json: villages and places up to rank 6.
 Row: [id, en, te, lon, lat, rank, parent, other names]. Rank 0 = most important. The app folds names with the same rules (fold.ts).
 """
 import gzip, json, re, sys
@@ -14,7 +14,9 @@ ALSO = {"Visakhapatnam": "Vizag|Waltair|Vizagapatam", "Vijayawada": "Bezawada|�
         "Machilipatnam": "Masulipatnam|Bandar|బందరు", "Kakinada": "Cocanada", "Eluru": "Ellore", "Srikakulam": "Chicacole", "Ananthapuramu": "Anantapur", "Bheemunipatnam": "Bhimili|Bimlipatam|భీమిలి",
         "Sri Potti Sriramulu Nellore": "Nellore|SPSR Nellore", "NTR": "NTR Vijayawada", "Dr. B.R. Ambedkar Konaseema": "Konaseema|కోనసీమ", "Alluri Sitharama Raju": "ASR|Alluri Sitarama Raju", "Guntur": "Guntoor"}
 WEAK = {"of", "the", "and", "sri", "dr", "br", "st", "no", "in", "at", "near", "new", "old", "road"}
-RANK_KEEP = 7
+RANK_KEEP = 6
+# words that stand in thousands of names: they open a file only as the first word
+COMMON = {fold(w) for w in 'hospital hospitals hotel hotels school college temple church masjid mosque center centre medical medicals restaurant store stores station office high public junior degree government govt college university house guest lodge park bank clinic nursing home general supermarket petrol pump bunk fuel post police railway society limited ltd pvt private and andhra pradesh ap branch family model english medium lake tank cheruvu devasthanam swamy swami'.split()}
 rows, top = [], []
 
 
@@ -41,7 +43,7 @@ for r in rows:
     keys = set()
     for name in r[1:3]:
         words = fold(name).split()
-        keys |= {w[:2] for w in words[:4] if len(w) >= 2 and (w not in WEAK or len(words) == 1)}
+        keys |= {w[:2] for i, w in enumerate(words[:4]) if len(w) >= 2 and (i == 0 or w not in COMMON) and (w not in WEAK or len(words) == 1)}
     for k in keys: shards[k].append(r)
 out = ROOT / "search"; out.mkdir(exist_ok=True)
 for old in out.glob("??.json"): old.unlink()

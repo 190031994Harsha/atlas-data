@@ -17,7 +17,7 @@ import osmium
 import osmium.filter
 import shapely
 from shapely import STRtree, wkb
-from .no_label import NoLabel, NAME_KEYS
+from .no_label import NoLabel, NAME_KEYS, without_contacts
 
 BUFFER_M = {"nuclear": 1000.0}      # entry 28 of the official list asks for 1 km around these deposits
 DEFAULT_BUFFER_M = 25.0             # gates and walls
@@ -128,7 +128,7 @@ def run(source: str, target: str) -> Counter:
             if v.drop:
                 new = None
             else:
-                new = {k: x for k, x in tags.items() if k not in v.strip}
+                new = without_contacts({k: x for k, x in tags.items() if k not in v.strip})
                 if is_inside:
                     count["inside an area"] += 1
                     new = _inside(new)
