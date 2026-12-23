@@ -1,0 +1,50 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.afgc.asso.fr/app/uploads/2018/05/156-Kanappan.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 522374,
+  "text": 15558
+ },
+ {
+  "n": 1,
+  "url": "https://sathyasai.org/node/278",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 252659,
+  "text": 20149
+ },
+ {
+  "n": 2,
+  "url": "https://holidify.com/places/puttaparthi/chaitanya-jyoti-museum-sightseeing-3338.html",
+  "status": 200,
+  "type": "text/html;charset=UTF-8",
+  "bytes": 247911,
+  "text": 3859
+ },
+ {
+  "n": 3,
+  "url": "https://www.tourtravelworld.com/india/puttaparthy/chaitanya-jyoti-museum.htm",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 143192,
+  "text": 14096
+ },
+ {
+  "n": 4,
+  "url": "https://sakti.in/classic/godavaribasin/irrigationa-Eastgodavari.htm",
+  "status": 200,
+  "type": "text/html",
+  "bytes": 30510,
+  "text": 7878
+ },
+ {
+  "n": 5,
+  "url": "https://inditales.com/araku-tribal-museum/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 223402,
+  "text": 11037
+ }
+]
