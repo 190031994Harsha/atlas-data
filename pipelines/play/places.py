@@ -114,7 +114,8 @@ def f_people(i):
     if i.startswith("m:"):
         f = figure(load(f"stats/unit/mandal/{i[2:]}.json")["facts"], "population_2011")
         return fact(f"{number(f['value'])} people lived in this mandal in 2011.", f"2011లో ఈ మండలంలో {number(f['value'])} మంది నివసించారు.", f["source"])
-    f = figure(known()[i].get("facts", []), "population_2011") if i.startswith("t:") else None
+    town = f"stats/unit/town/{i[2:]}.json"  # the same figure as in the card and in "More or less"
+    f = (figure(load(town)["facts"], "population_2011") if (OUT / town).exists() else None) or figure(known()[i].get("facts", []), "population_2011") if i.startswith("t:") else None
     city = f and known()[i]["type"] == "corporation"
     return f and fact(f"The {'city' if city else 'town'} had {number(f['value'])} people in 2011.", f"2011లో ఈ {'నగర' if city else 'పట్టణ'} జనాభా {number(f['value'])}.", f["source"])
 
@@ -253,7 +254,9 @@ def arrange(lists, places, seed=20261224, rounds=500000):
 
     def cost(day):
         five = [x[day % len(x)] for x in lists]
-        return 10 * max(0, 4 - len({places[i]["district"] for i in five})) + 4 * sum((a, b) in near for n, a in enumerate(five) for b in five[:n])
+        names = len({places[i]["district"] for i in five})
+        towns = sum(places[i]["kind"] == "town" for i in five)
+        return 10 * max(0, 4 - names) + (5 - names) + 3 * max(0, towns - 3) + 4 * sum((a, b) in near for n, a in enumerate(five) for b in five[:n])
     days = range(FIRST, FIRST + DAYS)
     now = {d: cost(d) for d in days}
     for _ in range(rounds):

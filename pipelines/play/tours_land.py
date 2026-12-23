@@ -18,7 +18,7 @@ krishna = tour("krishna", ("The Krishna: who drinks it?", "కృష్ణా �
          ("At Vijayawada, Prakasam Barrage holds the river back: green water on one side, pale sand on the other. Look for the canals that start beside it.",
           "విజయవాడలో ప్రకాశం బ్యారేజీ నదిని ఆపుతుంది: ఒక వైపు ఆకుపచ్చని నీళ్లు, మరో వైపు లేత ఇసుక. దాని పక్కనే మొదలయ్యే కాలువల కోసం చూడండి."), ["src:osm", "src:sentinel-2", WIKI], spot="o:w146363785"),
     step([81.0, 16.25], 10.3, 40, -20, ("Fields that drink", "నీళ్లు తాగే పొలాలు"),
-         (f"The biggest drinkers are not people but fields. In Krishna district {district('Krishna', 'irrigated_share', year24):g}% of the sown land was watered by people in 2023-24, not by rain alone.",
+         (f"The biggest drinkers are not people but fields. In Krishna district {district('Krishna', 'irrigated_share', year24):g}% of the sown land was irrigated in 2023-24: it did not live on rain alone.",
           f"ఎక్కువ నీళ్లు తాగేది మనుషులు కాదు, పొలాలు. 2023-24లో కృష్ణా జిల్లాలో సాగు భూమిలో {district('Krishna', 'irrigated_share', year24):g}% వానపైనే ఆధారపడలేదు; దానికి సాగునీరు అందింది."), [ABS]),
     step([79.62, 14.33], 11.3, 45, 10, ("The surprising answer", "ఆశ్చర్యపరిచే జవాబు"),
          ("The city is Chennai: from Kandaleru lake, Krishna water goes on to Tamil Nadu, where the river does not flow. Where does the water in your glass come from?",
@@ -114,7 +114,7 @@ amaravati = tour("amaravati", ("Amaravati, today and planned", "అమరావ�
          (f"A new railway of 57 km to Amaravati is approved. The report of October 2026 gives {percent('amaravati-railway', '2026-10', MO)}% physical progress, so do not look for the rails yet.",
           f"అమరావతికి 57 కిలోమీటర్ల కొత్త రైలు మార్గానికి ఆమోదం ఉంది. 2026 అక్టోబర్ నివేదికలో భౌతిక పని {percent('amaravati-railway', '2026-10', MO)}%; కాబట్టి ఇప్పుడే పట్టాల కోసం వెతకకండి."), [MO], ["projects"], "p:amaravati-railway"),
     step([80.53, 16.51], 11.6, 55, -40, ("Three different things", "మూడు వేర్వేరు విషయాలు"),
-         ("So a growing capital is three things at once: some of it in use, some approved, some only planned. Which of the three is the easiest to mix up?",
+         ("So a growing capital is three things at once: some of it in use, some approved, some only planned. Which two of them are easy to mix up?",
           "అంటే పెరుగుతున్న రాజధానిలో ఒకేసారి మూడు ఉంటాయి: కొన్ని వాడుకలో, కొన్ని ఆమోదం పొందినవి, కొన్ని ప్రణాళికలోనే. వీటిలో ఏ రెండిటిని సులభంగా కలగలిపేస్తాం?"), [GIS, MO]))
 
 dry, wet = district("Ananthapuramu", "rainfall", "2024-05-31"), district("Krishna", "rainfall", "2024-05-31")
@@ -159,7 +159,7 @@ crops = tour("crops", ("What Andhra grows", "ఆంధ్రాలో ఏం ప
     step([77.95, 15.7], 10.5, 45, 0, ("Not where you think", "మీరు అనుకున్న చోట కాదు"),
          ("Guntur is famous for chillies. But in 2024-25 Kurnool district had the most land under them, 23.66% of the state's chilli fields.",
           "మిర్చి అంటే గుంటూరు గుర్తొస్తుంది. కానీ 2024-25లో ఎక్కువ మిర్చి సాగు కర్నూలు జిల్లాలో, రాష్ట్రంలోని మిర్చి పొలాల్లో 23.66%."), [CROP, WIKI]),
-    step([77.7, 14.45], 10.6, 45, -20, ("Groundnut in red soil", "ఎర్ర నేలలో వేరుశనగ"),
+    step([77.2, 14.75], 10.6, 45, -20, ("Groundnut in red soil", "ఎర్ర నేలలో వేరుశనగ"),
          ("Red-brown land with green dots: this is Anantapur. Five districts, this one among them, held 87.5% of the state's groundnut land in 2024-25.",
           "ఎర్రని నేల, మధ్యలో ఆకుపచ్చ చుక్కలు: ఇది అనంతపురం. 2024-25లో రాష్ట్రంలోని వేరుశనగ సాగులో 87.5% ఐదు జిల్లాల్లోనే ఉంది; వాటిలో ఇది ఒకటి."), [CROP]),
     step([81.55, 16.6], 11, 45, 10, ("The winner is paddy", "గెలిచింది వరి"),

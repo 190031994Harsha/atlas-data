@@ -62,7 +62,7 @@ forts = tour("forts", ("Forts of the south", "దక్షిణాది కో
           "కర్నూలులో పాత కోట చోటంతా నగరం పెరిగింది. ఈ గుండ్రని బురుజు, కొండారెడ్డి బురుజు, కోటలో మిగిలిన భాగం."), [WIKI], spot="o:w617360757"),
     step([77.651, 15.1137], 13.3, 58, -30, ("Water decides", "నీళ్లే నిర్ణయించాయి"),
          ("Gooty had 108 wells, yet in 1775, after a siege of two months, the water ran out and it had to give up. So a fort is only as strong as what?",
-          "గుత్తి కోటలో 108 బావులు ఉన్నాయి, అయినా 1775లో రెండు నెలల ముట్టడి తర్వాత నీళ్లు అయిపోయి లొంగిపోవాల్సి వచ్చింది. మరి కోటకు అసలు బలం ఏది?"), [WIKI], spot="o:w322960645"))
+          "గుత్తి కోటలో 108 బావులు ఉండేవి, అయినా 1775లో రెండు నెలల ముట్టడి తర్వాత నీళ్లు అయిపోయి లొంగిపోవాల్సి వచ్చింది. మరి కోటకు అసలు బలం ఏది?"), [WIKI], spot="o:w322960645"))
 
 kpt = item("krishnapatnam-port-phase-2")["today"]["en"]
 assert "37.8 million tonnes handled from April to November 2024" in kpt and "11 berths working" in kpt
@@ -76,8 +76,8 @@ ports = tour("ports", ("What a port needs", "ఓడరేవుకు ఏం క
          ("Krishnapatnam moved 37.8 million tonnes from April to November 2024: about 15 lakh lorries of 25 tonnes each. Look for black ground by the water; coal is a main cargo.",
           "2024 ఏప్రిల్ నుంచి నవంబర్ వరకు కృష్ణపట్నం 3.78 కోట్ల టన్నులు తరలించింది: 25 టన్నుల లారీలు సుమారు 15 లక్షలు. నీటి పక్కన నల్లని నేల కోసం చూడండి; బొగ్గు ముఖ్యమైన సరుకు."), [SES, WIKI], ["projects"], "p:krishnapatnam-port-phase-2"),
     step([80.123, 14.2885], 12, 45, 30, ("Factories behind it", "వెనుక ఫ్యాక్టరీల స్థలం"),
-         (f"Goods need work and roads behind the port. An industrial area is being laid out here: {percent('krishnapatnam-node', '2026-10', MO)}% done in October 2026.",
-          f"సరుకులకు ఓడరేవు వెనుక పనులు, రోడ్లు కావాలి. ఇక్కడ ఒక పారిశ్రామిక ప్రాంతం సిద్ధమవుతోంది: 2026 అక్టోబర్‌కు {percent('krishnapatnam-node', '2026-10', MO)}% పూర్తి."), [MO], ["projects"], "p:krishnapatnam-node"),
+         (f"Goods need factories and roads behind the port. An industrial area is being laid out here: {percent('krishnapatnam-node', '2026-10', MO)}% done in October 2026.",
+          f"సరుకులకు ఓడరేవు వెనుక పరిశ్రమలు, రోడ్లు కావాలి. ఇక్కడ ఒక పారిశ్రామిక ప్రాంతం సిద్ధమవుతోంది: 2026 అక్టోబర్‌కు {percent('krishnapatnam-node', '2026-10', MO)}% పూర్తి."), [MO], ["projects"], "p:krishnapatnam-node"),
     step([80.075, 15.02], 12.5, 45, -20, ("Digging the sea floor", "సముద్రం అడుగు తవ్వడం"),
          ("At Ramayapatnam a port is under construction. Dredgers dig the sea floor deeper for big ships: 56.8% of that was done in November 2024.",
           "రామాయపట్నంలో ఓడరేవు నిర్మాణంలో ఉంది. పెద్ద ఓడల కోసం సముద్రం అడుగును లోతుగా తవ్వుతారు: 2024 నవంబర్‌కు ఆ పనిలో 56.8% పూర్తయింది."), [SES], ["projects"], "p:ramayapatnam-port"),
@@ -85,8 +85,8 @@ ports = tour("ports", ("What a port needs", "ఓడరేవుకు ఏం క
          ("Find the curved arm that reaches into the sea at Machilipatnam: a breakwater, a wall that calms the waves. In November 2024 the breakwaters were 56.69% ready.",
           "మచిలీపట్నంలో సముద్రంలోకి చాచిన వంపు చేతిని కనుక్కోండి: అది బ్రేక్‌వాటర్, అలలను తగ్గించే గోడ. 2024 నవంబర్‌కు బ్రేక్‌వాటర్ల పని 56.69% పూర్తయింది."), [SES, "src:sentinel-2"], ["projects"], "p:machilipatnam-port"),
     step([82.28, 16.955], 12, 45, 0, ("Three things together", "మూడూ కలిస్తేనే"),
-         ("So a big ship needs deep water, calm water, and work behind the shore. Kakinada's port lies right beside its city: which goods from your home came by sea?",
-          "కాబట్టి పెద్ద ఓడకు లోతైన నీళ్లు, అలలు లేని నీళ్లు, తీరం వెనుక పనులు కావాలి. కాకినాడ పోర్టు నగరం పక్కనే ఉంది: మీ ఇంట్లో ఏ వస్తువులు సముద్రం దాటి వచ్చాయి?"), [SES]))
+         ("So a big ship needs deep water, calm water, and factories behind the shore. Kakinada's port lies right beside its city: which goods from your home came by sea?",
+          "కాబట్టి పెద్ద ఓడకు లోతైన నీళ్లు, అలలు లేని నీళ్లు, తీరం వెనుక పరిశ్రమలు కావాలి. కాకినాడ పోర్టు నగరం పక్కనే ఉంది: మీ ఇంట్లో ఏ వస్తువులు సముద్రం దాటి వచ్చాయి?"), [SES]))
 
 works, crore = problem("x:cyclone-michaung", "road_repairs_sanctioned"), problem("x:cyclone-michaung", "road_repair_money")
 assert 22 < crore / works * 100 < 23.5

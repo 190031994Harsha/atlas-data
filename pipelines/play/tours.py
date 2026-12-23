@@ -107,6 +107,12 @@ def check(tours):
             assert 6.5 <= v["zoom"] <= 15.5 and 20 <= v["pitch"] <= 60, f"{where}: view"
 
 
+# Which article a step rests on: the visitor finds the page, not only "Wikipedia".
+ARTICLES = {"godavari": {1: "godavari-river", 5: "dowleswaram-barrage", 6: "godavari-river"}, "krishna": {2: "srisailam-dam", 3: "nagarjuna-sagar-dam"}, "forts": {1: "gandikota", 6: "gooty-fort"}, "ghats": {2: "borra-caves"},
+            "coast": {2: "coringa-wildlife-sanctuary"}, "buddhist": {1: "amaravati-stupa", 4: "bojjannakonda", 5: "salihundam", 6: "amaravati-stupa"},
+            "worship": {2: "gunadala-matha-shrine", 4: "gandikota"}, "rayalaseema": {4: "gandikota"}, "cyclone": {1: "cyclone-michaung", 2: "cyclone-michaung", 3: "cyclone-michaung"}}
+
+
 def main():
     from tours_land import LAND
     from tours_people import PEOPLE
@@ -114,6 +120,11 @@ def main():
     order = ["krishna", "godavari", "buddhist", "crops", "forts", "ghats", "coast", "worship", "amaravati", "rayalaseema", "ports", "cyclone"]
     tours = [by.pop(x) for x in order]
     assert not by
+    for tid, steps in ARTICLES.items():
+        tour_steps = next(t for t in tours if t["id"] == tid)["steps"]
+        for n, article in steps.items():
+            assert WIKI in tour_steps[n - 1]["sources"], (tid, n)
+            tour_steps[n - 1]["sources"] = [f"src:wp-{article}" if x == WIKI else x for x in tour_steps[n - 1]["sources"]]
     check(tours)
     (OUT / "tours").mkdir(exist_ok=True)
     dump = lambda name, x: (OUT / "tours" / f"{name}.json").write_text(json.dumps(x, ensure_ascii=False, separators=(",", ":")), "utf-8")  # noqa: E731
