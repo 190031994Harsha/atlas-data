@@ -1,0 +1,23 @@
+[
+ {
+  "n": 0,
+  "url": "https://future.indiankanoon.org/doc/101893",
+  "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+ },
+ {
+  "n": 1,
+  "url": "https://mcrhrdi.gov.in/2026/deputycollectors/presentations/All/2-PPT-LTR%20-Trinadha%20rao-%2031st%20March%2026.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 864887,
+  "text": 33109
+ },
+ {
+  "n": 2,
+  "url": "https://judicialportal.informea.org/sites/default/files/court-case/COU-156219.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 321731,
+  "text": 399281
+ }
+]
