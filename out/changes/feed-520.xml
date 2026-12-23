@@ -1,0 +1,511 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+ <id>urn:bharat-atlas:changes:520</id>
+ <title>Bharat Atlas: what changed, Visakhapatnam | భారత్ అట్లాస్: ఏం మారింది, విశాఖపట్నం</title>
+ <updated>2026-12-23T00:00:00+05:30</updated>
+ <author>
+  <name>Bharat Atlas</name>
+ </author>
+ <link rel="self" type="application/atom+xml" href="feed-520.xml" />
+ <link rel="alternate" type="text/html" href="../../#s=d:520" />
+ <entry>
+  <id>urn:bharat-atlas:change:2026-10:simhachalam-rail-flyover:cost_changed</id>
+  <title>Pendurthi to Simhachalam North: rail flyover, 7.1 km: cost in the report changed from ₹183.65 crore to ₹292.84 crore | Pendurthi to Simhachalam North: rail flyover, 7.1 km: నివేదికలో వ్యయం ₹183.65 కోట్ల నుంచి ₹292.84 కోట్లకు మారింది</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="cost_changed" />
+  <link rel="alternate" type="text/html" href="../../#s=p:simhachalam-rail-flyover" />
+  <link rel="via" href="https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf" title="Flash report on central sector projects, October 2026" />
+  <content type="text">October 2026: cost in the report changed from ₹183.65 crore to ₹292.84 crore. Compared with September 2026. Source: Flash report on central sector projects, October 2026, Ministry of Statistics and Programme Implementation.
+2026 అక్టోబర్: నివేదికలో వ్యయం ₹183.65 కోట్ల నుంచి ₹292.84 కోట్లకు మారింది. పోల్చినది: 2026 సెప్టెంబర్. మూలం: Flash report on central sector projects, October 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:2026-10:esic-hospital-sheelanagar:moved_on</id>
+  <title>ESIC hospital, Sheelanagar (350 + 50 beds): work 98% → 99% | ఈఎస్ఐ ఆసుపత్రి, షీలానగర్: పని 98% → 99%</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:esic-hospital-sheelanagar" />
+  <link rel="via" href="https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf" title="Flash report on central sector projects, October 2026" />
+  <content type="text">October 2026: work 98% → 99%. Compared with September 2026. Source: Flash report on central sector projects, October 2026, Ministry of Statistics and Programme Implementation.
+2026 అక్టోబర్: పని 98% → 99%. పోల్చినది: 2026 సెప్టెంబర్. మూలం: Flash report on central sector projects, October 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:2026-10:simhachalam-rail-flyover:moved_on</id>
+  <title>Pendurthi to Simhachalam North: rail flyover, 7.1 km: work 22% → 23% | Pendurthi to Simhachalam North: rail flyover, 7.1 km: పని 22% → 23%</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:simhachalam-rail-flyover" />
+  <link rel="via" href="https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf" title="Flash report on central sector projects, October 2026" />
+  <content type="text">October 2026: work 22% → 23%. Compared with September 2026. Source: Flash report on central sector projects, October 2026, Ministry of Statistics and Programme Implementation.
+2026 అక్టోబర్: పని 22% → 23%. పోల్చినది: 2026 సెప్టెంబర్. మూలం: Flash report on central sector projects, October 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:2026-10:vadlapudi-gate-line:moved_on</id>
+  <title>Vadlapudi to Gate Junction: third and fourth track, 12 km: work 90% → 91% | Vadlapudi to Gate Junction: third and fourth track, 12 km: పని 90% → 91%</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:vadlapudi-gate-line" />
+  <link rel="via" href="https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf" title="Flash report on central sector projects, October 2026" />
+  <content type="text">October 2026: work 90% → 91%. Compared with September 2026. Source: Flash report on central sector projects, October 2026, Ministry of Statistics and Programme Implementation.
+2026 అక్టోబర్: పని 90% → 91%. పోల్చినది: 2026 సెప్టెంబర్. మూలం: Flash report on central sector projects, October 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:2026-10:visakh-refinery-coat:moved_on</id>
+  <title>Visakh refinery: crude to olefins demonstration unit: work 94.3% → 95.8% | Visakh refinery: crude to olefins demonstration unit: పని 94.3% → 95.8%</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:visakh-refinery-coat" />
+  <link rel="via" href="https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf" title="Flash report on central sector projects, October 2026" />
+  <content type="text">October 2026: work 94.3% → 95.8%. Compared with September 2026. Source: Flash report on central sector projects, October 2026, Ministry of Statistics and Programme Implementation.
+2026 అక్టోబర్: పని 94.3% → 95.8%. పోల్చినది: 2026 సెప్టెంబర్. మూలం: Flash report on central sector projects, October 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:2026-10:visakh-refinery-niu:moved_on</id>
+  <title>Visakh refinery: isomerisation unit revamp: work 10.2% → 12.1% | Visakh refinery: isomerisation unit revamp: పని 10.2% → 12.1%</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:visakh-refinery-niu" />
+  <link rel="via" href="https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf" title="Flash report on central sector projects, October 2026" />
+  <content type="text">October 2026: work 10.2% → 12.1%. Compared with September 2026. Source: Flash report on central sector projects, October 2026, Ministry of Statistics and Programme Implementation.
+2026 అక్టోబర్: పని 10.2% → 12.1%. పోల్చినది: 2026 సెప్టెంబర్. మూలం: Flash report on central sector projects, October 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:2026-09:anandapuram-anakapalli-road:date_later</id>
+  <title>Anandapuram to Pendurthi to Anakapalli, NH-16: six lanes: date set later, October 2026 → November 2026 | Anandapuram to Pendurthi to Anakapalli, NH-16: six lanes: గడువు పొడిగించారు, 2026 అక్టోబర్ → 2026 నవంబర్</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="date_later" />
+  <link rel="alternate" type="text/html" href="../../#s=p:anandapuram-anakapalli-road" />
+  <link rel="via" href="https://paimana-proj.mospi.gov.in/ReportPage/ViewPdf?id=1324&amp;path=Content%5CArchiveReport%5Cflash%5C2026-27/FlashReport_September_2026.pdf" title="Flash report on central sector projects, September 2026" />
+  <content type="text">September 2026: date set later, October 2026 → November 2026. Compared with August 2026. Source: Flash report on central sector projects, September 2026, Ministry of Statistics and Programme Implementation.
+2026 సెప్టెంబర్: గడువు పొడిగించారు, 2026 అక్టోబర్ → 2026 నవంబర్. పోల్చినది: 2026 ఆగస్టు. మూలం: Flash report on central sector projects, September 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:2026-09:esic-hospital-sheelanagar:moved_on</id>
+  <title>ESIC hospital, Sheelanagar (350 + 50 beds): work 96% → 98% | ఈఎస్ఐ ఆసుపత్రి, షీలానగర్: పని 96% → 98%</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:esic-hospital-sheelanagar" />
+  <link rel="via" href="https://paimana-proj.mospi.gov.in/ReportPage/ViewPdf?id=1324&amp;path=Content%5CArchiveReport%5Cflash%5C2026-27/FlashReport_September_2026.pdf" title="Flash report on central sector projects, September 2026" />
+  <content type="text">September 2026: work 96% → 98%. Compared with August 2026. Source: Flash report on central sector projects, September 2026, Ministry of Statistics and Programme Implementation.
+2026 సెప్టెంబర్: పని 96% → 98%. పోల్చినది: 2026 ఆగస్టు. మూలం: Flash report on central sector projects, September 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:2026-09:vadlapudi-gate-line:moved_on</id>
+  <title>Vadlapudi to Gate Junction: third and fourth track, 12 km: work 88% → 90% | Vadlapudi to Gate Junction: third and fourth track, 12 km: పని 88% → 90%</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:vadlapudi-gate-line" />
+  <link rel="via" href="https://paimana-proj.mospi.gov.in/ReportPage/ViewPdf?id=1324&amp;path=Content%5CArchiveReport%5Cflash%5C2026-27/FlashReport_September_2026.pdf" title="Flash report on central sector projects, September 2026" />
+  <content type="text">September 2026: work 88% → 90%. Compared with August 2026. Source: Flash report on central sector projects, September 2026, Ministry of Statistics and Programme Implementation.
+2026 సెప్టెంబర్: పని 88% → 90%. పోల్చినది: 2026 ఆగస్టు. మూలం: Flash report on central sector projects, September 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:2026-09:visakh-refinery-coat:moved_on</id>
+  <title>Visakh refinery: crude to olefins demonstration unit: work 94.1% → 94.3% | Visakh refinery: crude to olefins demonstration unit: పని 94.1% → 94.3%</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:visakh-refinery-coat" />
+  <link rel="via" href="https://paimana-proj.mospi.gov.in/ReportPage/ViewPdf?id=1324&amp;path=Content%5CArchiveReport%5Cflash%5C2026-27/FlashReport_September_2026.pdf" title="Flash report on central sector projects, September 2026" />
+  <content type="text">September 2026: work 94.1% → 94.3%. Compared with August 2026. Source: Flash report on central sector projects, September 2026, Ministry of Statistics and Programme Implementation.
+2026 సెప్టెంబర్: పని 94.1% → 94.3%. పోల్చినది: 2026 ఆగస్టు. మూలం: Flash report on central sector projects, September 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:2026-09:visakh-refinery-niu:moved_on</id>
+  <title>Visakh refinery: isomerisation unit revamp: work 7.7% → 10.2% | Visakh refinery: isomerisation unit revamp: పని 7.7% → 10.2%</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:visakh-refinery-niu" />
+  <link rel="via" href="https://paimana-proj.mospi.gov.in/ReportPage/ViewPdf?id=1324&amp;path=Content%5CArchiveReport%5Cflash%5C2026-27/FlashReport_September_2026.pdf" title="Flash report on central sector projects, September 2026" />
+  <content type="text">September 2026: work 7.7% → 10.2%. Compared with August 2026. Source: Flash report on central sector projects, September 2026, Ministry of Statistics and Programme Implementation.
+2026 సెప్టెంబర్: పని 7.7% → 10.2%. పోల్చినది: 2026 ఆగస్టు. మూలం: Flash report on central sector projects, September 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:2026-08:anandapuram-anakapalli-road:date_renewed</id>
+  <title>Anandapuram to Pendurthi to Anakapalli, NH-16: six lanes: date had run out (August 2026), new date October 2026 | Anandapuram to Pendurthi to Anakapalli, NH-16: six lanes: గడువు (2026 ఆగస్టు) ముగిసింది, కొత్త తేదీ 2026 అక్టోబర్</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="date_renewed" />
+  <link rel="alternate" type="text/html" href="../../#s=p:anandapuram-anakapalli-road" />
+  <link rel="via" href="https://paimana-proj.mospi.gov.in/ReportPage/ViewPdf?id=1323&amp;path=Content%5CArchiveReport%5Cflash%5C2026-27/FlashReport_August_2026.pdf" title="Flash report on central sector projects, August 2026" />
+  <content type="text">August 2026: date had run out (August 2026), new date October 2026. Compared with July 2026. Source: Flash report on central sector projects, August 2026, Ministry of Statistics and Programme Implementation.
+2026 ఆగస్టు: గడువు (2026 ఆగస్టు) ముగిసింది, కొత్త తేదీ 2026 అక్టోబర్. పోల్చినది: 2026 జూలై. మూలం: Flash report on central sector projects, August 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:2026-08:esic-hospital-sheelanagar:moved_on</id>
+  <title>ESIC hospital, Sheelanagar (350 + 50 beds): work 95% → 96% | ఈఎస్ఐ ఆసుపత్రి, షీలానగర్: పని 95% → 96%</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:esic-hospital-sheelanagar" />
+  <link rel="via" href="https://paimana-proj.mospi.gov.in/ReportPage/ViewPdf?id=1323&amp;path=Content%5CArchiveReport%5Cflash%5C2026-27/FlashReport_August_2026.pdf" title="Flash report on central sector projects, August 2026" />
+  <content type="text">August 2026: work 95% → 96%. Compared with July 2026. Source: Flash report on central sector projects, August 2026, Ministry of Statistics and Programme Implementation.
+2026 ఆగస్టు: పని 95% → 96%. పోల్చినది: 2026 జూలై. మూలం: Flash report on central sector projects, August 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:2026-08:simhachalam-rail-flyover:moved_on</id>
+  <title>Pendurthi to Simhachalam North: rail flyover, 7.1 km: work 21% → 22% | Pendurthi to Simhachalam North: rail flyover, 7.1 km: పని 21% → 22%</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:simhachalam-rail-flyover" />
+  <link rel="via" href="https://paimana-proj.mospi.gov.in/ReportPage/ViewPdf?id=1323&amp;path=Content%5CArchiveReport%5Cflash%5C2026-27/FlashReport_August_2026.pdf" title="Flash report on central sector projects, August 2026" />
+  <content type="text">August 2026: work 21% → 22%. Compared with July 2026. Source: Flash report on central sector projects, August 2026, Ministry of Statistics and Programme Implementation.
+2026 ఆగస్టు: పని 21% → 22%. పోల్చినది: 2026 జూలై. మూలం: Flash report on central sector projects, August 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:2026-08:vadlapudi-gate-line:moved_on</id>
+  <title>Vadlapudi to Gate Junction: third and fourth track, 12 km: work 87% → 88% | Vadlapudi to Gate Junction: third and fourth track, 12 km: పని 87% → 88%</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:vadlapudi-gate-line" />
+  <link rel="via" href="https://paimana-proj.mospi.gov.in/ReportPage/ViewPdf?id=1323&amp;path=Content%5CArchiveReport%5Cflash%5C2026-27/FlashReport_August_2026.pdf" title="Flash report on central sector projects, August 2026" />
+  <content type="text">August 2026: work 87% → 88%. Compared with July 2026. Source: Flash report on central sector projects, August 2026, Ministry of Statistics and Programme Implementation.
+2026 ఆగస్టు: పని 87% → 88%. పోల్చినది: 2026 జూలై. మూలం: Flash report on central sector projects, August 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:2026-08:visakh-refinery-coat:moved_on</id>
+  <title>Visakh refinery: crude to olefins demonstration unit: work 94% → 94.1% | Visakh refinery: crude to olefins demonstration unit: పని 94% → 94.1%</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:visakh-refinery-coat" />
+  <link rel="via" href="https://paimana-proj.mospi.gov.in/ReportPage/ViewPdf?id=1323&amp;path=Content%5CArchiveReport%5Cflash%5C2026-27/FlashReport_August_2026.pdf" title="Flash report on central sector projects, August 2026" />
+  <content type="text">August 2026: work 94% → 94.1%. Compared with July 2026. Source: Flash report on central sector projects, August 2026, Ministry of Statistics and Programme Implementation.
+2026 ఆగస్టు: పని 94% → 94.1%. పోల్చినది: 2026 జూలై. మూలం: Flash report on central sector projects, August 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:2026-07:anandapuram-anakapalli-road:date_renewed</id>
+  <title>Anandapuram to Pendurthi to Anakapalli, NH-16: six lanes: date had run out (July 2026), new date August 2026 | Anandapuram to Pendurthi to Anakapalli, NH-16: six lanes: గడువు (2026 జూలై) ముగిసింది, కొత్త తేదీ 2026 ఆగస్టు</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="date_renewed" />
+  <link rel="alternate" type="text/html" href="../../#s=p:anandapuram-anakapalli-road" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1787656864174_db1695c9-b038-4c20-964f-8cf5f2cdda5f_FlashReport_July_2026_.pdf" title="Flash report on central sector projects, July 2026" />
+  <content type="text">July 2026: date had run out (July 2026), new date August 2026. Compared with June 2026. Source: Flash report on central sector projects, July 2026, Ministry of Statistics and Programme Implementation.
+2026 జూలై: గడువు (2026 జూలై) ముగిసింది, కొత్త తేదీ 2026 ఆగస్టు. పోల్చినది: 2026 జూన్. మూలం: Flash report on central sector projects, July 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:2026-07:esic-hospital-sheelanagar:date_renewed</id>
+  <title>ESIC hospital, Sheelanagar (350 + 50 beds): date had run out (June 2026), new date August 2026 | ఈఎస్ఐ ఆసుపత్రి, షీలానగర్: గడువు (2026 జూన్) ముగిసింది, కొత్త తేదీ 2026 ఆగస్టు</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="date_renewed" />
+  <link rel="alternate" type="text/html" href="../../#s=p:esic-hospital-sheelanagar" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1787656864174_db1695c9-b038-4c20-964f-8cf5f2cdda5f_FlashReport_July_2026_.pdf" title="Flash report on central sector projects, July 2026" />
+  <content type="text">July 2026: date had run out (June 2026), new date August 2026. Compared with June 2026. Source: Flash report on central sector projects, July 2026, Ministry of Statistics and Programme Implementation.
+2026 జూలై: గడువు (2026 జూన్) ముగిసింది, కొత్త తేదీ 2026 ఆగస్టు. పోల్చినది: 2026 జూన్. మూలం: Flash report on central sector projects, July 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:2026-07:esic-hospital-sheelanagar:moved_on</id>
+  <title>ESIC hospital, Sheelanagar (350 + 50 beds): work 94% → 95% | ఈఎస్ఐ ఆసుపత్రి, షీలానగర్: పని 94% → 95%</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:esic-hospital-sheelanagar" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1787656864174_db1695c9-b038-4c20-964f-8cf5f2cdda5f_FlashReport_July_2026_.pdf" title="Flash report on central sector projects, July 2026" />
+  <content type="text">July 2026: work 94% → 95%. Compared with June 2026. Source: Flash report on central sector projects, July 2026, Ministry of Statistics and Programme Implementation.
+2026 జూలై: పని 94% → 95%. పోల్చినది: 2026 జూన్. మూలం: Flash report on central sector projects, July 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:2026-07:simhachalam-rail-flyover:moved_on</id>
+  <title>Pendurthi to Simhachalam North: rail flyover, 7.1 km: work 16% → 21% | Pendurthi to Simhachalam North: rail flyover, 7.1 km: పని 16% → 21%</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:simhachalam-rail-flyover" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1787656864174_db1695c9-b038-4c20-964f-8cf5f2cdda5f_FlashReport_July_2026_.pdf" title="Flash report on central sector projects, July 2026" />
+  <content type="text">July 2026: work 16% → 21%. Compared with June 2026. Source: Flash report on central sector projects, July 2026, Ministry of Statistics and Programme Implementation.
+2026 జూలై: పని 16% → 21%. పోల్చినది: 2026 జూన్. మూలం: Flash report on central sector projects, July 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:2026-07:vadlapudi-gate-line:moved_on</id>
+  <title>Vadlapudi to Gate Junction: third and fourth track, 12 km: work 80% → 87% | Vadlapudi to Gate Junction: third and fourth track, 12 km: పని 80% → 87%</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:vadlapudi-gate-line" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1787656864174_db1695c9-b038-4c20-964f-8cf5f2cdda5f_FlashReport_July_2026_.pdf" title="Flash report on central sector projects, July 2026" />
+  <content type="text">July 2026: work 80% → 87%. Compared with June 2026. Source: Flash report on central sector projects, July 2026, Ministry of Statistics and Programme Implementation.
+2026 జూలై: పని 80% → 87%. పోల్చినది: 2026 జూన్. మూలం: Flash report on central sector projects, July 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:2026-07:visakh-refinery-coat:moved_on</id>
+  <title>Visakh refinery: crude to olefins demonstration unit: work 93.5% → 94% | Visakh refinery: crude to olefins demonstration unit: పని 93.5% → 94%</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:visakh-refinery-coat" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1787656864174_db1695c9-b038-4c20-964f-8cf5f2cdda5f_FlashReport_July_2026_.pdf" title="Flash report on central sector projects, July 2026" />
+  <content type="text">July 2026: work 93.5% → 94%. Compared with June 2026. Source: Flash report on central sector projects, July 2026, Ministry of Statistics and Programme Implementation.
+2026 జూలై: పని 93.5% → 94%. పోల్చినది: 2026 జూన్. మూలం: Flash report on central sector projects, July 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:2026-06:anandapuram-anakapalli-road:date_renewed</id>
+  <title>Anandapuram to Pendurthi to Anakapalli, NH-16: six lanes: date had run out (June 2026), new date July 2026 | Anandapuram to Pendurthi to Anakapalli, NH-16: six lanes: గడువు (2026 జూన్) ముగిసింది, కొత్త తేదీ 2026 జూలై</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="date_renewed" />
+  <link rel="alternate" type="text/html" href="../../#s=p:anandapuram-anakapalli-road" />
+  <link rel="via" href="https://paimana-proj.mospi.gov.in/ReportPage/ViewPdf?id=1321&amp;path=Content%5CArchiveReport%5Cflash%5C2026-27/FlashReport_June_2026.pdf" title="Flash report on central sector projects, June 2026" />
+  <content type="text">June 2026: date had run out (June 2026), new date July 2026. Compared with May 2026. Source: Flash report on central sector projects, June 2026, Ministry of Statistics and Programme Implementation.
+2026 జూన్: గడువు (2026 జూన్) ముగిసింది, కొత్త తేదీ 2026 జూలై. పోల్చినది: 2026 మే. మూలం: Flash report on central sector projects, June 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:2026-06:esic-hospital-sheelanagar:moved_on</id>
+  <title>ESIC hospital, Sheelanagar (350 + 50 beds): work 88% → 94% | ఈఎస్ఐ ఆసుపత్రి, షీలానగర్: పని 88% → 94%</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:esic-hospital-sheelanagar" />
+  <link rel="via" href="https://paimana-proj.mospi.gov.in/ReportPage/ViewPdf?id=1321&amp;path=Content%5CArchiveReport%5Cflash%5C2026-27/FlashReport_June_2026.pdf" title="Flash report on central sector projects, June 2026" />
+  <content type="text">June 2026: work 88% → 94%. Compared with May 2026. Source: Flash report on central sector projects, June 2026, Ministry of Statistics and Programme Implementation.
+2026 జూన్: పని 88% → 94%. పోల్చినది: 2026 మే. మూలం: Flash report on central sector projects, June 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:2026-06:visakh-refinery-coat:moved_on</id>
+  <title>Visakh refinery: crude to olefins demonstration unit: work 92.1% → 93.5% | Visakh refinery: crude to olefins demonstration unit: పని 92.1% → 93.5%</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:visakh-refinery-coat" />
+  <link rel="via" href="https://paimana-proj.mospi.gov.in/ReportPage/ViewPdf?id=1321&amp;path=Content%5CArchiveReport%5Cflash%5C2026-27/FlashReport_June_2026.pdf" title="Flash report on central sector projects, June 2026" />
+  <content type="text">June 2026: work 92.1% → 93.5%. Compared with May 2026. Source: Flash report on central sector projects, June 2026, Ministry of Statistics and Programme Implementation.
+2026 జూన్: పని 92.1% → 93.5%. పోల్చినది: 2026 మే. మూలం: Flash report on central sector projects, June 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:2026-05:convent-sheelanagar-road:date_later</id>
+  <title>Convent Junction to Sheelanagar: port road, Visakhapatnam: date set later, June 2026 → December 2026 | Convent Junction to Sheelanagar: port road, Visakhapatnam: గడువు పొడిగించారు, 2026 జూన్ → 2026 డిసెంబర్</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="date_later" />
+  <link rel="alternate" type="text/html" href="../../#s=p:convent-sheelanagar-road" />
+  <link rel="via" href="https://paimana-proj.mospi.gov.in/ReportPage/ViewPdf?id=1320&amp;path=Content%5CArchiveReport%5Cflash%5C2026-27/FlashReport_May2026.pdf" title="Flash report on central sector projects, May 2026" />
+  <content type="text">May 2026: date set later, June 2026 → December 2026. Compared with April 2026. Source: Flash report on central sector projects, May 2026, Ministry of Statistics and Programme Implementation.
+2026 మే: గడువు పొడిగించారు, 2026 జూన్ → 2026 డిసెంబర్. పోల్చినది: 2026 ఏప్రిల్. మూలం: Flash report on central sector projects, May 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:2026-05:anandapuram-anakapalli-road:date_renewed</id>
+  <title>Anandapuram to Pendurthi to Anakapalli, NH-16: six lanes: date had run out (May 2026), new date June 2026 | Anandapuram to Pendurthi to Anakapalli, NH-16: six lanes: గడువు (2026 మే) ముగిసింది, కొత్త తేదీ 2026 జూన్</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="date_renewed" />
+  <link rel="alternate" type="text/html" href="../../#s=p:anandapuram-anakapalli-road" />
+  <link rel="via" href="https://paimana-proj.mospi.gov.in/ReportPage/ViewPdf?id=1320&amp;path=Content%5CArchiveReport%5Cflash%5C2026-27/FlashReport_May2026.pdf" title="Flash report on central sector projects, May 2026" />
+  <content type="text">May 2026: date had run out (May 2026), new date June 2026. Compared with April 2026. Source: Flash report on central sector projects, May 2026, Ministry of Statistics and Programme Implementation.
+2026 మే: గడువు (2026 మే) ముగిసింది, కొత్త తేదీ 2026 జూన్. పోల్చినది: 2026 ఏప్రిల్. మూలం: Flash report on central sector projects, May 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:2026-05:esic-hospital-sheelanagar:date_renewed</id>
+  <title>ESIC hospital, Sheelanagar (350 + 50 beds): date had run out (March 2026), new date June 2026 | ఈఎస్ఐ ఆసుపత్రి, షీలానగర్: గడువు (2026 మార్చి) ముగిసింది, కొత్త తేదీ 2026 జూన్</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="date_renewed" />
+  <link rel="alternate" type="text/html" href="../../#s=p:esic-hospital-sheelanagar" />
+  <link rel="via" href="https://paimana-proj.mospi.gov.in/ReportPage/ViewPdf?id=1320&amp;path=Content%5CArchiveReport%5Cflash%5C2026-27/FlashReport_May2026.pdf" title="Flash report on central sector projects, May 2026" />
+  <content type="text">May 2026: date had run out (March 2026), new date June 2026. Compared with April 2026. Source: Flash report on central sector projects, May 2026, Ministry of Statistics and Programme Implementation.
+2026 మే: గడువు (2026 మార్చి) ముగిసింది, కొత్త తేదీ 2026 జూన్. పోల్చినది: 2026 ఏప్రిల్. మూలం: Flash report on central sector projects, May 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:2026-05:simhachalam-rail-flyover:moved_on</id>
+  <title>Pendurthi to Simhachalam North: rail flyover, 7.1 km: work 15% → 16% | Pendurthi to Simhachalam North: rail flyover, 7.1 km: పని 15% → 16%</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:simhachalam-rail-flyover" />
+  <link rel="via" href="https://paimana-proj.mospi.gov.in/ReportPage/ViewPdf?id=1320&amp;path=Content%5CArchiveReport%5Cflash%5C2026-27/FlashReport_May2026.pdf" title="Flash report on central sector projects, May 2026" />
+  <content type="text">May 2026: work 15% → 16%. Compared with April 2026. Source: Flash report on central sector projects, May 2026, Ministry of Statistics and Programme Implementation.
+2026 మే: పని 15% → 16%. పోల్చినది: 2026 ఏప్రిల్. మూలం: Flash report on central sector projects, May 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:2026-05:vadlapudi-gate-line:moved_on</id>
+  <title>Vadlapudi to Gate Junction: third and fourth track, 12 km: work 75% → 80% | Vadlapudi to Gate Junction: third and fourth track, 12 km: పని 75% → 80%</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:vadlapudi-gate-line" />
+  <link rel="via" href="https://paimana-proj.mospi.gov.in/ReportPage/ViewPdf?id=1320&amp;path=Content%5CArchiveReport%5Cflash%5C2026-27/FlashReport_May2026.pdf" title="Flash report on central sector projects, May 2026" />
+  <content type="text">May 2026: work 75% → 80%. Compared with April 2026. Source: Flash report on central sector projects, May 2026, Ministry of Statistics and Programme Implementation.
+2026 మే: పని 75% → 80%. పోల్చినది: 2026 ఏప్రిల్. మూలం: Flash report on central sector projects, May 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:2026-05:visakh-refinery-coat:moved_on</id>
+  <title>Visakh refinery: crude to olefins demonstration unit: work 91.6% → 92.1% | Visakh refinery: crude to olefins demonstration unit: పని 91.6% → 92.1%</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:visakh-refinery-coat" />
+  <link rel="via" href="https://paimana-proj.mospi.gov.in/ReportPage/ViewPdf?id=1320&amp;path=Content%5CArchiveReport%5Cflash%5C2026-27/FlashReport_May2026.pdf" title="Flash report on central sector projects, May 2026" />
+  <content type="text">May 2026: work 91.6% → 92.1%. Compared with April 2026. Source: Flash report on central sector projects, May 2026, Ministry of Statistics and Programme Implementation.
+2026 మే: పని 91.6% → 92.1%. పోల్చినది: 2026 ఏప్రిల్. మూలం: Flash report on central sector projects, May 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:2026-04:anandapuram-anakapalli-road:date_renewed</id>
+  <title>Anandapuram to Pendurthi to Anakapalli, NH-16: six lanes: date had run out (April 2026), new date May 2026 | Anandapuram to Pendurthi to Anakapalli, NH-16: six lanes: గడువు (2026 ఏప్రిల్) ముగిసింది, కొత్త తేదీ 2026 మే</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="date_renewed" />
+  <link rel="alternate" type="text/html" href="../../#s=p:anandapuram-anakapalli-road" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1779688125413_332125c5-1fb9-4d23-87ca-dd89fc14cd15_Flash_Report_April_2026.pdf" title="Flash report on central sector projects, April 2026" />
+  <content type="text">April 2026: date had run out (April 2026), new date May 2026. Compared with March 2026. Source: Flash report on central sector projects, April 2026, Ministry of Statistics and Programme Implementation.
+2026 ఏప్రిల్: గడువు (2026 ఏప్రిల్) ముగిసింది, కొత్త తేదీ 2026 మే. పోల్చినది: 2026 మార్చి. మూలం: Flash report on central sector projects, April 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:2026-04:esic-hospital-sheelanagar:moved_on</id>
+  <title>ESIC hospital, Sheelanagar (350 + 50 beds): work 80% → 88% | ఈఎస్ఐ ఆసుపత్రి, షీలానగర్: పని 80% → 88%</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:esic-hospital-sheelanagar" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1779688125413_332125c5-1fb9-4d23-87ca-dd89fc14cd15_Flash_Report_April_2026.pdf" title="Flash report on central sector projects, April 2026" />
+  <content type="text">April 2026: work 80% → 88%. Compared with March 2026. Source: Flash report on central sector projects, April 2026, Ministry of Statistics and Programme Implementation.
+2026 ఏప్రిల్: పని 80% → 88%. పోల్చినది: 2026 మార్చి. మూలం: Flash report on central sector projects, April 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:2026-04:simhachalam-rail-flyover:moved_on</id>
+  <title>Pendurthi to Simhachalam North: rail flyover, 7.1 km: work 13% → 15% | Pendurthi to Simhachalam North: rail flyover, 7.1 km: పని 13% → 15%</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:simhachalam-rail-flyover" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1779688125413_332125c5-1fb9-4d23-87ca-dd89fc14cd15_Flash_Report_April_2026.pdf" title="Flash report on central sector projects, April 2026" />
+  <content type="text">April 2026: work 13% → 15%. Compared with March 2026. Source: Flash report on central sector projects, April 2026, Ministry of Statistics and Programme Implementation.
+2026 ఏప్రిల్: పని 13% → 15%. పోల్చినది: 2026 మార్చి. మూలం: Flash report on central sector projects, April 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:2026-04:vadlapudi-gate-line:moved_on</id>
+  <title>Vadlapudi to Gate Junction: third and fourth track, 12 km: work 65% → 75% | Vadlapudi to Gate Junction: third and fourth track, 12 km: పని 65% → 75%</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:vadlapudi-gate-line" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1779688125413_332125c5-1fb9-4d23-87ca-dd89fc14cd15_Flash_Report_April_2026.pdf" title="Flash report on central sector projects, April 2026" />
+  <content type="text">April 2026: work 65% → 75%. Compared with March 2026. Source: Flash report on central sector projects, April 2026, Ministry of Statistics and Programme Implementation.
+2026 ఏప్రిల్: పని 65% → 75%. పోల్చినది: 2026 మార్చి. మూలం: Flash report on central sector projects, April 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:2026-04:visakh-refinery-coat:moved_on</id>
+  <title>Visakh refinery: crude to olefins demonstration unit: work 91.1% → 91.6% | Visakh refinery: crude to olefins demonstration unit: పని 91.1% → 91.6%</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:visakh-refinery-coat" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1779688125413_332125c5-1fb9-4d23-87ca-dd89fc14cd15_Flash_Report_April_2026.pdf" title="Flash report on central sector projects, April 2026" />
+  <content type="text">April 2026: work 91.1% → 91.6%. Compared with March 2026. Source: Flash report on central sector projects, April 2026, Ministry of Statistics and Programme Implementation.
+2026 ఏప్రిల్: పని 91.1% → 91.6%. పోల్చినది: 2026 మార్చి. మూలం: Flash report on central sector projects, April 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:2026-03:anandapuram-anakapalli-road:date_renewed</id>
+  <title>Anandapuram to Pendurthi to Anakapalli, NH-16: six lanes: date had run out (November 2021), new date April 2026 | Anandapuram to Pendurthi to Anakapalli, NH-16: six lanes: గడువు (2021 నవంబర్) ముగిసింది, కొత్త తేదీ 2026 ఏప్రిల్</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="date_renewed" />
+  <link rel="alternate" type="text/html" href="../../#s=p:anandapuram-anakapalli-road" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1777023713556_6e42b5c9-26c0-4301-8b74-7a12428cc83d_FlashReport_March_2026.pdf" title="Flash report on central sector projects, March 2026" />
+  <content type="text">March 2026: date had run out (November 2021), new date April 2026. Compared with February 2026. Source: Flash report on central sector projects, March 2026, Ministry of Statistics and Programme Implementation.
+2026 మార్చి: గడువు (2021 నవంబర్) ముగిసింది, కొత్త తేదీ 2026 ఏప్రిల్. పోల్చినది: 2026 ఫిబ్రవరి. మూలం: Flash report on central sector projects, March 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:2026-03:convent-sheelanagar-road:date_renewed</id>
+  <title>Convent Junction to Sheelanagar: port road, Visakhapatnam: date had run out (February 2026), new date June 2026 | Convent Junction to Sheelanagar: port road, Visakhapatnam: గడువు (2026 ఫిబ్రవరి) ముగిసింది, కొత్త తేదీ 2026 జూన్</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="date_renewed" />
+  <link rel="alternate" type="text/html" href="../../#s=p:convent-sheelanagar-road" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1777023713556_6e42b5c9-26c0-4301-8b74-7a12428cc83d_FlashReport_March_2026.pdf" title="Flash report on central sector projects, March 2026" />
+  <content type="text">March 2026: date had run out (February 2026), new date June 2026. Compared with February 2026. Source: Flash report on central sector projects, March 2026, Ministry of Statistics and Programme Implementation.
+2026 మార్చి: గడువు (2026 ఫిబ్రవరి) ముగిసింది, కొత్త తేదీ 2026 జూన్. పోల్చినది: 2026 ఫిబ్రవరి. మూలం: Flash report on central sector projects, March 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:2026-03:visakh-refinery-coat:date_renewed</id>
+  <title>Visakh refinery: crude to olefins demonstration unit: date had run out (March 2026), new date February 2027 | Visakh refinery: crude to olefins demonstration unit: గడువు (2026 మార్చి) ముగిసింది, కొత్త తేదీ 2027 ఫిబ్రవరి</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="date_renewed" />
+  <link rel="alternate" type="text/html" href="../../#s=p:visakh-refinery-coat" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1777023713556_6e42b5c9-26c0-4301-8b74-7a12428cc83d_FlashReport_March_2026.pdf" title="Flash report on central sector projects, March 2026" />
+  <content type="text">March 2026: date had run out (March 2026), new date February 2027. Compared with February 2026. Source: Flash report on central sector projects, March 2026, Ministry of Statistics and Programme Implementation.
+2026 మార్చి: గడువు (2026 మార్చి) ముగిసింది, కొత్త తేదీ 2027 ఫిబ్రవరి. పోల్చినది: 2026 ఫిబ్రవరి. మూలం: Flash report on central sector projects, March 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:2026-03:visakh-refinery-coat:moved_on</id>
+  <title>Visakh refinery: crude to olefins demonstration unit: work 90% → 91.1% | Visakh refinery: crude to olefins demonstration unit: పని 90% → 91.1%</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:visakh-refinery-coat" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1777023713556_6e42b5c9-26c0-4301-8b74-7a12428cc83d_FlashReport_March_2026.pdf" title="Flash report on central sector projects, March 2026" />
+  <content type="text">March 2026: work 90% → 91.1%. Compared with February 2026. Source: Flash report on central sector projects, March 2026, Ministry of Statistics and Programme Implementation.
+2026 మార్చి: పని 90% → 91.1%. పోల్చినది: 2026 ఫిబ్రవరి. మూలం: Flash report on central sector projects, March 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:2026-02:anandapuram-anakapalli-road:finished</id>
+  <title>Anandapuram to Pendurthi to Anakapalli, NH-16: six lanes: work 99% → 100% | Anandapuram to Pendurthi to Anakapalli, NH-16: six lanes: పని 99% → 100%</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="finished" />
+  <link rel="alternate" type="text/html" href="../../#s=p:anandapuram-anakapalli-road" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/release_calendar/1774601220124_FlashReport_February_2026.pdf" title="Flash report on central sector projects, February 2026" />
+  <content type="text">February 2026: work 99% → 100%. Compared with January 2026. Source: Flash report on central sector projects, February 2026, Ministry of Statistics and Programme Implementation.
+2026 ఫిబ్రవరి: పని 99% → 100%. పోల్చినది: 2026 జనవరి. మూలం: Flash report on central sector projects, February 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:2026-02:anandapuram-anakapalli-road:date_renewed</id>
+  <title>Anandapuram to Pendurthi to Anakapalli, NH-16: six lanes: date had run out (January 2020), new date November 2021 | Anandapuram to Pendurthi to Anakapalli, NH-16: six lanes: గడువు (2020 జనవరి) ముగిసింది, కొత్త తేదీ 2021 నవంబర్</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="date_renewed" />
+  <link rel="alternate" type="text/html" href="../../#s=p:anandapuram-anakapalli-road" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/release_calendar/1774601220124_FlashReport_February_2026.pdf" title="Flash report on central sector projects, February 2026" />
+  <content type="text">February 2026: date had run out (January 2020), new date November 2021. Compared with January 2026. Source: Flash report on central sector projects, February 2026, Ministry of Statistics and Programme Implementation.
+2026 ఫిబ్రవరి: గడువు (2020 జనవరి) ముగిసింది, కొత్త తేదీ 2021 నవంబర్. పోల్చినది: 2026 జనవరి. మూలం: Flash report on central sector projects, February 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:2026-02:esic-hospital-sheelanagar:moved_on</id>
+  <title>ESIC hospital, Sheelanagar (350 + 50 beds): work 70% → 80% | ఈఎస్ఐ ఆసుపత్రి, షీలానగర్: పని 70% → 80%</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:esic-hospital-sheelanagar" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/release_calendar/1774601220124_FlashReport_February_2026.pdf" title="Flash report on central sector projects, February 2026" />
+  <content type="text">February 2026: work 70% → 80%. Compared with January 2026. Source: Flash report on central sector projects, February 2026, Ministry of Statistics and Programme Implementation.
+2026 ఫిబ్రవరి: పని 70% → 80%. పోల్చినది: 2026 జనవరి. మూలం: Flash report on central sector projects, February 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:2026-02:simhachalam-rail-flyover:moved_on</id>
+  <title>Pendurthi to Simhachalam North: rail flyover, 7.1 km: work 12% → 13% | Pendurthi to Simhachalam North: rail flyover, 7.1 km: పని 12% → 13%</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:simhachalam-rail-flyover" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/release_calendar/1774601220124_FlashReport_February_2026.pdf" title="Flash report on central sector projects, February 2026" />
+  <content type="text">February 2026: work 12% → 13%. Compared with January 2026. Source: Flash report on central sector projects, February 2026, Ministry of Statistics and Programme Implementation.
+2026 ఫిబ్రవరి: పని 12% → 13%. పోల్చినది: 2026 జనవరి. మూలం: Flash report on central sector projects, February 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:2026-02:vadlapudi-gate-line:moved_on</id>
+  <title>Vadlapudi to Gate Junction: third and fourth track, 12 km: work 60% → 65% | Vadlapudi to Gate Junction: third and fourth track, 12 km: పని 60% → 65%</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:vadlapudi-gate-line" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/release_calendar/1774601220124_FlashReport_February_2026.pdf" title="Flash report on central sector projects, February 2026" />
+  <content type="text">February 2026: work 60% → 65%. Compared with January 2026. Source: Flash report on central sector projects, February 2026, Ministry of Statistics and Programme Implementation.
+2026 ఫిబ్రవరి: పని 60% → 65%. పోల్చినది: 2026 జనవరి. మూలం: Flash report on central sector projects, February 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:2026-02:visakh-refinery-coat:moved_on</id>
+  <title>Visakh refinery: crude to olefins demonstration unit: work 82% → 90% | Visakh refinery: crude to olefins demonstration unit: పని 82% → 90%</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:visakh-refinery-coat" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/release_calendar/1774601220124_FlashReport_February_2026.pdf" title="Flash report on central sector projects, February 2026" />
+  <content type="text">February 2026: work 82% → 90%. Compared with January 2026. Source: Flash report on central sector projects, February 2026, Ministry of Statistics and Programme Implementation.
+2026 ఫిబ్రవరి: పని 82% → 90%. పోల్చినది: 2026 జనవరి. మూలం: Flash report on central sector projects, February 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:2026-01:vadlapudi-gate-line:restated</id>
+  <title>Vadlapudi to Gate Junction: third and fourth track, 12 km: figure restated in the report, 38% → 60% | Vadlapudi to Gate Junction: third and fourth track, 12 km: నివేదికలో పని శాతాన్ని సవరించారు, 38% → 60%</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="restated" />
+  <link rel="alternate" type="text/html" href="../../#s=p:vadlapudi-gate-line" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/release_calendar/1772018007609_FlashReport_January_2026.pdf" title="Flash report on central sector projects, January 2026" />
+  <content type="text">January 2026: figure restated in the report, 38% → 60%. Compared with December 2025. Source: Flash report on central sector projects, January 2026, Ministry of Statistics and Programme Implementation.
+2026 జనవరి: నివేదికలో పని శాతాన్ని సవరించారు, 38% → 60%. పోల్చినది: 2025 డిసెంబర్. మూలం: Flash report on central sector projects, January 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:2026-01:simhachalam-rail-flyover:moved_on</id>
+  <title>Pendurthi to Simhachalam North: rail flyover, 7.1 km: work 11% → 12% | Pendurthi to Simhachalam North: rail flyover, 7.1 km: పని 11% → 12%</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:simhachalam-rail-flyover" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/release_calendar/1772018007609_FlashReport_January_2026.pdf" title="Flash report on central sector projects, January 2026" />
+  <content type="text">January 2026: work 11% → 12%. Compared with December 2025. Source: Flash report on central sector projects, January 2026, Ministry of Statistics and Programme Implementation.
+2026 జనవరి: పని 11% → 12%. పోల్చినది: 2025 డిసెంబర్. మూలం: Flash report on central sector projects, January 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:2026-01:visakh-refinery-coat:moved_on</id>
+  <title>Visakh refinery: crude to olefins demonstration unit: work 80% → 82% | Visakh refinery: crude to olefins demonstration unit: పని 80% → 82%</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:visakh-refinery-coat" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/release_calendar/1772018007609_FlashReport_January_2026.pdf" title="Flash report on central sector projects, January 2026" />
+  <content type="text">January 2026: work 80% → 82%. Compared with December 2025. Source: Flash report on central sector projects, January 2026, Ministry of Statistics and Programme Implementation.
+2026 జనవరి: పని 80% → 82%. పోల్చినది: 2025 డిసెంబర్. మూలం: Flash report on central sector projects, January 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:2025-12:esic-hospital-sheelanagar:date_later</id>
+  <title>ESIC hospital, Sheelanagar (350 + 50 beds): date set later, January 2026 → March 2026 | ఈఎస్ఐ ఆసుపత్రి, షీలానగర్: గడువు పొడిగించారు, 2026 జనవరి → 2026 మార్చి</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="date_later" />
+  <link rel="alternate" type="text/html" href="../../#s=p:esic-hospital-sheelanagar" />
+  <link rel="via" href="https://paimana-proj.mospi.gov.in/ReportPage/ViewPdf?id=1314&amp;path=Content%5CArchiveReport%5Cflash%5C2025-26%5CFlashReport_December_2025.pdf" title="Flash report on central sector projects, December 2025" />
+  <content type="text">December 2025: date set later, January 2026 → March 2026. Compared with November 2025. Source: Flash report on central sector projects, December 2025, Ministry of Statistics and Programme Implementation.
+2025 డిసెంబర్: గడువు పొడిగించారు, 2026 జనవరి → 2026 మార్చి. పోల్చినది: 2025 నవంబర్. మూలం: Flash report on central sector projects, December 2025, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+</feed>

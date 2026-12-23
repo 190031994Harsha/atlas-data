@@ -192,3 +192,7 @@ other than the Survey of India outline; text or pictures copied from newspapers 
   `h` height in decimetres if mapped. Points only, no names, no lines of the power network. App id `scenery`.
 - 2026-12-23, merge job, cleaned extract and tiles: a named road, railway or area that touches a cleared area anywhere has no name (settlements, districts and waters keep theirs); `addr:*` values with a telephone number are left out;
   names that contradict the outline of India are left out.
+- 2026-12-23, promise, `changes/index.json`: `{built, months: [{month, against, file, seen, counts, text {en, te}}]}`, newest first. `counts` keys: `moved_on, restated, date_renewed, date_later, date_earlier, cost_changed, finished, first_seen, status, added`; `gone` only if it happens.
+- 2026-12-23, promise, `changes/<yyyy-mm>.json`: `{month, against, source, items: [{id, name, district, at, what, before, after, against, source, seen, build?}]}`. `before`, `after` are percent, month, crore or status, depending on `what`. `date_renewed` = the old date had run out when
+  the new one came, `date_later` = changed while still ahead, `restated` = a percent that falls by more than 1 or rises by more than 15 (no progress, no loss), `first_seen` = first seen in the reports we read, NOT a new project. `seen` = day on which this atlas learned it; `build: true` = found by comparing two builds.
+- 2026-12-23, promise, `changes/feed-s28.xml`, `changes/feed-<district code>.xml`: Atom, at most 50 entries, addresses relative.

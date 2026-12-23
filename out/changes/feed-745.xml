@@ -1,0 +1,251 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+ <id>urn:bharat-atlas:changes:745</id>
+ <title>Bharat Atlas: what changed, Alluri Sitharama Raju | భారత్ అట్లాస్: ఏం మారింది, అల్లూరి సీతారామరాజు</title>
+ <updated>2026-12-23T00:00:00+05:30</updated>
+ <author>
+  <name>Bharat Atlas</name>
+ </author>
+ <link rel="self" type="application/atom+xml" href="feed-745.xml" />
+ <link rel="alternate" type="text/html" href="../../#s=d:745" />
+ <entry>
+  <id>urn:bharat-atlas:change:2026-10:lambasingi-paderu-road:moved_on</id>
+  <title>Lambasingi to Paderu, NH-516E: work 60.25% → 60.96% | Lambasingi to Paderu, NH-516E: పని 60.25% → 60.96%</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:lambasingi-paderu-road" />
+  <link rel="via" href="https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf" title="Flash report on central sector projects, October 2026" />
+  <content type="text">October 2026: work 60.25% → 60.96%. Compared with September 2026. Source: Flash report on central sector projects, October 2026, Ministry of Statistics and Programme Implementation.
+2026 అక్టోబర్: పని 60.25% → 60.96%. పోల్చినది: 2026 సెప్టెంబర్. మూలం: Flash report on central sector projects, October 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:2026-10:paderu-bypass:moved_on</id>
+  <title>Paderu bypass, NH-516E, 13 km: work 25.22% → 29.11% | Paderu bypass, NH-516E, 13 km: పని 25.22% → 29.11%</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:paderu-bypass" />
+  <link rel="via" href="https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf" title="Flash report on central sector projects, October 2026" />
+  <content type="text">October 2026: work 25.22% → 29.11%. Compared with September 2026. Source: Flash report on central sector projects, October 2026, Ministry of Statistics and Programme Implementation.
+2026 అక్టోబర్: పని 25.22% → 29.11%. పోల్చినది: 2026 సెప్టెంబర్. మూలం: Flash report on central sector projects, October 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:2026-09:paderu-bypass:date_later</id>
+  <title>Paderu bypass, NH-516E, 13 km: date set later, December 2026 → July 2027 | Paderu bypass, NH-516E, 13 km: గడువు పొడిగించారు, 2026 డిసెంబర్ → 2027 జూలై</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="date_later" />
+  <link rel="alternate" type="text/html" href="../../#s=p:paderu-bypass" />
+  <link rel="via" href="https://paimana-proj.mospi.gov.in/ReportPage/ViewPdf?id=1324&amp;path=Content%5CArchiveReport%5Cflash%5C2026-27/FlashReport_September_2026.pdf" title="Flash report on central sector projects, September 2026" />
+  <content type="text">September 2026: date set later, December 2026 → July 2027. Compared with August 2026. Source: Flash report on central sector projects, September 2026, Ministry of Statistics and Programme Implementation.
+2026 సెప్టెంబర్: గడువు పొడిగించారు, 2026 డిసెంబర్ → 2027 జూలై. పోల్చినది: 2026 ఆగస్టు. మూలం: Flash report on central sector projects, September 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:2026-09:lambasingi-paderu-road:moved_on</id>
+  <title>Lambasingi to Paderu, NH-516E: work 57.99% → 60.25% | Lambasingi to Paderu, NH-516E: పని 57.99% → 60.25%</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:lambasingi-paderu-road" />
+  <link rel="via" href="https://paimana-proj.mospi.gov.in/ReportPage/ViewPdf?id=1324&amp;path=Content%5CArchiveReport%5Cflash%5C2026-27/FlashReport_September_2026.pdf" title="Flash report on central sector projects, September 2026" />
+  <content type="text">September 2026: work 57.99% → 60.25%. Compared with August 2026. Source: Flash report on central sector projects, September 2026, Ministry of Statistics and Programme Implementation.
+2026 సెప్టెంబర్: పని 57.99% → 60.25%. పోల్చినది: 2026 ఆగస్టు. మూలం: Flash report on central sector projects, September 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:2026-09:paderu-bypass:moved_on</id>
+  <title>Paderu bypass, NH-516E, 13 km: work 13% → 25.22% | Paderu bypass, NH-516E, 13 km: పని 13% → 25.22%</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:paderu-bypass" />
+  <link rel="via" href="https://paimana-proj.mospi.gov.in/ReportPage/ViewPdf?id=1324&amp;path=Content%5CArchiveReport%5Cflash%5C2026-27/FlashReport_September_2026.pdf" title="Flash report on central sector projects, September 2026" />
+  <content type="text">September 2026: work 13% → 25.22%. Compared with August 2026. Source: Flash report on central sector projects, September 2026, Ministry of Statistics and Programme Implementation.
+2026 సెప్టెంబర్: పని 13% → 25.22%. పోల్చినది: 2026 ఆగస్టు. మూలం: Flash report on central sector projects, September 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:2026-08:chaparathipalem-lambasingi-road:date_renewed</id>
+  <title>Chaparathipalem to Lambasingi, NH-516E: date had run out (July 2026), new date September 2026 | Chaparathipalem to Lambasingi, NH-516E: గడువు (2026 జూలై) ముగిసింది, కొత్త తేదీ 2026 సెప్టెంబర్</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="date_renewed" />
+  <link rel="alternate" type="text/html" href="../../#s=p:chaparathipalem-lambasingi-road" />
+  <link rel="via" href="https://paimana-proj.mospi.gov.in/ReportPage/ViewPdf?id=1323&amp;path=Content%5CArchiveReport%5Cflash%5C2026-27/FlashReport_August_2026.pdf" title="Flash report on central sector projects, August 2026" />
+  <content type="text">August 2026: date had run out (July 2026), new date September 2026. Compared with July 2026. Source: Flash report on central sector projects, August 2026, Ministry of Statistics and Programme Implementation.
+2026 ఆగస్టు: గడువు (2026 జూలై) ముగిసింది, కొత్త తేదీ 2026 సెప్టెంబర్. పోల్చినది: 2026 జూలై. మూలం: Flash report on central sector projects, August 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:2026-08:koyyuru-chaparathipalem-road:date_renewed</id>
+  <title>Koyyuru to Chaparathipalem, NH-516E: date had run out (July 2026), new date September 2026 | Koyyuru to Chaparathipalem, NH-516E: గడువు (2026 జూలై) ముగిసింది, కొత్త తేదీ 2026 సెప్టెంబర్</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="date_renewed" />
+  <link rel="alternate" type="text/html" href="../../#s=p:koyyuru-chaparathipalem-road" />
+  <link rel="via" href="https://paimana-proj.mospi.gov.in/ReportPage/ViewPdf?id=1323&amp;path=Content%5CArchiveReport%5Cflash%5C2026-27/FlashReport_August_2026.pdf" title="Flash report on central sector projects, August 2026" />
+  <content type="text">August 2026: date had run out (July 2026), new date September 2026. Compared with July 2026. Source: Flash report on central sector projects, August 2026, Ministry of Statistics and Programme Implementation.
+2026 ఆగస్టు: గడువు (2026 జూలై) ముగిసింది, కొత్త తేదీ 2026 సెప్టెంబర్. పోల్చినది: 2026 జూలై. మూలం: Flash report on central sector projects, August 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:2026-08:lambasingi-paderu-road:moved_on</id>
+  <title>Lambasingi to Paderu, NH-516E: work 56.69% → 57.99% | Lambasingi to Paderu, NH-516E: పని 56.69% → 57.99%</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:lambasingi-paderu-road" />
+  <link rel="via" href="https://paimana-proj.mospi.gov.in/ReportPage/ViewPdf?id=1323&amp;path=Content%5CArchiveReport%5Cflash%5C2026-27/FlashReport_August_2026.pdf" title="Flash report on central sector projects, August 2026" />
+  <content type="text">August 2026: work 56.69% → 57.99%. Compared with July 2026. Source: Flash report on central sector projects, August 2026, Ministry of Statistics and Programme Implementation.
+2026 ఆగస్టు: పని 56.69% → 57.99%. పోల్చినది: 2026 జూలై. మూలం: Flash report on central sector projects, August 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:2026-07:koyyuru-chaparathipalem-road:restated</id>
+  <title>Koyyuru to Chaparathipalem, NH-516E: figure restated in the report, 100% → 98.09% | Koyyuru to Chaparathipalem, NH-516E: నివేదికలో పని శాతాన్ని సవరించారు, 100% → 98.09%</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="restated" />
+  <link rel="alternate" type="text/html" href="../../#s=p:koyyuru-chaparathipalem-road" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1787656864174_db1695c9-b038-4c20-964f-8cf5f2cdda5f_FlashReport_July_2026_.pdf" title="Flash report on central sector projects, July 2026" />
+  <content type="text">July 2026: figure restated in the report, 100% → 98.09%. Compared with June 2026. Source: Flash report on central sector projects, July 2026, Ministry of Statistics and Programme Implementation.
+2026 జూలై: నివేదికలో పని శాతాన్ని సవరించారు, 100% → 98.09%. పోల్చినది: 2026 జూన్. మూలం: Flash report on central sector projects, July 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:2026-07:chaparathipalem-lambasingi-road:moved_on</id>
+  <title>Chaparathipalem to Lambasingi, NH-516E: work 91.25% → 93.01% | Chaparathipalem to Lambasingi, NH-516E: పని 91.25% → 93.01%</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:chaparathipalem-lambasingi-road" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1787656864174_db1695c9-b038-4c20-964f-8cf5f2cdda5f_FlashReport_July_2026_.pdf" title="Flash report on central sector projects, July 2026" />
+  <content type="text">July 2026: work 91.25% → 93.01%. Compared with June 2026. Source: Flash report on central sector projects, July 2026, Ministry of Statistics and Programme Implementation.
+2026 జూలై: పని 91.25% → 93.01%. పోల్చినది: 2026 జూన్. మూలం: Flash report on central sector projects, July 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:2026-07:lambasingi-paderu-road:moved_on</id>
+  <title>Lambasingi to Paderu, NH-516E: work 43.22% → 56.69% | Lambasingi to Paderu, NH-516E: పని 43.22% → 56.69%</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:lambasingi-paderu-road" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1787656864174_db1695c9-b038-4c20-964f-8cf5f2cdda5f_FlashReport_July_2026_.pdf" title="Flash report on central sector projects, July 2026" />
+  <content type="text">July 2026: work 43.22% → 56.69%. Compared with June 2026. Source: Flash report on central sector projects, July 2026, Ministry of Statistics and Programme Implementation.
+2026 జూలై: పని 43.22% → 56.69%. పోల్చినది: 2026 జూన్. మూలం: Flash report on central sector projects, July 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:2026-06:lambasingi-paderu-road:date_later</id>
+  <title>Lambasingi to Paderu, NH-516E: date set later, November 2026 → March 2027 | Lambasingi to Paderu, NH-516E: గడువు పొడిగించారు, 2026 నవంబర్ → 2027 మార్చి</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="date_later" />
+  <link rel="alternate" type="text/html" href="../../#s=p:lambasingi-paderu-road" />
+  <link rel="via" href="https://paimana-proj.mospi.gov.in/ReportPage/ViewPdf?id=1321&amp;path=Content%5CArchiveReport%5Cflash%5C2026-27/FlashReport_June_2026.pdf" title="Flash report on central sector projects, June 2026" />
+  <content type="text">June 2026: date set later, November 2026 → March 2027. Compared with May 2026. Source: Flash report on central sector projects, June 2026, Ministry of Statistics and Programme Implementation.
+2026 జూన్: గడువు పొడిగించారు, 2026 నవంబర్ → 2027 మార్చి. పోల్చినది: 2026 మే. మూలం: Flash report on central sector projects, June 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:2026-06:chaparathipalem-lambasingi-road:date_renewed</id>
+  <title>Chaparathipalem to Lambasingi, NH-516E: date had run out (May 2026), new date July 2026 | Chaparathipalem to Lambasingi, NH-516E: గడువు (2026 మే) ముగిసింది, కొత్త తేదీ 2026 జూలై</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="date_renewed" />
+  <link rel="alternate" type="text/html" href="../../#s=p:chaparathipalem-lambasingi-road" />
+  <link rel="via" href="https://paimana-proj.mospi.gov.in/ReportPage/ViewPdf?id=1321&amp;path=Content%5CArchiveReport%5Cflash%5C2026-27/FlashReport_June_2026.pdf" title="Flash report on central sector projects, June 2026" />
+  <content type="text">June 2026: date had run out (May 2026), new date July 2026. Compared with May 2026. Source: Flash report on central sector projects, June 2026, Ministry of Statistics and Programme Implementation.
+2026 జూన్: గడువు (2026 మే) ముగిసింది, కొత్త తేదీ 2026 జూలై. పోల్చినది: 2026 మే. మూలం: Flash report on central sector projects, June 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:2026-06:koyyuru-chaparathipalem-road:date_renewed</id>
+  <title>Koyyuru to Chaparathipalem, NH-516E: date had run out (March 2026), new date July 2026 | Koyyuru to Chaparathipalem, NH-516E: గడువు (2026 మార్చి) ముగిసింది, కొత్త తేదీ 2026 జూలై</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="date_renewed" />
+  <link rel="alternate" type="text/html" href="../../#s=p:koyyuru-chaparathipalem-road" />
+  <link rel="via" href="https://paimana-proj.mospi.gov.in/ReportPage/ViewPdf?id=1321&amp;path=Content%5CArchiveReport%5Cflash%5C2026-27/FlashReport_June_2026.pdf" title="Flash report on central sector projects, June 2026" />
+  <content type="text">June 2026: date had run out (March 2026), new date July 2026. Compared with May 2026. Source: Flash report on central sector projects, June 2026, Ministry of Statistics and Programme Implementation.
+2026 జూన్: గడువు (2026 మార్చి) ముగిసింది, కొత్త తేదీ 2026 జూలై. పోల్చినది: 2026 మే. మూలం: Flash report on central sector projects, June 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:2026-04:chaparathipalem-lambasingi-road:date_renewed</id>
+  <title>Chaparathipalem to Lambasingi, NH-516E: date had run out (April 2026), new date May 2026 | Chaparathipalem to Lambasingi, NH-516E: గడువు (2026 ఏప్రిల్) ముగిసింది, కొత్త తేదీ 2026 మే</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="date_renewed" />
+  <link rel="alternate" type="text/html" href="../../#s=p:chaparathipalem-lambasingi-road" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1779688125413_332125c5-1fb9-4d23-87ca-dd89fc14cd15_Flash_Report_April_2026.pdf" title="Flash report on central sector projects, April 2026" />
+  <content type="text">April 2026: date had run out (April 2026), new date May 2026. Compared with March 2026. Source: Flash report on central sector projects, April 2026, Ministry of Statistics and Programme Implementation.
+2026 ఏప్రిల్: గడువు (2026 ఏప్రిల్) ముగిసింది, కొత్త తేదీ 2026 మే. పోల్చినది: 2026 మార్చి. మూలం: Flash report on central sector projects, April 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:2026-03:koyyuru-chaparathipalem-road:finished</id>
+  <title>Koyyuru to Chaparathipalem, NH-516E: work 86% → 100% | Koyyuru to Chaparathipalem, NH-516E: పని 86% → 100%</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="finished" />
+  <link rel="alternate" type="text/html" href="../../#s=p:koyyuru-chaparathipalem-road" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1777023713556_6e42b5c9-26c0-4301-8b74-7a12428cc83d_FlashReport_March_2026.pdf" title="Flash report on central sector projects, March 2026" />
+  <content type="text">March 2026: work 86% → 100%. Compared with February 2026. Source: Flash report on central sector projects, March 2026, Ministry of Statistics and Programme Implementation.
+2026 మార్చి: పని 86% → 100%. పోల్చినది: 2026 ఫిబ్రవరి. మూలం: Flash report on central sector projects, March 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:2026-03:paderu-bypass:date_later</id>
+  <title>Paderu bypass, NH-516E, 13 km: date set later, July 2026 → December 2026 | Paderu bypass, NH-516E, 13 km: గడువు పొడిగించారు, 2026 జూలై → 2026 డిసెంబర్</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="date_later" />
+  <link rel="alternate" type="text/html" href="../../#s=p:paderu-bypass" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1777023713556_6e42b5c9-26c0-4301-8b74-7a12428cc83d_FlashReport_March_2026.pdf" title="Flash report on central sector projects, March 2026" />
+  <content type="text">March 2026: date set later, July 2026 → December 2026. Compared with February 2026. Source: Flash report on central sector projects, March 2026, Ministry of Statistics and Programme Implementation.
+2026 మార్చి: గడువు పొడిగించారు, 2026 జూలై → 2026 డిసెంబర్. పోల్చినది: 2026 ఫిబ్రవరి. మూలం: Flash report on central sector projects, March 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:2026-03:chaparathipalem-lambasingi-road:date_renewed</id>
+  <title>Chaparathipalem to Lambasingi, NH-516E: date had run out (October 2024), new date April 2026 | Chaparathipalem to Lambasingi, NH-516E: గడువు (2024 అక్టోబర్) ముగిసింది, కొత్త తేదీ 2026 ఏప్రిల్</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="date_renewed" />
+  <link rel="alternate" type="text/html" href="../../#s=p:chaparathipalem-lambasingi-road" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1777023713556_6e42b5c9-26c0-4301-8b74-7a12428cc83d_FlashReport_March_2026.pdf" title="Flash report on central sector projects, March 2026" />
+  <content type="text">March 2026: date had run out (October 2024), new date April 2026. Compared with February 2026. Source: Flash report on central sector projects, March 2026, Ministry of Statistics and Programme Implementation.
+2026 మార్చి: గడువు (2024 అక్టోబర్) ముగిసింది, కొత్త తేదీ 2026 ఏప్రిల్. పోల్చినది: 2026 ఫిబ్రవరి. మూలం: Flash report on central sector projects, March 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:2026-03:koyyuru-chaparathipalem-road:date_renewed</id>
+  <title>Koyyuru to Chaparathipalem, NH-516E: date had run out (October 2025), new date March 2026 | Koyyuru to Chaparathipalem, NH-516E: గడువు (2025 అక్టోబర్) ముగిసింది, కొత్త తేదీ 2026 మార్చి</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="date_renewed" />
+  <link rel="alternate" type="text/html" href="../../#s=p:koyyuru-chaparathipalem-road" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1777023713556_6e42b5c9-26c0-4301-8b74-7a12428cc83d_FlashReport_March_2026.pdf" title="Flash report on central sector projects, March 2026" />
+  <content type="text">March 2026: date had run out (October 2025), new date March 2026. Compared with February 2026. Source: Flash report on central sector projects, March 2026, Ministry of Statistics and Programme Implementation.
+2026 మార్చి: గడువు (2025 అక్టోబర్) ముగిసింది, కొత్త తేదీ 2026 మార్చి. పోల్చినది: 2026 ఫిబ్రవరి. మూలం: Flash report on central sector projects, March 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:2026-03:lambasingi-paderu-road:date_renewed</id>
+  <title>Lambasingi to Paderu, NH-516E: date had run out (November 2025), new date November 2026 | Lambasingi to Paderu, NH-516E: గడువు (2025 నవంబర్) ముగిసింది, కొత్త తేదీ 2026 నవంబర్</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="date_renewed" />
+  <link rel="alternate" type="text/html" href="../../#s=p:lambasingi-paderu-road" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1777023713556_6e42b5c9-26c0-4301-8b74-7a12428cc83d_FlashReport_March_2026.pdf" title="Flash report on central sector projects, March 2026" />
+  <content type="text">March 2026: date had run out (November 2025), new date November 2026. Compared with February 2026. Source: Flash report on central sector projects, March 2026, Ministry of Statistics and Programme Implementation.
+2026 మార్చి: గడువు (2025 నవంబర్) ముగిసింది, కొత్త తేదీ 2026 నవంబర్. పోల్చినది: 2026 ఫిబ్రవరి. మూలం: Flash report on central sector projects, March 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:2026-03:chaparathipalem-lambasingi-road:restated</id>
+  <title>Chaparathipalem to Lambasingi, NH-516E: figure restated in the report, 76% → 91.25% | Chaparathipalem to Lambasingi, NH-516E: నివేదికలో పని శాతాన్ని సవరించారు, 76% → 91.25%</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="restated" />
+  <link rel="alternate" type="text/html" href="../../#s=p:chaparathipalem-lambasingi-road" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1777023713556_6e42b5c9-26c0-4301-8b74-7a12428cc83d_FlashReport_March_2026.pdf" title="Flash report on central sector projects, March 2026" />
+  <content type="text">March 2026: figure restated in the report, 76% → 91.25%. Compared with February 2026. Source: Flash report on central sector projects, March 2026, Ministry of Statistics and Programme Implementation.
+2026 మార్చి: నివేదికలో పని శాతాన్ని సవరించారు, 76% → 91.25%. పోల్చినది: 2026 ఫిబ్రవరి. మూలం: Flash report on central sector projects, March 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:2026-03:lambasingi-paderu-road:restated</id>
+  <title>Lambasingi to Paderu, NH-516E: figure restated in the report, 23% → 43.22% | Lambasingi to Paderu, NH-516E: నివేదికలో పని శాతాన్ని సవరించారు, 23% → 43.22%</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="restated" />
+  <link rel="alternate" type="text/html" href="../../#s=p:lambasingi-paderu-road" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1777023713556_6e42b5c9-26c0-4301-8b74-7a12428cc83d_FlashReport_March_2026.pdf" title="Flash report on central sector projects, March 2026" />
+  <content type="text">March 2026: figure restated in the report, 23% → 43.22%. Compared with February 2026. Source: Flash report on central sector projects, March 2026, Ministry of Statistics and Programme Implementation.
+2026 మార్చి: నివేదికలో పని శాతాన్ని సవరించారు, 23% → 43.22%. పోల్చినది: 2026 ఫిబ్రవరి. మూలం: Flash report on central sector projects, March 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:2026-03:paderu-bypass:moved_on</id>
+  <title>Paderu bypass, NH-516E, 13 km: work 3% → 13% | Paderu bypass, NH-516E, 13 km: పని 3% → 13%</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:paderu-bypass" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1777023713556_6e42b5c9-26c0-4301-8b74-7a12428cc83d_FlashReport_March_2026.pdf" title="Flash report on central sector projects, March 2026" />
+  <content type="text">March 2026: work 3% → 13%. Compared with February 2026. Source: Flash report on central sector projects, March 2026, Ministry of Statistics and Programme Implementation.
+2026 మార్చి: పని 3% → 13%. పోల్చినది: 2026 ఫిబ్రవరి. మూలం: Flash report on central sector projects, March 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:2026-01:koyyuru-chaparathipalem-road:date_renewed</id>
+  <title>Koyyuru to Chaparathipalem, NH-516E: date had run out (June 2025), new date October 2025 | Koyyuru to Chaparathipalem, NH-516E: గడువు (2025 జూన్) ముగిసింది, కొత్త తేదీ 2025 అక్టోబర్</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="date_renewed" />
+  <link rel="alternate" type="text/html" href="../../#s=p:koyyuru-chaparathipalem-road" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/release_calendar/1772018007609_FlashReport_January_2026.pdf" title="Flash report on central sector projects, January 2026" />
+  <content type="text">January 2026: date had run out (June 2025), new date October 2025. Compared with December 2025. Source: Flash report on central sector projects, January 2026, Ministry of Statistics and Programme Implementation.
+2026 జనవరి: గడువు (2025 జూన్) ముగిసింది, కొత్త తేదీ 2025 అక్టోబర్. పోల్చినది: 2025 డిసెంబర్. మూలం: Flash report on central sector projects, January 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+</feed>
