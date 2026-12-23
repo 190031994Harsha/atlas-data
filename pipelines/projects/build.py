@@ -286,7 +286,7 @@ if __name__ == "__main__":
         name = clean(r["name"])
         row = {"id": f"p:in-{r['code']}", "name": {"en": name if len(name) < 150 else name[:147].rsplit(" ", 1)[0] + " …"}, "kind": kind, "status": "construction" if r["percent"] > 0 else "preparation", "at": None, "position": "district", "district": None,
                "states": [f"s:{STATE[n]}" for n in names if n in STATE], "percent": r["percent"], "crore": r["cost_revised"] or r["cost"], "target": target, "late_months": late(first, target, LAST, open_), "passed": derive.passed(target, open_, LAST) or None, "confidence": "high"}
-        if rules.ok(name):
+        if rules.ok(name, r["sector"]):
             india.append({k: v for k, v in row.items() if v is not None or k in ("at", "district")})
     print("india", len(india), "| states not understood", unknown)
     derive.write(items, india, ROOT, CODE)

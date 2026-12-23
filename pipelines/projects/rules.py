@@ -12,5 +12,8 @@ _pats += [re.compile(w) for g in RULES["groups"] if g["action"] != "strip" for w
 _pats.append(re.compile(r"defen[cs]e|military|\bstrategic\b|\bLPG\b|\bLNG\b|storage tank|\btanks? with\b|tankage|substation|\bPOL\b|\bfuel[ -](farm|hydrant|tank)", re.I))
 
 
-def ok(name: str) -> bool:
-    return not any(p.search(name) for p in _pats)
+_OIL = re.compile(r"\b(?:terminals?|depots?|storages?|bottling|tank ?farms?)\b", re.I)      # in the oil and gas sector these are stores of fuel
+
+
+def ok(name: str, sector: str | None = None) -> bool:
+    return not any(p.search(name) for p in _pats) and not ((sector or "").startswith("Oil") and _OIL.search(name))

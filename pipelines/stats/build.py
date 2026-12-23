@@ -609,6 +609,8 @@ for m in METRICS + STATE:
         r["note"] = {k: x for k, x in zip(("en", "te"), m.note) if x}
     if m.method:
         r["method"] = m.method
+    if m.unit_label:
+        r["unit_label"], r["rate"] = dict(zip(("en", "te"), m.unit_label)), True
     other = {}
     for lev in ("district", "mandal"):
         if lev in lv:

@@ -97,10 +97,11 @@ def forbidden(root: Path, out: Path, r: cc.Report) -> None:
     """Names of places that no Indian map may show, in ANY field. The validator looks only at fields called `name`."""
     labels, n = cc.Labels(root if (root / "rules/no_label.yaml").is_file() else cc.ROOT), 0
     for p in sorted([*out.rglob("*.json"), *out.rglob("*.geojson")]):
-        rel, seen = str(p.relative_to(root)), Counter()
-        for key, t, box, ident in strings(cc.read_json(p)):
+        rel, seen, data = str(p.relative_to(root)), Counter(), cc.read_json(p)
+        whole = {"kind": data["kind"]} if isinstance(data, dict) and isinstance(data.get("kind"), str) else {}      # a list of one kind, its rows do not say it again
+        for key, t, box, ident in strings(data):
             n += 1
-            if not (g := labels.hit(t)):
+            if not (g := labels.hit(t, whole | {k: v for k, v in box.items() if isinstance(v, str)})):
                 continue
             unit = ident[:2] in {"s:", "d:", "m:", "v:", "t:"} or "/units/" in rel or rel.endswith("travel/places.json")       # lists of settlements
             if g == "military" and (unit or cc.forgiven(g, "places" if unit else "", box)) or cc.forgiven(g, "", box):

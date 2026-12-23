@@ -4,6 +4,7 @@
     rules = NoLabel()
     rules.clean(tags)            -> cleaned tags, or None if the feature must vanish completely
     rules.verdict(tags)          -> Verdict(drop, cut, strip)      cut = also clear the area of a polygon
+    rules.name_ok("Some name", k="factory")   the kind matters: "Depot" alone is harmless, on a works it is not. Always pass it (k or kind).
     rules.name_ok("Some name")   -> False if a plain name (project, place, stop) must not be shown
     rules.keep(rows, name=...)   -> only the rows whose names may be shown
 
@@ -104,6 +105,7 @@ class _Group:
         words = list(raw.get("name_words", [])) + MORE_WORDS.get(self.id, [])
         self.words = re.compile("|".join(_word(w) for w in sorted(words, key=len, reverse=True)), re.I) if words else None
         self.regex = [re.compile(p) for p in raw.get("name_regex", []) + MORE_REGEX.get(raw["id"], [])]
+        self.with_kind = [(re.compile(w["name"]), re.compile(w.get("unless", r"(?!)")), set(w["kinds"]), [self._norm(c) for c in w["osm_any"]]) for w in raw.get("name_with_kind", [])]
 
     @staticmethod
     def _norm(cond: dict) -> dict:
@@ -137,6 +139,11 @@ class _Group:
     def name_hit(self, text: str) -> bool:
         return bool(self.words and self.words.search(text)) or any(r.search(text) for r in self.regex)
 
+    def kind_hit(self, names: list[str], tags: Mapping[str, str]) -> bool:
+        """Words that are forbidden only on certain kinds; ignore_when does not forgive them."""
+        return any(({tags.get(k) for k in ("kind", "kind_detail", "k")} & kinds or any(self._holds(c, tags) for c in osm)) and any(w.search(n) and not no.search(n) for n in names)
+                   for w, no, kinds, osm in self.with_kind)
+
 
 class NoLabel:
     def __init__(self, path: str | Path = RULES):
@@ -147,10 +154,11 @@ class NoLabel:
 
     def verdict(self, tags: Mapping[str, str], osm_id: str | None = None) -> Verdict:
         v = Verdict()
-        text = FALSE_FRIENDS.sub(" ", " | ".join(val for k, val in tags.items() if NAME_KEYS.match(k)).replace("_", " "))
+        names = [FALSE_FRIENDS.sub(" ", val.replace("_", " ")) for k, val in tags.items() if NAME_KEYS.match(k)]
+        text = " | ".join(names)
         for g in self.groups:
             by_tag = g.tag_hit(tags)
-            if not by_tag and not (text and g.name_hit(text) and not g.forgiven(tags)):
+            if not by_tag and not (text and (g.name_hit(text) and not g.forgiven(tags) or g.kind_hit(names, tags))):
                 continue
             v.groups.add(g.id)
             if g.action == "strip":
@@ -169,12 +177,16 @@ class NoLabel:
             return Verdict(strip={k for k in tags if k != "name" and not k.startswith("name:")}, groups=v.groups)
         return v
 
+    def depends(self, name: str) -> bool:
+        """True if the kind of the feature decides whether this name may be shown."""
+        return any(w.search(name) for g in self.groups for w, *_ in g.with_kind)
+
     def clean(self, tags: Mapping[str, str], osm_id: str | None = None) -> dict[str, str] | None:
         v = self.verdict(tags, osm_id)
         return None if v.drop else {k: x for k, x in tags.items() if k not in v.strip}
 
     def name_ok(self, name: str | None, **tags: str) -> bool:
-        """Plain name from any list. Pass tags as context, e.g. name_ok(n, place="village") for a settlement."""
+        """Plain name from any list. Pass tags or the kind as context, e.g. name_ok(n, place="village") or name_ok(n, k="factory")."""
         return not name or not (lambda v: v.drop or "name" in v.strip)(self.verdict({**tags, "name": name}))
 
     def keep(self, rows: Iterable[T], name: Callable[[T], str | Iterable[str | None] | None] = str, **tags: str) -> Iterator[T]:

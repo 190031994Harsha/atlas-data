@@ -25,6 +25,7 @@ class M:
     note: tuple = ("", "")
     method: str | None = None
     levels: list = field(default_factory=list)
+    unit_label: tuple = ()      # for a rate whose unit the app does not know
 
 
 FAE = ("2025-26, first advance estimate, current prices, base year 2011-12", "2025-26, మొదటి ముందస్తు అంచనా, ప్రస్తుత ధరలు, ఆధార సంవత్సరం 2011-12")
@@ -132,7 +133,7 @@ STATE = [
     M("s_sex_ratio_2011", "people", "Women per 1,000 men", "1,000 మంది పురుషులకు స్త్రీలు", "women", "2011-03-01", ABS, period=("Census 2011", "జనాభా లెక్కలు 2011")),
     M("s_literacy_2011", "learning", "People who can read and write", "అక్షరాస్యత", "%", "2011-03-01", ABS, "high", "0.0", period=("Census 2011", "జనాభా లెక్కలు 2011"), note=("Of all people aged 7 and older", "7 ఏళ్లు పైబడిన వారిలో")),
     M("s_literacy_women_2011", "learning", "Women who can read and write", "స్త్రీల అక్షరాస్యత", "%", "2011-03-01", ABS, "high", "0.0", period=("Census 2011", "జనాభా లెక్కలు 2011"), note=("Of all women aged 7 and older", "7 ఏళ్లు పైబడిన స్త్రీలలో")),
-    M("s_infant_deaths", "health", "Babies who die before their first birthday, per 1,000", "1,000 జననాలకు శిశు మరణాలు", "deaths", "2020", ABS, "low", "0", period=("2020, sample registration", "2020, నమూనా నమోదు")),
+    M("s_infant_deaths", "health", "Babies who die before their first birthday, per 1,000", "1,000 జననాలకు శిశు మరణాలు", "per 1,000 live births", "2020", ABS, "low", "0", period=("2020, sample registration", "2020, నమూనా నమోదు"), unit_label=("per 1,000 live births", "1,000 జననాలకు")),
 ]
 for _m in STATE:
     if _m.method:

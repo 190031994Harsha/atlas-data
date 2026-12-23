@@ -41,7 +41,7 @@ for line in (gzip.open(p, "rt", encoding="utf-8") if p.suffix == ".gz" else p.op
     f = json.loads(line); a = f["properties"]
     if a["r"] > RANK_KEEP or a["k"] in ("bus", "bank", "fuel"): continue
     if CONTACT.search(a.get("en", "")) or CONTACT.search(a.get("te", "")): continue      # a telephone number in a name
-    if not rules.name_ok(a.get("en"), railway="station" if a["k"] == "rail" else ""): continue
+    if not all(rules.name_ok(a.get(x), k=a["k"], railway="station" if a["k"] == "rail" else "") for x in ("en", "te")): continue
     rows.append(row({"id": a["id"], "name": a, "centre": f["geometry"]["coordinates"]}, min(9, a["r"] + 2)))
 shards = defaultdict(list)
 for r in rows:

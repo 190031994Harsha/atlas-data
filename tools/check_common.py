@@ -79,7 +79,7 @@ MORE = {
     "military": ["cantt", "airforce", "air base", "air-force", "defense research", "firing range", "naval base", "naval dockyard",
                  "నౌకాదళ", "నావికాదళ", "వైమానిక దళ", "సైనిక స్థావర", "కంటోన్మెంట్", "క్షిపణి", "नौसेना", "वायु सेना", "वायुसेना", "छावनी"],
     "radar": ["రాడార్", "रडार"], "nuclear": ["అణు విద్యుత్", "యురేనియం", "परमाणु", "यूरेनियम"], "space": ["అంతరిక్ష కేంద్ర", "अंतरिक्ष केंद्र"],
-    "fuel_storage": ["petroleum storage", "strategic petroleum"],
+    "fuel_storage": ["petroleum storage", "strategic petroleum", "oil storage", "lpg plant"],
 }
 FRIENDS = re.compile(r"\bsalvation army\b|\bex[- ]?(?:army|military|navy)\b|\bmilitary (?:hotel|mess|restaurant)\b", re.I)
 WORDY = ("military", "radar", "fuel_storage", "explosives", "nuclear", "space", "agencies")
@@ -94,30 +94,37 @@ class Labels:
             words = list(g.get("name_words", [])) + MORE.get(g["id"], [])
             rx = [r"(?<![a-z0-9])" + r"[\s_-]*".join(map(re.escape, w.split())) + r"(?![a-z0-9])" if w.isascii() else re.escape(w) for w in words]
             self.groups.append((g["id"], re.compile("|".join(rx), re.I) if rx else None, [re.compile(x) for x in g.get("name_regex", [])]))
+        self.with_kind = [(g["id"], re.compile(w["name"]), re.compile(w.get("unless", r"(?!)")), set(w["kinds"])) for g in self.rules["groups"] for w in g.get("name_with_kind", [])]
         self.owner_ok = {e["name"] for e in self.rules.get("exceptions") or [] if e.get("owner_url")}
 
-    def hit(self, text: str) -> str | None:
-        """Group id if a name is of a kind that may not be shown. Tells nothing about context (see `forgiven`)."""
+    def depends(self, text: str) -> bool:
+        """True if the kind of the feature decides: a depot of buses is harmless, a depot on a works is not."""
+        return any(w.search(text) and not no.search(text) for _, w, no, _ in self.with_kind)
+
+    def hit(self, text: str, tags: dict | None = None) -> str | None:
+        """Group id if a name is of a kind that may not be shown; with the attributes of the feature also names that only its kind forbids.
+        Tells nothing about other context (see `forgiven`)."""
         if not text or text in self.owner_ok:
             return None
         text = FRIENDS.sub(" ", text)
         for gid, words, regex in self.groups:
             if (words and words.search(text)) or any(r.search(text) for r in regex):
                 return gid
-        return None
+        kind = {str((tags or {}).get(k, "")).lower() for k in ("kind", "kind_detail", "k", "amenity", "shop", "class", "subclass")}
+        return next((gid for gid, w, no, kinds in self.with_kind if kind & kinds and w.search(text) and not no.search(text)), None)
 
 
 SETTLEMENT = {"city", "town", "village", "hamlet", "suburb", "neighbourhood", "quarter", "borough", "municipality", "state", "district"}
 
 
 def forgiven(group: str, layer: str, tags: dict) -> bool:
-    """The rule file lets settlements, roads and railway stations keep their name; petrol pumps and gas shops too."""
+    """The rule file lets settlements, roads and railway stations keep their name. Nothing forgives a store of fuel: an ordinary pump is never hit."""
     kind = {str(tags.get(k, "")).lower() for k in ("kind", "kind_detail", "k", "class", "subclass", "place", "amenity", "railway")}
     if group == "military":
         if layer in {"roads", "transit"} or kind & {"station", "train_station", "rail", "halt"}:
             return not kind & {"bus_stop"}
         return (layer in {"places", "district", "mandal", "village", "town"} or bool(kind & SETTLEMENT)) and tags.get("kind_detail") != "locality"
-    return group == "fuel_storage" and bool(kind & {"fuel", "gas"})
+    return False
 
 
 # Attribute values that say outright what may not be on the map, in any usual schema.

@@ -19,9 +19,9 @@ RULES, LABELS = NoLabel(), cc.Labels()
 def fine(kind: str, *texts: str) -> bool:
     tags = TAGS.get(kind, {})
     for x in filter(None, texts):
-        hit = LABELS.hit(x)
+        hit = LABELS.hit(x, {"kind": kind})
         if hit and not cc.forgiven(hit, "", {"kind": next(iter(tags.values()), "")} | tags): return False
-        if not RULES.name_ok(x, **tags) or cc.BORDER_NAMES.search(x) or BORDER.search(x) or CONTACT.search(x) or cc.personal(x): return False
+        if not RULES.name_ok(x, k=kind, **tags) or cc.BORDER_NAMES.search(x) or BORDER.search(x) or CONTACT.search(x) or cc.personal(x): return False
     return True
 
 
