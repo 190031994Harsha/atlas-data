@@ -1,0 +1,27 @@
+{
+ "check": "cut",
+ "facts": {
+  "areas found in the extract": "some",
+  "base.pmtiles": "looked into",
+  "buildings-sample.pmtiles": "no tile touches such an area",
+  "buildings.pmtiles": "looked into",
+  "built.pmtiles": "looked into",
+  "change.pmtiles": "looked into",
+  "india.pmtiles": "looked into",
+  "places.pmtiles": "looked into",
+  "scenery.pmtiles": "looked into",
+  "skyline.pmtiles": "looked into",
+  "trees.pmtiles": "looked into"
+ },
+ "totals": {
+  "stop": 1
+ },
+ "findings": [
+  {
+   "level": "stop",
+   "file": "skyline.pmtiles",
+   "what": "layer s: name left over inside an area marked by its tags",
+   "count": 1
+  }
+ ]
+}
