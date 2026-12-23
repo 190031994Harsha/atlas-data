@@ -20,13 +20,20 @@ osmium tags-filter all.osm.pbf nwr/highway=$R,construction,proposed,rest_area,se
   nwr/generator:source=nuclear nwr/plant:source=nuclear \
   nwr/amenity nwr/railway=station,halt,level_crossing nwr/tourism nwr/historic nwr/natural nwr/waterway=waterfall,dam nwr/leisure nwr/boundary nwr/mountain_pass \
   nwr/place nwr/healthcare nwr/route=ferry -o raw-all.osm.pbf
+# Small roads that meet a roundabout, so that its exits can be counted. They go through the no-label filter like everything else.
+SMALL=unclassified,residential,living_street,service,road
+osmium tags-filter all.osm.pbf w/junction=roundabout,circular -o round.osm.pbf
+osmium getparents all.osm.pbf -I round.osm.pbf -o parents.osm.pbf
+osmium tags-filter -R parents.osm.pbf w/highway=$SMALL -o arms-only.osm.pbf
+osmium getid -r all.osm.pbf -I arms-only.osm.pbf -o arms.osm.pbf
+osmium merge raw-all.osm.pbf arms.osm.pbf -o with-arms.osm.pbf && mv with-arms.osm.pbf raw-all.osm.pbf
 # The extracts are cut at slightly different minutes, so an object can be there in two versions: keep the newest.
 osmium time-filter -F osh.pbf raw-all.osm.pbf -o newest.osm.pbf -f pbf && mv newest.osm.pbf raw-all.osm.pbf
 ls -la raw-all.osm.pbf
 cd ../.. && pip install -q osmium shapely numpy pyyaml
 python3 -m pipelines.common.osm_filter work/raw/raw-all.osm.pbf work/raw/clean.osm.pbf
 cd work/raw && mv clean.osm.pbf all.osm.pbf
-osmium tags-filter all.osm.pbf w/highway=$R,construction,proposed w/construction n/barrier n/highway=toll_gantry,mountain_pass,crossing,traffic_signals n/railway=level_crossing r/type=restriction -o "$OUT"/roads.osm.pbf
+osmium tags-filter all.osm.pbf w/highway=$R,$SMALL,construction,proposed w/construction n/barrier n/highway=toll_gantry,mountain_pass,crossing,traffic_signals n/railway=level_crossing r/type=restriction -o "$OUT"/roads.osm.pbf
 osmium tags-filter all.osm.pbf \
   nwr/amenity=fuel,charging_station,hospital,clinic,police,restaurant,fast_food,cafe,food_court,toilets,bus_station,ferry_terminal \
   nwr/highway=rest_area,services nwr/barrier=toll_booth nwr/railway=station,halt nwr/tourism nwr/historic nwr/natural=peak,waterfall,cave_entrance,beach \

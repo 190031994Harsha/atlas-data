@@ -173,6 +173,12 @@ def divided(pieces, where) -> np.ndarray:
     return out
 
 
+SMALL = {"unclassified", "residential", "living_street", "service", "road"}
+def small_exit(t: dict) -> bool:
+    """A small road that counts as an exit of a roundabout; it is not in the graph itself."""
+    return t.get("highway") in SMALL and not closed(t) and t.get("service") not in ("driveway", "parking_aisle", "emergency_access")
+
+
 def bends_of(xy: np.ndarray) -> tuple[int, int]:
     """Bends (60 degrees within 120 m) and hairpins (130 degrees) of a line, as countBends in the app does."""
     k = np.array([math.cos(math.radians(xy[0, 1])), 1]) * 111_195.0; l = shapely.linestrings(xy * k)
@@ -219,6 +225,7 @@ def main(src: Path, work: Path, out: Path) -> None:
     shapely.prepare(near)
     where, blocked, gate = {}, set(), set()
     ways, restrict = [], []
+    small = set()                                                           # points from which a small road can be entered
     rules, posts, lane_at, sign_at = NoLabel(), {}, {}, {}                  # posts: point -> (kind, value); the other two: directed (point, point) -> text
     stamp = osmium.io.Reader(str(src / "roads.osm.pbf")).header().get("osmosis_replication_timestamp")
     for o in osmium.FileProcessor(str(src / "roads.osm.pbf")).with_locations():
@@ -235,6 +242,9 @@ def main(src: Path, work: Path, out: Path) -> None:
             elif b in ("gate", "lift_gate", "swing_gate") and closed({x.k: x.v for x in t}): blocked.add(o.id)
         elif k == "w":
             t = {x.k: x.v for x in o.tags}; hw = t.get("highway", ""); c = hw.removesuffix("_link")
+            if small_exit(t):
+                d, refs = oneway(t), [n.ref for n in o.nodes]
+                small.update(refs[:-1] if d > 0 else refs[1:] if d < 0 else refs); continue
             if c not in CLASSES or closed(t) or t.get("construction") in ("yes",) or t.get("impassable") == "yes" or t.get("area") == "yes": continue
             nodes = [(n.ref, n.lon, n.lat) for n in o.nodes if n.location.valid()]
             if len(nodes) < 2: continue
@@ -369,6 +379,7 @@ def main(src: Path, work: Path, out: Path) -> None:
         along = np.r_[0, np.cumsum(metres(xy[:-1, 0], xy[:-1, 1], xy[1:, 0], xy[1:, 1]))]
         for n_, r in enumerate(refs):                                       # position in thousandths from a to b
             if r in posts: sparse("posts", i, round(along[n_] / max(L, 0.1) * 1000), *posts[r]); found["post", posts[r][0]] += 1
+            if fl & F_ROUND and r in small and 0 < n_ < len(refs) - 1: sparse("posts", i, round(along[n_] / max(L, 0.1) * 1000), 3, 0); found["post", 3] += 1
         for way, (enter, leave) in enumerate((((refs[0], refs[1]), (refs[-2], refs[-1])), ((refs[-1], refs[-2]), (refs[1], refs[0])))):
             if way and one: continue
             if leave in lane_at: sparse("turns", i * 2 + way, turns.setdefault(lane_at[leave], len(turns)))
