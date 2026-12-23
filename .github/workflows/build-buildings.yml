@@ -38,8 +38,21 @@ jobs:
           time python pipelines/buildings/part.py src.parquet osm.pkl parts/${{ matrix.part }}.parquet ${{ inputs.mode == 'sample' && '--box 80.46,16.47,80.70,16.56' || '' }}
       - uses: actions/upload-artifact@v7
         with: { name: "part-${{ matrix.part }}", path: parts, retention-days: 7, compression-level: 0 }
+  year:
+    needs: part
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    strategy: { fail-fast: false, matrix: { year: [2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023] } }
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/download-artifact@v7
+        with: { pattern: "part-*", path: parts, merge-multiple: true }
+      - run: pip install -q pyarrow numpy rasterio pyproj
+      - run: python pipelines/buildings/years.py sample ${{ matrix.year }} yr parts/*.parquet
+      - uses: actions/upload-artifact@v7
+        with: { name: "year-${{ matrix.year }}", path: yr, retention-days: 7, compression-level: 0 }
   tiles:
-    needs: [tippecanoe, part]
+    needs: [tippecanoe, part, year]
     runs-on: ubuntu-24.04
     timeout-minutes: 180
     steps:
@@ -48,10 +61,20 @@ jobs:
         with: { path: tippecanoe-bin, key: tippecanoe-2.79 }
       - uses: actions/download-artifact@v7
         with: { pattern: "part-*", path: parts, merge-multiple: true }
+      - uses: actions/download-artifact@v7
+        with: { pattern: "year-*", path: yr, merge-multiple: true }
       - run: pip install -q pyarrow numpy shapely
       - run: |
           export PATH="$PWD/tippecanoe-bin:$PATH"; name=${{ inputs.mode == 'sample' && 'buildings-sample' || 'buildings' }}
-          time python pipelines/buildings/lines.py b.geojsonl parts/*.parquet; df -h . | tail -1
+          python -W ignore pipelines/buildings/years.py join yr years parts/*.parquet
+          time python pipelines/buildings/lines.py b.geojsonl parts/*.parquet --years years; df -h . | tail -1
           time bash pipelines/buildings/tiles.sh b.geojsonl $name.pmtiles
           gh release view tiles >/dev/null 2>&1 || gh release create tiles --title "Tile files" --notes "Newest tile files, made by the workflows." --target main
           gh release upload tiles $name.pmtiles --clobber
+          python pipelines/buildings/counts.py counts.json parts/*.parquet --years years
+      - name: Keep the work files for later steps (towns, checks)
+        if: inputs.mode == 'state'
+        run: |
+          for p in years/*.parquet; do cp $p parts/$(basename $p .parquet).years.parquet; done
+          gh release view buildings-work >/dev/null 2>&1 || gh release create buildings-work --prerelease --title "Work files: buildings" --notes "Google Open Buildings (ODbL option) with types and names from OpenStreetMap contributors (ODbL). Input of later build steps." --target main
+          gh release upload buildings-work parts/*.parquet counts.json --clobber

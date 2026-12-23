@@ -94,8 +94,10 @@ def main():
     area = shapely.area(geo) * M_LAT * m_lon(y)
     frame = shapely.box(x.min() - .01, y.min() - .01, x.max() + .01, y.max() + .01)
     typ, name = join(geo, x, y, area, [m for m in osm["marks"] if m[0].intersects(frame)])
+    dist = np.full(len(geo), None, object); tree = shapely.STRtree(shapely.points(x, y))
+    for dn, dg in osm["districts"]: dist[tree.query(dg, predicate="contains")] = dn
     pq.write_table(pa.table({"x": x, "y": y, "h": np.nan_to_num(h).astype("f4"), "conf": conf.astype("f4"), "area": area.astype("f4"),
-                             "t": typ, "n": pa.array(name.tolist(), pa.string()), "wkb": pa.array(shapely.to_wkb(geo), pa.binary())}),
+                             "t": typ, "d": pa.array(dist.tolist(), pa.string()).dictionary_encode(), "n": pa.array(name.tolist(), pa.string()), "wkb": pa.array(shapely.to_wkb(geo), pa.binary())}),
                    o.dst, compression="zstd")
     print("buildings:", len(x), "| with type:", int((typ > 0).sum()), "| with name:", int(sum(v is not None for v in name)))
 
