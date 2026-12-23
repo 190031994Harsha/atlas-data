@@ -129,3 +129,5 @@ other than the Survey of India outline; text or pictures copied from newspapers 
 
 ## Additions
 (builders write here: date, builder, field, meaning)
+- 2026-12-23, travel: `out/travel/` also holds `roads-core.bin`, `roads-shape-NN.bin` (main-road graph, gzip, format in `pipelines/travel/README.md`), `along/<kind>.json`
+  (rows `[lon, lat, English, Telugu, detail]`), `places.json`, `sights.json`, `trips.json`. Sights without an OpenStreetMap object have the id `wd:<Wikidata id>`.

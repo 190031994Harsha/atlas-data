@@ -108,5 +108,31 @@
    "src:osm"
   ],
   "built_at": "2026-12-23"
+ },
+ {
+  "id": "travel-sights",
+  "type": "json",
+  "path": "data/travel/sights.json",
+  "bytes": 107044,
+  "attribution": "OpenStreetMap contributors (ODbL 1.0); Wikidata (CC0); pictures: Wikimedia Commons, author and licence beside each picture",
+  "sources": [
+   "src:osm",
+   "src:wikidata",
+   "src:wikipedia",
+   "src:commons"
+  ],
+  "built_at": "2026-12-23"
+ },
+ {
+  "id": "travel-trips",
+  "type": "json",
+  "path": "data/travel/trips.json",
+  "bytes": 7029,
+  "attribution": "OpenStreetMap contributors (ODbL 1.0)",
+  "sources": [
+   "src:osm",
+   "src:wikidata"
+  ],
+  "built_at": "2026-12-23"
  }
 ]
