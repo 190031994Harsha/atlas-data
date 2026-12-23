@@ -192,3 +192,5 @@ other than the Survey of India outline; text or pictures copied from newspapers 
   `h` height in decimetres if mapped. Points only, no names, no lines of the power network. App id `scenery`.
 - 2026-12-23, merge job, cleaned extract and tiles: a named road, railway or area that touches a cleared area anywhere has no name (settlements, districts and waters keep theirs); `addr:*` values with a telephone number are left out;
   names that contradict the outline of India are left out.
+- 2026-12-23, solid: `skyline.pmtiles` (release `tiles`, zoom 7 to 13), layer `s`: towns and dense villages as square cells, added up from `buildings.pmtiles`: `r` roof share of the cell in percent,
+  `h` height in decimetres (half the mean by roof area, half the height below which 85 % of the roof area lies), `n` buildings. A picture from far, not a count: thin cells and small places are left out, more of them the farther away. App id `skyline`.

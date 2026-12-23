@@ -1,0 +1,1 @@
+[{"id":"skyline","type":"pmtiles","path":"tiles/skyline.pmtiles","minzoom":7,"maxzoom":13,"attribution":"Buildings: Google Open Buildings; types and names © OpenStreetMap contributors (ODbL)","sources":["src:google-buildings-2023","src:google-buildings-temporal","src:osm"]}]
