@@ -1,0 +1,18 @@
+[
+ {
+  "n": 0,
+  "url": "https://api.sci.gov.in/supremecourt/2007/26625/26625_2007_Judgement_03-May-2019.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 300880,
+  "text": 6718
+ },
+ {
+  "n": 1,
+  "url": "https://escr-net.org/wp-content/uploads/2020/01/samatha_judgment.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 864541,
+  "text": 386254
+ }
+]
