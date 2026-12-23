@@ -1,6 +1,6 @@
 # Base builder: sharp pictures (zoom 12 and 13) of the towns only, from the finished squares of a mosaic run.
 name: spare-3
-on: { workflow_dispatch: { inputs: { run: { description: "id of the build-imagery run", required: true }, year: { default: "2026" }, limit: { default: "60" } } } }
+on: { workflow_dispatch: { inputs: { run: { description: "id of the build-imagery run", required: true }, year: { default: "2026" }, limit: { default: "55" } } } }
 permissions: { contents: write, actions: read }
 jobs:
   towns:
@@ -15,3 +15,4 @@ jobs:
         with: { python-version: "3.13" }
       - run: pip install -q numpy shapely pillow pmtiles && python -m pipelines.base.imagery towns ${{ inputs.year }} parts imagery-towns.pmtiles out/units/towns.json ${{ inputs.limit }}
       - run: gh release upload tiles imagery-towns.pmtiles --clobber
+      - run: bash pipelines/common/handover.sh hand try/base-boxes

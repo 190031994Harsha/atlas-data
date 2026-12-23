@@ -262,6 +262,7 @@ def towns(year, folder, target, towns_json, limit_mb):
                     "max_lat_e7": int(max(b[3] for b in boxes) * 1e7), "center_zoom": 12, "center_lon_e7": int(80.6e7), "center_lat_e7": int(16.5e7)}, {"name": f"Sentinel-2 dry season {year}, towns", "attribution": f"Contains modified Copernicus Sentinel data {year}"})
     print(len(names), "areas,", len(every), "tiles,", os.path.getsize(target) // 1_000_000, "MB; left out:", len(wish) - len(names))
     print("in:", ", ".join(names))
+    Path("hand").mkdir(exist_ok=True); Path("hand/boxes.json").write_text(json.dumps(boxes))
 
 
 if __name__ == "__main__":

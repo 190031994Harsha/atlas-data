@@ -19,7 +19,7 @@ jobs:
       - run: gh release upload tiles work/ap.osm.pbf work/area.geojson --clobber
   tiles:
     needs: osm
-    if: always() && needs.osm.result != 'failure' && needs.osm.result != 'cancelled'
+    if: ${{ !cancelled() && needs.osm.result != 'failure' }}
     runs-on: ubuntu-latest
     timeout-minutes: 90
     steps:
