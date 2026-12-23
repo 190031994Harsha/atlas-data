@@ -1,1 +1,15 @@
-[]
+[
+ {
+  "id": "imagery-2018",
+  "type": "pmtiles",
+  "path": "tiles/imagery-2018.pmtiles",
+  "minzoom": 7,
+  "maxzoom": 10,
+  "attribution": "Contains modified Copernicus Sentinel data 2018",
+  "sources": [
+   "src:sentinel-2"
+  ],
+  "built_at": "2026-12-23",
+  "year": 2018
+ }
+]
