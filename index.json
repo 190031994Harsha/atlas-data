@@ -1,0 +1,52 @@
+[
+ {
+  "n": 0,
+  "url": "https://imdpune.gov.in/library/public/1981-2010%20CLIM%20NORMALS%20(STATWISE).pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 80000000,
+  "text": 13335031
+ },
+ {
+  "n": 1,
+  "url": "https://mausamjournal.imd.gov.in/index.php/MAUSAM/article/download/990/833",
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "n": 2,
+  "url": "https://rsdebate.nic.in/bitstream/123456789/697365/2/PQ_248_11022019_S71_p437_p441.pdf",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 280353,
+  "text": 455
+ },
+ {
+  "n": 3,
+  "url": "https://kadapa.ap.gov.in/district-disaster-management-plan/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 143788,
+  "text": 11426
+ },
+ {
+  "n": 4,
+  "url": "https://imdpune.gov.in/Reports/Statewise%20annual%20climate/2024/Climate_Statement_2024_Andhra_Pradesh_Draft.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 1429276,
+  "text": 20068
+ },
+ {
+  "n": 5,
+  "url": "https://imdpune.gov.in/Reports/Statewise%20annual%20climate/2021/Climate_Statement_2021_Andhra_Pradesh_Draft.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 1489409,
+  "text": 17421
+ },
+ {
+  "n": 6,
+  "url": "https://mausamjournal.imd.gov.in/index.php/MAUSAM/article/download/1362/1189/5058",
+  "error": "URLError: <urlopen error timed out>"
+ }
+]
