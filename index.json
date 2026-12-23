@@ -1,0 +1,86 @@
+[
+ {
+  "n": 0,
+  "url": "https://pmsuryaghar.gov.in/",
+  "error": "http 403"
+ },
+ {
+  "n": 1,
+  "url": "https://pmsuryaghar.gov.in/faqs",
+  "error": "http 403"
+ },
+ {
+  "n": 2,
+  "url": "https://www.pmsuryaghar.gov.in/#/",
+  "error": "http 403"
+ },
+ {
+  "n": 3,
+  "url": "https://mnre.gov.in/en/grid-connected-solar-rooftop-programme/",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 4742,
+  "text": 4
+ },
+ {
+  "n": 4,
+  "url": "https://mnre.gov.in/en/pm-surya-ghar-muft-bijli-yojana/",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 4742,
+  "text": 4
+ },
+ {
+  "n": 5,
+  "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2010130",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 102162,
+  "text": 12126
+ },
+ {
+  "n": 6,
+  "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2010130",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 105088,
+  "text": 12079
+ },
+ {
+  "n": 7,
+  "url": "https://solarrooftop.gov.in/rooftop_calculator",
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "n": 8,
+  "url": "https://globalsolaratlas.info/support/faq",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 58097,
+  "text": 25
+ },
+ {
+  "n": 9,
+  "url": "https://globalsolaratlas.info/support/terms-of-use",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 58097,
+  "text": 25
+ },
+ {
+  "n": 10,
+  "url": "https://globalsolaratlas.info/download/india",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 58097,
+  "text": 25
+ },
+ {
+  "n": 11,
+  "url": "https://api.globalsolaratlas.info/data/lta?loc=16.5,80.6",
+  "status": 200,
+  "type": "application/json",
+  "bytes": 2753,
+  "text": 0
+ }
+]
