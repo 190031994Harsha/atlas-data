@@ -192,3 +192,7 @@ other than the Survey of India outline; text or pictures copied from newspapers 
   `h` height in decimetres if mapped. Points only, no names, no lines of the power network. App id `scenery`.
 - 2026-12-23, merge job, cleaned extract and tiles: a named road, railway or area that touches a cleared area anywhere has no name (settlements, districts and waters keep theirs); `addr:*` values with a telephone number are left out;
   names that contradict the outline of India are left out.
+- 2026-12-23, space: `out/space/index.json` {credit, size [512,384], metres 10, rows: [{id, at, box [w,s,e,n], name (chosen places only), near (true = the pin is approximate), shots: [[year, day, scene name of Sentinel-2]]}]}:
+  rows of satellite pictures for cards. `id` is a project or `y:<name>`, a chosen place. The pictures are `data/space/<id with - for :>/<year>.webp` on the site, from `space.zip` in the release `tiles` (unpacked by `pages.yml`), never in git.
+  Each picture is one scene of one day (January to March); a year without a clear picture is missing. Only rows that were looked at (`keep` in `pipelines/space/places.json`).
+- 2026-12-23, space: `out/stats/extra/night_lights.json`: light at night by district (2013 to 2025 in the optional part `years`, form as `stats/years/<level>.json`) and mandal (2025).
