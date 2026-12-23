@@ -1,0 +1,26 @@
+[
+ {
+  "id": "india",
+  "type": "pmtiles",
+  "path": "tiles/india.pmtiles",
+  "minzoom": 0,
+  "maxzoom": 9,
+  "attribution": "© OpenStreetMap",
+  "sources": [
+   "src:osm"
+  ],
+  "built_at": "2026-12-23"
+ },
+ {
+  "id": "imagery",
+  "type": "pmtiles",
+  "path": "tiles/imagery.pmtiles",
+  "minzoom": 7,
+  "maxzoom": 11,
+  "attribution": "Contains modified Copernicus Sentinel data 2026",
+  "sources": [
+   "src:sentinel-2"
+  ],
+  "built_at": "2026-12-23"
+ }
+]
