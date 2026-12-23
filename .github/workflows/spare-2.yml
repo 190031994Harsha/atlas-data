@@ -1,13 +1,23 @@
-# Landmarks builder: gathers sizes, outlines and reference pictures (free licences, looked at only, never published) for hand-made models.
+# Towns that stand up from far: buildings.pmtiles added up in squares -> skyline.pmtiles (pipelines/solid).
 name: spare-2
-on: { workflow_dispatch: { inputs: { only: { description: "ids with | between, empty = all", default: "" }, list: { description: "candidate file", default: "candidates.json" }, name: { description: "hand-over branch try/<name>", default: "landmarks-refs" } } } }
+on: { workflow_dispatch: { inputs: { publish: { description: "yes = put skyline.pmtiles into the release", default: "no" } } } }
 permissions: { contents: write }
 jobs:
-  refs:
-    runs-on: ubuntu-latest
+  skyline:
+    runs-on: ubuntu-24.04
     timeout-minutes: 40
-    env: { GH_TOKEN: "${{ github.token }}", ONLY: "${{ inputs.only }}", NAME: "${{ inputs.name }}", LIST: "${{ inputs.list }}" }
+    env: { GH_TOKEN: "${{ github.token }}" }
     steps:
       - uses: actions/checkout@v7
-      - run: pip install -q pyyaml
-      - run: python3 -m pipelines.landmarks.refs "pipelines/landmarks/$LIST" refs
+      - id: k
+        run: echo "at=$(gh api repos/$GITHUB_REPOSITORY/releases/tags/tiles --jq '.assets[]|select(.name=="buildings.pmtiles").updated_at' | tr -dc 0-9)" >> $GITHUB_OUTPUT
+      - id: c
+        uses: actions/cache@v4
+        with: { path: grid.npz, key: "solid-grid-${{ steps.k.outputs.at }}-${{ hashFiles('pipelines/solid/grid.py') }}" }
+      - run: pip install -q numpy mapbox-vector-tile pmtiles pytest && python -m pytest -q pipelines/solid
+      - if: steps.c.outputs.cache-hit != 'true'
+        run: gh release download tiles -p buildings.pmtiles && time python pipelines/solid/grid.py buildings.pmtiles grid.npz && ls -l grid.npz
+      - uses: actions/upload-artifact@v7
+        with: { name: solid-grid, path: grid.npz, retention-days: 3 }
+      - if: inputs.publish == 'yes'
+        run: python pipelines/solid/skyline.py grid.npz skyline.pmtiles && ls -l skyline.pmtiles && gh release upload tiles skyline.pmtiles --clobber
