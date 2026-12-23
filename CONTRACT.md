@@ -192,3 +192,7 @@ other than the Survey of India outline; text or pictures copied from newspapers 
   `h` height in decimetres if mapped. Points only, no names, no lines of the power network. App id `scenery`.
 - 2026-12-23, merge job, cleaned extract and tiles: a named road, railway or area that touches a cleared area anywhere has no name (settlements, districts and waters keep theirs); `addr:*` values with a telephone number are left out;
   names that contradict the outline of India are left out.
+- 2026-12-23, play, `out/play/places.json`: `lists` (five lists of place ids, lengths without common divisor), `places` {id: {name, at, kind, district, level, r (km that count as a full hit), view {at, zoom, pitch, bearing}, facts [{text, source}], spot}}.
+  The place of a day is `list[d mod length]`, d = days since 1 January 1970 in India. Do not change the order of a list after the start: everybody's puzzle would change.
+- 2026-12-23, play, `out/play/state.json`: light district outlines and five rivers, 1/1000 degree, first point then steps (`pipelines/play/state.py`). `out/play/school/<district code>.json`: mandal outlines, rivers and neighbours for the printed sheet.
+- 2026-12-23, play, `out/tours/index.json`: `steps` (count) and `minutes` (estimate) besides `id, title, text`; written by `pipelines/play/tours.py`.
