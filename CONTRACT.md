@@ -129,3 +129,5 @@ other than the Survey of India outline; text or pictures copied from newspapers 
 
 ## Additions
 (builders write here: date, builder, field, meaning)
+- 2026-12-23, towns: `scenery.pmtiles` (release `tiles`, zoom 12 to 14), layer `s`: `k` = tower, turbine, water (tower), chimney, light (lighthouse), lamp, signal;
+  `h` height in decimetres if mapped. Points only, no names, no lines of the power network. App id `scenery`.
