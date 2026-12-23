@@ -182,7 +182,7 @@ for m in sorted(M, key=int):
     units_m.append(u)
     if lead == m:
         both = {"with": ",".join(f"m:{x}" for x in SHARED[m])} if m in SHARED else {}
-        nm = text(*SHARED_NAME[m]) if m in SHARED else u["name"]
+        nm = {k: v for k, v in zip(("en", "te"), SHARED_NAME[m]) if v} if m in SHARED else u["name"]
         feats["mandal"].append(({"id": f"m:{m}", **nm, "p": u["parent"], "a": area_m[m], **both}, g))
 
 # ---- villages --------------------------------------------------------------------------------------------------------------------------
@@ -224,11 +224,13 @@ for r in read("urban_local_bodies"):
     s = settlement(seek, zone, kinds=("city", "town")) or settlement(en, zone, kinds=("city", "town")) or settlement(en, zone)
     census = r["Census 2011 Code"].strip()
     cand = [g for k, u, g in zip(sbm.key, sbm.ulbcode, sbm.geometry) if (census not in ("", "0") and str(u) == census) or (k == fold(en) and (zone is None or g.intersects(zone)))]
+    if s: cand = [g for g in cand if g.distance(s["at"]) < 0.02]      # the source names a small area 27 km away "DHONE"
     src = "sbm"
     if not cand and census not in ("", "0"): cand, src = t[t.code == census].geometry.tolist(), "lgd"
     if not cand:
         near = t[(t.vilnam_soi.map(lambda n: fold(tidy(str(n)))) == fold(en)) & (t.code.astype(int) > 800000)]
         cand, src = [g for g in near.geometry if zone is None or g.intersects(zone)], "lgd"
+    if s: cand = [g for g in cand if g.distance(s["at"]) < 0.02]
     g = shapely.union_all(cand) if cand else None
     u = {"id": f"t:{c}", "name": text(TOWN.get(en, en), TE.get(TOWN.get(en, en)) or (s or {}).get("te")), "type": KIND.get(r["Localbody Type Code"], KIND["5"])}
     # a city can reach into two districts: it belongs where its middle lies, or to the district of its own name
