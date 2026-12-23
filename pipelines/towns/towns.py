@@ -149,7 +149,7 @@ def main():
         from rasterio.windows import from_bounds
         pop = rasterio.open(o.worldpop)
         def people(g):
-            w = from_bounds(*g.bounds, pop.transform).round_offsets("floor").round_lengths("ceil"); a = pop.read(1, window=w).astype("f8")
+            w = from_bounds(*g.bounds, pop.transform).round_offsets().round_lengths(); a = pop.read(1, window=w).astype("f8")
             a[(a < 0) | ~np.isfinite(a)] = 0; return float(a[geometry_mask([g], a.shape, pop.window_transform(w), invert=True)].sum())
         S = json.loads(Path(o.states).read_text("utf-8"))["features"]
         ap = next(shapely.make_valid(shapely.geometry.shape(f["geometry"])) for f in S if f["properties"].get("id") == "s:28")

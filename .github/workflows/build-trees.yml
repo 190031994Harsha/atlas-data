@@ -16,11 +16,14 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - run: pip install -q pyarrow numpy shapely scipy rasterio pyproj
-      - run: |
-          gh release download buildings-work -D parts & 
+      - id: pop
+        uses: actions/cache@v4
+        with: { path: pop.tif, key: worldpop-ind-2026-r2025a }
+      - if: steps.pop.outputs.cache-hit != 'true'
+        run: |
           U=https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2026/IND/v1/100m/constrained/
-          F=$(curl -sSf --retry 3 -m 60 -A bharat-atlas-build/0.1 "$U" | grep -oE 'ind_pop_[A-Za-z0-9_]+\.tif' | sort -u | head -1); echo "$F"
-          curl -sSf --retry 3 -m 1500 -A bharat-atlas-build/0.1 -o pop.tif "$U$F"; wait; ls -l parts pop.tif
+          curl -sSf --retry 3 -m 1500 -A bharat-atlas-build/0.1 -o pop.tif "${U}ind_pop_2026_CN_100m_R2025A_v1.tif"; ls -l pop.tif
+      - run: gh release download buildings-work -D parts && ls -l parts
       - run: time python pipelines/towns/towns.py parts out-towns --worldpop pop.tif --states out/units/states.geojson
       - run: python pipelines/towns/check.py parts out-towns/areas.geojson check.json || echo '{}' > check.json
       - run: mkdir -p hand && cp check.json hand/ && cp -r out-towns hand/towns && cp parts/counts.json hand/ && bash pipelines/common/handover.sh hand try/buildings
