@@ -31,6 +31,8 @@ jobs:
           P
           timeout 600 python w.py
       - run: |
-          for u in https://www.chelsa-climate.org/ https://www.chelsa-climate.org/datasets/chelsa_bioclim https://www.chelsa-climate.org/downloads/ https://www.envidat.ch/dataset/chelsa-climatologies https://www.doi.org/10.16904/envidat.228 https://spacedata.copernicus.eu/collections/copernicus-digital-elevation-model https://copernicus-dem-30m.s3.amazonaws.com/readme.html; do
-            n=$(echo "$u" | tr -c 'a-zA-Z0-9\n' '_'); curl -sL -m 40 -A "atlas-pipeline/1.0" -w "%{http_code} %{url_effective}\n" -o "clim/$n.html" "$u" || true; sleep 2; done
+          curl -sL -m 60 -A "atlas-pipeline/1.0" https://davidmegginson.github.io/ourairports-data/airports.csv | python3 -c "
+          import csv,sys
+          for r in csv.DictReader(sys.stdin):
+              if r['iata_code'] in ('HYD','BLR','MAA'): print(r['iata_code'], r['latitude_deg'], r['longitude_deg'], r['scheduled_service'], r['name'], sep=',')" > clim/airports.csv
           bash pipelines/common/handover.sh clim try/finder-climate
