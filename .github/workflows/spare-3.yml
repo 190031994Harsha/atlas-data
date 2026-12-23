@@ -17,7 +17,7 @@ jobs:
           cat > /tmp/sheet.py <<'P'
           import io, json, os, time, urllib.parse, urllib.request
           from PIL import Image, ImageDraw
-          items = [i for i in json.load(open("out/travel/sights.json"))["items"] if i.get("picture")]
+          items = [i for i in json.load(open("out/travel/sights.json"))["items"] if i.get("picture")][54:]  # the first 54 are looked at
           os.makedirs("/tmp/out", exist_ok=True); log = []
           W, H, N = 260, 215, 30
           for s in range(0, len(items), N):
@@ -32,7 +32,7 @@ jobs:
                       log.append({"n": s + k, "id": it["id"], "url": final, "cors": cors})
                   except Exception as e:
                       log.append({"n": s + k, "id": it["id"], "error": str(e)[:100]})
-                  d.text((x + 5, y + 184), f"{s + k} {p['file'][:34]}\n{p['author'][:20]}, {p['licence']}", fill="black"); time.sleep(0.7)
+                  d.text((x + 5, y + 184), f"{s + k} {p['file'][:34]}\n{p['author'][:20]}, {p['licence']}", fill="black"); time.sleep(4)  # the server asked for a slower pace
               sheet.save(f"/tmp/out/sheet-{s // N}.jpg", quality=82)
           json.dump(log, open("/tmp/out/log.json", "w"), indent=0)
           P
