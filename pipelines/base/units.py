@@ -33,6 +33,17 @@ SHARED_NAME = {"5010": ("Vijayawada city mandals", "విజయవాడ నగ
 PLACE = {"749": "NTR", "504": "YSR Kadapa"}      # spelling of capitals only
 
 
+TOWN = {"Cuddapah": "Kadapa", "Rajahmundry": "Rajamahendravaram", "Palacole": "Palakollu", "Jaggiahpet": "Jaggayyapeta", "Ysr Tadigadapa": "YSR Tadigadapa", "Madanapalli": "Madanapalle"}   # today's spelling
+TE = {"Kadapa": "కడప", "Rajamahendravaram": "రాజమహేంద్రవరం", "Palakollu": "పాలకొల్లు", "Jaggayyapeta": "జగ్గయ్యపేట", "YSR Tadigadapa": "వైఎస్సార్ తాడిగడప", "Madanapalle": "మదనపల్లె", "Visakhapatnam": "విశాఖపట్నం",
+      "Alluru": "అల్లూరు", "Atmakur": "ఆత్మకూరు", "B Kothakota": "బి.కొత్తకోట", "Chilakaluripeta": "చిలకలూరిపేట", "Kalyandurg": "కళ్యాణదుర్గం", "Kovvur": "కొవ్వూరు", "Mangalagiri Tadepalli": "మంగళగిరి తాడేపల్లి",
+      "Mydukur": "మైదుకూరు", "Naidupeta": "నాయుడుపేట", "Nidadavole": "నిడదవోలు", "Palamaner": "పలమనేరు", "Punganur": "పుంగనూరు", "Rajampet": "రాజంపేట", "Samalkot": "సామర్లకోట", "Sullurupeta": "సూళ్లూరుపేట",
+      "Tadepalligudem": "తాడేపల్లిగూడెం", "Gudur": "గూడూరు", "Tadipatri": "తాడిపత్రి", "Y. Ramavaram": "వై. రామవరం", "Rudravaram": "రుద్రవరం", "Guntur East": "గుంటూరు తూర్పు", "Guntur West": "గుంటూరు పశ్చిమ",
+      "Machilipatnam North": "మచిలీపట్నం ఉత్తర", "Machilipatnam South": "మచిలీపట్నం దక్షిణ", "Gopalapatnam": "గోపాలపట్నం", "Seethammadhara": "సీతమ్మధార", "Maharanipeta": "మహారాణిపేట", "Mulagada": "ములగాడ",
+      "Vijayawada Central": "విజయవాడ సెంట్రల్", "Vijayawada East": "విజయవాడ తూర్పు", "Vijayawada North": "విజయవాడ ఉత్తర", "Vijayawada West": "విజయవాడ పశ్చిమ", "Nellore Urban": "నెల్లూరు అర్బన్", "Kurnool Urban": "కర్నూలు అర్బన్",
+      "Nandyal Urban": "నంద్యాల అర్బన్", "Anantapur Urban": "అనంతపురం అర్బన్", "Chittoor Urban": "చిత్తూరు అర్బన్", "Eluru Urban": "ఏలూరు అర్బన్", "Ongole Urban": "ఒంగోలు అర్బన్", "Vizianagaram Urban": "విజయనగరం అర్బన్",
+      "Adoni-2": "ఆదోని-2"}      # where OpenStreetMap has no Telugu name of the unit; common spellings
+
+
 def read(name: str) -> list[dict]:
     f = sorted(glob.glob(str(W / "lgd" / f"{name}.*csv")))[-1]
     with open(f, encoding="utf-8-sig", newline="") as h:
@@ -64,7 +75,8 @@ def box(g) -> list[float]:
     return [round(x, 5) for x in g.bounds]
 
 
-def text(en: str, te: str | None) -> dict:
+def text(en: str, te: str | None, own: bool = False) -> dict:
+    te = (te or "").split(";")[0].strip() or (TE.get(en) if own else None)
     return {"en": en, **({"te": te} if te else {})}
 
 
@@ -156,7 +168,7 @@ for d in sorted(D, key=int):
 for m in sorted(M, key=int):
     lead = group.get(m, m); g = fine[lead]
     te = osm_m.get(m, (0, None))[1] if m not in group and m not in SHARED else None
-    u = {"id": f"m:{m}", "name": text(tidy(M[m]["Sub-district Name"]), te), "parent": f"d:{district_of[m]}", "centre": inner(g), "bbox": box(g), "villages": per_v[m]}
+    u = {"id": f"m:{m}", "name": text(tidy(M[m]["Sub-district Name"]), te, own=True), "parent": f"d:{district_of[m]}", "centre": inner(g), "bbox": box(g), "villages": per_v[m]}
     if lead in SHARED: u |= {"outline": f"m:{lead}", "note": note_shared(1 + len(SHARED[lead]))}
     else:
         u["area_km2"] = area_m[m]
@@ -210,7 +222,7 @@ for r in read("urban_local_bodies"):
         near = t[(t.vilnam_soi.map(lambda n: fold(tidy(str(n)))) == fold(en)) & (t.code.astype(int) > 800000)]
         cand, src = [g for g in near.geometry if zone is None or g.intersects(zone)], "lgd"
     g = shapely.union_all(cand) if cand else None
-    u = {"id": f"t:{c}", "name": text(en, (s or {}).get("te")), "type": KIND.get(r["Localbody Type Code"], KIND["5"])}
+    u = {"id": f"t:{c}", "name": text(TOWN.get(en, en), TE.get(TOWN.get(en, en)) or (s or {}).get("te")), "type": KIND.get(r["Localbody Type Code"], KIND["5"])}
     if d: u["parent"] = f"d:{d}"
     if where[1] in M: u["mandal"] = f"m:{where[1]}"
     if s: u["centre"] = [round(s["at"].x, 5), round(s["at"].y, 5)]
