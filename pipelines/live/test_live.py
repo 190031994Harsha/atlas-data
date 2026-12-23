@@ -1,8 +1,9 @@
 """python -m unittest pipelines.live.test_live      (no internet needed; short made-up samples in the form of the real files)"""
-import unittest
+import json, tempfile, unittest
+from pathlib import Path
 from unittest import mock
-from . import common
-from .feeds import air, alerts, cyclones, news, tirumala, weather
+from . import common, history
+from .feeds import air, alerts, cyclones, fires, news, tirumala, weather
 from .no_label import name_ok
 from .places import PLACES
 
@@ -29,6 +30,31 @@ class Parsers(unittest.TestCase):
             e = alerts.read("1")
         self.assertEqual(e["title"], {"en": "Lightning: Firstplace, Secondplace mandals", "te": "పిడుగులు"})
         self.assertEqual((e["from"], e["until"], e["level"]), ("2026-12-10T02:00:00Z", "2026-12-10T04:00:00Z", 2))
+
+    def test_telugu_title_names_the_mandals(self):
+        units = [{"id": "m:1", "name": {"en": "First Place", "te": "ఒకటి"}, "centre": [79.0, 14.0]}, {"id": "m:2", "name": {"en": "Secondplace", "te": "రెండు"}, "centre": [79.1, 14.1]}]
+        entry = {"event": "Lightning", "area": "Firstplace, Secondplace mandals", "units": []}
+        with mock.patch.object(common, "_mandals", units):
+            self.assertEqual(alerts.telugu_title(entry, [[79.0, 14.0]]), "పిడుగులు: ఒకటి, రెండు మండలాలు")
+            self.assertEqual(alerts.telugu_title(entry | {"area": "Elsewhere Mandal"}, [[79.0, 14.0]]), "పిడుగులు")
+
+    def test_every_heat_point_has_a_district(self):
+        box = {"type": "Polygon", "coordinates": [[[80, 15], [81, 15], [81, 16], [80, 16], [80, 15]]]}; u = common.Units.__new__(common.Units); u.rows = [("d:1", {"en": "X"}, box, (80, 15, 81, 16))]
+        table = "latitude,longitude,acq_date,acq_time,confidence,frp,daynight\n15.5,80.5,2026-12-23,837,nominal,2.8,D\n17.5,80.5,2026-12-23,837,nominal,2.8,D\n"
+        with mock.patch.object(fires, "fetch", lambda *a, **k: table.encode()), mock.patch.object(common, "_units", u), mock.patch.object(common, "_state", [box]):
+            items = fires.run({})["items"]
+        self.assertEqual([i["units"] for i in items], [["d:1"], ["d:1"]])  # one point inside, seen in the files of both satellites
+
+    def test_history_only_grows(self):
+        a = {"id": "sachet:1", "event": "Lightning", "title": {"en": "L"}, "units": ["d:1"], "from": "2026-12-10T02:00:00Z", "until": "2026-12-10T04:00:00Z", "level": 2}
+        fire = {"time": "2026-12-23T08:37:00Z", "units": ["d:1"]}; river = {"id": "r:1", "time": "2026-12-23", "flow": 5.0}
+        with tempfile.TemporaryDirectory() as t:
+            folder = Path(t)
+            history.remember(folder, {"alerts": {"items": [a]}, "fires": {"items": [fire, fire]}, "rivers": {"items": [river]}})
+            history.remember(folder, {"alerts": {"items": [], "ended": [{k: a[k] for k in ("id", "title", "from", "until", "level")}, a | {"id": "sachet:2"}]}, "fires": {"items": [fire]}})
+            kept = json.loads((folder / "history/alerts-2026-12.json").read_text("utf-8"))["items"]; daily = json.loads((folder / "history/daily-2026-12.json").read_text("utf-8"))
+        self.assertEqual([(i["id"], i["event"]) for i in kept], [("sachet:1", "Lightning"), ("sachet:2", "Lightning")])
+        self.assertEqual((daily["fires"], daily["rivers"]), ({"2026-12-23": {"d:1": 2}}, {"2026-12-23": {"r:1": 5.0}}))
 
     def test_exercise_is_not_a_warning(self):
         with mock.patch.object(alerts, "fetch", lambda *a, **k: CAP.format(status="Exercise").encode()):

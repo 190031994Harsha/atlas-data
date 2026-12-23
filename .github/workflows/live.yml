@@ -18,8 +18,11 @@ jobs:
       - uses: actions/checkout@v7
       - name: Last good files
         run: |
+          # The branch also holds the history. If it exists but cannot be read, stop: an empty start would wipe the history.
           mkdir -p work/live
-          if git fetch -q --depth 1 origin live 2>/dev/null; then git archive FETCH_HEAD live | tar -x -C work; fi
+          code=0; git ls-remote --exit-code --heads origin live >/dev/null || code=$?
+          if [ "$code" = 0 ]; then git fetch -q --depth 1 origin live && git archive FETCH_HEAD live | tar -x -C work
+          elif [ "$code" != 2 ]; then echo "the branch live could not be read"; exit 1; fi
       - name: Outlines of the base builder, until they are on main
         run: |
           if [ ! -f out/units/districts.geojson ] && git fetch -q --depth 1 origin b/base 2>/dev/null; then git checkout -q FETCH_HEAD -- out/units || echo "no outlines yet"; fi
@@ -36,7 +39,7 @@ jobs:
           args=(); if [ -n "$ONLY" ]; then args+=(--only "$ONLY"); fi; if [ "$FORCE" = "yes" ]; then args+=(--force); fi
           python -m pipelines.live.run work/live "${args[@]}"
       - name: Replace the branch
-        if: always()
+        if: success()
         run: |
           test -s work/live/health.json
           cd work && rm -rf .git && git init -q -b live

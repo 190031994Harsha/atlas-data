@@ -8,6 +8,7 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from jsonschema import Draft202012Validator
 from .common import ROOT, FeedError, iso, now
+from .history import remember
 from .feeds import air, alerts, cyclones, fires, news, quakes, rivers, sea, tirumala, weather
 
 FIRST = [alerts, air, cyclones, fires, quakes, rivers, sea, tirumala, news]
@@ -67,6 +68,7 @@ def main() -> int:
                 row |= {"checked_at": iso(now()), "last_good": file["fetched_at"] if file else None, "valid_until": file["valid_until"] if file else None}
                 row["failed_in_a_row"] = before.get("failed_in_a_row", 0) + (not kept) if row["status"] == "failed" else 0
                 rows[name] = row; print(f"{name:10}", {k: v for k, v in row.items() if k not in ("checked_at", "valid_until")}, flush=True)
+    print("history   ", remember(a.folder, old), flush=True)
     runs = ([iso(now())] + health.get("runs", []))[:96]
     health = {"run_at": iso(now()), "runs": runs, "feeds": dict(sorted(rows.items()))}
     (a.folder / "health.json").write_text(json.dumps(health, ensure_ascii=False, separators=(",", ":")), "utf-8")
