@@ -12,11 +12,23 @@ for s in andhra_pradesh telangana odisha chhattisgarh karnataka tamil_nadu; do
 done
 osmium merge cut-*.osm.pbf -o all.osm.pbf
 R=motorway,trunk,primary,secondary,tertiary,motorway_link,trunk_link,primary_link,secondary_link,tertiary_link
+# The no-label filter runs here, in the job, before anything is kept: the artifact of a public repository can be read by others.
+# Every named way and area goes in, because the rules also look at names.
+osmium tags-filter all.osm.pbf nwr/highway=$R,construction,proposed,rest_area,services,toll_gantry,mountain_pass,traffic_signals w/construction n/barrier \
+  r/type=restriction wr/name wr/landuse=military,spaceport nwr/military nwr/aeroway nwr/man_made wr/building=military,bunker,barracks wr/industrial wr/resource wr/mineral \
+  nwr/generator:source=nuclear nwr/plant:source=nuclear \
+  nwr/amenity nwr/railway=station,halt nwr/tourism nwr/historic nwr/natural nwr/waterway=waterfall,dam nwr/leisure nwr/boundary nwr/mountain_pass \
+  nwr/place nwr/healthcare nwr/route=ferry -o raw-all.osm.pbf
+ls -la raw-all.osm.pbf
+cd ../.. && pip install -q osmium shapely numpy pyyaml
+git fetch -q --depth 1 origin b/base && git checkout -q FETCH_HEAD -- pipelines/common pipelines/__init__.py
+python3 -m pipelines.common.osm_filter work/raw/raw-all.osm.pbf work/raw/clean.osm.pbf
+cd work/raw && mv clean.osm.pbf all.osm.pbf
 osmium tags-filter all.osm.pbf w/highway=$R,construction,proposed w/construction n/barrier n/highway=toll_gantry,mountain_pass,crossing,traffic_signals r/type=restriction -o ../out/roads.osm.pbf
 osmium tags-filter all.osm.pbf \
   nwr/amenity=fuel,charging_station,hospital,clinic,police,restaurant,fast_food,cafe,food_court,toilets,bus_station,ferry_terminal \
   nwr/highway=rest_area,services nwr/barrier=toll_booth nwr/railway=station,halt nwr/tourism nwr/historic nwr/natural=peak,waterfall,cave_entrance,beach \
   nwr/waterway=waterfall,dam nwr/leisure=nature_reserve,park nwr/boundary=protected_area,national_park nwr/mountain_pass nwr/place=city,town,village,suburb,island \
-  nwr/amenity=place_of_worship nwr/landuse=military nwr/military nwr/healthcare=hospital nwr/route=ferry -o ../out/places.osm.pbf
+  nwr/amenity=place_of_worship nwr/healthcare=hospital nwr/route=ferry -o ../out/places.osm.pbf
 osmium tags-filter all.osm.pbf r/boundary=administrative -o adm0.osm.pbf
 osmium tags-filter adm0.osm.pbf r/admin_level=4,5 -o ../out/adm.osm.pbf
