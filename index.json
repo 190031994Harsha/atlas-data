@@ -1,0 +1,89 @@
+[
+ {
+  "n": 0,
+  "url": "http://spsnellore.ap.gov.in/sri-talpagiri-ranganadha-swamy-temple-nellore/",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 1,
+  "url": "http://spsnellore.ap.gov.in/bara-shaheed-dargah-nellore/",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 2,
+  "url": "https://en.wikipedia.org/wiki/Sri_Talpagiri_Ranganadha_Swamy_Temple,_Nellore",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 174992,
+  "text": 10944
+ },
+ {
+  "n": 3,
+  "url": "https://en.wikipedia.org/wiki/Markapuram",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 157252,
+  "text": 14376
+ },
+ {
+  "n": 4,
+  "url": "https://en.wikipedia.org/wiki/Bhavanarayana_Temple,_Bapatla",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 245648,
+  "text": 19148
+ },
+ {
+  "n": 5,
+  "url": "https://en.wikipedia.org/wiki/Saraswata_Niketanam",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 78360,
+  "text": 7156
+ },
+ {
+  "n": 6,
+  "url": "https://en.wikipedia.org/wiki/Chintalarayaswami_Temple",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 148242,
+  "text": 8260
+ },
+ {
+  "n": 7,
+  "url": "https://utkrshtabharat.blogspot.com/2025/04/bhavanarayana-temple-bapatla.html",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 64325,
+  "text": 6218
+ },
+ {
+  "n": 8,
+  "url": "https://utkrshtabharat.blogspot.com/2025/05/vijayanagara-era-shri-prasanna.html",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 57636,
+  "text": 4868
+ },
+ {
+  "n": 9,
+  "url": "https://telupu.com/vetapalem.html",
+  "status": 200,
+  "type": "text/html",
+  "bytes": 11759,
+  "text": 6530
+ },
+ {
+  "n": 10,
+  "url": "https://en.wikipedia.org/wiki/Jewett_Memorial_Baptist_Church",
+  "error": "http 404"
+ },
+ {
+  "n": 11,
+  "url": "https://www.deccanherald.com/archives/where-stones-treasures-2015216",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 1345958,
+  "text": 9267
+ }
+]
