@@ -55,7 +55,7 @@ class Areas:
 def cut_areas(path: str | Path, rules: NoLabel | None = None) -> Areas:
     rules = rules or NoLabel()
     make, found = osmium.geom.WKBFactory(), []
-    for a in osmium.FileProcessor(str(path)).with_areas():
+    for a in osmium.FileProcessor(str(path)).with_areas().with_filter(osmium.filter.EmptyTagFilter()):
         if not a.is_area():
             continue
         v = rules.verdict({t.k: t.v for t in a.tags})
@@ -111,7 +111,8 @@ def run(source: str, target: str) -> Counter:
     Path(target).unlink(missing_ok=True)
     gone: set[tuple[str, int]] = set()
     with osmium.SimpleWriter(target) as out:
-        for o in osmium.FileProcessor(source):
+        # what has no tags goes straight to the file, without Python
+        for o in osmium.FileProcessor(source).with_filter(osmium.filter.EmptyTagFilter()).handler_for_filtered(out):
             kind = o.type_str()
             tags = {t.k: t.v for t in o.tags}
             is_inside = (kind == "n" and o.id in inside_nodes) or (kind == "w" and o.id in inside_ways)
