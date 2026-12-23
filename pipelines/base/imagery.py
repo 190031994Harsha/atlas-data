@@ -246,6 +246,20 @@ def soften(data: bytes, t, inside, width: int) -> bytes:
     return b.getvalue()
 
 
+def cut(source: str, target: str, maxzoom: int):
+    """The same file without its deepest zooms."""
+    from pmtiles.reader import MmapSource, Reader, all_tiles
+    from pmtiles.tile import zxy_to_tileid
+    from pmtiles.writer import Writer
+    with open(source, "rb") as f, open(target, "wb") as g:
+        r, w, n = Reader(MmapSource(f)), Writer(g), 0
+        for (z, x, y), data in all_tiles(MmapSource(f)):
+            if z <= maxzoom: w.write_tile(zxy_to_tileid(z, x, y), data); n += 1
+        head = {k: v for k, v in r.header().items() if k.endswith("_e7") or k in ("tile_type", "tile_compression", "center_zoom")}
+        w.finalize(head, r.metadata())
+    print(target, n, "tiles", round(os.path.getsize(target) / 1e6, 1), "MB")
+
+
 FIRST = [("Amaravati and Vijayawada", (80.35, 16.36, 80.80, 16.68)), ("Visakhapatnam", (83.08, 17.58, 83.44, 17.92)), ("Tirupati and Tirumala", (79.27, 13.55, 79.56, 13.75))]
 
 
@@ -289,5 +303,6 @@ if __name__ == "__main__":
     what, year = sys.argv[1], int(sys.argv[2])
     if what == "plan": print(json.dumps([f"{x} {y}" for x, y in tiles_over(area(sys.argv[3]), 8)]))
     elif what == "block": block(year, sys.argv[3], int(sys.argv[4]), int(sys.argv[5]), Path(sys.argv[6]))
+    elif what == "cut": cut(sys.argv[3], sys.argv[4], int(sys.argv[5]))
     elif what == "towns": towns(year, Path(sys.argv[3]), sys.argv[4], sys.argv[5], float(sys.argv[6]))
     else: join(year, Path(sys.argv[3]), sys.argv[4], int(sys.argv[5]) if len(sys.argv) > 5 else Z)

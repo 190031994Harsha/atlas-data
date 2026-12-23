@@ -1,9 +1,20 @@
 # Base builder: sharp pictures (zoom 12 and 13) of the towns only, from the finished squares of a mosaic run.
 name: spare-3
-on: { workflow_dispatch: { inputs: { run: { description: "id of the build-imagery run", required: true }, year: { default: "2026" }, limit: { default: "55" } } } }
+on: { workflow_dispatch: { inputs: { run: { description: "id of the build-imagery run", required: false, default: "" }, year: { default: "2026" }, limit: { default: "55" } } } }
 permissions: { contents: write, actions: read }
 jobs:
+  past:      # without a run: small file of a past year (zoom 7 to 10) for the time bar, from the finished file in the release `imagery`
+    if: inputs.run == ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env: { GH_TOKEN: "${{ github.token }}", YEAR: "${{ inputs.year }}" }
+    steps:
+      - uses: actions/checkout@v7
+      - run: |
+          pip install -q numpy shapely pillow pmtiles && gh release download imagery -p imagery-$YEAR-small.pmtiles
+          python -m pipelines.base.imagery cut $YEAR imagery-$YEAR-small.pmtiles imagery-$YEAR.pmtiles 10 && gh release upload tiles imagery-$YEAR.pmtiles --clobber
   towns:
+    if: inputs.run != ''
     runs-on: ubuntu-latest
     timeout-minutes: 40
     env: { GH_TOKEN: "${{ github.token }}" }
