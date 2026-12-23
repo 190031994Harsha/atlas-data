@@ -1,0 +1,176 @@
+"""Tests of the plain pages. Also checks a finished folder:  python pipelines/pages/test_pages.py FOLDER"""
+import re, sys
+from html.parser import HTMLParser
+from pathlib import Path
+import pytest
+
+ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT))
+from pipelines.pages import make_pages as mp
+
+BASE = "https://example.org/atlas"
+
+
+class Page(HTMLParser):
+    def __init__(self, text: str):
+        super().__init__(); self.links, self.tags, self.meta, self.text = [], [], {}, ""
+        self.feed(text)
+
+    def handle_starttag(self, tag, attrs):
+        a = dict(attrs); self.tags.append(tag)
+        if tag == "a": self.links.append(a["href"])
+        if tag == "meta": self.meta[a.get("name") or a.get("property")] = a.get("content")
+
+    def handle_data(self, data):
+        self.text += data
+
+
+def check_folder(out: Path) -> dict:
+    """Every page below the limit, without scripts, and every relative link leads to a page of this folder."""
+    n = total = links = 0; bad = []
+    pages = {p.parent.relative_to(out).as_posix() for k in ("v", "m", "d", "t", "places") for p in (out / k).rglob("index.html")}
+    for rel in pages:
+        raw = (out / rel / "index.html").read_bytes(); n += 1; total += len(raw); text = raw.decode()
+        if len(raw) > mp.LIMIT or "<script" in text or " onclick" in text:
+            bad.append((rel, "size or script"))
+        for href in re.findall(r'<a [^>]*?href="?([^">\s]+)', text):
+            if href.startswith("https://") or href.startswith("http://"):
+                continue
+            links += 1
+            path, _, mark = href.partition("#")
+            target = list(Path(rel).parts)
+            for part in path.strip("/").split("/"):
+                target = target[:-1] if part == ".." else target + [part]
+            if not (mark.startswith("s=") and not target or "/".join(target) in pages):
+                bad.append((rel, href))
+    return {"pages": n, "bytes": total, "links": links, "bad": bad}
+
+
+@pytest.fixture(scope="module")
+def world(tmp_path_factory):
+    out = tmp_path_factory.mktemp("pages")
+    atlas = mp.Atlas(ROOT / "out", BASE, False, None); atlas.run(out)
+    return atlas, out
+
+
+def text_of(out, uid):
+    return (out / uid.replace(":", "/") / "index.html").read_text(encoding="utf-8")
+
+
+def test_all_pages_and_links(world):
+    atlas, out = world
+    r = check_folder(out)
+    assert r["bad"] == []
+    assert sum(re.fullmatch(r"v/\d+", p) is not None for p in atlas.pages) == len(atlas.V) == 17957
+    assert all(f"{u[0]}/{u[2:]}" in atlas.pages for units in (atlas.D, atlas.M, atlas.T) for u in units)
+
+
+def test_every_village_is_reached_from_its_mandal(world):
+    atlas, out = world
+    for mid in list(atlas.M)[::40]:
+        text = "".join(p.read_text(encoding="utf-8") for p in (out / "m" / mid[2:]).rglob("index.html"))
+        assert all(f"v/{v['id'][2:]}/>" in text for v in atlas.children[mid])
+
+
+def test_approximate_village_has_no_distances(world):
+    atlas, out = world
+    vague = [v for v in atlas.V.values() if v.get("approximate")]
+    assert len(vague) > 1000
+    for v in vague[::25]:
+        t = text_of(out, v["id"])
+        assert "ఖచ్చితమైన" in t and "railway station" not in t and "Nearest villages" not in t and "Area on the map" not in t
+        assert "Projects within" not in t or "from the middle of the mandal" in t
+
+
+def test_village_drawn_outside_its_mandal(world):
+    atlas, out = world
+    wrong = {u for u, v in atlas.V.items() if atlas.outside(v) > 4.5}
+    assert {u for u, v in atlas.V.items() if v.get("doubtful")} <= wrong and len(wrong) < 60
+    for u in wrong:
+        t = text_of(out, u)
+        assert "We do not know the exact position" in t and not re.search("satellite pictures|Area on the map|railway station|Nearest villages|straight line<", t)
+    links = {f"../{u[2:]}/" for u in wrong}
+    assert not any(links & set(Page((out / "v" / v["id"][2:] / "index.html").read_text(encoding="utf-8")).links) for v in atlas.V.values())
+    if "v:585784" in wrong:                 # until the outline is repaired in the base data
+        assert "10,666" not in text_of(out, "v:585784")
+
+
+def test_empty_village_says_so_and_has_no_shares(world):
+    atlas, out = world
+    empty = [u for u in atlas.V if atlas.facts.get(u, {}).get("population_2011", {}).get("value") == 0]
+    assert len(empty) > 500
+    for u in empty[::20]:
+        t = text_of(out, u)
+        assert "The 2011 census counted nobody here" in t and "tap in" not in t and "Village homes with a tap" not in t and "can read" not in t
+
+
+def test_description_holds_no_sensitive_share(world):
+    atlas, out = world
+    for u in list(atlas.V)[::150]:
+        d = Page(text_of(out, u)).meta["og:description"]
+        assert not re.search("కులా|తెగ|అక్షరాస్|స్త్రీ", d)
+        assert "కుళాయి" not in d or "నివేదిక" in d
+
+
+def test_noindex_and_sitemap_only_when_public(world, tmp_path):
+    atlas, out = world
+    uid = next(iter(atlas.V))
+    assert Page(text_of(out, uid)).meta["robots"] == "noindex" and not list(out.glob("*.xml")) and not list(out.glob("robots*"))
+    atlas.public = True
+    try:
+        atlas.village(tmp_path, atlas.V[uid])
+        assert "robots" not in Page(text_of(tmp_path, uid)).meta
+    finally:
+        atlas.public = False
+
+
+def test_escaping(world, tmp_path):
+    atlas, _ = world
+    u = dict(next(v for v in atlas.V.values() if not v.get("approximate"))); u["name"] = {"en": '<b>"A" & \'B\'', "te": '"><script>x'}
+    pages = dict(atlas.pages)
+    atlas.village(tmp_path, u); atlas.pages = pages
+    p = Page(text_of(tmp_path, u["id"]))
+    assert "script" not in p.tags and p.meta["og:title"].startswith('"><script>x (<b>"A" & \'B\')')
+
+
+def test_statuses_stay_apart_and_far_projects_are_not_near(world):
+    atlas, out = world
+    assert all(p["position"] != "district" for p in atlas.near_pins)
+    t = text_of(out, "d:502")
+    assert "announced: " in t and "under construction: " in t
+
+
+def test_picture_only_where_it_exists(tmp_path):
+    (tmp_path / "in").mkdir(); (tmp_path / "in/5109.jpg").write_bytes(b"x")
+    atlas = mp.Atlas(ROOT / "out", BASE, True, tmp_path / "in"); atlas.run(tmp_path / "o")
+    with_pic = next(v for v in atlas.V.values() if v["parent"] == "m:5109"); without = next(v for v in atlas.V.values() if v["parent"] != "m:5109")
+    assert Page(text_of(tmp_path / "o", with_pic["id"])).meta["og:image"] == BASE + "/m/5109/p.jpg" and (tmp_path / "o/m/5109/p.jpg").exists()
+    assert "og:image" not in Page(text_of(tmp_path / "o", without["id"])).meta
+    assert (tmp_path / "o/sitemap-places.xml").read_text().count("<loc>") == len(atlas.pages) < 50_000
+
+
+def test_numbers():
+    assert mp.group(1234567) == "12,34,567" and mp.group(999) == "999" and mp.group(100000) == "1,00,000"
+    assert mp.number(17.45, "0.0") in ("17.4", "17.5") and mp.number(20.0, "0.0") == "20" and mp.number(-0.04, "0.0") == "0"
+    assert mp.value(-12.4, "%", "0", "rainfall_change") == "-12%" and mp.value(3, "%", "0", "rainfall_change") == "+3%"
+
+
+def test_extra_and_reach_files(tmp_path):
+    """Files other builders may add: used when they have the agreed form, skipped when not."""
+    import json, shutil
+    data = tmp_path / "out"; shutil.copytree(ROOT / "out", data, ignore=shutil.ignore_patterns("search", "travel", "tours", "capital", "years"))
+    shutil.rmtree(data / "stats/extra", ignore_errors=True); shutil.rmtree(data / "reach", ignore_errors=True)
+    (data / "stats/extra").mkdir(); (data / "reach").mkdir()
+    metric = {"key": "test_min", "label": {"en": "Test minutes"}, "unit": "min", "as_of": "2026-12-23", "source": "src:osm", "kind": "estimated", "format": "0"}
+    (data / "stats/extra/index.json").write_text('["a.json", "broken.json", "absent.json"]'); (data / "stats/extra/broken.json").write_text("{")
+    (data / "stats/extra/a.json").write_text(json.dumps({"metrics": [metric], "matrix": {"village:502": {"units": ["v:595088"], "values": [[7]]}}}))
+    (data / "reach/villages-502.json").write_text(json.dumps({"as_of": "2026-12-23", "source": "src:osm", "kinds": {"hospital": {"en": "Hospital", "te": "ఆసుపత్రి"}}, "villages": {"595088": {"hospital": [34, 20.1, "X"]}}}))
+    (data / "reach/villages-503.json").write_text("[]")
+    atlas = mp.Atlas(data, BASE, False, None); atlas.village(tmp_path / "o", atlas.V["v:595088"])
+    t = text_of(tmp_path / "o", "v:595088")
+    assert "Test minutes" in t and ">34 " in t and "108" in t
+
+
+if __name__ == "__main__":
+    r = check_folder(Path(sys.argv[1])); bad = r.pop("bad")
+    print(r, f"{len(bad)} faults", bad[:10]); raise SystemExit(bool(bad))
