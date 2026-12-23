@@ -211,6 +211,36 @@
      "pattern": "^src:[a-z0-9-]+$"
     },
     "minItems": 1
+   },
+   "main": {
+    "type": "string",
+    "pattern": "^[a-z0-9_]+$"
+   },
+   "unnamed": {
+    "type": "boolean"
+   },
+   "only": {
+    "type": "array",
+    "items": {
+     "type": "string",
+     "pattern": "^d:"
+    }
+   },
+   "by": {
+    "type": "object",
+    "additionalProperties": {
+     "type": "number"
+    }
+   },
+   "level_by": {
+    "type": "object",
+    "additionalProperties": {
+     "enum": [
+      1,
+      2,
+      3
+     ]
+    }
    }
   }
  }
