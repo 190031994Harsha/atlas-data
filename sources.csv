@@ -79,3 +79,17 @@ src:air-news,"Report on the Tirumala hill roads, 12 August 2024",All India Radio
 src:viirs-npp-monthly,"VIIRS day/night band monthly composites, Suomi NPP (Light Every Night)","Earth Observation Group; World Bank, University of Michigan",https://registry.opendata.aws/wb-light-every-night/,CC BY 4.0,"The registry names the World Bank ODbL but links to CC BY 4.0; credit both, keep in its own file",2026-12-23,data
 src:eox-cloudless,EOxCloudless yearly pictures 2016 to 2025,EOX IT Services GmbH,https://cloudless.eox.at,"CC BY 4.0 (2016, 2017); CC BY-NC-SA 4.0 (2018 to 2025)","Non-commercial site only; credit with year and licence; shown from their server, not copied",2026-12-23,no
 src:io-lulc,10 m annual land cover 2017 to 2025,"Impact Observatory, Microsoft, Esri",https://registry.opendata.aws/io-lulc/,CC BY 4.0,"Credit: Impact Observatory, Microsoft and Esri; derived from Copernicus Sentinel-2",2026-12-23,data
+src:crda-igc-2016,"Interim government complex, concept plan",Capital Region Development Authority (APCRDA),https://crda.ap.gov.in/apcrdadocs/Environment/Environmental%20Clearance/IGC%20Concept%20plan.pdf,government,Single figures with a link,2026-12-23,figures
+src:wp-godavari-river,Godavari River (article),Wikipedia contributors,https://en.wikipedia.org/wiki/Godavari_River,CC BY-SA 4.0,Facts only; no text copied,2026-12-23,figures
+src:wp-nagarjuna-sagar-dam,Nagarjuna Sagar Dam (article),Wikipedia contributors,https://en.wikipedia.org/wiki/Nagarjuna_Sagar_Dam,CC BY-SA 4.0,Facts only; no text copied,2026-12-23,figures
+src:wp-gooty-fort,Gooty Fort (article),Wikipedia contributors,https://en.wikipedia.org/wiki/Gooty_Fort,CC BY-SA 4.0,Facts only; no text copied,2026-12-23,figures
+src:wp-borra-caves,Borra Caves (article),Wikipedia contributors,https://en.wikipedia.org/wiki/Borra_Caves,CC BY-SA 4.0,Facts only; no text copied,2026-12-23,figures
+src:wp-coringa-wildlife-sanctuary,Coringa Wildlife Sanctuary (article),Wikipedia contributors,https://en.wikipedia.org/wiki/Coringa_Wildlife_Sanctuary,CC BY-SA 4.0,Facts only; no text copied,2026-12-23,figures
+src:wp-amaravati-stupa,Amaravati Stupa (article),Wikipedia contributors,https://en.wikipedia.org/wiki/Amaravati_Stupa,CC BY-SA 4.0,Facts only; no text copied,2026-12-23,figures
+src:wp-salihundam,Salihundam (article),Wikipedia contributors,https://en.wikipedia.org/wiki/Salihundam,CC BY-SA 4.0,Facts only; no text copied,2026-12-23,figures
+src:wp-bojjannakonda,Bojjannakonda (article),Wikipedia contributors,https://en.wikipedia.org/wiki/Bojjannakonda,CC BY-SA 4.0,Facts only; no text copied,2026-12-23,figures
+src:wp-gandikota,Gandikota (article),Wikipedia contributors,https://en.wikipedia.org/wiki/Gandikota,CC BY-SA 4.0,Facts only; no text copied,2026-12-23,figures
+src:wp-gunadala-matha-shrine,Gunadala Matha Shrine (article),Wikipedia contributors,https://en.wikipedia.org/wiki/Gunadala_Matha_Shrine,CC BY-SA 4.0,Facts only; no text copied,2026-12-23,figures
+src:wp-cyclone-michaung,Cyclone Michaung (article),Wikipedia contributors,https://en.wikipedia.org/wiki/Cyclone_Michaung,CC BY-SA 4.0,Facts only; no text copied,2026-12-23,figures
+src:wp-srisailam-dam,Srisailam Dam (article),Wikipedia contributors,https://en.wikipedia.org/wiki/Srisailam_Dam,CC BY-SA 4.0,Facts only; no text copied,2026-12-23,figures
+src:wp-dowleswaram-barrage,Dowleswaram Barrage (article),Wikipedia contributors,https://en.wikipedia.org/wiki/Dowleswaram_Barrage,CC BY-SA 4.0,Facts only; no text copied,2026-12-23,figures
