@@ -1,5 +1,5 @@
 """Run once by hand: find the model cell of each river and its usual yearly peak. Writes river_points.json.
-python -m pipelines.live.river_setup OUT.json
+python -m pipelines.live.river_setup OUT.json [site ...]
 
 1. In a square of 9 x 9 model cells (0.05 degrees) around each place the cell with the largest flow is the river.
 2. Peak of July to November for each year 2003 to 2022; `peak2` = median of the 20 peaks (reached about every second year),
@@ -22,6 +22,8 @@ SITES = [  # id, river en, te, place en, te, lon, lat
     ("nagavali-thotapalli", "Nagavali", "నాగావళి", "Thotapalli", "తోటపల్లి", 83.50, 18.79),
     ("nagavali-srikakulam", "Nagavali", "నాగావళి", "Srikakulam", "శ్రీకాకుళం", 83.90, 18.30),
 ]
+# Chosen by hand from the printed list, because the largest cell in the square belongs to the neighbouring river or lies below a confluence.
+FIXED = {"vamsadhara-kalingapatnam": (84.075, 18.325), "nagavali-thotapalli": (83.475, 18.725)}
 API = "https://flood-api.open-meteo.com/v1/flood?daily=river_discharge&latitude={}&longitude={}"
 
 
@@ -31,9 +33,12 @@ def ask(points, more):
     return d if isinstance(d, list) else [d]
 
 
-def main(out: str) -> None:
-    cells = {}
+def main(out: str, only: list[str]) -> None:
+    global SITES
+    SITES = [s for s in SITES if not only or s[0] in only]; cells = {}
     for sid, *_, x, y in SITES:
+        if sid in FIXED:
+            cells[sid] = (None, *FIXED[sid]); continue
         x0, y0 = int(x / 0.05) * 0.05 + 0.025, int(y / 0.05) * 0.05 + 0.025
         grid = [(x0 + i * 0.05, y0 + j * 0.05) for i in range(-4, 5) for j in range(-4, 5)]
         got = ask(grid, "&start_date=2022-08-01&end_date=2022-08-14")
@@ -60,4 +65,4 @@ def main(out: str) -> None:
 
 
 if __name__ == "__main__":
-    main(sys.argv[1])
+    main(sys.argv[1], sys.argv[2:])
