@@ -1,6 +1,6 @@
 # Base builder: pictures of a trial build, handed over on try/base-shots (this builder's machine cannot fetch artifacts).
 name: spare-2
-on: { workflow_dispatch: {} }
+on: { workflow_dispatch: { inputs: { all: { description: "yes = data of main and every tile file", default: "no" } } } }
 permissions: { contents: write }
 jobs:
   shots:
@@ -15,7 +15,10 @@ jobs:
         with: { node-version: 24 }
       - run: npm install --no-save --no-audit --no-fund playwright@1.66.1 && npx playwright install --with-deps --only-shell chromium
       - run: |
-          mkdir -p _site/data _site/tiles; python3 tools/catalog.py; cp -r out/. _site/data/
+          mkdir -p _site/data _site/tiles
+          if [ "${{ inputs.all }}" = yes ]; then git fetch -q --depth 1 origin main; git checkout -q FETCH_HEAD -- out; fi
+          python3 tools/catalog.py; cp -r out/. _site/data/
+          if [ "${{ inputs.all }}" = yes ]; then gh release download tiles -p '*.pmtiles' -D _site/tiles; exit 0; fi
           for f in base units places india imagery imagery-towns; do gh release download tiles -p $f.pmtiles -D _site/tiles || echo "no $f"; done
       - run: node tools/shots.mjs _site _site/views.json shots
       - run: bash pipelines/common/handover.sh shots try/base-shots
