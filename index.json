@@ -1,0 +1,18 @@
+[
+ {
+  "n": 0,
+  "url": "https://en.wikipedia.org/wiki/List_of_districts_of_Andhra_Pradesh",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 280695,
+  "text": 18233
+ },
+ {
+  "n": 1,
+  "url": "https://en.wikipedia.org/wiki/States_and_union_territories_of_India",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 636415,
+  "text": 56016
+ }
+]
