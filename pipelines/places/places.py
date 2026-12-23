@@ -148,7 +148,8 @@ def similar(a: dict, b: dict) -> bool:
 
 def main(ap: str, raw: str, overture: str, out: str) -> None:
     rules, count = NoLabel(), Counter()
-    rows = from_osm(ap)
+    fine = lambda k, *n: all(rules.name_ok(x, k=k, **{"fuel": {"amenity": "fuel"}, "rail": {"railway": "station"}}.get(k, {})) for x in n)
+    rows = [r for r in from_osm(ap) if fine(r["k"], r["en"], r["te"])]
     seen, clean = {}, []
     for r in sorted(rows, key=lambda r: r["r"]):                    # a school as point and as area: keep one
         r["f"] = [fold(r["en"]) if r["en"] else "", fold(r["te"]) if r["te"] else ""]
@@ -173,8 +174,7 @@ def main(ap: str, raw: str, overture: str, out: str) -> None:
         # sights, parks and beaches are often put at the wrong spot ("..., Goa" in Vijayawada): only sure ones
         if (row["confidence"] or 0) < (0.85 if k in ("sight", "park", "beach", "museum", "airport", "rail") else 0.6) or ELSEWHERE.search(name) or row["operating_status"] in ("permanently_closed", "temporarily_closed"): count["left out: not sure enough or closed"] += 1; continue
         if len(name) < 3 or len(name) > 70 or JUNK.search(name) or CONTACT.search(name) or PERSON.search(name): count["left out: name of a person, too short or no name"] += 1; continue
-        context = {"fuel": {"amenity": "fuel"}, "rail": {"railway": "station"}}.get(k, {})
-        if no or not rules.name_ok(name, **context): continue        # not counted
+        if no or not fine(k, name): continue        # not counted
         te = name if INDIC.search(name) else ""
         en = "" if te and not re.search(r"[A-Za-z]{3}", name) else name
         extra.append({"id": f"ov:{row['id']}", "k": k, "en": en, "te": te, "r": OV_RANK[k], "at": (p.x, p.y), "c": row["confidence"], "f": [fold(en) if en else "", fold(te) if te else ""]})
@@ -201,7 +201,7 @@ def main(ap: str, raw: str, overture: str, out: str) -> None:
     floor = {0: 5, 1: 7, 2: 9, 3: 10, 4: 11, 5: 12, 6: 12, 7: 13, 8: 14, 9: 14}
     with open(out, "w", encoding="utf-8") as f:
         for r in everything:
-            assert rules.name_ok(r["en"], **({"amenity": "fuel"} if r["k"] == "fuel" else {"railway": "station"} if r["k"] == "rail" else {}))
+            assert fine(r["k"], r["en"], r["te"])
             props = {"id": r["id"], "k": r["k"], "r": r["r"], **({"en": r["en"]} if r["en"] else {}), **({"te": r["te"]} if r["te"] else {})}
             f.write(json.dumps({"type": "Feature", "tippecanoe": {"minzoom": floor[r["r"]], "layer": "p"}, "properties": props,
                                 "geometry": {"type": "Point", "coordinates": [round(r["at"][0], 6), round(r["at"][1], 6)]}}, ensure_ascii=False) + "\n")

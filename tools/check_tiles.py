@@ -63,6 +63,7 @@ def look(job: tuple) -> tuple[Counter, Counter, dict]:
             num[f"features {l.name}"] += len(l)
             words = [v for v in l.values if isinstance(v, str)]
             hits = {v: g for v in words if (g := LABELS.hit(v))}
+            by_kind = {v for v in words if v not in hits and LABELS.depends(v)}
             border = any(cc.BORDER_NAMES.search(v) for v in words)
             kinds = any(v.lower() in cc.BAD_KIND for v in words) and set(l.keys) & cc.KIND_KEYS or set(l.keys) & cc.BAD_KEYS
             edge = l.name in {"boundaries", "boundary", "admin", "border"} or set(l.keys) & cc.BORDER_KEYS
@@ -76,10 +77,12 @@ def look(job: tuple) -> tuple[Counter, Counter, dict]:
             outside = INDIA is not None and name == "india.pmtiles"
             sums = name == "people.pmtiles" and z == a.maxzoom
             ranges = name in {"buildings.pmtiles", "places.pmtiles", "trees.pmtiles"} and deep
-            if not (hits or border or kinds or edge or outside or sums or ranges):
+            if not (hits or by_kind or border or kinds or edge or outside or sums or ranges):
                 continue
             for tags, kind, shape in l.features(shape=bool(outside or sums or ranges)):
                 for v in tags.values():
+                    if v in by_kind and (g := LABELS.hit(v, tags)):
+                        bad[("stop", f"layer {l.name}: name of the forbidden group {g}")] += 1
                     if v in hits and not cc.forgiven(hits[v], l.name, tags):
                         bad[("stop", f"layer {l.name}: name of the forbidden group {hits[v]}")] += 1
                     if isinstance(v, str) and border and cc.BORDER_NAMES.search(v):

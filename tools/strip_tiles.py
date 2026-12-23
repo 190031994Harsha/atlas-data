@@ -2,37 +2,43 @@
 
     python tools/strip_tiles.py IN.pmtiles OUT.pmtiles LAYER [LAYER ...]        prints only counts, never a name
 
-A stopgap for the publication (pages.yml) until the filter of the pipelines knows these words: rules/no_label.yaml, group fuel_storage.
-Dropped is a feature of the layer whose kind is a store, a works or a berth and whose name holds one of the general words, in any order.
-Bus depots and cold stores stay; petrol stations stay unless their own name holds such a word. Every other feature keeps its bytes. Needs: pmtiles, mapbox-vector-tile.
+A stopgap for the publication (pages.yml) until the tile files are built again with the repaired filter. The words come from rules/no_label.yaml,
+group fuel_storage (read by check_common.Labels), the same that the filter and the checks use. Every other feature keeps its bytes. Needs: pmtiles, mapbox-vector-tile, pyyaml.
 """
-import gzip, re, sys
+import gzip, sys
+from functools import lru_cache
 from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from check_common import Labels
 from mapbox_vector_tile.Mapbox import vector_tile_pb2 as pb
 from pmtiles.reader import MmapSource, Reader, all_tiles
 from pmtiles.tile import Compression, zxy_to_tileid
 from pmtiles.writer import Writer
 
-WORDS = re.compile(r"\b(storage|depots?|terminals?|bottling|tank ?farms?|installation)\b", re.I)
-HARMLESS = re.compile(r"\b(bus|cold)\b", re.I)          # bus depots, cold stores of the farms
-KINDS = {"fuel", "industrial", "factory", "ferry_terminal"}
+LABELS, GROUP = Labels(), "fuel_storage"
 
 
-def text(v) -> str:
-    return v.string_value if v.HasField("string_value") else ""
+@lru_cache(1 << 20)
+def suspect(name: str) -> bool:
+    return LABELS.hit(name) == GROUP or LABELS.depends(name)
 
 
 def strip(raw: bytes, layers: set[str]) -> tuple[bytes, int]:
     """The tile without the forbidden features; texts that nobody uses any more are emptied, else the name would stay in the file."""
-    if not any(w in raw.lower() for w in (b"storage", b"depot", b"terminal", b"bottling", b"tank", b"installation")):
-        return raw, 0
     t = pb.tile(); t.ParseFromString(raw); gone = 0
     for l in t.layers:
         if l.name not in layers:
             continue
-        words = {i for i, v in enumerate(l.values) if WORDS.search(text(v)) and not HARMLESS.search(text(v))}
-        kinds = {i for i, v in enumerate(l.values) if text(v) in KINDS}
-        out = [i for i, f in enumerate(l.features) if words & set(f.tags[1::2]) and kinds & set(f.tags[1::2])]
+        text = [v.string_value for v in l.values]
+        words = {i for i, v in enumerate(text) if v and suspect(v)}
+        if not words:
+            continue
+        out = []
+        for i, f in enumerate(l.features):
+            if mine := words & set(f.tags[1::2]):
+                tags = {l.keys[k]: text[v] for k, v in zip(f.tags[::2], f.tags[1::2])}
+                if any(LABELS.hit(text[v], tags) == GROUP for v in mine):
+                    out.append(i)
         if not out:
             continue
         dead = {v for i in out for v in l.features[i].tags[1::2]}

@@ -202,9 +202,9 @@ def main(tiles: str, extract: str | None = None) -> None:
     index, total = {}, 0
     for k, what in KIND.items():
         all_rows = [r for r in places.values() if r["k"] == k]
-        rows = [r for r in all_rows if fits(what, r["en"], r["te"], r["id"], tags.get(r["id"], {})) and rules.name_ok(r["en"]) and rules.name_ok(r["te"])]
+        rows = [r for r in all_rows if fits(what, r["en"], r["te"], r["id"], tags.get(r["id"], {})) and rules.name_ok(r["en"], k=k) and rules.name_ok(r["te"], k=k)]
         fit = len(rows)
-        rows = [r for r in once(add_sights(rows, what), what) if rules.name_ok(r["en"]) and rules.name_ok(r["te"])]
+        rows = [r for r in once(add_sights(rows, what), what) if rules.name_ok(r["en"], k=k) and rules.name_ok(r["te"], k=k)]
         index[what], size = write(what, rows, dates); total += size
         print(f"{what:8} {len(all_rows):6} on the map {fit:6} fit {len(rows):6} written {size // 1000:5} KB", f"{len(index[what]['cells'])} cells" if index[what]["cells"] else "")
     total += dump(OUT / "near" / "index.json", index)

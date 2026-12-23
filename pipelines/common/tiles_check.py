@@ -66,7 +66,7 @@ def attributes(feature: bytes, keys, values):
 
 def as_osm(layer: str, a: dict) -> dict:
     """Gives the filter the context it needs: a road name or a settlement name is allowed."""
-    tags = {k: v for k, v in a.items() if k.startswith("name") or k in {"en", "te", "name"}}
+    tags = {k: v for k, v in a.items() if k.startswith("name") or k in {"en", "te", "name", "kind", "kind_detail", "k"}}
     kind = a.get("kind_detail") or a.get("kind") or ""
     if layer in {"roads", "road"} and a.get("kind") not in {"rail", "ferry", "aeroway"}: tags["highway"] = "road"
     if layer in {"places", "place", "district", "mandal", "village", "town", "state"}: tags["place"] = "village"
@@ -91,7 +91,7 @@ def check(chunk):
             if name not in {"roads", "places", "pois", "p", "village", "mandal", "town"}:
                 border = {i for i, v in enumerate(values) if isinstance(v, str) and BORDER_NAME.search(v)}
                 if border: bad["names of borders"] += len(border)
-            suspect = {i for i, v in enumerate(values) if isinstance(v, str) and (v in FORBIDDEN_KINDS or not RULES.name_ok(v))}
+            suspect = {i for i, v in enumerate(values) if isinstance(v, str) and (v in FORBIDDEN_KINDS or RULES.depends(v) or not RULES.name_ok(v))}
             if not suspect:
                 continue
             for f in feats:

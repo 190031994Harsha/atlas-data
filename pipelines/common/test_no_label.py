@@ -15,6 +15,11 @@ DROP = [
     {"man_made": "radar"}, {"man_made": "tower", "tower:type": "radar"}, {"tourism": "attraction", "name": "Lemon Radar"},
     {"man_made": "storage_tank"}, {"man_made": "storage_tank", "content": "oil"}, {"industrial": "oil"},
     {"name": "Lemon LPG Bottling Plant", "landuse": "industrial"}, {"name": "Lemon Oil Terminal"},
+    # stores of fuel: any order, words between, and not saved by the tag of a pump or a shop
+    {"name": "Lemon Gas Storage"}, {"name": "Lemon Oil Company Melon Railfed Depot"}, {"name": "Terminal of the Lemon Petroleum Company"}, {"name": "Lemon Onshore Terminal"}, {"name": "Lemon Oil Jetty"},
+    {"amenity": "fuel", "name": "Lemon Fuel Depot"}, {"amenity": "fuel", "name": "Lemon Terminal"}, {"shop": "gas", "name": "Lemon LPG Storage and Sale"}, {"shop": "gas", "name": "Lemon Bottling"},
+    {"landuse": "industrial", "name": "Lemon Installation"}, {"man_made": "works", "name": "Lemon Tank Farm"}, {"man_made": "works", "name": "Lemon LPG Private Limited"}, {"amenity": "ferry_terminal", "name": "LNG Berth"},
+    {"landuse": "industrial", "name": "Lemon", "operator": "Lemon Terminals"}, {"k": "factory", "en": "Lemon Depot"}, {"kind": "industrial", "name": "Lemon Terminal"}, {"k": "fuel", "te": "నిమ్మ డిపో"},
     {"name": "Lemon Explosives Pvt Ltd"},
     {"power": "plant", "plant:source": "nuclear"}, {"name": "Lemon Atomic Power Project"},
     {"name": "Lemon Uranium Mine", "landuse": "quarry"}, {"resource": "uranium"},
@@ -22,13 +27,15 @@ DROP = [
     {"name": "Intelligence Bureau, Lemon"}, {"barrier": "border_fence"},
 ]
 KEEP = [
-    {"amenity": "fuel", "name": "Lemon Petrol Pump", "brand": "Lemon Oil"}, {"amenity": "fuel", "name": "Lemon Fuel Depot"},
-    {"place": "suburb", "name": "Defence Colony"}, {"place": "neighbourhood", "name": "Lemon Navy Colony"},
+    {"amenity": "fuel", "name": "Lemon Petrol Pump", "brand": "Lemon Oil"}, {"amenity": "fuel", "name": "Lemon Auto LPG"}, {"amenity": "fuel", "name": "Lemon Oil, near Bus Depot"},
+    {"amenity": "fuel", "name": "Lemon Oil opposite LSRTC Depot"}, {"amenity": "bus_station", "name": "Lemon Depot"}, {"landuse": "industrial", "name": "Lemon Bus Depot"}, {"landuse": "industrial", "name": "Lemon Cold Storage"},
+    {"shop": "trade", "name": "Lemon Timber Depot"}, {"landuse": "industrial", "industrial": "port", "name": "Lemon Container Terminal"}, {"aeroway": "terminal", "name": "Lemon Terminal"}, {"shop": "gas", "name": "Lemon LPG Agency"},
+    {"man_made": "works", "name": "Lemon Oil Mill"}, {"place": "suburb", "name": "Defence Colony"}, {"place": "neighbourhood", "name": "Lemon Navy Colony"},
     {"highway": "residential", "name": "Old Cantonment Road"}, {"highway": "primary", "name": "Navy Road"},
     {"man_made": "water_tower", "name": "Lemon Tank"}, {"man_made": "storage_tank", "content": "water"},
     {"railway": "station", "name": "Lemon Cantonment"}, {"railway": "station", "name": "Lemon Town"},
     {"amenity": "hospital", "name": "Salvation Army Hospital"}, {"amenity": "restaurant", "name": "Lemon Military Hotel"},
-    {"shop": "gas", "name": "Lemon LPG Storage and Sale"}, {"name": "Navyuga Lemon Office"}, {"name": "Inspection Bungalow"},
+    {"name": "Navyuga Lemon Office"}, {"name": "Inspection Bungalow"},
     {"name": "Insight School"}, {"military": "no", "name": "Lemon Fort"}, {"shop": "books", "name": "Lemon Magazine Shop"},
     {"aeroway": "aerodrome", "aerodrome": "international", "name": "Lemon Airport"}, {"power": "plant", "plant:source": "solar"},
     {"name": "Harmony School"}, {"name": "Base Camp Restaurant", "amenity": "restaurant"}, {"name": "Lemon Police Station", "amenity": "police"}, {"name": "Lemon Special School"}, {"amenity": "place_of_worship", "name": "Lemon Temple"}, {"industrial": "food"},
@@ -92,6 +99,7 @@ def test_border_names():
 
 def test_plain_names():
     assert R.name_ok("Lemon Town") and not R.name_ok("Lemon Missile Works")
+    assert R.name_ok("Lemon Depot", k="shop") and not R.name_ok("Lemon Depot", k="factory") and not R.name_ok("Lemon Depot", k="fuel", amenity="fuel")
     assert R.name_ok("Lemon Cantonment", place="town") and not R.name_ok("Lemon Cantonment")
     assert list(R.keep([{"n": "Lemon"}, {"n": "Lemon Ordnance Factory"}], name=lambda r: r["n"])) == [{"n": "Lemon"}]
 

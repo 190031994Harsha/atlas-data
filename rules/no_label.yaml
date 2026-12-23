@@ -7,6 +7,8 @@
 #   drop      remove the feature completely (geometry, name, every attribute) before anything is published
 #   cut       polygon features of this group also remove every named feature and every building inside them
 #   strip     keep the feature, remove the listed attributes
+#   name_with_kind   a word that is harmless alone and forbidden on certain kinds: `name` (and not `unless`) in one name of a feature
+#             that matches `osm_any`, or whose attribute kind, kind_detail or k in a finished file is one of `kinds`
 # The rules are generic tags and words. Never add a list of real sites, coordinates or polygons to this public file.
 # A feature that this file removes is never mentioned in any output, log, commit message or issue by name or place.
 #
@@ -41,8 +43,23 @@ groups:
       - {man_made: gasometer}
       - {industrial: [oil, gas, fuel, oil_storage, gas_storage, depot, terminal]}
     name_words: ["lpg bottling", "lpg terminal", "lng terminal", "petroleum depot", "oil depot", "oil terminal",
-                 "fuel depot", "tank farm", "lpg storage", "pol depot"]
-    ignore_when: [{amenity: fuel}, {shop: gas}]                        # ordinary petrol pumps and cylinder shops stay
+                 "fuel depot", "tank farm", "lpg storage", "pol depot",
+                 "onshore terminal", "ఆయిల్ డిపో", "ఆయిల్ టెర్మినల్", "గ్యాస్ టెర్మినల్"]
+    # Ordinary petrol pumps and cylinder shops stay, because their names hold none of these words; one that does is not saved by its tag.
+    # A fuel and a store in one name, in both orders, up to four words between; a bus depot or a cold store beside a pump is neither.
+    name_regex:
+      - '(?i)(?<![a-z0-9])(?:lpg|lng|pol|petrol(?:eum)?|crude|oil|gas|fuel|diesel|hydrocarbon|iocl|bpcl|hpcl)(?:[^a-z0-9|]+(?!(?:bus|cold|[a-z]*rtc)(?![a-z0-9]))[a-z0-9]+){0,4}?[^a-z0-9|]+(?:storages?|depots?|terminals?|bottling|tank ?farms?|installations?|berths?|jett(?:y|ies))(?![a-z0-9])'
+      - '(?i)(?<![a-z0-9])(?<!bus )(?<!cold )(?<!rtc )(?:storages?|depots?|terminals?|bottling|tank ?farms?|installations?|berths?|jett(?:y|ies))(?:[^a-z0-9|]+[a-z0-9]+){0,4}?[^a-z0-9|]+(?:lpg|lng|pol|petrol(?:eum)?|crude|oil|gas|fuel|diesel|hydrocarbon|iocl|bpcl|hpcl)(?![a-z0-9])'
+      - '(?i)(?<![a-z0-9])(?:lpg|lng)[^a-z0-9|]+(?:co|company|corporation|pvt|private|ltd|limited|cavern|import)(?![a-z0-9])'      # a company, not a dealer
+    name_with_kind:
+      - name: '(?i)\b(?:storages?|depots?|terminals?|bottling|tank ?farms?|installations?)\b|డిపో|టెర్మినల్|నిల్వ'
+        unless: '(?i)\b(?:bus|cold|[a-z]*rtc)\b|బస్|కోల్డ్'
+        kinds: [fuel, industrial, factory, ferry_terminal]
+        osm_any: [{amenity: [fuel, ferry_terminal]}, {shop: gas}, {landuse: industrial, industrial: "!port"}, {industrial: ["*", "!port"]}, {man_made: works},
+                  {building: [industrial, factory]}, {"seamark:type": berth}]
+      - name: '(?i)\b(?:lpg|lng)\b'                                    # not for pumps and shops: some of them sell it
+        kinds: [industrial, factory, ferry_terminal]
+        osm_any: [{amenity: ferry_terminal}, {landuse: industrial}, {industrial: "*"}, {man_made: works}, {building: [industrial, factory]}, {"seamark:type": berth}]
   - id: explosives
     entries: [16, 17]
     action: drop
