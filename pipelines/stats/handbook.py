@@ -185,7 +185,7 @@ def main(src, census, out):
         for key, nos, tpat, hpat, neg, how in SPECS:
             other = [t for k, n, t, *_ in SPECS if t != tpat]
             vals, city, total, seen, bad = {}, {}, None, [], None
-            block, proven, refuted = {}, set(), []
+            block, proven, refuted, rows_of = {}, set(), [], collections.Counter()
 
             def fits(numbers, printed):
                 if not numbers:
@@ -242,8 +242,16 @@ def main(src, census, out):
                             bad = f"page {page}: a mandal twice"
                         else:
                             vals[w] = v
+                        rows_of[w, page] += 1
                         here.add(w); last = w; label_of[w] = r[col]
                         block[w] = block.get(w, 0) + v
+            # a column of constituencies looks like a column of mandals: then the same name stands in many rows, or most mandals are missing
+            listed = len(got.get("hb_pop2011", {}).get("mandals", {}))
+            if not bad and seen and key != "hb_pop2011" and listed and len(vals) + (5 if city else 0) < 0.85 * listed:
+                partial = len(vals)
+                bad = f"only {partial} of {listed} mandals"
+            if not bad and max(rows_of.values(), default=0) > 2:
+                bad = "one name stands in many rows"
             if not seen:
                 report.append((vol, key, "not found", 0)); continue
             n = len(vals) + len(city)

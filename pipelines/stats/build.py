@@ -147,8 +147,10 @@ for d, (tot, urb, missing) in districts_2011.items():
         add_p = sum(hb11.get(m, 0) for m in MND[d] if SUBS[m]["name"] in missing)
         put("district", d, "population_2011", tot[K["TOT_P"]] + add_p, note=("With the mandals that were in Khammam district in 2011", "2011లో ఖమ్మం జిల్లాలో ఉన్న మండలాలతో కలిపి"))
         n = ("Without " + ", ".join(missing) + ", which were in Khammam district in 2011", "2011లో ఖమ్మం జిల్లాలో ఉన్న మండలాలు లేకుండా")
+    if missing and add_p > 0.1 * tot[K["TOT_P"]]:  # shares without so many people would mislead
+        continue
     for k, x in census_facts(tot, urb).items():
-        if k == "population_2011" and missing:
+        if k in ("population_2011", "households_2011") and missing:
             continue
         put("district", d, k, x, note=n)
 a28 = ST["28"]
@@ -206,6 +208,61 @@ def gate(vol, keys):
 hb_listed = {vol: set(keys.get("hb_pop2011", {}).get("mandals", {})) for vol, keys in HBK.items()}
 for vol, keys in HBK.items():
     gate(vol, keys)
+# Sums cannot see rows in a wrong order (one volume prints some tables like that). So: figures that follow the number of people must do so.
+BAND = {"ration_cards": (.18, .50), "pensions": (.05, .25), "anganwadis": (.0003, .0050), "schools_high": (.00005, .0012), "schools_primary": (.0002, .0045)}
+
+
+def rank(v):
+    o = sorted(range(len(v)), key=lambda i: v[i]); r = [0] * len(v)
+    for a, i in enumerate(o):
+        r[i] = a
+    return r
+
+
+def alike(a, b):
+    a, b = rank(a), rank(b); n = len(a); m = (n - 1) / 2
+    return sum((x - m) * (y - m) for x, y in zip(a, b)) / max(1e-9, sum((x - m) ** 2 for x in a))
+
+
+for vol, keys in HBK.items():
+    pop = keys.get("hb_pop2011", {}).get("mandals", {}); weak = []
+    for k in list(BAND) + ["bank_branches", "colleges_junior", "schools_upper_primary", "police_stations", "health_centres"]:
+        if k not in keys:
+            continue
+        ms = [m for m in keys[k]["mandals"] if pop.get(m)]
+        r = alike([keys[k]["mandals"][m] for m in ms], [pop[m] for m in ms]) if len(ms) >= 8 else None
+        lo, hi = BAND.get(k, (0, 9))
+        out = [m for m in ms if not lo <= keys[k]["mandals"][m] / pop[m] <= hi]
+        if (r is not None and r < .4 and k in ("ration_cards", "pensions")) or len(out) > .15 * len(ms):
+            weak.append(k)
+            log.append(f"dropped: {vol} {k}: does not follow the population (rank correlation {r if r is None else round(r, 2)}, {len(out)} of {len(ms)} outside the range)")
+        else:
+            for m in out:
+                log.append(f"left out: {vol} {k} of {SUBS[m]['name']}: {keys[k]['mandals'][m]:g} for {pop[m]:g} people")
+                del keys[k]["mandals"][m]; keys[k]["whole"] = False
+    if set(weak) & {"ration_cards", "pensions"}:  # then the order of the rows of this volume is not to be trusted at all
+        log.append(f"dropped: {vol}: all figures by mandal, because {', '.join(weak)} fail")
+        for k in list(keys):
+            if k != "hb_pop2011":
+                keys.pop(k)
+    else:
+        for k in weak:
+            for x in (SCHOOLS if k in SCHOOLS else (k,)):
+                keys.pop(x, None)
+    # single values far away from the rest of the volume
+    g = keys.get("groundwater_nov", {}).get("mandals", {})
+    if g:
+        med = sorted(g.values())[len(g) // 2]
+        for m in [m for m in g if g[m] > 5 * med]:
+            log.append(f"left out: {vol} ground water of {SUBS[m]['name']}: {g[m]:g} m, middle of the volume {med:g} m"); del g[m]
+    a, b = (keys.get(k, {}).get("mandals", {}) for k in ("rain_actual", "rain_normal"))
+    ch = {m: 100 * (a[m] / b[m] - 1) for m in a if b.get(m)}
+    if ch:
+        med = sorted(ch.values())[len(ch) // 2]
+        for m in [m for m in ch if abs(ch[m] - med) > 50]:
+            log.append(f"left out: {vol} rain of {SUBS[m]['name']}: {ch[m]:.0f} % against normal, middle of the volume {med:.0f} %"); del a[m]
+    for m in [m for m, v in keys.get("land_sown", {}).get("mandals", {}).items() if v == 0]:
+        log.append(f"left out: {vol} land sown of {SUBS[m]['name']}: 0"); del keys["land_sown"]["mandals"][m]
 # districts whose mandals are the same as in 2024
 changed = set()
 for vol, listed in hb_listed.items():
@@ -277,8 +334,8 @@ for m in SUBS:
     if g("land_sown") and g("land_sown") > 200:
         r = ratio(g("irrigated_net"), g("land_sown"))
         if r is not None:
-            if r <= 102:
-                put("mandal", m, "irrigated_share", min(r, 100), 1)
+            if r <= 100:
+                put("mandal", m, "irrigated_share", r, 1)
             else:
                 log.append(f"irrigated more than sown: {SUBS[m]['name']} {r:.0f}%")
 REGROUPED = ("Sum of today's mandals from the District Handbooks 2024", "జిల్లా హ్యాండ్‌బుక్‌లు 2024 నుండి నేటి మండలాల మొత్తం")
@@ -409,7 +466,7 @@ for o, ms in CEN["succ"].items():
 health = {}
 for d, x in succ_old.items():
     o, p = max(x.items(), key=lambda kv: kv[1])
-    if p / max(1, sum(x.values())) >= 0.6:
+    if p / max(1, sum(x.values())) >= 0.84 and d != "791":  # half of Polavaram was in Khammam
         health[d] = (OLD[o], round(100 * p / sum(x.values())))
 print("old district of", len(health), "districts;", {DIST[d]: v for d, v in health.items() if v[1] < 100}, "none:", [DIST[d] for d in DIST if d not in health])
 
@@ -526,6 +583,14 @@ for m in METRICS + STATE:
         r["note"] = {k: x for k, x in zip(("en", "te"), m.note) if x}
     if m.method:
         r["method"] = m.method
+    other = {}
+    for lev in ("district", "mandal"):
+        if lev in lv:
+            ss = sorted({f["source"] for u in vals[lev] for f in facts(lev, u) if f["key"] == m.key})
+            if ss and ss != [m.source]:
+                other[lev] = ss
+    if other:
+        r["sources_by_level"] = other
     if m.key.startswith("s_"):
         r["scope"] = "india"
     rows.append(r)
