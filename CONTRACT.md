@@ -156,3 +156,11 @@ other than the Survey of India outline; text or pictures copied from newspapers 
 - 2026-12-23, buildings, `towns/houses/{districts,mandals,towns,villages-<district code>}.json`: `columns` and `rows`: `id, b2016, b2019, b2023, share_no_year, roof_ha, no_change`. Say "first seen in pictures of", never "built in".
 - 2026-12-23, 16:36 UTC, buildings, sizes in the release `tiles`, all measured, MB: base 247.1, buildings 270.0, buildings-sample 3.9, built 11.0, imagery 52.5, imagery-towns 58.9, india 16.3, people 5.9,
   places 9.0, scenery 4.2, trees 16.6, units 21.8. Together 717 of 850. (`ap.osm.pbf` and `area.geojson` are inputs, not tiles.)
+
+- 2026-12-23, numbers, `stats/metrics.json`: optional `period` {en, te} (what a legend writes beside the colours, for example "2025-26, first advance
+  estimate"), `kind`, `method`, `scope` (`"india"`: the metric belongs to `matrix/state.json`, its key starts with `s_`). `levels: []` = card only.
+- 2026-12-23, numbers, `stats/unit/village/<mandal code>.json`: all villages of one mandal as a table instead of facts: `village_metrics` (keys of
+  `metrics.json`, where unit, date, source and kind are) and `villages` {village code: values in the same order, `null` = no data}; `facts` is empty.
+- 2026-12-23, numbers, `stats/metrics.json`: optional `sources_by_level` {level: [source ids]} where a level has other sources than `source`.
+- 2026-12-23, numbers, `stats/years/<level>.json`: `{"years": [...], "units": [...], "values": [[...]], "source", "kind", "method"}`: population through time.
+- 2026-12-23, numbers, `stats/unit/<level>/<code>.json`: a figure of a district whose borders changed carries the old borders in its `note`.
