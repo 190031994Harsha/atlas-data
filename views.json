@@ -1,0 +1,10 @@
+[
+{"name":"a-home-ph-te","query":"?q=1","hash":"#lang=te&h=21","width":390,"height":844,"wait":10000},
+{"name":"a-safety-ph-te","query":"?q=0","hash":"#v=9/17.72/83.3/0/0&lang=te&h=21","width":390,"height":1800,"wait":10000,"eval":"atlas.openPanel('safety')"},
+{"name":"a-finder","query":"?q=1","hash":"#v=6.4/16/80.6/0/0&h=12&f=m_hospital-3_tap-3","height":1300,"wait":11000,"eval":"atlas.openPanel('numbers');setTimeout(()=>[...document.querySelectorAll('button,[role=tab]')].find(b=>/Find a place/.test(b.textContent))?.click(),3000)"},
+{"name":"a-finder-ph","query":"?q=1","hash":"#v=6/16/80.6/0/0&h=12&f=m_hospital-3_tap-3","width":390,"height":844,"wait":11000,"eval":"atlas.openPanel('numbers');setTimeout(()=>[...document.querySelectorAll('button,[role=tab]')].find(b=>/Find a place/.test(b.textContent))?.click(),3000)"},
+{"name":"a-numbers-stripes","query":"?q=1","hash":"#v=7.4/15.6/78.6/0/0&h=12&l=-projects","wait":9000,"eval":"atlasNumbers.show('schools_rate',{by:'mandal'}).catch(()=>atlasNumbers.show('schools'))"},
+{"name":"a-district-card-ph","query":"?q=1","hash":"#s=d:520&h=12","width":390,"height":2600,"wait":11000},
+{"name":"a-projects-state","query":"?q=1","hash":"#v=6.4/16/80.6/0/0&h=12","wait":10000},
+{"name":"a-projects-panel","query":"?q=1","hash":"#v=6.4/16/80.6/0/0&h=12","height":1300,"wait":10000,"eval":"atlas.openPanel('projects')"}
+]
