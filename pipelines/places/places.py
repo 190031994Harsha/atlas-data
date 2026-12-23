@@ -18,7 +18,7 @@ from pipelines.common.no_label import CONTACT, NoLabel
 from pipelines.common.osm_filter import cut_areas
 
 AMENITY = {**dict.fromkeys("restaurant cafe fast_food food_court ice_cream bar pub biergarten".split(), ("food", 7)),
-           "hospital": ("health", 4), "clinic": ("health", 6), "doctors": ("health", 7), "dentist": ("health", 7), "pharmacy": ("health", 7),
+           "hospital": ("health", 6), "clinic": ("health", 6), "doctors": ("health", 7), "dentist": ("health", 7), "pharmacy": ("health", 7),
            "school": ("school", 7), "kindergarten": ("school", 8), "college": ("college", 5), "university": ("college", 3),
            "place_of_worship": ("worship", 6), "fuel": ("fuel", 6), "charging_station": ("charger", 6), "bank": ("bank", 7), "atm": ("bank", 9),
            "police": ("police", 6), "post_office": ("post", 7), "townhall": ("office", 6), "courthouse": ("office", 6), "marketplace": ("market", 5),
@@ -109,6 +109,7 @@ def from_osm(path: str) -> list[dict]:
         en, te = names(tags)
         en, te = ('' if JUNK.search(x) or CONTACT.search(x) else x for x in (en, te))      # numbers of telephones, addresses of web pages
         if not en and not te: continue
+        if tags.get("amenity") == "hospital" and (tags.get("emergency") == "yes" or tags.get("beds") or "wikidata" in tags): r = 5
         if "wikidata" in tags or "wikipedia" in tags:
             r = max(0, min(r - 2, 3) if k in ("sight", "worship", "museum", "park", "beach", "water", "college", "airport", "port", "rail") else r - 1)
         rows.append({"id": oid, "k": k, "en": en, "te": te, "r": r, "at": at})
