@@ -21,8 +21,8 @@ if _u.exists():     # one spelling in the whole atlas: the units list decides
     _n = {u["id"]: u["name"] | {"mandal": u.get("mandal")} for u in json.loads(_u.read_text("utf-8"))["units"]}
     for _t in SEEDS: _t.update(_n.get(_t["id"], {}))
 EXTRA = [  # not in the directory of urban bodies, but wanted by the plan
-    {"id": "t:x-amaravati", "en": "Amaravati (capital city)", "te": "అమరావతి (రాజధాని నగరం)", "type": "capital city", "district": "d:506", "mandal": "m:x", "at": [80.515, 16.511], "pop2011": None, "circle_km": 8},
-    {"id": "t:x-tirumala", "en": "Tirumala", "te": "తిరుమల", "type": "temple town", "district": "d:752", "at": [79.352, 13.687], "pop2011": 7741, "census2011": "596010", "basis2011": "census-town", "cap_km": 3},
+    {"id": "t:x-amaravati", "en": "Amaravati (capital city)", "te": "అమరావతి (రాజధాని నగరం)", "type": "capital city", "district": "d:506", "mandal": "m:5053", "at": [80.515, 16.511], "pop2011": None, "circle_km": 8},
+    {"id": "t:x-tirumala", "en": "Tirumala", "te": "తిరుమల", "type": "temple town", "district": "d:752", "mandal": "m:5383", "at": [79.352, 13.687], "pop2011": 7741, "census2011": "596010", "basis2011": "census-town", "cap_km": 3},
 ]
 CELL = 100.0  # metres
 TYPES = ["unknown", "house", "apartments", "shop", "office", "industry", "school", "health", "worship", "government", "farm", "transport"]
