@@ -183,3 +183,10 @@ def test_figures_that_cannot_belong_to_the_place_are_left_out(world):
         text = text_of(out, uid)
         assert "does not fit this place" in text and "Buildings, sheds too" not in text and "buildings, sheds too" not in text
     assert mp.value(6.5, "km", "0", "km_station").startswith("7 ")      # halves go up, as in the app
+
+
+def test_the_table_of_reach_is_read():
+    index = {"as_of": "2026-12-23", "sources": ["src:osm"], "kinds": [{"id": "care", "label": {"en": "Hospital", "te": "ఆసుపత్రి"}}, {"id": "town", "label": {"en": "Town", "te": "పట్టణం"}}]}
+    x = mp.Atlas.reach_table({"kinds": ["care", "town"], "places": [], "rows": {"v:1": [40, 0, 34, 21.5, 0, None, None, None], "v:2": [1500, 1, 9, 4, 0, 5, 3, 0], "t:1": [0, 0, 1, 1, 0, 1, 1, 0]}}, index)
+    assert x["villages"] == {"v:1": {"care": [34, 21.5, None]}} and x["kinds"]["care"]["en"] == "Hospital"
+    assert mp.Atlas.reach_table({"villages": {}}, index) == {"villages": {}}

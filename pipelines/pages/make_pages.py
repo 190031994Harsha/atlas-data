@@ -194,12 +194,26 @@ class Atlas:
     def reach_of(self, data: Path) -> None:
         """out/reach/villages-<district>.json, form {"as_of", "source", "kinds": {kind: {en, te}}, "villages": {code: {kind: [minutes, km, name]}}}."""
         self.reach, self.reach_head = {}, {}
+        index = load(data / "reach/index.json", {})
         for d in self.D:
             x = load(data / f"reach/villages-{num(d)}.json", {})
+            x = self.reach_table(x, index)
             if isinstance(x, dict) and isinstance(x.get("villages"), dict) and isinstance(x.get("kinds"), dict) and x.get("as_of"):
                 self.reach_head[d] = x
                 for code, row in x["villages"].items():
                     self.reach[code if ":" in code else "v:" + code] = row
+
+    @staticmethod
+    def reach_table(x, index):
+        """The form of the builder `reach`: rows[id] = [metres to a road, flags, then minutes, km, place for each of `kinds`]; words and date in index.json."""
+        if not (isinstance(x, dict) and isinstance(x.get("rows"), dict) and isinstance(x.get("kinds"), list) and isinstance(index, dict) and index.get("as_of")):
+            return x
+        label = {k["id"]: k["label"] for k in index.get("kinds", [])}
+        rows = {}
+        for uid, r in x["rows"].items():
+            if uid.startswith("v:") and not (r[1] or 0) & 1:        # flag 1: no road of our map comes near
+                rows[uid] = {k: [r[2 + 3 * i], r[3 + 3 * i], None] for i, k in enumerate(x["kinds"]) if r[2 + 3 * i] is not None}
+        return {"as_of": index["as_of"], "source": (index.get("sources") or ["src:osm"])[0], "kinds": {k: label[k] for k in x["kinds"] if k in label}, "villages": rows}
 
     def load_projects(self, data: Path) -> None:
         from pipelines.common.no_label import NoLabel
