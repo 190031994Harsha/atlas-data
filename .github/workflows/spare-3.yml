@@ -21,7 +21,7 @@ jobs:
         with: { node-version: 24 }
       - run: npm install --no-save --no-audit --no-fund playwright@1.66.1 && npx playwright install --with-deps --only-shell chromium
       - run: mkdir -p _site/data && python3 data/tools/catalog.py && cp -r data/out/. _site/data/
-      - run: node tools/shots.mjs _site _site/views.json shots
+      - run: timeout 420 node tools/shots.mjs _site _site/views.json shots || true
       - run: |
           cd shots && git init -q -b try/photos-pages && git add -A
           git -c user.name="Bharat Atlas" -c user.email="builder@bharatatlas.invalid" commit -qm "Trial pictures, throw-away"
