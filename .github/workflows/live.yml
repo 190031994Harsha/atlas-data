@@ -23,9 +23,6 @@ jobs:
           code=0; git ls-remote --exit-code --heads origin live >/dev/null || code=$?
           if [ "$code" = 0 ]; then git fetch -q --depth 1 origin live && git archive FETCH_HEAD live | tar -x -C work
           elif [ "$code" != 2 ]; then echo "the branch live could not be read"; exit 1; fi
-      - name: Outlines of the base builder, until they are on main
-        run: |
-          if [ ! -f out/units/districts.geojson ] && git fetch -q --depth 1 origin b/base 2>/dev/null; then git checkout -q FETCH_HEAD -- out/units || echo "no outlines yet"; fi
       - uses: actions/setup-python@v7
         with: { python-version: "3.13" }
       - run: pip install -q -r requirements.txt
