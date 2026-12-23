@@ -1,5 +1,20 @@
+# The independent checks. On every push: form, facts, personal data (one minute). By hand, after a merge:
+#   gh workflow run check.yml --ref main -f what=all                       everything below against `site`, `main` and the release `tiles`
+#   -f what=tiles      every name in every tile file, borders, sizes      -f what=cut     nothing left inside areas that may not be shown
+#   -f what=pictures   the fixed views (views.json lies on the branch given as `views`)      -f what=site   a stranger with a cheap phone
+# Logs and artifacts of this repository are public: the checks print files, kinds and counts, never what they found.
 name: check
-on: { push: { branches-ignore: [live, site] }, pull_request: {} }
+run-name: check ${{ inputs.what || 'push' }} ${{ inputs.site }}
+on:
+  push: { branches-ignore: [live, site, "try/**"] }
+  pull_request: {}
+  workflow_dispatch:
+    inputs:
+      what: { description: "all, tiles, cut, pictures or site", default: all }
+      site: { description: "branch with the built app", default: site }
+      data: { description: "branch whose out/ folder is used", default: main }
+      views: { description: "branch with views.json", default: try/checks }
+      address: { description: "public address for the job site (empty: the branch itself)", default: "" }
 permissions: { contents: read }
 jobs:
   check:
@@ -9,5 +24,141 @@ jobs:
       - uses: actions/checkout@v7
       - uses: actions/setup-python@v7
         with: { python-version: "3.13" }
-      - run: pip install -q -r requirements.txt
+      - run: pip install -q -r requirements.txt shapely numpy pillow osmium
       - run: python tools/validate.py
+      - run: python tools/check_selftest.py
+        if: always()
+      - run: python tools/check_run.py --out report
+        if: always()
+      - uses: actions/upload-artifact@v7
+        if: always() && github.event_name == 'workflow_dispatch'
+        with: { name: report-facts, path: report, retention-days: 5 }
+
+  tiles:
+    if: github.event_name == 'workflow_dispatch' && contains(fromJSON('["all","tiles"]'), inputs.what)
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7
+        with: { ref: "${{ inputs.data }}", path: data }
+      - uses: actions/setup-python@v7
+        with: { python-version: "3.13" }
+      - run: pip install -q -r requirements.txt shapely numpy && cp -r data/out/. out/
+      - env: { GH_TOKEN: "${{ github.token }}" }
+        run: mkdir -p tiles && (gh release download tiles --repo "$GITHUB_REPOSITORY" --dir tiles --pattern '*.pmtiles' || echo "no tiles yet")
+      - run: python tools/check_tiles.py tiles --full --out report
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with: { name: report-tiles, path: report, retention-days: 5 }
+
+  cut:
+    if: github.event_name == 'workflow_dispatch' && contains(fromJSON('["all","cut"]'), inputs.what)
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7
+        with: { ref: "${{ inputs.data }}", path: data }
+      - uses: actions/setup-python@v7
+        with: { python-version: "3.13" }
+      - run: pip install -q -r requirements.txt shapely numpy osmium && cp -r data/out/. out/
+      - env: { GH_TOKEN: "${{ github.token }}" }
+        run: mkdir -p tiles && (gh release download tiles --repo "$GITHUB_REPOSITORY" --dir tiles --pattern '*.pmtiles' || echo "no tiles yet")
+      - run: curl -sSfL --retry 3 --max-time 1500 -A "bharat-atlas-check/0.1" -o /tmp/ap.osm.pbf https://download.openstreetmap.fr/extracts/asia/india/andhra_pradesh-latest.osm.pbf
+      - run: python tools/check_cut.py /tmp/ap.osm.pbf tiles --out report
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with: { name: report-cut, path: report, retention-days: 5 }
+
+  pictures:
+    if: github.event_name == 'workflow_dispatch' && contains(fromJSON('["all","pictures"]'), inputs.what)
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy: { fail-fast: false, matrix: { part: [0, 1, 2, 3] } }
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7
+        with: { ref: "${{ inputs.site }}", path: _site }
+      - uses: actions/checkout@v7
+        with: { ref: "${{ inputs.data }}", path: data }
+      - uses: actions/checkout@v7
+        with: { ref: "${{ inputs.views }}", path: views }
+      - uses: actions/setup-node@v7
+        with: { node-version: 24 }
+      - run: npm install --no-save --no-audit --no-fund playwright@1.66.1 && for i in 1 2 3; do timeout 150 npx playwright install --only-shell chromium && break; done     # the libraries it needs are on the machine; their server (--with-deps) hangs now and then
+        timeout-minutes: 9
+      - env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          set -euo pipefail
+          mkdir -p _site/data _site/tiles
+          python3 data/tools/catalog.py && cp -r data/out/. _site/data/
+          gh release download tiles --repo "$GITHUB_REPOSITORY" --dir _site/tiles --pattern '*.pmtiles' || echo "no tiles yet"
+          python3 -c "import json; v = json.load(open('views/views.json')); json.dump(v[${{ matrix.part }}::4], open('part.json', 'w'))"
+      - run: node tools/shots.mjs _site part.json shots && mv shots/report.json shots/report-${{ matrix.part }}.json
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with: { name: "shots-${{ matrix.part }}", path: shots, retention-days: 5 }
+
+  sheets:
+    needs: pictures
+    if: ${{ !cancelled() && needs.pictures.result != 'skipped' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7
+        with: { ref: "${{ inputs.views }}", path: views }
+      - uses: actions/download-artifact@v7
+        with: { pattern: "shots-*", path: shots, merge-multiple: true }
+      - run: pip install -q pillow && python3 tools/check_pictures.py shots views/views.json --out shots
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with: { name: pictures, path: shots, retention-days: 10 }
+
+  site:
+    if: github.event_name == 'workflow_dispatch' && contains(fromJSON('["all","site"]'), inputs.what)
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7
+        with: { ref: "${{ inputs.site }}", path: _site }
+      - uses: actions/checkout@v7
+        with: { ref: "${{ inputs.data }}", path: data }
+      - uses: actions/setup-python@v7
+        with: { python-version: "3.13" }
+      - run: pip install -q -r requirements.txt pillow playwright==1.66.1 && for i in 1 2 3; do timeout 150 playwright install --only-shell chromium && break; done
+        timeout-minutes: 9
+      - env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          set -euo pipefail
+          mkdir -p site/data site/tiles
+          cp -r _site/index.html _site/assets site/
+          find _site -maxdepth 1 -mindepth 1 ! -name .git ! -name assets ! -name index.html -exec cp -r {} site/ \;
+          python3 data/tools/catalog.py && cp -r data/out/. site/data/
+          python3 tools/check_privacy.py --tree --repo data --site site --out report --fail-on none
+          gh release download tiles --repo "$GITHUB_REPOSITORY" --dir site/tiles --pattern '*.pmtiles' || echo "no tiles yet"
+      - env: { ADDRESS: "${{ inputs.address }}" }
+        run: python3 tools/check_site.py "${ADDRESS:-site}" --out report
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with: { name: report-site, path: report, retention-days: 5 }
+
+  results:      # cloud sessions cannot download artifacts, so the reports and pictures also go to a branch that holds only the last run
+    needs: [check, tiles, cut, sheets, site]
+    if: always() && github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions: { contents: write }
+    concurrency: { group: "check-results-${{ inputs.what }}" }
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/download-artifact@v7
+        with: { pattern: "{report-*,pictures}", path: all }
+      - run: |
+          set -euo pipefail
+          mkdir -p all && echo "${{ github.run_id }}" > all/run.txt
+          export GIT_INDEX_FILE=/tmp/index GIT_AUTHOR_NAME="Bharat Atlas" GIT_COMMITTER_NAME="Bharat Atlas" GIT_AUTHOR_EMAIL=builder@bharatatlas.invalid GIT_COMMITTER_EMAIL=builder@bharatatlas.invalid
+          git --work-tree=all add -f -A .
+          git push -q --force origin "$(git commit-tree "$(git write-tree)" -m "Reports and pictures of the last check run"):refs/heads/try/checks-out-${{ inputs.what }}"
