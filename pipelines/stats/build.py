@@ -337,7 +337,15 @@ if PEOPLE:
         if a and 0.6 <= PEOPLE["ghsl"]["2010"][m] / a <= 1.5:
             trust.add(m)
     print("mandal outlines that pass the census test", len(trust), "of", sum("population_2011" in v for v in vals["mandal"].values()))
+    # and the raster must not say that a mandal grew quite differently from its district since 2011
+    plausible = set()
     for m in trust:
+        d = SUBS[m]["d"]; grown = vals["district"][d]["population"] / vals["district"][d]["population_2011"]
+        r = PEOPLE["worldpop_2026_scaled"][m] / vals["mandal"][m]["population_2011"] / grown
+        if 0.75 <= r <= 1.35:
+            plausible.add(m)
+    print("mandal estimates that are plausible against 2011", len(plausible), "of", len(trust))
+    for m in plausible:
         put("mandal", m, "population_estimate", round(PEOPLE["worldpop_2026_scaled"][m], -2))
 
 # ---------------------------------------------------------------- writing
