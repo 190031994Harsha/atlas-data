@@ -38,3 +38,10 @@ def test_offset_that_was_already_taken_off(monkeypatch):
     assert rows.clear(done, None) == (1.0, 520.0) and done["shift"] == 0
     shade["B02"] = 1520; open_ = {"path": "", "shift": 1000}
     assert rows.clear(open_, None) == (1.0, 520.0) and open_["shift"] == 1000
+
+
+def test_even_takes_a_veil_off_and_leaves_the_order():
+    rng = np.random.default_rng(3); base = rng.integers(400, 2400, (1, 60, 80)) + np.array([500, 200, 0])[:, None, None]
+    raw = {2017: base + 300, 2019: base.copy(), 2021: base.copy(), 2026: base.copy()}
+    rows.even(raw)
+    assert abs(np.median(raw[2017]) - np.median(raw[2019])) < 15 and (np.argsort(raw[2017][0].ravel()[:50]) == np.argsort(base[0].ravel()[:50])).mean() > 0.9

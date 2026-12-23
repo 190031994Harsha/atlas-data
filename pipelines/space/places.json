@@ -1,5 +1,48 @@
 {
- "not": {},
+ "not": {
+  "y:komaragiri": [
+   "2026-01-14"
+  ],
+  "p:khammam-devarapalle-3": [
+   "2017-02-10"
+  ],
+  "p:chaparathipalem-lambasingi-road": [
+   "2017-01-31",
+   "2019-01-16"
+  ],
+  "y:velagapudi": [
+   "2023-02-09"
+  ],
+  "y:neerukonda": [
+   "2023-02-09"
+  ],
+  "p:amaravati-capital-city": [
+   "2023-02-09"
+  ],
+  "p:amaravati-government-complex": [
+   "2023-02-09"
+  ],
+  "p:uppada-fishing-harbour": [
+   "2026-01-14"
+  ],
+  "p:pamarru-akividu-road": [
+   "2017-02-10"
+  ],
+  "y:mangalagiri": [
+   "2019-02-10"
+  ],
+  "p:polavaram-hydro": [
+   "2019-03-27",
+   "2021-03-06"
+  ],
+  "p:blr-vijayawada-6": [
+   "2017-02-23",
+   "2019-02-23"
+  ],
+  "y:talaricheruvu": [
+   "2025-02-21"
+  ]
+ },
  "places": [
   {
    "id": "y:velagapudi",
@@ -103,8 +146,8 @@
   {
    "id": "y:kolimigundla",
    "name": {
-    "en": "Kolimigundla",
-    "te": "కొలిమిగుండ్ల"
+    "en": "Kolimigundla: new works in 2026",
+    "te": "కొలిమిగుండ్ల: 2026లో కొత్త నిర్మాణాలు"
    },
    "at": [
     78.082,
@@ -189,17 +232,6 @@
    ]
   },
   {
-   "id": "y:nellore-edge",
-   "name": {
-    "en": "Penna river at Nellore",
-    "te": "నెల్లూరు దగ్గర పెన్నా నది"
-   },
-   "at": [
-    79.96,
-    14.47
-   ]
-  },
-  {
    "id": "y:komaragiri",
    "name": {
     "en": "Komaragiri, near Kakinada",
@@ -242,10 +274,6 @@
    82.044,
    16.692
   ],
-  "p:ranasthalam-elevated-road": [
-   83.688,
-   18.203
-  ],
   "p:blr-vijayawada-1": [
    77.722,
    13.88
@@ -253,10 +281,6 @@
   "p:blr-vijayawada-2": [
    77.843,
    13.997
-  ],
-  "p:blr-vijayawada-4": [
-   78.209,
-   14.302
   ],
   "p:blr-vijayawada-6": [
    78.592,
@@ -341,15 +365,11 @@
   "p:pamarru-akividu-road",
   "p:gorantla-hindupur-road",
   "p:puttaparthi-kodur-road",
-  "p:kondamodu-perecherla-road",
   "p:chaparathipalem-lambasingi-road",
-  "p:paderu-bypass",
-  "p:ranasthalam-elevated-road",
   "p:nandigama-kanchikacherla-bypass",
   "p:blr-vijayawada-1",
   "p:blr-vijayawada-2",
   "p:blr-vijayawada-3",
-  "p:blr-vijayawada-4",
   "p:blr-vijayawada-6",
   "p:blr-vijayawada-7",
   "p:blr-vijayawada-10",

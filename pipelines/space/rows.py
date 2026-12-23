@@ -4,7 +4,8 @@
     python -m pipelines.space.rows sheet OUT SHEETS                                 contact sheets for the look by eye
 
 Every picture is ONE Sentinel-2 scene with its true day, never a mix. Of all clear scenes the days are chosen so that they lie close together in the
-calendar. The same curve for all; only the darkest land is levelled (haze), see pipelines/base/imagery.py. Older scenes are moved by whole pixels onto the newest.
+calendar. The same curve for all; haze is taken off and
+light and colour of the years are evened out within a row (`even`); the site says so. Older scenes are moved by whole pixels onto the newest.
 `--pbf`: places at or beside areas that the no-label rules clear are taken out in memory, before anything is fetched. No output says so.
 """
 from __future__ import annotations
@@ -43,7 +44,7 @@ def places() -> list[dict]:
     seen = {}
     for p in out:
         if p["id"] in keep or p["id"].startswith("y:"): seen.setdefault(p["id"], p)
-    for i, names in own["not"].items():          # scenes with a cloud that the scene classification missed, found by eye
+    for i, names in own["not"].items():          # days with cloud or haze that the scene classification missed, found by eye
         if i in seen: seen[i]["not"] = names
     for i, at in own["aim"].items():             # the cut-out moved so that the work itself is in it; the pin stays where it is
         if i in seen: seen[i]["aim"] = at
@@ -103,9 +104,18 @@ def clear(scene, b):
     return ok, low - scene["shift"]
 
 
-def dark_land(a):
-    red, green, blue = a; land = red > blue + 80         # water is not redder than blue
-    return np.percentile(a[:, land], 8, axis=1) if land.mean() > 0.1 else None
+def even(raw):
+    """Evens out light and colour of the years: the dark tenth and the middle of the LAND in the cut-out are brought to what is usual in the row (the median
+    of all years), band by band, the spread by a third at most. Water is left out of the measure, so a new lake does not shift the colours of the fields."""
+    marks = {}
+    for y, a in raw.items():
+        land = a[0] > a[2] + 80                     # water is not redder than blue
+        if land.mean() > 0.1: marks[y] = np.percentile(a[:, land], (10, 50), axis=1)
+    if len(marks) < 3: return
+    low, mid = np.median(list(marks.values()), axis=0)
+    for y, (l, m) in marks.items():
+        gain = np.clip((mid - low) / np.maximum(m - l, 60), 0.75, 1.33)[:, None, None]
+        raw[y] = ((raw[y] - m[:, None, None]) * gain + mid[:, None, None]).astype(np.int32)
 
 
 def doy(day): d = date.fromisoformat(day); return (d - date(d.year, 1, 1)).days
@@ -136,7 +146,7 @@ def row(place, folder):
     squares = im.squares(g)
     near4 = ThreadPoolExecutor(3)
     def options(year):
-        near = sorted((dict(s) for q in squares for s in scenes(q, year) if s["shape"].contains(g) and s["name"] not in place.get("not", ())), key=lambda s: s["cloud"])[:9]
+        near = sorted((dict(s) for q in squares for s in scenes(q, year) if s["shape"].contains(g) and s["day"] not in place.get("not", ())), key=lambda s: s["cloud"])[:9]
         for s, c in zip(near, near4.map(lambda s: clear(s, b), near)): s["clear"], s["haze"] = c; yield s
     chosen = choose({y: [s for s in options(y) if s["clear"] >= CLEAR] for y in YEARS})
     raw = {}
@@ -146,10 +156,7 @@ def row(place, folder):
         lev = once(_levels, (s["path"], s["shift"]), lambda: (im.level(t := {"path": s["path"], "shift": s["shift"]}), t)[1])
         raw[y] = np.stack(pad).astype(np.int32) - s["shift"] - lev["level"][:, None, None]
     if len(raw) < 4 or max(raw) < 2025: return None
-    dark = {y: dark_land(a) for y, a in raw.items()}; known = [d for d in dark.values() if d is not None]
-    if len(known) > 2:           # what is left of haze: the darkest land of the cut-out lies at the same value in all years (at most 150 = 1.5 % of the light)
-        for y in raw:
-            if dark[y] is not None: raw[y] = raw[y] - np.clip(dark[y] - np.median(known, axis=0), -150, 150).astype(int)[:, None, None]
+    even(raw)
     last = raw[max(raw)]; shots = []
     for y in sorted(raw):
         a, by = (raw[y], (0, 0)) if raw[y] is last else move(raw[y], last)
