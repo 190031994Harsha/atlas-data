@@ -112,3 +112,63 @@ def units() -> Units:
     if _units is None:
         _units = Units()
     return _units
+
+
+def _plain(name: str) -> str:
+    return "".join(c for c in name.lower() if c.isalnum())
+
+
+ALIASES = {"nellore": "sripottisriramulunellore", "spsrnellore": "sripottisriramulunellore", "kadapa": "ysrkadapa", "ysr": "ysrkadapa",
+           "konaseema": "drbrambedkarkonaseema", "anantapur": "ananthapuramu", "ntr": "ntr", "manyam": "parvathipurammanyam", "parvathipuram": "parvathipurammanyam",
+           "alluri": "allurisitharamaraju", "markapur": "markapuram", "anakapalle": "anakapalli", "sathyasai": "srisathyasai"}
+
+
+def unit_named(name: str) -> str | None:
+    """District code for an English name, None while the outlines are not published yet."""
+    want = _plain(name); want = ALIASES.get(want, want)
+    for unit, names, *_ in units().rows:
+        have = _plain(names.get("en", "")); have = ALIASES.get(have, have)
+        if have == want:
+            return unit
+    return None
+
+
+# ---------- distances and descriptions ----------
+def km(x1: float, y1: float, x2: float, y2: float) -> float:
+    import math
+    a, b = math.radians(y1), math.radians(y2)
+    h = math.sin((b - a) / 2) ** 2 + math.cos(a) * math.cos(b) * math.sin(math.radians(x2 - x1) / 2) ** 2
+    return 12742 * math.asin(math.sqrt(h))
+
+
+COMPASS = [("north", "ఉత్తరాన"), ("north-east", "ఈశాన్యంలో"), ("east", "తూర్పున"), ("south-east", "ఆగ్నేయంలో"),
+           ("south", "దక్షిణాన"), ("south-west", "నైరుతిలో"), ("west", "పశ్చిమాన"), ("north-west", "వాయవ్యంలో")]
+
+
+def where(x: float, y: float) -> tuple[str, str]:
+    """'about 60 km north-east of Guwahati' from our own list of cities."""
+    import math
+    from .places import CITIES, PLACES
+    names = [(p[1], p[2], p[3], p[4]) for p in PLACES if p[6]] + CITIES
+    en, te, cx, cy = min(names, key=lambda c: km(x, y, c[2], c[3]))
+    d = km(x, y, cx, cy)
+    if d < 10:
+        return f"near {en}", f"{te} సమీపంలో"
+    turn = math.degrees(math.atan2((x - cx) * math.cos(math.radians(cy)), y - cy)) % 360
+    e, t = COMPASS[round(turn / 45) % 8]
+    d = round(d / 10) * 10 if d >= 50 else round(d / 5) * 5
+    return f"about {d} km {e} of {en}", f"{te}కు సుమారు {d} కి.మీ. {t}"
+
+
+_india: dict | None = None
+
+
+def inside_india(x: float, y: float) -> bool:
+    """Only with the outline of the Survey of India (out/units/india.geojson). Without the file nothing counts as inside."""
+    global _india
+    if _india is None:
+        path = ROOT / "out/units/india.geojson"
+        data = json.loads(path.read_text("utf-8")) if path.exists() else {"features": []}
+        rings = [f["geometry"] for f in (data["features"] if "features" in data else [data])]
+        _india = {"areas": [g for g in rings if g and g["type"] in ("Polygon", "MultiPolygon")]}
+    return any(in_geometry(x, y, g) for g in _india["areas"])
