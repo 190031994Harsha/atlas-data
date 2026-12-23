@@ -1,0 +1,86 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.mangalagiri.org/",
+  "status": 200,
+  "type": "text/html",
+  "bytes": 5299,
+  "text": 2666
+ },
+ {
+  "n": 1,
+  "url": "https://www.thenewsminute.com/andhra-pradesh/explained-why-jinnah-tower-andhra-s-guntur-has-been-painted-national-colours-160504",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 598376,
+  "text": 6631
+ },
+ {
+  "n": 2,
+  "url": "https://gmcguntur.ap.gov.in/religiuosplaces",
+  "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+ },
+ {
+  "n": 3,
+  "url": "https://telanganatoday.com/andhras-jinnah-tower-gets-tricolour-coat",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 119565,
+  "text": 3732
+ },
+ {
+  "n": 4,
+  "url": "https://en.wikipedia.org/wiki/List_of_tallest_gopurams",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 458572,
+  "text": 40936
+ },
+ {
+  "n": 5,
+  "url": "https://en.wikipedia.org/wiki/Machilipatnam_Lighthouse",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 89476,
+  "text": 5498
+ },
+ {
+  "n": 6,
+  "url": "https://ecoheritage.cpreec.org/kotappakonda/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 68777,
+  "text": 3647
+ },
+ {
+  "n": 7,
+  "url": "https://en.wikipedia.org/wiki/Kotappakonda",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 90322,
+  "text": 7352
+ },
+ {
+  "n": 8,
+  "url": "https://indiantempleslist.blogspot.com/2017/02/kotappakonda-sri-trikoteswara-swamy-temple-in-guntur.html",
+  "error": "http 429"
+ },
+ {
+  "n": 9,
+  "url": "https://telanganatourism.gov.in/blog/24-11-nagarjuna-sagar.html",
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "n": 10,
+  "url": "https://incredibleindia.gov.in/en/andhra-pradesh/amaravati/undavalli-caves",
+  "status": 200,
+  "type": "text/html;charset=utf-8",
+  "bytes": 443170,
+  "text": 20796
+ },
+ {
+  "n": 11,
+  "url": "https://incredibleindia.gov.in/en/andhra-pradesh/amaravati/amaralingeswara-swamy-temple",
+  "error": "http 404"
+ }
+]
