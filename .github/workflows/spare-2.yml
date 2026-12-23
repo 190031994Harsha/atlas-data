@@ -1,9 +1,21 @@
-# Placeholder, so that `gh workflow run spare-2.yml --ref b/<builder>` works: GitHub only starts workflows by hand
-# whose file name exists on main. The builder replaces this file on the own branch.
+# Base builder: pictures of a trial build, handed over on try/base-shots (this builder's machine cannot fetch artifacts).
 name: spare-2
 on: { workflow_dispatch: {} }
-permissions: { contents: read }
+permissions: { contents: write }
 jobs:
-  placeholder:
+  shots:
     runs-on: ubuntu-latest
-    steps: [{ run: "echo placeholder" }]
+    timeout-minutes: 20
+    env: { GH_TOKEN: "${{ github.token }}" }
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7
+        with: { ref: try/base-app, path: _site }
+      - uses: actions/setup-node@v7
+        with: { node-version: 24 }
+      - run: npm install --no-save --no-audit --no-fund playwright@1.66.1 && npx playwright install --with-deps --only-shell chromium
+      - run: |
+          mkdir -p _site/data _site/tiles; python3 tools/catalog.py; cp -r out/. _site/data/
+          for f in base units places india imagery; do gh release download tiles -p $f.pmtiles -D _site/tiles || echo "no $f"; done
+      - run: node tools/shots.mjs _site _site/views.json shots
+      - run: bash pipelines/common/handover.sh shots try/base-shots
