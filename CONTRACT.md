@@ -145,3 +145,9 @@ other than the Survey of India outline; text or pictures copied from newspapers 
   empty fields at the end left out. A builder with own things to find (projects) writes `search/projects.json` in the same form; the search box reads it.
 - 2026-12-23, base: `ap.osm.pbf` in the release `tiles`: cleaned OpenStreetMap extract (state plus 30 km, no-label rules applied, no telephone numbers), ODbL. Use this, never a raw extract.
 - 2026-12-23, base: `imagery.pmtiles`: own picture mosaic, WebP, 512 px, zoom 7 to 11; the full file to zoom 13 is `imagery-<year>.pmtiles` in the release `imagery`.
+- 2026-12-23, buildings, `towns/index.json`: list, largest first (124 urban bodies, `t:x-amaravati`, `t:x-tirumala`): `id, name, type, district, at, view {center, zoom, pitch, bearing}, area_km2,
+  bbox, outline` (id of the municipal outline in `units.pmtiles`; the two `t:x-` ids have none), `file, buildings, facts` (population only).
+- 2026-12-23, buildings, `towns/<code>.json`: the same plus all `facts`; `floors` (share of buildings by floors, estimated from height), `tall` (buildings of 18 m and more), `types_known` (counts, only where
+  OpenStreetMap knows the use), `types_known_share`, `first_seen` (buildings by first year), `palette {date, roof[], ground[]}` with `{hex, share}` from Sentinel-2 (a town without large roofs has no `roof`).
+  `area_kind`: `built-up` = connected built-up area drawn by us, `circle` = 8 km around the centre. Numbers belong to that area, NOT to the municipal limit; say so when showing them.
+- 2026-12-23, buildings, `towns/areas.geojson`: these areas. `towns/fixes.json`: published floors and heights of tall buildings (`status` built or approved; `at` list of points or null).
