@@ -1,0 +1,151 @@
+{
+ "check": "tiles",
+ "facts": {
+  "files": 17,
+  "all files, MB": 757.7,
+  "base.pmtiles": "247.1 MB, zoom 0-15, 250008 tiles, 250008 read, layers buildings, earth, landcover, landuse, places, pois, roads, water",
+  "buildings-sample.pmtiles": "3.9 MB, zoom 13-14, 81 tiles, 81 read, layers b",
+  "buildings.pmtiles": "270.0 MB, zoom 13-14, 35634 tiles, 35634 read, layers b",
+  "built.pmtiles": "11.0 MB, zoom 6-12, 2938 tiles, 2938 read, layers c",
+  "change.pmtiles": "0.2 MB, zoom 6-12, 929 tiles, 929 read, layers c",
+  "imagery-2018.pmtiles": "14.4 MB, zoom 7-10, 327 tiles, 0 read, layers -",
+  "imagery-2021.pmtiles": "14.0 MB, zoom 7-10, 327 tiles, 0 read, layers -",
+  "imagery-towns.pmtiles": "58.9 MB, zoom 12-13, 1767 tiles, 0 read, layers -",
+  "imagery.pmtiles": "52.5 MB, zoom 7-11, 1092 tiles, 0 read, layers -",
+  "india.pmtiles": "16.3 MB, zoom 0-9, 1082 tiles, 1082 read, layers places, rails, roads, water",
+  "land-far.pmtiles": "8.3 MB, zoom 0-6, 145 tiles, 0 read, layers -",
+  "people.pmtiles": "5.9 MB, zoom 3-12, 2877 tiles, 2877 read, layers d",
+  "people in dots, zoom 12": 53635000,
+  "places.pmtiles": "9.0 MB, zoom 5-14, 19727 tiles, 19727 read, layers p",
+  "scenery.pmtiles": "4.2 MB, zoom 12-14, 26355 tiles, 26355 read, layers s",
+  "skyline.pmtiles": "3.2 MB, zoom 7-13, 6897 tiles, 6897 read, layers s",
+  "trees.pmtiles": "16.6 MB, zoom 13-14, 1326 tiles, 1326 read, layers t",
+  "units.pmtiles": "22.2 MB, zoom 4-13, 10806 tiles, 10806 read, layers district, mandal, town, village"
+ },
+ "totals": {
+  "soon": 4,
+  "small": 2587
+ },
+ "findings": [
+  {
+   "level": "soon",
+   "file": "india.pmtiles",
+   "what": "zoom 0 has no tiles",
+   "count": 1
+  },
+  {
+   "level": "soon",
+   "file": "india.pmtiles",
+   "what": "zoom 1 has no tiles",
+   "count": 1
+  },
+  {
+   "level": "soon",
+   "file": "india.pmtiles",
+   "what": "zoom 2 has no tiles",
+   "count": 1
+  },
+  {
+   "level": "soon",
+   "file": "india.pmtiles",
+   "what": "zoom 3 has no tiles",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "base.pmtiles",
+   "what": "layer buildings: home with the name of a person?",
+   "count": 13
+  },
+  {
+   "level": "small",
+   "file": "base.pmtiles",
+   "what": "layer buildings: practice with the name of a person?",
+   "count": 12
+  },
+  {
+   "level": "small",
+   "file": "base.pmtiles",
+   "what": "layer pois: home with the name of a person?",
+   "count": 14
+  },
+  {
+   "level": "small",
+   "file": "base.pmtiles",
+   "what": "layer pois: practice with the name of a person?",
+   "count": 1235
+  },
+  {
+   "level": "small",
+   "file": "buildings-sample.pmtiles",
+   "what": "file is not in the contract (section 5): needs an entry under Additions",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "built.pmtiles",
+   "what": "file is not in the contract (section 5): needs an entry under Additions",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "change.pmtiles",
+   "what": "file is not in the contract (section 5): needs an entry under Additions",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "imagery-2018.pmtiles",
+   "what": "file is not in the contract (section 5): needs an entry under Additions",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "imagery-2021.pmtiles",
+   "what": "file is not in the contract (section 5): needs an entry under Additions",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "imagery-towns.pmtiles",
+   "what": "file is not in the contract (section 5): needs an entry under Additions",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "imagery.pmtiles",
+   "what": "file is not in the contract (section 5): needs an entry under Additions",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "land-far.pmtiles",
+   "what": "file is not in the contract (section 5): needs an entry under Additions",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "places.pmtiles",
+   "what": "layer p: home with the name of a person?",
+   "count": 31
+  },
+  {
+   "level": "small",
+   "file": "places.pmtiles",
+   "what": "layer p: practice with the name of a person?",
+   "count": 1272
+  },
+  {
+   "level": "small",
+   "file": "scenery.pmtiles",
+   "what": "file is not in the contract (section 5): needs an entry under Additions",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "skyline.pmtiles",
+   "what": "file is not in the contract (section 5): needs an entry under Additions",
+   "count": 1
+  }
+ ]
+}

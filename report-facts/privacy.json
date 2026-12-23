@@ -1,0 +1,49 @@
+{
+ "check": "privacy",
+ "facts": {
+  "words of the owner known": "yes",
+  "atlas-data: files read": 4284
+ },
+ "totals": {
+  "stop": 7,
+  "small": 3
+ },
+ "findings": [
+  {
+   "level": "stop",
+   "file": "atlas-data:out/report/index.json",
+   "what": "e-mail address",
+   "count": 1
+  },
+  {
+   "level": "stop",
+   "file": "atlas-data:pipelines/report/data/channels_2026-12-23.json",
+   "what": "e-mail address",
+   "count": 1
+  },
+  {
+   "level": "stop",
+   "file": "atlas-data:pipelines/report/data/channels_2026-12-23.json",
+   "what": "mobile number",
+   "count": 4
+  },
+  {
+   "level": "stop",
+   "file": "atlas-data:pipelines/travel/test_clean.py",
+   "what": "mobile number",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "atlas-data:out/report/index.json",
+   "what": "address of an authority",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "atlas-data:pipelines/report/data/channels_2026-12-23.json",
+   "what": "address of an authority",
+   "count": 2
+  }
+ ]
+}
