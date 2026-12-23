@@ -1,0 +1,42 @@
+[
+ {
+  "n": 0,
+  "url": "https://s2maps.eu/",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 25848,
+  "text": 1667
+ },
+ {
+  "n": 1,
+  "url": "https://cloudless.eox.at/",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 46254,
+  "text": 4629
+ },
+ {
+  "n": 2,
+  "url": "https://tiles.maps.eox.at/",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 25177,
+  "text": 6561
+ },
+ {
+  "n": 3,
+  "url": "https://eox.at/2017/03/sentinel-2-cloudless/",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 47536,
+  "text": 7582
+ },
+ {
+  "n": 4,
+  "url": "https://tiles.maps.eox.at/wmts/1.0.0/WMTSCapabilities.xml",
+  "status": 200,
+  "type": "application/xml",
+  "bytes": 67911,
+  "text": 0
+ }
+]
