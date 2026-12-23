@@ -1,0 +1,1 @@
+[{"id": "change", "type": "pmtiles", "path": "tiles/change.pmtiles", "minzoom": 6, "maxzoom": 12, "attribution": "Lasting changes: Impact Observatory, Microsoft, Esri (CC BY 4.0); contains modified Copernicus Sentinel data 2018 to 2026", "sources": ["src:io-lulc", "src:sentinel-2"], "built_at": "2026-12-23"}]

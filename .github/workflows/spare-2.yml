@@ -11,3 +11,15 @@ jobs:
       - uses: actions/checkout@v7
       - run: pip install -q pyyaml
       - run: python3 -m pipelines.landmarks.refs "pipelines/landmarks/$LIST" refs
+# space: middle and spread of the colours of each EOX year over the same tiles, so that the years can be evened out. Only numbers are handed over (try/space-tones).
+name: spare-2
+on: { workflow_dispatch: {} }
+permissions: { contents: write }
+jobs:
+  tones:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env: { GH_TOKEN: "${{ github.token }}" }
+    steps:
+      - uses: actions/checkout@v7
+      - run: pip install -q pillow numpy && python -m pipelines.space.tones && bash pipelines/common/handover.sh hand try/space-tones

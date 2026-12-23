@@ -1,5 +1,6 @@
 # Telugu names of villages: raw rows from Wikidata, handed back on the public branch try/telugu-out.
 # gh workflow run spare-1.yml --ref <branch>; then see pipelines/base/telugu_names.py
+# space: licence lines of public pages, with the addresses they link to (short pieces around the words only), handed over on try/space-terms.
 name: spare-1
 on: { workflow_dispatch: {} }
 permissions: { contents: write }
@@ -14,3 +15,20 @@ jobs:
       - run: mkdir -p hand && set -o pipefail && timeout 25m python3 -u -m pipelines.base.telugu_names fetch hand 2>&1 | tee hand/report.txt
       - if: always()
         run: bash pipelines/common/handover.sh hand try/telugu-out
+    timeout-minutes: 10
+    env: { GH_TOKEN: "${{ github.token }}", URLS: "${{ inputs.urls }}" }
+    steps:
+      - uses: actions/checkout@v7
+      - run: |
+          mkdir -p raw hand; n=0
+          for u in $URLS; do curl -sSL -m 40 -A bharat-atlas-build/0.1 -o raw/$n "$u" || true; echo "$n $u" >> hand/index.txt; n=$((n+1)); sleep 1; done
+          python3 - <<'PY'
+          import re, glob, os
+          for f in glob.glob("raw/*"):
+              t = re.sub(r"\s+", " ", open(f, encoding="utf-8", errors="replace").read()); out = []; last = -1
+              for m in re.finditer(r"creativecommons\.org|Creative Commons|on-?commercial|licen[cs]ed under", t):
+                  if m.start() < last: continue
+                  last = m.end() + 350; out.append(t[max(0, m.start() - 350):last])
+              open("hand/" + os.path.basename(f) + ".txt", "w").write("\n---\n".join(out[:25]))
+          PY
+          bash pipelines/common/handover.sh hand try/space-terms
