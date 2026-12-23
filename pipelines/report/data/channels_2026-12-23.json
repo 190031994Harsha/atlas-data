@@ -1,0 +1,653 @@
+{
+ "collected": "2026-12-23",
+ "how": "Pages opened one by one on 23 December 2026 from India; own words. state: confirmed = the office's own page says so (or it is named in the note why it counts); unclear = do not show. A way with confirmed=false is not shown.",
+ "channels": [
+  {
+   "id": "pgrs",
+   "name": {
+    "en": "State grievance system (PGRS, Meekosam)"
+   },
+   "runs": "Government of Andhra Pradesh",
+   "takes": "Grievances of one person or household about a service of the state government, and the status of an earlier petition",
+   "refuses": "Matters before a court, personal and family disputes, right-to-information matters, community grievances, new applications and service requests; bribe complaints go to the Anti-Corruption Bureau",
+   "ways": [
+    {
+     "way": "portal",
+     "value": "https://pgrs.ap.gov.in/"
+    },
+    {
+     "way": "portal",
+     "value": "https://meekosam.ap.gov.in/"
+    },
+    {
+     "way": "app",
+     "value": "PGRS (Android, iPhone)"
+    },
+    {
+     "way": "visit",
+     "value": "village or ward secretariat, every day"
+    },
+    {
+     "way": "visit",
+     "value": "district Collector's office, Monday grievance day"
+    },
+    {
+     "way": "mail",
+     "value": "pgrs-helpdesk@ap.gov.in",
+     "confirmed": false,
+     "why": "address is written with [at] and [dot] on the page"
+    },
+    {
+     "way": "call",
+     "value": "1100",
+     "confirmed": true,
+     "why": "named in the FAQ for emergency issues and in a press report of 17 November 2026 for complaints and status"
+    }
+   ],
+   "needs": "Aadhaar number with a code sent to the linked mobile; the consent page names PAN card, voter ID or a visit to an office as other ways",
+   "promised_time": "24 hours to 90 days, depending on the kind",
+   "if_not_solved": "Reopen up to twice (first to a district officer, then to the head of the department); feedback is asked within 24 hours",
+   "pages": [
+    {
+     "url": "https://meekosam.ap.gov.in/home/Faqs?Length=4",
+     "kind": "official"
+    },
+    {
+     "url": "https://pgrs.ap.gov.in/",
+     "kind": "official"
+    },
+    {
+     "url": "https://prakasam.ap.gov.in/service/how-to-lodge-a-grievance",
+     "kind": "official",
+     "page_date": "2024-11-02"
+    }
+   ],
+   "state": "confirmed",
+   "note": "1902 appears on the home page only inside pictures, 104 on no opened page: do not show them. One district had stopped its Monday meeting for the time of the local elections (press, 17 November 2026): say 'ask whether the Monday meeting takes place'. The press report also names a second toll-free number 1800-425-4440 (district page of 2024): do not show it without a newer page.",
+   "kinds": [
+    "everything"
+   ],
+   "where": "state",
+   "checked_on": "2026-12-23"
+  },
+  {
+   "id": "whatsapp-potholes",
+   "name": {
+    "en": "Mana Mitra on WhatsApp: potholes",
+    "te": "మన మిత్ర (వాట్సాప్)"
+   },
+   "runs": "Government of Andhra Pradesh",
+   "takes": "Potholes on village, town, state and national roads",
+   "refuses": "Not stated",
+   "ways": [
+    {
+     "way": "whatsapp",
+     "value": "9552300009",
+     "steps": [
+      "Hi",
+      "Services",
+      "Pothole Grievances",
+      "Register Pothole Grievance"
+     ]
+    }
+   ],
+   "needs": "Aadhaar with a code sent to the mobile, a photo of the pothole, the present location",
+   "promised_time": "Not stated; a receipt comes at once",
+   "if_not_solved": "Not stated",
+   "pages": [
+    {
+     "url": "https://theprint.in/india/lodge-pothole-complaints-via-whatsapp-andhra-govt-tells-people/3112083/",
+     "kind": "press",
+     "page_date": "2026-11-28"
+    },
+    {
+     "url": "https://apcpdcl.in/",
+     "kind": "official"
+    }
+   ],
+   "state": "confirmed",
+   "note": "The number stands on the official page of the power company as the government's WhatsApp number; the way for potholes is from a press agency report of the government's announcement. Other complaints over this number are not described on an opened page.",
+   "kinds": [
+    "road"
+   ],
+   "where": "state",
+   "checked_on": "2026-12-23"
+  },
+  {
+   "id": "puramithra",
+   "name": {
+    "en": "Puramithra: complaints in towns",
+    "te": "పురమిత్ర"
+   },
+   "runs": "Municipal administration of the state (CDMA)",
+   "takes": "Garbage, street cleaning, public toilets, water supply (no water, leak, quality), roads, parks, street lights",
+   "refuses": "Not stated",
+   "ways": [
+    {
+     "way": "app",
+     "value": "Puramithra"
+    },
+    {
+     "way": "portal",
+     "value": "https://cdma.ap.gov.in/services/grievances"
+    }
+   ],
+   "needs": "Login of the citizen, kind and description",
+   "promised_time": "Not stated",
+   "if_not_solved": "Not stated",
+   "pages": [
+    {
+     "url": "https://cdma.ap.gov.in/initiatives/puramithra",
+     "kind": "official",
+     "page_date": "2025-07-02"
+    },
+    {
+     "url": "https://cdma.ap.gov.in/services/grievances",
+     "kind": "official",
+     "page_date": "2025-07-02"
+    }
+   ],
+   "state": "confirmed",
+   "note": "Only inside towns with a municipal body. The page promises a watched time limit without naming it.",
+   "kinds": [
+    "road",
+    "street_light",
+    "water",
+    "drain",
+    "garbage"
+   ],
+   "where": "town",
+   "checked_on": "2026-12-23"
+  },
+  {
+   "id": "power-south",
+   "name": {
+    "en": "Electricity company of the south (APSPDCL)"
+   },
+   "runs": "Southern Power Distribution Company of Andhra Pradesh",
+   "takes": "Supply, voltage, line, pole, transformer, meter, bill",
+   "refuses": "Not stated",
+   "ways": [
+    {
+     "way": "call",
+     "value": "1912"
+    },
+    {
+     "way": "whatsapp",
+     "value": "9133331912",
+     "steps": [
+      "Hi"
+     ]
+    },
+    {
+     "way": "mail",
+     "value": "customercare@apspdcl.in"
+    },
+    {
+     "way": "app",
+     "value": "Southern Power Consumer"
+    },
+    {
+     "way": "portal",
+     "value": "https://apspdcl.in/"
+    },
+    {
+     "way": "call",
+     "value": "1800425155333",
+     "confirmed": false,
+     "why": "one digit more than usual on the page"
+    }
+   ],
+   "needs": "Not stated",
+   "promised_time": "Not stated",
+   "if_not_solved": "Consumer Grievances Redressal Forum of the company (link on the page, not opened)",
+   "pages": [
+    {
+     "url": "https://apspdcl.in/",
+     "kind": "official"
+    }
+   ],
+   "state": "confirmed",
+   "note": "WhatsApp is named for online services, not in so many words for complaints. Which districts belong to which company: take it from the companies' own pages before use.",
+   "kinds": [
+    "electricity"
+   ],
+   "where": "state",
+   "checked_on": "2026-12-23"
+  },
+  {
+   "id": "power-central",
+   "name": {
+    "en": "Electricity company of the centre (APCPDCL)"
+   },
+   "runs": "Central Power Distribution Corporation of Andhra Pradesh",
+   "takes": "Complaints and service requests",
+   "refuses": "Not stated",
+   "ways": [
+    {
+     "way": "call",
+     "value": "1800-425-5058"
+    },
+    {
+     "way": "portal",
+     "value": "https://apcpdcl.in/"
+    },
+    {
+     "way": "call",
+     "value": "1912",
+     "confirmed": false,
+     "why": "not seen on the company's page, only on the page of APSPDCL and in the press"
+    }
+   ],
+   "needs": "Consumer login for the online form",
+   "promised_time": "Not stated",
+   "if_not_solved": "Consumer Grievances Redressal Forum of the company (link on the page, not opened)",
+   "pages": [
+    {
+     "url": "https://apcpdcl.in/",
+     "kind": "official"
+    }
+   ],
+   "state": "confirmed",
+   "note": "",
+   "kinds": [
+    "electricity"
+   ],
+   "where": "state",
+   "checked_on": "2026-12-23"
+  },
+  {
+   "id": "power-east",
+   "name": {
+    "en": "Electricity company of the east (APEPDCL)"
+   },
+   "runs": "Eastern Power Distribution Company of Andhra Pradesh",
+   "takes": "Supply",
+   "refuses": "Not stated",
+   "ways": [
+    {
+     "way": "call",
+     "value": "1912",
+     "confirmed": false,
+     "why": "press only"
+    },
+    {
+     "way": "whatsapp",
+     "value": "8500001912",
+     "confirmed": false,
+     "why": "press only"
+    }
+   ],
+   "needs": "Not stated",
+   "promised_time": "Not stated",
+   "if_not_solved": "Not stated",
+   "pages": [
+    {
+     "url": "https://deccanchronicle.com/southern-states/andhra-pradesh/ap-power-minister-alerts-epdcl-over-rains-1811459",
+     "kind": "press"
+    }
+   ],
+   "state": "unclear",
+   "note": "The complaint page of the company did not open (404). Open https://apeasternpower.com/ with facts.yml before use.",
+   "kinds": [
+    "electricity"
+   ],
+   "where": "state",
+   "checked_on": "2026-12-23"
+  },
+  {
+   "id": "acb",
+   "name": {
+    "en": "Anti-Corruption Bureau",
+    "te": "అవినీతి నిరోధక శాఖ"
+   },
+   "runs": "Government of Andhra Pradesh",
+   "takes": "An official asks for a bribe, corruption, wealth beyond income",
+   "refuses": "Complaints without a name are normally not followed",
+   "ways": [
+    {
+     "way": "call",
+     "value": "1064"
+    },
+    {
+     "way": "mail",
+     "value": "complaints-acb@ap.gov.in"
+    },
+    {
+     "way": "visit",
+     "value": "nearest range office of the bureau, or headquarters in Vijayawada (Pandit Nehru Bus Station, NTR Administrative Block, 2nd floor)"
+    },
+    {
+     "way": "portal",
+     "value": "https://acb.ap.gov.in/"
+    }
+   ],
+   "needs": "A written complaint in a language one knows, free of charge; the identity is kept secret, says the bureau",
+   "promised_time": "Not stated",
+   "if_not_solved": "Not stated",
+   "pages": [
+    {
+     "url": "https://acb.ap.gov.in/how.php",
+     "kind": "official"
+    },
+    {
+     "url": "https://www.thehansindia.com/news/cities/rajahmundry/acb-urges-people-to-report-corruption-1136496",
+     "kind": "press",
+     "page_date": "2026-10-28"
+    }
+   ],
+   "state": "confirmed",
+   "note": "The online form asks for name and post of the official: that belongs into the bureau's own form, never into our text. 14400 is older and stands only in directories: do not show it.",
+   "kinds": [
+    "bribe"
+   ],
+   "where": "state",
+   "checked_on": "2026-12-23"
+  },
+  {
+   "id": "bus",
+   "name": {
+    "en": "State bus company (APSRTC)",
+    "te": "ఏపీఎస్ఆర్టీసీ"
+   },
+   "runs": "Andhra Pradesh State Road Transport Corporation",
+   "takes": "Complaints and suggestions about buses",
+   "refuses": "Not stated",
+   "ways": [
+    {
+     "way": "call",
+     "value": "149"
+    },
+    {
+     "way": "portal",
+     "value": "https://apsrtc.ap.gov.in/"
+    }
+   ],
+   "needs": "Not stated",
+   "promised_time": "Not stated",
+   "if_not_solved": "Not stated",
+   "pages": [
+    {
+     "url": "https://apsrtc.ap.gov.in/",
+     "kind": "official"
+    }
+   ],
+   "state": "confirmed",
+   "note": "",
+   "kinds": [
+    "bus"
+   ],
+   "where": "state",
+   "checked_on": "2026-12-23"
+  },
+  {
+   "id": "pollution",
+   "name": {
+    "en": "Pollution Control Board"
+   },
+   "runs": "Andhra Pradesh Pollution Control Board",
+   "takes": "No page that describes how to complain was found",
+   "refuses": "",
+   "ways": [
+    {
+     "way": "portal",
+     "value": "https://pcb.ap.gov.in/PCBLive/PCB/ContactUs.html"
+    }
+   ],
+   "needs": "",
+   "promised_time": "",
+   "if_not_solved": "",
+   "pages": [
+    {
+     "url": "https://pcb.ap.gov.in/PCBLive/PCB/ContactUs.html",
+     "kind": "official"
+    }
+   ],
+   "state": "unclear",
+   "note": "Its contact page points to the state grievance system: for pollution lead people to PGRS and show the board's page as information.",
+   "kinds": [
+    "pollution"
+   ],
+   "where": "state",
+   "checked_on": "2026-12-23"
+  },
+  {
+   "id": "cpgrams",
+   "name": {
+    "en": "Central grievance system (CPGRAMS)"
+   },
+   "runs": "Government of India",
+   "takes": "Service of central ministries and offices, and of state governments",
+   "refuses": "Matters before a court, personal and family disputes, right to information, religious matters, service matters of government staff; complaints by e-mail are not answered",
+   "ways": [
+    {
+     "way": "portal",
+     "value": "https://pgportal.gov.in/"
+    },
+    {
+     "way": "app",
+     "value": "CPGRAMS (Android, iPhone)"
+    },
+    {
+     "way": "app",
+     "value": "UMANG"
+    },
+    {
+     "way": "visit",
+     "value": "Common Service Centre"
+    },
+    {
+     "way": "post",
+     "value": "by post, no special form"
+    }
+   ],
+   "needs": "Free of charge; a number is given for following it",
+   "promised_time": "21 days, otherwise an interim answer with the reason",
+   "if_not_solved": "Rate the answer 'Poor', then appeal within 30 days",
+   "pages": [
+    {
+     "url": "https://pgportal.gov.in/Home/",
+     "kind": "official",
+     "page_date": "2026-12-07"
+    },
+    {
+     "url": "https://pgportal.gov.in/Home/Faq",
+     "kind": "official"
+    }
+   ],
+   "state": "confirmed",
+   "note": "",
+   "kinds": [
+    "everything"
+   ],
+   "where": "india",
+   "checked_on": "2026-12-23"
+  },
+  {
+   "id": "highway",
+   "name": {
+    "en": "National highway helpline"
+   },
+   "runs": "National Highways Authority of India",
+   "takes": "Potholes, accidents, toll questions on national highways",
+   "refuses": "Not stated",
+   "ways": [
+    {
+     "way": "call",
+     "value": "1033"
+    },
+    {
+     "way": "app",
+     "value": "Rajmargyatra"
+    }
+   ],
+   "needs": "The app takes a photo or film with the place",
+   "promised_time": "Not stated",
+   "if_not_solved": "Not stated",
+   "pages": [
+    {
+     "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2310140",
+     "kind": "official",
+     "page_date": "2026-09-14"
+    }
+   ],
+   "state": "confirmed",
+   "note": "The page was opened by the travel builder from a GitHub machine on 23 December 2026 (docs/status/travel.md); it did not open from the laptop. The app stands only in search summaries: open its page before naming more than the app's name.",
+   "kinds": [
+    "highway"
+   ],
+   "where": "national_highway",
+   "checked_on": "2026-12-23"
+  },
+  {
+   "id": "consumer",
+   "name": {
+    "en": "National consumer helpline"
+   },
+   "runs": "Government of India, consumer affairs",
+   "takes": "Trouble with a shop, company or service one paid for",
+   "refuses": "Not stated",
+   "ways": [
+    {
+     "way": "call",
+     "value": "1915"
+    },
+    {
+     "way": "whatsapp",
+     "value": "8800001915"
+    },
+    {
+     "way": "portal",
+     "value": "https://consumerhelpline.gov.in/"
+    }
+   ],
+   "needs": "Registration for following the case",
+   "promised_time": "Not stated; 8 am to 8 pm",
+   "if_not_solved": "Not stated",
+   "pages": [
+    {
+     "url": "https://consumerhelpline.gov.in/",
+     "kind": "official"
+    }
+   ],
+   "state": "confirmed",
+   "note": "",
+   "kinds": [
+    "something_else"
+   ],
+   "where": "india",
+   "checked_on": "2026-12-23"
+  },
+  {
+   "id": "rail",
+   "name": {
+    "en": "Railways (Rail Madad)"
+   },
+   "runs": "Indian Railways",
+   "takes": "Trouble on a train or at a station",
+   "refuses": "Not stated",
+   "ways": [
+    {
+     "way": "call",
+     "value": "139"
+    },
+    {
+     "way": "portal",
+     "value": "https://railmadad.indianrailways.gov.in/"
+    }
+   ],
+   "needs": "Code sent to the mobile for the portal",
+   "promised_time": "Not stated",
+   "if_not_solved": "Not stated",
+   "pages": [
+    {
+     "url": "https://railmadad.indianrailways.gov.in/",
+     "kind": "official"
+    }
+   ],
+   "state": "confirmed",
+   "note": "The page names 139 for safety and medical help.",
+   "kinds": [
+    "something_else"
+   ],
+   "where": "india",
+   "checked_on": "2026-12-23"
+  },
+  {
+   "id": "rti-central",
+   "name": {
+    "en": "Right to information, central offices"
+   },
+   "runs": "Government of India",
+   "takes": "Questions to central offices only",
+   "refuses": "State offices: returned without refund",
+   "ways": [
+    {
+     "way": "portal",
+     "value": "https://rtionline.gov.in/"
+    }
+   ],
+   "needs": "Fee by the rules of 2012 (amount not on the opened pages); no Aadhaar or PAN copies",
+   "promised_time": "First appeal possible when 30 days have passed without an answer",
+   "if_not_solved": "First appeal, free",
+   "pages": [
+    {
+     "url": "https://rtionline.gov.in/",
+     "kind": "official",
+     "page_date": "2026"
+    },
+    {
+     "url": "https://rtionline.gov.in/faq.php",
+     "kind": "official"
+    }
+   ],
+   "state": "confirmed",
+   "note": "For offices of the state no page was opened: mention the right to information there only in general words.",
+   "kinds": [
+    "last_step"
+   ],
+   "where": "india",
+   "checked_on": "2026-12-23"
+  },
+  {
+   "id": "emergency",
+   "name": {
+    "en": "Emergency",
+    "te": "అత్యవసరం"
+   },
+   "runs": "Police, ambulance, fire",
+   "takes": "Danger to life now",
+   "refuses": "",
+   "ways": [
+    {
+     "way": "call",
+     "value": "112"
+    },
+    {
+     "way": "call",
+     "value": "108"
+    }
+   ],
+   "needs": "",
+   "promised_time": "",
+   "if_not_solved": "",
+   "pages": [
+    {
+     "url": "https://www.mha.gov.in/en/commoncontent/emergency-response-support-system",
+     "kind": "official"
+    },
+    {
+     "url": "https://tirupati.ap.gov.in/helpline",
+     "kind": "official"
+    }
+   ],
+   "state": "confirmed",
+   "note": "Both pages were opened by the travel builder from a GitHub machine on 23 December 2026 (docs/status/travel.md). 101, 181, 1098, 1070, 1077 and 1930: no page opened yet, the lead `home` looks for them; do not show them before.",
+   "kinds": [
+    "danger"
+   ],
+   "where": "india",
+   "checked_on": "2026-12-23"
+  }
+ ]
+}
