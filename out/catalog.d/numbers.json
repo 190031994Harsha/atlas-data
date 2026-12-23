@@ -56,5 +56,27 @@
    "src:rbi-economy-2026",
    "src:des-abstract-2024"
   ]
+ },
+ {
+  "id": "people",
+  "type": "pmtiles",
+  "path": "tiles/people.pmtiles",
+  "minzoom": 3,
+  "maxzoom": 12,
+  "attribution": "WorldPop (CC BY 4.0), scaled to the projection of the state",
+  "sources": [
+   "src:worldpop-r2025a",
+   "src:des-ddp-2025"
+  ],
+  "built_at": "2026-12-23"
+ },
+ {
+  "id": "stats-years",
+  "type": "json",
+  "path": "data/stats/years/district.json",
+  "attribution": "GHSL (CC BY 4.0)",
+  "sources": [
+   "src:ghsl-pop"
+  ]
  }
 ]

@@ -195,7 +195,7 @@ def gate(vol, keys):
         if rain:
             t /= len(keys[k]["mandals"]) + len(keys[k]["city"])
         a = ABS26[k][0][d]; whole = all(keys[p]["whole"] for p in parts)
-        if not (abs(t / a - 1) <= lim if whole or rain else t <= a * (1 + lim)):
+        if not a or not (abs(t / a - 1) <= lim if whole or rain else t <= a * (1 + lim)):
             log.append(f"dropped: {vol} {k}: handbook {t:.0f}{'' if whole else ' (part)'}, abstract {a:.0f}")
             for p in parts:
                 keys.pop(p)

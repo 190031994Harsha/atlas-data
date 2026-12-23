@@ -23,8 +23,10 @@ ALIAS = {k: v for v, ks in {
     "Valmikipuram": ["Vayalpad"], "K.Gangavaram": ["Pamarru"], "Unguturu": ["Ungutur"], "Gudem Kotha Veedhi": ["G.K.Veedhi"], "Gudupalle": ["Gudi Palle"],
     "Peddathippasamudram": ["PTM", "P.T.M"], "Srirangarajapuram": ["SR Puram"], "Venkatagirikota": ["V.Kota"], "Bukkarayasamudram": ["B.K.Samudram"],
     "Velairpadu": ["Vilerpadu"], "Atlapragada Konduru": ["A.Konduru"], "Gaddamanugu Konduru": ["G.Konduru"], "Velugodu": ["Velgode", "Velgodu"],
-    "Gummalakshmipuram": ["GL Puram", "G.L.Puram"], "T.Narasapuram": ["T,N.S. Puram"], "U.Kothapalli": ["Kothapalle", "Kothapalli"]}.items() for k in ks}
-ALIAS_IN = {"Pamarru": "DRBRAmbedkarKonaseema", "Kothapalle": "Kakinada", "Kothapalli": "Kakinada", "Ungutur": "Eluru"}
+    "Gummalakshmipuram": ["GL Puram", "G.L.Puram"], "T.Narasapuram": ["T,N.S. Puram"], "Kanaganipalli": ["Kanaganapalle", "Kanaganapalli"], "Kumara Venkata Bhupala Puram": ["K.V.B.Puram", "KVB Puram"], "Brahmamgarimattam": ["B.Mattam"], "Sri Avadhutha Kasinayana": ["SAKN"],
+    "Chinthakommadinne": ["C.K.Dinne"], "Veerapunayunipalle": ["V.N.Palli"], "Jammalamadugu": ["J.madugu"], "Ganguvarisigadam": ["G.Sigadam", "G.Singadam"],
+    "Laxminarasupeta": ["L.N.Peta"], "Tadepalligudem": ["T.P. Gudem"], "Visakhapatnam (Rural)": ["Visakha Rural"], "Regidi Amadalavalasa": ["R.Amadalavalasa", "Regidi", "R. Amadalavalasa", "R.Amudalavalasa"], "U.Kothapalli": ["Kothapalle", "Kothapalli"]}.items() for k in ks}
+ALIAS_IN = {"R.Amadalavalasa": "Vizianagaram", "Pamarru": "DRBRAmbedkarKonaseema", "Kothapalle": "Kakinada", "Kothapalli": "Kakinada", "Ungutur": "Eluru"}
 # key, usual table numbers, title, column heading, heading must not contain, how to combine (titles and headings are compared without spaces)
 SPECS = [
     ("hb_pop2011", "1.3", r"ruralandurbanpop", r"total$", r"percent|urban|rural", "sum"),
@@ -79,10 +81,20 @@ def number(c):
 
 
 def load(src):
-    src = Path(src); vols = collections.defaultdict(list)
+    src = Path(src); vols = collections.defaultdict(list); source = {}
     for f in sorted(src.glob("*.pkl"), key=lambda f: (f.name.rsplit("-", 1)[0], int(f.stem.rsplit("-", 1)[1]))):
         path, rows = pickle.loads(f.read_bytes())
         vols[Path(path).stem.replace("-2024", "")] += rows
+        source[Path(path).stem.replace("-2024", "")] = path
+    for vol, rows in vols.items():  # one volume prints its titles without "Table 1.3": take the first line that says what the table is
+        if sum(bool(r["heads"]) for r in rows) < 20 and sum(bool(r["tables"]) for r in rows) > 50:
+            import pymupdf
+            doc = pymupdf.open(source[vol])
+            for r in rows:
+                lines = [" ".join(x.split()) for x in doc[r["page"] - 1].get_text().split("\n")]
+                t = next((x for x in lines if re.search(r"(?i)wise.*(20\d\d|census|facilit|crimes|pension)|land util|rainfall|ground ?water", x) and len(x) > 20), "")
+                if t:
+                    r["heads"] = [(0, "", t)]
     return vols
 
 
@@ -98,7 +110,7 @@ def main(src, census, out):
         alias = {}
         for a, b in ALIAS.items():
             if ALIAS_IN.get(a, vol) == vol:
-                t = max(cand.items(), key=lambda kv: fuzz.ratio(simple(b), kv[1]))
+                t = max(sorted(cand.items(), key=lambda kv: V2D[vol].index(int(subs[kv[0]]["d"]))), key=lambda kv: fuzz.ratio(simple(b), kv[1]))
                 if fuzz.ratio(simple(b), t[1]) >= 80:
                     alias[simple(a)] = t[0]
 
