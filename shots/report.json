@@ -1,0 +1,126 @@
+[
+ {
+  "name": "p1-first-night-te",
+  "ready": true,
+  "readyMs": 1889,
+  "megabytes": 3.07,
+  "kilobytes": {
+   "localhost:4173": 3074
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "p5-vja-night",
+  "ready": true,
+  "readyMs": 4478,
+  "megabytes": 6.72,
+  "kilobytes": {
+   "localhost:4173": 6419,
+   "tiles.mapterhorn.com": 204,
+   "gibs.earthdata.nasa.gov": 11,
+   "tiles.maps.eox.at": 29,
+   "commons.wikimedia.org": 0,
+   "thumb.wikimedia.org": 60
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "p2-first-en",
+  "ready": true,
+  "readyMs": 3183,
+  "megabytes": 5.42,
+  "kilobytes": {
+   "localhost:4173": 3117,
+   "gibs.earthdata.nasa.gov": 2306
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "w1-vja",
+  "ready": true,
+  "readyMs": 3481,
+  "megabytes": 4.99,
+  "kilobytes": {
+   "localhost:4173": 4056,
+   "gibs.earthdata.nasa.gov": 11,
+   "tiles.maps.eox.at": 340,
+   "commons.wikimedia.org": 0,
+   "thumb.wikimedia.org": 253,
+   "tiles.mapterhorn.com": 334
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "p3-village-card-te",
+  "ready": true,
+  "readyMs": 5577,
+  "megabytes": 5.59,
+  "kilobytes": {
+   "localhost:4173": 4563,
+   "gibs.earthdata.nasa.gov": 651,
+   "tiles.maps.eox.at": 61,
+   "commons.wikimedia.org": 0,
+   "thumb.wikimedia.org": 13,
+   "tiles.mapterhorn.com": 302
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "w2-vizag",
+  "ready": true,
+  "readyMs": 6159,
+  "megabytes": 8.06,
+  "kilobytes": {
+   "localhost:4173": 7538,
+   "tiles.mapterhorn.com": 410,
+   "gibs.earthdata.nasa.gov": 6,
+   "tiles.maps.eox.at": 44,
+   "commons.wikimedia.org": 0,
+   "thumb.wikimedia.org": 63
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "p4-tirupati-te",
+  "ready": true,
+  "readyMs": 7233,
+  "megabytes": 7.7,
+  "kilobytes": {
+   "localhost:4173": 7403,
+   "tiles.mapterhorn.com": 256,
+   "gibs.earthdata.nasa.gov": 14,
+   "tiles.maps.eox.at": 30
+  },
+  "errors": [
+   "module did not start base Error: no answer within 3 s\n    at http://localhost:4173/assets/index-BEu-OTes.js:976:27890",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "w3-guntur-district",
+  "ready": true,
+  "readyMs": 4915,
+  "megabytes": 6.31,
+  "kilobytes": {
+   "localhost:4173": 4178,
+   "gibs.earthdata.nasa.gov": 565,
+   "tiles.maps.eox.at": 297,
+   "tiles.mapterhorn.com": 1266
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ }
+]
