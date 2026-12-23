@@ -1,41 +1,259 @@
-{"leave_out":[],
-"places":[
- {"id":"y:velagapudi","name":{"en":"Amaravati, Velagapudi","te":"అమరావతి, వెలగపూడి"},"at":[80.515,16.519]},
- {"id":"y:neerukonda","name":{"en":"Universities at Neerukonda","te":"నీరుకొండ విశ్వవిద్యాలయాలు"},"at":[80.5,16.48]},
- {"id":"y:mangalagiri-aiims","name":{"en":"AIIMS, Mangalagiri","te":"ఎయిమ్స్, మంగళగిరి"},"at":[80.56,16.43]},
- {"id":"y:namburu","name":{"en":"Namburu and Kaza","te":"నంబూరు, కాజ"},"at":[80.53,16.38]},
- {"id":"y:gollapudi","name":{"en":"Vijayawada bypass at Gollapudi","te":"గొల్లపూడి దగ్గర విజయవాడ బైపాస్"},"at":[80.57,16.54]},
- {"id":"y:jakkampudi","name":{"en":"Jakkampudi, Vijayawada","te":"జక్కంపూడి, విజయవాడ"},"at":[80.6,16.56]},
- {"id":"y:penamaluru","name":{"en":"Kanuru and Penamaluru","te":"కానూరు, పెనమలూరు"},"at":[80.7,16.48]},
- {"id":"y:gandikota","name":{"en":"Gandikota reservoir","te":"గండికోట జలాశయం"},"at":[78.28,14.82]},
- {"id":"y:pulichintala","name":{"en":"Pulichintala dam","te":"పులిచింతల ఆనకట్ట"},"at":[80.05,16.77]},
- {"id":"y:chitravathi","name":{"en":"Chitravathi reservoir","te":"చిత్రావతి జలాశయం"},"at":[77.98,14.57]},
- {"id":"y:hiramandalam","name":{"en":"Hiramandalam reservoir","te":"హిరమండలం జలాశయం"},"at":[83.95,18.67]},
- {"id":"y:kia","name":{"en":"Car factory near Penukonda","te":"పెనుకొండ దగ్గర కార్ల కర్మాగారం"},"at":[77.63,14.16]},
- {"id":"y:sri-city","name":{"en":"Sri City","te":"శ్రీసిటీ"},"at":[80.02,13.55]},
- {"id":"y:naidupeta","name":{"en":"Naidupeta industrial area","te":"నాయుడుపేట పారిశ్రామిక ప్రాంతం"},"at":[79.87,13.93]},
- {"id":"y:kopparthy","name":{"en":"Kopparthy industrial area","te":"కొప్పర్తి పారిశ్రామిక ప్రాంతం"},"at":[78.72,14.54]},
- {"id":"y:hindupur","name":{"en":"Gollapuram, Hindupur","te":"గొల్లాపురం, హిందూపురం"},"at":[77.53,13.8]},
- {"id":"y:kolimigundla","name":{"en":"Kolimigundla","te":"కొలిమిగుండ్ల"},"at":[78.1,15.08]},
- {"id":"y:pinnapuram","name":{"en":"Pinnapuram pumped storage","te":"పిన్నాపురం పంప్డ్ స్టోరేజీ"},"at":[78.26,15.61]},
- {"id":"y:gani","name":{"en":"Solar park at Gani","te":"గని సౌర పార్కు"},"at":[78.28,15.67]},
- {"id":"y:np-kunta","name":{"en":"Solar park at N P Kunta","te":"ఎన్ పి కుంట సౌర పార్కు"},"at":[78.4,14.03]},
- {"id":"y:talaricheruvu","name":{"en":"Solar park at Talaricheruvu","te":"తలారిచెరువు సౌర పార్కు"},"at":[78.03,14.95]},
- {"id":"y:ramayapatnam","name":{"en":"Ramayapatnam port","te":"రామాయపట్నం ఓడరేవు"},"at":[80.06,15.0]},
- {"id":"y:mulapeta","name":{"en":"Mulapeta port","te":"మూలపేట ఓడరేవు"},"at":[84.31,18.56]},
- {"id":"y:bhogapuram","name":{"en":"Bhogapuram airport","te":"భోగాపురం విమానాశ్రయం"},"at":[83.52,18.02]},
- {"id":"y:madhurawada","name":{"en":"Madhurawada, Visakhapatnam","te":"మధురవాడ, విశాఖపట్నం"},"at":[83.37,17.81]},
- {"id":"y:yerpedu","name":{"en":"IIT and IISER, Yerpedu","te":"ఐఐటీ, ఐసర్, ఏర్పేడు"},"at":[79.59,13.72]},
- {"id":"y:renigunta","name":{"en":"Renigunta electronics area","te":"రేణిగుంట ఎలక్ట్రానిక్స్ ప్రాంతం"},"at":[79.54,13.63]},
- {"id":"y:nellore-edge","name":{"en":"Edge of Nellore","te":"నెల్లూరు శివారు"},"at":[79.96,14.47]},
- {"id":"y:kurnool-edge","name":{"en":"Edge of Kurnool","te":"కర్నూలు శివారు"},"at":[78.07,15.79]},
- {"id":"y:gunkalam","name":{"en":"Gunkalam, Vizianagaram","te":"గుంకలాం, విజయనగరం"},"at":[83.36,18.13]},
- {"id":"y:komaragiri","name":{"en":"Komaragiri, near Kakinada","te":"కొమరగిరి, కాకినాడ దగ్గర"},"at":[82.3,17.07]},
- {"id":"y:chilakaluripet","name":{"en":"Chilakaluripet bypass","te":"చిలకలూరిపేట బైపాస్"},"at":[80.15,16.08]},
- {"id":"y:rajahmundry-east","name":{"en":"Rajahmundry airport","te":"రాజమహేంద్రవరం విమానాశ్రయం"},"at":[81.82,17.11]},
- {"id":"y:tirupati-edge","name":{"en":"Edge of Tirupati","te":"తిరుపతి శివారు"},"at":[79.44,13.6]},
- {"id":"y:guntur-edge","name":{"en":"Edge of Guntur","te":"గుంటూరు శివారు"},"at":[80.42,16.34]},
- {"id":"y:ongole-edge","name":{"en":"Edge of Ongole","te":"ఒంగోలు శివారు"},"at":[80.03,15.49]},
- {"id":"y:anantapur-edge","name":{"en":"Edge of Anantapur","te":"అనంతపురం శివారు"},"at":[77.61,14.65]},
- {"id":"y:orvakal-solar","name":{"en":"Orvakal","te":"ఓర్వకల్లు"},"at":[78.17,15.69]}
-]}
+{
+ "leave_out": [],
+ "not": {},
+ "places": [
+  {
+   "id": "y:velagapudi",
+   "name": {
+    "en": "Amaravati, Velagapudi",
+    "te": "అమరావతి, వెలగపూడి"
+   },
+   "at": [
+    80.515,
+    16.519
+   ]
+  },
+  {
+   "id": "y:neerukonda",
+   "name": {
+    "en": "Universities at Neerukonda",
+    "te": "నీరుకొండ విశ్వవిద్యాలయాలు"
+   },
+   "at": [
+    80.5,
+    16.48
+   ]
+  },
+  {
+   "id": "y:gollapudi",
+   "name": {
+    "en": "New Krishna bridge near Gollapudi",
+    "te": "గొల్లపూడి దగ్గర కొత్త కృష్ణా వంతెన"
+   },
+   "at": [
+    80.558,
+    16.545
+   ]
+  },
+  {
+   "id": "y:jakkampudi",
+   "name": {
+    "en": "Bypass at Jakkampudi, Vijayawada",
+    "te": "జక్కంపూడి దగ్గర బైపాస్, విజయవాడ"
+   },
+   "at": [
+    80.6,
+    16.56
+   ]
+  },
+  {
+   "id": "y:gandikota",
+   "name": {
+    "en": "Gandikota reservoir",
+    "te": "గండికోట జలాశయం"
+   },
+   "at": [
+    78.31,
+    14.85
+   ]
+  },
+  {
+   "id": "y:pulichintala",
+   "name": {
+    "en": "Pulichintala dam",
+    "te": "పులిచింతల ఆనకట్ట"
+   },
+   "at": [
+    80.05,
+    16.77
+   ]
+  },
+  {
+   "id": "y:hiramandalam",
+   "name": {
+    "en": "Hiramandalam reservoir",
+    "te": "హిరమండలం జలాశయం"
+   },
+   "at": [
+    83.935,
+    18.67
+   ]
+  },
+  {
+   "id": "y:kia",
+   "name": {
+    "en": "Car factory near Penukonda",
+    "te": "పెనుకొండ దగ్గర కార్ల కర్మాగారం"
+   },
+   "at": [
+    77.617,
+    14.165
+   ]
+  },
+  {
+   "id": "y:sri-city",
+   "name": {
+    "en": "Sri City",
+    "te": "శ్రీసిటీ"
+   },
+   "at": [
+    80.01,
+    13.557
+   ]
+  },
+  {
+   "id": "y:kolimigundla",
+   "name": {
+    "en": "Kolimigundla",
+    "te": "కొలిమిగుండ్ల"
+   },
+   "at": [
+    78.082,
+    15.068
+   ]
+  },
+  {
+   "id": "y:pinnapuram",
+   "name": {
+    "en": "Pinnapuram pumped storage",
+    "te": "పిన్నాపురం పంప్డ్ స్టోరేజీ"
+   },
+   "at": [
+    78.26,
+    15.61
+   ]
+  },
+  {
+   "id": "y:gani",
+   "name": {
+    "en": "Solar park at Gani",
+    "te": "గని సౌర పార్కు"
+   },
+   "at": [
+    78.28,
+    15.67
+   ]
+  },
+  {
+   "id": "y:np-kunta",
+   "name": {
+    "en": "Solar park at N P Kunta",
+    "te": "ఎన్ పి కుంట సౌర పార్కు"
+   },
+   "at": [
+    78.418,
+    14.025
+   ]
+  },
+  {
+   "id": "y:talaricheruvu",
+   "name": {
+    "en": "Solar park at Talaricheruvu",
+    "te": "తలారిచెరువు సౌర పార్కు"
+   },
+   "at": [
+    78.05,
+    14.95
+   ]
+  },
+  {
+   "id": "y:ramayapatnam",
+   "name": {
+    "en": "Ramayapatnam port",
+    "te": "రామాయపట్నం ఓడరేవు"
+   },
+   "at": [
+    80.05,
+    15.02
+   ]
+  },
+  {
+   "id": "y:mulapeta",
+   "name": {
+    "en": "Mulapeta port",
+    "te": "మూలపేట ఓడరేవు"
+   },
+   "at": [
+    84.325,
+    18.535
+   ]
+  },
+  {
+   "id": "y:yerpedu",
+   "name": {
+    "en": "IIT and IISER, Yerpedu",
+    "te": "ఐఐటీ, ఐసర్, ఏర్పేడు"
+   },
+   "at": [
+    79.59,
+    13.72
+   ]
+  },
+  {
+   "id": "y:renigunta",
+   "name": {
+    "en": "Renigunta: airport and electronics factories",
+    "te": "రేణిగుంట: విమానాశ్రయం, ఎలక్ట్రానిక్స్ కర్మాగారాలు"
+   },
+   "at": [
+    79.54,
+    13.63
+   ]
+  },
+  {
+   "id": "y:nellore-edge",
+   "name": {
+    "en": "Penna river at Nellore",
+    "te": "నెల్లూరు దగ్గర పెన్నా నది"
+   },
+   "at": [
+    79.96,
+    14.47
+   ]
+  },
+  {
+   "id": "y:komaragiri",
+   "name": {
+    "en": "Komaragiri, near Kakinada",
+    "te": "కొమరగిరి, కాకినాడ దగ్గర"
+   },
+   "at": [
+    82.3,
+    17.07
+   ]
+  },
+  {
+   "id": "y:guntur-edge",
+   "name": {
+    "en": "Edge of Guntur",
+    "te": "గుంటూరు శివారు"
+   },
+   "at": [
+    80.42,
+    16.34
+   ]
+  },
+  {
+   "id": "y:anantapur-edge",
+   "name": {
+    "en": "Edge of Anantapur",
+    "te": "అనంతపురం శివారు"
+   },
+   "at": [
+    77.61,
+    14.65
+   ]
+  },
+  {
+   "id": "y:mangalagiri",
+   "name": {
+    "en": "Mangalagiri and the new bypass",
+    "te": "మంగళగిరి, కొత్త బైపాస్"
+   },
+   "at": [
+    80.56,
+    16.43
+   ]
+  }
+ ]
+}

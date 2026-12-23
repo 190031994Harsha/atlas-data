@@ -42,6 +42,8 @@ def places() -> list[dict]:
     seen = {}
     for p in out:
         if p["id"] not in leave: seen.setdefault(p["id"], p)
+    for i, names in own["not"].items():          # scenes with a cloud that the scene classification missed, found by eye
+        if i in seen: seen[i]["not"] = names
     return list(seen.values())
 
 
@@ -125,7 +127,7 @@ def row(place, folder):
     squares = im.squares(g)
     near4 = ThreadPoolExecutor(3)
     def options(year):
-        near = sorted((s for q in squares for s in scenes(q, year) if s["shape"].contains(g)), key=lambda s: s["cloud"])[:9]
+        near = sorted((s for q in squares for s in scenes(q, year) if s["shape"].contains(g) and s["name"] not in place.get("not", ())), key=lambda s: s["cloud"])[:9]
         for s, c in zip(near, near4.map(lambda s: clear(s, b), near)): s = dict(s); s["clear"], s["haze"] = c; yield s
     chosen = choose({y: [s for s in options(y) if s["clear"] >= CLEAR] for y in YEARS})
     raw = {}
