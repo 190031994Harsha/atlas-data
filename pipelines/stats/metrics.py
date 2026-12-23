@@ -71,7 +71,7 @@ METRICS = [
       note=("Farmers and farm labourers as a share of all workers", "మొత్తం పనివారిలో రైతులు, వ్యవసాయ కూలీలు"), method=OWN),
     M("tap_water", "services", "Village homes with a tap", "కుళాయి ఉన్న గ్రామీణ ఇళ్లు", "%", "2026-12-22", JJM, "high", "0.0",
       period=("Reported until 22 December 2026, villages only", "22 డిసెంబర్ 2026 వరకు నివేదిక, గ్రామాలు మాత్రమే"),
-      note=("Homes with a connection, as the departments report it. Four districts report 100 % almost everywhere. It does not say how often water comes.", "శాఖలు నివేదించిన కనెక్షన్లు. నీరు ఎంత తరచుగా వస్తుందో ఇది చెప్పదు."), method=OWN),
+      note=("Homes with a connection, as reported by the state to the mission, not measured. Four districts report 100 % almost everywhere. It does not say how often water comes.", "రాష్ట్రం మిషన్‌కు నివేదించిన కనెక్షన్లు, కొలిచినవి కావు. నీరు ఎంత తరచుగా వస్తుందో ఇది చెప్పదు."), method=OWN),
     M("power_per_person", "services", "Electricity used per person", "తలసరి విద్యుత్ వినియోగం", "kWh", "2024-03-31", ABS, "none", "0", period=Y24,
       note=("All uses together: homes, farms, industry", "")),
     M("road_density", "services", "Road length per 100 square kilometres", "100 చ.కి.మీ.కు రోడ్ల పొడవు", "km/100 km2", "2024-03-31", ABS, "high", "0", period=("31 March 2024", "31 మార్చి 2024"),
@@ -101,6 +101,11 @@ METRICS = [
     M("km_highway", "services", "To the nearest national highway", "సమీప జాతీయ రహదారికి", "km", "2026-12-23", OSM, "low", "0.0", kind="estimated", period=("Straight line, OpenStreetMap", "సరళ రేఖ దూరం, OpenStreetMap"),
       method="Straight line from the middle of the village to the nearest road with a national highway number in OpenStreetMap."),
 ]
+SAME_EN = "The state's projection assumes nearly the same growth in every district since 2011 (about 8.2 %)."
+SAME_TE = "రాష్ట్ర అంచనాలో 2011 నుండి అన్ని జిల్లాలకు దాదాపు ఒకే వృద్ధి (సుమారు 8.2 %) తీసుకున్నారు."
+for _m in METRICS:
+    if _m.key in ("population", "density", "income_per_person", "population_estimate"):
+        _m.note = ((_m.note[0] + " " + SAME_EN).strip(), (_m.note[1] + " " + SAME_TE).strip())
 # counts that say something only beside the number of people: key -> English name, Telugu name
 PER_10000 = {"schools": ("Schools", "పాఠశాలలు"), "schools_high": ("High schools", "ఉన్నత పాఠశాలలు"), "anganwadis": ("Anganwadi centres", "అంగన్‌వాడీ కేంద్రాలు"),
              "bank_branches": ("Bank branches", "బ్యాంకు శాఖలు"), "health_centres": ("Primary health centres", "ప్రాథమిక ఆరోగ్య కేంద్రాలు"), "police_stations": ("Police stations", "పోలీస్ స్టేషన్లు"),
