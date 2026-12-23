@@ -25,8 +25,9 @@ STATE_2026 = 53_709_000  # National Commission on Population, 2026-03-01
 
 def load(folder: Path):
     P = [p for p in sorted(folder.glob("*.parquet")) if ".years." not in p.name]
-    T = [pq.read_table(p, columns=["x", "y", "area", "h", "t"]) for p in P]
+    T = [pq.read_table(p, columns=["x", "y", "area", "h", "t", "ho"]) for p in P]
     c = {k: np.concatenate([t[k].to_numpy() for t in T]) for k in ("x", "y", "area", "h", "t")}
+    ho = np.concatenate([t["ho"].to_numpy() for t in T]); c["h"] = np.where(np.isfinite(ho), ho, c["h"])
     c["yr"] = np.concatenate([pq.read_table(folder / f"{p.stem}.years.parquet")["y"].to_numpy() for p in P]).astype(int)
     return P, c
 

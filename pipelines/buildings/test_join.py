@@ -2,8 +2,8 @@
 import sys; from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 import numpy as np, shapely
-from osm_prep import NoLabel, kind, public_name
-from part import join
+from osm_prep import metres, NoLabel, kind, public_name
+from part import join, known_heights
 from lines import fill_heights, round_area
 r = NoLabel()
 for n, ok in [("Surgeon Dr.Invented Person", False), ("Dr Invented Hospital", False), ("Invented General Hospital", True), ("Invented House", False), ("Invented Naval Hospital", False)]:
@@ -16,4 +16,6 @@ t, n = join(g, np.array([.00005, .0011, .00205]), np.array([.00005, .0001, .0000
 assert t.tolist() == [6, 8, 1] and n.tolist() == [None, "Invented Temple", None], (t, n)
 h, e = fill_heights(np.full(8, 80.5001), np.full(8, 16.5001), np.array([3, 4, 5, 3, 4, 0, 3, 4.]))
 assert h[5] == 4 and e.sum() == 1 and round_area(np.array([3., 103, 6120])).tolist() == [5, 100, 6000]
+assert [metres(t) for t in ({"height": "20 m"}, {"building:levels": "12"}, {"building:levels": "x"}, {"height": "900"})] == [20, 37, 0, 0]
+assert np.isnan(known_heights(g, np.array([.00005, .0011, .00205]), np.array([.00005, .0001, .00005]), [(g[1], 37.0)])).tolist() == [True, False, True]
 print("ok")

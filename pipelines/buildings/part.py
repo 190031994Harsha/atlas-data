@@ -76,6 +76,16 @@ def join(geo, x, y, area, marks):
     return typ, name
 
 
+def known_heights(geo, x, y, heights):
+    """Height from OpenStreetMap tags for buildings whose middle lies in such an outline, or that cover its middle. NaN = none."""
+    out = np.full(len(geo), np.nan, "f4"); ct, gt = shapely.STRtree(shapely.points(x, y)), shapely.STRtree(geo)
+    for g, h in heights:
+        hit = ct.query(g, predicate="contains")
+        if not len(hit): hit = gt.query(g.representative_point(), predicate="intersects")
+        out[hit] = h
+    return out
+
+
 def main():
     a = argparse.ArgumentParser(); a.add_argument("src"); a.add_argument("pbf"); a.add_argument("osm"); a.add_argument("dst"); a.add_argument("--box")
     o = a.parse_args()
@@ -96,9 +106,10 @@ def main():
     area = shapely.area(geo) * M_LAT * m_lon(y)
     frame = shapely.box(x.min() - .01, y.min() - .01, x.max() + .01, y.max() + .01)
     typ, name = join(geo, x, y, area, [m for m in osm["marks"] if m[0].intersects(frame)])
+    known = known_heights(geo, x, y, [q for q in osm["heights"] if q[0].intersects(frame)])
     dist = np.full(len(geo), None, object); tree = shapely.STRtree(shapely.points(x, y))
     for dn, dg in osm["districts"]: dist[tree.query(dg, predicate="contains")] = dn
-    pq.write_table(pa.table({"x": x, "y": y, "h": np.nan_to_num(h).astype("f4"), "conf": conf.astype("f4"), "area": area.astype("f4"),
+    pq.write_table(pa.table({"x": x, "y": y, "h": np.nan_to_num(h).astype("f4"), "ho": known, "conf": conf.astype("f4"), "area": area.astype("f4"),
                              "t": typ, "d": pa.array(dist.tolist(), pa.string()).dictionary_encode(), "n": pa.array(name.tolist(), pa.string()), "wkb": pa.array(shapely.to_wkb(geo), pa.binary())}),
                    o.dst, compression="zstd")
     print("buildings:", len(x), "| with type:", int((typ > 0).sum()), "| with name:", int(sum(v is not None for v in name)))

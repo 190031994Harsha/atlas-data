@@ -2,7 +2,7 @@
 
 python pipelines/buildings/osm_prep.py IN.osm.pbf OUT.pkl
 
-OUT holds: state, districts, marks (type code and public name of places and buildings that passed the no-label rules).
+OUT holds: state, districts, heights (outline, metres from tags), marks (type code and public name of places and buildings that passed the no-label rules).
 The areas to be cleared are not in it: part.py makes them again in memory and never writes them.
 This script prints nothing about removed objects, not even how many there were.
 """
@@ -65,9 +65,18 @@ KEYS = ("building", "amenity", "healthcare", "railway", "aeroway", "office", "sh
         "mineral", "name", "radar", "tower:type")
 
 
+def metres(t: dict) -> float:
+    """Height of a building from its own tags: height, or floors times 3 m plus 1 m parapet. 0 = not known."""
+    def num(v):
+        m = re.fullmatch(r"\s*(\d+(?:\.\d+)?)\s*m?\s*", v or ""); return float(m[1]) if m else 0.0
+    h, f = num(t.get("height") or t.get("building:height")), num(t.get("building:levels"))
+    h = h if 2.5 <= h <= 200 else 0.0
+    return h or (f * 3.0 + 1.0 if 1 <= f <= 50 else 0.0)
+
+
 def main(src: str, dst: str) -> None:
     rules, wkb = NoLabel(), osmium.geom.WKBFactory()
-    out = {"state": None, "districts": [], "marks": []}   # marks: (geometry, is_area, own building, type, name)
+    out = {"state": None, "districts": [], "marks": [], "heights": []}   # marks: (geometry, is_area, own building, type, name)
     fp = osmium.FileProcessor(src).with_areas(osmium.filter.KeyFilter(*KEYS)).with_filter(osmium.filter.KeyFilter(*KEYS))
     for o in fp:
         node, area = o.is_node(), o.is_area()
@@ -80,16 +89,18 @@ def main(src: str, dst: str) -> None:
                 if t.get("name:en", t.get("name")) == "Andhra Pradesh": out["state"] = g
             else: out["districts"].append((t.get("name:en") or t.get("name"), g))
             continue
-        if not kind(t)[0]: continue                   # cheap test first
+        tall = metres(t) if area and t.get("building") else 0.0
+        if not kind(t)[0] and not tall: continue       # cheap test first
         t = rules.clean(t)
         if t is None: continue
         k, own = kind(t)
-        if not k: continue
+        if not k and not tall: continue
         try:
             g = shapely.from_wkb(wkb.create_point(o) if node else wkb.create_multipolygon(o))
         except Exception:
             continue
-        out["marks"].append((g, area, own, k, public_name(t, k, rules)))
+        if tall: out["heights"].append((g, tall))
+        if k: out["marks"].append((g, area, own, k, public_name(t, k, rules)))
     Path(dst).write_bytes(pickle.dumps(out))
     print("state outline:", out["state"] is not None, "| districts:", len(out["districts"]), "| marks:", len(out["marks"]),
           "| with name:", sum(m[4] is not None for m in out["marks"]))
