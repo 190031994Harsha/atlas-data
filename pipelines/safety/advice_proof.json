@@ -1,0 +1,242 @@
+[
+ {
+  "id": "cyclone",
+  "line": 1,
+  "en": "Listen to the official weather warnings on the radio. Do not believe rumours.",
+  "te": "రేడియోలో అధికారిక వాతావరణ హెచ్చరికలు వినండి. వదంతులు నమ్మకండి.",
+  "page_sentence": "Keep your radio on and listen to latest weather warnings and advisories from the nearest AIR station. / Avoid being misled by rumours.",
+  "url": "https://mausam.imd.gov.in/chennai/mcdata/dos&donts.pdf"
+ },
+ {
+  "id": "cyclone",
+  "line": 2,
+  "en": "Leave low beaches and other places that high tides or storm waves can reach. Go early, before the way to high ground is flooded.",
+  "te": "లోతట్టు బీచ్‌ల నుంచి, సముద్రపు పోటు లేదా తుఫాను అలలు చేరగల ఇతర చోట్ల నుంచి వెళ్లిపోండి. ఎత్తైన చోటుకు వెళ్లే దారి మునిగిపోకముందే బయలుదేరండి.",
+  "page_sentence": "Get away from low lying beaches or other locations which may be swept by high tides or storm waves. Leave sufficiently early before your way to high ground gets flooded.",
+  "url": "https://mausam.imd.gov.in/chennai/mcdata/dos&donts.pdf"
+ },
+ {
+  "id": "cyclone",
+  "line": 3,
+  "en": "If you are asked to evacuate, go at once. Stay in the shelter until those in charge say that you may return home.",
+  "te": "ఖాళీ చేయమని చెబితే వెంటనే వెళ్లండి. ఇంటికి తిరిగి వెళ్లవచ్చని బాధ్యులు చెప్పే వరకు ఆశ్రయ కేంద్రంలోనే ఉండండి.",
+  "page_sentence": "However, please act promptly if asked to evacuate. / You should remain in shelters until informed by those in charge that you may return home.",
+  "url": "https://mausam.imd.gov.in/chennai/mcdata/dos&donts.pdf"
+ },
+ {
+  "id": "cyclone",
+  "line": 4,
+  "en": "Keep extra food that needs no cooking. Store extra drinking water in covered vessels.",
+  "te": "వండకుండా తినగల ఆహారం అదనంగా ఉంచుకోండి. మూత ఉన్న పాత్రల్లో అదనంగా తాగునీరు నిల్వ చేయండి.",
+  "page_sentence": "Get extra food, especially things which can be eaten without cooking or with very little preparation. Store extra drinking water in suitably covered vessel.",
+  "url": "https://mausam.imd.gov.in/chennai/mcdata/dos&donts.pdf"
+ },
+ {
+  "id": "cyclone",
+  "line": 5,
+  "en": "Even if wind and rain stop for half an hour or more, stay in a safe place. The eye of the storm may be passing; strong wind can come back from the opposite direction.",
+  "te": "గాలి, వాన అరగంట లేదా అంతకంటే ఎక్కువ సేపు ఆగినా సురక్షితమైన చోటే ఉండండి. తుఫాను కన్ను మీ మీదుగా వెళ్తూ ఉండవచ్చు; ఎదురు దిశ నుంచి బలమైన గాలి మళ్లీ రావచ్చు.",
+  "page_sentence": "If the centre of the 'eye' of the storm passes directly over your place, there will be a lull in the wind and rain, lasting for half an hour or more. During this period stay in safe place. ... opposite direction, frequently with even greater violence.",
+  "url": "https://mausam.imd.gov.in/chennai/mcdata/dos&donts.pdf"
+ },
+ {
+  "id": "cyclone",
+  "line": 6,
+  "en": "Do not touch loose or hanging wires; they may carry current. Fishermen: do not go out to sea.",
+  "te": "వదులుగా ఉన్న లేదా వేలాడుతున్న తీగలను తాకకండి; వాటిలో కరెంటు ఉండవచ్చు. మత్స్యకారులారా, సముద్రంలోకి వెళ్లకండి.",
+  "page_sentence": "Don't touch the loose and dangling wire from lamp post, it may have electric current. / Don't venture in the sea because of cyclonic storm and tidal waves (for fishermen).",
+  "url": "https://mausam.imd.gov.in/chennai/mcdata/dos&donts.pdf"
+ },
+ {
+  "id": "flood",
+  "line": 1,
+  "en": "If a sudden flood is possible, move to higher ground at once. Do not wait for instructions.",
+  "te": "ఆకస్మిక వరద వచ్చే అవకాశం ఉంటే వెంటనే ఎత్తైన చోటుకు వెళ్లండి. సూచనల కోసం వేచి ఉండకండి.",
+  "page_sentence": "If there is any possibility of a flash flood, move immediately to higher ground. Do not wait for instructions to move.",
+  "url": "https://mausam.imd.gov.in/srinagar/img/dos_donts.pdf"
+ },
+ {
+  "id": "flood",
+  "line": 2,
+  "en": "Do not walk through moving water: even 15 cm can make you fall. Do not swim through fast-flowing water.",
+  "te": "పారుతున్న నీటిలో నడవకండి: 15 సెం.మీ. నీరు కూడా మిమ్మల్ని పడేయగలదు. వేగంగా పారే నీటిలో ఈదకండి.",
+  "page_sentence": "Do not walk through moving water. Six inches of moving water can make you fall. / Don't swim through fast flowing water - you may get swept away or struck by an object in the water.",
+  "url": "https://mausam.imd.gov.in/srinagar/img/dos_donts.pdf"
+ },
+ {
+  "id": "flood",
+  "line": 3,
+  "en": "If you have to walk in water, walk where it is not moving. Test the ground in front of you with a stick.",
+  "te": "నీటిలో నడవక తప్పకపోతే, నీరు పారని చోట నడవండి. ముందున్న నేల గట్టిగా ఉందో లేదో కర్రతో చూసుకోండి.",
+  "page_sentence": "If you have to walk in water, walk where the water is not moving. Use a stick to check the firmness of the ground in front of you.",
+  "url": "https://mausam.imd.gov.in/srinagar/img/dos_donts.pdf"
+ },
+ {
+  "id": "flood",
+  "line": 4,
+  "en": "Do not drive into flooded areas. If water rises around your car, leave it and move to higher ground, if you can do so safely.",
+  "te": "వరద నీరు ఉన్న చోట్లకు వాహనం నడపకండి. మీ కారు చుట్టూ నీరు పెరిగితే, సురక్షితంగా వెళ్లగలిగితే కారును వదిలి ఎత్తైన చోటుకు వెళ్లండి.",
+  "page_sentence": "Do not drive into flooded areas. If floodwaters rise around your car, abandon the car and move to higher ground if you can do so safely.",
+  "url": "https://mausam.imd.gov.in/srinagar/img/dos_donts.pdf"
+ },
+ {
+  "id": "flood",
+  "line": 5,
+  "en": "Unplug electrical appliances. Do not touch them when you are wet or standing in water.",
+  "te": "కరెంటు పరికరాల ప్లగ్‌లు తీసేయండి. మీరు తడిసి ఉన్నప్పుడు లేదా నీటిలో నిలబడి ఉన్నప్పుడు వాటిని తాకకండి.",
+  "page_sentence": "Disconnect electrical appliances. Do not touch electrical equipment if you are wet or standing in water.",
+  "url": "https://mausam.imd.gov.in/srinagar/img/dos_donts.pdf"
+ },
+ {
+  "id": "flood",
+  "line": 6,
+  "en": "Drink boiled or chlorinated water. Do not eat food that flood water has touched.",
+  "te": "కాచిన లేదా క్లోరిన్ కలిపిన నీరు తాగండి. వరద నీరు తగిలిన ఆహారం తినకండి.",
+  "page_sentence": "Drink chlorinated or boiled water. / Don't eat any food that has come into contact with flood water.",
+  "url": "https://mausam.imd.gov.in/srinagar/img/dos_donts.pdf"
+ },
+ {
+  "id": "heat",
+  "line": 1,
+  "en": "Avoid going out in the sun, above all between 12 noon and 3 p.m.",
+  "te": "ఎండలోకి వెళ్లకండి, ముఖ్యంగా మధ్యాహ్నం 12 నుంచి 3 గంటల మధ్య.",
+  "page_sentence": "Avoid going out in the sun, especially between 12.00 noon and 3.00 p.m.",
+  "url": "https://mausam.imd.gov.in/srinagar/img/dos_donts.pdf"
+ },
+ {
+  "id": "heat",
+  "line": 2,
+  "en": "Drink enough water, as often as possible, even if you are not thirsty.",
+  "te": "దాహం వేయకపోయినా వీలైనన్ని సార్లు సరిపడా నీరు తాగండి.",
+  "page_sentence": "Drink sufficient water and as often as possible, even if not thirsty",
+  "url": "https://mausam.imd.gov.in/srinagar/img/dos_donts.pdf"
+ },
+ {
+  "id": "heat",
+  "line": 3,
+  "en": "ORS, lassi, rice water, lemon water and buttermilk also help the body to regain water.",
+  "te": "ఓఆర్‌ఎస్, లస్సీ, గంజి, నిమ్మకాయ నీళ్లు, మజ్జిగ కూడా శరీరం కోల్పోయిన నీటిని తిరిగి పొందడానికి సహాయపడతాయి.",
+  "page_sentence": "Use ORS, homemade drinks like lassi, torani (rice water), lemon water, buttermilk, etc. which helps to re-hydrate the body.",
+  "url": "https://mausam.imd.gov.in/srinagar/img/dos_donts.pdf"
+ },
+ {
+  "id": "heat",
+  "line": 4,
+  "en": "Wear thin, light-coloured, loose cotton clothes. In the sun use an umbrella or a hat, and shoes or chappals.",
+  "te": "పల్చటి, లేత రంగు, వదులైన నూలు బట్టలు వేసుకోండి. ఎండలో గొడుగు లేదా టోపీ, బూట్లు లేదా చెప్పులు వాడండి.",
+  "page_sentence": "Wear lightweight, light-coloured, loose, and porous cotton clothes. Use protective goggles, umbrella/hat, shoes or chappals while going out in sun.",
+  "url": "https://mausam.imd.gov.in/srinagar/img/dos_donts.pdf"
+ },
+ {
+  "id": "heat",
+  "line": 5,
+  "en": "Do not leave children or pets in parked vehicles.",
+  "te": "ఆపి ఉంచిన వాహనాల్లో పిల్లలను గానీ పెంపుడు జంతువులను గానీ వదిలి వెళ్లకండి.",
+  "page_sentence": "Do not leave children or pets in parked vehicles",
+  "url": "https://mausam.imd.gov.in/srinagar/img/dos_donts.pdf"
+ },
+ {
+  "id": "heat",
+  "line": 6,
+  "en": "Sunstroke can be fatal. Lay the person in a cool, shady place, wipe them with a wet cloth, and take them to the nearest health centre at once.",
+  "te": "వడదెబ్బ ప్రాణాంతకం కావచ్చు. ఆ వ్యక్తిని చల్లని నీడలో పడుకోబెట్టి, తడి గుడ్డతో తుడవండి; వెంటనే దగ్గరలోని ఆరోగ్య కేంద్రానికి తీసుకెళ్లండి.",
+  "page_sentence": "Lay the person in a cool place, under a shade. Wipe her/him with a wet cloth/wash the body frequently. / Take the person immediately to the nearest health centre. The patient needs immediate hospitalisation, as heat strokes could be fatal.",
+  "url": "https://mausam.imd.gov.in/srinagar/img/dos_donts.pdf"
+ },
+ {
+  "id": "lightning",
+  "line": 1,
+  "en": "If thunder follows lightning before you have counted to 30, go indoors. Stay indoors for 30 minutes after the last thunder.",
+  "te": "మెరుపు కనిపించాక 30 లెక్కపెట్టేలోపే ఉరుము వినిపిస్తే భవనం లోపలికి వెళ్లండి. చివరి ఉరుము తర్వాత 30 నిమిషాలు లోపలే ఉండండి.",
+  "page_sentence": "Go indoors if, after seeing lightning, you cannot count to 30 before hearing thunder. Stay indoors for 30 minutes after hearing the last clap of thunder.",
+  "url": "https://mausam.imd.gov.in/chennai/mcdata/dos&donts.pdf"
+ },
+ {
+  "id": "lightning",
+  "line": 2,
+  "en": "Do not take shelter under trees, above all not under a tree that stands alone.",
+  "te": "చెట్ల కింద తలదాచుకోకండి, ముఖ్యంగా ఒంటరిగా ఉన్న చెట్టు కింద.",
+  "page_sentence": "DO NOT take shelter under trees and particularly under isolated tree, as these conduct electricity.",
+  "url": "https://mausam.imd.gov.in/chennai/mcdata/dos&donts.pdf"
+ },
+ {
+  "id": "lightning",
+  "line": 3,
+  "en": "If you are swimming or in a boat, get out of the water as quickly as possible and take shelter.",
+  "te": "ఈత కొడుతున్నా, పడవలో ఉన్నా వీలైనంత త్వరగా నీటి నుంచి బయటకు వచ్చి ఆశ్రయం పొందండి.",
+  "page_sentence": "If boating or swimming, get out of the water as quickly as possible and take shelter.",
+  "url": "https://mausam.imd.gov.in/chennai/mcdata/dos&donts.pdf"
+ },
+ {
+  "id": "lightning",
+  "line": 4,
+  "en": "If there is no shelter, squat down with your feet together, head lowered and ears covered. Do not lie flat on the ground.",
+  "te": "ఆశ్రయం లేకపోతే పాదాలు దగ్గరగా పెట్టి, తల వంచి, చెవులు మూసుకుని గొంతుక్కూర్చోండి. నేల మీద పడుకోకండి.",
+  "page_sentence": "If no shelter is available, immediately get into the lightning crouch: (Squat or sit in a tight ball, arms wrapped around your legs. Keep your feet together (touching), head lowered, ears covered, and eyes closed. / Do not lie flat on the ground, as this will make a bigger target.",
+  "url": "https://mausam.imd.gov.in/chennai/mcdata/dos&donts.pdf"
+ },
+ {
+  "id": "lightning",
+  "line": 5,
+  "en": "At home: unplug electrical appliances, keep away from doors and windows, do not bathe and keep away from running water.",
+  "te": "ఇంట్లో ఉంటే: కరెంటు పరికరాల ప్లగ్‌లు తీసేయండి, తలుపులు, కిటికీలకు దూరంగా ఉండండి, స్నానం చేయకండి, పారే నీటికి దూరంగా ఉండండి.",
+  "page_sentence": "Unplug electrical/ electronic appliances / Keep away from doors, windows, porches, and concrete floors / Avoid taking a bath or a shower, wash dishes, or have any other contact with water and stay away from running water.",
+  "url": "https://mausam.imd.gov.in/chennai/mcdata/dos&donts.pdf"
+ },
+ {
+  "id": "lightning",
+  "line": 6,
+  "en": "A person struck by lightning carries no electrical charge and can be touched safely. Take them to a hospital.",
+  "te": "పిడుగు తగిలిన వ్యక్తి శరీరంలో కరెంటు ఉండదు; వారిని సురక్షితంగా తాకవచ్చు. వారిని ఆసుపత్రికి తీసుకెళ్లండి.",
+  "page_sentence": "People struck by lightning carry no electrical charge and can be handled safely. / Take the person who is struck by lightning to a hospital.",
+  "url": "https://mausam.imd.gov.in/chennai/mcdata/dos&donts.pdf"
+ },
+ {
+  "id": "earthquake",
+  "line": 1,
+  "en": "Indoors: drop to the ground, take cover under a sturdy table and hold on until the shaking stops.",
+  "te": "ఇంటి లోపల ఉంటే: వెంటనే నేల మీదికి వంగండి, గట్టి బల్ల కిందికి వెళ్లండి, కుదుపు ఆగే వరకు దాన్ని పట్టుకుని ఉండండి.",
+  "page_sentence": "DROP to the ground; take COVER by getting under a sturdy table or other piece of furniture; and HOLD ON until the shaking stops.",
+  "url": "https://mausam.imd.gov.in/srinagar/img/dos_donts.pdf"
+ },
+ {
+  "id": "earthquake",
+  "line": 2,
+  "en": "If there is no table near you, cover your face and head with your arms and crouch in an inside corner of the building.",
+  "te": "దగ్గరలో బల్ల లేకపోతే చేతులతో ముఖం, తల కప్పుకుని భవనం లోపలి మూలలో ముడుచుకుని కూర్చోండి.",
+  "page_sentence": "If there is no a table or desk near you, cover your face and head with your arms and crouch in an inside corner of the building.",
+  "url": "https://mausam.imd.gov.in/srinagar/img/dos_donts.pdf"
+ },
+ {
+  "id": "earthquake",
+  "line": 3,
+  "en": "Keep away from glass, windows, outside doors and walls, and anything that could fall.",
+  "te": "గాజు, కిటికీలు, బయటి తలుపులు, బయటి గోడలు, పడిపోగల వస్తువులు: వీటికి దూరంగా ఉండండి.",
+  "page_sentence": "Stay away from glass, windows, outside doors and walls, and anything that could fall, (such as lighting fixtures",
+  "url": "https://mausam.imd.gov.in/srinagar/img/dos_donts.pdf"
+ },
+ {
+  "id": "earthquake",
+  "line": 4,
+  "en": "Stay inside until the shaking stops and it is safe to go out. Do not use the lift.",
+  "te": "కుదుపు ఆగి, బయటికి వెళ్లడం సురక్షితం అయ్యే వరకు లోపలే ఉండండి. లిఫ్ట్ వాడకండి.",
+  "page_sentence": "Stay inside until the shaking stops and it is safe to go outside. / (second page) Do not exit the building during the shaking. Do not use lift.",
+  "url": "https://mausam.imd.gov.in/srinagar/img/dos_donts.pdf https://www.nidm.mha.gov.in/PDF/IEC/Dosnewnidm.pdf"
+ },
+ {
+  "id": "earthquake",
+  "line": 5,
+  "en": "Outdoors: move away from buildings, trees, street lights and utility wires. In open space, stay there until the shaking stops.",
+  "te": "బయట ఉంటే: భవనాలు, చెట్లు, వీధి దీపాలు, కరెంటు, టెలిఫోన్ తీగలకు దూరంగా వెళ్లండి. ఖాళీ స్థలంలో ఉంటే కుదుపు ఆగే వరకు అక్కడే ఉండండి.",
+  "page_sentence": "However, move away from buildings, trees, streetlights, and utility wires. If you are in open space, stay there until the shaking stops.",
+  "url": "https://mausam.imd.gov.in/srinagar/img/dos_donts.pdf"
+ },
+ {
+  "id": "earthquake",
+  "line": 6,
+  "en": "In a moving vehicle: stop as soon as it is safe and stay inside. Do not stop near or under buildings, trees, flyovers or utility wires.",
+  "te": "వాహనంలో వెళ్తుంటే: సురక్షితంగా వీలైనంత త్వరగా ఆపి, లోపలే ఉండండి. భవనాలు, చెట్లు, ఫ్లైఓవర్లు, కరెంటు, టెలిఫోన్ తీగల దగ్గర గానీ కింద గానీ ఆపకండి.",
+  "page_sentence": "Stop as quickly as safety permits and stay in the vehicle. Avoid stopping near or under buildings, trees, overpasses, and utility wires.",
+  "url": "https://mausam.imd.gov.in/srinagar/img/dos_donts.pdf"
+ }
+]

@@ -1,0 +1,30 @@
+# Safety (home builder): fire stations and cyclone shelters from the cleaned extract, cyclone tracks from IBTrACS.
+name: spare-3
+on: { workflow_dispatch: {} }
+permissions: { contents: write }
+jobs:
+  safety:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env: { GH_TOKEN: "${{ github.token }}", PYTHONPATH: "." }
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with: { python-version: "3.13" }
+      - run: pip install -q osmium shapely pyyaml numpy
+      - run: mkdir -p hand work && gh release download tiles -p ap.osm.pbf -D work
+      - run: python pipelines/safety/job_osm.py work/ap.osm.pbf hand | tee hand/osm.log
+      - run: |
+          B=https://www.ncei.noaa.gov/data/international-best-track-archive-for-climate-stewardship-ibtracs
+          curl -sS -m 60 -A "bharat-atlas-reader/0.1" "$B/" | grep -o 'href="v[^"]*"' | tee hand/versions.txt || true
+          curl -sS -f -m 600 -A "bharat-atlas-reader/0.1" -o work/ni.csv "$B/v04r01/access/csv/ibtracs.NI.list.v04r01.csv"
+          ls -l work/ni.csv | tee -a hand/versions.txt
+          python pipelines/safety/tracks.py work/ni.csv hand/tracks.json hand/check.json | tee hand/tracks.log
+      - timeout-minutes: 12
+        run: |
+          sudo apt-get install -y -qq poppler-utils >/dev/null
+          curl -sS -f -m 900 -A "bharat-atlas-reader/0.1" -o work/normals.pdf "https://imdpune.gov.in/library/public/1981-2010%20CLIM%20NORMALS%20(STATWISE).pdf"
+          pdftotext -layout work/normals.pdf work/normals.txt; ls -l work/normals.pdf
+          python pipelines/safety/job_heat.py work/normals.txt hand/heat.txt
+      - if: always()
+        run: bash pipelines/common/handover.sh hand try/home-safety-out
