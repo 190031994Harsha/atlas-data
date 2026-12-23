@@ -192,3 +192,5 @@ other than the Survey of India outline; text or pictures copied from newspapers 
   `h` height in decimetres if mapped. Points only, no names, no lines of the power network. App id `scenery`.
 - 2026-12-23, merge job, cleaned extract and tiles: a named road, railway or area that touches a cleared area anywhere has no name (settlements, districts and waters keep theirs); `addr:*` values with a telephone number are left out;
   names that contradict the outline of India are left out.
+- 2026-12-23, finder, `out/stats/extra/finder.json` (height, sea, airport, heat, normal rain, children of 2011, highway, station; mandals and towns) and `finder-minutes.json` (stand-in for `reach.json`, not in `index.json`): the form of the extra files, plus
+  `airports` {code: name} and `nearest_airport` {unit id: code}.
