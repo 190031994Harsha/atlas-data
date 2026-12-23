@@ -200,3 +200,5 @@ other than the Survey of India outline; text or pictures copied from newspapers 
   Only rates can colour the map. Known rate units: `%, women, girls, INR, people/km2, km/100 km2, kWh, mm, m, km, min, deaths, per 10,000, per 1,000, score`. For another unit give `unit_label` {en, te} and `rate: true`.
   `group`: `people, money, work, learning, health, services, land, safety`. Schema: `extra-stats`, checked by `tools/validate.py`.
   `extra/index.json` conflicts in every merge: take either side, then run `python tools/extras.py`, which writes it anew from the files in the folder.
+- 2026-12-23, finish-facts, `out/problems/index.json`: optional `rule_te` (the rule of the level in Telugu; one rule for each kind, table `RULES` in `pipelines/projects/problems.py`) and `period` {en, te} (the years the entry speaks of; first line of its row).
+  Levels of different kinds cannot be compared: colour no map by them.

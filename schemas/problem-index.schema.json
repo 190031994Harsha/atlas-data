@@ -66,6 +66,22 @@
    "rule": {
     "type": "string"
    },
+   "rule_te": {
+    "type": "string"
+   },
+   "period": {
+    "type": "object",
+    "properties": {
+     "en": {
+      "type": "string"
+     },
+     "te": {
+      "type": "string"
+     }
+    },
+    "additionalProperties": false,
+    "minProperties": 1
+   },
    "since": {
     "anyOf": [
      {
