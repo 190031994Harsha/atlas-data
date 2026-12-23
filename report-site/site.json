@@ -1,0 +1,97 @@
+{
+ "check": "site",
+ "facts": {
+  "phone, level 0": "ready after 5.9 s on 4 Mbit/s; app 0.75 MB, data 0.34 MB, tiles and pictures 1.00 MB",
+  "phone, level 1": "ready after 6.0 s on 4 Mbit/s; app 0.64 MB, data 0.32 MB, tiles and pictures 2.03 MB",
+  "laptop, level 2": "ready after 2.5 s; app 0.64 MB, data 0.28 MB, tiles and pictures 4.57 MB",
+  "laptop, level 2: controls reached with Tab": 30,
+  "Telugu: texts on the first page": "29, 0 still English",
+  "visitor, slow phone, Telugu: longest freeze, all loaded": "0.8 s, 2.0 MB (no graphics chip here: not a phone value)",
+  "address": "tested: address, first page, about, privacy, error page, manifest, service worker",
+  "outside servers": "gibs.earthdata.nasa.gov"
+ },
+ "totals": {
+  "soon": 7,
+  "small": 8
+ },
+ "findings": [
+  {
+   "level": "soon",
+   "file": "laptop, level 2",
+   "what": "control smaller than 24 pixels",
+   "count": 1
+  },
+  {
+   "level": "soon",
+   "file": "phone, Telugu",
+   "what": "control smaller than 24 pixels",
+   "count": 1
+  },
+  {
+   "level": "soon",
+   "file": "phone, level 0",
+   "what": "control smaller than 24 pixels",
+   "count": 1
+  },
+  {
+   "level": "soon",
+   "file": "phone, level 1",
+   "what": "control smaller than 24 pixels",
+   "count": 1
+  },
+  {
+   "level": "soon",
+   "file": "visitor, slow phone, Telugu",
+   "what": "error: module did not start base Error: no answer within 3 s at http://127.0.0.1:39687/assets/index-V1IMWlaA.js:976:9",
+   "count": 1
+  },
+  {
+   "level": "soon",
+   "file": "visitor, slow phone, Telugu",
+   "what": "step not possible: open the search (TimeoutError)",
+   "count": 1
+  },
+  {
+   "level": "soon",
+   "file": "visitor, slow phone, Telugu",
+   "what": "the search stands only under 'More'",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "address",
+   "what": "no texts for sharing (og:title, og:description): a passed-on link has no title in messengers",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "address",
+   "what": "robots.txt is missing (answer 404)",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "address",
+   "what": "the privacy page does not name Anthropic yet (needed before photos open)",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "phone, Telugu",
+   "what": "control smaller than 36 pixels",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "phone, level 0",
+   "what": "control smaller than 36 pixels",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "visitor, slow phone, Telugu",
+   "what": "Travel stands only under 'More'",
+   "count": 1
+  }
+ ]
+}
