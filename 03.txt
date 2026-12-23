@@ -1,0 +1,40 @@
+[Talk-in] Open Government Data- India Health Facilities Import
+[Talk-in] Open Government Data- India Health Facilities Import
+OSM
+OSM at rmsi.com
+Tue Jul 23 02:56:58 UTC 2019
+Previous message (by thread): [Talk-in] Open Government Data- India Health Facilities Import
+Next message (by thread): [Talk-in] weeklyOSM #467 2019-07-02-2019-07-08
+Messages sorted by:
+[ date ]
+[ thread ]
+[ subject ]
+[ author ]
+Hello naveen and Community,
+Aruna writing from official account. Thank you for your response and we are happy to hear that this import will be helpful to you for showing use case of the Open Geodata to the Government.
+Definitely 6k+ is a good coverage of hospitals and we are sure by this import we can see a good raise of numbers in the hospital coverage in India.
+For your information we have cross posted the same in the import list< https://lists.openstreetmap.org/pipermail/imports/2019-July/subject.html > and planning to start the import process by small sections and the status of the same will be updated in the OSM wiki and github simentainously. https://g
+Please find the below links to view the data of the batch 1 in small sections:
+RR1: https://github.com/RMSI-OSM/India-Health-Facilities/blob/master/Import%20Batch1A-TG-RR1.csv
+RR2: https://github.com/RMSI-OSM/India-Health-Facilities/blob/master/Import%20Batch1B-TG-RR2.csv
+RR3: https://github.com/RMSI-OSM/India-Health-Facilities/blob/master/Import%20Batch1C-TG-RR3.csv
+RR4: https://github.com/RMSI-OSM/India-Health-Facilities/blob/master/Import%20Batch1d-TG-RR4.csv
+While importing we will make sure :
+* Each of the facility node will be added on the building feature or add a building feature if missing any.
+* Adjust and improve the locations of the health facilities before importing.
+* There will be no duplicates or overlapping of same feature.
+Thanks
+Aruna
+"Disclaimer: This communication contains information which is confidential and the copyright of RMSI Private Limited, its subsidiaries or a third party ("RMSI"). This email may also contain legally privileged information. Confidentiality and legal privilege attached to this communication are not wai
+-------------- next part --------------
+An HTML attachment was scrubbed...
+URL: < http://lists.openstreetmap.org/pipermail/talk-in/attachments/20190723/28389b42/attachment.html >
+Previous message (by thread): [Talk-in] Open Government Data- India Health Facilities Import
+Next message (by thread): [Talk-in] weeklyOSM #467 2019-07-02-2019-07-08
+Messages sorted by:
+[ date ]
+[ thread ]
+[ subject ]
+[ author ]
+More information about the Talk-in
+mailing list

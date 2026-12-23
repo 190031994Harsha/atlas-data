@@ -1,0 +1,57 @@
+[
+ {
+  "n": 0,
+  "url": "https://web.archive.org/web/2020/https://data.gov.in/catalog/all-india-health-centres-directory",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 85416,
+  "text": 3382
+ },
+ {
+  "n": 1,
+  "url": "https://web.archive.org/web/2024/https://www.data.gov.in/catalog/all-india-health-centres-directory",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 955636,
+  "text": 3625
+ },
+ {
+  "n": 2,
+  "url": "https://wiki.openstreetmap.org/w/index.php?title=India_Health_Facilities_Import&action=raw",
+  "error": "robots.txt says no"
+ },
+ {
+  "n": 3,
+  "url": "https://lists.openstreetmap.org/pipermail/talk-in/2019-July/003289.html",
+  "status": 200,
+  "type": "text/html",
+  "bytes": 6506,
+  "text": 3649
+ },
+ {
+  "n": 4,
+  "url": "https://lists.openstreetmap.org/pipermail/talk-in/2019-July/003282.html",
+  "status": 200,
+  "type": "text/html",
+  "bytes": 8661,
+  "text": 4811
+ },
+ {
+  "n": 5,
+  "url": "https://web.archive.org/web/2022/https://geosadak-pmgsy.nic.in/MsFiles/TnC.html",
+  "error": "URLError: <urlopen error [Errno 111] Connection refused>"
+ },
+ {
+  "n": 6,
+  "url": "https://web.archive.org/web/2023/https://data.gov.in/government-open-data-license-india",
+  "error": "URLError: <urlopen error [Errno 111] Connection refused>"
+ },
+ {
+  "n": 7,
+  "url": "https://docs.overturemaps.org/attribution/",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 129426,
+  "text": 35830
+ }
+]

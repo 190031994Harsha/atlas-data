@@ -1,0 +1,40 @@
+[Talk-in] Open Government Data- India Health Facilities Import
+[Talk-in] Open Government Data- India Health Facilities Import
+Aruna Valli
+arunavalli.parimi at gmail.com
+Tue Jul 9 11:31:35 UTC 2019
+Previous message (by thread): [Talk-in] weeklyOSM #467 2019-06-25-2019-07-01
+Next message (by thread): [Talk-in] Open Government Data- India Health Facilities Import
+Messages sorted by:
+[ date ]
+[ thread ]
+[ subject ]
+[ author ]
+Hello OSM Community,
+I, Aruna, on behalf of RMSI would like to propose an import of Health
+facilities of India. The source data is provided by the Open Government
+Data (OGD) which is globally available to everyone - India Data Sources
+which is under a compatible license for Import.
+This import will improve the accessibility of the health care information
+in OSM- India. We have communicated about the dataset in multiple platforms
+- GitHub, OSM Forum, Telegram etc...
+The data sources (OGD) provides the health related information of India in
+three different directories and has good coverage of the facilities
+information all over the India https://wiki.openstreetmap.org/wiki/
+File:India_Health_Facility.jpg
+< https://lm.workplace.com/l.php?u=https%3A%2F%2Fwiki.openstreetmap.org%2Fwiki%2FFile%3AIndia_Health_Facility.jpg&h=AT36YBWmyixGfo_1fzszQ4QKHE9fjjsLcsWcu0dl3w7HDTFNNNW--U0k8onK6xq2BM2nNV1lcZY-T5lJoKJ0FM65rHB6pl6wP3oyChkuAYtmXED_eYqYXI2zIE35EuZWjcLnaETO61rYgo2eyY5Nmb_5zZvzNnf8 >
+.
+• Hospital Directory: Includes private hospitals, clinics, Government
+hospitals, nursing homes etc...
+• NIN health facilities: Includes health centers- PHCs, CHCs, sub centers,
+dispensaries, area hospitals, PPUs etc...
+• Blood banks : Includes blood bank units in hospitals, blood banks.
+To analyze the data quality we have selected our AOI as Hyderabad and other
+sub regions of Telangana based on our local knowledge by using the
+Maproulette challenges. In addition to local regions we have also created
+MR Challenges to the community for the other regions - Bihar & Bangalore to
+improve their own localities based on the local knowledge.
+While analyzing the data of NIN health facility directory for PHC’s, CHC’s,
+UPHC’s etc…we observed that it has a huge set of unique information of “sub
+centers” which is covering all over the India.
+As these dataset has good coverage even in the remote areas as well, it
