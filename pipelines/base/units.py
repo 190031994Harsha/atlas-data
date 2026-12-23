@@ -54,7 +54,8 @@ def read(name: str) -> list[dict]:
 
 
 def tidy(name: str) -> str:
-    n = re.sub(r"\((ct|og|r|u|part|bit\.?\s?\d*|rural|urban|r\) \(part|m|nm)\)", " ", name.strip(), flags=re.I)
+    n = re.sub(r"\((rural|urban)\)", r" \1", name.strip(), flags=re.I)       # "Vijayawada (Rural)" is another mandal than the city
+    n = re.sub(r"\((ct|og|r|u|part|bit\.?\s?\d*|m|nm)\)", " ", n, flags=re.I)
     n = re.sub(r"\s*@\s*", " / ", re.sub(r"\s+", " ", n)).strip(" -,/")
     return n.title() if n.isupper() and len(n) > 4 else (n or name.strip())
 
