@@ -88,7 +88,7 @@ def districts(rep, ab):
         add(m(f"rain_{key}_change", f"{en}: more or less rain than normal", f"{te} వర్షం: సాధారణం కంటే ఎక్కువ లేదా తక్కువ", "%", CROP, day, per,
               ("Minus means less rain than normal.", "మైనస్ అంటే సాధారణం కంటే తక్కువ.")), lambda c, i=i: round(rain[c][i + 2], 1))
     add(m("livestock_2019", "Farm animals", "పశువులు, గొర్రెలు, మేకలు", "animals", ABS, "2019", ("Livestock census 2019", "పశుగణన 2019"),
-          ("Cattle, buffaloes, sheep, goats and other farm animals; no dogs, no poultry.", "ఆవులు, గేదెలు, గొర్రెలు, మేకలు మొదలైనవి; కుక్కలు, కోళ్లు లేవు.")),
+          ("Cattle, buffaloes, sheep, goats and other farm animals; no dogs, rabbits or poultry.", "ఆవులు, గేదెలు, గొర్రెలు, మేకలు మొదలైనవి; కుక్కలు, కుందేళ్లు, కోళ్లు లెక్కలో లేవు.")),
         lambda c: round(animals[c]))
     add(m("poultry_2019", "Poultry", "కోళ్లు, ఇతర పెంపుడు పక్షులు", "birds", ABS, "2019", ("Livestock census 2019", "పశుగణన 2019"), None), lambda c: round(birds[c]))
     add(m("roads_length", "Length of all roads", "రోడ్ల మొత్తం పొడవు", "km", ABS, "2024-03-31", ("31 March 2024", "31 మార్చి 2024"),
@@ -103,6 +103,11 @@ NOT_TRUSTED = {"YSRDistrict"}  # build.py drops this volume: rows of some tables
 OTHER_YEAR = {"Kakinada"}  # its crop table is the kharif season of 2024-25 (86,538 ha of paddy, the same as in the crop report), not the year 2023-24
 
 
+# Manyam, table 5.4 (PDF page 88) does not come out of the reader; read by eye. It equals 5.2 (page 76) in 13 mandals, but Kurupam and Palakonda change places.
+# 5.4 is right for the crops: food + non-food crops = 8,278 + 370 = 8,648 in Kurupam, 7,773 + 1,013 = 8,786 in Palakonda. (gross, net)
+READ_BY_EYE = {"ParvathipuramManyam": {"4809": (8648, 6814), "4784": (8786, 8674)}}
+
+
 def mandals(ab, path, metrics, matrix):
     a = lambda n: ab[n - 1]  # noqa: E731
     book = {"paddy": column(a(176), "AREA AND OUT", 8, 0), "maize": column(a(177), "4.6", 8, 0), "groundnut": column(a(182), "OIL SEEDS", 10, 0),
@@ -110,7 +115,29 @@ def mandals(ab, path, metrics, matrix):
     units = json.loads((OUT / "units/mandals.json").read_text("utf-8"))["units"]
     name = {u["id"][2:]: u["name"]["en"] for u in units}; home = {u["id"][2:]: int(u["parent"][2:]) for u in units}
     got, city, joined, listed = {k: {} for k in book}, {k: {} for k in book}, {k: set() for k in book}, set()
+    no_share = set()
+    size = lambda x: sum(x["mandals"].values()) + sum(x["city"].values())  # noqa: E731
     for vol, keys in json.loads(Path(path).read_text()).items():
+        # Total cropped area: table 5.4 ("gross area sown") before table 5.2. Ananthapuramu prints the column of 5.2 against the wrong mandals and Manyam swaps
+        # Kurupam and Palakonda there; the totals are the same, so no sum can show it. 5.4 is used if its total is that of 5.2 or of the abstract.
+        old, g = keys.get("land_cropped"), keys.get("gross_54"); net, table_no = keys.get("land_net"), "5.2"
+        if g and g["whole"] and (old and old["whole"] and abs(size(g) - size(old)) <= 1 or abs(size(g) - book["cropped"][handbook.V2D[vol][0]]) <= 1):
+            differ = [f"{name[c]} {old['mandals'][c]:.0f} -> {v:.0f}" for c, v in g["mandals"].items() if old and old["whole"] and c in old["mandals"] and old["mandals"][c] != v]
+            print(f"cropped area {vol}: table 5.4, different from 5.2 in {len(differ)} mandals", "; ".join(differ))
+            keys["land_cropped"], net, table_no = g, keys.get("net_54") or net, "5.4"
+        else:
+            print(f"cropped area {vol}: table 5.2 ({'5.4 not read' if not g else f'total of 5.4 is {size(g):.0f}'})")
+            if vol == "Ananthapuramu":
+                keys.pop("land_cropped", None)
+        if net and keys.get("land_cropped"):
+            for c, (gross, sown) in READ_BY_EYE.get(vol, {}).items():
+                print(f"cropped area {vol}: {name[c]} {keys['land_cropped']['mandals'][c]:.0f} -> {gross} (table 5.4)")
+                keys["land_cropped"]["mandals"][c], net["mandals"][c] = gross, sown
+            bad = [c for c, v in keys["land_cropped"]["mandals"].items() if v < net["mandals"].get(c, 0)]
+            no_share |= set(bad)
+            print(f"   {table_no}: compared with net sown in {len(net['mandals'])} mandals; smaller, so no shares:", [name[c] for c in bad])
+        elif keys.get("land_cropped"):
+            print(f"   {table_no}: net sown not read, not compared")
         d = handbook.V2D[vol][0]; listed |= set(keys.get("hb_pop2011", {}).get("mandals", {}))
         for k in book:
             x = keys.get("land_cropped" if k == "cropped" else k)
@@ -150,14 +177,14 @@ def mandals(ab, path, metrics, matrix):
     for k in crops[1:]:  # paddy by mandal is in the main table already
         en, te = NAMES[k]
         metrics.append(m(f"{k}_ha_2023", f"{en}: area, 2023-24", f"{te} విస్తీర్ణం, 2023-24", "ha", HB, "2024-03-31", Y24, None, "0",
-                         "Mandals: as printed in the District Handbooks 2024. A district is the sum of its mandals, worked out by us.", ("district", "mandal")))
+                         "Mandals: as printed in the District Handbooks 2024; districts: our sum of the mandals.", ("district", "mandal")))
         get[metrics[-1]["key"]] = lambda f, k=k: None if f(k) is None else round(f(k))
     keys = list(get)
     codes = [int(u[2:]) for u in matrix["district"]["units"]]
     for i, d in enumerate(codes):
         matrix["district"]["values"][i] += [get[k](lambda x, d=d: whole(x, d)) for k in keys]
     matrix["district"]["metrics"] = matrix["district"]["metrics"] + keys
-    rows = {c: [get[k](lambda x, c=c: got[x].get(c)) for k in keys] for c in sorted(name, key=int) if c not in split}
+    rows = {c: [None if c in no_share and "_share_" in k else get[k](lambda x, c=c: got[x].get(c)) for k in keys] for c in sorted(name, key=int) if c not in split}
     rows = {c: r for c, r in rows.items() if any(v is not None for v in r)}
     matrix["mandal"] = {"metrics": keys, "units": ["m:" + c for c in rows], "values": list(rows.values())}
     for k in crops:  # today's districts against the books, where the borders are the same
@@ -178,6 +205,16 @@ if __name__ == "__main__":
         mandals(ab, sys.argv[3], metrics, matrix)
     dump = lambda p, x: p.write_text(json.dumps(x, ensure_ascii=False, separators=(",", ":")), "utf-8")  # noqa: E731
     dst = OUT / "stats/extra"
+    for level in ("district", "mandal"):  # what this run changed
+        if (dst / "farm.json").exists() and level in matrix:
+            o = json.loads((dst / "farm.json").read_text("utf-8"))["matrix"].get(level, {"units": [], "metrics": [], "values": []})
+            was = {(u, k): v for u, r in zip(o["units"], o["values"]) for k, v in zip(o["metrics"], r)}; names = {}
+            for f in ("districts", "mandals"):
+                names |= {u["id"]: u["name"]["en"] for u in json.loads((OUT / f"units/{f}.json").read_text("utf-8"))["units"]}
+            for u, r in zip(matrix[level]["units"], matrix[level]["values"]):
+                d = [f"{k} {was.get((u, k))} -> {v}" for k, v in zip(matrix[level]["metrics"], r) if was.get((u, k)) != v]
+                if d:
+                    print("changed:", names[u], "; ".join(d))
     dump(dst / "farm.json", {"metrics": metrics, "matrix": matrix})
     dump(dst / "index.json", sorted({*json.loads((dst / "index.json").read_text("utf-8")), "farm.json"}))
     print(len(metrics), "metrics", (dst / "farm.json").stat().st_size, "bytes")

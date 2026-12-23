@@ -9,10 +9,12 @@ import handbook
 T = r"principalcrop|principlecrop"
 # Kakinada prints the word "paddy" as "p" plus a picture; farm.py compares every sum with the abstract, so a wrong guess would be seen
 CROPS = {"paddy": r"^(paddy|rice).*total$|^ptotal$", "maize": r"^maize.*total$", "groundnut": r"^groundnut.*total$", "cotton": r"^(total)?cotton.*total$", "chilli": r"^chill.*total$"}
-handbook.SPECS = [s for s in handbook.SPECS if s[0] == "hb_pop2011"] + [("land_cropped", "5.2", r"landutili", r"totalcropped|grossareasown", r"%|percent", "sum")] + [(k, "5.4", T, h, r"irrigated", "sum") for k, h in CROPS.items()]
+handbook.SPECS = [s for s in handbook.SPECS if s[0] == "hb_pop2011"] + [("land_cropped", "5.2", r"landutili", r"totalcropped|grossareasown", r"%|percent", "sum"),
+    ("land_net", "5.2", r"landutili", r"^netareasown|^netsown", r"%|percent", "sum"),
+    ("gross_54", "5.4", T, r"grossareasown.*total$", r"net", "sum"), ("net_54", "5.4", T, r"^netarea.*total$", r"gross", "sum")] + [(k, "5.4", T, h, r"irrigated", "sum") for k, h in CROPS.items()]
 
 # the volume of Srikakulam has its titles as pictures: page -> title, read in the list of contents
-TITLES = {"Srikakulam": {48: "Rural and urban population", 92: "Land utilisation", 94: "Principal crops", 95: "Principal crops", 100: "Principal crops", 103: "Principal crops"}}
+TITLES = {"Srikakulam": {48: "Rural and urban population", 92: "Land utilisation", 94: "Principal crops", 95: "Principal crops", 100: "Principal crops", 103: "Principal crops", 109: "Principal crops"}}
 plain = handbook.load
 
 

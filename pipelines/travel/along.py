@@ -11,6 +11,7 @@ from pathlib import Path
 import numpy as np
 import osmium, shapely
 from pipelines.common.no_label import NoLabel
+from pipelines.travel.clean import fine
 from graph import state_area
 
 RULES = NoLabel()
@@ -94,6 +95,7 @@ def main(src: Path, out: Path) -> None:
         if k == "hospital" and OTHER_CARE.search(en): continue
         if not en and not te and k not in ("toll", "fuel", "charger", "rest"): continue
         if k in ("hospital", "rest", "food") and PERSON.search(en + " " + te): en = te = ""
+        if not fine(k, en, te, detail(k, t)): continue
         rows[k].append([round(float(x), 5), round(float(y), 5), en, te, detail(k, t)])
     stamp = osmium.io.Reader(str(src / "places.osm.pbf")).header().get("osmosis_replication_timestamp") or datetime.date.today().isoformat()
     (out / "along").mkdir(parents=True, exist_ok=True)

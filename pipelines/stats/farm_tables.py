@@ -30,7 +30,8 @@ def wanted(path):
     land = [i for i in range(40, len(t)) if "landutili" in t[i] and re.search("cropped|grossareasown", t[i]) and "category" not in t[i]][:2]
     crop = [i for i in range(40, len(t)) if re.search(r"mandalwise|seasonwise", t[i]) and re.search(r"principalcrop", t[i]) and re.search(CROPS, t[i])
             and "kharif" in t[i] and "irrigated" not in t[i]]
-    return sorted({*pop, *land, *crop[:14]})
+    gross = [i for i in range(60, len(t)) if "grossareasown" in t[i] and "principalcrop" in t[i] and "category" not in t[i]][:1]  # the last page of table 5.4; later ones are irrigated land
+    return sorted({*pop, *land, *crop[:14], *gross})
 
 
 if __name__ == "__main__":
