@@ -6,24 +6,32 @@ import json, re, sys
 from pathlib import Path
 import shapely
 from shapely.geometry import shape
-from shapely.ops import transform
 from pipelines.common.no_label import NoLabel
 from pipelines.safety.common import KM_LAT, KM_LON, ROOT
 
 RIM_KM = 25
 LISTS = ("hospital_emergency", "hospital", "police", "fire", "shelter")
+# Places the map calls a hospital but which do not treat an injured person: animals, tests only, other schools of medicine, shops, single treatments.
+OTHER = re.compile(r"\b(?:animals?|vet\w*|cattle|poultry|pets?|ayur\w*|aayur\w*|ayush ayur\w*|unani|siddha hospital|natur\w* ?cure|naturopath\w*|yoga|acupunct\w*|physio\w*|piles|stopiles|hair|psychi?r?iatr\w*|psychat\w*|de-?addiction|"
+                   r"netra\w*|fingerprinting|blood bank|medical (?:shop|store|hall|lab)|medicals|pharmacy|pharma|ct scan|grounds|vidyasala|vaidyasala|panchakarma)\b|పశు|వెటర్నరీ|ఆయుర్వే|హోమియో|కంటి|దంత|యునాని|ఫిజియో", re.I)
+TESTS = re.compile(r"\bdiagnos\w*|\blabs?\b|\bscan\w*", re.I)
 PLANT = re.compile(r"\b(?:NCTPS|NTPC|thermal|refinery|steel plant|airport|port trust)\b", re.I)            # fire stations of a works, not of the public
-NO_STATION = re.compile(r"\b(?:superintendent|commissioner|commissionerate|quarters?|academy|training|club|ground|canteen|welfare|office|dsp|sp|dig|railway|rpf|traffic|parade|crime|cid|acb|excise|mess|"
-                        r"petrol|hostel|kalyana\w*|control room)\b|చెక్ ?పోస్ట్|\bcheck ?post\b", re.I)      # offices and barracks: nobody takes an emergency there
+# Only where the name says that it is a police station (or it has a Telugu name only): offices, barracks, jails, posts of special units take no emergency.
+STATION = re.compile(r"\bpol\w+ sta\w*|\bP\.?S\.?$|\bPS\b|\bthana\b|\bout ?post\b|పోలీస్ ?స్టేషన్|పోలీసు ?స్టేషన్", re.I)
+NOT_FOR_ALL = re.compile(r"\b(?:traffic|railway|special|force|jail|excise|cyber|crime|cid|control|office|parking|quarters|training)\b", re.I)
 
 
 def main(points: str) -> None:
     rules, raw = NoLabel(), json.loads(Path(points).read_text("utf-8"))
     along = {k: json.loads((ROOT / f"out/travel/along/{k}.json").read_text("utf-8")) for k in ("hospital", "police")}
     all_ = {k: [] for k in LISTS}
+    out = 0
     for lon, lat, en, te, detail in along["hospital"]["items"]:
+        if OTHER.search(en + " " + te) and not re.search(r"allopath|college.{0,20}hospital", en, re.I) or TESTS.search(en) and not re.search(r"hospital|clinic|nursing", en, re.I):
+            out += 1; continue
         all_["hospital_emergency" if "emergency" in detail.split(";") else "hospital"].append([lon, lat, en, te])
-    left = [r for r in along["police"]["items"] if NO_STATION.search(r[2]) and not re.search(r"police station|\bPS\b", r[2], re.I)]
+    print("hospital rows left out (animals, tests only, ayurveda and the like):", out)
+    left = [r for r in along["police"]["items"] if not STATION.search(r[2] or r[3]) or NOT_FOR_ALL.search(r[2])]
     all_["police"] = [r[:4] for r in along["police"]["items"] if r not in left]
     all_["fire"] = [r for r in raw["fire"] if not PLANT.search(r[2])]
     all_["shelter"] = raw["shelter"]
@@ -32,7 +40,7 @@ def main(points: str) -> None:
         all_[k] = [r for r in all_[k] if rules.name_ok(r[2]) and rules.name_ok(r[3])]
     as_of = min(raw["as_of"], *(a["as_of"] for a in along.values()))
     folder = ROOT / "out/safety/district"; folder.mkdir(parents=True, exist_ok=True)
-    flat = lambda g: transform(lambda x, y, z=None: (x * KM_LON, y * KM_LAT), g)
+    flat = lambda g: shapely.transform(g, lambda p: p * [KM_LON, KM_LAT])
     n, table = 0, []
     for f in json.loads((ROOT / "out/units/districts.geojson").read_text("utf-8"))["features"]:
         uid = f["properties"].get("id") or f["id"]
