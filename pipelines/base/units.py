@@ -197,7 +197,7 @@ for r in read("statewise_ulbs_coverage"): cover[r["Local Body Code"]][(r["Distri
 KIND = {"4": {"en": "Municipal corporation", "te": "నగర పాలక సంస్థ"}, "5": {"en": "Municipality", "te": "పురపాలక సంఘం"}, "7": {"en": "Town council (Nagar panchayat)", "te": "నగర పంచాయతీ"}}
 towns, tstat = [], Counter()
 for r in read("urban_local_bodies"):
-    c, en = r["Local Body Code"], tidy(re.sub(r"\b(greater|municipal corporation|municipality|nagar panchayat)\b", " ", r["Local Body Name (In English)"], flags=re.I))
+    c, en = r["Local Body Code"], tidy(re.sub(r"\b(greater|municipal corporation|municipality|nagar panchayat)\b", " ", re.sub(r"\((kurnool|nellore)\)", " ", r["Local Body Name (In English)"], flags=re.I), flags=re.I))
     where = cover[c].most_common(1)[0][0] if cover[c] else (None, None)
     d = where[0] if where[0] in dist else None
     zone = dist[d].buffer(0.02) if d else None

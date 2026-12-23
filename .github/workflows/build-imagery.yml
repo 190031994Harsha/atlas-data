@@ -10,11 +10,9 @@ jobs:
     outputs: { squares: "${{ steps.p.outputs.squares }}" }
     steps:
       - uses: actions/checkout@v7
-      - run: pip install -q numpy shapely pillow && gh release download tiles -p area.geojson
+      - run: pip install -q numpy shapely pillow
       - id: p
-        run: echo "squares=$(python -m pipelines.base.imagery plan $YEAR area.geojson)" | tee -a "$GITHUB_OUTPUT"
-      - uses: actions/upload-artifact@v7
-        with: { name: area, path: area.geojson, retention-days: 1 }
+        run: echo "squares=$(python -m pipelines.base.imagery plan $YEAR pipelines/base/area.geojson)" | tee -a "$GITHUB_OUTPUT"
   square:
     needs: plan
     runs-on: ubuntu-latest
@@ -22,11 +20,9 @@ jobs:
     strategy: { fail-fast: false, max-parallel: 12, matrix: { xy: "${{ fromJson(needs.plan.outputs.squares) }}" } }
     steps:
       - uses: actions/checkout@v7
-      - uses: actions/download-artifact@v7
-        with: { name: area }
       - uses: actions/setup-python@v7
         with: { python-version: "3.13" }
-      - run: pip install -q numpy shapely pillow pyproj rasterio scipy && python -m pipelines.base.imagery block $YEAR area.geojson ${{ matrix.xy }} out
+      - run: pip install -q numpy shapely pillow pyproj rasterio scipy && python -m pipelines.base.imagery block $YEAR pipelines/base/area.geojson ${{ matrix.xy }} out
       - run: echo "name=part-$(echo '${{ matrix.xy }}' | tr ' ' '-')" >> "$GITHUB_ENV"
       - uses: actions/upload-artifact@v7
         with: { name: "${{ env.name }}", path: out, retention-days: 3, compression-level: 0, if-no-files-found: ignore }
