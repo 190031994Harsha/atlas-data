@@ -1,0 +1,233 @@
+# id | word that must stand in the name of that id | other names, separated by ;   Only names in common use. No military places.
+# A name that is also the name of a village is left out, unless it is marked with ! because nearly everybody means the other thing.
+# --- states
+s:28|Andhra Pradesh|AP;!Andhra;Andhrapradesh;Andhra state;!ఆంధ్ర;!ఆంధ్రా;ఏపీ;ఆంధ్రప్రదేశ్
+s:36|Telangana|Telengana;Telangana state
+s:33|Tamil Nadu|Tamilnadu;తమిళ నాడు
+s:21|Odisha|Orissa;ఒరిస్సా;ఒడిస్సా
+s:34|Puducherry|Pondicherry;Pondy;పాండిచ్చేరి
+s:5|Uttarakhand|Uttaranchal
+s:22|Chhattisgarh|Chattisghar;Chhatisgad
+s:35|Andaman|Andamans;Andaman Islands;Andaman and Nicobar;అండమాన్
+s:1|Jammu|Kashmir;Jammu & Kashmir;కాశ్మీర్
+# --- districts
+d:502|Ananthapuramu|Anantapur district;Ananthapur;Anantapuram;Anantapuram district;Anantapuramu;అనంతపురం జిల్లా;అనంతపురము
+d:504|Kadapa|YSR district;YSR Cuddapah;Y.S.R. Kadapa;Kadapa district;Cuddapah district;Cudappah;వైఎస్ఆర్ కడప;వైఎస్సార్ కడప;వై.ఎస్.ఆర్. కడప;వైఎస్సార్ జిల్లా;కడప జిల్లా
+d:505|East Godavari|E Godavari;East Godavary;Toorpu Godavari;EG district;తూర్పుగోదావరి
+d:523|West Godavari|W Godavari;West Godavary;Paschima Godavari;WG district;పశ్చిమగోదావరి
+d:515|Nellore|Nellore district;Potti Sriramulu Nellore;Sri Potti Sreeramulu Nellore;Nelluru district;నెల్లూరు జిల్లా;పొట్టి శ్రీరాములు నెల్లూరు
+d:517|Prakasam|Ongole district;Prakasham;ప్రకాశం జిల్లా;ఒంగోలు జిల్లా
+d:519|Srikakulam|Srikakulam district;Sikkolu district;శ్రీకాకుళం జిల్లా;సిక్కోలు జిల్లా
+d:520|Visakhapatnam|Vizag district;Visakha district;Visakhapatnam district;విశాఖ జిల్లా;విశాఖపట్నం జిల్లా
+d:521|Vizianagaram|Vizianagaram district;Vijayanagaram district;విజయనగరం జిల్లా
+d:743|Manyam|Manyam;Parvatipuram Manyam;Manyam district;Parvathipuram district;మన్యం;మన్యం జిల్లా;పార్వతీపురం జిల్లా;పార్వతీపురం మన్యం జిల్లా
+d:745|Alluri|Alluri;Alluri district;Alluri Seetharama Raju;Alluri Seetarama Raju;Alluri Sitaramaraju;ASR district;Paderu district;అల్లూరి;అల్లూరి జిల్లా;అల్లూరి సీతారామ రాజు;ఏఎస్ఆర్ జిల్లా;పాడేరు జిల్లా
+d:747|Konaseema|Kona Seema;Konaseema district;Ambedkar Konaseema;Dr BR Ambedkar Konaseema;B.R. Ambedkar Konaseema;Amalapuram district;కోనసీమ జిల్లా;అంబేద్కర్ కోనసీమ;డాక్టర్ బి.ఆర్. అంబేద్కర్ కోనసీమ;డా. బి.ఆర్. అంబేద్కర్ కోనసీమ;అమలాపురం జిల్లా
+d:749|NTR|NTR district;N.T.R.;N.T.R. district;Vijayawada district;ఎన్టీఆర్ జిల్లా;ఎన్.టి.ఆర్. జిల్లా;విజయవాడ జిల్లా
+d:751|Palnadu|Palnad;Palnadu district;Narasaraopet district;Narasaraopeta district;పల్నాడు జిల్లా
+d:752|Tirupati|Tirupati district;Balaji district;తిరుపతి జిల్లా;బాలాజీ జిల్లా
+d:753|Annamayya|Annamaiah;Annamayya district;Annamaya;అన్నమయ్య జిల్లా
+d:754|Sathya Sai|Satya Sai;Sathya Sai;Sri Satyasai;Satya Sai district;Sri Satya Sai district;Puttaparthi district;సత్యసాయి;సత్య సాయి;సత్యసాయి జిల్లా;శ్రీ సత్యసాయి జిల్లా;శ్రీ సత్య సాయి;పుట్టపర్తి జిల్లా
+d:510|Krishna|Krishna district;Machilipatnam district;కృష్ణా జిల్లా;మచిలీపట్నం జిల్లా
+d:791|Polavaram|Polavaram district;పోలవరం జిల్లా
+d:790|Markapuram|Markapur district;Markapuram district;మార్కాపురం జిల్లా
+# --- towns
+t:251719|Visakhapatnam|Vishakapatnam;Vishakhapatnam;Visakhapatanam;Visakapatanam;Visakha;Vishakha;Vizag city;Vizagpatnam;Vizagapatnam;City of Destiny;వైజాగ్;విశాఖ;విశాఖ నగరం;వాల్తేరు;విశాఖపట్టణం
+t:251746|Vijayawada|Bejawada;Bezwada;Vijaywada;Vijayawada city;విజయవాడ నగరం
+t:251725|Rajamahendravaram|Rajamahendri;Rajahmundhry;Rajamandry;Rajamandri;Rajmundry;Rajahmahendravaram;రాజమహేంద్రి;రాజమహేంద్రవరము
+t:251750|Machilipatnam|Machlipatnam;Machilipatanam;Masula;Bunder;మచిలీపట్టణం
+t:251731|Kakinada|Coconada;Kakinada city
+t:251772|Nellore|Nelluru;Vikrama Simhapuri;Vikramasimhapuri;Simhapuri;విక్రమ సింహపురి;విక్రమసింహపురి;సింహపురి
+t:251757|Guntur|Gartapuri;గర్తపురి
+t:251789|Kurnool|Kandanavolu;Kurnul;Karnulu;కందనవోలు
+t:251700|Srikakulam|Sikkolu;Sikakulam;Sreekakulam;సిక్కోలు
+t:251709|Vizianagaram|Vijayanagaram;Vizianagram;Vijianagaram;Vizanagaram
+t:248121|Tirupati|Thiruppathi;Tirupathy;Tirupati city;తిరుపతి నగరం
+t:248124|Srikalahasti|Kalahasti;Kalahasthi;Sri Kalahasti;కాళహస్తి;శ్రీ కాళహస్తి
+t:251782|Kadapa|Kadapah;Cudapah;Kadapa city;కడప నగరం
+t:248112|Anantapur|Anantapur city
+t:251727|Samalkot|Samarlakota;Samarlakot;Samalkota
+t:248114|Tadipatri|!Tadpatri;Tadapatri
+t:251787|Yemmiganur|Emmiganur;Yemmiganuru;Emmiganuru
+t:253254|Puttaparthi|Puttaparty;Prasanthi Nilayam;Prashanthi Nilayam;ప్రశాంతి నిలయం
+t:251742|Narasapur|Narsapur;!Narsapuram;Narasapuram
+t:251755|Narasaraopeta|Narasaraopet;Narsaraopet
+t:251743|Palakollu|Palakol;Palacole;Palakole
+t:251745|Nuzvid|Nuziveedu;Nuzividu;Nuzuvidu
+t:248118|Hindupur|Hindupuram
+t:248117|Rayadurg|Rayadurgam
+t:251799|Kalyandurg|Kalyandurgam;Kalyanadurgam
+t:296328|Buchireddypalem|Butchireddypalem;Buchireddipalem
+t:251695|Palasa|Palasa;!Kasibugga;Kasi Bugga;Palasa Kasibugga;పలాస;!కాశీబుగ్గ;!కాశిబుగ్గ
+t:251696|Ichapuram|Ichchapuram;Itchapuram;Ichhapuram
+t:253101|Pulivendula|Pulivendla
+t:251778|Proddatur|Produttur;Proddutur;Produtur
+t:253102|Rajampet|Rajampeta
+t:258054|Yelamanchili|Elamanchili;యలమంచిలి
+t:251738|Tadepalligudem|TP Gudem;T.P. Gudem;Tadepalli Gudem;తాడేపల్లి గూడెం
+t:257906|Jangareddygudem|JR Gudem;Jangareddy Gudem;జంగారెడ్డి గూడెం
+t:251766|Ongole|Ongolu;Vongole;Ongol
+t:251756|Chilakaluripeta|Chilakaluripet;Chilkaluripet
+t:253169|Dhone|Dronachalam;Dhronachalam;ద్రోణాచలం
+t:251797|Gooty|Gutti
+t:248123|Palamaner|Palamaneru
+t:248119|Madanapalle|Madanapalli
+t:251736|Kovvur|Kovvuru
+t:251737|Nidadavole|Nidadavolu;Nidadavol
+t:251703|Salur|Saluru
+t:251786|Rayachoti|Rayachotty
+t:251780|Jammalamadugu|Jammalmadugu
+t:248116|Kadiri|Kadri
+t:248111|Badvel|Badvelu
+t:248125|Nagari|Nagiri
+t:251733|Ramachandrapuram|Ramachandrapur
+t:253297|Mydukur|Mydukuru;Maidukur
+t:251770|Kavali|Kavalli
+t:277319|Jaggayyapeta|Jaggayyapet;Jaggaiahpet
+t:253227|Sullurupeta|Sullurpet;Sullurpeta
+t:257831|Naidupeta|Naidupet;Nayudupeta;Nayudupet
+t:296262|Gurajala|Gurazala
+t:251716|Narsipatnam|Narasipatnam;Narsipatanam
+t:299612|Tadigadapa|!Tadigadapa;!తాడిగడప
+t:251698|Rajam|Razam
+t:251753|Sattenapalle|Sattenapalli
+t:248120|Punganur|Punganuru
+t:257869|Giddalur|Giddaluru
+t:254923|Vuyyuru|Uyyuru;Vuyyur;Uyyur
+t:277317|Yeleswaram|Eleswaram
+o:n8434044218|Amaravati|AP capital;Andhra capital;Amaravati capital;Capital of Andhra Pradesh;అమరావతి రాజధాని;ఏపీ రాజధాని
+# --- mandals
+m:4844|Araku|!Araku;Araku mandal;!అరకు
+m:4865|Bheemunipatnam|Bheemili;Bhimli;Bhimunipatnam;Bheemunipatanam
+m:5250|Mantralayam|Manchala;Mantralaya
+m:6538|Srisailam|Sreesailam mandal;Srisailam mandal
+m:4831|Srungavarapukota|S Kota;S.Kota;Srungavarapu Kota;ఎస్.కోట;ఎస్ కోట
+m:5097|Yerragondapalem|Y Palem;!Yerragonda Palem;వై.పాలెం
+m:5424|Venkatagirikota|V Kota;V.Kota;వి.కోట
+# --- temples and holy places
+o:r21203626|Tirumala|!Tirumala;Thirumala;Tirumala temple;Tirumala Tirupati;Tirupati Balaji;Tirupati temple;Tirumala Balaji temple;Srivari temple;Seven Hills;Yedukondalu;Tirumala hills;!తిరుమల;తిరుమల ఆలయం;తిరుమల కొండ;తిరుపతి బాలాజీ;శ్రీవారి ఆలయం;ఏడుకొండలు
+wd:Q2767976|Srisailam|Srisailam;Srisailam temple;Sreesailam;Mallikarjuna Swamy temple Srisailam;శ్రీశైలం;శ్రీశైలం ఆలయం;శ్రీశైలం గుడి;మల్లన్న ఆలయం శ్రీశైలం
+o:w397989468|Simhachalam|Simhachalam;Simhadri Appanna;Simhachalam Narasimha temple;Appanna temple;సింహాచలం;సింహాద్రి అప్పన్న;అప్పన్న ఆలయం
+o:w1413444562|Kanaka Durga|Durga temple Vijayawada;Kanaka Durga;Kanakadurga temple;Indrakeeladri;Durgamma temple;Bezawada Kanaka Durga;కనకదుర్గ;కనక దుర్గ ఆలయం;దుర్గ గుడి;ఇంద్రకీలాద్రి;బెజవాడ కనకదుర్గ
+o:w170707989|Srikalahasti|Kalahasti temple;Srikalahasteeswara temple;Kalahasteeswara temple;శ్రీకాళహస్తి ఆలయం;కాళహస్తి గుడి
+o:w168016998|Lepakshi|Lepakshi temple;Veerabhadra Swamy temple Lepakshi;లేపాక్షి ఆలయం;లేపాక్షి గుడి
+o:w959013780|Nandi|Lepakshi Basavanna;Lepakshi bull;లేపాక్షి నంది
+o:w456102340|Yaganti|Yaganti;Yaganti Uma Maheswara temple;Yaganti Basavanna;యాగంటి;యాగంటి బసవన్న
+wd:Q24283708|Arasavalli|Arasavalli;!Arasavilli;Arasavilli temple;Suryanarayana temple Arasavalli;అరసవల్లి;!అరసవిల్లి
+o:w782449328|Vontimitta|Vontimitta;Ontimitta;Vontimitta temple;Ontimitta temple;ఒంటిమిట్ట
+wd:Q7559215|Bhimavaram|Somarama;Somaramam;Gunupudi temple;సోమారామం
+o:w956541624|Samarlakota|Kumararama;Kumararamam;Kumara Bhimeswara temple;Samarlakota temple;కుమారారామం
+wd:Q85757626|Draksharama|Draksharamam;Draksharama temple;Bhimeswara temple Draksharama;Daksharamam;ద్రాక్షారామ
+wd:Q6440783|Palakollu|Ksheerarama;Ksheeraramam;Palakollu temple;క్షీరారామం
+o:w527502803|Amararama|Amararama;Amararamam;Amaralingeswara temple;Amareswara temple;Amaravati temple;అమరారామం;అమరలింగేశ్వర ఆలయం;అమరేశ్వర ఆలయం
+o:n243711653|Kanipakam|!Kanipakam;Kanipakam temple;Kanipakam Ganesh temple;Varasiddhi Vinayaka temple;!కాణిపాకం;కాణిపాకం గుడి
+o:n3641813110|Kapila|Kapila Theertham;కపిల తీర్థం;కపిలతీర్థం
+o:n13088088272|Annavaram|!Annavaram;Annavaram Satyanarayana Swamy temple;!అన్నవరం;అన్నవరం గుడి
+o:n4115259592|Dwaraka Tirumala|Chinna Tirupati;Chinna Tirumala;చిన్న తిరుపతి;ద్వారకాతిరుమల
+o:n243711619|Tiruchanur|Tiruchanur;Tiruchanur temple;Alamelu Mangapuram;Alamelumangapuram;తిరుచానూరు;అలమేలు మంగాపురం
+o:w178113824|Govindaraja|Govindaraja Swamy temple;Govindarajaswamy temple;గోవిందరాజ స్వామి ఆలయం
+wd:Q24949503|Mangalagiri|Mangalagiri temple;Panakala Swamy temple;Panakala Narasimha Swamy;పానకాల స్వామి;పానకాల నరసింహ స్వామి
+wd:Q106606477|Ahobilam|Ahobilam temple;Ahobilam Narasimha temple;అహోబిలం ఆలయం
+o:w1104209060|Antarvedi|Antarvedi;Antharvedi temple;Antarvedi Lakshmi Narasimha Swamy temple;అంతర్వేది
+o:w1258892558|Kotappakonda|Kotappa Konda;Trikuteswara temple;Kotappakonda temple;కోటప్ప కొండ
+o:w253664553|Mahanandi|Mahanandi temple;Mahanandiswara temple;మహానంది ఆలయం
+o:n3986411584|Srikurmam|Srikurmam;Sri Kurmam;Kurmanatha temple;శ్రీకూర్మం
+o:w395842217|Srimukhalingam|Mukhalingam;Mukhalingeswara temple;Srimukhalingam temple;ముఖలింగం
+o:w158320187|Mantralayam|Mantralayam temple;Raghavendra Swamy Mutt;Raghavendra Swamy Matham;Mantralayam Mutt;రాఘవేంద్ర స్వామి మఠం;మంత్రాలయం మఠం
+o:n4294978201|Pattiseema|Pattiseema temple;Pattisam;Pattisachalam;పట్టిసం;పట్టిసాచలం
+o:r5781107|Kadiri|Kadiri temple;Kadiri Lakshmi Narasimha Swamy temple;కదిరి ఆలయం
+o:w1243726369|Ramateertham|Ramatheertham temple;రామతీర్థాలు
+o:n11578959730|Gunadala|Gunadala;Gunadala church;Gunadala Matha;Gunadala Mary Matha;గుణదల;గుణదల మాత;గుణదల చర్చి
+o:w278777071|Ameen Peer|Kadapa dargah;Pedda Dargah;Ameen Peer dargah;కడప దర్గా;పెద్ద దర్గా;అమీన్ పీర్ దర్గా
+wd:Q7127849|Surutupalle|Surutapalli;Surutupalli temple;Pallikondeswara temple;సురుటుపల్లి
+wd:Q24948627|Kolletikota|Peddintlamma temple;Kolletikota;Kolleti Kota temple;కొల్లేటికోట;పెద్దింట్లమ్మ
+# --- nature, forts, dams, towns to visit
+wd:Q3536505|Araku|Araku hills;Araku Loya;అరకులోయ;అరకు వ్యాలీ
+o:n4325539761|Borra|Borra Guhalu;Bora caves;బొర్రా కేవ్స్;బొర్రాగుహలు
+o:n4523782074|Belum|Belum Guhalu;Belum cave;బెలుం గుహలు;బెలూం కేవ్స్
+wd:Q3520683|Undavalli|Undavalli;Undavalli Guhalu;ఉండవల్లి
+o:n732234962|Horsley|Horsley Konda;Yenugulla Mallamma Konda;Horsely Hills;హార్స్‌లీ హిల్స్;ఏనుగుల మల్లమ్మ కొండ
+o:n4523313979|Gandikota|Gandikota Fort;Gandikota canyon;Grand Canyon of India;గండికోట లోయ
+o:r9282307|Papikonda|Papikondalu;Papi Kondalu;Papi hills;Papikonda hills;Papikondalu national park;పాపికొండలు;పాపి కొండలు
+o:w135417091|Kolleru|!Kolleru;Kolleru lake;Lake Kolleru;!కొల్లేరు;కొల్లేరు సరస్సు
+wd:Q708366|Pulicat|Pulicat;Lake Pulicat;Pulikat lake;పులికాట్
+o:w671047498|Nelapattu|!Nelapattu;Nellapattu;Nelapattu birds;!నేలపట్టు
+o:r14697187|Coringa|Coringa;Koringa;Coringa mangroves;Koringa sanctuary;కోరింగ
+o:r12896752|Konaseema|Konaseema region;Konaseema delta;కోనసీమ ప్రాంతం
+o:n3085811995|Lambasingi|Lambasingi;!Lammasingi;Lambasinghi;Kashmir of Andhra;Andhra Kashmir;!లమ్మసింగి;ఆంధ్ర కాశ్మీర్;ఆంధ్రా కాశ్మీర్
+o:n370599351|Talakona|Talakona;Talakona waterfalls;Talakona falls;తలకోన
+o:n1170786460|Ethipothala|Ethipothala;Ettipotala falls;Ethipothala waterfalls;ఎత్తిపోతల
+wd:Q18387283|Katiki|Katiki;Katiki waterfalls;కటిక జలపాతం
+o:n405392634|Silathoranam|Silathoranam;Sila Thoranam;శిలాతోరణం
+wd:Q39050223|Erra Matti|Erramatti Dibbalu;Red sand dunes Bheemili;ఎర్రమట్టిదిబ్బలు
+o:w63133082|RK Beach|RK Beach;R.K. Beach;Ramakrishna Beach;Vizag beach;Visakhapatnam beach;ఆర్కే బీచ్;రామకృష్ణ బీచ్;విశాఖ బీచ్;వైజాగ్ బీచ్
+o:w562030077|Rushikonda|!Rushikonda;Rishikonda beach;Rishikonda;!రుషికొండ;!ఋషికొండ
+wd:Q18110547|Bheemili|Bhimili beach;Bheemunipatnam beach;భీమునిపట్నం బీచ్
+o:r20277453|Manginapudi|Machilipatnam beach;Bandar beach;Manginapudi;బందరు బీచ్;మచిలీపట్నం బీచ్;మంగినపూడి
+o:n12078199201|Suryalanka|Bapatla beach;Suryalanka;Surya Lanka beach;బాపట్ల బీచ్;సూర్యలంక
+o:n13204709673|Mypadu|Nellore beach;Mypad beach;Maipadu beach;Mypadu;నెల్లూరు బీచ్;మైపాడు
+o:w146363785|Prakasam Barrage|Vijayawada barrage;Prakasham barrage;Krishna barrage Vijayawada;ప్రకాశం బ్యారేజ్;విజయవాడ బ్యారేజీ
+wd:Q5302740|Dowleswaram|Dowleswaram;Dhavaleswaram barrage;Sir Arthur Cotton Barrage;Arthur Cotton barrage;Cotton barrage;Godavari barrage;Rajahmundry barrage;ధవళేశ్వరం;ధవళేశ్వరం బ్యారేజీ;కాటన్ బ్యారేజీ;గోదావరి బ్యారేజీ
+o:w101362710|Nagarjuna Sagar|Nagarjuna Sagar;Nagarjunasagar;Nagarjunasagar dam;Sagar dam;నాగార్జునసాగర్;నాగార్జున సాగర్;సాగర్ డ్యామ్;నాగార్జునసాగర్ డ్యామ్
+o:w135953153|Srisailam Dam|Srisailam project;Srisailam reservoir;శ్రీశైలం డ్యామ్;శ్రీశైలం ప్రాజెక్టు
+wd:Q21855118|Somasila|!Somasila;Somasila reservoir;!సోమశిల;సోమశిల డ్యామ్
+wd:Q6361260|Kandaleru|Kandaleru;Kandaleru reservoir;కండలేరు;కండలేరు డ్యామ్
+o:w134033292|Zoo|Vizag zoo;Indira Gandhi zoo;Visakha zoo;Indira Gandhi Zoological Park;విశాఖ జూ;వైజాగ్ జూ;ఇందిరా గాంధీ జూ
+o:w1541201271|Zoo|SV Zoo;Sri Venkateswara zoo;Sri Venkateswara Zoological Park;SV zoo park;ఎస్వీ జూ;ఎస్వీ జూ పార్క్
+o:w1261303120|Kailasagiri|Kailasagiri;Kailasagiri park;Kailasagiri hill;కైలాసగిరి కొండ
+o:w617360757|Konda Reddy|Kondareddy Buruju;Konda Reddy Buruju;Kurnool fort;కొండా రెడ్డి బురుజు;కర్నూలు కోట
+o:w1343467575|Ambedkar|Statue of Social Justice;125 feet Ambedkar statue;Swaraj Maidan statue;సామాజిక న్యాయ విగ్రహం
+wd:Q24948232|Dhyana Buddha|Dhyana Buddha;Amaravati Buddha;ధ్యాన బుద్ధ
+o:w335955385|Stupa|Amaravati Stupa;Mahachaitya;Deepaldinne;మహాచైత్యం;దీపాలదిన్నె
+wd:Q7784222|Thimmamma|Thimmamma Marri;Thimmamma banyan;తిమ్మమ్మ మర్రి
+wd:Q2012032|Godavari|Rajahmundry arch bridge;Bowstring bridge Rajahmundry
+wd:Q15263787|Havelock|Old Godavari Bridge;Havelock bridge;హేవలాక్ బ్రిడ్జి;పాత గోదావరి వంతెన
+wd:Q17198871|Bhavani|Bhavani Island;Bhavani Dweepam;Bhavani Dvipam;భవానీ ఐలాండ్;భవాని ద్వీపం
+# --- airports, ports, universities, works, hospitals
+o:w1433987827|Alluri Sitarama Raju|Bhogapuram airport;Bhogapuram international airport;Vizag airport;Vizag international airport;Visakhapatnam airport;Visakhapatnam international airport;New Vizag airport;ASR airport;భోగాపురం విమానాశ్రయం;భోగాపురం ఎయిర్‌పోర్ట్;విశాఖ విమానాశ్రయం;విశాఖపట్నం విమానాశ్రయం;వైజాగ్ ఎయిర్‌పోర్ట్
+o:r20949062|Vijayawada|Gannavaram airport;Vijayawada international airport;Bezawada airport;గన్నవరం విమానాశ్రయం;గన్నవరం ఎయిర్‌పోర్ట్;విజయవాడ ఎయిర్‌పోర్ట్
+o:w82611242|Tirupati|Renigunta airport;Tirupati international airport;Tirupathi airport;రేణిగుంట విమానాశ్రయం;తిరుపతి విమానాశ్రయం;తిరుపతి ఎయిర్‌పోర్ట్
+o:w135670403|Rajahmundry|Rajamahendravaram airport;Madhurapudi airport;మధురపూడి విమానాశ్రయం;రాజమహేంద్రవరం విమానాశ్రయం;రాజమండ్రి ఎయిర్‌పోర్ట్
+o:r17250056|Uyyalawada|Kurnool airport;Orvakal airport;Orvakallu airport;కర్నూలు విమానాశ్రయం;ఓర్వకల్లు విమానాశ్రయం
+o:w824636558|Kadapa|Cuddapah airport;కడప విమానాశ్రయం;కడప ఎయిర్‌పోర్ట్
+o:r14718755|Gangavaram|Adani Gangavaram port;గంగవరం పోర్టు;గంగవరం పోర్ట్
+o:w136146085|Krishnapatnam|Adani Krishnapatnam port;కృష్ణపట్నం పోర్టు;కృష్ణపట్నం పోర్ట్;కృష్ణపట్నం ఓడరేవు
+o:r14279766|Kakinada|Kakinada deep water port;కాకినాడ పోర్టు;కాకినాడ పోర్ట్
+o:w395219953|Steel Plant|Vizag steel plant;Vizag steel;Visakha steel plant;Visakha steel;Rashtriya Ispat Nigam;RINL;Ukku;విశాఖ ఉక్కు;వైజాగ్ స్టీల్ ప్లాంట్;విశాఖ స్టీల్ ప్లాంట్;ఉక్కు కర్మాగారం;విశాఖ ఉక్కు కర్మాగారం
+o:w242291926|Tata Rao|VTPS;Vijayawada thermal power station;Ibrahimpatnam thermal power station;NTTPS;వీటీపీఎస్;విజయవాడ థర్మల్ పవర్ స్టేషన్
+o:w245128513|Rayalaseema|RTPP;Muddanur thermal power station;ఆర్టీపీపీ;రాయలసీమ థర్మల్
+o:w241951906|Simhadri|NTPC Simhadri;Simhadri NTPC;Parawada NTPC;సింహాద్రి ఎన్టీపీసీ
+o:w224474117|King George|KGH;KGH Vizag;KG Hospital Vizag;కేజీహెచ్;కింగ్ జార్జ్ ఆసుపత్రి
+o:w1318191803|Medical Sciences|AIIMS Mangalagiri;AIIMS;Mangalagiri AIIMS;AIIMS Andhra Pradesh;ఎయిమ్స్;ఎయిమ్స్ మంగళగిరి;మంగళగిరి ఎయిమ్స్
+o:w630158587|Andhra University|AU Vizag;Andhra Viswa Kala Parishad;ఆంధ్ర విశ్వవిద్యాలయం;ఆంధ్రా యూనివర్సిటీ;ఆంధ్ర విశ్వకళా పరిషత్
+o:w460132913|Nagarjuna University|ANU;ANU Guntur;Nagarjuna University;నాగార్జున విశ్వవిద్యాలయం;నాగార్జున యూనివర్సిటీ
+o:w1060195327|Management|IIM Vizag;IIM Visakhapatnam;IIMV;ఐఐఎం విశాఖపట్నం;ఐఐఎం విశాఖ
+o:r17933003|Technology|IIT Tirupati;ఐఐటీ తిరుపతి;తిరుపతి ఐఐటీ
+o:w1067118110|Institute of Technology|NIT Andhra Pradesh;NIT Tadepalligudem;NIT AP;ఎన్ఐటీ తాడేపల్లిగూడెం
+o:w625243652|Sri City|IIIT Sri City;IIITS
+o:w1305922377|Petroleum|IIPE;IIPE Vizag
+o:w1319192459|Law|DSNLU;Vizag law university
+o:w208419410|Vemana|YVU;యోగి వేమన విశ్వవిద్యాలయం
+o:n6576960277|Krishnadevaraya|SKU;SK University;SK University Anantapur
+o:w1031494585|Dravidian|Kuppam university;ద్రావిడ విశ్వవిద్యాలయం
+o:n4611803044|Nannaya|Nannaya University;AKNU;ఆదికవి నన్నయ విశ్వవిద్యాలయం;నన్నయ యూనివర్సిటీ
+o:w613354427|Rayalseema|రాయలసీమ విశ్వవిద్యాలయం
+# --- projects
+p:polavaram|Polavaram|Polavaram project;Polavaram dam;Indira Sagar Polavaram project;పోలవరం ప్రాజెక్టు;పోలవరం ప్రాజెక్ట్;పోలవరం డ్యామ్;పోలవరం ఆనకట్ట
+p:veligonda|Veligonda|Poola Subbaiah Veligonda project;Pula Subbaiah Veligonda project;Veligonda tunnel;Veligonda;వెలిగొండ;పూల సుబ్బయ్య వెలిగొండ ప్రాజెక్టు
+p:machilipatnam-port|Machilipatnam|Bandar port;New Bandar port;బందరు పోర్టు;బందరు పోర్ట్;మచిలీపట్నం పోర్ట్
+p:mulapeta-port|Mulapeta|Mulapeta port;Bhavanapadu port;భావనపాడు పోర్టు;మూలపేట పోర్ట్
+p:ramayapatnam-port|Ramayapatnam|Ramayapatnam sea port;రామాయపట్నం పోర్ట్
+p:amaravati-outer-ring-road|outer ring|Amaravati ORR;Amaravathi ring road;అమరావతి ఓఆర్ఆర్;అమరావతి ఔటర్ రింగ్ రోడ్డు
+p:amaravati-railway|Railway to Amaravati|Amaravati railway line;Amaravati rail line;Errupalem Amaravati Nambur line;అమరావతి రైల్వే లైన్
+p:arcelormittal-nippon-steel-plant|Nippon|AMNS steel plant;AM/NS steel plant;ArcelorMittal steel plant;Anakapalli steel plant;Nakkapalli steel plant
+p:nadikude-srikalahasti-line|Nadikude|Nadikudi Srikalahasti railway line;Nadikudi line
+p:kotipalli-narsapur-line|Kotipalli|Kotipalli Narsapur railway line;Konaseema railway line;Konaseema rail line
+p:telugu-ganga|Telugu Ganga|Telugu Ganga;NTR Telugu Ganga;తెలుగు గంగ
+p:tribal-university|Tribal|Central Tribal University;CTUAP;Tribal University Andhra Pradesh;గిరిజన విశ్వవిద్యాలయం
+p:tarakarama-sagar|Taraka|Tarakarama Teertha Sagaram;తారకరామ తీర్థ సాగరం
+p:mallavalli-food-park|Mallavalli|Mallavalli food park;మల్లవల్లి ఫుడ్ పార్క్
+p:uttarandhra-sujala-sravanthi|Uttarandhra|Babu Jagjivan Ram Uttarandhra Sujala Sravanthi;North Andhra Sujala Sravanthi
+p:sangam-barrage|Sangam|Mekapati Goutham Reddy Sangam barrage;సంగం బ్యారేజ్
+p:dagadarthi-airport|Dagadarthi|Nellore airport;నెల్లూరు విమానాశ్రయం
+p:upper-sileru-psp|Sileru|Upper Sileru project

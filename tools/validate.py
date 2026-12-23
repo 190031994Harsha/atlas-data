@@ -14,6 +14,7 @@ OUT = ROOT / "out"
 MAX_BYTES = 2_000_000
 RULES = [  # (glob, schema)
     ("stats/metrics.json", "metrics"), ("stats/matrix/*.json", "matrix"), ("stats/unit/*/*.json", "unit-stats"),
+    ("stats/extra/*.json", "extra-stats"),
     ("projects/index.json", "project-index"), ("projects/india.json", "project-index"),
     ("projects/item/*.json", "project"), ("problems/index.json", "problem-index"), ("catalog.json", "catalog"),
 ]
@@ -79,6 +80,8 @@ def main() -> int:
     for pattern, schema in RULES:
         v = Draft202012Validator(schemas[schema])
         for f in sorted(OUT.glob(pattern)):
+            if schema == "extra-stats" and f.name == "index.json":
+                continue
             data = json.loads(f.read_text(encoding="utf-8"))
             checked += 1
             for e in list(v.iter_errors(data))[:5]:

@@ -1,9 +1,22 @@
-# Placeholder, so that `gh workflow run build-years.yml --ref b/<builder>` works: GitHub only starts workflows by hand
-# whose file name exists on main. The builder replaces this file on the own branch.
+# space: rows of satellite pictures (2017 to 2026) for the cards.
+#   space.zip -> release `tiles` (unpacked into data/space/ by pages.yml), index.json -> branch try/space-rows (the builder commits it to out/space/)
+# One job on purpose: names in a job matrix would be public before the filter has run. Reading is slow, not computing, so many threads do it.
 name: build-years
 on: { workflow_dispatch: {} }
-permissions: { contents: read }
+permissions: { contents: write }
+env: { GH_TOKEN: "${{ github.token }}" }
 jobs:
-  placeholder:
+  make:
     runs-on: ubuntu-latest
-    steps: [{ run: "echo placeholder" }]
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with: { python-version: "3.13" }
+      - run: pip install -q numpy scipy shapely pyproj rasterio pillow osmium pyyaml
+      - run: curl -sSfL --retry 4 -m 1500 -A bharat-atlas-build/0.1 -o /tmp/raw.osm.pbf https://download.openstreetmap.fr/extracts/asia/india/andhra_pradesh-latest.osm.pbf
+      - run: |
+          python -m pipelines.space.rows make work --pbf /tmp/raw.osm.pbf
+          test "$(stat -c %s work/space.zip)" -lt 32000000
+          gh release upload tiles work/space.zip --clobber
+          mkdir hand && cp work/index.json hand/ && bash pipelines/common/handover.sh hand try/space-rows

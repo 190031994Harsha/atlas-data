@@ -1,0 +1,12 @@
+# Our minutes against two public routers: one question a second, 45 pairs. Starts when the pairs change on the branch of the builder.
+name: reach-check
+on: { workflow_dispatch: {}, push: { branches: [c/reach], paths: [pipelines/reach/check_pairs.json] } }
+permissions: { contents: write }
+jobs:
+  ask:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    env: { GH_TOKEN: "${{ github.token }}" }
+    steps:
+      - uses: actions/checkout@v7
+      - run: mkdir hand && python3 pipelines/reach/ask_routers.py pipelines/reach/check_pairs.json hand/answers.json && bash pipelines/common/handover.sh hand try/reach-check

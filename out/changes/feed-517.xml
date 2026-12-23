@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+ <id>urn:bharat-atlas:changes:517</id>
+ <title>Bharat Atlas: what changed, Prakasam | భారత్ అట్లాస్: ఏం మారింది, ప్రకాశం</title>
+ <updated>2026-12-23T00:00:00+05:30</updated>
+ <author>
+  <name>Bharat Atlas</name>
+ </author>
+ <link rel="self" type="application/atom+xml" href="feed-517.xml" />
+ <link rel="alternate" type="text/html" href="../../#s=d:517" />
+ <entry>
+  <id>urn:bharat-atlas:change:blr-vijayawada-14:moved_on:2026-06</id>
+  <title>Bengaluru–Vijayawada expressway, package 14 (Somavarappadu to Muppavaram): work 44.1% → 44.56% | బెంగళూరు–విజయవాడ ఎక్స్‌ప్రెస్‌వే, ప్యాకేజీ 14 (సోమవరప్పాడు–ముప్పవరం): పని 44.1% → 44.56%</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:blr-vijayawada-14" />
+  <link rel="via" href="https://paimana-proj.mospi.gov.in/ReportPage/ViewPdf?id=1321&amp;path=Content%5CArchiveReport%5Cflash%5C2026-27/FlashReport_June_2026.pdf" title="Flash report on central sector projects, June 2026" />
+  <content type="text">June 2026: work 44.1% → 44.56%. Compared with May 2026. Source: Flash report on central sector projects, June 2026, Ministry of Statistics and Programme Implementation.
+2026 జూన్: పని 44.1% → 44.56%. పోల్చినది: 2026 మే. మూలం: Flash report on central sector projects, June 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:blr-vijayawada-12:date_later:2026-05</id>
+  <title>Bengaluru–Vijayawada expressway, package 12 (Polavaram to Marripudi): date still ahead moved later still, November 2026 → May 2027 | బెంగళూరు–విజయవాడ ఎక్స్‌ప్రెస్‌వే, ప్యాకేజీ 12: ఇంకా గడువు మిగిలి ఉండగానే మరింత పొడిగించారు, 2026 నవంబర్ → 2027 మే</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="date_later" />
+  <link rel="alternate" type="text/html" href="../../#s=p:blr-vijayawada-12" />
+  <link rel="via" href="https://paimana-proj.mospi.gov.in/ReportPage/ViewPdf?id=1320&amp;path=Content%5CArchiveReport%5Cflash%5C2026-27/FlashReport_May2026.pdf" title="Flash report on central sector projects, May 2026" />
+  <content type="text">May 2026: date still ahead moved later still, November 2026 → May 2027. Compared with April 2026. Source: Flash report on central sector projects, May 2026, Ministry of Statistics and Programme Implementation.
+2026 మే: ఇంకా గడువు మిగిలి ఉండగానే మరింత పొడిగించారు, 2026 నవంబర్ → 2027 మే. పోల్చినది: 2026 ఏప్రిల్. మూలం: Flash report on central sector projects, May 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:blr-vijayawada-13:date_later:2026-05</id>
+  <title>Bengaluru–Vijayawada expressway, package 13 (Marripudi to Somavarappadu): date still ahead moved later still, September 2026 → April 2027 | బెంగళూరు–విజయవాడ ఎక్స్‌ప్రెస్‌వే, ప్యాకేజీ 13 (మర్రిపూడి–సోమవరప్పాడు): ఇంకా గడువు మిగిలి ఉండగానే మరింత పొడిగించారు, 2026 సెప్టెంబర్ → 2027 ఏప్రిల్</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="date_later" />
+  <link rel="alternate" type="text/html" href="../../#s=p:blr-vijayawada-13" />
+  <link rel="via" href="https://paimana-proj.mospi.gov.in/ReportPage/ViewPdf?id=1320&amp;path=Content%5CArchiveReport%5Cflash%5C2026-27/FlashReport_May2026.pdf" title="Flash report on central sector projects, May 2026" />
+  <content type="text">May 2026: date still ahead moved later still, September 2026 → April 2027. Compared with April 2026. Source: Flash report on central sector projects, May 2026, Ministry of Statistics and Programme Implementation.
+2026 మే: ఇంకా గడువు మిగిలి ఉండగానే మరింత పొడిగించారు, 2026 సెప్టెంబర్ → 2027 ఏప్రిల్. పోల్చినది: 2026 ఏప్రిల్. మూలం: Flash report on central sector projects, May 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:blr-vijayawada-14:date_later:2026-05</id>
+  <title>Bengaluru–Vijayawada expressway, package 14 (Somavarappadu to Muppavaram): date still ahead moved later still, March 2027 → October 2027 | బెంగళూరు–విజయవాడ ఎక్స్‌ప్రెస్‌వే, ప్యాకేజీ 14 (సోమవరప్పాడు–ముప్పవరం): ఇంకా గడువు మిగిలి ఉండగానే మరింత పొడిగించారు, 2027 మార్చి → 2027 అక్టోబర్</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="date_later" />
+  <link rel="alternate" type="text/html" href="../../#s=p:blr-vijayawada-14" />
+  <link rel="via" href="https://paimana-proj.mospi.gov.in/ReportPage/ViewPdf?id=1320&amp;path=Content%5CArchiveReport%5Cflash%5C2026-27/FlashReport_May2026.pdf" title="Flash report on central sector projects, May 2026" />
+  <content type="text">May 2026: date still ahead moved later still, March 2027 → October 2027. Compared with April 2026. Source: Flash report on central sector projects, May 2026, Ministry of Statistics and Programme Implementation.
+2026 మే: ఇంకా గడువు మిగిలి ఉండగానే మరింత పొడిగించారు, 2027 మార్చి → 2027 అక్టోబర్. పోల్చినది: 2026 ఏప్రిల్. మూలం: Flash report on central sector projects, May 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:blr-vijayawada-12:moved_on:2026-05</id>
+  <title>Bengaluru–Vijayawada expressway, package 12 (Polavaram to Marripudi): work 69.6% → 70.2% | బెంగళూరు–విజయవాడ ఎక్స్‌ప్రెస్‌వే, ప్యాకేజీ 12: పని 69.6% → 70.2%</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:blr-vijayawada-12" />
+  <link rel="via" href="https://paimana-proj.mospi.gov.in/ReportPage/ViewPdf?id=1320&amp;path=Content%5CArchiveReport%5Cflash%5C2026-27/FlashReport_May2026.pdf" title="Flash report on central sector projects, May 2026" />
+  <content type="text">May 2026: work 69.6% → 70.2%. Compared with April 2026. Source: Flash report on central sector projects, May 2026, Ministry of Statistics and Programme Implementation.
+2026 మే: పని 69.6% → 70.2%. పోల్చినది: 2026 ఏప్రిల్. మూలం: Flash report on central sector projects, May 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:blr-vijayawada-14:moved_on:2026-05</id>
+  <title>Bengaluru–Vijayawada expressway, package 14 (Somavarappadu to Muppavaram): work 43.16% → 44.1% | బెంగళూరు–విజయవాడ ఎక్స్‌ప్రెస్‌వే, ప్యాకేజీ 14 (సోమవరప్పాడు–ముప్పవరం): పని 43.16% → 44.1%</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:blr-vijayawada-14" />
+  <link rel="via" href="https://paimana-proj.mospi.gov.in/ReportPage/ViewPdf?id=1320&amp;path=Content%5CArchiveReport%5Cflash%5C2026-27/FlashReport_May2026.pdf" title="Flash report on central sector projects, May 2026" />
+  <content type="text">May 2026: work 43.16% → 44.1%. Compared with April 2026. Source: Flash report on central sector projects, May 2026, Ministry of Statistics and Programme Implementation.
+2026 మే: పని 43.16% → 44.1%. పోల్చినది: 2026 ఏప్రిల్. మూలం: Flash report on central sector projects, May 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:blr-vijayawada-12:date_later:2026-04</id>
+  <title>Bengaluru–Vijayawada expressway, package 12 (Polavaram to Marripudi): date still ahead moved later still, August 2026 → November 2026 | బెంగళూరు–విజయవాడ ఎక్స్‌ప్రెస్‌వే, ప్యాకేజీ 12: ఇంకా గడువు మిగిలి ఉండగానే మరింత పొడిగించారు, 2026 ఆగస్టు → 2026 నవంబర్</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="date_later" />
+  <link rel="alternate" type="text/html" href="../../#s=p:blr-vijayawada-12" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1779688125413_332125c5-1fb9-4d23-87ca-dd89fc14cd15_Flash_Report_April_2026.pdf" title="Flash report on central sector projects, April 2026" />
+  <content type="text">April 2026: date still ahead moved later still, August 2026 → November 2026. Compared with March 2026. Source: Flash report on central sector projects, April 2026, Ministry of Statistics and Programme Implementation.
+2026 ఏప్రిల్: ఇంకా గడువు మిగిలి ఉండగానే మరింత పొడిగించారు, 2026 ఆగస్టు → 2026 నవంబర్. పోల్చినది: 2026 మార్చి. మూలం: Flash report on central sector projects, April 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:blr-vijayawada-13:date_later:2026-04</id>
+  <title>Bengaluru–Vijayawada expressway, package 13 (Marripudi to Somavarappadu): date still ahead moved later still, July 2026 → September 2026 | బెంగళూరు–విజయవాడ ఎక్స్‌ప్రెస్‌వే, ప్యాకేజీ 13 (మర్రిపూడి–సోమవరప్పాడు): ఇంకా గడువు మిగిలి ఉండగానే మరింత పొడిగించారు, 2026 జూలై → 2026 సెప్టెంబర్</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="date_later" />
+  <link rel="alternate" type="text/html" href="../../#s=p:blr-vijayawada-13" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1779688125413_332125c5-1fb9-4d23-87ca-dd89fc14cd15_Flash_Report_April_2026.pdf" title="Flash report on central sector projects, April 2026" />
+  <content type="text">April 2026: date still ahead moved later still, July 2026 → September 2026. Compared with March 2026. Source: Flash report on central sector projects, April 2026, Ministry of Statistics and Programme Implementation.
+2026 ఏప్రిల్: ఇంకా గడువు మిగిలి ఉండగానే మరింత పొడిగించారు, 2026 జూలై → 2026 సెప్టెంబర్. పోల్చినది: 2026 మార్చి. మూలం: Flash report on central sector projects, April 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:blr-vijayawada-14:date_later:2026-04</id>
+  <title>Bengaluru–Vijayawada expressway, package 14 (Somavarappadu to Muppavaram): date still ahead moved later still, January 2027 → March 2027 | బెంగళూరు–విజయవాడ ఎక్స్‌ప్రెస్‌వే, ప్యాకేజీ 14 (సోమవరప్పాడు–ముప్పవరం): ఇంకా గడువు మిగిలి ఉండగానే మరింత పొడిగించారు, 2027 జనవరి → 2027 మార్చి</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="date_later" />
+  <link rel="alternate" type="text/html" href="../../#s=p:blr-vijayawada-14" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1779688125413_332125c5-1fb9-4d23-87ca-dd89fc14cd15_Flash_Report_April_2026.pdf" title="Flash report on central sector projects, April 2026" />
+  <content type="text">April 2026: date still ahead moved later still, January 2027 → March 2027. Compared with March 2026. Source: Flash report on central sector projects, April 2026, Ministry of Statistics and Programme Implementation.
+2026 ఏప్రిల్: ఇంకా గడువు మిగిలి ఉండగానే మరింత పొడిగించారు, 2027 జనవరి → 2027 మార్చి. పోల్చినది: 2026 మార్చి. మూలం: Flash report on central sector projects, April 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:blr-vijayawada-12:moved_on:2026-04</id>
+  <title>Bengaluru–Vijayawada expressway, package 12 (Polavaram to Marripudi): work 66.3% → 69.6% | బెంగళూరు–విజయవాడ ఎక్స్‌ప్రెస్‌వే, ప్యాకేజీ 12: పని 66.3% → 69.6%</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:blr-vijayawada-12" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1779688125413_332125c5-1fb9-4d23-87ca-dd89fc14cd15_Flash_Report_April_2026.pdf" title="Flash report on central sector projects, April 2026" />
+  <content type="text">April 2026: work 66.3% → 69.6%. Compared with March 2026. Source: Flash report on central sector projects, April 2026, Ministry of Statistics and Programme Implementation.
+2026 ఏప్రిల్: పని 66.3% → 69.6%. పోల్చినది: 2026 మార్చి. మూలం: Flash report on central sector projects, April 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:blr-vijayawada-14:moved_on:2026-04</id>
+  <title>Bengaluru–Vijayawada expressway, package 14 (Somavarappadu to Muppavaram): work 41.96% → 43.16% | బెంగళూరు–విజయవాడ ఎక్స్‌ప్రెస్‌వే, ప్యాకేజీ 14 (సోమవరప్పాడు–ముప్పవరం): పని 41.96% → 43.16%</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:blr-vijayawada-14" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1779688125413_332125c5-1fb9-4d23-87ca-dd89fc14cd15_Flash_Report_April_2026.pdf" title="Flash report on central sector projects, April 2026" />
+  <content type="text">April 2026: work 41.96% → 43.16%. Compared with March 2026. Source: Flash report on central sector projects, April 2026, Ministry of Statistics and Programme Implementation.
+2026 ఏప్రిల్: పని 41.96% → 43.16%. పోల్చినది: 2026 మార్చి. మూలం: Flash report on central sector projects, April 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:blr-vijayawada-12:date_later:2026-03</id>
+  <title>Bengaluru–Vijayawada expressway, package 12 (Polavaram to Marripudi): date still ahead moved later still, May 2026 → August 2026 | బెంగళూరు–విజయవాడ ఎక్స్‌ప్రెస్‌వే, ప్యాకేజీ 12: ఇంకా గడువు మిగిలి ఉండగానే మరింత పొడిగించారు, 2026 మే → 2026 ఆగస్టు</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="date_later" />
+  <link rel="alternate" type="text/html" href="../../#s=p:blr-vijayawada-12" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1777023713556_6e42b5c9-26c0-4301-8b74-7a12428cc83d_FlashReport_March_2026.pdf" title="Flash report on central sector projects, March 2026" />
+  <content type="text">March 2026: date still ahead moved later still, May 2026 → August 2026. Compared with February 2026. Source: Flash report on central sector projects, March 2026, Ministry of Statistics and Programme Implementation.
+2026 మార్చి: ఇంకా గడువు మిగిలి ఉండగానే మరింత పొడిగించారు, 2026 మే → 2026 ఆగస్టు. పోల్చినది: 2026 ఫిబ్రవరి. మూలం: Flash report on central sector projects, March 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:blr-vijayawada-14:date_later:2026-03</id>
+  <title>Bengaluru–Vijayawada expressway, package 14 (Somavarappadu to Muppavaram): date still ahead moved later still, May 2026 → January 2027 | బెంగళూరు–విజయవాడ ఎక్స్‌ప్రెస్‌వే, ప్యాకేజీ 14 (సోమవరప్పాడు–ముప్పవరం): ఇంకా గడువు మిగిలి ఉండగానే మరింత పొడిగించారు, 2026 మే → 2027 జనవరి</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="date_later" />
+  <link rel="alternate" type="text/html" href="../../#s=p:blr-vijayawada-14" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1777023713556_6e42b5c9-26c0-4301-8b74-7a12428cc83d_FlashReport_March_2026.pdf" title="Flash report on central sector projects, March 2026" />
+  <content type="text">March 2026: date still ahead moved later still, May 2026 → January 2027. Compared with February 2026. Source: Flash report on central sector projects, March 2026, Ministry of Statistics and Programme Implementation.
+2026 మార్చి: ఇంకా గడువు మిగిలి ఉండగానే మరింత పొడిగించారు, 2026 మే → 2027 జనవరి. పోల్చినది: 2026 ఫిబ్రవరి. మూలం: Flash report on central sector projects, March 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:blr-vijayawada-13:date_renewed:2026-03</id>
+  <title>Bengaluru–Vijayawada expressway, package 13 (Marripudi to Somavarappadu): date due by the month of the report moved to a later month, February 2026 → July 2026 | బెంగళూరు–విజయవాడ ఎక్స్‌ప్రెస్‌వే, ప్యాకేజీ 13 (మర్రిపూడి–సోమవరప్పాడు): నివేదిక నెలలోపు ఉన్న గడువును తర్వాతి నెలకు మార్చారు, 2026 ఫిబ్రవరి → 2026 జూలై</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="date_renewed" />
+  <link rel="alternate" type="text/html" href="../../#s=p:blr-vijayawada-13" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1777023713556_6e42b5c9-26c0-4301-8b74-7a12428cc83d_FlashReport_March_2026.pdf" title="Flash report on central sector projects, March 2026" />
+  <content type="text">March 2026: date due by the month of the report moved to a later month, February 2026 → July 2026. Compared with February 2026. Source: Flash report on central sector projects, March 2026, Ministry of Statistics and Programme Implementation.
+2026 మార్చి: నివేదిక నెలలోపు ఉన్న గడువును తర్వాతి నెలకు మార్చారు, 2026 ఫిబ్రవరి → 2026 జూలై. పోల్చినది: 2026 ఫిబ్రవరి. మూలం: Flash report on central sector projects, March 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:blr-vijayawada-12:moved_on:2026-03</id>
+  <title>Bengaluru–Vijayawada expressway, package 12 (Polavaram to Marripudi): work 63% → 66.3% | బెంగళూరు–విజయవాడ ఎక్స్‌ప్రెస్‌వే, ప్యాకేజీ 12: పని 63% → 66.3%</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:blr-vijayawada-12" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1777023713556_6e42b5c9-26c0-4301-8b74-7a12428cc83d_FlashReport_March_2026.pdf" title="Flash report on central sector projects, March 2026" />
+  <content type="text">March 2026: work 63% → 66.3%. Compared with February 2026. Source: Flash report on central sector projects, March 2026, Ministry of Statistics and Programme Implementation.
+2026 మార్చి: పని 63% → 66.3%. పోల్చినది: 2026 ఫిబ్రవరి. మూలం: Flash report on central sector projects, March 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:blr-vijayawada-14:moved_on:2026-03</id>
+  <title>Bengaluru–Vijayawada expressway, package 14 (Somavarappadu to Muppavaram): work 39% → 41.96% | బెంగళూరు–విజయవాడ ఎక్స్‌ప్రెస్‌వే, ప్యాకేజీ 14 (సోమవరప్పాడు–ముప్పవరం): పని 39% → 41.96%</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:blr-vijayawada-14" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1777023713556_6e42b5c9-26c0-4301-8b74-7a12428cc83d_FlashReport_March_2026.pdf" title="Flash report on central sector projects, March 2026" />
+  <content type="text">March 2026: work 39% → 41.96%. Compared with February 2026. Source: Flash report on central sector projects, March 2026, Ministry of Statistics and Programme Implementation.
+2026 మార్చి: పని 39% → 41.96%. పోల్చినది: 2026 ఫిబ్రవరి. మూలం: Flash report on central sector projects, March 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:blr-vijayawada-12:moved_on:2026-02</id>
+  <title>Bengaluru–Vijayawada expressway, package 12 (Polavaram to Marripudi): work 60% → 63% | బెంగళూరు–విజయవాడ ఎక్స్‌ప్రెస్‌వే, ప్యాకేజీ 12: పని 60% → 63%</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:blr-vijayawada-12" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/release_calendar/1774601220124_FlashReport_February_2026.pdf" title="Flash report on central sector projects, February 2026" />
+  <content type="text">February 2026: work 60% → 63%. Compared with January 2026. Source: Flash report on central sector projects, February 2026, Ministry of Statistics and Programme Implementation.
+2026 ఫిబ్రవరి: పని 60% → 63%. పోల్చినది: 2026 జనవరి. మూలం: Flash report on central sector projects, February 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:blr-vijayawada-13:moved_on:2026-02</id>
+  <title>Bengaluru–Vijayawada expressway, package 13 (Marripudi to Somavarappadu): work 68% → 73% | బెంగళూరు–విజయవాడ ఎక్స్‌ప్రెస్‌వే, ప్యాకేజీ 13 (మర్రిపూడి–సోమవరప్పాడు): పని 68% → 73%</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:blr-vijayawada-13" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/release_calendar/1774601220124_FlashReport_February_2026.pdf" title="Flash report on central sector projects, February 2026" />
+  <content type="text">February 2026: work 68% → 73%. Compared with January 2026. Source: Flash report on central sector projects, February 2026, Ministry of Statistics and Programme Implementation.
+2026 ఫిబ్రవరి: పని 68% → 73%. పోల్చినది: 2026 జనవరి. మూలం: Flash report on central sector projects, February 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:blr-vijayawada-14:moved_on:2026-02</id>
+  <title>Bengaluru–Vijayawada expressway, package 14 (Somavarappadu to Muppavaram): work 35% → 39% | బెంగళూరు–విజయవాడ ఎక్స్‌ప్రెస్‌వే, ప్యాకేజీ 14 (సోమవరప్పాడు–ముప్పవరం): పని 35% → 39%</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:blr-vijayawada-14" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/release_calendar/1774601220124_FlashReport_February_2026.pdf" title="Flash report on central sector projects, February 2026" />
+  <content type="text">February 2026: work 35% → 39%. Compared with January 2026. Source: Flash report on central sector projects, February 2026, Ministry of Statistics and Programme Implementation.
+2026 ఫిబ్రవరి: పని 35% → 39%. పోల్చినది: 2026 జనవరి. మూలం: Flash report on central sector projects, February 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+</feed>

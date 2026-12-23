@@ -1,20 +1,37 @@
-# Puts the preview together: app (branch site) + small files (out/) + tile files (release "tiles") and publishes it.
+# Puts the site together: app (branch `site`) + small files (out/) + tile files (release `tiles`) + downloads, checks it and publishes it.
 name: pages
-# Start it with: gh workflow run pages.yml --ref main   (a push to `site` does not start it, that branch holds no workflow files)
+# Publish:  gh workflow run pages.yml --ref main                     (a push to `site` does not start it, that branch holds no workflow files)
+# Try out:  gh workflow run pages.yml --ref c/open -f trial=true     builds and checks everything, never publishes, cannot stop a real publication
+# The programs come from the branch of --ref, the app from `site`, the data from `data`.
+# Search engines are kept away until the repository variable SITE_PUBLIC is exactly `yes`.
+run-name: pages ${{ inputs.trial && 'trial' || '' }} ${{ inputs.site }} ${{ inputs.data }}
 on:
-  workflow_dispatch: {}
-permissions: { contents: read, pages: write, id-token: write }
-concurrency: { group: pages, cancel-in-progress: true }
+  workflow_dispatch:
+    inputs:
+      site: { description: "branch with the built app", default: site }
+      data: { description: "branch whose out/ folder is used", default: main }
+      trial: { description: "only build and check, do not publish", type: boolean, default: false }
+permissions: { contents: read }
+# Only a real publication from main is in the group `pages`; everything else has a group of its own.
+concurrency:
+  group: ${{ github.ref == 'refs/heads/main' && !inputs.trial && 'pages' || format('pages-trial-{0}', github.ref_name) }}
+  cancel-in-progress: true
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
-    environment: { name: github-pages, url: "${{ steps.deploy.outputs.page_url }}" }
+    timeout-minutes: 40
+    permissions: { contents: read, pages: read }
+    env: { SITE_PUBLIC: "${{ vars.SITE_PUBLIC }}" }
     steps:
       - uses: actions/checkout@v7
-        with: { ref: main, path: data }
+        with: { path: code }
       - uses: actions/checkout@v7
-        with: { ref: site, path: _site }
+        with: { ref: "${{ inputs.data || 'main' }}", path: data }
+      - uses: actions/checkout@v7
+        with: { ref: "${{ inputs.site || 'site' }}", path: _site }
+      - uses: actions/setup-python@v7
+        with: { python-version: "3.13" }
+      - run: pip install -q -r code/requirements.txt
       - name: Add small files and tiles
         env: { GH_TOKEN: "${{ github.token }}" }
         run: |
@@ -23,7 +40,9 @@ jobs:
           python3 data/tools/catalog.py
           cp -r data/out/. _site/data/
           gh release download tiles --repo "$GITHUB_REPOSITORY" --dir tiles --pattern '*.pmtiles' || echo "no tiles yet"
-          for f in tiles/*.pmtiles; do [ -e "$f" ] || continue; python3 data/tools/pieces.py "$f" _site/tiles --size 20000000 | tee "$f.json"; done
+          rm -f tiles/imagery-2018.pmtiles tiles/imagery-2021.pmtiles   # the app does not use them (28 MB)
+          rm -f tiles/skyline.pmtiles      # held back by merge 2 until tools/check_cut.py is clean for it (docs/HANDOFF.md of the private repository)
+          for f in tiles/*.pmtiles; do [ -e "$f" ] || continue; python3 code/tools/pieces.py "$f" _site/tiles --size 20000000 | tee "$f.json"; done
           python3 - <<'PY'
           import json, glob, os
           p = "_site/data/catalog.json"; c = json.load(open(p))
@@ -34,10 +53,56 @@ jobs:
           json.dump(c, open(p, "w"), ensure_ascii=False, separators=(",", ":"))
           PY
           touch _site/.nojekyll
-          printf 'User-agent: *\nDisallow: /\n' > _site/robots.txt
-          du -sh _site; test "$(du -sm _site | cut -f1)" -lt 1000
-      - uses: actions/configure-pages@v6
+      - name: Add the satellite strips
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          set -euo pipefail
+          mkdir -p strips && (gh release download tiles --repo "$GITHUB_REPOSITORY" --dir strips --pattern space.zip || echo "no strips yet")
+          if [ -f strips/space.zip ]; then python3 code/pipelines/open/unpack.py _site/data/space strips/space.zip; fi
+      - id: pages
+        if: ${{ !inputs.trial && github.ref == 'refs/heads/main' }}
+        uses: actions/configure-pages@v6
+      - name: Plain pages for every place
+        env: { GH_TOKEN: "${{ github.token }}", BASE_URL: "${{ steps.pages.outputs.base_url || 'https://example.org/atlas' }}" }
+        run: |
+          set -euo pipefail
+          if [ ! -f code/pipelines/pages/make_pages.py ]; then echo "no pages of places yet"; exit 0; fi
+          mkdir -p previews
+          gh release download tiles --repo "$GITHUB_REPOSITORY" --pattern previews.zip --dir . && unzip -q -o previews.zip -d previews || echo "no previews yet"
+          public=(); if [ "$SITE_PUBLIC" = yes ]; then public=(--public); fi
+          python3 code/pipelines/pages/make_pages.py _site --base-url "$BASE_URL" --data data/out --previews previews "${public[@]}"
+      - name: Make the downloads and the page of sources
+        run: |
+          set -euo pipefail
+          python3 code/pipelines/open/downloads.py --data data/out --out _site/data/open
+          python3 code/pipelines/open/trust.py --data data/out --out _site/data/open
+      - name: Look for names and personal data in the downloads
+        run: python3 code/pipelines/open/guard.py _site/data/open
+      - name: Search engines and size
+        run: python3 code/pipelines/open/finish.py _site --public "$([ "$SITE_PUBLIC" = yes ] && echo yes || echo no)"
+      - name: Weight of the first view (only a warning)
+        continue-on-error: true
+        timeout-minutes: 12
+        run: |
+          set -euo pipefail
+          (cd code && npm install --no-save --no-audit --no-fund playwright@1.66.1 && for i in 1 2 3; do timeout 150 npx playwright install --only-shell chromium && break; done)
+          timeout 300 node code/pipelines/open/first_view.mjs _site
+      - uses: actions/upload-artifact@v7
+        if: inputs.trial
+        with: { name: open, path: _site/data/open, retention-days: 3 }
       - uses: actions/upload-pages-artifact@v5
+        if: ${{ !inputs.trial && github.ref == 'refs/heads/main' }}
         with: { path: _site }
+      - if: ${{ inputs.trial || github.ref != 'refs/heads/main' }}
+        run: echo "Not published. Only a run from main without trial is published." >> "$GITHUB_STEP_SUMMARY"
+
+  deploy:
+    needs: build
+    if: ${{ !inputs.trial && github.ref == 'refs/heads/main' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions: { pages: write, id-token: write }
+    environment: { name: github-pages, url: "${{ steps.deploy.outputs.page_url }}" }
+    steps:
       - id: deploy
         uses: actions/deploy-pages@v5

@@ -1,0 +1,421 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+ <id>urn:bharat-atlas:changes:752</id>
+ <title>Bharat Atlas: what changed, Tirupati | భారత్ అట్లాస్: ఏం మారింది, తిరుపతి</title>
+ <updated>2026-12-23T00:00:00+05:30</updated>
+ <author>
+  <name>Bharat Atlas</name>
+ </author>
+ <link rel="self" type="application/atom+xml" href="feed-752.xml" />
+ <link rel="alternate" type="text/html" href="../../#s=d:752" />
+ <entry>
+  <id>urn:bharat-atlas:change:chennai-tada-road:date_renewed:2026-10</id>
+  <title>Chennai to Tada, NH-16: six lanes, remaining work: date due by the month of the report moved to a later month, October 2026 → November 2026 | చెన్నై–తడ ఆరు వరుసల రహదారి: మిగిలిన పనులు, ఎన్‌హెచ్-16: నివేదిక నెలలోపు ఉన్న గడువును తర్వాతి నెలకు మార్చారు, 2026 అక్టోబర్ → 2026 నవంబర్</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="date_renewed" />
+  <link rel="alternate" type="text/html" href="../../#s=p:chennai-tada-road" />
+  <link rel="via" href="https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf" title="Flash report on central sector projects, October 2026" />
+  <content type="text">October 2026: date due by the month of the report moved to a later month, October 2026 → November 2026. Compared with September 2026. Source: Flash report on central sector projects, October 2026, Ministry of Statistics and Programme Implementation.
+2026 అక్టోబర్: నివేదిక నెలలోపు ఉన్న గడువును తర్వాతి నెలకు మార్చారు, 2026 అక్టోబర్ → 2026 నవంబర్. పోల్చినది: 2026 సెప్టెంబర్. మూలం: Flash report on central sector projects, October 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:renigunta-naidupeta-road:date_renewed:2026-10</id>
+  <title>Renigunta to Naidupeta, NH-71: date due by the month of the report moved to a later month, October 2026 → November 2026 | రేణిగుంట–నాయుడుపేట రహదారి, ఎన్‌హెచ్-71: నివేదిక నెలలోపు ఉన్న గడువును తర్వాతి నెలకు మార్చారు, 2026 అక్టోబర్ → 2026 నవంబర్</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="date_renewed" />
+  <link rel="alternate" type="text/html" href="../../#s=p:renigunta-naidupeta-road" />
+  <link rel="via" href="https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf" title="Flash report on central sector projects, October 2026" />
+  <content type="text">October 2026: date due by the month of the report moved to a later month, October 2026 → November 2026. Compared with September 2026. Source: Flash report on central sector projects, October 2026, Ministry of Statistics and Programme Implementation.
+2026 అక్టోబర్: నివేదిక నెలలోపు ఉన్న గడువును తర్వాతి నెలకు మార్చారు, 2026 అక్టోబర్ → 2026 నవంబర్. పోల్చినది: 2026 సెప్టెంబర్. మూలం: Flash report on central sector projects, October 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:orampadu-renigunta-road:moved_on:2026-10</id>
+  <title>China Orampadu to Renigunta, NH-716: four lanes: work 2.25% → 5.2% | చిన్న ఓరంపాడు–రేణిగుంట నాలుగు వరుసల రహదారి, ఎన్‌హెచ్-716: పని 2.25% → 5.2%</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:orampadu-renigunta-road" />
+  <link rel="via" href="https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf" title="Flash report on central sector projects, October 2026" />
+  <content type="text">October 2026: work 2.25% → 5.2%. Compared with September 2026. Source: Flash report on central sector projects, October 2026, Ministry of Statistics and Programme Implementation.
+2026 అక్టోబర్: పని 2.25% → 5.2%. పోల్చినది: 2026 సెప్టెంబర్. మూలం: Flash report on central sector projects, October 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:chennai-tada-road:date_renewed:2026-09</id>
+  <title>Chennai to Tada, NH-16: six lanes, remaining work: date due by the month of the report moved to a later month, September 2026 → October 2026 | చెన్నై–తడ ఆరు వరుసల రహదారి: మిగిలిన పనులు, ఎన్‌హెచ్-16: నివేదిక నెలలోపు ఉన్న గడువును తర్వాతి నెలకు మార్చారు, 2026 సెప్టెంబర్ → 2026 అక్టోబర్</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="date_renewed" />
+  <link rel="alternate" type="text/html" href="../../#s=p:chennai-tada-road" />
+  <link rel="via" href="https://paimana-proj.mospi.gov.in/ReportPage/ViewPdf?id=1324&amp;path=Content%5CArchiveReport%5Cflash%5C2026-27/FlashReport_September_2026.pdf" title="Flash report on central sector projects, September 2026" />
+  <content type="text">September 2026: date due by the month of the report moved to a later month, September 2026 → October 2026. Compared with August 2026. Source: Flash report on central sector projects, September 2026, Ministry of Statistics and Programme Implementation.
+2026 సెప్టెంబర్: నివేదిక నెలలోపు ఉన్న గడువును తర్వాతి నెలకు మార్చారు, 2026 సెప్టెంబర్ → 2026 అక్టోబర్. పోల్చినది: 2026 ఆగస్టు. మూలం: Flash report on central sector projects, September 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:renigunta-naidupeta-road:date_renewed:2026-09</id>
+  <title>Renigunta to Naidupeta, NH-71: date due by the month of the report moved to a later month, September 2026 → October 2026 | రేణిగుంట–నాయుడుపేట రహదారి, ఎన్‌హెచ్-71: నివేదిక నెలలోపు ఉన్న గడువును తర్వాతి నెలకు మార్చారు, 2026 సెప్టెంబర్ → 2026 అక్టోబర్</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="date_renewed" />
+  <link rel="alternate" type="text/html" href="../../#s=p:renigunta-naidupeta-road" />
+  <link rel="via" href="https://paimana-proj.mospi.gov.in/ReportPage/ViewPdf?id=1324&amp;path=Content%5CArchiveReport%5Cflash%5C2026-27/FlashReport_September_2026.pdf" title="Flash report on central sector projects, September 2026" />
+  <content type="text">September 2026: date due by the month of the report moved to a later month, September 2026 → October 2026. Compared with August 2026. Source: Flash report on central sector projects, September 2026, Ministry of Statistics and Programme Implementation.
+2026 సెప్టెంబర్: నివేదిక నెలలోపు ఉన్న గడువును తర్వాతి నెలకు మార్చారు, 2026 సెప్టెంబర్ → 2026 అక్టోబర్. పోల్చినది: 2026 ఆగస్టు. మూలం: Flash report on central sector projects, September 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:renigunta-gooty-bypass-lines:restated:2026-09</id>
+  <title>Renigunta, Wadi and Gooty: railway bypass lines: figure restated in the report, 50% → 95% | రేణిగుంట, వాడి, గుత్తి: బైపాస్ రైలు మార్గాలు: నివేదికలో పని శాతాన్ని సవరించారు, 50% → 95%</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="restated" />
+  <link rel="alternate" type="text/html" href="../../#s=p:renigunta-gooty-bypass-lines" />
+  <link rel="via" href="https://paimana-proj.mospi.gov.in/ReportPage/ViewPdf?id=1324&amp;path=Content%5CArchiveReport%5Cflash%5C2026-27/FlashReport_September_2026.pdf" title="Flash report on central sector projects, September 2026" />
+  <content type="text">September 2026: figure restated in the report, 50% → 95%. Compared with August 2026. Source: Flash report on central sector projects, September 2026, Ministry of Statistics and Programme Implementation.
+2026 సెప్టెంబర్: నివేదికలో పని శాతాన్ని సవరించారు, 50% → 95%. పోల్చినది: 2026 ఆగస్టు. మూలం: Flash report on central sector projects, September 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:chennai-tada-road:date_renewed:2026-08</id>
+  <title>Chennai to Tada, NH-16: six lanes, remaining work: date due by the month of the report moved to a later month, August 2026 → September 2026 | చెన్నై–తడ ఆరు వరుసల రహదారి: మిగిలిన పనులు, ఎన్‌హెచ్-16: నివేదిక నెలలోపు ఉన్న గడువును తర్వాతి నెలకు మార్చారు, 2026 ఆగస్టు → 2026 సెప్టెంబర్</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="date_renewed" />
+  <link rel="alternate" type="text/html" href="../../#s=p:chennai-tada-road" />
+  <link rel="via" href="https://paimana-proj.mospi.gov.in/ReportPage/ViewPdf?id=1323&amp;path=Content%5CArchiveReport%5Cflash%5C2026-27/FlashReport_August_2026.pdf" title="Flash report on central sector projects, August 2026" />
+  <content type="text">August 2026: date due by the month of the report moved to a later month, August 2026 → September 2026. Compared with July 2026. Source: Flash report on central sector projects, August 2026, Ministry of Statistics and Programme Implementation.
+2026 ఆగస్టు: నివేదిక నెలలోపు ఉన్న గడువును తర్వాతి నెలకు మార్చారు, 2026 ఆగస్టు → 2026 సెప్టెంబర్. పోల్చినది: 2026 జూలై. మూలం: Flash report on central sector projects, August 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:naidupeta-turpukanupur-road:date_earlier:2026-08</id>
+  <title>Naidupeta to Turpu Kanupur: six lanes: date set earlier, October 2027 → September 2027 | నాయుడుపేట–తూర్పు కనుపూరు ఆరు వరుసల రహదారి: గడువు తగ్గించారు, 2027 అక్టోబర్ → 2027 సెప్టెంబర్</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="date_earlier" />
+  <link rel="alternate" type="text/html" href="../../#s=p:naidupeta-turpukanupur-road" />
+  <link rel="via" href="https://paimana-proj.mospi.gov.in/ReportPage/ViewPdf?id=1323&amp;path=Content%5CArchiveReport%5Cflash%5C2026-27/FlashReport_August_2026.pdf" title="Flash report on central sector projects, August 2026" />
+  <content type="text">August 2026: date set earlier, October 2027 → September 2027. Compared with July 2026. Source: Flash report on central sector projects, August 2026, Ministry of Statistics and Programme Implementation.
+2026 ఆగస్టు: గడువు తగ్గించారు, 2027 అక్టోబర్ → 2027 సెప్టెంబర్. పోల్చినది: 2026 జూలై. మూలం: Flash report on central sector projects, August 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:tirupati-katpadi-doubling:date_later:2026-07</id>
+  <title>Tirupati to Katpadi: second track, 104 km: date still ahead moved later still, March 2029 → April 2029 | తిరుపతి–కాట్పాడి రెండో రైలు మార్గం, 104 కి.మీ.: ఇంకా గడువు మిగిలి ఉండగానే మరింత పొడిగించారు, 2029 మార్చి → 2029 ఏప్రిల్</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="date_later" />
+  <link rel="alternate" type="text/html" href="../../#s=p:tirupati-katpadi-doubling" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1787656864174_db1695c9-b038-4c20-964f-8cf5f2cdda5f_FlashReport_July_2026_.pdf" title="Flash report on central sector projects, July 2026" />
+  <content type="text">July 2026: date still ahead moved later still, March 2029 → April 2029. Compared with June 2026. Source: Flash report on central sector projects, July 2026, Ministry of Statistics and Programme Implementation.
+2026 జూలై: ఇంకా గడువు మిగిలి ఉండగానే మరింత పొడిగించారు, 2029 మార్చి → 2029 ఏప్రిల్. పోల్చినది: 2026 జూన్. మూలం: Flash report on central sector projects, July 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:chennai-tada-road:date_renewed:2026-07</id>
+  <title>Chennai to Tada, NH-16: six lanes, remaining work: date due by the month of the report moved to a later month, July 2026 → August 2026 | చెన్నై–తడ ఆరు వరుసల రహదారి: మిగిలిన పనులు, ఎన్‌హెచ్-16: నివేదిక నెలలోపు ఉన్న గడువును తర్వాతి నెలకు మార్చారు, 2026 జూలై → 2026 ఆగస్టు</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="date_renewed" />
+  <link rel="alternate" type="text/html" href="../../#s=p:chennai-tada-road" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1787656864174_db1695c9-b038-4c20-964f-8cf5f2cdda5f_FlashReport_July_2026_.pdf" title="Flash report on central sector projects, July 2026" />
+  <content type="text">July 2026: date due by the month of the report moved to a later month, July 2026 → August 2026. Compared with June 2026. Source: Flash report on central sector projects, July 2026, Ministry of Statistics and Programme Implementation.
+2026 జూలై: నివేదిక నెలలోపు ఉన్న గడువును తర్వాతి నెలకు మార్చారు, 2026 జూలై → 2026 ఆగస్టు. పోల్చినది: 2026 జూన్. మూలం: Flash report on central sector projects, July 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:renigunta-gooty-bypass-lines:cost_changed:2026-07</id>
+  <title>Renigunta, Wadi and Gooty: railway bypass lines: cost in the report changed from ₹543 crore to ₹850.74 crore | రేణిగుంట, వాడి, గుత్తి: బైపాస్ రైలు మార్గాలు: నివేదికలో వ్యయం ₹543 కోట్ల నుంచి ₹850.74 కోట్లకు మారింది</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="cost_changed" />
+  <link rel="alternate" type="text/html" href="../../#s=p:renigunta-gooty-bypass-lines" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1787656864174_db1695c9-b038-4c20-964f-8cf5f2cdda5f_FlashReport_July_2026_.pdf" title="Flash report on central sector projects, July 2026" />
+  <content type="text">July 2026: cost in the report changed from ₹543 crore to ₹850.74 crore. Compared with June 2026. Source: Flash report on central sector projects, July 2026, Ministry of Statistics and Programme Implementation.
+2026 జూలై: నివేదికలో వ్యయం ₹543 కోట్ల నుంచి ₹850.74 కోట్లకు మారింది. పోల్చినది: 2026 జూన్. మూలం: Flash report on central sector projects, July 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:renigunta-gooty-bypass-lines:restated:2026-07</id>
+  <title>Renigunta, Wadi and Gooty: railway bypass lines: figure restated in the report, 89.04% → 50% | రేణిగుంట, వాడి, గుత్తి: బైపాస్ రైలు మార్గాలు: నివేదికలో పని శాతాన్ని సవరించారు, 89.04% → 50%</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="restated" />
+  <link rel="alternate" type="text/html" href="../../#s=p:renigunta-gooty-bypass-lines" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1787656864174_db1695c9-b038-4c20-964f-8cf5f2cdda5f_FlashReport_July_2026_.pdf" title="Flash report on central sector projects, July 2026" />
+  <content type="text">July 2026: figure restated in the report, 89.04% → 50%. Compared with June 2026. Source: Flash report on central sector projects, July 2026, Ministry of Statistics and Programme Implementation.
+2026 జూలై: నివేదికలో పని శాతాన్ని సవరించారు, 89.04% → 50%. పోల్చినది: 2026 జూన్. మూలం: Flash report on central sector projects, July 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:naidupeta-turpukanupur-road:moved_on:2026-07</id>
+  <title>Naidupeta to Turpu Kanupur: six lanes: work 48.9% → 53.7% | నాయుడుపేట–తూర్పు కనుపూరు ఆరు వరుసల రహదారి: పని 48.9% → 53.7%</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:naidupeta-turpukanupur-road" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1787656864174_db1695c9-b038-4c20-964f-8cf5f2cdda5f_FlashReport_July_2026_.pdf" title="Flash report on central sector projects, July 2026" />
+  <content type="text">July 2026: work 48.9% → 53.7%. Compared with June 2026. Source: Flash report on central sector projects, July 2026, Ministry of Statistics and Programme Implementation.
+2026 జూలై: పని 48.9% → 53.7%. పోల్చినది: 2026 జూన్. మూలం: Flash report on central sector projects, July 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:orampadu-renigunta-road:moved_on:2026-07</id>
+  <title>China Orampadu to Renigunta, NH-716: four lanes: work 0% → 2.25% | చిన్న ఓరంపాడు–రేణిగుంట నాలుగు వరుసల రహదారి, ఎన్‌హెచ్-716: పని 0% → 2.25%</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:orampadu-renigunta-road" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1787656864174_db1695c9-b038-4c20-964f-8cf5f2cdda5f_FlashReport_July_2026_.pdf" title="Flash report on central sector projects, July 2026" />
+  <content type="text">July 2026: work 0% → 2.25%. Compared with June 2026. Source: Flash report on central sector projects, July 2026, Ministry of Statistics and Programme Implementation.
+2026 జూలై: పని 0% → 2.25%. పోల్చినది: 2026 జూన్. మూలం: Flash report on central sector projects, July 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:puttur-border-road:moved_on:2026-07</id>
+  <title>Tamil Nadu border to Puttur, NH-716: work 39.57% → 42.48% | తమిళనాడు సరిహద్దు–పుత్తూరు రహదారి, ఎన్‌హెచ్-716: పని 39.57% → 42.48%</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:puttur-border-road" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1787656864174_db1695c9-b038-4c20-964f-8cf5f2cdda5f_FlashReport_July_2026_.pdf" title="Flash report on central sector projects, July 2026" />
+  <content type="text">July 2026: work 39.57% → 42.48%. Compared with June 2026. Source: Flash report on central sector projects, July 2026, Ministry of Statistics and Programme Implementation.
+2026 జూలై: పని 39.57% → 42.48%. పోల్చినది: 2026 జూన్. మూలం: Flash report on central sector projects, July 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:chennai-tada-road:date_renewed:2026-06</id>
+  <title>Chennai to Tada, NH-16: six lanes, remaining work: date due by the month of the report moved to a later month, June 2026 → July 2026 | చెన్నై–తడ ఆరు వరుసల రహదారి: మిగిలిన పనులు, ఎన్‌హెచ్-16: నివేదిక నెలలోపు ఉన్న గడువును తర్వాతి నెలకు మార్చారు, 2026 జూన్ → 2026 జూలై</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="date_renewed" />
+  <link rel="alternate" type="text/html" href="../../#s=p:chennai-tada-road" />
+  <link rel="via" href="https://paimana-proj.mospi.gov.in/ReportPage/ViewPdf?id=1321&amp;path=Content%5CArchiveReport%5Cflash%5C2026-27/FlashReport_June_2026.pdf" title="Flash report on central sector projects, June 2026" />
+  <content type="text">June 2026: date due by the month of the report moved to a later month, June 2026 → July 2026. Compared with May 2026. Source: Flash report on central sector projects, June 2026, Ministry of Statistics and Programme Implementation.
+2026 జూన్: నివేదిక నెలలోపు ఉన్న గడువును తర్వాతి నెలకు మార్చారు, 2026 జూన్ → 2026 జూలై. పోల్చినది: 2026 మే. మూలం: Flash report on central sector projects, June 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:puttur-border-road:moved_on:2026-06</id>
+  <title>Tamil Nadu border to Puttur, NH-716: work 36.49% → 39.57% | తమిళనాడు సరిహద్దు–పుత్తూరు రహదారి, ఎన్‌హెచ్-716: పని 36.49% → 39.57%</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:puttur-border-road" />
+  <link rel="via" href="https://paimana-proj.mospi.gov.in/ReportPage/ViewPdf?id=1321&amp;path=Content%5CArchiveReport%5Cflash%5C2026-27/FlashReport_June_2026.pdf" title="Flash report on central sector projects, June 2026" />
+  <content type="text">June 2026: work 36.49% → 39.57%. Compared with May 2026. Source: Flash report on central sector projects, June 2026, Ministry of Statistics and Programme Implementation.
+2026 జూన్: పని 36.49% → 39.57%. పోల్చినది: 2026 మే. మూలం: Flash report on central sector projects, June 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:naidupeta-turpukanupur-road:date_later:2026-05</id>
+  <title>Naidupeta to Turpu Kanupur: six lanes: date still ahead moved later still, February 2027 → October 2027 | నాయుడుపేట–తూర్పు కనుపూరు ఆరు వరుసల రహదారి: ఇంకా గడువు మిగిలి ఉండగానే మరింత పొడిగించారు, 2027 ఫిబ్రవరి → 2027 అక్టోబర్</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="date_later" />
+  <link rel="alternate" type="text/html" href="../../#s=p:naidupeta-turpukanupur-road" />
+  <link rel="via" href="https://paimana-proj.mospi.gov.in/ReportPage/ViewPdf?id=1320&amp;path=Content%5CArchiveReport%5Cflash%5C2026-27/FlashReport_May2026.pdf" title="Flash report on central sector projects, May 2026" />
+  <content type="text">May 2026: date still ahead moved later still, February 2027 → October 2027. Compared with April 2026. Source: Flash report on central sector projects, May 2026, Ministry of Statistics and Programme Implementation.
+2026 మే: ఇంకా గడువు మిగిలి ఉండగానే మరింత పొడిగించారు, 2027 ఫిబ్రవరి → 2027 అక్టోబర్. పోల్చినది: 2026 ఏప్రిల్. మూలం: Flash report on central sector projects, May 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:puttur-border-road:date_later:2026-05</id>
+  <title>Tamil Nadu border to Puttur, NH-716: date still ahead moved later still, February 2027 → March 2027 | తమిళనాడు సరిహద్దు–పుత్తూరు రహదారి, ఎన్‌హెచ్-716: ఇంకా గడువు మిగిలి ఉండగానే మరింత పొడిగించారు, 2027 ఫిబ్రవరి → 2027 మార్చి</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="date_later" />
+  <link rel="alternate" type="text/html" href="../../#s=p:puttur-border-road" />
+  <link rel="via" href="https://paimana-proj.mospi.gov.in/ReportPage/ViewPdf?id=1320&amp;path=Content%5CArchiveReport%5Cflash%5C2026-27/FlashReport_May2026.pdf" title="Flash report on central sector projects, May 2026" />
+  <content type="text">May 2026: date still ahead moved later still, February 2027 → March 2027. Compared with April 2026. Source: Flash report on central sector projects, May 2026, Ministry of Statistics and Programme Implementation.
+2026 మే: ఇంకా గడువు మిగిలి ఉండగానే మరింత పొడిగించారు, 2027 ఫిబ్రవరి → 2027 మార్చి. పోల్చినది: 2026 ఏప్రిల్. మూలం: Flash report on central sector projects, May 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:renigunta-naidupeta-road:date_renewed:2026-05</id>
+  <title>Renigunta to Naidupeta, NH-71: date due by the month of the report moved to a later month, May 2026 → September 2026 | రేణిగుంట–నాయుడుపేట రహదారి, ఎన్‌హెచ్-71: నివేదిక నెలలోపు ఉన్న గడువును తర్వాతి నెలకు మార్చారు, 2026 మే → 2026 సెప్టెంబర్</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="date_renewed" />
+  <link rel="alternate" type="text/html" href="../../#s=p:renigunta-naidupeta-road" />
+  <link rel="via" href="https://paimana-proj.mospi.gov.in/ReportPage/ViewPdf?id=1320&amp;path=Content%5CArchiveReport%5Cflash%5C2026-27/FlashReport_May2026.pdf" title="Flash report on central sector projects, May 2026" />
+  <content type="text">May 2026: date due by the month of the report moved to a later month, May 2026 → September 2026. Compared with April 2026. Source: Flash report on central sector projects, May 2026, Ministry of Statistics and Programme Implementation.
+2026 మే: నివేదిక నెలలోపు ఉన్న గడువును తర్వాతి నెలకు మార్చారు, 2026 మే → 2026 సెప్టెంబర్. పోల్చినది: 2026 ఏప్రిల్. మూలం: Flash report on central sector projects, May 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:naidupeta-turpukanupur-road:moved_on:2026-05</id>
+  <title>Naidupeta to Turpu Kanupur: six lanes: work 43.4% → 48.9% | నాయుడుపేట–తూర్పు కనుపూరు ఆరు వరుసల రహదారి: పని 43.4% → 48.9%</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:naidupeta-turpukanupur-road" />
+  <link rel="via" href="https://paimana-proj.mospi.gov.in/ReportPage/ViewPdf?id=1320&amp;path=Content%5CArchiveReport%5Cflash%5C2026-27/FlashReport_May2026.pdf" title="Flash report on central sector projects, May 2026" />
+  <content type="text">May 2026: work 43.4% → 48.9%. Compared with April 2026. Source: Flash report on central sector projects, May 2026, Ministry of Statistics and Programme Implementation.
+2026 మే: పని 43.4% → 48.9%. పోల్చినది: 2026 ఏప్రిల్. మూలం: Flash report on central sector projects, May 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:puttur-border-road:moved_on:2026-05</id>
+  <title>Tamil Nadu border to Puttur, NH-716: work 34.98% → 36.49% | తమిళనాడు సరిహద్దు–పుత్తూరు రహదారి, ఎన్‌హెచ్-716: పని 34.98% → 36.49%</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:puttur-border-road" />
+  <link rel="via" href="https://paimana-proj.mospi.gov.in/ReportPage/ViewPdf?id=1320&amp;path=Content%5CArchiveReport%5Cflash%5C2026-27/FlashReport_May2026.pdf" title="Flash report on central sector projects, May 2026" />
+  <content type="text">May 2026: work 34.98% → 36.49%. Compared with April 2026. Source: Flash report on central sector projects, May 2026, Ministry of Statistics and Programme Implementation.
+2026 మే: పని 34.98% → 36.49%. పోల్చినది: 2026 ఏప్రిల్. మూలం: Flash report on central sector projects, May 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:renigunta-gooty-bypass-lines:moved_on:2026-05</id>
+  <title>Renigunta, Wadi and Gooty: railway bypass lines: work 89.03% → 89.04% | రేణిగుంట, వాడి, గుత్తి: బైపాస్ రైలు మార్గాలు: పని 89.03% → 89.04%</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:renigunta-gooty-bypass-lines" />
+  <link rel="via" href="https://paimana-proj.mospi.gov.in/ReportPage/ViewPdf?id=1320&amp;path=Content%5CArchiveReport%5Cflash%5C2026-27/FlashReport_May2026.pdf" title="Flash report on central sector projects, May 2026" />
+  <content type="text">May 2026: work 89.03% → 89.04%. Compared with April 2026. Source: Flash report on central sector projects, May 2026, Ministry of Statistics and Programme Implementation.
+2026 మే: పని 89.03% → 89.04%. పోల్చినది: 2026 ఏప్రిల్. మూలం: Flash report on central sector projects, May 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:tirupati-katpadi-doubling:moved_on:2026-05</id>
+  <title>Tirupati to Katpadi: second track, 104 km: work 0.05% → 0.06% | తిరుపతి–కాట్పాడి రెండో రైలు మార్గం, 104 కి.మీ.: పని 0.05% → 0.06%</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:tirupati-katpadi-doubling" />
+  <link rel="via" href="https://paimana-proj.mospi.gov.in/ReportPage/ViewPdf?id=1320&amp;path=Content%5CArchiveReport%5Cflash%5C2026-27/FlashReport_May2026.pdf" title="Flash report on central sector projects, May 2026" />
+  <content type="text">May 2026: work 0.05% → 0.06%. Compared with April 2026. Source: Flash report on central sector projects, May 2026, Ministry of Statistics and Programme Implementation.
+2026 మే: పని 0.05% → 0.06%. పోల్చినది: 2026 ఏప్రిల్. మూలం: Flash report on central sector projects, May 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:puttur-border-road:date_later:2026-04</id>
+  <title>Tamil Nadu border to Puttur, NH-716: date still ahead moved later still, December 2026 → February 2027 | తమిళనాడు సరిహద్దు–పుత్తూరు రహదారి, ఎన్‌హెచ్-716: ఇంకా గడువు మిగిలి ఉండగానే మరింత పొడిగించారు, 2026 డిసెంబర్ → 2027 ఫిబ్రవరి</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="date_later" />
+  <link rel="alternate" type="text/html" href="../../#s=p:puttur-border-road" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1779688125413_332125c5-1fb9-4d23-87ca-dd89fc14cd15_Flash_Report_April_2026.pdf" title="Flash report on central sector projects, April 2026" />
+  <content type="text">April 2026: date still ahead moved later still, December 2026 → February 2027. Compared with March 2026. Source: Flash report on central sector projects, April 2026, Ministry of Statistics and Programme Implementation.
+2026 ఏప్రిల్: ఇంకా గడువు మిగిలి ఉండగానే మరింత పొడిగించారు, 2026 డిసెంబర్ → 2027 ఫిబ్రవరి. పోల్చినది: 2026 మార్చి. మూలం: Flash report on central sector projects, April 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:chennai-tada-road:date_renewed:2026-04</id>
+  <title>Chennai to Tada, NH-16: six lanes, remaining work: date due by the month of the report moved to a later month, April 2026 → June 2026 | చెన్నై–తడ ఆరు వరుసల రహదారి: మిగిలిన పనులు, ఎన్‌హెచ్-16: నివేదిక నెలలోపు ఉన్న గడువును తర్వాతి నెలకు మార్చారు, 2026 ఏప్రిల్ → 2026 జూన్</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="date_renewed" />
+  <link rel="alternate" type="text/html" href="../../#s=p:chennai-tada-road" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1779688125413_332125c5-1fb9-4d23-87ca-dd89fc14cd15_Flash_Report_April_2026.pdf" title="Flash report on central sector projects, April 2026" />
+  <content type="text">April 2026: date due by the month of the report moved to a later month, April 2026 → June 2026. Compared with March 2026. Source: Flash report on central sector projects, April 2026, Ministry of Statistics and Programme Implementation.
+2026 ఏప్రిల్: నివేదిక నెలలోపు ఉన్న గడువును తర్వాతి నెలకు మార్చారు, 2026 ఏప్రిల్ → 2026 జూన్. పోల్చినది: 2026 మార్చి. మూలం: Flash report on central sector projects, April 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:renigunta-naidupeta-road:date_renewed:2026-04</id>
+  <title>Renigunta to Naidupeta, NH-71: date due by the month of the report moved to a later month, April 2026 → May 2026 | రేణిగుంట–నాయుడుపేట రహదారి, ఎన్‌హెచ్-71: నివేదిక నెలలోపు ఉన్న గడువును తర్వాతి నెలకు మార్చారు, 2026 ఏప్రిల్ → 2026 మే</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="date_renewed" />
+  <link rel="alternate" type="text/html" href="../../#s=p:renigunta-naidupeta-road" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1779688125413_332125c5-1fb9-4d23-87ca-dd89fc14cd15_Flash_Report_April_2026.pdf" title="Flash report on central sector projects, April 2026" />
+  <content type="text">April 2026: date due by the month of the report moved to a later month, April 2026 → May 2026. Compared with March 2026. Source: Flash report on central sector projects, April 2026, Ministry of Statistics and Programme Implementation.
+2026 ఏప్రిల్: నివేదిక నెలలోపు ఉన్న గడువును తర్వాతి నెలకు మార్చారు, 2026 ఏప్రిల్ → 2026 మే. పోల్చినది: 2026 మార్చి. మూలం: Flash report on central sector projects, April 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:naidupeta-turpukanupur-road:moved_on:2026-04</id>
+  <title>Naidupeta to Turpu Kanupur: six lanes: work 42% → 43.4% | నాయుడుపేట–తూర్పు కనుపూరు ఆరు వరుసల రహదారి: పని 42% → 43.4%</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:naidupeta-turpukanupur-road" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1779688125413_332125c5-1fb9-4d23-87ca-dd89fc14cd15_Flash_Report_April_2026.pdf" title="Flash report on central sector projects, April 2026" />
+  <content type="text">April 2026: work 42% → 43.4%. Compared with March 2026. Source: Flash report on central sector projects, April 2026, Ministry of Statistics and Programme Implementation.
+2026 ఏప్రిల్: పని 42% → 43.4%. పోల్చినది: 2026 మార్చి. మూలం: Flash report on central sector projects, April 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:puttur-border-road:moved_on:2026-04</id>
+  <title>Tamil Nadu border to Puttur, NH-716: work 34.35% → 34.98% | తమిళనాడు సరిహద్దు–పుత్తూరు రహదారి, ఎన్‌హెచ్-716: పని 34.35% → 34.98%</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:puttur-border-road" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1779688125413_332125c5-1fb9-4d23-87ca-dd89fc14cd15_Flash_Report_April_2026.pdf" title="Flash report on central sector projects, April 2026" />
+  <content type="text">April 2026: work 34.35% → 34.98%. Compared with March 2026. Source: Flash report on central sector projects, April 2026, Ministry of Statistics and Programme Implementation.
+2026 ఏప్రిల్: పని 34.35% → 34.98%. పోల్చినది: 2026 మార్చి. మూలం: Flash report on central sector projects, April 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:renigunta-gooty-bypass-lines:moved_on:2026-04</id>
+  <title>Renigunta, Wadi and Gooty: railway bypass lines: work 89.02% → 89.03% | రేణిగుంట, వాడి, గుత్తి: బైపాస్ రైలు మార్గాలు: పని 89.02% → 89.03%</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:renigunta-gooty-bypass-lines" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1779688125413_332125c5-1fb9-4d23-87ca-dd89fc14cd15_Flash_Report_April_2026.pdf" title="Flash report on central sector projects, April 2026" />
+  <content type="text">April 2026: work 89.02% → 89.03%. Compared with March 2026. Source: Flash report on central sector projects, April 2026, Ministry of Statistics and Programme Implementation.
+2026 ఏప్రిల్: పని 89.02% → 89.03%. పోల్చినది: 2026 మార్చి. మూలం: Flash report on central sector projects, April 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:tirupati-katpadi-doubling:moved_on:2026-04</id>
+  <title>Tirupati to Katpadi: second track, 104 km: work 0.04% → 0.05% | తిరుపతి–కాట్పాడి రెండో రైలు మార్గం, 104 కి.మీ.: పని 0.04% → 0.05%</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:tirupati-katpadi-doubling" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1779688125413_332125c5-1fb9-4d23-87ca-dd89fc14cd15_Flash_Report_April_2026.pdf" title="Flash report on central sector projects, April 2026" />
+  <content type="text">April 2026: work 0.04% → 0.05%. Compared with March 2026. Source: Flash report on central sector projects, April 2026, Ministry of Statistics and Programme Implementation.
+2026 ఏప్రిల్: పని 0.04% → 0.05%. పోల్చినది: 2026 మార్చి. మూలం: Flash report on central sector projects, April 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:chennai-tada-road:date_renewed:2026-03</id>
+  <title>Chennai to Tada, NH-16: six lanes, remaining work: date due by the month of the report moved to a later month, September 2022 → April 2026 | చెన్నై–తడ ఆరు వరుసల రహదారి: మిగిలిన పనులు, ఎన్‌హెచ్-16: నివేదిక నెలలోపు ఉన్న గడువును తర్వాతి నెలకు మార్చారు, 2022 సెప్టెంబర్ → 2026 ఏప్రిల్</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="date_renewed" />
+  <link rel="alternate" type="text/html" href="../../#s=p:chennai-tada-road" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1777023713556_6e42b5c9-26c0-4301-8b74-7a12428cc83d_FlashReport_March_2026.pdf" title="Flash report on central sector projects, March 2026" />
+  <content type="text">March 2026: date due by the month of the report moved to a later month, September 2022 → April 2026. Compared with February 2026. Source: Flash report on central sector projects, March 2026, Ministry of Statistics and Programme Implementation.
+2026 మార్చి: నివేదిక నెలలోపు ఉన్న గడువును తర్వాతి నెలకు మార్చారు, 2022 సెప్టెంబర్ → 2026 ఏప్రిల్. పోల్చినది: 2026 ఫిబ్రవరి. మూలం: Flash report on central sector projects, March 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:naidupeta-turpukanupur-road:date_renewed:2026-03</id>
+  <title>Naidupeta to Turpu Kanupur: six lanes: date due by the month of the report moved to a later month, October 2025 → February 2027 | నాయుడుపేట–తూర్పు కనుపూరు ఆరు వరుసల రహదారి: నివేదిక నెలలోపు ఉన్న గడువును తర్వాతి నెలకు మార్చారు, 2025 అక్టోబర్ → 2027 ఫిబ్రవరి</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="date_renewed" />
+  <link rel="alternate" type="text/html" href="../../#s=p:naidupeta-turpukanupur-road" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1777023713556_6e42b5c9-26c0-4301-8b74-7a12428cc83d_FlashReport_March_2026.pdf" title="Flash report on central sector projects, March 2026" />
+  <content type="text">March 2026: date due by the month of the report moved to a later month, October 2025 → February 2027. Compared with February 2026. Source: Flash report on central sector projects, March 2026, Ministry of Statistics and Programme Implementation.
+2026 మార్చి: నివేదిక నెలలోపు ఉన్న గడువును తర్వాతి నెలకు మార్చారు, 2025 అక్టోబర్ → 2027 ఫిబ్రవరి. పోల్చినది: 2026 ఫిబ్రవరి. మూలం: Flash report on central sector projects, March 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:renigunta-naidupeta-road:date_renewed:2026-03</id>
+  <title>Renigunta to Naidupeta, NH-71: date due by the month of the report moved to a later month, October 2024 → April 2026 | రేణిగుంట–నాయుడుపేట రహదారి, ఎన్‌హెచ్-71: నివేదిక నెలలోపు ఉన్న గడువును తర్వాతి నెలకు మార్చారు, 2024 అక్టోబర్ → 2026 ఏప్రిల్</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="date_renewed" />
+  <link rel="alternate" type="text/html" href="../../#s=p:renigunta-naidupeta-road" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1777023713556_6e42b5c9-26c0-4301-8b74-7a12428cc83d_FlashReport_March_2026.pdf" title="Flash report on central sector projects, March 2026" />
+  <content type="text">March 2026: date due by the month of the report moved to a later month, October 2024 → April 2026. Compared with February 2026. Source: Flash report on central sector projects, March 2026, Ministry of Statistics and Programme Implementation.
+2026 మార్చి: నివేదిక నెలలోపు ఉన్న గడువును తర్వాతి నెలకు మార్చారు, 2024 అక్టోబర్ → 2026 ఏప్రిల్. పోల్చినది: 2026 ఫిబ్రవరి. మూలం: Flash report on central sector projects, March 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:naidupeta-turpukanupur-road:moved_on:2026-03</id>
+  <title>Naidupeta to Turpu Kanupur: six lanes: work 35% → 42% | నాయుడుపేట–తూర్పు కనుపూరు ఆరు వరుసల రహదారి: పని 35% → 42%</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:naidupeta-turpukanupur-road" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1777023713556_6e42b5c9-26c0-4301-8b74-7a12428cc83d_FlashReport_March_2026.pdf" title="Flash report on central sector projects, March 2026" />
+  <content type="text">March 2026: work 35% → 42%. Compared with February 2026. Source: Flash report on central sector projects, March 2026, Ministry of Statistics and Programme Implementation.
+2026 మార్చి: పని 35% → 42%. పోల్చినది: 2026 ఫిబ్రవరి. మూలం: Flash report on central sector projects, March 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:puttur-border-road:moved_on:2026-03</id>
+  <title>Tamil Nadu border to Puttur, NH-716: work 30% → 34.35% | తమిళనాడు సరిహద్దు–పుత్తూరు రహదారి, ఎన్‌హెచ్-716: పని 30% → 34.35%</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:puttur-border-road" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1777023713556_6e42b5c9-26c0-4301-8b74-7a12428cc83d_FlashReport_March_2026.pdf" title="Flash report on central sector projects, March 2026" />
+  <content type="text">March 2026: work 30% → 34.35%. Compared with February 2026. Source: Flash report on central sector projects, March 2026, Ministry of Statistics and Programme Implementation.
+2026 మార్చి: పని 30% → 34.35%. పోల్చినది: 2026 ఫిబ్రవరి. మూలం: Flash report on central sector projects, March 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:renigunta-gooty-bypass-lines:moved_on:2026-03</id>
+  <title>Renigunta, Wadi and Gooty: railway bypass lines: work 89% → 89.02% | రేణిగుంట, వాడి, గుత్తి: బైపాస్ రైలు మార్గాలు: పని 89% → 89.02%</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:renigunta-gooty-bypass-lines" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1777023713556_6e42b5c9-26c0-4301-8b74-7a12428cc83d_FlashReport_March_2026.pdf" title="Flash report on central sector projects, March 2026" />
+  <content type="text">March 2026: work 89% → 89.02%. Compared with February 2026. Source: Flash report on central sector projects, March 2026, Ministry of Statistics and Programme Implementation.
+2026 మార్చి: పని 89% → 89.02%. పోల్చినది: 2026 ఫిబ్రవరి. మూలం: Flash report on central sector projects, March 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:renigunta-naidupeta-road:moved_on:2026-03</id>
+  <title>Renigunta to Naidupeta, NH-71: work 98% → 98.6% | రేణిగుంట–నాయుడుపేట రహదారి, ఎన్‌హెచ్-71: పని 98% → 98.6%</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:renigunta-naidupeta-road" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1777023713556_6e42b5c9-26c0-4301-8b74-7a12428cc83d_FlashReport_March_2026.pdf" title="Flash report on central sector projects, March 2026" />
+  <content type="text">March 2026: work 98% → 98.6%. Compared with February 2026. Source: Flash report on central sector projects, March 2026, Ministry of Statistics and Programme Implementation.
+2026 మార్చి: పని 98% → 98.6%. పోల్చినది: 2026 ఫిబ్రవరి. మూలం: Flash report on central sector projects, March 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:tirupati-katpadi-doubling:moved_on:2026-03</id>
+  <title>Tirupati to Katpadi: second track, 104 km: work 0% → 0.04% | తిరుపతి–కాట్పాడి రెండో రైలు మార్గం, 104 కి.మీ.: పని 0% → 0.04%</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:tirupati-katpadi-doubling" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1777023713556_6e42b5c9-26c0-4301-8b74-7a12428cc83d_FlashReport_March_2026.pdf" title="Flash report on central sector projects, March 2026" />
+  <content type="text">March 2026: work 0% → 0.04%. Compared with February 2026. Source: Flash report on central sector projects, March 2026, Ministry of Statistics and Programme Implementation.
+2026 మార్చి: పని 0% → 0.04%. పోల్చినది: 2026 ఫిబ్రవరి. మూలం: Flash report on central sector projects, March 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:renigunta-gooty-bypass-lines:date_renewed:2026-01</id>
+  <title>Renigunta, Wadi and Gooty: railway bypass lines: date due by the month of the report moved to a later month, December 2025 → March 2026 | రేణిగుంట, వాడి, గుత్తి: బైపాస్ రైలు మార్గాలు: నివేదిక నెలలోపు ఉన్న గడువును తర్వాతి నెలకు మార్చారు, 2025 డిసెంబర్ → 2026 మార్చి</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="date_renewed" />
+  <link rel="alternate" type="text/html" href="../../#s=p:renigunta-gooty-bypass-lines" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/release_calendar/1772018007609_FlashReport_January_2026.pdf" title="Flash report on central sector projects, January 2026" />
+  <content type="text">January 2026: date due by the month of the report moved to a later month, December 2025 → March 2026. Compared with December 2025. Source: Flash report on central sector projects, January 2026, Ministry of Statistics and Programme Implementation.
+2026 జనవరి: నివేదిక నెలలోపు ఉన్న గడువును తర్వాతి నెలకు మార్చారు, 2025 డిసెంబర్ → 2026 మార్చి. పోల్చినది: 2025 డిసెంబర్. మూలం: Flash report on central sector projects, January 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:renigunta-gooty-bypass-lines:restated:2026-01</id>
+  <title>Renigunta, Wadi and Gooty: railway bypass lines: figure restated in the report, 50% → 89% | రేణిగుంట, వాడి, గుత్తి: బైపాస్ రైలు మార్గాలు: నివేదికలో పని శాతాన్ని సవరించారు, 50% → 89%</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="restated" />
+  <link rel="alternate" type="text/html" href="../../#s=p:renigunta-gooty-bypass-lines" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/release_calendar/1772018007609_FlashReport_January_2026.pdf" title="Flash report on central sector projects, January 2026" />
+  <content type="text">January 2026: figure restated in the report, 50% → 89%. Compared with December 2025. Source: Flash report on central sector projects, January 2026, Ministry of Statistics and Programme Implementation.
+2026 జనవరి: నివేదికలో పని శాతాన్ని సవరించారు, 50% → 89%. పోల్చినది: 2025 డిసెంబర్. మూలం: Flash report on central sector projects, January 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+</feed>

@@ -2,6 +2,7 @@
 #   gh workflow run check.yml --ref main -f what=all                       everything below against `site`, `main` and the release `tiles`
 #   -f what=tiles      every name in every tile file, borders, sizes      -f what=cut     nothing left inside areas that may not be shown
 #   -f what=pictures   the fixed views (views.json lies on the branch given as `views`)      -f what=site   a stranger with a cheap phone
+#   -f what=weight     the first view of a phone stays under 1.5 MB (also part of what=site)
 # Logs and artifacts of this repository are public: the checks print files, kinds and counts, never what they found.
 name: check
 run-name: check ${{ inputs.what || 'push' }} ${{ inputs.site }}
@@ -10,7 +11,7 @@ on:
   pull_request: {}
   workflow_dispatch:
     inputs:
-      what: { description: "all, tiles, cut, pictures or site", default: all }
+      what: { description: "all, tiles, cut, pictures, site or weight", default: all }
       site: { description: "branch with the built app", default: site }
       data: { description: "branch whose out/ folder is used", default: main }
       views: { description: "branch with views.json", default: try/checks }
@@ -29,6 +30,8 @@ jobs:
       - run: python tools/check_selftest.py
         if: always()
       - run: python tools/check_run.py --out report
+        if: always()
+      - run: pip install -q pytest && python -m pytest -q pipelines/open
         if: always()
       - uses: actions/upload-artifact@v7
         if: always() && github.event_name == 'workflow_dispatch'
@@ -144,6 +147,23 @@ jobs:
       - uses: actions/upload-artifact@v7
         if: always()
         with: { name: report-site, path: report, retention-days: 5 }
+
+  weight:
+    if: github.event_name == 'workflow_dispatch' && contains(fromJSON('["all","site","weight"]'), inputs.what)
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7
+        with: { ref: "${{ inputs.site }}", path: _site }
+      - uses: actions/checkout@v7
+        with: { ref: "${{ inputs.data }}", path: data }
+      - uses: actions/setup-node@v7
+        with: { node-version: 24 }
+      - run: npm install --no-save --no-audit --no-fund playwright@1.66.1 && for i in 1 2 3; do timeout 150 npx playwright install --only-shell chromium && break; done
+        timeout-minutes: 9
+      - run: python3 data/tools/catalog.py && mkdir -p _site/data && cp -r data/out/. _site/data/
+      - run: timeout 300 node pipelines/open/first_view.mjs _site      # tiles are not counted, so they are not fetched
 
   results:      # cloud sessions cannot download artifacts, so the reports and pictures also go to a branch that holds only the last run
     needs: [check, tiles, cut, sheets, site]
