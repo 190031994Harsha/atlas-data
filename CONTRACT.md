@@ -186,3 +186,5 @@ other than the Survey of India outline; text or pictures copied from newspapers 
   An item may carry `by`: the source id if the feed joins two sources.
 - 2026-12-23, live: `live/history/alerts-YYYY-MM.json` {month, source, items: [{id, event, title, units, from, until, level, url}]} = every official warning seen, and `live/history/daily-YYYY-MM.json`
   {fires: {date: {district: heat points}}, rivers: {date: {site id: m³/s, model}}}, Indian days. Rows are only added. Heat points are not proof of a fire: say "heat points" and name no cause.
+- 2026-12-23, travel: `out/travel/` also holds `roads-core.bin`, `roads-shape-NN.bin` (main-road graph, gzip, format in `pipelines/travel/README.md`), `along/<kind>.json`
+  (rows `[lon, lat, English, Telugu, detail]`), `places.json`, `sights.json`, `trips.json`. Sights without an OpenStreetMap object have the id `wd:<Wikidata id>`.

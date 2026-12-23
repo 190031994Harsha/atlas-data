@@ -1,9 +1,33 @@
-# Placeholder, so that `gh workflow run build-travel.yml --ref b/<builder>` works: GitHub only starts workflows by hand
-# whose file name exists on main. The builder replaces this file on the own branch.
+# Steps of the travel builder that need open internet. Each task is a script in pipelines/travel/jobs/ that writes to work/out.
+#   gh workflow run build-travel.yml --ref b/travel -f task=osm.sh [-f arg="..."]     the result is the only commit of the branch `try/travel-<task>`
+# (cloud sessions cannot reach the storage of artifacts, but they can fetch a branch)
 name: build-travel
-on: { workflow_dispatch: {} }
-permissions: { contents: read }
+run-name: travel ${{ inputs.task }}
+on:
+  workflow_dispatch:
+    inputs:
+      task: { description: "file in pipelines/travel/jobs", default: osm.sh }
+      arg: { description: "arguments of the script", default: "" }
+permissions: { contents: write }
 jobs:
-  placeholder:
+  run:
     runs-on: ubuntu-latest
-    steps: [{ run: "echo placeholder" }]
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v7
+      - name: Run
+        env: { TASK: "${{ inputs.task }}", ARG: "${{ inputs.arg }}" }
+        run: |
+          set -euo pipefail
+          [[ "$TASK" =~ ^[a-z0-9_-]+\.(sh|py)$ ]]
+          mkdir -p work/out
+          case "$TASK" in *.sh) bash "pipelines/travel/jobs/$TASK" $ARG ;; *.py) python3 "pipelines/travel/jobs/$TASK" $ARG ;; esac
+          ls -la work/out
+      - name: Hand over
+        if: always()
+        env: { TASK: "${{ inputs.task }}", GH_TOKEN: "${{ github.token }}" }
+        run: |
+          set -euo pipefail
+          cd work/out && git init -q -b out && git config user.name "Bharat Atlas" && git config user.email "builder@bharatatlas.invalid"
+          git add -A && git commit -qm "Result of $TASK"
+          git -c http.extraheader="AUTHORIZATION: basic $(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)" push -q -f "https://github.com/$GITHUB_REPOSITORY" "out:refs/heads/try/travel-${TASK%.*}"
