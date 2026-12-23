@@ -188,12 +188,17 @@ for m in sorted(M, key=int):
 # ---- villages --------------------------------------------------------------------------------------------------------------------------
 drawn = {c: shapely.union_all(list(g)) for c, g in t[t.code.isin(V)].groupby("code").geometry}
 area_v = dict(zip(drawn, km2(drawn.values())))
+# numbers, second names and the words for a bird sanctuary or a dig that stand in the name of the place on the map
+NOT_THE_VILLAGE = re.compile(r"\s*(?:@.*|[-–]?\s*\d+|పక్షుల సంరక్షణ కేంద్రం|పురాతత్వ స్థలం)\s*$")
 villages, stat, more = [], Counter(), more_telugu()      # more: names from Wikidata, only where the two sources here have none
 for c, r in V.items():
     m = r["Sub-District Code"]; g = drawn.get(c); wide = fine[group.get(m, m)]
+    # A few codes of the source sit on another village of the same name, or on half a mandal: then better no outline than a wrong one.
+    if g is not None and (g.distance(wide) > 0.04 or g.area > wide.area): g = None; stat["outline of another place left out"] += 1
     s = settlement(r["Village Name (In English)"], g.buffer(0.004) if g is not None else wide)
     local = r["Village Name (In Local)"].strip()
     te = local if re.search(r"[\u0c00-\u0c7f]", local) else (s or {}).get("te")
+    te = NOT_THE_VILLAGE.sub("", te or "").strip() or None
     name = text(tidy(r["Village Name (In English)"]), re.sub(r"\s+", " ", te) if te else None)
     if "te" not in name and f"v:{c}" in more: name["te"] = more[f"v:{c}"]; stat["of these from Wikidata"] += 1
     u = {"id": f"v:{c}", "name": name, "parent": f"m:{m}"}
