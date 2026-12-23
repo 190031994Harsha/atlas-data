@@ -1,0 +1,110 @@
+[
+ {
+  "name": "home-ph",
+  "ready": true,
+  "readyMs": 1950,
+  "megabytes": 3.82,
+  "kilobytes": {
+   "localhost:4173": 3736,
+   "gibs.earthdata.nasa.gov": 85
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "check-ph",
+  "ready": true,
+  "readyMs": 1521,
+  "megabytes": 3.92,
+  "kilobytes": {
+   "localhost:4173": 3917
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "badges-d",
+  "ready": true,
+  "readyMs": 1860,
+  "megabytes": 4.31,
+  "kilobytes": {
+   "localhost:4173": 3987,
+   "gibs.earthdata.nasa.gov": 320
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "changed-ph",
+  "ready": true,
+  "readyMs": 2026,
+  "megabytes": 3.93,
+  "kilobytes": {
+   "localhost:4173": 3926
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "google-ph",
+  "ready": true,
+  "readyMs": 4663,
+  "megabytes": 5.2,
+  "kilobytes": {
+   "localhost:4173": 4328,
+   "gibs.earthdata.nasa.gov": 198,
+   "tiles.mapterhorn.com": 609,
+   "tiles.maps.eox.at": 69
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "invest-d",
+  "ready": true,
+  "readyMs": 2761,
+  "megabytes": 4.39,
+  "kilobytes": {
+   "localhost:4173": 4038,
+   "gibs.earthdata.nasa.gov": 353
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "bhogapuram-dark",
+  "ready": true,
+  "readyMs": 4237,
+  "megabytes": 4.47,
+  "kilobytes": {
+   "localhost:4173": 3648,
+   "gibs.earthdata.nasa.gov": 196,
+   "tiles.maps.eox.at": 158,
+   "tiles.mapterhorn.com": 469
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "kurnool",
+  "ready": true,
+  "readyMs": 3911,
+  "megabytes": 6.51,
+  "kilobytes": {
+   "localhost:4173": 4727,
+   "gibs.earthdata.nasa.gov": 410,
+   "tiles.maps.eox.at": 305,
+   "tiles.mapterhorn.com": 1069
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ }
+]
