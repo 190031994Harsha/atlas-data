@@ -1,7 +1,7 @@
 """Headlines about Andhra Pradesh: headline, link, site and time from the GDELT index. No text, no pictures.
 Source: the files GDELT writes every 15 minutes (English and translated). They are plain files without a limit per address; the search service of
 GDELT answered "too many requests" to GitHub machines most of the time. Each run reads only what is new and keeps the last 24 hours.
-Left out: headlines that touch the no-label rules, and crime, accidents and deaths, because such headlines often name private persons.
+Left out: headlines that touch the no-label rules, and crime, accidents and deaths, because such headlines often name private persons; also party politics.
 Placed on the map only when the headline itself names one of our places."""
 from __future__ import annotations
 import csv, datetime as dt, html, io, re, sys, zipfile
@@ -16,11 +16,14 @@ QUARTER = dt.timedelta(minutes=15)
 MOST_FILES = 8  # two hours; older gaps are not filled
 OTHER = {"visakhapatnam": ["vizag", "vishakhapatnam", "వైజాగ్", "విశాఖ"], "rajamahendravaram": ["rajahmundry", "రాజమండ్రి"], "anantapur": ["ananthapuramu", "ananthapur"], "anakapalli": ["anakapalle"],
          "machilipatnam": ["masulipatnam"], "narasaraopeta": ["narasaraopet"], "markapuram": ["markapur"], "araku": ["araku"], "tirumala": ["ttd"]}
-ABOUT = re.compile(r"andhra|ఆంధ్ర|\bA\.?P\.? (?:government|govt|cm|cabinet|assembly|high court|police|minister)\b", re.I)
+ABOUT = re.compile(r"andhra|ఆంధ్ర|ఏపీ|\bA\.?P\.? (?:government|govt|cm|cabinet|assembly|high court|police|minister)\b", re.I)
 PRIVATE = re.compile(r"\b(?:murder\w*|kill\w*|dead|death\w*|die[sd]?|dying|suicide\w*|rap(?:e|es|ed|ist)|molest\w*|assault\w*|harass\w*|abuse\w*|arrest\w*|accused|held for|nabbed|booked|jailed|remand\w*|"
                      r"kidnap\w*|abduct\w*|missing|body|bodies|corpse|stab\w*|hacked to|strangl\w*|drown\w*|electrocut\w*|accidents?|crash\w*|mishap|injur\w*|gang\w*|dowry|elope\w*|affair|divorce\w*|"
                      r"lover|wife|husband|minor girl|woman|girl|boy|obituary|passes away|condol\w*|cheat\w*|fraud\w*|smuggl\w*|ganja|theft|thief|robber\w*|scam\w*|porn\w*|sex\w*|horoscope|astrology)\b"
                      r"|హత్య|మృతి|మరణ|ఆత్మహత్య|అత్యాచార|అరెస్ట|ప్రమాద|కిడ్నాప్|దాడి|నిందితు|మహిళ|యువతి|బాలిక|భార్య|భర్త|ప్రేమ|గంజాయి|చోరీ|రాశిఫల|జాతక", re.I)
+# The atlas carries no party politics: names of parties and words of attack.
+PARTY = re.compile(r"\b(?:tdp|ysrcp?|ycp|bjp|congress|jana ?sena|jsp|cpi|cpm|nda|india bloc|jagan|slams?|flays?|blasts?|lashes|hits out|ridicules?|alleges?|allegations?|dares?)\b"
+                   r"|టీడీపీ|తెదేపా|వైసీపీ|వైకాపా|వైఎస్సార్‌?సీపీ|బీజేపీ|భాజపా|కాంగ్రెస్|జనసేన|సీపీఐ|సీపీఎం|కూటమి|జగన్|ఫైర్|విమర్శ|ధ్వజ|ఆరోప|ధీమా", re.I)
 
 
 def looks() -> list:
@@ -37,7 +40,7 @@ LOOKS = looks()
 
 def clean(title: str) -> str:
     title = re.sub(r"\s+", " ", html.unescape(html.unescape(title))).strip()
-    title = re.sub(r"\s+([,.:;!?])", r"\1", title)
+    title = re.sub(r"\s+([,.:;!?])", r"\1", title).split(" | ")[0].strip(" *")
     # "Headline | Name of the site", "Headline - The Name": the site is shown separately
     return re.sub(r"\s+[|–—-]\s+[^|–—]{2,40}$", "", title) if len(title) > 50 else title
 
@@ -52,12 +55,12 @@ def entry(row: list[str], telugu: bool) -> dict | None:
     if not m:
         return None
     title = clean(m[1])
-    if not 20 <= len(title) <= 240 or bool(re.search(r"[\u0c00-\u0c7f]", title)) != telugu:
+    if not 20 <= len(title) <= 170 or bool(re.search(r"[\u0c00-\u0c7f]", title)) != telugu:
         return None
     hit = next((p for p, look in LOOKS if look.search(title)), None)
-    if not hit and not ABOUT.search(title) and not re.search(r"andhra-?pradesh", row[4], re.I):
+    if not hit and not ABOUT.search(title) and (telugu or not re.search(r"andhra-?pradesh", row[4], re.I)):
         return None
-    if PRIVATE.search(title) or not name_ok(title) or not name_ok(re.sub(r"[-_/]", " ", row[4])):
+    if PRIVATE.search(title) or PARTY.search(title) or not name_ok(title) or not name_ok(re.sub(r"[-_/]", " ", row[4])):
         return None
     time = dt.datetime.strptime(row[1], "%Y%m%d%H%M%S").replace(tzinfo=dt.timezone.utc); lang = "te" if telugu else "en"
     item = {"title": {lang: title}, "time": iso(time), "level": 1, "units": [], "site": row[3], "lang": lang, "url": row[4]}
@@ -101,7 +104,7 @@ def run(old: dict) -> dict:
             try:
                 count, found = read(t.strftime("%Y%m%d%H%M%S"), telugu); seen += count; new += found
             except (FeedError, zipfile.BadZipFile) as e:
-                missing.append(f"{t:%H:%M}: {str(e)[:60]}")
+                if "404" not in str(e): missing.append(f"{t:%H:%M}: {str(e)[:60]}")
             t += QUARTER
         done[key] = iso(last)
     if len(missing) == 2 and not done:
@@ -109,7 +112,7 @@ def run(old: dict) -> dict:
     limit = iso(now() - dt.timedelta(hours=24)); keys: set[str] = set(); items = []
     for i in sorted(new + before.get("items", []), key=lambda i: i["time"], reverse=True):
         key = re.sub(r"\W+", "", next(iter(i["title"].values())).lower())[:60]
-        if i["time"] < limit or key in keys or i["url"] in keys:
+        if i["time"] < limit or key in keys or i["url"] in keys or PARTY.search(next(iter(i["title"].values()))):
             continue
         keys |= {key, i["url"]}; items.append(i | {"id": f"n:{i['time'][:16]}:{abs(hash_of(i['url'])):x}"})
     return feed(NAME, "src:gdelt", "Headlines found by the GDELT Project (gdeltproject.org); the texts belong to the publishers", items[:80], 6,
