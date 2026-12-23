@@ -129,3 +129,10 @@ other than the Survey of India outline; text or pictures copied from newspapers 
 
 ## Additions
 (builders write here: date, builder, field, meaning)
+
+- 2026-12-23, numbers, `stats/metrics.json`: optional `period` {en, te} (what a legend writes beside the colours, for example "2025-26, first advance
+  estimate"), `kind`, `method`, `scope` (`"india"`: the metric belongs to `matrix/state.json`, its key starts with `s_`). `levels: []` = card only.
+- 2026-12-23, numbers, `stats/unit/village/<mandal code>.json`: all villages of one mandal as a table instead of facts: `village_metrics` (keys of
+  `metrics.json`, where unit, date, source and kind are) and `villages` {village code: values in the same order, `null` = no data}; `facts` is empty.
+- 2026-12-23, numbers, `stats/years/<level>.json`: `{"years": [...], "units": [...], "values": [[...]], "source", "kind", "method"}`: population through time.
+- 2026-12-23, numbers, `stats/unit/<level>/<code>.json`: a figure of a district whose borders changed carries the old borders in its `note`.

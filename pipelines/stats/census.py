@@ -58,6 +58,9 @@ def main(xlsx, lgd_folder, out):
     for m, s in subs.items():
         if s["Census 2011 Code"] not in ("0", ""):
             succ[s["Census 2011 Code"].zfill(5)].add(m)
+    # Srisailam has no 2011 code in the directory. The places of the old mandal 05264 have no other successor and add up to 31,834,
+    # which is what the District Handbook of Nandyal prints for Srisailam.
+    succ["05264"].add(next(m for m, x in subs.items() if x["Sub-district Name"] == "Srisailam"))
     for v in villages:
         c, m = v["Census 2011 Code"], v["Sub-District Code"]
         r = cv.get(c) or ct.get(c)
@@ -77,11 +80,13 @@ def main(xlsx, lgd_folder, out):
                    if c[:2] == "57" and v["Sub-District Name (In English)"] in ("Chinturu", "Kunavaram", "Vararamachandrapuram", "Yetapaka", "Kukunoor", "Velairpadu")
                    else "2011 code not in the census files"] += 1
     lost = [r for c, r in {**cv, **ct}.items() if c not in by_code]
+    lost_parts = []
     for r in lost:  # 2011 village without a successor in the directory: belongs to the old mandal's only successor
         s = succ[r["Subdistt"]]
         if len(s) == 1:
             m = next(iter(s)); mandal[m] = add(mandal[m], vec(r))
         elif r["TOT_P"]:
+            lost_parts.append({"old": r["Subdistt"], "name": r["Name"], "to": sorted(s), "v": vec(r)})
             for m in s:
                 holes[m].append((r["Name"], r["TOT_P"]))
     town_parts = []
@@ -103,7 +108,7 @@ def main(xlsx, lgd_folder, out):
     for (s, c), r in towns.items():
         if c.startswith("80"):
             towns_all[c] = add(towns_all[c], vec(r))
-    json.dump({"keep": KEEP, "villages": result, "mandals": mandal, "holes": holes, "town_parts": town_parts, "towns": towns_all,
+    json.dump({"keep": KEEP, "villages": result, "mandals": mandal, "holes": holes, "town_parts": town_parts, "towns": towns_all, "lost_parts": lost_parts,
                "reason": reason, "state13": state, "succ": {k: sorted(v) for k, v in succ.items()},
                "subs": {m: {"name": s["Sub-district Name"], "d": s["District Code"], "dn": s["District Name"], "c": s["Census 2011 Code"]} for m, s in subs.items()}},
               open(out, "w"))

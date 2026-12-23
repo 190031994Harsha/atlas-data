@@ -1,0 +1,60 @@
+[
+ {
+  "id": "stats-metrics",
+  "type": "json",
+  "path": "data/stats/metrics.json",
+  "attribution": "Sources beside each figure",
+  "sources": [
+   "src:des-ddp-2025",
+   "src:census-2011",
+   "src:lgd"
+  ]
+ },
+ {
+  "id": "stats-district",
+  "type": "json",
+  "path": "data/stats/matrix/district.json",
+  "attribution": "Directorate of Economics and Statistics; Census 2011; Jal Jeevan Mission",
+  "sources": [
+   "src:des-ddp-2025",
+   "src:census-2011",
+   "src:lgd",
+   "src:des-handbooks-2024",
+   "src:des-abstract-2024",
+   "src:jjm"
+  ]
+ },
+ {
+  "id": "stats-mandal",
+  "type": "json",
+  "path": "data/stats/matrix/mandal.json",
+  "attribution": "Census 2011; District Handbooks 2024; Jal Jeevan Mission",
+  "sources": [
+   "src:census-2011",
+   "src:lgd",
+   "src:des-handbooks-2024",
+   "src:jjm"
+  ]
+ },
+ {
+  "id": "stats-town",
+  "type": "json",
+  "path": "data/stats/matrix/town.json",
+  "attribution": "Census 2011",
+  "sources": [
+   "src:census-2011",
+   "src:lgd"
+  ]
+ },
+ {
+  "id": "stats-state",
+  "type": "json",
+  "path": "data/stats/matrix/state.json",
+  "attribution": "National Commission on Population; Reserve Bank of India; Census 2011",
+  "sources": [
+   "src:projection-2036",
+   "src:rbi-economy-2026",
+   "src:des-abstract-2024"
+  ]
+ }
+]
