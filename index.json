@@ -1,0 +1,34 @@
+[
+ {
+  "n": 0,
+  "url": "https://docs.tomtom.com/pricing",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 264368,
+  "text": 8078
+ },
+ {
+  "n": 1,
+  "url": "https://developer.tomtom.com/terms-and-conditions",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 30489,
+  "text": 322
+ },
+ {
+  "n": 2,
+  "url": "https://docs.tomtom.com/traffic-api/documentation/traffic-flow/flow-segment-data",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 148370,
+  "text": 12318
+ },
+ {
+  "n": 3,
+  "url": "https://docs.tomtom.com/traffic-api/documentation/tomtom-maps/traffic-flow/vector-flow-tiles",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 222898,
+  "text": 21614
+ }
+]
