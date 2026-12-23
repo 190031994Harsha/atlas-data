@@ -128,8 +128,8 @@ def main():
         print(code, d["name"]["en"], len(vv), "villages", len(tt), "towns", len(rr), "highways", file.stat().st_size, len(gzip.compress(file.read_bytes())))
     # The validator refuses everything in out/ that looks like a mobile number. The WhatsApp lines of the offices therefore stand in the app (offices.ts), tested against the list in data/.
     offices = [{**{k: c[k] for k in ("id", "name", "pages", "checked_on")}, "ways": [w for w in c["ways"] if w.get("confirmed") is not False and w["way"] != "whatsapp"]}
-               for c in load(DATA / "channels_2026-12-23.json")["channels"] if c["state"] == "confirmed"]
-    power = load(DATA / "power.json") if (DATA / "power.json").exists() else {}
+               for c in load(DATA / "channels_2026-12-23.json")["channels"] + load(DATA / "more.json")["channels"] if c["state"] == "confirmed"]
+    power = load(DATA / "power.json")["districts"]
     (OUT / "report/index.json").write_text(json.dumps({"as_of": "2026-12-23", "districts": index, "offices": offices, "power": power}, ensure_ascii=False, separators=(",", ":")), "utf-8")
     print("index", (OUT / "report/index.json").stat().st_size)
 

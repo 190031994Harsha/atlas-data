@@ -1,0 +1,5 @@
+{"how": "Only districts that the company, the regulator or the district's own official page names. Read by facts.yml on 23 December 2026.",
+ "sources": {"power-south": "https://apspdcl.in/company-profile.php", "power-east": "https://kakinada.ap.gov.in/departments/apepdcl/ (Kakinada, with 1912), https://westgodavari.ap.gov.in/apepdcl/ (West Godavari); the pages /departments/apepdcl/ of visakhapatnam, eastgodavari and konaseema.ap.gov.in"},
+ "districts": {
+  "d:502": ["power-south"], "d:503": ["power-south"], "d:504": ["power-south"], "d:511": ["power-south"], "d:515": ["power-south"], "d:752": ["power-south"], "d:753": ["power-south"], "d:754": ["power-south"], "d:755": ["power-south"],
+  "d:746": ["power-east"], "d:523": ["power-east"], "d:520": ["power-east"], "d:505": ["power-east"], "d:747": ["power-east"]}}
