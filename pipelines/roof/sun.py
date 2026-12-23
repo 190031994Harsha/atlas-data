@@ -6,6 +6,8 @@ Takes the GeoTIFF package of India, layer PVOUT, long-term yearly sum in kWh for
 at the best angle. Value of a mandal = mean of the cells whose middle lies in its outline (without an outline: in its box).
 """
 import json
+import re
+import subprocess
 import sys
 import time
 import urllib.request
@@ -67,6 +69,12 @@ def main() -> None:
             for name in z.namelist():
                 if name.lower().endswith((".pdf", ".txt")) and "readme" in name.lower():
                     (hand / Path(name).name).write_bytes(z.read(name))
+                if Path(name).name == "PVOUT.tif.xml":  # licence, date and meaning of the layer in their own words
+                    text = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", z.read(name).decode("utf-8", "replace")))
+                    (hand / "pvout_about.txt").write_text(text, "utf-8")
+                if Path(name).name == "PVOUT.tif.pdf":
+                    (work / "about.pdf").write_bytes(z.read(name))
+                    subprocess.run(["pdftotext", "-layout", str(work / "about.pdf"), str(hand / "pvout_pdf.txt")], timeout=60, check=False)
             layer = [n for n in z.namelist() if Path(n).name.upper() == "PVOUT.TIF"]
             if not layer:
                 return

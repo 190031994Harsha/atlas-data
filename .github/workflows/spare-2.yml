@@ -9,7 +9,7 @@ jobs:
     env: { GH_TOKEN: "${{ github.token }}" }
     steps:
       - uses: actions/checkout@v7
-      - run: pip install -q rasterio numpy shapely
+      - run: sudo apt-get install -y -qq poppler-utils >/dev/null; pip install -q rasterio numpy shapely
       - run: python3 pipelines/roof/sun.py hand work
       - if: always()
         run: bash pipelines/common/handover.sh hand try/home-roof-out
