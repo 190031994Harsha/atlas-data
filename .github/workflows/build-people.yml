@@ -1,9 +1,10 @@
-# People and numbers (builder `numbers`).  what=probe lists/fetches open inputs, what=people builds people.pmtiles.
+# People and numbers (builder `numbers`).  what=probe lists/fetches open inputs, what=pages reads public pages, what=people builds people.pmtiles.
 name: build-people
 on:
   workflow_dispatch:
     inputs:
-      what: { description: "probe or people", default: probe }
+      what: { description: "probe, pages or people", default: probe }
+      urls: { description: "for pages: up to 12 addresses", default: "" }
 permissions: { contents: read }
 jobs:
   probe:
@@ -24,4 +25,18 @@ jobs:
       # cloud machines cannot read artifacts (their host is closed), so open inputs travel on the branch try/numbers
       - run: |
           cd lgd && git init -q . && git add -A && git -c user.name="Bharat Atlas" -c user.email="builder@bharatatlas.invalid" commit -qm "Open directory of units, for the numbers builder"
+          git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:refs/heads/try/numbers
+  pages:
+    if: inputs.what == 'pages'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions: { contents: write }
+    env: { GH_TOKEN: "${{ github.token }}", URLS: "${{ inputs.urls }}" }
+    steps:
+      - uses: actions/checkout@v7
+      - run: sudo apt-get install -y -qq poppler-utils >/dev/null
+      - run: |
+          python3 tools/fetch.py pages $URLS
+          find pages -name '*.bin' -size +3M -delete
+          cd pages && git init -q . && git add -A && git -c user.name="Bharat Atlas" -c user.email="builder@bharatatlas.invalid" commit -qm "Pages for the numbers builder"
           git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:refs/heads/try/numbers
