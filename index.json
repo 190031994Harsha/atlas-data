@@ -1,0 +1,31 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.apspdcl.in/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 114105,
+  "text": 10688
+ },
+ {
+  "n": 1,
+  "url": "https://www.apcpdcl.in/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 103866,
+  "text": 12171
+ },
+ {
+  "n": 2,
+  "url": "https://eastgodavari.ap.gov.in/public-utility/eastern-power-distribution-company-of-ap-ltd/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 125966,
+  "text": 3012
+ },
+ {
+  "n": 3,
+  "url": "https://www.apeasternpower.com/",
+  "error": "URLError: <urlopen error timed out>"
+ }
+]
