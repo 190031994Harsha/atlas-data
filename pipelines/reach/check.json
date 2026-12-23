@@ -1,0 +1,126 @@
+{
+ "asked": "2026-12-23",
+ "pairs": 40,
+ "valhalla": {
+  "answers": 40,
+  "km_middle_difference_percent": 1.9,
+  "km_within_10_percent": 35,
+  "our_time_share_of_theirs": 0.63
+ },
+ "osrm": {
+  "answers": 40,
+  "km_middle_difference_percent": 1.9,
+  "km_within_10_percent": 34,
+  "our_time_share_of_theirs": 1.6
+ },
+ "worst": [
+  {
+   "what": "seat",
+   "id": "v:579925",
+   "km": 5.0,
+   "min": 12.3,
+   "valhalla": [
+    4.2,
+    13.1
+   ],
+   "osrm": [
+    4.2,
+    4.9
+   ]
+  },
+  {
+   "what": "care",
+   "id": "v:580139",
+   "km": 8.8,
+   "min": 17.9,
+   "valhalla": [
+    10.3,
+    24.8
+   ],
+   "osrm": [
+    8.7,
+    11.2
+   ]
+  },
+  {
+   "what": "care",
+   "id": "v:590849",
+   "km": 36.8,
+   "min": 59.5,
+   "valhalla": [
+    42.2,
+    104.0
+   ],
+   "osrm": [
+    42.1,
+    39.0
+   ]
+  },
+  {
+   "what": "station",
+   "id": "v:584020",
+   "km": 2.9,
+   "min": 8.3,
+   "valhalla": [
+    2.6,
+    14.7
+   ],
+   "osrm": [
+    2.6,
+    4.5
+   ]
+  },
+  {
+   "what": "care",
+   "id": "v:595885",
+   "km": 6.1,
+   "min": 12.4,
+   "valhalla": [
+    5.5,
+    19.5
+   ],
+   "osrm": [
+    5.5,
+    7.4
+   ]
+  }
+ ],
+ "bus": [
+  {
+   "id": "Srikakulam to Visakhapatnam",
+   "km": 100.6,
+   "min": 115.9,
+   "bus_quickest": 105,
+   "bus_middle": 125
+  },
+  {
+   "id": "Nellore to Tirupati",
+   "km": 136.6,
+   "min": 131.0,
+   "bus_quickest": 120,
+   "bus_middle": 173
+  },
+  {
+   "id": "Kakinada to Eluru",
+   "km": 155.1,
+   "min": 164.4,
+   "bus_quickest": 207,
+   "bus_middle": 260
+  },
+  {
+   "id": "Vijayawada to Machilipatnam",
+   "km": 70.3,
+   "min": 68.3,
+   "bus_quickest": 90,
+   "bus_middle": 105
+  },
+  {
+   "id": "Kurnool to Anantapur",
+   "km": 148.4,
+   "min": 143.9,
+   "bus_quickest": 148,
+   "bus_middle": 180
+  }
+ ],
+ "our_time_share_of_quickest_bus": 0.97
+}

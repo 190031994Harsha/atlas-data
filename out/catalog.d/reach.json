@@ -1,0 +1,453 @@
+[
+ {
+  "id": "reach-far",
+  "type": "json",
+  "path": "data/reach/far.json",
+  "bytes": 377365,
+  "attribution": "OpenStreetMap contributors (ODbL 1.0); Government of India, Open Government Data licence",
+  "sources": [
+   "src:osm",
+   "src:health-directory",
+   "src:overture-places",
+   "src:pmgsy-facilities",
+   "src:census-2011"
+  ],
+  "built_at": "2026-12-23"
+ },
+ {
+  "id": "reach-index",
+  "type": "json",
+  "path": "data/reach/index.json",
+  "bytes": 49997,
+  "attribution": "OpenStreetMap contributors (ODbL 1.0); Government of India, Open Government Data licence",
+  "sources": [
+   "src:osm",
+   "src:health-directory",
+   "src:overture-places",
+   "src:pmgsy-facilities"
+  ],
+  "built_at": "2026-12-23"
+ },
+ {
+  "id": "reach-inside",
+  "type": "json",
+  "path": "data/reach/inside.json",
+  "bytes": 1015720,
+  "attribution": "OpenStreetMap contributors (ODbL 1.0); Government of India, Open Government Data licence",
+  "sources": [
+   "src:osm",
+   "src:health-directory",
+   "src:overture-places",
+   "src:pmgsy-facilities",
+   "src:census-2011"
+  ],
+  "built_at": "2026-12-23"
+ },
+ {
+  "id": "reach-villages-502",
+  "type": "json",
+  "path": "data/reach/villages-502.json",
+  "bytes": 100991,
+  "attribution": "OpenStreetMap contributors (ODbL 1.0); Government of India, Open Government Data licence",
+  "sources": [
+   "src:osm",
+   "src:health-directory",
+   "src:overture-places",
+   "src:pmgsy-facilities"
+  ],
+  "built_at": "2026-12-23"
+ },
+ {
+  "id": "reach-villages-503",
+  "type": "json",
+  "path": "data/reach/villages-503.json",
+  "bytes": 133289,
+  "attribution": "OpenStreetMap contributors (ODbL 1.0); Government of India, Open Government Data licence",
+  "sources": [
+   "src:osm",
+   "src:health-directory",
+   "src:overture-places",
+   "src:pmgsy-facilities"
+  ],
+  "built_at": "2026-12-23"
+ },
+ {
+  "id": "reach-villages-504",
+  "type": "json",
+  "path": "data/reach/villages-504.json",
+  "bytes": 135136,
+  "attribution": "OpenStreetMap contributors (ODbL 1.0); Government of India, Open Government Data licence",
+  "sources": [
+   "src:osm",
+   "src:health-directory",
+   "src:overture-places",
+   "src:pmgsy-facilities"
+  ],
+  "built_at": "2026-12-23"
+ },
+ {
+  "id": "reach-villages-505",
+  "type": "json",
+  "path": "data/reach/villages-505.json",
+  "bytes": 68977,
+  "attribution": "OpenStreetMap contributors (ODbL 1.0); Government of India, Open Government Data licence",
+  "sources": [
+   "src:osm",
+   "src:health-directory",
+   "src:overture-places",
+   "src:pmgsy-facilities"
+  ],
+  "built_at": "2026-12-23"
+ },
+ {
+  "id": "reach-villages-506",
+  "type": "json",
+  "path": "data/reach/villages-506.json",
+  "bytes": 53205,
+  "attribution": "OpenStreetMap contributors (ODbL 1.0); Government of India, Open Government Data licence",
+  "sources": [
+   "src:osm",
+   "src:health-directory",
+   "src:overture-places",
+   "src:pmgsy-facilities"
+  ],
+  "built_at": "2026-12-23"
+ },
+ {
+  "id": "reach-villages-510",
+  "type": "json",
+  "path": "data/reach/villages-510.json",
+  "bytes": 98561,
+  "attribution": "OpenStreetMap contributors (ODbL 1.0); Government of India, Open Government Data licence",
+  "sources": [
+   "src:osm",
+   "src:health-directory",
+   "src:overture-places",
+   "src:pmgsy-facilities"
+  ],
+  "built_at": "2026-12-23"
+ },
+ {
+  "id": "reach-villages-511",
+  "type": "json",
+  "path": "data/reach/villages-511.json",
+  "bytes": 93523,
+  "attribution": "OpenStreetMap contributors (ODbL 1.0); Government of India, Open Government Data licence",
+  "sources": [
+   "src:osm",
+   "src:health-directory",
+   "src:overture-places",
+   "src:pmgsy-facilities"
+  ],
+  "built_at": "2026-12-23"
+ },
+ {
+  "id": "reach-villages-515",
+  "type": "json",
+  "path": "data/reach/villages-515.json",
+  "bytes": 134166,
+  "attribution": "OpenStreetMap contributors (ODbL 1.0); Government of India, Open Government Data licence",
+  "sources": [
+   "src:osm",
+   "src:health-directory",
+   "src:overture-places",
+   "src:pmgsy-facilities"
+  ],
+  "built_at": "2026-12-23"
+ },
+ {
+  "id": "reach-villages-517",
+  "type": "json",
+  "path": "data/reach/villages-517.json",
+  "bytes": 99317,
+  "attribution": "OpenStreetMap contributors (ODbL 1.0); Government of India, Open Government Data licence",
+  "sources": [
+   "src:osm",
+   "src:health-directory",
+   "src:overture-places",
+   "src:pmgsy-facilities"
+  ],
+  "built_at": "2026-12-23"
+ },
+ {
+  "id": "reach-villages-519",
+  "type": "json",
+  "path": "data/reach/villages-519.json",
+  "bytes": 231443,
+  "attribution": "OpenStreetMap contributors (ODbL 1.0); Government of India, Open Government Data licence",
+  "sources": [
+   "src:osm",
+   "src:health-directory",
+   "src:overture-places",
+   "src:pmgsy-facilities"
+  ],
+  "built_at": "2026-12-23"
+ },
+ {
+  "id": "reach-villages-520",
+  "type": "json",
+  "path": "data/reach/villages-520.json",
+  "bytes": 31366,
+  "attribution": "OpenStreetMap contributors (ODbL 1.0); Government of India, Open Government Data licence",
+  "sources": [
+   "src:osm",
+   "src:health-directory",
+   "src:overture-places",
+   "src:pmgsy-facilities"
+  ],
+  "built_at": "2026-12-23"
+ },
+ {
+  "id": "reach-villages-521",
+  "type": "json",
+  "path": "data/reach/villages-521.json",
+  "bytes": 166065,
+  "attribution": "OpenStreetMap contributors (ODbL 1.0); Government of India, Open Government Data licence",
+  "sources": [
+   "src:osm",
+   "src:health-directory",
+   "src:overture-places",
+   "src:pmgsy-facilities"
+  ],
+  "built_at": "2026-12-23"
+ },
+ {
+  "id": "reach-villages-523",
+  "type": "json",
+  "path": "data/reach/villages-523.json",
+  "bytes": 66250,
+  "attribution": "OpenStreetMap contributors (ODbL 1.0); Government of India, Open Government Data licence",
+  "sources": [
+   "src:osm",
+   "src:health-directory",
+   "src:overture-places",
+   "src:pmgsy-facilities"
+  ],
+  "built_at": "2026-12-23"
+ },
+ {
+  "id": "reach-villages-743",
+  "type": "json",
+  "path": "data/reach/villages-743.json",
+  "bytes": 127441,
+  "attribution": "OpenStreetMap contributors (ODbL 1.0); Government of India, Open Government Data licence",
+  "sources": [
+   "src:osm",
+   "src:health-directory",
+   "src:overture-places",
+   "src:pmgsy-facilities"
+  ],
+  "built_at": "2026-12-23"
+ },
+ {
+  "id": "reach-villages-744",
+  "type": "json",
+  "path": "data/reach/villages-744.json",
+  "bytes": 125700,
+  "attribution": "OpenStreetMap contributors (ODbL 1.0); Government of India, Open Government Data licence",
+  "sources": [
+   "src:osm",
+   "src:health-directory",
+   "src:overture-places",
+   "src:pmgsy-facilities"
+  ],
+  "built_at": "2026-12-23"
+ },
+ {
+  "id": "reach-villages-745",
+  "type": "json",
+  "path": "data/reach/villages-745.json",
+  "bytes": 285524,
+  "attribution": "OpenStreetMap contributors (ODbL 1.0); Government of India, Open Government Data licence",
+  "sources": [
+   "src:osm",
+   "src:health-directory",
+   "src:overture-places",
+   "src:pmgsy-facilities"
+  ],
+  "built_at": "2026-12-23"
+ },
+ {
+  "id": "reach-villages-746",
+  "type": "json",
+  "path": "data/reach/villages-746.json",
+  "bytes": 80218,
+  "attribution": "OpenStreetMap contributors (ODbL 1.0); Government of India, Open Government Data licence",
+  "sources": [
+   "src:osm",
+   "src:health-directory",
+   "src:overture-places",
+   "src:pmgsy-facilities"
+  ],
+  "built_at": "2026-12-23"
+ },
+ {
+  "id": "reach-villages-747",
+  "type": "json",
+  "path": "data/reach/villages-747.json",
+  "bytes": 56806,
+  "attribution": "OpenStreetMap contributors (ODbL 1.0); Government of India, Open Government Data licence",
+  "sources": [
+   "src:osm",
+   "src:health-directory",
+   "src:overture-places",
+   "src:pmgsy-facilities"
+  ],
+  "built_at": "2026-12-23"
+ },
+ {
+  "id": "reach-villages-748",
+  "type": "json",
+  "path": "data/reach/villages-748.json",
+  "bytes": 126857,
+  "attribution": "OpenStreetMap contributors (ODbL 1.0); Government of India, Open Government Data licence",
+  "sources": [
+   "src:osm",
+   "src:health-directory",
+   "src:overture-places",
+   "src:pmgsy-facilities"
+  ],
+  "built_at": "2026-12-23"
+ },
+ {
+  "id": "reach-villages-749",
+  "type": "json",
+  "path": "data/reach/villages-749.json",
+  "bytes": 66177,
+  "attribution": "OpenStreetMap contributors (ODbL 1.0); Government of India, Open Government Data licence",
+  "sources": [
+   "src:osm",
+   "src:health-directory",
+   "src:overture-places",
+   "src:pmgsy-facilities"
+  ],
+  "built_at": "2026-12-23"
+ },
+ {
+  "id": "reach-villages-750",
+  "type": "json",
+  "path": "data/reach/villages-750.json",
+  "bytes": 48852,
+  "attribution": "OpenStreetMap contributors (ODbL 1.0); Government of India, Open Government Data licence",
+  "sources": [
+   "src:osm",
+   "src:health-directory",
+   "src:overture-places",
+   "src:pmgsy-facilities"
+  ],
+  "built_at": "2026-12-23"
+ },
+ {
+  "id": "reach-villages-751",
+  "type": "json",
+  "path": "data/reach/villages-751.json",
+  "bytes": 77815,
+  "attribution": "OpenStreetMap contributors (ODbL 1.0); Government of India, Open Government Data licence",
+  "sources": [
+   "src:osm",
+   "src:health-directory",
+   "src:overture-places",
+   "src:pmgsy-facilities"
+  ],
+  "built_at": "2026-12-23"
+ },
+ {
+  "id": "reach-villages-752",
+  "type": "json",
+  "path": "data/reach/villages-752.json",
+  "bytes": 175751,
+  "attribution": "OpenStreetMap contributors (ODbL 1.0); Government of India, Open Government Data licence",
+  "sources": [
+   "src:osm",
+   "src:health-directory",
+   "src:overture-places",
+   "src:pmgsy-facilities"
+  ],
+  "built_at": "2026-12-23"
+ },
+ {
+  "id": "reach-villages-753",
+  "type": "json",
+  "path": "data/reach/villages-753.json",
+  "bytes": 68887,
+  "attribution": "OpenStreetMap contributors (ODbL 1.0); Government of India, Open Government Data licence",
+  "sources": [
+   "src:osm",
+   "src:health-directory",
+   "src:overture-places",
+   "src:pmgsy-facilities"
+  ],
+  "built_at": "2026-12-23"
+ },
+ {
+  "id": "reach-villages-754",
+  "type": "json",
+  "path": "data/reach/villages-754.json",
+  "bytes": 91619,
+  "attribution": "OpenStreetMap contributors (ODbL 1.0); Government of India, Open Government Data licence",
+  "sources": [
+   "src:osm",
+   "src:health-directory",
+   "src:overture-places",
+   "src:pmgsy-facilities"
+  ],
+  "built_at": "2026-12-23"
+ },
+ {
+  "id": "reach-villages-755",
+  "type": "json",
+  "path": "data/reach/villages-755.json",
+  "bytes": 90518,
+  "attribution": "OpenStreetMap contributors (ODbL 1.0); Government of India, Open Government Data licence",
+  "sources": [
+   "src:osm",
+   "src:health-directory",
+   "src:overture-places",
+   "src:pmgsy-facilities"
+  ],
+  "built_at": "2026-12-23"
+ },
+ {
+  "id": "reach-villages-790",
+  "type": "json",
+  "path": "data/reach/villages-790.json",
+  "bytes": 85787,
+  "attribution": "OpenStreetMap contributors (ODbL 1.0); Government of India, Open Government Data licence",
+  "sources": [
+   "src:osm",
+   "src:health-directory",
+   "src:overture-places",
+   "src:pmgsy-facilities"
+  ],
+  "built_at": "2026-12-23"
+ },
+ {
+  "id": "reach-villages-791",
+  "type": "json",
+  "path": "data/reach/villages-791.json",
+  "bytes": 119241,
+  "attribution": "OpenStreetMap contributors (ODbL 1.0); Government of India, Open Government Data licence",
+  "sources": [
+   "src:osm",
+   "src:health-directory",
+   "src:overture-places",
+   "src:pmgsy-facilities"
+  ],
+  "built_at": "2026-12-23"
+ },
+ {
+  "id": "stats-extra-reach",
+  "type": "json",
+  "path": "data/stats/extra/reach.json",
+  "bytes": 45734,
+  "attribution": "OpenStreetMap contributors (ODbL 1.0); Government of India, Open Government Data licence",
+  "sources": [
+   "src:osm",
+   "src:health-directory",
+   "src:overture-places",
+   "src:pmgsy-facilities",
+   "src:census-2011"
+  ],
+  "built_at": "2026-12-23"
+ }
+]

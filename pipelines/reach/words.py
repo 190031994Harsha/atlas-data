@@ -2,7 +2,6 @@
 KINDS = {      # order = order in the files and in the card
     "care": {"en": "Government hospital or community health centre", "te": "ప్రభుత్వ ఆసుపత్రి లేదా సామాజిక ఆరోగ్య కేంద్రం"},
     "hospital": {"en": "Any hospital", "te": "ఏదైనా ఆసుపత్రి"},
-    "hospital_emergency": {"en": "Hospital that says it has emergency care", "te": "అత్యవసర వైద్యం ఉందని చెప్పే ఆసుపత్రి"},
     "health_centre": {"en": "Health centre", "te": "ఆరోగ్య కేంద్రం"},
     "college_degree": {"en": "Degree college", "te": "డిగ్రీ కళాశాల"},
     "school_high": {"en": "High school", "te": "ఉన్నత పాఠశాల"},
@@ -43,8 +42,8 @@ def finding(name, n, i, top, mandals):
     """One plain sentence for a district. "By the roads in our map" stays in: a missing road is no missing care."""
     en = f"By the roads in our map, half of the {n:,} villages of {name['en']} reach a government hospital by car within {i['median']} minutes"
     te = f"మా పటంలోని రోడ్ల ప్రకారం, {name.get('te') or name['en']} జిల్లాలోని {n:,} గ్రామాల్లో సగం గ్రామాల నుండి కారులో {i['median']} నిమిషాల్లోపు ప్రభుత్వ ఆసుపత్రికి చేరుకోవచ్చు"
-    if i["over60"]: en += f"; from {i['over60']} it takes more than an hour"; te += f"; {i['over60']} గ్రామాల నుండి గంటకు పైగా పడుతుంది"
-    elif i["over30"]: en += f"; from {i['over30']} it takes more than 30 minutes, from none more than an hour"; te += f"; {i['over30']} గ్రామాల నుండి 30 నిమిషాలకు పైగా పడుతుంది, గంట దాటే గ్రామం లేదు"
-    else: en += "; from none it takes more than 30 minutes"; te += "; 30 నిమిషాలు దాటే గ్రామం లేదు"
-    if i["over60"] == 1: en = en.replace("from 1 it takes", "from one it takes"); te = te.replace("1 గ్రామాల నుండి", "ఒక గ్రామం నుండి")
+    n30, n60 = i["over30"], i["over60"]
+    many = lambda n: "ఒక గ్రామం నుండి" if n == 1 else f"{n:,} గ్రామాల నుండి"
+    if n30: en += f"; from {n30:,} it takes more than 30 minutes" + (f", from {n60:,} of them more than an hour" if n60 else ", from none more than an hour"); te += f"; {many(n30)} 30 నిమిషాలకు పైగా పడుతుంది, " + (f"వాటిలో {many(n60)} గంటకు పైగా పడుతుంది" if n60 else "గంటకు మించి పట్టే గ్రామం లేదు")
+    else: en += "; from none it takes more than 30 minutes"; te += "; 30 నిమిషాలకు మించి పట్టే గ్రామం లేదు"
     return {"en": en + ".", "te": te + "."}

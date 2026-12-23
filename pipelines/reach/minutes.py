@@ -7,6 +7,7 @@ The way: straight line from the settlement to the road (x 1.3, at lane_to_road k
 """
 from __future__ import annotations
 import json, sys, time
+from difflib import SequenceMatcher
 from collections import defaultdict
 from multiprocessing import Pool
 from pathlib import Path
@@ -104,7 +105,13 @@ class Roads:
         return sec, length, goal, wet & ~bad
 
 
-def units():
+def alike(a, b):
+    """Chintapalli and Chintapalle, Kaikaluru and Kaikalur: the same first letter and nearly the same sound."""
+    a, b = a.replace(" ", ""), b.replace(" ", "")
+    return SequenceMatcher(None, a, b).ratio() if a and b and a[0] == b[0] else 0
+
+
+def units(settlements):
     """Start points: villages with a known position, seats of mandals, towns."""
     U = lambda n: json.loads((ROOT / "out/units" / n).read_text("utf-8"))["units"]
     mandals, towns = U("mandals.json"), U("towns.json"); district = {m["id"]: m["parent"] for m in mandals}
@@ -119,6 +126,13 @@ def units():
         town = [t for t in towns if t.get("mandal") == m["id"] and fold(t["name"]["en"]) == base] or [t for t in towns if t["parent"] == m["parent"] and fold(t["name"]["en"]) == base]
         same = [v for v in inside[m["id"]] if not v.get("approximate") and fold(v["name"]["en"].split("(")[0]) == base]
         own = [t for t in towns if t.get("mandal") == m["id"]]
+        if not town and not same:
+            close = sorted(((alike(base, fold(v["name"]["en"].split("(")[0])), v) for v in inside[m["id"]] if not v.get("approximate")), key=lambda q: -q[0])
+            same = [v for r, v in close[:1] if r >= 0.88]
+        if not town and not same:                                         # the settlement in OpenStreetMap inside the mandal
+            w, so, e, no = m["bbox"]; cx, cy = m["centre"]
+            hits = sorted((q for q in settlements if w <= q[0] <= e and so <= q[1] <= no and alike(base, fold(q[2])) >= 0.9), key=lambda q: (q[0] - cx) ** 2 + (q[1] - cy) ** 2)
+            same = [{"centre": q[:2]} for q in hits[:1]]; how["of these from OpenStreetMap"] += bool(same)
         hit, why = (town[0], "town") if town else (same[0], "village of the same name") if same else (own[0], "only town") if len(own) == 1 else (None, "not known")
         how[why] += 1
         if hit: seat[m["id"]] = hit["centre"]
@@ -130,11 +144,12 @@ def units():
 
 def rim_towns(pbf):
     """Towns and cities of OpenStreetMap, used only outside the state."""
-    out = []
-    for o in osmium.FileProcessor(pbf, osmium.osm.NODE).with_filter(osmium.filter.TagFilter(("place", "town"), ("place", "city"))):
+    out, villages = [], []
+    newest = max(o.timestamp for o in osmium.FileProcessor(pbf, osmium.osm.WAY).with_filter(osmium.filter.KeyFilter("highway")))      # the cleaned file has no date of its own
+    for o in osmium.FileProcessor(pbf, osmium.osm.NODE).with_filter(osmium.filter.TagFilter(("place", "town"), ("place", "city"), ("place", "village"))):
         n = o.tags.get("name:en") or o.tags.get("name") or ""
-        if n.isascii() and n: out.append([round(o.location.lon, 5), round(o.location.lat, 5), n, o.tags.get("name:te") or "", "osm", None])
-    return out
+        if n.isascii() and n: (villages if o.tags["place"] == "village" else out).append([round(o.location.lon, 5), round(o.location.lat, 5), n, o.tags.get("name:te") or "", "osm", None])
+    return out, out + villages, newest.date().isoformat()
 
 
 R = READY = None
@@ -146,13 +161,14 @@ def one_seat(job):
 def main(graph, out):
     global R, READY
     t0 = time.time(); R = Roads(graph); print("roads", round(time.time() - t0), "s")
-    rows, seat, towns = units(); xy = np.array([r["at"] for r in rows]); start = R.snap(xy)
+    rim, settlements, day = rim_towns(str(ROOT / "work/ap.osm.pbf"))
+    rows, seat, towns = units(settlements); xy = np.array([r["at"] for r in rows]); start = R.snap(xy)
     kinds = json.loads((ROOT / "work/reach/places.json").read_text("utf-8"))["kinds"]
     if "government_hospital" in kinds: kinds["care"] = kinds.pop("government_hospital")
     from shapely.geometry import shape; import shapely
     ap = shape(json.loads((ROOT / "out/units/ap.geojson").read_text("utf-8"))["features"][0]["geometry"]).buffer(0.01)
     kinds["town"] = [[*t["centre"], t["name"]["en"], t["name"].get("te", ""), t["id"], t["parent"]] for t in towns if not t.get("approximate")] \
-        + [p for p in rim_towns(str(ROOT / "work/ap.osm.pbf")) if not shapely.contains_xy(ap, p[0], p[1])]
+        + [p for p in rim if not shapely.contains_xy(ap, p[0], p[1])]
     save, names = {}, {}
     for k, places in kinds.items():
         if not places: continue
@@ -181,7 +197,7 @@ def main(graph, out):
             save["seat.ford"][of[mid]] = res[3]
     print("seat", round(np.nanmedian(save["seat.sec"]) / 60, 1), "min", round(time.time() - t0), "s")
     np.savez(out, away=start[0], **save)
-    Path(out).with_suffix(".json").write_text(json.dumps({"rows": rows, "seat": seat, "kinds": names, "stamp": str(R.g["stamp"])}, ensure_ascii=False), "utf-8")
+    Path(out).with_suffix(".json").write_text(json.dumps({"rows": rows, "seat": seat, "kinds": names, "stamp": day}, ensure_ascii=False), "utf-8")
 
 
 if __name__ == "__main__":

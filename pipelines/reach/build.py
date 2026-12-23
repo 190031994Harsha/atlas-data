@@ -55,7 +55,7 @@ for i, r in enumerate(rows):
     by_d[r["d"]].append(i)
     if r["id"][0] == "v": village[r["d"]].append(i); village[r["m"]].append(i)
 
-index = {"as_of": day, "sources": sources, "method": METHOD, "spread": [0.88, 1.3], "kinds": [], "districts": {}}
+index = {"seats": {m: [round(c, 4) for c in at] for m, at in raw["seat"].items()}, "as_of": day, "sources": sources, "method": METHOD, "spread": [0.88, 1.3], "kinds": [], "districts": {}}
 for k in kinds:
     v, s = verdict(k); c = (cover.get(k) or {}).get("state", {})
     index["kinds"].append({"id": k, "label": KINDS[k], "mapped": c.get("mapped", len(places.get(k, []))) if k not in ("highway", "seat") else None, "official": c.get("official"), "share": s, "verdict": v})
@@ -81,7 +81,7 @@ for d in districts:
         out[r["id"]] = [None if away > 3000 else round(away), (1 if away > 1000 else 0) | (2 if wet else 0), *vals]
     size += write(OUT / f"villages-{d[2:]}.json", {"district": d, "kinds": kinds, "places": [list(k) for k in used], "rows": out})
     # the gaps
-    V = village[d]; care = minutes["care"]; have = [i for i in V if not np.isnan(care[i])]
+    V = [i for i in village[d] if people.get(rows[i]["id"]) != 0]; care = minutes["care"]; have = [i for i in V if not np.isnan(care[i])]      # nobody lived in some villages in 2011
     near = lambda i: z["away"][i] <= 1000                    # farther from any road the map, not the land, makes the time
     for i in have:
         if care[i] >= 30: far.append([rows[i]["id"], *rows[i]["at"], people.get(rows[i]["id"]), int(np.ceil(care[i])), rows[i]["m"], d])
@@ -90,7 +90,7 @@ for d in districts:
     for i in top:
         g = places["care"][int(z["care.goal"][i])]
         farthest[d].append([rows[i]["id"], rows[i]["name"].get("en", ""), rows[i]["name"].get("te", ""), rows[i]["m"], int(np.ceil(care[i])), round(float(z["care.len"][i]) / 1000, 1), people.get(rows[i]["id"]), g[2] or "", g[3] or ""])
-    info = {"villages": len(V), "no_position": sum(not rows[i]["known"] for i in V), "no_road": sum(rows[i]["known"] and np.isnan(care[i]) for i in V), "road_not_in_map": sum(not near(i) for i in have),
+    info = {"villages": len(village[d]), "empty_2011": len(village[d]) - len(V), "no_position": sum(not rows[i]["known"] for i in V), "no_road": sum(rows[i]["known"] and np.isnan(care[i]) for i in V), "road_not_in_map": sum(not near(i) for i in have),
             "median": round(statistics.median(care[i] for i in have)), "over30": int(sum(care[i] > 30 for i in have)), "over60": int(sum(care[i] > 60 for i in have)),
             "share": {k: verdict(k, d)[1] for k in kinds if verdict(k, d)[1] is not None}}
     info["finding"] = finding(districts[d]["name"], len(have), info, farthest[d][0] if farthest[d] else None, mandals)
@@ -112,7 +112,7 @@ print("inside", write(OUT / "inside.json", inside))
 def table(level):
     vals = []
     for u in level:
-        V = village[u]; d = u if u[0] == "d" else mandals[u]["parent"]; row = []
+        V = [i for i in village[u] if people.get(rows[i]["id"]) != 0]; d = u if u[0] == "d" else mandals[u]["parent"]; row = []
         for m in METRICS:
             k = m["of"]
             have = [i for i in V if k in minutes and not np.isnan(minutes[k][i])]
@@ -124,6 +124,7 @@ def table(level):
         vals.append(row)
     keep = [i for i, r in enumerate(vals) if any(v is not None for v in r)]
     return {"metrics": [m["key"] for m in METRICS], "units": [level[i] for i in keep], "values": [vals[i] for i in keep]}
+# (metrics of kinds that our map knows too badly are left out)
 used = [m for m in METRICS if m["of"] in kinds]; METRICS[:] = used
 matrix = {"mandal": table(list(mandals)), "district": table(list(districts))}
 metrics = []
@@ -134,5 +135,8 @@ for m in used:
     metrics.append({"key": m["key"], "label": m["label"], "unit": "min" if m["what"] == "median" else "%", "group": m["group"], "levels": ["district", "mandal"], "as_of": day, "source": "src:osm",
                     "better": "low", "format": "0" if m["what"] == "median" else "0.0", "kind": "estimated", "method": METHOD["en"], "note": note})
 print("extra", write(ROOT / "out/stats/extra/reach.json", {"metrics": metrics, "matrix": matrix, "note": SMALL}), {l: len(t["units"]) for l, t in matrix.items()})
-write(ROOT / "out/catalog.d/reach.json", read(ROOT / "out/catalog.d/reach.json") if (ROOT / "out/catalog.d/reach.json").exists() else [])
+names = [s for s in index["sources"] if s != "src:osm"]
+files = [(f"reach-{f.stem}", f, ["src:osm", *names] + (["src:census-2011"] if f.stem in ("far", "inside") else [])) for f in sorted(OUT.glob("*.json"))] + [("stats-extra-reach", ROOT / "out/stats/extra/reach.json", ["src:osm", *names, "src:census-2011"])]
+(ROOT / "out/catalog.d/reach.json").write_text(json.dumps([{"id": i, "type": "json", "path": "data/" + f.relative_to(ROOT / "out").as_posix(), "bytes": f.stat().st_size,
+    "attribution": "OpenStreetMap contributors (ODbL 1.0); Government of India, Open Government Data licence", "sources": s, "built_at": "2026-12-23"} for i, f, s in files], ensure_ascii=False, indent=1), "utf-8")
 for d in list(districts)[:3]: print(index["districts"][d]["finding"])

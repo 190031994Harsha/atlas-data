@@ -192,3 +192,10 @@ other than the Survey of India outline; text or pictures copied from newspapers 
   `h` height in decimetres if mapped. Points only, no names, no lines of the power network. App id `scenery`.
 - 2026-12-23, merge job, cleaned extract and tiles: a named road, railway or area that touches a cleared area anywhere has no name (settlements, districts and waters keep theirs); `addr:*` values with a telephone number are left out;
   names that contradict the outline of India are left out.
+- 2026-12-23, reach, `out/reach/index.json`: `kinds` [{id, label, mapped, official, share, verdict}] (`full` from 90 % of the official number, `partly` from 50 %, `none` below, `unknown` = no official number),
+  `districts` {id: {villages, empty_2011, no_position, no_road, road_not_in_map, median, over30, over60, share, finding}}, `spread` (quick, slow), `seats` {mandal: position of its seat}, `method`, `check`. Kinds of verdict `none` are in no file.
+- 2026-12-23, reach, `out/reach/villages-<district code>.json`: `kinds`, `places` [[en, te, lon, lat]], `rows` {`v:`, `m:` (from its seat) or `t:` id: [metres to the road, flags (1 start only approximate, 2 ford on the way),
+  then minutes, km, number in `places` for each kind]}. `null` = not reachable or not known. No row = position not known. Minutes: car, one way, dry road, rounded up.
+- 2026-12-23, reach, `out/reach/far.json`: `rows` [[id, lon, lat, people 2011, minutes to a government hospital, mandal, district]] from 30 minutes, `farthest` {district: 30 rows}. `out/reach/inside.json`: villages with people, and places
+  by kind, for "What can I reach from here?".
+- 2026-12-23, reach, `out/stats/extra/reach.json`: minutes of the middle village and share of village people beyond 30 and 60 minutes, by mandal and district, `estimated`.
