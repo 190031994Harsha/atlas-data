@@ -189,6 +189,48 @@
   "peak5": 3173
  },
  {
+  "id": "vamsadhara-kalingapatnam",
+  "river": {
+   "en": "Vamsadhara",
+   "te": "వంశధార"
+  },
+  "place": {
+   "en": "Kalingapatnam",
+   "te": "కళింగపట్నం"
+  },
+  "at": [
+   84.1,
+   18.35
+  ],
+  "cell": [
+   84.075,
+   18.325
+  ],
+  "peak2": 1804,
+  "peak5": 3010
+ },
+ {
+  "id": "nagavali-thotapalli",
+  "river": {
+   "en": "Nagavali",
+   "te": "నాగావళి"
+  },
+  "place": {
+   "en": "Thotapalli",
+   "te": "తోటపల్లి"
+  },
+  "at": [
+   83.5,
+   18.79
+  ],
+  "cell": [
+   83.475,
+   18.725
+  ],
+  "peak2": 1588,
+  "peak5": 2200
+ },
+ {
   "id": "nagavali-srikakulam",
   "river": {
    "en": "Nagavali",
