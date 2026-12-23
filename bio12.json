@@ -1,0 +1,17 @@
+{
+ "url": "https://os.zhdk.cloud.switch.ch/chelsav2/GLOBAL/climatologies/1981-2010/bio/CHELSA_bio12_1981-2010_V.2.1.tif",
+ "scales": [
+  0.1
+ ],
+ "offsets": [
+  0.0
+ ],
+ "nodata": null,
+ "dtype": "uint16",
+ "tags": {
+  "AREA_OR_POINT": "Area"
+ },
+ "band_tags": {},
+ "min": 4445.0,
+ "max": 26882.0
+}
