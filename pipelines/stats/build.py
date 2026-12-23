@@ -5,6 +5,7 @@ python build.py WORK_FOLDER       expects income.json census.json hbk.json jjm.c
 import csv, json, shutil, sys
 from collections import defaultdict
 from pathlib import Path
+import abstract as abstract_mod
 from metrics import HEALTH, METRICS, NFHS, STATE, C11
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -168,11 +169,57 @@ for (lev, code), (h, c) in tapm.items():
         put(lev, code, "tap_water", 100 * c / h, 1)
 
 # 4. handbooks: mandals, and districts of today when every mandal of the district is known
-HB = {"bank_branches": 1, "ration_cards": 1, "pensions": 1, "schools_high": 1, "colleges_junior": 1, "anganwadis": 1, "hospitals": 1, "health_centres": 1,
-      "hospital_beds": 1, "crimes": 1, "police_stations": 1, "paddy_area": 1}
+HB = {"bank_branches": 1, "ration_cards": 1, "pensions": 1, "schools_high": 1, "colleges_junior": 1, "anganwadis": 1, "health_centres": 1, "police_stations": 1, "paddy_area": 1}
+ABS26 = abstract_mod.read(AB)
+import handbook as hbmod  # noqa: E402
+LIMIT = {"rain_actual": .02, "rain_normal": .02, "land_total": .01, "land_forest": .02, "land_sown": .05, "irrigated_net": .03, "anganwadis": .03, "ration_cards": .03,
+         "pensions": .07, "colleges_junior": .15, "bank_branches": .10, "schools": .07, "health_centres": .20}
+SCHOOLS = ("schools_primary", "schools_upper_primary", "schools_high")
+
+
+def gate(vol, keys):
+    """the district total of the handbook must agree with the Statistical Abstract of the same office"""
+    d = str(hbmod.V2D[vol][0]); x = keys.get("land_total")
+    if x and x["total"] and x["total"] < 60000:  # one volume prints square kilometres
+        x["mandals"] = {m: v * 100 for m, v in x["mandals"].items()}; x["city"] = {m: v * 100 for m, v in x["city"].items()}
+        log.append(f"{vol}: area of the mandals printed in square kilometres")
+    size = lambda x: sum(x["mandals"].values()) + sum(x["city"].values())  # noqa: E731
+    for k, lim in LIMIT.items():
+        parts = SCHOOLS if k == "schools" else (k,)
+        if not all(p in keys for p in parts):
+            if k == "schools":
+                for p in parts:
+                    keys.pop(p, None)
+            continue
+        t = sum(size(keys[p]) for p in parts); rain = k.startswith("rain")
+        if rain:
+            t /= len(keys[k]["mandals"]) + len(keys[k]["city"])
+        a = ABS26[k][0][d]; whole = all(keys[p]["whole"] for p in parts)
+        if not (abs(t / a - 1) <= lim if whole or rain else t <= a * (1 + lim)):
+            log.append(f"dropped: {vol} {k}: handbook {t:.0f}{'' if whole else ' (part)'}, abstract {a:.0f}")
+            for p in parts:
+                keys.pop(p)
+    for k in ("hospitals", "hospital_beds", "crimes", "roads_km", "land_cropped", "irrigated_gross"):  # counted differently from volume to volume
+        keys.pop(k, None)
+
+
+hb_listed = {vol: set(keys.get("hb_pop2011", {}).get("mandals", {})) for vol, keys in HBK.items()}
+for vol, keys in HBK.items():
+    gate(vol, keys)
+# districts whose mandals are the same as in 2024
+changed = set()
+for vol, listed in hb_listed.items():
+    home = str(hbmod.V2D[vol][0])
+    away = {SUBS[m]["d"] for m in listed} - {home}
+    changed |= {home} | away if away else set()
+seen_home = {str(hbmod.V2D[v][0]) for v in HBK if hb_listed[v]}
+if "517" not in seen_home:  # the volume of Prakasam is a scan; Markapuram came out of that district
+    changed |= {"517", "790"}
+SAME = [d for d in DIST if d not in changed and d in seen_home]
+print("borders changed since 2024:", sorted(DIST[d] for d in changed), "| not compared:", sorted(DIST[d] for d in set(DIST) - set(SAME) - changed))
+src_of = {}  # (level, code, key) -> another source than the usual one
 raw = defaultdict(dict)  # key -> mandal -> value; "city:" parts are kept per volume for the district sums
 city = defaultdict(lambda: defaultdict(float)); volumes = defaultdict(dict)
-import handbook as hbmod  # noqa: E402
 new2025 = {m for m in SUBS if m not in hb11}  # not printed as a mandal of its own in 2024
 for vol, keys in HBK.items():
     for key, x in keys.items():
@@ -189,17 +236,6 @@ for ms in CEN["succ"].values():
             if m in new2025 and o in hb11 and state_of[o] == "differs":
                 SPLIT.setdefault(o, []).append(m)
 print("divided after the handbooks", {SUBS[k]["name"]: [SUBS[x]["name"] for x in v] for k, v in SPLIT.items()})
-unit_of_area = {}
-for vol, keys in HBK.items():
-    x = keys.get("land_total")
-    if x and x["total"] and x["total"] < 60000:  # one volume prints square kilometres
-        for m in x["mandals"]:
-            raw["land_total"][m] *= 100
-        for n in x["city"]:
-            city["land_total"][str(hbmod.V2D[vol][0])] += 99 * x["city"][n]
-        log.append(f"{vol}: area of the mandals printed in square kilometres")
-
-
 def whole_district(key, d):
     """sum over today's mandals, only if nothing is missing"""
     ms = [m for m in MND[d]]
@@ -245,70 +281,64 @@ for m in SUBS:
                 put("mandal", m, "irrigated_share", min(r, 100), 1)
             else:
                 log.append(f"irrigated more than sown: {SUBS[m]['name']} {r:.0f}%")
+REGROUPED = ("Sum of today's mandals from the District Handbooks 2024", "జిల్లా హ్యాండ్‌బుక్‌లు 2024 నుండి నేటి మండలాల మొత్తం")
+DIRECT = ["bank_branches", "ration_cards", "pensions", "colleges_junior", "anganwadis", "health_centres", "bank_deposits", "power_per_person", "vehicles",
+          "schools", "hospitals", "hospital_beds"]
+
+
+def best(key, d):
+    """district figure: the abstract where the borders are the same as in 2024, else the sum of today's mandals"""
+    if d in SAME and key in ABS26:
+        return ABS26[key][0][d], None
+    if key == "schools":
+        p = [whole_district(k, d) for k in SCHOOLS]
+        return (sum(p) if None not in p else None), REGROUPED
+    return whole_district(key, d), REGROUPED
+
+
 for d in DIST:
-    w = {k: whole_district(k, d) for k in list(HB) + ["schools_primary", "schools_upper_primary", "land_total", "land_forest", "land_sown", "irrigated_net"]}
-    for k in HB:
-        put("district", d, k, w[k])
-    if None not in (w["schools_primary"], w["schools_upper_primary"], w["schools_high"]):
-        put("district", d, "schools", w["schools_primary"] + w["schools_upper_primary"] + w["schools_high"])
+    for key in DIRECT + ["schools_high", "police_stations", "paddy_area"]:
+        v, how = best(key, d)
+        if v is not None:
+            put("district", d, key, v, 0 if key != "bank_deposits" else 0, note=how if key in ABS26 else None)
+            if how or key not in ABS26:
+                src_of["district", d, key] = "src:des-handbooks-2024"
+    w = {k: best(k, d)[0] for k in ("land_total", "land_forest", "land_sown", "irrigated_net", "roads_km")}
     if w["land_total"]:
-        put("district", d, "forest_share", ratio(w["land_forest"], w["land_total"]) or None, 1); put("district", d, "sown_share", ratio(w["land_sown"], w["land_total"]), 1)
-    if w["land_sown"]:
-        r = ratio(w["irrigated_net"], w["land_sown"])
-        if r and r <= 100:
-            put("district", d, "irrigated_share", r, 1)
-
-# 5. state abstract: 26 districts of 2024, used only where the borders did not change since
-N26 = {"Srikakulam": 519, "Vizianagaram": 521, "Parvathipuram Manyam": 743, "Alluri Sitharama Raju": 745, "Visakhapatnam": 520, "Anakapalli": 744, "Kakinada": 746,
-       "Dr.B.R.Ambedkar Konaseema": 747, "East Godavari": 505, "West Godavari": 523, "Eluru": 748, "Krishna": 510, "NTR": 749, "Guntur": 506, "Bapatla": 750,
-       "Palnadu": 751, "Prakasam": 517, "SPS Nellore": 515, "Kurnool": 511, "Nandyal": 755, "Ananthapuramu": 502, "Sri Sathya Sai": 754, "YSR": 504, "Annamayya": 753,
-       "Chittoor": 503, "Tirupati": 752}
-changed = set()
-for vol, keys in HBK.items():
-    home = str(hbmod.V2D[vol][0]); listed = set(keys.get("hb_pop2011", {}).get("mandals", {}))
-    away = {SUBS[m]["d"] for m in listed} - {home}
-    changed |= {home} | away if away else set()
-seen_home = {str(hbmod.V2D[v][0]) for v in HBK if "hb_pop2011" in HBK[v]}
-UNSEEN = set(DIST) - seen_home
-if "517" in UNSEEN:  # Prakasam 2024 was divided: Markapuram came out of it
-    changed |= {"517", "790"}
-SAME = [d for d in DIST if d not in changed and d in seen_home]
-print("borders changed since 2024:", sorted(DIST[d] for d in changed), "| not compared:", sorted(DIST[d] for d in UNSEEN - changed))
-
-
-def abstract(table, col, key, scale=1):
-    n = 0; tot = 0; state = None
-    for _, tb in AB[table]:
-        for x in tb:
-            idx = next((i for i, r in enumerate(x[:4]) if f"({col})" in [c or "" for c in r]), None)
-            if idx is None:
-                continue
-            j = [c or "" for c in x[idx]].index(f"({col})")
-            for r in x[idx + 1:]:
-                v = (r[j] or "").replace(",", "").strip()
-                nm = (r[1] or r[0] or "").strip()
-                try:
-                    v = float(v)
-                except ValueError:
-                    continue
-                if "ANDHRA" in nm.upper():
-                    state = v; continue
-                d = str(N26[nm]); n += 1; tot += v
-                if d in SAME:
-                    put("district", d, key, v * scale)
-    assert n == 26, (table, col, n)
-    if key != "power_per_person":
-        assert abs(tot - state) <= max(2, 0.0001 * state), (key, tot, state)
-        put("state", 28, key, state)
-    return tot
-
-
-abstract("10.4", 8, "power_per_person"); abstract("15.1", 11, "bank_deposits"); abstract("11.2", 38, "vehicles")
+        put("district", d, "density", vals["district"][d]["population"] / (w["land_total"] / 100), 0)
+        for k, x in (("forest_share", "land_forest"), ("sown_share", "land_sown")):
+            put("district", d, k, ratio(w[x], w["land_total"]), 1)
+        if w["roads_km"]:
+            put("district", d, "road_density", w["roads_km"] / (w["land_total"] / 1e4), 0)
+    r = ratio(w["irrigated_net"], w["land_sown"])
+    if r and r <= 100:
+        put("district", d, "irrigated_share", r, 1)
+    if d not in SAME:
+        for k in ("density", "forest_share", "sown_share", "irrigated_share"):
+            src_of["district", d, k] = "src:des-handbooks-2024"
+    if d in SAME:
+        put("district", d, "rainfall", ABS26["rain_actual"][0][d], 0)
+        put("district", d, "rainfall_change", 100 * (ABS26["rain_actual"][0][d] / ABS26["rain_normal"][0][d] - 1), 0)
+S = {k: v[1] for k, v in ABS26.items()}
+for key in DIRECT:
+    if S[key] is not None:
+        put("state", 28, key, S[key], 0)
+put("state", 28, "density", vals["state"]["28"]["population"] / (S["land_total"] / 100), 0); put("state", 28, "forest_share", ratio(S["land_forest"], S["land_total"]), 1)
+put("state", 28, "sown_share", ratio(S["land_sown"], S["land_total"]), 1); put("state", 28, "irrigated_share", ratio(S["irrigated_net"], S["land_sown"]), 1)
+put("state", 28, "road_density", S["roads_km"] / (S["land_total"] / 1e4), 0); put("state", 28, "rainfall", S["rain_actual"], 0)
+put("state", 28, "rainfall_change", 100 * (S["rain_actual"] / S["rain_normal"] - 1), 0)
 
 # 6. our own estimate for mandals from the raster
 if PEOPLE:
-    for m, v in PEOPLE["worldpop_2026_scaled"].items():
-        put("mandal", m, "population_estimate", round(v, -2))
+    # test of the outlines: GHS-POP 2010 summed over the outline against the census of 2011 for the same mandal
+    trust = set()
+    for m in SUBS:
+        a = vals["mandal"][m].get("population_2011")
+        if a and 0.6 <= PEOPLE["ghsl"]["2010"][m] / a <= 1.5:
+            trust.add(m)
+    print("mandal outlines that pass the census test", len(trust), "of", sum("population_2011" in v for v in vals["mandal"].values()))
+    for m in trust:
+        put("mandal", m, "population_estimate", round(PEOPLE["worldpop_2026_scaled"][m], -2))
 
 # ---------------------------------------------------------------- writing
 FMT = lambda o: json.dumps(o, ensure_ascii=False, separators=(",", ":"))  # noqa: E731
@@ -395,7 +425,9 @@ def facts(lev, code):
     out = []
     for m in METRICS:
         if m.key in vals[lev][code]:
-            src = None
+            src = src_of.get((lev, code, m.key))
+            if lev == "mandal" and m.source == "src:des-abstract-2024":
+                src = "src:des-handbooks-2024"
             if lev == "state" and m.key.endswith("_2011"):
                 src = "src:des-abstract-2024"
             if lev == "mandal" and m.key == "population_2011" and state_of.get(code) in ("handbook only", "differs"):
@@ -494,4 +526,15 @@ for no, (key, en, te, better) in HEALTH.items():
                  "period": {"en": "Health survey 2023-24, 13 old districts", "te": "ఆరోగ్య సర్వే 2023-24, 13 పాత జిల్లాలు"}})
 (OUT / "metrics.json").write_text(FMT(rows), encoding="utf-8")
 Path(W / "build.log").write_text("\n".join(log))
+if PEOPLE:
+    (OUT / "years").mkdir()
+    ys = sorted(PEOPLE["ghsl"], key=int)
+    how = {"source": "src:ghsl-pop", "kind": "estimated", "method": "GHS-POP R2023A cells of 100 m, summed over today's borders; every fifth year. A model: it can differ from the census."}
+    dd = sorted(DIST, key=int); tot = {d: [sum(PEOPLE["ghsl"][y][m] for m in MND[d]) for y in ys] for d in dd}
+    (OUT / "years/district.json").write_text(FMT({"years": [int(y) for y in ys], "units": ["d:" + d for d in dd], "values": [[round(v, -2) for v in tot[d]] for d in dd], **how}), encoding="utf-8")
+    mm = sorted(trust, key=int)
+    (OUT / "years/mandal.json").write_text(FMT({"years": [int(y) for y in ys], "units": ["m:" + m for m in mm], "values": [[round(PEOPLE["ghsl"][y][m], -2) for y in ys] for m in mm], **how}), encoding="utf-8")
+    (OUT / "years/state.json").write_text(FMT({"years": [2011, 2016, 2021, 2026, 2031, 2036], "units": [f"s:{c}" for c in SK if "projection" in ST[str(c)]],
+        "values": [[int(ST[str(c)]["projection"][str(y)] * 1000) for y in (2011, 2016, 2021, 2026, 2031, 2036)] for c in SK if "projection" in ST[str(c)]],
+        "source": "src:projection-2036", "kind": "official", "note": {"en": "Projection of 2019, 1 July of each year", "te": "2019 నాటి అంచనా, ప్రతి సంవత్సరం జూలై 1"}}), encoding="utf-8")
 print(len(rows), "metrics;", len(log), "remarks in build.log")
