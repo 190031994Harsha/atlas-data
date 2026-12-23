@@ -1,0 +1,83 @@
+[
+ {
+  "n": 0,
+  "url": "https://hindutemples-india.blogspot.com/2023/08/bhavanarayana-temple-bapatla-andhra-pradesh.html",
+  "error": "http 429"
+ },
+ {
+  "n": 1,
+  "url": "https://hindutemples-india.blogspot.com/2022/05/ranganatha-temple-nellore-temple.html",
+  "error": "http 429"
+ },
+ {
+  "n": 2,
+  "url": "https://sadashree.substack.com/p/markapur-chennakesava-swamy-temple",
+  "error": "http 403"
+ },
+ {
+  "n": 3,
+  "url": "https://gotirupati.blogspot.com/2016/05/chennakesava-swamy-temple-markapur.html",
+  "error": "http 429"
+ },
+ {
+  "n": 4,
+  "url": "https://en.wikipedia.org/wiki/Bugga_Ramalingeswara_Swamy_Temple",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 156174,
+  "text": 10074
+ },
+ {
+  "n": 5,
+  "url": "https://ananthapuramu.ap.gov.in/?p=40523",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 138659,
+  "text": 4682
+ },
+ {
+  "n": 6,
+  "url": "https://hindutemples-india.blogspot.com/2023/09/bugga-ramalingeswara-temple-tadipatri-temple.html",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 118539,
+  "text": 11254
+ },
+ {
+  "n": 7,
+  "url": "https://hindutemples-india.blogspot.com/2022/04/chintala-venkataramana-temple-tadipatri.html",
+  "error": "http 429"
+ },
+ {
+  "n": 8,
+  "url": "https://bapatla.ap.gov.in/?p=2811",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 133563,
+  "text": 3849
+ },
+ {
+  "n": 9,
+  "url": "https://www.thehansindia.com/posts/index/News-Analysis/2016-02-29/Surviving-the-test-of-time/210430",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 919136,
+  "text": 8664
+ },
+ {
+  "n": 10,
+  "url": "https://en.wikipedia.org/wiki/Chandavaram_Buddhist_site",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 295743,
+  "text": 23983
+ },
+ {
+  "n": 11,
+  "url": "https://assets.thehansindia.com/andhra-pradesh/7th-century-rajagopuram-hangs-by-a-thread-886223",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 913844,
+  "text": 7223
+ }
+]
