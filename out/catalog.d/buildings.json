@@ -1,0 +1,2 @@
+[{"id":"buildings","type":"pmtiles","path":"tiles/buildings.pmtiles","minzoom":13,"maxzoom":14,"attribution":"Buildings: Google Open Buildings; types and names © OpenStreetMap contributors (ODbL)","sources":["src:google-buildings-2023","src:google-buildings-temporal","src:osm"]},
+{"id":"buildings-sample","type":"pmtiles","path":"tiles/buildings-sample.pmtiles","minzoom":13,"maxzoom":14,"attribution":"Buildings: Google Open Buildings; types and names © OpenStreetMap contributors (ODbL)","sources":["src:google-buildings-2023","src:google-buildings-temporal","src:osm"]}]

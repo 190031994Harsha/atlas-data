@@ -1,9 +1,56 @@
-# Placeholder, so that `gh workflow run build-trees.yml --ref b/<builder>` works: GitHub only starts workflows by hand
-# whose file name exists on main. The builder replaces this file on the own branch.
+# Towns and trees. Needs the work files of build-buildings (release buildings-work).
+#   mode towns: areas, numbers and colours of every town -> branch try/buildings (the builder reviews and commits them to out/towns)
+#   mode trees: tree points inside the town areas of out/towns/areas.geojson -> trees.pmtiles in the release tiles
 name: build-trees
-on: { workflow_dispatch: {} }
-permissions: { contents: read }
+run-name: build-trees ${{ inputs.mode }}
+on:
+  workflow_dispatch:
+    inputs: { mode: { description: "towns, trees or pages", default: towns }, first: { description: "trees: only the first N towns (0 = all)", default: "0" }, urls: { description: "pages: addresses", default: "" }, words: { description: "pages: only lines with these words (regex)", default: "" } }
+permissions: { contents: write }
+env: { GH_TOKEN: "${{ github.token }}" }
 jobs:
-  placeholder:
-    runs-on: ubuntu-latest
-    steps: [{ run: "echo placeholder" }]
+  towns:
+    if: inputs.mode == 'towns'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v7
+      - run: pip install -q pyarrow numpy shapely scipy rasterio pyproj
+      - run: |
+          gh release download buildings-work -D parts & 
+          U=https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2026/IND/v1/100m/constrained/
+          F=$(curl -sSf --retry 3 -m 60 -A bharat-atlas-build/0.1 "$U" | grep -oE 'ind_pop_[A-Za-z0-9_]+\.tif' | sort -u | head -1); echo "$F"
+          curl -sSf --retry 3 -m 1500 -A bharat-atlas-build/0.1 -o pop.tif "$U$F"; wait; ls -l parts pop.tif
+      - run: time python pipelines/towns/towns.py parts out-towns --worldpop pop.tif --states out/units/states.geojson
+      - run: python pipelines/towns/check.py parts out-towns/areas.geojson check.json || echo '{}' > check.json
+      - run: mkdir -p hand && cp check.json hand/ && cp -r out-towns hand/towns && cp parts/counts.json hand/ && bash pipelines/common/handover.sh hand try/buildings
+  trees:
+    if: inputs.mode == 'trees'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/cache@v4
+        with: { path: tippecanoe-bin, key: tippecanoe-2.79 }
+      - run: pip install -q pyarrow numpy shapely scipy rasterio osmium pyyaml
+      - run: |
+          gh release download buildings-work -D parts & 
+          curl -sSfL --retry 4 -o osm.pbf https://download.openstreetmap.fr/extracts/asia/india/andhra_pradesh-latest.osm.pbf; wait
+      - run: time python pipelines/towns/trees.py out/towns/areas.geojson trees.geojsonl --parts parts --pbf osm.pbf $([ "${{ inputs.first }}" != 0 ] && echo --first ${{ inputs.first }})
+      - run: |
+          ./tippecanoe-bin/tippecanoe -q -P -f -o trees.pmtiles -l t -Z13 -z14 -r1 --no-tile-size-limit --no-feature-limit -T h:int \
+            -N "Trees" -A "Canopy height v2: Meta and World Resources Institute (CC BY 4.0)" trees.geojsonl
+          ls -l trees.pmtiles; gh release upload tiles trees.pmtiles --clobber
+  pages:      # single facts from public pages: only short lines that match, never whole articles
+    if: inputs.mode == 'pages'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - run: sudo apt-get install -y -qq poppler-utils >/dev/null
+      - env: { URLS: "${{ inputs.urls }}", WORDS: "${{ inputs.words }}" }
+        run: |
+          pip install -q pyyaml
+          python3 tools/fetch.py pages $URLS
+          python3 pipelines/towns/lines_of_pages.py pages hand "$WORDS"
+          bash pipelines/common/handover.sh hand try/buildings-pages

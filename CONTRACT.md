@@ -140,3 +140,8 @@ other than the Survey of India outline; text or pictures copied from newspapers 
   empty fields at the end left out. A builder with own things to find (projects) writes `search/projects.json` in the same form; the search box reads it.
 - 2026-12-23, base: `ap.osm.pbf` in the release `tiles`: cleaned OpenStreetMap extract (state plus 30 km, no-label rules applied, no telephone numbers), ODbL. Use this, never a raw extract.
 - 2026-12-23, base: `imagery.pmtiles`: own picture mosaic, WebP, 512 px, zoom 7 to 11; the full file to zoom 13 is `imagery-<year>.pmtiles` in the release `imagery`.
+- 2026-12-23, buildings, `buildings.pmtiles` layer `b`: `e` = 1 if the height is the median of neighbours of similar size (no usable measurement there; about a fifth of all, mostly small buildings); missing otherwise.
+  `t`, `y`, `n` are missing when unknown (read a missing `t` as 0; a missing `y` means "not clear", show such a building in every year).
+  `a` is rounded in steps (5 m2 below 100, 10 below 300, 50 below 1,000, 100 below 5,000, then 500). At zoom 13 only buildings of 60 m2 and more.
+  Licence of the file: ODbL (Google offers its data under CC BY 4.0 or ODbL; types and names come from OpenStreetMap).
+- 2026-12-23, buildings, `buildings-sample.pmtiles`: the same format, only Vijayawada and Amaravati (80.46,16.47 to 80.70,16.56).
