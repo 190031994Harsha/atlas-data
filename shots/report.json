@@ -1,0 +1,66 @@
+[
+ {
+  "name": "s6",
+  "ready": true,
+  "readyMs": 1455,
+  "megabytes": 5.99,
+  "kilobytes": {
+   "localhost:4173": 5446,
+   "gibs.earthdata.nasa.gov": 545
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "STATS fps 4.6 script 10.9 triangles mid 843354 max 897663 | fps 3.9 script 10.1 triangles mid 833990 max 921908"
+  ]
+ },
+ {
+  "name": "s9",
+  "ready": true,
+  "readyMs": 2532,
+  "megabytes": 7.85,
+  "kilobytes": {
+   "localhost:4173": 5265,
+   "gibs.earthdata.nasa.gov": 133,
+   "tiles.maps.eox.at": 615,
+   "tiles.mapterhorn.com": 1840
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "STATS fps 4.4 script 12.4 triangles mid 58282 max 879871 | fps 0.7 script 24.4 triangles mid 678716 max 973073"
+  ]
+ },
+ {
+  "name": "s11",
+  "ready": true,
+  "readyMs": 2357,
+  "megabytes": 6.41,
+  "kilobytes": {
+   "localhost:4173": 4398,
+   "gibs.earthdata.nasa.gov": 49,
+   "tiles.maps.eox.at": 601,
+   "tiles.mapterhorn.com": 1367
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "STATS fps 5.3 script 10.8 triangles mid 76120 max 440671 | fps 2.1 script 11.3 triangles mid 242542 max 523278"
+  ]
+ },
+ {
+  "name": "s13",
+  "ready": true,
+  "readyMs": 2893,
+  "megabytes": 7.44,
+  "kilobytes": {
+   "localhost:4173": 5924,
+   "thumb.wikimedia.org": 214,
+   "gibs.earthdata.nasa.gov": 26,
+   "tiles.maps.eox.at": 299,
+   "commons.wikimedia.org": 0,
+   "tiles.mapterhorn.com": 972
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "STATS fps 4.4 script 16.0 triangles mid 134855 max 516235 | fps 3.1 script 14.7 triangles mid 116786 max 360038"
+  ]
+ }
+]
