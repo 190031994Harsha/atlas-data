@@ -1,0 +1,189 @@
+{
+ "care": {
+  "state": 260,
+  "districts": {
+   "d:519": 16,
+   "d:521": 9,
+   "d:743": 7,
+   "d:520": 6,
+   "d:744": 8,
+   "d:746": 11,
+   "d:523": 8,
+   "d:748": 9,
+   "d:510": 9,
+   "d:749": 8,
+   "d:506": 5,
+   "d:751": 10,
+   "d:511": 8,
+   "d:755": 14,
+   "d:502": 11,
+   "d:754": 11
+  },
+  "as_of": "2024-03-31",
+  "source": "src:des-abstract-2024",
+  "what": "Government general hospitals, allopathic: district, sub-district (area) and teaching hospitals and community health centres (table 2.8, column 3). Hospitals for one kind of illness, 20, and 7 allied ones are not counted, on both sides.",
+  "note": "Districts whose borders changed after the count have no number."
+ },
+ "hospital": {
+  "state": null,
+  "districts": {},
+  "as_of": null,
+  "source": null,
+  "what": "No official number counts public and private hospitals together."
+ },
+ "hospital_emergency": {
+  "state": null,
+  "districts": {},
+  "as_of": null,
+  "source": null,
+  "what": "No official number. Emergency care is stated for very few hospitals in OpenStreetMap."
+ },
+ "health_centre": {
+  "state": 1145,
+  "districts": {
+   "d:502": 45,
+   "d:503": 44,
+   "d:506": 25,
+   "d:510": 49,
+   "d:511": 35,
+   "d:519": 66,
+   "d:520": 8,
+   "d:521": 48,
+   "d:523": 34,
+   "d:743": 37,
+   "d:744": 45,
+   "d:745": 35,
+   "d:746": 37,
+   "d:747": 45,
+   "d:748": 58,
+   "d:749": 23,
+   "d:750": 41,
+   "d:751": 39,
+   "d:754": 41,
+   "d:755": 52,
+   "d:791": 29
+  },
+  "as_of": "2024-03-31",
+  "source": "src:des-abstract-2024",
+  "what": "Primary health centres of the Director of Public Health (table 2.8). Urban primary health centres and community health centres are in the list of places but not in this comparison.",
+  "note": "Districts whose borders changed after the count have no number."
+ },
+ "college_degree": {
+  "state": null,
+  "districts": {},
+  "as_of": null,
+  "source": null,
+  "what": "No fair number: the abstract counts only government and private aided degree colleges (229), the list holds private ones as well and seldom says who runs a college."
+ },
+ "school_high": {
+  "state": 12631,
+  "districts": {
+   "d:502": 542,
+   "d:503": 429,
+   "d:505": 424,
+   "d:511": 475,
+   "d:519": 603,
+   "d:521": 456,
+   "d:743": 226,
+   "d:744": 428,
+   "d:745": 180,
+   "d:746": 492,
+   "d:747": 333,
+   "d:752": 596,
+   "d:753": 419,
+   "d:791": 112
+  },
+  "as_of": "2024-03-31",
+  "source": "src:des-abstract-2024",
+  "what": "Schools of all managements with class 10, 2023-24: classes I-XII 429, VI-XII 616, I-X 5,530, VI-X 6,056 (table 18.1); districts from the handbooks 2024.",
+  "sources_by_level": {
+   "district": [
+    "src:des-handbooks-2024"
+   ]
+  },
+  "note": "Districts whose borders changed after the count have no number."
+ },
+ "station": {
+  "state": 437,
+  "districts": {},
+  "as_of": "2024-03-31",
+  "source": "src:des-abstract-2024",
+  "what": "Railway stations (table 11.1). Compared without the places that the map calls a halt."
+ },
+ "bus_station": {
+  "state": null,
+  "districts": {},
+  "as_of": null,
+  "source": null,
+  "what": "No official number of bus stations found."
+ },
+ "bank": {
+  "state": 8060,
+  "districts": {
+   "d:502": 294,
+   "d:503": 234,
+   "d:506": 524,
+   "d:510": 367,
+   "d:511": 275,
+   "d:515": 380,
+   "d:519": 303,
+   "d:520": 592,
+   "d:521": 293,
+   "d:523": 366,
+   "d:743": 100,
+   "d:744": 223,
+   "d:745": 27,
+   "d:746": 344,
+   "d:748": 305,
+   "d:749": 508,
+   "d:750": 214,
+   "d:751": 276,
+   "d:752": 396,
+   "d:753": 173,
+   "d:754": 215,
+   "d:755": 239,
+   "d:791": 24
+  },
+  "as_of": "2024-03-31",
+  "source": "src:des-abstract-2024",
+  "what": "Bank branches. Places known only as a cash machine are not in this comparison.",
+  "note": "Districts whose borders changed after the count have no number."
+ },
+ "police": {
+  "state": null,
+  "districts": {
+   "d:503": 34,
+   "d:505": 35,
+   "d:506": 31,
+   "d:510": 45,
+   "d:511": 28,
+   "d:515": 51,
+   "d:520": 22,
+   "d:521": 27,
+   "d:523": 29,
+   "d:743": 20,
+   "d:744": 31,
+   "d:745": 14,
+   "d:746": 31,
+   "d:747": 21,
+   "d:748": 34,
+   "d:749": 28,
+   "d:750": 26,
+   "d:751": 34,
+   "d:752": 52,
+   "d:753": 28,
+   "d:755": 43,
+   "d:791": 16
+  },
+  "as_of": "2024-03-31",
+  "source": "src:des-handbooks-2024",
+  "what": "Police stations. The abstract has no number for the state; the share is that of the districts whose handbook has one."
+ },
+ "fuel": {
+  "state": null,
+  "districts": {},
+  "as_of": null,
+  "source": null,
+  "what": "No official number for the state could be opened."
+ }
+}
