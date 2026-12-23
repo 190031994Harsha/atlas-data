@@ -6,6 +6,7 @@ from dataclasses import dataclass, field
 
 DDP, CEN, HB, ABS, JJM = "src:des-ddp-2025", "src:census-2011", "src:des-handbooks-2024", "src:des-abstract-2024", "src:jjm"
 NFHS, PROJ, RBI, WP, GHS = "src:nfhs-6", "src:projection-2036", "src:rbi-economy-2026", "src:worldpop-r2025a", "src:ghsl-pop"
+OSM = "src:osm"
 
 
 @dataclass
@@ -95,7 +96,24 @@ METRICS = [
     M("irrigated_share", "land", "Sown land with irrigation", "సాగునీరు ఉన్న సాగు భూమి", "%", "2024-03-31", ABS, "high", "0.0", period=Y24,
       method="Net irrigated area divided by the net area sown, from two tables of the same book."),
     M("paddy_area", "land", "Paddy area", "వరి విస్తీర్ణం", "ha", "2024-03-31", HB, "none", "0", period=("2023-24, all seasons", "2023-24, అన్ని సీజన్లు")),
+    M("km_station", "services", "To the nearest railway station", "సమీప రైల్వే స్టేషన్‌కు", "km", "2026-12-23", OSM, "low", "0.0", kind="estimated", period=("Straight line, OpenStreetMap", "సరళ రేఖ దూరం, OpenStreetMap"),
+      method="Straight line from the middle of the village to the nearest railway station or halt in OpenStreetMap. The way by road is longer."),
+    M("km_highway", "services", "To the nearest national highway", "సమీప జాతీయ రహదారికి", "km", "2026-12-23", OSM, "low", "0.0", kind="estimated", period=("Straight line, OpenStreetMap", "సరళ రేఖ దూరం, OpenStreetMap"),
+      method="Straight line from the middle of the village to the nearest road with a national highway number in OpenStreetMap."),
 ]
+# counts that say something only beside the number of people: key -> English name, Telugu name
+PER_10000 = {"schools": ("Schools", "పాఠశాలలు"), "schools_high": ("High schools", "ఉన్నత పాఠశాలలు"), "anganwadis": ("Anganwadi centres", "అంగన్‌వాడీ కేంద్రాలు"),
+             "bank_branches": ("Bank branches", "బ్యాంకు శాఖలు"), "health_centres": ("Primary health centres", "ప్రాథమిక ఆరోగ్య కేంద్రాలు"), "police_stations": ("Police stations", "పోలీస్ స్టేషన్లు"),
+             "pensions": ("State pensions", "ప్రభుత్వ పింఛన్లు"), "ration_cards": ("Ration cards", "రేషన్ కార్డులు"), "vehicles": ("Registered vehicles", "నమోదైన వాహనాలు")}
+_by = {m.key: m for m in METRICS}
+for _k, (_en, _te) in PER_10000.items():
+    _m = _by[_k]
+    METRICS.insert(METRICS.index(_m) + 1, M(_k + "_rate", _m.group, f"{_en} per 10,000 people", f"10,000 మందికి {_te}", "per 10,000", _m.as_of, _m.source,
+        "high" if _k in ("schools", "schools_high", "anganwadis", "bank_branches", "health_centres") else "none", "0" if _k in ("pensions", "ration_cards", "vehicles") else "0.0", "estimated",
+        (_m.period[0] + ", people of 2011", _m.period[1] + ", 2011 జనాభా"), method=f"Count of {_m.period[0]} divided by the population of Census 2011 in today's borders, times 10,000. There is no newer count of people for every mandal."))
+for _m in METRICS:  # the contract: everything we work out ourselves is `estimated` and says how
+    if _m.method:
+        _m.kind = "estimated"
 # state level (all of India); same keys where the meaning is the same
 STATE = [
     M("s_population", "people", "Population (projection)", "జనాభా (అంచనా)", "people", "2026-07-01", PROJ, period=("1 July 2026, official projection of 2019", "1 జూలై 2026, 2019 అధికారిక అంచనా")),
@@ -111,6 +129,9 @@ STATE = [
     M("s_literacy_women_2011", "learning", "Women who can read and write", "స్త్రీల అక్షరాస్యత", "%", "2011-03-01", ABS, "high", "0.0", period=("Census 2011", "జనాభా లెక్కలు 2011"), note=("Of all women aged 7 and older", "7 ఏళ్లు పైబడిన స్త్రీలలో")),
     M("s_infant_deaths", "health", "Babies who die before their first birthday, per 1,000", "1,000 జననాలకు శిశు మరణాలు", "deaths", "2020", ABS, "low", "0", period=("2020, sample registration", "2020, నమూనా నమోదు")),
 ]
+for _m in STATE:
+    if _m.method:
+        _m.kind = "estimated"
 # health survey: 13 old districts only
 HEALTH = {  # indicator number -> key, en, te, better
     "35": ("nfhs_births_hospital", "Births in a hospital or clinic", "ఆసుపత్రిలో ప్రసవాలు", "high"),

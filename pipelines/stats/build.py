@@ -6,7 +6,7 @@ import csv, json, shutil, sys
 from collections import defaultdict
 from pathlib import Path
 import abstract as abstract_mod
-from metrics import HEALTH, METRICS, NFHS, STATE, C11
+from metrics import HEALTH, METRICS, PER_10000, NFHS, STATE, C11
 
 ROOT = Path(__file__).resolve().parents[2]
 OUT = ROOT / "out/stats"
@@ -376,6 +376,12 @@ for d in DIST:
     if d in SAME:
         put("district", d, "rainfall", ABS26["rain_actual"][0][d], 0)
         put("district", d, "rainfall_change", 100 * (ABS26["rain_actual"][0][d] / ABS26["rain_normal"][0][d] - 1), 0)
+# the two districts of the scanned volume: area measured from the outline
+for u in rd("base_districts.json")["units"]:
+    d = u["id"][2:]
+    if "density" not in vals["district"][d]:
+        put("district", d, "density", vals["district"][d]["population"] / u["area_km2"], 0, note=("Area measured from the outline of the map", "విస్తీర్ణం పటం సరిహద్దు నుండి"))
+        src_of["district", d, "density"] = "src:des-ddp-2025"
 S = {k: v[1] for k, v in ABS26.items()}
 for key in DIRECT:
     if S[key] is not None:
@@ -384,6 +390,14 @@ put("state", 28, "density", vals["state"]["28"]["population"] / (S["land_total"]
 put("state", 28, "sown_share", ratio(S["land_sown"], S["land_total"]), 1); put("state", 28, "irrigated_share", ratio(S["irrigated_net"], S["land_sown"]), 1)
 put("state", 28, "road_density", S["roads_km"] / (S["land_total"] / 1e4), 0); put("state", 28, "rainfall", S["rain_actual"], 0)
 put("state", 28, "rainfall_change", 100 * (S["rain_actual"] / S["rain_normal"] - 1), 0)
+
+for lev in ("mandal", "district", "state"):
+    for u, x in vals[lev].items():
+        for k in PER_10000:
+            if k in x and x.get("population_2011"):
+                put(lev, u, k + "_rate", 1e4 * x[k] / x["population_2011"], 0 if k in ("pensions", "ration_cards", "vehicles") else 1)
+                if (lev, u, k) in src_of:
+                    src_of[lev, u, k + "_rate"] = src_of[lev, u, k]
 
 # 6. our own estimate for mandals from the raster
 if PEOPLE:
@@ -418,6 +432,15 @@ def fact(m, v, note=None, source=None):
         f["method"] = m.method
     return f
 
+
+RANGE = {"density": (20, 30000), "sex_ratio_2011": (750, 1250), "income_per_person": (.3 * 294507, 4 * 294507)}
+for lev in vals:
+    for u, x in vals[lev].items():
+        for k, v in x.items():
+            lo, hi = RANGE.get(k, (0, 100) if BY[k].unit == "%" and "change" not in k and "growth" not in k else (0 if "change" not in k and "growth" not in k else -100, 1e12))
+            assert lo <= v <= hi, (lev, u, k, v)
+        if x.get("households_2011"):
+            assert 2.5 <= x["population_2011"] / x["households_2011"] <= 6.5, (lev, u, x["population_2011"], x["households_2011"])
 
 shutil.rmtree(OUT, ignore_errors=True)
 for p in ("matrix", "unit/district", "unit/mandal", "unit/village", "unit/state", "unit/town"):
@@ -509,7 +532,8 @@ for t, n in towns.items():
     (OUT / f"unit/town/{t}.json").write_text(FMT({"id": f"t:{t}", "name": {"en": n}, "facts": facts("town", t)}), encoding="utf-8")
 
 # villages: one file per mandal, a table instead of facts (17,957 villages)
-VK = ["population_2011", "households_2011", "literacy_2011", "literacy_women_2011", "sex_ratio_2011", "workers_2011", "farm_workers_2011", "sc_2011", "st_2011", "tap_water"]
+VK = ["population_2011", "households_2011", "literacy_2011", "literacy_women_2011", "sex_ratio_2011", "workers_2011", "farm_workers_2011", "sc_2011", "st_2011", "tap_water", "km_station", "km_highway"]
+NEAR = rd("near.json")["villages"] if (W / "near.json").exists() else {}
 nv = 0
 for m, s in SUBS.items():
     table = {}
@@ -519,6 +543,8 @@ for m, s in SUBS.items():
         f = census_facts(CEN["villages"][code]["v"], small=100) if code in CEN["villages"] else {}
         if code in tap and tap[code][0] >= 10:
             f["tap_water"] = round(100 * tap[code][1] / tap[code][0], 1)
+        if code in NEAR:
+            f["km_station"], f["km_highway"] = NEAR[code]
         row = [f.get(k) for k in VK]
         if any(x is not None for x in row):
             table[code] = row; nv += 1
