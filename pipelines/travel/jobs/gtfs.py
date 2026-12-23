@@ -11,9 +11,7 @@ for url in ("https://files.mobilitydatabase.org/mdb-3050/latest.zip", "https://s
     except Exception as e:  # noqa: BLE001
         print(url, e)
 rd = lambda n: csv.DictReader(io.TextIOWrapper(z.open(n), "utf-8-sig"))
-print(z.namelist()); info = {}
-for n in ("agency.txt", "feed_info.txt", "calendar.txt"):
-    if n in z.namelist(): info[n] = [dict(r) for _, r in zip(range(3), rd(n))]
+
 stops = {s["stop_id"]: (s["stop_name"], float(s["stop_lon"]), float(s["stop_lat"])) for s in rd("stops.txt")}
 print(len(stops), "stops", list(stops.values())[:5])
 R = json.load(open("pipelines/travel/routes20.json")); near = defaultdict(set)
@@ -38,4 +36,4 @@ for t in trips.values():
             elif e[1][-1][1] is not None and e[0][0][0] is not None: dur[i].append(e[0][0][0] - e[1][-1][1])
 rows = [{"from": R[i][0], "to": R[i][1], "trips": len([x for x in v if x > 0]), "quick": min((x for x in v if x > 0), default=None), "median": st.median([x for x in v if x > 0] or [0]), "slow": max(v)} for i, v in sorted(dur.items())]
 for r in rows: print(r)
-(OUT / "gtfs.json").write_text(json.dumps({"info": info, "rows": rows}, indent=1))
+(OUT / "gtfs.json").write_text(json.dumps({"rows": rows}, indent=1))
