@@ -1,0 +1,131 @@
+[
+ {
+  "name": "vja",
+  "ready": true,
+  "readyMs": 4339,
+  "megabytes": 8.89,
+  "kilobytes": {
+   "localhost:4173": 8617,
+   "tiles.mapterhorn.com": 204,
+   "gibs.earthdata.nasa.gov": 11,
+   "tiles.maps.eox.at": 20,
+   "commons.wikimedia.org": 0,
+   "thumb.wikimedia.org": 36
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "rjy",
+  "ready": true,
+  "readyMs": 3068,
+  "megabytes": 7.63,
+  "kilobytes": {
+   "localhost:4173": 7391,
+   "tiles.mapterhorn.com": 200,
+   "gibs.earthdata.nasa.gov": 14,
+   "tiles.maps.eox.at": 20
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "vizag-beach",
+  "ready": true,
+  "readyMs": 10449,
+  "megabytes": 7.55,
+  "kilobytes": {
+   "localhost:4173": 7221,
+   "tiles.mapterhorn.com": 244,
+   "gibs.earthdata.nasa.gov": 6,
+   "tiles.maps.eox.at": 16,
+   "commons.wikimedia.org": 0,
+   "thumb.wikimedia.org": 63
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "amaravati-river",
+  "ready": true,
+  "readyMs": 10422,
+  "megabytes": 4.59,
+  "kilobytes": {
+   "localhost:4173": 4349,
+   "tiles.mapterhorn.com": 168,
+   "gibs.earthdata.nasa.gov": 11,
+   "tiles.maps.eox.at": 15,
+   "commons.wikimedia.org": 0,
+   "thumb.wikimedia.org": 49
+  },
+  "errors": [
+   "module did not start base Error: no answer within 3 s\n    at http://localhost:4173/assets/index-CAOHunku.js:976:27242",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "tirupati",
+  "ready": true,
+  "readyMs": 5148,
+  "megabytes": 9.66,
+  "kilobytes": {
+   "localhost:4173": 9352,
+   "tiles.mapterhorn.com": 256,
+   "gibs.earthdata.nasa.gov": 14,
+   "tiles.maps.eox.at": 11,
+   "commons.wikimedia.org": 0,
+   "thumb.wikimedia.org": 23
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "village",
+  "ready": true,
+  "readyMs": 5865,
+  "megabytes": 4.02,
+  "kilobytes": {
+   "localhost:4173": 3778,
+   "tiles.mapterhorn.com": 231,
+   "gibs.earthdata.nasa.gov": 5,
+   "tiles.maps.eox.at": 5
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "kurnool-rise",
+  "ready": true,
+  "readyMs": 3016,
+  "megabytes": 7.4,
+  "kilobytes": {
+   "localhost:4173": 7046,
+   "tiles.mapterhorn.com": 314,
+   "gibs.earthdata.nasa.gov": 13,
+   "tiles.maps.eox.at": 31
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "dusk-guntur",
+  "ready": true,
+  "readyMs": 4137,
+  "megabytes": 10.53,
+  "kilobytes": {
+   "localhost:4173": 10250,
+   "tiles.mapterhorn.com": 248,
+   "gibs.earthdata.nasa.gov": 11,
+   "tiles.maps.eox.at": 19
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ }
+]
