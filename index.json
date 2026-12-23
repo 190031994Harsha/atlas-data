@@ -1,0 +1,67 @@
+[
+ {
+  "n": 0,
+  "url": "http://fireservices.ap.gov.in/apfire/",
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "n": 1,
+  "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2296048",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 156051,
+  "text": 38241
+ },
+ {
+  "n": 2,
+  "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2298273",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 128563,
+  "text": 26940
+ },
+ {
+  "n": 3,
+  "url": "https://missionshakti.wcd.gov.in/",
+  "error": "http 403"
+ },
+ {
+  "n": 4,
+  "url": "https://missionvatsalya.wcd.gov.in/",
+  "error": "http 403"
+ },
+ {
+  "n": 5,
+  "url": "https://guntur.ap.gov.in/helpline/",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 6,
+  "url": "https://krishna.ap.gov.in/helpline/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 146377,
+  "text": 4829
+ },
+ {
+  "n": 7,
+  "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2310140",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 107728,
+  "text": 14608
+ },
+ {
+  "n": 8,
+  "url": "https://apsdma.ap.gov.in/",
+  "error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+ },
+ {
+  "n": 9,
+  "url": "https://palnadu.ap.gov.in/disaster-management/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 127996,
+  "text": 3954
+ }
+]
