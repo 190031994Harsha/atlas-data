@@ -33,7 +33,7 @@ def units(name): return json.loads((ROOT / "units" / name).read_text(encoding="u
 
 top += [row(u, 1) for u in units("states.json")] + [row(u, 0) for u in units("districts.json")] + [row(u, 1) for u in units("towns.json")] + [row(u, 2) for u in units("mandals.json")]
 for f in sorted((ROOT / "units/villages").glob("*.json")): rows += [row(u, 4) for u in json.loads(f.read_text(encoding="utf-8"))["units"]]
-# The capital is not in the directory of municipal bodies. Name and point from OpenStreetMap (node 8434044218, place=city, capital=4), read on 2026-12-23.
+# The capital is not in the directory of municipal bodies. Name and point from OpenStreetMap (node n8434044218, place=city, capital=4), read on 2026-12-23.
 capital = ["o:n8434044218", "Amaravati", "అమరావతి", 80.5154, 16.511, 0, "d:506", "Capital|రాజధాని"]
 top.append(capital)
 rules, p = NoLabel(), Path(sys.argv[1])

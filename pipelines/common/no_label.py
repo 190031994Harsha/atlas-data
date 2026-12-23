@@ -51,6 +51,9 @@ MORE_REGEX = {"military": [r"\b(?:CISF|ITBP|NSG|APSP|TSSP)\b"]}
 FALSE_FRIENDS = re.compile(r"\bbase camp (?:restaurant|cafe|resort|hotel|dhaba|trek\w*)\b|\b(?:restaurant|cafe|resort|hotel) base camp\b|\bsalvation army\b|సాల్వేషన్ ఆర్మీ|\bex[- ]?military\b|\bmilitary hotel\b|\bmilitary (?:mess )?restaurant\b", re.I)
 # Private data that map contributors sometimes write into a name: telephone numbers and mail addresses.
 CONTACT = re.compile(r"(?<!\d)\+?\d(?:[\s\-./]?\d){8,}(?!\d)|[\w.+-]+@[\w-]+\.\w+")
+# Names of water lines and areas that contradict the official outline of India (rules/india_outline.geojson).
+BORDER = re.compile(r"\bazad[- ](?:jammu|kashmir)|\bgilgit[- ]baltistan\b|\b(?:pakistan|indian|india|china|chinese)[- ](?:occupied|administered)|"
+                    r"\bzangnan\b|\bsouth tibet\b|\bline of (?:control|actual control)\b|\bdisputed (?:area|territory|border)", re.I)
 T = TypeVar("T")
 
 
@@ -71,8 +74,11 @@ def _word(w: str) -> str:
 
 
 def without_contacts(tags: Mapping[str, str]) -> dict[str, str]:
-    """Drops telephone and mail tags, and every name that contains a number or an address."""
-    return {k: v for k, v in tags.items() if k.split(":")[0] not in {"phone", "contact", "email", "fax", "mobile", "whatsapp"} and not (NAME_KEYS.match(k) and CONTACT.search(v))}
+    """Drops telephone and mail tags, every name or address part that holds a number or an address, and names that contradict the outline of India."""
+    def bad(k: str, v: str) -> bool:
+        named = bool(NAME_KEYS.match(k))
+        return k.split(":")[0] in {"phone", "contact", "email", "fax", "mobile", "whatsapp"} or ((named or k.startswith("addr:")) and bool(CONTACT.search(v))) or (named and bool(BORDER.search(v)))
+    return {k: v for k, v in tags.items() if not bad(k, v)}
 
 
 class _Group:

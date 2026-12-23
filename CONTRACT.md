@@ -190,3 +190,5 @@ other than the Survey of India outline; text or pictures copied from newspapers 
   (rows `[lon, lat, English, Telugu, detail]`), `places.json`, `sights.json`, `trips.json`. Sights without an OpenStreetMap object have the id `wd:<Wikidata id>`.
 - 2026-12-23, towns: `scenery.pmtiles` (release `tiles`, zoom 12 to 14), layer `s`: `k` = tower, turbine, water (tower), chimney, light (lighthouse), lamp, signal;
   `h` height in decimetres if mapped. Points only, no names, no lines of the power network. App id `scenery`.
+- 2026-12-23, merge job, cleaned extract and tiles: a named road, railway or area that touches a cleared area anywhere has no name (settlements, districts and waters keep theirs); `addr:*` values with a telephone number are left out;
+  names that contradict the outline of India are left out.

@@ -17,7 +17,7 @@ import osmium
 import osmium.filter
 import shapely
 from shapely import STRtree, wkb
-from .no_label import NoLabel, NAME_KEYS, without_contacts
+from .no_label import NoLabel, NAME_KEYS, SETTLEMENTS, without_contacts
 
 BUFFER_M = {"nuclear": 1000.0}      # entry 28 of the official list asks for 1 km around these deposits
 DEFAULT_BUFFER_M = 25.0             # gates and walls
@@ -81,6 +81,37 @@ def _inside(tags: dict[str, str]) -> dict[str, str] | None:
     return {k: v for k, v in tags.items() if not NAME_KEYS.match(k)}
 
 
+def _keeps_name(tags: dict[str, str]) -> bool:
+    """Settlements, districts and waters keep their name when only a part of them touches a cleared area."""
+    return (tags.get("place") in SETTLEMENTS or tags.get("boundary") == "administrative"
+            or tags.get("natural") in {"water", "coastline", "beach", "wetland"} or "waterway" in tags)
+
+
+def touching(path: str, areas: Areas) -> set[tuple[str, int]]:
+    """Named ways and relations that touch a cleared area anywhere, also when no corner of them lies inside. They lose their names:
+    a tile shows a name in the middle of a piece, and that middle can lie inside although most of the way does not."""
+    make, found = osmium.geom.WKBFactory(), set()
+    if not len(areas):
+        return found
+    for o in osmium.FileProcessor(path).with_areas().with_filter(osmium.filter.EmptyTagFilter()):
+        if o.is_area():
+            key = ("w" if o.from_way() else "r", o.orig_id())
+        elif o.is_way():
+            key = ("w", o.id)
+        else:
+            continue
+        tags = {t.k: t.v for t in o.tags}
+        if key in found or _keeps_name(tags) or not any(NAME_KEYS.match(k) for k in tags):
+            continue
+        try:
+            g = wkb.loads(make.create_multipolygon(o) if o.is_area() else make.create_linestring(o), hex=True)
+        except RuntimeError:
+            continue
+        if len(areas.tree.query(g, predicate="intersects")):
+            found.add(key)
+    return found
+
+
 def run(source: str, target: str) -> Counter:
     rules, count = NoLabel(), Counter()
     areas = cut_areas(source, rules)
@@ -108,6 +139,8 @@ def run(source: str, target: str) -> Counter:
             if refs and 2 * sum(r in inside_nodes for r in refs) > len(refs):
                 inside_ways.add(w.id)
 
+    touched = touching(source, areas)
+
     Path(target).unlink(missing_ok=True)
     gone: set[tuple[str, int]] = set()
     with osmium.SimpleWriter(target) as out:
@@ -132,6 +165,8 @@ def run(source: str, target: str) -> Counter:
                 if is_inside:
                     count["inside an area"] += 1
                     new = _inside(new)
+                elif (kind, o.id) in touched:
+                    new = {k: x for k, x in new.items() if not NAME_KEYS.match(k)}
             if new is None:
                 if kind == "n":
                     out.add(o.replace(tags={}))         # the point may be a corner of a road
