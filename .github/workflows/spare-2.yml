@@ -1,9 +1,31 @@
-# Placeholder, so that `gh workflow run spare-2.yml --ref b/<builder>` works: GitHub only starts workflows by hand
-# whose file name exists on main. The builder replaces this file on the own branch.
+# Working aid of the partner `facts` (not for main): reads public pages on a GitHub machine and leaves their text on a throw-away branch,
+# because cloud sessions cannot fetch workflow artifacts.
+#   gh workflow run spare-2.yml --ref try/facts-tools -f urls="https://a https://b" -f to=try/<your name>-pages
+#   git fetch origin try/<your name>-pages ; git show origin/try/<your name>-pages:index.json ; ...:00.txt
+# At most 12 addresses a run. Only text and the index are kept. The branch is public: overwrite it after reading pages of newspapers.
 name: spare-2
-on: { workflow_dispatch: {} }
-permissions: { contents: read }
+run-name: pages to ${{ inputs.to }}
+on:
+  workflow_dispatch:
+    inputs:
+      urls: { description: "addresses, separated by spaces (at most 12)", required: true }
+      to: { description: "branch try/... for the text", default: "try/facts-pages" }
+permissions: { contents: write }
 jobs:
-  placeholder:
+  pages:
     runs-on: ubuntu-latest
-    steps: [{ run: "echo placeholder" }]
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - run: sudo apt-get install -y -qq poppler-utils >/dev/null
+      - env: { URLS: "${{ inputs.urls }}" }
+        run: python3 tools/fetch.py pages $URLS || true
+      - env: { TO: "${{ inputs.to }}" }
+        run: |
+          case "$TO" in try/*) ;; *) echo "only try/ branches"; exit 1;; esac
+          cd pages
+          find . -type f ! -name '*.txt' ! -name '*.json' -delete
+          find . -type f -size +800k -exec truncate -s 800k {} +
+          git init -q -b out && git add -A
+          git -c user.name="Bharat Atlas" -c user.email="builder@bharatatlas.invalid" commit -qm "Page texts for reading, throw-away"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/$GITHUB_REPOSITORY.git" "out:refs/heads/$TO"
