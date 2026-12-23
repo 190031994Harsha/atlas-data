@@ -1,0 +1,54 @@
+[
+ {
+  "n": 0,
+  "url": "https://kadapa.ap.gov.in/district-disaster-management-plan/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 143788,
+  "text": 11426
+ },
+ {
+  "n": 1,
+  "url": "https://ndma.gov.in/sites/default/files/PDF/DDMP/AndhraPradesh/Srikakulam.pdf",
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "n": 2,
+  "url": "https://apsdma.ap.gov.in/kri_district_disaster_management_plan",
+  "error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+ },
+ {
+  "n": 3,
+  "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2104569",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 87997,
+  "text": 8264
+ },
+ {
+  "n": 4,
+  "url": "https://apsac.ap.gov.in/wp-content/uploads/2024/09/Budameru_Flood%20Modelling_NRSC.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 2064952,
+  "text": 4164
+ },
+ {
+  "n": 5,
+  "url": "https://ndma.gov.in/sites/default/files/PDF/Reports/Nellore_DM.pdf",
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "n": 6,
+  "url": "https://internal.imd.gov.in/press_release/20240906_pr_3245.pdf",
+  "error": "http 404"
+ },
+ {
+  "n": 7,
+  "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2112256",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 381129,
+  "text": 63101
+ }
+]
