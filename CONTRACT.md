@@ -234,3 +234,11 @@ other than the Survey of India outline; text or pictures copied from newspapers 
 - 2026-12-23, reach, `out/reach/places-<district code>.json`: places of care for everybody who needs them, district and 30 km around: `kinds` {`care` (government hospital or community health centre), `hospital`, `health_centre`: [[lon, lat, en, te]]}.
 - 2026-12-23, finder, `out/stats/extra/finder.json` (height, sea, airport, heat, normal rain, children of 2011, highway, station; mandals and towns) and `finder-minutes.json` (stand-in for `reach.json`, not in `index.json`): the form of the extra files, plus
   `airports` {code: name} and `nearest_airport` {unit id: code}.
+- 2026-12-23, home, `roof/sun.json`: `{as_of, period, source, kind, unit, method, mandals: {"m:..": kWh per kWp and year}, districts, state}`; free-standing panels at the best tilt, no shade; mean over the box of the mandal, not its outline.
+- 2026-12-23, home, `roof/rules.json`: `area_per_kw {low, high}`, `subsidy {rows, conditions}`, `tariff {period, slabs [{from, to, value}], fixed, notes}`, `companies`; each figure with value, unit, as_of, source, url, kind.
+- 2026-12-23, home, `stats/extra/roof.json`, villages in `stats/extra/roof/<district code>.json`: metrics `roof_ha`, `roof_solar_mw`, `roof_solar_gwh`, all `estimated`.
+- 2026-12-23, home, section 9: public emergency numbers of the state and the union from opened official pages (`safety/base.json`) are the only telephone numbers that are published; no others.
+- 2026-12-23, home, `safety/base.json`: `numbers` {tel, name, note?, group `first` or `more`, as_of, source, url}; `advice` {id, title, lines, source, url, as_of, `also`? = further pages}.
+- 2026-12-23, home, `safety/district/<code>.json`: `rim_km` 25; rows [lon, lat, en, te] in `hospital_emergency, hospital, police, fire, shelter`, sorted by longitude; both names can be "". Not complete.
+- 2026-12-23, home, `safety/tracks.json` storms: `km` (nearest distance of the centre to the state, 0 = crossed it), `kind` (`cyclone` from 34 knots, `depression`, `unknown`), `kind_by`, `top_kmh`, `provisional`?; points [lon, lat, day, km/h or null].
+- 2026-12-23, home, `safety/past.json` items: {kind, year, units, text, value?, unit?, date?, as_of, source, url}; `as_of` = state of the source, `date` = day of the temperature.

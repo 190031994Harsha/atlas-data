@@ -1,0 +1,354 @@
+[
+ {
+  "id": "safety-base",
+  "type": "json",
+  "path": "data/safety/base.json",
+  "bytes": 15328,
+  "attribution": "official pages named at each entry",
+  "sources": [
+   "src:pib-helplines-2026",
+   "src:pib-nhai-1033",
+   "src:tirupati-helpline",
+   "src:apsdma-gis",
+   "src:imd-dos-cyclone",
+   "src:imd-dos-hazards",
+   "src:nidm-dos"
+  ],
+  "built_at": "2026-12-23"
+ },
+ {
+  "id": "safety-tracks",
+  "type": "json",
+  "path": "data/safety/tracks.json",
+  "bytes": 94943,
+  "attribution": "IBTrACS v04r01, NOAA NCEI (public domain)",
+  "sources": [
+   "src:ibtracs"
+  ],
+  "built_at": "2026-12-23"
+ },
+ {
+  "id": "safety-past",
+  "type": "json",
+  "path": "data/safety/past.json",
+  "bytes": 18029,
+  "attribution": "official pages named at each entry",
+  "sources": [
+   "src:ap-ses-2024-25",
+   "src:imd-normals-1981-2010",
+   "src:kadapa-dm-plan",
+   "src:nrsc-budameru-2024",
+   "src:nrsc-flood-atlas",
+   "src:pib-ndrf-drought-2019"
+  ],
+  "built_at": "2026-12-23"
+ },
+ {
+  "id": "safety-district-502",
+  "type": "json",
+  "path": "data/safety/district/502.json",
+  "bytes": 14601,
+  "attribution": "OpenStreetMap contributors (ODbL 1.0)",
+  "sources": [
+   "src:osm"
+  ],
+  "built_at": "2026-12-23"
+ },
+ {
+  "id": "safety-district-503",
+  "type": "json",
+  "path": "data/safety/district/503.json",
+  "bytes": 29923,
+  "attribution": "OpenStreetMap contributors (ODbL 1.0)",
+  "sources": [
+   "src:osm"
+  ],
+  "built_at": "2026-12-23"
+ },
+ {
+  "id": "safety-district-504",
+  "type": "json",
+  "path": "data/safety/district/504.json",
+  "bytes": 17927,
+  "attribution": "OpenStreetMap contributors (ODbL 1.0)",
+  "sources": [
+   "src:osm"
+  ],
+  "built_at": "2026-12-23"
+ },
+ {
+  "id": "safety-district-505",
+  "type": "json",
+  "path": "data/safety/district/505.json",
+  "bytes": 29920,
+  "attribution": "OpenStreetMap contributors (ODbL 1.0)",
+  "sources": [
+   "src:osm"
+  ],
+  "built_at": "2026-12-23"
+ },
+ {
+  "id": "safety-district-506",
+  "type": "json",
+  "path": "data/safety/district/506.json",
+  "bytes": 35764,
+  "attribution": "OpenStreetMap contributors (ODbL 1.0)",
+  "sources": [
+   "src:osm"
+  ],
+  "built_at": "2026-12-23"
+ },
+ {
+  "id": "safety-district-510",
+  "type": "json",
+  "path": "data/safety/district/510.json",
+  "bytes": 29588,
+  "attribution": "OpenStreetMap contributors (ODbL 1.0)",
+  "sources": [
+   "src:osm"
+  ],
+  "built_at": "2026-12-23"
+ },
+ {
+  "id": "safety-district-511",
+  "type": "json",
+  "path": "data/safety/district/511.json",
+  "bytes": 12776,
+  "attribution": "OpenStreetMap contributors (ODbL 1.0)",
+  "sources": [
+   "src:osm"
+  ],
+  "built_at": "2026-12-23"
+ },
+ {
+  "id": "safety-district-515",
+  "type": "json",
+  "path": "data/safety/district/515.json",
+  "bytes": 12733,
+  "attribution": "OpenStreetMap contributors (ODbL 1.0)",
+  "sources": [
+   "src:osm"
+  ],
+  "built_at": "2026-12-23"
+ },
+ {
+  "id": "safety-district-517",
+  "type": "json",
+  "path": "data/safety/district/517.json",
+  "bytes": 19208,
+  "attribution": "OpenStreetMap contributors (ODbL 1.0)",
+  "sources": [
+   "src:osm"
+  ],
+  "built_at": "2026-12-23"
+ },
+ {
+  "id": "safety-district-519",
+  "type": "json",
+  "path": "data/safety/district/519.json",
+  "bytes": 10603,
+  "attribution": "OpenStreetMap contributors (ODbL 1.0)",
+  "sources": [
+   "src:osm"
+  ],
+  "built_at": "2026-12-23"
+ },
+ {
+  "id": "safety-district-520",
+  "type": "json",
+  "path": "data/safety/district/520.json",
+  "bytes": 18530,
+  "attribution": "OpenStreetMap contributors (ODbL 1.0)",
+  "sources": [
+   "src:osm"
+  ],
+  "built_at": "2026-12-23"
+ },
+ {
+  "id": "safety-district-521",
+  "type": "json",
+  "path": "data/safety/district/521.json",
+  "bytes": 24269,
+  "attribution": "OpenStreetMap contributors (ODbL 1.0)",
+  "sources": [
+   "src:osm"
+  ],
+  "built_at": "2026-12-23"
+ },
+ {
+  "id": "safety-district-523",
+  "type": "json",
+  "path": "data/safety/district/523.json",
+  "bytes": 27070,
+  "attribution": "OpenStreetMap contributors (ODbL 1.0)",
+  "sources": [
+   "src:osm"
+  ],
+  "built_at": "2026-12-23"
+ },
+ {
+  "id": "safety-district-743",
+  "type": "json",
+  "path": "data/safety/district/743.json",
+  "bytes": 5591,
+  "attribution": "OpenStreetMap contributors (ODbL 1.0)",
+  "sources": [
+   "src:osm"
+  ],
+  "built_at": "2026-12-23"
+ },
+ {
+  "id": "safety-district-744",
+  "type": "json",
+  "path": "data/safety/district/744.json",
+  "bytes": 18242,
+  "attribution": "OpenStreetMap contributors (ODbL 1.0)",
+  "sources": [
+   "src:osm"
+  ],
+  "built_at": "2026-12-23"
+ },
+ {
+  "id": "safety-district-745",
+  "type": "json",
+  "path": "data/safety/district/745.json",
+  "bytes": 6330,
+  "attribution": "OpenStreetMap contributors (ODbL 1.0)",
+  "sources": [
+   "src:osm"
+  ],
+  "built_at": "2026-12-23"
+ },
+ {
+  "id": "safety-district-746",
+  "type": "json",
+  "path": "data/safety/district/746.json",
+  "bytes": 22274,
+  "attribution": "OpenStreetMap contributors (ODbL 1.0)",
+  "sources": [
+   "src:osm"
+  ],
+  "built_at": "2026-12-23"
+ },
+ {
+  "id": "safety-district-747",
+  "type": "json",
+  "path": "data/safety/district/747.json",
+  "bytes": 29934,
+  "attribution": "OpenStreetMap contributors (ODbL 1.0)",
+  "sources": [
+   "src:osm"
+  ],
+  "built_at": "2026-12-23"
+ },
+ {
+  "id": "safety-district-748",
+  "type": "json",
+  "path": "data/safety/district/748.json",
+  "bytes": 42453,
+  "attribution": "OpenStreetMap contributors (ODbL 1.0)",
+  "sources": [
+   "src:osm"
+  ],
+  "built_at": "2026-12-23"
+ },
+ {
+  "id": "safety-district-749",
+  "type": "json",
+  "path": "data/safety/district/749.json",
+  "bytes": 26318,
+  "attribution": "OpenStreetMap contributors (ODbL 1.0)",
+  "sources": [
+   "src:osm"
+  ],
+  "built_at": "2026-12-23"
+ },
+ {
+  "id": "safety-district-750",
+  "type": "json",
+  "path": "data/safety/district/750.json",
+  "bytes": 26078,
+  "attribution": "OpenStreetMap contributors (ODbL 1.0)",
+  "sources": [
+   "src:osm"
+  ],
+  "built_at": "2026-12-23"
+ },
+ {
+  "id": "safety-district-751",
+  "type": "json",
+  "path": "data/safety/district/751.json",
+  "bytes": 33657,
+  "attribution": "OpenStreetMap contributors (ODbL 1.0)",
+  "sources": [
+   "src:osm"
+  ],
+  "built_at": "2026-12-23"
+ },
+ {
+  "id": "safety-district-752",
+  "type": "json",
+  "path": "data/safety/district/752.json",
+  "bytes": 19580,
+  "attribution": "OpenStreetMap contributors (ODbL 1.0)",
+  "sources": [
+   "src:osm"
+  ],
+  "built_at": "2026-12-23"
+ },
+ {
+  "id": "safety-district-753",
+  "type": "json",
+  "path": "data/safety/district/753.json",
+  "bytes": 13852,
+  "attribution": "OpenStreetMap contributors (ODbL 1.0)",
+  "sources": [
+   "src:osm"
+  ],
+  "built_at": "2026-12-23"
+ },
+ {
+  "id": "safety-district-754",
+  "type": "json",
+  "path": "data/safety/district/754.json",
+  "bytes": 13193,
+  "attribution": "OpenStreetMap contributors (ODbL 1.0)",
+  "sources": [
+   "src:osm"
+  ],
+  "built_at": "2026-12-23"
+ },
+ {
+  "id": "safety-district-755",
+  "type": "json",
+  "path": "data/safety/district/755.json",
+  "bytes": 16297,
+  "attribution": "OpenStreetMap contributors (ODbL 1.0)",
+  "sources": [
+   "src:osm"
+  ],
+  "built_at": "2026-12-23"
+ },
+ {
+  "id": "safety-district-790",
+  "type": "json",
+  "path": "data/safety/district/790.json",
+  "bytes": 8880,
+  "attribution": "OpenStreetMap contributors (ODbL 1.0)",
+  "sources": [
+   "src:osm"
+  ],
+  "built_at": "2026-12-23"
+ },
+ {
+  "id": "safety-district-791",
+  "type": "json",
+  "path": "data/safety/district/791.json",
+  "bytes": 11001,
+  "attribution": "OpenStreetMap contributors (ODbL 1.0)",
+  "sources": [
+   "src:osm"
+  ],
+  "built_at": "2026-12-23"
+ }
+]
