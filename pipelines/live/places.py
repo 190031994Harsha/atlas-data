@@ -38,7 +38,7 @@ PLACES = [
     ("polavaram", "Polavaram", "పోలవరం", 81.64, 17.25, "Eluru", False),
     ("palasa", "Palasa", "పలాస", 84.42, 18.77, "Srikakulam", False),
     ("tuni", "Tuni", "తుని", 82.55, 17.36, "Kakinada", False),
-    ("gudur", "Gudur", "గూడూరు", 79.85, 14.15, "Tirupati", False),
+    ("gudur", "Gudur", "గూడూరు", 79.85, 14.15, "Sri Potti Sriramulu Nellore", False),
     ("proddatur", "Proddatur", "ప్రొద్దుటూరు", 78.55, 14.75, "YSR Kadapa", False),
     ("adoni", "Adoni", "ఆదోని", 77.27, 15.63, "Kurnool", False),
     ("hindupur", "Hindupur", "హిందూపురం", 77.49, 13.83, "Sri Sathya Sai", False),
