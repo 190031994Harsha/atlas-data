@@ -1,0 +1,42 @@
+[
+ {
+  "n": 0,
+  "url": "https://docs.tomtom.com/pricing",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 264368,
+  "text": 8078
+ },
+ {
+  "n": 1,
+  "url": "https://docs.tomtom.com/legal/terms-and-conditions",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 30489,
+  "text": 322
+ },
+ {
+  "n": 2,
+  "url": "https://download.tomtom.com/open/legal/copyright-notices-product-attribution-2026-09.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 637582,
+  "text": 67711
+ },
+ {
+  "n": 3,
+  "url": "https://docs.tomtom.com/platform/documentation/api-best-practices/api-key-management-best-practices",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 104515,
+  "text": 8267
+ },
+ {
+  "n": 4,
+  "url": "https://developer.tomtom.com/legal",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 30489,
+  "text": 322
+ }
+]
