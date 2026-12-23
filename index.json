@@ -1,0 +1,27 @@
+[
+ {
+  "n": 0,
+  "url": "https://geosadak-pmgsy.nic.in/MsFiles/TnC.html",
+  "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+ },
+ {
+  "n": 1,
+  "url": "https://geosadak-pmgsy.nic.in/opendata/",
+  "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+ },
+ {
+  "n": 2,
+  "url": "https://www.data.gov.in/government-open-data-license-india",
+  "error": "robots.txt says no"
+ },
+ {
+  "n": 3,
+  "url": "https://omms.nic.in/Home/PMGSYRuralDataset",
+  "error": "URLError: <urlopen error [Errno -5] No address associated with hostname>"
+ },
+ {
+  "n": 4,
+  "url": "https://en.wikipedia.org/wiki/Government_Open_Data_License_-_India",
+  "error": "http 404"
+ }
+]
