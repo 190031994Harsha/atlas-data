@@ -173,6 +173,22 @@ def divided(pieces, where) -> np.ndarray:
     return out
 
 
+def bends_of(xy: np.ndarray) -> tuple[int, int]:
+    """Bends (60 degrees within 120 m) and hairpins (130 degrees) of a line, as countBends in the app does."""
+    k = np.array([math.cos(math.radians(xy[0, 1])), 1]) * 111_195.0; l = shapely.linestrings(xy * k)
+    if l.length < 60: return 0, 0
+    p = shapely.get_coordinates(shapely.line_interpolate_point(l, np.arange(0, l.length, 20))); d = np.diff(p, axis=0)
+    a = np.degrees(np.arctan2(d[:, 0], d[:, 1])); t = (np.diff(a) + 540) % 360 - 180
+    bends = pins = i = 0
+    while i < len(t):
+        c = np.cumsum(t[i:i + 7]); j = int(np.abs(c).argmax()); best = c[j]
+        if abs(best) < 60: i += 1; continue
+        bends += 1; e = i + j; q = e + 1; more = best
+        while q < len(t) and q < e + 5 and np.sign(t[q]) == np.sign(best) and abs(t[q]) > 6: more += t[q]; q += 1
+        pins += abs(more) >= 130; i = q
+    return bends, int(pins)
+
+
 def simplify(xy: np.ndarray, tol: float) -> np.ndarray:
     return shapely.get_coordinates(shapely.simplify(shapely.linestrings(xy), tol, preserve_topology=False))
 
@@ -348,6 +364,8 @@ def main(src: Path, work: Path, out: Path) -> None:
                      ("up", round(dg[dg > 0].sum())), ("down", round(-dg[dg < 0].sum())), ("name", names.setdefault(name, len(names)))): core[k].append(v)
         core["speed"].append(speed)
         for kind, v in limits: sparse("limits", i, kind, v); found["limit", kind] += 1
+        curl = bends_of(xy)
+        if sum(curl) and not fl & F_ROUND: sparse("bends", i, *curl)
         along = np.r_[0, np.cumsum(metres(xy[:-1, 0], xy[:-1, 1], xy[1:, 0], xy[1:, 1]))]
         for n_, r in enumerate(refs):                                       # position in thousandths from a to b
             if r in posts: sparse("posts", i, round(along[n_] / max(L, 0.1) * 1000), *posts[r]); found["post", posts[r][0]] += 1
@@ -378,7 +396,7 @@ def main(src: Path, work: Path, out: Path) -> None:
     cols = [("nodes", varint(dq.ravel()))]
     for k in ("a", "b"): cols.append((k, varint(np.diff(np.r_[0, core[k]]))))
     for k in ("len", "name", "up", "down", "ban"): cols.append((k, varint(core[k])))
-    for k in ("limits", "posts", "turns", "signs"): cols.append((k, varint(core[k])))
+    for k in ("limits", "posts", "turns", "signs", "bends"): cols.append((k, varint(core[k])))
     for k in ("cls", "flags", "urban", "speed"): cols.append((k, bytes(core[k])))
     head = {"v": 1, "osm": stamp, "nodes": len(nid), "edges": E, "bans": len(ban), "files": files, "step": STEP, "classes": CLASSES,
             "km": {k: round(v) for k, v in km.items()}, "names": [list(n) for n in names], "turns": list(turns), "signs": list(towards), "cols": [[k, len(b)] for k, b in cols]}
