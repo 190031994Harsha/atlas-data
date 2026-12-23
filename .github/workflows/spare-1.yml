@@ -1,9 +1,14 @@
-# Placeholder, so that `gh workflow run spare-1.yml --ref b/<builder>` works: GitHub only starts workflows by hand
-# whose file name exists on main. The builder replaces this file on the own branch.
+# Base builder: looks at file lists and columns before a pipeline is written. Prints structure only.
 name: spare-1
 on: { workflow_dispatch: {} }
 permissions: { contents: read }
 jobs:
-  placeholder:
+  look:
     runs-on: ubuntu-latest
-    steps: [{ run: "echo placeholder" }]
+    timeout-minutes: 25
+    env: { GH_TOKEN: "${{ github.token }}" }
+    steps:
+      - uses: actions/checkout@v7
+      - run: bash pipelines/base/look.sh
+      - uses: actions/upload-artifact@v7
+        with: { name: look, path: look, retention-days: 3 }
