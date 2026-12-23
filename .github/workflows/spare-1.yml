@@ -2,7 +2,9 @@
 name: spare-1
 on:
   workflow_dispatch:
-    inputs: { run: { description: "command that writes into ./result", required: true } }
+    inputs:
+      run: { description: "command that writes into ./result", required: true }
+      to: { description: "branch try/... for the result", default: "try/live-out" }
 permissions: { contents: write }
 jobs:
   go:
@@ -17,4 +19,4 @@ jobs:
         run: |
           cd result && git init -q -b out && git config user.name "Bharat Atlas" && git config user.email "builder@bharatatlas.invalid"
           git add -A && git commit -qm "work output"
-          git push -q -f "https://x-access-token:${{ github.token }}@github.com/$GITHUB_REPOSITORY.git" out:refs/heads/try/live-out
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/$GITHUB_REPOSITORY.git" out:refs/heads/${{ inputs.to }}

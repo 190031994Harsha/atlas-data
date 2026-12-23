@@ -1,5 +1,5 @@
 """The 40 places of the weather feed: 28 district headquarters and 12 more. Also used to place headlines and to describe where something is.
-Positions: Open-Meteo place search (GeoNames), checked by `python -m pipelines.live.check_places` against its answer; rounded to 0.01 degrees."""
+Positions: town centres rounded to 0.01 degrees; 31 of the 40 compared with the Open-Meteo place search (GeoNames) on 2026-12-23."""
 
 # id, English, Telugu, longitude, latitude, district (English name), headquarters?
 PLACES = [
