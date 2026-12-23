@@ -164,3 +164,11 @@ other than the Survey of India outline; text or pictures copied from newspapers 
 - 2026-12-23, numbers, `stats/metrics.json`: optional `sources_by_level` {level: [source ids]} where a level has other sources than `source`.
 - 2026-12-23, numbers, `stats/years/<level>.json`: `{"years": [...], "units": [...], "values": [[...]], "source", "kind", "method"}`: population through time.
 - 2026-12-23, numbers, `stats/unit/<level>/<code>.json`: a figure of a district whose borders changed carries the old borders in its `note`.
+- 2026-12-23, projects, `out/projects/index.json` rows: `sec` (`central` MoSPI list, `state` survey or plan of the state, `road` highway contracts, `list` the state's list of investments), `as_of`,
+  `start` (start of work), `done` (date of first use), `first` (first promised date), `passed` (the promised date has passed), `word` (the state's own word: `grounded`, `converted`, `open`), `flag` (important project).
+- 2026-12-23, projects, project items: `official_name`, `facts[]` (section 2), `pin` and `pin_source` (named place at which an approximate pin stands), `forecast` (`date`, `method`, `points`, `per_month`, `kind: estimated`), `late_months`, `page` (pages of the source).
+- 2026-12-23, projects, `out/projects/india.json` rows: `states` (state ids). `position` is `district` with `district: null` when only the state is known.
+- 2026-12-23, projects, `late_months` of an unfinished project whose promised date has passed counts up to the date of the report.
+- 2026-12-23, projects, `out/projects/capital/`: `areas, roads, theme_cities, plots, allotments, lines, water` (`plots`: `fsi`, `m2`, `floor_m2`, `h` possible height in metres by the rules).
+- 2026-12-23, projects, `out/problems/index.json` rows: `at` (pin, optional), `rule` (why this level), `sources`. `out/problems/clearances.json`: environmental clearance proposals by district.
+- 2026-12-23, projects, `out/tours/<id>.json`: `id, title, text, steps[{view: {at, zoom, pitch, bearing}, title, text, year, layers: {id: true}, spot, sources[]}]`, list in `out/tours/index.json`.

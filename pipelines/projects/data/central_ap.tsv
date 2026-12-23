@@ -1,0 +1,126 @@
+612786	kadapa-airport-terminal	Kadapa airport: new terminal	airport	#Kadapa Airport
+701107	vijayawada-airport-terminal	Vijayawada airport: new integrated terminal	airport	#Vijayawada Airport
+701121	rajahmundry-airport-terminal	Rajahmundry airport: new terminal	airport	#Rajahmundry Airport
+553920	kakinada-hydrogen-grid	Grid lines for hydrogen and ammonia projects, Kakinada area	energy	-Kakinada
+558118	krishnagiri-grid	Grid lines for the Krishnagiri renewable zone, phase 1	energy	-
+617183	kurnool-3-grid	Kurnool-III: more grid capacity for solar and wind	energy	-
+236074	gooty-tumkur-line	Gooty to Tumkur power line: new conductors	energy	-Anantapuramu
+617185	kurnool-4-grid	Kurnool-IV renewable zone: grid link for 4.5 GW	energy	-
+617806	anantapur-2-grid	Ananthapur-II renewable zone: grid link for 4.5 GW	energy	-
+619030	south-east-grid	Power link between the southern and eastern grids	energy	-
+702674	amrut-water-702674	Water supply: 8 tanks, 216 km pipes, 38,760 house connections	water	-
+613008	tribal-university	Central Tribal University campus, phase 1	education	-
+400120	kg-basin-98-2	KG-DWN-98/2 offshore field, cluster II	energy	-
+409131	visakh-refinery-niu	Visakh refinery: isomerisation unit revamp	industry	-Visakhapatnam
+709752	visakh-refinery-coat	Visakh refinery: crude to olefins demonstration unit	industry	-Visakhapatnam
+616254	visakh-raipur-pipeline	Visakh to Raipur pipeline	energy	-
+612167	esic-hospital-sheelanagar	ESIC hospital, Sheelanagar (350 + 50 beds)	health	Sheela Nagar@Visakhapatnam
+617727	orvakal-node	Orvakal industrial area	industry	Orvakal@Kurnool
+617729	kopparthi-node	Kopparthi industrial area	industry	-YSR Kadapa
+701658	krishnapatnam-node	Krishnapatnam industrial node, phase 1	industry	Krishnapatnam@Sri Potti
+400298	nadikude-srikalahasti-line	Nadikude to Srikalahasti railway, 308.7 km	rail	~Nadikudi Junction
+611752	gooty-pendakallu-doubling	Gooty to Pendekallu: second track, 29 km	rail	~Pendekallu Junction
+611754	guntakal-rail-over-rail	Guntakal West to Mallapa Gate: rail over rail, 9.6 km	rail	~Guntakal Junction
+612827	simhachalam-rail-flyover	Pendurthi to Simhachalam North: rail flyover, 7.1 km	rail	~Simhachalam North
+616697	vadlapudi-gate-line	Vadlapudi to Gate Junction: third and fourth track, 12 km	rail	Vadlapudi@Visakhapatnam
+617216	gudur-renigunta-third-line	Gudur to Renigunta: third track, 83 km	rail	~Gudur Junction
+705436	kotipalli-narsapur-line	Kotipalli to Narsapur railway, 57 km	rail	~Kotipalli
+705633	guntakal-guntur-doubling	Guntakal to Guntur: second track, 401 km	rail	~Guntur Junction
+705648	vijayawada-gudur-third-line	Vijayawada to Gudur: third track, 288 km	rail	~Vijayawada Junction
+400276	kadapa-bangalore-line	Kadapa to Bengaluru railway, 255 km	rail	Kadapa@YSR
+618979	ballari-chikjajur-doubling	Ballari to Chikjajur: second track, 185 km	rail	-
+705491	marikuppam-kuppam-line	Marikuppam to Kuppam railway, 23.7 km	rail	~Kuppam
+705494	rayadurg-tumakuru-line	Rayadurg to Tumakuru railway, 213 km	rail	~Rayadurg Junction
+603565	train-protection-scr	Train collision avoidance system on low density routes	rail	-
+617212	akola-dhone-doubling	Akola to Dhone: more tracks, 626 km	rail	~Dhone Junction
+400253	vizianagaram-titlagarh-third-line	Vizianagaram to Titlagarh: third track, 265 km	rail	~Vizianagaram Junction
+705512	kottavalasa-koraput-doubling	Kottavalasa to Koraput: second track, 189 km	rail	~Kottavalasa Junction
+616702	malkangiri-pandurangapuram-line	Malkangiri to Pandurangapuram railway, 174 km	rail	-
+400275	tindivanam-nagari-line	Tindivanam to Nagari railway, 179 km	rail	~Nagari
+617210	tirupati-katpadi-doubling	Tirupati to Katpadi: second track, 104 km	rail	~Pakala Junction
+705610	renigunta-gooty-bypass-lines	Renigunta, Wadi and Gooty: railway bypass lines	rail	~Renigunta Junction
+616857	motumari-vishnupuram-doubling	Motumari to Vishnupuram: second track, 89 km	rail	-
+617211	guntur-bibinagar-doubling	Guntur to Bibinagar: second track, 248 km	rail	~Guntur Junction
+617214	amaravati-railway	Railway to Amaravati: Errupalem, Amaravati, Namburu, 57 km	rail	*80.40431,16.51227
+705252	kazipet-railway-factory	Kazipet railway manufacturing unit	rail	-
+705612	kazipet-vijayawada-third-line	Kazipet to Vijayawada: third track, 220 km	rail	~Vijayawada Junction
+705632	vijayawada-railway-bypass	Vijayawada (19.5 km) and Kazipet railway bypass lines	rail	~Vijayawada Junction
+617984	gudivada-rail-bridges	Gudivada: two bridges over the railway, NH-165	road	Gudivada@Krishna
+617985	pamarru-akividu-road	Pamarru to Akividu, NH-165: wider road	road	Pamarru@Krishna
+617986	jammalamadugu-road-1	Kurnool/Kadapa border to Jammalamadugu, NH-167K	road	Jammalamadugu@YSR
+617987	nandyal-road-167k	Nandyal to Kurnool/Kadapa border, NH-167K	road	Nandyal@Nandyal
+617988	atmakur-nandyal-road	Sangameswaram to Atmakur, and Velugodu to Nandyal with bypass, NH-167K	road	Velugodu@Nandyal
+617991	chintakunta-adoni-road	Chintakunta to Adoni, NH-167: wider road	road	Adoni@Kurnool
+618013	puttaparthi-kodur-road	Puttaparthi to Kodur, NH-342: four lanes	road	Puttaparthi@Sri Sathya
+618037	rayachoti-vempalli-road	Rayachoti to Vempalli: wider road, 53.6 km	road	Rayachoty@Annamayya
+618052	gorantla-hindupur-road	Gorantla to Hindupur, NH-716G	road	Gorantla@Sri Sathya
+618053	muddanur-kothapalli-road	Muddanur to B. Kothapalli, NH-716G, 56.5 km	road	Muddanuru@YSR
+618101	kondamodu-perecherla-road	Kondamodu to Perecherla, NH-167AG: four lanes	road	Kondamodu@Palnadu
+618103	porumamilla-road	Mudireddypalle to Nellore border via Porumamilla, NH-167	road	Porumamilla@YSR
+618125	narasannapeta-odisha-road	Odisha border to Narasannapeta, NH-326A	road	Narasannapeta@Srikakulam
+618193	road-365bb	NH-365BB: wider road, two sections	road	-
+618194	kalyandurg-molakalmuru-road	Kalyandurg to Molakalmuru, NH-544DD	road	Kalyandurgam@Ana
+618236	dindi-digamarru-losari-road	Dindi to Digamarru to Losari, NH-216	road	Digamarru@West
+618239	losari-machavaram-road	Losari to Machavaram, NH-216	road	Losari@West
+618254	paderu-bypass	Paderu bypass, NH-516E, 13 km	road	Paderu@Alluri
+618255	lambasingi-paderu-road	Lambasingi to Paderu, NH-516E	road	Paderu@Alluri
+618256	chaparathipalem-lambasingi-road	Chaparathipalem to Lambasingi, NH-516E	road	Lambasingi@Alluri
+618257	koyyuru-chaparathipalem-road	Koyyuru to Chaparathipalem, NH-516E	road	Koyyuru@Alluri
+618475	blr-chennai-expressway-2-2	Bengaluru–Chennai Expressway, phase 2, package 2 (Baireddipalle to Bangarupalem)	road	Baireddipalle@Chittoor
+618476	blr-chennai-expressway-2-3	Bengaluru–Chennai Expressway, phase 2, package 3 (Bangarupalem to Gudipala)	road	Bangarupalem@Chittoor
+618524	ranasthalam-elevated-road	Ranasthalam: elevated road, NH-16	road	Ranasthalam@Srikakulam
+618525	gammon-junction-flyover	Rajamahendravaram: flyover at Gammon Junction, NH-16	road	Diwancheruvu@East
+618579	anandapuram-anakapalli-road	Anandapuram to Pendurthi to Anakapalli, NH-16: six lanes	road	Pendurthi@Visakhapatnam
+618629	nandigama-kanchikacherla-bypass	Nandigama and Kanchikacherla bypasses	road	Kanchikacherla@NTR
+618633	kadapa-orampadu-road	Kadapa to China Orampadu, NH-716: four lanes	road	Vontimitta@YSR
+618682	raipur-vizag-3	Raipur–Visakhapatnam highway, package 3 (Korlam to Kantakapalle)	road	Korlam@Vizianagaram
+618700	renigunta-naidupeta-road	Renigunta to Naidupeta, NH-71	road	Poyya@Tirupati
+618712	blr-vijayawada-1	Bengaluru–Vijayawada expressway, package 1 (Kodur to Vanavolu)	road	Kodur@Sri Sathya
+618717	blr-vijayawada-2	Bengaluru–Vijayawada expressway, package 2 (Vanavolu to Vankarakunta)	road	Vanavolu@Sri Sathya
+618716	blr-vijayawada-3	Bengaluru–Vijayawada expressway, package 3 (Vankarakunta to Odulapalle)	road	Vankarakunta@Sri Sathya
+618715	blr-vijayawada-4	Bengaluru–Vijayawada expressway, package 4 (Odulapalle to Nallacheruvupalli)	road	Odulapalle@Sri Sathya
+618714	blr-vijayawada-5	Bengaluru–Vijayawada expressway, package 5 (Nallacheruvupalli to Yerragudipadu)	road	Nallacheruvupalle@YSR
+618713	blr-vijayawada-6	Bengaluru–Vijayawada expressway, package 6 (Yerragudipadu to Audireddipalle)	road	Yerragudipadu@YSR
+618720	blr-vijayawada-7	Bengaluru–Vijayawada expressway, package 7 (Audireddipalle to Mallapalle)	road	Audireddipalle@YSR
+618719	blr-vijayawada-8	Bengaluru–Vijayawada expressway, package 8 (Mallapalle to Kavulakuntla)	road	-YSR Kadapa
+618718	blr-vijayawada-9	Bengaluru–Vijayawada expressway, package 9 (Kavulakuntla to Narayanampet)	road	Kavalakuntla@YSR
+619123	blr-vijayawada-10	Bengaluru–Vijayawada expressway, package 10 (Narayanampet to Chandrasekharapuram)	road	Chandrasekharapuram@Markapuram
+618721	blr-vijayawada-11	Bengaluru–Vijayawada expressway, package 11 (Chandrasekharapuram to Polavaram)	road	Polavaram@Markapuram
+619124	blr-vijayawada-12	Bengaluru–Vijayawada expressway, package 12 (Polavaram to Marripudi)	road	Marripudi@Prakasam
+619126	blr-vijayawada-13	Bengaluru–Vijayawada expressway, package 13 (Marripudi to Somavarappadu)	road	-Prakasam
+619125	blr-vijayawada-14	Bengaluru–Vijayawada expressway, package 14 (Somavarappadu to Muppavaram)	road	Muppavaram@Prakasam
+618759	mydukur-badvel-road	Mydukur to Badvel, NH-67: four lanes	road	Badvel@YSR
+618777	pileru-kalur-road	Pileru to Kalur, NH-71: four lanes	road	Pileru@Annamayya
+618778	madanapalle-pileru-road	Madanapalle to Pileru, NH-71: four lanes	road	Madanapalle@Annamayya
+618803	samarlakota-achampeta-road	Samarlakota to Achampeta: road to Kakinada port	road	Samarlakota@Kakinada
+618804	krishnapatnam-port-road-1	Port road to Krishnapatnam, package 1, 18 km	road	-Sri Potti Sri Ramulu Nellore
+618805	sabbavaram-sheelanagar-road	Sabbavaram to Sheelanagar: six-lane port road, NH-516C	road	Sabbavaram@Anakapalli
+618806	convent-sheelanagar-road	Convent Junction to Sheelanagar: port road, Visakhapatnam	road	Sheela Nagar@Visakhapatnam
+618807	thamminapatnam-mollur-road	Thamminapatnam to Mollur: industrial road at Khandaleru creek	road	Thamminapatnam@Sri Potti
+618826	anantapur-muchukota-road	Anantapur to Muchukota, NH-544D: four lanes	road	Muchukota@Ana
+618827	muchukota-bugga-road	Muchukota to Bugga, NH-544D: four lanes	road	Bugga@Ana
+618920	puttur-border-road	Tamil Nadu border to Puttur, NH-716	road	Puttur@Tirupati
+619046	vakalapudi-annavaram-road	Vakalapudi to Annavaram, NH-516F: four lanes, 40.6 km	road	Annavaram@Kakinada
+619076	vijayawada-bypass-3	Vijayawada bypass: Chinna Avutapalli to Gollapudi, six lanes	road	Gollapudi@NTR
+619102	orampadu-renigunta-road	China Orampadu to Renigunta, NH-716: four lanes	road	Orampadu@Tirupati
+619111	raipur-vizag-2	Raipur–Visakhapatnam highway, package 2 (Jakkuva to Korlam)	road	Jakkuva@Vizianagaram
+619112	raipur-vizag-4	Raipur–Visakhapatnam highway, package 4 (Kantakapalle to Sabbavaram)	road	Kantakapalli@Vizianagaram
+619140	naidupeta-turpukanupur-road	Naidupeta to Turpu Kanupur: six lanes	road	Nayudupeta@Tirupati
+619141	chillakuru-turpukanupur-road	Chillakuru to Turpu Kanupur: four lanes, NH-516W	road	Chillakur@Sri Potti
+619160	nh-205-balance	NH-205: remaining works	road	-
+619262	chilakaluripet-nekarikallu-road	Chilakaluripet to Nekarikallu, NH-167A: four lanes	road	Chilakaluripet@Palnadu
+619199	blr-chennai-expressway-2-1	Bengaluru–Chennai Expressway, phase 2, package 1 (Bethamangala to Baireddipalle)	road	-Chittoor
+618681	raipur-vizag-1	Raipur–Visakhapatnam highway, package 1 (Aluru to Jakkuva)	road	Salur@Parvat
+618477	blr-chennai-expressway-3-1	Bengaluru–Chennai Expressway, phase 3, package 1 (Gudipala to Walajahpet)	road	Gudipala@Chittoor
+618634	pondavakkam-road	Veera Kaveri Raja Puram to Pondavakkam, NH-716B: six lanes	road	-
+618769	ranipet-border-road	Walajahpet to Andhra border, NH-4	road	-
+619077	chennai-tada-road	Chennai to Tada, NH-16: six lanes, remaining work	road	Tada@Tirupati
+618747	khammam-devarapalle-3	Khammam–Devarapalle highway, package 3 (Chintagudem to Recherla)	road	Recherla@Eluru
+618818	khammam-vijayawada-3	Khammam–Vijayawada highway, package 3 (Remidicherla to Jakkampudi)	road	Jakkampudi@NTR
+619143	khammam-vijayawada-2	Khammam–Vijayawada highway, package 2 (Brahmanapalli to Remidicherla)	road	-
+619212	julekal-dinnedevarapadu-road	Julekal to Dinnedevarapadu, NH-150C: six lanes	road	Dinnedevarapadu@Kurnool
+617413	mobile-lwe-1	Mobile network in remote areas, phase 1 upgrade	it	-
+701599	mobile-lwe-2	Mobile network in remote areas, phase 2	it	-
+701602	mobile-aspirational	4G for 7,287 villages without a signal, five states	it	-
+400100	thotapalli-barrage	Thotapalli barrage	canal	Thotapalli@Parvat
+701415	polavaram	Polavaram irrigation project	dam	*81.6434,17.292
