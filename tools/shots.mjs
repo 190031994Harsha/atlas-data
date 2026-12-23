@@ -41,9 +41,10 @@ async function take(view, place) {
   const page = await context.newPage();
   const errors = [];
   let bytes = 0;
+  const hosts = {};
   page.on('pageerror', (e) => errors.push(String(e).slice(0, 300)));
   page.on('console', (m) => m.type() === 'error' && errors.push(m.text().slice(0, 300)));
-  page.on('requestfinished', async (r) => { const s = await r.sizes().catch(() => null); if (s) bytes += s.responseBodySize; });
+  page.on('requestfinished', async (r) => { const s = await r.sizes().catch(() => null); if (s) { bytes += s.responseBodySize; const h = new URL(r.url()).host; hosts[h] = (hosts[h] ?? 0) + s.responseBodySize; } });
   const t = Date.now();
   let ready = true;
   await page.goto(`http://localhost:4173/${view.query ?? ''}${view.hash ?? ''}`).catch((e) => errors.push(String(e)));
@@ -53,7 +54,7 @@ async function take(view, place) {
   if (view.click) await page.mouse.click(...view.click);
   await page.waitForTimeout(view.wait ?? 9000);
   await page.screenshot({ path: join(out, `${view.name}.jpg`), type: 'jpeg', quality: 82, timeout: 90_000 }).catch((e) => errors.push(`picture: ${String(e).slice(0, 200)}`));
-  report[place] = { name: view.name, ready, readyMs, megabytes: Math.round(bytes / 1e4) / 100, errors: [...new Set(errors)].slice(0, 12) };
+  report[place] = { name: view.name, ready, readyMs, megabytes: Math.round(bytes / 1e4) / 100, kilobytes: Object.fromEntries(Object.entries(hosts).map(([h, b]) => [h, Math.round(b / 1000)])), errors: [...new Set(errors)].slice(0, 12) };
   console.log(view.name, ready ? 'ready' : 'NOT READY', readyMs, 'ms', errors.length, 'errors');
   await context.close();
 }
