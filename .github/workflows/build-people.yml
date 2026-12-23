@@ -10,6 +10,7 @@ jobs:
     if: inputs.what == 'probe'
     runs-on: ubuntu-latest
     timeout-minutes: 20
+    permissions: { contents: write }
     env: { GH_TOKEN: "${{ github.token }}" }
     steps:
       - run: |
@@ -17,8 +18,10 @@ jobs:
           gh api "repos/ramSeraph/opendata/releases/tags/lgd-latest" --jq '.assets[]|[.name,.size]|@tsv' > assets.tsv || true
           gh api "repos/ramSeraph/indian_admin_boundaries/releases?per_page=50" --jq '.[]|.tag_name as $t|.assets[]|[$t,.name,.size]|@tsv' > boundaries.tsv || true
           for t in states districts subdistricts villages urban_local_bodies urban_bodies statewise_ulbs_coverage pri_local_bodies villages_by_blocks; do
-            grep -i "^$t" assets.tsv | cut -f1 | while read f; do timeout 300 gh release download lgd-latest -R ramSeraph/opendata -p "$f" --clobber || true; sleep 1; done
+            grep -i "^$t" assets.tsv | grep -v -i changes | cut -f1 | while read f; do timeout 300 gh release download lgd-latest -R ramSeraph/opendata -p "$f" --clobber || true; sleep 1; done
           done
           ls -la
-      - uses: actions/upload-artifact@v7
-        with: { name: lgd, path: lgd, retention-days: 3 }
+      # cloud machines cannot read artifacts (their host is closed), so open inputs travel on the branch try/numbers
+      - run: |
+          cd lgd && git init -q . && git add -A && git -c user.name="Bharat Atlas" -c user.email="builder@bharatatlas.invalid" commit -qm "Open directory of units, for the numbers builder"
+          git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:refs/heads/try/numbers
