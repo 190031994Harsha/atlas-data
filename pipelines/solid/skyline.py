@@ -8,7 +8,7 @@ EXTENT = 4096
 B = 18       # the squares of grid.npz are tiles of this zoom, 147 m wide
 DENSE = .10   # roof share from which a square of 290 m belongs to a town or dense village
 # zoom: cells along a tile, roofs (m2) a place needs, roof share a cell needs, most cells in a tile
-ZOOMS = {7: (128, 150_000, .08, 150), 8: (128, 90_000, .08, 150), 9: (64, 60_000, .08, 260), 10: (64, 30_000, .04, 380), 11: (32, 20_000, .04, 380), 12: (32, 12_000, .04, 400), 13: (32, 12_000, .04, 700)}
+ZOOMS = {7: (128, 700_000, .08, 150), 8: (128, 400_000, .08, 150), 9: (64, 150_000, .08, 260), 10: (64, 40_000, .04, 380), 11: (32, 20_000, .04, 380), 12: (32, 12_000, .04, 400), 13: (32, 12_000, .04, 700)}
 
 
 def places(x, y, a):
