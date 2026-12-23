@@ -1,4 +1,5 @@
 """Which source servers answer from this machine? Prints one line per host. Changes nothing."""
+# Cloud test, 23 December 2026: this line only starts the workflow "reach".
 import concurrent.futures as cf, sys, urllib.error, urllib.request
 URLS = """https://download.openstreetmap.fr/extracts/asia/india/andhra_pradesh-latest.osm.pbf
 https://download.geofabrik.de/asia/india/southern-zone-latest.osm.pbf
