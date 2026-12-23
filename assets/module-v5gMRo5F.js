@@ -1,0 +1,1 @@
+var e={id:`people`,order:25,start(e){}};export{e as default};
