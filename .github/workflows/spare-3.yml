@@ -1,9 +1,18 @@
-# Placeholder, so that `gh workflow run spare-3.yml --ref b/<builder>` works: GitHub only starts workflows by hand
-# whose file name exists on main. The builder replaces this file on the own branch.
+# Scenery (power towers, wind turbines, lamps ...) from the cleaned OpenStreetMap extract. Written by the builder `towns`.
+# gh workflow run spare-3.yml --ref b/towns
 name: spare-3
 on: { workflow_dispatch: {} }
-permissions: { contents: read }
+permissions: { contents: write }
+env: { GH_TOKEN: "${{ github.token }}" }
 jobs:
-  placeholder:
+  scenery:
     runs-on: ubuntu-latest
-    steps: [{ run: "echo placeholder" }]
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with: { python-version: "3.13" }
+      - run: pip install -q osmium tippecanoe pytest && python -m pytest -q pipelines/scenery
+      - run: gh release download tiles -p ap.osm.pbf -D work
+      - run: python -m pipelines.scenery.scenery work/ap.osm.pbf work/scenery.pmtiles
+      - run: gh release upload tiles work/scenery.pmtiles --clobber
