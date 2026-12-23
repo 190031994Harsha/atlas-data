@@ -41,6 +41,9 @@ jobs:
           cp -r data/out/. _site/data/
           gh release download tiles --repo "$GITHUB_REPOSITORY" --dir tiles --pattern '*.pmtiles' || echo "no tiles yet"
           rm -f tiles/imagery-2018.pmtiles tiles/imagery-2021.pmtiles   # the app does not use them (28 MB)
+          # Stopgap until base and places are built again with a better filter (rules/no_label.yaml, fuel_storage); without it nothing is published.
+          pip install -q pmtiles mapbox-vector-tile
+          for x in places:p base:pois; do f="tiles/${x%%:*}.pmtiles"; [ -e "$f" ] || continue; python3 code/tools/strip_tiles.py "$f" clean.pmtiles "${x##*:}"; mv clean.pmtiles "$f"; done
           for f in tiles/*.pmtiles; do [ -e "$f" ] || continue; python3 code/tools/pieces.py "$f" _site/tiles --size 20000000 | tee "$f.json"; done
           python3 - <<'PY'
           import json, glob, os
