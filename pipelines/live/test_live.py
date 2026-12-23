@@ -87,6 +87,16 @@ class Parsers(unittest.TestCase):
         self.assertIsNone(news.entry(line("Naval parade in Vizag draws a large crowd"), False))
         self.assertEqual(news.entry(line("విజయవాడలో కొత్త గ్రంథాలయం ప్రారంభం", lang="srclc:tel;eng:Moses"), True)["place"], "vijayawada")
 
+    def test_a_file_that_is_not_there_yet_is_asked_for_again(self):
+        import datetime as dt
+        last = dt.datetime(2026, 12, 23, 15, 30, tzinfo=dt.timezone.utc)
+        def read(stamp, telugu):
+            if stamp == "20261223153000": raise common.FeedError("http 404")
+            return 5, []
+        with mock.patch.object(news, "newest", lambda n: last), mock.patch.object(news, "read", read):
+            f = news.run({"news": {"items": [], "read": {"en": "2026-12-23T15:00:00Z", "te": "2026-12-23T15:15:00Z"}}})
+        self.assertEqual((f["read"], f["found"]), ({"en": "2026-12-23T15:15:00Z", "te": "2026-12-23T15:15:00Z"}, 5))
+
     def test_air_index(self):
         self.assertEqual([air.sub_index(v, air.PM25) for v in (30, 60, 90, 120, 250, 999)], [50, 100, 200, 300, 400, 500])
 
