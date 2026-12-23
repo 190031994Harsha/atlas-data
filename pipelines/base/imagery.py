@@ -231,6 +231,21 @@ def join(year, folder, target, maxzoom):
     print(target, os.path.getsize(target) // 1_000_000, "MB")
 
 
+def soften(data: bytes, t, inside, width: int) -> bytes:
+    """Lets a tile fade out towards those of its eight neighbours that are not in the set."""
+    y, x = np.mgrid[0:PX, 0:PX] + 0.5
+    away = np.full((PX, PX), float(width))
+    for a in (-1, 0, 1):
+        for b in (-1, 0, 1):
+            if (a or b) and (t[0] + a, t[1] + b) not in inside:
+                dx = x if a < 0 else PX - x if a > 0 else 0 * x; dy = y if b < 0 else PX - y if b > 0 else 0 * y
+                away = np.minimum(away, np.hypot(dx, dy))
+    im = np.asarray(Image.open(io.BytesIO(data)).convert("RGBA")).copy()
+    f = away / width; im[..., 3] = (im[..., 3] * (f * f * (3 - 2 * f)) + 0.5).astype(np.uint8)
+    b = io.BytesIO(); Image.fromarray(im).save(b, "WEBP", quality=76, method=4)
+    return b.getvalue()
+
+
 FIRST = [("Amaravati and Vijayawada", (80.35, 16.36, 80.80, 16.68)), ("Visakhapatnam", (83.08, 17.58, 83.44, 17.92)), ("Tirupati and Tirumala", (79.27, 13.55, 79.56, 13.75))]
 
 
@@ -255,6 +270,11 @@ def towns(year, folder, target, towns_json, limit_mb):
         for parent, kids in add.items():
             every[zxy_to_tileid(Z - 1, *parent)] = smaller(parent, kids)[1]
             for t, d in kids: every[zxy_to_tileid(Z, *t)] = d
+    # Outside these areas lies the older picture: a soft edge of about 1.2 km instead of a straight line between two colours.
+    for z, inside in ((Z, {(x * 2 + i, y * 2 + j) for x, y in used for i in (0, 1) for j in (0, 1)}), (Z - 1, used)):
+        for t in inside:
+            i = zxy_to_tileid(z, *t)
+            if i in every and any((t[0] + a, t[1] + b) not in inside for a in (-1, 0, 1) for b in (-1, 0, 1)): every[i] = soften(every[i], t, inside, 128 if z == Z else 64)
     with open(target, "wb") as f:
         w = Writer(f)
         for i in sorted(every): w.write_tile(i, every[i])
