@@ -145,3 +145,5 @@ other than the Survey of India outline; text or pictures copied from newspapers 
   empty fields at the end left out. A builder with own things to find (projects) writes `search/projects.json` in the same form; the search box reads it.
 - 2026-12-23, base: `ap.osm.pbf` in the release `tiles`: cleaned OpenStreetMap extract (state plus 30 km, no-label rules applied, no telephone numbers), ODbL. Use this, never a raw extract.
 - 2026-12-23, base: `imagery.pmtiles`: own picture mosaic, WebP, 512 px, zoom 7 to 11; the full file to zoom 13 is `imagery-<year>.pmtiles` in the release `imagery`.
+- 2026-12-23, towns: `scenery.pmtiles` (release `tiles`, zoom 12 to 14), layer `s`: `k` = tower, turbine, water (tower), chimney, light (lighthouse), lamp, signal;
+  `h` height in decimetres if mapped. Points only, no names, no lines of the power network. App id `scenery`.
