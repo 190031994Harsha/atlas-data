@@ -1,0 +1,321 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+ <id>urn:bharat-atlas:changes:502</id>
+ <title>Bharat Atlas: what changed, Ananthapuramu | భారత్ అట్లాస్: ఏం మారింది, అనంతపురం</title>
+ <updated>2026-12-23T00:00:00+05:30</updated>
+ <author>
+  <name>Bharat Atlas</name>
+ </author>
+ <link rel="self" type="application/atom+xml" href="feed-502.xml" />
+ <link rel="alternate" type="text/html" href="../../#s=d:502" />
+ <entry>
+  <id>urn:bharat-atlas:change:anantapur-muchukota-road:date_renewed:2026-10</id>
+  <title>Anantapur to Muchukota, NH-544D: four lanes: date due by the month of the report moved to a later month, October 2026 → December 2026 | అనంతపురం–ముచ్చుకోట నాలుగు వరుసల రహదారి, ఎన్‌హెచ్-544డీ: నివేదిక నెలలోపు ఉన్న గడువును తర్వాతి నెలకు మార్చారు, 2026 అక్టోబర్ → 2026 డిసెంబర్</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="date_renewed" />
+  <link rel="alternate" type="text/html" href="../../#s=p:anantapur-muchukota-road" />
+  <link rel="via" href="https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf" title="Flash report on central sector projects, October 2026" />
+  <content type="text">October 2026: date due by the month of the report moved to a later month, October 2026 → December 2026. Compared with September 2026. Source: Flash report on central sector projects, October 2026, Ministry of Statistics and Programme Implementation.
+2026 అక్టోబర్: నివేదిక నెలలోపు ఉన్న గడువును తర్వాతి నెలకు మార్చారు, 2026 అక్టోబర్ → 2026 డిసెంబర్. పోల్చినది: 2026 సెప్టెంబర్. మూలం: Flash report on central sector projects, October 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:guntakal-rail-over-rail:moved_on:2026-10</id>
+  <title>Guntakal West to Mallapa Gate: rail over rail, 9.6 km: work 35% → 39% | గుంతకల్లు వెస్ట్–మల్లప్ప గేట్: రైలు మార్గంపై రైలు వంతెన, 9.6 కి.మీ.: పని 35% → 39%</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:guntakal-rail-over-rail" />
+  <link rel="via" href="https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf" title="Flash report on central sector projects, October 2026" />
+  <content type="text">October 2026: work 35% → 39%. Compared with September 2026. Source: Flash report on central sector projects, October 2026, Ministry of Statistics and Programme Implementation.
+2026 అక్టోబర్: పని 35% → 39%. పోల్చినది: 2026 సెప్టెంబర్. మూలం: Flash report on central sector projects, October 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:rayadurg-tumakuru-line:cost_changed:2026-09</id>
+  <title>Rayadurg to Tumakuru railway, 213 km: cost in the report changed from ₹4,612 crore to ₹4,443.54 crore | రాయదుర్గం–తుమకూరు రైలు మార్గం, 213 కి.మీ.: నివేదికలో వ్యయం ₹4,612 కోట్ల నుంచి ₹4,443.54 కోట్లకు మారింది</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="cost_changed" />
+  <link rel="alternate" type="text/html" href="../../#s=p:rayadurg-tumakuru-line" />
+  <link rel="via" href="https://paimana-proj.mospi.gov.in/ReportPage/ViewPdf?id=1324&amp;path=Content%5CArchiveReport%5Cflash%5C2026-27/FlashReport_September_2026.pdf" title="Flash report on central sector projects, September 2026" />
+  <content type="text">September 2026: cost in the report changed from ₹4,612 crore to ₹4,443.54 crore. Compared with July 2026. Source: Flash report on central sector projects, September 2026, Ministry of Statistics and Programme Implementation.
+2026 సెప్టెంబర్: నివేదికలో వ్యయం ₹4,612 కోట్ల నుంచి ₹4,443.54 కోట్లకు మారింది. పోల్చినది: 2026 జూలై. మూలం: Flash report on central sector projects, September 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:guntakal-rail-over-rail:moved_on:2026-09</id>
+  <title>Guntakal West to Mallapa Gate: rail over rail, 9.6 km: work 33% → 35% | గుంతకల్లు వెస్ట్–మల్లప్ప గేట్: రైలు మార్గంపై రైలు వంతెన, 9.6 కి.మీ.: పని 33% → 35%</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:guntakal-rail-over-rail" />
+  <link rel="via" href="https://paimana-proj.mospi.gov.in/ReportPage/ViewPdf?id=1324&amp;path=Content%5CArchiveReport%5Cflash%5C2026-27/FlashReport_September_2026.pdf" title="Flash report on central sector projects, September 2026" />
+  <content type="text">September 2026: work 33% → 35%. Compared with August 2026. Source: Flash report on central sector projects, September 2026, Ministry of Statistics and Programme Implementation.
+2026 సెప్టెంబర్: పని 33% → 35%. పోల్చినది: 2026 ఆగస్టు. మూలం: Flash report on central sector projects, September 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:anantapur-muchukota-road:date_renewed:2026-08</id>
+  <title>Anantapur to Muchukota, NH-544D: four lanes: date due by the month of the report moved to a later month, August 2026 → October 2026 | అనంతపురం–ముచ్చుకోట నాలుగు వరుసల రహదారి, ఎన్‌హెచ్-544డీ: నివేదిక నెలలోపు ఉన్న గడువును తర్వాతి నెలకు మార్చారు, 2026 ఆగస్టు → 2026 అక్టోబర్</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="date_renewed" />
+  <link rel="alternate" type="text/html" href="../../#s=p:anantapur-muchukota-road" />
+  <link rel="via" href="https://paimana-proj.mospi.gov.in/ReportPage/ViewPdf?id=1323&amp;path=Content%5CArchiveReport%5Cflash%5C2026-27/FlashReport_August_2026.pdf" title="Flash report on central sector projects, August 2026" />
+  <content type="text">August 2026: date due by the month of the report moved to a later month, August 2026 → October 2026. Compared with July 2026. Source: Flash report on central sector projects, August 2026, Ministry of Statistics and Programme Implementation.
+2026 ఆగస్టు: నివేదిక నెలలోపు ఉన్న గడువును తర్వాతి నెలకు మార్చారు, 2026 ఆగస్టు → 2026 అక్టోబర్. పోల్చినది: 2026 జూలై. మూలం: Flash report on central sector projects, August 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:guntakal-rail-over-rail:restated:2026-08</id>
+  <title>Guntakal West to Mallapa Gate: rail over rail, 9.6 km: figure restated in the report, 0% → 33% | గుంతకల్లు వెస్ట్–మల్లప్ప గేట్: రైలు మార్గంపై రైలు వంతెన, 9.6 కి.మీ.: నివేదికలో పని శాతాన్ని సవరించారు, 0% → 33%</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="restated" />
+  <link rel="alternate" type="text/html" href="../../#s=p:guntakal-rail-over-rail" />
+  <link rel="via" href="https://paimana-proj.mospi.gov.in/ReportPage/ViewPdf?id=1323&amp;path=Content%5CArchiveReport%5Cflash%5C2026-27/FlashReport_August_2026.pdf" title="Flash report on central sector projects, August 2026" />
+  <content type="text">August 2026: figure restated in the report, 0% → 33%. Compared with July 2026. Source: Flash report on central sector projects, August 2026, Ministry of Statistics and Programme Implementation.
+2026 ఆగస్టు: నివేదికలో పని శాతాన్ని సవరించారు, 0% → 33%. పోల్చినది: 2026 జూలై. మూలం: Flash report on central sector projects, August 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:tadipatri-bypass:finished:2026-07</id>
+  <title>Tadipatri bypass, NH-67, 6.3 km: listed as completed, completion date January 2026 | తాడిపత్రి బైపాస్, NH-67, 6.3 కి.మీ.: పూర్తయినట్లు నివేదికలో నమోదైంది, పూర్తి తేదీ 2026 జనవరి</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="finished" />
+  <link rel="alternate" type="text/html" href="../../#s=p:tadipatri-bypass" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1787656864174_db1695c9-b038-4c20-964f-8cf5f2cdda5f_FlashReport_July_2026_.pdf" title="Flash report on central sector projects, July 2026" />
+  <content type="text">July 2026: listed as completed, completion date January 2026. Source: Flash report on central sector projects, July 2026, Ministry of Statistics and Programme Implementation.
+2026 జూలై: పూర్తయినట్లు నివేదికలో నమోదైంది, పూర్తి తేదీ 2026 జనవరి. మూలం: Flash report on central sector projects, July 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:rayadurg-tumakuru-line:cost_changed:2026-07</id>
+  <title>Rayadurg to Tumakuru railway, 213 km: cost in the report changed from ₹2,496 crore to ₹4,612 crore | రాయదుర్గం–తుమకూరు రైలు మార్గం, 213 కి.మీ.: నివేదికలో వ్యయం ₹2,496 కోట్ల నుంచి ₹4,612 కోట్లకు మారింది</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="cost_changed" />
+  <link rel="alternate" type="text/html" href="../../#s=p:rayadurg-tumakuru-line" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1787656864174_db1695c9-b038-4c20-964f-8cf5f2cdda5f_FlashReport_July_2026_.pdf" title="Flash report on central sector projects, July 2026" />
+  <content type="text">July 2026: cost in the report changed from ₹2,496 crore to ₹4,612 crore. Compared with June 2026. Source: Flash report on central sector projects, July 2026, Ministry of Statistics and Programme Implementation.
+2026 జూలై: నివేదికలో వ్యయం ₹2,496 కోట్ల నుంచి ₹4,612 కోట్లకు మారింది. పోల్చినది: 2026 జూన్. మూలం: Flash report on central sector projects, July 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:rayadurg-tumakuru-line:restated:2026-07</id>
+  <title>Rayadurg to Tumakuru railway, 213 km: figure restated in the report, 73% → 65% | రాయదుర్గం–తుమకూరు రైలు మార్గం, 213 కి.మీ.: నివేదికలో పని శాతాన్ని సవరించారు, 73% → 65%</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="restated" />
+  <link rel="alternate" type="text/html" href="../../#s=p:rayadurg-tumakuru-line" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1787656864174_db1695c9-b038-4c20-964f-8cf5f2cdda5f_FlashReport_July_2026_.pdf" title="Flash report on central sector projects, July 2026" />
+  <content type="text">July 2026: figure restated in the report, 73% → 65%. Compared with June 2026. Source: Flash report on central sector projects, July 2026, Ministry of Statistics and Programme Implementation.
+2026 జూలై: నివేదికలో పని శాతాన్ని సవరించారు, 73% → 65%. పోల్చినది: 2026 జూన్. మూలం: Flash report on central sector projects, July 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:anantapur-muchukota-road:moved_on:2026-07</id>
+  <title>Anantapur to Muchukota, NH-544D: four lanes: work 91.97% → 92.34% | అనంతపురం–ముచ్చుకోట నాలుగు వరుసల రహదారి, ఎన్‌హెచ్-544డీ: పని 91.97% → 92.34%</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:anantapur-muchukota-road" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1787656864174_db1695c9-b038-4c20-964f-8cf5f2cdda5f_FlashReport_July_2026_.pdf" title="Flash report on central sector projects, July 2026" />
+  <content type="text">July 2026: work 91.97% → 92.34%. Compared with June 2026. Source: Flash report on central sector projects, July 2026, Ministry of Statistics and Programme Implementation.
+2026 జూలై: పని 91.97% → 92.34%. పోల్చినది: 2026 జూన్. మూలం: Flash report on central sector projects, July 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:muchukota-bugga-road:moved_on:2026-07</id>
+  <title>Muchukota to Bugga, NH-544D: four lanes: work 82.05% → 84.92% | ముచ్చుకోట–బుగ్గ నాలుగు వరుసల రహదారి, ఎన్‌హెచ్-544డీ: పని 82.05% → 84.92%</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:muchukota-bugga-road" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1787656864174_db1695c9-b038-4c20-964f-8cf5f2cdda5f_FlashReport_July_2026_.pdf" title="Flash report on central sector projects, July 2026" />
+  <content type="text">July 2026: work 82.05% → 84.92%. Compared with June 2026. Source: Flash report on central sector projects, July 2026, Ministry of Statistics and Programme Implementation.
+2026 జూలై: పని 82.05% → 84.92%. పోల్చినది: 2026 జూన్. మూలం: Flash report on central sector projects, July 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:rayadurg-tumakuru-line:moved_on:2026-06</id>
+  <title>Rayadurg to Tumakuru railway, 213 km: work 72.5% → 73% | రాయదుర్గం–తుమకూరు రైలు మార్గం, 213 కి.మీ.: పని 72.5% → 73%</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:rayadurg-tumakuru-line" />
+  <link rel="via" href="https://paimana-proj.mospi.gov.in/ReportPage/ViewPdf?id=1321&amp;path=Content%5CArchiveReport%5Cflash%5C2026-27/FlashReport_June_2026.pdf" title="Flash report on central sector projects, June 2026" />
+  <content type="text">June 2026: work 72.5% → 73%. Compared with May 2026. Source: Flash report on central sector projects, June 2026, Ministry of Statistics and Programme Implementation.
+2026 జూన్: పని 72.5% → 73%. పోల్చినది: 2026 మే. మూలం: Flash report on central sector projects, June 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:muchukota-bugga-road:date_later:2026-05</id>
+  <title>Muchukota to Bugga, NH-544D: four lanes: date still ahead moved later still, July 2026 → December 2026 | ముచ్చుకోట–బుగ్గ నాలుగు వరుసల రహదారి, ఎన్‌హెచ్-544డీ: ఇంకా గడువు మిగిలి ఉండగానే మరింత పొడిగించారు, 2026 జూలై → 2026 డిసెంబర్</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="date_later" />
+  <link rel="alternate" type="text/html" href="../../#s=p:muchukota-bugga-road" />
+  <link rel="via" href="https://paimana-proj.mospi.gov.in/ReportPage/ViewPdf?id=1320&amp;path=Content%5CArchiveReport%5Cflash%5C2026-27/FlashReport_May2026.pdf" title="Flash report on central sector projects, May 2026" />
+  <content type="text">May 2026: date still ahead moved later still, July 2026 → December 2026. Compared with April 2026. Source: Flash report on central sector projects, May 2026, Ministry of Statistics and Programme Implementation.
+2026 మే: ఇంకా గడువు మిగిలి ఉండగానే మరింత పొడిగించారు, 2026 జూలై → 2026 డిసెంబర్. పోల్చినది: 2026 ఏప్రిల్. మూలం: Flash report on central sector projects, May 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:anantapur-muchukota-road:date_renewed:2026-05</id>
+  <title>Anantapur to Muchukota, NH-544D: four lanes: date due by the month of the report moved to a later month, May 2026 → August 2026 | అనంతపురం–ముచ్చుకోట నాలుగు వరుసల రహదారి, ఎన్‌హెచ్-544డీ: నివేదిక నెలలోపు ఉన్న గడువును తర్వాతి నెలకు మార్చారు, 2026 మే → 2026 ఆగస్టు</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="date_renewed" />
+  <link rel="alternate" type="text/html" href="../../#s=p:anantapur-muchukota-road" />
+  <link rel="via" href="https://paimana-proj.mospi.gov.in/ReportPage/ViewPdf?id=1320&amp;path=Content%5CArchiveReport%5Cflash%5C2026-27/FlashReport_May2026.pdf" title="Flash report on central sector projects, May 2026" />
+  <content type="text">May 2026: date due by the month of the report moved to a later month, May 2026 → August 2026. Compared with April 2026. Source: Flash report on central sector projects, May 2026, Ministry of Statistics and Programme Implementation.
+2026 మే: నివేదిక నెలలోపు ఉన్న గడువును తర్వాతి నెలకు మార్చారు, 2026 మే → 2026 ఆగస్టు. పోల్చినది: 2026 ఏప్రిల్. మూలం: Flash report on central sector projects, May 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:anantapur-muchukota-road:moved_on:2026-05</id>
+  <title>Anantapur to Muchukota, NH-544D: four lanes: work 91.4% → 91.97% | అనంతపురం–ముచ్చుకోట నాలుగు వరుసల రహదారి, ఎన్‌హెచ్-544డీ: పని 91.4% → 91.97%</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:anantapur-muchukota-road" />
+  <link rel="via" href="https://paimana-proj.mospi.gov.in/ReportPage/ViewPdf?id=1320&amp;path=Content%5CArchiveReport%5Cflash%5C2026-27/FlashReport_May2026.pdf" title="Flash report on central sector projects, May 2026" />
+  <content type="text">May 2026: work 91.4% → 91.97%. Compared with April 2026. Source: Flash report on central sector projects, May 2026, Ministry of Statistics and Programme Implementation.
+2026 మే: పని 91.4% → 91.97%. పోల్చినది: 2026 ఏప్రిల్. మూలం: Flash report on central sector projects, May 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:guntakal-rail-over-rail:moved_on:2026-05</id>
+  <title>Guntakal West to Mallapa Gate: rail over rail, 9.6 km: work 0.23% → 0.24% | గుంతకల్లు వెస్ట్–మల్లప్ప గేట్: రైలు మార్గంపై రైలు వంతెన, 9.6 కి.మీ.: పని 0.23% → 0.24%</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:guntakal-rail-over-rail" />
+  <link rel="via" href="https://paimana-proj.mospi.gov.in/ReportPage/ViewPdf?id=1320&amp;path=Content%5CArchiveReport%5Cflash%5C2026-27/FlashReport_May2026.pdf" title="Flash report on central sector projects, May 2026" />
+  <content type="text">May 2026: work 0.23% → 0.24%. Compared with April 2026. Source: Flash report on central sector projects, May 2026, Ministry of Statistics and Programme Implementation.
+2026 మే: పని 0.23% → 0.24%. పోల్చినది: 2026 ఏప్రిల్. మూలం: Flash report on central sector projects, May 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:muchukota-bugga-road:moved_on:2026-05</id>
+  <title>Muchukota to Bugga, NH-544D: four lanes: work 70.68% → 82.05% | ముచ్చుకోట–బుగ్గ నాలుగు వరుసల రహదారి, ఎన్‌హెచ్-544డీ: పని 70.68% → 82.05%</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:muchukota-bugga-road" />
+  <link rel="via" href="https://paimana-proj.mospi.gov.in/ReportPage/ViewPdf?id=1320&amp;path=Content%5CArchiveReport%5Cflash%5C2026-27/FlashReport_May2026.pdf" title="Flash report on central sector projects, May 2026" />
+  <content type="text">May 2026: work 70.68% → 82.05%. Compared with April 2026. Source: Flash report on central sector projects, May 2026, Ministry of Statistics and Programme Implementation.
+2026 మే: పని 70.68% → 82.05%. పోల్చినది: 2026 ఏప్రిల్. మూలం: Flash report on central sector projects, May 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:rayadurg-tumakuru-line:moved_on:2026-05</id>
+  <title>Rayadurg to Tumakuru railway, 213 km: work 72% → 72.5% | రాయదుర్గం–తుమకూరు రైలు మార్గం, 213 కి.మీ.: పని 72% → 72.5%</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:rayadurg-tumakuru-line" />
+  <link rel="via" href="https://paimana-proj.mospi.gov.in/ReportPage/ViewPdf?id=1320&amp;path=Content%5CArchiveReport%5Cflash%5C2026-27/FlashReport_May2026.pdf" title="Flash report on central sector projects, May 2026" />
+  <content type="text">May 2026: work 72% → 72.5%. Compared with April 2026. Source: Flash report on central sector projects, May 2026, Ministry of Statistics and Programme Implementation.
+2026 మే: పని 72% → 72.5%. పోల్చినది: 2026 ఏప్రిల్. మూలం: Flash report on central sector projects, May 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:guntakal-rail-over-rail:moved_on:2026-04</id>
+  <title>Guntakal West to Mallapa Gate: rail over rail, 9.6 km: work 0.22% → 0.23% | గుంతకల్లు వెస్ట్–మల్లప్ప గేట్: రైలు మార్గంపై రైలు వంతెన, 9.6 కి.మీ.: పని 0.22% → 0.23%</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:guntakal-rail-over-rail" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1779688125413_332125c5-1fb9-4d23-87ca-dd89fc14cd15_Flash_Report_April_2026.pdf" title="Flash report on central sector projects, April 2026" />
+  <content type="text">April 2026: work 0.22% → 0.23%. Compared with March 2026. Source: Flash report on central sector projects, April 2026, Ministry of Statistics and Programme Implementation.
+2026 ఏప్రిల్: పని 0.22% → 0.23%. పోల్చినది: 2026 మార్చి. మూలం: Flash report on central sector projects, April 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:anantapur-muchukota-road:date_renewed:2026-03</id>
+  <title>Anantapur to Muchukota, NH-544D: four lanes: date due by the month of the report moved to a later month, July 2025 → May 2026 | అనంతపురం–ముచ్చుకోట నాలుగు వరుసల రహదారి, ఎన్‌హెచ్-544డీ: నివేదిక నెలలోపు ఉన్న గడువును తర్వాతి నెలకు మార్చారు, 2025 జూలై → 2026 మే</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="date_renewed" />
+  <link rel="alternate" type="text/html" href="../../#s=p:anantapur-muchukota-road" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1777023713556_6e42b5c9-26c0-4301-8b74-7a12428cc83d_FlashReport_March_2026.pdf" title="Flash report on central sector projects, March 2026" />
+  <content type="text">March 2026: date due by the month of the report moved to a later month, July 2025 → May 2026. Compared with February 2026. Source: Flash report on central sector projects, March 2026, Ministry of Statistics and Programme Implementation.
+2026 మార్చి: నివేదిక నెలలోపు ఉన్న గడువును తర్వాతి నెలకు మార్చారు, 2025 జూలై → 2026 మే. పోల్చినది: 2026 ఫిబ్రవరి. మూలం: Flash report on central sector projects, March 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:kalyandurg-molakalmuru-road:date_renewed:2026-03</id>
+  <title>Kalyandurg to Molakalmuru, NH-544DD: date due by the month of the report moved to a later month, November 2021 → September 2025 | కళ్యాణదుర్గం–మొలకాల్మూరు రహదారి, ఎన్‌హెచ్-544డీడీ: నివేదిక నెలలోపు ఉన్న గడువును తర్వాతి నెలకు మార్చారు, 2021 నవంబర్ → 2025 సెప్టెంబర్</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="date_renewed" />
+  <link rel="alternate" type="text/html" href="../../#s=p:kalyandurg-molakalmuru-road" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1777023713556_6e42b5c9-26c0-4301-8b74-7a12428cc83d_FlashReport_March_2026.pdf" title="Flash report on central sector projects, March 2026" />
+  <content type="text">March 2026: date due by the month of the report moved to a later month, November 2021 → September 2025. Compared with February 2026. Source: Flash report on central sector projects, March 2026, Ministry of Statistics and Programme Implementation.
+2026 మార్చి: నివేదిక నెలలోపు ఉన్న గడువును తర్వాతి నెలకు మార్చారు, 2021 నవంబర్ → 2025 సెప్టెంబర్. పోల్చినది: 2026 ఫిబ్రవరి. మూలం: Flash report on central sector projects, March 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:muchukota-bugga-road:date_renewed:2026-03</id>
+  <title>Muchukota to Bugga, NH-544D: four lanes: date due by the month of the report moved to a later month, August 2025 → July 2026 | ముచ్చుకోట–బుగ్గ నాలుగు వరుసల రహదారి, ఎన్‌హెచ్-544డీ: నివేదిక నెలలోపు ఉన్న గడువును తర్వాతి నెలకు మార్చారు, 2025 ఆగస్టు → 2026 జూలై</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="date_renewed" />
+  <link rel="alternate" type="text/html" href="../../#s=p:muchukota-bugga-road" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1777023713556_6e42b5c9-26c0-4301-8b74-7a12428cc83d_FlashReport_March_2026.pdf" title="Flash report on central sector projects, March 2026" />
+  <content type="text">March 2026: date due by the month of the report moved to a later month, August 2025 → July 2026. Compared with February 2026. Source: Flash report on central sector projects, March 2026, Ministry of Statistics and Programme Implementation.
+2026 మార్చి: నివేదిక నెలలోపు ఉన్న గడువును తర్వాతి నెలకు మార్చారు, 2025 ఆగస్టు → 2026 జూలై. పోల్చినది: 2026 ఫిబ్రవరి. మూలం: Flash report on central sector projects, March 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:anantapur-muchukota-road:moved_on:2026-03</id>
+  <title>Anantapur to Muchukota, NH-544D: four lanes: work 91% → 91.4% | అనంతపురం–ముచ్చుకోట నాలుగు వరుసల రహదారి, ఎన్‌హెచ్-544డీ: పని 91% → 91.4%</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:anantapur-muchukota-road" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1777023713556_6e42b5c9-26c0-4301-8b74-7a12428cc83d_FlashReport_March_2026.pdf" title="Flash report on central sector projects, March 2026" />
+  <content type="text">March 2026: work 91% → 91.4%. Compared with February 2026. Source: Flash report on central sector projects, March 2026, Ministry of Statistics and Programme Implementation.
+2026 మార్చి: పని 91% → 91.4%. పోల్చినది: 2026 ఫిబ్రవరి. మూలం: Flash report on central sector projects, March 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:guntakal-rail-over-rail:moved_on:2026-03</id>
+  <title>Guntakal West to Mallapa Gate: rail over rail, 9.6 km: work 0% → 0.22% | గుంతకల్లు వెస్ట్–మల్లప్ప గేట్: రైలు మార్గంపై రైలు వంతెన, 9.6 కి.మీ.: పని 0% → 0.22%</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:guntakal-rail-over-rail" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1777023713556_6e42b5c9-26c0-4301-8b74-7a12428cc83d_FlashReport_March_2026.pdf" title="Flash report on central sector projects, March 2026" />
+  <content type="text">March 2026: work 0% → 0.22%. Compared with February 2026. Source: Flash report on central sector projects, March 2026, Ministry of Statistics and Programme Implementation.
+2026 మార్చి: పని 0% → 0.22%. పోల్చినది: 2026 ఫిబ్రవరి. మూలం: Flash report on central sector projects, March 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:kalyandurg-molakalmuru-road:moved_on:2026-03</id>
+  <title>Kalyandurg to Molakalmuru, NH-544DD: work 98% → 98.52% | కళ్యాణదుర్గం–మొలకాల్మూరు రహదారి, ఎన్‌హెచ్-544డీడీ: పని 98% → 98.52%</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:kalyandurg-molakalmuru-road" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1777023713556_6e42b5c9-26c0-4301-8b74-7a12428cc83d_FlashReport_March_2026.pdf" title="Flash report on central sector projects, March 2026" />
+  <content type="text">March 2026: work 98% → 98.52%. Compared with February 2026. Source: Flash report on central sector projects, March 2026, Ministry of Statistics and Programme Implementation.
+2026 మార్చి: పని 98% → 98.52%. పోల్చినది: 2026 ఫిబ్రవరి. మూలం: Flash report on central sector projects, March 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:muchukota-bugga-road:moved_on:2026-03</id>
+  <title>Muchukota to Bugga, NH-544D: four lanes: work 70% → 70.68% | ముచ్చుకోట–బుగ్గ నాలుగు వరుసల రహదారి, ఎన్‌హెచ్-544డీ: పని 70% → 70.68%</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:muchukota-bugga-road" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1777023713556_6e42b5c9-26c0-4301-8b74-7a12428cc83d_FlashReport_March_2026.pdf" title="Flash report on central sector projects, March 2026" />
+  <content type="text">March 2026: work 70% → 70.68%. Compared with February 2026. Source: Flash report on central sector projects, March 2026, Ministry of Statistics and Programme Implementation.
+2026 మార్చి: పని 70% → 70.68%. పోల్చినది: 2026 ఫిబ్రవరి. మూలం: Flash report on central sector projects, March 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:rayadurg-tumakuru-line:moved_on:2026-03</id>
+  <title>Rayadurg to Tumakuru railway, 213 km: work 71% → 72% | రాయదుర్గం–తుమకూరు రైలు మార్గం, 213 కి.మీ.: పని 71% → 72%</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:rayadurg-tumakuru-line" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1777023713556_6e42b5c9-26c0-4301-8b74-7a12428cc83d_FlashReport_March_2026.pdf" title="Flash report on central sector projects, March 2026" />
+  <content type="text">March 2026: work 71% → 72%. Compared with February 2026. Source: Flash report on central sector projects, March 2026, Ministry of Statistics and Programme Implementation.
+2026 మార్చి: పని 71% → 72%. పోల్చినది: 2026 ఫిబ్రవరి. మూలం: Flash report on central sector projects, March 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:rayadurg-tumakuru-line:moved_on:2026-01</id>
+  <title>Rayadurg to Tumakuru railway, 213 km: work 70% → 71% | రాయదుర్గం–తుమకూరు రైలు మార్గం, 213 కి.మీ.: పని 70% → 71%</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:rayadurg-tumakuru-line" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/release_calendar/1772018007609_FlashReport_January_2026.pdf" title="Flash report on central sector projects, January 2026" />
+  <content type="text">January 2026: work 70% → 71%. Compared with December 2025. Source: Flash report on central sector projects, January 2026, Ministry of Statistics and Programme Implementation.
+2026 జనవరి: పని 70% → 71%. పోల్చినది: 2025 డిసెంబర్. మూలం: Flash report on central sector projects, January 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:rayadurg-tumakuru-line:moved_on:2025-11</id>
+  <title>Rayadurg to Tumakuru railway, 213 km: work 69% → 70% | రాయదుర్గం–తుమకూరు రైలు మార్గం, 213 కి.మీ.: పని 69% → 70%</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:rayadurg-tumakuru-line" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1766750411889_7ee823bf-ce0a-428c-9c38-4f12ee328f76_FlashReport_November_2025.pdf" title="Flash report on central sector projects, November 2025" />
+  <content type="text">November 2025: work 69% → 70%. Compared with October 2025. Source: Flash report on central sector projects, November 2025, Ministry of Statistics and Programme Implementation.
+2025 నవంబర్: పని 69% → 70%. పోల్చినది: 2025 అక్టోబర్. మూలం: Flash report on central sector projects, November 2025, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:rayadurg-tumakuru-line:moved_on:2025-10</id>
+  <title>Rayadurg to Tumakuru railway, 213 km: work 68% → 69% | రాయదుర్గం–తుమకూరు రైలు మార్గం, 213 కి.మీ.: పని 68% → 69%</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:rayadurg-tumakuru-line" />
+  <link rel="via" href="https://paimana-proj.mospi.gov.in/ReportPage/ViewPdf?id=1311&amp;path=Content%5CArchiveReport%5Cflash%5C2025-26%5CFlashReport_October_2025.pdf" title="Flash report on central sector projects, October 2025" />
+  <content type="text">October 2025: work 68% → 69%. Compared with September 2025. Source: Flash report on central sector projects, October 2025, Ministry of Statistics and Programme Implementation.
+2025 అక్టోబర్: పని 68% → 69%. పోల్చినది: 2025 సెప్టెంబర్. మూలం: Flash report on central sector projects, October 2025, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:rayadurg-tumakuru-line:moved_on:2025-08</id>
+  <title>Rayadurg to Tumakuru railway, 213 km: work 67% → 68% | రాయదుర్గం–తుమకూరు రైలు మార్గం, 213 కి.మీ.: పని 67% → 68%</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:rayadurg-tumakuru-line" />
+  <link rel="via" href="https://paimana-proj.mospi.gov.in/ReportPage/ViewPdf?id=1158&amp;path=Content%5CArchiveReport%5Cflash%5C2025-26%5CFlashReport_August_2025.pdf" title="Flash report on central sector projects, August 2025" />
+  <content type="text">August 2025: work 67% → 68%. Compared with July 2025. Source: Flash report on central sector projects, August 2025, Ministry of Statistics and Programme Implementation.
+2025 ఆగస్టు: పని 67% → 68%. పోల్చినది: 2025 జూలై. మూలం: Flash report on central sector projects, August 2025, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+</feed>
