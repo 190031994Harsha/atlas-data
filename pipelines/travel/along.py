@@ -39,6 +39,10 @@ def names(t: dict) -> tuple[str, str]:
     return re.sub(r"\s+", " ", en).strip()[:70], re.sub(r"\s+", " ", te).strip()[:70]
 
 
+PERSON = re.compile(r"\b(dr|doctor|prof|mr|mrs)\b\.?|డా[.॥]|డాక్టర్", re.I)       # a practice or a gift under the name of a person: the place stays, the name goes
+OTHER_CARE = re.compile(r"\b(veterinary|animal|dental|dentist|dento\w*|orthodont\w*|homoe?o\w*|homeo\w*|skin|cosmetic|fertility|ivf|eye|optic\w*)\b", re.I)   # no help after an accident
+
+
 def detail(kind: str, t: dict) -> str:
     """One short fact that OpenStreetMap states, as key words the app translates."""
     out = []
@@ -78,7 +82,9 @@ def main(src: Path, out: Path) -> None:
         else: continue
         if not shapely.contains_xy(near, x, y): continue
         en, te = names(t)
+        if k == "hospital" and OTHER_CARE.search(en): continue
         if not en and not te and k not in ("toll", "fuel", "charger", "rest"): continue
+        if k in ("hospital", "rest", "food") and PERSON.search(en + " " + te): en = te = ""
         rows[k].append([round(float(x), 5), round(float(y), 5), en, te, detail(k, t)])
     stamp = osmium.io.Reader(str(src / "places.osm.pbf")).header().get("osmosis_replication_timestamp") or datetime.date.today().isoformat()
     (out / "along").mkdir(parents=True, exist_ok=True)
