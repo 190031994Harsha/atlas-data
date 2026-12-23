@@ -23,7 +23,9 @@ PRIVATE = re.compile(r"\b(?:murder\w*|kill\w*|dead|death\w*|die[sd]?|dying|suici
                      r"|హత్య|మృతి|మరణ|ఆత్మహత్య|అత్యాచార|అరెస్ట|ప్రమాద|కిడ్నాప్|దాడి|నిందితు|మహిళ|యువతి|బాలిక|భార్య|భర్త|ప్రేమ|గంజాయి|చోరీ|రాశిఫల|జాతక", re.I)
 # The atlas carries no party politics: names of parties and words of attack.
 PARTY = re.compile(r"\b(?:tdp|ysrcp?|ycp|bjp|congress|jana ?sena|jsp|cpi|cpm|nda|india bloc|jagan|slams?|flays?|blasts?|lashes|hits out|ridicules?|alleges?|allegations?|dares?)\b"
-                   r"|టీడీపీ|తెదేపా|వైసీపీ|వైకాపా|వైఎస్సార్‌?సీపీ|బీజేపీ|భాజపా|కాంగ్రెస్|జనసేన|సీపీఐ|సీపీఎం|కూటమి|జగన్|ఫైర్|విమర్శ|ధ్వజ|ఆరోప|ధీమా", re.I)
+                   r"|టీడీపీ|తెదేపా|వైసీపీ|వైకాపా|వైఎస్సార్‌?సీపీ|బీజేపీ|భాజపా|కాంగ్రెస్|జనసేన|సీపీఐ|సీపీఎం|కూటమి|జగన్|ఫైర్|విమర్శ|ధ్వజ|ఆరోప|ధీమా|డబుల్\u200c?\s*ఇంజి?న్|ట్రిపుల్\u200c?\s*ఇంజి?న్|double[- ]engine|triple[- ]engine", re.I)
+# Telugu headlines that are only a sentence of a politician: "...: minister so-and-so"
+SAID = re.compile(r"[:：]\s*(?:సీఎం|ముఖ్యమంత్రి|మంత్రి|మాజీ|ఎమ్మెల్యే|ఎంపీ|ఎమ్మెల్సీ|డిప్యూటీ|చంద్రబాబు|పవన్|లోకేశ్|లోకేష్)[^:]{0,40}$")
 
 
 def looks() -> list:
@@ -60,7 +62,7 @@ def entry(row: list[str], telugu: bool) -> dict | None:
     hit = next((p for p, look in LOOKS if look.search(title)), None)
     if not hit and not ABOUT.search(title) and (telugu or not re.search(r"andhra-?pradesh", row[4], re.I)):
         return None
-    if PRIVATE.search(title) or PARTY.search(title) or not name_ok(title) or not name_ok(re.sub(r"[-_/]", " ", row[4])):
+    if PRIVATE.search(title) or PARTY.search(title) or (telugu and SAID.search(title)) or not name_ok(title) or not name_ok(re.sub(r"[-_/]", " ", row[4])):
         return None
     time = dt.datetime.strptime(row[1], "%Y%m%d%H%M%S").replace(tzinfo=dt.timezone.utc); lang = "te" if telugu else "en"
     item = {"title": {lang: title}, "time": iso(time), "level": 1, "units": [], "site": row[3], "lang": lang, "url": row[4]}
@@ -113,7 +115,7 @@ def run(old: dict) -> dict:
     limit = iso(now() - dt.timedelta(hours=24)); keys: set[str] = set(); items = []
     for i in sorted(new + before.get("items", []), key=lambda i: i["time"], reverse=True):
         key = re.sub(r"\W+", "", next(iter(i["title"].values())).lower())[:60]
-        if i["time"] < limit or key in keys or i["url"] in keys or PARTY.search(next(iter(i["title"].values()))):
+        if i["time"] < limit or key in keys or i["url"] in keys or PARTY.search(text := next(iter(i["title"].values()))) or SAID.search(text):
             continue
         keys |= {key, i["url"]}; items.append(i | {"id": f"n:{i['time'][:16]}:{abs(hash_of(i['url'])):x}"})
     return feed(NAME, "src:gdelt", "Headlines found by the GDELT Project (gdeltproject.org); the texts belong to the publishers", items[:80], 6,

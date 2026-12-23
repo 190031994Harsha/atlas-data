@@ -3,7 +3,7 @@
 # A temporary home: later the same job runs as a Cloudflare worker (see the private repository, api/src/cron).
 name: live
 on:
-  schedule: [{ cron: "7,37 * * * *" }]
+  schedule: [{ cron: "11,41 * * * *" }]
   workflow_dispatch:
     inputs:
       only: { description: "feeds, separated by commas (empty = all)", default: "" }
