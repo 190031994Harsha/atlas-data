@@ -1,0 +1,62 @@
+[
+ {
+  "n": 0,
+  "url": "https://ndma.gov.in/Natural-Hazards/Cyclone/Dos-Donts",
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "n": 1,
+  "url": "https://ndma.gov.in/Resources/awareness/cyclone",
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "n": 2,
+  "url": "https://ndma.gov.in/index.php/en/flood",
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "n": 3,
+  "url": "https://ndma.gov.in/Resources/awareness/flood",
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "n": 4,
+  "url": "https://ndma.gov.in/Natural-Hazards/Floods/Dos-Donts",
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "n": 5,
+  "url": "https://ndma.gov.in/Resources/awareness/heatwave",
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "n": 6,
+  "url": "https://ndma.gov.in/Natural-Hazards/Heat-Wave",
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "n": 7,
+  "url": "https://ndma.gov.in/Resources/awareness/earthquake",
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "n": 8,
+  "url": "https://ndma.gov.in/Natural-Hazards/Earthquakes/Dos-Donts",
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "n": 9,
+  "url": "https://ndma.gov.in/Resources/awareness/lightning",
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "n": 10,
+  "url": "https://ndma.gov.in/Natural-Hazards/Thunderstorm-Lightning",
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "n": 11,
+  "url": "https://ndma.gov.in/kids/do_cyclones.html",
+  "error": "URLError: <urlopen error timed out>"
+ }
+]
