@@ -16,6 +16,7 @@ jobs:
   shots:
     runs-on: ubuntu-latest
     timeout-minutes: 20
+    strategy: { fail-fast: false, matrix: { part: [0, 1, 2, 3] } }
     steps:
       - uses: actions/checkout@v7
       - uses: actions/checkout@v7
@@ -32,7 +33,35 @@ jobs:
           mkdir -p _site/data _site/tiles
           python3 data/tools/catalog.py && cp -r data/out/. _site/data/
           if [ "${{ inputs.tiles }}" = "yes" ]; then gh release download tiles --repo "$GITHUB_REPOSITORY" --dir _site/tiles --pattern '*.pmtiles' || echo "no tiles yet"; fi
-      - run: node tools/shots.mjs _site _site/views.json shots
+      - name: Take every fourth picture
+        run: |
+          python3 - <<'PY'
+          import json
+          v = json.load(open("_site/views.json"))
+          json.dump(v[${{ matrix.part }}::4], open("part.json", "w"))
+          PY
+          node tools/shots.mjs _site part.json shots
+          mv shots/report.json shots/report-${{ matrix.part }}.json
+      - uses: actions/upload-artifact@v7
+        with: { name: "part-${{ matrix.part }}", path: shots, retention-days: 2 }
+  collect:
+    needs: shots
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/download-artifact@v7
+        with: { pattern: "part-*", path: shots, merge-multiple: true }
+      - name: One report
+        run: |
+          python3 - <<'PY'
+          import glob, json, os
+          parts = sorted(glob.glob("shots/report-*.json"))
+          rows = [r for p in parts for r in json.load(open(p))]
+          json.dump(rows, open("shots/report.json", "w"), indent=1)
+          for p in parts: os.remove(p)
+          PY
       - uses: actions/upload-artifact@v7
         with: { name: shots, path: shots, retention-days: 5 }
       - name: Put the pictures on their own branch (one commit, always replaced)
