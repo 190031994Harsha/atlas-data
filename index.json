@@ -1,0 +1,31 @@
+[
+ {
+  "n": 0,
+  "url": "https://rsdebate.nic.in/bitstream/123456789/697365/2/PQ_248_11022019_S71_p437_p441.pdf",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 280353,
+  "text": 455
+ },
+ {
+  "n": 1,
+  "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3825_joiHcd.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 339558,
+  "text": 7890
+ },
+ {
+  "n": 2,
+  "url": "https://ndma.gov.in/sites/default/files/PDF/DDMP/AndhraPradesh/Srikakulam.pdf",
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "n": 3,
+  "url": "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=190962",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 57670,
+  "text": 4421
+ }
+]
