@@ -228,7 +228,7 @@ print("towns:", len(towns), dict(tstat), "Telugu", sum("te" in u["name"] for u i
 # ---- write -----------------------------------------------------------------------------------------------------------------------------
 METHOD = "Area measured from the outline in the map, equal-area projection; can differ from the official figure."
 def dump(path: Path, x): path.parent.mkdir(parents=True, exist_ok=True); path.write_text(json.dumps(x, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
-dump(OUT / "districts.json", {"as_of": AS_OF, "source": "src:lgd", "outline_source": "src:osm", "method": METHOD, "units": units_d})
+dump(OUT / "districts.json", {"as_of": AS_OF, "source": "src:lgd", "outline_source": "src:osm", "headquarters_source": "src:wikipedia-units", "method": METHOD, "units": units_d})
 dump(OUT / "mandals.json", {"as_of": AS_OF, "source": "src:lgd", "outline_source": "src:osm", "method": METHOD, "units": units_m})
 dump(OUT / "towns.json", {"as_of": AS_OF, "source": "src:lgd", "method": METHOD, "units": towns})
 for d in D: dump(OUT / "villages" / f"{d}.json", {"as_of": AS_OF, "source": "src:lgd", "method": METHOD, "units": [u for x, u in villages if x == d]})
