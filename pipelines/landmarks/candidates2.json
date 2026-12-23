@@ -1,0 +1,236 @@
+[
+{
+"id": "srikurmam",
+"group": 9,
+"at": [
+84.00649,
+18.26996
+],
+"commons": [
+"Srikurmam temple",
+"Kurmanatha temple"
+],
+"wiki": [],
+"osm": "zzz",
+"radius": 100
+},
+{
+"id": "ameen-peer-dargah",
+"group": 9,
+"at": [
+78.82348,
+14.48631
+],
+"commons": [
+"Ameen Peer Dargah",
+"Kadapa dargah",
+"Pedda Dargah"
+],
+"wiki": [],
+"osm": "zzz",
+"radius": 100
+},
+{
+"id": "eluru-buddha",
+"group": 9,
+"at": null,
+"commons": [
+"Eluru Buddha",
+"Buddha Park Eluru"
+],
+"wiki": [],
+"osm": "zzz",
+"radius": 100
+},
+{
+"id": "ross-hill-church",
+"group": 9,
+"at": null,
+"commons": [
+"Ross Hill",
+"Visakhapatnam church hill"
+],
+"wiki": [],
+"osm": "zzz",
+"radius": 100
+},
+{
+"id": "anantapur-clock-tower",
+"group": 9,
+"at": null,
+"commons": [
+"Anantapur clock",
+"Anantapur tower"
+],
+"wiki": [],
+"osm": "zzz",
+"radius": 100
+},
+{
+"id": "vizianagaram-clock-tower",
+"group": 9,
+"at": null,
+"commons": [
+"Vizianagaram clock",
+"Ganta Stambham"
+],
+"wiki": [],
+"osm": "zzz",
+"radius": 100
+},
+{
+"id": "ahobilam",
+"group": 9,
+"at": [
+78.67394,
+15.13372
+],
+"commons": [
+"Ahobilam lower temple",
+"Ahobilam gopuram"
+],
+"wiki": [],
+"osm": "zzz",
+"radius": 100
+},
+{
+"id": "mantralayam",
+"group": 9,
+"at": [
+77.42221,
+15.9426
+],
+"commons": [
+"Mantralayam",
+"Raghavendra Swamy Mutt"
+],
+"wiki": [],
+"osm": "zzz",
+"radius": 100
+},
+{
+"id": "belum-buddha",
+"group": 9,
+"at": null,
+"commons": [
+"Belum Buddha",
+"Belum caves entrance statue"
+],
+"wiki": [],
+"osm": "zzz",
+"radius": 100
+},
+{
+"id": "kalingapatnam-lighthouse",
+"group": 9,
+"at": [
+84.12174,
+18.34041
+],
+"commons": [
+"Kalingapatnam"
+],
+"wiki": [],
+"osm": "zzz",
+"radius": 100
+},
+{
+"id": "chandavaram",
+"group": 9,
+"at": [
+79.42793,
+15.93324
+],
+"commons": [
+"Chandavaram"
+],
+"wiki": [],
+"osm": "zzz",
+"radius": 100
+},
+{
+"id": "ramanarayanam",
+"group": 9,
+"at": null,
+"commons": [
+"Ramanarayanam",
+"Rama Narayanam Vizianagaram"
+],
+"wiki": [],
+"osm": "zzz",
+"radius": 100
+},
+{
+"id": "markapur-chennakesava",
+"group": 9,
+"at": null,
+"commons": [
+"Markapur temple",
+"Markapuram"
+],
+"wiki": [],
+"osm": "zzz",
+"radius": 100
+},
+{
+"id": "thotapalli-barrage",
+"group": 9,
+"at": null,
+"commons": [
+"Thotapalli"
+],
+"wiki": [],
+"osm": "zzz",
+"radius": 100
+},
+{
+"id": "tadipatri-bugga",
+"group": 9,
+"at": [
+78.01008,
+14.91843
+],
+"commons": [
+"Bugga Ramalingeswara"
+],
+"wiki": [],
+"osm": "zzz",
+"radius": 100
+},
+{
+"id": "vakalapudi-lighthouse",
+"group": 9,
+"at": null,
+"commons": [
+"Vakalapudi",
+"Kakinada lighthouse"
+],
+"wiki": [],
+"osm": "zzz",
+"radius": 100
+},
+{
+"id": "bhupathipalem",
+"group": 9,
+"at": null,
+"commons": [
+"Bhupathipalem"
+],
+"wiki": [],
+"osm": "zzz",
+"radius": 100
+},
+{
+"id": "ongole-church",
+"group": 9,
+"at": null,
+"commons": [
+"Ongole church",
+"Jewett Memorial Church",
+"Ongole"
+],
+"wiki": [],
+"osm": "zzz",
+"radius": 100
+}
+]

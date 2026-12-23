@@ -150,6 +150,15 @@
      }
     ]
    }
+  },
+  "airports": {
+   "type": "object"
+  },
+  "nearest_airport": {
+   "type": "object"
+  },
+  "years": {
+   "type": "object"
   }
  },
  "additionalProperties": false

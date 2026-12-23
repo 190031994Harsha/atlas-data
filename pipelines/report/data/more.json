@@ -1,0 +1,4 @@
+{"channels": [{"id": "power-east", "name": {"en": "Electricity company of the east (APEPDCL)"}, "state": "confirmed", "checked_on": "2026-12-23",
+ "ways": [{"way": "call", "value": "1912"}],
+ "pages": [{"url": "https://kakinada.ap.gov.in/departments/apepdcl/", "kind": "official"}],
+ "note": "The page of the Kakinada district names 1912 as the company's central customer number. The company's own page did not answer."}]}

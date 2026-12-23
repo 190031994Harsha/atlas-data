@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+ <id>urn:bharat-atlas:changes:747</id>
+ <title>Bharat Atlas: what changed, Dr. B.R. Ambedkar Konaseema | భారత్ అట్లాస్: ఏం మారింది, కోనసీమ</title>
+ <updated>2026-12-23T00:00:00+05:30</updated>
+ <author>
+  <name>Bharat Atlas</name>
+ </author>
+ <link rel="self" type="application/atom+xml" href="feed-747.xml" />
+ <link rel="alternate" type="text/html" href="../../#s=d:747" />
+ <entry>
+  <id>urn:bharat-atlas:change:kotipalli-narsapur-line:cost_changed:2026-09</id>
+  <title>Kotipalli to Narsapur railway, 57 km: cost in the report changed from ₹2,501 crore to ₹2,120.36 crore | కోటిపల్లి–నరసాపురం రైలు మార్గం, 57 కి.మీ.: నివేదికలో వ్యయం ₹2,501 కోట్ల నుంచి ₹2,120.36 కోట్లకు మారింది</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="cost_changed" />
+  <link rel="alternate" type="text/html" href="../../#s=p:kotipalli-narsapur-line" />
+  <link rel="via" href="https://paimana-proj.mospi.gov.in/ReportPage/ViewPdf?id=1324&amp;path=Content%5CArchiveReport%5Cflash%5C2026-27/FlashReport_September_2026.pdf" title="Flash report on central sector projects, September 2026" />
+  <content type="text">September 2026: cost in the report changed from ₹2,501 crore to ₹2,120.36 crore. Compared with June 2026. Source: Flash report on central sector projects, September 2026, Ministry of Statistics and Programme Implementation.
+2026 సెప్టెంబర్: నివేదికలో వ్యయం ₹2,501 కోట్ల నుంచి ₹2,120.36 కోట్లకు మారింది. పోల్చినది: 2026 జూన్. మూలం: Flash report on central sector projects, September 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:kotipalli-narsapur-line:restated:2026-09</id>
+  <title>Kotipalli to Narsapur railway, 57 km: figure restated in the report, 30.02% → 19% | కోటిపల్లి–నరసాపురం రైలు మార్గం, 57 కి.మీ.: నివేదికలో పని శాతాన్ని సవరించారు, 30.02% → 19%</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="restated" />
+  <link rel="alternate" type="text/html" href="../../#s=p:kotipalli-narsapur-line" />
+  <link rel="via" href="https://paimana-proj.mospi.gov.in/ReportPage/ViewPdf?id=1324&amp;path=Content%5CArchiveReport%5Cflash%5C2026-27/FlashReport_September_2026.pdf" title="Flash report on central sector projects, September 2026" />
+  <content type="text">September 2026: figure restated in the report, 30.02% → 19%. Compared with June 2026. Source: Flash report on central sector projects, September 2026, Ministry of Statistics and Programme Implementation.
+2026 సెప్టెంబర్: నివేదికలో పని శాతాన్ని సవరించారు, 30.02% → 19%. పోల్చినది: 2026 జూన్. మూలం: Flash report on central sector projects, September 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:pasarlapudi-dindi-road:finished:2026-06</id>
+  <title>Pasarlapudi to Dindi, NH-216: wider road: listed as completed | పాశర్లపూడి–దిండి, ఎన్‌హెచ్-216: రహదారి విస్తరణ: పూర్తయినట్లు నివేదికలో నమోదైంది</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="finished" />
+  <link rel="alternate" type="text/html" href="../../#s=p:pasarlapudi-dindi-road" />
+  <link rel="via" href="https://paimana-proj.mospi.gov.in/ReportPage/ViewPdf?id=1321&amp;path=Content%5CArchiveReport%5Cflash%5C2026-27/FlashReport_June_2026.pdf" title="Flash report on central sector projects, June 2026" />
+  <content type="text">June 2026: listed as completed. Source: Flash report on central sector projects, June 2026, Ministry of Statistics and Programme Implementation.
+2026 జూన్: పూర్తయినట్లు నివేదికలో నమోదైంది. మూలం: Flash report on central sector projects, June 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:kotipalli-narsapur-line:moved_on:2026-05</id>
+  <title>Kotipalli to Narsapur railway, 57 km: work 30.01% → 30.02% | కోటిపల్లి–నరసాపురం రైలు మార్గం, 57 కి.మీ.: పని 30.01% → 30.02%</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:kotipalli-narsapur-line" />
+  <link rel="via" href="https://paimana-proj.mospi.gov.in/ReportPage/ViewPdf?id=1320&amp;path=Content%5CArchiveReport%5Cflash%5C2026-27/FlashReport_May2026.pdf" title="Flash report on central sector projects, May 2026" />
+  <content type="text">May 2026: work 30.01% → 30.02%. Compared with April 2026. Source: Flash report on central sector projects, May 2026, Ministry of Statistics and Programme Implementation.
+2026 మే: పని 30.01% → 30.02%. పోల్చినది: 2026 ఏప్రిల్. మూలం: Flash report on central sector projects, May 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:kotipalli-narsapur-line:moved_on:2026-04</id>
+  <title>Kotipalli to Narsapur railway, 57 km: work 30% → 30.01% | కోటిపల్లి–నరసాపురం రైలు మార్గం, 57 కి.మీ.: పని 30% → 30.01%</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:kotipalli-narsapur-line" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1779688125413_332125c5-1fb9-4d23-87ca-dd89fc14cd15_Flash_Report_April_2026.pdf" title="Flash report on central sector projects, April 2026" />
+  <content type="text">April 2026: work 30% → 30.01%. Compared with March 2026. Source: Flash report on central sector projects, April 2026, Ministry of Statistics and Programme Implementation.
+2026 ఏప్రిల్: పని 30% → 30.01%. పోల్చినది: 2026 మార్చి. మూలం: Flash report on central sector projects, April 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:kotipalli-narsapur-line:moved_on:2026-03</id>
+  <title>Kotipalli to Narsapur railway, 57 km: work 29% → 30% | కోటిపల్లి–నరసాపురం రైలు మార్గం, 57 కి.మీ.: పని 29% → 30%</title>
+  <updated>2026-12-23T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:kotipalli-narsapur-line" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1777023713556_6e42b5c9-26c0-4301-8b74-7a12428cc83d_FlashReport_March_2026.pdf" title="Flash report on central sector projects, March 2026" />
+  <content type="text">March 2026: work 29% → 30%. Compared with February 2026. Source: Flash report on central sector projects, March 2026, Ministry of Statistics and Programme Implementation.
+2026 మార్చి: పని 29% → 30%. పోల్చినది: 2026 ఫిబ్రవరి. మూలం: Flash report on central sector projects, March 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+</feed>

@@ -1,0 +1,34 @@
+[
+ {
+  "id": "roof-sun",
+  "type": "json",
+  "path": "data/roof/sun.json",
+  "attribution": "Global Solar Atlas 2.0 (World Bank, Solargis), CC BY 4.0",
+  "sources": [
+   "src:global-solar-atlas"
+  ]
+ },
+ {
+  "id": "roof-rules",
+  "type": "json",
+  "path": "data/roof/rules.json",
+  "attribution": "Sources beside each figure",
+  "sources": [
+   "src:ap-discom-contacts",
+   "src:aperc-tariff-2026-27",
+   "src:mnre-rooftop-faq-2022",
+   "src:mnre-solar-schemes-2024",
+   "src:pib-surya-ghar-2024"
+  ]
+ },
+ {
+  "id": "stats-extra-roof",
+  "type": "json",
+  "path": "data/stats/extra/roof.json",
+  "attribution": "Google Open Buildings; Global Solar Atlas 2.0 (World Bank, Solargis), CC BY 4.0",
+  "sources": [
+   "src:google-buildings-2023",
+   "src:global-solar-atlas"
+  ]
+ }
+]
