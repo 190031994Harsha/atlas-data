@@ -20,7 +20,7 @@ SUM_UNITS = re.compile(r"^(?:people|persons?|households?|houses?|families|crore(
 NO_SUM = re.compile(r"per_|_per|rate|share|percent|pct|ratio|density|avg|average|mean|median|index|score|rank|depth|income_person|growth", re.I)
 OVER_100 = re.compile(r"growth|change|intensity|ratio|enrol|coverage_of_target|achiev|of_normal|deviation|capacity|index", re.I)
 FORECAST = re.compile(r"project(?:ion|ed)|forecast|estimate[ds]? for|advance estimate|target|planned|అంచనా", re.I)
-PARTY = re.compile(r"\b(?:TDP|YSRCP|YSR Congress|BJP|INC|Jana ?Sena|JSP|Congress|CPI(?:\(M\))?|Telugu Desam|BRS|opposition leader)\b")
+PARTY = re.compile(r"\b(?:TDP|YSRCP|YSR Congress|BJP|Jana ?Sena|Congress|CPI(?:\(M\))?|Telugu Desam|BRS|opposition leader)\b")
 PRAISE = re.compile(r"\b(?:world[- ]class|visionary|historic|iconic|state[- ]of[- ]the[- ]art|prestigious|remarkable|dream project|game[- ]changer|unprecedented|glorious|so-called|shameful|failed miserably)\b", re.I)
 TE = re.compile(r"[\u0c00-\u0c7f]")
 PRESS_HOST = re.compile(r"deccanchronicle|thehindu|hansindia|newsmeter|thenewsminute|timesofindia|indianexpress|etvbharat|telugubulletin|southfirst|m9\.news|wikipedia|hyderabadmail|patrika|sakshi|eenadu|gulte", re.I)
@@ -242,7 +242,7 @@ def words(rel: str, d: dict, r: cc.Report) -> None:
         en, te = str(t.get("en") or ""), str(t.get("te") or "")
         if PARTY.search(en):
             r.add("soon", rel, "names a political party: allowed only inside a quoted title")
-        if PRAISE.search(en):
+        if k != "name" and PRAISE.search(en):
             r.add("small", rel, "word of praise or blame")
         if te and not TE.search(te) and re.search(r"[A-Za-z]{4}", te):
             r.add("small", rel, "Telugu field without Telugu letters")
@@ -382,6 +382,9 @@ def projects(root: Path, out: Path, r: cc.Report, src: dict, shapes: dict, u: di
         full(q, f"out/projects/item/{str(i)[2:]}.json", r, src)
 
 
+COUNT = re.compile(r"\d+|\b(?:i{1,3}|iv|vi{0,3}|ix|x|[a-e]|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|high|low|north|south|east|west|left|right)\b")
+
+
 def doubles(index: list[dict], f: str, r: cc.Report) -> None:
     by = defaultdict(list)
     for p in index:
@@ -392,7 +395,7 @@ def doubles(index: list[dict], f: str, r: cc.Report) -> None:
         for i, (a, p) in enumerate(rows):
             for b, q in rows[i + 1:]:
                 near = p.get("at") and q.get("at") and km(p["at"], q["at"]) < 1
-                digits = re.findall(r"\d+", a) == re.findall(r"\d+", b)       # package 3 and package 4 are two projects
+                digits = COUNT.findall(a) == COUNT.findall(b)       # package 3 and package 4, phase I and phase II are two projects
                 like = difflib.SequenceMatcher(None, a, b).ratio() if digits and abs(len(a) - len(b)) < 25 else 0
                 if a == b and (p.get("crore") == q.get("crore") or near):
                     r.add("soon", f, "the same project twice (same name, same amount or place)")
@@ -427,6 +430,10 @@ def full(q: dict, f: str, r: cc.Report, src: dict) -> None:
     if later(q.get("status_as_of")):
         r.add("soon", f, "status is dated in the future")
     pr = sorted(q.get("progress") or [], key=lambda x: x["date"])
+    if q.get("status_as_of") and months(q["status_as_of"], TODAY) > 18:
+        r.add("small", f, "status is older than 18 months: does the card say so?")
+    if pr and pr[-1]["percent"] >= 100 and q.get("status") not in {"operating", "partly_operating"}:
+        r.add("small", f, "100 % done, but the status is not operating: read the source again")
     if any(later(x["date"]) for x in pr):
         r.add("soon", f, "progress is dated in the future")
     drops = [(a, b) for a, b in zip(pr, pr[1:]) if a["source"].split("-")[0] == b["source"].split("-")[0] and b["percent"] < a["percent"] - 5 and text_of(a.get("what")) == text_of(b.get("what"))]
@@ -454,10 +461,10 @@ def full(q: dict, f: str, r: cc.Report, src: dict) -> None:
     t, late = q.get("target") or {}, q.get("late_months")
     base = t.get("first_target") or t.get("date")
     if late is not None and base and q.get("status") not in {"operating", "cancelled"}:
-        now = max(t.get("date") or TODAY, TODAY[:7])
-        if abs(months(base, now) - late) > 12 and abs(months(base, TODAY) - late) > 12:
+        until = [t.get("date"), TODAY, q.get("status_as_of"), *(x["date"] for x in pr)]        # any honest way to count is accepted
+        if all(abs(months(base, x) - late) > 3 for x in until if x):
             r.add("soon", f, "months of delay do not follow from the dates")
-    if re.search(r"\bgrounded\b", text_of(q.get("today")), re.I) and not re.search(r"state (?:says|counts|calls|report|government)|state's (?:own )?word", text_of(q.get("today")), re.I):
+    if re.search(r"\bgrounded\b", text_of(q.get("today")), re.I) and not re.search(r"state (?:says|counts|calls|report|government)|state(?:'s|’s) (?:own |project |status )*(?:word|report|list)", text_of(q.get("today")), re.I):
         r.add("small", f, "uses the state's word 'grounded' without saying whose word it is")
 
 

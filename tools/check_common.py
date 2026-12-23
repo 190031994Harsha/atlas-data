@@ -29,10 +29,18 @@ class Report:
         print(f"== {self.check}")
         for k, v in self.facts.items():
             print(f"   {k}: {v}")
-        for (level, file, what), n in order[:show]:
+        # The same finding in many files of one folder is one line on the screen; the JSON report keeps every file.
+        many, lines = {}, {}
+        for (level, file, what), n in order:
+            many.setdefault((level, str(Path(file).parent), what), []).append((file, n))
+        for (level, folder, what), files in many.items():
+            for file, n in files if len(files) < 4 else [(f"{folder}/ ({len(files)} files, first {Path(files[0][0]).name})", sum(n for _, n in files))]:
+                lines[(level, file, what)] = n
+        order_shown = sorted(lines.items(), key=lambda r: (LEVELS.index(r[0][0]), r[0][1], r[0][2]))
+        for (level, file, what), n in order_shown[:show]:
             print(f"{level.upper():5} {file}: {what}" + (f"  ({n}x)" if n > 1 else ""))
-        if len(order) > show:
-            print(f"      ... and {len(order) - show} more lines (all of them are in the JSON report)")
+        if len(order_shown) > show:
+            print(f"      ... and {len(order_shown) - show} more lines (all of them are in the JSON report)")
         total = Counter()
         for (level, _, _), n in order:
             total[level] += n
