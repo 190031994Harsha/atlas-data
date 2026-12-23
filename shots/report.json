@@ -1,0 +1,111 @@
+[
+ {
+  "name": "a-home-ph-te",
+  "ready": true,
+  "readyMs": 2869,
+  "megabytes": 6.87,
+  "kilobytes": {
+   "localhost:4173": 4798,
+   "gibs.earthdata.nasa.gov": 2073
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "a-numbers-stripes",
+  "ready": true,
+  "readyMs": 3005,
+  "megabytes": 5.62,
+  "kilobytes": {
+   "localhost:4173": 4416,
+   "gibs.earthdata.nasa.gov": 199,
+   "tiles.maps.eox.at": 239,
+   "tiles.mapterhorn.com": 767
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "a-safety-ph-te",
+  "ready": true,
+  "readyMs": 2819,
+  "megabytes": 4.15,
+  "kilobytes": {
+   "localhost:4173": 3811,
+   "tiles.mapterhorn.com": 192,
+   "gibs.earthdata.nasa.gov": 149
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "a-district-card-ph",
+  "ready": true,
+  "readyMs": 6348,
+  "megabytes": 6.83,
+  "kilobytes": {
+   "localhost:4173": 4276,
+   "gibs.earthdata.nasa.gov": 320,
+   "tiles.maps.eox.at": 710,
+   "tiles.mapterhorn.com": 1527
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "a-finder",
+  "ready": true,
+  "readyMs": 3497,
+  "megabytes": 5.94,
+  "kilobytes": {
+   "localhost:4173": 5693,
+   "gibs.earthdata.nasa.gov": 252
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "a-projects-state",
+  "ready": true,
+  "readyMs": 2696,
+  "megabytes": 5.54,
+  "kilobytes": {
+   "localhost:4173": 5397,
+   "gibs.earthdata.nasa.gov": 145
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "a-finder-ph",
+  "ready": true,
+  "readyMs": 3455,
+  "megabytes": 5.67,
+  "kilobytes": {
+   "localhost:4173": 5613,
+   "gibs.earthdata.nasa.gov": 54
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "a-projects-panel",
+  "ready": true,
+  "readyMs": 2483,
+  "megabytes": 5.71,
+  "kilobytes": {
+   "localhost:4173": 5463,
+   "gibs.earthdata.nasa.gov": 252
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ }
+]
