@@ -1,7 +1,7 @@
 # Puts the preview together: app (branch site) + small files (out/) + tile files (release "tiles") and publishes it.
 name: pages
+# Start it with: gh workflow run pages.yml --ref main   (a push to `site` does not start it, that branch holds no workflow files)
 on:
-  push: { branches: [site] }
   workflow_dispatch: {}
 permissions: { contents: read, pages: write, id-token: write }
 concurrency: { group: pages, cancel-in-progress: true }
