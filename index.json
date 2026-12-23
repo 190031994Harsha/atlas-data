@@ -1,0 +1,28 @@
+[
+ {
+  "n": 0,
+  "url": "https://solarrooftop.pmsuryaghar.gov.in/pdf/faq_national_portal2024021301.pdf",
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "n": 1,
+  "url": "https://api.solarrooftop.gov.in/pdf/faq_new.pdf",
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "n": 2,
+  "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2022/apr/doc202242850101.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 452684,
+  "text": 7696
+ },
+ {
+  "n": 3,
+  "url": "https://www.myscheme.gov.in/schemes/pmsgmb",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 41106,
+  "text": 708
+ }
+]
