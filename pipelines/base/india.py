@@ -29,8 +29,8 @@ def clip(g):
 
 
 def names(t):
-    if "boundary" in t or "admin_level" in t or "border_type" in t: return {}      # a river that is a border: its name may be that of the border
-    t = without_border_names({**{k: v for k, v in t.items() if k != "place"}})
+    if "place" not in t and ("boundary" in t or "admin_level" in t or "border_type" in t): return {}      # a river that is a border: its name may be that of the border
+    t = without_border_names({k: v for k, v in t.items() if k != "place"})
     en = t.get("name:en") or (t.get("name") if re.search("[A-Za-z]", t.get("name", "")) else None)
     return {k: v for k, v in {"en": en, "te": t.get("name:te")}.items() if v}
 
