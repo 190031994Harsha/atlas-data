@@ -1,18 +1,13 @@
-# Base builder: sharp pictures (zoom 12 and 13) of the towns only, from the finished squares of a mosaic run.
+# space: puts the finished map of changes (branch try/space-hand) into the release `tiles`.
 name: spare-3
-on: { workflow_dispatch: { inputs: { run: { description: "id of the build-imagery run", required: true }, year: { default: "2026" }, limit: { default: "55" } } } }
-permissions: { contents: write, actions: read }
+on: { workflow_dispatch: {} }
+permissions: { contents: write }
 jobs:
-  towns:
+  upload:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 5
     env: { GH_TOKEN: "${{ github.token }}" }
     steps:
       - uses: actions/checkout@v7
-      - uses: actions/download-artifact@v7
-        with: { pattern: part-*, path: parts, run-id: "${{ inputs.run }}", github-token: "${{ github.token }}" }
-      - uses: actions/setup-python@v7
-        with: { python-version: "3.13" }
-      - run: pip install -q numpy shapely pillow pmtiles && python -m pipelines.base.imagery towns ${{ inputs.year }} parts imagery-towns.pmtiles out/units/towns.json ${{ inputs.limit }}
-      - run: gh release upload tiles imagery-towns.pmtiles --clobber
-      - run: bash pipelines/common/handover.sh hand try/base-boxes
+        with: { ref: try/space-hand }
+      - run: test "$(stat -c %s change.pmtiles)" -lt 4000000 && gh release upload tiles change.pmtiles --clobber

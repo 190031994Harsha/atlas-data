@@ -41,9 +41,10 @@ def places() -> list[dict]:
     keep = set(own["keep"])          # looked at by eye: the work can be seen in the picture. A new project needs a look before it comes in.
     for r in json.loads((ROOT / "out/projects/index.json").read_text(encoding="utf-8")):
         if r.get("at") and r["position"] != "district": out.append({"id": r["id"], "at": r["at"], "name": r["name"], "near": r["position"] != "exact"})
+    out += own.get("new", [])        # projects that the list of this branch does not know yet
     seen = {}
     for p in out:
-        if p["id"] in keep or p["id"].startswith("y:"): seen.setdefault(p["id"], p)
+        if p["id"] in keep or p["id"].startswith("y:") or p in own.get("new", []): seen.setdefault(p["id"], p)
     for i, names in own["not"].items():          # days with cloud or haze that the scene classification missed, found by eye
         if i in seen: seen[i]["not"] = names
     for i, at in own["aim"].items():             # the cut-out moved so that the work itself is in it; the pin stays where it is
