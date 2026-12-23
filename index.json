@@ -1,0 +1,33 @@
+[
+ {
+  "n": 0,
+  "url": "https://apspdcl.in/contactus.php",
+  "error": "http 404"
+ },
+ {
+  "n": 1,
+  "url": "https://apcpdcl.in/contactus.php",
+  "error": "http 404"
+ },
+ {
+  "n": 2,
+  "url": "https://apcpdcl.in/company-profile.php",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 58597,
+  "text": 8037
+ },
+ {
+  "n": 3,
+  "url": "https://apspdcl.in/company-profile.php",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 53840,
+  "text": 8486
+ },
+ {
+  "n": 4,
+  "url": "https://www.apeasternpower.com/contact",
+  "error": "URLError: <urlopen error timed out>"
+ }
+]
