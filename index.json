@@ -1,0 +1,22 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.data.gov.in/government-open-data-license-india",
+  "error": "robots.txt says no"
+ },
+ {
+  "n": 1,
+  "url": "https://data.gov.in/terms-of-use",
+  "error": "robots.txt says no"
+ },
+ {
+  "n": 2,
+  "url": "https://geosadak-pmgsy.nic.in/MsFiles/TnC.html",
+  "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+ },
+ {
+  "n": 3,
+  "url": "https://www.data.gov.in/catalog/all-india-health-centres-directory",
+  "error": "robots.txt says no"
+ }
+]
