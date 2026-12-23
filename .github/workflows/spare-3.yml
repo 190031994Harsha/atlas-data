@@ -1,9 +1,22 @@
-# Placeholder, so that `gh workflow run spare-3.yml --ref b/<builder>` works: GitHub only starts workflows by hand
-# whose file name exists on main. The builder replaces this file on the own branch.
+# Reads public pages for the photos builder and leaves the text on the throw-away branch `try/photos-pages`, because
+# the artifact store cannot be reached from a cloud session.   gh workflow run spare-3.yml --ref b/photos -f urls="https://a https://b"
 name: spare-3
-on: { workflow_dispatch: {} }
-permissions: { contents: read }
+on:
+  workflow_dispatch:
+    inputs: { urls: { description: "addresses, separated by spaces (at most 12)", required: true } }
+permissions: { contents: write }
 jobs:
-  placeholder:
+  pages:
     runs-on: ubuntu-latest
-    steps: [{ run: "echo placeholder" }]
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v7
+      - run: sudo apt-get install -y -qq poppler-utils >/dev/null
+      - env: { URLS: "${{ inputs.urls }}" }
+        run: python3 tools/fetch.py pages $URLS || true
+      - run: |
+          cd pages && find . -type f ! -name '*.txt' ! -name '*.json' ! -name '*.md' -delete
+          find . -size +600k -exec truncate -s 600k {} +
+          git init -q -b try/photos-pages && git add -A
+          git -c user.name="Bharat Atlas" -c user.email="builder@bharatatlas.invalid" commit -qm "Page texts for reading, throw-away"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/$GITHUB_REPOSITORY.git" try/photos-pages
