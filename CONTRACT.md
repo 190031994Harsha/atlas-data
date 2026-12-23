@@ -242,3 +242,5 @@ other than the Survey of India outline; text or pictures copied from newspapers 
 - 2026-12-23, home, `safety/district/<code>.json`: `rim_km` 25; rows [lon, lat, en, te] in `hospital_emergency, hospital, police, fire, shelter`, sorted by longitude; both names can be "". Not complete.
 - 2026-12-23, home, `safety/tracks.json` storms: `km` (nearest distance of the centre to the state, 0 = crossed it), `kind` (`cyclone` from 34 knots, `depression`, `unknown`), `kind_by`, `top_kmh`, `provisional`?; points [lon, lat, day, km/h or null].
 - 2026-12-23, home, `safety/past.json` items: {kind, year, units, text, value?, unit?, date?, as_of, source, url}; `as_of` = state of the source, `date` = day of the temperature.
+- 2026-12-23, village: `pipelines/pages/make_pages.py` writes plain pages `places/`, `d/<code>/`, `m/<code>/`, `t/<code>/`, `v/<code>/` into the finished site (never into git); `previews.zip` in the release `tiles` = `<code>.jpg`,
+  600 x 315, for each mandal and district (18 MB). 8 villages lie more than 4.5 km outside the box of their own mandal (outline of a namesake): the pages and the story treat them as `approximate`.
