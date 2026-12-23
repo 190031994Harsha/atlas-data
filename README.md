@@ -8,4 +8,4 @@ Not a government site.
 - `rules/no_label.yaml`: kinds of places that maps of India may not label. The build removes them.
 - `pipelines/`: how the files are made. `out/`: the small files. Tile files are in the release `tiles`.
 
-Code: MIT licence. Contact: contact@bharatatlas.in
+Code: MIT licence.

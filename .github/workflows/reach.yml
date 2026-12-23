@@ -1,0 +1,11 @@
+# Shows which source servers answer from GitHub's machines. Started by hand or by a change of tools/reach.py.
+name: reach
+on: { workflow_dispatch: {}, push: { paths: [tools/reach.py, .github/workflows/reach.yml] } }
+permissions: { contents: read }
+jobs:
+  reach:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - run: python3 tools/reach.py | tee -a "$GITHUB_STEP_SUMMARY"
