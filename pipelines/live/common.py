@@ -145,6 +145,13 @@ COMPASS = [("north", "ఉత్తరాన"), ("north-east", "ఈశాన్�
            ("south", "దక్షిణాన"), ("south-west", "నైరుతిలో"), ("west", "పశ్చిమాన"), ("north-west", "వాయవ్యంలో")]
 
 
+def to_te(name: str) -> str:
+    """'to <place>' in Telugu: the ending depends on the last letter."""
+    if name.endswith("ం"): return name[:-1] + "ానికి"
+    if name[-1] in "ిీెేై": return name + "కి"
+    return name + ("\u200c" if name.endswith("్") else "") + "కు"
+
+
 def where(x: float, y: float) -> tuple[str, str]:
     """'about 60 km north-east of Guwahati' from our own list of cities."""
     import math
@@ -157,7 +164,7 @@ def where(x: float, y: float) -> tuple[str, str]:
     turn = math.degrees(math.atan2((x - cx) * math.cos(math.radians(cy)), y - cy)) % 360
     e, t = COMPASS[round(turn / 45) % 8]
     d = round(d / 10) * 10 if d >= 50 else round(d / 5) * 5
-    return f"about {d} km {e} of {en}", f"{te}కు సుమారు {d} కి.మీ. {t}"
+    return f"about {d} km {e} of {en}", f"{to_te(te)} సుమారు {d} కి.మీ. {t}"
 
 
 _india: dict | None = None
