@@ -34,7 +34,9 @@ const server = createServer((req, res) => {
 mkdirSync(out, { recursive: true });
 const browser = await chromium.launch({ args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] });
 const report = [];
-for (const view of JSON.parse(readFileSync(viewsFile, 'utf8'))) {
+const views = JSON.parse(readFileSync(viewsFile, 'utf8'));
+// Two pictures at a time. For measuring speed use SHOTS_SIDE_BY_SIDE=1.
+async function take(view, place) {
   const context = await browser.newContext({ viewport: { width: view.width ?? 1280, height: view.height ?? 800 }, colorScheme: view.dark ? 'dark' : 'light', isMobile: (view.width ?? 1280) < 600, hasTouch: (view.width ?? 1280) < 600 });
   const page = await context.newPage();
   const errors = [];
@@ -51,10 +53,13 @@ for (const view of JSON.parse(readFileSync(viewsFile, 'utf8'))) {
   if (view.click) await page.mouse.click(...view.click);
   await page.waitForTimeout(view.wait ?? 9000);
   await page.screenshot({ path: join(out, `${view.name}.jpg`), type: 'jpeg', quality: 82, timeout: 90_000 }).catch((e) => errors.push(`picture: ${String(e).slice(0, 200)}`));
-  report.push({ name: view.name, ready, readyMs, megabytes: Math.round(bytes / 1e4) / 100, errors: [...new Set(errors)].slice(0, 12) });
+  report[place] = { name: view.name, ready, readyMs, megabytes: Math.round(bytes / 1e4) / 100, errors: [...new Set(errors)].slice(0, 12) };
   console.log(view.name, ready ? 'ready' : 'NOT READY', readyMs, 'ms', errors.length, 'errors');
   await context.close();
 }
+let next = 0;
+const worker = async () => { while (next < views.length) { const place = next++; await take(views[place], place); } };
+await Promise.all(Array.from({ length: Number(process.env.SHOTS_SIDE_BY_SIDE ?? 2) }, worker));
 writeFileSync(join(out, 'report.json'), JSON.stringify(report, null, 1));
 await browser.close();
 server.close();

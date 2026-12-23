@@ -1,7 +1,8 @@
 # Pictures of a trial build, taken on a GitHub machine with open internet.
 # 1. Put the built app (content of app/dist) on a branch `try/<your name>` of this repository, with a file `views.json` beside index.html.
 # 2. gh workflow run shots.yml --ref main -f branch=try/<your name> [-f data=<branch with your out/ folder>]
-# 3. Fetch the artifact `shots` of that run through the REST interface and look at the pictures.
+# 3. Fetch the artifact `shots` of that run through the REST interface and look at the pictures. Where the artifact store is not reachable
+#    (cloud sessions with limited internet): the same files are on the public branch `<branch>-pictures`: git fetch origin <branch>-pictures
 name: shots
 run-name: shots ${{ inputs.branch }}
 on:
@@ -10,7 +11,7 @@ on:
       branch: { description: "branch with the built app and views.json", required: true }
       data: { description: "branch whose out/ folder is used", default: main }
       tiles: { description: "add the tile files (slower)", default: "yes" }
-permissions: { contents: read }
+permissions: { contents: write }
 jobs:
   shots:
     runs-on: ubuntu-latest
@@ -34,3 +35,12 @@ jobs:
       - run: node tools/shots.mjs _site _site/views.json shots
       - uses: actions/upload-artifact@v7
         with: { name: shots, path: shots, retention-days: 5 }
+      - name: Put the pictures on their own branch (one commit, always replaced)
+        if: startsWith(inputs.branch, 'try/')
+        env: { BRANCH: "${{ inputs.branch }}" }
+        run: |
+          set -euo pipefail
+          git config user.name "Bharat Atlas" && git config user.email "builder@bharatatlas.invalid"
+          git checkout -q --orphan pictures && git rm -r -q --cached . && git add -f shots
+          git commit -q -m "Pictures of a trial build"
+          git push -q -f origin "HEAD:refs/heads/$BRANCH-pictures"
