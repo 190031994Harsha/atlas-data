@@ -58,7 +58,7 @@ def tiles_test(tmp: Path) -> None:
     good = {"attribution": "invented"}
     first = lambda z: sum(4 ** i for i in range(z))
     expect("tile numbers are read correctly", [pm.tile_xyz(first(1) + i) for i in range(4)] == [(1, 0, 0), (1, 0, 1), (1, 1, 1), (1, 1, 0)] and pm.tile_xyz(19078479) == (12, 3423, 1763))
-    bad = layer("pois", [({"name": "Lemon Army Camp", "kind": "attraction"}, 1), ({"name": "Lemon Petroleum Depot", "kind": "fuel"}, 1), ({"name": "Lemon Shop"}, 1)]) + \
+    bad = layer("pois", [({"name": "Lemon Army Camp", "kind": "attraction"}, 1), ({"name": "Lemon Petroleum Depot", "kind": "fuel"}, 1), ({"name": "Lemon Shop"}, 1), ({"name": "Lemon's House"}, 1)]) + \
         layer("roads", [({"name": "Old Cantonment Road", "kind": "minor_road"}, 2)]) + layer("places", [({"name": "Lemon Cantonment", "kind": "locality", "kind_detail": "town"}, 1)]) + \
         layer("landuse", [({"kind": "naval_base"}, 3)]) + layer("boundaries", [({"kind": "country"}, 2), ({"kind": "region"}, 2)])
     clean = layer("pois", [({"name": "Lemon Shop"}, 1), ({"name": "Lemon Military Hotel", "kind": "restaurant"}, 1)])
@@ -68,6 +68,7 @@ def tiles_test(tmp: Path) -> None:
     r = cc.Report("t"); check_tiles.check(tmp, True, 50, r, 2, people=3000); f = {(b, c): (a, n) for (a, b, c), n in r.rows.items()}
     get = lambda file, part: next(((a, n) for (b, c), (a, n) in f.items() if b == file and part in c), None)
     expect("forbidden name is found once, false friends are left alone", get("base.pmtiles", "name of the forbidden group") == ("stop", 1))
+    expect("home of a person", get("base.pmtiles", "home with the name") == ("small", 1))
     expect("forbidden kind", get("base.pmtiles", "forbidden kind") == ("stop", 1))
     expect("foreign border is a stop, state line is not", get("base.pmtiles", "border of a country") == ("stop", 1) and get("base.pmtiles", "border tag") == ("soon", 1))
     expect("building code outside the contract", get("buildings.pmtiles", "outside the contract") is not None)

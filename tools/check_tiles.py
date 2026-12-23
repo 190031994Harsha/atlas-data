@@ -69,6 +69,10 @@ def look(job: tuple) -> tuple[Counter, Counter, dict]:
             private = {v for v in words if cc.personal(v)}
             if private:
                 bad[("stop", f"layer {l.name}: personal data in an attribute")] += len(private)
+            if l.name not in {"roads", "places", "district", "mandal", "village", "town"}:
+                for what, rx in (("small", cc.HOME), ("small", cc.DOCTOR)):
+                    if n_ := sum(bool(rx.search(v)) for v in words):
+                        bad[(what, f"layer {l.name}: {'home' if rx is cc.HOME else 'practice'} with the name of a person?")] += n_
             outside = INDIA is not None and name == "india.pmtiles"
             sums = name == "people.pmtiles" and z == a.maxzoom
             ranges = name in {"buildings.pmtiles", "places.pmtiles", "trees.pmtiles"} and deep

@@ -132,6 +132,10 @@ BORDER_NAMES = re.compile(r"\bazad (?:jammu|kashmir)|\bgilgit[- ]baltistan\b|\bp
                           r"\bzangnan\b|\bsouth tibet\b|\bline of (?:control|actual control)\b|\bdisputed (?:area|territory|border)", re.I)
 
 
+# Homes and practices with the name of a person: a map of public places does not need them.
+HOME = re.compile(r"(?i)['’]s? (?:house|home|residence|room|flat)$|\bresidence of\b|\b(?:my|our) (?:own )?(?:sweet )?(?:home|house)$|\b(?:smt|mr|mrs|shri|sri)\b.{2,40}\b(?:residence|illu)$")
+DOCTOR = re.compile(r"(?i)^dr\b\.?\s*\w")
+
 # ---- personal data ------------------------------------------------------------------------------------------------
 EMAIL = re.compile(r"(?<![\w.+-])[A-Za-z0-9][\w.+-]{0,62}@[A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)*\.[A-Za-z]{2,}(?![\w-])")
 EMAIL_OK = re.compile(r"(?i)^(?:noreply@anthropic\.com|builder@bharatatlas\.invalid|git@github\.com|.*@(?:[\w.-]+\.)?(?:example\.(?:com|org|net|in)|invalid|bharatatlas\.in)|"
