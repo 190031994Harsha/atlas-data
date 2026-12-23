@@ -37,7 +37,9 @@ def shapes(identifier: str) -> list:
             if not ring or ring[-1] != point:
                 ring.append(point)
         if len(ring) >= 4 and all(76 < x < 86 and 12 < y < 20 for x, y in ring):
-            rings.append(simplify(ring))
+            ring = simplify(ring)
+            if ring not in rings:  # the file repeats every area once per language
+                rings.append(ring)
     return rings
 
 
