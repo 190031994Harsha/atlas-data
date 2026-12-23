@@ -1,0 +1,47 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.kmvspaces.com/projects/apartments-for-sale-in-vijayawada",
+  "error": "http 404"
+ },
+ {
+  "n": 1,
+  "url": "https://commons.wikimedia.org/wiki/File:Mid_Valley_City_Vijayawada.jpg",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 99140,
+  "text": 5447
+ },
+ {
+  "n": 2,
+  "url": "https://business-standard.com/india-news/infra-works-worth-rs-24-276-crore-approved-for-amaravati-andhra-minister-124121700145_1.html",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 193384,
+  "text": 5504
+ },
+ {
+  "n": 3,
+  "url": "https://crda.ap.gov.in/APCRDADOCS/GOSACTSRULES/APCRDA/01~20432025MAUD_RT315_E.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 51922,
+  "text": 7096
+ },
+ {
+  "n": 4,
+  "url": "https://crda.ap.gov.in/APCRDADOCS/GOSACTSRULES/APCRDA/01~11572024MAUD_34525_RT968.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 542099,
+  "text": 19389
+ },
+ {
+  "n": 5,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/work-begins-on-hod-tower-3-node-in-amaravati-secretariat-complex-1946276",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 365541,
+  "text": 2814
+ }
+]
