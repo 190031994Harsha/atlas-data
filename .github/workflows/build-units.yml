@@ -1,9 +1,32 @@
-# Placeholder, so that `gh workflow run build-units.yml --ref b/<builder>` works: GitHub only starts workflows by hand
-# whose file name exists on main. The builder replaces this file on the own branch.
+# Districts, mandals, villages, towns. Result: units.pmtiles in the release, small files on try/base-units.
 name: build-units
 on: { workflow_dispatch: {} }
-permissions: { contents: read }
+permissions: { contents: write }
 jobs:
-  placeholder:
+  units:
     runs-on: ubuntu-latest
-    steps: [{ run: "echo placeholder" }]
+    timeout-minutes: 45
+    env: { GH_TOKEN: "${{ github.token }}" }
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with: { python-version: "3.13" }
+      - run: pip install -q -r pipelines/base/requirements.txt && sudo apt-get install -y -qq tippecanoe >/dev/null
+      - name: Sources
+        run: |
+          mkdir -p work/lgd
+          gh release download tiles -p ap.osm.pbf -D work &
+          gh release download villages -R ramSeraph/indian_admin_boundaries -p LGD_Villages.parquet -D work &
+          gh release download urban -R ramSeraph/indian_admin_boundaries -p SBM_ULBs.parquet -D work &
+          for n in districts subdistricts villages urban_local_bodies statewise_ulbs_coverage; do gh release download lgd-latest -R ramSeraph/opendata -p "$n.08Dec2026.csv.7z" -D work/lgd; done
+          wait
+          python -c "import glob, py7zr; [py7zr.SevenZipFile(f).extractall('work/lgd') for f in glob.glob('work/lgd/*.7z')]"
+          find work/lgd -name '*.csv' -mindepth 2 -exec mv {} work/lgd/ \;
+      - run: mkdir -p hand && set -o pipefail && python -u -m pipelines.base.units work 2>&1 | tee hand/report.txt
+      - name: Tiles
+        run: |
+          tippecanoe -q -o work/units.pmtiles -Z4 -z13 -pf -pk -S 4 --no-simplification-of-shared-nodes --no-tiny-polygon-reduction --attribution '© OpenStreetMap; LGD' work/units-*.ndjson
+          ls -la work/units.pmtiles; python -m pipelines.common.tiles_check work/units.pmtiles
+      - run: gh release upload tiles work/units.pmtiles --clobber
+      - if: always()
+        run: cp -r out/units hand/; bash pipelines/common/handover.sh hand try/base-units

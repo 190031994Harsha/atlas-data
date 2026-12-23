@@ -45,6 +45,8 @@ MORE_WORDS = {
 }
 # Names that only look like it. The phrase is taken out before the words are searched.
 FALSE_FRIENDS = re.compile(r"\bsalvation army\b|సాల్వేషన్ ఆర్మీ|\bex[- ]?military\b|\bmilitary hotel\b|\bmilitary (?:mess )?restaurant\b", re.I)
+# Private data that map contributors sometimes write into a name: telephone numbers and mail addresses.
+CONTACT = re.compile(r"(?<!\d)\+?\d(?:[\s\-./]?\d){8,}(?!\d)|[\w.+-]+@[\w-]+\.\w+")
 T = TypeVar("T")
 
 
@@ -62,6 +64,11 @@ def _word(w: str) -> str:
     if w.isascii():
         return r"(?<![A-Za-z0-9])" + r"[\s_\-]*".join(re.escape(p) for p in w.split()) + r"(?![A-Za-z0-9])"
     return re.escape(w)
+
+
+def without_contacts(tags: Mapping[str, str]) -> dict[str, str]:
+    """Drops telephone and mail tags, and every name that contains a number or an address."""
+    return {k: v for k, v in tags.items() if k.split(":")[0] not in {"phone", "contact", "email", "fax", "mobile", "whatsapp"} and not (NAME_KEYS.match(k) and CONTACT.search(v))}
 
 
 class _Group:

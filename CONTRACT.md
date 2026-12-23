@@ -134,3 +134,14 @@ other than the Survey of India outline; text or pictures copied from newspapers 
   `a` is rounded in steps (5 m2 below 100, 10 below 300, 50 below 1,000, 100 below 5,000, then 500). At zoom 13 only buildings of 60 m2 and more.
   Licence of the file: ODbL (Google offers its data under CC BY 4.0 or ODbL; types and names come from OpenStreetMap).
 - 2026-12-23, buildings, `buildings-sample.pmtiles`: the same format, only Vijayawada and Amaravati (80.46,16.47 to 80.70,16.56).
+- 2026-12-23, base: `units/*.json` are `{"as_of", "source", "method", "units": [...]}`; a unit has `id, name {en, te}, parent, centre, bbox, area_km2, headquarters {en, te}`. Extra
+  optional fields: `mandals`, `villages` (counts), `type` (`state`, `ut`; for towns the kind of municipal body), `mandal` (of a town), `note {en, te}`,
+  `outline` (id of the unit whose outline is shared: 14 city or hill mandals share 5 outlines and have no `area_km2` of their own),
+  `approximate: true` (position not known, `centre` is the middle of the mandal).
+- 2026-12-23, base: `units/villages/<district code>.json`: villages of one district, same fields.
+- 2026-12-23, base: `units/state_lines.geojson`: only the lines between states, for drawing; the outer line comes from `india.geojson`.
+- 2026-12-23, base: `units.pmtiles`, all layers: `p` parent id, `a` area in km2; `mandal` also `with` (ids of the other mandals in a shared outline, comma between them).
+- 2026-12-23, base: `search/top.json` (states, districts, mandals, towns) and `search/<first two letters of the sound key>.json`: `{"rows": [[id, en, te, lon, lat, rank, parent, other names with | between]]}`,
+  empty fields at the end left out. A builder with own things to find (projects) writes `search/projects.json` in the same form; the search box reads it.
+- 2026-12-23, base: `ap.osm.pbf` in the release `tiles`: cleaned OpenStreetMap extract (state plus 30 km, no-label rules applied, no telephone numbers), ODbL. Use this, never a raw extract.
+- 2026-12-23, base: `imagery.pmtiles`: own picture mosaic, WebP, 512 px, zoom 7 to 11; the full file to zoom 13 is `imagery-<year>.pmtiles` in the release `imagery`.

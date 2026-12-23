@@ -25,6 +25,13 @@ NAMES = {  # LGD code: English, Telugu, union territory
     36: ("Telangana", "తెలంగాణ", 0), 37: ("Ladakh", "లడఖ్", 1), 38: ("Dadra and Nagar Haveli and Daman and Diu", "దాద్రా నగర్ హవేలీ, డామన్ డయ్యూ", 1),
 }
 
+# Capitals as in the table of Wikipedia, "States and union territories of India", read on 2026-12-23 (source src:wikipedia-units).
+CAPITAL = {1: "Srinagar (summer), Jammu (winter)", 2: "Shimla (summer), Dharamshala (winter)", 3: "Chandigarh", 4: "Chandigarh", 5: "Gairsain (summer), Dehradun (winter)", 6: "Chandigarh", 7: "New Delhi",
+           8: "Jaipur", 9: "Lucknow", 10: "Patna", 11: "Gangtok", 12: "Itanagar", 13: "Kohima", 14: "Imphal", 15: "Aizawl", 16: "Agartala", 17: "Shillong", 18: "Dispur", 19: "Kolkata", 20: "Ranchi",
+           21: "Bhubaneswar", 22: "Raipur", 23: "Bhopal", 24: "Gandhinagar", 27: "Mumbai (summer), Nagpur (winter)", 28: "Amaravati", 29: "Bengaluru (summer), Belagavi (winter)", 30: "Panaji",
+           31: "Kavaratti", 32: "Thiruvananthapuram", 33: "Chennai", 34: "Pondicherry", 35: "Port Blair", 36: "Hyderabad", 37: "Leh (summer), Kargil (winter)", 38: "Daman"}
+CAPITAL_TE = {28: "అమరావతి", 36: "హైదరాబాద్", 33: "చెన్నై", 7: "న్యూఢిల్లీ"}
+
 
 def polygons(g):
     return shapely.MultiPolygon([p for p in shapely.get_parts(g) if p.geom_type == "Polygon" and p.area > 1e-7])
@@ -65,13 +72,16 @@ def main(outline: str, states: str) -> None:
         p = shapely.maximum_inscribed_circle(big, 0.02).coords[0]
         feats.append({"type": "Feature", "properties": {"id": f"s:{c}", "en": en, "te": te}, "geometry": mapping(g)})
         units.append({"id": f"s:{c}", "name": {"en": en, "te": te}, "type": "ut" if ut else "state", "centre": [round(p[0], 3), round(p[1], 3)],
-                      "bbox": [round(x, 3) for x in g.bounds], "area_km2": round(a, 1)})
+                      "bbox": [round(x, 3) for x in g.bounds], "area_km2": round(a, 1),
+                      "headquarters": {"en": CAPITAL[c], **({"te": CAPITAL_TE[c]} if c in CAPITAL_TE else {})}})
     dump = lambda name, x: (OUT / name).write_text(json.dumps(x, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     dump("states.geojson", {"type": "FeatureCollection", "features": feats})
     dump("india.geojson", {"type": "FeatureCollection", "features": [{"type": "Feature", "properties": {"id": "in", "en": "India", "te": "భారతదేశం", "source": "src:soi-outline"}, "geometry": mapping(whole)}]})
     inner = shapely.line_merge(shapely.difference(shapely.union_all([g.boundary for g in geo]), whole.boundary.buffer(0.0008)))
     dump("state_lines.geojson", {"type": "FeatureCollection", "features": [{"type": "Feature", "properties": {"source": "src:soi-states"}, "geometry": mapping(shapely.set_precision(inner.simplify(0.008), 1e-3))}]})
-    dump("states.json", {"as_of": AS_OF, "source": "src:soi-states", "method": "Area measured from the simplified outline of the Survey of India, equal-area projection; can differ from the official figure.", "units": units})
+    ap = geo[keys.index(28)]
+    dump("ap.geojson", {"type": "FeatureCollection", "features": [{"type": "Feature", "properties": {"id": "s:28", "source": "src:soi-states"}, "geometry": mapping(polygons(shapely.set_precision(ap.simplify(0.002), 1e-3)))}]})
+    dump("states.json", {"as_of": AS_OF, "source": "src:soi-states", "headquarters_source": "src:wikipedia-units", "method": "Area measured from the simplified outline of the Survey of India, equal-area projection; can differ from the official figure.", "units": units})
     rest = shapely.symmetric_difference(shapely.union_all(geo + [disputed]), whole)
     print(len(units), "states and territories;", round(area.sum()), "km2; difference to the outline", round(km([rest]).iloc[0]), "km2")
 

@@ -1,7 +1,11 @@
 [
- {"id":"india-outline","type":"geojson","path":"data/units/india.geojson","attribution":"Outline: Survey of India","sources":["src:soi-outline"],"built_at":"2026-12-23"},
- {"id":"states","type":"geojson","path":"data/units/states.geojson","attribution":"Survey of India","sources":["src:soi-states"],"built_at":"2026-12-23"},
- {"id":"state-lines","type":"geojson","path":"data/units/state_lines.geojson","attribution":"Survey of India","sources":["src:soi-states"],"built_at":"2026-12-23"},
- {"id":"base","type":"pmtiles","path":"tiles/base.pmtiles","minzoom":0,"maxzoom":15,"attribution":"© OpenStreetMap","sources":["src:osm"],"built_at":"2026-12-23"},
- {"id":"units","type":"pmtiles","path":"tiles/units.pmtiles","minzoom":4,"maxzoom":13,"attribution":"© OpenStreetMap; LGD","sources":["src:osm","src:lgd","src:lgd-boundaries"],"built_at":"2026-12-23"}
+ {"id": "india-outline", "type": "geojson", "path": "data/units/india.geojson", "attribution": "Outline: Survey of India", "sources": ["src:soi-outline"], "built_at": "2026-12-23"},
+ {"id": "states", "type": "geojson", "path": "data/units/states.geojson", "attribution": "Survey of India", "sources": ["src:soi-states"], "built_at": "2026-12-23"},
+ {"id": "state-lines", "type": "geojson", "path": "data/units/state_lines.geojson", "attribution": "Survey of India", "sources": ["src:soi-states"], "built_at": "2026-12-23"},
+ {"id": "base", "type": "pmtiles", "path": "tiles/base.pmtiles", "minzoom": 0, "maxzoom": 15, "attribution": "© OpenStreetMap", "sources": ["src:osm"], "built_at": "2026-12-23"},
+ {"id": "units", "type": "pmtiles", "path": "tiles/units.pmtiles", "minzoom": 4, "maxzoom": 13, "attribution": "© OpenStreetMap; LGD", "sources": ["src:osm", "src:lgd", "src:lgd-boundaries"], "built_at": "2026-12-23"},
+ {"id": "places", "type": "pmtiles", "path": "tiles/places.pmtiles", "minzoom": 5, "maxzoom": 14, "attribution": "© OpenStreetMap; Overture Maps", "sources": ["src:osm", "src:overture-places"], "built_at": "2026-12-23"},
+ {"id": "india", "type": "pmtiles", "path": "tiles/india.pmtiles", "minzoom": 0, "maxzoom": 9, "attribution": "© OpenStreetMap", "sources": ["src:osm"], "built_at": "2026-12-23"},
+ {"id": "imagery", "path": "tiles/imagery.pmtiles", "minzoom": 7, "maxzoom": 11, "type": "pmtiles", "attribution": "Contains modified Copernicus Sentinel data 2026", "sources": ["src:sentinel-2"], "built_at": "2026-12-23", "year": 2026},
+ {"id": "imagery-towns", "path": "tiles/imagery-towns.pmtiles", "minzoom": 12, "maxzoom": 13, "type": "pmtiles", "attribution": "Contains modified Copernicus Sentinel data 2026", "sources": ["src:sentinel-2"], "built_at": "2026-12-23", "year": 2026}
 ]
