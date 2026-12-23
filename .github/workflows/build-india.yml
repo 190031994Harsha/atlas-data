@@ -1,9 +1,28 @@
-# Placeholder, so that `gh workflow run build-india.yml --ref b/<builder>` works: GitHub only starts workflows by hand
-# whose file name exists on main. The builder replaces this file on the own branch.
+# Small-scale map of India inside the official outline: india.pmtiles, zoom 0 to 9.
 name: build-india
 on: { workflow_dispatch: {} }
-permissions: { contents: read }
+permissions: { contents: write }
 jobs:
-  placeholder:
+  india:
     runs-on: ubuntu-latest
-    steps: [{ run: "echo placeholder" }]
+    timeout-minutes: 120
+    env: { GH_TOKEN: "${{ github.token }}" }
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with: { python-version: "3.13" }
+      - run: pip install -q -r pipelines/base/requirements.txt && sudo apt-get install -y -qq osmium-tool tippecanoe >/dev/null
+      - name: Extract and clean
+        run: |
+          mkdir -p work && cd work
+          curl -sSfL --retry 4 --retry-delay 20 -m 2400 -A "bharat-atlas-build/0.1" -o india.osm.pbf https://download.geofabrik.de/asia/india-latest.osm.pbf
+          # the military, nuclear and space areas stay in until the filter has cleared what lies inside them
+          osmium tags-filter india.osm.pbf w/highway=motorway,trunk,primary w/railway=rail w/waterway=river wr/natural=water n/place=city,town \
+            wr/landuse=military nwr/military nwr/aeroway=spaceport,launchpad wr/landuse=spaceport wr/plant:source=nuclear nwr/resource=uranium nwr/mineral=uranium -o some.osm.pbf
+          rm india.osm.pbf; ls -la
+          cd .. && python -m pipelines.common.osm_filter work/some.osm.pbf work/clean.osm.pbf
+      - run: python -m pipelines.base.india work/clean.osm.pbf work
+      - run: |
+          tippecanoe -q -o work/india.pmtiles -Z0 -z9 -P --drop-densest-as-needed --coalesce --reorder --attribution '© OpenStreetMap' work/india.ndjson
+          ls -la work/india.pmtiles; python -m pipelines.common.tiles_check work/india.pmtiles --forbid-layer boundaries
+      - run: gh release upload tiles work/india.pmtiles --clobber
