@@ -65,6 +65,7 @@ hand()
 sights = {s["id"]: s for s in json.load(open("out/travel/sights.json"))["items"]}
 for n, c in enumerate(cands):
     credit, seen, d = [], set(), out / c["id"]
+    d.mkdir(exist_ok=True)
     known = [s["picture"]["file"] for s in sights.values() if s.get("picture") and c["at"] and abs(s["at"][0] - c["at"][0]) < 0.002 and abs(s["at"][1] - c["at"][1]) < 0.002]
     pages = []
     ask = dict(action="query", prop="imageinfo", iiprop="url|extmetadata", iiurlwidth=960)

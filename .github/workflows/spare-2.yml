@@ -1,13 +1,13 @@
 # Landmarks builder: gathers sizes, outlines and reference pictures (free licences, looked at only, never published) for hand-made models.
 name: spare-2
-on: { workflow_dispatch: { inputs: { only: { description: "ids with | between, empty = all", default: "" }, name: { description: "hand-over branch try/<name>", default: "landmarks-refs" } } } }
+on: { workflow_dispatch: { inputs: { only: { description: "ids with | between, empty = all", default: "" }, list: { description: "candidate file", default: "candidates.json" }, name: { description: "hand-over branch try/<name>", default: "landmarks-refs" } } } }
 permissions: { contents: write }
 jobs:
   refs:
     runs-on: ubuntu-latest
     timeout-minutes: 40
-    env: { GH_TOKEN: "${{ github.token }}", ONLY: "${{ inputs.only }}", NAME: "${{ inputs.name }}" }
+    env: { GH_TOKEN: "${{ github.token }}", ONLY: "${{ inputs.only }}", NAME: "${{ inputs.name }}", LIST: "${{ inputs.list }}" }
     steps:
       - uses: actions/checkout@v7
       - run: pip install -q pyyaml
-      - run: python3 -m pipelines.landmarks.refs pipelines/landmarks/candidates.json refs
+      - run: python3 -m pipelines.landmarks.refs "pipelines/landmarks/$LIST" refs
