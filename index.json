@@ -1,0 +1,86 @@
+[
+ {
+  "n": 0,
+  "url": "https://apsdma.ap.gov.in/index",
+  "error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+ },
+ {
+  "n": 1,
+  "url": "https://apsdma.ap.gov.in/apsdma.php",
+  "error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+ },
+ {
+  "n": 2,
+  "url": "https://apsdmagis.ap.gov.in/weather-watch/portal-home.html",
+  "status": 200,
+  "type": "text/html",
+  "bytes": 64887,
+  "text": 9522
+ },
+ {
+  "n": 3,
+  "url": "https://tirupati.ap.gov.in/helpline/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 142474,
+  "text": 5244
+ },
+ {
+  "n": 4,
+  "url": "https://prakasam.ap.gov.in/helpline/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 124120,
+  "text": 2725
+ },
+ {
+  "n": 5,
+  "url": "https://srikakulam.ap.gov.in/helpline/",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 6,
+  "url": "https://kurnool.ap.gov.in/helpline/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 135920,
+  "text": 3293
+ },
+ {
+  "n": 7,
+  "url": "https://guntur.ap.gov.in/disaster-management/",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 8,
+  "url": "https://visakhapatnam.ap.gov.in/district-helpline/women-helpline/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 134371,
+  "text": 3024
+ },
+ {
+  "n": 9,
+  "url": "https://bapatla.ap.gov.in/district-helpline/fire/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 131485,
+  "text": 2979
+ },
+ {
+  "n": 10,
+  "url": "https://palnadu.ap.gov.in/helpline/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 129454,
+  "text": 2751
+ },
+ {
+  "n": 11,
+  "url": "https://kadapa.ap.gov.in/help-line/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 144597,
+  "text": 4264
+ }
+]
