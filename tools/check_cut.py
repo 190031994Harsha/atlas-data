@@ -29,11 +29,14 @@ def holds(cond: dict, tags: dict) -> bool:
     return True
 
 
-def areas(extract: Path) -> list:
+THROUGH = {"highway", "major_road", "medium_road", "motorway", "trunk", "primary", "secondary", "tertiary", "rail"}
+
+
+def areas(extract: Path) -> tuple[list, list]:
     import osmium, shapely
     from shapely import wkb
     labels = cc.Labels(); cut = {g["id"]: g for g in labels.rules["groups"] if g["action"] == "cut"}
-    make, found = osmium.geom.WKBFactory(), []
+    make, found, how = osmium.geom.WKBFactory(), [], []
     for a in osmium.FileProcessor(str(extract)).with_areas():
         if not a.is_area():
             continue
@@ -43,10 +46,10 @@ def areas(extract: Path) -> list:
         by_name = name in cut and "place" not in t and "highway" not in t and t.get("boundary") != "administrative" and t.get("railway") != "station"
         if by_tag or by_name:
             try:
-                found.append(shapely.make_valid(wkb.loads(make.create_multipolygon(a), hex=True)))
+                found.append(shapely.make_valid(wkb.loads(make.create_multipolygon(a), hex=True))); how.append(by_tag)
             except RuntimeError:
                 pass
-    return found
+    return found, how
 
 
 NAMES = {"name", "en", "te", "n", "name:en", "name:te"}
@@ -54,13 +57,18 @@ NAMES = {"name", "en", "te", "n", "name:en", "name:te"}
 
 def run(extract: Path, folder: Path, r: cc.Report, root: Path = cc.ROOT) -> None:
     import shapely
-    polys = areas(extract)
+    polys, how = areas(extract)
     r.note("areas found in the extract", "some" if polys else "none (is the extract complete?)")
     if not polys:
         r.add("soon", "extract", "no area found: the test says nothing")
         return
     tree = shapely.STRtree(polys)
-    inside = lambda lon, lat: len(tree.query(shapely.Point(lon, lat), predicate="within")) > 0
+
+    def inside(lon: float, lat: float) -> str | None:
+        """How the area was recognised. By its tags is certain; by its name only is weaker (a school can carry such a name)."""
+        hit = tree.query(shapely.Point(lon, lat), predicate="within")
+        return None if not len(hit) else "marked by its tags" if any(how[i] for i in hit) else "recognised by its name only"
+
     seen = Counter()
     for f in sorted(folder.rglob("*.pmtiles")):
         a = pm.Archive(f)
@@ -82,8 +90,11 @@ def run(extract: Path, folder: Path, r: cc.Report, root: Path = cc.ROOT) -> None
                     pts = shape[0]
                     # a through road keeps its line; its name must go, too, once it runs inside
                     px, py = (sum(p[0] for p in pts) / len(pts), sum(p[1] for p in pts) / len(pts)) if kind == 3 else pts[len(pts) // 2]
-                    if 0 <= px <= l.extent and 0 <= py <= l.extent and inside(*pm.lonlat(z, x, y, px, py, l.extent)):
-                        r.rows[("stop", f.name, f"layer {l.name}: {'building' if building else 'name'} left over inside a forbidden area")] = 1
+                    if 0 <= px <= l.extent and 0 <= py <= l.extent and (why := inside(*pm.lonlat(z, x, y, px, py, l.extent))):
+                        kinds = {str(tags.get(k, "")) for k in ("kind", "kind_detail", "k")}
+                        what = "building" if building else "name of a through road or railway" if l.name in {"roads", "transit"} and kinds & THROUGH else "name of a railway station" if kinds & {"station", "train_station", "rail"} else "name"
+                        # The rule file lets roads and stations keep their names; the stricter reading of `cut` does not. So: read by hand.
+                        r.rows[("soon" if "railway" in what else "stop", f.name, f"layer {l.name}: {what} left over inside an area {why}")] = 1
         r.note(f"{f.name}", "looked into" if seen[f.name] else "no tile touches such an area")
     for p in sorted((root / "out").rglob("*.json")):
         for _, d in facts.walk(cc.read_json(p)):
