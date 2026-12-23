@@ -1,0 +1,26 @@
+[
+ {
+  "n": 0,
+  "url": "https://jbvnl.co.in/SOLAR/Operational%20Guidelines%20to%20PM%20Suryaghar%207%20June%2024.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 1284739,
+  "text": 119367
+ },
+ {
+  "n": 1,
+  "url": "https://www.myscheme.gov.in/schemes/pmsgmb",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 41106,
+  "text": 708
+ },
+ {
+  "n": 2,
+  "url": "https://solar.delhi.gov.in/page/central-subsidy",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 359049,
+  "text": 4849
+ }
+]
