@@ -34,7 +34,7 @@ OWN = "Share worked out from the counts of the same source."
 G = "Sum of the village figures of Census 2011, grouped by today's borders."
 
 METRICS = [
-    M("population", "people", "Population (projection)", "జనాభా (అంచనా)", "people", "2025-10-01", DDP, format="0",
+    M("population", "people", "Population (state projection)", "జనాభా (రాష్ట్ర ప్రభుత్వ అంచనా)", "people", "2025-10-01", DDP, format="0",
       period=("1 October 2025, state projection", "1 అక్టోబర్ 2025, రాష్ట్ర అంచనా")),
     M("population_estimate", "people", "Population (our estimate)", "జనాభా (మా అంచనా)", "people", "2025-10-01", WP, kind="estimated",
       period=("2026 raster, scaled to 1 October 2025", "2026 రాస్టర్, 1 అక్టోబర్ 2025కు సరిచేసినది"),
@@ -101,8 +101,8 @@ METRICS = [
     M("km_highway", "services", "To the nearest national highway", "సమీప జాతీయ రహదారికి", "km", "2026-12-23", OSM, "low", "0.0", kind="estimated", period=("Straight line, OpenStreetMap", "సరళ రేఖ దూరం, OpenStreetMap"),
       method="Straight line from the middle of the village to the nearest road with a national highway number in OpenStreetMap."),
 ]
-SAME_EN = "The state's projection assumes nearly the same growth in every district since 2011 (about 8.2 %)."
-SAME_TE = "రాష్ట్ర అంచనాలో 2011 నుండి అన్ని జిల్లాలకు దాదాపు ఒకే వృద్ధి (సుమారు 8.2 %) తీసుకున్నారు."
+SAME_EN = "The state's population projection assumes nearly the same growth in every district since 2011 (about 8.2 %)."
+SAME_TE = "రాష్ట్ర జనాభా అంచనాలో 2011 నుండి అన్ని జిల్లాలకు దాదాపు ఒకే వృద్ధి (సుమారు 8.2 %) తీసుకున్నారు."
 for _m in METRICS:
     if _m.key in ("population", "density", "income_per_person", "population_estimate"):
         _m.note = ((_m.note[0] + " " + SAME_EN).strip(), (_m.note[1] + " " + SAME_TE).strip())
@@ -121,8 +121,8 @@ for _m in METRICS:  # the contract: everything we work out ourselves is `estimat
         _m.kind = "estimated"
 # state level (all of India); same keys where the meaning is the same
 STATE = [
-    M("s_population", "people", "Population (projection)", "జనాభా (అంచనా)", "people", "2026-07-01", PROJ, period=("1 July 2026, official projection of 2019", "1 జూలై 2026, 2019 అధికారిక అంచనా")),
-    M("s_population_change", "people", "Expected change 2026 to 2036", "2026 నుండి 2036 వరకు అంచనా మార్పు", "%", "2036-07-01", PROJ, format="0.0", period=("Official projection of 2019", "2019 అధికారిక అంచనా"),
+    M("s_population", "people", "Population (official projection)", "జనాభా (అధికారిక అంచనా)", "people", "2026-07-01", PROJ, period=("1 July 2026, official projection of 2019", "1 జూలై 2026, 2019లో వేసిన అధికారిక అంచనా")),
+    M("s_population_change", "people", "Expected change 2026 to 2036", "2026 నుండి 2036 వరకు అంచనా మార్పు", "%", "2036-07-01", PROJ, format="0.0", period=("Official projection of 2019", "2019లో వేసిన అధికారిక అంచనా"),
       method="Projected population of 1 July 2036 divided by that of 1 July 2026, minus 100 per cent."),
     M("s_income_per_person", "money", "Income per person and year", "తలసరి వార్షిక ఆదాయం", "INR", "2025-03-31", RBI, "high", "inr",
       period=("2024-25, current prices, base year 2011-12", "2024-25, ప్రస్తుత ధరలు, ఆధార సంవత్సరం 2011-12"), note=("Net state domestic product per person, as published on 31 July 2026", "")),
