@@ -1,0 +1,37 @@
+[
+ {
+  "name": "y2017",
+  "ready": true,
+  "readyMs": 1750,
+  "megabytes": 4.57,
+  "errors": []
+ },
+ {
+  "name": "y2021",
+  "ready": true,
+  "readyMs": 840,
+  "megabytes": 5.3,
+  "errors": []
+ },
+ {
+  "name": "today",
+  "ready": true,
+  "readyMs": 829,
+  "megabytes": 5.26,
+  "errors": []
+ },
+ {
+  "name": "y2035",
+  "ready": true,
+  "readyMs": 856,
+  "megabytes": 5.26,
+  "errors": []
+ },
+ {
+  "name": "y2021near",
+  "ready": true,
+  "readyMs": 784,
+  "megabytes": 3.26,
+  "errors": []
+ }
+]
