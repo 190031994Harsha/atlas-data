@@ -124,6 +124,20 @@ def from_osm(path: str) -> list[dict]:
     return rows
 
 
+def water_areas(path: str):
+    """Rivers and lakes as areas: a bank does not stand in the Krishna."""
+    make, got = osmium.geom.WKBFactory(), []
+    f = osmium.filter.TagFilter(("natural", "water"), ("waterway", "riverbank"))
+    for a in osmium.FileProcessor(path).with_areas(f).with_filter(f):
+        if a.is_area():
+            try: got.append(shapely.make_valid(shapely.from_wkb(make.create_multipolygon(a))))
+            except RuntimeError: pass
+    return shapely.STRtree(got)
+
+
+DRY = {"shop", "bank", "office", "health", "school", "college", "food", "hotel", "fuel", "charger", "police", "post", "factory", "market", "rail", "bus"}
+
+
 def xy(rows): return np.array([[a[0] * GRID * np.cos(np.radians(16)), a[1] * GRID] for a in (r["at"] for r in rows)]).reshape(-1, 2)
 
 
@@ -174,6 +188,10 @@ def main(ap: str, raw: str, overture: str, out: str) -> None:
     count["left out: already there within 80 m"] = len(dropped)
     everything = [r for i, r in enumerate(everything) if i not in dropped]
     count["Overture used"] = len(everything) - len(rows)
+    pts = shapely.points([r["at"] for r in everything])
+    wet = set(water_areas(ap).query(pts, predicate="within")[0].tolist())
+    before = len(everything); everything = [r for i, r in enumerate(everything) if not (i in wet and r["k"] in DRY)]
+    count["left out: in the water"] = before - len(everything)
     # never crowded: in one square of about 600 m only the first 40 of the small ones keep their rank
     square = defaultdict(int)
     for r in sorted(everything, key=lambda r: (r["r"], r["id"].startswith("ov:"), r["id"])):
