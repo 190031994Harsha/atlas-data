@@ -1,0 +1,101 @@
+[
+ {
+  "name": "thotapalli-barrage",
+  "ready": true,
+  "readyMs": 5285,
+  "megabytes": 4.03,
+  "kilobytes": {
+   "localhost:4173": 3659,
+   "tiles.mapterhorn.com": 336,
+   "gibs.earthdata.nasa.gov": 14,
+   "tiles.maps.eox.at": 17
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "gurramkonda-fort",
+  "ready": true,
+  "readyMs": 5397,
+  "megabytes": 5.06,
+  "kilobytes": {
+   "localhost:4173": 4271,
+   "tiles.mapterhorn.com": 630,
+   "gibs.earthdata.nasa.gov": 14,
+   "tiles.maps.eox.at": 106,
+   "commons.wikimedia.org": 0,
+   "thumb.wikimedia.org": 37
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "simhachalam",
+  "ready": true,
+  "readyMs": 9494,
+  "megabytes": 4.95,
+  "kilobytes": {
+   "localhost:4173": 4598,
+   "tiles.mapterhorn.com": 260,
+   "gibs.earthdata.nasa.gov": 6,
+   "tiles.maps.eox.at": 23,
+   "commons.wikimedia.org": 0,
+   "thumb.wikimedia.org": 64
+  },
+  "errors": [
+   "module did not start base Error: no answer within 3 s\n    at http://localhost:4173/assets/index-DYFA-nVd.js:976:27242",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "yaganti",
+  "ready": true,
+  "readyMs": 5829,
+  "megabytes": 3.96,
+  "kilobytes": {
+   "localhost:4173": 3549,
+   "tiles.mapterhorn.com": 343,
+   "gibs.earthdata.nasa.gov": 13,
+   "tiles.maps.eox.at": 17,
+   "thumb.wikimedia.org": 35,
+   "commons.wikimedia.org": 0
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "dowleswaram-barrage",
+  "ready": true,
+  "readyMs": 6565,
+  "megabytes": 4.36,
+  "kilobytes": {
+   "localhost:4173": 4116,
+   "tiles.mapterhorn.com": 196,
+   "gibs.earthdata.nasa.gov": 14,
+   "tiles.maps.eox.at": 35
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "undavalli-caves",
+  "ready": true,
+  "readyMs": 5010,
+  "megabytes": 4.33,
+  "kilobytes": {
+   "localhost:4173": 4086,
+   "tiles.mapterhorn.com": 184,
+   "gibs.earthdata.nasa.gov": 11,
+   "tiles.maps.eox.at": 6,
+   "thumb.wikimedia.org": 48,
+   "commons.wikimedia.org": 0
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ }
+]
