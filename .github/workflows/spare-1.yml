@@ -1,12 +1,36 @@
-# Base builder: reads public pages and hands their text over on try/base-pages.
+# Finder: reads a small window of the CHELSA V2.1 climate normals and hands it over on try/finder-climate.
 name: spare-1
-on: { workflow_dispatch: { inputs: { urls: { description: "addresses, separated by spaces", required: true } } } }
+on: { workflow_dispatch: { inputs: { urls: { description: "not used here", required: false } } } }
 permissions: { contents: write }
 jobs:
-  pages:
+  climate:
     runs-on: ubuntu-latest
     timeout-minutes: 15
-    env: { GH_TOKEN: "${{ github.token }}", URLS: "${{ inputs.urls }}" }
+    env: { GH_TOKEN: "${{ github.token }}" }
     steps:
       - uses: actions/checkout@v7
-      - run: python3 tools/fetch.py pages $URLS && rm -f pages/*.bin && bash pipelines/common/handover.sh pages try/base-pages
+      - run: pip install -q rasterio && mkdir -p clim
+      - run: |
+          cat > w.py <<'P'
+          import json, rasterio
+          from rasterio.windows import from_bounds
+          A = "https://os.unil.cloud.switch.ch/chelsa02/chelsa/global/bioclim/"
+          B = "https://os.zhdk.cloud.switch.ch/chelsav2/GLOBAL/climatologies/1981-2010/bio/"
+          for name, urls in {"bio5": [A + "bio05/1981-2010/CHELSA_bio05_1981-2010_V.2.1.tif", B + "CHELSA_bio5_1981-2010_V.2.1.tif"],
+                             "bio12": [A + "bio12/1981-2010/CHELSA_bio12_1981-2010_V.2.1.tif", B + "CHELSA_bio12_1981-2010_V.2.1.tif"]}.items():
+              for u in urls:
+                  try:
+                      with rasterio.Env(GDAL_DISABLE_READDIR_ON_OPEN="EMPTY_DIR", GDAL_HTTP_TIMEOUT=60, GDAL_HTTP_USERAGENT="atlas-pipeline/1.0"), rasterio.open("/vsicurl/" + u) as s:
+                          w = from_bounds(76, 12.3, 85.2, 19.6, s.transform).round_offsets().round_lengths()
+                          a = s.read(1, window=w)
+                          p = {"driver": "GTiff", "width": a.shape[1], "height": a.shape[0], "count": 1, "dtype": a.dtype, "crs": s.crs, "transform": s.window_transform(w), "nodata": s.nodata, "compress": "deflate"}
+                          json.dump({"url": u, "scales": s.scales, "offsets": s.offsets, "nodata": s.nodata, "dtype": str(a.dtype), "tags": s.tags(), "band_tags": s.tags(1), "min": float(a.min()), "max": float(a.max())}, open(f"clim/{name}.json", "w"), indent=1, default=str)
+                      with rasterio.open(f"clim/{name}.tif", "w", **p) as d: d.write(a, 1)
+                      print(name, u, a.shape); break
+                  except Exception as e: print("no", u, e)
+          P
+          timeout 600 python w.py
+      - run: |
+          for u in https://www.chelsa-climate.org/ https://www.chelsa-climate.org/datasets/chelsa_bioclim https://www.chelsa-climate.org/downloads/ https://www.envidat.ch/dataset/chelsa-climatologies https://www.doi.org/10.16904/envidat.228 https://spacedata.copernicus.eu/collections/copernicus-digital-elevation-model https://copernicus-dem-30m.s3.amazonaws.com/readme.html; do
+            n=$(echo "$u" | tr -c 'a-zA-Z0-9\n' '_'); curl -sL -m 40 -A "atlas-pipeline/1.0" -w "%{http_code} %{url_effective}\n" -o "clim/$n.html" "$u" || true; sleep 2; done
+          bash pipelines/common/handover.sh clim try/finder-climate
