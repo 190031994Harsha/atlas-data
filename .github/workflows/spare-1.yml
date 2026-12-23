@@ -1,7 +1,7 @@
 # Base builder: looks at file lists and columns before a pipeline is written. Prints structure only.
 name: spare-1
 on: { workflow_dispatch: {} }
-permissions: { contents: read }
+permissions: { contents: write }
 jobs:
   look:
     runs-on: ubuntu-latest
@@ -10,5 +10,4 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - run: bash pipelines/base/look.sh
-      - uses: actions/upload-artifact@v7
-        with: { name: look, path: look, retention-days: 3 }
+      - run: bash pipelines/common/handover.sh look try/base-look
