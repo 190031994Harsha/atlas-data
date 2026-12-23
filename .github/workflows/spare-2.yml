@@ -9,7 +9,5 @@ jobs:
     env: { GH_TOKEN: "${{ github.token }}", ONLY: "${{ inputs.only }}", NAME: "${{ inputs.name }}" }
     steps:
       - uses: actions/checkout@v7
-      - run: pip install -q osmium pyyaml shapely
-      - run: gh release download tiles --pattern ap.osm.pbf --dir work
-      - run: python3 -m pipelines.landmarks.refs pipelines/landmarks/candidates.json work/ap.osm.pbf refs
-      - run: bash pipelines/common/handover.sh refs "try/$NAME"
+      - run: pip install -q pyyaml
+      - run: python3 -m pipelines.landmarks.refs pipelines/landmarks/candidates.json refs
