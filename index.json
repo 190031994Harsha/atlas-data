@@ -1,0 +1,57 @@
+[
+ {
+  "n": 0,
+  "url": "https://cwc.gov.in/sites/default/files/sopapril2025.pdf",
+  "error": "http 401"
+ },
+ {
+  "n": 1,
+  "url": "https://www.nrsc.gov.in/nrscnew/assets/pdf/DMSP/FloodAffectedAreaAtlas_Digital.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 17815253,
+  "text": 354632
+ },
+ {
+  "n": 2,
+  "url": "https://www.nrsc.gov.in/nrscnew/2022_Floods.php",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 160416,
+  "text": 9371
+ },
+ {
+  "n": 3,
+  "url": "http://www.cwc.gov.in/kgbo/ff_site",
+  "error": "http 401"
+ },
+ {
+  "n": 4,
+  "url": "https://mausam.imd.gov.in/Forecast/mcmarq/mcmarq_data/dos-donts-ts2025.pdf",
+  "error": "http 404"
+ },
+ {
+  "n": 5,
+  "url": "https://sachet.ndma.gov.in/DosDont",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 95670,
+  "text": 1485
+ },
+ {
+  "n": 6,
+  "url": "https://science.nasa.gov/earth/earth-observatory/flooding-along-the-krishna-river-40601/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 314542,
+  "text": 11202
+ },
+ {
+  "n": 7,
+  "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1518_a3ODfA.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 291393,
+  "text": 26299
+ }
+]
