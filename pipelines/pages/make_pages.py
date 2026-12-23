@@ -88,7 +88,7 @@ def value(v, unit: str, form: str, key: str = "") -> str:
     if unit == "crore INR":
         return f"₹{group(v)} కోట్లు crore"
     if key.startswith("km_"):
-        return "1 కి.మీ. లోపు, under 1 km" if v < 1 else f"{round(v)}{UNIT['km']}"
+        return "1 కి.మీ. లోపు, under 1 km" if v < 1 else f"{int(v + .5)}{UNIT['km']}"
     sign = "+" if key.endswith("_change") and v > 0 else ""
     return sign + number(v, form) + UNIT.get(unit, "")
 
@@ -150,6 +150,10 @@ class Atlas:
                     if v is not None and k in self.metrics:
                         self.facts["v:" + code].setdefault(k, {"key": k, "value": v})
         self.houses = {r[0]: r for f in (data / "towns/houses").glob("*.json") for r in load(f, {}).get("rows", [])}
+        large = [v for v in self.V.values() if self.too_large(v)]
+        self.odd = {uid for uid, r in self.houses.items() if r[3] and uid[0] in "vm" and uid in (self.V if uid[0] == "v" else self.M) and self.misfit(uid, r[3])}
+        for uid in self.odd: del self.houses[uid]
+        for v in large: v.pop("area_km2")       # an outline larger than the whole mandal is not that of the village
         self.children: dict[str, list] = defaultdict(list)
         for units in (self.V, self.M, self.T):
             for u in units.values():
@@ -299,6 +303,22 @@ class Atlas:
         out = "".join(f"<tr><td class=g colspan={span}>{under(te, e)}" + "".join(r) for (te, e), r in groups.items())
         return out, notes
 
+    def no_houses(self, uid: str) -> tuple[str, str]:
+        return ("భవనాలు (పటంలోని సరిహద్దు ఈ చోటికి సరిపోదు)", "buildings (the outline on the map does not fit this place)") if uid in self.odd else ("భవనాలు", "buildings")
+
+    def misfit(self, uid: str, n: int) -> bool:
+        """The number of roofs cannot belong to this place; the same rule as `misfit` in the story of the app."""
+        f = self.facts.get(uid, {}); people, homes = (f.get(k, {}).get("value") or 0 for k in ("population_2011", "households_2011"))
+        if uid[0] == "v":
+            return self.too_large(self.V[uid]) or (homes >= 20 and n < homes / 2) or (people >= 20 and n > 3 * people)
+        if uid[0] == "m":
+            return bool(self.M[uid].get("outline")) or (people > 0 and (n > people or n < people / 10))
+        return False
+
+    def too_large(self, v: dict) -> bool:
+        m = self.M[v["parent"]]
+        return not m.get("outline") and bool(m.get("area_km2")) and (v.get("area_km2") or 0) > m["area_km2"]
+
     def house_row(self, uid: str, up: bool, used: list[str]) -> str:
         r = self.houses.get(uid)
         if not r or not r[3]:
@@ -309,7 +329,7 @@ class Atlas:
         if r[6] == 1:
             return head + f"<tr><td>{under('2023 ఉపగ్రహ చిత్రాల్లో భవనాలు, షెడ్లతో సహా', 'Buildings, sheds too, in satellite pictures of 2023')}<td>{group(r[3])}"
         unclear = round(r[4] * 100)
-        more = f" · first year not clear for {unclear}%, counted in every year<p>{unclear}% భవనాలకు మొదటి సంవత్సరం స్పష్టంగా లేదు; వాటిని అన్ని సంవత్సరాల్లో లెక్కించాం" if unclear and uid[0] != "v" else ""
+        more = f" · first year not clear for {unclear}%, counted in every year<p>{unclear}% భవనాలకు మొదటి సంవత్సరం స్పష్టంగా లేదు; వాటిని అన్ని సంవత్సరాల్లో లెక్కించాం" if unclear >= (5 if uid[0] == "v" else 1) else ""
         return (head + more + f"<tr><td>{under('2016, 2019, 2023 ఉపగ్రహ చిత్రాల్లో కనిపించిన భవనాలు, షెడ్లతో సహా', 'Buildings, sheds too, seen by 2016, 2019, 2023 in satellite pictures')}"
                 f"<td>{group(r[1])}<br>{group(r[2])}<br>{group(r[3])}")
 
@@ -321,9 +341,9 @@ class Atlas:
         if p.get("crore"):
             bits.append(f"₹{group(p['crore']) if p['crore'] >= 1 else format(p['crore'], '.2f')} కోట్లు crore")
         if p.get("target") and p["status"] not in ("operating", "cancelled"):
-            bits.append(f"{two('లక్ష్యం', 'target')} {when(p['target'])}" + (f" ({two('గడువు దాటింది', 'date has passed')})" if p.get("passed") else ""))
+            bits.append(f"{two('లక్ష్యం', 'target')} {when(p['target'])}" + (f" ({two('గడువు దాటింది', 'date has passed')})" if p.get("passed") or str(p["target"]) < str(p["as_of"])[:len(str(p["target"]))] else ""))
         if dist is not None:
-            bits.append(f"{'' if p['position'] == 'exact' else '≈ '}{'&lt;1' if dist < 1 else round(dist)}{UNIT['km']}")
+            bits.append(f"{'' if p['position'] == 'exact' else '≈ '}{'&lt;1' if dist < 1 else int(dist + .5)}{UNIT['km']}")
         title = f"{escape(te, quote=False)} {en(e)}" if te else en(e)
         return f"<li><b>{title}</b><br>{' · '.join(bits)}"
 
@@ -372,7 +392,7 @@ class Atlas:
             if len(near) == 6 and near[-1][0] <= r * 5.2:
                 break
         return (f"<h2>{two('దగ్గరి గ్రామాలు (సరళ రేఖలో కి.మీ.)', 'Nearest villages, km as the crow flies')}</h2><p>"
-                + " · ".join(f"<a href=../{num(i)}/>{self.short(v)}</a>\u00a0{'&lt;1' if d < 1 else round(d)}" for d, i, v in near))
+                + " · ".join(f"<a href=../{num(i)}/>{self.short(v)}</a>\u00a0{'&lt;1' if d < 1 else int(d + .5)}" for d, i, v in near))
 
     def reach_part(self, uid: str, used: list[str]) -> str:
         head, row = self.reach_head.get(self.M[self.V[uid]["parent"]]["parent"]), self.reach.get(uid)
@@ -461,7 +481,7 @@ class Atlas:
         body += self.table(("" if vague else self.reach_part(uid, used)) + area + houses + numbers, ("మండలం", "mandal"))
         gone = [("జనాభా లెక్కలు 2011", "census 2011")] if people is None else []
         if tap is None and not empty: gone.append(("కుళాయి నీరు", "tap water"))
-        if not h and not vague: gone.append(("భవనాలు", "buildings"))
+        if not h and not vague: gone.append(self.no_houses(uid))
         if "km_station" not in f and not vague: gone.append(("స్టేషన్, రహదారి దూరం", "distance to station and highway"))
         if people and "literacy_2011" not in f: gone.append(("అక్షరాస్యత, పని", "literacy, work"))
         if gone:
@@ -517,7 +537,7 @@ class Atlas:
         numbers, notes = self.rows(uid, d["id"], used)
         rows = self.house_row(uid, True, used) + numbers
         body += self.table(rows, ("జిల్లా", "district")) + self.note_part(notes)
-        body += self.none_line(f, h)
+        body += self.none_line(uid, f, h)
         towns = [t for t in self.children[d["id"] + "t"] if t.get("mandal") == uid]
         town = f"<p>{LEVEL['t'][0]} {en('Town')}: " + ", ".join(f"<a href={up}t/{num(t['id'])}/>{self.both(t)}</a>" for t in towns) if towns else ""
         for most in (6, 3, 1):                  # fewer projects only where the page would grow too large
@@ -527,9 +547,9 @@ class Atlas:
             if self.pages[f"m/{num(uid)}"] <= LIMIT:
                 break
 
-    def none_line(self, f: dict, h) -> str:
+    def none_line(self, uid: str, f: dict, h) -> str:
         gone = [(m["label"].get("te") or m["label"]["en"], m["label"]["en"]) for k, m in self.metrics.items() if k in ("population_2011", "literacy_2011", "tap_water", "schools", "health_centres") and k not in f]
-        if not h: gone.append(("భవనాలు", "Buildings"))
+        if not h: gone.append(self.no_houses(uid))
         return "<p>" + two("సమాచారం లేదు: " + ", ".join(g[0] for g in gone), "No data: " + ", ".join(g[1] for g in gone)) if gone else ""
 
     def district(self, out: Path, u: dict) -> None:
@@ -567,7 +587,7 @@ class Atlas:
             notes = [f"<sup>{i}</sup> {n}" for i, n in enumerate(mine, 1) if f"<sup>{i}</sup>" in p]
             more = "".join(f"<p><a href=../{j}/>{two('పట్టిక', 'Table')} {j - 1}</a>" for j in range(2, len(parts) + 2) if j != k)
             self.write(out, f"d/{num(uid)}/{k}", self.titles(u, []) + [f"అంకెలు {k - 1}"], line_te, pic, self.crumbs(uid, [u], "../../../") + self.table(p, None)
-                       + ("<p>" + "<br>".join(notes) if notes else "") + more + (self.none_line(f, self.houses.get(uid)) if k == len(parts) + 1 else "") + self.source_list(used))
+                       + ("<p>" + "<br>".join(notes) if notes else "") + more + (self.none_line(uid, f, self.houses.get(uid)) if k == len(parts) + 1 else "") + self.source_list(used))
 
     def town(self, out: Path, u: dict) -> None:
         uid, used, up = u["id"], ["src:lgd"], "../../"

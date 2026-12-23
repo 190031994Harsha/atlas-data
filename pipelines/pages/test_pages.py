@@ -174,3 +174,12 @@ def test_extra_and_reach_files(tmp_path):
 if __name__ == "__main__":
     r = check_folder(Path(sys.argv[1])); bad = r.pop("bad")
     print(r, f"{len(bad)} faults", bad[:10]); raise SystemExit(bool(bad))
+
+
+def test_figures_that_cannot_belong_to_the_place_are_left_out(world):
+    atlas, out = world
+    for uid in ("m:4865", "v:582062", "v:586752"):      # 385,384 buildings for 116,349 people; a village larger than its mandal; 11,216 buildings for 196 people
+        assert uid in atlas.odd
+        text = text_of(out, uid)
+        assert "does not fit this place" in text and "Buildings, sheds too" not in text and "buildings, sheds too" not in text
+    assert mp.value(6.5, "km", "0", "km_station").startswith("7 ")      # halves go up, as in the app

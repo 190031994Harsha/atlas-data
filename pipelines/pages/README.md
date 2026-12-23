@@ -41,13 +41,15 @@ mandal and district. Neither result ever goes into git.
 Without `--public` every page carries `noindex`, and no sitemap is written. With it: `sitemap-places.xml` and `robots-places.txt`.
 
 ## Size
-Measured 23 December 2026: 19,214 pages, 91 MB, previews 18 MB (the order said 60 MB; both languages and all numbers do not fit into it). If the site has to become smaller, `--lean` leaves
+Measured 23 December 2026: 19,214 pages, 94 MB, previews 18 MB (the order said 60 MB; both languages and all numbers do not fit into it). If the site has to become smaller, `--lean` leaves
 the smaller census rows out of the village pages: 80 MB. The style is one shared file, `places/p.css`; the pages can be read without it.
 
 ## Decisions
 - Statuses of projects are never added up. A project without a position (820 of 951) is never "near"; it stands on the page of its district. Problems of the whole state are left out.
 - Approximate villages: no distances, buildings or area; projects are those near the middle of the mandal. The same holds for villages drawn more than 4.5 km
   outside the box of their own mandal (a mismatch in the outlines); these are never offered as neighbours either.
+- Buildings are left out where they cannot belong to the place (outline of the map wrong): village larger than its mandal, more than 3 buildings per person or fewer than half as many as homes of 2011; mandal with a shared outline,
+  more buildings than people or fewer than a tenth. The page says so. The same rule is `misfit` in the story of the app.
 - Nobody counted in 2011: the page says so and gives no shares. Shares of castes and tribes stand last in the table, never in a sentence.
 - Files of other builders, used when they exist: `out/stats/extra/*.json` (form in `docs/orders/c-finish-facts.md`), and `out/reach/villages-<district>.json` in this form, otherwise skipped:
   `{"as_of", "source", "kinds": {kind: {"en", "te"}}, "villages": {code: {kind: [minutes, km, name]}}}`.
