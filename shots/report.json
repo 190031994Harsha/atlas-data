@@ -1,0 +1,66 @@
+[
+ {
+  "name": "north",
+  "ready": true,
+  "readyMs": 2086,
+  "megabytes": 6.19,
+  "kilobytes": {
+   "localhost:4173": 5818,
+   "gibs.earthdata.nasa.gov": 271,
+   "tiles.mapterhorn.com": 100
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 ()",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "STATS {\"drawn\":19,\"triangles\":12880,\"bytes\":380688,\"z\":6.9,\"p\":50,\"terrain\":true}"
+  ]
+ },
+ {
+  "name": "rayala",
+  "ready": true,
+  "readyMs": 8116,
+  "megabytes": 7.19,
+  "kilobytes": {
+   "localhost:4173": 5890,
+   "gibs.earthdata.nasa.gov": 229,
+   "tiles.maps.eox.at": 411,
+   "tiles.mapterhorn.com": 657
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "STATS {\"drawn\":24,\"triangles\":14821,\"bytes\":373928,\"z\":7.4,\"p\":50,\"terrain\":true}"
+  ]
+ },
+ {
+  "name": "krishna",
+  "ready": true,
+  "readyMs": 4677,
+  "megabytes": 6.91,
+  "kilobytes": {
+   "localhost:4173": 5558,
+   "gibs.earthdata.nasa.gov": 131,
+   "tiles.maps.eox.at": 452,
+   "tiles.mapterhorn.com": 765
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "STATS {\"drawn\":14,\"triangles\":9643,\"bytes\":284810,\"z\":8.6,\"p\":52,\"terrain\":true}"
+  ]
+ },
+ {
+  "name": "te",
+  "ready": true,
+  "readyMs": 3579,
+  "megabytes": 6.12,
+  "kilobytes": {
+   "localhost:4173": 5131,
+   "gibs.earthdata.nasa.gov": 108,
+   "tiles.maps.eox.at": 167,
+   "tiles.mapterhorn.com": 709
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "STATS {\"drawn\":8,\"triangles\":6064,\"bytes\":178920,\"z\":8,\"p\":50,\"terrain\":true}"
+  ]
+ }
+]
