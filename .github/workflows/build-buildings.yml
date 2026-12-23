@@ -1,0 +1,23 @@
+name: build-buildings
+on: { workflow_dispatch: {} }
+permissions: { contents: read }
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - run: pip install -q duckdb
+      - env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          gh api "repos/ramSeraph/indian_buildings/releases/tags/GOBI-2023" -q '.assets[]|[.name,.size]|@tsv' | head -80
+          curl -sIL https://download.openstreetmap.fr/extracts/asia/india/andhra_pradesh-latest.osm.pbf | head -20
+          n=$(gh api "repos/ramSeraph/indian_buildings/releases/tags/GOBI-2023" -q '.assets[].name' | grep 010001 | head -1)
+          curl -sL -o p.parquet "https://github.com/ramSeraph/indian_buildings/releases/download/GOBI-2023/$n"; ls -l
+          python3 - <<'P'
+          import duckdb
+          c=duckdb.connect()
+          print(c.sql("describe select * from 'p.parquet'"))
+          print(c.sql("select * from 'p.parquet' limit 3"))
+          print(c.sql("select count(*), count(distinct row_group_id) from parquet_metadata('p.parquet')"))
+          print([r[0] for r in c.sql("select distinct key::varchar from parquet_kv_metadata('p.parquet')").fetchall()])
+          P
