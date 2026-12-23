@@ -63,13 +63,14 @@ def serve(folder: Path) -> str:
 
 
 class Visit:
-    def __init__(self, browser, base: str, query: str, offline: bool, width=360, height=740, slow=False, dark=False, still=False, lang="en-IN"):
+    def __init__(self, browser, base: str, query: str, offline: bool, width=360, height=740, slow=False, dark=False, still=False, lang="en-IN", wait=True):
         self.ctx = browser.new_context(viewport={"width": width, "height": height}, is_mobile=width < 600, has_touch=width < 600, locale=lang,
                                        color_scheme="dark" if dark else "light", reduced_motion="reduce" if still else "no-preference")
         self.page, self.base, self.errors, self.size, self.hosts = self.ctx.new_page(), base, Counter(), Counter(), Counter()
-        self.page.on("pageerror", lambda e: self.errors.update([str(e)[:160]]))
-        self.page.on("console", lambda m: self.errors.update([m.text[:160]]) if m.type == "error" and not (offline and "ERR_TUNNEL" in m.text or "Failed to load resource" in m.text or offline and "AJAXError" in m.text) else None)
-        self.page.on("request", lambda q: self.hosts.update([urlsplit(q.url).hostname or "-"]))
+        self.page.on("pageerror", lambda e: self.errors.update([" ".join(str(e).split())[:110]]))
+        self.page.on("console", lambda m: self.errors.update([" ".join(m.text.split())[:110]]) if m.type == "error" and not (offline and "ERR_TUNNEL" in m.text or "Failed to load resource" in m.text or offline and "AJAXError" in m.text) else None)
+        self.asked: list[str] = []
+        self.page.on("request", lambda q: (self.hosts.update([urlsplit(q.url).hostname or "-"]), self.asked.append(q.url)))
         cdp = self.ctx.new_cdp_session(self.page); cdp.send("Network.enable")
         if slow:
             cdp.send("Network.emulateNetworkConditions", SLOW)
@@ -77,8 +78,10 @@ class Visit:
         cdp.on("Network.responseReceived", lambda e: kinds.__setitem__(e["requestId"], e["response"]["url"]))
         cdp.on("Network.loadingFinished", lambda e: self.size.update({self.sort(kinds.get(e["requestId"], "")): int(e["encodedDataLength"])}))
         t = time.time()
+        self.ready, self.seconds = True, 0.0
+        if not wait:
+            return
         self.page.goto(base + query, wait_until="commit", timeout=60_000)
-        self.ready = True
         try:
             self.page.wait_for_function("document.documentElement.dataset.ready === 'yes'", timeout=60_000)
         except Exception:  # noqa: BLE001
@@ -168,10 +171,121 @@ def check(target: str, r: cc.Report, offline: bool) -> None:
         v = Visit(b, base, "?q=1", offline, still=True)
         v.page.wait_for_timeout(500)
         if v.ready and v.page.evaluate("!!window.atlas?.map?.isMoving()"): r.add("soon", "less motion", "the map still flies although the visitor asked for less motion")
-        v.close(); b.close()
+        v.close()
+        visitor(b, base, r, offline)
+        b.close()
+    address(base, r)
     own = urlsplit(base).hostname
     r.note("outside servers", ", ".join(sorted(h for h in hosts if h != own and h != "-")) or "none")
     for h in sorted(set(hosts) - KNOWN_HOSTS - {own, "-"}): r.add("small", "outside servers", f"{h} is not on the checker's list: look whether it belongs here")
+
+
+SLOW_PHONE = {"offline": False, "latency": 400, "downloadThroughput": 1_000_000 / 8, "uploadThroughput": 500_000 / 8}
+ROUTERS = re.compile(r"valhalla|osrm|graphhopper|openrouteservice|/route\b", re.I)
+
+
+def visitor(b, base: str, r: cc.Report, offline: bool, village: str = "మంగళగిరిపాడు") -> None:
+    """Somebody from Andhra with an old phone, in Telugu: finds the own village, passes the link on, looks at a project, asks for a route.
+    The processor is slowed six times, the network is 1 Mbit/s with 400 ms delay. A step that cannot be done is a finding, not a crash."""
+    what, limit = "visitor, slow phone, Telugu", 25_000
+    v = Visit(b, base, "?q=1#lang=te&h=11", offline, lang="te-IN", still=True, wait=False)
+    pg, cdp = v.page, v.ctx.new_cdp_session(v.page)
+    cdp.send("Network.enable"); cdp.send("Network.emulateNetworkConditions", SLOW_PHONE); cdp.send("Emulation.setCPUThrottlingRate", {"rate": 6})
+    pg.add_init_script("window.__long = 0; new PerformanceObserver(l => l.getEntries().forEach(e => window.__long = Math.max(window.__long, e.duration))).observe({ type: 'longtask', buffered: true });")
+    t = time.time()
+    pg.goto(base + "?q=1#lang=te&h=11", wait_until="commit", timeout=60_000)
+
+    def step(name: str, do) -> bool:
+        try:
+            do(); return True
+        except Exception as e:  # noqa: BLE001
+            r.add("soon", what, f"step not possible: {name} ({type(e).__name__})"); return False
+
+    def panel(names: str) -> None:
+        """Opens a part of the atlas by its button; on a phone it may stand under 'More'."""
+        rx = re.compile(names, re.I)
+        pg.wait_for_function("document.documentElement.dataset.ready === 'yes'", timeout=60_000)
+        if not pg.get_by_role("button", name=rx).filter(visible=True).count():
+            pg.get_by_role("button", name=re.compile("^(?:మరిన్ని|More)$")).click(timeout=limit)
+            r.add("soon" if "Search" in names else "small", what, f"{'the search' if 'Search' in names else names.split('|')[-1].strip('^$')} stands only under 'More'")
+        pg.get_by_role("button", name=rx).filter(visible=True).first.click(timeout=limit)
+
+    def find(word: str) -> str:
+        box = pg.locator("input[type=search]").filter(visible=True).first
+        box.fill(word, timeout=limit); pg.wait_for_timeout(300)
+        first = pg.locator("[role=option]").filter(visible=True).first
+        first.wait_for(timeout=limit)
+        pg.wait_for_function("w => [...document.querySelectorAll('[role=option]')].some(e => e.innerText.includes(w))", arg="విజయవాడ" if word == "bezawada" else word, timeout=limit)
+        return first.inner_text()
+
+    if not step("the page gets ready", lambda: pg.wait_for_function("document.documentElement.dataset.ready === 'yes'", timeout=60_000)):
+        v.close(); return
+    ready = time.time() - t
+    if step("open the search", lambda: panel("^వెతుకు$|^Search$|Find your place|మీ ఊరు")):
+        step("'bezawada' finds Vijayawada", lambda: find("bezawada"))
+        if step("a village name in Telugu finds the village", lambda: find(village)):
+            pg.locator("[role=option]").filter(has_text=village).first.click()
+            if step("the card of the village opens", lambda: pg.wait_for_function("w => [...document.querySelectorAll('article,aside,[role=dialog],section')].some(e => e.innerText.includes(w) && e.innerText.length > 40)", arg=village, timeout=limit)):
+                first = time.time() - t
+                r.note(f"{what}: first useful card", f"{first:.0f} s after opening the page (page ready after {ready:.0f} s)")
+                if ready > 10: r.add("soon", what, f"page is ready after {ready:.0f} s, wanted 10 s")
+            pg.wait_for_timeout(1500)
+            link = pg.evaluate("location.href")
+            if "s=v:" not in link and "s=v%3A" not in link:
+                r.add("soon", what, "the address does not keep the chosen village, so it cannot be passed on")
+            else:
+                w = Visit(b, base, link[len(base):], offline, lang="te-IN", still=True)
+                try:
+                    w.page.wait_for_function("w => document.body.innerText.includes(w)", arg=village, timeout=limit)
+                except Exception:  # noqa: BLE001
+                    r.add("soon", what, "the link of a village does not open its card in a fresh browser")
+                w.close()
+    if step("open the projects", lambda: panel("^ప్రాజెక్టులు$|^Projects$")):
+        step("the list of projects shows an entry", lambda: pg.wait_for_function("document.querySelectorAll('aside li, aside [role=option], .panel li, [role=dialog] li, aside button').length > 5", timeout=limit))
+    if step("open the route planner", lambda: panel("^ప్రయాణం$|^Travel$")):
+        pg.wait_for_timeout(2500)
+        asked = [h for h in v.asked if ROUTERS.search(h) and urlsplit(h).hostname != urlsplit(base).hostname]
+        if asked: r.add("stop", "privacy", "an outside route server is asked before the visitor presses a button", len(asked))
+    freeze, mb = pg.evaluate("window.__long || 0") / 1000, sum(v.size.values()) / 1e6
+    r.note(f"{what}: longest freeze, all loaded", f"{freeze:.1f} s, {mb:.1f} MB (no graphics chip here: not a phone value)")
+    if mb > 6: r.add("soon", what, f"{mb:.1f} MB for one short visit, wanted 6 MB")
+    for e, n in v.errors.items(): r.add("soon", what, f"error: {e}", n)
+    v.close()
+
+
+def address(base: str, r: cc.Report) -> None:
+    """The address itself and the pages around the app: no name of the owner, error page, manifest, texts for sharing."""
+    import json, urllib.error, urllib.request
+    import check_privacy
+    words = check_privacy.owner_words([cc.ROOT])
+
+    def get(path: str) -> tuple[int, str]:
+        try:
+            with urllib.request.urlopen(urllib.request.Request(base + path, headers={"User-Agent": "bharat-atlas-check/0.1"}), timeout=30) as a:
+                return a.status, a.read(3_000_000).decode("utf-8", "replace")
+        except urllib.error.HTTPError as e:
+            return e.code, e.read(300_000).decode("utf-8", "replace")
+        except OSError:
+            return 0, ""
+    if words and words.search(base):
+        r.add("stop", "address", "the address shows the account name of the owner: do not announce it, wait for the own domain")
+    code, first = get("")
+    if not re.search(r'property="og:title"', first): r.add("small", "address", "no texts for sharing (og:title, og:description): a passed-on link has no title in messengers")
+    for page in ("", "about.html", "privacy.html", "404.html", "manifest.webmanifest", "sw.js", "robots.txt"):
+        code, body = get(page)
+        name = page or "index.html"
+        if code != 200:
+            r.add("small", "address", f"{name} is missing (answer {code})"); continue
+        for kind, n in cc.personal(body, words).items():
+            r.add("stop", "address", f"{name}: {kind}", n)
+        if page == "manifest.webmanifest":
+            try:
+                m = json.loads(body)
+                if any(str(m.get(k, "")).startswith("/") for k in ("start_url", "scope")): r.add("soon", "address", "manifest: start_url or scope begins with / and breaks in a sub-folder")
+            except ValueError:
+                r.add("soon", "address", "manifest cannot be read")
+        if page == "privacy.html" and not re.search(r"Anthropic", body): r.add("small", "address", "the privacy page does not name Anthropic yet (needed before photos open)")
+    r.note("address", "tested: address, first page, about, privacy, error page, manifest, service worker")
 
 
 def law(v: Visit, r: cc.Report) -> None:
