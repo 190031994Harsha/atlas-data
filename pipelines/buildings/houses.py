@@ -39,9 +39,9 @@ def main(parts: Path, U: Path, out: Path):
     M = {m["id"]: m for m in J("mandals")}; towns = {q["id"]: q for q in J("towns")}; mids = list(M); mi = {k: i for i, k in enumerate(mids)}
     vm = np.array([mi.get(p, -1) for p in vpar] + [-1], "i4"); tm = np.array([mi.get(towns.get(k, {}).get("mandal"), -1) for k in tid] + [-1], "i4")
     m = np.where(v >= 0, vm[v], tm[t]); m = np.where(m < 0, tm[t], m)
-    left = np.flatnonzero(m < 0)          # a few lie in no outline: nearest village within about 1 km
+    left = np.flatnonzero(m < 0)          # a few lie in no outline: nearest village within about 5 km
     if len(left):
-        q = shapely.STRtree(vgeo).query_nearest(shapely.points(x[left], y[left]), max_distance=.01, all_matches=False); m[left[q[0]]] = vm[q[1]]
+        q = shapely.STRtree(vgeo).query_nearest(shapely.points(x[left], y[left]), max_distance=.05, all_matches=False); m[left[q[0]]] = vm[q[1]]
     n = len(mids); ok = m >= 0; tot = np.bincount(m[ok], minlength=n); none = np.bincount(m[ok & (yr == 0)], minlength=n); later = np.bincount(m[ok & (yr > 2016)], minlength=n)
     ls, ns = later / np.maximum(tot - none, 1), none / np.maximum(tot, 1); C = np.array([M[k]["centre"] for k in mids]) * [107, 110.6]; near = []
     for i in range(n):
