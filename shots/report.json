@@ -1,0 +1,267 @@
+[
+ {
+  "name": "01-phone-open",
+  "ready": true,
+  "readyMs": 5840,
+  "megabytes": 5.2,
+  "kilobytes": {
+   "localhost:4173": 3138,
+   "gibs.earthdata.nasa.gov": 2063
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "05-phone-landmark-card-te",
+  "ready": true,
+  "readyMs": 9818,
+  "megabytes": 6.98,
+  "kilobytes": {
+   "localhost:4173": 6645,
+   "tiles.mapterhorn.com": 204,
+   "gibs.earthdata.nasa.gov": 11,
+   "tiles.maps.eox.at": 27,
+   "commons.wikimedia.org": 0,
+   "thumb.wikimedia.org": 96
+  },
+  "errors": [
+   "module did not start base Error: no answer within 3 s\n    at http://localhost:4173/assets/index-rNPYEqYH.js:976:27890",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "09-lepakshi",
+  "ready": true,
+  "readyMs": 21155,
+  "megabytes": 5,
+  "kilobytes": {
+   "localhost:4173": 4378,
+   "tiles.mapterhorn.com": 440,
+   "gibs.earthdata.nasa.gov": 14,
+   "tiles.maps.eox.at": 68,
+   "commons.wikimedia.org": 0,
+   "thumb.wikimedia.org": 97
+  },
+  "errors": [
+   "module did not start towns Error: no answer within 10 s\n    at http://localhost:4173/assets/index-rNPYEqYH.js:976:27890",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "13-desk-contents-vizag",
+  "ready": true,
+  "readyMs": 47336,
+  "megabytes": 7.8,
+  "kilobytes": {
+   "localhost:4173": 7315,
+   "tiles.mapterhorn.com": 410,
+   "gibs.earthdata.nasa.gov": 6,
+   "tiles.maps.eox.at": 44,
+   "commons.wikimedia.org": 0,
+   "thumb.wikimedia.org": 20
+  },
+  "errors": [
+   "module did not start base Error: no answer within 3 s\n    at http://localhost:4173/assets/index-rNPYEqYH.js:976:27890",
+   "module did not start towns Error: no answer within 10 s\n    at http://localhost:4173/assets/index-rNPYEqYH.js:976:27890",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "02-phone-day-home",
+  "ready": true,
+  "readyMs": 11439,
+  "megabytes": 3.63,
+  "kilobytes": {
+   "localhost:4173": 3541,
+   "gibs.earthdata.nasa.gov": 85
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "06-kanaka-durga",
+  "ready": true,
+  "readyMs": 6487,
+  "megabytes": 11.06,
+  "kilobytes": {
+   "localhost:4173": 10684,
+   "tiles.mapterhorn.com": 204,
+   "tiles.maps.eox.at": 28,
+   "gibs.earthdata.nasa.gov": 11,
+   "thumb.wikimedia.org": 135,
+   "commons.wikimedia.org": 0
+  },
+  "errors": [
+   "module did not start base Error: no answer within 3 s\n    at http://localhost:4173/assets/index-rNPYEqYH.js:976:27890",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "10-walk-vja",
+  "ready": true,
+  "readyMs": 20557,
+  "megabytes": 13.84,
+  "kilobytes": {
+   "localhost:4173": 13590,
+   "tiles.mapterhorn.com": 204,
+   "gibs.earthdata.nasa.gov": 11,
+   "tiles.maps.eox.at": 39
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "14-desk-tours",
+  "ready": true,
+  "readyMs": 18969,
+  "megabytes": 5.61,
+  "kilobytes": {
+   "localhost:4173": 4452,
+   "gibs.earthdata.nasa.gov": 320,
+   "tiles.maps.eox.at": 364,
+   "tiles.mapterhorn.com": 473
+  },
+  "errors": [
+   "module did not start base Error: no answer within 3 s\n    at http://localhost:4173/assets/index-rNPYEqYH.js:976:27890",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "03-phone-tours-te",
+  "ready": true,
+  "readyMs": 8903,
+  "megabytes": 4.19,
+  "kilobytes": {
+   "localhost:4173": 4138,
+   "gibs.earthdata.nasa.gov": 54
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "07-anantapur-clock-tower",
+  "ready": true,
+  "readyMs": 6498,
+  "megabytes": 11.56,
+  "kilobytes": {
+   "localhost:4173": 11174,
+   "tiles.mapterhorn.com": 329,
+   "gibs.earthdata.nasa.gov": 14,
+   "tiles.maps.eox.at": 46
+  },
+  "errors": [
+   "module did not start base Error: no answer within 3 s\n    at http://localhost:4173/assets/index-rNPYEqYH.js:976:27890",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "11-phone-walk-vja",
+  "ready": true,
+  "readyMs": 24664,
+  "megabytes": 12.86,
+  "kilobytes": {
+   "localhost:4173": 12591,
+   "tiles.mapterhorn.com": 204,
+   "gibs.earthdata.nasa.gov": 11,
+   "tiles.maps.eox.at": 29,
+   "commons.wikimedia.org": 0,
+   "thumb.wikimedia.org": 24
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "15-phone-building-card",
+  "ready": true,
+  "readyMs": 6304,
+  "megabytes": 6.13,
+  "kilobytes": {
+   "localhost:4173": 5879,
+   "tiles.mapterhorn.com": 204,
+   "gibs.earthdata.nasa.gov": 11,
+   "tiles.maps.eox.at": 10,
+   "commons.wikimedia.org": 0,
+   "thumb.wikimedia.org": 23
+  },
+  "errors": [
+   "module did not start base Error: no answer within 3 s\n    at http://localhost:4173/assets/index-rNPYEqYH.js:976:27890",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "04-phone-village-card",
+  "ready": true,
+  "readyMs": 11485,
+  "megabytes": 4.6,
+  "kilobytes": {
+   "localhost:4173": 3854,
+   "gibs.earthdata.nasa.gov": 19,
+   "tiles.maps.eox.at": 73,
+   "tiles.mapterhorn.com": 638,
+   "commons.wikimedia.org": 0,
+   "thumb.wikimedia.org": 18
+  },
+  "errors": [
+   "module did not start base Error: no answer within 3 s\n    at http://localhost:4173/assets/index-rNPYEqYH.js:976:27890",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "08-tirumala-temple",
+  "ready": true,
+  "readyMs": 6966,
+  "megabytes": 5.78,
+  "kilobytes": {
+   "localhost:4173": 5234,
+   "tiles.mapterhorn.com": 396,
+   "gibs.earthdata.nasa.gov": 14,
+   "tiles.maps.eox.at": 50,
+   "commons.wikimedia.org": 0,
+   "thumb.wikimedia.org": 90
+  },
+  "errors": [
+   "module did not start base Error: no answer within 3 s\n    at http://localhost:4173/assets/index-rNPYEqYH.js:976:27890",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "12-then-now-amaravati",
+  "ready": true,
+  "readyMs": 31075,
+  "megabytes": 5.09,
+  "kilobytes": {
+   "localhost:4173": 4187,
+   "gibs.earthdata.nasa.gov": 10,
+   "tiles.maps.eox.at": 613,
+   "tiles.mapterhorn.com": 264,
+   "thumb.wikimedia.org": 12,
+   "commons.wikimedia.org": 0
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "16-year-2019-amaravati",
+  "ready": true,
+  "readyMs": 8512,
+  "megabytes": 4.54,
+  "kilobytes": {
+   "localhost:4173": 3879,
+   "gibs.earthdata.nasa.gov": 11,
+   "tiles.maps.eox.at": 372,
+   "tiles.mapterhorn.com": 267,
+   "thumb.wikimedia.org": 12,
+   "commons.wikimedia.org": 0
+  },
+  "errors": [
+   "module did not start base Error: no answer within 3 s\n    at http://localhost:4173/assets/index-rNPYEqYH.js:976:27890",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ }
+]
