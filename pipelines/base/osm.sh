@@ -3,7 +3,7 @@
 set -euo pipefail
 mkdir -p work && cd work
 for z in southern eastern central; do
-  curl -sSfL --retry 4 --retry-delay 20 -m 900 -A "bharat-atlas-build/0.1" -o "$z.osm.pbf" "https://download.geofabrik.de/asia/india/$z-zone-latest.osm.pbf"
+  curl -sSfL --retry 6 --retry-delay 25 --retry-all-errors -m 900 -A "bharat-atlas-build/0.1" -o "$z.osm.pbf" "https://download.geofabrik.de/asia/india/$z-zone-latest.osm.pbf"
   sleep 2
 done
 osmium tags-filter southern.osm.pbf r/ISO3166-2=IN-AP -o state.osm.pbf --overwrite
