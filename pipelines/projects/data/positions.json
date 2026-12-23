@@ -1,0 +1,1181 @@
+{
+"kadapa-airport-terminal": {
+"at": [
+78.76923,
+14.51411
+],
+"place": "Kadapa Airport",
+"position": "exact",
+"district": "YSR Kadapa"
+},
+"vijayawada-airport-terminal": {
+"at": [
+80.80142,
+16.52843
+],
+"place": "Vijayawada Airport",
+"position": "exact",
+"district": "Krishna"
+},
+"rajahmundry-airport-terminal": {
+"at": [
+81.81513,
+17.10531
+],
+"place": "Rajahmundry Airport",
+"position": "exact",
+"district": "East Godavari"
+},
+"kakinada-hydrogen-grid": {
+"district": "Kakinada"
+},
+"krishnagiri-grid": {},
+"kurnool-3-grid": {},
+"gooty-tumkur-line": {
+"district": "Anantapuramu"
+},
+"kurnool-4-grid": {},
+"anantapur-2-grid": {},
+"south-east-grid": {},
+"amrut-water-702674": {},
+"tribal-university": {},
+"kg-basin-98-2": {},
+"visakh-refinery-niu": {
+"district": "Visakhapatnam"
+},
+"visakh-refinery-coat": {
+"district": "Visakhapatnam"
+},
+"visakh-raipur-pipeline": {},
+"esic-hospital-sheelanagar": {
+"at": [
+83.20194,
+17.72034
+],
+"place": "Sheela Nagar",
+"position": "approximate",
+"district": "Visakhapatnam"
+},
+"orvakal-node": {
+"at": [
+78.17744,
+15.68509
+],
+"place": "Orvakal",
+"position": "approximate",
+"district": "Kurnool"
+},
+"kopparthi-node": {
+"district": "YSR Kadapa"
+},
+"krishnapatnam-node": {
+"at": [
+80.12306,
+14.2885
+],
+"place": "Krishnapatnam",
+"position": "approximate",
+"district": "Sri Potti Sri Ramulu Nellore"
+},
+"nadikude-srikalahasti-line": {
+"at": [
+79.7248,
+16.59083
+],
+"place": "Nadikudi Junction",
+"position": "approximate",
+"district": "Palnadu"
+},
+"gooty-pendakallu-doubling": {
+"at": [
+77.64859,
+15.3743
+],
+"place": "Pendekallu Junction",
+"position": "approximate",
+"district": "Kurnool"
+},
+"guntakal-rail-over-rail": {
+"at": [
+77.36986,
+15.17371
+],
+"place": "Guntakal Junction",
+"position": "approximate",
+"district": "Anantapuramu"
+},
+"simhachalam-rail-flyover": {
+"at": [
+83.2097,
+17.75185
+],
+"place": "Simhachalam North",
+"position": "approximate",
+"district": "Visakhapatnam"
+},
+"vadlapudi-gate-line": {
+"at": [
+83.1876,
+17.69332
+],
+"place": "Vadlapudi",
+"position": "approximate",
+"district": "Visakhapatnam"
+},
+"gudur-renigunta-third-line": {
+"at": [
+79.84558,
+14.14835
+],
+"place": "Gudur Junction",
+"position": "approximate",
+"district": "Sri Potti Sri Ramulu Nellore"
+},
+"kotipalli-narsapur-line": {
+"at": [
+82.04387,
+16.70985
+],
+"place": "Kotipalli",
+"position": "approximate",
+"district": "Dr. B.R. Ambedkar Konaseema"
+},
+"guntakal-guntur-doubling": {
+"at": [
+80.44313,
+16.30108
+],
+"place": "Guntur Junction",
+"position": "approximate",
+"district": "Guntur"
+},
+"vijayawada-gudur-third-line": {
+"at": [
+80.61957,
+16.51797
+],
+"place": "Vijayawada Junction",
+"position": "approximate",
+"district": "NTR"
+},
+"kadapa-bangalore-line": {
+"at": [
+78.82169,
+14.47529
+],
+"place": "Kadapa",
+"position": "approximate",
+"district": "YSR Kadapa"
+},
+"ballari-chikjajur-doubling": {},
+"marikuppam-kuppam-line": {
+"at": [
+78.34036,
+12.74728
+],
+"place": "Kuppam",
+"position": "approximate",
+"district": "Chittoor"
+},
+"rayadurg-tumakuru-line": {
+"at": [
+76.85692,
+14.70519
+],
+"place": "Rayadurg Junction",
+"position": "approximate",
+"district": "Anantapuramu"
+},
+"train-protection-scr": {},
+"akola-dhone-doubling": {
+"at": [
+77.86807,
+15.39533
+],
+"place": "Dhone Junction",
+"position": "approximate",
+"district": "Nandyal"
+},
+"vizianagaram-titlagarh-third-line": {
+"at": [
+83.39633,
+18.11146
+],
+"place": "Vizianagaram Junction",
+"position": "approximate",
+"district": "Vizianagaram"
+},
+"kottavalasa-koraput-doubling": {
+"at": [
+83.18636,
+17.89095
+],
+"place": "Kottavalasa Junction",
+"position": "approximate",
+"district": "Vizianagaram"
+},
+"malkangiri-pandurangapuram-line": {},
+"tindivanam-nagari-line": {
+"at": [
+79.57961,
+13.30699
+],
+"place": "Nagari",
+"position": "approximate",
+"district": "Chittoor"
+},
+"tirupati-katpadi-doubling": {
+"at": [
+79.11451,
+13.4509
+],
+"place": "Pakala Junction",
+"position": "approximate",
+"district": "Tirupati"
+},
+"renigunta-gooty-bypass-lines": {
+"at": [
+79.50625,
+13.63787
+],
+"place": "Renigunta Junction",
+"position": "approximate",
+"district": "Tirupati"
+},
+"motumari-vishnupuram-doubling": {},
+"guntur-bibinagar-doubling": {
+"at": [
+80.44313,
+16.30108
+],
+"place": "Guntur Junction",
+"position": "approximate",
+"district": "Guntur"
+},
+"amaravati-railway": {
+"at": [
+80.40431,
+16.51227
+],
+"position": "exact",
+"district": "Palnadu"
+},
+"kazipet-railway-factory": {},
+"kazipet-vijayawada-third-line": {
+"at": [
+80.61957,
+16.51797
+],
+"place": "Vijayawada Junction",
+"position": "approximate",
+"district": "NTR"
+},
+"vijayawada-railway-bypass": {
+"at": [
+80.61957,
+16.51797
+],
+"place": "Vijayawada Junction",
+"position": "approximate",
+"district": "NTR"
+},
+"gudivada-rail-bridges": {
+"at": [
+80.99369,
+16.43304
+],
+"place": "Gudivada",
+"position": "approximate",
+"district": "Krishna"
+},
+"pamarru-akividu-road": {
+"at": [
+80.96059,
+16.32264
+],
+"place": "Pamarru",
+"position": "approximate",
+"district": "Krishna"
+},
+"jammalamadugu-road-1": {
+"at": [
+78.38217,
+14.84735
+],
+"place": "Jammalamadugu",
+"position": "approximate",
+"district": "YSR Kadapa"
+},
+"nandyal-road-167k": {
+"at": [
+78.48066,
+15.47363
+],
+"place": "Nandyal",
+"position": "approximate",
+"district": "Nandyal"
+},
+"atmakur-nandyal-road": {
+"at": [
+78.57251,
+15.72039
+],
+"place": "Velugodu",
+"position": "approximate",
+"district": "Nandyal"
+},
+"chintakunta-adoni-road": {
+"at": [
+77.27237,
+15.62614
+],
+"place": "Adoni",
+"position": "approximate",
+"district": "Kurnool"
+},
+"puttaparthi-kodur-road": {
+"at": [
+77.8125,
+14.16368
+],
+"place": "Puttaparthi",
+"position": "approximate",
+"district": "Sri Sathya Sai"
+},
+"rayachoti-vempalli-road": {
+"at": [
+78.75102,
+14.05552
+],
+"place": "Rayachoty",
+"position": "approximate",
+"district": "Annamayya"
+},
+"gorantla-hindupur-road": {
+"at": [
+77.77226,
+13.98456
+],
+"place": "Gorantla",
+"position": "approximate",
+"district": "Sri Sathya Sai"
+},
+"muddanur-kothapalli-road": {
+"at": [
+78.39354,
+14.68803
+],
+"place": "Muddanuru",
+"position": "approximate",
+"district": "YSR Kadapa"
+},
+"kondamodu-perecherla-road": {
+"at": [
+79.9186,
+16.46183
+],
+"place": "Kondamodu",
+"position": "approximate",
+"district": "Palnadu"
+},
+"porumamilla-road": {
+"at": [
+78.98861,
+15.00877
+],
+"place": "Porumamilla",
+"position": "approximate",
+"district": "YSR Kadapa"
+},
+"narasannapeta-odisha-road": {
+"at": [
+84.0447,
+18.4151
+],
+"place": "Narasannapeta",
+"position": "approximate",
+"district": "Srikakulam"
+},
+"road-365bb": {},
+"kalyandurg-molakalmuru-road": {
+"at": [
+77.11197,
+14.5518
+],
+"place": "Kalyandurgam",
+"position": "approximate",
+"district": "Anantapuramu"
+},
+"dindi-digamarru-losari-road": {
+"at": [
+81.72544,
+16.48533
+],
+"place": "Digamarru",
+"position": "approximate",
+"district": "West Godavari"
+},
+"losari-machavaram-road": {
+"at": [
+81.46749,
+16.40104
+],
+"place": "Losari",
+"position": "approximate",
+"district": "West Godavari"
+},
+"paderu-bypass": {
+"at": [
+82.66322,
+18.07915
+],
+"place": "Paderu",
+"position": "approximate",
+"district": "Alluri Sitharama Raju"
+},
+"lambasingi-paderu-road": {
+"at": [
+82.66322,
+18.07915
+],
+"place": "Paderu",
+"position": "approximate",
+"district": "Alluri Sitharama Raju"
+},
+"chaparathipalem-lambasingi-road": {
+"at": [
+82.49272,
+17.81818
+],
+"place": "Lambasingi",
+"position": "approximate",
+"district": "Alluri Sitharama Raju"
+},
+"koyyuru-chaparathipalem-road": {
+"at": [
+82.20982,
+17.66194
+],
+"place": "Koyyuru",
+"position": "approximate",
+"district": "Alluri Sitharama Raju"
+},
+"blr-chennai-expressway-2-2": {
+"at": [
+78.61185,
+13.09299
+],
+"place": "Baireddipalle",
+"position": "approximate",
+"district": "Chittoor"
+},
+"blr-chennai-expressway-2-3": {
+"at": [
+78.91265,
+13.19603
+],
+"place": "Bangarupalem",
+"position": "approximate",
+"district": "Chittoor"
+},
+"ranasthalam-elevated-road": {
+"at": [
+83.70387,
+18.19795
+],
+"place": "Ranasthalam",
+"position": "approximate",
+"district": "Srikakulam"
+},
+"gammon-junction-flyover": {
+"at": [
+81.84372,
+17.04481
+],
+"place": "Diwancheruvu",
+"position": "approximate",
+"district": "East Godavari"
+},
+"anandapuram-anakapalli-road": {
+"at": [
+83.20658,
+17.82136
+],
+"place": "Pendurthi",
+"position": "approximate",
+"district": "Visakhapatnam"
+},
+"nandigama-kanchikacherla-bypass": {
+"at": [
+80.39208,
+16.68546
+],
+"place": "Kanchikacherla",
+"position": "approximate",
+"district": "NTR"
+},
+"kadapa-orampadu-road": {
+"at": [
+79.0264,
+14.39559
+],
+"place": "Vontimitta",
+"position": "approximate",
+"district": "YSR Kadapa"
+},
+"raipur-vizag-3": {
+"at": [
+83.274,
+18.14691
+],
+"place": "Korlam",
+"position": "approximate",
+"district": "Vizianagaram"
+},
+"renigunta-naidupeta-road": {
+"at": [
+79.74646,
+13.78779
+],
+"place": "Poyya",
+"position": "approximate",
+"district": "Tirupati"
+},
+"blr-vijayawada-1": {
+"at": [
+77.73057,
+13.86928
+],
+"place": "Kodur",
+"position": "approximate",
+"district": "Sri Sathya Sai"
+},
+"blr-vijayawada-2": {
+"at": [
+77.83197,
+14.00729
+],
+"place": "Vanavolu",
+"position": "approximate",
+"district": "Sri Sathya Sai"
+},
+"blr-vijayawada-3": {
+"at": [
+77.99572,
+14.19562
+],
+"place": "Vankarakunta",
+"position": "approximate",
+"district": "Sri Sathya Sai"
+},
+"blr-vijayawada-4": {
+"at": [
+78.2091,
+14.29024
+],
+"place": "Odulapalle",
+"position": "approximate",
+"district": "Sri Sathya Sai"
+},
+"blr-vijayawada-5": {
+"at": [
+78.35371,
+14.48432
+],
+"place": "Nallacheruvupalle",
+"position": "approximate",
+"district": "YSR Kadapa"
+},
+"blr-vijayawada-6": {
+"at": [
+78.60761,
+14.61645
+],
+"place": "Yerragudipadu",
+"position": "approximate",
+"district": "YSR Kadapa"
+},
+"blr-vijayawada-7": {
+"at": [
+78.78183,
+14.81592
+],
+"place": "Audireddipalle",
+"position": "approximate",
+"district": "YSR Kadapa"
+},
+"blr-vijayawada-8": {
+"district": "YSR Kadapa"
+},
+"blr-vijayawada-9": {
+"at": [
+79.02911,
+15.04899
+],
+"place": "Kavalakuntla",
+"position": "approximate",
+"district": "YSR Kadapa"
+},
+"blr-vijayawada-10": {
+"at": [
+79.27933,
+15.18234
+],
+"place": "Chandrasekharapuram",
+"position": "approximate",
+"district": "Markapuram"
+},
+"blr-vijayawada-11": {
+"at": [
+79.50512,
+15.35477
+],
+"place": "Polavaram",
+"position": "approximate",
+"district": "Markapuram"
+},
+"blr-vijayawada-12": {
+"at": [
+79.65297,
+15.51394
+],
+"place": "Marripudi",
+"position": "approximate",
+"district": "Prakasam"
+},
+"blr-vijayawada-13": {
+"district": "Prakasam"
+},
+"blr-vijayawada-14": {
+"at": [
+80.05319,
+15.84569
+],
+"place": "Muppavaram",
+"position": "approximate",
+"district": "Prakasam"
+},
+"mydukur-badvel-road": {
+"at": [
+79.06104,
+14.74336
+],
+"place": "Badvel",
+"position": "approximate",
+"district": "YSR Kadapa"
+},
+"pileru-kalur-road": {
+"at": [
+78.94838,
+13.65539
+],
+"place": "Pileru",
+"position": "approximate",
+"district": "Annamayya"
+},
+"madanapalle-pileru-road": {
+"at": [
+78.50149,
+13.55582
+],
+"place": "Madanapalle",
+"position": "approximate",
+"district": "Annamayya"
+},
+"samarlakota-achampeta-road": {
+"at": [
+82.17107,
+17.05089
+],
+"place": "Samarlakota",
+"position": "approximate",
+"district": "Kakinada"
+},
+"krishnapatnam-port-road-1": {
+"district": "Sri Potti Sri Ramulu Nellore"
+},
+"sabbavaram-sheelanagar-road": {
+"at": [
+83.12449,
+17.79051
+],
+"place": "Sabbavaram",
+"position": "approximate",
+"district": "Anakapalli"
+},
+"convent-sheelanagar-road": {
+"at": [
+83.20194,
+17.72034
+],
+"place": "Sheela Nagar",
+"position": "approximate",
+"district": "Visakhapatnam"
+},
+"thamminapatnam-mollur-road": {
+"at": [
+80.10268,
+14.22215
+],
+"place": "Thamminapatnam",
+"position": "approximate",
+"district": "Sri Potti Sri Ramulu Nellore"
+},
+"anantapur-muchukota-road": {
+"at": [
+77.87487,
+14.84936
+],
+"place": "Muchukota",
+"position": "approximate",
+"district": "Anantapuramu"
+},
+"muchukota-bugga-road": {
+"at": [
+78.01695,
+15.00868
+],
+"place": "Bugga",
+"position": "approximate",
+"district": "Anantapuramu"
+},
+"puttur-border-road": {
+"at": [
+79.55221,
+13.43814
+],
+"place": "Puttur",
+"position": "approximate",
+"district": "Tirupati"
+},
+"vakalapudi-annavaram-road": {
+"at": [
+82.40803,
+17.28331
+],
+"place": "Annavaram",
+"position": "approximate",
+"district": "Kakinada"
+},
+"vijayawada-bypass-3": {
+"at": [
+80.5849,
+16.53745
+],
+"place": "Gollapudi",
+"position": "approximate",
+"district": "NTR"
+},
+"orampadu-renigunta-road": {
+"at": [
+79.2641,
+14.06177
+],
+"place": "Orampadu",
+"position": "approximate",
+"district": "Tirupati"
+},
+"raipur-vizag-2": {
+"at": [
+83.27235,
+18.36752
+],
+"place": "Jakkuva",
+"position": "approximate",
+"district": "Vizianagaram"
+},
+"raipur-vizag-4": {
+"at": [
+83.21791,
+17.95199
+],
+"place": "Kantakapalli",
+"position": "approximate",
+"district": "Vizianagaram"
+},
+"naidupeta-turpukanupur-road": {
+"at": [
+79.89653,
+13.90909
+],
+"place": "Nayudupeta",
+"position": "approximate",
+"district": "Tirupati"
+},
+"chillakuru-turpukanupur-road": {
+"at": [
+79.86421,
+14.13071
+],
+"place": "Chillakur",
+"position": "approximate",
+"district": "Sri Potti Sri Ramulu Nellore"
+},
+"nh-205-balance": {},
+"chilakaluripet-nekarikallu-road": {
+"at": [
+80.16588,
+16.09495
+],
+"place": "Chilakaluripet",
+"position": "approximate",
+"district": "Palnadu"
+},
+"blr-chennai-expressway-2-1": {
+"district": "Chittoor"
+},
+"raipur-vizag-1": {
+"at": [
+83.20504,
+18.51755
+],
+"place": "Salur",
+"position": "approximate",
+"district": "Parvathipuram Manyam"
+},
+"blr-chennai-expressway-3-1": {
+"at": [
+79.11442,
+13.08776
+],
+"place": "Gudipala",
+"position": "approximate",
+"district": "Chittoor"
+},
+"pondavakkam-road": {},
+"ranipet-border-road": {},
+"chennai-tada-road": {
+"at": [
+80.03285,
+13.5896
+],
+"place": "Tada",
+"position": "approximate",
+"district": "Tirupati"
+},
+"khammam-devarapalle-3": {
+"at": [
+81.01268,
+17.10854
+],
+"place": "Recherla",
+"position": "approximate",
+"district": "Eluru"
+},
+"khammam-vijayawada-3": {
+"at": [
+80.61491,
+16.58409
+],
+"place": "Jakkampudi",
+"position": "approximate",
+"district": "NTR"
+},
+"khammam-vijayawada-2": {},
+"julekal-dinnedevarapadu-road": {
+"at": [
+78.03644,
+15.77196
+],
+"place": "Dinnedevarapadu",
+"position": "approximate",
+"district": "Kurnool"
+},
+"mobile-lwe-1": {},
+"mobile-lwe-2": {},
+"mobile-aspirational": {},
+"thotapalli-barrage": {
+"at": [
+83.51014,
+18.78549
+],
+"place": "Thotapalli",
+"position": "approximate",
+"district": "Parvathipuram Manyam"
+},
+"polavaram": {
+"at": [
+81.6434,
+17.292
+],
+"position": "exact",
+"district": "Eluru"
+},
+"ramayapatnam-port": {
+"at": [
+80.04446,
+15.04603
+],
+"place": "Ramayapatnam",
+"position": "approximate",
+"district": "Prakasam"
+},
+"juvvaladinne-fishing-harbour": {
+"at": [
+80.0704,
+14.8076
+],
+"place": "Juvvaladinne",
+"position": "approximate",
+"district": "Sri Potti Sri Ramulu Nellore"
+},
+"nizampatnam-fishing-harbour": {
+"at": [
+80.66684,
+15.90459
+],
+"place": "Nizampatnam",
+"position": "approximate",
+"district": "Bapatla"
+},
+"machilipatnam-fishing-harbour": {
+"at": [
+81.13482,
+16.18174
+],
+"place": "Machilipatnam",
+"position": "approximate",
+"district": "Krishna"
+},
+"uppada-fishing-harbour": {
+"at": [
+82.3338,
+17.08127
+],
+"place": "Uppada",
+"position": "approximate",
+"district": "Kakinada"
+},
+"biyyaputhippa-fishing-harbour": {
+"at": [
+81.70875,
+16.33509
+],
+"place": "Biyaputippa",
+"position": "approximate",
+"district": "West Godavari"
+},
+"kothapatnam-fishing-harbour": {
+"at": [
+80.16614,
+15.44595
+],
+"place": "Kothapatnam",
+"position": "approximate",
+"district": "Prakasam"
+},
+"pudimadaka-fishing-harbour": {
+"at": [
+83.00307,
+17.49245
+],
+"place": "Pudimadaka",
+"position": "approximate",
+"district": "Anakapalli"
+},
+"budagatlapalem-fishing-harbour": {
+"at": [
+83.79395,
+18.15491
+],
+"place": "Bodagutlapalem",
+"position": "approximate",
+"district": "Srikakulam"
+},
+"vodarevu-fishing-harbour": {
+"at": [
+80.41127,
+15.79591
+],
+"place": "Vadarevu",
+"position": "approximate",
+"district": "Bapatla"
+},
+"dagadarthi-airport": {
+"at": [
+79.93211,
+14.67029
+],
+"place": "Dagadarti",
+"position": "approximate",
+"district": "Sri Potti Sri Ramulu Nellore"
+},
+"amaravati-government-complex": {
+"at": [
+80.48949,
+16.53998
+],
+"position": "exact",
+"district": "Guntur"
+},
+"amaravati-seed-area": {
+"at": [
+80.50772,
+16.54476
+],
+"position": "exact",
+"district": "Guntur"
+},
+"amaravati-capital-city": {
+"at": [
+80.51172,
+16.502
+],
+"position": "exact",
+"district": "Guntur"
+},
+"amaravati-outer-ring-road": {
+"at": [
+80.58049,
+16.25979
+],
+"position": "exact"
+},
+"state:Satyavedu Reserve Infracity": {
+"at": [
+79.99113,
+13.53625
+],
+"place": "Sri City",
+"position": "approximate",
+"district": "Tirupati"
+},
+"state:ALEAP Kuppam": {
+"at": [
+78.34433,
+12.74523
+],
+"place": "Kuppam",
+"position": "approximate",
+"district": "Chittoor"
+},
+"state:(G. Kondur)": {
+"district": "NTR"
+},
+"state:Lodge (Mantralayam)": {
+"at": [
+77.4237,
+15.94136
+],
+"place": "Mantralayam",
+"position": "approximate",
+"district": "Kurnool"
+},
+"state:(Srisailam)": {
+"at": [
+78.87257,
+16.07505
+],
+"place": "Srisailam",
+"position": "approximate",
+"district": "Nandyal"
+},
+"state:Rushikonda Beach": {
+"at": [
+83.38487,
+17.79307
+],
+"place": "Rushikonda",
+"position": "approximate",
+"district": "Visakhapatnam"
+},
+"state:Meglan-Polavaram": {
+"at": [
+81.64391,
+17.24674
+],
+"place": "Polavaram",
+"position": "approximate",
+"district": "Eluru"
+},
+"nhai:1": {
+"at": [
+79.2414,
+14.65496
+],
+"place": "Kadirinayunipalle",
+"position": "approximate",
+"district": "Sri Potti Sri Ramulu Nellore"
+},
+"nhai:2": {
+"at": [
+80.54056,
+16.38909
+],
+"place": "Kaza",
+"position": "approximate",
+"district": "Guntur"
+},
+"nhai:5": {
+"at": [
+83.49782,
+18.03212
+],
+"place": "Bhogapuram",
+"position": "approximate",
+"district": "Vizianagaram"
+},
+"nhai:6": {
+"at": [
+80.52253,
+16.594
+],
+"place": "Ibrahimpatnam",
+"position": "approximate",
+"district": "NTR"
+},
+"nhai:12": {
+"at": [
+79.58093,
+13.95758
+],
+"place": "Venkatagiri",
+"position": "approximate",
+"district": "Tirupati"
+},
+"nhai:9": {
+"at": [
+80.11326,
+15.6417
+],
+"place": "Naguluppalapadu",
+"position": "approximate",
+"district": "Prakasam"
+},
+"nhai:14": {
+"at": [
+79.97474,
+14.35185
+],
+"place": "Galagamudi",
+"position": "approximate",
+"district": "Sri Potti Sri Ramulu Nellore"
+},
+"nhai:19": {
+"at": [
+81.82956,
+16.85568
+],
+"place": "Madiki",
+"position": "approximate",
+"district": "Dr. B.R. Ambedkar Konaseema"
+},
+"nhai:21": {
+"at": [
+81.86327,
+16.79982
+],
+"place": "Jonnada",
+"position": "approximate",
+"district": "Dr. B.R. Ambedkar Konaseema"
+},
+"nhai:23": {
+"at": [
+81.86327,
+16.79982
+],
+"place": "Jonnada",
+"position": "approximate",
+"district": "Dr. B.R. Ambedkar Konaseema"
+}
+}
