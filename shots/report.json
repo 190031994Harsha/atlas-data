@@ -1,0 +1,166 @@
+[
+ {
+  "name": "n-spot",
+  "ready": true,
+  "readyMs": 4017,
+  "megabytes": 6.8,
+  "kilobytes": {
+   "localhost:4173": 4565,
+   "gibs.earthdata.nasa.gov": 1607,
+   "tiles.maps.eox.at": 208,
+   "tiles.mapterhorn.com": 422
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "d-home-te",
+  "ready": true,
+  "readyMs": 2280,
+  "megabytes": 4.49,
+  "kilobytes": {
+   "localhost:4173": 4489
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "w-card",
+  "ready": true,
+  "readyMs": 1695,
+  "megabytes": 6.56,
+  "kilobytes": {
+   "localhost:4173": 4798,
+   "gibs.earthdata.nasa.gov": 79,
+   "tiles.maps.eox.at": 546,
+   "tiles.mapterhorn.com": 1133
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "n-district",
+  "ready": true,
+  "readyMs": 3097,
+  "megabytes": 5.3,
+  "kilobytes": {
+   "localhost:4173": 4295,
+   "tiles.mapterhorn.com": 580,
+   "gibs.earthdata.nasa.gov": 307,
+   "tiles.maps.eox.at": 122
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "more-te",
+  "ready": true,
+  "readyMs": 2063,
+  "megabytes": 4.66,
+  "kilobytes": {
+   "localhost:4173": 4387,
+   "tiles.mapterhorn.com": 237,
+   "gibs.earthdata.nasa.gov": 40
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "opening",
+  "ready": true,
+  "readyMs": 755,
+  "megabytes": 5.06,
+  "kilobytes": {
+   "localhost:4173": 3977,
+   "gibs.earthdata.nasa.gov": 1080
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "n-town",
+  "ready": true,
+  "readyMs": 2414,
+  "megabytes": 5.91,
+  "kilobytes": {
+   "localhost:4173": 5657,
+   "tiles.mapterhorn.com": 204,
+   "gibs.earthdata.nasa.gov": 11,
+   "tiles.maps.eox.at": 37
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Error"
+  ]
+ },
+ {
+  "name": "d-1990",
+  "ready": true,
+  "readyMs": 2319,
+  "megabytes": 5.18,
+  "kilobytes": {
+   "localhost:4173": 4916,
+   "gibs.earthdata.nasa.gov": 262
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "privacy",
+  "ready": true,
+  "readyMs": 74,
+  "megabytes": 0.36,
+  "kilobytes": {
+   "localhost:4173": 357
+  },
+  "errors": []
+ },
+ {
+  "name": "d-home",
+  "ready": true,
+  "readyMs": 5203,
+  "megabytes": 4.54,
+  "kilobytes": {
+   "localhost:4173": 4435,
+   "gibs.earthdata.nasa.gov": 104
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "w-town",
+  "ready": true,
+  "readyMs": 4173,
+  "megabytes": 10.16,
+  "kilobytes": {
+   "localhost:4173": 9883,
+   "tiles.mapterhorn.com": 204,
+   "gibs.earthdata.nasa.gov": 11,
+   "tiles.maps.eox.at": 63
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "now",
+  "ready": true,
+  "readyMs": 18735,
+  "megabytes": 5.25,
+  "kilobytes": {
+   "localhost:4173": 4760,
+   "gibs.earthdata.nasa.gov": 491
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ }
+]
