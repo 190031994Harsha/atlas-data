@@ -1,0 +1,161 @@
+[
+ {
+  "id": "travel-along-bus",
+  "type": "json",
+  "path": "data/travel/along/bus.json",
+  "bytes": 83596,
+  "attribution": "OpenStreetMap contributors (ODbL 1.0)",
+  "sources": [
+   "src:osm"
+  ],
+  "built_at": "2026-12-23"
+ },
+ {
+  "id": "travel-along-charger",
+  "type": "json",
+  "path": "data/travel/along/charger.json",
+  "bytes": 4215,
+  "attribution": "OpenStreetMap contributors (ODbL 1.0)",
+  "sources": [
+   "src:osm"
+  ],
+  "built_at": "2026-12-23"
+ },
+ {
+  "id": "travel-along-food",
+  "type": "json",
+  "path": "data/travel/along/food.json",
+  "bytes": 332289,
+  "attribution": "OpenStreetMap contributors (ODbL 1.0)",
+  "sources": [
+   "src:osm"
+  ],
+  "built_at": "2026-12-23"
+ },
+ {
+  "id": "travel-along-fuel",
+  "type": "json",
+  "path": "data/travel/along/fuel.json",
+  "bytes": 196879,
+  "attribution": "OpenStreetMap contributors (ODbL 1.0)",
+  "sources": [
+   "src:osm"
+  ],
+  "built_at": "2026-12-23"
+ },
+ {
+  "id": "travel-along-hospital",
+  "type": "json",
+  "path": "data/travel/along/hospital.json",
+  "bytes": 455584,
+  "attribution": "OpenStreetMap contributors (ODbL 1.0)",
+  "sources": [
+   "src:osm"
+  ],
+  "built_at": "2026-12-23"
+ },
+ {
+  "id": "travel-along-police",
+  "type": "json",
+  "path": "data/travel/along/police.json",
+  "bytes": 34146,
+  "attribution": "OpenStreetMap contributors (ODbL 1.0)",
+  "sources": [
+   "src:osm"
+  ],
+  "built_at": "2026-12-23"
+ },
+ {
+  "id": "travel-along-rest",
+  "type": "json",
+  "path": "data/travel/along/rest.json",
+  "bytes": 36269,
+  "attribution": "OpenStreetMap contributors (ODbL 1.0)",
+  "sources": [
+   "src:osm"
+  ],
+  "built_at": "2026-12-23"
+ },
+ {
+  "id": "travel-along-station",
+  "type": "json",
+  "path": "data/travel/along/station.json",
+  "bytes": 46455,
+  "attribution": "OpenStreetMap contributors (ODbL 1.0)",
+  "sources": [
+   "src:osm"
+  ],
+  "built_at": "2026-12-23"
+ },
+ {
+  "id": "travel-along-toll",
+  "type": "json",
+  "path": "data/travel/along/toll.json",
+  "bytes": 7376,
+  "attribution": "OpenStreetMap contributors (ODbL 1.0)",
+  "sources": [
+   "src:osm"
+  ],
+  "built_at": "2026-12-23"
+ },
+ {
+  "id": "travel-places",
+  "type": "json",
+  "path": "data/travel/places.json",
+  "bytes": 41110,
+  "attribution": "OpenStreetMap contributors (ODbL 1.0)",
+  "sources": [
+   "src:osm"
+  ],
+  "built_at": "2026-12-23"
+ },
+ {
+  "id": "travel-sights",
+  "type": "json",
+  "path": "data/travel/sights.json",
+  "bytes": 106279,
+  "attribution": "OpenStreetMap contributors (ODbL 1.0); Wikidata (CC0); pictures: Wikimedia Commons, author and licence beside each picture",
+  "sources": [
+   "src:osm",
+   "src:wikidata",
+   "src:wikipedia",
+   "src:commons"
+  ],
+  "built_at": "2026-12-23"
+ },
+ {
+  "id": "travel-bus",
+  "type": "json",
+  "path": "data/travel/bus.json",
+  "bytes": 1761,
+  "attribution": "Mobility Database, feed mdb-3050 (single figures)",
+  "sources": [
+   "src:apsrtc-gtfs"
+  ],
+  "built_at": "2026-12-23"
+ },
+ {
+  "id": "travel-limits",
+  "type": "json",
+  "path": "data/travel/limits.json",
+  "bytes": 2506,
+  "attribution": "as named at each entry",
+  "sources": [
+   "src:deccan-chronicle",
+   "src:air-news"
+  ],
+  "built_at": "2026-12-23"
+ },
+ {
+  "id": "travel-trips",
+  "type": "json",
+  "path": "data/travel/trips.json",
+  "bytes": 7027,
+  "attribution": "OpenStreetMap contributors (ODbL 1.0)",
+  "sources": [
+   "src:osm",
+   "src:wikidata"
+  ],
+  "built_at": "2026-12-23"
+ }
+]

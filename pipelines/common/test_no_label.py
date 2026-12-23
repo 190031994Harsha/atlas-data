@@ -60,6 +60,26 @@ def test_contacts():
     from pipelines.common.no_label import without_contacts
     assert without_contacts({"shop": "yes", "name": "Lemon Shop 98765 43210", "phone": "1", "contact:email": "a"}) == {"shop": "yes"}
     assert without_contacts({"name": "Lemon Shop 24/7", "ref": "1234567890"}) == {"name": "Lemon Shop 24/7", "ref": "1234567890"}
+    assert without_contacts({"building": "yes", "addr:housenumber": "098765 43210", "addr:street": "Lemon Road"}) == {"building": "yes", "addr:street": "Lemon Road"}
+
+
+def test_names_against_the_outline():
+    from pipelines.common.no_label import without_contacts
+    assert without_contacts({"waterway": "river", "name:en": "Lemon River (Disputed Border)", "name": "Lemon River"}) == {"waterway": "river", "name": "Lemon River"}
+
+
+def test_names_go_when_a_part_touches(tmp_path):
+    osmium = pytest.importorskip("osmium")
+    from pipelines.common.osm_filter import run
+    pts = {1: (0, 0), 2: (.02, 0), 3: (.02, .02), 4: (0, .02), 5: (-.05, -.05), 6: (.07, -.05), 7: (.07, .07), 8: (-.05, .07), 9: (-.05, .01), 10: (.07, .01), 11: (-.05, .09), 12: (.07, .09)}
+    ways = {1: ([1, 2, 3, 4, 1], {"landuse": "military"}), 2: ([5, 6, 7, 8, 5], {"leisure": "park", "name": "Lemon Park"}), 3: ([9, 10], {"highway": "service", "name": "Lemon Lane"}),
+            4: ([9, 10], {"waterway": "river", "name": "Lemon River"}), 5: ([11, 12], {"highway": "service", "name": "Far Lane"})}
+    src, dst = tmp_path / "a.osm", tmp_path / "b.osm.pbf"
+    src.write_text("\n".join(['<osm version="0.6">'] + [f'<node id="{i}" version="1" lon="{80 + x}" lat="{16 + y}"/>' for i, (x, y) in pts.items()] + [
+        f'<way id="{i}" version="1">' + "".join(f'<nd ref="{r}"/>' for r in refs) + "".join(f'<tag k="{k}" v="{v}"/>' for k, v in tags.items()) + "</way>" for i, (refs, tags) in ways.items()] + ["</osm>"]))
+    run(str(src), str(dst))
+    got = {o.id: {t.k: t.v for t in o.tags} for o in osmium.FileProcessor(str(dst)) if o.is_way() and len(o.tags)}
+    assert got == {2: {"leisure": "park"}, 3: {"highway": "service"}, 4: {"waterway": "river", "name": "Lemon River"}, 5: {"highway": "service", "name": "Far Lane"}}
 
 
 def test_border_names():

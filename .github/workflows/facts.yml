@@ -1,0 +1,28 @@
+# Reads public pages on a GitHub machine and hands back only the matching lines, on the public throw-away branch `try/<name>-facts`.
+# gh workflow run facts.yml --ref main -f name=<your name> -f words="height|metres|floors" -f urls="https://a https://b"
+# then: git fetch -q origin try/<your name>-facts && git show origin/try/<your name>-facts:index.json   (and 00.txt, 01.txt, ...)
+# At most 12 addresses a run. Every run replaces the last one, so use a different name for each helper (<name>-1, <name>-2).
+name: facts
+run-name: facts ${{ inputs.name }}
+on:
+  workflow_dispatch:
+    inputs:
+      name: { description: "your name, letters, digits and hyphens", required: true }
+      urls: { description: "addresses, separated by spaces (at most 12)", required: true }
+      words: { description: "only lines with these words (regular expression)", required: true }
+permissions: { contents: write }
+jobs:
+  facts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - run: sudo apt-get install -y -qq poppler-utils >/dev/null; pip install -q pyyaml
+      - env: { URLS: "${{ inputs.urls }}", WORDS: "${{ inputs.words }}" }
+        run: |
+          python3 tools/fetch.py pages $URLS
+          python3 tools/lines.py pages hand "$WORDS"
+      - env: { NAME: "${{ inputs.name }}", GH_TOKEN: "${{ github.token }}" }
+        run: |
+          case "$NAME" in *[!a-z0-9-]*|"") echo "name: small letters, digits, hyphens"; exit 1;; esac
+          bash pipelines/common/handover.sh hand "try/$NAME-facts"

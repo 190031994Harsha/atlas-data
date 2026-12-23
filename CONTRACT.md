@@ -129,6 +129,11 @@ other than the Survey of India outline; text or pictures copied from newspapers 
 
 ## Additions
 (builders write here: date, builder, field, meaning)
+- 2026-12-23, buildings, `buildings.pmtiles` layer `b`: `e` = 1 if the height is the median of neighbours of similar size (no usable measurement there; about a fifth of all, mostly small buildings); missing otherwise.
+  `t`, `y`, `n` are missing when unknown (read a missing `t` as 0; a missing `y` means "not clear", show such a building in every year).
+  `a` is rounded in steps (5 m2 below 100, 10 below 300, 50 below 1,000, 100 below 5,000, then 500). At zoom 13 only buildings of 150 m2 and more.
+  Licence of the file: ODbL (Google offers its data under CC BY 4.0 or ODbL; types and names come from OpenStreetMap).
+- 2026-12-23, buildings, `buildings-sample.pmtiles`: the same format, only Vijayawada and Amaravati (80.46,16.47 to 80.70,16.56).
 - 2026-12-23, base: `units/*.json` are `{"as_of", "source", "method", "units": [...]}`; a unit has `id, name {en, te}, parent, centre, bbox, area_km2, headquarters {en, te}`. Extra
   optional fields: `mandals`, `villages` (counts), `type` (`state`, `ut`; for towns the kind of municipal body), `mandal` (of a town), `note {en, te}`,
   `outline` (id of the unit whose outline is shared: 14 city or hill mandals share 5 outlines and have no `area_km2` of their own),
@@ -142,3 +147,50 @@ other than the Survey of India outline; text or pictures copied from newspapers 
 - 2026-12-23, base: `imagery.pmtiles`: own picture mosaic, WebP, 512 px, zoom 7 to 11; the full file to zoom 13 is `imagery-<year>.pmtiles` in the release `imagery`.
 - 2026-12-23, base: `imagery-towns.pmtiles` (zoom 12 to 13, only the areas in `boxes` of its catalogue entry) and `imagery-<year>.pmtiles` (past dry seasons, zoom 7 to 10); catalogue entries of pictures carry `year`.
 - 2026-12-23, base: a row of the search index can have a ninth field `1`: the place of this village is not known, the point is the middle of its mandal. `search/id/<last two characters of the id>.json` holds the same rows for links.
+- 2026-12-23, buildings, `towns/index.json`: list, largest first (124 urban bodies, `t:x-amaravati`, `t:x-tirumala`): `id, name, type, district, at, view {center, zoom, pitch, bearing}, area_km2,
+  bbox, outline` (id of the municipal outline in `units.pmtiles`; the two `t:x-` ids have none), `file, buildings, facts` (population only).
+- 2026-12-23, buildings, `towns/<code>.json`: the same plus all `facts`; `floors` (share of buildings by floors, estimated from height), `tall` (buildings of 18 m and more), `types_known` (counts, only where
+  OpenStreetMap knows the use), `types_known_share`, `first_seen` (buildings by first year), `palette {date, large_roof[], ground[], pixels, method}` with `{hex, share}` from Sentinel-2 (`large_roof` is the tone of sheds and halls from 400 m2, use it only for industry and large buildings; missing if there are none).
+  `area_kind`: `built-up` = connected built-up area drawn by us, `circle` = 8 km around the centre. Numbers belong to that area, NOT to the municipal limit; say so when showing them.
+- 2026-12-23, buildings, `towns/areas.geojson`: these areas. `towns/fixes.json`: published floors and heights of tall buildings (`status` built or approved; `at` list of points or null).
+- 2026-12-23, buildings, `built.pmtiles`, zoom 6 to 12, layer `c`: points in the middle of cells (48 by 48 in a tile, about 200 m at zoom 12): `a`, `b`, `c` buildings of 2023 already seen in 2016, 2019, 2023 (rounded),
+  `r` roofed share of the cell in percent, `q` = 1 where the first year is not trustworthy (then a = b = c; draw no change). Buildings without a clear year count in all three years, so 2016 looks a little too full.
+- 2026-12-23, buildings, `towns/houses/{districts,mandals,towns,villages-<district code>}.json`: `columns` and `rows`: `id, b2016, b2019, b2023, share_no_year, roof_ha, no_change`. Say "first seen in pictures of", never "built in".
+- 2026-12-23, 16:36 UTC, buildings, sizes in the release `tiles`, all measured, MB: base 247.1, buildings 270.0, buildings-sample 3.9, built 11.0, imagery 52.5, imagery-towns 58.9, india 16.3, people 5.9,
+  places 9.0, scenery 4.2, trees 16.6, units 21.8. Together 717 of 850. (`ap.osm.pbf` and `area.geojson` are inputs, not tiles.)
+
+- 2026-12-23, numbers, `stats/metrics.json`: optional `period` {en, te} (what a legend writes beside the colours, for example "2025-26, first advance
+  estimate"), `kind`, `method`, `scope` (`"india"`: the metric belongs to `matrix/state.json`, its key starts with `s_`). `levels: []` = card only.
+- 2026-12-23, numbers, `stats/unit/village/<mandal code>.json`: all villages of one mandal as a table instead of facts: `village_metrics` (keys of
+  `metrics.json`, where unit, date, source and kind are) and `villages` {village code: values in the same order, `null` = no data}; `facts` is empty.
+- 2026-12-23, numbers, `stats/metrics.json`: optional `sources_by_level` {level: [source ids]} where a level has other sources than `source`.
+- 2026-12-23, numbers, `stats/years/<level>.json`: `{"years": [...], "units": [...], "values": [[...]], "source", "kind", "method"}`: population through time.
+- 2026-12-23, numbers, `stats/unit/<level>/<code>.json`: a figure of a district whose borders changed carries the old borders in its `note`.
+- 2026-12-23, projects, `out/projects/index.json` rows: `sec` (`central` MoSPI list, `state` survey or plan of the state, `road` highway contracts, `list` the state's list of investments), `as_of`,
+  `start` (start of work), `done` (date of first use), `first` (first promised date), `passed` (the promised date has passed), `word` (the state's own word: `grounded`, `converted`, `open`), `flag` (important project).
+- 2026-12-23, projects, project items: `official_name`, `facts[]` (section 2), `pin` and `pin_source` (named place at which an approximate pin stands), `forecast` (`date`, `method`, `points`, `per_month`, `kind: estimated`), `late_months`, `page` (pages of the source).
+- 2026-12-23, projects, `out/projects/india.json` rows: `states` (state ids). `position` is `district` with `district: null` when only the state is known.
+- 2026-12-23, projects, `late_months` of an unfinished project whose promised date has passed counts up to the date of the report.
+- 2026-12-23, projects, `out/projects/capital/`: `areas, roads, theme_cities, plots, allotments, lines, water` (`plots`: `fsi`, `m2`, `floor_m2`, `h` possible height in metres by the rules).
+- 2026-12-23, projects, `out/problems/index.json` rows: `at` (pin, optional), `rule` (why this level), `sources`. `out/problems/clearances.json`: environmental clearance proposals by district.
+- 2026-12-23, projects, `out/tours/<id>.json`: `id, title, text, steps[{view: {at, zoom, pitch, bearing}, title, text, year, layers: {id: true}, spot, sources[]}]`, list in `out/tours/index.json`.
+- 2026-12-23, live, section 8: branch `live` also holds `live/health.json` (`run_at`, `runs`, `feeds.<name>.{status,why,last_good,failed_in_a_row}`;
+  status `ok`, `partly`, `failed`). Feeds: `alerts, weather, air, cyclones, fires, quakes, rivers, sea, tirumala, news`. Fields may be missing or `null`.
+  `level`: 1 notice, 2 be careful, 3 danger. Only `alerts` and `sea` items of `kind: alert` are official; other levels are our own thresholds on model data.
+- 2026-12-23, live, `weather` items (40 places, id `w:<slug>`, `at`): `now` {t, feels °C; humidity, cloud %; rain mm in 15 min; wind, gust km/h; from degrees; sight m; code WMO;
+  day}, `hours` {start; t, rain, chance, code: one value per hour, 48 hours}, `days` [{date, code, max, min, rain, chance, gust}].
+- 2026-12-23, live, `weather` items, `fx` for the deep-town view, all 0 to 1, take the nearest place: `wet` = wet ground, 1 - exp(-(rain of now + 0.6, 0.35, 0.15 of the last 3
+  hours in mm)); `rain` = falling rain, 1 = 10 mm/h or more; `haze` = 0 at 20 km sight or PM2.5 of 30, 1 at 1 km sight or PM2.5 of 250; `cloud` = cloud cover; `wind` = 1 at
+  60 km/h (direction in `now.from`). `haze`, `cloud`, `wind` can be missing.
+- 2026-12-23, live, others: `alerts` {from, until, shape (MultiPolygon or null), area, severity, certainty}, top level `ended` = last warnings that are over, never show them as current;
+  `air` {index (CPCB scale), model true or false, pm2_5_24h, pm10_24h}; `rivers` {flow m³/s, days, peak2, peak5}; `sea` {kind model or alert, height, period, top48};
+  `cyclones` {track, past, cone, nearest_km, official}; `quakes` {mag, depth_km, ap}; `fires` {frp MW, sat, sure}; `tirumala` {day, pilgrims, wait_h}; `news` {site, lang, place}.
+  An item may carry `by`: the source id if the feed joins two sources.
+- 2026-12-23, live: `live/history/alerts-YYYY-MM.json` {month, source, items: [{id, event, title, units, from, until, level, url}]} = every official warning seen, and `live/history/daily-YYYY-MM.json`
+  {fires: {date: {district: heat points}}, rivers: {date: {site id: m³/s, model}}}, Indian days. Rows are only added. Heat points are not proof of a fire: say "heat points" and name no cause.
+- 2026-12-23, travel: `out/travel/` also holds `roads-core.bin`, `roads-shape-NN.bin` (main-road graph, gzip, format in `pipelines/travel/README.md`), `along/<kind>.json`
+  (rows `[lon, lat, English, Telugu, detail]`), `places.json`, `sights.json`, `trips.json`. Sights without an OpenStreetMap object have the id `wd:<Wikidata id>`.
+- 2026-12-23, towns: `scenery.pmtiles` (release `tiles`, zoom 12 to 14), layer `s`: `k` = tower, turbine, water (tower), chimney, light (lighthouse), lamp, signal;
+  `h` height in decimetres if mapped. Points only, no names, no lines of the power network. App id `scenery`.
+- 2026-12-23, merge job, cleaned extract and tiles: a named road, railway or area that touches a cleared area anywhere has no name (settlements, districts and waters keep theirs); `addr:*` values with a telephone number are left out;
+  names that contradict the outline of India are left out.

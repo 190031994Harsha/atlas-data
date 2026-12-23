@@ -20,6 +20,7 @@ const server = createServer((req, res) => {
     if (range) {
       const start = Number(range[1]);
       const end = Math.min(range[2] ? Number(range[2]) : size - 1, size - 1);
+      if (start > end) return void res.writeHead(416, { 'content-range': `bytes */${size}` }).end();      // asked behind the end of the file
       res.writeHead(206, { ...head, 'content-range': `bytes ${start}-${end}/${size}`, 'content-length': end - start + 1 });
       createReadStream(file, { start, end }).pipe(res);
     } else {
@@ -27,21 +28,24 @@ const server = createServer((req, res) => {
       createReadStream(file).pipe(res);
     }
   } catch {
-    res.writeHead(404).end();
+    if (!res.headersSent) res.writeHead(404); res.end();
   }
 }).listen(4173);
 
 mkdirSync(out, { recursive: true });
 const browser = await chromium.launch({ args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] });
 const report = [];
-for (const view of JSON.parse(readFileSync(viewsFile, 'utf8'))) {
+const views = JSON.parse(readFileSync(viewsFile, 'utf8'));
+// Two pictures at a time; one at a time if a view says "alone": true (for measuring speed) or with SHOTS_SIDE_BY_SIDE=1.
+async function take(view, place) {
   const context = await browser.newContext({ viewport: { width: view.width ?? 1280, height: view.height ?? 800 }, colorScheme: view.dark ? 'dark' : 'light', isMobile: (view.width ?? 1280) < 600, hasTouch: (view.width ?? 1280) < 600 });
   const page = await context.newPage();
   const errors = [];
   let bytes = 0;
+  const hosts = {};
   page.on('pageerror', (e) => errors.push(String(e).slice(0, 300)));
   page.on('console', (m) => m.type() === 'error' && errors.push(m.text().slice(0, 300)));
-  page.on('requestfinished', async (r) => { const s = await r.sizes().catch(() => null); if (s) bytes += s.responseBodySize; });
+  page.on('requestfinished', async (r) => { const s = await r.sizes().catch(() => null); if (s) { bytes += s.responseBodySize; const h = new URL(r.url()).host; hosts[h] = (hosts[h] ?? 0) + s.responseBodySize; } });
   const t = Date.now();
   let ready = true;
   await page.goto(`http://localhost:4173/${view.query ?? ''}${view.hash ?? ''}`).catch((e) => errors.push(String(e)));
@@ -51,10 +55,23 @@ for (const view of JSON.parse(readFileSync(viewsFile, 'utf8'))) {
   if (view.click) await page.mouse.click(...view.click);
   await page.waitForTimeout(view.wait ?? 9000);
   await page.screenshot({ path: join(out, `${view.name}.jpg`), type: 'jpeg', quality: 82, timeout: 90_000 }).catch((e) => errors.push(`picture: ${String(e).slice(0, 200)}`));
-  report.push({ name: view.name, ready, readyMs, megabytes: Math.round(bytes / 1e4) / 100, errors: [...new Set(errors)].slice(0, 12) });
+  report[place] = { name: view.name, ready, readyMs, megabytes: Math.round(bytes / 1e4) / 100, kilobytes: Object.fromEntries(Object.entries(hosts).map(([h, b]) => [h, Math.round(b / 1000)])), errors: [...new Set(errors)].slice(0, 12) };
   console.log(view.name, ready ? 'ready' : 'NOT READY', readyMs, 'ms', errors.length, 'errors');
   await context.close();
 }
+let next = 0;
+const worker = async () => { while (next < views.length) { const place = next++; const view = views[place];
+  // A view that hangs (software 3D can block for minutes) must not hold up the others.
+  const limit = 100_000 + (view.wait ?? 9000);
+  let timer;
+  const late = new Promise((r) => { timer = setTimeout(() => r('late'), limit); });
+  if (await Promise.race([take(view, place).catch((e) => String(e)), late]) === 'late' && !report[place]) {
+    report[place] = { name: view.name, ready: false, errors: [`gave up after ${limit / 1000} s`] };
+    console.log(view.name, 'GAVE UP');
+  }
+  clearTimeout(timer);
+} };
+await Promise.all(Array.from({ length: Number(process.env.SHOTS_SIDE_BY_SIDE ?? (views.some((v) => v.alone) ? 1 : 2)) }, worker));
 writeFileSync(join(out, 'report.json'), JSON.stringify(report, null, 1));
-await browser.close();
-server.close();
+await Promise.race([browser.close(), new Promise((r) => setTimeout(r, 5000))]);
+process.exit(0);
