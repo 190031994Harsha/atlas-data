@@ -1,0 +1,80 @@
+[
+ {
+  "n": 0,
+  "url": "https://srikakulam.ap.gov.in/departments/apepdcl/",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 1,
+  "url": "https://vizianagaram.ap.gov.in/departments/apepdcl/",
+  "error": "http 404"
+ },
+ {
+  "n": 2,
+  "url": "https://visakhapatnam.ap.gov.in/departments/apepdcl/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 136892,
+  "text": 3269
+ },
+ {
+  "n": 3,
+  "url": "https://eluru.ap.gov.in/departments/apepdcl/",
+  "error": "http 404"
+ },
+ {
+  "n": 4,
+  "url": "https://eastgodavari.ap.gov.in/departments/apepdcl/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 122210,
+  "text": 2651
+ },
+ {
+  "n": 5,
+  "url": "https://konaseema.ap.gov.in/departments/apepdcl/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 136608,
+  "text": 7480
+ },
+ {
+  "n": 6,
+  "url": "https://anakapalli.ap.gov.in/departments/apepdcl/",
+  "error": "http 404"
+ },
+ {
+  "n": 7,
+  "url": "https://krishna.ap.gov.in/departments/",
+  "error": "http 404"
+ },
+ {
+  "n": 8,
+  "url": "https://guntur.ap.gov.in/departments/",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 9,
+  "url": "https://ntr.ap.gov.in/departments/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 119502,
+  "text": 2482
+ },
+ {
+  "n": 10,
+  "url": "https://prakasam.ap.gov.in/departments/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 122806,
+  "text": 2364
+ },
+ {
+  "n": 11,
+  "url": "https://apcpdcl.in/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 103866,
+  "text": 12171
+ }
+]
