@@ -6,7 +6,7 @@ Reads places.json of places.py. One search from all places of a kind at once, ag
 The way: straight line from the settlement to the road (x 1.3, at lane_to_road km/h), the roads, and the same at the goal.
 """
 from __future__ import annotations
-import json, sys, time
+import json, re, sys, time
 from difflib import SequenceMatcher
 from collections import defaultdict
 from multiprocessing import Pool
@@ -38,6 +38,7 @@ class Roads:
         good = g["good"][g["a"][g["probe_piece"]]] & g["good"][g["b"][g["probe_piece"]]]
         self.p_xy, self.p_piece, self.p_part = g["probe"][good], g["probe_piece"][good], g["probe_part"][good]
         self.tree = cKDTree(self.p_xy * K)
+        self.apart = cKDTree(g["probe"][~good] * K)                      # roads that lead nowhere: islands, or a gap in the map
         # quickest arc between two points; reversed: from the goal outwards
         o = np.lexsort((a["sec"], a["frm"], a["to"])); f, t = a["frm"][o], a["to"][o]
         first = np.r_[True, (f[1:] != f[:-1]) | (t[1:] != t[:-1])]
@@ -46,7 +47,10 @@ class Roads:
         self.key = self.r_from.astype(np.int64) * (self.N + 200_000) + self.r_to     # sorted, because of lexsort
 
     def snap(self, xy):
-        d, i = self.tree.query(np.asarray(xy, float).reshape(-1, 2) * K)
+        at = np.asarray(xy, float).reshape(-1, 2) * K
+        d, i = self.tree.query(at); own, _ = self.apart.query(at)
+        # Its own road is not joined to the others and those are far: an island with a boat. The straight line would swim.
+        d = np.where((own < 500) & (d > own + 500), np.inf, d)
         return d, self.p_piece[i], self.p_part[i]
 
     def goals(self, xy):
@@ -89,7 +93,7 @@ class Roads:
         a, b = g["a"][e], g["b"][e]
         ta, tb = dist[a] + part_of(self.back[e], f), dist[b] + part_of(self.fwd[e], 1 - f)
         first = ta <= tb; end = np.where(first, a, b)
-        sec = np.where(first, ta, tb) + d * APPROACH
+        d = np.where(np.isfinite(d), d, 1e9); sec = np.where(first, ta, tb) + d * APPROACH
         length = met[end] + np.where(first, f, 1 - f) * g["len"][e] + d * 1.3; goal = src[end].copy(); wet = ford[end] | g["ford"][e]
         # both on the same piece of road: no way round over its ends
         by = defaultdict(list)
@@ -162,9 +166,15 @@ def main(graph, out):
     global R, READY
     t0 = time.time(); R = Roads(graph); print("roads", round(time.time() - t0), "s")
     rim, settlements, day = rim_towns(str(ROOT / "work/ap.osm.pbf"))
-    rows, seat, towns = units(settlements); xy = np.array([r["at"] for r in rows]); start = R.snap(xy)
+    rows, seat, towns = units(settlements); xy = np.array([r["at"] for r in rows]); start = R.snap(xy); print("own road not joined, others far:", int(np.isinf(start[0]).sum()))
     kinds = json.loads((ROOT / "work/reach/places.json").read_text("utf-8"))["kinds"]
     if "government_hospital" in kinds: kinds["care"] = kinds.pop("government_hospital")
+    staff = re.compile(r"railway|\besi\b|\be\.s\.i|steel plant|\bjail|prison|\bpolice\b|\bport hosp|\bntpc|dispen", re.I)       # not open to everybody
+    kinds["hospital"] = [q for q in kinds["hospital"] if not staff.search(q[2] or "")]
+    kinds["college_degree"] = [q for q in kinds["college_degree"] if not re.search("research scholar", q[2] or "", re.I)]
+    # a health centre of the directory beside the same one in "care": one position, the checked one
+    big = kinds["care"]; name = lambda q: fold((q[2] or "").split(",")[-1])
+    kinds["health_centre"] = [q for q in kinds["health_centre"] if not (q[4] == "src:health-directory" and any(abs(q[0] - c[0]) < .03 and abs(q[1] - c[1]) < .03 and name(q) == name(c) for c in big))]
     from shapely.geometry import shape; import shapely
     ap = shape(json.loads((ROOT / "out/units/ap.geojson").read_text("utf-8"))["features"][0]["geometry"]).buffer(0.01)
     kinds["town"] = [[*t["centre"], t["name"]["en"], t["name"].get("te", ""), t["id"], t["parent"]] for t in towns if not t.get("approximate")] \
@@ -196,7 +206,7 @@ def main(graph, out):
             for k, v in zip(("sec", "len"), res): save[f"seat.{k}"][of[mid]] = v
             save["seat.ford"][of[mid]] = res[3]
     print("seat", round(np.nanmedian(save["seat.sec"]) / 60, 1), "min", round(time.time() - t0), "s")
-    np.savez(out, away=start[0], **save)
+    np.savez(out, away=np.where(np.isfinite(start[0]), start[0], 1e9), **save)
     Path(out).with_suffix(".json").write_text(json.dumps({"rows": rows, "seat": seat, "kinds": names, "stamp": day}, ensure_ascii=False), "utf-8")
 
 

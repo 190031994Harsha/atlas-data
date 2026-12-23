@@ -46,6 +46,29 @@ def verdict(k, d=None):
 kinds = [k for k in KINDS if (k in places or k in ("seat", "highway")) and verdict(k)[0] != "none"]
 print("kinds:", {k: verdict(k) for k in KINDS}, "| in the files:", kinds)
 
+# places beyond the state line say so, and government places get a Telugu name if their settlement has one
+import re, shapely
+from shapely.geometry import shape
+from pipelines.base.fold import fold
+ap = shape(read(ROOT / "out/units/ap.geojson")["features"][0]["geometry"]); shapely.prepare(ap)
+states = [(shape(f["geometry"]), f["properties"]["id"]) for f in read(ROOT / "out/units/states.geojson")["features"] if f["properties"].get("id") != "s:28"]
+state_name = {x["id"]: x["name"] for x in read(ROOT / "out/units/states.json")["units"]}
+telugu = {fold(u["name"]["en"].split("(")[0]): u["name"]["te"] for f in sorted((ROOT / "out/units/villages").glob("*.json")) for u in read(f)["units"] if u["name"].get("te")}
+telugu |= {fold(u["name"]["en"]): u["name"]["te"] for u in [*mandals.values(), *towns.values()] if u["name"].get("te")}
+FORMS = [(r"(?:community health cent(?:re|er)|chc)", "సామాజిక ఆరోగ్య కేంద్రం"), (r"(?:primary health cent(?:re|er)|phc)", "ప్రాథమిక ఆరోగ్య కేంద్రం"), (r"area hospital", "ఏరియా ఆసుపత్రి"), (r"district hospital", "జిల్లా ఆసుపత్రి"), (r"government hospital", "ప్రభుత్వ ఆసుపత్రి")]
+crossed = 0
+for k, l in places.items():
+    for q in l:
+        q[2], q[3] = re.sub(r"\s*,\s*", ", ", q[2] or ""), q[3] or ""
+        if k in ("care", "hospital", "health_centre") and not q[3]:
+            for pattern, te in FORMS:
+                m = re.fullmatch(pattern + r"\s*, (.+?)( \(position approximate\))?", q[2], re.I)
+                if m and fold(m[1]) in telugu: q[3] = f"{te}, {telugu[fold(m[1])]}" + (" (స్థానం సుమారుగా)" if m[2] else ""); break
+        if not shapely.contains_xy(ap, q[0], q[1]) and shapely.distance(ap, shapely.points(q[0], q[1])) > 0.01:
+            sid = min(states, key=lambda s: shapely.distance(s[0], shapely.points(q[0], q[1])))[1]; n = state_name[sid]; crossed += 1
+            if q[2]: q[2] += f" ({n['en']})"
+            if q[3]: q[3] += f" ({n.get('te') or n['en']})"
+print("beyond the state line:", crossed, "| care with a Telugu name:", sum(bool(q[3]) for q in places["care"]), "of", len(places["care"]))
 minutes = {k: z[f"{k}.sec"] / 60 for k in kinds}
 for k in kinds:                                              # a position we do not know, or no road within 3 km: no figure
     minutes[k] = np.where([r["known"] for r in rows], minutes[k], np.nan)
@@ -55,19 +78,20 @@ for i, r in enumerate(rows):
     by_d[r["d"]].append(i)
     if r["id"][0] == "v": village[r["d"]].append(i); village[r["m"]].append(i)
 
-index = {"seats": {m: [round(c, 4) for c in at] for m, at in raw["seat"].items()}, "as_of": day, "sources": sources, "method": METHOD, "spread": [0.88, 1.3], "kinds": [], "districts": {}}
+index = {"seats": {m: [round(c, 4) for c in at] for m, at in raw["seat"].items()}, "as_of": day, "sources": sources, "method": METHOD, "spread": [0.88, 1.6], "kinds": [], "districts": {}}
 for k in kinds:
     v, s = verdict(k); c = (cover.get(k) or {}).get("state", {})
     index["kinds"].append({"id": k, "label": KINDS[k], "mapped": c.get("mapped", len(places.get(k, []))) if k not in ("highway", "seat") else None, "official": c.get("official"), "share": s, "verdict": v})
 
 size = 0; far, farthest = [], {}
 for d in districts:
-    used, table, out = {}, [], {}
+    used, out = {}, {}
+    mine = [k for k in kinds if k != "fuel" and verdict(k, d)[0] != "none"]      # the map of this district knows less than half of them: no figure
     for i in by_d[d]:
         r = rows[i]
         if not r["known"]: continue
         away = float(z["away"][i]); wet = False; vals = []
-        for k in kinds:
+        for k in mine:
             m = minutes[k][i]
             if np.isnan(m) or (k == "seat" and r["id"][0] != "v"): vals += [None] * 3; continue
             g, at = int(z[f"{k}.goal"][i]), None
@@ -79,7 +103,7 @@ for d in districts:
                 m0 = mandals[r["m"]]; key = (m0["name"]["en"], m0["name"].get("te", ""), *raw["seat"][r["m"]]); at = used.setdefault(key, len(used))
             vals += [max(1, int(np.ceil(m - 0.01))), round(float(z[f"{k}.len"][i]) / 1000, 1), at]
         out[r["id"]] = [None if away > 3000 else round(away), (1 if away > 1000 else 0) | (2 if wet else 0), *vals]
-    size += write(OUT / f"villages-{d[2:]}.json", {"district": d, "kinds": kinds, "places": [list(k) for k in used], "rows": out})
+    size += write(OUT / f"villages-{d[2:]}.json", {"district": d, "kinds": mine, "places": [list(k) for k in used], "rows": out})
     # the gaps
     V = [i for i in village[d] if people.get(rows[i]["id"]) != 0]; care = minutes["care"]; have = [i for i in V if not np.isnan(care[i])]      # nobody lived in some villages in 2011
     near = lambda i: z["away"][i] <= 1000                    # farther from any road the map, not the land, makes the time

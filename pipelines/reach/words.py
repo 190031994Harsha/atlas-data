@@ -23,9 +23,9 @@ SMALL = {"en": "By car, one way, dry road, to the nearest one known to our map. 
 
 def _m(key, of, what, en, te, group): return {"key": key, "of": of, "what": what, "label": {"en": en, "te": te}, "group": group}
 METRICS = [
-    _m("reach_care", "care", "median", "Minutes to a government hospital", "ప్రభుత్వ ఆసుపత్రికి నిమిషాలు", "health"),
-    _m("reach_care_over30", "care", 30, "Village people over 30 minutes from a government hospital", "ప్రభుత్వ ఆసుపత్రికి 30 నిమిషాలకు మించిన దూరంలోని గ్రామ ప్రజలు", "health"),
-    _m("reach_care_over60", "care", 60, "Village people over 60 minutes from a government hospital", "ప్రభుత్వ ఆసుపత్రికి 60 నిమిషాలకు మించిన దూరంలోని గ్రామ ప్రజలు", "health"),
+    _m("reach_care", "care", "median", "Minutes to a larger government hospital", "పెద్ద ప్రభుత్వ ఆసుపత్రికి నిమిషాలు", "health"),
+    _m("reach_care_over30", "care", 30, "Village people over 30 minutes from a larger government hospital", "పెద్ద ప్రభుత్వ ఆసుపత్రికి 30 నిమిషాలకు మించిన దూరంలోని గ్రామ ప్రజలు", "health"),
+    _m("reach_care_over60", "care", 60, "Village people over 60 minutes from a larger government hospital", "పెద్ద ప్రభుత్వ ఆసుపత్రికి 60 నిమిషాలకు మించిన దూరంలోని గ్రామ ప్రజలు", "health"),
     _m("reach_health_centre", "health_centre", "median", "Minutes to a health centre", "ఆరోగ్య కేంద్రానికి నిమిషాలు", "health"),
     _m("reach_college", "college_degree", "median", "Minutes to a degree college", "డిగ్రీ కళాశాలకు నిమిషాలు", "learning"),
     _m("reach_school_high", "school_high", "median", "Minutes to a high school", "ఉన్నత పాఠశాలకు నిమిషాలు", "learning"),
@@ -40,10 +40,11 @@ METRICS = [
 
 def finding(name, n, i, top, mandals):
     """One plain sentence for a district. "By the roads in our map" stays in: a missing road is no missing care."""
-    en = f"By the roads in our map, half of the {n:,} villages of {name['en']} reach a government hospital by car within {i['median']} minutes"
-    te = f"మా పటంలోని రోడ్ల ప్రకారం, {name.get('te') or name['en']} జిల్లాలోని {n:,} గ్రామాల్లో సగం గ్రామాల నుండి కారులో {i['median']} నిమిషాల్లోపు ప్రభుత్వ ఆసుపత్రికి చేరుకోవచ్చు"
+    en = f"By the roads in our map, half of the {n:,} villages of {name['en']} reach a government hospital (community health centre or larger) by car within {i['median']} minutes"
+    te = f"మా పటంలోని రోడ్ల ప్రకారం, {name.get('te') or name['en']} జిల్లాలోని {n:,} గ్రామాల్లో సగం గ్రామాల నుండి కారులో {i['median']} నిమిషాల్లోపు ప్రభుత్వ ఆసుపత్రికి (సామాజిక ఆరోగ్య కేంద్రం లేదా అంతకంటే పెద్దది) చేరుకోవచ్చు"
     n30, n60 = i["over30"], i["over60"]
     many = lambda n: "ఒక గ్రామం నుండి" if n == 1 else f"{n:,} గ్రామాల నుండి"
     if n30: en += f"; from {n30:,} it takes more than 30 minutes" + (f", from {n60:,} of them more than an hour" if n60 else ", from none more than an hour"); te += f"; {many(n30)} 30 నిమిషాలకు పైగా పడుతుంది, " + (f"వాటిలో {many(n60)} గంటకు పైగా పడుతుంది" if n60 else "గంటకు మించి పట్టే గ్రామం లేదు")
     else: en += "; from none it takes more than 30 minutes"; te += "; 30 నిమిషాలకు మించి పట్టే గ్రామం లేదు"
+    if i["no_position"] > 1: en += f". Not counted: {i['no_position']:,} villages whose position our map does not know"; te += f". మా పటానికి స్థానం తెలియని {i['no_position']:,} గ్రామాలను ఇందులో లెక్కించలేదు"
     return {"en": en + ".", "te": te + "."}
