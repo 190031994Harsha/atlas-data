@@ -1,0 +1,41 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.beeindia.gov.in/discoms.php",
+  "error": "http 404"
+ },
+ {
+  "n": 1,
+  "url": "https://mercomindia.com/andhra-pradesh-retains-existing-power-tariffs-for-fy-2027",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 62947,
+  "text": 2148
+ },
+ {
+  "n": 2,
+  "url": "https://tirupati.ap.gov.in/apspdcl/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 150800,
+  "text": 10603
+ },
+ {
+  "n": 3,
+  "url": "https://www.india.gov.in/overview-apepdcl?page=38",
+  "status": 200,
+  "type": "text/html",
+  "bytes": 126714,
+  "text": 1359
+ },
+ {
+  "n": 4,
+  "url": "https://apseb.ap.gov.in/",
+  "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+ },
+ {
+  "n": 5,
+  "url": "https://aptransco.co.in/",
+  "error": "URLError: <urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1081)>"
+ }
+]
