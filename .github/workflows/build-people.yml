@@ -1,9 +1,24 @@
-# Placeholder, so that `gh workflow run build-people.yml --ref b/<builder>` works: GitHub only starts workflows by hand
-# whose file name exists on main. The builder replaces this file on the own branch.
+# People and numbers (builder `numbers`).  what=probe lists/fetches open inputs, what=people builds people.pmtiles.
 name: build-people
-on: { workflow_dispatch: {} }
+on:
+  workflow_dispatch:
+    inputs:
+      what: { description: "probe or people", default: probe }
 permissions: { contents: read }
 jobs:
-  placeholder:
+  probe:
+    if: inputs.what == 'probe'
     runs-on: ubuntu-latest
-    steps: [{ run: "echo placeholder" }]
+    timeout-minutes: 20
+    env: { GH_TOKEN: "${{ github.token }}" }
+    steps:
+      - run: |
+          mkdir -p lgd && cd lgd
+          gh api "repos/ramSeraph/opendata/releases/tags/lgd-latest" --jq '.assets[]|[.name,.size]|@tsv' > assets.tsv || true
+          gh api "repos/ramSeraph/indian_admin_boundaries/releases?per_page=50" --jq '.[]|.tag_name as $t|.assets[]|[$t,.name,.size]|@tsv' > boundaries.tsv || true
+          for t in states districts subdistricts villages urban_local_bodies urban_bodies statewise_ulbs_coverage pri_local_bodies villages_by_blocks; do
+            grep -i "^$t" assets.tsv | cut -f1 | while read f; do timeout 300 gh release download lgd-latest -R ramSeraph/opendata -p "$f" --clobber || true; sleep 1; done
+          done
+          ls -la
+      - uses: actions/upload-artifact@v7
+        with: { name: lgd, path: lgd, retention-days: 3 }
