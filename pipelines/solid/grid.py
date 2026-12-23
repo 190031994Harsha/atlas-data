@@ -1,11 +1,11 @@
-"""Adds up the buildings of buildings.pmtiles (zoom 14, layer b) in small squares of 1/8 tile (about 290 m), each building once.
+"""Adds up the buildings of buildings.pmtiles (zoom 14, layer b) in small squares of 1/16 tile (about 147 m), each building once.
 python pipelines/solid/grid.py buildings.pmtiles grid.npz
-Result: x, y (numbers of a tile of zoom 17), n buildings, a roof area m2, ah = sum of area * height in dm, p = height in dm below which 85 % of the roof area lies."""
+Result: x, y (numbers of a tile of zoom 18), n buildings, a roof area m2, ah = sum of area * height in dm, p = height in dm below which 85 % of the roof area lies."""
 import gzip, sys
 from concurrent.futures import ProcessPoolExecutor
 import numpy as np
 
-SPLIT = 8
+SPLIT = 16
 
 
 def middle(geometry, extent):
