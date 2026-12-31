@@ -1,0 +1,89 @@
+[
+ {
+  "n": 0,
+  "url": "https://en.wikipedia.org/wiki/Narasaraopet_Municipality",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 133682,
+  "text": 9181
+ },
+ {
+  "n": 1,
+  "url": "https://palnadu.ap.gov.in/?p=2733",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 128824,
+  "text": 5196
+ },
+ {
+  "n": 2,
+  "url": "https://www.inkl.com/news/andhra-pradesh-dearth-of-raw-material-takes-a-toll-on-limestone-industry-in-guntur",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 66113,
+  "text": 6726
+ },
+ {
+  "n": 3,
+  "url": "https://en.wikipedia.org/wiki/Macherla_railway_station",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 157287,
+  "text": 9406
+ },
+ {
+  "n": 4,
+  "url": "https://en.wikipedia.org/wiki/Nadikudi",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 107431,
+  "text": 8517
+ },
+ {
+  "n": 5,
+  "url": "https://en.wikipedia.org/wiki/Kotappakonda",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 90395,
+  "text": 7384
+ },
+ {
+  "n": 6,
+  "url": "https://en.wikipedia.org/wiki/Nadikudi_Junction_railway_station",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 177208,
+  "text": 11503
+ },
+ {
+  "n": 7,
+  "url": "https://en.wikipedia.org/wiki/Palnadu",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 114288,
+  "text": 6463
+ },
+ {
+  "n": 8,
+  "url": "https://cdma.ap.gov.in/en/about-chilakaluripet-municipality",
+  "error": "http 404"
+ },
+ {
+  "n": 9,
+  "url": "https://cdma.ap.gov.in/en/about-macherla-municipality",
+  "error": "http 404"
+ },
+ {
+  "n": 10,
+  "url": "https://cdma.ap.gov.in/en/about-narasaraopet-municipality",
+  "error": "http 404"
+ },
+ {
+  "n": 11,
+  "url": "https://palnadu.ap.gov.in/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 189151,
+  "text": 5007
+ }
+]
