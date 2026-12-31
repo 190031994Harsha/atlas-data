@@ -1,0 +1,86 @@
+[
+ {
+  "n": 0,
+  "url": "https://en.wikipedia.org/wiki/Gudivada",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 239035,
+  "text": 21583
+ },
+ {
+  "n": 1,
+  "url": "https://en.wikipedia.org/wiki/Gudivada_Junction_railway_station",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 141995,
+  "text": 11483
+ },
+ {
+  "n": 2,
+  "url": "https://en.wikipedia.org/wiki/Akkineni_Nageswara_Rao_College",
+  "error": "http 404"
+ },
+ {
+  "n": 3,
+  "url": "https://en.wikipedia.org/wiki/Pedana",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 179480,
+  "text": 14983
+ },
+ {
+  "n": 4,
+  "url": "https://en.wikipedia.org/wiki/Pedana_kalamkari",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 88817,
+  "text": 4796
+ },
+ {
+  "n": 5,
+  "url": "https://krishna.ap.gov.in/one-district-one-product/",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 6,
+  "url": "https://rural.tourism.gov.in/pedana-destination.html",
+  "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+ },
+ {
+  "n": 7,
+  "url": "https://en.wikipedia.org/wiki/Vuyyuru",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 200467,
+  "text": 19855
+ },
+ {
+  "n": 8,
+  "url": "https://www.kcpsugar.com/?p=894",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 180975,
+  "text": 5962
+ },
+ {
+  "n": 9,
+  "url": "https://krishna.ap.gov.in/district-produce/industries/",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 10,
+  "url": "https://en.wikipedia.org/wiki/YSR_Tadigadapa",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 109119,
+  "text": 7253
+ },
+ {
+  "n": 11,
+  "url": "https://en.wikipedia.org/wiki/Velagapudi_Ramakrishna_Siddhartha_Engineering_College",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 136192,
+  "text": 9760
+ }
+]
