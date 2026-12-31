@@ -1,0 +1,92 @@
+[
+ {
+  "n": 0,
+  "url": "https://en.wikipedia.org/wiki/Duggirala_Gopalakrishnayya",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 163498,
+  "text": 13514
+ },
+ {
+  "n": 1,
+  "url": "https://bizzbuzz.news/bizz-talk/vizianagaram-industry-reeling-under-pressure-773900",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 256827,
+  "text": 3497
+ },
+ {
+  "n": 2,
+  "url": "https://en.wikipedia.org/wiki/Bhavanarayana_Temple,_Bapatla",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 245847,
+  "text": 19205
+ },
+ {
+  "n": 3,
+  "url": "https://en.wikipedia.org/wiki/Champavathi_River",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 121160,
+  "text": 7741
+ },
+ {
+  "n": 4,
+  "url": "https://en.wikipedia.org/wiki/Maharajah's_Institute_of_Medical_Sciences",
+  "error": "http 404"
+ },
+ {
+  "n": 5,
+  "url": "https://www.mimsvzm.org/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 253961,
+  "text": 6245
+ },
+ {
+  "n": 6,
+  "url": "https://en.wikipedia.org/wiki/List_of_urban_local_bodies_in_Andhra_Pradesh",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 205801,
+  "text": 20114
+ },
+ {
+  "n": 7,
+  "url": "https://en.wikipedia.org/wiki/Ponnur",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 199095,
+  "text": 17320
+ },
+ {
+  "n": 8,
+  "url": "https://en.wikipedia.org/wiki/Bapatla",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 294555,
+  "text": 27810
+ },
+ {
+  "n": 9,
+  "url": "https://templesinindiainfo.com/?p=16561",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 79794,
+  "text": 6640
+ },
+ {
+  "n": 10,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/andhra-pradesh-nellimarla-jute-mill-shut-down-employees-in-trouble-1309275",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 368372,
+  "text": 3381
+ },
+ {
+  "n": 11,
+  "url": "https://en.wikipedia.org/wiki/Perala,_Bapatla_district",
+  "error": "http 404"
+ }
+]
