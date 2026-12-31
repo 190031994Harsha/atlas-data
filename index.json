@@ -1,0 +1,47 @@
+[
+ {
+  "n": 0,
+  "url": "https://ddnews.gov.in/en/mopsw-year-end-review-2026-major-ports-handle-record-915-17-mt-cargo-inland-waterways-movement-rises-to-218-mt/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 79978,
+  "text": 23623
+ },
+ {
+  "n": 1,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/tungabhadra-dam-ready-for-full-storage-1962515",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 367720,
+  "text": 3798
+ },
+ {
+  "n": 2,
+  "url": "https://en.wikipedia.org/wiki/Tungabhadra_Dam",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 212715,
+  "text": 27238
+ },
+ {
+  "n": 3,
+  "url": "https://en.wikipedia.org/wiki/Upper_Bhadra_Project",
+  "error": "http 404"
+ },
+ {
+  "n": 4,
+  "url": "https://news.webindia123.com/news/Articles/India/20261220/4535170.html",
+  "status": 200,
+  "type": "text/html",
+  "bytes": 48373,
+  "text": 8577
+ },
+ {
+  "n": 5,
+  "url": "https://en.wikipedia.org/wiki/Pavagada_Solar_Park",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 203546,
+  "text": 19375
+ }
+]
