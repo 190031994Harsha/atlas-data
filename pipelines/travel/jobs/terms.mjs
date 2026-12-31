@@ -1,0 +1,21 @@
+import { chromium } from 'playwright';
+import { writeFileSync } from 'node:fs';
+const words = /third.part|commercial|attribut|combin|display|cach|traffic|logo|copyright|map api|maps api|free|evaluat|public|overlay|layer|key|india|region|territor|restrict|shall not|may not|must not|deriv|store|open ?street|end user|navigation|real.time/i;
+const b = await chromium.launch(), out = [];
+for (const url of ['https://docs.tomtom.com/legal/terms-and-conditions', 'https://www.here.com/en-gb/terms/here-platform-terms', 'https://www.here.com/en-gb/terms/documentation-license']) {
+  const p = await b.newPage({ locale: 'en-GB' }), seen = [];
+  p.on('response', (r) => { const t = r.headers()['content-type'] ?? ''; if (/json|pdf|html|plain|markdown/.test(t)) seen.push(`${r.status()} ${t} ${r.url().slice(0, 200)}`); });
+  try {
+    const r = await p.goto(url, { timeout: 60000, waitUntil: 'networkidle' }).catch((e) => ({ status: () => String(e).slice(0, 80) }));
+    await p.waitForTimeout(5000);
+    const links = await p.$$eval('main a, main button, main summary, main iframe, iframe, [role=tab]', (l) => l.map((e) => `${e.tagName} ${(e.textContent || '').trim().slice(0, 80)} ${e.href || e.src || ''}`));
+    let text = '';
+    for (const f of p.frames()) text += '\n' + await f.evaluate(() => document.body?.innerText ?? '').catch(() => '');
+    const lines = text.split('\n').map((l) => l.trim()).filter(Boolean);
+    const keep = lines.flatMap((l) => l.length < 90 ? [l] : l.split(/(?<=[.;])\s+/).filter((s) => words.test(s)));
+    out.push(`=== ${url} -> ${p.url()} ${r?.status()} ${text.length} letters\n--- links\n${[...new Set(links)].slice(0, 80).join('\n')}\n--- loaded\n${seen.slice(0, 40).join('\n')}\n--- lines\n${keep.join('\n')}`);
+  } catch (e) { out.push(`=== ${url} ${String(e).slice(0, 200)}`); }
+  await p.close();
+}
+writeFileSync('work/out/terms.txt', out.join('\n\n'));
+await b.close();
