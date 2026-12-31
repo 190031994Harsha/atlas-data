@@ -1,0 +1,92 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.energetica-india.net/news/andhra-pradesh-govt-clears-renewable-energy-projects-worth-inr-43358-crore",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 54486,
+  "text": 5503
+ },
+ {
+  "n": 1,
+  "url": "https://deccanchronicle.com/southern-states/andhra-pradesh/ap-govt-clears-2250-mw-adani-pumped-storage-project-in-kadapa-1957943",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 367812,
+  "text": 3400
+ },
+ {
+  "n": 2,
+  "url": "https://powerline.net.in/2026/05/22/andhra-pradesh-approves-2250-mw-adani-pumped-storage-project-in-kadapa/",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 248896,
+  "text": 4883
+ },
+ {
+  "n": 3,
+  "url": "https://uniindia.com/ap-adani-green-to-develop-2-250-mw-gandikota-2-pumped-storage-project/south/news/3848982.html",
+  "error": "http 404"
+ },
+ {
+  "n": 4,
+  "url": "https://newprojectstracker.com/capex-news/sipb-clears-rs-121-lakh-crore-investment-proposals-in-andhra-pradesh",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 3531911,
+  "text": 260331
+ },
+ {
+  "n": 5,
+  "url": "https://www.angelone.in/news/economy/andhra-pradesh-govt-approves-2-600-mw-renewable-energy-projects-worth-43-358-crore",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 225562,
+  "text": 17746
+ },
+ {
+  "n": 6,
+  "url": "https://powerline.net.in/2025/01/06/andhra-pradesh-government-approves-major-energy-projects-worth-rs-27-23-billion/",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 250225,
+  "text": 5392
+ },
+ {
+  "n": 7,
+  "url": "https://adrnewsbullet.blogspot.com/2025/04/andhra-approved-two-renewable-energy.html",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 26694,
+  "text": 2735
+ },
+ {
+  "n": 8,
+  "url": "https://www.newprojectstracker.com/capex-news/andhra-pradesh-govt-approves-two-renewable-energy-projects",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 3531903,
+  "text": 260809
+ },
+ {
+  "n": 9,
+  "url": "https://www.siasat.com/ap-min-lokesh-inaugurates-saels-600-mw-solar-projects-in-kadapa-3475325/amp/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 150166,
+  "text": 6935
+ },
+ {
+  "n": 10,
+  "url": "https://cea.nic.in/wp-content/uploads/hpi/2026/06/Status_of_PSP_Development_in_India.pdf",
+  "error": "http 404"
+ },
+ {
+  "n": 11,
+  "url": "https://swarajyamag.com/amp/story/news-brief/andhra-pradesh-clears-adanis-2250-mw-gandikota-2-pumped-storage-project-in-ysr-kadapa",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 62807,
+  "text": 3827
+ }
+]
