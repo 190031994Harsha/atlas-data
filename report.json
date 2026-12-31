@@ -1,0 +1,323 @@
+[
+ {
+  "api": 33,
+  "tests": [
+   {
+    "name": "installs and starts",
+    "ok": true,
+    "seconds": 48,
+    "proof": {
+     "install": "Success",
+     "questions_left": 60,
+     "ready_ms": 26462,
+     "listening": true,
+     "info": {
+      "version": "trial 1",
+      "sdk": 33,
+      "telugu": false,
+      "ear": true,
+      "probe": true,
+      "trip": false,
+      "asked": 229,
+      "outside": 92
+     },
+     "tier": 1
+    }
+   }
+  ],
+  "facts": {
+   "webview": "109.<number>.123",
+   "android": "13"
+  },
+  "minutes": 0.8
+ },
+ {
+  "api": 33,
+  "tests": [
+   {
+    "name": "installs and starts",
+    "ok": true,
+    "seconds": 35,
+    "proof": {
+     "install": "Success",
+     "questions_left": 57,
+     "ready_ms": 18457,
+     "listening": true,
+     "info": {
+      "version": "trial 1",
+      "sdk": 33,
+      "telugu": false,
+      "ear": true,
+      "probe": true,
+      "trip": false,
+      "asked": 219,
+      "outside": 84
+     },
+     "tier": 1
+    }
+   }
+  ],
+  "facts": {
+   "webview": "109.<number>.123",
+   "android": "13"
+  },
+  "minutes": 0.6
+ },
+ {
+  "api": 33,
+  "tests": [
+   {
+    "name": "installs and starts",
+    "ok": true,
+    "seconds": 30,
+    "proof": {
+     "install": "Success",
+     "questions_left": 59,
+     "ready_ms": 15786,
+     "listening": true,
+     "info": {
+      "version": "trial 1",
+      "sdk": 33,
+      "telugu": false,
+      "ear": true,
+      "probe": true,
+      "trip": false,
+      "asked": 222,
+      "outside": 84
+     },
+     "tier": 1
+    }
+   }
+  ],
+  "facts": {
+   "webview": "109.<number>.123",
+   "android": "13"
+  },
+  "minutes": 0.5
+ },
+ {
+  "api": 33,
+  "tests": [
+   {
+    "name": "installs and starts",
+    "ok": true,
+    "seconds": 31,
+    "proof": {
+     "install": "Success",
+     "questions_left": 44,
+     "ready_ms": 16432,
+     "listening": true,
+     "info": {
+      "version": "trial 1",
+      "sdk": 33,
+      "telugu": false,
+      "ear": true,
+      "probe": true,
+      "trip": false,
+      "asked": 220,
+      "outside": 84
+     },
+     "tier": 1
+    }
+   }
+  ],
+  "facts": {
+   "webview": "109.<number>.123",
+   "android": "13"
+  },
+  "minutes": 0.5
+ },
+ {
+  "api": 33,
+  "tests": [
+   {
+    "name": "installs and starts",
+    "ok": true,
+    "seconds": 37,
+    "proof": {
+     "install": "Success",
+     "questions_left": 53,
+     "ready_ms": 19031,
+     "listening": true,
+     "info": {
+      "version": "trial 1",
+      "sdk": 33,
+      "telugu": false,
+      "ear": true,
+      "probe": true,
+      "trip": false,
+      "asked": 229,
+      "outside": 92
+     },
+     "tier": 1
+    }
+   }
+  ],
+  "facts": {
+   "webview": "109.<number>.123",
+   "android": "13"
+  },
+  "minutes": 0.6
+ },
+ {
+  "api": 33,
+  "tests": [
+   {
+    "name": "installs and starts",
+    "ok": true,
+    "seconds": 35,
+    "proof": {
+     "install": "Success",
+     "questions_left": 0,
+     "address_written_by_the_test": true,
+     "ready_ms": 21526,
+     "listening": true,
+     "info": {
+      "version": "trial 1",
+      "sdk": 33,
+      "telugu": false,
+      "ear": true,
+      "probe": true,
+      "trip": false,
+      "asked": 227,
+      "outside": 90
+     },
+     "tier": 1
+    }
+   }
+  ],
+  "facts": {
+   "webview": "109.<number>.123",
+   "android": "13"
+  },
+  "minutes": 0.6
+ },
+ {
+  "api": 33,
+  "tests": [
+   {
+    "name": "installs and starts",
+    "ok": true,
+    "seconds": 39,
+    "proof": {
+     "install": "Success",
+     "questions_left": 59,
+     "ready_ms": 23032,
+     "listening": true,
+     "info": {
+      "version": "trial 1",
+      "sdk": 33,
+      "telugu": false,
+      "ear": true,
+      "probe": true,
+      "trip": false,
+      "asked": 222,
+      "outside": 85
+     },
+     "tier": 1
+    }
+   }
+  ],
+  "facts": {
+   "webview": "109.<number>.123",
+   "android": "13"
+  },
+  "minutes": 0.7
+ },
+ {
+  "api": 33,
+  "tests": [
+   {
+    "name": "installs and starts",
+    "ok": true,
+    "seconds": 30,
+    "proof": {
+     "install": "Success",
+     "questions_left": 60,
+     "ready_ms": 12405,
+     "listening": true,
+     "info": {
+      "version": "trial 1",
+      "sdk": 33,
+      "telugu": false,
+      "ear": true,
+      "probe": true,
+      "trip": false,
+      "asked": 222,
+      "outside": 84
+     },
+     "tier": 1
+    }
+   }
+  ],
+  "facts": {
+   "webview": "109.<number>.123",
+   "android": "13"
+  },
+  "minutes": 0.5
+ },
+ {
+  "api": 33,
+  "tests": [
+   {
+    "name": "installs and starts",
+    "ok": true,
+    "seconds": 45,
+    "proof": {
+     "install": "Success",
+     "questions_left": 58,
+     "ready_ms": 18436,
+     "listening": true,
+     "info": {
+      "version": "trial 1",
+      "sdk": 33,
+      "telugu": false,
+      "ear": true,
+      "probe": true,
+      "trip": false,
+      "asked": 229,
+      "outside": 92
+     },
+     "tier": 1
+    }
+   }
+  ],
+  "facts": {
+   "webview": "109.<number>.123",
+   "android": "13"
+  },
+  "minutes": 0.8
+ },
+ {
+  "api": 33,
+  "tests": [
+   {
+    "name": "installs and starts",
+    "ok": true,
+    "seconds": 28,
+    "proof": {
+     "install": "Success",
+     "questions_left": 59,
+     "ready_ms": 14961,
+     "listening": true,
+     "info": {
+      "version": "trial 1",
+      "sdk": 33,
+      "telugu": false,
+      "ear": true,
+      "probe": true,
+      "trip": false,
+      "asked": 222,
+      "outside": 84
+     },
+     "tier": 1
+    }
+   }
+  ],
+  "facts": {
+   "webview": "109.<number>.123",
+   "android": "13"
+  },
+  "minutes": 0.5
+ }
+]

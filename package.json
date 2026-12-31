@@ -1,0 +1,75 @@
+{
+ "probe": {
+  "bytes": 7892314,
+  "package": "in.bharatatlas.trial",
+  "version": "trial 1",
+  "min": "26",
+  "target": "36",
+  "permissions": [
+   "android.permission.ACCESS_COARSE_LOCATION",
+   "android.permission.ACCESS_FINE_LOCATION",
+   "android.permission.ACCESS_NETWORK_STATE",
+   "android.permission.CAMERA",
+   "android.permission.FOREGROUND_SERVICE",
+   "android.permission.FOREGROUND_SERVICE_LOCATION",
+   "android.permission.INTERNET",
+   "android.permission.POST_NOTIFICATIONS",
+   "android.permission.RECORD_AUDIO",
+   "android.permission.VIBRATE",
+   "android.permission.WAKE_LOCK"
+  ],
+  "more": [],
+  "missing": [],
+  "debuggable": true,
+  "looked_into": 715,
+  "holds_account_name": 0,
+  "backup_off": true,
+  "largest": {
+   "assets/site/models": 3612985,
+   "assets/site/assets": 3370968,
+   "assets/site/share": 496694,
+   "assets/site/icons": 136707,
+   "classes2.dex": 76699,
+   "assets/site/android.js": 33716,
+   "resources.arsc": 14244,
+   "assets/site/licences.txt": 11271
+  }
+ },
+ "bharat-atlas-trial": {
+  "bytes": 6667574,
+  "package": "in.bharatatlas.trial",
+  "version": "trial 1",
+  "min": "26",
+  "target": "36",
+  "permissions": [
+   "android.permission.ACCESS_COARSE_LOCATION",
+   "android.permission.ACCESS_FINE_LOCATION",
+   "android.permission.ACCESS_NETWORK_STATE",
+   "android.permission.CAMERA",
+   "android.permission.FOREGROUND_SERVICE",
+   "android.permission.FOREGROUND_SERVICE_LOCATION",
+   "android.permission.INTERNET",
+   "android.permission.POST_NOTIFICATIONS",
+   "android.permission.RECORD_AUDIO",
+   "android.permission.VIBRATE",
+   "android.permission.WAKE_LOCK"
+  ],
+  "more": [],
+  "missing": [],
+  "debuggable": false,
+  "looked_into": 718,
+  "holds_account_name": 0,
+  "backup_off": true,
+  "largest": {
+   "assets/site/models": 2897622,
+   "assets/site/assets": 2815314,
+   "assets/site/share": 496694,
+   "assets/site/icons": 136701,
+   "classes.dex": 64918,
+   "META-INF": 63722,
+   "assets/site/android.js": 29744,
+   "resources.arsc": 14120
+  }
+ },
+ "wrong": []
+}
