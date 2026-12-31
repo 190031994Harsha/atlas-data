@@ -9,7 +9,8 @@
     81.69979,
     16.44419
    ],
-   "by": "a1"
+   "by": "a1",
+   "checked_by": "a8"
   },
   {
    "id": "o:n10833869585",
@@ -20,7 +21,8 @@
     81.70181,
     16.44013
    ],
-   "by": "a1"
+   "by": "a1",
+   "checked_by": "a8"
   },
   {
    "id": "o:n8791543685",
@@ -31,7 +33,8 @@
     81.68567,
     16.43051
    ],
-   "by": "a1"
+   "by": "a1",
+   "checked_by": "a8"
   },
   {
    "id": "o:w1434007546",
@@ -41,7 +44,8 @@
     81.6755,
     16.42683
    ],
-   "by": "a1"
+   "by": "a1",
+   "checked_by": "a8"
   },
   {
    "id": "o:n7002661077",
@@ -52,7 +56,8 @@
     81.70022,
     16.434
    ],
-   "by": "a1"
+   "by": "a1",
+   "checked_by": "a8"
   },
   {
    "id": "o:n6776314124",
@@ -62,27 +67,8 @@
     81.69043,
     16.43578
    ],
-   "by": "a1"
-  },
-  {
-   "id": "ov:830f691a-f00f-4dd5-a383-6a1efad0c713",
-   "en": "Sri Y N College",
-   "k": "learn",
-   "at": [
-    81.70268,
-    16.43369
-   ],
-   "by": "a1"
-  },
-  {
-   "id": "ov:c67eab1f-fb0f-447c-a8e7-fd3e5d4c4863",
-   "en": "Swarnandhra College of Engineering and Technology",
-   "k": "learn",
-   "at": [
-    81.65792,
-    16.41938
-   ],
-   "by": "a1"
+   "by": "a1",
+   "checked_by": "a8"
   }
  ],
  "quarters": [
@@ -93,7 +79,8 @@
     81.67633,
     16.4297
    ],
-   "by": "a1"
+   "by": "a1",
+   "checked_by": "a8"
   },
   {
    "en": "Weavers Colony",
@@ -102,7 +89,8 @@
     81.68173,
     16.42433
    ],
-   "by": "a1"
+   "by": "a1",
+   "checked_by": "a8"
   },
   {
    "en": "Royapeta",
@@ -110,7 +98,8 @@
     81.69368,
     16.43583
    ],
-   "by": "a1"
+   "by": "a1",
+   "checked_by": "a8"
   },
   {
    "en": "Lakshmaneswaram",
@@ -119,7 +108,8 @@
     81.69045,
     16.41908
    ],
-   "by": "a1"
+   "by": "a1",
+   "checked_by": "a8"
   },
   {
    "en": "Chinamamidipalli",
@@ -128,7 +118,8 @@
     81.7028,
     16.45069
    ],
-   "by": "a1"
+   "by": "a1",
+   "checked_by": "a8"
   },
   {
    "en": "NTR Colony",
@@ -137,7 +128,8 @@
     81.68803,
     16.42965
    ],
-   "by": "a1"
+   "by": "a1",
+   "checked_by": "a8"
   },
   {
    "en": "AP Housing Board Colony",
@@ -146,7 +138,8 @@
     81.67938,
     16.42696
    ],
-   "by": "a1"
+   "by": "a1",
+   "checked_by": "a8"
   },
   {
    "en": "Saripalle",
@@ -155,7 +148,8 @@
     81.68599,
     16.45689
    ],
-   "by": "a1"
+   "by": "a1",
+   "checked_by": "a8"
   }
  ],
  "facts": [
@@ -165,7 +159,8 @@
    "as_of": "2024",
    "kind": "reported",
    "page": 1,
-   "by": "a1"
+   "by": "a1",
+   "checked_by": "a8"
   },
   {
    "en": "The crochet lace park at Rustumbada was set up in 2000 with help from the central government.",
@@ -173,7 +168,8 @@
    "as_of": "2024",
    "kind": "reported",
    "page": 1,
-   "by": "a1"
+   "by": "a1",
+   "checked_by": "a8"
   },
   {
    "en": "The Dutch came to Narasapur in 1626 and used it as a port. Ships and boats were built here.",
@@ -181,7 +177,8 @@
    "as_of": "1626",
    "kind": "reported",
    "page": 0,
-   "by": "a1"
+   "by": "a1",
+   "checked_by": "a8"
   }
  ],
  "pages": [
@@ -228,19 +225,19 @@
   },
   {
    "title": {
-    "en": "The old port",
-    "te": "పాత ఓడరేవు"
+    "en": "A port of the Dutch",
+    "te": "డచ్చివారి ఓడరేవు"
    },
    "text": {
-    "en": "The Dutch came in 1626 and used Narasapur as a port. Ships and boats were built here.",
-    "te": "డచ్చివారు 1626లో వచ్చి నరసాపురాన్ని ఓడరేవుగా వాడుకున్నారు. ఇక్కడ ఓడలు, పడవలు తయారయ్యేవి."
+    "en": "The Dutch came in 1626 and used Narasapur as a port. Ships and boats were built in the town. The map does not show where the port stood.",
+    "te": "డచ్చివారు 1626లో వచ్చి నరసాపురాన్ని ఓడరేవుగా వాడుకున్నారు. ఊళ్లో ఓడలు, పడవలు తయారయ్యేవి. ఓడరేవు ఎక్కడ ఉండేదో మ్యాప్‌లో లేదు."
    },
    "at": [
-    81.7075,
-    16.4375
+    81.7015,
+    16.4386
    ],
-   "zoom": 15.5,
-   "pitch": 55,
+   "zoom": 14.6,
+   "pitch": 50,
    "bearing": 60,
    "pages": [
     0
@@ -342,10 +339,12 @@
  },
  "read": {
   "tour": {
-   "by": "a1"
+   "by": "a1",
+   "checked_by": "a8"
   },
   "ride": {
-   "by": "a1"
+   "by": "a1",
+   "checked_by": "a8"
   }
  }
 }

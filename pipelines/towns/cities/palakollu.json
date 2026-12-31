@@ -9,7 +9,8 @@
     81.71728,
     16.52141
    ],
-   "by": "a1"
+   "by": "a1",
+   "checked_by": "a8"
   },
   {
    "id": "o:n10833869583",
@@ -20,7 +21,8 @@
     81.72652,
     16.51577
    ],
-   "by": "a1"
+   "by": "a1",
+   "checked_by": "a8"
   },
   {
    "id": "o:n6779951402",
@@ -31,7 +33,8 @@
     81.72731,
     16.51673
    ],
-   "by": "a1"
+   "by": "a1",
+   "checked_by": "a8"
   },
   {
    "id": "o:w1227757567",
@@ -42,7 +45,8 @@
     81.72787,
     16.51511
    ],
-   "by": "a1"
+   "by": "a1",
+   "checked_by": "a8"
   },
   {
    "id": "o:n7793049079",
@@ -53,7 +57,8 @@
     81.72128,
     16.51231
    ],
-   "by": "a1"
+   "by": "a1",
+   "checked_by": "a8"
   },
   {
    "id": "o:w1246305715",
@@ -64,7 +69,8 @@
     81.73875,
     16.51841
    ],
-   "by": "a1"
+   "by": "a1",
+   "checked_by": "a8"
   },
   {
    "id": "o:w1246304502",
@@ -75,7 +81,8 @@
     81.73834,
     16.51537
    ],
-   "by": "a1"
+   "by": "a1",
+   "checked_by": "a8"
   },
   {
    "id": "o:w1246308291",
@@ -86,7 +93,8 @@
     81.74392,
     16.51249
    ],
-   "by": "a1"
+   "by": "a1",
+   "checked_by": "a8"
   },
   {
    "id": "o:w1324198452",
@@ -96,7 +104,8 @@
     81.73731,
     16.51686
    ],
-   "by": "a1"
+   "by": "a1",
+   "checked_by": "a8"
   },
   {
    "id": "o:w572132328",
@@ -107,7 +116,8 @@
     81.73104,
     16.52347
    ],
-   "by": "a1"
+   "by": "a1",
+   "checked_by": "a8"
   },
   {
    "id": "o:n6779982567",
@@ -118,7 +128,8 @@
     81.73403,
     16.51975
    ],
-   "by": "a1"
+   "by": "a1",
+   "checked_by": "a8"
   },
   {
    "id": "o:n6779816214",
@@ -129,7 +140,8 @@
     81.73623,
     16.51668
    ],
-   "by": "a1"
+   "by": "a1",
+   "checked_by": "a8"
   },
   {
    "id": "o:n2965547431",
@@ -140,7 +152,8 @@
     81.69952,
     16.53414
    ],
-   "by": "a1"
+   "by": "a1",
+   "checked_by": "a8"
   }
  ],
  "quarters": [
@@ -150,7 +163,8 @@
     81.7259,
     16.52547
    ],
-   "by": "a1"
+   "by": "a1",
+   "checked_by": "a8"
   },
   {
    "en": "Lutheranpeta",
@@ -158,7 +172,8 @@
     81.74001,
     16.51707
    ],
-   "by": "a1"
+   "by": "a1",
+   "checked_by": "a8"
   },
   {
    "en": "Pullapalle",
@@ -166,7 +181,8 @@
     81.71049,
     16.52098
    ],
-   "by": "a1"
+   "by": "a1",
+   "checked_by": "a8"
   },
   {
    "en": "Ullamparru",
@@ -174,7 +190,8 @@
     81.72806,
     16.53238
    ],
-   "by": "a1"
+   "by": "a1",
+   "checked_by": "a8"
   },
   {
    "en": "Chintaparru",
@@ -183,7 +200,8 @@
     81.69871,
     16.53032
    ],
-   "by": "a1"
+   "by": "a1",
+   "checked_by": "a8"
   },
   {
    "en": "Konteru",
@@ -192,7 +210,8 @@
     81.75425,
     16.50427
    ],
-   "by": "a1"
+   "by": "a1",
+   "checked_by": "a8"
   },
   {
    "en": "Varidhanam",
@@ -201,7 +220,8 @@
     81.7334,
     16.49626
    ],
-   "by": "a1"
+   "by": "a1",
+   "checked_by": "a8"
   },
   {
    "en": "Peddagunta",
@@ -209,7 +229,8 @@
     81.70831,
     16.51029
    ],
-   "by": "a1"
+   "by": "a1",
+   "checked_by": "a8"
   }
  ],
  "facts": [
@@ -219,7 +240,8 @@
    "as_of": "1613",
    "kind": "reported",
    "page": 0,
-   "by": "a1"
+   "by": "a1",
+   "checked_by": "a8"
   },
   {
    "en": "The town lives mainly from farming, food processing, rice milling and trade.",
@@ -227,7 +249,8 @@
    "as_of": "2026",
    "kind": "reported",
    "page": 0,
-   "by": "a1"
+   "by": "a1",
+   "checked_by": "a8"
   },
   {
    "en": "The Ksheera Ramalingeswara temple is one of the five Pancharama temples of Shiva.",
@@ -235,7 +258,8 @@
    "as_of": "2026",
    "kind": "reported",
    "page": 2,
-   "by": "a1"
+   "by": "a1",
+   "checked_by": "a8"
   }
  ],
  "pages": [
@@ -324,7 +348,7 @@
   {
    "title": {
     "en": "Shambhuni Cheruvu",
-    "te": "పెద్ద చెరువు"
+    "te": "రోడ్డు పక్కన చెరువు"
    },
    "text": {
     "en": "Can you find the tank beside the Achanta road? The map calls it Shambhuni Cheruvu.",
@@ -395,10 +419,12 @@
  },
  "read": {
   "tour": {
-   "by": "a1"
+   "by": "a1",
+   "checked_by": "a8"
   },
   "ride": {
-   "by": "a1"
+   "by": "a1",
+   "checked_by": "a8"
   }
  }
 }
