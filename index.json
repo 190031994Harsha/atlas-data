@@ -1,0 +1,50 @@
+[
+ {
+  "n": 0,
+  "url": "https://en.wikipedia.org/wiki/Dr_Narla_Tata_Rao_Thermal_Power_Station",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 108457,
+  "text": 7987
+ },
+ {
+  "n": 1,
+  "url": "https://te.wikipedia.org/wiki/%E0%B0%9C%E0%B0%97%E0%B1%8D%E0%B0%97%E0%B0%AF%E0%B1%8D%E0%B0%AF%E0%B0%AA%E0%B1%87%E0%B0%9F",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 187406,
+  "text": 11240
+ },
+ {
+  "n": 2,
+  "url": "https://te.wikipedia.org/wiki/%E0%B0%A8%E0%B0%BE%E0%B0%B0%E0%B1%8D%E0%B0%B2_%E0%B0%A4%E0%B0%BE%E0%B0%A4%E0%B0%BE%E0%B0%B0%E0%B0%BE%E0%B0%B5%E0%B1%81",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 107668,
+  "text": 5593
+ },
+ {
+  "n": 3,
+  "url": "https://te.wikipedia.org/wiki/%E0%B0%95%E0%B0%BE%E0%B0%A8%E0%B1%82%E0%B0%B0%E0%B1%81",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 64818,
+  "text": 2141
+ },
+ {
+  "n": 4,
+  "url": "https://te.wikipedia.org/wiki/%E0%B0%89%E0%B0%AF%E0%B1%8D%E0%B0%AF%E0%B1%82%E0%B0%B0%E0%B1%81",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 236762,
+  "text": 16956
+ },
+ {
+  "n": 5,
+  "url": "https://en.wikipedia.org/wiki/Pedana",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 179480,
+  "text": 14983
+ }
+]
