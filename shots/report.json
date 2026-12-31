@@ -1,0 +1,147 @@
+[
+ {
+  "name": "globe",
+  "ready": true,
+  "readyMs": 6809,
+  "megabytes": 2.16,
+  "kilobytes": {
+   "SITE": 1468,
+   "gibs.earthdata.nasa.gov": 657,
+   "raw.githubusercontent.com": 34
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 ()"
+  ]
+ },
+ {
+  "name": "ama",
+  "ready": true,
+  "readyMs": 6106,
+  "megabytes": 4.38,
+  "kilobytes": {
+   "SITE": 3088,
+   "gibs.earthdata.nasa.gov": 11,
+   "tiles.maps.eox.at": 258,
+   "tiles.mapterhorn.com": 960,
+   "thumb.wikimedia.org": 30,
+   "raw.githubusercontent.com": 35
+  },
+  "errors": []
+ },
+ {
+  "name": "phone-te",
+  "ready": true,
+  "readyMs": 6904,
+  "megabytes": 3.28,
+  "kilobytes": {
+   "SITE": 2763,
+   "tiles.mapterhorn.com": 299,
+   "gibs.earthdata.nasa.gov": 11,
+   "tiles.maps.eox.at": 66,
+   "thumb.wikimedia.org": 105,
+   "raw.githubusercontent.com": 35
+  },
+  "errors": []
+ },
+ {
+  "name": "india",
+  "ready": true,
+  "readyMs": 7184,
+  "megabytes": 4,
+  "kilobytes": {
+   "SITE": 2587,
+   "gibs.earthdata.nasa.gov": 1381,
+   "raw.githubusercontent.com": 35
+  },
+  "errors": []
+ },
+ {
+  "name": "ama35",
+  "ready": true,
+  "readyMs": 7235,
+  "megabytes": 4.5,
+  "kilobytes": {
+   "SITE": 3203,
+   "gibs.earthdata.nasa.gov": 11,
+   "tiles.maps.eox.at": 258,
+   "tiles.mapterhorn.com": 961,
+   "thumb.wikimedia.org": 30,
+   "raw.githubusercontent.com": 35
+  },
+  "errors": []
+ },
+ {
+  "name": "guntur",
+  "ready": true,
+  "readyMs": 7227,
+  "megabytes": 3.87,
+  "kilobytes": {
+   "SITE": 3596,
+   "tiles.mapterhorn.com": 169,
+   "gibs.earthdata.nasa.gov": 11,
+   "tiles.maps.eox.at": 58,
+   "raw.githubusercontent.com": 35
+  },
+  "errors": []
+ },
+ {
+  "name": "state",
+  "ready": true,
+  "readyMs": 8894,
+  "megabytes": 3.31,
+  "kilobytes": {
+   "SITE": 2955,
+   "gibs.earthdata.nasa.gov": 323,
+   "tiles.mapterhorn.com": 1,
+   "raw.githubusercontent.com": 35
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 ()"
+  ]
+ },
+ {
+  "name": "vizag-night",
+  "ready": true,
+  "readyMs": 8506,
+  "megabytes": 5.39,
+  "kilobytes": {
+   "SITE": 3869,
+   "tiles.mapterhorn.com": 1207,
+   "gibs.earthdata.nasa.gov": 6,
+   "tiles.maps.eox.at": 213,
+   "raw.githubusercontent.com": 35,
+   "thumb.wikimedia.org": 63
+  },
+  "errors": []
+ },
+ {
+  "name": "vja",
+  "ready": true,
+  "readyMs": 6794,
+  "megabytes": 5.27,
+  "kilobytes": {
+   "SITE": 4701,
+   "tiles.mapterhorn.com": 299,
+   "gibs.earthdata.nasa.gov": 11,
+   "tiles.maps.eox.at": 89,
+   "raw.githubusercontent.com": 35,
+   "thumb.wikimedia.org": 139
+  },
+  "errors": [
+   "503 SITE/assets/Own-DK8ZZR91.js",
+   "Failed to load resource: the server responded with a status of 503 ()"
+  ]
+ },
+ {
+  "name": "phone",
+  "ready": true,
+  "readyMs": 6189,
+  "megabytes": 4.25,
+  "kilobytes": {
+   "SITE": 1759,
+   "gibs.earthdata.nasa.gov": 2458,
+   "raw.githubusercontent.com": 34
+  },
+  "errors": []
+ }
+]
