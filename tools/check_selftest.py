@@ -169,6 +169,11 @@ def cut_test(tmp: Path) -> None:
         d = tmp / name[:4]; d.mkdir(); archive(d / name, {first: l}, (14, 14), {})
         r = cc.Report("c"); check_cut.run(tmp / "a.osm", d, r, tmp / "nothing")
         expect(f"{name}: {'left over inside a forbidden area is found' if want else 'trees alone are no finding'}", any(k[0] == "stop" for k in r.rows) == want)
+    root = tmp / "root"; (root / "out/projects/item").mkdir(parents=True); (root / "out/projects/item/lemon.json").write_text(json.dumps({"id": "p:lemon", "at": [w + half / 2, (s + n) / 2]}), "utf-8")
+    seen = []
+    for local in (False, True):
+        r = cc.Report("c"); check_cut.run(tmp / "a.osm", tmp / "nothing", r, root, local); seen.append([k[1] for k in r.rows if k[0] == "stop"])
+    expect("a project inside such an area is found; the public log says only its folder", seen == [["out/projects/item/ (file not named)"], ["out/projects/item/lemon.json"]])
 
 
 if __name__ == "__main__":

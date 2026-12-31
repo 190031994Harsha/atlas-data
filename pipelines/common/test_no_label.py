@@ -151,4 +151,4 @@ def test_initials_in_any_capitals():
         for name in (f"Lemon {w} Gate", f"Lemon {w.title()} Gate", f"lemon {w.lower()} gate"):
             assert not R.name_ok(name) and R.clean({"highway": "bus_stop", "name": name}) is None, w
     assert R.clean({"amenity": "fast_food", "name": "Lemon Sfc Chicken"}) and R.name_ok("Lemon Sharma Stores")
-    assert "space" in R.verdict({"place": "village", "name": "Shar Lemon"}).groups       # the list of villages holds such an entry (units.py)
+    for w in ("NPCIL", "SDSC"): assert R.verdict({"place": "village", "name": f"{w.title()} Lemon"}).groups       # only the first group forgives settlements
