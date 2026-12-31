@@ -1,0 +1,84 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.pninews.com/25th-sipb-meeting-approves-19-projects-with-an-investment-of-rs-120826-crore-to-generate-employment-opportunities-for-7926-people/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 93742,
+  "text": 7531
+ },
+ {
+  "n": 1,
+  "url": "https://www.etvbharat.com/en/business/andhra-pradesh-attracts-rs-38362-crore-investment-proposals-from-adani-kia-saint-gobain-20398-jobs-expected-enn26112102703",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 229704,
+  "text": 7287
+ },
+ {
+  "n": 2,
+  "url": "https://www.etvbharat.com/en/business/andhra-cabinet-clears-jsw-infra-to-operate-ramayapatnam-port-approves-kia-adani-investments-enn26112802079",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 247584,
+  "text": 9374
+ },
+ {
+  "n": 3,
+  "url": "https://parivesh.nic.in/utildoc/136082698_1757588883868.pdf",
+  "error": "URLError: <urlopen error [Errno 111] Connection refused>"
+ },
+ {
+  "n": 4,
+  "url": "https://www.pv-magazine-india.com/2026/03/09/ntpc-green-announces-250-mw-kadapa-solar-project-in-andhra-pradesh-fully-operational",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 199405,
+  "text": 6161
+ },
+ {
+  "n": 5,
+  "url": "https://www.gem.wiki/Kadapa_Ultra_Mega_Solar_Park",
+  "error": "http 404"
+ },
+ {
+  "n": 6,
+  "url": "https://www.wikipedia.org/wiki/Kadapa_Ultra_Mega_Solar_Park",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 134336,
+  "text": 9802
+ },
+ {
+  "n": 7,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/narayana-sravan-launch-2nd-tranche-of-land-pooling-for-amaravati-at-vaddamanu-1929043",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 371212,
+  "text": 4547
+ },
+ {
+  "n": 8,
+  "url": "https://www.lokmattimes.com/national/andhra-pradesh-second-phase-of-land-pooling-begins-in-amaravati/amp",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 78463,
+  "text": 6168
+ },
+ {
+  "n": 9,
+  "url": "https://newsarenaindia.com/states/amaravati-project-enters-second-land-pooling-phase/64135",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 153208,
+  "text": 3809
+ },
+ {
+  "n": 10,
+  "url": "https://www.siasat.com/andhra-pradesh-second-phase-of-land-pooling-begins-in-amaravati-3322408",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 171866,
+  "text": 6433
+ }
+]
