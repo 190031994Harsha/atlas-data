@@ -1,0 +1,26 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349562",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 118471,
+  "text": 20782
+ },
+ {
+  "n": 1,
+  "url": "https://www.greentribunal.gov.in/sites/default/files/news_updates/AFFIDAVIT%20BY%20GOVT.%20OF%20ANDHRA%20PRADESH%20IN%20OA%20NO.%20606%20of%202018%20(COMPLIANCE%20OF%20MSW%20MGT%20RULES,%202016%20AND%20OTHER%20ENVIRONMENTAL%20ISSUES).pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 19202017,
+  "text": 87347
+ },
+ {
+  "n": 2,
+  "url": "https://medicaldialogues.in/amp/news/health/hospital-diagnostics/aiims-mangalagiri-has-commissioned-all-960-sanctioned-beds-jp-nadda-185364",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 126576,
+  "text": 10583
+ }
+]
