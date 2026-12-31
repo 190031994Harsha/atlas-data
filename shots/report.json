@@ -1,0 +1,70 @@
+[
+ {
+  "name": "08-state-day",
+  "ready": true,
+  "readyMs": 3036,
+  "megabytes": 6.88,
+  "kilobytes": {
+   "localhost:4173": 6176,
+   "gibs.earthdata.nasa.gov": 702,
+   "tiles.mapterhorn.com": 0
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 ()",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "CHK0|{\"zoom\":6.4,\"marks\":16,\"real\":16,\"all\":88,\"groups\":{\"landmarks\":9,\"projects\":7},\"nameOverBody\":0,\"pairs\":[],\"bodyOverBody\":0,\"names\":74,\"by\":{\"base-label-city\":11,\"base-label-first\":6,\"units-district-name\":10,\"india-names\":47},\"flat\":[[\"projects-far\",7]],\"solid\":11,\"off",
+   "CHK1|\":[1,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0],\"missing\":[],\"extra\":[],\"chip\":\"16 of 88 shown \u00b7 list\",\"hid\":false,\"waited\":47322}"
+  ]
+ },
+ {
+  "name": "11-krishna-7",
+  "ready": true,
+  "readyMs": 3802,
+  "megabytes": 7.81,
+  "kilobytes": {
+   "localhost:4173": 6617,
+   "gibs.earthdata.nasa.gov": 399,
+   "tiles.maps.eox.at": 539,
+   "tiles.mapterhorn.com": 254
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "CHK0|{\"zoom\":7.2,\"marks\":16,\"real\":16,\"all\":66,\"groups\":{\"landmarks\":10,\"projects\":6},\"nameOverBody\":0,\"pairs\":[],\"bodyOverBody\":0,\"names\":63,\"by\":{\"base-label-city\":15,\"base-label-first\":2,\"solid-names\":5,\"units-district-name\":15,\"india-names\":26},\"flat\":[[\"projects-far\",6]",
+   "CHK1|],\"solid\":11,\"off\":[0,1,1,0,0,1,0,0,1,0,0,0,0,0,0,0],\"missing\":[],\"extra\":[],\"chip\":\"16 of 66 shown \u00b7 list\",\"hid\":false,\"waited\":30213}"
+  ]
+ },
+ {
+  "name": "16-godavari-8-night",
+  "ready": true,
+  "readyMs": 5943,
+  "megabytes": 8.84,
+  "kilobytes": {
+   "localhost:4173": 5912,
+   "gibs.earthdata.nasa.gov": 1570,
+   "tiles.maps.eox.at": 407,
+   "tiles.mapterhorn.com": 954
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "CHK0|{\"zoom\":8,\"marks\":16,\"real\":16,\"all\":159,\"groups\":{\"landmarks\":6,\"projects\":6,\"districts\":2,\"sights\":2},\"nameOverBody\":0,\"pairs\":[],\"bodyOverBody\":0,\"names\":27,\"by\":{\"base-label-city\":9,\"solid-names\":6,\"units-district-name\":8,\"india-names\":3,\"projects-alone\":1},\"flat\":[",
+   "CHK1|[\"projects-pin\",5],[\"projects-alone\",1],[\"projects-district\",2],[\"travel-sights\",2]],\"solid\":7,\"off\":[1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0],\"missing\":[],\"extra\":[],\"chip\":\"16 of 159 shown \u00b7 list\",\"hid\":false,\"waited\":33320}"
+  ]
+ },
+ {
+  "name": "18-srisailam-8.6",
+  "ready": true,
+  "readyMs": 10044,
+  "megabytes": 8.38,
+  "kilobytes": {
+   "localhost:4173": 6048,
+   "gibs.earthdata.nasa.gov": 227,
+   "tiles.maps.eox.at": 681,
+   "tiles.mapterhorn.com": 1421
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "CHK0|{\"zoom\":8.6,\"marks\":13,\"real\":13,\"all\":35,\"groups\":{\"landmarks\":3,\"projects\":6,\"districts\":2,\"sights\":2},\"nameOverBody\":0,\"pairs\":[],\"bodyOverBody\":0,\"names\":20,\"by\":{\"base-label-city\":5,\"solid-names\":3,\"units-district-name\":2,\"india-names\":8,\"base-label-shield\":2},\"fla",
+   "CHK1|t\":[[\"projects-pin\",6],[\"projects-district\",2],[\"travel-sights\",2]],\"solid\":5,\"off\":[1,0,1,0,0,0,0,0,0,0,0,0,0],\"missing\":[],\"extra\":[],\"chip\":\"13 of 35 shown \u00b7 list\",\"hid\":false,\"waited\":54862}"
+  ]
+ }
+]
