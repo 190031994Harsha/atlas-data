@@ -1,0 +1,98 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1533525",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 89107,
+  "text": 9107
+ },
+ {
+  "n": 1,
+  "url": "https://powerline.net.in/2026/06/30/ntpc-declares-commercial-operation-of-unit-2-of-pvunls-patratu-stpp-phase-i/",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 248974,
+  "text": 4792
+ },
+ {
+  "n": 2,
+  "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2236133",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 96865,
+  "text": 11715
+ },
+ {
+  "n": 3,
+  "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2033826",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 98685,
+  "text": 13558
+ },
+ {
+  "n": 4,
+  "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2118895",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 179479,
+  "text": 38568
+ },
+ {
+  "n": 5,
+  "url": "https://patnapress.com/varanasi-kolkata-expressway-bihar-162-km-road-tourism-industry/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 317340,
+  "text": 10998
+ },
+ {
+  "n": 6,
+  "url": "https://www.businesstoday.in/india/story/kashi-bengal-expressway-put-on-fast-track-centre-may-tweak-bengal-stretch-over-wildlife-concerns-530742-2026-05-11",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 775641,
+  "text": 9427
+ },
+ {
+  "n": 7,
+  "url": "https://cag.gov.in/uploads/download_audit_report/2024/03_Executive-Summary-065cdab561be1e6.64616893.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 250216,
+  "text": 22512
+ },
+ {
+  "n": 8,
+  "url": "https://www.siasat.com/telangana-okays-rs-4193-crore-kaleshwaram-barrage-repairs-3570572/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 173268,
+  "text": 7026
+ },
+ {
+  "n": 9,
+  "url": "https://en.wikipedia.org/wiki/Bhimbetka_rock_shelters",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 507718,
+  "text": 46294
+ },
+ {
+  "n": 10,
+  "url": "https://en.wikipedia.org/wiki/Nilgiri_Mountain_Railway",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 317340,
+  "text": 22899
+ },
+ {
+  "n": 11,
+  "url": "https://en.wikipedia.org/wiki/Kongthong",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 263558,
+  "text": 25468
+ }
+]
