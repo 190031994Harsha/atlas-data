@@ -1,0 +1,36 @@
+[
+ {
+  "n": 0,
+  "url": "https://en.wikipedia.org/wiki/Sri_Y_N_College",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 83051,
+  "text": 5873
+ },
+ {
+  "n": 1,
+  "url": "https://en.wikipedia.org/wiki/Swarnandhra_College_of_Engineering_%26_Technology",
+  "error": "http 404"
+ },
+ {
+  "n": 2,
+  "url": "https://www.latlong.net/poi/narendar-center-522029",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 32644,
+  "text": 1524
+ },
+ {
+  "n": 3,
+  "url": "https://www.careers360.com/colleges/sri-yn-college-narsapur",
+  "error": "http 403"
+ },
+ {
+  "n": 4,
+  "url": "https://pincode.net.in/narendra-theatre-court-main-road-tanuku-west-godavari-andhra-pradesh-534211",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 8209,
+  "text": 1944
+ }
+]
