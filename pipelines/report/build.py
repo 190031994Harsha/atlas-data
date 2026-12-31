@@ -156,12 +156,18 @@ def main():
     # The validator refuses everything in out/ that looks like a mobile number. The WhatsApp lines of the offices therefore stand in the app (offices.ts), tested against the list in data/.
     services = [c for c in load(DATA / "services.json")["channels"] if c["state"] == "confirmed"]
     for c in services:                                                       # no proof, no number
-        assert c["ways"] and c.get("quote") and c.get("checked_on") and any(p["kind"] == "official" for p in c["pages"]) and c["name"].get("te"), f"{c['id']}: confirmed without proof"
+        assert c["ways"] and c.get("quote") and c.get("checked_on") and any(p["kind"] in ("official", "court") for p in c["pages"]) and c["name"].get("te"), f"{c['id']}: confirmed without proof"
     offices = [{**{k: c[k] for k in ("id", "name", "pages", "checked_on") + (("for", "needs", "time", "takes") if "for" in c else ()) if k in c}, "ways": [w for w in c["ways"] if w.get("confirmed") is not False and w["way"] != "whatsapp"]}
                for c in load(DATA / "channels_2026-12-23.json")["channels"] + load(DATA / "more.json")["channels"] + services if c["state"] == "confirmed"]
-    for o in offices: o["ways"] += [{k: v for k, v in w.items() if k != "quote"} for w in load(DATA / "services.json").get("also", {}).get(o["id"], [])]
-    power = load(DATA / "power.json")["districts"]
-    (OUT / "report/index.json").write_text(json.dumps({"as_of": max(o["checked_on"] for o in offices), "districts": index, "offices": offices, "power": power}, ensure_ascii=False, separators=(",", ":")), "utf-8")
+    for o in offices:                                                        # newer pages correct older entries
+        new = load(DATA / "services.json").get("replace", {}).get(o["id"])
+        if new: o.update(checked_on=new["checked_on"], pages=new["pages"], ways=new["call"] + [w for w in o["ways"] if w["way"] != "call"])
+    P = load(DATA / "power.json"); power = P["districts"]
+    assert len(power) == len(D), "a district without an electricity company"
+    for c, m in P["mandals"].items():
+        there = {x[0] for x in load(OUT / f"report/area/{c[2:]}.json")["mandals"]}
+        assert set(m["names"]) <= there, f"{c}: mandals not found: {set(m['names']) - there}"
+    (OUT / "report/index.json").write_text(json.dumps({"as_of": max(o["checked_on"] for o in offices), "districts": index, "offices": offices, "power": power, "power_from": P["from"], "power_mandals": P["mandals"]}, ensure_ascii=False, separators=(",", ":")), "utf-8")
     print("index", (OUT / "report/index.json").stat().st_size)
 
 
