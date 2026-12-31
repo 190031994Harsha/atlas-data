@@ -1327,6 +1327,10 @@ src:in-wp-ujjayanta-palace,Ujjayanta Palace,Wikipedia contributors,https://en.wi
 src:in-wp-vizhinjam,Vizhinjam International Seaport (Wikipedia),Wikipedia contributors,https://en.wikipedia.org/wiki/Vizhinjam_International_Seaport_Thiruvananthapuram,CC BY-SA 4.0,Single figures and facts with a link,2026-12-31,figures
 src:wikipedia-te,Telugu Wikipedia: titles and lists of villages and stations (public dump),Wikipedia contributors,https://te.wikipedia.org,CC BY-SA 4.0,Names as facts only; no text copied; the article stands with every name in pipelines/names/names.json,2026-12-31,data
 src:prakasam-helpline,Helpline numbers of the district,"Prakasam district, Government of Andhra Pradesh",https://prakasam.ap.gov.in/helpline/,government page,Single figures with a link,2026-12-23,figures
+src:city-addanki-0,Addanki,Wikimedia contributors,https://en.wikipedia.org/wiki/Addanki,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-addanki-1,అద్దంకి,Wikimedia contributors,https://te.wikipedia.org/wiki/%E0%B0%85%E0%B0%A6%E0%B1%8D%E0%B0%A6%E0%B0%82%E0%B0%95%E0%B0%BF,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-addanki-2,సింగరకొండ,Wikimedia contributors,https://te.wikipedia.org/wiki/%E0%B0%B8%E0%B0%BF%E0%B0%82%E0%B0%97%E0%B0%B0%E0%B0%95%E0%B1%8A%E0%B0%82%E0%B0%A1,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-addanki-3,Singarakonda Temple,"Bapatla District, Government of Andhra Pradesh",https://bapatla.ap.gov.in/?p=27926,link only,Facts only,2026-12-31,figures
 src:city-adoni-0,Adoni Municipality,"Commissioner and Director of Municipal Administration, Government of Andhra Pradesh (archived copy)",https://web.archive.org/web/2024/https://cdma.ap.gov.in/en/node/640,link only,Facts only,2026-12-31,figures
 src:city-adoni-1,Places of interest,"District Administration Kurnool, Government of Andhra Pradesh (archived copy)",https://web.archive.org/web/2025/https://kurnool.ap.gov.in/places-of-interest/,link only,Facts only,2026-12-31,figures
 src:city-adoni-2,Adoni,Wikimedia contributors,https://en.wikipedia.org/wiki/Adoni,CC BY-SA 4.0,Facts only,2026-12-31,figures
@@ -1335,6 +1339,14 @@ src:city-adoni-4,The Shahi Jami Masjid of Adoni,The Islamic Heritage,https://the
 src:city-adoni-6,Siege of Adoni,Wikimedia contributors,https://en.wikipedia.org/wiki/Siege_of_Adoni,CC BY-SA 4.0,Facts only,2026-12-31,figures
 src:city-adoni-7,Adoni railway station,Wikimedia contributors,https://en.wikipedia.org/wiki/Adoni_railway_station,CC BY-SA 4.0,Facts only,2026-12-31,figures
 src:city-adoni-8,Temple desecration in the sixteenth-century Deccan? The case of the Adoni fort mosque,"Paideuma, University Library Frankfurt",https://journals.ub.uni-frankfurt.de/paideuma/index.php/paideuma/article/download/876/1005/1275,link only,Facts only,2026-12-31,figures
+src:city-allagadda-0,Allagadda Sculptures Trace Roots To Vijayanagara Empire,Deccan Chronicle,https://www.deccanchronicle.com/southern-states/andhra-pradesh/allagadda-sculptures-trace-roots-to-vijayanagara-empire-1904821,link only,Facts only,2026-12-31,figures
+src:city-allagadda-1,Allagadda,Wikimedia contributors,https://en.wikipedia.org/wiki/Allagadda,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-allagadda-2,Ahobilam,Wikimedia contributors,https://en.wikipedia.org/wiki/Ahobilam,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-amadalavalasa-0,Amudalavalasa,Wikimedia contributors,https://en.wikipedia.org/wiki/Amudalavalasa,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-amadalavalasa-1,Srikakulam Road railway station,Wikimedia contributors,https://en.wikipedia.org/wiki/Srikakulam_Road_railway_station,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-amalapuram-0,Amalapuram,Wikimedia contributors,https://en.wikipedia.org/wiki/Amalapuram,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-amalapuram-1,One District One Product Initiative,Dr. B.R. Ambedkar Konaseema district administration,https://konaseema.ap.gov.in/?p=30963,link only,Facts only,2026-12-31,figures
+src:city-amalapuram-2,Mummidivaram,Wikimedia contributors,https://en.wikipedia.org/wiki/Mummidivaram,CC BY-SA 4.0,Facts only,2026-12-31,figures
 src:city-amaravati-1,Andhra Pradesh Secretariat,Wikimedia contributors,https://en.wikipedia.org/wiki/Andhra_Pradesh_Secretariat,CC BY-SA 4.0,Facts only,2026-12-31,figures
 src:city-amaravati-11,First building inaugurated in Amaravati project,Deccan Herald,https://www.deccanherald.com/india/andhra-pradesh/first-building-inaugurated-in-grand-amaravati-project-3762842,link only,Facts only,2026-12-31,figures
 src:city-amaravati-12,"First Annual Report, page 74",High Court of Andhra Pradesh,https://aphc.gov.in/docs/ANNUALREPORT/files/basic-html/page74.html,link only,Facts only,2026-12-31,figures
@@ -1350,23 +1362,63 @@ src:city-anantapur-3,Anantapur travel guide,Wikivoyage contributors,https://en.w
 src:city-anantapur-5,"Jawaharlal Nehru Technological University, Anantapur",Wikimedia contributors,"https://en.wikipedia.org/wiki/Jawaharlal_Nehru_Technological_University,_Anantapur",CC BY-SA 4.0,Facts only,2026-12-31,figures
 src:city-anantapur-7,Anantapur,Wikimedia contributors,https://en.wikipedia.org/wiki/Anantapur,CC BY-SA 4.0,Facts only,2026-12-31,figures
 src:city-anantapur-9,Celebrating Janmastami in ISKCON Anantapur,ISKCON Padayatra,https://www.padayatra.com/padayatra-new/?p=2038,link only,Facts only,2026-12-31,figures
+src:city-atmakur-nandyal-0,"Atmakur, Nandyal district",Wikimedia contributors,"https://en.wikipedia.org/wiki/Atmakur,_Nandyal_district",CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-atmakur-nellore-0,"Atmakur revenue division, Nellore district",Wikipedia,"https://en.wikipedia.org/wiki/Atmakur_revenue_division,_Nellore_district",CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-atmakur-nellore-2,Somasila Dam,Wikipedia,https://en.wikipedia.org/wiki/Somasila_Dam,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-b-kothakota-0,B. Kothakota (Wikipedia),Wikipedia,https://en.wikipedia.org/wiki/B._Kothakota,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-b-kothakota-1,Horsley Hills (Wikipedia),Wikipedia,https://en.wikipedia.org/wiki/Horsley_Hills,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-badvel-3,Badvel,Wikimedia contributors,https://en.wikipedia.org/wiki/Badvel,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-bapatla-0,Bapatla,Wikimedia contributors,https://en.wikipedia.org/wiki/Bapatla,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-bapatla-1,"Agricultural College, Bapatla",Wikimedia contributors,"https://en.wikipedia.org/wiki/Agricultural_College,_Bapatla",CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-bethamcherla-0,Polished slab stone units fall on hard times,The Hans India,https://thehansindia.com/posts/index/Andhra-Pradesh/2017-12-22/Polished-slab-stone-units-fall-on-hard-times/347176,link only,Facts only,2026-12-31,figures
+src:city-bethamcherla-2,Just 280 km from Hyderabad lie Billasurgam Caves older than time,The Siasat Daily,https://www.siasat.com/just-280-km-from-hyderabad-lie-billasurgam-caves-older-than-time-3204723/,link only,Facts only,2026-12-31,figures
 src:city-bhimavaram-0,Bhimavaram,Wikimedia contributors,https://en.wikipedia.org/wiki/Bhimavaram,CC BY-SA 4.0,Facts only,2026-12-31,figures
 src:city-bhimavaram-1,Somarama,Wikimedia contributors,https://en.wikipedia.org/wiki/Somarama,CC BY-SA 4.0,Facts only,2026-12-31,figures
 src:city-bhimavaram-2,Bhimavaram Junction railway station,Wikimedia contributors,https://en.wikipedia.org/wiki/Bhimavaram_Junction_railway_station,CC BY-SA 4.0,Facts only,2026-12-31,figures
 src:city-bhimavaram-5,History of the college,"D.N.R. College, Bhimavaram",https://dnrcollege.org/en/?p=1189,link only,Facts only,2026-12-31,figures
 src:city-bhimavaram-6,"Mavullamma Temple, Bhimavaram",Chai Bisket,https://chaibisket.com/bhimavaram-mavullamma-temple,link only,Facts only,2026-12-31,figures
 src:city-bhimavaram-7,Flood alert issued to Bhimavaram as Yanamadurru drain overflows,The Hans India,https://www.thehansindia.com/andhra-pradesh/flood-alert-issued-to-bhimavaram-as-yanamadurru-drain-overflows-1139857,link only,Facts only,2026-12-31,figures
+src:city-bobbili-0,Bobbili,Wikimedia contributors,https://en.wikipedia.org/wiki/Bobbili,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-bobbili-1,Bobbili veena,Wikimedia contributors,https://en.wikipedia.org/wiki/Bobbili_veena,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-bobbili-2,Bobbili Fort,Wikimedia contributors,https://en.wikipedia.org/wiki/Bobbili_Fort,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-bobbili-3,Battle of Bobbili,Wikimedia contributors,https://en.wikipedia.org/wiki/Battle_of_Bobbili,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-bobbili-4,"Bobbili Veena, application 203","Geographical Indications Registry, Government of India",https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/203,link only,Facts only,2026-12-31,figures
+src:city-buchireddypalem-1,Dream-inspired temple draws devotees to Buchireddypalem,Deccan Chronicle,https://deccanchronicle.com/southern-states/andhra-pradesh/dream-inspired-temple-draws-devotees-to-buchireddypalem-1946896,link only,Facts only,2026-12-31,figures
+src:city-buchireddypalem-2,Buchireddypalem,Wikipedia,https://en.wikipedia.org/wiki/Buchireddypalem,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-chilakaluripeta-0,Chilakaluripet,Wikimedia contributors,https://en.wikipedia.org/wiki/Chilakaluripet,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-chimakurthy-0,One District One Product: Granite Black Galaxy (Prakasam District),"Prakasam District, Government of Andhra Pradesh",https://prakasam.ap.gov.in/granite-black-galaxy-odop/,link only,Facts only,2026-12-31,figures
+src:city-chimakurthy-1,చీమకుర్తి,Wikimedia contributors,https://te.wikipedia.org/wiki/%E0%B0%9A%E0%B1%80%E0%B0%AE%E0%B0%95%E0%B1%81%E0%B0%B0%E0%B1%8D%E0%B0%A4%E0%B0%BF,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-chinthalapudi-0,NSP Committee Urges Early Completion Of Chintalapudi Lift Scheme,Deccan Chronicle,https://www.deccanchronicle.com/southern-states/andhra-pradesh/nsp-committee-urges-early-completion-of-chintalapudi-lift-scheme-1968418,link only,Facts only,2026-12-31,figures
+src:city-chinthalapudi-1,"Chintalapudi, Eluru district",Wikimedia contributors,"https://en.wikipedia.org/wiki/Chintalapudi,_Eluru_district",CC BY-SA 4.0,Facts only,2026-12-31,figures
 src:city-chittoor-0,About Chittoor Municipal Corporation,"Commissioner and Director of Municipal Administration, Government of Andhra Pradesh (archived copy)",https://web.archive.org/web/2024/https://cdma.ap.gov.in/en/node/626,link only,Facts only,2026-12-31,figures
 src:city-chittoor-2,Chittoor railway station,Wikimedia contributors,https://en.wikipedia.org/wiki/Chittoor_railway_station,CC BY-SA 4.0,Facts only,2026-12-31,figures
 src:city-chittoor-3,"Street vendors, fruit sellers occupy vacant bus stand",The Hans India,https://thehansindia.com/posts/index/Andhra-Pradesh/2017-04-25/Street-vendors-fruit-sellers-occupy-vacant-bus-stand/295536,link only,Facts only,2026-12-31,figures
 src:city-chittoor-4,Cattamanchi Ramalinga Reddy,Wikimedia contributors,https://en.wikipedia.org/wiki/Cattamanchi_Ramalinga_Reddy,CC BY-SA 4.0,Facts only,2026-12-31,figures
 src:city-chittoor-5,Chittoor market: Agricultural Market Committee,Bharat Kheti,https://bharatkheti.com/mandi/andhra-pradesh/chittor/chittoor,link only,Facts only,2026-12-31,figures
 src:city-chittoor-8,Chittoor,Wikimedia contributors,https://en.wikipedia.org/wiki/Chittoor,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-dachepalli-0,Dachepalle,Wikimedia contributors,https://en.wikipedia.org/wiki/Dachepalle,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-dachepalli-1,Nadikudi railway station,Wikimedia contributors,https://en.wikipedia.org/wiki/Nadikudi_Junction_railway_station,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-dachepalli-2,Pagidipalli–Nallapadu section,Wikimedia contributors,https://en.wikipedia.org/wiki/Pagidipalli%E2%80%93Nallapadu_section,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-dachepalli-3,Nadikudi,Wikimedia contributors,https://en.wikipedia.org/wiki/Nadikudi,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-darsi-1,Darsi,Wikimedia contributors,https://en.wikipedia.org/wiki/Darsi,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-darsi-2,దర్శి,Wikimedia contributors,https://te.wikipedia.org/wiki/%E0%B0%A6%E0%B0%B0%E0%B1%8D%E0%B0%B6%E0%B0%BF,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-dharmavaram-0,"Dharmavaram, Sri Sathya Sai district",Wikimedia contributors,"https://en.wikipedia.org/wiki/Dharmavaram,_Sri_Sathya_Sai_district",CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-dharmavaram-1,Dharmavaram silk sari,Wikimedia contributors,https://en.wikipedia.org/wiki/Dharmavaram_silk_sari,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-dharmavaram-2,Dharmavaram Junction railway station,Wikimedia contributors,https://en.wikipedia.org/wiki/Dharmavaram_Junction_railway_station,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-dhone-0,Dhone,Wikipedia,https://en.wikipedia.org/wiki/Dhone,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-dhone-1,డోన్,Wikipedia (Telugu),https://te.wikipedia.org/wiki/%E0%B0%A1%E0%B1%8B%E0%B0%A8%E0%B1%8D,CC BY-SA 4.0,Facts only,2026-12-31,figures
 src:city-eluru-1,Eluru Buddha Park,Wikimedia contributors,https://en.wikipedia.org/wiki/Eluru_Buddha_Park,CC BY-SA 4.0,Facts only,2026-12-31,figures
 src:city-eluru-3,ODOP Eluru: hand-knotted carpets,"District Administration Eluru, Government of Andhra Pradesh",https://eluru.ap.gov.in/?p=32415,link only,Facts only,2026-12-31,figures
 src:city-eluru-4,"Sir C R Reddy College (Aided and Autonomous), Eluru",uLektz News,https://news.ulektz.com/?p=62433,link only,Facts only,2026-12-31,figures
 src:city-eluru-5,Gloom looms large (Eluru carpets),The Hans India,https://www.thehansindia.com/posts/index/Andhra-Pradesh/2016-06-09/Gloom-looms-large/233755,link only,Facts only,2026-12-31,figures
 src:city-eluru-9,Fire Station Junction,Wikimedia contributors,https://en.wikipedia.org/wiki/Fire_Station_Junction,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-giddalur-0,Giddaluru,Wikimedia contributors,https://en.wikipedia.org/wiki/Giddaluru,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-gooty-1,Gooty Fort,Wikimedia contributors,https://en.wikipedia.org/wiki/Gooty_Fort,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-gooty-2,Gooty Junction railway station,Wikimedia contributors,https://en.wikipedia.org/wiki/Gooty_Junction_railway_station,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-gudivada-0,Gudivada,Wikimedia contributors,https://en.wikipedia.org/wiki/Gudivada,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-gudivada-1,Gudivada Junction railway station,Wikimedia contributors,https://en.wikipedia.org/wiki/Gudivada_Junction_railway_station,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-gudur-nellore-0,Gudur Junction railway station,Wikimedia contributors,https://en.wikipedia.org/wiki/Gudur_Junction_railway_station,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-gudur-nellore-1,"Excess rainfall in Nov-Dec, early heat: Why lime production was hit in Andhra, India's largest producer",Down To Earth,https://www.downtoearth.org.in/agriculture/excess-rainfall-in-nov-dec-early-heat-why-lime-production-was-hit-in-andhra-india-s-largest-producer-82399,link only,Facts only,2026-12-31,figures
 src:city-guntakal-0,Guntakal Junction railway station,Wikimedia contributors,https://en.wikipedia.org/wiki/Guntakal_Junction_railway_station,CC BY-SA 4.0,Facts only,2026-12-31,figures
 src:city-guntakal-2,Guntakal,Wikimedia contributors,https://en.wikipedia.org/wiki/Guntakal,CC BY-SA 4.0,Facts only,2026-12-31,figures
 src:city-guntakal-3,"Deeksha devotees throng Kasapuram, Anjanadri",Deccan Chronicle,https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/deeksha-devotees-throng-kasapuram-anjanadri-2016145,link only,Facts only,2026-12-31,figures
@@ -1375,11 +1427,23 @@ src:city-guntur-2,Jinnah Tower,Wikipedia,https://en.wikipedia.org/wiki/Jinnah_To
 src:city-guntur-3,Guntur Junction railway station,Wikipedia,https://en.wikipedia.org/wiki/Guntur_Junction_railway_station,CC BY-SA 4.0,Facts only,2026-12-31,figures
 src:city-guntur-5,Traffic diversions announced for Shankar Vilas bridge works in Guntur,Deccan Chronicle,https://www.deccanchronicle.com/southern-states/andhra-pradesh/traffic-diversions-announced-for-shankar-vilas-bridge-works-in-guntur-1958005,link only,Facts only,2026-12-31,figures
 src:city-guntur-6,Flyover at Sankar Vilas Centre in Guntur city,The Hans India,https://thehansindia.com/andhra-pradesh/centre-releases-rs-98-cr-for-new-flyover-in-guntur-city-914728,link only,Facts only,2026-12-31,figures
+src:city-gurajala-1,Battle of Palnadu,Wikimedia contributors,https://en.wikipedia.org/wiki/Battle_of_Palnadu,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-gurajala-2,Pagidipalli–Nallapadu section,Wikimedia contributors,https://en.wikipedia.org/wiki/Pagidipalli%E2%80%93Nallapadu_section,CC BY-SA 4.0,Facts only,2026-12-31,figures
 src:city-hindupur-0,Hindupur,Wikimedia contributors,https://en.wikipedia.org/wiki/Hindupur,CC BY-SA 4.0,Facts only,2026-12-31,figures
 src:city-hindupur-1,Penna River,Wikimedia contributors,https://en.wikipedia.org/wiki/Penna_River,CC BY-SA 4.0,Facts only,2026-12-31,figures
 src:city-hindupur-2,Anantapur: tamarind farmers incur losses with price fluctuation,Deccan Chronicle,https://www.deccanchronicle.com/amp/nation/current-affairs/070219/anantapur-tamarind-farmers-incur-losses-with-price-fluctuation.html,link only,Facts only,2026-12-31,figures
 src:city-hindupur-3,"The Imperial Gazetteer of India, volume XIII (1908), article Hindupur","Clarendon Press, Oxford (scan at the Internet Archive)",https://archive.org/stream/imperialgazettee13greauoft/imperialgazettee13greauoft_djvu.txt,link only,Facts only,2026-12-31,figures
 src:city-hindupur-4,Guntakal-Mysore Frontier Railway,"FIBIS wiki, Families in British India Society",https://wiki.fibis.org/w/Guntakal-Mysore_Frontier_Railway,link only,Facts only,2026-12-31,figures
+src:city-ichapuram-0,Ichchapuram,Wikimedia contributors,https://en.wikipedia.org/wiki/Ichchapuram,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-ichapuram-1,Ichchapuram railway station,Wikimedia contributors,https://en.wikipedia.org/wiki/Ichchapuram_railway_station,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-jaggayyapeta-0,Jaggayyapeta,Wikimedia contributors,https://en.wikipedia.org/wiki/Jaggayyapeta,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-jaggayyapeta-1,Jaggayyapeta and Andhra's Great Stupa,Live History India,https://livehistoryindia.com/story/monuments/jaggayapeta-andhras-great-stupa,link only,Facts only,2026-12-31,figures
+src:city-jammalamadugu-0,Nandyal–Yerraguntla section,Wikimedia contributors,https://en.wikipedia.org/wiki/Nandyal%E2%80%93Yerraguntla_section,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-jammalamadugu-1,Thomas Vincent Campbell,Wikimedia contributors,https://en.wikipedia.org/wiki/Thomas_Vincent_Campbell,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-jammalamadugu-2,"Narapura Venkateswara Temple, Jammalamadugu",Wikimedia contributors,"https://en.wikipedia.org/wiki/Narapura_Venkateswara_Temple,_Jammalamadugu",CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-jammalamadugu-3,Jammalamadugu Narapura Venkateswara Swamy Temple Brahmotsavams,HinduPad,https://hindupad.com/narapura-temple-brahmotsavams/,link only,Facts only,2026-12-31,figures
+src:city-jangareddygudem-0,Jangareddygudem,Wikimedia contributors,https://en.wikipedia.org/wiki/Jangareddygudem,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-jangareddygudem-1,Virginia tobacco farmers boycott auction,Oneindia (UNI),https://www.oneindia.com/2007/04/18/virginia-tobacco-farmers-boycott-auction-1176912411.html,link only,Facts only,2026-12-31,figures
 src:city-kadapa-0,Tourist places,"District Administration YSR Kadapa, Government of Andhra Pradesh (archived copy)",https://web.archive.org/web/2025/https://kadapa.ap.gov.in/tourist-place/tourist-places/,link only,Facts only,2026-12-31,figures
 src:city-kadapa-1,About the district,"District Administration YSR Kadapa, Government of Andhra Pradesh (archived copy)",https://web.archive.org/web/2025/https://kadapa.ap.gov.in/about-district/,link only,Facts only,2026-12-31,figures
 src:city-kadapa-10,"Kadapa.info (English), page 4545",kadapa.info,https://english.kadapa.info/?p=4545,link only,Facts only,2026-12-31,figures
@@ -1387,11 +1451,29 @@ src:city-kadapa-2,Ameen Peer Dargah,Wikimedia contributors,https://en.wikipedia.
 src:city-kadapa-5,CP Brown,"District Administration YSR Kadapa, Government of Andhra Pradesh (archived copy)",https://web.archive.org/web/2025/https://kadapa.ap.gov.in/cp-brown/,link only,Facts only,2026-12-31,figures
 src:city-kadapa-7,Kadapa Airport,Wikimedia contributors,https://en.wikipedia.org/wiki/Kadapa_Airport,CC BY-SA 4.0,Facts only,2026-12-31,figures
 src:city-kadapa-9,"Lakshmi Venkateswara Temple, Devuni Kadapa",Tirupati Tirumala Info,https://tirupatitirumalainfo.com/lakshmi-venkateswara-temple-devuni-kadapa/,link only,Facts only,2026-12-31,figures
+src:city-kadiri-1,కదిరి,Wikimedia contributors,https://te.wikipedia.org/wiki/కదిరి,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-kadiri-2,Kadiri railway station,Wikimedia contributors,https://en.wikipedia.org/wiki/Kadiri_railway_station,CC BY-SA 4.0,Facts only,2026-12-31,figures
 src:city-kakinada-0,Kakinada,Wikipedia,https://en.wikipedia.org/wiki/Kakinada,CC BY-SA 4.0,Facts only,2026-12-31,figures
 src:city-kakinada-1,History: Journey of Excellence Since 1946,"University College of Engineering, JNTU Kakinada",https://jntucek.ac.in/history,link only,Facts only,2026-12-31,figures
 src:city-kakinada-3,Tourist Places,"Kakinada District, Government of Andhra Pradesh",https://kakinada.ap.gov.in/tourist-places/,link only,Facts only,2026-12-31,figures
 src:city-kakinada-4,Rangaraya Medical College,Wikipedia,https://en.wikipedia.org/wiki/Rangaraya_Medical_College,CC BY-SA 4.0,Facts only,2026-12-31,figures
 src:city-kakinada-7,Vakalapudi Lighthouse,Directorate General of Lighthouses and Lightships,https://lighthouse.nic.in/vishakhapatnam/vakalapudi-lighthouse,link only,Facts only,2026-12-31,figures
+src:city-kalyandurg-0,Kalyandurg,Wikimedia contributors,https://en.wikipedia.org/wiki/Kalyandurg,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-kamalapuram-0,Kamalapuram railway station,Wikimedia contributors,https://en.wikipedia.org/wiki/Kamalapuram_railway_station,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-kamalapuram-1,Penna River,Wikimedia contributors,https://en.wikipedia.org/wiki/Penna_River,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-kandukur-0,Kandukur,Wikimedia contributors,https://en.wikipedia.org/wiki/Kandukur,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-kandukur-2,Tobacco auctions fetch average price of Rs 197 per kg,Deccan Chronicle,https://www.deccanchronicle.com/nation/current-affairs/020323/tobacco-auctions-fetch-average-price-of-rs-197-per-kg.html,link only,Facts only,2026-12-31,figures
+src:city-kanigiri-0,Kanigiri,Wikimedia contributors,https://en.wikipedia.org/wiki/Kanigiri,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-kavali-0,About Institution,Jawahar Bharati Degree College,https://jbdc.co.in/institution.html,link only,Facts only,2026-12-31,figures
+src:city-kondapalli-0,Kondapalli Toys,Wikimedia contributors,https://en.wikipedia.org/wiki/Kondapalli_Toys,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-kondapalli-1,Kondapalli Fort,Wikimedia contributors,https://en.wikipedia.org/wiki/Kondapalli_Fort,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-kondapalli-2,Dr. Narla Tata Rao Thermal Power Station,Wikimedia contributors,https://en.wikipedia.org/wiki/Dr_Narla_Tata_Rao_Thermal_Power_Station,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-kovvur-0,Kovvur,Wikimedia contributors,https://en.wikipedia.org/wiki/Kovvur,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-kovvur-1,Godavari Bridge,Wikimedia contributors,https://en.wikipedia.org/wiki/Godavari_Bridge,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-kovvur-2,About us,The Andhra Sugars Limited,https://theandhrasugars.com/about-us/,link only,Facts only,2026-12-31,figures
+src:city-kovvur-3,Kovvur railway station,Wikimedia contributors,https://en.wikipedia.org/wiki/Kovvur_railway_station,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-kovvur-4,Rail-cum-road bridge on Godavari River completes 50 years,Deccan Chronicle,https://deccanchronicle.com/southern-states/andhra-pradesh/rail-cum-road-bridge-on-godavari-river-completes-50-years-1840959,link only,Facts only,2026-12-31,figures
+src:city-kuppam-0,Kuppam,Wikimedia contributors,https://en.wikipedia.org/wiki/Kuppam,CC BY-SA 4.0,Facts only,2026-12-31,figures
 src:city-kurnool-0,About the district,"District Administration Kurnool, Government of Andhra Pradesh (archived copy)",https://web.archive.org/web/2025/https://kurnool.ap.gov.in/about-district/,link only,Facts only,2026-12-31,figures
 src:city-kurnool-1,K. C. Canal,Wikimedia contributors,https://en.wikipedia.org/wiki/K._C._Canal,CC BY-SA 4.0,Facts only,2026-12-31,figures
 src:city-kurnool-10,Flood safety wall is still pending in Kurnool,The Hans India,https://www.thehansindia.com/andhra-pradesh/flood-safety-wall-is-still-pending-in-kurnool-550905,link only,Facts only,2026-12-31,figures
@@ -1400,6 +1482,12 @@ src:city-kurnool-3,Kurnool district,Wikimedia contributors,https://en.wikipedia.
 src:city-kurnool-4,Konda Reddy Fort,Wikimedia contributors,https://en.wikipedia.org/wiki/Konda_Reddy_Fort,CC BY-SA 4.0,Facts only,2026-12-31,figures
 src:city-kurnool-5,Kurnool Medical College,Wikimedia contributors,https://en.wikipedia.org/wiki/Kurnool_Medical_College,CC BY-SA 4.0,Facts only,2026-12-31,figures
 src:city-kurnool-7,"Osmania College, Kurnool",Wikimedia contributors,"https://en.wikipedia.org/wiki/Osmania_College,_Kurnool",CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-macherla-1,Battle of Palnadu,Wikimedia contributors,https://en.wikipedia.org/wiki/Battle_of_Palnadu,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-macherla-2,Pagidipalli–Nallapadu section,Wikimedia contributors,https://en.wikipedia.org/wiki/Pagidipalli%E2%80%93Nallapadu_section,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-macherla-3,Palnadu district,Wikimedia contributors,https://en.wikipedia.org/wiki/Palnadu_district,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-macherla-4,"Macherla Sri Chennakesava Swamy Temple Timings, History",templesinindiainfo,https://templesinindiainfo.com/?p=126116,link only,Facts only,2026-12-31,figures
+src:city-macherla-5,Macherla railway station,Wikimedia contributors,https://en.wikipedia.org/wiki/Macherla_railway_station,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-macherla-6,మాచర్ల (Telugu Wikipedia),Wikimedia contributors,https://te.wikipedia.org/wiki/%E0%B0%AE%E0%B0%BE%E0%B0%9A%E0%B1%86%E0%B0%B0%E0%B1%8D%E0%B0%B2,CC BY-SA 4.0,Facts only,2026-12-31,figures
 src:city-machilipatnam-0,History of Krishna district,Krishna district administration (copy in the Internet Archive),https://web.archive.org/web/2025/https://krishna.ap.gov.in/history/,link only,Facts only,2026-12-31,figures
 src:city-machilipatnam-1,"Valandapalem to English Palem, history behind place names in Machilipatnam",The News Minute,https://www.thenewsminute.com/andhra-pradesh/valandapalem-english-palem-history-behind-place-names-machilipatnam-155281,link only,Facts only,2026-12-31,figures
 src:city-machilipatnam-10,Machilipatnam Lighthouse,Wikimedia contributors,https://en.wikipedia.org/wiki/Machilipatnam_Lighthouse,CC BY-SA 4.0,Facts only,2026-12-31,figures
@@ -1407,46 +1495,124 @@ src:city-machilipatnam-11,National Highway 65 (India),Wikimedia contributors,htt
 src:city-machilipatnam-5,Machilipatnam,Wikimedia contributors,https://en.wikipedia.org/wiki/Machilipatnam,CC BY-SA 4.0,Facts only,2026-12-31,figures
 src:city-machilipatnam-6,Machilipatnam railway station,Wikimedia contributors,https://en.wikipedia.org/wiki/Machilipatnam_railway_station,CC BY-SA 4.0,Facts only,2026-12-31,figures
 src:city-machilipatnam-8,Manginapudi Beach,Wikimedia contributors,https://en.wikipedia.org/wiki/Manginapudi_Beach,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-madakasira-0,Madakasira Fort,Wikimedia contributors,https://en.wikipedia.org/wiki/Madakasira_Fort,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-madakasira-1,Madakasira,Wikimedia contributors,https://en.wikipedia.org/wiki/Madakasira,CC BY-SA 4.0,Facts only,2026-12-31,figures
 src:city-madanapalle-0,Madanapalle,Wikimedia contributors,https://en.wikipedia.org/wiki/Madanapalle,CC BY-SA 4.0,Facts only,2026-12-31,figures
 src:city-madanapalle-1,Besant Theosophical College,Wikimedia contributors,https://en.wikipedia.org/wiki/Besant_Theosophical_College,CC BY-SA 4.0,Facts only,2026-12-31,figures
 src:city-madanapalle-2,About Madanapalle,"Aditya College of Engineering, Madanapalle",https://acem.ac.in/about-madanapalle/,link only,Facts only,2026-12-31,figures
 src:city-madanapalle-4,Arogyavaram,Wikimedia contributors,https://en.wikipedia.org/wiki/Arogyavaram,CC BY-SA 4.0,Facts only,2026-12-31,figures
 src:city-madanapalle-8,Horsley Hills,Wikimedia contributors,https://en.wikipedia.org/wiki/Horsley_Hills,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-mandapeta-0,Mandapeta,Wikimedia contributors,https://en.wikipedia.org/wiki/Mandapeta,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-mandapeta-1,"Shit Flow Diagram (SFD), Mandapeta",Centre for Science and Environment,https://cseindia.org/shit-flow-diagram-sfd-mandapeta-10441,link only,Facts only,2026-12-31,figures
 src:city-mangalagiri-tadepalli-1,Mangalagiri Temple Raja Gopuram (Gali Gopuram),HinduPad,https://hindupad.com/mangalagiri-temple-raja-gopuram-gali-gopuram/,link only,Facts only,2026-12-31,figures
 src:city-mangalagiri-tadepalli-10,List of tallest gopurams,Wikimedia contributors,https://en.wikipedia.org/wiki/List_of_tallest_gopurams,CC BY-SA 4.0,Facts only,2026-12-31,figures
 src:city-mangalagiri-tadepalli-2,"Mangalagiri Sarees and Fabrics, GI application no. 156 (journal text)","Geographical Indications Registry, copy at oriGIn",https://www.origin-gi.com/wp-content/uploads/2017/01/156-mangalagiri-sarees-and-fabrics.pdf,link only,Facts only,2026-12-31,figures
 src:city-mangalagiri-tadepalli-4,Undavalli Caves,Wikimedia contributors,https://en.wikipedia.org/wiki/Undavalli_Caves,CC BY-SA 4.0,Facts only,2026-12-31,figures
 src:city-mangalagiri-tadepalli-5,About AIIMS Mangalagiri,AIIMS Mangalagiri,https://www.aiimsmangalagiri.edu.in/about-us/,link only,Facts only,2026-12-31,figures
 src:city-mangalagiri-tadepalli-6,AIIMS Mangalagiri has commissioned all 960 sanctioned beds,Medical Dialogues,https://medicaldialogues.in/news/health/hospital-diagnostics/aiims-mangalagiri-has-commissioned-all-960-sanctioned-beds-jp-nadda-185364,link only,Facts only,2026-12-31,figures
+src:city-markapur-0,Markapur,Wikimedia contributors,https://en.wikipedia.org/wiki/Markapur,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-markapur-1,Markapuram district,Wikimedia contributors,https://en.wikipedia.org/wiki/Markapuram_district,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-markapur-2,Slate industry in doldrums,Deccan Chronicle,https://www.deccanchronicle.com/140911/nation-current-affairs/article/slate-industry-doldrums,link only,Facts only,2026-12-31,figures
+src:city-markapur-3,మార్కాపురం,Wikimedia contributors,https://te.wikipedia.org/wiki/మార్కాపురం,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-mydukur-1,Mydukur (Telugu),Wikimedia contributors,https://te.wikipedia.org/wiki/%E0%B0%AE%E0%B1%88%E0%B0%A6%E0%B1%81%E0%B0%95%E0%B1%82%E0%B0%B0%E0%B1%81,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-mydukur-2,Mydukur,Wikimedia contributors,https://en.wikipedia.org/wiki/Mydukur,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-nagari-0,Ruling NDA Alliance fulfils Pre-Poll Free Power Promise To Weavers In AP,Deccan Chronicle,https://deccanchronicle.com/southern-states/andhra-pradesh/ruling-nda-alliance-fulfils-pre-poll-free-power-promise-to-weavers-in-ap-1948163,link only,Facts only,2026-12-31,figures
+src:city-nagari-1,Tirupati: Covid hits power looms of Mini Manchester hard,The Hans India,https://www.thehansindia.com/andhra-pradesh/tirupati-covid-hits-power-looms-of-mini-manchester-hard-617567,link only,Facts only,2026-12-31,figures
+src:city-naidupeta-1,National Highway 71 (India),Wikimedia contributors,https://en.wikipedia.org/wiki/National_Highway_71_(India),CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-naidupeta-2,నాయుడుపేట,Wikimedia contributors,https://te.wikipedia.org/wiki/%E0%B0%A8%E0%B0%BE%E0%B0%AF%E0%B1%81%E0%B0%A1%E0%B1%81%E0%B0%AA%E0%B1%87%E0%B0%9F,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-nandikotkur-0,Nandikotkur,Wikipedia,https://en.wikipedia.org/wiki/Nandikotkur,CC BY-SA 4.0,Facts only,2026-12-31,figures
 src:city-nandyal-0,Nandyal,Wikimedia contributors,https://en.wikipedia.org/wiki/Nandyal,CC BY-SA 4.0,Facts only,2026-12-31,figures
 src:city-nandyal-10,"Branch in Sanjeev Nagar, Nandyal: address and position",Tata Capital,https://branches.tatacapital.com/tata-capital-housing-finance-limited-nandyal-sanjeev-nagar-financial-institutions-sanjeev-nagar-nandyal-370836/Map,link only,Facts only,2026-12-31,figures
 src:city-nandyal-4,"Water distribution network of Nandyal by using WaterGEMS software, student project 2018-19","RGM College of Engineering and Technology, Nandyal",https://www.rgmcet.edu.in/NAAC/2023/1.3.3/Project%20Reports/2018-19-Projects/2018-19-CE-WATER%20DISTRIBUTION%20NETWORK%20OF%20NANDYAL%20BY%20USING%20WaterGEMS%20SOFTWARE-6.pdf,link only,Facts only,2026-12-31,figures
 src:city-nandyal-6,Flood threat haunts Nandyal district,Deccan Chronicle,https://deccanchronicle.com/nation/in-other-news/140920/flood-threat-haunts-nandyal-district.html,link only,Facts only,2026-12-31,figures
 src:city-nandyal-7,Kundu River,Wikimedia contributors,https://en.wikipedia.org/wiki/Kundu_River,CC BY-SA 4.0,Facts only,2026-12-31,figures
 src:city-nandyal-9,Nandyal yet to acquire orderliness of city-cum-district headquarters,Deccan Chronicle,https://deccanchronicle.com/southern-states/andhra-pradesh/nandyal-yet-to-acquire-orderliness-of-city-cum-district-headquarters-1826255,link only,Facts only,2026-12-31,figures
+src:city-narasapur-0,Narasapuram,Wikimedia contributors,https://en.wikipedia.org/wiki/Narasapuram,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-narasapur-1,Andhra Pradesh's Narasapur Crochet Lace Craft Bags GI Tag,ETV Bharat,https://etvbharat.com/en/!state/andhra-pradesh-narasapur-crochet-lace-craft-bags-gi-tag-enn24072902835,link only,Facts only,2026-12-31,figures
+src:city-narasapur-2,Narsapur at a glance,Export Promotion Council for Handicrafts,https://www.epch.in/narsapur-glance,link only,Facts only,2026-12-31,figures
+src:city-narasaraopeta-0,About District,"Palnadu district, Government of Andhra Pradesh",https://palnadu.ap.gov.in/about-district/,link only,Facts only,2026-12-31,figures
+src:city-narasaraopeta-1,Narasaraopet,Wikimedia contributors,https://en.wikipedia.org/wiki/Narasaraopet,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-narasaraopeta-2,నరసరావుపేట (Telugu Wikipedia),Wikimedia contributors,https://te.wikipedia.org/wiki/%E0%B0%A8%E0%B0%B0%E0%B0%B8%E0%B0%B0%E0%B0%BE%E0%B0%B5%E0%B1%81%E0%B0%AA%E0%B1%87%E0%B0%9F,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-narsipatnam-0,Narsipatnam,Wikimedia contributors,https://en.wikipedia.org/wiki/Narsipatnam,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-narsipatnam-1,Narsipatnam revenue division,Wikimedia contributors,https://en.wikipedia.org/wiki/Narsipatnam_revenue_division,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-narsipatnam-2,నర్సీపట్నం (Telugu Wikipedia),Wikimedia contributors,https://te.wikipedia.org/wiki/%E0%B0%A8%E0%B0%B0%E0%B1%8D%E0%B0%B8%E0%B1%80%E0%B0%AA%E0%B0%9F%E0%B1%8D%E0%B0%A8%E0%B0%82,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-narsipatnam-3,Alluri Sitarama Raju,Wikimedia contributors,https://en.wikipedia.org/wiki/Alluri_Sitarama_Raju,CC BY-SA 4.0,Facts only,2026-12-31,figures
 src:city-nellore-0,Nellore,Wikipedia,https://en.wikipedia.org/wiki/Nellore,CC BY-SA 4.0,Facts only,2026-12-31,figures
 src:city-nellore-1,Venkatagiri Raja High School,Wikipedia,https://en.wikipedia.org/wiki/Venkatagiri_Raja_High_School,CC BY-SA 4.0,Facts only,2026-12-31,figures
 src:city-nellore-3,Sri Talpagiri Ranganathaswamy Temple,"Incredible India, Ministry of Tourism",https://www.incredibleindia.gov.in/en/andhra-pradesh/nellore/sri-talpagiri-ranganathaswamy-temple,link only,Facts only,2026-12-31,figures
+src:city-nuzvid-0,Nuzvid,Wikimedia contributors,https://en.wikipedia.org/wiki/Nuzvid,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-nuzvid-1,"Rajiv Gandhi University of Knowledge Technologies, Nuzvid",Wikimedia contributors,"https://en.wikipedia.org/wiki/Rajiv_Gandhi_University_of_Knowledge_Technologies,_Nuzvid",CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-nuzvid-2,"Meka dynasty dominates Nuzvid, the land of zamindars",The Hans India,https://www.thehansindia.com/andhra-pradesh/meka-dynasty-dominates-nuzvid-the-land-of-zamindars-846401,link only,Facts only,2026-12-31,figures
 src:city-ongole-0,Ongole,Wikimedia contributors,https://en.wikipedia.org/wiki/Ongole,CC BY-SA 4.0,Facts only,2026-12-31,figures
 src:city-ongole-1,Ongole cattle,Wikimedia contributors,https://en.wikipedia.org/wiki/Ongole_cattle,CC BY-SA 4.0,Facts only,2026-12-31,figures
 src:city-ongole-3,Jewett Church celebrates 150 years of service,The Hans India,https://www.thehansindia.com/posts/index/Andhra-Pradesh/2016-05-28/Jewett-Church-celebrates-150-years-of-service/230904,link only,Facts only,2026-12-31,figures
 src:city-ongole-4,Ongole municipality to mark 150 yrs with a day-long celebration,The Hans India,https://www.thehansindia.com/news/cities/ongole/ongole-municipality-to-mark-150-yrs-with-a-day-long-celebration-1127100,link only,Facts only,2026-12-31,figures
+src:city-palakollu-0,Palakollu,Wikimedia contributors,https://en.wikipedia.org/wiki/Palakollu,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-palakollu-1,Ksheerarama,Wikimedia contributors,https://en.wikipedia.org/wiki/Ksheerarama,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-palakonda-0,Palakonda,Wikimedia contributors,https://en.wikipedia.org/wiki/Palakonda,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-palakonda-2,Sri Sri Sri Kota Durgamma Ammavaru (archived copy),Parvathipuram Manyam district administration,https://web.archive.org/web/20220630063428/https://parvathipurammanyam.ap.gov.in/festival/sri-sri-sri-kota-durgamma-ammavaru/,link only,Facts only,2026-12-31,figures
+src:city-palamaner-0,Palamaner,Wikimedia contributors,https://en.wikipedia.org/wiki/Palamaner,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-palasa-kasibugga-0,Palasa,Wikimedia contributors,https://en.wikipedia.org/wiki/Palasa,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-palasa-kasibugga-1,Palasa railway station,Wikimedia contributors,https://en.wikipedia.org/wiki/Palasa_railway_station,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-pamidi-0,Pamidi wholesale market capable of dressing up all,Deccan Chronicle,https://www.deccanchronicle.com/nation/current-affairs/230318/pamidi-wholesale-market-capable-of-dressing-up-all.html,link only,Facts only,2026-12-31,figures
+src:city-parvathipuram-0,Parvathipuram Manyam district,Wikimedia contributors,https://en.wikipedia.org/wiki/Parvathipuram_Manyam_district,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-parvathipuram-1,Parvathipuram Municipality,Wikimedia contributors,https://en.wikipedia.org/wiki/Parvathipuram_Municipality,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-parvathipuram-2,Parvathipuram railway station,Wikimedia contributors,https://en.wikipedia.org/wiki/Parvathipuram_railway_station,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-penukonda-0,పెనుకొండ,Wikimedia contributors,https://te.wikipedia.org/wiki/పెనుకొండ,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-penukonda-2,Penukonda Junction railway station,Wikimedia contributors,https://en.wikipedia.org/wiki/Penukonda_Junction_railway_station,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-penukonda-4,Dharmavaram Junction railway station,Wikimedia contributors,https://en.wikipedia.org/wiki/Dharmavaram_Junction_railway_station,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-penukonda-5,Vijayanagara Empire,Wikimedia contributors,https://en.wikipedia.org/wiki/Vijayanagara_Empire,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-piduguralla-0,Piduguralla,Wikimedia contributors,https://en.wikipedia.org/wiki/Piduguralla,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-piduguralla-1,Pagidipalli–Nallapadu section,Wikimedia contributors,https://en.wikipedia.org/wiki/Pagidipalli%E2%80%93Nallapadu_section,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-pithapuram-0,Kukkuteswara Temple,Wikimedia contributors,https://en.wikipedia.org/wiki/Kukkuteswara_Temple,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-pithapuram-2,Pithapuram railway station,Wikimedia contributors,https://en.wikipedia.org/wiki/Pithapuram_railway_station,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-podili-0,Podili,Wikimedia contributors,https://en.wikipedia.org/wiki/Podili,CC BY-SA 4.0,Facts only,2026-12-31,figures
 src:city-proddatur-0,Proddatur,Wikipedia,https://en.wikipedia.org/wiki/Proddatur,CC BY-SA 4.0,Facts only,2026-12-31,figures
 src:city-proddatur-1,"Sri Matha Kanyakaparameswari Devi Temple, Ammavarisala Dasara Festival","Utsav portal, Ministry of Tourism",https://utsav.gov.in/view-event/sri-matha-kanyakaparameswari-devi-temple-ammavarisala-dasara-festival-1,link only,Facts only,2026-12-31,figures
 src:city-proddatur-2,Proddatur railway station,Wikipedia,https://en.wikipedia.org/wiki/Proddatur_railway_station,CC BY-SA 4.0,Facts only,2026-12-31,figures
 src:city-proddatur-5,Penna River,Wikipedia,https://en.wikipedia.org/wiki/Penna_River,CC BY-SA 4.0,Facts only,2026-12-31,figures
 src:city-proddatur-6,Proddatur Dussehra,"Incredible India, Ministry of Tourism",https://www.incredibleindia.gov.in/en/festivals-and-events/andhra-pradesh/proddatur-dussehra,link only,Facts only,2026-12-31,figures
 src:city-proddatur-8,"Sivalayam Temple, Proddatur",Yappe (visitors' notes),https://yappe.in/andhra-pradesh/proddatur/sivalayam-temple/106184,link only,Facts only,2026-12-31,figures
+src:city-pulivendula-1,Research starts off at IGCARL on dairy cattle,Deccan Chronicle,https://www.deccanchronicle.com/nation/current-affairs/261116/research-starts-off-at-igcarl-on-dairy-cattle.html,link only,Facts only,2026-12-31,figures
+src:city-pulivendula-2,Department of Computer Science and Engineering,JNTUA College of Engineering Pulivendula,https://jntuacep.ac.in/departments/dept-of-cse/,link only,Facts only,2026-12-31,figures
+src:city-punganur-0,Punganur (Wikipedia),Wikipedia,https://en.wikipedia.org/wiki/Punganur,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-punganur-1,Punganur cattle (Wikipedia),Wikipedia,https://en.wikipedia.org/wiki/Punganur_cattle,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-punganur-2,Punganur Estate (Wikipedia),Wikipedia,https://en.wikipedia.org/wiki/Punganur_Estate,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-punganur-3,Rains leave Punganur palace in state of ruin,inkl,https://www.inkl.com/news/rains-leave-punganur-palace-in-state-of-ruin,link only,Facts only,2026-12-31,figures
 src:city-puttaparthi-0,About the district,"District Administration Sri Sathya Sai, Government of Andhra Pradesh (archived copy)",https://web.archive.org/web/2025/https://srisathyasai.ap.gov.in/about-district/,link only,Facts only,2026-12-31,figures
 src:city-puttaparthi-1,Puttaparthi,Wikimedia contributors,https://en.wikipedia.org/wiki/Puttaparthi,CC BY-SA 4.0,Facts only,2026-12-31,figures
 src:city-puttaparthi-2,Sri Sathya Sai Institute of Higher Learning,Wikimedia contributors,https://en.wikipedia.org/wiki/Sri_Sathya_Sai_Institute_of_Higher_Learning,CC BY-SA 4.0,Facts only,2026-12-31,figures
 src:city-puttaparthi-3,"Sathya Sai Institute of Higher Medical Sciences, Prasanthi Gram",International Sathya Sai Organisation,https://www.sathyasai.org/saihealth/pnhosp.htm,link only,Facts only,2026-12-31,figures
 src:city-puttaparthi-4,Sri Sathya Sai Prasanthi Nilayam railway station,Wikimedia contributors,https://en.wikipedia.org/wiki/Sathya_Sai_Prasanthi_Nilayam_railway_station,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-puttur-0,"Puttur, Andhra Pradesh",Wikimedia contributors,"https://en.wikipedia.org/wiki/Puttur,_Andhra_Pradesh",CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-rajam-0,Rajam,Wikimedia contributors,https://en.wikipedia.org/wiki/Rajam,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-rajam-1,GMR Institute of Technology,Wikimedia contributors,https://en.wikipedia.org/wiki/GMR_Institute_of_Technology,CC BY-SA 4.0,Facts only,2026-12-31,figures
 src:city-rajamahendravaram-1,Old Godavari Bridge,Wikipedia,https://en.wikipedia.org/wiki/Old_Godavari_Bridge,CC BY-SA 4.0,Facts only,2026-12-31,figures
 src:city-rajamahendravaram-2,Godavari Bridge,Wikipedia,https://en.wikipedia.org/wiki/Godavari_Bridge,CC BY-SA 4.0,Facts only,2026-12-31,figures
 src:city-rajamahendravaram-3,Godavari Arch Bridge,Wikipedia,https://en.wikipedia.org/wiki/Godavari_Arch_Bridge,CC BY-SA 4.0,Facts only,2026-12-31,figures
 src:city-rajamahendravaram-4,Dowleswaram Barrage,Wikipedia,https://en.wikipedia.org/wiki/Dowleswaram_Barrage,CC BY-SA 4.0,Facts only,2026-12-31,figures
 src:city-rajamahendravaram-5,Godavari Pushkaram,Wikipedia,https://en.wikipedia.org/wiki/Godavari_Pushkaram,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-rajampet-0,Rajampet (Wikipedia),Wikipedia,https://en.wikipedia.org/wiki/Rajampet,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-rajampet-1,Tallapaka to be developed with all amenities: TTD Chairman,The Hans India,https://www.thehansindia.com/andhra-pradesh/tallapaka-to-be-developed-with-all-amenities-ttd-chairman-736169,link only,Facts only,2026-12-31,figures
+src:city-rajampet-2,About the institute,"Annamacharya Institute of Technology and Sciences, Rajampet",https://aitsrajampet.ac.in/about,link only,Facts only,2026-12-31,figures
+src:city-ramachandrapuram-0,Places of tourist interest,Dr. B.R. Ambedkar Konaseema district administration,https://konaseema.ap.gov.in/places-of-tourist-2/,link only,Facts only,2026-12-31,figures
+src:city-ramachandrapuram-1,Kotipalli railway station,Wikimedia contributors,https://en.wikipedia.org/wiki/Kotipalli_railway_station,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-ramachandrapuram-3,77271 Kakinada Town - Kotipalli Rail Bus Route,TravelKhana,https://travelkhana.com/travelkhana/utilities/train-stations/77271,link only,Facts only,2026-12-31,figures
+src:city-rayachoti-0,Rayachoti (Wikipedia),Wikipedia,https://en.wikipedia.org/wiki/Rayachoti,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-rayachoti-2,"రాయచోటి (Wikipedia, Telugu)",Wikipedia,https://te.wikipedia.org/wiki/%E0%B0%B0%E0%B0%BE%E0%B0%AF%E0%B0%9A%E0%B1%8B%E0%B0%9F%E0%B0%BF,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-rayachoti-3,Madanapalle becomes district headquarters from today,The Hans India,https://www.thehansindia.com/andhra-pradesh/madanapalle-becomes-district-headquarters-from-today-1035505,link only,Facts only,2026-12-31,figures
+src:city-rayadurg-0,One District One Product,"Ananthapuramu district, Government of Andhra Pradesh",https://ananthapuramu.ap.gov.in/?p=30698,link only,Facts only,2026-12-31,figures
+src:city-repalle-0,Repalle,Wikimedia contributors,https://en.wikipedia.org/wiki/Repalle,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-repalle-1,Tenali–Repalle branch line,Wikimedia contributors,https://en.wikipedia.org/wiki/Tenali%E2%80%93Repalle_branch_line,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-salur-0,Salur,Wikimedia contributors,https://en.wikipedia.org/wiki/Saluru,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-salur-1,Parvathipuram railway station,Wikimedia contributors,https://en.wikipedia.org/wiki/Parvathipuram_railway_station,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-salur-2,Diesel price hike hits lorry owners hard,The Hans India,https://www.thehansindia.com/posts/index/Andhra-Pradesh/2016-06-18/Diesel-price-hike-hits-lorry-owners-hard/235944,link only,Facts only,2026-12-31,figures
+src:city-samalkot-0,Kumararama,Wikimedia contributors,https://en.wikipedia.org/wiki/Kumararama,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-samalkot-1,Tourist Places,"District Administration, Kakinada",https://kakinada.ap.gov.in/tourist-places/,link only,Facts only,2026-12-31,figures
+src:city-samalkot-2,Samalkot Junction railway station,Wikimedia contributors,https://en.wikipedia.org/wiki/Samalkot_Junction_railway_station,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-sattenapalle-0,Sattenapalle,Wikimedia contributors,https://en.wikipedia.org/wiki/Sattenapalle,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-sattenapalle-1,Pagidipalli–Nallapadu section,Wikimedia contributors,https://en.wikipedia.org/wiki/Pagidipalli%E2%80%93Nallapadu_section,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-sattenapalle-2,Sattenapalle railway station,Wikimedia contributors,https://en.wikipedia.org/wiki/Sattenapalle_railway_station,CC BY-SA 4.0,Facts only,2026-12-31,figures
 src:city-srikakulam-1,Arasavalli Sun Temple,Wikimedia contributors,https://en.wikipedia.org/wiki/Arasavalli_Sun_Temple,CC BY-SA 4.0,Facts only,2026-12-31,figures
 src:city-srikakulam-2,Srikakulam Road railway station,Wikimedia contributors,https://en.wikipedia.org/wiki/Srikakulam_Road_railway_station,CC BY-SA 4.0,Facts only,2026-12-31,figures
 src:city-srikakulam-3,Nagavali River,Wikimedia contributors,https://en.wikipedia.org/wiki/Nagavali_River,CC BY-SA 4.0,Facts only,2026-12-31,figures
@@ -1454,6 +1620,20 @@ src:city-srikakulam-5,Srikakulam,"Incredible India, Ministry of Tourism, Governm
 src:city-srikakulam-7,"Vizagapatam (district gazetteer), page on Shermuhammadpuram",Wikisource,https://en.wikisource.org/wiki/Page:Vizagapatam.djvu/264,link only,Facts only,2026-12-31,figures
 src:city-srikakulam-8,"Jamia Masjid, Srikakulam",The Islamic Heritage,https://theislamicheritage.com/detail/Jamia-Masjid-Srikakulam,link only,Facts only,2026-12-31,figures
 src:city-srikakulam-9,కథానిలయం,Wikimedia contributors,https://te.wikipedia.org/wiki/%E0%B0%95%E0%B0%A5%E0%B0%BE%E0%B0%A8%E0%B0%BF%E0%B0%B2%E0%B0%AF%E0%B0%82,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-srikalahasti-0,Srikalahasteeswara temple,Wikimedia contributors,https://en.wikipedia.org/wiki/Srikalahasteeswara_temple,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-srikalahasti-1,Srikalahasti kalamkari,Wikimedia contributors,https://en.wikipedia.org/wiki/Srikalahasti_kalamkari,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-srikalahasti-3,7-day Maha Kumbhabhishekam begins,The Hans India,https://www.thehansindia.com/posts/index/Andhra-Pradesh/2017-02-03/7-day-Maha-Kumbhabhishekam-begins/277961,link only,Facts only,2026-12-31,figures
+src:city-srikalahasti-4,శ్రీకాళహస్తి,Wikimedia contributors,https://te.wikipedia.org/wiki/%E0%B0%B6%E0%B1%8D%E0%B0%B0%E0%B1%80%E0%B0%95%E0%B0%BE%E0%B0%B3%E0%B0%B9%E0%B0%B8%E0%B1%8D%E0%B0%A4%E0%B0%BF,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-sullurupeta-0,Sullurpeta,Wikimedia contributors,https://en.wikipedia.org/wiki/Sullurpeta,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-sullurupeta-2,Sullurupeta railway station,Wikimedia contributors,https://en.wikipedia.org/wiki/Sullurupeta_railway_station,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-sullurupeta-3,Pulicat Lake,Wikimedia contributors,https://en.wikipedia.org/wiki/Pulicat_Lake,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-tadepalligudem-0,"National Institute of Technology, Andhra Pradesh",Wikimedia contributors,"https://en.wikipedia.org/wiki/National_Institute_of_Technology,_Andhra_Pradesh",CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-tadepalligudem-1,Dr. Y.S.R. Horticultural University,Wikimedia contributors,https://en.wikipedia.org/wiki/Dr._Y.S.R._Horticultural_University,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-tadepalligudem-2,Tadepalligudem railway station,Wikimedia contributors,https://en.wikipedia.org/wiki/Tadepalligudem_railway_station,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-tadipatri-1,Chintalarayaswami Temple,Wikimedia contributors,https://en.wikipedia.org/wiki/Chintalarayaswami_Temple,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-tadipatri-2,Bugga Ramalingeswara Swamy Temple,Wikimedia contributors,https://en.wikipedia.org/wiki/Bugga_Ramalingeswara_Swamy_Temple,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-tadipatri-3,Tadipatri railway station,Wikimedia contributors,https://en.wikipedia.org/wiki/Tadipatri_railway_station,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-tanuku-0,Tanuku,Wikimedia contributors,https://en.wikipedia.org/wiki/Tanuku,CC BY-SA 4.0,Facts only,2026-12-31,figures
 src:city-tenali-0,Tenali,Wikimedia contributors,https://en.wikipedia.org/wiki/Tenali,CC BY-SA 4.0,Facts only,2026-12-31,figures
 src:city-tenali-1,Tenali Junction railway station,Wikimedia contributors,https://en.wikipedia.org/wiki/Tenali_Junction_railway_station,CC BY-SA 4.0,Facts only,2026-12-31,figures
 src:city-tenali-2,Tenali-Repalle branch line,Wikimedia contributors,https://en.wikipedia.org/wiki/Tenali%E2%80%93Repalle_branch_line,CC BY-SA 4.0,Facts only,2026-12-31,figures
@@ -1465,12 +1645,21 @@ src:city-tenali-8,తెనాలి (Telugu),Wikimedia contributors,https://te.
 src:city-tirupati-0,Temples at Tirupati,Tirumala Tirupati Devasthanams,https://tirumala.org/TemplesAtTirupathi.aspx,link only,Facts only,2026-12-31,figures
 src:city-tirupati-5,Tirupati's southern rail terminal near ready,Deccan Chronicle,https://www.deccanchronicle.com/southern-states/andhra-pradesh/tirupatis-southern-rail-terminal-near-ready-full-upgrade-by-year-end-1892316,link only,Facts only,2026-12-31,figures
 src:city-tirupati-6,Alipiri,Wikipedia,https://en.wikipedia.org/wiki/Alipiri,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-tuni-0,తుని (Telugu Wikipedia),Wikimedia contributors,https://te.wikipedia.org/wiki/%E0%B0%A4%E0%B1%81%E0%B0%A8%E0%B0%BF,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-tuni-1,Tuni,Wikimedia contributors,https://en.wikipedia.org/wiki/Tuni,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-tuni-2,"Payakaraopeta Saris Win Markets, Weavers Lose Out",Deccan Chronicle,https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/payakaraopeta-saris-win-markets-weavers-lose-out-1979526,link only,Facts only,2026-12-31,figures
+src:city-tuni-3,పాయకరావుపేట (Telugu Wikipedia),Wikimedia contributors,https://te.wikipedia.org/wiki/%E0%B0%AA%E0%B0%BE%E0%B0%AF%E0%B0%95%E0%B0%B0%E0%B0%BE%E0%B0%B5%E0%B1%81%E0%B0%AA%E0%B1%87%E0%B0%9F,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-venkatagiri-0,Venkatagiri,Wikimedia contributors,https://en.wikipedia.org/wiki/Venkatagiri,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-venkatagiri-1,Venkatagiri sari,Wikimedia contributors,https://en.wikipedia.org/wiki/Venkatagiri_sari,CC BY-SA 4.0,Facts only,2026-12-31,figures
 src:city-vijayawada-0,Vijayawada,Wikipedia,https://en.wikipedia.org/wiki/Vijayawada,CC BY-SA 4.0,Facts only,2026-12-31,figures
 src:city-vijayawada-1,Statue of Social Justice,Wikipedia,https://en.wikipedia.org/wiki/Statue_of_Social_Justice,CC BY-SA 4.0,Facts only,2026-12-31,figures
 src:city-vijayawada-3,Prakasam Barrage,Wikipedia,https://en.wikipedia.org/wiki/Prakasam_Barrage,CC BY-SA 4.0,Facts only,2026-12-31,figures
 src:city-vijayawada-4,Vijayawada Junction railway station,Wikipedia,https://en.wikipedia.org/wiki/Vijayawada_Junction_railway_station,CC BY-SA 4.0,Facts only,2026-12-31,figures
 src:city-vijayawada-7,Kanakadurga Flyover,Wikipedia,https://en.wikipedia.org/wiki/Kanakadurga_Flyover,CC BY-SA 4.0,Facts only,2026-12-31,figures
 src:city-vijayawada-8,Benz Circle Flyover,Wikipedia,https://en.wikipedia.org/wiki/Benz_Circle_Flyover,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-vinukonda-0,Vinukonda,Wikimedia contributors,https://en.wikipedia.org/wiki/Vinukonda,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-vinukonda-1,Two lakh devotees attend Vinukonda Tirunallu,The Hans India,https://www.thehansindia.com/andhra-pradesh/two-lakh-devotees-attend-vinukonda-tirunallu-752870,link only,Facts only,2026-12-31,figures
+src:city-vinukonda-2,Vinukonda railway station,Wikimedia contributors,https://en.wikipedia.org/wiki/Vinukonda_railway_station,CC BY-SA 4.0,Facts only,2026-12-31,figures
 src:city-visakhapatnam-3,Kailasagiri,Wikipedia,https://en.wikipedia.org/wiki/Kailasagiri,CC BY-SA 4.0,Facts only,2026-12-31,figures
 src:city-visakhapatnam-5,Flyovers in Visakhapatnam that were built to ease the traffic,Yo! Vizag,https://yovizag.com/list-of-flyovers-in-visakhapatnam-that-were-built-to-ease-the-traffic,link only,Facts only,2026-12-31,figures
 src:city-visakhapatnam-9,Telugu Thalli Flyover,Wikipedia,https://en.wikipedia.org/wiki/Telugu_Thalli_Flyover,CC BY-SA 4.0,Facts only,2026-12-31,figures
@@ -1481,3 +1670,10 @@ src:city-vizianagaram-13,Devotional fervour marks Sirimanu Utsav,The Hans India,
 src:city-vizianagaram-4,Maharajah's Government College of Music and Dance,Wikimedia contributors,https://en.wikipedia.org/wiki/Maharajah%27s_Government_College_of_Music_and_Dance,CC BY-SA 4.0,Facts only,2026-12-31,figures
 src:city-vizianagaram-6,Ramanarayanam,Wikimedia contributors,https://en.wikipedia.org/wiki/Ramanarayanam,CC BY-SA 4.0,Facts only,2026-12-31,figures
 src:city-vizianagaram-7,Gurajada Apparao,Wikimedia contributors,https://en.wikipedia.org/wiki/Gurajada_Apparao,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-vuyyuru-0,Vuyyuru,Wikimedia contributors,https://en.wikipedia.org/wiki/Vuyyuru,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-yelamanchili-0,Elamanchili,Wikimedia contributors,https://en.wikipedia.org/wiki/Elamanchili,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-yelamanchili-1,Elamanchili railway station,Wikimedia contributors,https://en.wikipedia.org/wiki/Elamanchili_railway_station,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-yemmiganur-1,Yemmiganur's Bird's Eye and Zindagi Products Catching India's Attention,Deccan Chronicle,https://www.deccanchronicle.com/southern-states/andhra-pradesh/yemmiganurs-birds-eye-and-zindagi-products-catching-indias-attention-1890399,link only,Facts only,2026-12-31,figures
+src:city-yemmiganur-2,ఎమ్మిగనూరు,Wikimedia contributors,https://te.wikipedia.org/wiki/%E0%B0%8E%E0%B0%AE%E0%B1%8D%E0%B0%AE%E0%B0%BF%E0%B0%97%E0%B0%A8%E0%B1%82%E0%B0%B0%E0%B1%81,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-yerraguntla-0,Yerraguntla (Wikipedia),Wikipedia,https://en.wikipedia.org/wiki/Yerraguntla,CC BY-SA 4.0,Facts only,2026-12-31,figures
+src:city-yerraguntla-1,India Cements Yerraguntla Cement Plant,Global Energy Monitor,https://www.gem.wiki/India_Cements_Yerraguntla_Cement_Plant,link only,Facts only,2026-12-31,figures
