@@ -1,0 +1,89 @@
+[
+ {
+  "n": 0,
+  "url": "https://theislamicheritage.com/detail/Jamia-Masjid-Srikakulam",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 12638,
+  "text": 1744
+ },
+ {
+  "n": 1,
+  "url": "https://en.wikisource.org/wiki/Page:Vizagapatam.djvu/264",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 54776,
+  "text": 3064
+ },
+ {
+  "n": 2,
+  "url": "https://assets.thehansindia.com/news/national/335-year-old-inscription-unveils-srikakulams-earliest-name-997701",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 912937,
+  "text": 5784
+ },
+ {
+  "n": 3,
+  "url": "https://www.thehansindia.com/andhra-pradesh/stainless-steel-foot-over-bridge-inaugurated-at-amudalavalasa-745929",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 902572,
+  "text": 3255
+ },
+ {
+  "n": 4,
+  "url": "https://te.wikipedia.org/wiki/%E0%B0%95%E0%B0%A5%E0%B0%BE%E0%B0%A8%E0%B0%BF%E0%B0%B2%E0%B0%AF%E0%B0%82",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 95140,
+  "text": 5116
+ },
+ {
+  "n": 5,
+  "url": "https://en.wikipedia.org/wiki/Kodi_Rammurthy_Naidu",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 169684,
+  "text": 13988
+ },
+ {
+  "n": 6,
+  "url": "https://en.wikipedia.org/wiki/Srikakulam_bus_station",
+  "error": "http 404"
+ },
+ {
+  "n": 7,
+  "url": "https://en.wikipedia.org/wiki/Dr._B._R._Ambedkar_University,_Srikakulam",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 117703,
+  "text": 7495
+ },
+ {
+  "n": 8,
+  "url": "https://en.wikipedia.org/wiki/1996_Andhra_Pradesh_cyclone",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 259111,
+  "text": 26368
+ },
+ {
+  "n": 9,
+  "url": "https://en.wikipedia.org/wiki/Kothuru,_Srikakulam_district",
+  "error": "http 404"
+ },
+ {
+  "n": 10,
+  "url": "https://srikakulam.ap.gov.in/about-district/",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 11,
+  "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Chicacole",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 60321,
+  "text": 3124
+ }
+]
