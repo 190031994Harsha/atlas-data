@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="drive_channel">Navigation</string>
+    <string name="drive_title">Navigation is running</string>
+    <string name="drive_text">Goes on with the screen off. Your position stays on this phone.</string>
+    <string name="drive_end">End</string>
+    <string name="drive_saver">Battery saver is on: with the screen off the position may stop.</string>
+    <string name="drive_rough">Only an approximate position is allowed: turns cannot be shown.</string>
+    <string name="drive_gap">No position came for a while: a tunnel, poor signal, or the phone was saving battery.</string>
+    <string name="drive_paused_title">Navigation has paused</string>
+    <string name="drive_paused_text">Nothing has moved for an hour. Open the app to go on.</string>
+    <string name="drive_lost_title">Navigation has stopped</string>
+    <string name="drive_lost_text">The map did not answer any more. Open the app to go on.</string>
+    <string name="drive_why_position">The map needs your position to show where you are and to guide you. It stays on this phone.</string>
+    <string name="drive_why_exact">Navigation needs the precise position. With an approximate one no turn can be shown.</string>
+    <string name="drive_why_notice">During a drive a quiet notice shows the next turn, also on the locked screen, with a button to end it.</string>
+    <string name="drive_off_title">Location is switched off</string>
+    <string name="drive_off_text">Switch on location in the settings of the phone. Without it the map does not know where you are.</string>
+    <string name="drive_settings">Settings</string>
+    <string name="drive_not_now">Not now</string>
+    <string name="drive_battery_title">So that the voice goes on with the screen off</string>
+    <string name="drive_battery_text">Some phones (Xiaomi, Realme, Oppo, Vivo, Samsung and others) stop apps when the screen is off: in the app settings, under Battery, choose “Unrestricted” or “No restrictions”.</string>
+    <string name="drive_battery_open">App settings</string>
+    <string name="drive_voice_title">No Telugu voice on this phone</string>
+    <string name="drive_voice_text">Without it the turns are only on the screen, with a short tone. The voice can be installed in the settings of the phone.</string>
+    <string name="drive_voice_get">Install voice</string>
+</resources>

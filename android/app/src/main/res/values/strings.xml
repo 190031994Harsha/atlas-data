@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Bharat Atlas</string>
+    <string name="allow">Continue</string>
+    <string name="not_now">Not now</string>
+    <string name="open_settings">Open settings</string>
+    <string name="why_microphone">The microphone is needed so that you can ask by speaking. It listens only after you press the button.</string>
+    <string name="why_camera">The camera is needed to take a photo here. It is on only while you see the camera picture.</string>
+    <string name="blocked">You have refused this before. You can allow it in the settings of the phone, under Permissions.</string>
+    <string name="no_net">The first start needs the internet. As soon as there is a connection, the map opens by itself.</string>
+    <string name="later">Too many phones are asking at the moment. The app tries again by itself in a few minutes.</string>
+    <string name="no_page">This page cannot be loaded without internet. As soon as there is a connection, it opens by itself.</string>
+    <string name="again">Try again</string>
+    <string name="too_old">The part of your phone that shows web pages is too old for the map. Please update “Android System WebView” (or Chrome) and open the app again.</string>
+    <string name="update">Update</string>
+    <string name="broken">The map stopped several times. The phone may be short of memory. Close other apps and try again.</string>
+    <string name="saved">Saved in Downloads</string>
+    <string name="not_saved">Could not be saved</string>
+    <string name="no_app">No app on this phone can open this</string>
+</resources>

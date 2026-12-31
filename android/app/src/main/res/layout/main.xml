@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/root" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@color/sky">
+    <FrameLayout android:id="@+id/place" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <!-- Start picture, and our own notes: no internet, WebView too old. -->
+    <ScrollView android:id="@+id/cover" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@color/ground" android:fillViewport="true" android:clickable="true">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:orientation="vertical" android:padding="28dp">
+            <ImageView android:layout_width="96dp" android:layout_height="96dp" android:src="@drawable/mark" android:importantForAccessibility="no" />
+            <TextView android:id="@+id/say" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="24dp" android:maxWidth="420dp" android:accessibilityLiveRegion="polite" android:lineSpacingMultiplier="1.15" android:textColor="@color/ink" android:textSize="18sp" android:visibility="gone" />
+            <Button android:id="@+id/act" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20dp" android:background="@drawable/button" android:minHeight="52dp" android:paddingStart="24dp" android:paddingEnd="24dp" android:stateListAnimator="@null" android:textAllCaps="false" android:textColor="@color/on_act" android:textSize="17sp" android:visibility="gone" />
+            <ProgressBar android:id="@+id/busy" android:layout_width="36dp" android:layout_height="36dp" android:layout_marginTop="24dp" android:visibility="gone" />
+        </LinearLayout>
+    </ScrollView>
+</FrameLayout>
