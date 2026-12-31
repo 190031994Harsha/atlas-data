@@ -1,0 +1,18 @@
+[
+ {
+  "n": 0,
+  "url": "https://te.wikipedia.org/wiki/%E0%B0%AE%E0%B1%81%E0%B0%AE%E0%B1%8D%E0%B0%AE%E0%B0%BF%E0%B0%A1%E0%B0%BF%E0%B0%B5%E0%B0%B0%E0%B0%82",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 145461,
+  "text": 7911
+ },
+ {
+  "n": 1,
+  "url": "https://en.wikipedia.org/wiki/Mummidivaram_mandal",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 98500,
+  "text": 4300
+ }
+]
