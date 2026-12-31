@@ -1,0 +1,54 @@
+[
+ {
+  "name": "n0",
+  "ready": true,
+  "readyMs": 4087,
+  "megabytes": 7.53,
+  "kilobytes": {
+   "localhost:4173": 6605,
+   "gibs.earthdata.nasa.gov": 928
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "n1",
+  "ready": true,
+  "readyMs": 3800,
+  "megabytes": 7.53,
+  "kilobytes": {
+   "localhost:4173": 6605,
+   "gibs.earthdata.nasa.gov": 928
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "n2",
+  "ready": true,
+  "readyMs": 6795,
+  "megabytes": 7.53,
+  "kilobytes": {
+   "localhost:4173": 6605,
+   "gibs.earthdata.nasa.gov": 928
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "n3",
+  "ready": true,
+  "readyMs": 2871,
+  "megabytes": 7.53,
+  "kilobytes": {
+   "localhost:4173": 6605,
+   "gibs.earthdata.nasa.gov": 928
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ }
+]
