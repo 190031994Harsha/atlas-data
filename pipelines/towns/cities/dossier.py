@@ -1,6 +1,7 @@
-"""What the open map knows of the 27 towns, sorted for the person who chooses: work/dossier/<slug>.md, and the streets for the ride: work/dossier/<slug>.roads.json.
+"""What the open map knows of every town of towns.json, sorted for the person who chooses: work/dossier/<slug>.md, and the streets for the ride: work/dossier/<slug>.roads.json.
 
-    python pipelines/towns/cities/dossier.py FOLDER_WITH_TILES OUT_FOLDER      (needs ap.osm.pbf and buildings.pmtiles of the release `tiles`, both already cleaned)
+    python pipelines/towns/cities/dossier.py FOLDER_WITH_TILES OUT_FOLDER [slug ...]     (needs ap.osm.pbf, buildings.pmtiles and places.pmtiles of the release `tiles`, all already cleaned)
+Every point is asked of guard.py once more; what it refuses is not listed, only counted in total.
 Nothing of this is published by itself; build.py checks everything again.
 """
 import gzip, json, math, multiprocessing, re, sys
@@ -13,14 +14,16 @@ from pmtiles.reader import MmapSource, Reader
 ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT))
 from pipelines.common.no_label import NoLabel  # noqa: E402
+from pipelines.towns.cities.guard import Guard  # noqa: E402
 
 TILES, OUT = Path(sys.argv[1]), Path(sys.argv[2])
 OUT.mkdir(parents=True, exist_ok=True)
-rules = NoLabel()
+rules, guard = NoLabel(), Guard()
 read = lambda p: json.loads((ROOT / "out" / p).read_text("utf-8"))  # noqa: E731
 codes = json.loads(Path(__file__).with_name("towns.json").read_text())
 towns = {}
 for slug, tid in codes.items():
+    if sys.argv[3:] and slug not in sys.argv[3:]: continue
     d = read(f"towns/{tid[2:]}.json")
     w, s, e, n = d["bbox"]
     towns[slug] = {"d": d, "box": (w - .012, s - .012, e + .012, n + .012), "poi": defaultdict(list), "quarters": [], "bridges": [], "roads": [], "streets": defaultdict(float), "levels": []}
@@ -62,7 +65,9 @@ class Map(osmium.SimpleHandler):
         g = group(t)
         name = t.get("name:en") or t.get("name")
         if not name or not rules.name_ok(name, k=t.get("amenity", "")): return
-        for x in where(lon, lat):
+        here = where(lon, lat)
+        if here and (g or "place" in t) and guard.refused(lon, lat): return
+        for x in here:
             if t.get("place") in ("suburb", "neighbourhood", "quarter", "village", "hamlet", "locality"): x["quarters"].append((name, t.get("name:te", ""), t["place"], round(lon, 5), round(lat, 5), oid))
             if g:
                 fame = 3 * ("wikidata" in t) + 3 * ("wikipedia" in t) + ("name:te" in t) + (size > 60) + (size > 200)
@@ -130,6 +135,24 @@ def tall(box):
     return sorted(set(out), key=lambda r: (-r[0], r[5], r[6]))[:45]
 
 
+def others(box):
+    """Named places of the published file of places (open map and Overture) that the lists above may miss."""
+    r = Reader(MmapSource((TILES / "places.pmtiles").open("rb")))
+    (x0, y1), (x1, y0) = tile(box[0], box[1]), tile(box[2], box[3])
+    out = set()
+    for x in range(x0, x1 + 1):
+        for y in range(y0, y1 + 1):
+            raw = r.get(14, x, y)
+            if not raw: continue
+            layer = mvt.decode(gzip.decompress(raw), default_options={"y_coord_down": True}).get("p")
+            for f in layer["features"] if layer else []:
+                p, (a, b) = f["properties"], f["geometry"]["coordinates"]
+                if not str(p.get("id", "")).startswith("ov:") or not 0 <= a <= layer["extent"] or not 0 <= b <= layer["extent"]: continue
+                lon, lat = (x + a / layer["extent"]) / N * 360 - 180, math.degrees(math.atan(math.sinh(math.pi * (1 - 2 * (y + b / layer["extent"]) / N))))
+                if rules.name_ok(p.get("en"), k=str(p.get("k", ""))) and not guard.refused(lon, lat): out.add((str(p.get("k", "")), p.get("en", ""), p.get("te", ""), round(lon, 5), round(lat, 5), p["id"]))
+    return sorted(out)
+
+
 projects, sights = read("projects/index.json"), read("travel/sights.json")["items"]
 shapes = {}
 for f in (ROOT.parent / "atlas/app/src/modules/towns/landmarks").rglob("*.ts"):
@@ -146,6 +169,7 @@ def write(slug):
     for g in sorted(x["poi"]):
         rows = sorted(set(x["poi"][g]))
         o += ["", f"### {g} ({len(rows)})"] + [f"- {-r[0]} | {r[1]} | {r[2]} | {r[3]}, {r[4]} | {r[5]} | {r[6]} | {r[7]}" for r in rows[: 14 if g in ("other", "school", "hotel", "junction") else 32]]
+    o += ["", "## More places, from Overture: kind | name | Telugu | lon, lat | id   (positions can be off by 100 m and more, names can be wrong: take one only if it is certain)"] + [f"- {r[0]} | {r[1]} | {r[2]} | {r[3]}, {r[4]} | {r[5]}" for r in others(box)[:150]]
     o += ["", "## Quarters and settlements"] + [f"- {q[0]} | {q[1]} | {q[2]} | {q[3]}, {q[4]} | {q[5]}" for q in sorted(set(x["quarters"]))[:140]]
     o += ["", "## Named main streets (metres)"] + [f"- {n} | {h} | {round(v)}" for (n, h), v in sorted(x["streets"].items(), key=lambda s: -s[1])[:40]]
     o += ["", "## Bridges and flyovers: metres | name | bridge name | class | layer | place | id"] + [f"- {' | '.join(map(str, r))}" for r in sorted(set(x["bridges"]), reverse=True)[:30]]
@@ -161,3 +185,4 @@ def write(slug):
 
 with multiprocessing.get_context("fork").Pool(4) as pool:
     pool.map(write, towns, chunksize=1)
+print(guard.n, "points refused")
