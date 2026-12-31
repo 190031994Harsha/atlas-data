@@ -3,6 +3,8 @@ name: pages
 # Publish:  gh workflow run pages.yml --ref main                     (a push to `site` does not start it, that branch holds no workflow files)
 # Try out:  gh workflow run pages.yml --ref c/open -f trial=true     builds and checks everything, never publishes, cannot stop a real publication
 # The programs come from the branch of --ref, the app from `site`, the data from `data`.
+# Go back to an older state: open that run of the last 14 days, job `deploy`, "Re-run job": it publishes the files of that run again, without building.
+# Own address (Settings, Pages, "Custom domain"; a CNAME file is not needed, a workflow ignores it): finish.py writes the full addresses and stops if the account name stands anywhere in the site.
 # Search engines are kept away until the repository variable SITE_PUBLIC is exactly `yes`.
 run-name: pages ${{ inputs.trial && 'trial' || '' }} ${{ inputs.site }} ${{ inputs.data }}
 on:
@@ -10,6 +12,7 @@ on:
     inputs:
       site: { description: "branch with the built app", default: site }
       data: { description: "branch whose out/ folder is used", default: main }
+      address: { description: "trial only: address to try, for example https://atlas.example", default: "https://example.org/atlas" }
       trial: { description: "only build and check, do not publish", type: boolean, default: false }
 permissions: { contents: read }
 # Only a real publication from main is in the group `pages`; everything else has a group of its own.
@@ -55,6 +58,17 @@ jobs:
           json.dump(c, open(p, "w"), ensure_ascii=False, separators=(",", ":"))
           PY
           touch _site/.nojekyll
+      - name: Traffic key, only if there is one
+        env: { KEY: "${{ secrets.TOMTOM_KEY }}" }
+        run: |
+          if [ -z "$KEY" ]; then exit 0; fi
+          python3 - <<'PY'
+          import json, os
+          json.dump({"provider": "tomtom", "key": os.environ["KEY"]}, open("_site/data/traffic.json", "w"))
+          p = "_site/data/catalog.json"; c = json.load(open(p))
+          c["files"].append({"id": "traffic", "type": "json", "path": "data/traffic.json", "attribution": "TomTom", "sources": []})
+          json.dump(c, open(p, "w"), ensure_ascii=False, separators=(",", ":"))
+          PY
       - name: Add the satellite strips
         env: { GH_TOKEN: "${{ github.token }}" }
         run: |
@@ -65,7 +79,7 @@ jobs:
         if: ${{ !inputs.trial && github.ref == 'refs/heads/main' }}
         uses: actions/configure-pages@v6
       - name: Plain pages for every place
-        env: { GH_TOKEN: "${{ github.token }}", BASE_URL: "${{ steps.pages.outputs.base_url || 'https://example.org/atlas' }}" }
+        env: { GH_TOKEN: "${{ github.token }}", BASE_URL: "${{ steps.pages.outputs.base_url || inputs.address || 'https://example.org/atlas' }}" }
         run: |
           set -euo pipefail
           if [ ! -f code/pipelines/pages/make_pages.py ]; then echo "no pages of places yet"; exit 0; fi
@@ -80,8 +94,17 @@ jobs:
           python3 code/pipelines/open/trust.py --data data/out --out _site/data/open
       - name: Look for names and personal data in the downloads
         run: python3 code/pipelines/open/guard.py _site/data/open
-      - name: Search engines and size
-        run: python3 code/pipelines/open/finish.py _site --public "$([ "$SITE_PUBLIC" = yes ] && echo yes || echo no)"
+      - name: Live files beside the app (own address only)
+        # On github.io the app reads the branch `live` by itself. On an own address it asks for live/ beside itself. This copy is there from the start; the app hides each file
+        # after its `valid_until`. Always fresh and still without the account name: the worker of the private repository (api/src/cron) on the route ADDRESS/live/*, which goes before this copy.
+        env: { BASE_URL: "${{ steps.pages.outputs.base_url || inputs.address || 'https://example.org/atlas' }}" }
+        run: |
+          set -euo pipefail
+          case "${BASE_URL,,}" in *.github.io|*.github.io/*) exit 0;; esac
+          if git -C code fetch -q --depth 1 origin live; then git -C code archive FETCH_HEAD live | tar -x -C _site; else echo "::warning::no live files: the branch live could not be read"; fi
+      - name: Addresses, search engines, account name and size
+        env: { BASE_URL: "${{ steps.pages.outputs.base_url || inputs.address || 'https://example.org/atlas' }}" }
+        run: python3 code/pipelines/open/finish.py _site --base-url "$BASE_URL" --public "$([ "$SITE_PUBLIC" = yes ] && echo yes || echo no)"
       - name: Weight of the first view (only a warning)
         continue-on-error: true
         timeout-minutes: 12
@@ -94,7 +117,7 @@ jobs:
         with: { name: open, path: _site/data/open, retention-days: 3 }
       - uses: actions/upload-pages-artifact@v5
         if: ${{ !inputs.trial && github.ref == 'refs/heads/main' }}
-        with: { path: _site }
+        with: { path: _site, retention-days: 14 }        # the default is 1 day
       - if: ${{ inputs.trial || github.ref != 'refs/heads/main' }}
         run: echo "Not published. Only a run from main without trial is published." >> "$GITHUB_STEP_SUMMARY"
 

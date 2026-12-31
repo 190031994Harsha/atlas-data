@@ -1,4 +1,4 @@
-import csv, io, json, re, zipfile
+import csv, gzip, io, json, re, subprocess, zipfile
 from pathlib import Path
 import pytest
 from pipelines.open import downloads as dl, finish, guard, trust, unpack
@@ -128,6 +128,106 @@ def test_noindex(tmp_path):
     assert finish.finish(tmp_path, True) == 0
     assert not any("robots" in p.read_text("utf-8") for p in tmp_path.rglob("*.html")) and "Allow: /\n" in (tmp_path / "robots.txt").read_text()
     (tmp_path / "bad.html").write_text("no head"); assert finish.finish(tmp_path, False) == 1
+
+
+def small_site(to: Path, base: str, public: bool) -> Path:
+    """What the build of the app and make_pages.py leave behind, in small."""
+    (to / "v/1").mkdir(parents=True); (to / "d/506").mkdir(parents=True); (to / "share").mkdir(); (to / "data/units").mkdir(parents=True); [(to / f).write_bytes(b"\xff\xd8\xffx") for f in ("share/atlas.jpg", "d/506/p.jpg")]
+    for f in ("index.html", "about.html", "check.html", "404.html"):
+        (to / f).write_text('<!doctype html><html><head><meta charset="utf-8" /><meta name="robots" content="noindex" /><meta property="og:title" content="x" /></head></html>')
+    for f in ("v/1", "d/506"):
+        (to / f / "index.html").write_text(f'<!DOCTYPE html><html><meta charset=utf-8>{"" if public else "<meta name=robots content=noindex>"}<head><title>గ్రామం</title><link rel=canonical href="{base}/{f}/">'
+                                           f'<meta property=og:title content="x"><meta property=og:image content="{base}/d/506/p.jpg"><meta property=og:image:width content=600></head>', "utf-8")
+    (to / "data/units/districts.json").write_text(json.dumps({"units": [{"id": "d:506", "name": {"en": "Guntur", "te": "గుంటూరు"}}, {"id": "d:9", "name": {"en": "Without a page"}}]}))
+    if public: (to / "sitemap-places.xml").write_text(f"<urlset><url><loc>{base}/v/1/</loc></url></urlset>"); (to / "robots-places.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {base}/sitemap-places.xml\n")
+    return to
+
+
+OWN, PREVIEW, WORDS = "https://atlas.example", "https://someaccount.github.io/atlas-data", [b"someaccount"]
+every = lambda site: "".join(p.read_text("utf-8", "ignore") for p in site.rglob("*") if p.is_file())
+
+
+def test_own_address_public(tmp_path):
+    s = small_site(tmp_path, OWN, True)
+    for _ in range(2):                                                     # twice: the same result
+        assert finish.finish(s, True, OWN, WORDS) == 0
+        first = (s / "index.html").read_text()
+        for tag in (f'property="og:image" content="{OWN}/share/atlas.jpg"', f'property="og:url" content="{OWN}/"', f'rel="canonical" href="{OWN}/"', f'hreflang="te" href="{OWN}/te/"', f'hreflang="x-default" href="{OWN}/"'): assert first.count(tag) == 1, tag
+        assert (s / "about.html").read_text().count(f'rel="canonical" href="{OWN}/about.html"') == 1 and "hreflang" not in (s / "about.html").read_text()
+    assert {p.relative_to(s).as_posix() for p in s.rglob("*.html") if "noindex" in p.read_text("utf-8")} == finish.HIDDEN
+    assert (s / "robots.txt").read_text() == f"User-agent: *\nAllow: /\nSitemap: {OWN}/sitemap.xml\n"
+    maps = re.findall("<loc>(.*?)</loc>", (s / "sitemap.xml").read_text()); assert maps == [f"{OWN}/sitemap-pages.xml", f"{OWN}/sitemap-places.xml"]
+    for m in maps:                                                         # each address in the lists is a page that may be found
+        for u in re.findall("<loc>(.*?)</loc>", (s / m[len(OWN) + 1:]).read_text()):
+            f = s / u[len(OWN) + 1:]; f = f / "index.html" if u.endswith("/") else f; assert f.is_file() and "noindex" not in f.read_text("utf-8")
+    te, en = ((s / k / "index.html").read_text("utf-8") for k in ("te", "en"))
+    assert "గుంటూరు" in te and "Guntur" in en and "Without a page" not in en and "<script" not in te + en
+    links = lambda t: re.findall(r'hreflang="[\w-]+" href="https[^"]+"', t); assert links(te) == links(en) == links(first) and len(links(te)) == 3
+    for t in (te, en):
+        for h in re.findall(r'href="(\.\./[^"#?]*)', t): f = s / "en" / h; assert f.exists() or h.endswith("mark.svg"), h
+    assert finish.START["te"]["pages"].keys() == finish.START["en"]["pages"].keys() and len(finish.START["te"]["points"]) == len(finish.START["en"]["points"])
+
+
+def test_own_address_not_public(tmp_path):
+    s = small_site(tmp_path, OWN, True); assert finish.finish(s, True, OWN, WORDS) == 0      # and then switched off again
+    assert finish.finish(s, False, OWN, WORDS) == 0
+    assert all("noindex" in p.read_text("utf-8") for p in s.rglob("*.html")) and not list(s.glob("sitemap*")) and not (s / "te/index.html").exists() and not (s / "robots-places.txt").exists()
+    first = (s / "index.html").read_text(); assert "og:image" in first and "canonical" not in first and "hreflang" not in first      # a link passed on to friends has its picture
+    assert (s / "robots.txt").read_text() == "User-agent: *\nDisallow: /\n"
+
+
+@pytest.mark.parametrize("public", [False, True])
+def test_preview_names_no_address(tmp_path, public, capsys):
+    s = small_site(tmp_path, PREVIEW, public); assert finish.finish(s, public, PREVIEW, WORDS) == 0
+    assert "someaccount" not in every(s) and "og:image" not in every(s) and "og:title" in (s / "v/1/index.html").read_text("utf-8")
+    assert ("SITE_PUBLIC is yes" in capsys.readouterr().out) == public and not list(s.glob("sitemap*"))
+
+
+def test_address():
+    assert finish.own_address(OWN) and finish.own_address("https://github.io.example/x")
+    assert not any(map(finish.own_address, ("", PREVIEW, "https://A.GitHub.io", "https://a.github.io./x", "https://github.io", "atlas.example")))
+
+
+def test_account_name_is_found_everywhere(tmp_path, capsys, monkeypatch):
+    s = small_site(tmp_path / "own", OWN, False); word = "SomeAccount"
+    z = io.BytesIO()
+    with zipfile.ZipFile(z, "w", zipfile.ZIP_DEFLATED) as f: f.writestr("a.csv", word)
+    meta = gzip.compress(f"made by {word}".encode()); tile = b"PMTiles\x03" + bytes(16) + (127).to_bytes(8, "little") + len(meta).to_bytes(8, "little"); tile += bytes(127 - len(tile)) + meta
+    plant = {"sw.js": word.encode(), "a.js.map": word.encode(), "b.json.gz": gzip.compress(word.encode()), "c.zip": z.getvalue(), "tiles/x.pmtiles/000000": tile, "d.webp": b"\0\xff" + word.encode()}
+    (s / "tiles/x.pmtiles").mkdir(parents=True)
+    for f, raw in plant.items(): (s / f).write_bytes(raw)
+    (s / f"{word}.txt").write_text("x"); (s / "fine.json").write_text('"https://somebody-else.github.io/data"')
+    hit, other, _ = finish.names(s, WORDS); assert set(hit) == {*plant, "(a file named so)"} and other == {"fine.json": 1}
+    assert finish.finish(s, False, OWN, WORDS) == 1
+    said = capsys.readouterr().out; assert "STOP" in said and all(f in said for f in plant) and word.lower() not in said.lower()
+    preview = small_site(tmp_path / "preview", PREVIEW, False); (preview / "sw.js").write_text(word)
+    assert finish.finish(preview, False, PREVIEW, WORDS) == 0 and "::warning::The account name stands in" in capsys.readouterr().out      # the preview: said, not stopped
+    for f in (*plant, f"{word}.txt"): (s / f).unlink()
+    assert finish.finish(s, False, OWN, WORDS) == 0 and finish.finish(s, False, OWN, []) == 1      # without the name nobody can say that it is not there
+    monkeypatch.setenv("GITHUB_REPOSITORY_OWNER", word); assert b"someaccount" in finish.account_words()
+
+
+def test_pictures_for_messages(tmp_path, capsys):
+    s = small_site(tmp_path, OWN, False); assert finish.finish(s, False, OWN, WORDS) == 0
+    assert finish.pictures(s, OWN) == (4, {})                               # two pages of the app, two plain pages
+    assert finish.pictures(s, "http://atlas.example")[1] == {"on another site": 4}
+    f = s / "share/atlas.jpg"
+    for raw, kind in ((b"\xff\xd8\xff" + bytes(300_000), "too large"), (b"RIFFxxxxWEBP", "not PNG or JPG")): f.write_bytes(raw); assert finish.pictures(s, OWN)[1] == {kind: 2} and finish.finish(s, False, OWN, WORDS) == 1
+    (s / "d/506/p.jpg").unlink(); assert finish.pictures(s, OWN)[1]["missing"] == 2
+    (s / "v/1/index.html").write_text('<head><meta property="og:image" content="../p.jpg"></head>'); assert finish.pictures(s, OWN)[1]["no full address"] == 1
+
+
+def test_all_branches(tmp_path, capsys, monkeypatch):
+    def git(*a): subprocess.run(["git", "-C", str(tmp_path), "-c", "user.name=x", "-c", "user.email=x@x.invalid", "-c", "commit.gpgsign=false", *a], check=True, capture_output=True)
+    def commit(words, **files):
+        for k, v in files.items(): (tmp_path / k).write_text(v)
+        git("add", "-A"); git("commit", "-q", "-m", words)
+    git("init", "-q", "-b", "main"); commit("clean", a="fine"); git("branch", "clean"); commit("first", a="by SomeAccount"); commit("second", a="fine again")
+    git("checkout", "-q", "-b", "other"); commit("for someaccount", b="someaccount", someaccount="x"); git("branch", "x/someaccount", "clean")
+    head = "refs/heads/"; assert finish.refs(tmp_path, WORDS) == {(head + "main", "older version of a file"): 1, (head + "other", "older version of a file"): 1, (head + "other", "file today"): 1, (head + "other", "words or author of a commit"): 1,
+                                                                (head + "other", "name of a file or folder"): 1, ("(a branch named so)", "name of the branch"): 1}
+    monkeypatch.setattr(finish, "account_words", lambda repo: WORDS); assert finish.search_refs(tmp_path) == 1
+    said = capsys.readouterr().out; assert "someaccount" not in said.lower() and "3 branches and tags" in said
 
 
 def test_size_stop(tmp_path, capsys):

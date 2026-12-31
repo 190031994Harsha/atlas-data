@@ -1,4 +1,4 @@
-# The independent checks. On every push: form, facts, personal data (one minute). By hand, after a merge:
+# The independent checks. On every push: form, facts, personal data, list of packages, and beside it all tests (two to three minutes). By hand, after a merge:
 #   gh workflow run check.yml --ref main -f what=all                       everything below against `site`, `main` and the release `tiles`
 #   -f what=tiles      every name in every tile file, borders, sizes      -f what=cut     nothing left inside areas that may not be shown
 #   -f what=pictures   the fixed views (views.json lies on the branch given as `views`)      -f what=site   a stranger with a cheap phone
@@ -24,18 +24,28 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-python@v7
-        with: { python-version: "3.13" }
-      - run: pip install -q -r requirements.txt shapely numpy pillow osmium
+        with: { python-version: "3.13", cache: pip }
+      - run: pip install -q -r requirements.txt
+      - run: python tools/check_imports.py
       - run: python tools/validate.py
+        if: always()
       - run: python tools/check_selftest.py
         if: always()
       - run: python tools/check_run.py --out report
         if: always()
-      - run: pip install -q pytest && python -m pytest -q pipelines/open
-        if: always()
       - uses: actions/upload-artifact@v7
         if: always() && github.event_name == 'workflow_dispatch'
         with: { name: report-facts, path: report, retention-days: 5 }
+
+  tests:        # every test of the repository
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with: { python-version: "3.13", cache: pip }
+      - run: pip install -q -r requirements.txt
+      - run: python -m pytest -q
 
   tiles:
     if: github.event_name == 'workflow_dispatch' && contains(fromJSON('["all","tiles"]'), inputs.what)
@@ -47,7 +57,7 @@ jobs:
         with: { ref: "${{ inputs.data }}", path: data }
       - uses: actions/setup-python@v7
         with: { python-version: "3.13" }
-      - run: pip install -q -r requirements.txt shapely numpy && cp -r data/out/. out/
+      - run: pip install -q -r requirements.txt && cp -r data/out/. out/
       - env: { GH_TOKEN: "${{ github.token }}" }
         run: mkdir -p tiles && (gh release download tiles --repo "$GITHUB_REPOSITORY" --dir tiles --pattern '*.pmtiles' || echo "no tiles yet")
       - run: python tools/check_tiles.py tiles --full --out report
@@ -65,7 +75,7 @@ jobs:
         with: { ref: "${{ inputs.data }}", path: data }
       - uses: actions/setup-python@v7
         with: { python-version: "3.13" }
-      - run: pip install -q -r requirements.txt shapely numpy osmium && cp -r data/out/. out/
+      - run: pip install -q -r requirements.txt && cp -r data/out/. out/
       - env: { GH_TOKEN: "${{ github.token }}" }
         run: mkdir -p tiles && (gh release download tiles --repo "$GITHUB_REPOSITORY" --dir tiles --pattern '*.pmtiles' || echo "no tiles yet")
       - run: curl -sSfL --retry 3 --max-time 1500 -A "bharat-atlas-check/0.1" -o /tmp/ap.osm.pbf https://download.openstreetmap.fr/extracts/asia/india/andhra_pradesh-latest.osm.pbf
@@ -131,7 +141,7 @@ jobs:
         with: { ref: "${{ inputs.data }}", path: data }
       - uses: actions/setup-python@v7
         with: { python-version: "3.13" }
-      - run: pip install -q -r requirements.txt pillow playwright==1.66.1 && for i in 1 2 3; do timeout 150 playwright install --only-shell chromium && break; done
+      - run: pip install -q -r requirements.txt && for i in 1 2 3; do timeout 150 playwright install --only-shell chromium && break; done
         timeout-minutes: 9
       - env: { GH_TOKEN: "${{ github.token }}" }
         run: |
@@ -166,7 +176,7 @@ jobs:
       - run: timeout 300 node pipelines/open/first_view.mjs _site      # tiles are not counted, so they are not fetched
 
   results:      # cloud sessions cannot download artifacts, so the reports and pictures also go to a branch that holds only the last run
-    needs: [check, tiles, cut, sheets, site]
+    needs: [check, tests, tiles, cut, sheets, site]
     if: always() && github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
     timeout-minutes: 10

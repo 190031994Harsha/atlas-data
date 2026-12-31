@@ -26,12 +26,12 @@ class Page(HTMLParser):
 
 
 def check_folder(out: Path) -> dict:
-    """Every page below the limit, without scripts, and every relative link leads to a page of this folder."""
+    """Every page of a village or town below the aim, every other page below the size that stops the publishing; without scripts, and every relative link leads to a page of this folder."""
     n = total = links = 0; bad = []
     pages = {p.parent.relative_to(out).as_posix() for k in ("v", "m", "d", "t", "places") for p in (out / k).rglob("index.html")}
     for rel in pages:
         raw = (out / rel / "index.html").read_bytes(); n += 1; total += len(raw); text = raw.decode()
-        if len(raw) > mp.LIMIT or "<script" in text or " onclick" in text:
+        if len(raw) > (mp.LIMIT if rel[0] in "vt" else mp.STOP) or "<script" in text or " onclick" in text:
             bad.append((rel, "size or script"))
         for href in re.findall(r'<a [^>]*?href="?([^">\s]+)', text):
             if href.startswith("https://") or href.startswith("http://"):
@@ -77,8 +77,9 @@ def test_approximate_village_has_no_distances(world):
     vague = [v for v in atlas.V.values() if v.get("approximate")]
     assert len(vague) > 1000
     for v in vague[::25]:
-        t = text_of(out, v["id"])
+        t = re.sub(r"<h2>ప్రాజెక్టులు.*?</ul>", "", text_of(out, v["id"]), flags=re.S)       # a project may be called "railway station upgrade"
         assert "ఖచ్చితమైన" in t and "railway station" not in t and "Nearest villages" not in t and "Area on the map" not in t
+        t = text_of(out, v["id"])
         assert "Projects within" not in t or "from the middle of the mandal" in t
 
 
@@ -178,10 +179,11 @@ if __name__ == "__main__":
 
 def test_figures_that_cannot_belong_to_the_place_are_left_out(world):
     atlas, out = world
-    for uid in ("m:4865", "v:582062", "v:586752"):      # 385,384 buildings for 116,349 people; a village larger than its mandal; 11,216 buildings for 196 people
-        assert uid in atlas.odd
-        text = text_of(out, uid)
-        assert "does not fit this place" in text and "Buildings, sheds too" not in text and "buildings, sheds too" not in text
+    named = {"m:4865", "v:582062", "v:586752"}          # 385,384 buildings for 116,349 people; a village larger than its mandal; 11,216 buildings for 196 people
+    assert named <= atlas.odd
+    for uid in atlas.odd:
+        text = text_of(out, uid); vague = atlas.V.get(uid, {}).get("approximate")       # without a known place the page says that instead
+        assert ("We do not know the exact position" if vague else "does not fit this place") in text and "Buildings, sheds too" not in text and "buildings, sheds too" not in text
     assert mp.value(6.5, "km", "0", "km_station").startswith("7 ")      # halves go up, as in the app
 
 

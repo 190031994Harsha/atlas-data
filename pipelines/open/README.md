@@ -8,7 +8,7 @@ Runs inside `pages.yml` at the moment of publishing; nothing of it is committed.
 | `trust.py`, `sets.json` | one row for each data set: hand-written text, counted numbers; `trust.json` |
 | `guard.py` | no forbidden name, no personal data, no account name in these files; one find stops the publication |
 | `unpack.py` | `space.zip` of the release `tiles` into `data/space/` |
-| `finish.py` | `noindex` in every page and `robots.txt` until `SITE_PUBLIC` is `yes`; stops at 980 MB |
+| `finish.py` | `noindex` in every page and `robots.txt` until `SITE_PUBLIC` is `yes`; on an own address full addresses, the picture for messages, `en/`, `te/` and the sitemap; searches the whole site for the account name (own address: a find stops it); stops at 980 MB. `finish.py REPOSITORY --refs` searches all branches |
 | `first_view.mjs` | first view of a phone, limit 1.5 MB |
 
     python pipelines/open/downloads.py --data out --out work/open && python pipelines/open/trust.py --data out --out work/open && python pipelines/open/guard.py work/open

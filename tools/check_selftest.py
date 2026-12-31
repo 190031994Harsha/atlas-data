@@ -86,6 +86,28 @@ def privacy_test() -> None:
     expect("account of the owner in the private repository is allowed only in docs/", check_privacy.level("name or account of the owner", True, "docs/x.md") is None and check_privacy.level("name or account of the owner", True, "app/x.ts") == "soon" and check_privacy.level("name or account of the owner", False, "x") == "stop")
 
 
+def exceptions_test() -> None:
+    """Every exception has a neighbour that must still be found."""
+    look = lambda name, t: check_privacy.look(t.encode(), name, None)
+    page, press = {"url": "https://office.gov.in/x", "kind": "official"}, {"url": "https://paper.test/x", "kind": "press"}
+    office = lambda ways, pages=(page,), i="lemon", **k: {"id": i, "pages": list(pages), "ways": [{"way": w, "value": v} for w, v in ways]} | k
+    listed, line = "pipelines/report/data/channels_2026-12-23.json", ("whatsapp", "8123456780")
+    f = lambda *o, name=listed: look(name, json.dumps({"channels": o}))
+    expect("complaint line of an office with its official page is left alone", not f(office([line, ("mail", "help@gov.in")])))
+    expect("the same line without an official page is found", f(office([line], [press])).get("mobile number") == 1)
+    expect("a page that only calls itself official does not help", f(office([line], [press | {"kind": "official"}])).get("mobile number") == 1)
+    expect("the same line once more in a note is found", f(office([line], note="ask 8123456780")).get("mobile number") == 1)
+    expect("a private number beside it is found", f(office([line], officer={"value": "7123456780"})).get("mobile number") == 1)
+    expect("the same record in another file is found", f(office([line]), name="out/report/other.json").get("mobile number") == 1)
+    expect("an address of another house and an address with first and last name are found", f(office([("mail", "lemon@post.test")])).get("e-mail address") == 1 and f(office([("mail", "lemon.person@office.gov.in")])).get("e-mail address") == 1)
+    expect("the one line known from the press: only for this office, this way and this file", not f(office([line], [press], "power-east")) and f(office([("call", line[1])], [press], "power-east")) != {} and f(office([line], [press], "power-west")) != {}
+           and f(office([line], [press], "power-east"), name="out/report/index.json") != {})
+    copy = "app/src/modules/report/offices.ts"
+    real = next(v for v in check_privacy.desk_values((cc.ROOT / listed).read_text("utf-8"), listed) if len(v) == 10)
+    expect("the app may repeat a listed line, nothing else, and nowhere else", not look(copy, f"value: '{real}'") and look(copy, f"value: '{real}', x: '8123456780'") == {"mobile number": 1} and look("app/src/x.ts", f"value: '{real}'") == {"mobile number": 1})
+    expect("the counted-up number is allowed in a test only, its neighbour nowhere", not look("pipelines/x/test_x.py", "call 91234 56789") and look("pipelines/x/x.py", "call 91234 56789") == {"mobile number": 1} and look("pipelines/x/test_x.py", "call 91234 56780") == {"mobile number": 1})
+
+
 def facts_test(tmp: Path) -> None:
     root = tmp / "atlas-data"; out = root / "out"
     for d in ("units", "stats/matrix", "stats/unit/state", "projects/item", "problems"): (out / d).mkdir(parents=True)
@@ -106,6 +128,9 @@ def facts_test(tmp: Path) -> None:
       "progress": [{"date": "2026-10", "percent": 86, "source": "src:press"}], "money": [{"crore": 550, "what": "announced", "as_of": "2020", "source": "src:press"}, {"crore": 55000, "what": "revised", "as_of": "2026", "source": "src:press"}]})
     (out / "search").mkdir(); w("out/search/l.json", [["o:n1", "Lemon Naval Dockyard"], ["v:12", "Lemon Cantonment"], ["o:n5", "Lemon Cantonment"], {"id": "o:n2", "en": "Lemon Army Camp"}, {"id": "o:n3", "en": "Lemon Shop", "k": "shop"}])
     (out / "travel").mkdir(); w("out/travel/fuel.json", {"kind": "fuel", "items": [[80.1, 15.1, "Lemon Terminal"], [80.2, 15.1, "Lemon Oil Petrol Pump"], [80.3, 15.1, "Melon Oil Company Railfed Depot"]]})
+    (out / "stats/extra").mkdir(); extra = {"metrics": [{"key": "h", "label": {"en": "Lemon satellite radar"}, "period": {"en": "Satellite radar, 2011 to 2015", "te": "ఉపగ్రహ రాడార్, 2011-2015"}, "method": "Height from satellite radar."},
+        {"key": "i", "label": {"en": "I"}, "period": {"en": "Satellite radar station of Lemon"}, "method": "Satellite radar, and the Lemon radar."}]}
+    w("out/stats/extra/finder.json", extra); w("out/stats/extra/other.json", extra)
     r = cc.Report("f"); check_facts.run(root, r); lines = [f"{a} {b} {c}" for a, b, c in r.rows]
     has = lambda *x: any(all(s in l for s in x) for l in lines)
     for what, parts in {"area of districts and state": ("district areas add up",), "districts do not add up to the state": ("population: districts add up to 280",), "share over 100 in the matrix": ("matrix/district", "outside 0 to 100"),
@@ -116,6 +141,8 @@ def facts_test(tmp: Path) -> None:
         expect(what, has(*parts))
     expect("forbidden names in short fields and rows, but not the village", r.rows[("stop", "out/search/l.json", "name of the forbidden group military")] == 2)
     expect("stores of fuel in a list of one kind, but not the pump", r.rows[("stop", "out/travel/fuel.json", "name of the forbidden group fuel_storage")] == 2)
+    radar = lambda file: (r.rows[("stop", f"out/stats/extra/{file}.json", "name of the forbidden group radar")], r.rows[("soon", f"out/stats/extra/{file}.json", "text mentions the group radar: read by hand")])
+    expect("satellite radar as a method is left alone, a label, a station and a second mention are found, in another file everything", radar("finder") == (2, 1) and radar("other") == (4, 2))
     expect("a marked projection is no error", r.rows[("soon", "out/stats/unit/state/28.json", "date in the future, but neither planned nor marked as a projection")] == 1)
     expect("package 3 and 4 are not called the same", sum("project twice" in l for l in lines) == 1)
 
@@ -140,7 +167,7 @@ def cut_test(tmp: Path) -> None:
 if __name__ == "__main__":
     t = Path(tempfile.mkdtemp())
     try:
-        (t / "tiles").mkdir(); tiles_test(t / "tiles"); privacy_test(); facts_test(t); (t / "cut").mkdir(); cut_test(t / "cut")
+        (t / "tiles").mkdir(); tiles_test(t / "tiles"); privacy_test(); exceptions_test(); facts_test(t); (t / "cut").mkdir(); cut_test(t / "cut")
     finally:
         shutil.rmtree(t)
     print("RESULT:", f"{len(FAILED)} missed" if FAILED else "every planted error was found"); sys.exit(bool(FAILED))
