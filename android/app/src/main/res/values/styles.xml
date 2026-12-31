@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Atlas" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@drawable/start</item>
+        <item name="android:colorAccent">@color/act</item>
+        <item name="android:statusBarColor">@color/sky</item>
+        <item name="android:navigationBarColor">@color/sky</item>
+    </style>
+</resources>

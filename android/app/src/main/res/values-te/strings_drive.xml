@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="drive_channel">నావిగేషన్</string>
+    <string name="drive_title">నావిగేషన్ నడుస్తోంది</string>
+    <string name="drive_text">స్క్రీన్ ఆఫ్ అయినా కొనసాగుతుంది. మీరు ఉన్న చోటు ఈ ఫోన్‌లోనే ఉంటుంది.</string>
+    <string name="drive_end">ముగించండి</string>
+    <string name="drive_saver">బ్యాటరీ సేవర్ ఆన్‌లో ఉంది: స్క్రీన్ ఆఫ్ అయితే స్థానం అందకపోవచ్చు.</string>
+    <string name="drive_rough">సుమారు స్థానానికే అనుమతి ఉంది: మలుపులు చూపలేం.</string>
+    <string name="drive_gap">కొద్దిసేపు స్థానం అందలేదు: సొరంగం, బలహీన సిగ్నల్ లేదా ఫోన్ బ్యాటరీ ఆదా కారణం కావచ్చు.</string>
+    <string name="drive_paused_title">నావిగేషన్ ఆగింది</string>
+    <string name="drive_paused_text">గంటసేపుగా కదలిక లేదు. కొనసాగించడానికి యాప్ తెరవండి.</string>
+    <string name="drive_lost_title">నావిగేషన్ ఆగిపోయింది</string>
+    <string name="drive_lost_text">పటం స్పందించడం ఆగిపోయింది. కొనసాగించడానికి యాప్ తెరవండి.</string>
+    <string name="drive_why_position">మీరు ఎక్కడ ఉన్నారో చూపడానికి, దారి చెప్పడానికి పటానికి మీ స్థానం కావాలి. అది ఈ ఫోన్‌లోనే ఉంటుంది.</string>
+    <string name="drive_why_exact">దారి చూపడానికి ఖచ్చితమైన స్థానం కావాలి. సుమారు స్థానంతో మలుపులు చూపలేం.</string>
+    <string name="drive_why_notice">ప్రయాణంలో తర్వాతి మలుపు శబ్దం లేని నోటిఫికేషన్‌లో కనిపిస్తుంది, లాక్ స్క్రీన్‌పై కూడా. అక్కడి నుంచే ముగించవచ్చు.</string>
+    <string name="drive_off_title">లొకేషన్ ఆఫ్‌లో ఉంది</string>
+    <string name="drive_off_text">ఫోన్ సెట్టింగ్స్‌లో లొకేషన్ ఆన్ చేయండి. లేకపోతే మీరు ఎక్కడ ఉన్నారో పటానికి తెలియదు.</string>
+    <string name="drive_settings">సెట్టింగ్స్</string>
+    <string name="drive_not_now">ఇప్పుడు వద్దు</string>
+    <string name="drive_battery_title">స్క్రీన్ ఆఫ్ అయినా వాయిస్ ఆగకుండా</string>
+    <string name="drive_battery_text">కొన్ని ఫోన్లు (Xiaomi, Realme, Oppo, Vivo, Samsung మొదలైనవి) స్క్రీన్ ఆఫ్ అయితే యాప్‌లను ఆపేస్తాయి: యాప్ సెట్టింగ్స్‌లో Battery కింద “Unrestricted” లేదా “No restrictions” ఎంచుకోండి.</string>
+    <string name="drive_battery_open">యాప్ సెట్టింగ్స్</string>
+    <string name="drive_voice_title">ఈ ఫోన్‌లో తెలుగు వాయిస్ లేదు</string>
+    <string name="drive_voice_text">అది లేకపోతే మలుపులు తెరపైనే కనిపిస్తాయి, చిన్న శబ్దం మాత్రమే వస్తుంది. ఫోన్ సెట్టింగ్స్‌లో వాయిస్‌ను ఇన్‌స్టాల్ చేయవచ్చు.</string>
+    <string name="drive_voice_get">వాయిస్ ఇన్‌స్టాల్ చేయండి</string>
+</resources>

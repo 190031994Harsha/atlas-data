@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- app/public/icons/mark.svg, path by path, with round corners -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="48dp" android:height="48dp" android:viewportWidth="48" android:viewportHeight="48">
+    <path android:fillColor="@color/brand" android:pathData="M6,0h36a6,6 0 0 1 6,6v36a6,6 0 0 1 -6,6h-36a6,6 0 0 1 -6,-6v-36a6,6 0 0 1 6,-6Z" />
+    <path android:strokeColor="#ffffff" android:strokeAlpha="0.92" android:strokeWidth="1.7" android:pathData="M24,9a15,15 0 1 0 0,30a15,15 0 0 0 0,-30ZM24,9c-8.6,7.3 -8.6,22.7 0,30M24,9c8.6,7.3 8.6,22.7 0,30M10.2,18.5h27.6M10.2,29.5h27.6" />
+    <path android:fillColor="@color/pin" android:strokeColor="@color/brand" android:strokeWidth="1.8" android:pathData="M29,32.5L24.9,22.6a4.5,4.5 0 1 1 8.2,0L29,32.5Z" />
+</vector>
