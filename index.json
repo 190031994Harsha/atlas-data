@@ -1,0 +1,92 @@
+[
+ {
+  "n": 0,
+  "url": "https://kakinada.ap.gov.in/one-district-one-product1/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 197310,
+  "text": 25077
+ },
+ {
+  "n": 1,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/peddapuram-silk-products-shine-with-their-brand-image-1893720",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 370664,
+  "text": 4867
+ },
+ {
+  "n": 2,
+  "url": "https://kakinada.ap.gov.in/departments/public-health-engineering-department/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 142543,
+  "text": 9319
+ },
+ {
+  "n": 3,
+  "url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/payakaraopeta-saris-win-markets-weavers-lose-out-1979526",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 79968,
+  "text": 4713
+ },
+ {
+  "n": 4,
+  "url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/el-nio-impact-on-yeleru-reservoir-farmers-wait-for-water-1970429",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 76380,
+  "text": 3906
+ },
+ {
+  "n": 5,
+  "url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/yeleru-reservoir-modernisation-cost-soars-35-fold-to-rs840-crore-from-rs-240-crore-1983393",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 80916,
+  "text": 5245
+ },
+ {
+  "n": 6,
+  "url": "https://en.wikipedia.org/wiki/Gollaprolu_railway_station",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 176342,
+  "text": 11131
+ },
+ {
+  "n": 7,
+  "url": "https://en.wikipedia.org/wiki/Pithapuram_railway_station",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 186626,
+  "text": 12498
+ },
+ {
+  "n": 8,
+  "url": "https://en.wikipedia.org/wiki/List_of_urban_local_bodies_in_Andhra_Pradesh",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 205801,
+  "text": 20114
+ },
+ {
+  "n": 9,
+  "url": "https://www.anekantprakashan.com/sugar-factory/nava-bharat-ventures-ltd-sugar-division-samalkot-andhra-pradesh/11",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 64029,
+  "text": 3664
+ },
+ {
+  "n": 10,
+  "url": "https://kakinada.ap.gov.in/temples/",
+  "error": "http 404"
+ },
+ {
+  "n": 11,
+  "url": "https://en.wikipedia.org/wiki/Yeleru_River",
+  "error": "http 404"
+ }
+]
