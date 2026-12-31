@@ -1,0 +1,89 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.newkerala.com/news/a/andhra-sipb-approves-10-it-projects-worth-rs-951.htm",
+  "error": "http 403"
+ },
+ {
+  "n": 1,
+  "url": "https://www.telugu360.com/?p=332117",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 192478,
+  "text": 6170
+ },
+ {
+  "n": 2,
+  "url": "https://www.telugu360.com/?p=327297",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 191295,
+  "text": 6471
+ },
+ {
+  "n": 3,
+  "url": "https://theprint.in/india/andhra-govt-approves-investment-proposals-worth-rs-2-lakh-crore/2923913/",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 1853,
+  "text": 84
+ },
+ {
+  "n": 4,
+  "url": "https://www.bizzbuzz.news/national/andhrapradesh/ap-cabinet-clears-removal-of-75000-acres-from-22a-1387276",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 262183,
+  "text": 3569
+ },
+ {
+  "n": 5,
+  "url": "https://newsonair.gov.in/andhra-pradeshs-state-land-allotment-committee-approves-599-investment-proposals-worth-rs-2000-crore/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 78687,
+  "text": 3607
+ },
+ {
+  "n": 6,
+  "url": "https://nsearchives.nseindia.com/corporate/PAINTBERGE_08092026193217_Commercial_Production_Hindupur_Final_080926.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 103613,
+  "text": 2632
+ },
+ {
+  "n": 7,
+  "url": "https://www.pcimag.com/articles/115223-berger-paints-starts-production-at-new-solvent-based-paint-facility",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 113516,
+  "text": 6676
+ },
+ {
+  "n": 8,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/godrej-agrovet-signs-mou-with-ap-govt-for-inr-70-crore-investment-1917609",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 368465,
+  "text": 4554
+ },
+ {
+  "n": 9,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/rayalaseema-attracts",
+  "error": "http 404"
+ },
+ {
+  "n": 10,
+  "url": "https://apiic.in/wp-content/uploads/2026/11/Andhra-Pradesh-Investment-Progress-Report-2026.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 3623030,
+  "text": 168082
+ },
+ {
+  "n": 11,
+  "url": "https://www.ap7am.com/english-news-103843/rayalaseemas-industrial-transformation-taking-shape-andhra-minister-nara-lokesh",
+  "error": "http 403"
+ }
+]
