@@ -1,0 +1,95 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.trendforce.com/news/2026/07/20/news-tatas-india-fab-reportedly-to-launch-at-90nm-instead-of-28nm-commercial-production-delayed-to-mid-2028/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 78504,
+  "text": 6838
+ },
+ {
+  "n": 1,
+  "url": "https://www.tata.com/newsroom/business/first-indian-fab-semiconductor-dholera",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 70310,
+  "text": 10431
+ },
+ {
+  "n": 2,
+  "url": "https://www.pmindia.gov.in/en/news_updates/pm-inaugurates-micron-technologys-semiconductor-assembly-test-and-packaging-atmp-facility-in-sanandgujarat/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 70356,
+  "text": 10950
+ },
+ {
+  "n": 3,
+  "url": "https://india.entrepreneur.com/business-news/micron-to-scale-sanand-chip-output-to-hundreds-of-millions",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 138777,
+  "text": 5424
+ },
+ {
+  "n": 4,
+  "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2198056",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 83904,
+  "text": 8277
+ },
+ {
+  "n": 5,
+  "url": "https://tata.com/newsroom/business/first-indian-semiconductor-assembly-test-facility",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 69470,
+  "text": 9551
+ },
+ {
+  "n": 6,
+  "url": "https://www.angelone.in/news/market-updates/tata-electronics-assam-semiconductor-plant-targets-production-start-within-current-financial-year",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 294258,
+  "text": 18591
+ },
+ {
+  "n": 7,
+  "url": "https://thefederal.com/category/business/tatas-assam-chip-plant-is-live-how-much-of-value-chain-will-state-capture-260131",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 744883,
+  "text": 10891
+ },
+ {
+  "n": 8,
+  "url": "https://psuwatch.com/newsupdates/hpcl-declares-rajasthan-pachpadra-refinery-commercially-operational-days-ahead-of-july-1-target",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 440170,
+  "text": 5213
+ },
+ {
+  "n": 9,
+  "url": "https://theprint.in/economy/modi-inaugurates-rajasthan-refinery-why-indias-first-greenfield-plant-in-a-decade-matters/2977443/",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 1853,
+  "text": 84
+ },
+ {
+  "n": 10,
+  "url": "https://www.oneindia.com/india/parliament-building-cost-exceeds-original-estimate-by-rs-304-crore-centre-tells-rajya-sabha-8296757.html",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 557649,
+  "text": 7652
+ },
+ {
+  "n": 11,
+  "url": "https://centralvista.gov.in/myths-and-realities.php",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
+ }
+]
