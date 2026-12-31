@@ -1,0 +1,40 @@
+Custom Domains · Cloudflare Workers docs Skip to content Documentation Index
+Fetch the complete documentation index at: https://developers.cloudflare.com/workers/llms.txt
+Use this file to discover all available pages before exploring further.
+Docs Directory API SDKs Changelog
+Search Ctrl K
+Log in Dashboard
+Home
+/ Workers
+/ … Configuration
+/ Routes and domains
+/ Custom Domains
+Custom Domains
+Last updated Dec 22, 2026 | Copy as Markdown | View as Markdown | Agent setup Overview Background Add a Custom Domain Set up a Custom Domain in the dashboard Require sign-in for a Custom Domain Set up a Custom Domain in your Worker configuration Worker to Worker communication Security evaluation of 
+Background
+Custom Domains allow you to connect your Worker to a domain or subdomain, without having to make changes to your DNS settings or perform any certificate management. After you set up a Custom Domain for your Worker, Cloudflare will create DNS records and issue necessary certificates on your behalf. T
+Custom Domains are routes to a domain or subdomain (such as example.com or shop.example.com ) within a Cloudflare zone where the Worker is the origin.
+Custom Domains are recommended if you want to connect your Worker to the Internet and do not have an application server that you want to always communicate with. If you do have external dependencies, you can create a Request object with the target URI, and use fetch() to reach out.
+Custom Domains can stack on top of each other. For example, if you have Worker A attached to app.example.com and Worker B attached to api.example.com , Worker A can call fetch() on api.example.com and invoke Worker B.
+Custom Domains can also be invoked within the same zone via fetch() , unlike Routes.
+Add a Custom Domain
+To add a Custom Domain, you must have:
+An active Cloudflare zone .
+A Worker to invoke.
+You can attach a Custom Domain to your Worker through the Cloudflare dashboard, the Cloudflare CLI ( cf ) , Wrangler , or the API .
+Caution
+Cloudflare issues a certificate for the exact hostname you attach. That hostname can appear in public Certificate Transparency (CT) logs, even if you already have a wildcard certificate. This discloses the hostname itself rather than granting access to the Worker. Refer to Certificates for issuance 
+You cannot create a Custom Domain on a hostname with an existing CNAME DNS record or on a zone you do not own.
+Reassign a Custom Domain via the API
+To move a Custom Domain from another Worker with PUT /accounts/{account_id}/workers/domains , set "override_existing_origin": true in the request body. Without it, the request returns HTTP 409 (error code 100116 ).
+Set up a Custom Domain in the dashboard
+To set up a Custom Domain in the dashboard:
+In the Cloudflare dashboard, go to the Workers & Pages page.
+Go to Workers & Pages ↗
+In Overview , select your Worker.
+Go to Settings > Domains & Routes > Add > Custom Domain .
+Enter the domain you want to configure for your Worker.
+Select Add Custom Domain .
+After you have added the domain or subdomain, Cloudflare will create a new DNS record for you. You can add multiple Custom Domains.
+Require sign-in for a Custom Domain
+To require visitors to sign in before they can access a Custom Domain, use Cloudflare Access .

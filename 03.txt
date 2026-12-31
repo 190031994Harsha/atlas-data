@@ -1,0 +1,40 @@
+Secrets · Cloudflare Workers docs Skip to content Documentation Index
+Fetch the complete documentation index at: https://developers.cloudflare.com/workers/llms.txt
+Use this file to discover all available pages before exploring further.
+Docs Directory API SDKs Changelog
+Search Ctrl K
+Log in Dashboard
+Home
+/ Workers
+/ Configuration
+/ Secrets
+Secrets
+Last updated Dec 22, 2026 | Copy as Markdown | View as Markdown | Agent setup Overview Background Access your secrets with Workers Local Development with Secrets Secrets on deployed Workers Move a value between a variable and a secret Validate secrets before deploy Add TypeScript types for optional 
+Background
+Secrets are a type of binding that allow you to attach encrypted text values to your Worker. Secrets are used for storing sensitive information like API keys and auth tokens.
+You can access secrets in your Worker code through:
+The env parameter passed to your Worker's fetch event handler .
+Importing env from cloudflare:workers to access secrets from anywhere in your code.
+process.env in Workers that have Node.js compatibility enabled.
+Access your secrets with Workers
+Secrets can be accessed from Workers as you would any other environment variables . For instance, given a DB_CONNECTION_STRING secret, you can access it in your Worker code through the env parameter:
+index.js js import postgres from "postgres" ;
+export default {
+async fetch ( request , env , ctx ) {
+const sql = postgres (env. DB_CONNECTION_STRING );
+const result = await sql `SELECT * FROM products;` ;
+return new Response ( JSON . stringify (result), {
+headers: { "Content-Type" : "application/json" },
+});
+},
+};
+You can also import env from cloudflare:workers to access secrets from anywhere in your code, including outside of request handlers:
+import { env } from "cloudflare:workers" ;
+import postgres from "postgres" ;
+// Initialize the database client at the top level using a secret
+const sql = postgres (env. DB_CONNECTION_STRING );
+export default {
+async fetch ( request ) {
+const result = await sql `SELECT * FROM products;` ;
+return new Response ( JSON . stringify (result), {
+headers: { "Content-Type" : "application/json" },

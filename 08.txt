@@ -1,0 +1,40 @@
+Create and manage widgets using the Cloudflare dashboard · Cloudflare Turnstile docs Skip to content Documentation Index
+Fetch the complete documentation index at: https://developers.cloudflare.com/turnstile/llms.txt
+Use this file to discover all available pages before exploring further.
+Docs Directory API SDKs Changelog
+Search Ctrl K
+Log in Dashboard
+Home
+/ Turnstile
+/ … Get started
+/ Widget management
+/ Cloudflare dashboard
+Create and manage widgets using the Cloudflare dashboard
+Last updated Apr 16, 2026 | Copy as Markdown | View as Markdown | Agent setup Overview Create a widget Manage existing widgets
+The Cloudflare dashboard provides a user-friendly interface for creating and managing widgets.
+Create a widget
+In the Cloudflare dashboard, go to the Turnstile page.
+Go to Turnstile ↗
+Select Add widget .
+Fill out the required information:
+Widget name : A descriptive name for your widget.
+Region : Select China or Rest of World based on the location of the visitor who will be solving Turnstile. You cannot change the region after creating the widget.
+Hostname management : Domains where the widget will be used.
+Widget mode : Choose from Managed, Non-Interactive, or Invisible.
+(Optional) Configure Pre-clearance support for single-page applications.
+Select Create to save your widget.
+Copy your sitekey and secret key, and store the secret key securely.
+Manage existing widgets
+You can view your widget details on the Cloudflare dashboard by selecting any existing widget to access analytics, settings, and performance metrics.
+To update the widget configuration, go to any existing widget and select Settings . Select Save to apply your changes.
+Previous Overview Next API Was this helpful?
+Yes No
+Edit page Report issue
+On this page
+Overview
+Create a widget
+Manage existing widgets
+Edit page Report issue
+Turnstile
+/
+Overview

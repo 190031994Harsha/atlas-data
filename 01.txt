@@ -1,0 +1,40 @@
+Top Level Domains supported · Cloudflare Registrar docs Skip to content Documentation Index
+Fetch the complete documentation index at: https://developers.cloudflare.com/registrar/llms.txt
+Use this file to discover all available pages before exploring further.
+Docs Directory API SDKs Changelog
+Search Ctrl K
+Log in Dashboard
+Home
+/ Registrar
+/ Top Level Domains supported
+Top Level Domains supported
+Last updated May 15, 2026 | Copy as Markdown | View as Markdown | Agent setup Overview Domain availability Transfer a domain
+Cloudflare supports over 400 top-level domains (TLDs) ↗︎ and is always evaluating adding new TLDs. We have no specific timeframes for TLDs not yet listed. You can find the full list of supported and coming soon TLDs on the TLD policies page ↗︎ .
+Note
+If you want to register a .us domain refer to Additional requirements for .US domains .
+Domain availability
+During your TLD registration process , Cloudflare Registrar will inform you if the TLD you are looking for is available to register. If it does not appear in your search list, this means that TLD is not available for registration.
+Possible causes for the domain not being available include:
+Someone else owns that domain.
+It is an Internationalized Domain Name (IDN) which Cloudflare Registrar does not support. These domains include international characters (such as á , ü , among others), or their Punycode equivalents, such as domains beginning with 'xn--'.
+Transfer a domain
+When transferring a domain to Cloudflare Registrar, refer to Domain is in a restricted status for statuses that can block a transfer.
+Previous Transfer domain out from Cloudflare Next .UK domains Was this helpful?
+Yes No
+Edit page Report issue
+On this page
+Overview
+Domain availability
+Transfer a domain
+Edit page Report issue
+Registrar
+/
+Overview
+About
+Get started Overview
+Register a new domain
+Transfer your domain to Cloudflare
+Enable DNSSEC
+Registrar API Beta
+Registration options Overview
+WHOIS redaction
