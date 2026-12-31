@@ -1,0 +1,86 @@
+[
+ {
+  "n": 0,
+  "url": "https://en.wikipedia.org/wiki/Velagapudi_Ramakrishna_Siddhartha_Engineering_College",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 136192,
+  "text": 9760
+ },
+ {
+  "n": 1,
+  "url": "https://en.wikipedia.org/wiki/Prasad_V._Potluri_Siddhartha_Institute_of_Technology",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 94901,
+  "text": 5968
+ },
+ {
+  "n": 2,
+  "url": "https://en.wikipedia.org/wiki/Jaggayyapeta",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 183944,
+  "text": 14523
+ },
+ {
+  "n": 3,
+  "url": "https://livehistoryindia.com/story/monuments/jaggayapeta-andhras-great-stupa",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 83909,
+  "text": 7543
+ },
+ {
+  "n": 4,
+  "url": "https://en.wikipedia.org/wiki/Kondapalli_Toys",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 108672,
+  "text": 6592
+ },
+ {
+  "n": 5,
+  "url": "https://en.wikipedia.org/wiki/Kondapalli_Fort",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 189254,
+  "text": 18223
+ },
+ {
+  "n": 6,
+  "url": "https://en.wikipedia.org/wiki/Dr_Narla_Tatarao_Thermal_Power_Station",
+  "error": "http 404"
+ },
+ {
+  "n": 7,
+  "url": "https://en.wikipedia.org/wiki/Kondapalli",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 165998,
+  "text": 11933
+ },
+ {
+  "n": 8,
+  "url": "https://ntr.ap.gov.in/kondapalli-bommalu/",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 9,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ysr-tadigadapa-is-only-tadigadapa-now-1910966",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 363466,
+  "text": 2437
+ },
+ {
+  "n": 10,
+  "url": "https://cdma.ap.gov.in/en/tadigadapa-municipality",
+  "error": "http 404"
+ },
+ {
+  "n": 11,
+  "url": "https://en.wikipedia.org/wiki/Kondapalli_Municipality",
+  "error": "http 404"
+ }
+]
