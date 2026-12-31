@@ -335,6 +335,7 @@ def apply(items, api):
             e.update({"districts": codes} if len(codes) > 1 else {"district": codes[0]})
     later(items, te, inside, api)
     reopened.apply(items)
+    reopened.stage_papers(items)
     for e in items:
         encyclopaedia(e)
     print("opened pages:", n, "| Telugu", sum(1 for v in te.values() if v.get("today")), "| sources", len(used))

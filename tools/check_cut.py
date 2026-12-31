@@ -5,6 +5,7 @@
 The rule file says `cut`: such areas lose every name and every building. The builders use their own filter; this program finds the
 areas again with its own reading of rules/no_label.yaml and looks into the finished tiles and the files of out/.
 The areas stay in memory. Nothing about them is written: the report says only "left over" for a file and layer, without a count or a place.
+Files of out/ carry the names of projects, and the log is public: so only their folder is said. To find the file, run this program on your own machine with `--local`.
 """
 from __future__ import annotations
 import argparse, sys
@@ -55,7 +56,7 @@ def areas(extract: Path) -> tuple[list, list]:
 NAMES = {"name", "en", "te", "n", "name:en", "name:te"}
 
 
-def run(extract: Path, folder: Path, r: cc.Report, root: Path = cc.ROOT) -> None:
+def run(extract: Path, folder: Path, r: cc.Report, root: Path = cc.ROOT, local: bool = False) -> None:
     import shapely
     polys, how = areas(extract)
     r.note("areas found in the extract", "some" if polys else "none (is the extract complete?)")
@@ -100,9 +101,9 @@ def run(extract: Path, folder: Path, r: cc.Report, root: Path = cc.ROOT) -> None
         for _, d in facts.walk(cc.read_json(p)):
             at = d.get("at") or d.get("centre")
             if isinstance(at, list) and len(at) == 2 and all(isinstance(v, (int, float)) for v in at) and str(d.get("id", ""))[:2] not in {"s:", "d:", "m:", "v:", "t:"} and inside(*at):
-                r.rows[("stop", str(p.relative_to(root)), "point inside a forbidden area")] = 1
+                r.rows[("stop", str(p.relative_to(root)) if local else f"{p.parent.relative_to(root)}/ (file not named)", "point inside a forbidden area")] = 1
 
 
 if __name__ == "__main__":
-    a = argparse.ArgumentParser(); a.add_argument("extract", type=Path); a.add_argument("folder", type=Path); a.add_argument("--out"); o = a.parse_args()
-    rep = cc.Report("cut"); run(o.extract, o.folder, rep); sys.exit(rep.finish(o.out))
+    a = argparse.ArgumentParser(); a.add_argument("extract", type=Path); a.add_argument("folder", type=Path); a.add_argument("--out"); a.add_argument("--local", action="store_true"); o = a.parse_args()
+    rep = cc.Report("cut"); run(o.extract, o.folder, rep, local=o.local); sys.exit(rep.finish(o.out))

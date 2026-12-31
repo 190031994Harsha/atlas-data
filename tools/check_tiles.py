@@ -8,7 +8,7 @@ codes and ranges of buildings, sum of the people dots, personal data in names an
 Nothing that breaks the law is ever printed, not even its tile: only file, layer, group and count.
 """
 from __future__ import annotations
-import argparse, json, random, sys, zlib
+import argparse, json, random, re, sys, zlib
 from collections import Counter, defaultdict
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
@@ -41,6 +41,20 @@ def begin(outline: str | None) -> None:
         shapely.prepare(INDIA)
 
 
+TEXT = re.compile(rb'(?="((?:[^"\\\x00-\x1f]|\\.){3,200})")')      # from every quotation mark on: a single one among numbers must not shift the pairs
+
+
+def texts(raw: bytes) -> set[str]:
+    """The quoted texts in a tile that is no vector tile; the numbers around them are left alone."""
+    out = set()
+    for m in TEXT.findall(raw):
+        try:
+            out.add(json.loads(b'"' + m + b'"'))
+        except ValueError:          # bytes of a number that only look like a text
+            continue
+    return out
+
+
 def look(job: tuple) -> tuple[Counter, Counter, dict]:
     """One bundle of tiles: findings, measures, attributes per layer."""
     path, bundle, deep = job
@@ -50,6 +64,14 @@ def look(job: tuple) -> tuple[Counter, Counter, dict]:
         z, x, y = pm.tile_xyz(tid)
         try:
             raw = a.tile(at, n)
+            if a.type == 0:         # own formats (streets, cover): every text inside is tested, whatever the rest means
+                num["tiles read"] += 1
+                for v in texts(raw):
+                    num["texts"] += 1
+                    if g := LABELS.hit(v):
+                        bad[("stop", f"text of an own format: group {g}")] += 1
+                    if cc.personal(v):
+                        bad[("stop", "text of an own format: personal data")] += 1
             if a.type != 1:
                 continue
             ls = pm.layers(raw)
@@ -181,7 +203,7 @@ def check(folder: Path, full: bool, sample: int, r: cc.Report, workers: int = 4,
                     r.add(level, f.name, what, c)
                 for l, ks in k.items():
                     keys[l] |= ks
-            r.note(f.name, f"{a.bytes / 1e6:.1f} MB, zoom {a.minzoom}-{a.maxzoom}, {len(unique)} tiles, {num['tiles read']} read, layers {', '.join(sorted(keys)) or '-'}")
+            r.note(f.name, f"{a.bytes / 1e6:.1f} MB, zoom {a.minzoom}-{a.maxzoom}, {len(unique)} tiles, {num['tiles read']} read, " + (f"{num['texts']} texts" if a.type == 0 else f"layers {', '.join(sorted(keys)) or '-'}"))
             if want is not None:
                 for l, ks in want.items():
                     if l not in keys:

@@ -142,7 +142,7 @@ OWN = [
       today=L("A park of 2,002 acres in the Visakhapatnam node of the industrial corridor, helped by the central Department of Pharmaceuticals. The survey gives no progress for the park (December 2024).", "విశాఖపట్నం పారిశ్రామిక నోడ్‌లో 2,002 ఎకరాల పార్క్; కేంద్ర ఫార్మాస్యూటికల్స్ శాఖ ఆర్థిక సాయం ఉంది. పార్క్ పురోగతిని సర్వే చెప్పలేదు (డిసెంబర్ 2024).")),
     P("mallavalli-food-park", "Mallavalli mega food park", "మల్లవల్లి మెగా ఫుడ్ పార్కు", "industry", "Krishna", None, "district", "construction", "2024-12", money=[money(112.97, "estimate", "2024-12")],
       today=L("Works at the central processing centre are complete; trial run pending (December 2024).", "సెంట్రల్ ప్రాసెసింగ్ కేంద్రం పనులు పూర్తయ్యాయి; ట్రయల్ రన్ ఇంకా జరగాలి (డిసెంబర్ 2024).")),
-    P("polavaram-hydro", "Polavaram hydropower plant, 960 MW", "పోలవరం జలవిద్యుత్ కేంద్రం, 960 మెగావాట్లు", "energy", "Eluru", [81.6736, 17.2832], "exact", "construction", "2024-12",
+    P("polavaram-hydro", "Polavaram hydropower plant, 960 MW", "పోలవరం జలవిద్యుత్ కేంద్రం, 960 మెగావాట్లు", "energy", "Polavaram", [81.6736, 17.2832], "exact", "construction", "2024-12",
       today=L("Twelve units of 80 MW under construction; to be started in stages (December 2024).", "80 మెగావాట్ల 12 యూనిట్లు నిర్మాణంలో ఉన్నాయి; వాటిని దశలవారీగా ప్రారంభిస్తారు (డిసెంబర్ 2024).")),
     P("upper-sileru-psp", "Upper Sileru pumped storage, 1,350 MW", "ఎగువ సీలేరు పంప్డ్ స్టోరేజ్, 1,350 మెగావాట్లు", "energy", "Alluri Sitharama Raju", None, "district", "announced", "2024-12",
       target=dict(date="2029-03", first_target=None, source=SES), today=L("Planned: eight units in 2027-28 and one in 2028-29 (December 2024).", "ప్రణాళిక: 2027-28లో ఎనిమిది యూనిట్లు, 2028-29లో ఒకటి (డిసెంబర్ 2024).")),

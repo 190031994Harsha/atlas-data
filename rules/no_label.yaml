@@ -28,7 +28,7 @@ groups:
       - {operator:type: military}
     name_words: ["army", "air force", "airforce", "naval", "navy", "coast guard", "defence research", "drdo", "missile",
                  "cantonment", "regiment", "ammunition", "ordnance", "armoury", "torpedo", "submarine base", "commando"]
-    name_regex: ['(?i)\bINS\s+[a-z]{2,}', '\bIAF\b', '\bCRPF\b', '\bBSF\b', '\bSFC\b']
+    name_regex: ['(?i)\bINS\s+[a-z]{2,}', '(?i)\bIAF\b', '(?i)\bCRPF\b', '(?i)\bBSF\b', '\bSFC\b']   # the last one only in capitals: food shops write it "Sfc"
     # ship names in any mix of capitals (31 December 2026: three spellings had passed); `highway` below means roads only, a stop is not forgiven (no_label.py, ROADS)
     ignore_when: [{place: "*"}, {highway: "*"}, {railway: station}]   # a colony or road name is not an installation
   - id: radar
@@ -70,13 +70,13 @@ groups:
     action: cut
     osm_any: [{"generator:source": nuclear}, {"plant:source": nuclear}, {resource: uranium}, {mineral: uranium}]
     name_words: ["nuclear", "atomic", "uranium", "heavy water", "thorium", "zirconium"]
-    name_regex: ['\bNPCIL\b', '\bBARC\b', '\bUCIL\b']
+    name_regex: ['(?i)\bNPCIL\b', '(?i)\bBARC\b', '(?i)\bUCIL\b']
   - id: space
     entries: [25, 26]
     action: cut
     osm_any: [{aeroway: [spaceport, launchpad]}, {landuse: spaceport}]
     name_words: ["space centre", "space center", "spaceport", "space port", "launch pad", "rocket launch"]
-    name_regex: ['\bSDSC\b', '\bSHAR\b', '\bISRO\b']
+    name_regex: ['(?i)\bSDSC\b', '(?i)\bSHAR\b', '(?i)\bISRO\b']
   - id: agencies
     entries: [20, 21, 22, 23, 24]
     action: drop
@@ -85,7 +85,7 @@ groups:
     entries: [18]
     action: strip
     attributes: [biosafety, bsl, description]
-    name_regex: ['\bBSL[- ]?[34]\b', '(?i)bio ?safety level']
+    name_regex: ['(?i)\bBSL[- ]?[34]\b', '(?i)bio ?safety level']
   - id: airfield_details
     entries: [31]
     action: strip

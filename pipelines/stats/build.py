@@ -532,7 +532,7 @@ for m, s in SUBS.items():
 for t, n in towns.items():
     (OUT / f"unit/town/{t}.json").write_text(FMT({"id": f"t:{t}", "name": {"en": n}, "facts": facts("town", t)}), encoding="utf-8")
 
-# villages: one file per mandal, a table instead of facts (17,957 villages)
+# villages: one file per mandal, a table instead of facts (17,956 villages)
 VK = ["population_2011", "households_2011", "literacy_2011", "literacy_women_2011", "sex_ratio_2011", "workers_2011", "farm_workers_2011", "sc_2011", "st_2011", "tap_water", "km_station", "km_highway"]
 NEAR = rd("near.json")["villages"] if (W / "near.json").exists() else {}
 nv = 0

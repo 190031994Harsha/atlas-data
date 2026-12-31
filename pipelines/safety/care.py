@@ -70,7 +70,11 @@ def main(tiles: str) -> None:
         near = lambda a, b, most: math.hypot((a[0] - b[0]) * KM_LON, (a[1] - b[1]) * KM_LAT) < most
         known = [q for k in ("care", "hospital", "health_centre") for q in reach["kinds"].get(k, []) if q[3] and PUBLIC.search(f"{q[2]} {q[3]} government" if k != "hospital" else f"{q[2]} {q[3]}")]
         # Government hospitals of the map beyond that list: mostly smaller ones, never the answer to "nearest", only named further down.
-        public = [row([*r[:3], r[3] or next((q[3] for q in known if near(q, r, 0.03)), "")]) for r in lists["hospital_emergency"] + lists["hospital"]
+        # Where the government's list has a primary health centre at the very place, both names come from that list: the map's "Government Hospital" said more than the place is.
+        def named(r):
+            q = None if r[3] else next((q for q in known if near(q, r, 0.03)), None)
+            return row([*r[:2], q[2] if q and re.match(r"primary health cent", q[2], re.I) else r[2], q[3] if q else r[3]])
+        public = [named(r) for r in lists["hospital_emergency"] + lists["hospital"]
                   if PUBLIC.search(f"{r[2]} {r[3]}") and not NARROW.search(f"{r[2]} {r[3]}") and not any(near(q, r, 0.3) for q in reach["kinds"]["care"])]
         bare += sum(r[4] is None and "(" not in r[2] for r in care + stated + public)
         doc = {"id": lists["id"], "as_of": min(reach["as_of"], lists["as_of"]), "sources": sorted({*reach["sources"], lists["source"]}), "fields": ["lon", "lat", "en", "te", "mandal"],

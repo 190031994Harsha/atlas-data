@@ -76,7 +76,7 @@ def test_all_pages_and_links(world):
     atlas, out = world
     r = check_folder(out)
     assert r["bad"] == []
-    assert sum(re.fullmatch(r"v/\d+", p) is not None for p in atlas.pages) == len(atlas.V) == 17957
+    assert sum(re.fullmatch(r"v/\d+", p) is not None for p in atlas.pages) == len(atlas.V) == 17956
     assert all(f"{u[0]}/{u[2:]}" in atlas.pages for units in (atlas.D, atlas.M, atlas.T) for u in units)
 
 
@@ -170,6 +170,11 @@ def test_picture_only_where_it_exists(tmp_path):
     assert Page(text_of(tmp_path / "o", with_pic["id"])).meta["og:image"] == BASE + "/m/5109/p.jpg" and (tmp_path / "o/m/5109/p.jpg").exists()
     assert "og:image" not in Page(text_of(tmp_path / "o", without["id"])).meta
     assert (tmp_path / "o/sitemap-places.xml").read_text().count("<loc>") == len(atlas.pages) < 50_000
+
+
+def test_density_of_the_plain_page_is_that_of_the_card(world):
+    _, out = world; page = "".join(re.sub(r"<[^>]+>", "\n", seen(out, u)) for u in ("d:519", "d:519/2")); lines = [x.strip() for x in page.split("\n") if x.strip()]
+    assert "534" in lines and "516" not in lines and not re.search(r"4,59[23]", page)
 
 
 def test_numbers():

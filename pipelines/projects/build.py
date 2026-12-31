@@ -263,7 +263,7 @@ for r in data("state.json"):
     d = CODE.get(r["district"])
     en, te = WORD[r["word"]]
     e = {"id": "p:" + re.sub("[^a-z0-9]+", "-", title.lower()).strip("-")[:48].strip("-"), "name": {"en": title}, "official_name": name, "kind": kind, "district": d, "at": None, "position": "district", "status": "announced", "status_as_of": "2026-11",
-         "money": [{"crore": r["crore"], "what": "announced", "as_of": "2026-11", "source": ST}] if r["crore"] else [], "jobs": [{"value": r["jobs"], "what": "announced", "source": ST}] if r["jobs"] else [], "timeline": [],
+         "money": [{"crore": r["crore"], "what": "announced", "as_of": "2026-11", "source": ST}] if r["crore"] else [], "jobs": [{"value": r["jobs"], "what": "announced", "as_of": "2026-11", "source": ST}] if r["jobs"] else [], "timeline": [],
          "today": {"en": en, "te": te}, "facts": [{"key": "state_word", "value": r["word"] if r["word"] != "open" else "to be converted", "unit": "", "as_of": "2026-11", "kind": "official", "source": ST},
                                                  {"key": "department", "value": r["dept"], "unit": "", "as_of": "2026-11", "kind": "official", "source": ST}],
          "confidence": "medium", "updated": TODAY, "sec": "list", "word": r["word"], "page": r["page"]}
@@ -289,6 +289,14 @@ def plug(name, *args):
     module.apply(items, *args)
 
 
+def wrong_district(items, tolerance=0.015):
+    """Exact pins more than about 1.5 km outside all districts that the entry names. The tolerance is for harbours in the sea and for works on the river that is the border."""
+    from shapely.geometry import Point, shape
+    area = {f["properties"]["id"]: shape(f["geometry"]) for f in json.loads((ROOT / "out/units/districts.geojson").read_text("utf-8"))["features"]}
+    named = lambda e: [d for d in [e.get("district"), *(e.get("districts") or [])] if d in area]  # noqa: E731
+    return [e["id"] for e in items if e.get("at") and e.get("position") == "exact" and named(e) and min(area[d].distance(Point(e["at"])) for d in named(e)) > tolerance]
+
+
 if __name__ == "__main__":
     plug("opened", sys.modules[__name__])
     plug("sites")  # where each project stands (data/sites.json, data/line_marks.json)
@@ -307,6 +315,9 @@ if __name__ == "__main__":
         if e.get("at") and e.get("pin") and tuple(e["at"]) in wide:
             e.update(at=None, position="district", pin=None, pin_source=None)
     # Write ----------------------------------------------------------------------------------------------------------------------------
+    outside = wrong_district(items)
+    if outside:
+        sys.exit("an exact pin lies in another district than the entry names: " + ", ".join(outside))
     bad = [1 for e in items if not rules.ok(" ".join([*e["name"].values(), e.get("official_name", ""), *e.get("also", [])]))]
     if bad:
         sys.exit(f"{len(bad)} names match the no-label rules")  # never print them
