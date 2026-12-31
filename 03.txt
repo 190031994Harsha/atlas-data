@@ -1,0 +1,32 @@
+Understanding foreground service and full-screen intent requirements - Play Console Help Skip to main content
+Play Console Help Get started Popular articles Manage your developer account Create, upload, and publish Distribute your app Run tests and check performance Protect your app Comply with Google Play policies Fix an issue Android developer verification Design for multiple form factors Central Play Hel
+Understanding foreground service and full-screen intent requirements
+Understanding foreground service and full-screen intent requirements
+In order to enable developers to create apps that deliver a consistent user experience, we’re introducing additional foreground service types along with a new set of related policy restrictions. This article explains upcoming foreground service requirements and how to declare foreground service info
+Foreground service requirements for Android 14
+To help you identify which use cases are appropriate for foreground services and clearly define the intent of the background work of your app, Android 14 and above requires you to do the following before you use a foreground service:
+Declare foreground service type (s) in your manifest. You must do this for each foreground service you intend to use.
+If applicable to the type selected, declare and request the foreground service permission that is appropriate for each foreground service type.
+The Permissions for Foreground Services (FGS) section of our Device and Network Abuse policy outlines the criteria required for using foreground services in detail. You are required to declare foreground service types when you update to Android 14.
+Declaring your foreground service information in Google Play Console
+When your apps target Android 14 and above, you’ll need to declare any foreground service types that you use in a new declaration on the App content page ( Monitor and improve > App content ) in Play Console.
+For each foreground service type you declare, you’ll need to do the following:
+Provide a description of the app functionality that is using each foreground service type.
+Include a link to a video demonstrating each foreground service feature. The video should demonstrate the steps the user needs to take in your app in order to trigger the feature.
+Choose your specific use case for each foreground service type. A pre-set list of use cases will be provided for you to choose from. Select use cases mapped to foreground service types are listed in the chart below. This is a non-exhaustive list; if you do not see your use case listed, you can enter
+Note: Below is a non-exhaustive list. To determine if access is FGS appropriate, refer to the Permissions for Foreground Services (FGS ) policy for use cases that are not mentioned below.
+What is changing for foreground services in Android 14?
+We’re introducing several new foreground service types , and it will be mandatory to declare a foreground service type along with its appropriate foreground service permission. For example, if you’re declaring the "camera" foreground service type, you must also declare the FOREGROUND_SERVICE_CAMERA 
+How do I know what foreground service type to use?
+Choose the foreground service type that best matches your intended foreground service usage . For example, an exercise app that tracks a user’s exercise can declare the "health" foreground service type. You may also choose multiple foreground service types if applicable to your app.
+What is a foreground service permission and does it need to be granted by the user before starting a foreground service?
+When apps that target Android 14 use a foreground service, developers must declare the appropriate foreground service permission for that specific foreground service type. For example, if your app uses the "location" foreground service type, you will need to declare the FOREGROUND_SERVICE_LOCATION p
+Are there any additional requirements in addition to declaring the appropriate foreground service permission?
+Depending on the foreground service type, there may be additional system requirements . Some of these may be runtime permissions and require users to grant permission before they can be used. For example, if using the "location" foreground service type, the user must also grant either the ACCESS_COA
+What if my foreground use case doesn’t match any of the defined foreground service types?
+In limited scenarios, if your use case meets the other characteristics required for foreground service usage (as described in the policy ), you may declare the foreground service TYPE_SPECIAL_USE type. All foreground service types are subject to review.
+User perceptible means that the user should be aware that a foreground service task is running on their device. Users can be considered aware if they initiate the action themselves; for example, the user might play a song or track a run. Your app can also make users aware of an ongoing foreground se
+What is the difference between the dataSync foreground service type and User-Initiated Data Transfer?
+User-initiated data transfer jobs are designed to simplify over-the-network data transfers. They have constraint tracking and automatically manage wakelocks . The dataSync foreground service type can include transferring data locally or over a network, and may include processing data locally on devi
+Understanding foreground service and full-screen intent requirements
+Preview: Understanding foreground service and full-screen intent requirements

@@ -1,0 +1,42 @@
+[
+ {
+  "n": 0,
+  "url": "https://support.google.com/googleplay/android-developer/answer/6112435?hl=en",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 1685315,
+  "text": 6903
+ },
+ {
+  "n": 1,
+  "url": "https://support.google.com/googleplay/android-developer/answer/14151465?hl=en",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 1713841,
+  "text": 18169
+ },
+ {
+  "n": 2,
+  "url": "https://support.google.com/googleplay/android-developer/answer/11926878?hl=en",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 1714230,
+  "text": 16096
+ },
+ {
+  "n": 3,
+  "url": "https://support.google.com/googleplay/android-developer/answer/13392821?hl=en",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 1719226,
+  "text": 18845
+ },
+ {
+  "n": 4,
+  "url": "https://developer.android.com/developer-verification",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 310505,
+  "text": 12812
+ }
+]

@@ -1,0 +1,22 @@
+Play Console Help Get started Popular articles Manage your developer account Create, upload, and publish Distribute your app Run tests and check performance Protect your app Comply with Google Play policies Fix an issue Android developer verification Design for multiple form factors Central Play Hel
+Developers with personal accounts created after November 13, 2023, must run a closed test for their app with a minimum of 12 testers who have been opted in continuously for at least 14 days. When you meet these criteria, you can apply for production access on the Dashboard in Play Console to distrib
+Closed testing: With closed testing, you can share your app with a targeted group of users that you control. This allows you to fix issues and ensure that your app complies with Google Play policy before launch. You must run a closed test before applying to publish your app to production. At least 1
+Production: Makes your app available to users on Google Play. Before applying for production access, you must run a closed test that meets Google Play criteria. When applying, you must answer questions about your closed test. At least 12 testers must be opted in to your closed test continuously for 
+Closed testing
+Run a closed test with at least 12 opted-in testers continuously for 14 days. Once criteria are met, apply for production access in Play Console by answering some questions about your testing, your app, and its production readiness.
+Best practices for closed testing
+Important: Inform your testers that they need to remain opted in to your closed test continuously for at least 14 days.
+Run closed tests
+To learn how to set up and configure a closed test, see Set up an open, closed, or internal test .
+To apply for production access after fulfilling closed testing requirements, do the following:
+Answer the required questions about your closed test, your app, and its production readiness. The application form contains three sections:
+'About your closed test'
+Part 1: About your closed test
+Information provided in the 'About your closed test' section helps verify that apps have been thoroughly tested before publication on Google Play. This process protects users from low-quality apps, prevents malware distribution, and reduces fraud.
+Provide details about tester engagement during your closed test, including:
+Describe any changes made to your app or game based on what you learned from your closed test.
+If your app requires additional testing, you may need to continue running your closed test. Reasons for required continued testing include having fewer than 12 opted-in testers or insufficient tester engagement during the testing period.
+Testers who opt in, test for fewer than 14 days, and then opt out do not count toward the requirement. If a tester opts out and opts back in later, the 14 days must be consecutive to count toward the minimum requirement of 12 continuous opted-in testers.
+Continue running closed tests while resolving user-reported issues and bugs. Updating your app in closed testing before releasing to production helps minimize low ratings and negative reviews.
+Consider inviting closed testers to a messaging group where feedback can be shared among participants. Testers can provide context that helps you prioritize app or game updates.
+Target API level requirements for Google Play apps
