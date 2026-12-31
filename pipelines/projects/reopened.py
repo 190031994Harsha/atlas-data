@@ -156,7 +156,12 @@ def apply(items):
         print("   ", no, id_, what, key or "", show(before), "->", show({k: v for k, v in new.items() if k != "te"}))
 
 
-LINES = {"shree-cement": {"date": "2026-10-29", "type": "milestone", "text": {"en": "Cabinet clears the land.", "te": "భూమి ఇవ్వడాన్ని మంత్రివర్గం ఆమోదించింది."}, "source": "src:o-defence-newsd-in-e3437d"}}
+LINES = {"shree-cement": {"date": "2026-10-29", "type": "milestone", "text": {"en": "Cabinet clears the land.", "te": "భూమి ఇవ్వడాన్ని మంత్రివర్గం ఆమోదించింది."}, "source": "src:o-defence-newsd-in-e3437d"},
+         "berger-paints-hindupur": {"date": "2026-09-08", "type": "other", "text": {"en": "Company notice to the stock exchange: commercial production of the new solvent-based paint unit \"shall commence\" on 9 September 2026.",
+                                    "te": "కొత్త సాల్వెంట్ ఆధారిత పెయింట్ యూనిట్‌లో వాణిజ్య ఉత్పత్తి 2026 సెప్టెంబర్ 9న మొదలవుతుందని కంపెనీ స్టాక్ ఎక్స్ఛేంజీకి తెలిపింది."}, "source": "src:o-nsearchives-nseindia-com-d758ec"}}
+# Two entries of one company at one place; no page says that they are one work (150 crore in the state's list, 188 and 176 crore in the press). They stay two, and each card names the other (the other half: `today` of berger-paints-hindupur).
+SEE = {"berger-paints-india-expansion": {"en": "Berger Paints has another entry at the same place, \"Berger Paints new factory, Hindupur\"; no page we read says whether the two are one project.",
+                                         "te": "ఇదే చోట \"Berger Paints కొత్త ఫ్యాక్టరీ, హిందూపురం\" అని మరో ప్రాజెక్టు ఉంది; రెండూ ఒకటేనా అనేది మేము చూసిన పేజీల్లో లేదు."}}
 # Sentences set right after the pages were read once more on 31 December 2026: (entry, old English) -> new text.
 WORDS = {
     # The page prints 1.99 lakh acres, but its own parts add up to 1.00 lakh, and it calls that 97 percent.
@@ -186,6 +191,8 @@ def stage_papers(items):
     have = {e["id"][2:]: e for e in items}
     for id_, line in LINES.items():
         have[id_]["timeline"].append(dict(line))
+    for id_, more in SEE.items():
+        have[id_]["today"] = {k: f"{have[id_]['today'][k]} {more[k]}" for k in ("en", "te")}
     set_right(items)
     for id_, (paper, day) in STAGE_PAPER.items():
         have[id_].update(status_source=paper, status_as_of=day, checked=day)
