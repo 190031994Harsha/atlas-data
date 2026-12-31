@@ -1,0 +1,89 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2033005",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 166254,
+  "text": 39727
+ },
+ {
+  "n": 1,
+  "url": "https://www.pmindia.gov.in/?p=16835640",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 70561,
+  "text": 11723
+ },
+ {
+  "n": 2,
+  "url": "https://www.narendramodi.in/prime-minister-narendra-modi-inaugurates-the-ganga-expressway-in-hardoi",
+  "error": "TimeoutError: The read operation timed out"
+ },
+ {
+  "n": 3,
+  "url": "https://www.gulftoday.ae/news/2026/04/29/4b-600km-6-lanes-modi-opens-ganga-expressway-in-uttar-pradesh",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 1777659,
+  "text": 4859
+ },
+ {
+  "n": 4,
+  "url": "https://www.ibef.org/news/prime-minister-mr-narendra-modi-inaugurates-594-km-ganga-expressway-connecting-meerut-to-prayagraj",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 56143,
+  "text": 6240
+ },
+ {
+  "n": 5,
+  "url": "https://swarajyamag.com/amp/story/news-brief/varanasikolkata-expressway-progress-slows-in-west-bengal-as-alignment-revision-stalls-work",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 62738,
+  "text": 3766
+ },
+ {
+  "n": 6,
+  "url": "https://www.constructionworld.in/transport-infrastructure/highways-and-roads-infrastructure/varanasi--kolkata-expressway-work-stalls-in-west-bengal-due-to-revised-alignment-/78075",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 298834,
+  "text": 15886
+ },
+ {
+  "n": 7,
+  "url": "https://eparlib.sansad.in/bitstream/123456789/2993650/1/AS414_dMVRKy.pdf",
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "n": 8,
+  "url": "https://theprint.in/india/southbound-carriageway-of-coastal-road-in-mumbai-opens-for-traffic/1997322",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 1853,
+  "text": 84
+ },
+ {
+  "n": 9,
+  "url": "https://www.narendramodi.in/prime-minister-narendra-modi-inaugurates-sudarshan-setu-connecting-okha-mainland-and-beyt-dwarka-island-in-gujarat",
+  "error": "TimeoutError: The read operation timed out"
+ },
+ {
+  "n": 10,
+  "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2008698",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 102202,
+  "text": 7297
+ },
+ {
+  "n": 11,
+  "url": "https://www.deccanherald.com/india/wayanad-tunnel-road-projects-fate-hangs-in-balance-as-expert-panel-flags-lapses-4244327",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 1342533,
+  "text": 5051
+ }
+]
