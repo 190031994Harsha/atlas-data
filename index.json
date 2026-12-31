@@ -1,0 +1,92 @@
+[
+ {
+  "n": 0,
+  "url": "https://en.wikipedia.org/wiki/Kurnool_bus_station",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 118673,
+  "text": 7000
+ },
+ {
+  "n": 1,
+  "url": "https://en.wikipedia.org/wiki/K._C._Canal",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 87901,
+  "text": 6242
+ },
+ {
+  "n": 2,
+  "url": "https://en.wikipedia.org/wiki/Osmania_College,_Kurnool",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 99196,
+  "text": 6172
+ },
+ {
+  "n": 3,
+  "url": "https://en.wikipedia.org/wiki/Rayalaseema_University",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 146535,
+  "text": 12244
+ },
+ {
+  "n": 4,
+  "url": "https://en.wikipedia.org/wiki/Kurnool_City_railway_station",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 177614,
+  "text": 11941
+ },
+ {
+  "n": 5,
+  "url": "https://en.wikipedia.org/wiki/Kurnool_district",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 366592,
+  "text": 36708
+ },
+ {
+  "n": 6,
+  "url": "https://web.archive.org/web/2025/https://kurnool.ap.gov.in/tourist-place/gol-gummaz-kurnool/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 128814,
+  "text": 3564
+ },
+ {
+  "n": 7,
+  "url": "https://web.archive.org/web/2025/https://kurnool.ap.gov.in/about-district/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 131289,
+  "text": 8712
+ },
+ {
+  "n": 8,
+  "url": "https://web.archive.org/web/2025/https://kurnool.ap.gov.in/history/",
+  "error": "URLError: <urlopen error [Errno 111] Connection refused>"
+ },
+ {
+  "n": 9,
+  "url": "http://kurnool.ap.gov.in/tourist-place-category/historic/",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 10,
+  "url": "https://cess.ac.in/wp-content/uploads/2023/12/CESS-Working-Paper-No.118.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 391115,
+  "text": 73566
+ },
+ {
+  "n": 11,
+  "url": "https://deccanchronicle.com/southern-states/andhra-pradesh/kurnool-bus-station-will-be-transformed-into-a-model-facility-bharat-1829053",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 368723,
+  "text": 3642
+ }
+]
