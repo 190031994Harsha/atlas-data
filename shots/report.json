@@ -1,0 +1,63 @@
+[
+ {
+  "name": "high-court",
+  "ready": true,
+  "readyMs": 7692,
+  "megabytes": 6.89,
+  "kilobytes": {
+   "SITE": 6773,
+   "tiles.mapterhorn.com": 84,
+   "gibs.earthdata.nasa.gov": 11,
+   "tiles.maps.eox.at": 18
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "kalingapatnam-lighthouse",
+  "ready": true,
+  "readyMs": 9241,
+  "megabytes": 7.03,
+  "kilobytes": {
+   "SITE": 6906,
+   "gibs.earthdata.nasa.gov": 14,
+   "tiles.mapterhorn.com": 61,
+   "tiles.maps.eox.at": 8,
+   "thumb.wikimedia.org": 40
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "narsapur-church",
+  "ready": true,
+  "readyMs": 9422,
+  "megabytes": 6.98,
+  "kilobytes": {
+   "SITE": 6844,
+   "tiles.mapterhorn.com": 124,
+   "gibs.earthdata.nasa.gov": 5,
+   "tiles.maps.eox.at": 7
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "hamsaladeevi-venugopala",
+  "ready": true,
+  "readyMs": 6250,
+  "megabytes": 6.65,
+  "kilobytes": {
+   "SITE": 6584,
+   "gibs.earthdata.nasa.gov": 11,
+   "tiles.mapterhorn.com": 54,
+   "tiles.maps.eox.at": 5
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ }
+]
