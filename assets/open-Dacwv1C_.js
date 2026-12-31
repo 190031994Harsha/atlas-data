@@ -1,0 +1,1 @@
+import{n as e,t}from"./kinds-Cp7v9OIu.js";import{c as n}from"./store-Gwua8fYk.js";function r(r,i={}){let a=t.find(e=>e.id===i.kind),o=(a?.id===`other`?e:a?.parts)?.find(e=>e.id===i.part);n.setState({want:{...a?{kind:a.id}:{},...o?{part:o.id}:{},...i.place?{place:i.place}:{}}}),r.openPanel(`report`)}export{r as openReport};
