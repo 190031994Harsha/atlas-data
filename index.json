@@ -1,0 +1,95 @@
+[
+ {
+  "n": 0,
+  "url": "https://en.wikipedia.org/wiki/Kakinada",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 646659,
+  "text": 69626
+ },
+ {
+  "n": 1,
+  "url": "https://en.wikipedia.org/wiki/Kakinada_Port",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 137528,
+  "text": 9711
+ },
+ {
+  "n": 2,
+  "url": "https://jntucek.ac.in/history",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 39290,
+  "text": 6314
+ },
+ {
+  "n": 3,
+  "url": "https://kakinada.ap.gov.in/about-district/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 142413,
+  "text": 12040
+ },
+ {
+  "n": 4,
+  "url": "https://kakinada.ap.gov.in/tourist-places/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 146665,
+  "text": 10855
+ },
+ {
+  "n": 5,
+  "url": "https://ibiblio.org/lighthouse/inap.htm",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 59898,
+  "text": 32522
+ },
+ {
+  "n": 6,
+  "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Cocanada",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 62123,
+  "text": 3542
+ },
+ {
+  "n": 7,
+  "url": "https://en.wikipedia.org/wiki/Rangaraya_Medical_College",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 135396,
+  "text": 14818
+ },
+ {
+  "n": 8,
+  "url": "https://en.wikipedia.org/wiki/Kakinada_Town_railway_station",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 265183,
+  "text": 12354
+ },
+ {
+  "n": 9,
+  "url": "https://smartnet.niua.org/sites/default/files/Kakinada%20Waterfront%20DPR.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 11172994,
+  "text": 66377
+ },
+ {
+  "n": 10,
+  "url": "https://deccanchronicle.com/southern-states/andhra-pradesh/water-based-activity-opens-as-part-of-kakinada-beachfront-development-1867276",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 369186,
+  "text": 4186
+ },
+ {
+  "n": 11,
+  "url": "https://en.wikipedia.org/wiki/Pithapuram_Rajah%27s_Government_College",
+  "error": "http 404"
+ }
+]
