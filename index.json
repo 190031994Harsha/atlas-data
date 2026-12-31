@@ -1,0 +1,74 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.m9.news/politics/hilton-itc-hotels-suryalanka-beach-bapatla/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 173249,
+  "text": 6065
+ },
+ {
+  "n": 1,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/work-begins-on-five-star-crown-plaza-hotel-in-amaravati-1947129",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 366418,
+  "text": 2906
+ },
+ {
+  "n": 2,
+  "url": "https://crda.ap.gov.in/APCRDAV2/Views/Statusofeconomicprojectsreport.aspx",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 88324,
+  "text": 6808
+ },
+ {
+  "n": 3,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-approves-rs-140-crore-itc-branded-four-star-hotel-project-in-nellore-1973157",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 369493,
+  "text": 4105
+ },
+ {
+  "n": 4,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-government-clears-iskcon-project-below-penukonda-hill-1929689",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 366599,
+  "text": 3214
+ },
+ {
+  "n": 5,
+  "url": "https://www.lemontreehotels.com/uploads/factsheet/6992f2aa0ac26LTPTP%20-%20Factsheet%2016.02.2026.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 188744,
+  "text": 12679
+ },
+ {
+  "n": 6,
+  "url": "https://thesouthfirst.com/andhrapradesh/andhra-pradesh-cabinet-clears-metro-projects-green-hydrogen-valley-and-major-investments",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 130576,
+  "text": 5031
+ },
+ {
+  "n": 7,
+  "url": "https://www.hotelmanagement-network.com/news/minors-avani-expands-india/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 266209,
+  "text": 11326
+ },
+ {
+  "n": 8,
+  "url": "https://thesouthfirst.com/news/andhra-pradesh-cabinet-clears-fresh-land-pooling-for-amaravati-development/",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 146157,
+  "text": 13275
+ }
+]
