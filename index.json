@@ -1,0 +1,98 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.jica.go.jp/english/overseas/india/information/press/2025/1572983_59609.html",
+  "status": 200,
+  "type": "text/html",
+  "bytes": 44035,
+  "text": 4696
+ },
+ {
+  "n": 1,
+  "url": "https://indianinfrastructure.com/2025/08/25/union-government-inaugurates-three-stretches-under-kolkata-metro-project/",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 223975,
+  "text": 4360
+ },
+ {
+  "n": 2,
+  "url": "https://en.wikipedia.org/wiki/Green_Line_(Kolkata_Metro)",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 707740,
+  "text": 89149
+ },
+ {
+  "n": 3,
+  "url": "https://en.wikipedia.org/wiki/Howrah_metro_station",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 309753,
+  "text": 19097
+ },
+ {
+  "n": 4,
+  "url": "https://en.wikipedia.org/wiki/East_West_Metro_Tunnel",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 384894,
+  "text": 21712
+ },
+ {
+  "n": 5,
+  "url": "https://www.hexahome.in/blog/guides/surat-metro-dream-city-althan-opening-stations/",
+  "status": 200,
+  "type": "text/html",
+  "bytes": 795000,
+  "text": 13460
+ },
+ {
+  "n": 6,
+  "url": "https://en.wikipedia.org/wiki/Surat_Metro",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 260594,
+  "text": 23029
+ },
+ {
+  "n": 7,
+  "url": "https://en.wikipedia.org/wiki/Delhi%E2%80%93Mumbai_Expressway",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 583352,
+  "text": 56518
+ },
+ {
+  "n": 8,
+  "url": "https://en.wikipedia.org/wiki/Bengaluru%E2%80%93Chennai_Expressway",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 273025,
+  "text": 28651
+ },
+ {
+  "n": 9,
+  "url": "https://en.wikipedia.org/wiki/Ganga_Expressway",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 261977,
+  "text": 22534
+ },
+ {
+  "n": 10,
+  "url": "https://en.wikipedia.org/wiki/Delhi%E2%80%93Dehradun_Expressway",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 293097,
+  "text": 20050
+ },
+ {
+  "n": 11,
+  "url": "https://en.wikipedia.org/wiki/Mumbai_Trans_Harbour_Link",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 807448,
+  "text": 96686
+ }
+]
