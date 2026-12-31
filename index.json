@@ -1,0 +1,92 @@
+[
+ {
+  "n": 0,
+  "url": "https://web.archive.org/web/2025/https://vizianagaram.ap.gov.in/?p=23900",
+  "status": 200,
+  "type": "text/html",
+  "bytes": 151556,
+  "text": 4779
+ },
+ {
+  "n": 1,
+  "url": "https://web.archive.org/web/2025/https://vizianagaram.ap.gov.in/?p=39726",
+  "status": 200,
+  "type": "text/html",
+  "bytes": 152126,
+  "text": 4969
+ },
+ {
+  "n": 2,
+  "url": "https://cdma.ap.gov.in/en/node/106",
+  "error": "http 404"
+ },
+ {
+  "n": 3,
+  "url": "https://www.indiawaterportal.org/governance-and-policy/governance/dreaming-color-efforts-dr-prakasham-tata-clean-lake-vizianagaram-andhra-pradesh",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 691987,
+  "text": 2764
+ },
+ {
+  "n": 4,
+  "url": "https://apsac.ap.gov.in/wp-content/uploads/2025/04/Mapping%20of%20Urban%20Tanks%20or%20Rivers%20Changes/Vizianagaram/Vizianagaram_ULB%20Table.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 195386,
+  "text": 25823
+ },
+ {
+  "n": 5,
+  "url": "https://www.inkl.com/news/protest-staged-for-removal-of-encroachments-along-tank-in-vizianagaram",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 67648,
+  "text": 7926
+ },
+ {
+  "n": 6,
+  "url": "https://www.inkl.com/news/vizianagaram-sees-rise-in-traffic-jams",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 66625,
+  "text": 8034
+ },
+ {
+  "n": 7,
+  "url": "https://gmcvizianagaram.ap.gov.in/Profile.html",
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "n": 8,
+  "url": "https://en.wikipedia.org/wiki/Transport_in_Vizianagaram",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 145913,
+  "text": 8620
+ },
+ {
+  "n": 9,
+  "url": "https://en.wikipedia.org/wiki/Tourism_in_Vizianagaram",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 104907,
+  "text": 6142
+ },
+ {
+  "n": 10,
+  "url": "https://en.wikipedia.org/wiki/Ramanarayanam",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 128803,
+  "text": 7748
+ },
+ {
+  "n": 11,
+  "url": "https://en.wikipedia.org/wiki/Gurajada_Apparao",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 165136,
+  "text": 15818
+ }
+]
