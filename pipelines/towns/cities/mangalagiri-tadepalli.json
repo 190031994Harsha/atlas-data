@@ -252,7 +252,7 @@
    ]
   },
   {
-   "id": "o:n8285678877",
+   "id": "l:undavalli-caves",
    "en": "Undavalli Caves",
    "te": "ఉండవల్లి గుహలు",
    "k": "sight",
@@ -652,13 +652,13 @@
     80.5817,
     16.4967
    ],
-   "zoom": 16.0,
+   "zoom": 16.8,
    "pitch": 58,
-   "bearing": 250,
+   "bearing": 255,
    "pages": [
     4
    ],
-   "spot": "o:n8285678877"
+   "spot": "l:undavalli-caves"
   }
  ],
  "ride": {

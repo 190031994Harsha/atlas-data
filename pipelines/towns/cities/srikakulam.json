@@ -302,8 +302,8 @@
   },
   {
    "id": "o:n9903926838",
-   "en": "Potti Sriramulu Market",
-   "te": "పొట్టి శ్రీరాములు మార్కెట్",
+   "en": "Potti Sriramulu Fish Market",
+   "te": "పొట్టి శ్రీరాములు చేపల మార్కెట్",
    "k": "market",
    "at": [
     83.89554,
@@ -543,10 +543,10 @@
    },
    "at": [
     83.8935,
-    18.289
+    18.2835
    ],
-   "zoom": 13.9,
-   "pitch": 50,
+   "zoom": 13.7,
+   "pitch": 45,
    "bearing": 0,
    "hour": 10,
    "pages": [
@@ -627,8 +627,8 @@
     "te": "సూర్య కిరణాలు"
    },
    "text": {
-    "en": "The sun temple of Arasavalli, with its tank beside it. Twice a year, in March and September, the rays of the sun reach the feet of the deity.",
-    "te": "ఇది అరసవల్లి సూర్యదేవాలయం, పక్కనే పుష్కరిణి. ఏడాదికి రెండుసార్లు, మార్చిలో, సెప్టెంబర్‌లో, సూర్య కిరణాలు స్వామి పాదాలను తాకుతాయి."
+    "en": "The sun temple of Arasavalli stands among houses, close to two tanks. Twice a year, in March and September, the rays of the sun reach the feet of the deity.",
+    "te": "ఇళ్ల మధ్య అరసవల్లి సూర్యదేవాలయం, దగ్గరలోనే రెండు చెరువులు. ఏడాదికి రెండుసార్లు, మార్చిలో, సెప్టెంబర్‌లో, సూర్య కిరణాలు స్వామి పాదాలను తాకుతాయి."
    },
    "at": [
     83.9135,
@@ -839,6 +839,22 @@
     18.29475
    ],
    "what": "Two nodes for one mosque: o:n13039248889 'Jamia Masjid' and o:n9918963126 'Juma Masjid'; the building in the green ground is at the second."
+  },
+  {
+   "for": "telugu",
+   "at": [
+    83.9175,
+    18.2935
+   ],
+   "what": "The sign 'Arasavilli' stands in the fields north of the place; the usual spelling is Arasavalli and the quarter lies around the temple at 83.9127, 18.2882."
+  },
+  {
+   "for": "tiles",
+   "at": [
+    83.89387,
+    18.29481
+   ],
+   "what": "At zoom 16.8 the town name 'Srikakulam' lies exactly on Seven Roads Junction and pushes the name of the junction away."
   }
  ]
 }

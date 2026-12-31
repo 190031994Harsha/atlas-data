@@ -856,6 +856,22 @@
     16.70843
    ],
    "what": "The tank is signed 'Buddha park' by the base map with a factory-like icon at zoom 14, beside the model of the statue; one sign is enough."
+  },
+  {
+   "for": "landmarks2",
+   "at": [
+    81.09002,
+    16.70752
+   ],
+   "what": "New bus stand signed twice about 70 m apart: ours (o:n4558045727) and 'APSRTC New Bus Station, Eluru' (o:n10834366056) of the base map."
+  },
+  {
+   "for": "tiles",
+   "at": [
+    81.0872,
+    16.7072
+   ],
+   "what": "The broad green watercourse west of the new bus stand is drawn only as a thin drain (o:w135417084), while four bridges cross it; it looks like a western arm of the Tammileru. Not proven, please check."
   }
  ]
 }

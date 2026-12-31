@@ -571,11 +571,11 @@
     "te": "కూడలిలో టవర్ కనిపిస్తోందా? కొలతల్లో ఒక తేదీ ఉంది: వ్యాసార్థం 15 అడుగులు, 8 ముఖాలు, ఎత్తు 47 అడుగులు. అంటే 1947 ఆగస్టు 15: ప్రారంభమైన రోజు."
    },
    "at": [
-    77.5962,
-    14.6811
+    77.59622,
+    14.68112
    ],
-   "zoom": 16.8,
-   "pitch": 60,
+   "zoom": 17.2,
+   "pitch": 62,
    "bearing": 20,
    "pages": [
     11,
@@ -728,6 +728,14 @@
    },
    {
     "at": [
+     77.6072,
+     14.6731
+    ],
+    "en": "Suryanagar Road",
+    "te": "సూర్యనగర్ రోడ్డు"
+   },
+   {
+    "at": [
      77.6111,
      14.6694
     ],
@@ -833,6 +841,38 @@
   }
  ],
  "mistakes": [
+  {
+   "for": "landmarks2",
+   "at": [
+    77.59622,
+    14.68112
+   ],
+   "what": "At zoom 16.8 the Clock Tower is hardly visible at its crossing and has no sign (place l:anantapur-clock-tower), while the theatres beside it have one."
+  },
+  {
+   "for": "tiles",
+   "at": [
+    77.6043,
+    14.719
+   ],
+   "what": "Around the ISKCON temple and the RDT stadium the ground is dark blue like water between the houses, label 'Picture: 2016' (seen on a machine without internet; please check online)."
+  },
+  {
+   "for": "near",
+   "at": [
+    77.59494,
+    14.68653
+   ],
+   "what": "The signs 'Platform 1' and 'Platform 2 & 3' stand beside the sign of the station; the station alone is enough."
+  },
+  {
+   "for": "telugu",
+   "at": [
+    77.6042,
+    14.7255
+   ],
+   "what": "Three spellings of one village: 'Somanadoddi' and 'Samaladoddi' on the map, Somuladoddi in Wikivoyage."
+  },
   {
    "for": "telugu",
    "at": [

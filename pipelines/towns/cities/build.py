@@ -272,7 +272,9 @@ def join(codes, sources):
     # The search finds them by both names. Rows of an earlier run (rank 1.5 exactly) go first.
     shards, ids = defaultdict(list), defaultdict(list)
     for t in towns:
-        for p in t["places"]:
+        w, s, e, n = t["bbox"]
+        capital = [{"id": t["id"], **t["name"], "at": [(w + e) / 2, (s + n) / 2]}] if t["id"].startswith("t:x-") else []   # no other list knows it
+        for p in capital + t["places"]:
             row = [p["id"], p["en"], p.get("te", ""), round(p["at"][0], 5), round(p["at"][1], 5), 1.5, t["id"]]
             ids[p["id"][-2:]].append(row)
             for key in {w[:2] for w in f"{fold(p['en'])} {fold(p.get('te', ''))}".split() if len(w) > 2 and w[:2].isalpha()}: shards[key].append(row)
