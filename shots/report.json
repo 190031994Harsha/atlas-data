@@ -1,0 +1,62 @@
+[
+ {
+  "name": "06",
+  "ready": true,
+  "readyMs": 2587,
+  "megabytes": 4.98,
+  "kilobytes": {
+   "localhost:4173": 4523,
+   "gibs.earthdata.nasa.gov": 459
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "CLOUDS [{\"cpu\":0.10000000000582077,\"triangles\":1152,\"parts\":[{\"z\":4,\"x0\":11,\"y0\":6,\"x1\":11,\"y1\":7,\"time\":\"2026-12-31T06:30:00Z\",\"cells\":2,\"show\":1}]},181683]"
+  ]
+ },
+ {
+  "name": "08",
+  "ready": true,
+  "readyMs": 2036,
+  "megabytes": 7.25,
+  "kilobytes": {
+   "localhost:4173": 6360,
+   "gibs.earthdata.nasa.gov": 891,
+   "tiles.mapterhorn.com": 0
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 ()",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "CLOUDS [{\"cpu\":0.10000000000582077,\"triangles\":6400,\"parts\":[{\"z\":6,\"x0\":45,\"y0\":28,\"x1\":47,\"y1\":29,\"time\":\"2026-12-31T06:20:00Z\",\"cells\":6,\"show\":1}]},182457]"
+  ]
+ },
+ {
+  "name": "11",
+  "ready": true,
+  "readyMs": 4456,
+  "megabytes": 8.04,
+  "kilobytes": {
+   "localhost:4173": 6752,
+   "gibs.earthdata.nasa.gov": 509,
+   "tiles.maps.eox.at": 525,
+   "tiles.mapterhorn.com": 254
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "CLOUDS [{\"cpu\":0,\"triangles\":6400,\"parts\":[{\"z\":6,\"x0\":45,\"y0\":28,\"x1\":46,\"y1\":29,\"time\":\"2026-12-31T06:30:00Z\",\"cells\":4,\"show\":1}]},105432]"
+  ]
+ },
+ {
+  "name": "03",
+  "ready": true,
+  "readyMs": 1977,
+  "megabytes": 4.31,
+  "kilobytes": {
+   "localhost:4173": 4023,
+   "gibs.earthdata.nasa.gov": 292
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "CLOUDS [{\"cpu\":0.09999999999126885,\"triangles\":1152,\"parts\":[{\"z\":1,\"x0\":1,\"y0\":0,\"x1\":1,\"y1\":1,\"time\":\"2026-12-31T06:40:00Z\",\"cells\":2,\"show\":1}]},111228]"
+  ]
+ }
+]
