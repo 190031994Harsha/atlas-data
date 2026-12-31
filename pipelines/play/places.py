@@ -322,7 +322,7 @@ def main():
 
     data = {"as_of": AS_OF, "method": {
         "en": "Chosen by hand for what can be seen from above. Day number = days since 1 January 1970 in India; list i shows place number (day mod length). Distances are our own measurement in a straight line.",
-        "te": "పై నుంచి చూస్తే ఏం కనిపిస్తుందో చూసి, ప్రదేశాలను మేమే ఒక్కొక్కటిగా ఎంచుకున్నాం. రోజు సంఖ్య అంటే భారత కాలమానం ప్రకారం 1 జనవరి 1970 నుంచి గడిచిన రోజులు. ఆ సంఖ్యను జాబితా పొడవుతో భాగిస్తే వచ్చే శేషమే, జాబితా i లో ఆ రోజు చూపే ప్రదేశం సంఖ్య. దూరాలు మేము నేరుగా కొలిచినవి."}, "lists": lists, "places": places}
+        "te": "పై నుంచి చూస్తే ఏం కనిపిస్తుందో చూసి, ప్రదేశాలను మేమే ఒక్కొక్కటిగా ఎంచుకున్నాం. రోజు సంఖ్య అంటే భారత కాలమానం ప్రకారం 1 జనవరి 1970 నుంచి గడిచిన రోజులు. ఆ సంఖ్యను జాబితా పొడవుతో భాగిస్తే వచ్చే శేషమే, జాబితా i లో ఆ రోజు చూపే ప్రదేశం సంఖ్య. దూరాలు మేము సరళ రేఖలో కొలిచినవి."}, "lists": lists, "places": places}
     out = OUT / "play/places.json"
     out.parent.mkdir(exist_ok=True)
     out.write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")), "utf-8")

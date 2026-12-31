@@ -8,7 +8,7 @@ worship = tour("worship", ("Places of prayer", "ప్రార్థనా స�
     step([80.6575, 16.5185], 14.7, 50, -20, ("Mary on the hill", "కొండపై మేరీమాత"),
          ("Find the light path that winds up the hill of Gunadala in Vijayawada. Each February pilgrims climb to the statue of Mary, and people of other faiths come too.",
           "విజయవాడలో గుణదల కొండ ఎక్కే లేత రంగు దారిని కనుక్కోండి. ప్రతి ఫిబ్రవరిలో యాత్రికులు మేరీమాత విగ్రహం దాకా ఎక్కుతారు; ఇతర మతాల వారు కూడా వస్తారు."), [WIKI], spot="o:n11578959730"),
-    step([80.606, 16.514], 14.6, 50, 20, ("Durga above the river", "నది పైన దుర్గమ్మ"),
+    step([80.606, 16.514], 14.6, 50, 20, ("Durga above the river", "నది పక్కన కొండపై దుర్గమ్మ"),
          ("In the same city, the temple of the goddess Durga stands on Indrakeeladri hill. Below it lies the Krishna, wide and green.",
           "అదే నగరంలో ఇంద్రకీలాద్రి కొండపై దుర్గమ్మ ఆలయం ఉంది. దాని కింద వెడల్పుగా, ఆకుపచ్చగా కృష్ణా నది కనిపిస్తుంది."), [WIKI], spot="o:w1413444562"),
     step([78.284, 14.814], 15, 50, 10, ("Temples and a mosque", "ఆలయాలు, ఒక మసీదు"),
@@ -20,11 +20,11 @@ worship = tour("worship", ("Places of prayer", "ప్రార్థనా స�
     step([79.3465, 13.683], 14.3, 50, 0, ("A town for pilgrims", "యాత్రికుల ఊరు"),
          ("Pilgrims from all over India climb to Tirumala, the temple of Venkateswara. Look for the small blue-green square beside it: the temple pool.",
           "దేశం నలుమూలల నుంచి భక్తులు తిరుమల శ్రీ వేంకటేశ్వర స్వామి ఆలయానికి వస్తారు. దాని పక్కన నీలి ఆకుపచ్చ చిన్న చతురస్రాన్ని వెతకండి: అదే కోనేరు."), [WIKI], spot="o:r21203626"),
-    step([80.6, 16.0], 7, 30, 0, ("Doors for many", "అందరికీ తెరిచిన తలుపులు"),
+    step([80.6, 16.0], 7, 30, 0, ("Doors for many", "ఎందరికో తెరిచిన తలుపులు"),
          ("So holy places are not only for one faith: people of many faiths come to Gunadala and to the dargah of Kadapa. Who comes to the place of prayer near your home?",
           "పుణ్యస్థలాలు ఒకే మతం వారికే కాదు: గుణదలకు, కడప దర్గాకు ఎన్నో మతాల వారు వస్తారు. మీ ఇంటి దగ్గరి ప్రార్థనా స్థలానికి ఎవరెవరు వస్తారు?"), [WIKI]))
 
-buddhist = tour("buddhist", ("The stones that travelled", "ప్రయాణం చేసిన రాళ్లు"), ("Buddhist places, and a stupa whose carvings went far away.", "బౌద్ధ క్షేత్రాలు, దూరం వెళ్లిన ఒక స్తూపం శిల్పాలు."),
+buddhist = tour("buddhist", ("The stones that travelled", "ప్రయాణం చేసిన రాళ్లు"), ("Buddhist places, and a stupa whose carvings went far away.", "బౌద్ధ క్షేత్రాలు. వాటిలో ఒక స్తూపం శిల్పాలు ఎంతో దూరం వెళ్లిపోయాయి."),
     step([80.3565, 16.577], 14.3, 45, 0, ("Where did it go?", "అవి ఎక్కడికి వెళ్లాయి?"),
          ("A great Buddhist stupa, covered with carved stone, once stood here in Amaravathi. Today only remains are left: where did the carvings go?",
           "ఇక్కడ అమరావతిలో ఒకప్పుడు చెక్కిన రాళ్లతో కప్పిన గొప్ప బౌద్ధ స్తూపం ఉండేది. ఇప్పుడు శిథిలాలే మిగిలాయి: ఆ శిల్పాలు ఎక్కడికి వెళ్లాయి?"), [WIKI], spot="o:w335955385"),
@@ -37,7 +37,7 @@ buddhist = tour("buddhist", ("The stones that travelled", "ప్రయాణం
     step([83.0149, 17.7096], 13.6, 50, 10, ("Rocks become stupas", "రాళ్లే స్తూపాలయ్యాయి"),
          ("Bojjannakonda is one of two hills with paddy fields around them. Here the rocks of the hill itself were carved into stupas.",
           "వరి పొలాల మధ్య రెండు కొండలు ఉన్నాయి; వాటిలో ఒకటి బొజ్జన్నకొండ. ఇక్కడ కొండ రాళ్లనే స్తూపాలుగా చెక్కారు."), [WIKI], spot="o:w456834637"),
-    step([84.045, 18.3337], 12.6, 45, -10, ("Above the Vamsadhara", "వంశధార పైన"),
+    step([84.045, 18.3337], 12.6, 45, -10, ("Above the Vamsadhara", "వంశధార పక్కన కొండపై"),
          ("On the hill of Salihundam, beside the river Vamsadhara, diggers found four stupas and boxes for relics. The sea is not far.",
           "వంశధార నది పక్కన శాలిహుండం కొండపై తవ్వకాల్లో నాలుగు స్తూపాలు, పవిత్ర అవశేషాలు ఉంచే పెట్టెలు దొరికాయి. సముద్రం కూడా దూరం కాదు."), [WIKI], spot="wd:Q18171046"),
     step([80.3545, 16.5775], 14.8, 50, 30, ("Three places, one stupa", "ఒకే స్తూపం, మూడు చోట్ల"),
@@ -90,7 +90,7 @@ ports = tour("ports", ("What a port needs", "పోర్టుకు ఏం క
 
 works, crore = problem("x:cyclone-michaung", "road_repairs_sanctioned"), problem("x:cyclone-michaung", "road_repair_money")
 assert 22 < crore / works * 100 < 23.5
-cyclone = tour("cyclone", ("When the cyclone came", "తుఫాను వచ్చినప్పుడు"), ("Michaung, December 2023, and what the files say.", "మిచౌంగ్, 2023 డిసెంబర్: పత్రాల్లో ఏముంది?"),
+cyclone = tour("cyclone", ("When the cyclone came", "ఆ తుఫాను వచ్చినప్పుడు"), ("Michaung, December 2023, and what the files say.", "మిచౌంగ్, 2023 డిసెంబర్: పత్రాల్లో ఏముంది?"),
     step([81.3, 15.55], 7.4, 30, 0, ("A storm gets ready", "తుఫాను రూపుదిద్దుకుంది"),
          ("What stays on paper after a storm has gone? On 1 December 2023 the weather office saw one growing over the Bay of Bengal; it was named Michaung.",
           "తుఫాను వెళ్లిపోయాక కాగితాల్లో ఏం మిగులుతుంది? 2023 డిసెంబర్ 1న బంగాళాఖాతంలో ఒకటి బలపడుతోందని వాతావరణ శాఖ గుర్తించింది; దానికి మిచౌంగ్ అని పేరు పెట్టారు."), [WIKI]),
@@ -103,7 +103,7 @@ cyclone = tour("cyclone", ("When the cyclone came", "తుఫాను వచ�
     step([80.95, 16.35], 10.6, 45, 20, ("Broken roads", "దెబ్బతిన్న రోడ్లు"),
          (f"For roads and culverts, small bridges that let water through, the state approved {works} repairs for ₹{crore} crore. That is about 23 lakh rupees for each.",
           f"రోడ్లను, కల్వర్టులను (నీళ్లు పోయే చిన్న వంతెనలను) బాగు చేయడానికి రాష్ట్రం ₹{crore} కోట్లతో {works} పనులను ఆమోదించింది. అంటే ఒక్కో పనికి సుమారు 23 లక్షల రూపాయలు."), [SES], ["problems"]),
-    step([80.8, 15.9], 7.4, 30, 0, ("What is missing", "ఏం లేదు?"),
+    step([80.8, 15.9], 7.4, 30, 0, ("What is missing", "ఏ వివరాలు లేవు?"),
          ("What stays in our files is only the road repairs: we have no figures yet for lost harvests or for days without power. What would you write down after a storm?",
           "మా పత్రాల్లో మిగిలింది రోడ్ల మరమ్మతుల వివరాలే: పోయిన పంటలు, కరెంటు లేని రోజుల లెక్కలు ఇంకా లేవు. తుఫాను తర్వాత మీరైతే ఏం రాసి పెడతారు?"), [SES]))
 

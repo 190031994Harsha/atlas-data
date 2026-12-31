@@ -40,7 +40,7 @@ Q12995435|hill|Gandhi Hill, Vijayawada|గాంధీ హిల్, విజ�
 Q7918127|monument|Paritala Hanuman Statue|పరిటాల ఆంజనేయ విగ్రహం|Very tall statue of Hanuman beside the road from Vijayawada to Hyderabad.|విజయవాడ - హైదరాబాద్ దారి పక్కన ఉన్న చాలా ఎత్తైన ఆంజనేయ విగ్రహం.
 Q154651|buddhist|Bavikonda|బావికొండ|Remains of a Buddhist monastery on a hill above the sea. The name means hill of wells.|సముద్రం పక్కనే ఉన్న కొండ మీద బౌద్ధ విహార శిథిలాలు. బావికొండ అంటే బావుల కొండ అని అర్థం.
 Q7796914|buddhist|Thotlakonda|తొట్లకొండ|Remains of a Buddhist monastery with water tanks cut into the rock, above the coast.|సముద్ర తీరం పైన ఎత్తులో బౌద్ధ విహార శిథిలాలు. ఇక్కడ రాతిలో తొలిచిన నీటి తొట్లు ఉన్నాయి.
-Q190985|buddhist|Pavurallakonda|పావురాళ్లకొండ|Hill near Bheemunipatnam with the remains of a large Buddhist monastery.|భీమునిపట్నం దగ్గర కొండపై పెద్ద బౌద్ధ విహార శిథిలాలు.
+Q190985|buddhist|Pavurallakonda|పావురాళ్లకొండ|Hill near Bheemunipatnam with the remains of a large Buddhist monastery.|భీమునిపట్నం దగ్గర కొండపై ఒక పెద్ద బౌద్ధ విహారానికి చెందిన శిథిలాలు.
 Q4938681|buddhist|Bojjannakonda|బొజ్జన్నకొండ|Rock-cut Buddhist caves and stupas near Anakapalli.|అనకాపల్లి దగ్గర రాతిలో తొలిచిన బౌద్ధ గుహలు, స్తూపాలు.
 Q6434370|buddhist|Kotturu Dhanadibbalu|కొత్తూరు ధనదిబ్బలు|Buddhist mounds near Kotturu in Anakapalli district.|అనకాపల్లి జిల్లా కొత్తూరు దగ్గరి బౌద్ధ దిబ్బలు.
 Q22330090|buddhist|Chandavaram|చందవరం బౌద్ధ క్షేత్రం|Buddhist site of the Satavahana time on the bank of the Gundlakamma.|గుండ్లకమ్మ ఒడ్డున శాతవాహనుల కాలం నాటి బౌద్ధ క్షేత్రం.
@@ -58,7 +58,7 @@ Q18128630|wildlife|Nelapattu Bird Sanctuary|నేలపట్టు పక్�
 Q17014014|wildlife|Kolleru Bird Sanctuary|కొల్లేరు పక్షుల అభయారణ్యం|Shallow lake and marsh between the Krishna and Godavari deltas, full of water birds.|కృష్ణా, గోదావరి డెల్టాల మధ్య లోతు తక్కువైన సరస్సు, చిత్తడి నేల. నీటి పక్షులకు నిలయం.
 Q12060948|wildlife|Kambalakonda|కంబాలకొండ అభయారణ్యం|Dry evergreen forest at the edge of Visakhapatnam.|విశాఖపట్నం అంచున, ఏడాది పొడవునా పచ్చగా ఉండే పొడి అడవి.
 Q33267511|lake|Kondakarla Ava|కొండకర్ల ఆవ|Lake and bird sanctuary in Anakapalli district.|అనకాపల్లి జిల్లాలోని సరస్సు, పక్షుల అభయారణ్యం.
-Q708366|lake|Pulicat Lake|పులికాట్ సరస్సు|Second largest salt-water lagoon of India, visited by many water birds.|దేశంలో రెండో అతి పెద్ద ఉప్పునీటి సరస్సు. ఎన్నో నీటి పక్షులు వస్తాయి.
+Q708366|lake|Pulicat Lake|పులికాట్ సరస్సు|Second largest salt-water lagoon of India, visited by many water birds.|దేశంలో రెండో అతి పెద్ద తీరప్రాంత ఉప్పునీటి సరస్సు. ఎన్నో నీటి పక్షులు వస్తాయి.
 Q7127849|temple|Surutupalle Pallikondeswara Temple|సురుటుపల్లి పల్లికొండేశ్వర ఆలయం|Temple that shows Shiva lying down, which is rare.|శివుడు శయనించిన రూపంలో కనిపించే అరుదైన ఆలయం.
 Q7162316|hill|Penchalakona|పెంచలకోన|Wooded valley with a Narasimha temple and a waterfall, west of Nellore.|నెల్లూరుకు పడమర ఉన్న అడవి లోయ. ఇక్కడ నరసింహ స్వామి ఆలయం, జలపాతం ఉన్నాయి.
 Q6428885|region|Konaseema|కోనసీమ|Green islands of the Godavari delta with coconut groves and canals.|గోదావరి డెల్టాలో కొబ్బరి తోటలు, కాలువలతో పచ్చని దీవులు.
@@ -70,7 +70,7 @@ Q17198871|island|Bhavani Island|భవానీ ద్వీపం|Large river i
 Q7238160|dam|Prakasam Barrage|ప్రకాశం బ్యారేజీ|Barrage and road bridge over the Krishna at Vijayawada. Its lake feeds the canals of the delta.|విజయవాడలో కృష్ణా నదిపై బ్యారేజీ, రోడ్డు వంతెన. దీని జలాశయం డెల్టా కాలువలకు నీరు ఇస్తుంది.
 Q17278426|temple|Chintala Venkataramana Temple, Tadipatri|చింతల వెంకటరమణ స్వామి ఆలయం, తాడిపత్రి|Vijayanagara temple with fine stone carving.|చక్కని రాతి శిల్పాలున్న విజయనగర కాలపు ఆలయం.
 Q17280929|temple|Bugga Ramalingeswara Temple, Tadipatri|బుగ్గ రామలింగేశ్వర ఆలయం, తాడిపత్రి|Temple of Shiva on the Penna with richly carved gateways, built around 1500.|పెన్నా ఒడ్డున సుమారు 1500లో కట్టిన శివాలయం. దాని గోపురాల నిండా శిల్పాలు ఉన్నాయి.
-Q15079234|fort|Chandragiri Fort|చంద్రగిరి కోట|Fort near Tirupati, later a seat of the Vijayanagara kings. A palace is still standing.|తిరుపతి దగ్గరి కోట. తర్వాతి కాలంలో విజయనగర రాజులు ఇక్కడ ఉన్నారు. ఒక రాజమహల్ ఇప్పటికీ ఉంది.
+Q15079234|fort|Chandragiri Fort|చంద్రగిరి కోట|Fort near Tirupati, later a seat of the Vijayanagara kings. A palace is still standing.|తిరుపతి దగ్గరి కోట. తర్వాతి కాలంలో ఇది విజయనగర రాజుల పాలనా కేంద్రం. ఒక రాజమహల్ ఇప్పటికీ ఉంది.
 Q11683774|island|Hope Island|హోప్ ఐలాండ్|Narrow sand island in the sea off Kakinada.|కాకినాడ దగ్గర సముద్రంలో సన్నని ఇసుక దీవి.
 Q5267559|temple|Devipuram|దేవీపురం|Temple of the goddess in the form of a Sri Chakra, in the hills near Visakhapatnam.|విశాఖపట్నం దగ్గరి కొండల్లో శ్రీచక్ర ఆకారంలో ఉన్న అమ్మవారి ఆలయం.
 Q6980431|geology|Silathoranam, Tirumala|శిలాతోరణం, తిరుమల|Natural arch of quartzite on the Tirumala hills, a national geological monument.|తిరుమల కొండలపై సహజంగా ఏర్పడిన క్వార్ట్‌జైట్ రాతి తోరణం. జాతీయ భూవైజ్ఞానిక స్మారకం.
