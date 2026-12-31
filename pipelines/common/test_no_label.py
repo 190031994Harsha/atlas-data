@@ -143,3 +143,12 @@ def test_ship_names_in_any_capitals():
         assert not R.name_ok(name) and R.clean({"highway": "bus_stop", "name": name}) is None and R.clean({"amenity": "bus_station", "name": name}) is None
         assert R.clean({"highway": "residential", "name": name + " Road"})
     assert R.name_ok("Insurance Office") and R.name_ok("Lemon Inspection Bungalow")
+
+
+def test_initials_in_any_capitals():
+    """Initials of the services and laboratories, as mappers write them; a food shop is no missile command."""
+    for w in ("CRPF", "BSF", "IAF", "NPCIL", "BARC", "UCIL", "SDSC", "SHAR", "ISRO", "CISF"):
+        for name in (f"Lemon {w} Gate", f"Lemon {w.title()} Gate", f"lemon {w.lower()} gate"):
+            assert not R.name_ok(name) and R.clean({"highway": "bus_stop", "name": name}) is None, w
+    assert R.clean({"amenity": "fast_food", "name": "Lemon Sfc Chicken"}) and R.name_ok("Lemon Sharma Stores")
+    assert "space" in R.verdict({"place": "village", "name": "Shar Lemon"}).groups       # the list of villages holds such an entry (units.py)

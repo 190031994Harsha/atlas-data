@@ -21,6 +21,7 @@ import pyarrow.dataset as ds
 import shapely
 from shapely.geometry import mapping
 from pipelines.base.fold import fold
+from pipelines.common.no_label import NoLabel
 from pipelines.base.telugu_names import names as more_telugu
 from pipelines.names.apply import names as joined_telugu
 
@@ -117,6 +118,10 @@ tree = shapely.STRtree([p["at"] for p in places])
 D = {r["District Code"]: r for r in read("districts")}
 M = {r["Sub-district Code"]: r for r in read("subdistricts")}
 V = {r["Village Code"]: r for r in read("villages")}
+# The directory lists an entry that carries the name of a place no map may show. A settlement keeps its name where the rules say so (`ignore_when`), this one does not.
+_rules = NoLabel(); _gone = [k for k, r in V.items() if _rules.verdict({"name": r["Village Name (In English)"], "place": "village"}).groups]
+for k in _gone: del V[k]
+print("left out by rules/no_label.yaml:", len(_gone))      # only the number; the log is public
 print("LGD:", len(D), "districts,", len(M), "mandals,", len(V), "villages")
 assert set(D) <= set(osm_d), "district without outline"
 

@@ -48,7 +48,7 @@ MORE_WORDS = {
     "agencies": ["cabinet secretariat", "r&aw"],
 }
 # Names that only look like it. The phrase is taken out before the words are searched.
-MORE_REGEX = {"military": [r"\b(?:CISF|ITBP|NSG|APSP|TSSP)\b"]}
+MORE_REGEX = {"military": [r"(?i)\b(?:CISF|ITBP|NSG|APSP|TSSP)\b"]}
 FALSE_FRIENDS = re.compile(r"\bbase camp (?:restaurant|cafe|resort|hotel|dhaba|trek\w*)\b|\b(?:restaurant|cafe|resort|hotel) base camp\b|\bsalvation army\b|సాల్వేషన్ ఆర్మీ|\bex[- ]?military\b|\bmilitary hotel\b|\bmilitary (?:mess )?restaurant\b", re.I)
 # Private data that map contributors sometimes write into a name: telephone numbers and mail addresses.
 CONTACT = re.compile(r"(?<!\d)\+?\d(?:[\s\-./]?\d){8,}(?!\d)|[\w.+-]+@[\w-]+\.\w+")
