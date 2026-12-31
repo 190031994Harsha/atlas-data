@@ -1,0 +1,66 @@
+[
+ {
+  "n": 0,
+  "url": "https://crda.ap.gov.in/APCRDAV2/Views/Statusofeconomicprojectsreport.aspx",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 88324,
+  "text": 6808
+ },
+ {
+  "n": 1,
+  "url": "https://www.chinimandi.com/?p=363926",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 314112,
+  "text": 10088
+ },
+ {
+  "n": 2,
+  "url": "https://www.nsenergybusiness.com/projects/upper-sileru-pumped-storage-project-andhra-pradesh-india/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 187625,
+  "text": 8100
+ },
+ {
+  "n": 3,
+  "url": "https://www.sightsinplus.com/news/industry-news/tcs-to-start-visakhapatnam-delivery-centre-in-jan-2000-new-jobs",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 765556,
+  "text": 12731
+ },
+ {
+  "n": 4,
+  "url": "https://www.yovizag.com/tcs-cognizant-to-start-operations-in-visakhapatnam-in-sept-oct-nara-lokesh",
+  "status": 200,
+  "type": "text/markdown; charset=utf-8",
+  "bytes": 3236,
+  "text": 0
+ },
+ {
+  "n": 5,
+  "url": "https://theprint.in/india/andhra-govt-approves-acquisition-of-418-acres-land-for-dagadarthi-greenfield-airport/2817273",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 1853,
+  "text": 84
+ },
+ {
+  "n": 6,
+  "url": "https://swarajyamag.com/amp/story/news-brief/andhra-pradesh-floats-third-tender-for-916-crore-dagadarthi-airport-after-previous-bids-fail",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 65658,
+  "text": 1890
+ },
+ {
+  "n": 7,
+  "url": "https://www.bizzbuzz.news/technology/it/tcs-sprucing-up-millennium-tower-at-rushikonda-to-launch-operations-in-vizag-1370631",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 264248,
+  "text": 4356
+ }
+]
