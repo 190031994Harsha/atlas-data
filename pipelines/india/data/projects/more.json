@@ -466,7 +466,7 @@
     {
      "label": {
       "en": "Height of the dam",
-      "te": "ఆనకట్ట ఎత్తు"
+      "te": "డ్యామ్ ఎత్తు"
      },
      "value": 80,
      "unit": "m",
@@ -491,7 +491,7 @@
      "date": "2020-11-04",
      "text": {
       "en": "The Union Cabinet committee approves 1,810.56 crore rupees; the station was to work within 62 months",
-      "te": "కేంద్ర మంత్రివర్గ సంఘం రూ.1,810.56 కోట్లకు ఆమోదం తెలిపింది; 62 నెలల్లో విద్యుత్ కేంద్రం పనిచేయాలన్నది అప్పటి ప్రణాళిక"
+      "te": "కేంద్ర మంత్రివర్గ సంఘం 1,810.56 కోట్ల రూపాయలకు ఆమోదం తెలిపింది; 62 నెలల్లో విద్యుత్ కేంద్రం పనిచేయాలన్నది అప్పటి ప్రణాళిక"
      },
      "source": "src:in-more-pib-luhri"
     },
@@ -527,7 +527,7 @@
    },
    "about": {
     "en": "A 210 MW hydroelectric station on the Satluj river near Nirath village, downstream of Rampur, in the districts of Shimla and Kullu; the public company SJVN builds it. An 80 m high dam holds the water, and the Union government says the state will get free power worth about 1,140 crore rupees.",
-    "te": "హిమాచల్ ప్రదేశ్‌లోని శిమ్లా, కులు జిల్లాల్లో, రాంపూర్‌కు దిగువన నిరథ్ గ్రామం దగ్గర సత్లజ్ నదిపై 210 మెగావాట్ల జలవిద్యుత్ కేంద్రం; ప్రభుత్వ రంగ సంస్థ ఎస్‌జేవీఎన్ కడుతోంది. 80 మీ. ఎత్తైన ఆనకట్ట నీటిని నిలుపుతుంది; రాష్ట్రానికి సుమారు రూ.1,140 కోట్ల విలువైన ఉచిత విద్యుత్ అందుతుందని కేంద్రం చెబుతోంది."
+    "te": "హిమాచల్ ప్రదేశ్‌లోని శిమ్లా, కులు జిల్లాల్లో, రాంపూర్‌కు దిగువన నిరథ్ గ్రామం దగ్గర సత్లజ్ నదిపై 210 మెగావాట్ల జలవిద్యుత్ కేంద్రం; ప్రభుత్వ రంగ సంస్థ ఎస్‌జేవీఎన్ కడుతోంది. 80 మీ. ఎత్తైన డ్యామ్ నీటిని నిలుపుతుంది; రాష్ట్రానికి సుమారు 1,140 కోట్ల రూపాయల విలువైన ఉచిత విద్యుత్ అందుతుందని కేంద్రం చెబుతోంది."
    },
    "mospi": "p:in-602593",
    "confidence": "medium"
@@ -1368,7 +1368,7 @@
    "target": null,
    "about": {
     "en": "An eight-lane cable-stayed bridge over the Zuari river on the road between Panaji and Margao. It joins North and South Goa and takes the traffic that used to jam on the old two-lane bridge.",
-    "te": "పణజి–మడ్‌గావ్ రోడ్డులో జువారీ నదిపై ఎనిమిది వరుసల కేబుల్ వంతెన. ఉత్తర, దక్షిణ గోవాలను కలుపుతుంది; పాత రెండు వరుసల వంతెనపై ఉండే రద్దీని తగ్గించడానికి కట్టారు."
+    "te": "పణజి–మడ్‌గావ్ రోడ్డులో జువారీ నదిపై ఎనిమిది వరుసల కేబుల్ వంతెన. ఉత్తర, దక్షిణ గోవాలను కలుపుతుంది; పాత రెండు వరుసల వంతెనపై నిలిచిపోయే వాహనాలు ఇప్పుడు దీని మీదుగా వెళ్తాయి."
    },
    "mospi": null,
    "confidence": "high"
@@ -1437,7 +1437,7 @@
      "date": "2025-05",
      "text": {
       "en": "New line opened for goods trains",
-      "te": "కొత్త మార్గంలో గూడ్సు రైళ్లు మొదలు"
+      "te": "కొత్త మార్గంలో సరకు రైళ్లు మొదలు"
      },
      "source": "src:in-more-wp-karaikal"
     },
@@ -1697,7 +1697,7 @@
    "target": null,
    "about": {
     "en": "The first central university of Ladakh is to get a campus of 110 acres at Khaltsi, between Leh and Kargil, about 3,500 m above the sea. Since July 2025 it works from a temporary campus.",
-    "te": "లద్దాఖ్‌లో మొదటి కేంద్రీయ విశ్వవిద్యాలయానికి లేహ్, కార్గిల్ మధ్య ఖల్త్సీలో, సముద్ర మట్టానికి సుమారు 3,500 మీ. ఎత్తున 110 ఎకరాల ప్రాంగణం కట్టనున్నారు. 2025 జూలై నుంచి ఇది తాత్కాలిక ప్రాంగణంలో పనిచేస్తోంది."
+    "te": "లడఖ్‌లో మొదటి కేంద్రీయ విశ్వవిద్యాలయానికి లేహ్, కార్గిల్ మధ్య ఖల్త్సీలో, సముద్ర మట్టానికి సుమారు 3,500 మీ. ఎత్తున 110 ఎకరాల ప్రాంగణం కట్టనున్నారు. 2025 జూలై నుంచి ఇది తాత్కాలిక ప్రాంగణంలో పనిచేస్తోంది."
    },
    "mospi": null,
    "confidence": "low"
@@ -1788,7 +1788,7 @@
    "target": null,
    "about": {
     "en": "Plants on eight islands of Lakshadweep make drinking water from the sea, using the difference between warm surface water and cold deep water. Local authorities report fewer water-borne diseases since then.",
-    "te": "లక్షద్వీప్‌లోని ఎనిమిది దీవుల్లో సముద్రపు నీటిని తాగునీరుగా మార్చే ప్లాంట్లు పనిచేస్తున్నాయి; ఉపరితలంలోని వెచ్చని నీటికి, లోతులోని చల్లని నీటికి ఉన్న తేడాతో ఇవి నడుస్తాయి. నీటి ద్వారా వచ్చే వ్యాధులు తగ్గాయని స్థానిక అధికారులు చెబుతున్నారు."
+    "te": "లక్షద్వీప్‌లోని ఎనిమిది దీవుల్లో సముద్రపు నీటిని తాగునీరుగా మార్చే ప్లాంట్లు పనిచేస్తున్నాయి; ఉపరితలంలోని వెచ్చని నీటికి, లోతులోని చల్లని నీటికి ఉన్న తేడాతో ఇవి నడుస్తాయి. అప్పటి నుంచి నీటి ద్వారా వచ్చే వ్యాధులు తగ్గాయని స్థానిక అధికారులు చెబుతున్నారు."
    },
    "mospi": null,
    "confidence": "high"
