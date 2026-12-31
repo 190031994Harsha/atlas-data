@@ -1,0 +1,44 @@
+[
+ {
+  "n": 0,
+  "url": "http://nredcap.in/PDFs/2026/RE_Projects_as_on_31_10_2026.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 1284149,
+  "text": 205967
+ },
+ {
+  "n": 1,
+  "url": "https://nredcap.in",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
+ },
+ {
+  "n": 2,
+  "url": "https://ctuil.in/renewable-energy",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 71962,
+  "text": 12098
+ },
+ {
+  "n": 3,
+  "url": "https://ctuil.in/gna2022updates",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 85347,
+  "text": 11813
+ },
+ {
+  "n": 4,
+  "url": "https://ctuil.in/ists-consultation-meeting",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 89374,
+  "text": 11725
+ },
+ {
+  "n": 5,
+  "url": "https://cea.nic.in/rpm_division/?lang=en",
+  "error": "http 404"
+ }
+]
