@@ -108,6 +108,8 @@ def apply(items):
                 raise SystemExit(f"reopened.py {no}: {id_} has no {what} {key} any more; read the row again")
             before = {k: place.get(k) for k in new}
         place.update(new)
+        if what == "stage" and e.get("checked") and new.get("status_as_of"):
+            e["checked"] = new["status_as_of"]  # the day of the paper that tells the stage
         if new.get("note") and "method" in place:
             place.pop("method")
         show = lambda v: json.dumps(v, ensure_ascii=False)[:110]  # noqa: E731
