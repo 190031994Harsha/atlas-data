@@ -1,0 +1,89 @@
+[
+ {
+  "n": 0,
+  "url": "https://renewablewatch.in/tag/ganeko-solar/",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 163262,
+  "text": 2028
+ },
+ {
+  "n": 1,
+  "url": "https://www.energetica-india.net/news/jakson-plans-inr-6863-crore-solar-plant-in-andhra-pradesh",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 55854,
+  "text": 6839
+ },
+ {
+  "n": 2,
+  "url": "https://energetica-india.net/news/ap-cabinet-approves-inr-2723-crore-for-amaravati-works-and-other-re-projects-in-andhra-pradesh",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 54752,
+  "text": 5292
+ },
+ {
+  "n": 3,
+  "url": "https://cea.nic.in/api/dashboardReports/view-pdf/en/b5e4fc99-d2cb-4526-ad36-100754681d57",
+  "error": "http 404"
+ },
+ {
+  "n": 4,
+  "url": "https://cea.nic.in/api/dashboardReports/view-pdf/hi/f17d5ca5-a236-4db7-8227-691d2068b443",
+  "error": "http 404"
+ },
+ {
+  "n": 5,
+  "url": "https://www.mercomindia.com/andhra-pradesh-approves-%E2%82%B91-72-trillion-investments-in-renewables-and-data-centers",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 68327,
+  "text": 3987
+ },
+ {
+  "n": 6,
+  "url": "https://hydrogen.johncockerill.com/en/?p=18832",
+  "error": "http 404"
+ },
+ {
+  "n": 7,
+  "url": "https://www.nbmcw.com/news/hero-future-energies-secures-rs-1-908-cr-funding-for-120-mw-hybrid-renewable-project-in-ap.html",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 88414,
+  "text": 6927
+ },
+ {
+  "n": 8,
+  "url": "https://solarquarter.com/2026/05/08/andhra-pradesh-approves-%E2%82%B92-lakh-crore-investments-to-boost-green-energy-steel-and-industrial-growth/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 638292,
+  "text": 10670
+ },
+ {
+  "n": 9,
+  "url": "https://knnindia.co.in/news/newsdetails/state/andhra-pradesh-approves-2-gw-electrolyser-manufacturing-facility",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 66650,
+  "text": 6681
+ },
+ {
+  "n": 10,
+  "url": "https://www.power-technology.com/marketdata/power-plant-profile-aspari-wind-farm-india/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 277487,
+  "text": 11027
+ },
+ {
+  "n": 11,
+  "url": "https://www.angelone.in/news/economy/andhra-pradesh-govt-approves-2-600-mw-renewable-energy-projects-worth-43-358-crore",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 225562,
+  "text": 17746
+ }
+]
