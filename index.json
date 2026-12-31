@@ -1,0 +1,68 @@
+[
+ {
+  "n": 0,
+  "url": "https://pgrs.ap.gov.in/",
+  "error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+ },
+ {
+  "n": 1,
+  "url": "https://meekosam.ap.gov.in/",
+  "error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+ },
+ {
+  "n": 2,
+  "url": "https://meekosam.ap.gov.in/home/Faqs?Length=4",
+  "error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+ },
+ {
+  "n": 3,
+  "url": "http://spandana.ap.gov.in/Home/Index",
+  "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+ },
+ {
+  "n": 4,
+  "url": "https://wjhs.ap.gov.in/Journalist/login/104services.html",
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "n": 5,
+  "url": "https://hmfw.ap.gov.in/",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 6,
+  "url": "https://prakasam.ap.gov.in/helpline/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 124120,
+  "text": 2725
+ },
+ {
+  "n": 7,
+  "url": "https://westgodavari.ap.gov.in/helpline/",
+  "error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
+ },
+ {
+  "n": 8,
+  "url": "https://kurnool.ap.gov.in/helpline/",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 9,
+  "url": "https://jaganannagorumudda.ap.gov.in/MDM/ContactUs.aspx",
+  "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+ },
+ {
+  "n": 10,
+  "url": "https://cse.ap.gov.in/",
+  "error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
+ },
+ {
+  "n": 11,
+  "url": "https://dot.gov.in/accessservices/allotment-short-code-14417-directorate-mid-day-meal-school-sanitation-government",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 4742,
+  "text": 4
+ }
+]
