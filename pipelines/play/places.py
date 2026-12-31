@@ -2,10 +2,10 @@
 
 The choice is made by hand (places_pool.py). Names, positions, texts and figures come from out/; positions of mandal towns and nearby rivers from
 places_osm.json (made by places_osm.py from our own OpenStreetMap tiles). Distances are our own measurement in a straight line. Needs: shapely, pyyaml.
-Day d (days since 1 January 1970, date in India) plays lists[i][d % len(lists[i])] for i = 0..4."""
+The app draws the places of a day from the lists by chance from the date (app/src/modules/play/plan.ts). `before` = the days up to 1 January 2027, which were played by the
+older rule; places_before.json keeps them, so that nobody's finished game changes."""
 from __future__ import annotations
 import csv, json, math, random, sys
-from datetime import date
 from functools import lru_cache
 from pathlib import Path
 from shapely.geometry import Point, shape
@@ -17,8 +17,7 @@ from check_common import Labels, matrix  # noqa: E402
 from places_pool import LISTS  # noqa: E402
 from places_text import SIZES, STATUS, TELUGU, TOWNS, WORKS  # noqa: E402
 
-AS_OF, DAYS = "2026-12-23", 730
-FIRST = (date(2026, 12, 24) - date(1970, 1, 1)).days
+AS_OF = "2026-12-23"
 KINDS = set("temple buddhist fort church mosque monument museum cave hill beach waterfall lake dam island river delta forest town port bridge lighthouse park geology airport".split())
 RADIUS = {"town": 8, "dam": 8, "hill": 8, "lake": 15, "delta": 20, "forest": 15, "river": 15}
 ZOOM = {"town": 11.5, "lake": 11.4, "dam": 11.3, "delta": 10.9, "forest": 11.1, "river": 11.3, "hill": 11.4, "beach": 11.3, "port": 11.3}
@@ -34,7 +33,8 @@ CITIES = {"t:251719": "విశాఖపట్నానికి", "t:251746": 
           "t:251766": "ఒంగోలుకు", "t:251795": "నంద్యాలకు", "t:251750": "మచిలీపట్నానికి", "t:248122": "చిత్తూరుకు", "t:251700": "శ్రీకాకుళానికి"}
 WINDS = [("north", "ఉత్తరంగా"), ("north-east", "ఈశాన్యంగా"), ("east", "తూర్పుగా"), ("south-east", "ఆగ్నేయంగా"), ("south", "దక్షిణంగా"), ("south-west", "నైరుతిగా"),
          ("west", "పడమరగా"), ("north-west", "వాయువ్యంగా")]
-MONTHS = {"10": ("October", "అక్టోబర్"), "11": ("November", "నవంబర్"), "12": ("December", "డిసెంబర్")}
+MONTHS = {f"{n:02}": m for n, m in enumerate((("January", "జనవరి"), ("February", "ఫిబ్రవరి"), ("March", "మార్చి"), ("April", "ఏప్రిల్"), ("May", "మే"), ("June", "జూన్"), ("July", "జూలై"),
+          ("August", "ఆగస్టు"), ("September", "సెప్టెంబర్"), ("October", "అక్టోబర్"), ("November", "నవంబర్"), ("December", "డిసెంబర్")), 1)}
 
 
 @lru_cache(None)
@@ -188,8 +188,8 @@ def f_coast(i, district):
         return fact(f"{f['value']} km of this district's coast lost land from 1990 to 2021.", f"1990 నుంచి 2021 వరకు ఈ జిల్లాలో {f['value']} కి.మీ. తీరం కోతకు గురైంది.", f["source"])
 
 
-def f_work(i):
-    if i == "p:krishnapatnam-port-phase-2":
+def f_work(i, official=False):
+    if i == "p:krishnapatnam-port-phase-2" and not official:
         text = load("projects/item/krishnapatnam-port-phase-2.json")["today"]["en"]
         assert "11 berths working, 37.8 million tonnes handled from April to November 2024" in text
         return fact("11 berths handled 37.8 million tonnes from April to November 2024.", "2024 ఏప్రిల్ నుంచి నవంబర్ వరకు 11 బెర్తుల్లో 3.78 కోట్ల టన్నుల సరుకు రవాణా జరిగింది.",
@@ -197,10 +197,20 @@ def f_work(i):
     if i in WORKS:
         slug, en, te = WORKS[i]
         item = load(f"projects/item/{slug}.json")
-        p, status = item["progress"][-1], STATUS[item["status"]]
-        y, m = p["date"].split("-")
-        assert p["percent"] < 100 and (item["status"] != "preparation" or p["percent"] == 0), slug
-        return fact(f"{en}: {status[0]} in {MONTHS[m][0]} {y}, {p['percent']:g} % done.", f"{te}: {y} {MONTHS[m][1]} నాటికి {status[1]}, {p['percent']:g}% పూర్తి.", p["source"])
+        newest = max(item["progress"], key=lambda x: x["date"])
+        press = lambda p: p["source"].startswith("src:o-")  # noqa: E731    opened press pages; the others are official papers
+        # An older official figure is not left out for a newer one of the press: both are told, each with its date and its source.
+        paper = max((p for p in item["progress"] if not press(p)), key=lambda x: x["date"], default=None) if press(newest) else None
+        if official:
+            return paper and told(paper, slug, en, te, STATUS["construction"] if paper["percent"] > 0 else STATUS[item["status"]], False)
+        return told(newest, slug, en, te, STATUS[item["status"]], press(newest))
+
+
+def told(p, slug, en, te, status, press):
+    y, m = p["date"].split("-")
+    assert p["percent"] < 100, slug
+    return fact(f"{en}: {status[0]} in {MONTHS[m][0]} {y}, {p['percent']:g} % done{', says a press report' if press else ''}.",
+                f"{te}: {y} {MONTHS[m][1]} నాటికి {status[1]}, {p['percent']:g}% పూర్తి{' (పత్రికా వార్త)' if press else ''}.", p["source"])
 
 
 def f_what(kind, district, en):
@@ -232,7 +242,7 @@ def facts_of(i, p, osm, district, names):
         some = [x for x in (work, river, sea, *rare, near, *(f for _, f in common), far, f_people(i)) if x]
         return some[:2]
     coast = p["kind"] in ("beach", "port", "delta") and f_coast(i, district)
-    some = [x for x in (work, river, coast, *rare, near, *(f for e, f in common if e <= .35)) if x]
+    some = [x for x in (f_work(i, True), work, river, coast, *rare, near, *(f for e, f in common if e <= .35)) if x]
     return (some + [f_what(p["kind"], names[district], p["name"]["en"]), far])[:2] if len(some) != 1 else [some[0], far]
 
 
@@ -242,35 +252,6 @@ def view_of(p, rnd):
     bearing = int(p["b"]) if "b" in p else int(p["sea"]) + rnd.choice((0, -65, 60)) if "sea" in p else rnd.choice((-55, -35, -20, 15, 30, 50, 110, 160))
     at = [float(v) for v in p["v"].split(",")] if "v" in p else p["at"]
     return {"at": [round(v, 4) for v in at], "zoom": round(zoom, 1), "pitch": int(p.get("p") or PITCH.get(kind, 50)), "bearing": (bearing + 180) % 360 - 180}
-
-
-def arrange(lists, places, seed=20261224, rounds=500000):
-    """Seeded shuffle, then swaps inside a list as long as they make the days better: at least four districts, nothing closer than 25 km."""
-    rnd = random.Random(seed)
-    for x in lists:
-        rnd.shuffle(x)
-    ids = [i for x in lists for i in x]
-    near = {(a, b) for a in ids for b in ids if a != b and km(places[a]["at"], places[b]["at"]) < 25}
-
-    def cost(day):
-        five = [x[day % len(x)] for x in lists]
-        names = len({places[i]["district"] for i in five})
-        towns = sum(places[i]["kind"] == "town" for i in five)
-        return 10 * max(0, 4 - names) + (5 - names) + 3 * max(0, towns - 3) + 4 * sum((a, b) in near for n, a in enumerate(five) for b in five[:n])
-    days = range(FIRST, FIRST + DAYS)
-    now = {d: cost(d) for d in days}
-    for _ in range(rounds):
-        x = rnd.choice(lists)
-        a, b = rnd.sample(range(len(x)), 2)
-        touched = [d for s in (a, b) for d in range(FIRST + (s - FIRST) % len(x), FIRST + DAYS, len(x))]
-        before = sum(now[d] for d in touched)
-        x[a], x[b] = x[b], x[a]
-        new = {d: cost(d) for d in touched}
-        if sum(new.values()) <= before:
-            now.update(new)
-        else:
-            x[a], x[b] = x[b], x[a]
-    return near
 
 
 def main():
@@ -295,20 +276,13 @@ def main():
         places[i] = {"name": name, "at": p["at"], "kind": p["kind"], "district": district[0], "level": level, "r": p["r"], "view": view_of(p, rnd),
                      "facts": facts_of(i, p, osm, district[0], names), "spot": i}
         lists[level - 1].append(i)
-    near = arrange(lists, places)
+    lists = [sorted(x) for x in lists]
+    before = json.loads((HERE / "places_before.json").read_text("utf-8"))
 
     # ---- proofs ----
     size = [len(x) for x in lists]
-    assert min(size) >= 61 and all(math.gcd(a, b) == 1 for n, a in enumerate(size) for b in size[:n]), size
-    assert len({i for x in lists for i in x}) == sum(size) == len(places)
-    last, few, close = {}, 0, 0
-    for d in range(FIRST, FIRST + DAYS):
-        five = [x[d % len(x)] for x in lists]
-        for i in five:
-            assert d - last.get(i, -999) >= 61, "a place comes back within 60 days"
-            last[i] = d
-        few += len({places[i]["district"] for i in five}) < 4
-        close += any((a, b) in near for a in five for b in five)
+    assert min(size) >= 45 and len(places) == sum(size), size
+    assert all(i in places for five in before.values() for i in five), "every played day is complete"
     for i, p in places.items():
         assert p["kind"] in KINDS and 6 <= p["r"] <= 30, i
         assert len(p["facts"]) == 2 and p["facts"][0]["text"] != p["facts"][1]["text"], i
@@ -321,8 +295,8 @@ def main():
     assert not [1 for n, a in enumerate(ids) for b in ids[:n] if km(places[a]["at"], places[b]["at"]) < 2], "two places for one spot"
 
     data = {"as_of": AS_OF, "method": {
-        "en": "Chosen by hand for what can be seen from above. Day number = days since 1 January 1970 in India; list i shows place number (day mod length). Distances are our own measurement in a straight line.",
-        "te": "పై నుంచి చూస్తే ఏం కనిపిస్తుందో చూసి, ప్రదేశాలను మేమే ఒక్కొక్కటిగా ఎంచుకున్నాం. రోజు సంఖ్య అంటే భారత కాలమానం ప్రకారం 1 జనవరి 1970 నుంచి గడిచిన రోజులు. ఆ సంఖ్యను జాబితా పొడవుతో భాగిస్తే వచ్చే శేషమే, జాబితా i లో ఆ రోజు చూపే ప్రదేశం సంఖ్య. దూరాలు మేము సరళ రేఖలో కొలిచినవి."}, "lists": lists, "places": places}
+        "en": "Chosen by hand for what can be seen from above. The date decides by chance which places a day shows. Distances are our own measurement in a straight line.",
+        "te": "పై నుంచి చూస్తే ఏం కనిపిస్తుందో చూసి, ప్రదేశాలను మేమే ఒక్కొక్కటిగా ఎంచుకున్నాం. ఏ రోజు ఏ ప్రదేశాలు వస్తాయో తేదీని బట్టి యాదృచ్ఛికంగా తేలుతుంది. దూరాలు మేము నేరుగా కొలిచినవి."}, "lists": lists, "before": before, "places": places}
     out = OUT / "play/places.json"
     out.parent.mkdir(exist_ok=True)
     out.write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")), "utf-8")
@@ -332,7 +306,6 @@ def main():
                                                  for i, p in places.items()], ensure_ascii=False, indent=0), "utf-8")
     count = {n["en"]: sum(p["district"] == d for p in places.values()) for d, n in names.items()}
     print(size, sum(size), "places,", out.stat().st_size, "bytes")
-    print("days of", DAYS, "with fewer than four districts:", few, "| with two places closer than 25 km:", close)
     print("no Telugu name:", [i for i, p in places.items() if "te" not in p["name"]])
     print(dict(sorted(count.items(), key=lambda c: c[1])))
 

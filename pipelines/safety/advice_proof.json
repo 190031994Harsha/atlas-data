@@ -192,6 +192,15 @@
   "url": "https://mausam.imd.gov.in/chennai/mcdata/dos&donts.pdf"
  },
  {
+  "id": "lightning",
+  "line": 6,
+  "other": true,
+  "en": "Do not touch the person if they are very wet or lie in water: a current could reach you. The same page also says that a person who was struck carries no electricity.",
+  "te": "ఆ వ్యక్తి బాగా తడిసి ఉంటే లేదా నీటిలో ఉంటే తాకకండి; మీకు కరెంటు తగలవచ్చు. పిడుగు తగిలిన వ్యక్తి శరీరంలో కరెంటు ఉండదని కూడా అదే పేజీ చెబుతోంది.",
+  "page_sentence": "Do not touch someone who has been struck by lightning if he or she is very wet or in water: you could be electrocuted because the electrical discharge is still within his or her [...] / Remember, person struck with lightning carry NO electrical [...]",
+  "url": "https://www.nidm.mha.gov.in/PDF/IEC/Dosnewnidm.pdf"
+ },
+ {
   "id": "earthquake",
   "line": 1,
   "en": "Indoors: drop to the ground, take cover under a sturdy table and hold on until the shaking stops.",

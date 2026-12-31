@@ -4,7 +4,8 @@
 
 in : out/units/*, out/towns/areas.geojson, out/travel/roads-core.bin + roads-shape-NN.bin, pipelines/report/data/*.json
 out: out/report/index.json               districts with a simplified outline, the offices (only confirmed ways), the companies for electricity
-     out/report/area/<district code>.json  mandals, villages, town outlines, national and state highways of one district
+     out/report/area/<district code>.json  mandals, villages, town outlines of one district (`roads` stays empty for older copies of the app)
+     out/report/roads/<district code>.json national and state highways of one district, only asked for when a road is the matter
 Form of the files: CONTRACT.md, "Additions", report.
 """
 import array, gzip, json, math, re, struct
@@ -71,6 +72,26 @@ def varints(b, signed=True):
     return out
 
 
+def joined(lines):
+    """Pieces of one road that meet end to end become one line: fewer first points, and simplifying works over the joints."""
+    key = lambda p: (round(p[0] * 1e5), round(p[1] * 1e5)); todo = {i: list(l) for i, l in enumerate(lines)}; ends = {}
+    for i, l in todo.items():
+        for p in (l[0], l[-1]): ends.setdefault(key(p), []).append(i)
+    out, free = [], set(todo)
+    for i in todo:
+        if i not in free: continue
+        free.discard(i); line = todo[i]
+        for _ in range(2):                                                   # forwards, then the other end
+            while True:
+                k = key(line[-1]); n = next((j for j in ends[k] if j in free), None)
+                if n is None: break
+                free.discard(n); m = todo[n]
+                line = line + (m[1:] if key(m[0]) == k else m[::-1][1:])
+            line = line[::-1]
+        out.append(line)
+    return out
+
+
 def highways():
     """[(number, [points])] of every road whose number starts with NH or SH."""
     raw = gzip.decompress((OUT / "travel/roads-core.bin").read_bytes())
@@ -121,16 +142,32 @@ def main():
         rr = {}
         for ref, line in roads:
             if any(near[0] - .02 < x < near[2] + .02 and near[1] - .02 < y < near[3] + .02 for x, y in (line[0], line[len(line) // 2], line[-1])):
-                rr.setdefault(ref, []).append(flat(simplify(line, 12)))
+                rr.setdefault(ref, []).append(line)
+        # A ring falls together when it is simplified between two equal ends: `ring` cuts it in the middle first.
+        # State highways only give a name to the text (60 m), so they may be coarser than national ones, which decide the office.
+        near_m = lambda ref: 12 if ref.startswith("NH") else 20
+        rr = {ref: [flat(ring(l, near_m(ref)) if l[0] == l[-1] and len(l) > 3 else simplify(l, near_m(ref))) for l in joined(lines)] for ref, lines in rr.items()}
+        far = OUT / f"report/roads/{code}.json"; far.parent.mkdir(exist_ok=True)
+        far.write_text(json.dumps({"id": d["id"], "roads": rr}, ensure_ascii=False, separators=(",", ":")), "utf-8")
         file = OUT / f"report/area/{code}.json"
-        file.write_text(json.dumps({"id": d["id"], "mandals": [[m["name"]["en"], m["name"].get("te", "")] for m in mm], "villages": vv, "towns": tt, "roads": rr}, ensure_ascii=False, separators=(",", ":")), "utf-8")
+        file.write_text(json.dumps({"id": d["id"], "mandals": [[m["name"]["en"], m["name"].get("te", "")] for m in mm], "villages": vv, "towns": tt, "roads": {}}, ensure_ascii=False, separators=(",", ":")), "utf-8")
         index.append({"id": d["id"], "en": d["name"]["en"], "te": d["name"].get("te", ""), "hq": d["headquarters"], "o": [flat(s) for r in shape[d["id"]] if len(s := ring(r, 150)) > 3]})
-        print(code, d["name"]["en"], len(vv), "villages", len(tt), "towns", len(rr), "highways", file.stat().st_size, len(gzip.compress(file.read_bytes())))
+        print(code, d["name"]["en"], len(vv), "villages", len(tt), "towns", len(rr), "highways", "packed:", len(gzip.compress(file.read_bytes())), "roads", len(gzip.compress(far.read_bytes())))
     # The validator refuses everything in out/ that looks like a mobile number. The WhatsApp lines of the offices therefore stand in the app (offices.ts), tested against the list in data/.
-    offices = [{**{k: c[k] for k in ("id", "name", "pages", "checked_on")}, "ways": [w for w in c["ways"] if w.get("confirmed") is not False and w["way"] != "whatsapp"]}
-               for c in load(DATA / "channels_2026-12-23.json")["channels"] + load(DATA / "more.json")["channels"] if c["state"] == "confirmed"]
-    power = load(DATA / "power.json")["districts"]
-    (OUT / "report/index.json").write_text(json.dumps({"as_of": "2026-12-23", "districts": index, "offices": offices, "power": power}, ensure_ascii=False, separators=(",", ":")), "utf-8")
+    services = [c for c in load(DATA / "services.json")["channels"] if c["state"] == "confirmed"]
+    for c in services:                                                       # no proof, no number
+        assert c["ways"] and c.get("quote") and c.get("checked_on") and any(p["kind"] in ("official", "court") for p in c["pages"]) and c["name"].get("te"), f"{c['id']}: confirmed without proof"
+    offices = [{**{k: c[k] for k in ("id", "name", "pages", "checked_on") + (("for", "needs", "time", "takes") if "for" in c else ()) if k in c}, "ways": [w for w in c["ways"] if w.get("confirmed") is not False and w["way"] != "whatsapp"]}
+               for c in load(DATA / "channels_2026-12-23.json")["channels"] + load(DATA / "more.json")["channels"] + services if c["state"] == "confirmed"]
+    for o in offices:                                                        # newer pages correct older entries
+        new = load(DATA / "services.json").get("replace", {}).get(o["id"])
+        if new: o.update(checked_on=new["checked_on"], pages=new["pages"], ways=new["call"] + [w for w in o["ways"] if w["way"] != "call"])
+    P = load(DATA / "power.json"); power = P["districts"]
+    assert len(power) == len(D), "a district without an electricity company"
+    for c, m in P["mandals"].items():
+        there = {x[0] for x in load(OUT / f"report/area/{c[2:]}.json")["mandals"]}
+        assert set(m["names"]) <= there, f"{c}: mandals not found: {set(m['names']) - there}"
+    (OUT / "report/index.json").write_text(json.dumps({"as_of": max(o["checked_on"] for o in offices), "districts": index, "offices": offices, "power": power, "power_from": P["from"], "power_mandals": P["mandals"]}, ensure_ascii=False, separators=(",", ":")), "utf-8")
     print("index", (OUT / "report/index.json").stat().st_size)
 
 
