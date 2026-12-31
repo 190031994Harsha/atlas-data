@@ -175,7 +175,7 @@ def sentence(month, c):
     say("finished", "1 project was listed as completed.", "{} projects were listed as completed.", "ఒక ప్రాజెక్టు పూర్తయిందని నివేదికలో ఉంది.", "{} ప్రాజెక్టులు పూర్తయ్యాయని నివేదికలో ఉంది.")
     name, by = EN[int(month[5:]) - 1], te_in(month)[5:] + "పు"  # అక్టోబర్‌లోపు
     say("date_renewed", f"1 date due by {name} was moved to a later month.", f"{{}} dates due by {name} were moved to a later month.",
-        f"{by} ఉన్న ఒక గడువును తర్వాతి నెలకు మార్చారు.", f"{by} ఉన్న {{}} గడువులను తర్వాతి నెలలకు మార్చారు.")
+        f"{by} ఉన్న ఒక గడువును ఆ తర్వాత మరో నెలకు మార్చారు.", f"{by} ఉన్న {{}} గడువులను తర్వాతి నెలలకు మార్చారు.")
     say("date_later", "1 date still ahead was moved later still.", "{} dates still ahead were moved later still.",
         "గడువు ఇంకా మిగిలి ఉండగానే ఒక ప్రాజెక్టు గడువును మరింత పొడిగించారు.", "గడువు ఇంకా మిగిలి ఉండగానే {} ప్రాజెక్టుల గడువును మరింత పొడిగించారు.")
     say("date_earlier", "1 date was set earlier.", "{} dates were set earlier.", "ఒక ప్రాజెక్టు గడువును తగ్గించారు.", "{} ప్రాజెక్టుల గడువును తగ్గించారు.")
@@ -205,7 +205,7 @@ def words(i):
     if k == "restated":
         return f"figure restated in the report, {a:g}% → {b:g}%", f"నివేదికలో పని శాతాన్ని సవరించారు, {a:g}% → {b:g}%"
     if k == "date_renewed":
-        return f"date due by the month of the report moved to a later month, {en_date(a)} → {en_date(b)}", f"నివేదిక నెలలోపు ఉన్న గడువును తర్వాతి నెలకు మార్చారు, {te_date(a)} → {te_date(b)}"
+        return f"date due by the month of the report moved to a later month, {en_date(a)} → {en_date(b)}", f"నివేదిక నెలలోపు ఉన్న గడువును ఆ తర్వాత మరో నెలకు మార్చారు, {te_date(a)} → {te_date(b)}"
     if k == "date_later":
         return f"date still ahead moved later still, {en_date(a)} → {en_date(b)}", f"గడువు ఇంకా మిగిలి ఉండగానే మరింత పొడిగించారు, {te_date(a)} → {te_date(b)}"
     if k == "date_earlier":

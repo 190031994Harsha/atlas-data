@@ -1,7 +1,7 @@
 """Builds out/projects/ (index, items, India list, promise check, investments), out/search/projects.json, out/stats/extra/projects.json and the catalogue entries.
 
 python pipelines/projects/build.py          then: python pipelines/projects/test_build.py
-Order: entries from the sources, opened.apply, telugu.apply, then everything derived (derive.py) from what is in the entries, then writing.
+Order: entries from the sources, opened.apply, telugu.apply, lines.fill, then everything derived (derive.py) from what is in the entries, then writing.
 """
 import importlib, json, re, sys
 from pathlib import Path
@@ -9,7 +9,7 @@ from pathlib import Path
 HERE = Path(__file__).parent
 ROOT = HERE.parents[1]
 sys.path.insert(0, str(HERE))
-import derive, own, rules  # noqa: E402
+import derive, lines, own, rules  # noqa: E402
 from derive import late, months, said  # noqa: E402,F401
 
 OUT, TODAY = ROOT / "out/projects", "2026-12-23"
@@ -267,6 +267,7 @@ def plug(name, *args):
 if __name__ == "__main__":
     plug("opened", sys.modules[__name__])
     plug("telugu")
+    print("Telugu lines", lines.fill(items))
     ids.settle(items)
     derive.run(items)
     # Write ----------------------------------------------------------------------------------------------------------------------------

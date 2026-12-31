@@ -23,7 +23,7 @@ CSS = ("body{max-width:42em;margin:auto;padding:0 9px;font:16px/1.4 sans-serif}h
        "li{margin:.4em 0}.b{display:block;padding:.6em;border:2px solid;text-align:center;font-weight:bold}")
 # Village pages come 17,957 times: shorter heads for the groups of their table, same content.
 VILLAGE_HEAD = {
-    "tap_water": ("Jal Jeevan Mission, 22-12-2026: రాష్ట్రం తెలిపినది, కొలిచినది కాదు", "Reported by the state, not measured"),
+    "tap_water": ("Jal Jeevan Mission, 22 డిసెంబర్ 2026: రాష్ట్రం తెలిపినది, కొలిచినది కాదు", "Reported by the state, not measured"),
     "km_station": ("OpenStreetMap, నేరుగా కొలిస్తే, అంచనా", "In a straight line, estimated"),
     "km_highway": ("OpenStreetMap, నేరుగా కొలిస్తే, అంచనా", "In a straight line, estimated")}
 STATUS = {

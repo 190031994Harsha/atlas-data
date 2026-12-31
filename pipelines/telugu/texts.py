@@ -348,6 +348,7 @@ def sources():
             if slug not in cards: cards[slug] = json.loads(p.read_text("utf-8")) if p.exists() else {}
             c = cards[slug].get(key)
             if isinstance(c, dict) and c.get("te") == t.te: t.en = c.get("en")
+        if t.file == "projects/data/te_lines.json": t.en = t.way[1:]                   # {English: Telugu}
         t.id = f"data:{t.file}#{t.way.lstrip('.') or 'text'}"; seen[t.id] += 1
         if seen[t.id] > 1: t.id += f"~{seen[t.id]}"
     return out
