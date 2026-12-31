@@ -142,11 +142,13 @@ for extra in ("names_sources.json", "metric_sources.json", "tour_sources.json"):
 used = set(sources_in(marks)) | set(sources_in(projects)) | set(sources_in(words["states"]))
 bad += [f"source {s} is nowhere listed" for s in sorted(used - set(known) - set(new))]
 
+if "--check" in sys.argv:  # nothing is written
+    print(len(marks), "landmarks,", len(projects), "projects,", len(words["states"]), "states"); print("\n".join(f"BAD  {b}" for b in bad) or "0 findings"); sys.exit(1 if bad else 0)
 OUT.mkdir(parents=True, exist_ok=True)
 today = datetime.date.today().isoformat()
 for name, body in (("landmarks", {"as_of": today, "items": marks}), ("projects", {"as_of": today, "items": projects}), ("states", {"as_of": today, "states": words["states"]})):
     (OUT / f"{name}.json").write_text(json.dumps(body, ensure_ascii=False, separators=(",", ":")), "utf-8")
-if "--check" not in sys.argv:
+if new:
     path = ROOT / "sources.csv"
     keep = [l for l in path.read_text("utf-8").splitlines(keepends=True) if not l.startswith("src:in-")]
     with path.open("w", encoding="utf-8", newline="") as f:
