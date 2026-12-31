@@ -1,0 +1,23 @@
+[
+ {
+  "n": 0,
+  "url": "https://crda.ap.gov.in/crda_norifications/NOT05101512/01~2nd_Semi_Annual_Safeguards_Monitoring_Report_16.03.2026_V4.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 18594038,
+  "text": 632584
+ },
+ {
+  "n": 1,
+  "url": "https://www.theweek.in/wire-updates/national/2026/11/29/",
+  "error": "http 403"
+ },
+ {
+  "n": 2,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/cm-pushes-for-speedy-amaravati-capital-works-1987300",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 370695,
+  "text": 4788
+ }
+]
