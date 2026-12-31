@@ -1,0 +1,50 @@
+[
+ {
+  "n": 0,
+  "url": "https://en.wikipedia.org/wiki/Nadikudi%E2%80%93Srikalahasti_section",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 184475,
+  "text": 7037
+ },
+ {
+  "n": 1,
+  "url": "https://en.wikipedia.org/wiki/Vinukonda",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 188970,
+  "text": 15082
+ },
+ {
+  "n": 2,
+  "url": "https://en.wikipedia.org/wiki/Jangareddygudem",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 148716,
+  "text": 11690
+ },
+ {
+  "n": 3,
+  "url": "https://en.wikipedia.org/wiki/Nuzvid",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 211163,
+  "text": 15997
+ },
+ {
+  "n": 4,
+  "url": "https://en.wikipedia.org/wiki/Tiruvuru",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 162230,
+  "text": 13770
+ },
+ {
+  "n": 5,
+  "url": "https://en.wikipedia.org/wiki/Narasaraopet",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 208049,
+  "text": 18617
+ }
+]
