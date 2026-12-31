@@ -1,0 +1,92 @@
+[
+ {
+  "n": 0,
+  "url": "https://en.wikipedia.org/wiki/Vizianagaram_Fort",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 145467,
+  "text": 13446
+ },
+ {
+  "n": 1,
+  "url": "https://en.wikipedia.org/wiki/Vizianagaram",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 280493,
+  "text": 26591
+ },
+ {
+  "n": 2,
+  "url": "https://en.wikipedia.org/wiki/Sirimanothsavam",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 93894,
+  "text": 10339
+ },
+ {
+  "n": 3,
+  "url": "https://web.archive.org/web/2025/https://vizianagaram.ap.gov.in/flairs-and-festivals/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 128048,
+  "text": 10577
+ },
+ {
+  "n": 4,
+  "url": "https://web.archive.org/web/2025/https://vizianagaram.ap.gov.in/tourist-place/vizianagaram-fort/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 121586,
+  "text": 5477
+ },
+ {
+  "n": 5,
+  "url": "https://mrgmusiccollege.ap.gov.in",
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "n": 6,
+  "url": "https://mansasedu.org/fort.html",
+  "status": 200,
+  "type": "text/html",
+  "bytes": 33998,
+  "text": 8563
+ },
+ {
+  "n": 7,
+  "url": "https://en.wikipedia.org/wiki/Vizianagaram_Junction_railway_station",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 181485,
+  "text": 11729
+ },
+ {
+  "n": 8,
+  "url": "https://en.wikipedia.org/wiki/Maharajah%27s_College,_Vizianagaram",
+  "error": "http 404"
+ },
+ {
+  "n": 9,
+  "url": "https://en.wikipedia.org/wiki/Maharajah%27s_Government_College_of_Music_and_Dance",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 104561,
+  "text": 8057
+ },
+ {
+  "n": 10,
+  "url": "https://www.incredibleindia.gov.in/en/andhra-pradesh/vizianagaram/sri-pydithalli-ammavari-temple",
+  "status": 200,
+  "type": "text/html;charset=utf-8",
+  "bytes": 464671,
+  "text": 21814
+ },
+ {
+  "n": 11,
+  "url": "https://thehansindia.com/andhra-pradesh/goddess-pydithalli-a-peace-lover-914476",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 912471,
+  "text": 6702
+ }
+]
