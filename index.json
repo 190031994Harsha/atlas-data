@@ -1,0 +1,47 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/maha-kumbhabhishekam-festivities-begin-at-gandi-kshetram-in-kadapa-1955246",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 366298,
+  "text": 2799
+ },
+ {
+  "n": 1,
+  "url": "https://hindutemples-india.blogspot.com/2023/08/parasurameswara-temple-attirala-temple.html",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 134204,
+  "text": 15947
+ },
+ {
+  "n": 2,
+  "url": "https://annamacharyauniversity.edu.in/?p=50902",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 531136,
+  "text": 22556
+ },
+ {
+  "n": 3,
+  "url": "https://hindutemples-india.blogspot.com/2023/08/parasurameswara-temple-attirala-andhra-pradesh.html",
+  "error": "http 429"
+ },
+ {
+  "n": 4,
+  "url": "https://gotirupati.com/?p=10225",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 72733,
+  "text": 3299
+ },
+ {
+  "n": 5,
+  "url": "https://en.wikipedia.org/wiki/Attirala",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 102086,
+  "text": 6145
+ }
+]
