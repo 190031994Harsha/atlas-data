@@ -1,0 +1,84 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.tatapower.com/news-and-media/media-releases/800mw-renewable-energy-project-in-andhra-pradesh",
+  "status": 200,
+  "type": "text/html;charset=utf-8",
+  "bytes": 257261,
+  "text": 24084
+ },
+ {
+  "n": 1,
+  "url": "https://powerpeakdigest.com/eac-tor-2800mw-pumped-storage-projects-assam-ap/",
+  "error": "http 403"
+ },
+ {
+  "n": 2,
+  "url": "https://telanganatoday.com/phase-ii-of-land-pooling-for-amaravati-infrastructure-projects-begins",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 124207,
+  "text": 5279
+ },
+ {
+  "n": 3,
+  "url": "https://www.newsonprojects.com/news/foundation-for-secretariat-complex-laid-in-amaravati",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 59202,
+  "text": 7606
+ },
+ {
+  "n": 4,
+  "url": "https://thehansindia.com/posts/index/Andhra-Pradesh/2018-06-13/Nagavali-flood-banks-works-at-snails-pace/388702",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 914181,
+  "text": 5893
+ },
+ {
+  "n": 5,
+  "url": "https://www.psuconnect.in/state-news/nadda-inaugurates-10-critical-care-blocks-12-labs-in-andhra-pradesh/64739",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 114365,
+  "text": 6860
+ },
+ {
+  "n": 6,
+  "url": "https://thesouthfirst.com/andhrapradesh/ap-governments-ppp-model-medical-college-dream-struggles-to-take-off-despite-centres-rs-1468-crore-vgf-push/",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 149829,
+  "text": 14812
+ },
+ {
+  "n": 7,
+  "url": "https://www.mercomindia.com/andhra-regulator-approves-2000-mwh-battery-storage-procurement",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 62543,
+  "text": 2225
+ },
+ {
+  "n": 8,
+  "url": "https://powerpeakdigest.com/aptransco-bid-1000-mw-4000-mwh-standalone-bess/",
+  "error": "http 403"
+ },
+ {
+  "n": 9,
+  "url": "https://www.energetica-india.net/news/ecoren-bondada-powergrid-among-winners-of-aptransco-2000-mwh-bess-auction",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 12148,
+  "text": 82
+ },
+ {
+  "n": 10,
+  "url": "https://telanganatoday.com/andhra-high-court-work-commences-in-amaravati",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 119543,
+  "text": 3473
+ }
+]
