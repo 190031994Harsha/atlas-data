@@ -1,0 +1,95 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.icra.in/Rating/GetRationalReportFilePdf?id=140632",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 537046,
+  "text": 18656
+ },
+ {
+  "n": 1,
+  "url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/essar-to-invest-rs-4500-cr-in-300-mw-renewable-energy-project-in-ap-2001619",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 79543,
+  "text": 4737
+ },
+ {
+  "n": 2,
+  "url": "https://saurenergy.com/solar-energy-news/two-years-after-nhpc-award-essar-advances-300-mw-hybrid-project-with-ppa-signing-12782482",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 157167,
+  "text": 3785
+ },
+ {
+  "n": 3,
+  "url": "https://www.aiib.org/en/projects/details/2025/_download/India/ESCAR_Renew.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 4461431,
+  "text": 464232
+ },
+ {
+  "n": 4,
+  "url": "https://www.business-standard.com/companies/news/tata-power-suzlon-rs-6000-cr-andhra-pradesh-wind-project-125081201578_1.html",
+  "error": "http 403"
+ },
+ {
+  "n": 5,
+  "url": "https://mercomindia.com/andhra-pradesh-investments-in-renewable-energy-infrastructure-jobs",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 64926,
+  "text": 3644
+ },
+ {
+  "n": 6,
+  "url": "https://www.mercomindia.com/andhra-pradesh-approves-%E2%82%B91-72-trillion-investments-in-renewables-and-data-centers",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 68327,
+  "text": 3987
+ },
+ {
+  "n": 7,
+  "url": "https://www.eib.org/attachments/registers/64957516.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 6939822,
+  "text": 350545
+ },
+ {
+  "n": 8,
+  "url": "https://www.eib.org/attachments/registers/72204570.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 9143193,
+  "text": 354687
+ },
+ {
+  "n": 9,
+  "url": "https://gem.wiki/Ananthapuramu_(Ecoren)_wind_farm",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 45189,
+  "text": 2830
+ },
+ {
+  "n": 10,
+  "url": "https://ewsdata.rightsindevelopment.org/projects/57330-001-renew-peak-power-project/",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 41216,
+  "text": 9062
+ },
+ {
+  "n": 11,
+  "url": "https://zelestra.energy/india/",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 61931,
+  "text": 690
+ }
+]
