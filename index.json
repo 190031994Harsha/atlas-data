@@ -1,0 +1,81 @@
+[
+ {
+  "n": 0,
+  "url": "https://aladigitallibrary.in/bitstream/123456789/4357/20/Unstarred%20Question%20with%20Reply%20Budget%20Session%202026%2024th%20July%202026%20Friday%20Q%20No%20517.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 685309,
+  "text": 48255
+ },
+ {
+  "n": 1,
+  "url": "https://ladakh.gov.in/",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
+ },
+ {
+  "n": 2,
+  "url": "https://ladakh.gov.in/about-ladakh/",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
+ },
+ {
+  "n": 3,
+  "url": "https://leh.nic.in/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 201843,
+  "text": 7092
+ },
+ {
+  "n": 4,
+  "url": "https://kargil.nic.in/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 220707,
+  "text": 9054
+ },
+ {
+  "n": 5,
+  "url": "https://www.greaterkashmir.com/kashmir/ladakh-to-have-headquarters-both-at-leh-and-kargil",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 206136,
+  "text": 3625
+ },
+ {
+  "n": 6,
+  "url": "https://www.mha.gov.in/en/page/union-territories",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 103059,
+  "text": 6854
+ },
+ {
+  "n": 7,
+  "url": "https://en.wikipedia.org/wiki/Administration_of_Ladakh",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 173116,
+  "text": 12251
+ },
+ {
+  "n": 8,
+  "url": "https://en.wikipedia.org/wiki/Ladakh",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 1092569,
+  "text": 126607
+ },
+ {
+  "n": 9,
+  "url": "https://knowindia.india.gov.in/states-uts/",
+  "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+ },
+ {
+  "n": 10,
+  "url": "https://www.incredibleindia.gov.in/en/ladakh",
+  "status": 200,
+  "type": "text/html;charset=utf-8",
+  "bytes": 652154,
+  "text": 29399
+ }
+]
