@@ -1,0 +1,98 @@
+[
+ {
+  "n": 0,
+  "url": "https://rbi.org.in/Scripts/PublicationsView.aspx?id=23593",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 85671,
+  "text": 7858
+ },
+ {
+  "n": 1,
+  "url": "https://rbi.org.in/Scripts/PublicationsView.aspx?id=23689",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 71021,
+  "text": 9748
+ },
+ {
+  "n": 2,
+  "url": "https://rbi.org.in/Scripts/PublicationsView.aspx?id=24300",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 60423,
+  "text": 2955
+ },
+ {
+  "n": 3,
+  "url": "https://rbi.org.in/Scripts/PublicationsView.aspx?id=24400",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 59351,
+  "text": 2826
+ },
+ {
+  "n": 4,
+  "url": "https://rbi.org.in/Scripts/PublicationsView.aspx?id=24500",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 60910,
+  "text": 2827
+ },
+ {
+  "n": 5,
+  "url": "https://rbi.org.in/Scripts/PublicationsView.aspx?id=24600",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 60910,
+  "text": 2827
+ },
+ {
+  "n": 6,
+  "url": "https://rbi.org.in/Scripts/PublicationsView.aspx?id=24700",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 60915,
+  "text": 2828
+ },
+ {
+  "n": 7,
+  "url": "https://rbi.org.in/Scripts/PublicationsView.aspx?id=24200",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 62035,
+  "text": 2985
+ },
+ {
+  "n": 8,
+  "url": "https://rbi.org.in/Scripts/PublicationsView.aspx?id=24100",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 116217,
+  "text": 41012
+ },
+ {
+  "n": 9,
+  "url": "https://rbi.org.in/Scripts/PublicationsView.aspx?id=24000",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 70502,
+  "text": 4365
+ },
+ {
+  "n": 10,
+  "url": "https://rbi.org.in/Scripts/PublicationsView.aspx?id=24800",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 59351,
+  "text": 2826
+ },
+ {
+  "n": 11,
+  "url": "https://rbi.org.in/Scripts/AnnualPublications.aspx?head=Handbook+of+Statistics+on+Indian+States",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 201835,
+  "text": 16308
+ }
+]
