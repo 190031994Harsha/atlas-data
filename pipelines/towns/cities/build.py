@@ -222,7 +222,12 @@ def only_checked(slug, town, guard, left, draft=False):
     return out
 
 
-def numbers(text): return sorted(re.findall(r"\d+(?:[.,]\d+)*", text.replace(",", "")))
+TIMES = {"million": 10, "billion": 10_000, "lakh": 1, "crore": 100, "లక్షల": 1, "లక్ష": 1, "కోట్ల": 100, "కోటి": 100}  # in lakh: 4.82 million and 48.2 లక్షల are one number
+
+
+def numbers(text):
+    """The figures of a text; with a word for a large number behind it the figure is counted in lakh, so both ways of counting agree."""
+    return sorted(f"{float(n) * TIMES[w]:.6g} lakh" if w else n for n, w in re.findall(r"(\d+(?:[.,]\d+)*)(?:\s+(" + "|".join(TIMES) + "))?", text.replace(",", "")))
 
 
 def main():

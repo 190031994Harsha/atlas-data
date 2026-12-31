@@ -9,6 +9,7 @@ osmium
 pmtiles
 mapbox-vector-tile
 pytest
+rapidfuzz
 # heavy (20 to 50 MB each)
 scipy
 pyproj
