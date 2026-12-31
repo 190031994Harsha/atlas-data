@@ -1,0 +1,39 @@
+[
+ {
+  "n": 0,
+  "url": "https://developer.android.com/developer-verification/guides/faq",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 276816,
+  "text": 25923
+ },
+ {
+  "n": 1,
+  "url": "https://developer.android.com/developer-verification/guides",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 265961,
+  "text": 15251
+ },
+ {
+  "n": 2,
+  "url": "https://android-developers.googleblog.com/2026/03/android-developer-verification.html",
+  "error": "http 429"
+ },
+ {
+  "n": 3,
+  "url": "https://developer.android.com/developer-verification",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 310504,
+  "text": 12812
+ },
+ {
+  "n": 4,
+  "url": "https://support.google.com/android/answer/9457058?hl=en",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 1592026,
+  "text": 4418
+ }
+]
