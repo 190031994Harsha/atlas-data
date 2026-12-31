@@ -1,0 +1,89 @@
+[
+ {
+  "n": 0,
+  "url": "https://en.wikipedia.org/wiki/Navnera_Barrage",
+  "error": "http 404"
+ },
+ {
+  "n": 1,
+  "url": "https://en.wikipedia.org/wiki/Daudhan_Dam",
+  "error": "http 404"
+ },
+ {
+  "n": 2,
+  "url": "https://en.wikipedia.org/wiki/Parandur",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 87044,
+  "text": 3360
+ },
+ {
+  "n": 3,
+  "url": "https://www.nwda.gov.in/upload/uploadfiles/files/Salient%20Features%20of%20KBLP.pdf",
+  "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
+ },
+ {
+  "n": 4,
+  "url": "https://newsonair.gov.in/tamil-nadu-cm-c-joseph-vijay-announces-dropping-of-parandur-greenfield-airport-project/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 79319,
+  "text": 4049
+ },
+ {
+  "n": 5,
+  "url": "https://www.dtnext.in/news/tamilnadu/tn-govt-tells-aai-parandur-airport-project-is-off-no-new-site-finalised-yet",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 727138,
+  "text": 3392
+ },
+ {
+  "n": 6,
+  "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2236062",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 86910,
+  "text": 10144
+ },
+ {
+  "n": 7,
+  "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc2026821966401.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 812278,
+  "text": 29521
+ },
+ {
+  "n": 8,
+  "url": "https://newsable.asianetnews.com/india/national-maritime-heritage-complex-phase-1-to-be-ready-by-july-2026-articleshow-7zed5vv",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 351362,
+  "text": 9389
+ },
+ {
+  "n": 9,
+  "url": "https://www.pmindia.gov.in/en/news_updates/pm-participates-in-ek-varsh-parinaam-utkarsh-completion-of-one-year-of-state-government-programme-in-jaipur-rajasthan/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 81942,
+  "text": 21246
+ },
+ {
+  "n": 10,
+  "url": "https://en.wikipedia.org/wiki/Numaligarh",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 101802,
+  "text": 6871
+ },
+ {
+  "n": 11,
+  "url": "https://en.wikipedia.org/wiki/Vadhavan_Port",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 140721,
+  "text": 11582
+ }
+]
