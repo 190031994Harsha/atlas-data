@@ -43,7 +43,7 @@ METRICS = [
     M("density", "people", "People per square kilometre", "చదరపు కి.మీ.కు జనాభా", "people/km2", "2025-10-01", DDP, format="0",
       period=("Projection of 1 October 2025", "1 అక్టోబర్ 2025 అంచనా"), method="Projected population divided by the geographical area of the land-use table 2023-24."),
     M("income_per_person", "money", "Income per person and year", "తలసరి వార్షిక ఆదాయం", "INR", "2026-03-31", DDP, "high", "inr", period=FAE,
-      note=("Net district domestic product divided by the projected population. The base year 2011-12 is being replaced; new figures will differ.", "")),
+      note=("Printed in annexure 4 of the state's income report (page 106), not worked out by us: net district product for each person of the projected population. The base year 2011-12 is being replaced; new figures will differ.", "")),
     M("gddp", "money", "Value of all goods and services (GDDP)", "జిల్లా స్థూల ఉత్పత్తి (GDDP)", "crore INR", "2026-03-31", DDP, "none", "0", period=FAE),
     M("gva_agriculture", "money", "Output of farming, livestock, forest, fish", "వ్యవసాయ, పశు, అటవీ, మత్స్య ఉత్పత్తి", "crore INR", "2026-03-31", DDP, "none", "0", period=FAE),
     M("gva_industry", "money", "Output of industry, mining, building", "పరిశ్రమలు, గనులు, నిర్మాణ ఉత్పత్తి", "crore INR", "2026-03-31", DDP, "none", "0", period=FAE),

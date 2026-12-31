@@ -5,7 +5,6 @@
   {
    "id": "x:road-deaths",
    "type": "problem",
-   "checked": "2026-12-31",
    "sources": [
     {
      "url": "https://www.thehansindia.com/news/cities/amaravati/ap-crime-rate-falls-118-dgp-gupta-1152422",
@@ -19,6 +18,23 @@
      "date": "2024",
      "type": "official",
      "page": 335
+    },
+    {
+     "url": "https://thesouthfirst.com/andhrapradesh/cm-naidu-orders-urgent-road-safety-measures-as-andhra-pradesh-reports-7529-crash-fatalities-in-2026/",
+     "publisher": "The South First",
+     "date": "2026-12-16",
+     "type": "press"
+    }
+   ],
+   "facts": [
+    {
+     "key": "accidents_vijayawada",
+     "value": 2007,
+     "unit": "accidents",
+     "as_of": "2026-12-16",
+     "text": "Road accidents of 2026 in Vijayawada city and on the stretch to Tadepalli, by the police count.",
+     "text_te": "2026లో విజయవాడ నగరం, తాడేపల్లి వరకు ఉన్న భాగంలో జరిగిన రోడ్డు ప్రమాదాలు (పోలీసు లెక్క).",
+     "source_url": "https://thesouthfirst.com/andhrapradesh/cm-naidu-orders-urgent-road-safety-measures-as-andhra-pradesh-reports-7529-crash-fatalities-in-2026/"
     }
    ]
   },
@@ -195,6 +211,15 @@
      "text": "Crop area damaged by drought and cyclones together.",
      "text_te": "కరువు, తుపాన్ల వల్ల మొత్తం దెబ్బతిన్న పంట విస్తీర్ణం.",
      "source_url": "https://www.thehansindia.com/top-stories/andhra-input-subsidy-crop-insurance-for-farmers-affected-by-natural-disasters-1156897"
+    },
+    {
+     "key": "drought_mandals_rayalaseema",
+     "value": 186,
+     "unit": "mandals",
+     "as_of": "2026-10-01",
+     "text": "Mandals of the first drought order that lie in Rayalaseema, of 388; 159 of them are in the severe class.",
+     "text_te": "తొలి ఉత్తర్వులోని 388 కరువు మండలాల్లో రాయలసీమలోనివి; వీటిలో 159 తీవ్ర కరువు వర్గంలో ఉన్నాయి.",
+     "source_url": "https://www.thenewsminute.com/andhra-pradesh/el-ni%C3%B1o-effect-andhra-declares-388-mandals-drought-hit-283-face-severe-conditions"
     }
    ],
    "sources": [
@@ -228,6 +253,12 @@
      "date": "2025",
      "type": "official",
      "page": 177
+    },
+    {
+     "url": "https://www.thenewsminute.com/andhra-pradesh/el-ni%C3%B1o-effect-andhra-declares-388-mandals-drought-hit-283-face-severe-conditions",
+     "publisher": "The News Minute",
+     "date": "2026-10-09",
+     "type": "press"
     }
    ]
   },
@@ -410,6 +441,15 @@
      "text": "Mean of fine dust (PM2.5) at the station of the city corporation in 2026; the yearly limit is 40. It was 45.14 in 2024.",
      "text_te": "2026లో నగర పాలక సంస్థ కేంద్రం వద్ద సూక్ష్మ ధూళి (PM2.5) సగటు; వార్షిక పరిమితి 40. 2024లో 45.14.",
      "source_url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/2026-data-shows-vizag-residents-exposed-to-unsafe-air-most-days-1959962"
+    },
+    {
+     "key": "aqi_december_2025",
+     "value": 255,
+     "unit": "index points",
+     "as_of": "2025-12",
+     "text": "Mean air quality index of December 2025; the highest day had 347 (19 December).",
+     "text_te": "2025 డిసెంబర్ సగటు వాయు నాణ్యత సూచీ; గరిష్ఠం 347 (డిసెంబర్ 19).",
+     "source_url": "https://news.hellovizag.in/visakhapatnams-air-quality-was-poor-or-worse-on-41-of-60-winter-days-data-show"
     }
    ],
    "sources": [
@@ -423,6 +463,12 @@
      "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-air-quality-worsens-pm10-exceeds-national-standards-for-third-year-1959797",
      "publisher": "Deccan Chronicle",
      "date": "2026-05",
+     "type": "press"
+    },
+    {
+     "url": "https://news.hellovizag.in/visakhapatnams-air-quality-was-poor-or-worse-on-41-of-60-winter-days-data-show",
+     "publisher": "Hello Vizag",
+     "date": "2026-10-11",
      "type": "press"
     }
    ]
@@ -499,9 +545,18 @@
      "value": 114,
      "unit": "lakh tonnes",
      "as_of": "2026-04-17",
-     "text": "Town waste processed, of 153 lakh tonnes produced since June 2024, as shown to the Chief Minister.",
-     "text_te": "2024 జూన్ నుంచి వచ్చిన 153 లక్షల టన్నుల పట్టణ చెత్తలో శుద్ధి చేసినది (ముఖ్యమంత్రి సమీక్ష).",
+     "text": "Waste processed, of 153 lakh tonnes named at a review of the Chief Minister. The report calls it waste since June 2024; the minister later called it old waste from before.",
+     "text_te": "ముఖ్యమంత్రి సమీక్షలో చెప్పిన 153 లక్షల టన్నుల పట్టణ చెత్తలో శుద్ధి చేసినది.",
      "source_url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-cm-sets-ambitious-swachh-targets-visakhapatnam-leads-state-rankings-1951057"
+    },
+    {
+     "key": "old_waste_cleared",
+     "value": 83.91,
+     "unit": "lakh tonnes",
+     "as_of": "2025-09-19",
+     "text": "Old waste cleared, of 85.90 lakh tonnes, as the state told the National Green Tribunal.",
+     "text_te": "85.90 లక్షల టన్నుల పాత చెత్తలో తొలగించినది (హరిత ట్రిబ్యునల్‌కు రాష్ట్రం ఇచ్చిన అఫిడవిట్).",
+     "source_url": "https://www.greentribunal.gov.in/sites/default/files/news_updates/AFFIDAVIT%20BY%20GOVT.%20OF%20ANDHRA%20PRADESH%20IN%20OA%20NO.%20606%20of%202018%20(COMPLIANCE%20OF%20MSW%20MGT%20RULES,%202016%20AND%20OTHER%20ENVIRONMENTAL%20ISSUES).pdf"
     }
    ],
    "sources": [
@@ -510,6 +565,41 @@
      "publisher": "Deccan Chronicle",
      "date": "2026-04-17",
      "type": "press"
+    },
+    {
+     "url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/ap-wins-six-swachh-survekshan-awards-claims-25-of-national-honours-2003596",
+     "publisher": "Deccan Chronicle",
+     "date": "2026-11-11",
+     "type": "press"
+    },
+    {
+     "url": "https://www.greentribunal.gov.in/sites/default/files/news_updates/AFFIDAVIT%20BY%20GOVT.%20OF%20ANDHRA%20PRADESH%20IN%20OA%20NO.%20606%20of%202018%20(COMPLIANCE%20OF%20MSW%20MGT%20RULES,%202016%20AND%20OTHER%20ENVIRONMENTAL%20ISSUES).pdf",
+     "publisher": "Government of Andhra Pradesh, affidavit to the National Green Tribunal",
+     "date": "2025-09",
+     "type": "official"
+    }
+   ],
+   "disagree": [
+    {
+     "topic": "Old waste",
+     "topic_te": "పాత చెత్త",
+     "views": [
+      {
+       "text": "85.90 lakh tonnes in all, 1.99 lakh tonnes left (affidavit of the state, September 2025).",
+       "text_te": "మొత్తం 85.90 లక్షల టన్నులు, మిగిలింది 1.99 లక్షల టన్నులు (రాష్ట్ర అఫిడవిట్, 2025 సెప్టెంబర్).",
+       "source_url": "https://www.greentribunal.gov.in/sites/default/files/news_updates/AFFIDAVIT%20BY%20GOVT.%20OF%20ANDHRA%20PRADESH%20IN%20OA%20NO.%20606%20of%202018%20(COMPLIANCE%20OF%20MSW%20MGT%20RULES,%202016%20AND%20OTHER%20ENVIRONMENTAL%20ISSUES).pdf"
+      },
+      {
+       "text": "114 of 153 lakh tonnes processed (April 2026).",
+       "text_te": "153 లక్షల టన్నుల్లో 114 లక్షల టన్నులు శుద్ధి చేశారు (2026 ఏప్రిల్).",
+       "source_url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-cm-sets-ambitious-swachh-targets-visakhapatnam-leads-state-rankings-1951057"
+      },
+      {
+       "text": "About 153 lakh tonnes in 2024, now almost all cleared, said by the minister (November 2026).",
+       "text_te": "2024లో సుమారు 153 లక్షల టన్నులు; ఇప్పుడు దాదాపు మొత్తం తొలగించామని మంత్రి చెప్పారు (2026 నవంబర్).",
+       "source_url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/ap-wins-six-swachh-survekshan-awards-claims-25-of-national-honours-2003596"
+      }
+     ]
     }
    ]
   },
@@ -617,6 +707,228 @@
      "publisher": "National Highways Authority of India",
      "date": "2026-12-01",
      "type": "official"
+    }
+   ]
+  },
+  {
+   "id": "x:accident-stretches",
+   "type": "problem",
+   "checked": "2026-12-31",
+   "sources": [
+    {
+     "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/centre-flags-384-accident-prone-black-corridors-in-ap-eg-leads-with-46-1979251",
+     "publisher": "Deccan Chronicle",
+     "date": "2026-08-14",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "id": "x:coast-erosion",
+   "type": "problem",
+   "checked": "2026-12-31",
+   "sources": [
+    {
+     "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/massive-coastline-erosion-in-ap-says-study-from-1990-to-2022-1942681",
+     "publisher": "Deccan Chronicle",
+     "date": "2026-03-09",
+     "type": "press"
+    },
+    {
+     "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/central-plan-to-protect-altering-shoreline-across-ap-seacoast-1973457",
+     "publisher": "Deccan Chronicle",
+     "date": "2026-07-24",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "id": "x:uppada-erosion",
+   "type": "problem",
+   "facts": [
+    {
+     "key": "sea_wall_months",
+     "value": 18,
+     "unit": "months",
+     "as_of": "2026-12-18",
+     "text": "Time planned for building the sea wall; the start is planned for the end of January 2027.",
+     "text_te": "రక్షణ గోడ నిర్మాణానికి అనుకున్న కాలం; పనులు 2027 జనవరి చివరికి మొదలుపెట్టాలని ప్రణాళిక.",
+     "source_url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/pawan-sets-january-end-deadline-for-uppada-sea-wall-2015392"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/pawan-sets-january-end-deadline-for-uppada-sea-wall-2015392",
+     "publisher": "Deccan Chronicle",
+     "date": "2026-12-19",
+     "type": "press"
+    },
+    {
+     "url": "https://www.thehansindia.com/andhra-pradesh/uppada-seawall-work-to-begin-by-jan-end-1153200",
+     "publisher": "The Hans India",
+     "date": "2026-12-19",
+     "type": "press"
+    },
+    {
+     "url": "https://etvbharat.com/en/!bharat/a-sea-of-no-hope-dwellers-of-littoral-east-godavari-await-govt-help-to-stay-afloat-enn24122101838",
+     "publisher": "ETV Bharat",
+     "date": "2024-12-21",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "id": "x:cyclone-arnab",
+   "type": "problem",
+   "disagree": [
+    {
+     "topic": "Districts hit",
+     "topic_te": "దెబ్బతిన్న జిల్లాలు",
+     "views": [
+      {
+       "text": "Crop damage in 14 districts (28 October 2026).",
+       "text_te": "14 జిల్లాల్లో పంట నష్టం (2026 అక్టోబర్ 28).",
+       "source_url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/cyclone-arnab-claims-9-lives-devastates-crops-in-14-ap-dists-1999772"
+      },
+      {
+       "text": "Losses in 12 districts (31 October 2026).",
+       "text_te": "12 జిల్లాల్లో నష్టం (2026 అక్టోబర్ 31).",
+       "source_url": "https://newsonair.gov.in/central-team-arrives-in-andhra-pradesh-to-assess-cyclone-arnab-damage/"
+      }
+     ]
+    }
+   ],
+   "checked": "2026-12-31",
+   "sources": [
+    {
+     "url": "https://newsonair.gov.in/central-team-arrives-in-andhra-pradesh-to-assess-cyclone-arnab-damage/",
+     "publisher": "All India Radio News",
+     "date": "2026-10-31",
+     "type": "press"
+    },
+    {
+     "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/cyclone-arnab-claims-9-lives-devastates-crops-in-14-ap-dists-1999772",
+     "publisher": "Deccan Chronicle",
+     "date": "2026-10-28",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "id": "x:cyclone-murasu",
+   "type": "problem",
+   "facts": [
+    {
+     "key": "farmers_hit",
+     "value": 186063,
+     "unit": "farmers",
+     "as_of": "2026-11-06",
+     "text": "Farmers whose field crops were damaged.",
+     "text_te": "పొలం పంటలు దెబ్బతిన్న రైతులు.",
+     "source_url": "https://telanganatoday.com/andhra-cyclone-murasu-claimed-eight-lives-caused-rs-1918-crore-loss"
+    },
+    {
+     "key": "relief_released",
+     "value": 37,
+     "unit": "crore rupees",
+     "as_of": "2026-11-06",
+     "text": "Released by the state for immediate relief.",
+     "text_te": "తక్షణ సహాయానికి రాష్ట్రం విడుదల చేసిన నిధులు.",
+     "source_url": "https://telanganatoday.com/andhra-cyclone-murasu-claimed-eight-lives-caused-rs-1918-crore-loss"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://telanganatoday.com/andhra-cyclone-murasu-claimed-eight-lives-caused-rs-1918-crore-loss",
+     "publisher": "Telangana Today (IANS)",
+     "date": "2026-11-06",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "id": "x:cyclone-montha",
+   "type": "problem",
+   "checked": "2026-12-31",
+   "sources": [
+    {
+     "url": "https://www.outlookindia.com/national/andhra-pradesh-revises-cyclone-montha-loss-to-6384-crore-seeks-900-crore-relief",
+     "publisher": "Outlook India",
+     "date": "2025-11-10",
+     "type": "press"
+    },
+    {
+     "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/andhra-pradesh-gets-rs-341-crore-central-aid-for-flood-cyclone-damage-1943523",
+     "publisher": "Deccan Chronicle",
+     "date": "2026-03-13",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "id": "x:vijayawada-floods-2024",
+   "type": "problem",
+   "facts": [
+    {
+     "key": "deaths_state",
+     "value": 45,
+     "unit": "people",
+     "as_of": "2024-09-09",
+     "text": "Deaths in the whole state in the same floods; 35 of them in NTR district.",
+     "text_te": "అదే వరదల్లో రాష్ట్రం మొత్తం మరణాలు; వీటిలో 35 ఎన్టీఆర్ జిల్లాలో.",
+     "source_url": "https://www.siasat.com/andhra-floods-affect-10-lakh-people-damaged-crops-over-5-lakh-acres-3092807/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.siasat.com/andhra-floods-affect-10-lakh-people-damaged-crops-over-5-lakh-acres-3092807/",
+     "publisher": "The Siasat Daily (IANS)",
+     "date": "2024-09-09",
+     "type": "press"
+    },
+    {
+     "url": "https://assets.thehansindia.com/andhra-pradesh/flood-prevention-works-done-in-record-time-minister-984013",
+     "publisher": "The Hans India",
+     "date": "2025-07-01",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "id": "x:mango-prices-2026",
+   "type": "problem",
+   "checked": "2026-12-31",
+   "sources": [
+    {
+     "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-government-announces-4-kg-subsidy-to-support-totapuri-farmers-1964795",
+     "publisher": "Deccan Chronicle",
+     "date": "2026-06-19",
+     "type": "press"
+    },
+    {
+     "url": "https://eng.ruralvoice.in/state/what-is-andhra-pradesh-mango-crisis-centre-approves-price-deficiency-payment-for-2.16-lakh-tonnes-sets-up-expert-panel.html",
+     "publisher": "Rural Voice",
+     "date": "2026-07-04",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "id": "x:chilli-prices-2026",
+   "type": "problem",
+   "checked": "2026-12-31",
+   "sources": [
+    {
+     "url": "https://assets.thehansindia.com/andhra-pradesh/red-chilli-prices-touch-new-highs-at-guntur-mirchi-yard-1042508",
+     "publisher": "The Hans India",
+     "date": "2026-01-26",
+     "type": "press"
+    },
+    {
+     "url": "https://assets.thehansindia.com/andhra-pradesh/chilli-prices-stable-as-acreage-falls-atchanna-reviews-market-trends-1037513",
+     "publisher": "The Hans India",
+     "date": "2026-01-08",
+     "type": "press"
     }
    ]
   }

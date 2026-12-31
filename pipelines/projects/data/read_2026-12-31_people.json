@@ -469,6 +469,12 @@
      "date": "2025",
      "type": "official",
      "page": 411
+    },
+    {
+     "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/chintalapudi-project-works-to-resume-in-november-1998337",
+     "publisher": "Deccan Chronicle",
+     "date": "2026-10-24",
+     "type": "press"
     }
    ]
   },
@@ -685,6 +691,42 @@
      "type": "press"
     }
    ]
+  },
+  {
+   "id": "p:aiims-mangalagiri",
+   "type": "project",
+   "status": "operating",
+   "status_as_of": "2026-12-14",
+   "status_reason": "The ministry says all 960 sanctioned beds are in service.",
+   "facts": [
+    {
+     "key": "capacity",
+     "value": 960,
+     "unit": "beds",
+     "as_of": "2026-12-14",
+     "text": "All sanctioned beds are in service, says the ministry.",
+     "text_te": "మంజూరైన పడకలన్నీ వాడుకలో ఉన్నాయి (మంత్రిత్వ శాఖ).",
+     "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349562"
+    },
+    {
+     "key": "surgeries",
+     "value": 36884,
+     "unit": "operations",
+     "as_of": "2026-12-14",
+     "text": "Operations since the hospital opened.",
+     "text_te": "ఆసుపత్రి ప్రారంభం నుంచి చేసిన శస్త్రచికిత్సలు.",
+     "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349562"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349562",
+     "publisher": "Press Information Bureau, Ministry of Health and Family Welfare",
+     "date": "2026-12-14",
+     "type": "official"
+    }
+   ],
+   "confidence": "high"
   }
  ]
 }
