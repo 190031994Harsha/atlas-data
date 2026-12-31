@@ -1,0 +1,122 @@
+[
+ {
+  "name": "08-state-day",
+  "ready": true,
+  "readyMs": 7395,
+  "megabytes": 7.05,
+  "kilobytes": {
+   "localhost:4173": 6348,
+   "gibs.earthdata.nasa.gov": 702,
+   "tiles.mapterhorn.com": 0
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 ()",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "25-vijayawada-10.5-phone-te",
+  "ready": true,
+  "readyMs": 5197,
+  "megabytes": 5.97,
+  "kilobytes": {
+   "localhost:4173": 5199,
+   "gibs.earthdata.nasa.gov": 26,
+   "tiles.maps.eox.at": 226,
+   "tiles.mapterhorn.com": 519
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "11-krishna-7",
+  "ready": true,
+  "readyMs": 7717,
+  "megabytes": 7.92,
+  "kilobytes": {
+   "localhost:4173": 6740,
+   "gibs.earthdata.nasa.gov": 399,
+   "tiles.maps.eox.at": 525,
+   "tiles.mapterhorn.com": 254
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "16-godavari-8-night",
+  "ready": true,
+  "readyMs": 7685,
+  "megabytes": 9.01,
+  "kilobytes": {
+   "localhost:4173": 6076,
+   "gibs.earthdata.nasa.gov": 1570,
+   "tiles.maps.eox.at": 407,
+   "tiles.mapterhorn.com": 955
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "12-krishna-7-phone",
+  "ready": true,
+  "readyMs": 24058,
+  "megabytes": 6.4,
+  "kilobytes": {
+   "localhost:4173": 5793,
+   "gibs.earthdata.nasa.gov": 177,
+   "tiles.maps.eox.at": 263,
+   "tiles.mapterhorn.com": 172
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "11-2035",
+  "ready": true,
+  "readyMs": 3508,
+  "megabytes": 7.92,
+  "kilobytes": {
+   "localhost:4173": 6740,
+   "gibs.earthdata.nasa.gov": 399,
+   "tiles.maps.eox.at": 525,
+   "tiles.mapterhorn.com": 254
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "28-vijayawada-12",
+  "ready": true,
+  "readyMs": 5051,
+  "megabytes": 7.28,
+  "kilobytes": {
+   "localhost:4173": 5846,
+   "gibs.earthdata.nasa.gov": 26,
+   "tiles.maps.eox.at": 452,
+   "tiles.mapterhorn.com": 955
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "chosen-wide",
+  "ready": true,
+  "readyMs": 9398,
+  "megabytes": 7.7,
+  "kilobytes": {
+   "localhost:4173": 6181,
+   "gibs.earthdata.nasa.gov": 200,
+   "tiles.maps.eox.at": 412,
+   "tiles.mapterhorn.com": 903
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ }
+]
