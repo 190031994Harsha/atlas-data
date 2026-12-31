@@ -1,0 +1,63 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.greentribunal.gov.in/sites/default/files/news_updates/OA%2061%20of%202026%20Report%20filed%20by%20SEIAA%20AP%20R3.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 3332234,
+  "text": 75508
+ },
+ {
+  "n": 1,
+  "url": "https://powerline.net.in/news/resolven-secures-order-for-150-mw-hybrid-project-in-andhra-pradesh-12812778",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 249240,
+  "text": 4774
+ },
+ {
+  "n": 2,
+  "url": "https://powerpeakdigest.com/resolven-150-mw-hybrid-project-andhra-pradesh/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 201859,
+  "text": 7308
+ },
+ {
+  "n": 3,
+  "url": "https://www.deccanchronicle.com/business/maruti-ispat-to-invest-rs-2000-cr-to-expand-steel-plant-900803",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 365581,
+  "text": 2807
+ },
+ {
+  "n": 4,
+  "url": "https://www.aiib.org/en/projects/details/2025/_download/India/ESCAR_Renew.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 4461431,
+  "text": 464232
+ },
+ {
+  "n": 5,
+  "url": "https://cea.nic.in/wp-content/uploads/ptcc_route_app/2026/05/AND_814_to_817_RAC.pdf",
+  "error": "http 404"
+ },
+ {
+  "n": 6,
+  "url": "https://aiib.org/en/projects/details/2025/_download/India/Final-ESIA-Report_SAEL_300-MW-Solar-Power-Plant_AP_v08_19-March-2025.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 25477804,
+  "text": 1419314
+ },
+ {
+  "n": 7,
+  "url": "https://tradebrains.in/money/hindustan-coca-cola-to-invest-1127-crore-in-andhra-pradesh-for-new-plant-and-expansion-check-areas-in-focus-12544362",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 241244,
+  "text": 8202
+ }
+]
