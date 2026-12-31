@@ -1,0 +1,70 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.gem.wiki/Aravetipalli_hydroelectric_plant",
+  "error": "http 404"
+ },
+ {
+  "n": 1,
+  "url": "https://www.gem.wiki/Deenepalli_hydroelectric_plant",
+  "error": "http 404"
+ },
+ {
+  "n": 2,
+  "url": "https://www.gem.wiki/Dinepalli_hydroelectric_plant",
+  "error": "http 404"
+ },
+ {
+  "n": 3,
+  "url": "https://www.gem.wiki/Chittamvalasa_hydroelectric_plant",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 47665,
+  "text": 2947
+ },
+ {
+  "n": 4,
+  "url": "https://www.angelone.in/news/economy/andhra-pradesh-govt-approves-2-600-mw-renewable-energy-projects-worth-43-358-crore",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 225487,
+  "text": 17728
+ },
+ {
+  "n": 5,
+  "url": "https://powerline.net.in/2022/06/23/andhra-pradesh-government-clears-adanis-green-energy-projects-worth-rs-157-40-billion/",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 250365,
+  "text": 5136
+ },
+ {
+  "n": 6,
+  "url": "https://powerline.net.in/2025/01/27/nhpc-and-apgenco-form-jv-to-develop-5-07-gw-psp-projects-in-andhra-pradesh/",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 249728,
+  "text": 5230
+ },
+ {
+  "n": 7,
+  "url": "https://deccanchronicle.com/southern-states/andhra-pradesh/ap-govt-clears-2250-mw-adani-pumped-storage-project-in-kadapa-1957943",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 367812,
+  "text": 3400
+ },
+ {
+  "n": 8,
+  "url": "https://www.adanigreenenergy.com/-/media/project/greenenergy/corporate-governance/others/gandikota-psp-ec.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 528814,
+  "text": 66029
+ },
+ {
+  "n": 9,
+  "url": "https://renewablewatch.in/wp-content/uploads/2026/01/here.pdf",
+  "error": "http 404"
+ }
+]
