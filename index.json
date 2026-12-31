@@ -1,0 +1,77 @@
+[
+ {
+  "n": 0,
+  "url": "https://vizianagaram.ap.gov.in/tourist-place/sri-rama-temple-ramatheertamnellimarla-mandal",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 1,
+  "url": "https://bapatla.ap.gov.in/tourist-place/vodarevu-beach",
+  "error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
+ },
+ {
+  "n": 2,
+  "url": "https://bapatla.ap.gov.in/places-of-interest/",
+  "error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
+ },
+ {
+  "n": 3,
+  "url": "https://bapatla.ap.gov.in/?p=2805",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 135506,
+  "text": 4712
+ },
+ {
+  "n": 4,
+  "url": "https://bapatla.ap.gov.in/?p=27928",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 133527,
+  "text": 3669
+ },
+ {
+  "n": 5,
+  "url": "https://cdma.ap.gov.in/te/node/642",
+  "error": "http 404"
+ },
+ {
+  "n": 6,
+  "url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/discover-the-stunning-ettitoptala-waterfall-in-palnadu-1815762",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 71797,
+  "text": 1801
+ },
+ {
+  "n": 7,
+  "url": "https://en.wikipedia.org/wiki/Penumudi",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 124831,
+  "text": 9101
+ },
+ {
+  "n": 8,
+  "url": "https://en.wikipedia.org/wiki/Vodarevu_Beach",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 79151,
+  "text": 3350
+ },
+ {
+  "n": 9,
+  "url": "https://te.wikipedia.org/wiki/\u0c17\u0c41\u0c30\u0c1c\u0c3e\u0c32",
+  "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 10-15: ordinal not in range(128)"
+ },
+ {
+  "n": 10,
+  "url": "https://te.wikipedia.org/wiki/\u0c2a\u0c4a\u0c28\u0c4d\u0c28\u0c42\u0c30\u0c41",
+  "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 10-17: ordinal not in range(128)"
+ },
+ {
+  "n": 11,
+  "url": "https://en.wikipedia.org/wiki/Bhavanarayana_Temple,_Ponnur",
+  "error": "http 404"
+ }
+]
