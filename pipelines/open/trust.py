@@ -98,7 +98,7 @@ class Counts:
         D, n = self.D, self.n; places = D.json("play/places.json")["places"].values()
         n |= {"nearest_post_offices": D.json("ask/near/index.json")["post"]["count"], "puzzle_places": len(places), "puzzle_places_no_telugu": sum(not p["name"].get("te") for p in places),
               "districts_power_known": len(D.json("report/index.json")["power"])}
-        self.cover["school_sheets"] = (len(list((D.out / "play/school").glob("*.json"))), n["districts"], "districts")
+        self.cover["school_sheets"] = (len(list((D.out / "play/school").glob("[0-9]*.json"))), n["districts"], "districts")
 
     def safety(self):
         storms = self.D.json("safety/tracks.json")["storms"]; self.n |= {"storms": len(storms), "storms_no_wind": sum(s["top_kmh"] is None for s in storms)}

@@ -197,6 +197,9 @@ def f_work(i, official=False):
     if i in WORKS:
         slug, en, te = WORKS[i]
         item = load(f"projects/item/{slug}.json")
+        if item["status"] == "operating":      # finished: the report names it as completed and gives no percent any more
+            y, m = item["status_as_of"].split("-")[:2]
+            return fact(f"{en}: completed, says the report of {MONTHS[m][0]} {y}.", f"{te}: {y} {MONTHS[m][1]} నాటి నివేదిక ప్రకారం పూర్తయింది.", item["target"]["source"])
         newest = max(item["progress"], key=lambda x: x["date"])
         press = lambda p: p["source"].startswith("src:o-")  # noqa: E731    opened press pages; the others are official papers
         # An older official figure is not left out for a newer one of the press: both are told, each with its date and its source.

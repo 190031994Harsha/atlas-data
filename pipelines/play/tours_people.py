@@ -66,8 +66,7 @@ forts = tour("forts", ("Forts of the south", "దక్షిణాది కో
 
 kpt = item("krishnapatnam-port-phase-2")["today"]["en"]
 assert "37.8 million tonnes handled from April to November 2024" in kpt and "11 berths working" in kpt
-ram, mac = item("ramayapatnam-port")["today"]["en"], item("machilipatnam-port")["today"]["en"]
-assert "dredging 56.80%" in ram and "breakwaters 56.69%" in mac and "(November 2024)" in ram and "(November 2024)" in mac
+# Both ports: dredging and breakwaters of November 2024 as in the Economic Survey 2024-25 (the sentences say the date); the cards hold newer figures for the whole ports.
 ports = tour("ports", ("What a port needs", "పోర్టుకు ఏం కావాలి?"), ("Ports at work and ports being built.", "పనిచేస్తున్న పోర్టులు, కడుతున్న పోర్టులు."),
     step([80.8, 15.6], 7.1, 25, -20, ("A long shore", "పొడవైన తీరం"),
          ("Andhra Pradesh has more than 1,000 km of coast. So why can a big ship not simply stop anywhere?",
@@ -76,8 +75,8 @@ ports = tour("ports", ("What a port needs", "పోర్టుకు ఏం క
          ("Krishnapatnam moved 37.8 million tonnes from April to November 2024: about 15 lakh lorries of 25 tonnes each. Look for black ground by the water; coal is a main cargo.",
           "2024 ఏప్రిల్ నుంచి నవంబర్ వరకు కృష్ణపట్నం పోర్టు 3.78 కోట్ల టన్నుల సరుకును తరలించింది. అది 25 టన్నుల లారీలు సుమారు 15 లక్షలకు సమానం. నీటి పక్కన నల్లని నేలను వెతకండి; బొగ్గు ముఖ్యమైన సరుకు."), [SES, WIKI], ["projects"], "p:krishnapatnam-port-phase-2"),
     step([80.123, 14.2885], 12, 45, 30, ("Factories behind it", "వెనుక ఫ్యాక్టరీలు"),
-         (f"Goods need factories and roads behind the port. An industrial area is being laid out here: {percent('krishnapatnam-node', '2026-10', MO)}% done in October 2026.",
-          f"సరుకులకు పోర్టు వెనుక ఫ్యాక్టరీలు, రోడ్లు కావాలి. ఇక్కడ ఒక పారిశ్రామిక ప్రాంతం సిద్ధమవుతోంది: 2026 అక్టోబర్ నాటికి {percent('krishnapatnam-node', '2026-10', MO)}% పూర్తయింది."), [MO], ["projects"], "p:krishnapatnam-node"),
+         (f"Goods need factories and roads behind the port. An industrial area is being laid out here: {percent('krishnapatnam-node', '2026-11', MO)}% done in November 2026.",
+          f"సరుకులకు పోర్టు వెనుక ఫ్యాక్టరీలు, రోడ్లు కావాలి. ఇక్కడ ఒక పారిశ్రామిక ప్రాంతం సిద్ధమవుతోంది: 2026 నవంబర్ నాటికి {percent('krishnapatnam-node', '2026-11', MO)}% పూర్తయింది."), [MO], ["projects"], "p:krishnapatnam-node"),
     step([80.075, 15.02], 12.5, 45, -20, ("Digging the sea floor", "సముద్రం అడుగు తవ్వడం"),
          ("At Ramayapatnam a port is under construction. Dredgers dig the sea floor deeper for big ships: 56.8% of that was done in November 2024.",
           "రామాయపట్నంలో పోర్టు నిర్మాణంలో ఉంది. పెద్ద ఓడల కోసం డ్రెడ్జర్లు సముద్రం అడుగును లోతుగా తవ్వుతాయి: 2024 నవంబర్ నాటికి ఆ పనిలో 56.8% పూర్తయింది."), [SES], ["projects"], "p:ramayapatnam-port"),

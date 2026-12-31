@@ -145,21 +145,16 @@ def place(region, avoid, em: float, rows: int, sizes) -> tuple[list[int], int]:
     print("   no room for a name"); return [round(p[0]), round(p[1])], sizes[-1]
 
 
-# Statistical Abstract 2024, table 4.2 "District-wise land utilisation, 2023-24", column 3 "Geographical area", hectares; printed total 1,62,96,690.
-# The density of the district cards (out/stats) is worked out with these areas.
-LAND_USE = {519: 459287, 521: 412399, 743: 365914, 745: 1225330, 520: 104862, 744: 429071, 746: 301979, 747: 208116, 505: 256069, 523: 227835, 748: 657711, 510: 377399, 749: 331618,
-            506: 244245, 750: 382884, 751: 730123, 517: 1432349, 515: 1043975, 511: 797740, 755: 968060, 502: 1020435, 754: 892565, 504: 1122760, 753: 795126, 503: 685898, 752: 822940}
-assert sum(LAND_USE.values()) == 16296690
 NEAR_KM = 50      # a storm "touched" a district if its centre came this near to the outline
 
 
 def areas() -> dict[str, dict]:
-    """The official area where the district still has the borders of the table, else the one measured on the map. The test is the published density: it was worked out with the table only for unchanged districts."""
+    """The area inside the outline of our map, for every district: the density of the cards is worked out with it (pipelines/stats/after_build.py, `density`). One area for the whole atlas."""
     file = read("units/districts.json"); out = {}
     for u in file["units"]:
-        facts = {f["key"]: f for f in read(f"stats/unit/district/{u['id'][2:]}.json")["facts"]}; ha = LAND_USE.get(int(u["id"][2:]))
-        same = ha and round(facts["population"]["value"] / (ha / 100)) == facts["density"]["value"] and facts["density"]["source"] == "src:des-ddp-2025"
-        out[u["id"]] = {"km2": round(ha / 100, 2), "as_of": "2024-03-31", "kind": "official", "source": "src:des-abstract-2024"} if same else {"km2": u["area_km2"], "as_of": file["as_of"], "kind": "estimated", "source": file["outline_source"]}
+        facts = {f["key"]: f for f in read(f"stats/unit/district/{u['id'][2:]}.json")["facts"]}
+        assert round(facts["population"]["value"] / u["area_km2"]) == facts["density"]["value"], f"{u['id']}: the density of the card belongs to another area"
+        out[u["id"]] = {"km2": u["area_km2"], "as_of": file["as_of"], "kind": "estimated", "source": file["outline_source"]}
     return out
 
 

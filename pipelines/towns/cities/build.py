@@ -235,7 +235,7 @@ def main():
         def sid(x):  # noqa: E306
             if isinstance(x, str): return x
             p, key = town["pages"][x], f"src:city-{slug}-{x}"
-            sources[key] = [key, p["title"], p["publisher"], p["url"], "", "Facts only", p["opened"], "figures"]
+            sources[key] = [key, p["title"], p["publisher"], p["url"], "CC BY-SA 4.0" if "wikipedia.org/" in p["url"] else "link only", "Facts only", p["opened"], "figures"]
             return key
         for k in [k for k in sources if re.fullmatch(rf"src:city-{slug}-\d+", k)]: del sources[k]
         dump(OUT / f"tours/city-{slug}.json", {

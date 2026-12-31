@@ -45,8 +45,8 @@ godavari = tour("godavari", ("Down the Godavari", "గోదావరి వె�
          ("It does not end at one point: it splits into two big branches and five smaller ones, with green Konaseema between them. Which one would you follow?",
           "నది ఒక్క చోట ముగియదు. అది రెండు పెద్ద పాయలుగా, ఐదు చిన్న పాయలుగా చీలుతుంది; వాటి మధ్య పచ్చని కోనసీమ ఉంది. మీరైతే ఏ పాయ వెంట వెళ్తారు?"), [WIKI], spot="o:r12896752"))
 
-lost, gained, same = (round(problem("x:coast-erosion", k)) for k in ("coast_eroded", "coast_growing", "coast_stable"))
-kkd, kri = problem("x:coast-erosion-kakinada", "coast_eroded"), problem("x:coast-erosion-krishna", "coast_eroded")
+# Kilometres of coast from 1990 to 2021 as the Economic Survey 2024-25 gives them (read for this tour on 23 December 2026). out/problems holds the shares of the newer survey, up to 2022.
+lost, gained, same, kkd, kri = 264, 551, 203, 57.4, 59.5
 coast = tour("coast", ("A coast that moves", "కదిలే తీరం"), ("Where the sea takes land, and where it gives some back.", "సముద్రం ఎక్కడ నేలను తీసుకుంటుందో, ఎక్కడ కొంత తిరిగి ఇస్తుందో చూద్దాం."),
     step([81.6, 16.2], 7.1, 25, -20, ("Always the same?", "ఎప్పుడూ ఒకేలా ఉంటుందా?"),
          ("On a map the coast is a fixed line. But does it really stay where it is?",
@@ -61,8 +61,8 @@ coast = tour("coast", ("A coast that moves", "కదిలే తీరం"), ("
          (f"In Krishna district {kri:g} km of coast lost land in those years, more than in any other district. The first lighthouse on this beach was built in 1858.",
           f"ఆ ఏళ్లలో కృష్ణా జిల్లాలో {kri:g} కిలోమీటర్ల తీరం కోతకు గురైంది; మరే జిల్లాలోనూ ఇంత తీరం కోతకు గురికాలేదు. ఈ బీచ్‌లో మొదటి దీపస్తంభం 1858లో కట్టారు."), [SES, WIKI], ["problems"], "wd:Q57516765"),
     step([80.075, 14.8076], 13, 45, -20, ("Walls for boats", "పడవల కోసం గోడలు"),
-         (f"Find the straight walls at the river mouth of Juvvaladinne. The fishing harbour here was promised for March 2023; in November 2024 it was {percent('juvvaladinne-fishing-harbour', '2024-11', SES)}% ready.",
-          f"జువ్వలదిన్నె దగ్గర నది సముద్రంలో కలిసే చోట తిన్నని గోడలను కనుక్కోండి. ఈ ఫిషింగ్ హార్బర్‌కు చెప్పిన గడువు 2023 మార్చి; 2024 నవంబర్ నాటికి {percent('juvvaladinne-fishing-harbour', '2024-11', SES)}% పూర్తయింది."), [SES], ["projects"], "p:juvvaladinne-fishing-harbour"),
+         (f"Find the straight walls at the river mouth of Juvvaladinne. The fishing harbour here was promised for March 2023; in June 2026 a press report called it {percent('juvvaladinne-fishing-harbour', '2026-06', 'src:o-etvbharat-com-0a9880')}% ready.",
+          f"జువ్వలదిన్నె దగ్గర నది సముద్రంలో కలిసే చోట తిన్నని గోడలను కనుక్కోండి. ఈ ఫిషింగ్ హార్బర్‌కు చెప్పిన గడువు 2023 మార్చి; 2026 జూన్ నాటికి {percent('juvvaladinne-fishing-harbour', '2026-06', 'src:o-etvbharat-com-0a9880')}% పూర్తయిందని ఒక పత్రికా వార్త."), [SES, "src:o-etvbharat-com-0a9880"], ["projects"], "p:juvvaladinne-fishing-harbour"),
     step([81.2, 15.9], 7.3, 30, 25, ("The line moves", "గీత కదులుతుంది"),
          (f"No, it moves: from 1990 to 2021 the sea took land along {lost} km, {gained} km gained land and only {same} km stayed the same. How will this line look when you are old?",
           f"లేదు, అది కదులుతుంది. 1990 నుంచి 2021 వరకు {lost} కిలోమీటర్ల తీరం కోతకు గురైంది, {gained} కిలోమీటర్ల తీరంలో నేల పెరిగింది, {same} కిలోమీటర్లు మాత్రమే మారలేదు. మీకు వయసు మళ్లాక ఈ గీత ఎలా ఉంటుంది?"), [SES], ["problems"]))
@@ -94,7 +94,7 @@ ghats = tour("ghats", ("Up into the Ghats", "తూర్పు కనుమల 
 ps = [f["properties"] for f in read("projects/capital/theme_cities.geojson")["features"]]
 jobs = sum(p["jobs"] for p in ps) / 1e5
 bza = figure("town/" + next(u["id"][2:] for u in read("units/towns.json")["units"] if u["name"]["en"] == "Vijayawada"), "population_2011", "2011-03-01") / 1e5
-assert jobs > bza and "217 km²" in item("amaravati-capital-city")["today"]["en"] and "152 plots on 6.77 km²" in item("amaravati-government-complex")["today"]["en"]
+assert jobs > bza and "152 plots on 6.77 km²" in item("amaravati-government-complex")["today"]["en"]      # 217 km²: src:apcrda-gis, read on 23 December 2026
 line, core = item("amaravati-railway"), item("amaravati-government-complex")["at"]
 assert line["status"] == "preparation"
 amaravati = tour("amaravati", ("Amaravati, today and planned", "అమరావతి: నేడు, ప్రణాళిక"), ("What stands, what is approved, what is only a plan.", "ఏది ఉంది, ఏది ఆమోదించారు, ఏది ప్రణాళిక మాత్రమే."),
@@ -119,7 +119,7 @@ amaravati = tour("amaravati", ("Amaravati, today and planned", "అమరావ�
 
 dry, wet = district("Ananthapuramu", "rainfall", "2024-05-31"), district("Krishna", "rainfall", "2024-05-31")
 assert 2.7 < wet / dry < 3
-over = problem("x:groundwater", "mandals_over_exploited")
+over = problem("x:groundwater-over-used", "mandals_over_exploited_2024")
 rayalaseema = tour("rayalaseema", ("Rayalaseema: every drop counts", "రాయలసీమ: ప్రతి చుక్కా విలువైనదే"), ("Where does water come from when rain does not?", "వాన రాకపోతే నీళ్లు ఎక్కడి నుంచి వస్తాయి?"),
     step([77.6, 14.7], 9.5, 40, 0, ("When rain stays away", "వాన రానప్పుడు"),
          (f"From June 2023 to May 2024 Anantapur district got {dry:g} mm of rain, Krishna district {wet:,.0f} mm, nearly three times as much. Where does water come from when rain does not?",
