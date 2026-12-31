@@ -1,0 +1,47 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/60-of-polavaram-ecrf-dam-work-completed-centre-2017234",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 368344,
+  "text": 3627
+ },
+ {
+  "n": 1,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/polavaram-targeted-for-completion-by-2027-godavari-pushkarams-2017228",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 368059,
+  "text": 3711
+ },
+ {
+  "n": 2,
+  "url": "https://www.business-standard.com/politics/polavaram-project-an-85-year-old-dream-flows-towards-its-defining-moment-126122000806_1.html",
+  "error": "http 403"
+ },
+ {
+  "n": 3,
+  "url": "https://swarajyamag.com/news-brief/andhra-pradeshs-polavaram-project-crosses-90-per-cent-physical-progress-major-works-targeted-for-june-2027-completion",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 274295,
+  "text": 3774
+ },
+ {
+  "n": 4,
+  "url": "https://thesouthfirst.com/andhrapradesh/polavaram-project-to-be-ready-by-may-2027-modi-to-inaugurate-it-in-june-minister-ramanaidu/",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 134969,
+  "text": 8092
+ },
+ {
+  "n": 5,
+  "url": "https://cag.gov.in/uploads/download_audit_report/2025/Executive-Summary-069aaedf1de49b8.07470831.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 422403,
+  "text": 16253
+ }
+]
