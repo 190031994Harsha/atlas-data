@@ -1,0 +1,51 @@
+[
+ {
+  "n": 0,
+  "url": "https://cea.nic.in/wp-content/uploads/hpi/2026/07/PSP_Annex_VI_PSP_Status_of_development_3-1.pdf",
+  "error": "http 404"
+ },
+ {
+  "n": 1,
+  "url": "https://cea.nic.in/wp-content/uploads/pumpedstorage/2026/09/PSP_Potential_6-1.pdf",
+  "error": "http 404"
+ },
+ {
+  "n": 2,
+  "url": "https://cea.nic.in/wp-content/uploads/pumpedstorage/2026/09/PSP_Potential.pdf",
+  "error": "http 404"
+ },
+ {
+  "n": 3,
+  "url": "https://www.energetica-india.net/news/essar-renewables-sign-inr-20000-crore-mou-with-ap-govt-to-develop-4-gw-re-projects-with-bess",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 54602,
+  "text": 5345
+ },
+ {
+  "n": 4,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/asr-collector-hosts-key-meeting-on-pumped-storage-project-1913073",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 370539,
+  "text": 4615
+ },
+ {
+  "n": 5,
+  "url": "https://www.thehansindia.com/news/cities/amaravati/essar-group-plans-600-mw-renewable-energy-projects-in-ap-1152863",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 905916,
+  "text": 4189
+ },
+ {
+  "n": 6,
+  "url": "https://cea.nic.in/wp-content/uploads/hpi/2024/08/PSPs_Development_in_the_country.pdf",
+  "error": "http 404"
+ },
+ {
+  "n": 7,
+  "url": "https://cea.nic.in/api/dashboardReports/view-pdf/hi/e7e1cdb9-fa8e-433b-81cf-0d82641dacd1",
+  "error": "http 404"
+ }
+]
