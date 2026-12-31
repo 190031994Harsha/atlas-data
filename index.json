@@ -1,0 +1,39 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.magzter.com/en/stories/newspaper/The-New-Indian-Express-Tadepalligudem/TWO-RENEWABLE-ENERGY-PROJECTS-GET-NOD",
+  "error": "http 403"
+ },
+ {
+  "n": 1,
+  "url": "https://www.outlookbusiness.com/industry/ap-investment-board-approves-projects-worth-rs-44776-crore",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 150309,
+  "text": 9405
+ },
+ {
+  "n": 2,
+  "url": "https://renewablewatch.in/2025/03/10/powergrid-to-develop-4-5-gw-renewable-energy-transmission-system-in-andhra-pradesh/",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 229457,
+  "text": 3969
+ },
+ {
+  "n": 3,
+  "url": "https://renewablewatch.in/tags/kurnool",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 174458,
+  "text": 2282
+ },
+ {
+  "n": 4,
+  "url": "https://thesouthfirst.com/",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 215155,
+  "text": 14348
+ }
+]
