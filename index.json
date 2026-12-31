@@ -1,0 +1,98 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2220130",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 88952,
+  "text": 10476
+ },
+ {
+  "n": 1,
+  "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2251855",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 153680,
+  "text": 33734
+ },
+ {
+  "n": 2,
+  "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2272639",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 165266,
+  "text": 36836
+ },
+ {
+  "n": 3,
+  "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2215880",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 157831,
+  "text": 38192
+ },
+ {
+  "n": 4,
+  "url": "https://www.newsonair.gov.in/pm-narendra-modi-inaugurates-ganga-expressway-in-hardoi-district",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 79190,
+  "text": 4154
+ },
+ {
+  "n": 5,
+  "url": "https://theprint.in/india/pm-modi-inaugurates-594-km-ganga-expressway-in-up/2917327/",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 1853,
+  "text": 84
+ },
+ {
+  "n": 6,
+  "url": "https://www.businesstoday.in/india/story/delhi-mumbai-expressway-completion-pushed-to-2027-28-as-delays-hit-gujarat-stretches-507463-2025-12-19",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 768439,
+  "text": 8347
+ },
+ {
+  "n": 7,
+  "url": "https://apacnewsnetwork.com/2026/11/delhi-mumbai-expressway-update-whats-open-and-what-remains/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 435286,
+  "text": 16077
+ },
+ {
+  "n": 8,
+  "url": "https://www.businesstoday.in/india/story/delhi-to-mumbai-in-just-12-hours-nitin-gadkari-shares-big-update-on-expressway-541906-2026-07-09",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 767865,
+  "text": 7408
+ },
+ {
+  "n": 9,
+  "url": "https://www.deccanherald.com/india/chennai-bengaluru-expressway-work-likely-to-be-delayed-by-a-year-4143669",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 1346037,
+  "text": 5261
+ },
+ {
+  "n": 10,
+  "url": "https://www.oneindia.com/chennai/chennai-bengaluru-in-3-hours-expressway-may-not-be-fully-ready-before-2028-8200183.html",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 556928,
+  "text": 7500
+ },
+ {
+  "n": 11,
+  "url": "https://www.businesstoday.in/india/story/kashi-bengal-expressway-put-on-fast-track-centre-may-tweak-bengal-stretch-over-wildlife-concerns-530742-2026-05-11",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 775641,
+  "text": 9427
+ }
+]
