@@ -1,0 +1,92 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.business-standard.com/india-news/andhra-pradesh-cabinet-yokohama-saint-gobain-projects-atchutapuram-126112600714_1.html",
+  "error": "http 403"
+ },
+ {
+  "n": 1,
+  "url": "https://thesouthfirst.com/andhrapradesh/yokohama-rubber-to-invest-%E2%82%B91047-crore-in-andhra-plant-state-offers-%E2%82%B9374-20-crore-in-incentives/",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 133118,
+  "text": 7081
+ },
+ {
+  "n": 2,
+  "url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/cm-opens-action-tesa-plant-in-anakapalli-urges-youth-to-skill-up-2016824",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 80715,
+  "text": 5623
+ },
+ {
+  "n": 3,
+  "url": "https://connect.acuite.in/fcompany-details/DOZCO_INDIA_PRIVATE_LIMITED/26th_Jun_24",
+  "error": "http 403"
+ },
+ {
+  "n": 4,
+  "url": "https://bioenergytimes.com/andhra-pradesh-allots-land-in-kakinada-for-rs-1835-crore-sustainable-aviation-fuel-project/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 498938,
+  "text": 9356
+ },
+ {
+  "n": 5,
+  "url": "https://www.constructionworld.in/energy-infrastructure/oil-and-gas/rs-13562.2-mn-sustainable-aviation-fuel-unit-in-kakinada/96136",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 299526,
+  "text": 17256
+ },
+ {
+  "n": 6,
+  "url": "https://www.angelone.in/news/share-market/coromandel-international-secures-rs-1539-crore-order",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 214768,
+  "text": 17407
+ },
+ {
+  "n": 7,
+  "url": "https://informistmedia.com/EquityWire/35363/Plant-Expansion-Apollo-Tyres-gets-Andhra-govt-OK-for-INR-11-bln-Chittoor-plant-expansion",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 88728,
+  "text": 3439
+ },
+ {
+  "n": 8,
+  "url": "https://bizzbuzz.news/industry/pharma/axxelent-pharma-gets-compliance-certificate-for-facility-in-sri-city-1340094",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 258245,
+  "text": 3027
+ },
+ {
+  "n": 9,
+  "url": "https://nsearchives.nseindia.com/corporate/EPACKNSE_01072026102044_Intimation_Press_release.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 410479,
+  "text": 6271
+ },
+ {
+  "n": 10,
+  "url": "https://deccanchronicle.com/southern-states/andhra-pradesh/daikin-plans-two-rd-centres-1953686",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 367906,
+  "text": 4069
+ },
+ {
+  "n": 11,
+  "url": "https://www.chettinadcement.com/?p=2876",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 111587,
+  "text": 2918
+ }
+]
