@@ -1,0 +1,79 @@
+[
+ {
+  "n": 0,
+  "url": "https://en.wikipedia.org/wiki/Taj_Mahal",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 782568,
+  "text": 79063
+ },
+ {
+  "n": 1,
+  "url": "https://en.wikipedia.org/wiki/Origins_and_architecture_of_the_Taj_Mahal",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 413898,
+  "text": 70348
+ },
+ {
+  "n": 2,
+  "url": "https://whc.unesco.org/en/list/252/",
+  "status": 200,
+  "type": "text/html;charset=UTF-8",
+  "bytes": 147413,
+  "text": 20375
+ },
+ {
+  "n": 3,
+  "url": "https://en.wikipedia.org/wiki/Hazratbal_Shrine",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 273023,
+  "text": 22349
+ },
+ {
+  "n": 4,
+  "url": "https://en.wikipedia.org/wiki/India_Gate",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 375724,
+  "text": 38796
+ },
+ {
+  "n": 5,
+  "url": "https://en.wikipedia.org/wiki/Charminar",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 407365,
+  "text": 37809
+ },
+ {
+  "n": 6,
+  "url": "https://www.srinagar.nic.in/tourist-place/hazratbal-shrine/",
+  "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+ },
+ {
+  "n": 7,
+  "url": "https://en.wikipedia.org/wiki/Gateway_of_India",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 592291,
+  "text": 58568
+ },
+ {
+  "n": 8,
+  "url": "https://hyderabad.telangana.gov.in/tourist-place/charminar/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 129614,
+  "text": 6965
+ },
+ {
+  "n": 9,
+  "url": "https://www.tajmahal.gov.in/taj-story.aspx",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 24454,
+  "text": 9995
+ }
+]
