@@ -1,0 +1,83 @@
+[
+ {
+  "n": 0,
+  "url": "https://spsnellore.ap.gov.in/sri-talpagiri-ranganadha-swamy-temple-nellore/",
+  "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+ },
+ {
+  "n": 1,
+  "url": "https://spsnellore.ap.gov.in/swarnala-cheruvu-nellore/",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 2,
+  "url": "https://spsnellore.ap.gov.in/?p=46272",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 3,
+  "url": "https://cdma.ap.gov.in/en/node/653",
+  "error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
+ },
+ {
+  "n": 4,
+  "url": "https://en.wikipedia.org/wiki/Nellore",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 439780,
+  "text": 43955
+ },
+ {
+  "n": 5,
+  "url": "https://en.wikipedia.org/wiki/Venkatagiri_Raja_High_School",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 145025,
+  "text": 14833
+ },
+ {
+  "n": 6,
+  "url": "https://www.thehansindia.com/andhra-pradesh/nellore-vr-institutions-lose-sheen-with-no-focus-on-development-727047",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 913822,
+  "text": 6664
+ },
+ {
+  "n": 7,
+  "url": "https://en.wikipedia.org/wiki/Nellore_railway_station",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 288483,
+  "text": 15462
+ },
+ {
+  "n": 8,
+  "url": "https://www.thenewsminute.com/andhra-pradesh/cm-jagan-inaugurates-two-new-barrages-across-penna-river-167603",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 576396,
+  "text": 3956
+ },
+ {
+  "n": 9,
+  "url": "https://www.incredibleindia.gov.in/en/andhra-pradesh/nellore/sri-talpagiri-ranganathaswamy-temple",
+  "status": 200,
+  "type": "text/html;charset=utf-8",
+  "bytes": 441020,
+  "text": 21430
+ },
+ {
+  "n": 10,
+  "url": "https://spsnellore.ap.gov.in/water-resources/",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 11,
+  "url": "https://en.wikipedia.org/wiki/Penna_River",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 234807,
+  "text": 27431
+ }
+]
