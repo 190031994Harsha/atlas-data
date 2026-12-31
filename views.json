@@ -1,0 +1,4 @@
+[{"name":"card-expressway","query":"?q=2","hash":"#v=9.6/14.55/78.4/0/40&h=10&s=p:blr-vijayawada-5","wait":60000},
+{"name":"z13-bridge","query":"?q=2","hash":"#v=13/16.555/80.56/20/55&h=10","wait":60000},
+{"name":"z15-road","query":"?q=2","hash":"#v=15.3/16.545/80.575/30/60&h=10","wait":70000},
+{"name":"part-te","query":"?q=1","hash":"#v=9/12.85/78.35/0/0&h=10&s=p:marikuppam-kuppam-line&lang=te","width":390,"height":844,"wait":45000}]
