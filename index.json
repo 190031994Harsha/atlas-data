@@ -1,0 +1,25 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.mospi.gov.in/sites/default/files/publication_reports/AnnualReport_PLFS2023-24L.pdf",
+  "error": "http 404"
+ },
+ {
+  "n": 1,
+  "url": "https://ruralindiaonline.org/en/library/resource/periodic-labour-force-survey-plfs-annual-report-july-2023-june-2024/",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 45168,
+  "text": 193
+ },
+ {
+  "n": 2,
+  "url": "https://dge.gov.in/dge/sites/default/files/2024-10/1247.pdf",
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "n": 3,
+  "url": "https://www.data.gov.in/resource/stateut-wise-details-rural-literacy-rate-india-2019-20-2023-24",
+  "error": "robots.txt says no"
+ }
+]
