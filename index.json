@@ -1,0 +1,68 @@
+[
+ {
+  "n": 0,
+  "url": "https://telanganatoday.com/two-companies-to-establish-industrial-units-in-kuppam-create-8000-jobs-andhra-pradesh-cm-naidu",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 121194,
+  "text": 3970
+ },
+ {
+  "n": 1,
+  "url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/orvakal-industrial-park-to-attract-rs-80000-crore-in-investments-minister-2014642",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 72985,
+  "text": 2637
+ },
+ {
+  "n": 2,
+  "url": "https://www.thehansindia.com/andhra-pradesh/state-cabinet-approves-land-swap-for-oberoi-hotel-project-in-tirupati-994554",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 913310,
+  "text": 6046
+ },
+ {
+  "n": 3,
+  "url": "https://propnewstime.com/getdetailsStories/MjYwNTk=/andhra-pradesh-sanctions-over-inr-500-crore-to-acquire-land-for-dugarajapatnam-port-and-shipbuilding-cluster",
+  "error": "http 403"
+ },
+ {
+  "n": 4,
+  "url": "https://infinitylearn.com/surge/study-materials/english/geography/first-rubber-dam-in-india/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 162259,
+  "text": 15746
+ },
+ {
+  "n": 5,
+  "url": "https://propnewstime.com/getdetailsStories/Mjc0NDg=/bhumi-pooja-marks-start-of-doubletree-by-hilton-hotel-and-convention-center-in-amaravati",
+  "error": "http 403"
+ },
+ {
+  "n": 6,
+  "url": "https://www.constructionworld.in/steel-news/jsw--apmdc-form-rs-1.08-billion-iron-ore-jv-in-andhra/78120",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 297060,
+  "text": 16204
+ },
+ {
+  "n": 7,
+  "url": "https://www.greentribunal.gov.in/sites/default/files/news_updates/OA%2061%20of%202026%20Report%20filed%20by%20SEIAA%20AP%20R3.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 3332234,
+  "text": 75508
+ },
+ {
+  "n": 8,
+  "url": "https://www.greentribunal.gov.in/sites/default/files/news_updates/Appeal%205%20of%202026%20%20Report%20filed%20by%20R4.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 6445996,
+  "text": 87599
+ }
+]
