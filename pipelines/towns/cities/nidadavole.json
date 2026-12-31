@@ -9,7 +9,8 @@
     81.67455,
     16.89795
    ],
-   "by": "a8"
+   "by": "a8",
+   "checked_by": "a1"
   },
   {
    "id": "o:n10833934177",
@@ -20,7 +21,8 @@
     81.67335,
     16.90101
    ],
-   "by": "a8"
+   "by": "a8",
+   "checked_by": "a1"
   },
   {
    "id": "o:n7791668605",
@@ -31,7 +33,8 @@
     81.67067,
     16.90353
    ],
-   "by": "a8"
+   "by": "a8",
+   "checked_by": "a1"
   },
   {
    "id": "o:n245638920",
@@ -42,7 +45,8 @@
     81.67224,
     16.90977
    ],
-   "by": "a8"
+   "by": "a8",
+   "checked_by": "a1"
   },
   {
    "id": "o:w1366477391",
@@ -53,7 +57,8 @@
     81.67446,
     16.90726
    ],
-   "by": "a8"
+   "by": "a8",
+   "checked_by": "a1"
   },
   {
    "id": "o:w1366476740",
@@ -64,7 +69,8 @@
     81.67419,
     16.90737
    ],
-   "by": "a8"
+   "by": "a8",
+   "checked_by": "a1"
   },
   {
    "id": "o:n7791668603",
@@ -75,7 +81,8 @@
     81.66788,
     16.89353
    ],
-   "by": "a8"
+   "by": "a8",
+   "checked_by": "a1"
   },
   {
    "id": "o:n7791668601",
@@ -85,7 +92,8 @@
     81.66664,
     16.89855
    ],
-   "by": "a8"
+   "by": "a8",
+   "checked_by": "a1"
   }
  ],
  "quarters": [
@@ -96,7 +104,8 @@
     81.67749,
     16.88764
    ],
-   "by": "a8"
+   "by": "a8",
+   "checked_by": "a1"
   },
   {
    "en": "Samvatsaragudem",
@@ -104,7 +113,8 @@
     81.68439,
     16.90355
    ],
-   "by": "a8"
+   "by": "a8",
+   "checked_by": "a1"
   },
   {
    "en": "Singavaram",
@@ -113,7 +123,8 @@
     81.65927,
     16.88595
    ],
-   "by": "a8"
+   "by": "a8",
+   "checked_by": "a1"
   },
   {
    "en": "Timmarajupalem",
@@ -122,7 +133,8 @@
     81.65609,
     16.91592
    ],
-   "by": "a8"
+   "by": "a8",
+   "checked_by": "a1"
   },
   {
    "en": "Lingampalle",
@@ -130,7 +142,8 @@
     81.6552,
     16.91913
    ],
-   "by": "a8"
+   "by": "a8",
+   "checked_by": "a1"
   }
  ],
  "facts": [
@@ -140,7 +153,8 @@
    "as_of": "2026",
    "kind": "reported",
    "page": 0,
-   "by": "a8"
+   "by": "a8",
+   "checked_by": "a1"
   },
   {
    "en": "From about 1265 it was the capital of the Chalukya king Mahadeva. Its name was then Niravadyapura.",
@@ -148,15 +162,17 @@
    "as_of": "1265",
    "kind": "reported",
    "page": 1,
-   "by": "a8"
+   "by": "a8",
+   "checked_by": "a1"
   },
   {
    "en": "The Kakatiya queen Rudrama Devi married Virabhadra, of the Chalukya family of Nidadavole.",
    "te": "కాకతీయ రాణి రుద్రమదేవి నిడదవోలు చాళుక్య వంశానికి చెందిన వీరభద్రుని పెళ్లి చేసుకుంది.",
    "as_of": "2026",
    "kind": "reported",
-   "page": 2,
-   "by": "a8"
+   "page": 0,
+   "by": "a8",
+   "checked_by": "a1"
   },
   {
    "en": "Paddy and sugarcane grow around the town, with water from the Godavari canals.",
@@ -164,7 +180,8 @@
    "as_of": "2026",
    "kind": "reported",
    "page": 0,
-   "by": "a8"
+   "by": "a8",
+   "checked_by": "a1"
   }
  ],
  "tour": [
@@ -324,10 +341,12 @@
  },
  "read": {
   "tour": {
-   "by": "a8"
+   "by": "a8",
+   "checked_by": "a1"
   },
   "ride": {
-   "by": "a8"
+   "by": "a8",
+   "checked_by": "a1"
   }
  },
  "pages": [

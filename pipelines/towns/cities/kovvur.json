@@ -9,7 +9,8 @@
     81.7277,
     17.00753
    ],
-   "by": "a8"
+   "by": "a8",
+   "checked_by": "a1"
   },
   {
    "id": "o:n10834383324",
@@ -20,7 +21,8 @@
     81.72654,
     17.01779
    ],
-   "by": "a8"
+   "by": "a8",
+   "checked_by": "a1"
   },
   {
    "id": "o:n7791668604",
@@ -31,7 +33,8 @@
     81.73358,
     17.01508
    ],
-   "by": "a8"
+   "by": "a8",
+   "checked_by": "a1"
   },
   {
    "id": "o:r9436271",
@@ -39,16 +42,17 @@
    "te": "గోష్పాద క్షేత్రం",
    "k": "worship",
    "at": [
-    81.7378,
-    17.0161
+    81.73777,
+    17.01607
    ],
-   "by": "a8"
+   "by": "a8",
+   "checked_by": "a1"
   },
   {
    "id": "o:w378604918",
    "en": "Godavari Bridge",
    "te": "గోదావరి వంతెన",
-   "k": "water",
+   "k": "road",
    "at": [
     81.75578,
     16.99766
@@ -58,7 +62,8 @@
     "te": "రోడ్డు, రైలు వంతెన. 1974 ఆగస్టు 16న ప్రారంభమైంది."
    },
    "page": 1,
-   "by": "a8"
+   "by": "a8",
+   "checked_by": "a1"
   },
   {
    "id": "o:w663864630",
@@ -68,7 +73,8 @@
     81.73741,
     17.01251
    ],
-   "by": "a8"
+   "by": "a8",
+   "checked_by": "a1"
   },
   {
    "id": "o:w585315039",
@@ -79,7 +85,8 @@
     81.72976,
     17.01721
    ],
-   "by": "a8"
+   "by": "a8",
+   "checked_by": "a1"
   },
   {
    "id": "o:n12252240398",
@@ -90,7 +97,8 @@
     81.74137,
     17.00366
    ],
-   "by": "a8"
+   "by": "a8",
+   "checked_by": "a1"
   },
   {
    "id": "o:w1324033306",
@@ -101,7 +109,8 @@
     81.74083,
     17.00334
    ],
-   "by": "a8"
+   "by": "a8",
+   "checked_by": "a1"
   },
   {
    "id": "o:w1315031446",
@@ -111,17 +120,19 @@
     81.72684,
     17.01209
    ],
-   "by": "a8"
+   "by": "a8",
+   "checked_by": "a1"
   },
   {
    "id": "o:n1128750968",
-   "en": "Merakaveedhi Junction",
+   "en": "Merakaveedi Junction",
    "k": "circle",
    "at": [
     81.72829,
     17.02248
    ],
-   "by": "a8"
+   "by": "a8",
+   "checked_by": "a1"
   },
   {
    "id": "o:n1128722517",
@@ -132,7 +143,8 @@
     81.74191,
     17.00278
    ],
-   "by": "a8"
+   "by": "a8",
+   "checked_by": "a1"
   },
   {
    "id": "o:n12171616032",
@@ -143,7 +155,8 @@
     81.72785,
     17.02272
    ],
-   "by": "a8"
+   "by": "a8",
+   "checked_by": "a1"
   }
  ],
  "quarters": [
@@ -153,7 +166,8 @@
     81.74027,
     17.00396
    ],
-   "by": "a8"
+   "by": "a8",
+   "checked_by": "a1"
   }
  ],
  "facts": [
@@ -163,15 +177,17 @@
    "as_of": "2026",
    "kind": "reported",
    "page": 0,
-   "by": "a8"
+   "by": "a8",
+   "checked_by": "a1"
   },
   {
-   "en": "The Godavari Bridge to Rajahmundry carries a road and a railway. It opened on 16 August 1974 and is 4.1 km long.",
-   "te": "రాజమహేంద్రవరానికి వెళ్లే గోదావరి వంతెనపై రోడ్డు, రైలు మార్గం రెండూ ఉన్నాయి. ఇది 1974 ఆగస్టు 16న ప్రారంభమైంది. పొడవు 4.1 కి.మీ.",
+   "en": "The Godavari Bridge to Rajahmundry opened on 16 August 1974. Its road part is 4.1 km long, its railway part 2.8 km.",
+   "te": "రాజమహేంద్రవరానికి వెళ్లే గోదావరి వంతెన 1974 ఆగస్టు 16న ప్రారంభమైంది. రోడ్డు భాగం పొడవు 4.1 కి.మీ., రైలు భాగం 2.8 కి.మీ.",
    "as_of": "1974",
    "kind": "reported",
    "page": 1,
-   "by": "a8"
+   "by": "a8",
+   "checked_by": "a1"
   },
   {
    "en": "Goshpada Kshetram is a sacred place that people visit during the Godavari Pushkaram.",
@@ -179,7 +195,8 @@
    "as_of": "2026",
    "kind": "reported",
    "page": 0,
-   "by": "a8"
+   "by": "a8",
+   "checked_by": "a1"
   },
   {
    "en": "The Andhra Sugars Limited names Kovvur as one of its production sites.",
@@ -187,7 +204,8 @@
    "as_of": "2026",
    "kind": "reported",
    "page": 2,
-   "by": "a8"
+   "by": "a8",
+   "checked_by": "a1"
   }
  ],
  "tour": [
@@ -260,8 +278,8 @@
     "te": "పైన రోడ్డు, కింద రైలు"
    },
    "text": {
-    "en": "The Godavari Bridge opened on 16 August 1974. It is 4.1 km long. The road runs on the upper deck, above the railway.",
-    "te": "గోదావరి వంతెన 1974 ఆగస్టు 16న ప్రారంభమైంది. పొడవు 4.1 కి.మీ. పైన రోడ్డు, కింద రైలు మార్గం ఉన్నాయి."
+    "en": "The Godavari Bridge opened on 16 August 1974. The road runs on the upper deck, above the railway. The road part is 4.1 km long, the railway part 2.8 km.",
+    "te": "గోదావరి వంతెన 1974 ఆగస్టు 16న ప్రారంభమైంది. పైన రోడ్డు, కింద రైలు మార్గం ఉన్నాయి. రోడ్డు భాగం పొడవు 4.1 కి.మీ., రైలు భాగం 2.8 కి.మీ."
    },
    "at": [
     81.7455,
@@ -354,10 +372,12 @@
  },
  "read": {
   "tour": {
-   "by": "a8"
+   "by": "a8",
+   "checked_by": "a1"
   },
   "ride": {
-   "by": "a8"
+   "by": "a8",
+   "checked_by": "a1"
   }
  },
  "pages": [

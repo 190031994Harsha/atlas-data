@@ -9,7 +9,8 @@
     81.9273,
     16.86754
    ],
-   "by": "a8"
+   "by": "a8",
+   "checked_by": "a1"
   },
   {
    "id": "o:n6353960863",
@@ -19,7 +20,8 @@
     81.9278,
     16.8693
    ],
-   "by": "a8"
+   "by": "a8",
+   "checked_by": "a1"
   },
   {
    "id": "o:n4208628511",
@@ -30,7 +32,8 @@
     81.92585,
     16.86272
    ],
-   "by": "a8"
+   "by": "a8",
+   "checked_by": "a1"
   },
   {
    "id": "o:n12070121736",
@@ -41,7 +44,8 @@
     81.93296,
     16.86293
    ],
-   "by": "a8"
+   "by": "a8",
+   "checked_by": "a1"
   },
   {
    "id": "o:w1493368422",
@@ -52,7 +56,8 @@
     81.9279,
     16.86907
    ],
-   "by": "a8"
+   "by": "a8",
+   "checked_by": "a1"
   },
   {
    "id": "o:n13088464966",
@@ -62,7 +67,8 @@
     81.9303,
     16.86593
    ],
-   "by": "a8"
+   "by": "a8",
+   "checked_by": "a1"
   },
   {
    "id": "o:n9884454257",
@@ -72,7 +78,8 @@
     81.92905,
     16.86416
    ],
-   "by": "a8"
+   "by": "a8",
+   "checked_by": "a1"
   },
   {
    "id": "o:w1472638874",
@@ -83,7 +90,8 @@
     81.93594,
     16.86414
    ],
-   "by": "a8"
+   "by": "a8",
+   "checked_by": "a1"
   },
   {
    "id": "o:w1472641903",
@@ -94,7 +102,8 @@
     81.93487,
     16.86422
    ],
-   "by": "a8"
+   "by": "a8",
+   "checked_by": "a1"
   },
   {
    "id": "o:n13088464965",
@@ -105,7 +114,8 @@
     81.92972,
     16.86545
    ],
-   "by": "a8"
+   "by": "a8",
+   "checked_by": "a1"
   },
   {
    "id": "o:n9884490451",
@@ -115,7 +125,8 @@
     81.92875,
     16.86926
    ],
-   "by": "a8"
+   "by": "a8",
+   "checked_by": "a1"
   },
   {
    "id": "o:n9884491796",
@@ -125,7 +136,8 @@
     81.92537,
     16.87074
    ],
-   "by": "a8"
+   "by": "a8",
+   "checked_by": "a1"
   }
  ],
  "quarters": [
@@ -136,7 +148,8 @@
     81.9421,
     16.89067
    ],
-   "by": "a8"
+   "by": "a8",
+   "checked_by": "a1"
   },
   {
    "en": "Kotturu",
@@ -144,7 +157,8 @@
     81.90498,
     16.87017
    ],
-   "by": "a8"
+   "by": "a8",
+   "checked_by": "a1"
   },
   {
    "en": "Maredubaka",
@@ -153,7 +167,8 @@
     81.9496,
     16.86634
    ],
-   "by": "a8"
+   "by": "a8",
+   "checked_by": "a1"
   },
   {
    "en": "Nelaturu",
@@ -162,17 +177,19 @@
     81.94201,
     16.84431
    ],
-   "by": "a8"
+   "by": "a8",
+   "checked_by": "a1"
   }
  ],
  "facts": [
   {
    "en": "Mandapeta is known for its rice mills.",
    "te": "మండపేట బియ్యం మిల్లులకు పేరు పొందింది.",
-   "as_of": "2020",
+   "as_of": "2026",
    "kind": "reported",
    "page": 1,
-   "by": "a8"
+   "by": "a8",
+   "checked_by": "a1"
   },
   {
    "en": "The old name is Mandavyapuram, after a sage.",
@@ -180,7 +197,8 @@
    "as_of": "2026",
    "kind": "reported",
    "page": 0,
-   "by": "a8"
+   "by": "a8",
+   "checked_by": "a1"
   },
   {
    "en": "The municipality was established on 1 October 1958.",
@@ -188,7 +206,8 @@
    "as_of": "1958",
    "kind": "reported",
    "page": 0,
-   "by": "a8"
+   "by": "a8",
+   "checked_by": "a1"
   },
   {
    "en": "Oil and natural gas have been found in the rock layers named after Mandapeta.",
@@ -196,7 +215,8 @@
    "as_of": "2026",
    "kind": "reported",
    "page": 0,
-   "by": "a8"
+   "by": "a8",
+   "checked_by": "a1"
   }
  ],
  "tour": [
@@ -248,8 +268,8 @@
     "te": "బస్ షెల్టర్"
    },
    "text": {
-    "en": "The bus shelter stands on the road towards Jonnada. There it meets National Highway 16.",
-    "te": "బస్ షెల్టర్ జొన్నాడ వైపు వెళ్లే రోడ్డు మీద ఉంది. ఆ రోడ్డు అక్కడ జాతీయ రహదారి 16ను కలుస్తుంది."
+    "en": "The bus shelter stands on the road towards Jonnada. At Jonnada that road meets National Highway 16.",
+    "te": "బస్ షెల్టర్ జొన్నాడ వైపు వెళ్లే రోడ్డు మీద ఉంది. జొన్నాడ దగ్గర ఆ రోడ్డు జాతీయ రహదారి 16ను కలుస్తుంది."
    },
    "at": [
     81.9273,
@@ -336,10 +356,12 @@
  },
  "read": {
   "tour": {
-   "by": "a8"
+   "by": "a8",
+   "checked_by": "a1"
   },
   "ride": {
-   "by": "a8"
+   "by": "a8",
+   "checked_by": "a1"
   }
  },
  "pages": [

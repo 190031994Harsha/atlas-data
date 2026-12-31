@@ -9,7 +9,8 @@
     82.61645,
     17.66326
    ],
-   "by": "a8"
+   "by": "a8",
+   "checked_by": "a1"
   },
   {
    "id": "o:n7114008143",
@@ -20,7 +21,8 @@
     82.61067,
     17.6728
    ],
-   "by": "a8"
+   "by": "a8",
+   "checked_by": "a1"
   },
   {
    "id": "o:n13296577337",
@@ -30,7 +32,8 @@
     82.61047,
     17.66613
    ],
-   "by": "a8"
+   "by": "a8",
+   "checked_by": "a1"
   },
   {
    "id": "o:n13070371160",
@@ -41,7 +44,8 @@
     82.61052,
     17.66537
    ],
-   "by": "a8"
+   "by": "a8",
+   "checked_by": "a1"
   },
   {
    "id": "o:n13953436832",
@@ -52,18 +56,20 @@
     82.61256,
     17.66563
    ],
-   "by": "a8"
+   "by": "a8",
+   "checked_by": "a1"
   },
   {
    "id": "o:w510267553",
    "en": "Head Post Office",
-   "te": "ప్రధాన పోస్టాఫీసు",
+   "te": "హెడ్ పోస్టాఫీసు",
    "k": "office",
    "at": [
     82.61591,
     17.66
    ],
-   "by": "a8"
+   "by": "a8",
+   "checked_by": "a1"
   },
   {
    "id": "o:w1122030994",
@@ -74,7 +80,8 @@
     82.60262,
     17.68645
    ],
-   "by": "a8"
+   "by": "a8",
+   "checked_by": "a1"
   },
   {
    "id": "o:w1561494973",
@@ -85,7 +92,8 @@
     82.60322,
     17.68726
    ],
-   "by": "a8"
+   "by": "a8",
+   "checked_by": "a1"
   },
   {
    "id": "o:w1486463018",
@@ -96,7 +104,8 @@
     82.59306,
     17.67667
    ],
-   "by": "a8"
+   "by": "a8",
+   "checked_by": "a1"
   },
   {
    "id": "o:w510267537",
@@ -107,7 +116,8 @@
     82.61692,
     17.66331
    ],
-   "by": "a8"
+   "by": "a8",
+   "checked_by": "a1"
   },
   {
    "id": "o:w1122005561",
@@ -118,7 +128,8 @@
     82.61223,
     17.66811
    ],
-   "by": "a8"
+   "by": "a8",
+   "checked_by": "a1"
   },
   {
    "id": "o:n10262056324",
@@ -129,7 +140,8 @@
     82.61898,
     17.66248
    ],
-   "by": "a8"
+   "by": "a8",
+   "checked_by": "a1"
   },
   {
    "id": "o:w510267533",
@@ -139,7 +151,8 @@
     82.61711,
     17.66291
    ],
-   "by": "a8"
+   "by": "a8",
+   "checked_by": "a1"
   }
  ],
  "quarters": [
@@ -150,7 +163,8 @@
     82.6293,
     17.66124
    ],
-   "by": "a8"
+   "by": "a8",
+   "checked_by": "a1"
   },
   {
    "en": "BC Colony",
@@ -159,7 +173,8 @@
     82.62589,
     17.66337
    ],
-   "by": "a8"
+   "by": "a8",
+   "checked_by": "a1"
   },
   {
    "en": "Saradha Nagar",
@@ -167,7 +182,8 @@
     82.61494,
     17.6604
    ],
-   "by": "a8"
+   "by": "a8",
+   "checked_by": "a1"
   },
   {
    "en": "Sivapuram",
@@ -175,7 +191,8 @@
     82.60466,
     17.67075
    ],
-   "by": "a8"
+   "by": "a8",
+   "checked_by": "a1"
   },
   {
    "en": "Ayyannapalem",
@@ -183,7 +200,8 @@
     82.58996,
     17.67819
    ],
-   "by": "a8"
+   "by": "a8",
+   "checked_by": "a1"
   },
   {
    "en": "Kotta Lakshmipuram",
@@ -191,7 +209,8 @@
     82.6258,
     17.68012
    ],
-   "by": "a8"
+   "by": "a8",
+   "checked_by": "a1"
   },
   {
    "en": "Rama Lakshmipuram",
@@ -199,7 +218,8 @@
     82.63415,
     17.6699
    ],
-   "by": "a8"
+   "by": "a8",
+   "checked_by": "a1"
   }
  ],
  "facts": [
@@ -209,7 +229,8 @@
    "as_of": "2012",
    "kind": "reported",
    "page": 0,
-   "by": "a8"
+   "by": "a8",
+   "checked_by": "a1"
   },
   {
    "en": "It is the headquarters of a revenue division in Anakapalli district.",
@@ -217,7 +238,8 @@
    "as_of": "2026",
    "kind": "reported",
    "page": 1,
-   "by": "a8"
+   "by": "a8",
+   "checked_by": "a1"
   },
   {
    "en": "The railway station named Narsipatnam Road is about 30 km from the town.",
@@ -225,7 +247,8 @@
    "as_of": "2026",
    "kind": "reported",
    "page": 2,
-   "by": "a8"
+   "by": "a8",
+   "checked_by": "a1"
   },
   {
    "en": "In earlier times the way to the hill places Chintapalli, Sileru and Paderu led through Narsipatnam.",
@@ -233,7 +256,8 @@
    "as_of": "2026",
    "kind": "reported",
    "page": 2,
-   "by": "a8"
+   "by": "a8",
+   "checked_by": "a1"
   }
  ],
  "projects": [
@@ -403,10 +427,12 @@
  },
  "read": {
   "tour": {
-   "by": "a8"
+   "by": "a8",
+   "checked_by": "a1"
   },
   "ride": {
-   "by": "a8"
+   "by": "a8",
+   "checked_by": "a1"
   }
  },
  "pages": [

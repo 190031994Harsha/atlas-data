@@ -9,7 +9,8 @@
     80.28949,
     16.77442
    ],
-   "by": "a8"
+   "by": "a8",
+   "checked_by": "a1"
   },
   {
    "id": "o:w1499896434",
@@ -20,7 +21,8 @@
     80.28518,
     16.77081
    ],
-   "by": "a8"
+   "by": "a8",
+   "checked_by": "a1"
   },
   {
    "id": "o:w1436669406",
@@ -30,7 +32,8 @@
     80.28336,
     16.77075
    ],
-   "by": "a8"
+   "by": "a8",
+   "checked_by": "a1"
   },
   {
    "id": "o:w1500230019",
@@ -40,7 +43,8 @@
     80.29275,
     16.77112
    ],
-   "by": "a8"
+   "by": "a8",
+   "checked_by": "a1"
   },
   {
    "id": "o:w1284622244",
@@ -50,7 +54,8 @@
     80.26903,
     16.76816
    ],
-   "by": "a8"
+   "by": "a8",
+   "checked_by": "a1"
   },
   {
    "id": "o:w1486463485",
@@ -61,7 +66,8 @@
     80.27328,
     16.77575
    ],
-   "by": "a8"
+   "by": "a8",
+   "checked_by": "a1"
   },
   {
    "id": "o:w1436664815",
@@ -72,7 +78,8 @@
     80.2863,
     16.77549
    ],
-   "by": "a8"
+   "by": "a8",
+   "checked_by": "a1"
   },
   {
    "id": "o:n13737272970",
@@ -83,18 +90,20 @@
     80.28214,
     16.76534
    ],
-   "by": "a8"
+   "by": "a8",
+   "checked_by": "a1"
   },
   {
    "id": "o:n13335602099",
    "en": "Vijaya Talkies",
-   "te": "విజయా టాకీస్",
+   "te": "విజయ టాకీస్",
    "k": "hall",
    "at": [
     80.28696,
     16.76908
    ],
-   "by": "a8"
+   "by": "a8",
+   "checked_by": "a1"
   },
   {
    "id": "o:w1454105616",
@@ -104,7 +113,8 @@
     80.29096,
     16.76835
    ],
-   "by": "a8"
+   "by": "a8",
+   "checked_by": "a1"
   }
  ],
  "quarters": [
@@ -115,7 +125,8 @@
     80.27376,
     16.7898
    ],
-   "by": "a8"
+   "by": "a8",
+   "checked_by": "a1"
   },
   {
    "en": "Chandapuram",
@@ -124,7 +135,8 @@
     80.27505,
     16.75772
    ],
-   "by": "a8"
+   "by": "a8",
+   "checked_by": "a1"
   }
  ],
  "facts": [
@@ -134,7 +146,8 @@
    "as_of": "2011",
    "kind": "reported",
    "page": 0,
-   "by": "a8"
+   "by": "a8",
+   "checked_by": "a1"
   },
   {
    "en": "Nandigama is the headquarters of a revenue division of 7 mandals, formed on 4 April 2022.",
@@ -142,15 +155,8 @@
    "as_of": "2022",
    "kind": "reported",
    "page": 1,
-   "by": "a8"
-  },
-  {
-   "en": "Rice and pulses are among the goods produced here.",
-   "te": "ఇక్కడ బియ్యం, పప్పులు ఉత్పత్తి అవుతాయి.",
-   "as_of": "2026",
-   "kind": "reported",
-   "page": 2,
-   "by": "a8"
+   "by": "a8",
+   "checked_by": "a1"
   }
  ],
  "ride": {
@@ -212,7 +218,8 @@
  },
  "read": {
   "ride": {
-   "by": "a8"
+   "by": "a8",
+   "checked_by": "a1"
   }
  },
  "pages": [
@@ -226,12 +233,6 @@
    "title": "Nandigama revenue division",
    "publisher": "Wikimedia contributors",
    "url": "https://en.wikipedia.org/wiki/Nandigama_revenue_division",
-   "opened": "2026-12-31"
-  },
-  {
-   "title": "నందిగామ (Telugu Wikipedia)",
-   "publisher": "Wikimedia contributors",
-   "url": "https://te.wikipedia.org/wiki/%E0%B0%A8%E0%B0%82%E0%B0%A6%E0%B0%BF%E0%B0%97%E0%B0%BE%E0%B0%AE",
    "opened": "2026-12-31"
   }
  ]
