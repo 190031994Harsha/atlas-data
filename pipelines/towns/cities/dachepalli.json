@@ -1,0 +1,281 @@
+{
+ "places": [
+  {
+   "id": "o:n738225624",
+   "en": "Nadikudi Junction railway station",
+   "te": "నడికుడి జంక్షన్ రైల్వే స్టేషన్",
+   "k": "rail",
+   "at": [
+    79.7248,
+    16.59083
+   ],
+   "by": "a4"
+  },
+  {
+   "id": "o:n10833689932",
+   "en": "Dachepalli bus stand",
+   "te": "దాచేపల్లి బస్టాండ్",
+   "k": "bus",
+   "at": [
+    79.74339,
+    16.59181
+   ],
+   "by": "a4"
+  },
+  {
+   "id": "o:w1254795751",
+   "en": "AP Model School",
+   "te": "ఏపీ మోడల్ స్కూల్",
+   "k": "learn",
+   "at": [
+    79.74221,
+    16.60291
+   ],
+   "by": "a4"
+  }
+ ],
+ "quarters": [
+  {
+   "en": "Nadikudi",
+   "te": "నడికుడి",
+   "at": [
+    79.71733,
+    16.59419
+   ],
+   "by": "a4"
+  },
+  {
+   "en": "Gamalapadu",
+   "te": "గామాలపాడు",
+   "at": [
+    79.71439,
+    16.61218
+   ],
+   "by": "a4"
+  },
+  {
+   "en": "Kesanupalli",
+   "at": [
+    79.74001,
+    16.58236
+   ],
+   "by": "a4"
+  },
+  {
+   "en": "Irekepalli",
+   "at": [
+    79.71216,
+    16.60669
+   ],
+   "by": "a4"
+  }
+ ],
+ "facts": [
+  {
+   "en": "Limestone is found all around the town.",
+   "te": "ఊరి చుట్టూ సున్నపురాయి దొరుకుతుంది.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 0,
+   "by": "a4"
+  },
+  {
+   "en": "The railway from Guntur to Macherla through Nadikudi opened in 1930. The line from Bibinagar to Nadikudi opened in 1989.",
+   "te": "నడికుడి మీదుగా గుంటూరు–మాచెర్ల రైలు మార్గం 1930లో ప్రారంభమైంది. బీబీనగర్–నడికుడి మార్గం 1989లో ప్రారంభమైంది.",
+   "as_of": "1989",
+   "kind": "reported",
+   "page": 2,
+   "by": "a4"
+  },
+  {
+   "en": "Dachepalli became a nagar panchayat in January 2020.",
+   "te": "దాచేపల్లి 2020 జనవరిలో నగర పంచాయతీ అయింది.",
+   "as_of": "2020",
+   "kind": "reported",
+   "page": 3,
+   "by": "a4"
+  }
+ ],
+ "projects": [
+  "p:nadikude-srikalahasti-line"
+ ],
+ "tour": [
+  {
+   "title": {
+    "en": "Limestone country",
+    "te": "సున్నపురాయి నేల"
+   },
+   "text": {
+    "en": "Limestone is found all around this town. The highway from Narketpally to Addanki runs through the middle of it.",
+    "te": "ఈ ఊరి చుట్టూ సున్నపురాయి దొరుకుతుంది. నార్కట్‌పల్లి–అద్దంకి రహదారి ఊరి మధ్య నుంచి వెళ్తుంది."
+   },
+   "at": [
+    79.735,
+    16.594
+   ],
+   "zoom": 13.5,
+   "pitch": 45,
+   "bearing": 0,
+   "pages": [
+    0,
+    "src:osm"
+   ]
+  },
+  {
+   "title": {
+    "en": "Nadikudi Junction",
+    "te": "నడికుడి జంక్షన్"
+   },
+   "text": {
+    "en": "Two railways meet at Nadikudi. Trains have run from Guntur to Macherla since 1930; the line from Bibinagar, near Hyderabad, opened in 1989.",
+    "te": "నడికుడిలో రెండు రైలు మార్గాలు కలుస్తాయి. గుంటూరు–మాచెర్ల మార్గం 1930లో, హైదరాబాద్ దగ్గరి బీబీనగర్ నుంచి వచ్చే మార్గం 1989లో ప్రారంభమయ్యాయి."
+   },
+   "at": [
+    79.7248,
+    16.5908
+   ],
+   "zoom": 15.8,
+   "pitch": 55,
+   "bearing": 20,
+   "pages": [
+    1,
+    2
+   ],
+   "spot": "o:n738225624"
+  },
+  {
+   "title": {
+    "en": "Highway bridge",
+    "te": "రహదారి వంతెన"
+   },
+   "text": {
+    "en": "Can you find the bridge in the middle of the town? It carries the highway for about 170 m.",
+    "te": "ఊరి మధ్యలోని వంతెన కనిపిస్తోందా? దాని మీదుగా రహదారి సుమారు 170 మీ. సాగుతుంది."
+   },
+   "at": [
+    79.7374,
+    16.5943
+   ],
+   "zoom": 16.5,
+   "pitch": 58,
+   "bearing": 30,
+   "pages": [
+    "src:osm"
+   ]
+  },
+  {
+   "title": {
+    "en": "AP Model School",
+    "te": "ఏపీ మోడల్ స్కూల్"
+   },
+   "text": {
+    "en": "North of the town centre stands the AP Model School. Dachepalli itself became a nagar panchayat in January 2020.",
+    "te": "ఊరి మధ్య నుంచి ఉత్తరం వైపున ఏపీ మోడల్ స్కూల్ ఉంది. దాచేపల్లి 2020 జనవరిలో నగర పంచాయతీ అయింది."
+   },
+   "at": [
+    79.7422,
+    16.6029
+   ],
+   "zoom": 16.2,
+   "pitch": 55,
+   "bearing": 0,
+   "pages": [
+    3,
+    "src:osm"
+   ],
+   "spot": "o:w1254795751"
+  }
+ ],
+ "ride": {
+  "via": [
+   [
+    79.725564,
+    16.601098
+   ],
+   [
+    79.732495,
+    16.596225
+   ],
+   [
+    79.73665,
+    16.594408
+   ],
+   [
+    79.743323,
+    16.592248
+   ],
+   [
+    79.755943,
+    16.586114
+   ]
+  ],
+  "say": [
+   {
+    "at": [
+     79.725564,
+     16.601098
+    ],
+    "en": "Highway from Narketpally",
+    "te": "నార్కట్‌పల్లి నుంచి వచ్చే రహదారి"
+   },
+   {
+    "at": [
+     79.7374,
+     16.5943
+    ],
+    "en": "Highway bridge",
+    "te": "రహదారి వంతెన"
+   },
+   {
+    "at": [
+     79.74339,
+     16.59181
+    ],
+    "en": "Dachepalli bus stand",
+    "te": "దాచేపల్లి బస్టాండ్"
+   },
+   {
+    "at": [
+     79.755943,
+     16.586114
+    ],
+    "en": "Towards Piduguralla",
+    "te": "పిడుగురాళ్ల వైపు"
+   }
+  ]
+ },
+ "read": {
+  "tour": {
+   "by": "a4"
+  },
+  "ride": {
+   "by": "a4"
+  }
+ },
+ "pages": [
+  {
+   "title": "Dachepalle",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Dachepalle",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Nadikudi railway station",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Nadikudi_Junction_railway_station",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Pagidipalli–Nallapadu section",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Pagidipalli%E2%80%93Nallapadu_section",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Nadikudi",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Nadikudi",
+   "opened": "2026-12-31"
+  }
+ ]
+}

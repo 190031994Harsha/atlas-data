@@ -1,0 +1,459 @@
+{
+ "places": [
+  {
+   "id": "o:n1489699708",
+   "en": "Narasaraopet railway station",
+   "te": "నరసరావుపేట రైల్వే స్టేషన్",
+   "k": "rail",
+   "at": [
+    80.04038,
+    16.23013
+   ],
+   "by": "a4"
+  },
+  {
+   "id": "o:n10833689997",
+   "en": "APSRTC bus stand",
+   "te": "ఆర్టీసీ బస్టాండ్",
+   "k": "bus",
+   "at": [
+    80.05037,
+    16.22755
+   ],
+   "by": "a4"
+  },
+  {
+   "id": "o:n7113913950",
+   "en": "Area Hospital",
+   "te": "ఏరియా ఆసుపత్రి",
+   "k": "health",
+   "at": [
+    80.04851,
+    16.23584
+   ],
+   "by": "a4"
+  },
+  {
+   "id": "o:w1247606154",
+   "en": "Town Hall",
+   "te": "టౌన్ హాల్",
+   "k": "hall",
+   "at": [
+    80.0458,
+    16.23128
+   ],
+   "by": "a4"
+  },
+  {
+   "id": "o:n11005327506",
+   "en": "Head Post Office",
+   "te": "ప్రధాన పోస్టాఫీసు",
+   "k": "office",
+   "at": [
+    80.04288,
+    16.23198
+   ],
+   "by": "a4"
+  },
+  {
+   "id": "o:w565067936",
+   "en": "Sri Subbaraya and Narayana College",
+   "te": "శ్రీ సుబ్బరాయ అండ్ నారాయణ కళాశాల",
+   "k": "learn",
+   "at": [
+    80.04024,
+    16.23755
+   ],
+   "by": "a4"
+  },
+  {
+   "id": "o:w565066193",
+   "en": "PNC and KR College",
+   "k": "learn",
+   "at": [
+    80.03973,
+    16.2402
+   ],
+   "by": "a4"
+  },
+  {
+   "id": "o:w565062181",
+   "en": "Municipal High School",
+   "te": "మున్సిపల్ హైస్కూల్",
+   "k": "learn",
+   "at": [
+    80.03864,
+    16.24004
+   ],
+   "by": "a4"
+  },
+  {
+   "id": "o:w565323326",
+   "en": "Kodela Siva Prasada Rao Stadium",
+   "te": "కోడెల శివప్రసాదరావు స్టేడియం",
+   "k": "stadium",
+   "at": [
+    80.05538,
+    16.24924
+   ],
+   "by": "a4"
+  },
+  {
+   "id": "o:n5449809623",
+   "en": "RTO Office",
+   "te": "ఆర్టీవో కార్యాలయం",
+   "k": "office",
+   "at": [
+    80.07497,
+    16.23952
+   ],
+   "by": "a4"
+  },
+  {
+   "id": "o:w565318935",
+   "en": "ISKCON Temple",
+   "te": "ఇస్కాన్ గుడి",
+   "k": "worship",
+   "at": [
+    80.05287,
+    16.24507
+   ],
+   "by": "a4"
+  },
+  {
+   "id": "o:n5444685822",
+   "en": "Islampet Mosque",
+   "te": "ఇస్లాంపేట మసీదు",
+   "k": "worship",
+   "at": [
+    80.05803,
+    16.2325
+   ],
+   "by": "a4"
+  },
+  {
+   "id": "o:w565330224",
+   "en": "Ayyappa Swamy Temple",
+   "te": "అయ్యప్పస్వామి గుడి",
+   "k": "worship",
+   "at": [
+    80.05749,
+    16.25364
+   ],
+   "by": "a4"
+  },
+  {
+   "id": "o:w615638363",
+   "en": "Sai Baba Temple",
+   "te": "సాయిబాబా గుడి",
+   "k": "worship",
+   "at": [
+    80.05515,
+    16.25768
+   ],
+   "by": "a4"
+  }
+ ],
+ "quarters": [
+  {
+   "en": "Arundelpet",
+   "at": [
+    80.0366,
+    16.23933
+   ],
+   "by": "a4"
+  },
+  {
+   "en": "Barampeta",
+   "at": [
+    80.05272,
+    16.24597
+   ],
+   "by": "a4"
+  },
+  {
+   "en": "Islampet",
+   "at": [
+    80.05447,
+    16.22747
+   ],
+   "by": "a4"
+  },
+  {
+   "en": "Prakash Nagar",
+   "at": [
+    80.04832,
+    16.23069
+   ],
+   "by": "a4"
+  },
+  {
+   "en": "Ramreddypet",
+   "at": [
+    80.04563,
+    16.24337
+   ],
+   "by": "a4"
+  },
+  {
+   "en": "Lingamguntla",
+   "at": [
+    80.03244,
+    16.22171
+   ],
+   "by": "a4"
+  },
+  {
+   "en": "NGO Colony",
+   "at": [
+    80.04184,
+    16.24384
+   ],
+   "by": "a4"
+  },
+  {
+   "en": "Babapet",
+   "at": [
+    80.05869,
+    16.23221
+   ],
+   "by": "a4"
+  }
+ ],
+ "facts": [
+  {
+   "en": "Narasaraopet has been the headquarters of Palnadu district since 4 April 2022.",
+   "te": "2022 ఏప్రిల్ 4 నుంచి నరసరావుపేట పల్నాడు జిల్లా కేంద్రం.",
+   "as_of": "2022",
+   "kind": "reported",
+   "page": 0,
+   "by": "a4"
+  },
+  {
+   "en": "The municipality was formed in 1915.",
+   "te": "మున్సిపాలిటీ 1915లో ఏర్పడింది.",
+   "as_of": "1915",
+   "kind": "reported",
+   "page": 1,
+   "by": "a4"
+  },
+  {
+   "en": "A large fair is held at Kotappakonda hill near the town on Mahasivaratri.",
+   "te": "మహాశివరాత్రికి ఊరి దగ్గరున్న కోటప్పకొండలో పెద్ద తిరునాళ్ల జరుగుతుంది.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 1,
+   "by": "a4"
+  }
+ ],
+ "projects": [],
+ "tour": [
+  {
+   "title": {
+    "en": "A district headquarters",
+    "te": "జిల్లా కేంద్రం"
+   },
+   "text": {
+    "en": "Palnadu district was formed on 4 April 2022, with Narasaraopet as its headquarters. The town has had a municipality since 1915.",
+    "te": "పల్నాడు జిల్లా 2022 ఏప్రిల్ 4న నరసరావుపేట కేంద్రంగా ఏర్పడింది. ఇక్కడ 1915 నుంచి మున్సిపాలిటీ ఉంది."
+   },
+   "at": [
+    80.048,
+    16.233
+   ],
+   "zoom": 13.4,
+   "pitch": 45,
+   "bearing": 0,
+   "pages": [
+    0,
+    1
+   ]
+  },
+  {
+   "title": {
+    "en": "The railway station",
+    "te": "రైల్వే స్టేషన్"
+   },
+   "text": {
+    "en": "The station stands on the line between Nallapadu, near Guntur, and Nandyal. Can you follow the tracks?",
+    "te": "ఈ స్టేషన్ గుంటూరు దగ్గరి నల్లపాడు, నంద్యాల మధ్య రైలు మార్గంలో ఉంది. పట్టాలు ఎటు వెళ్తున్నాయో చూడండి."
+   },
+   "at": [
+    80.0404,
+    16.2301
+   ],
+   "zoom": 16,
+   "pitch": 55,
+   "bearing": 20,
+   "pages": [
+    1
+   ],
+   "spot": "o:n1489699708"
+  },
+  {
+   "title": {
+    "en": "A long bridge",
+    "te": "పొడవైన వంతెన"
+   },
+   "text": {
+    "en": "In the east of the town a road runs on a bridge for about 630 m. Can you find both ends?",
+    "te": "ఊరి తూర్పు వైపున ఒక రోడ్డు సుమారు 630 మీ. వంతెన మీదుగా వెళ్తుంది. దాని రెండు చివరలు కనిపిస్తున్నాయా?"
+   },
+   "at": [
+    80.0531,
+    16.2328
+   ],
+   "zoom": 16,
+   "pitch": 58,
+   "bearing": -20,
+   "pages": [
+    "src:osm"
+   ]
+  },
+  {
+   "title": {
+    "en": "Two colleges",
+    "te": "రెండు కళాశాలలు"
+   },
+   "text": {
+    "en": "Sri Subbaraya and Narayana College and PNC and KR College stand close to each other in the west of the town. The first of them began in 1950.",
+    "te": "శ్రీ సుబ్బరాయ అండ్ నారాయణ కళాశాల, పీఎన్‌సీ అండ్ కేఆర్ కళాశాల ఊరి పడమర వైపున దగ్గర దగ్గరే ఉన్నాయి. మొదటిది 1950లో మొదలైంది."
+   },
+   "at": [
+    80.04,
+    16.2388
+   ],
+   "zoom": 16,
+   "pitch": 55,
+   "bearing": 0,
+   "pages": [
+    2,
+    "src:osm"
+   ],
+   "spot": "o:w565067936"
+  },
+  {
+   "title": {
+    "en": "Stadium",
+    "te": "స్టేడియం"
+   },
+   "text": {
+    "en": "The town stadium lies in the north, beside the road to Sattenapalle.",
+    "te": "ఊరి స్టేడియం ఉత్తరం వైపున, సత్తెనపల్లి రోడ్డు పక్కన ఉంది."
+   },
+   "at": [
+    80.0554,
+    16.2492
+   ],
+   "zoom": 16,
+   "pitch": 55,
+   "bearing": 20,
+   "pages": [
+    "src:osm"
+   ],
+   "spot": "o:w565323326"
+  }
+ ],
+ "ride": {
+  "via": [
+   [
+    80.049807,
+    16.2245
+   ],
+   [
+    80.052206,
+    16.230119
+   ],
+   [
+    80.053697,
+    16.234169
+   ],
+   [
+    80.054396,
+    16.237269
+   ],
+   [
+    80.055059,
+    16.240938
+   ],
+   [
+    80.056387,
+    16.246875
+   ],
+   [
+    80.0569,
+    16.2498
+   ]
+  ],
+  "say": [
+   {
+    "at": [
+     80.05037,
+     16.22755
+    ],
+    "en": "APSRTC bus stand",
+    "te": "ఆర్టీసీ బస్టాండ్"
+   },
+   {
+    "at": [
+     80.053307,
+     16.2331
+    ],
+    "en": "Road bridge",
+    "te": "రోడ్డు వంతెన"
+   },
+   {
+    "at": [
+     80.054396,
+     16.237269
+    ],
+    "en": "Road to Sattenapalle",
+    "te": "సత్తెనపల్లి రోడ్డు"
+   },
+   {
+    "at": [
+     80.05287,
+     16.24507
+    ],
+    "en": "ISKCON Temple",
+    "te": "ఇస్కాన్ గుడి"
+   },
+   {
+    "at": [
+     80.05538,
+     16.24924
+    ],
+    "en": "Stadium",
+    "te": "స్టేడియం"
+   }
+  ]
+ },
+ "read": {
+  "tour": {
+   "by": "a4"
+  },
+  "ride": {
+   "by": "a4"
+  }
+ },
+ "pages": [
+  {
+   "title": "Palnadu district",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Palnadu_district",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Narasaraopet",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Narasaraopet",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "నరసరావుపేట (Telugu Wikipedia)",
+   "publisher": "Wikimedia contributors",
+   "url": "https://te.wikipedia.org/wiki/%E0%B0%A8%E0%B0%B0%E0%B0%B8%E0%B0%B0%E0%B0%BE%E0%B0%B5%E0%B1%81%E0%B0%AA%E0%B1%87%E0%B0%9F",
+   "opened": "2026-12-31"
+  }
+ ]
+}

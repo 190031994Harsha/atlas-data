@@ -1,0 +1,345 @@
+{
+ "places": [
+  {
+   "id": "o:n10833811960",
+   "en": "APSRTC bus stand",
+   "te": "ఆర్టీసీ బస్టాండ్",
+   "k": "bus",
+   "at": [
+    80.16829,
+    16.09836
+   ],
+   "by": "a4"
+  },
+  {
+   "id": "o:n10833811956",
+   "en": "Four Road Junction",
+   "te": "నాలుగు రోడ్ల కూడలి",
+   "k": "circle",
+   "at": [
+    80.16108,
+    16.08621
+   ],
+   "by": "a4"
+  },
+  {
+   "id": "o:w1247322356",
+   "en": "Chundi Ranganayakulu College",
+   "k": "learn",
+   "at": [
+    80.17967,
+    16.11703
+   ],
+   "by": "a4"
+  },
+  {
+   "id": "o:w1186653428",
+   "en": "Ayyappa Temple",
+   "te": "అయ్యప్పస్వామి గుడి",
+   "k": "worship",
+   "at": [
+    80.15718,
+    16.0796
+   ],
+   "by": "a4"
+  },
+  {
+   "id": "o:w278815994",
+   "en": "Kotamma Cheruvu",
+   "k": "water",
+   "at": [
+    80.18303,
+    16.09004
+   ],
+   "by": "a4"
+  },
+  {
+   "id": "o:n6865474594",
+   "en": "Sub Registrar Office",
+   "te": "సబ్ రిజిస్ట్రార్ కార్యాలయం",
+   "k": "office",
+   "at": [
+    80.16833,
+    16.09198
+   ],
+   "by": "a4"
+  },
+  {
+   "id": "o:n11021339813",
+   "en": "Sreenivas Theatre",
+   "k": "hall",
+   "at": [
+    80.16493,
+    16.09444
+   ],
+   "by": "a4"
+  }
+ ],
+ "quarters": [
+  {
+   "en": "Purushottapatnam",
+   "te": "పురుషోత్తమపట్నం",
+   "at": [
+    80.15309,
+    16.08672
+   ],
+   "by": "a4"
+  },
+  {
+   "en": "Pandaripuram",
+   "at": [
+    80.15825,
+    16.08951
+   ],
+   "by": "a4"
+  },
+  {
+   "en": "Pasumarru",
+   "te": "పసుమర్రు",
+   "at": [
+    80.18308,
+    16.06873
+   ],
+   "by": "a4"
+  },
+  {
+   "en": "Raganapalem",
+   "at": [
+    80.16374,
+    16.08221
+   ],
+   "by": "a4"
+  },
+  {
+   "en": "Subhani Nagar",
+   "at": [
+    80.16238,
+    16.08372
+   ],
+   "by": "a4"
+  },
+  {
+   "en": "NTR Colony",
+   "at": [
+    80.16117,
+    16.10338
+   ],
+   "by": "a4"
+  },
+  {
+   "en": "CR Colony",
+   "at": [
+    80.16937,
+    16.10033
+   ],
+   "by": "a4"
+  },
+  {
+   "en": "Samba Siva Nagar",
+   "at": [
+    80.16174,
+    16.09539
+   ],
+   "by": "a4"
+  }
+ ],
+ "facts": [
+  {
+   "en": "The municipality was formed in 1964.",
+   "te": "మున్సిపాలిటీ 1964లో ఏర్పడింది.",
+   "as_of": "1964",
+   "kind": "reported",
+   "page": 0,
+   "by": "a4"
+  },
+  {
+   "en": "The town has no railway and depends mostly on roads. Narasaraopet station is about 21 km away.",
+   "te": "ఊరికి రైలు మార్గం లేదు; రాకపోకలు ఎక్కువగా రోడ్ల మీదే. నరసరావుపేట స్టేషన్ సుమారు 21 కి.మీ. దూరంలో ఉంది.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 0,
+   "by": "a4"
+  },
+  {
+   "en": "National Highway 167A links the town with Piduguralla, Narasaraopet and Chirala.",
+   "te": "జాతీయ రహదారి 167ఏ ఈ ఊరిని పిడుగురాళ్ల, నరసరావుపేట, చీరాలతో కలుపుతుంది.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 1,
+   "by": "a4"
+  }
+ ],
+ "projects": [
+  "p:chilakaluripet-nekarikallu-road"
+ ],
+ "tour": [
+  {
+   "title": {
+    "en": "A town of roads",
+    "te": "రోడ్ల ఊరు"
+   },
+   "text": {
+    "en": "No railway reaches this town: it depends mostly on its roads. Can you follow National Highway 16 along the western side?",
+    "te": "ఈ ఊరికి రైలు మార్గం లేదు; రాకపోకలు ఎక్కువగా రోడ్ల మీదే. పడమర వైపున వెళ్లే జాతీయ రహదారి 16 కనిపిస్తోందా?"
+   },
+   "at": [
+    80.1625,
+    16.095
+   ],
+   "zoom": 13.4,
+   "pitch": 45,
+   "bearing": 0,
+   "pages": [
+    0,
+    "src:osm"
+   ]
+  },
+  {
+   "title": {
+    "en": "Four Road Junction",
+    "te": "నాలుగు రోడ్ల కూడలి"
+   },
+   "text": {
+    "en": "At the Four Road Junction, Main Road crosses the road to Kotappakonda and the road to Pedanandipadu.",
+    "te": "నాలుగు రోడ్ల కూడలిలో మెయిన్ రోడ్డును కోటప్పకొండ రోడ్డు, పెదనందిపాడు రోడ్డు కలుస్తాయి."
+   },
+   "at": [
+    80.1612,
+    16.0861
+   ],
+   "zoom": 16.4,
+   "pitch": 55,
+   "bearing": 20,
+   "pages": [
+    "src:osm"
+   ],
+   "spot": "o:n10833811956"
+  },
+  {
+   "title": {
+    "en": "APSRTC bus stand",
+    "te": "ఆర్టీసీ బస్టాండ్"
+   },
+   "text": {
+    "en": "Where do you go for a train? Narasaraopet station is about 21 km away. In the town itself there is the APSRTC bus stand.",
+    "te": "రైలు ఎక్కాలంటే? నరసరావుపేట స్టేషన్ సుమారు 21 కి.మీ. దూరంలో ఉంది. ఊళ్లో ఉన్నది ఆర్టీసీ బస్టాండ్."
+   },
+   "at": [
+    80.1683,
+    16.0984
+   ],
+   "zoom": 16.4,
+   "pitch": 55,
+   "bearing": -20,
+   "pages": [
+    0,
+    "src:osm"
+   ],
+   "spot": "o:n10833811960"
+  },
+  {
+   "title": {
+    "en": "The northern end",
+    "te": "ఉత్తరం వైపు"
+   },
+   "text": {
+    "en": "Chundi Ranganayakulu College stands at the northern end of the town, near Ganapavaram.",
+    "te": "చుండి రంగనాయకులు కళాశాల ఊరికి ఉత్తరం చివర, గణపవరం దగ్గర ఉంది."
+   },
+   "at": [
+    80.1797,
+    16.117
+   ],
+   "zoom": 15.8,
+   "pitch": 55,
+   "bearing": 0,
+   "pages": [
+    "src:osm"
+   ],
+   "spot": "o:w1247322356"
+  }
+ ],
+ "ride": {
+  "via": [
+   [
+    80.158946,
+    16.081768
+   ],
+   [
+    80.161247,
+    16.086089
+   ],
+   [
+    80.163633,
+    16.090944
+   ],
+   [
+    80.165539,
+    16.094686
+   ],
+   [
+    80.16861,
+    16.100586
+   ],
+   [
+    80.170474,
+    16.104361
+   ]
+  ],
+  "say": [
+   {
+    "at": [
+     80.158946,
+     16.081768
+    ],
+    "en": "Main Road",
+    "te": "మెయిన్ రోడ్"
+   },
+   {
+    "at": [
+     80.16108,
+     16.08621
+    ],
+    "en": "Four Road Junction",
+    "te": "నాలుగు రోడ్ల కూడలి"
+   },
+   {
+    "at": [
+     80.16493,
+     16.09444
+    ],
+    "en": "Sreenivas Theatre"
+   },
+   {
+    "at": [
+     80.16829,
+     16.09836
+    ],
+    "en": "APSRTC bus stand",
+    "te": "ఆర్టీసీ బస్టాండ్"
+   }
+  ]
+ },
+ "read": {
+  "tour": {
+   "by": "a4"
+  },
+  "ride": {
+   "by": "a4"
+  }
+ },
+ "pages": [
+  {
+   "title": "Chilakaluripet",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Chilakaluripet",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "National Highway 167A (India)",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/National_Highway_167A_%28India%29",
+   "opened": "2026-12-31"
+  }
+ ]
+}

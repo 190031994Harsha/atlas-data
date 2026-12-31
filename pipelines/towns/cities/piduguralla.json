@@ -1,0 +1,386 @@
+{
+ "places": [
+  {
+   "id": "o:n2525377534",
+   "en": "Piduguralla railway station",
+   "te": "పిడుగురాళ్ల రైల్వే స్టేషన్",
+   "k": "rail",
+   "at": [
+    79.87687,
+    16.47823
+   ],
+   "by": "a4"
+  },
+  {
+   "id": "o:n10833689949",
+   "en": "APSRTC bus stand",
+   "te": "ఆర్టీసీ బస్టాండ్",
+   "k": "bus",
+   "at": [
+    79.87762,
+    16.48174
+   ],
+   "by": "a4"
+  },
+  {
+   "id": "o:n5445527423",
+   "en": "Vegetable market",
+   "te": "కూరగాయల మార్కెట్",
+   "k": "market",
+   "at": [
+    79.88476,
+    16.48144
+   ],
+   "by": "a4"
+  },
+  {
+   "id": "o:n5451448966",
+   "en": "Mandal Revenue Office (MRO)",
+   "te": "ఎమ్మార్వో కార్యాలయం",
+   "k": "office",
+   "at": [
+    79.89796,
+    16.47857
+   ],
+   "by": "a4"
+  },
+  {
+   "id": "ov:34d398ca-087e-4e9e-a6f8-704a6eb7783a",
+   "en": "Municipal Office",
+   "te": "మున్సిపల్ కార్యాలయం",
+   "k": "office",
+   "at": [
+    79.88285,
+    16.47897
+   ],
+   "by": "a4"
+  },
+  {
+   "id": "o:n5445302240",
+   "en": "Government College",
+   "te": "ప్రభుత్వ కళాశాల",
+   "k": "learn",
+   "at": [
+    79.90369,
+    16.47381
+   ],
+   "by": "a4"
+  },
+  {
+   "id": "o:n5445605588",
+   "en": "Library",
+   "te": "గ్రంథాలయం",
+   "k": "hall",
+   "at": [
+    79.88551,
+    16.48055
+   ],
+   "by": "a4"
+  },
+  {
+   "id": "o:w1583240080",
+   "en": "Lime industries",
+   "te": "సున్నం పరిశ్రమలు",
+   "k": "work",
+   "at": [
+    79.89815,
+    16.49237
+   ],
+   "by": "a4"
+  },
+  {
+   "id": "o:n5445302241",
+   "en": "Anjaneya Swamy Temple",
+   "te": "ఆంజనేయస్వామి గుడి",
+   "k": "worship",
+   "at": [
+    79.89915,
+    16.47751
+   ],
+   "by": "a4"
+  },
+  {
+   "id": "o:n5445508422",
+   "en": "Sai Baba Temple",
+   "te": "సాయిబాబా గుడి",
+   "k": "worship",
+   "at": [
+    79.88433,
+    16.47707
+   ],
+   "by": "a4"
+  },
+  {
+   "id": "o:n5445842122",
+   "en": "Sri Veera Brahmendra Swamy Temple",
+   "k": "worship",
+   "at": [
+    79.88275,
+    16.48223
+   ],
+   "by": "a4"
+  },
+  {
+   "id": "o:n5451047521",
+   "en": "Church",
+   "te": "చర్చి",
+   "k": "worship",
+   "at": [
+    79.88622,
+    16.48065
+   ],
+   "by": "a4"
+  }
+ ],
+ "quarters": [
+  {
+   "en": "Janapadu",
+   "te": "జానపాడు",
+   "at": [
+    79.86988,
+    16.46199
+   ],
+   "by": "a4"
+  },
+  {
+   "en": "Lenin Nagar",
+   "at": [
+    79.89419,
+    16.49235
+   ],
+   "by": "a4"
+  },
+  {
+   "en": "Rasoolpet",
+   "at": [
+    79.90237,
+    16.47339
+   ],
+   "by": "a4"
+  },
+  {
+   "en": "Srinivasa Colony",
+   "at": [
+    79.8915,
+    16.47726
+   ],
+   "by": "a4"
+  },
+  {
+   "en": "Sri Sai Vihar",
+   "at": [
+    79.88403,
+    16.46615
+   ],
+   "by": "a4"
+  }
+ ],
+ "facts": [
+  {
+   "en": "Piduguralla is called the Lime City: limestone is quarried here and burnt in many kilns.",
+   "te": "పిడుగురాళ్లను లైమ్ సిటీ అంటారు: ఇక్కడ సున్నపురాయిని తవ్వి, బట్టీల్లో కాలుస్తారు.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 0,
+   "by": "a4"
+  },
+  {
+   "en": "Paddy, cotton and chillies grow around the town with water from the Nagarjuna Sagar canals. The town has rice and cotton mills.",
+   "te": "నాగార్జునసాగర్ కాలువల నీటితో చుట్టుపక్కల వరి, పత్తి, మిర్చి పండుతాయి. ఊళ్లో రైస్ మిల్లులు, పత్తి మిల్లులు ఉన్నాయి.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 0,
+   "by": "a4"
+  },
+  {
+   "en": "The municipality was formed on 21 May 2005.",
+   "te": "మున్సిపాలిటీ 2005 మే 21న ఏర్పడింది.",
+   "as_of": "2005",
+   "kind": "reported",
+   "page": 0,
+   "by": "a4"
+  }
+ ],
+ "projects": [
+  "p:piduguralla-medical-college"
+ ],
+ "tour": [
+  {
+   "title": {
+    "en": "The Lime City",
+    "te": "లైమ్ సిటీ"
+   },
+   "text": {
+    "en": "Piduguralla is known as the Lime City, because there is so much limestone here. Quarrying and burning it is one of the main trades.",
+    "te": "ఇక్కడ సున్నపురాయి ఎక్కువగా ఉండడంతో పిడుగురాళ్లను లైమ్ సిటీ అంటారు. దాన్ని తవ్వడం, కాల్చడం ఇక్కడి ప్రధాన వృత్తుల్లో ఒకటి."
+   },
+   "at": [
+    79.888,
+    16.482
+   ],
+   "zoom": 13.5,
+   "pitch": 45,
+   "bearing": 0,
+   "pages": [
+    0
+   ]
+  },
+  {
+   "title": {
+    "en": "Lime industries",
+    "te": "సున్నం పరిశ్రమలు"
+   },
+   "text": {
+    "en": "North-east of the centre lies the area of the lime industries. Limestone is burnt in kilns here to make lime.",
+    "te": "ఊరి మధ్య నుంచి ఈశాన్యంలో సున్నం పరిశ్రమల ప్రాంతం ఉంది. బట్టీల్లో సున్నపురాయిని కాల్చి సున్నం తయారు చేస్తారు."
+   },
+   "at": [
+    79.8982,
+    16.4924
+   ],
+   "zoom": 15.5,
+   "pitch": 55,
+   "bearing": 20,
+   "pages": [
+    0,
+    "src:osm"
+   ],
+   "spot": "o:w1583240080"
+  },
+  {
+   "title": {
+    "en": "Vegetable market",
+    "te": "కూరగాయల మార్కెట్"
+   },
+   "text": {
+    "en": "The vegetable market is on Main Road. Around the town, farmers grow paddy, cotton and chillies with canal water.",
+    "te": "కూరగాయల మార్కెట్ మెయిన్ రోడ్డులో ఉంది. చుట్టుపక్కల రైతులు కాలువ నీటితో వరి, పత్తి, మిర్చి పండిస్తారు."
+   },
+   "at": [
+    79.8848,
+    16.4814
+   ],
+   "zoom": 16.6,
+   "pitch": 55,
+   "bearing": 0,
+   "pages": [
+    0,
+    "src:osm"
+   ],
+   "spot": "o:n5445527423"
+  },
+  {
+   "title": {
+    "en": "The railway station",
+    "te": "రైల్వే స్టేషన్"
+   },
+   "text": {
+    "en": "The railway from Guntur to Macherla opened in 1930. Since 1989 the line from Nadikudi to Bibinagar also leads towards Hyderabad.",
+    "te": "గుంటూరు–మాచెర్ల రైలు మార్గం 1930లో ప్రారంభమైంది. 1989 నుంచి నడికుడి–బీబీనగర్ మార్గం హైదరాబాద్ వైపు కూడా తీసుకెళ్తోంది."
+   },
+   "at": [
+    79.8769,
+    16.4782
+   ],
+   "zoom": 16,
+   "pitch": 55,
+   "bearing": -20,
+   "pages": [
+    1
+   ],
+   "spot": "o:n2525377534"
+  }
+ ],
+ "ride": {
+  "via": [
+   [
+    79.903846,
+    16.473442
+   ],
+   [
+    79.899006,
+    16.477491
+   ],
+   [
+    79.892479,
+    16.479562
+   ],
+   [
+    79.889236,
+    16.480353
+   ],
+   [
+    79.884689,
+    16.481349
+   ],
+   [
+    79.877649,
+    16.481423
+   ]
+  ],
+  "say": [
+   {
+    "at": [
+     79.90369,
+     16.47381
+    ],
+    "en": "Government College",
+    "te": "ప్రభుత్వ కళాశాల"
+   },
+   {
+    "at": [
+     79.89915,
+     16.47751
+    ],
+    "en": "Anjaneya Swamy Temple",
+    "te": "ఆంజనేయస్వామి గుడి"
+   },
+   {
+    "at": [
+     79.889,
+     16.4804
+    ],
+    "en": "Main Road",
+    "te": "మెయిన్ రోడ్"
+   },
+   {
+    "at": [
+     79.88476,
+     16.48144
+    ],
+    "en": "Vegetable market",
+    "te": "కూరగాయల మార్కెట్"
+   },
+   {
+    "at": [
+     79.87762,
+     16.48174
+    ],
+    "en": "APSRTC bus stand",
+    "te": "ఆర్టీసీ బస్టాండ్"
+   }
+  ]
+ },
+ "read": {
+  "tour": {
+   "by": "a4"
+  },
+  "ride": {
+   "by": "a4"
+  }
+ },
+ "pages": [
+  {
+   "title": "Piduguralla",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Piduguralla",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Pagidipalli–Nallapadu section",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Pagidipalli%E2%80%93Nallapadu_section",
+   "opened": "2026-12-31"
+  }
+ ]
+}
