@@ -1,0 +1,87 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.energetica-india.net/news/aptransco-invites-bids-for-1-gw-2-gwh-standalone-bess-projects-in-andhra-pradesh",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 57034,
+  "text": 7230
+ },
+ {
+  "n": 1,
+  "url": "https://www.pv-magazine-india.com/2025/08/28/andhra-pradesh-launches-2-gwh-battery-storage-tender",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 201108,
+  "text": 6851
+ },
+ {
+  "n": 2,
+  "url": "https://www.saurenergy.com/solar-energy-news/aptransco-floats-tender-for-2-gwh-standalone-bess-with-vgf-support-9761734",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 154750,
+  "text": 3559
+ },
+ {
+  "n": 3,
+  "url": "https://mercomindia.com/powergrid-invites-bids-to-select-partner-for-aptranscos-2-gwh-bess-tender",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 62755,
+  "text": 2132
+ },
+ {
+  "n": 4,
+  "url": "https://omnicoreplus.com/post/powergrid-issue-tender-for-aptranscos-1-000-mwc-2-000-mwh-bess-projects-in-andhra-pradesh-with-vgf-scheme",
+  "error": "http 403"
+ },
+ {
+  "n": 5,
+  "url": "https://saurenergy.com/solar-energy-news/aptransco-floats-tender-for-1-gw4-gwh-standalone-battery-storage-projects-12826603",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 155977,
+  "text": 3553
+ },
+ {
+  "n": 6,
+  "url": "https://solarquarter.com/2026/11/23/aptransco-invites-bids-for-1000-mw-4000-mwh-standalone-battery-storage-projects-in-andhra-pradesh/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 637603,
+  "text": 11007
+ },
+ {
+  "n": 7,
+  "url": "https://www.constructionworld.in/energy-infrastructure/power-and-renewable-energy/ap-issues-bid-for-rs-34.9-billion-battery-storage-project/78203",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 300660,
+  "text": 17598
+ },
+ {
+  "n": 8,
+  "url": "https://powerline.net.in/2025/12/03/aptransco-awards-1-gw-2-gwh-standalone-bess-auction/",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 248887,
+  "text": 5245
+ },
+ {
+  "n": 9,
+  "url": "https://renewablewatch.in/2025/08/29/aptransco-issues-tender-for-2-gwh-bess-with-vgf/",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 227187,
+  "text": 3405
+ },
+ {
+  "n": 10,
+  "url": "https://chemindigest.com/atirath-announces-%E2%82%B94000-crore-investment-in-bio-cng-expansion/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 467007,
+  "text": 10114
+ }
+]
