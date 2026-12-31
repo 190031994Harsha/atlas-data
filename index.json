@@ -1,0 +1,55 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.goa.gov.in/places/basilica-church-for-churches/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 150146,
+  "text": 21576
+ },
+ {
+  "n": 1,
+  "url": "https://soultravelling.in/blog/?p=10084",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 2713821,
+  "text": 8390
+ },
+ {
+  "n": 2,
+  "url": "https://repositorio.ulisboa.pt/bitstream/10451/64944/1/%28Re%29Contextualizing_Goencho_Saib_basilica.pdf",
+  "error": "http 403"
+ },
+ {
+  "n": 3,
+  "url": "https://diu.gov.in/tourist-place/churches/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 132442,
+  "text": 7006
+ },
+ {
+  "n": 4,
+  "url": "https://www.trawell.in/daman-diu/diu/st-paul-church",
+  "status": 200,
+  "type": "text/html;charset=ISO-8859-1",
+  "bytes": 91931,
+  "text": 8595
+ },
+ {
+  "n": 5,
+  "url": "https://www.incredibleindia.gov.in/en/dadra-and-nagar-haveli-and-daman-and-diu/diu/st-pauls-church",
+  "status": 200,
+  "type": "text/html;charset=utf-8",
+  "bytes": 478651,
+  "text": 22307
+ },
+ {
+  "n": 6,
+  "url": "https://www.incredibleindia.gov.in/en/goa/goa/basilica-of-bom-jesus",
+  "status": 200,
+  "type": "text/html;charset=utf-8",
+  "bytes": 514304,
+  "text": 23570
+ }
+]
