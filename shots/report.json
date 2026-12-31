@@ -1,0 +1,125 @@
+[
+ {
+  "name": "high-court",
+  "ready": true,
+  "readyMs": 14988,
+  "megabytes": 6.87,
+  "kilobytes": {
+   "localhost:4173": 6762,
+   "tiles.mapterhorn.com": 84,
+   "gibs.earthdata.nasa.gov": 11,
+   "tiles.maps.eox.at": 18
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "polavaram-spillway",
+  "ready": true,
+  "readyMs": 9662,
+  "megabytes": 7.22,
+  "kilobytes": {
+   "localhost:4173": 6590,
+   "gibs.earthdata.nasa.gov": 14,
+   "tiles.mapterhorn.com": 567,
+   "tiles.maps.eox.at": 51
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "assembly",
+  "ready": true,
+  "readyMs": 18780,
+  "megabytes": 7.14,
+  "kilobytes": {
+   "localhost:4173": 6924,
+   "tiles.mapterhorn.com": 189,
+   "gibs.earthdata.nasa.gov": 11,
+   "tiles.maps.eox.at": 18
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "arasavalli",
+  "ready": true,
+  "readyMs": 10826,
+  "megabytes": 7.53,
+  "kilobytes": {
+   "localhost:4173": 7369,
+   "gibs.earthdata.nasa.gov": 14,
+   "tiles.maps.eox.at": 26,
+   "tiles.mapterhorn.com": 99,
+   "thumb.wikimedia.org": 17
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "secretariat",
+  "ready": true,
+  "readyMs": 18313,
+  "megabytes": 7.14,
+  "kilobytes": {
+   "localhost:4173": 6918,
+   "tiles.mapterhorn.com": 189,
+   "gibs.earthdata.nasa.gov": 11,
+   "tiles.maps.eox.at": 18
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "srimukhalingam",
+  "ready": true,
+  "readyMs": 10236,
+  "megabytes": 7.02,
+  "kilobytes": {
+   "localhost:4173": 6833,
+   "gibs.earthdata.nasa.gov": 14,
+   "tiles.maps.eox.at": 14,
+   "tiles.mapterhorn.com": 137,
+   "thumb.wikimedia.org": 24
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "submarine-museum",
+  "ready": true,
+  "readyMs": 11997,
+  "megabytes": 8.14,
+  "kilobytes": {
+   "localhost:4173": 8108,
+   "gibs.earthdata.nasa.gov": 6,
+   "tiles.mapterhorn.com": 20,
+   "tiles.maps.eox.at": 7
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "vizianagaram-fort",
+  "ready": true,
+  "readyMs": 18542,
+  "megabytes": 8.33,
+  "kilobytes": {
+   "localhost:4173": 8067,
+   "gibs.earthdata.nasa.gov": 14,
+   "tiles.mapterhorn.com": 208,
+   "tiles.maps.eox.at": 28,
+   "thumb.wikimedia.org": 18
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ }
+]
