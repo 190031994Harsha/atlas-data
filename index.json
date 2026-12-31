@@ -1,0 +1,80 @@
+[
+ {
+  "n": 0,
+  "url": "https://en.wikipedia.org/wiki/Dr_Narla_Tata_Rao_Thermal_Power_Station",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 108456,
+  "text": 7987
+ },
+ {
+  "n": 1,
+  "url": "https://en.wikipedia.org/wiki/Lanco_Kondapalli_Power_Plant",
+  "error": "http 404"
+ },
+ {
+  "n": 2,
+  "url": "https://www.india.gov.in/explore-india/odop/details/kondapalli-bommallu",
+  "status": 200,
+  "type": "text/html",
+  "bytes": 126734,
+  "text": 1379
+ },
+ {
+  "n": 3,
+  "url": "https://en.wikipedia.org/wiki/Akkineni_Nageswara_Rao_College,_Gudivada",
+  "error": "http 404"
+ },
+ {
+  "n": 4,
+  "url": "https://www.kcpsugar.com/sugar-unit-1/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 180975,
+  "text": 5962
+ },
+ {
+  "n": 5,
+  "url": "https://krishna.ap.gov.in/?p=54277",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 6,
+  "url": "https://krishna.ap.gov.in/?p=56260",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 7,
+  "url": "https://ntr.ap.gov.in/?p=29986",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 8,
+  "url": "https://prsindia.org/files/bills_acts/bills_states/andhra-pradesh/2025/Bill25of2025AP.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 464082,
+  "text": 3827
+ },
+ {
+  "n": 9,
+  "url": "https://handicrafts.gov.in/crafts/All_Crafts/Craft_Categories/Miscellaneous/Figurines&Toys/Kondapalli_Bommallu/KondapalliBommalluWebPage.html",
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "n": 10,
+  "url": "https://en.wikipedia.org/wiki/Budameru",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 142975,
+  "text": 12495
+ },
+ {
+  "n": 11,
+  "url": "https://en.wikipedia.org/wiki/L._V._Prasad_Eye_Institute",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 181661,
+  "text": 12764
+ }
+]
