@@ -1,0 +1,92 @@
+[
+ {
+  "n": 0,
+  "url": "https://renewablewatch.in/2025/11/19/am-group-inks-mous-for-green-aluminium-complex-and-biorefineries/",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 226604,
+  "text": 3308
+ },
+ {
+  "n": 1,
+  "url": "https://deccanchronicle.com/southern-states/andhra-pradesh/ap-am-green-sign-mous-to-set-up-2-projects-at-54000-crore-1917766",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 368633,
+  "text": 3613
+ },
+ {
+  "n": 2,
+  "url": "https://www.businesstoday.in/latest/corporate/story/reliance-plans-rs1-lakh-crore-cbg-investment-in-andhra-pradesh-eyes-3-lakh-jobs-559243-2026-10-02",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 782703,
+  "text": 8647
+ },
+ {
+  "n": 3,
+  "url": "https://analyticsindiamag.com/ai-news/reliance-to-build-indias-largest-ai-data-centre-cluster-in-andhra-to-invest-17-bn",
+  "error": "http 403"
+ },
+ {
+  "n": 4,
+  "url": "https://deccanchronicle.com/southern-states/andhra-pradesh/reliance-to-set-up-108-lakh-crore-ai-data-centre-project-in-ap-1958046",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 367781,
+  "text": 3561
+ },
+ {
+  "n": 5,
+  "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2224667",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 89635,
+  "text": 11052
+ },
+ {
+  "n": 6,
+  "url": "https://www.thehansindia.com/andhra-pradesh/juvvaladinne-harbour-opened-to-private-operator-ahead-of-launch-1095777",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 911658,
+  "text": 5767
+ },
+ {
+  "n": 7,
+  "url": "https://www.porttechnology.org/news/cargo-handling/adani-krishnapatnam-port-nears-record-60-mmt/",
+  "error": "http 403"
+ },
+ {
+  "n": 8,
+  "url": "https://www.nrdc.org/bio/anjali-jaiswal/worlds-largest-solar-park-kurnool-india",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 78128,
+  "text": 8448
+ },
+ {
+  "n": 9,
+  "url": "https://npp.gov.in/public-reports/cea/monthly/installcap/2026/NOV/capacity2-Southern-2026-11.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 32841,
+  "text": 6808
+ },
+ {
+  "n": 10,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/machilipatnam-port-to-be-operational-with-four-berths-by-march-2027-1978938",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 368361,
+  "text": 3572
+ },
+ {
+  "n": 11,
+  "url": "https://theprint.in/x",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 1853,
+  "text": 84
+ }
+]
