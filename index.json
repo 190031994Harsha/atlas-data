@@ -1,0 +1,89 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/kurnool-civic-body-to-spruce-up-city-junctions-1919040",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 368181,
+  "text": 4181
+ },
+ {
+  "n": 1,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/new-bypass-eases-bellary-chowrasta-traffic-1883577",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 367600,
+  "text": 3674
+ },
+ {
+  "n": 2,
+  "url": "http://kurnool.ap.gov.in/importance/state",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 3,
+  "url": "https://web.archive.org/web/2024/https://kurnool.ap.gov.in/tourist-place-category/historic/",
+  "error": "http 404"
+ },
+ {
+  "n": 4,
+  "url": "https://web.archive.org/web/2024/https://kurnool.ap.gov.in/tourist-places/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 92921,
+  "text": 3206
+ },
+ {
+  "n": 5,
+  "url": "https://web.archive.org/web/2024/https://kurnool.ap.gov.in/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 162706,
+  "text": 6316
+ },
+ {
+  "n": 6,
+  "url": "https://en.wikipedia.org/wiki/Hundri_River",
+  "error": "http 404"
+ },
+ {
+  "n": 7,
+  "url": "https://en.wikipedia.org/wiki/Sunkesula_Barrage",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 93680,
+  "text": 5293
+ },
+ {
+  "n": 8,
+  "url": "https://en.wikipedia.org/wiki/Kurnool_Airport",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 300410,
+  "text": 27414
+ },
+ {
+  "n": 9,
+  "url": "https://en.wikipedia.org/wiki/Kurnool_Municipal_Corporation",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 143391,
+  "text": 11088
+ },
+ {
+  "n": 10,
+  "url": "https://en.wikipedia.org/wiki/Andhra_State",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 205253,
+  "text": 21689
+ },
+ {
+  "n": 11,
+  "url": "https://www.thehansindia.com/andhra-pradesh/flood-safety-wall-is-still-pending-in-kurnool-550905",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 918370,
+  "text": 8695
+ }
+]
