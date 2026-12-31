@@ -1,0 +1,71 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.careratings.com/upload/CompanyFiles/PR/202503130309_Godaavari_Labs_Private_Limited.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 134489,
+  "text": 15539
+ },
+ {
+  "n": 1,
+  "url": "https://deshgujarat.com/2015/12/15/andhra-pradesh-allots-623-acres-land-to-jain-irrigation/",
+  "status": 200,
+  "type": "text/html",
+  "bytes": 12114,
+  "text": 82
+ },
+ {
+  "n": 2,
+  "url": "https://www.business-standard.com/article/pti-stories/mega-food-park-to-come-up-in-ap-s-kurnool-district-115081701346_1.html",
+  "error": "http 403"
+ },
+ {
+  "n": 3,
+  "url": "https://www.acuite.in/documents/ratings/revised/9437-RR-20181212.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 130161,
+  "text": 14489
+ },
+ {
+  "n": 4,
+  "url": "https://www.goodreturns.in/news/andhra-pradesh-cabinet-clears-rs-1-42-lakh-crore-investments-ai-data-centre-011-1508481.html",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 454497,
+  "text": 11498
+ },
+ {
+  "n": 5,
+  "url": "https://thesouthfirst.com/andhrapradesh/andhra-pradesh-government-approves-rs-28546-crore-in-industrial-investments-to-drive-growth-in-backward-regions",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 133386,
+  "text": 6899
+ },
+ {
+  "n": 6,
+  "url": "https://icra.in/Rating/GetRationalReportFilePdf?Id=111335",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 386602,
+  "text": 18813
+ },
+ {
+  "n": 7,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/industrial-push-to-generate-over-70000-jobs-in-kuppam-1968184",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 369985,
+  "text": 4771
+ },
+ {
+  "n": 8,
+  "url": "https://transasia.co.in/article/news/transasia-bio-medicals-sets-up-ivd-manufacturing-facility-in-vizag/135",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 54123,
+  "text": 3773
+ }
+]
