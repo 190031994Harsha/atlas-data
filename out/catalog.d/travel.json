@@ -3,7 +3,7 @@
   "id": "travel-along-bus",
   "type": "json",
   "path": "data/travel/along/bus.json",
-  "bytes": 83596,
+  "bytes": 83514,
   "attribution": "OpenStreetMap contributors (ODbL 1.0)",
   "sources": [
    "src:osm"
@@ -36,7 +36,7 @@
   "id": "travel-along-fuel",
   "type": "json",
   "path": "data/travel/along/fuel.json",
-  "bytes": 196879,
+  "bytes": 196757,
   "attribution": "OpenStreetMap contributors (ODbL 1.0)",
   "sources": [
    "src:osm"
@@ -47,7 +47,7 @@
   "id": "travel-along-hospital",
   "type": "json",
   "path": "data/travel/along/hospital.json",
-  "bytes": 455584,
+  "bytes": 455530,
   "attribution": "OpenStreetMap contributors (ODbL 1.0)",
   "sources": [
    "src:osm"
@@ -58,7 +58,7 @@
   "id": "travel-along-police",
   "type": "json",
   "path": "data/travel/along/police.json",
-  "bytes": 34146,
+  "bytes": 33789,
   "attribution": "OpenStreetMap contributors (ODbL 1.0)",
   "sources": [
    "src:osm"
@@ -157,5 +157,31 @@
    "src:wikidata"
   ],
   "built_at": "2026-12-23"
+ },
+ {
+  "id": "travel-places-units",
+  "type": "json",
+  "path": "data/travel/places-units.json",
+  "bytes": 19376,
+  "attribution": "OpenStreetMap contributors (ODbL 1.0); LGD",
+  "sources": [
+   "src:osm",
+   "src:lgd"
+  ],
+  "built_at": "2026-12-31"
+ },
+ {
+  "id": "streets",
+  "type": "pmtiles",
+  "path": "tiles/streets.pmtiles",
+  "minzoom": 10,
+  "maxzoom": 12,
+  "bytes": 15384732,
+  "attribution": "OpenStreetMap contributors (ODbL 1.0); heights: produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018, provided under COPERNICUS by the European Union and ESA; all rights reserved",
+  "sources": [
+   "src:osm",
+   "src:copernicus-dem"
+  ],
+  "built_at": "2026-12-31"
  }
 ]

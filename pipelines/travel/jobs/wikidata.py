@@ -1,7 +1,7 @@
 """Sights candidates: Wikidata items in Andhra Pradesh that have coordinates and a picture. One query at a time."""
 import json, time, urllib.parse, urllib.request
 from pathlib import Path
-OUT = Path("work/out"); AGENT = "bharat-atlas-travel/0.1"
+OUT = Path("work/out"); AGENT = "map-data-build/1.0"
 Q = """SELECT ?i ?c ?img ?en ?te ?links ?wen ?wte (GROUP_CONCAT(DISTINCT ?tl;separator="|") AS ?types) WHERE {
  ?i wdt:P131* wd:Q1159 ; wdt:P625 ?c ; wdt:P18 ?img ; wikibase:sitelinks ?links .
  OPTIONAL { ?i rdfs:label ?en FILTER(LANG(?en)="en") } OPTIONAL { ?i rdfs:label ?te FILTER(LANG(?te)="te") }
