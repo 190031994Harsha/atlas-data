@@ -1,0 +1,124 @@
+[
+ {
+  "name": "chebrolu-brahma",
+  "ready": true,
+  "readyMs": 11010,
+  "megabytes": 6.79,
+  "kilobytes": {
+   "SITE": 6695,
+   "tiles.mapterhorn.com": 72,
+   "gibs.earthdata.nasa.gov": 11,
+   "tiles.maps.eox.at": 9
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "guntupalli-caves",
+  "ready": true,
+  "readyMs": 10923,
+  "megabytes": 6.93,
+  "kilobytes": {
+   "SITE": 6672,
+   "tiles.mapterhorn.com": 214,
+   "gibs.earthdata.nasa.gov": 16,
+   "tiles.maps.eox.at": 12,
+   "thumb.wikimedia.org": 17
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "gurazala-temple",
+  "ready": true,
+  "readyMs": 7553,
+  "megabytes": 6.88,
+  "kilobytes": {
+   "SITE": 6723,
+   "gibs.earthdata.nasa.gov": 14,
+   "tiles.mapterhorn.com": 134,
+   "tiles.maps.eox.at": 14
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "tanuku-station",
+  "ready": true,
+  "readyMs": 7470,
+  "megabytes": 7.8,
+  "kilobytes": {
+   "SITE": 7650,
+   "gibs.earthdata.nasa.gov": 14,
+   "tiles.mapterhorn.com": 119,
+   "tiles.maps.eox.at": 15
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "guntur-station",
+  "ready": true,
+  "readyMs": 8066,
+  "megabytes": 9.75,
+  "kilobytes": {
+   "SITE": 9535,
+   "tiles.mapterhorn.com": 169,
+   "gibs.earthdata.nasa.gov": 11,
+   "tiles.maps.eox.at": 30
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "srinivasa-mangapuram",
+  "ready": true,
+  "readyMs": 12331,
+  "megabytes": 7.29,
+  "kilobytes": {
+   "SITE": 7051,
+   "tiles.mapterhorn.com": 185,
+   "gibs.earthdata.nasa.gov": 14,
+   "tiles.maps.eox.at": 19,
+   "thumb.wikimedia.org": 16
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "eluru-venkateswara",
+  "ready": true,
+  "readyMs": 6285,
+  "megabytes": 8.43,
+  "kilobytes": {
+   "SITE": 8312,
+   "gibs.earthdata.nasa.gov": 16,
+   "tiles.maps.eox.at": 18,
+   "tiles.mapterhorn.com": 86
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "sullurupeta-chengalamma",
+  "ready": true,
+  "readyMs": 6233,
+  "megabytes": 7.08,
+  "kilobytes": {
+   "SITE": 6982,
+   "gibs.earthdata.nasa.gov": 14,
+   "tiles.maps.eox.at": 10,
+   "tiles.mapterhorn.com": 72
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ }
+]
