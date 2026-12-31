@@ -1,0 +1,36 @@
+[
+ {
+  "n": 0,
+  "url": "https://en.wikipedia.org/wiki/Ramanarayanam",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 128804,
+  "text": 7748
+ },
+ {
+  "n": 1,
+  "url": "https://etvbharat.com/en/!state/lord-sri-ram-temple-in-the-shape-of-arrow-in-aps-vizianagaram-attracting-devotees-enn24041404375",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 194372,
+  "text": 3504
+ },
+ {
+  "n": 2,
+  "url": "https://ramanarayanam.com/",
+  "error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
+ },
+ {
+  "n": 3,
+  "url": "https://www.afgc.asso.fr/app/uploads/2018/05/156-Kanappan.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 522374,
+  "text": 15558
+ },
+ {
+  "n": 4,
+  "url": "https://www.srisathyasai.org/pages/ashrams/chaitanya-jyoti.html",
+  "error": "http 404"
+ }
+]
