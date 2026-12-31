@@ -1,0 +1,71 @@
+[
+ {
+  "n": 0,
+  "url": "https://en.wikipedia.org/wiki/Kovvur",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 222171,
+  "text": 18601
+ },
+ {
+  "n": 1,
+  "url": "https://en.wikipedia.org/wiki/Godavari_Bridge",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 185833,
+  "text": 14771
+ },
+ {
+  "n": 2,
+  "url": "https://theandhrasugars.com/about-us/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 183151,
+  "text": 8543
+ },
+ {
+  "n": 3,
+  "url": "https://en.wikipedia.org/wiki/Kovvur_railway_station",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 169817,
+  "text": 11805
+ },
+ {
+  "n": 4,
+  "url": "https://deccanchronicle.com/southern-states/andhra-pradesh/rail-cum-road-bridge-on-godavari-river-completes-50-years-1840959",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 367485,
+  "text": 3639
+ },
+ {
+  "n": 5,
+  "url": "https://overpass-api.de/api/interpreter?data=[out:csv(::type,::id,::lat,::lon)];relation(9436271);out%20center;%3E;out;",
+  "error": "robots.txt says no"
+ },
+ {
+  "n": 6,
+  "url": "https://en.wikipedia.org/wiki/Nandigama",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 178139,
+  "text": 14929
+ },
+ {
+  "n": 7,
+  "url": "https://en.wikipedia.org/wiki/Nandigama_revenue_division",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 106542,
+  "text": 5094
+ },
+ {
+  "n": 8,
+  "url": "https://te.wikipedia.org/wiki/%E0%B0%A8%E0%B0%82%E0%B0%A6%E0%B0%BF%E0%B0%97%E0%B0%BE%E0%B0%AE",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 243159,
+  "text": 17917
+ }
+]
