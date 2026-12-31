@@ -1,0 +1,86 @@
+[
+ {
+  "n": 0,
+  "url": "https://cea.nic.in/wp-content/uploads/hpi/2026/07/PSP_Annex_VI_PSP_Status_of_development_3-1.pdf",
+  "error": "http 404"
+ },
+ {
+  "n": 1,
+  "url": "https://cea.nic.in/wp-content/uploads/hpi/2026/06/Status_of_PSP_Development_in_India.pdf",
+  "error": "http 404"
+ },
+ {
+  "n": 2,
+  "url": "https://tribe.article-14.com/post/how-modi-govt-gave-early-permissions-for-rs-19-000-cr-adani-energy-projects-in-india-s-oldest-forests-65c2f9af90fad",
+  "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+ },
+ {
+  "n": 3,
+  "url": "https://parivesh.nic.in/utildoc/1228700138_1779444670670.pdf",
+  "error": "URLError: <urlopen error [Errno 111] Connection refused>"
+ },
+ {
+  "n": 4,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-inks-rs-11-lakh-crore-pact-for-mega-green-energy-push-1916859",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 365671,
+  "text": 3131
+ },
+ {
+  "n": 5,
+  "url": "https://www.energetica-india.net/news/ecoren-group-signs-inr-76250-crore-mou-with-ap-govt-for-8-gw-re-projects",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 53550,
+  "text": 5093
+ },
+ {
+  "n": 6,
+  "url": "https://www.projectstoday.com/News/Andhra-Pradesh-SIPB-approves-Rs-25000-cr-worth-RE-projects-of-TPREL-ACME-Urja-One",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 128960,
+  "text": 2887
+ },
+ {
+  "n": 7,
+  "url": "https://www.newprojectstracker.com/capex-news/andhra-pradesh-govt-approves-two-renewable-energy-projects",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 3531903,
+  "text": 260809
+ },
+ {
+  "n": 8,
+  "url": "https://www.inkl.com/news/andhra-pradesh-sipb-clears-adani-group-s-3-700-mw-green-energy-projects",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 65923,
+  "text": 6842
+ },
+ {
+  "n": 9,
+  "url": "https://www.projectstoday.com/News/Andhra-Pradesh-govt-signs-Rs-294-lakh-cr-MoUs-for-renewable-energy-projects",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 119614,
+  "text": 1051
+ },
+ {
+  "n": 10,
+  "url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/ap-proposes-linking-pumped-storage-projects-with-green-energy-corridor-1976592",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 73961,
+  "text": 2654
+ },
+ {
+  "n": 11,
+  "url": "https://powerpeakdigest.com/andhra-pradesh-approves-rs-183-58-billion-investment-for-re-projects/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 199101,
+  "text": 7222
+ }
+]
