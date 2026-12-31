@@ -1,0 +1,86 @@
+[
+ {
+  "n": 0,
+  "url": "https://te.wikipedia.org/wiki/%E0%B0%B6%E0%B0%BF%E0%B0%B5%E0%B0%BE%E0%B0%B2%E0%B0%BF%E0%B0%95%E0%B1%8D_%E0%B0%95%E0%B1%8A%E0%B0%82%E0%B0%A1%E0%B0%B2%E0%B1%81",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 133842,
+  "text": 6702
+ },
+ {
+  "n": 1,
+  "url": "https://te.wikipedia.org/wiki/%E0%B0%A8%E0%B0%82%E0%B0%A6%E0%B0%BE_%E0%B0%A6%E0%B1%87%E0%B0%B5%E0%B0%BF",
+  "error": "http 404"
+ },
+ {
+  "n": 2,
+  "url": "https://te.wikipedia.org/wiki/%E0%B0%95%E0%B0%BE%E0%B0%B6%E0%B1%8D%E0%B0%AE%E0%B1%80%E0%B0%B0%E0%B1%8D_%E0%B0%B2%E0%B1%8B%E0%B0%AF",
+  "error": "http 404"
+ },
+ {
+  "n": 3,
+  "url": "https://te.wikipedia.org/wiki/%E0%B0%86%E0%B0%B0%E0%B0%BE%E0%B0%B5%E0%B0%B3%E0%B0%BF_%E0%B0%AA%E0%B0%B0%E0%B1%8D%E0%B0%B5%E0%B0%A4%E0%B0%BE%E0%B0%B2%E0%B1%81",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 213716,
+  "text": 19004
+ },
+ {
+  "n": 4,
+  "url": "https://te.wikipedia.org/wiki/%E0%B0%86%E0%B0%B0%E0%B0%BE%E0%B0%B5%E0%B0%B3%E0%B0%BF_%E0%B0%AA%E0%B0%B0%E0%B1%8D%E0%B0%B5%E0%B0%A4_%E0%B0%B6%E0%B1%8D%E0%B0%B0%E0%B1%87%E0%B0%A3%E0%B1%81%E0%B0%B2%E0%B1%81",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 213810,
+  "text": 19010
+ },
+ {
+  "n": 5,
+  "url": "https://te.wikipedia.org/wiki/%E0%B0%A8%E0%B0%B2%E0%B1%8D%E0%B0%B2%E0%B0%AE%E0%B0%B2_%E0%B0%85%E0%B0%A1%E0%B0%B5%E0%B1%81%E0%B0%B2%E0%B1%81",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 143377,
+  "text": 7536
+ },
+ {
+  "n": 6,
+  "url": "https://te.wikipedia.org/wiki/%E0%B0%B2%E0%B1%82%E0%B0%A8%E0%B1%80_%E0%B0%A8%E0%B0%A6%E0%B0%BF",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 160441,
+  "text": 13283
+ },
+ {
+  "n": 7,
+  "url": "https://te.wikipedia.org/wiki/%E0%B0%95%E0%B1%8B%E0%B0%B8%E0%B1%80_%E0%B0%A8%E0%B0%A6%E0%B0%BF",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 114628,
+  "text": 4163
+ },
+ {
+  "n": 8,
+  "url": "https://te.wikipedia.org/wiki/%E0%B0%B8%E0%B0%BE%E0%B0%82%E0%B0%AD%E0%B0%B0%E0%B1%8D_%E0%B0%B8%E0%B0%B0%E0%B0%B8%E0%B1%8D%E0%B0%B8%E0%B1%81",
+  "error": "http 404"
+ },
+ {
+  "n": 9,
+  "url": "https://te.wikipedia.org/wiki/%E0%B0%B5%E0%B1%86%E0%B0%82%E0%B0%AC%E0%B0%A8%E0%B0%BE%E0%B0%A1%E0%B1%8D",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 189679,
+  "text": 13704
+ },
+ {
+  "n": 10,
+  "url": "https://te.wikipedia.org/wiki/%E0%B0%AE%E0%B0%BE%E0%B0%B2%E0%B1%8D%E0%B0%B5%E0%B0%BE",
+  "error": "http 404"
+ },
+ {
+  "n": 11,
+  "url": "https://te.wikipedia.org/wiki/%E0%B0%B0%E0%B0%BE%E0%B0%A8%E0%B1%8D_%E0%B0%86%E0%B0%AB%E0%B1%8D_%E0%B0%95%E0%B0%9A%E0%B1%8D",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 128302,
+  "text": 9232
+ }
+]
