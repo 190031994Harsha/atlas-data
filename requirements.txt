@@ -1,3 +1,17 @@
+# Everything for tools/ and for all tests:  pip install -r requirements.txt
+# Packages that only single pipelines need stand in requirements-build.txt. tools/check_imports.py compares both lists with the imports.
 jsonschema
 pyyaml
-openpyxl
+numpy
+pillow
+shapely
+osmium
+pmtiles
+mapbox-vector-tile
+pytest
+# heavy (20 to 50 MB each)
+scipy
+pyproj
+pyarrow
+rasterio
+playwright==1.66.1

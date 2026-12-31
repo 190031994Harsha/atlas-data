@@ -109,14 +109,22 @@ def layout(v: Visit, r: cc.Report, what: str) -> None:
             r.add("small", what, "control outside the screen (reached only by sliding)")
 
 
+MAP_STEPS = 40        # on the map Tab walks through the things in view (the app takes 30 at most) before it goes on
+
+
 def keyboard(v: Visit, r: cc.Report, what: str) -> None:
-    seen, stuck, last = {}, 0, None
-    for _ in range(120):
+    seen, stuck, last, left = {}, 0, None, False
+    for _ in range(160):
         v.page.keyboard.press("Tab"); f = v.page.evaluate(FOCUS)
         if f is None:
             break
         stuck = stuck + 1 if f["no"] == last else 0
-        if stuck > 3:
+        if f["canvas"] and stuck == 2 and not left:      # inside the walk over the map: Esc must end it, the next Tab must leave
+            left = True; v.page.keyboard.press("Escape"); v.page.keyboard.press("Tab"); g = v.page.evaluate(FOCUS)
+            if g and g["no"] == f["no"]: r.add("soon", what, "Esc does not end the walk over the map")
+            v.page.locator("canvas.maplibregl-canvas").first.focus(); last, stuck = f["no"], 0; seen[f["no"]] = f      # and once more without Esc
+            continue
+        if stuck > (MAP_STEPS if f["canvas"] else 3):
             r.add("soon", what, "keyboard is caught in one control"); break
         if f["no"] in seen and f["no"] != last:
             break
@@ -191,14 +199,14 @@ ROUTERS = re.compile(r"valhalla|osrm|graphhopper|openrouteservice|/route\b", re.
 
 def visitor(b, base: str, r: cc.Report, offline: bool, village: str = "మంగళగిరిపాడు") -> Counter:
     """Somebody from Andhra with an old phone, in Telugu: finds the own village, passes the link on, looks at a project, asks for a route.
-    The processor is slowed six times, the network is 1 Mbit/s with 400 ms delay. A step that cannot be done is a finding, not a crash."""
+    The address carries nothing: a phone set to Telugu gets Telugu, and the search opens by itself as for every newcomer. The processor is slowed six times, the network is 1 Mbit/s with 400 ms delay. A step that cannot be done is a finding, not a crash."""
     what, limit = "visitor, slow phone, Telugu", 25_000
-    v = Visit(b, base, "?q=1#lang=te&h=11", offline, lang="te-IN", still=True, wait=False)
+    v = Visit(b, base, "?q=1", offline, lang="te-IN", still=True, wait=False)
     pg, cdp = v.page, v.ctx.new_cdp_session(v.page)
     cdp.send("Network.enable"); cdp.send("Network.emulateNetworkConditions", SLOW_PHONE); cdp.send("Emulation.setCPUThrottlingRate", {"rate": 6})
     pg.add_init_script("window.__long = 0; new PerformanceObserver(l => l.getEntries().forEach(e => window.__long = Math.max(window.__long, e.duration))).observe({ type: 'longtask', buffered: true });")
     t = time.time()
-    pg.goto(base + "?q=1#lang=te&h=11", wait_until="commit", timeout=60_000)
+    pg.goto(base + "?q=1", wait_until="commit", timeout=60_000)
 
     def step(name: str, do) -> bool:
         try:
@@ -210,10 +218,20 @@ def visitor(b, base: str, r: cc.Report, offline: bool, village: str = "మంగ
         """Opens a part of the atlas by its button; on a phone it may stand under 'More'."""
         rx = re.compile(names, re.I)
         pg.wait_for_function("document.documentElement.dataset.ready === 'yes'", timeout=60_000)
-        if not pg.get_by_role("button", name=rx).filter(visible=True).count():
+        try:        # the bar fills up while the parts of the app arrive: a button that is not there yet is not hidden
+            pg.get_by_role("button", name=rx).filter(visible=True).first.wait_for(timeout=8000)
+        except Exception:  # noqa: BLE001
             pg.get_by_role("button", name=re.compile("^(?:మరిన్ని|More)$")).click(timeout=limit)
             r.add("soon" if "Search" in names else "small", what, f"{'the search' if 'Search' in names else names.split('|')[-1].strip('^$')} stands only under 'More'")
         pg.get_by_role("button", name=rx).filter(visible=True).first.click(timeout=limit)
+
+    def search() -> None:
+        """Without a link to something the search opens by itself after a while, and a touch on its button just then would close it: wait for the field first."""
+        field = pg.locator("input[type=search]").filter(visible=True).first
+        try:
+            field.wait_for(timeout=8000)
+        except Exception:  # noqa: BLE001
+            panel("^(?:వెతుకు|అడగండి|Search|Ask|Search or ask)$|Find your place|మీ ఊరు"); field.wait_for(timeout=limit)
 
     def find(word: str) -> str:
         box = pg.locator("input[type=search]").filter(visible=True).first
@@ -226,7 +244,7 @@ def visitor(b, base: str, r: cc.Report, offline: bool, village: str = "మంగ
     if not step("the page gets ready", lambda: pg.wait_for_function("document.documentElement.dataset.ready === 'yes'", timeout=60_000)):
         v.close(); return v.hosts
     ready = time.time() - t
-    if step("open the search", lambda: panel("^వెతుకు$|^Search$|Find your place|మీ ఊరు")):
+    if step("open the search", search):
         step("'bezawada' finds Vijayawada", lambda: find("bezawada"))
         if step("a village name in Telugu finds the village", lambda: find(village)):
             pg.locator("[role=option]").filter(has_text=village).first.click()

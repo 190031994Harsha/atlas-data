@@ -5,6 +5,7 @@
 Titles, checks and known gaps are written by hand in sets.json; dates, sources, coverage and counts are worked out here.
 A set in sets.json: `covers` = ids of catalog entries (* allowed), `date` = text, or [file, path to a field] or [file, field, "span"] over all rows, `coverage` = names of COUNTS,
 `gaps` may hold {numbers} from `numbers`; a gap with `if` appears only while that number is not zero.
+Entries that no set covers never stand on the page one by one: they share one row, and the log names each of them.
 """
 from __future__ import annotations
 import argparse, fnmatch, json, re, sys
@@ -19,7 +20,7 @@ UNIT = {"districts": T("districts", "జిల్లాలు"), "mandals": T("m
 
 
 def rows(x) -> list:
-    return x if isinstance(x, list) else (x or {}).get("items") or (x or {}).get("projects") or []
+    return x if isinstance(x, list) else (x or {}).get("items") or (x or {}).get("projects") or (x or {}).get("months") or []
 
 
 def warn(text: str) -> None:
@@ -30,7 +31,7 @@ class Counts:
     """Everything that is counted from the files. A file that is missing gives no number, never a zero."""
     def __init__(self, D: dl.Data, now: str):
         self.D, self.now, self.n, self.cover = D, now, {}, {}
-        for step in (self.units, self.stats, self.projects, self.others):
+        for step in (self.units, self.stats, self.projects, self.others, self.reach, self.promises, self.small, self.safety):
             try:
                 step()
             except (OSError, KeyError, ValueError, TypeError, IndexError) as e:
@@ -80,6 +81,28 @@ class Counts:
         n |= {"mandals_first_year_unclear": bad}; self.cover |= {"first_year": (len(h["rows"]) - bad, n["mandals"], "mandals"), "towns_built": (sum(1 for x in dl.town_files(D) if not x["id"].startswith("t:x-") and any(f["key"] == "buildings_growth_since_2016" for f in x["facts"])), n["towns"], "towns")}
         s = rows(D.json("travel/sights.json")); self.cover["pictures"] = (sum(bool(x.get("picture")) for x in s), len(s), "pictures")
 
+    def reach(self):
+        n = self.n; known = 0
+        for p in sorted((self.D.out / "reach").glob("villages-*.json")):
+            x = json.loads(p.read_text("utf-8")); at = 2 + 3 * x["kinds"].index("care"); known += sum(k[0] == "v" and r[at] is not None for k, r in x["rows"].items())
+        for k in self.D.json("reach/index.json")["kinds"]:
+            if k.get("official"): n |= {f"reach_{k['id']}_known": k["mapped"], f"reach_{k['id']}_official": k["official"]}
+        n["villages_no_minutes"] = n["villages"] - known; self.cover["minutes"] = (known, n["villages"], "villages")
+
+    def promises(self):
+        n = self.n; x = self.D.json("projects/check.json"); late, source = (x["columns"].index(k) for k in ("late", "source")); mine = [c for c in self.D.json("projects/invest.json")["cells"] if c["sec"] == "list"]
+        n |= {"promise_rows": len(x["rows"]), "promise_no_months": sum(r[late] is None for r in x["rows"]), "promise_other_pages": sum(r[source].startswith("src:o-") for r in x["rows"]),
+              "investments": sum(c["n"] for c in mine), "investments_checked": sum(c.get("checked") or 0 for c in mine), "investments_no_district": sum(c["n"] for c in mine if not c["district"])}
+
+    def small(self):
+        D, n = self.D, self.n; places = D.json("play/places.json")["places"].values()
+        n |= {"nearest_post_offices": D.json("ask/near/index.json")["post"]["count"], "puzzle_places": len(places), "puzzle_places_no_telugu": sum(not p["name"].get("te") for p in places),
+              "districts_power_known": len(D.json("report/index.json")["power"])}
+        self.cover["school_sheets"] = (len(list((D.out / "play/school").glob("*.json"))), n["districts"], "districts")
+
+    def safety(self):
+        storms = self.D.json("safety/tracks.json")["storms"]; self.n |= {"storms": len(storms), "storms_no_wind": sum(s["top_kmh"] is None for s in storms)}
+
 
 def source_row(s: dict) -> dict:
     return {**{k: s[k] for k in ("id", "title", "publisher", "url", "licence", "publish")}, "retrieved": s["retrieved_at"]}
@@ -94,6 +117,15 @@ def day(D: dl.Data, spec) -> str:
         return str(x)
     except (OSError, KeyError, ValueError, TypeError, IndexError):
         warn(f"no date in {spec[0]}"); return ""
+
+
+def newcomers(D: dl.Data, new: list, now: str) -> dict:
+    """One row for all files that nobody has described yet. "Today" is said only if it is true."""
+    n = len(new); built = sorted({str(c["built_at"])[:10] for c in new if c.get("built_at")}); today = bool(built) and built[0] == now[:10]
+    title = T(f"New{' today' if today else ''}, not yet described: {n} file{'s' if n > 1 else ''}", f"{'ఈ రోజు ' if today else ''}కొత్తగా వచ్చినవి, వివరణ ఇంకా లేదు: {n} {'ఫైళ్లు' if n > 1 else 'ఫైల్'}")
+    ids = dict.fromkeys(s for c in new for s in c.get("sources", []) if s in D.src)
+    return {"id": "not-described", "group": "map", "title": title, "what": T("New data is shown in the atlas before its text for this page is written.", "కొత్త సమాచారం అట్లాస్‌లో ముందే కనిపిస్తుంది; ఈ పేజీకి దాని వివరణ తర్వాత రాస్తాం."), "date": "",
+            **({"built": built[-1]} if built else {}), "sources": [source_row(D.src[s]) for s in ids], "coverage": [], "checked": None, "gaps": [], "files": []}
 
 
 def make(out: Path, to: Path, now: str) -> dict:
@@ -121,12 +153,9 @@ def make(out: Path, to: Path, now: str) -> dict:
                      "sources": [source_row(D.src[s]) for s in ids if s in D.src], "coverage": [{"have": C.cover[k][0], "of": C.cover[k][1], "unit": UNIT[C.cover[k][2]]} for k in h.get("coverage", []) if k in C.cover],
                      "checked": h["checked"], "gaps": gaps, "files": [f for f in h.get("files", []) if f in offered]})
     for f in sorted(offered - {f for s in sets for f in s["files"]}): warn(f"file {f} belongs to no set")
-    for c in cat:
-        if c["id"] in seen: continue
-        warn(f"catalogue entry {c['id']} belongs to no set in sets.json: shown as a plain row")
-        title = c.get("title") if isinstance(c.get("title"), dict) else T(c["id"].replace("-", " ").capitalize(), "")
-        sets.append({"id": c["id"], "group": "map", "title": {k: v for k, v in title.items() if v}, "what": T("New data, not described yet.", "కొత్త సమాచారం; దీని గురించి ఇంకా రాయలేదు."), "date": str(c.get("as_of") or c.get("date") or ""), **({"built": str(c["built_at"])[:10]} if c.get("built_at") else {}),
-                     "sources": [source_row(D.src[s]) for s in c.get("sources", []) if s in D.src], "coverage": [], "checked": None, "gaps": [], "files": []})
+    new = [c for c in cat if c["id"] not in seen]
+    for c in new: warn(f"catalogue entry {c['id']} belongs to no set in sets.json: counted in the row of new files")
+    if new: sets.append(newcomers(D, new, now))
     trust = {"made_at": now, "sets": sets, "numbers": C.n}
     to.mkdir(parents=True, exist_ok=True); (to / "trust.json").write_text(json.dumps(trust, ensure_ascii=False, separators=(",", ":")), "utf-8")
     print(f"{len(sets)} sets for {len(cat)} catalogue entries"); print(json.dumps(C.n))

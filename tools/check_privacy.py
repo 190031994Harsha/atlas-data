@@ -8,9 +8,10 @@ The words to look for are never written down: the account name comes from the ad
 The report holds only file, kind and count.
 """
 from __future__ import annotations
-import argparse, io, os, re, subprocess, sys, zipfile
+import argparse, io, json, os, re, subprocess, sys, zipfile
 from collections import defaultdict
 from pathlib import Path
+from urllib.parse import urlsplit
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import check_common as cc
 
@@ -41,6 +42,50 @@ def owner_words(repos: list[Path]) -> re.Pattern | None:
     return re.compile("|".join(sorted(map(re.escape, w), key=len, reverse=True)), re.I) if w else None
 
 
+# Public complaint lines of offices. They are let through only in these files, only as the value of a way of an office, and only if the same
+# record names an official page of that office. The same number anywhere else, or a second time, is still found.
+DESK_FILES = re.compile(r"^(?:out|data)/report/index\.json$|^pipelines/report/data/channels_\d{4}-\d\d-\d\d\.json$")
+DESK_HOSTS = re.compile(r"(?:^|\.)(?:gov\.in|nic\.in|apspdcl\.in|apcpdcl\.in|apeasternpower\.com)$")
+# No official page opened, but a newspaper names it as the public line of the power company; it is kept there marked as not to be shown.
+DESK_PRESS = {("pipelines/report/data/channels_2026-12-23.json", "power-east", "whatsapp")}
+# The app repeats lines of that list, and a test names one that must not be shown. Only numbers that passed above.
+DESK_COPIES = {"app/src/modules/report/offices.ts", "app/tests/report.test.ts"}
+TEST_FILE = re.compile(r"(?:^|/)test_\w+\.py$|_test\.py$|\.test\.ts$")
+COUNTED = re.compile(r"(?<!\d)91234 ?56789(?!\d)")      # counted up on the keyboard: an invented number, but only inside a test
+
+
+def desk_values(blob: str, name: str) -> list[str]:
+    """Numbers and addresses of offices in a list of complaint lines, one entry for each time they may stand there."""
+    if not DESK_FILES.search(name):
+        return []
+    try:
+        data = json.loads(blob)
+        rows = data.get("offices") or data.get("channels") or []
+        out = []
+        for o in rows:
+            hosts = [h for p in o.get("pages", []) if p.get("kind") == "official" and (h := urlsplit(p.get("url", "")).hostname) and DESK_HOSTS.search(h)]
+            for w in o.get("ways", []):
+                v = str(w.get("value", ""))
+                if w.get("way") in {"call", "whatsapp"} and (hosts or (name, o.get("id"), w["way"]) in DESK_PRESS):
+                    out.append(v)
+                elif w.get("way") == "mail" and any(h == (d := v.rpartition("@")[2]) or h.endswith("." + d) for h in hosts) and not re.match(r"[A-Za-z]+\.[A-Za-z]+@", v):      # first.last@ is a person
+                    out.append(v)
+        return out
+    except (ValueError, AttributeError, TypeError, KeyError):
+        return []
+
+
+def allowed(t: str, name: str) -> str:
+    """The text without the few things that may stand in this very file."""
+    for v in desk_values(t, name):
+        t = t.replace(f'"{v}"', '""', 1)
+    if name in DESK_COPIES:
+        for p in sorted((cc.ROOT / "pipelines/report/data").glob("channels_*.json")):
+            for v in desk_values(p.read_text("utf-8"), str(p.relative_to(cc.ROOT))):
+                t = t.replace(f"'{v}'", "''")
+    return COUNTED.sub(" ", t) if TEST_FILE.search(name) else t
+
+
 def text(blob: bytes, name: str) -> str:
     if name.endswith((".zip", ".docx", ".xlsx")):
         try:
@@ -67,7 +112,7 @@ def look(blob: bytes, name: str, words: re.Pattern | None) -> dict[str, int]:
         return out
     if b"\0" in blob[:8000] and not name.endswith((".zip", ".docx", ".xlsx")):
         return {}
-    c = cc.personal(text(blob, name), words)
+    c = cc.personal(allowed(text(blob, name), name), words)
     if VENDOR.search(name):
         c.pop("mobile number", None)      # long numbers in program code and coordinates
     if name.endswith("tools/check_selftest.py"):
