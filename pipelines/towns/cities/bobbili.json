@@ -9,7 +9,8 @@
     83.34695,
     18.57253
    ],
-   "by": "a3"
+   "by": "a3",
+   "checked_by": "a7"
   },
   {
    "id": "o:n1491590450",
@@ -20,7 +21,8 @@
     83.34605,
     18.57642
    ],
-   "by": "a3"
+   "by": "a3",
+   "checked_by": "a7"
   },
   {
    "id": "o:w942406069",
@@ -36,7 +38,8 @@
     "te": "19వ శతాబ్దం మధ్యలో కట్టారు."
    },
    "page": 2,
-   "by": "a3"
+   "by": "a3",
+   "checked_by": "a7"
   },
   {
    "id": "o:n1636851963",
@@ -46,7 +49,8 @@
     83.36977,
     18.57819
    ],
-   "by": "a3"
+   "by": "a3",
+   "checked_by": "a7"
   },
   {
    "id": "o:n13179768862",
@@ -56,7 +60,8 @@
     83.35576,
     18.57557
    ],
-   "by": "a3"
+   "by": "a3",
+   "checked_by": "a7"
   },
   {
    "id": "o:w1433971122",
@@ -67,7 +72,8 @@
     83.34789,
     18.5714
    ],
-   "by": "a3"
+   "by": "a3",
+   "checked_by": "a7"
   },
   {
    "id": "o:w150812700",
@@ -78,7 +84,8 @@
     83.36076,
     18.57588
    ],
-   "by": "a3"
+   "by": "a3",
+   "checked_by": "a7"
   },
   {
    "id": "o:w1433971110",
@@ -88,7 +95,8 @@
     83.35126,
     18.57243
    ],
-   "by": "a3"
+   "by": "a3",
+   "checked_by": "a7"
   },
   {
    "id": "o:n13179762021",
@@ -98,7 +106,8 @@
     83.35006,
     18.57068
    ],
-   "by": "a3"
+   "by": "a3",
+   "checked_by": "a7"
   },
   {
    "id": "o:w1433971113",
@@ -108,7 +117,8 @@
     83.354,
     18.57664
    ],
-   "by": "a3"
+   "by": "a3",
+   "checked_by": "a7"
   },
   {
    "id": "o:n7114008111",
@@ -118,7 +128,8 @@
     83.37399,
     18.57179
    ],
-   "by": "a3"
+   "by": "a3",
+   "checked_by": "a7"
   },
   {
    "id": "o:w1433971120",
@@ -128,7 +139,8 @@
     83.35916,
     18.57423
    ],
-   "by": "a3"
+   "by": "a3",
+   "checked_by": "a7"
   },
   {
    "id": "o:n4112917391",
@@ -139,7 +151,8 @@
     83.33465,
     18.5633
    ],
-   "by": "a3"
+   "by": "a3",
+   "checked_by": "a7"
   },
   {
    "id": "o:w1287913140",
@@ -150,7 +163,8 @@
     83.37467,
     18.56218
    ],
-   "by": "a3"
+   "by": "a3",
+   "checked_by": "a7"
   },
   {
    "id": "o:w1288037901",
@@ -161,7 +175,8 @@
     83.38658,
     18.57378
    ],
-   "by": "a3"
+   "by": "a3",
+   "checked_by": "a7"
   }
  ],
  "quarters": [
@@ -172,7 +187,8 @@
     83.36297,
     18.58607
    ],
-   "by": "a3"
+   "by": "a3",
+   "checked_by": "a7"
   },
   {
    "en": "Maharanipeta",
@@ -180,7 +196,8 @@
     83.36247,
     18.57891
    ],
-   "by": "a3"
+   "by": "a3",
+   "checked_by": "a7"
   },
   {
    "en": "Gollapalli",
@@ -188,7 +205,8 @@
     83.37239,
     18.5707
    ],
-   "by": "a3"
+   "by": "a3",
+   "checked_by": "a7"
   },
   {
    "en": "Appayyapeta",
@@ -196,7 +214,8 @@
     83.36453,
     18.56143
    ],
-   "by": "a3"
+   "by": "a3",
+   "checked_by": "a7"
   },
   {
    "en": "Jagannathapuram",
@@ -205,7 +224,8 @@
     83.3761,
     18.58222
    ],
-   "by": "a3"
+   "by": "a3",
+   "checked_by": "a7"
   },
   {
    "en": "Gunnathotavalasa",
@@ -214,7 +234,8 @@
     83.34705,
     18.55786
    ],
-   "by": "a3"
+   "by": "a3",
+   "checked_by": "a7"
   }
  ],
  "facts": [
@@ -224,7 +245,8 @@
    "as_of": "2026",
    "kind": "reported",
    "page": 1,
-   "by": "a3"
+   "by": "a3",
+   "checked_by": "a7"
   },
   {
    "en": "On 24 January 1757 the old fort of Bobbili was attacked in the Battle of Bobbili.",
@@ -232,7 +254,8 @@
    "as_of": "1757",
    "kind": "reported",
    "page": 3,
-   "by": "a3"
+   "by": "a3",
+   "checked_by": "a7"
   },
   {
    "en": "The present fort was built in the middle of the 19th century. The older mud fort was destroyed in 1757.",
@@ -240,7 +263,8 @@
    "as_of": "2026",
    "kind": "reported",
    "page": 2,
-   "by": "a3"
+   "by": "a3",
+   "checked_by": "a7"
   },
   {
    "en": "The town was founded in the 17th century.",
@@ -248,7 +272,8 @@
    "as_of": "2026",
    "kind": "reported",
    "page": 0,
-   "by": "a3"
+   "by": "a3",
+   "checked_by": "a7"
   }
  ],
  "tour": [
@@ -411,10 +436,12 @@
  },
  "read": {
   "tour": {
-   "by": "a3"
+   "by": "a3",
+   "checked_by": "a7"
   },
   "ride": {
-   "by": "a3"
+   "by": "a3",
+   "checked_by": "a7"
   }
  },
  "pages": [

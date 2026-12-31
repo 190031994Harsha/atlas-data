@@ -9,7 +9,8 @@
     80.54828,
     16.07621
    ],
-   "by": "a3"
+   "by": "a3",
+   "checked_by": "a7"
   },
   {
    "id": "o:n2525629675",
@@ -20,7 +21,8 @@
     80.55754,
     16.06798
    ],
-   "by": "a3"
+   "by": "a3",
+   "checked_by": "a7"
   },
   {
    "id": "o:n13518962994",
@@ -31,7 +33,8 @@
     80.54924,
     16.07929
    ],
-   "by": "a3"
+   "by": "a3",
+   "checked_by": "a7"
   },
   {
    "id": "o:n13518962993",
@@ -42,7 +45,8 @@
     80.54984,
     16.07011
    ],
-   "by": "a3"
+   "by": "a3",
+   "checked_by": "a7"
   },
   {
    "id": "o:n13518977026",
@@ -53,7 +57,8 @@
     80.55004,
     16.06781
    ],
-   "by": "a3"
+   "by": "a3",
+   "checked_by": "a7"
   },
   {
    "id": "o:w846724417",
@@ -63,7 +68,8 @@
     80.55228,
     16.06847
    ],
-   "by": "a3"
+   "by": "a3",
+   "checked_by": "a7"
   },
   {
    "id": "o:n13518962987",
@@ -74,28 +80,8 @@
     80.55241,
     16.06657
    ],
-   "by": "a3"
-  },
-  {
-   "id": "ov:92680778-4f85-4324-95a3-eab72178d770",
-   "en": "Anjaneya Swamy Temple",
-   "te": "ఆంజనేయస్వామి గుడి",
-   "k": "worship",
-   "at": [
-    80.54942,
-    16.07481
-   ],
-   "by": "a3"
-  },
-  {
-   "id": "ov:1c617062-41f8-45ed-bedb-2188f646f8a8",
-   "en": "Bhavanarayana Swamy Temple",
-   "k": "worship",
-   "at": [
-    80.55007,
-    16.07062
-   ],
-   "by": "a3"
+   "by": "a3",
+   "checked_by": "a7"
   },
   {
    "id": "o:n13518977016",
@@ -106,7 +92,8 @@
     80.54954,
     16.07348
    ],
-   "by": "a3"
+   "by": "a3",
+   "checked_by": "a7"
   },
   {
    "id": "o:w1328127715",
@@ -116,7 +103,8 @@
     80.54439,
     16.0684
    ],
-   "by": "a3"
+   "by": "a3",
+   "checked_by": "a7"
   },
   {
    "id": "o:n13518962990",
@@ -127,7 +115,8 @@
     80.54146,
     16.06954
    ],
-   "by": "a3"
+   "by": "a3",
+   "checked_by": "a7"
   },
   {
    "id": "o:w1333245501",
@@ -138,7 +127,8 @@
     80.55986,
     16.06243
    ],
-   "by": "a3"
+   "by": "a3",
+   "checked_by": "a7"
   },
   {
    "id": "o:n13518977012",
@@ -148,7 +138,8 @@
     80.54572,
     16.06534
    ],
-   "by": "a3"
+   "by": "a3",
+   "checked_by": "a7"
   },
   {
    "id": "o:n7799990113",
@@ -158,7 +149,8 @@
     80.54951,
     16.06188
    ],
-   "by": "a3"
+   "by": "a3",
+   "checked_by": "a7"
   }
  ],
  "quarters": [
@@ -169,7 +161,8 @@
     80.56307,
     16.06417
    ],
-   "by": "a3"
+   "by": "a3",
+   "checked_by": "a7"
   },
   {
    "en": "Vidyanagar",
@@ -177,7 +170,8 @@
     80.56257,
     16.06529
    ],
-   "by": "a3"
+   "by": "a3",
+   "checked_by": "a7"
   },
   {
    "en": "Aluru",
@@ -186,7 +180,8 @@
     80.55749,
     16.08549
    ],
-   "by": "a3"
+   "by": "a3",
+   "checked_by": "a7"
   },
   {
    "en": "Kasukarru",
@@ -194,7 +189,8 @@
     80.53266,
     16.06257
    ],
-   "by": "a3"
+   "by": "a3",
+   "checked_by": "a7"
   },
   {
    "en": "Itikampadu",
@@ -203,7 +199,8 @@
     80.52691,
     16.07159
    ],
-   "by": "a3"
+   "by": "a3",
+   "checked_by": "a7"
   },
   {
    "en": "Valasa Malapalli",
@@ -212,7 +209,8 @@
     80.53216,
     16.05165
    ],
-   "by": "a3"
+   "by": "a3",
+   "checked_by": "a7"
   }
  ],
  "facts": [
@@ -222,7 +220,8 @@
    "as_of": "2026",
    "kind": "reported",
    "page": 0,
-   "by": "a3"
+   "by": "a3",
+   "checked_by": "a7"
   },
   {
    "en": "A stone inscription in a temple at Nidubrolu records the building of 90 temples in 1132.",
@@ -230,7 +229,8 @@
    "as_of": "1132",
    "kind": "reported",
    "page": 0,
-   "by": "a3"
+   "by": "a3",
+   "checked_by": "a7"
   },
   {
    "en": "Paddy is the main crop around the town. Groundnut, cotton and betel are grown too.",
@@ -238,7 +238,8 @@
    "as_of": "2026",
    "kind": "reported",
    "page": 0,
-   "by": "a3"
+   "by": "a3",
+   "checked_by": "a7"
   },
   {
    "en": "The municipality of Ponnur was established in 1964.",
@@ -246,7 +247,8 @@
    "as_of": "1964",
    "kind": "reported",
    "page": 0,
-   "by": "a3"
+   "by": "a3",
+   "checked_by": "a7"
   }
  ],
  "tour": [
@@ -277,18 +279,17 @@
     "te": "ఒకే రాతి విగ్రహం"
    },
    "text": {
-    "en": "The statue of Anjaneya in this temple is 24 feet tall and 12 feet wide. It was carved from one block of black granite.",
-    "te": "ఈ గుడిలోని ఆంజనేయస్వామి విగ్రహం ఎత్తు 24 అడుగులు, వెడల్పు 12 అడుగులు. దీన్ని ఒకే నల్లరాతిలో చెక్కారు."
+    "en": "In the Anjaneya temple on the road from Guntur to Chirala, the statue is 24 feet tall and 12 feet wide. It was carved from one block of black granite.",
+    "te": "గుంటూరు - చీరాల రోడ్డులో ఉన్న ఆంజనేయస్వామి గుడిలోని విగ్రహం ఎత్తు 24 అడుగులు, వెడల్పు 12 అడుగులు. దీన్ని ఒకే నల్లరాతిలో చెక్కారు."
    },
    "at": [
-    80.54942,
-    16.07481
+    80.549,
+    16.0765
    ],
-   "zoom": 16.4,
+   "zoom": 15,
    "pitch": 56,
    "bearing": 0,
    "hour": 12,
-   "spot": "ov:92680778-4f85-4324-95a3-eab72178d770",
    "pages": [
     1
    ]
@@ -427,10 +428,12 @@
  },
  "read": {
   "tour": {
-   "by": "a3"
+   "by": "a3",
+   "checked_by": "a7"
   },
   "ride": {
-   "by": "a3"
+   "by": "a3",
+   "checked_by": "a7"
   }
  },
  "pages": [

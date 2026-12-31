@@ -9,7 +9,8 @@
     80.35575,
     15.83063
    ],
-   "by": "a3"
+   "by": "a3",
+   "checked_by": "a7"
   },
   {
    "id": "o:n2332853825",
@@ -20,7 +21,8 @@
     80.35436,
     15.83091
    ],
-   "by": "a3"
+   "by": "a3",
+   "checked_by": "a7"
   },
   {
    "id": "o:w338921579",
@@ -30,7 +32,8 @@
     80.3528,
     15.82771
    ],
-   "by": "a3"
+   "by": "a3",
+   "checked_by": "a7"
   },
   {
    "id": "o:w1224920582",
@@ -40,7 +43,8 @@
     80.35459,
     15.82527
    ],
-   "by": "a3"
+   "by": "a3",
+   "checked_by": "a7"
   },
   {
    "id": "o:w1224924601",
@@ -51,7 +55,8 @@
     80.35183,
     15.82858
    ],
-   "by": "a3"
+   "by": "a3",
+   "checked_by": "a7"
   },
   {
    "id": "o:n7800531476",
@@ -62,7 +67,8 @@
     80.36112,
     15.82533
    ],
-   "by": "a3"
+   "by": "a3",
+   "checked_by": "a7"
   },
   {
    "id": "o:w1224924739",
@@ -73,7 +79,8 @@
     80.35188,
     15.82934
    ],
-   "by": "a3"
+   "by": "a3",
+   "checked_by": "a7"
   },
   {
    "id": "o:w263595037",
@@ -84,7 +91,8 @@
     80.35031,
     15.827
    ],
-   "by": "a3"
+   "by": "a3",
+   "checked_by": "a7"
   },
   {
    "id": "o:w1482788392",
@@ -95,7 +103,8 @@
     80.35192,
     15.82789
    ],
-   "by": "a3"
+   "by": "a3",
+   "checked_by": "a7"
   },
   {
    "id": "o:n2642043301",
@@ -105,7 +114,8 @@
     80.36206,
     15.83399
    ],
-   "by": "a3"
+   "by": "a3",
+   "checked_by": "a7"
   },
   {
    "id": "o:w259011680",
@@ -115,7 +125,8 @@
     80.36146,
     15.83367
    ],
-   "by": "a3"
+   "by": "a3",
+   "checked_by": "a7"
   },
   {
    "id": "o:n2692213592",
@@ -125,7 +136,8 @@
     80.3587,
     15.82761
    ],
-   "by": "a3"
+   "by": "a3",
+   "checked_by": "a7"
   },
   {
    "id": "o:w259328933",
@@ -135,7 +147,8 @@
     80.3707,
     15.83824
    ],
-   "by": "a3"
+   "by": "a3",
+   "checked_by": "a7"
   },
   {
    "id": "o:w263599125",
@@ -145,7 +158,8 @@
     80.37885,
     15.82843
    ],
-   "by": "a3"
+   "by": "a3",
+   "checked_by": "a7"
   },
   {
    "id": "o:n2525629341",
@@ -156,7 +170,8 @@
     80.38526,
     15.85193
    ],
-   "by": "a3"
+   "by": "a3",
+   "checked_by": "a7"
   }
  ],
  "quarters": [
@@ -167,7 +182,8 @@
     80.36445,
     15.84237
    ],
-   "by": "a3"
+   "by": "a3",
+   "checked_by": "a7"
   },
   {
    "en": "Jandrapeta",
@@ -175,7 +191,8 @@
     80.33625,
     15.8105
    ],
-   "by": "a3"
+   "by": "a3",
+   "checked_by": "a7"
   },
   {
    "en": "Ipurupalem",
@@ -184,7 +201,8 @@
     80.38682,
     15.84902
    ],
-   "by": "a3"
+   "by": "a3",
+   "checked_by": "a7"
   },
   {
    "en": "Uzilipet",
@@ -192,7 +210,8 @@
     80.35882,
     15.84046
    ],
-   "by": "a3"
+   "by": "a3",
+   "checked_by": "a7"
   },
   {
    "en": "Vijayanagar Colony",
@@ -200,7 +219,8 @@
     80.37346,
     15.84692
    ],
-   "by": "a3"
+   "by": "a3",
+   "checked_by": "a7"
   },
   {
    "en": "Totavaripalem",
@@ -209,25 +229,27 @@
     80.39269,
     15.84208
    ],
-   "by": "a3"
+   "by": "a3",
+   "checked_by": "a7"
   }
  ],
  "facts": [
   {
-   "en": "Handloom weaving is one of the main industries of the town. Weavers here work with both cotton and silk.",
-   "te": "చేనేత ఈ ఊరి ప్రధాన పరిశ్రమల్లో ఒకటి. ఇక్కడి నేత కార్మికులు నూలు, పట్టు రెండూ నేస్తారు.",
+   "en": "The handloom weavers of Chirala work with both cotton and silk.",
+   "te": "చీరాల చేనేత కార్మికులు నూలు, పట్టు రెండూ నేస్తారు.",
    "as_of": "2022",
    "kind": "reported",
    "page": 1,
-   "by": "a3"
+   "by": "a3",
+   "checked_by": "a7"
   },
   {
-   "en": "In the time of the Non-Cooperation Movement, people here protested against a tax. The cause was the plan to join Chirala and Perala into one municipality.",
-   "te": "సహాయ నిరాకరణ ఉద్యమ కాలంలో ఇక్కడి ప్రజలు పన్నుకు వ్యతిరేకంగా ఆందోళన చేశారు. చీరాల, పేరాల గ్రామాలను కలిపి మున్సిపాలిటీ చేయాలన్న నిర్ణయమే దానికి కారణం.",
-   "as_of": "2026",
+   "en": "In 1919 the government joined Chirala and Perala into one municipality to collect more tax. The residents opposed it.",
+   "te": "ఎక్కువ పన్ను వసూలు కోసం ప్రభుత్వం 1919లో చీరాల, పేరాల గ్రామాలను కలిపి మున్సిపాలిటీ చేసింది. ప్రజలు దాన్ని వ్యతిరేకించారు.",
+   "as_of": "1919",
    "kind": "reported",
-   "page": 2,
-   "by": "a3"
+   "page": 3,
+   "by": "a7"
   }
  ],
  "tour": [
@@ -305,7 +327,7 @@
     "te": "పేరాల"
    },
    "text": {
-    "en": "Perala was once a village of its own. The plan to join it with Chirala into one municipality led to a protest against the tax.",
+    "en": "Perala was once a village of its own. The decision to join it with Chirala into one municipality led to a protest against the tax.",
     "te": "పేరాల ఒకప్పుడు వేరే గ్రామం. దాన్ని చీరాలతో కలిపి మున్సిపాలిటీ చేయాలన్న నిర్ణయం పన్ను వ్యతిరేక ఆందోళనకు దారితీసింది."
    },
    "at": [
@@ -404,10 +426,12 @@
  },
  "read": {
   "tour": {
-   "by": "a3"
+   "by": "a3",
+   "checked_by": "a7"
   },
   "ride": {
-   "by": "a3"
+   "by": "a3",
+   "checked_by": "a7"
   }
  },
  "pages": [
@@ -427,6 +451,12 @@
    "title": "Duggirala Gopalakrishnayya",
    "publisher": "Wikimedia contributors",
    "url": "https://en.wikipedia.org/wiki/Duggirala_Gopalakrishnayya",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Chirala-Perala movement was led by the pride of Andhra Duggirala Gopalakrishnayya",
+   "publisher": "The Hans India",
+   "url": "https://thehansindia.com/life-style/chirala-perala-movement-was-led-by-the-pride-of-andhra-duggirala-gopalakrishnayya-815807",
    "opened": "2026-12-31"
   }
  ]
