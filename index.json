@@ -1,0 +1,92 @@
+[
+ {
+  "n": 0,
+  "url": "https://newsonair.gov.in/andhra-pradesh-cm-n-chandrababu-naidu-inaugurates-first-phase-of-veligonda-project/",
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "n": 1,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/polavaram-works-to-be-completed-by-may-end-nimmala-2015320",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 368875,
+  "text": 3905
+ },
+ {
+  "n": 2,
+  "url": "https://swarajyamag.com/news-brief/polavaram-project-gets-rs-8323-crore-from-centre-since-2024-main-dam-work-60-per-cent-complete",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 270283,
+  "text": 2767
+ },
+ {
+  "n": 3,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/nimmala-sets-march-deadline-for-completing-polavaram-rr-colonies-2013023",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 367128,
+  "text": 3173
+ },
+ {
+  "n": 4,
+  "url": "https://www.thenewsminute.com/amp/story/andhra-pradesh/sc-declines-telanganas-plea-asking-for-notice-to-be-issued-to-andhra-over-banakacherla-project",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 575894,
+  "text": 3167
+ },
+ {
+  "n": 5,
+  "url": "https://www.thehansindia.com/news/cities/hyderabad/telangana-govt-agrees-to-godavari-cauvery-interlinking-with-link-from-ichampally-1151575",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 922244,
+  "text": 8972
+ },
+ {
+  "n": 6,
+  "url": "https://www.thehansindia.com/andhra-pradesh/no-crop-procurement-below-msp-asserts-atchanna-1150669",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 912938,
+  "text": 6084
+ },
+ {
+  "n": 7,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/cm-naidu-seeks-central-aid-for-drought-hit-farmers-2001800",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 369333,
+  "text": 4465
+ },
+ {
+  "n": 8,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-air-quality-worsens-pm10-exceeds-national-standards-for-third-year-1959797",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 372759,
+  "text": 5657
+ },
+ {
+  "n": 9,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/2026-data-shows-vizag-residents-exposed-to-unsafe-air-most-days-1959962",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 369359,
+  "text": 4310
+ },
+ {
+  "n": 10,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/centre-returns-tor-of-polavaram-banakachela-project-seeks-clarifications-1977159",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 372196,
+  "text": 5335
+ },
+ {
+  "n": 11,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-seeks-ndrf-2026",
+  "error": "http 404"
+ }
+]
