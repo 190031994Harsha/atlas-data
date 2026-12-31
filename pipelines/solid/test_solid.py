@@ -60,10 +60,21 @@ def test_bodies_keep_the_street_free_and_turn_with_the_houses():
     F = houses(1000, 1000, .3) + houses(1000 + 280 * np.cos(.3), 1000 + 280 * np.sin(.3), .3)
     d = mvt.encode([{"name": "b", "features": [{"geometry": g, "properties": p} for g, p in F]}], default_options={"y_coord_down": True})
     b = towns_far.read(d); assert len(b) == 72 and np.allclose(b[:, 4], .3, atol=.05) and np.allclose(b[:, 2:4], 20, atol=1.5)
-    r = towns_far.work([(11800, 7400, d, np.arange(256), np.full(256, 1e6))]); fine = r[r[:, 0] == 12]
+    r = towns_far.work([(11800, 7400, d, np.arange(256), towns_far.needs(np.full(256, 1e6), 0), np.zeros(256))]); fine = r[r[:, 0] == 12]
     assert len(fine) == 2 and np.allclose(fine[:, 5], .3, atol=.05) and np.allclose(fine[:, 6], 60) and np.isclose(fine[:, 7].sum(), 72 * 130)
     a, b = fine[:, 1:3] * 2**14 * 4096; assert np.hypot(*(a - b)) > fine[:, 3:5].max() * 2**14 * 4096 + 90  # the street
-    assert not len(towns_far.work([(11800, 7400, d, np.arange(256), np.zeros(256))]))  # squares taken away by the mask bring no body
+    assert not len(towns_far.work([(11800, 7400, d, np.arange(256), towns_far.needs(np.zeros(256), 0), np.zeros(256))]))  # squares taken away by the mask bring no body
+
+
+def test_villages_have_a_few_bodies_and_one_for_the_phone():
+    import towns_far
+    F = [(g, {"h": 30, "a": 60}) for g, _ in houses(1000, 1000, .3, 9) + houses(1700, 1000, .3, 9)]  # two quarters with 81 small houses each: 9720 m2 of roofs
+    d = mvt.encode([{"name": "b", "features": [{"geometry": g, "properties": p} for g, p in F]}], default_options={"y_coord_down": True})
+    run = lambda town, village: towns_far.work([(11800, 7400, d, np.arange(256), towns_far.needs(np.full(256, town), village), np.full(256, 5))])
+    assert not len(run(3000, 3000)) and set(run(0, 5000)[:, 0]) == {12} and set(run(0, 19500)[:, 0]) == {10, 11, 12}  # a hamlet nowhere, a village from its zoom on
+    r = run(0, 19500); r = towns_far.few(r); best = towns_far.rank(r) == 0; assert (r[:, 9] == 5).all() and best.sum() == 3 and np.bincount(r[:, 0].astype(int))[10] == 1
+    for z in (10, 11, 12): assert r[best & (r[:, 0] == z), 7] == r[r[:, 0] == z, 7].max()
+    t = np.c_[r[:, :9], np.zeros(len(r))]; assert (towns_far.rank(t) == -1).all() and len(towns_far.few(t)) == len(t)  # towns are not touched
 
 
 def test_towns_far_file(tmp_path, monkeypatch):

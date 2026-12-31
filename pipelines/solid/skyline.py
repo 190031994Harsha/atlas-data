@@ -13,11 +13,11 @@ DENSE = .10   # roof share from which a square of 290 m belongs to a town or den
 ZOOMS = {7: (128, 700_000, .08, 150), 8: (128, 400_000, .08, 150), 9: (64, 150_000, .08, 260), 10: (64, 40_000, .04, 380), 11: (32, 20_000, .04, 380), 12: (32, 12_000, .04, 400), 13: (32, 12_000, .04, 700)}
 
 
-def places(x, y, a):
+def places(x, y, a, dense=DENSE):
     """Number of the connected dense place of every square (0 = none) and the roof area of each place. Judged in squares of 290 m."""
     from scipy.ndimage import label
     y, x = y // 2, x // 2; y0, x0 = y.min(), x.min(); m = np.zeros((y.max() - y0 + 1, x.max() - x0 + 1)); np.add.at(m, (y - y0, x - x0), a)
-    p = label(m / ground((np.arange(len(m)) + y0 + .5) * 2)[:, None] / 4 >= DENSE, np.ones((3, 3)))[0][y - y0, x - x0]
+    p = label(m / ground((np.arange(len(m)) + y0 + .5) * 2)[:, None] / 4 >= dense, np.ones((3, 3)))[0][y - y0, x - x0]
     size = np.bincount(p, a); size[0] = 0
     return p, size
 
