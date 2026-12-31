@@ -1,0 +1,41 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.thehansindia.com/posts/index/Andhra-Pradesh/2016-06-18/Diesel-price-hike-hits-lorry-owners-hard/235944",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 915028,
+  "text": 6208
+ },
+ {
+  "n": 1,
+  "url": "https://eparlib.sansad.in/bitstream/123456789/2641634/1/01_V_21-12-1953_p37_p37_u526.pdf",
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "n": 2,
+  "url": "https://en.wikipedia.org/wiki/Saluru",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 166053,
+  "text": 12932
+ },
+ {
+  "n": 3,
+  "url": "https://cdma.ap.gov.in/en/salur",
+  "error": "http 404"
+ },
+ {
+  "n": 4,
+  "url": "https://en.wikipedia.org/wiki/Vegavathi_River",
+  "error": "http 404"
+ },
+ {
+  "n": 5,
+  "url": "https://en.wikipedia.org/wiki/Nagavali_River",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 209936,
+  "text": 18003
+ }
+]
