@@ -1,0 +1,73 @@
+[
+ {
+  "n": 0,
+  "url": "https://konaseema.ap.gov.in/places-of-tourist-2/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 145610,
+  "text": 13059
+ },
+ {
+  "n": 1,
+  "url": "https://en.wikipedia.org/wiki/Kotipalli_railway_station",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 193742,
+  "text": 12775
+ },
+ {
+  "n": 2,
+  "url": "https://en.wikipedia.org/wiki/Ramachandrapuram,_Konaseema_district",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 156690,
+  "text": 12980
+ },
+ {
+  "n": 3,
+  "url": "https://en.wikipedia.org/wiki/Mummidivaram",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 122292,
+  "text": 9865
+ },
+ {
+  "n": 4,
+  "url": "https://en.wikipedia.org/wiki/Ramachandrapuram_railway_station",
+  "error": "http 404"
+ },
+ {
+  "n": 5,
+  "url": "https://en.wikipedia.org/wiki/Kakinada%E2%80%93Kotipalli_branch_line",
+  "error": "http 404"
+ },
+ {
+  "n": 6,
+  "url": "https://en.wikipedia.org/wiki/Ramachandrapuram,_Andhra_Pradesh",
+  "error": "http 404"
+ },
+ {
+  "n": 7,
+  "url": "https://en.wikipedia.org/wiki/Rajam",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 136042,
+  "text": 10995
+ },
+ {
+  "n": 8,
+  "url": "https://en.wikipedia.org/wiki/Ichchapuram",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 173920,
+  "text": 15064
+ },
+ {
+  "n": 9,
+  "url": "https://en.wikipedia.org/wiki/Amalapuram",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 200916,
+  "text": 18176
+ }
+]
