@@ -1,0 +1,68 @@
+[
+ {
+  "n": 0,
+  "url": "https://media.minorhotels.com/en-GLO/249145-minor-hotels-announces-the-first-avani-branded-resort-to-be-built-in-india",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
+ },
+ {
+  "n": 1,
+  "url": "https://www.hotelmanagement-network.com/news/minors-avani-expands-india/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 266209,
+  "text": 11326
+ },
+ {
+  "n": 2,
+  "url": "https://www.devdiscourse.com/article/business/3354063-avani-sunray-beach-resort-revitalizes-indian-hospitality-scene",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 89955,
+  "text": 4083
+ },
+ {
+  "n": 3,
+  "url": "https://www.constructionworld.in/amp/Latest-Construction-News/avani-brand-debuts-in-india-with-visakhapatnam-beach-resort/72534",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 43579,
+  "text": 1722
+ },
+ {
+  "n": 4,
+  "url": "https://www.tripurastarnews.com/courtyard-by-marriott-debuts-in-andhra-pradesh-with-the-opening-of-courtyard-by-marriott-tirupati/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 220018,
+  "text": 10694
+ },
+ {
+  "n": 5,
+  "url": "https://www.restaurantindia.in/news/restaurant-india-news-courtyard-by-marriott-opens-first-hotel-in-tirupati.n15698",
+  "error": "http 403"
+ },
+ {
+  "n": 6,
+  "url": "https://www.lemontreehotels.com/uploads/factsheet/6992f2aa0ac26LTPTP%20-%20Factsheet%2016.02.2026.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 188744,
+  "text": 12679
+ },
+ {
+  "n": 7,
+  "url": "https://travellingforbusiness.co.uk/news/courtyard-by-marriott-debuts-in-andhra-pradesh-with-the-opening-of-courtyard-by-marriott-tirupati/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 66787,
+  "text": 6855
+ },
+ {
+  "n": 8,
+  "url": "https://thesouthfirst.com/andhrapradesh/andhra-pradesh-cabinet-approves-a-slew-of-proposals-including-approval-for-five-major-industrial-projects",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 137259,
+  "text": 9019
+ }
+]
