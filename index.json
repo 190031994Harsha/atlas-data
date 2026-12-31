@@ -1,0 +1,89 @@
+[
+ {
+  "n": 0,
+  "url": "https://cea.nic.in/wp-content/uploads/pumpedstorage/2025/06/PSP_ToR_granted_to_PSPs_since_2019-3.pdf",
+  "error": "http 404"
+ },
+ {
+  "n": 1,
+  "url": "https://cea.nic.in/wp-content/uploads/hpi/2026/06/Status_of_PSP_Development_in_India.pdf",
+  "error": "http 404"
+ },
+ {
+  "n": 2,
+  "url": "https://powerline.net.in/2025/01/27/nhpc-and-apgenco-form-jv-to-develop-5-07-gw-psp-projects-in-andhra-pradesh/",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 249728,
+  "text": 5230
+ },
+ {
+  "n": 3,
+  "url": "https://deccanchronicle.com/southern-states/andhra-pradesh/ap-govt-approves-119-mw-wind-power-project-at-anantapurs-tadipatri-2011076",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 367161,
+  "text": 2833
+ },
+ {
+  "n": 4,
+  "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2271055",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 105673,
+  "text": 14766
+ },
+ {
+  "n": 5,
+  "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2271063",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 106616,
+  "text": 15251
+ },
+ {
+  "n": 6,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/sports-city-in-2500-acres-to-come-up-in-amaravati-narayana-1921585",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 366655,
+  "text": 3072
+ },
+ {
+  "n": 7,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/cabinet-approves-rs-75979-crore-for-amaravati-sangamam-at-sakhamuru-1984671",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 374534,
+  "text": 6230
+ },
+ {
+  "n": 8,
+  "url": "https://thehansindia.com/posts/index/Andhra-Pradesh/2018-05-12/Tarakarama-Teertha-Sagar-project-remains-a-distant-dream/380682",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 918924,
+  "text": 7483
+ },
+ {
+  "n": 9,
+  "url": "https://parvathipurammanyam.ap.gov.in/?p=2809",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 10,
+  "url": "https://infrastructuretoday.co.in/tata-power-renewables-breaks-ground-on-800-mw-hybrid-project-in-andhra-pradesh/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 134437,
+  "text": 8919
+ },
+ {
+  "n": 11,
+  "url": "https://assets.thehansindia.com/andhra-pradesh/rs-7376-cr-kamalapadu-psp-gets-state-govt-nod-1039254",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 912125,
+  "text": 5919
+ }
+]
