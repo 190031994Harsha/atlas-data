@@ -1,0 +1,92 @@
+[
+ {
+  "n": 0,
+  "url": "https://en.wikipedia.org/wiki/Machilipatnam",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 412347,
+  "text": 38324
+ },
+ {
+  "n": 1,
+  "url": "https://en.wikipedia.org/wiki/Machilipatnam_railway_station",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 196408,
+  "text": 13699
+ },
+ {
+  "n": 2,
+  "url": "https://en.wikipedia.org/wiki/Krishna_University",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 126323,
+  "text": 8423
+ },
+ {
+  "n": 3,
+  "url": "https://en.wikipedia.org/wiki/Noble_College,_Machilipatnam",
+  "error": "http 404"
+ },
+ {
+  "n": 4,
+  "url": "https://en.wikipedia.org/wiki/Machilipatnam_Kalamkari",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 89154,
+  "text": 4842
+ },
+ {
+  "n": 5,
+  "url": "https://web.archive.org/web/2025/https://krishna.ap.gov.in/history/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 104720,
+  "text": 8837
+ },
+ {
+  "n": 6,
+  "url": "https://krishna.ap.gov.in/about-district/",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 7,
+  "url": "https://www.thenewsminute.com/andhra-pradesh/valandapalem-english-palem-history-behind-place-names-machilipatnam-155281",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 594474,
+  "text": 6538
+ },
+ {
+  "n": 8,
+  "url": "https://assets.thehansindia.com/andhra-pradesh/imitation-jewellery-industry-yet-to-recover-from-covid-impact-780074",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 918819,
+  "text": 8652
+ },
+ {
+  "n": 9,
+  "url": "https://en.wikipedia.org/wiki/Machilipatnam_Port",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 142162,
+  "text": 8992
+ },
+ {
+  "n": 10,
+  "url": "https://en.wikipedia.org/wiki/Manginapudi_Beach",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 81473,
+  "text": 3365
+ },
+ {
+  "n": 11,
+  "url": "https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/19",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 494390,
+  "text": 22364
+ }
+]
