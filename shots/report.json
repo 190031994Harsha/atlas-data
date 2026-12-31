@@ -1,0 +1,125 @@
+[
+ {
+  "name": "vontimitta",
+  "ready": true,
+  "readyMs": 7490,
+  "megabytes": 7.04,
+  "kilobytes": {
+   "SITE": 6714,
+   "gibs.earthdata.nasa.gov": 15,
+   "tiles.mapterhorn.com": 281,
+   "tiles.maps.eox.at": 15,
+   "thumb.wikimedia.org": 12
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "gudur-station",
+  "ready": true,
+  "readyMs": 7507,
+  "megabytes": 7.19,
+  "kilobytes": {
+   "SITE": 7067,
+   "gibs.earthdata.nasa.gov": 15,
+   "tiles.mapterhorn.com": 103,
+   "tiles.maps.eox.at": 9
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "belum-caves",
+  "ready": true,
+  "readyMs": 5761,
+  "megabytes": 6.99,
+  "kilobytes": {
+   "SITE": 6680,
+   "gibs.earthdata.nasa.gov": 14,
+   "tiles.mapterhorn.com": 247,
+   "tiles.maps.eox.at": 29,
+   "thumb.wikimedia.org": 17
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "nellore-station",
+  "ready": true,
+  "readyMs": 9389,
+  "megabytes": 7.87,
+  "kilobytes": {
+   "SITE": 7731,
+   "tiles.mapterhorn.com": 115,
+   "gibs.earthdata.nasa.gov": 15,
+   "tiles.maps.eox.at": 10
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "ahobilam",
+  "ready": true,
+  "readyMs": 11126,
+  "megabytes": 6.87,
+  "kilobytes": {
+   "SITE": 6570,
+   "tiles.mapterhorn.com": 229,
+   "gibs.earthdata.nasa.gov": 14,
+   "tiles.maps.eox.at": 24,
+   "thumb.wikimedia.org": 35
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "keelapatla-temple",
+  "ready": true,
+  "readyMs": 11353,
+  "megabytes": 7.75,
+  "kilobytes": {
+   "SITE": 7007,
+   "tiles.mapterhorn.com": 634,
+   "gibs.earthdata.nasa.gov": 28,
+   "tiles.maps.eox.at": 77
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "ongole-jewett-church",
+  "ready": true,
+  "readyMs": 15733,
+  "megabytes": 8.13,
+  "kilobytes": {
+   "SITE": 8010,
+   "tiles.mapterhorn.com": 94,
+   "gibs.earthdata.nasa.gov": 14,
+   "tiles.maps.eox.at": 9
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "kavali-shiva-temple",
+  "ready": true,
+  "readyMs": 9391,
+  "megabytes": 7.21,
+  "kilobytes": {
+   "SITE": 7108,
+   "tiles.mapterhorn.com": 75,
+   "gibs.earthdata.nasa.gov": 15,
+   "tiles.maps.eox.at": 10
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ }
+]
