@@ -14,7 +14,8 @@
     "en": "Four railway lines meet here.",
     "te": "ఇక్కడ నాలుగు రైలు మార్గాలు కలుస్తాయి."
    },
-   "page": 2
+   "page": 2,
+   "checked_by": "c1"
   },
   {
    "id": "o:n13363042513",
@@ -25,7 +26,8 @@
     77.64726,
     15.13925
    ],
-   "by": "b6"
+   "by": "b6",
+   "checked_by": "c1"
   },
   {
    "id": "o:n10833345570",
@@ -36,7 +38,8 @@
     77.6364,
     15.11323
    ],
-   "by": "b6"
+   "by": "b6",
+   "checked_by": "c1"
   },
   {
    "id": "o:w322960645",
@@ -52,7 +55,8 @@
     "en": "The hills of the fort rise to 680 m above sea level.",
     "te": "కోట ఉన్న కొండల ఎత్తు సముద్ర మట్టం నుంచి 680 మీటర్ల వరకు ఉంది."
    },
-   "page": 1
+   "page": 1,
+   "checked_by": "c1"
   },
   {
    "id": "o:n7113926673",
@@ -63,7 +67,8 @@
     77.63444,
     15.12337
    ],
-   "by": "b6"
+   "by": "b6",
+   "checked_by": "c1"
   },
   {
    "id": "o:w1448362260",
@@ -74,7 +79,8 @@
     77.63887,
     15.1286
    ],
-   "by": "b6"
+   "by": "b6",
+   "checked_by": "c1"
   },
   {
    "id": "o:n14174496224",
@@ -84,7 +90,8 @@
     77.62663,
     15.13366
    ],
-   "by": "b6"
+   "by": "b6",
+   "checked_by": "c1"
   }
  ],
  "quarters": [
@@ -96,7 +103,8 @@
     77.62458,
     15.14533
    ],
-   "by": "b6"
+   "by": "b6",
+   "checked_by": "c1"
   },
   {
    "id": "o:n1184174142",
@@ -106,7 +114,8 @@
     77.62697,
     15.14701
    ],
-   "by": "b6"
+   "by": "b6",
+   "checked_by": "c1"
   },
   {
    "id": "o:n14174496223",
@@ -115,7 +124,8 @@
     77.6386,
     15.11108
    ],
-   "by": "b6"
+   "by": "b6",
+   "checked_by": "c1"
   },
   {
    "id": "o:n14174496222",
@@ -124,17 +134,8 @@
     77.638,
     15.10262
    ],
-   "by": "b6"
-  },
-  {
-   "id": "o:n14067600978",
-   "en": "Kothapeta",
-   "te": "కొత్తపేట",
-   "at": [
-    77.65684,
-    15.11609
-   ],
-   "by": "b6"
+   "by": "b6",
+   "checked_by": "c1"
   },
   {
    "id": "o:n14067588412",
@@ -143,7 +144,8 @@
     77.62401,
     15.14162
    ],
-   "by": "b6"
+   "by": "b6",
+   "checked_by": "c1"
   }
  ],
  "tall": [],
@@ -153,28 +155,36 @@
    "te": "1775లో మైసూరు పాలకుడు హైదర్ అలీ గుత్తి కోటను ముట్టడించాడు. నీళ్లు అయిపోవడంతో రెండు నెలల తర్వాత మురారి రావు లొంగిపోయాడు.",
    "as_of": "1775",
    "kind": "reported",
-   "page": 1
+   "page": 1,
+   "by": "b6",
+   "checked_by": "c1"
   },
   {
    "en": "108 wells were dug within the walls of the fort, and basins cut into the rock caught the rain.",
    "te": "కోట గోడల లోపల 108 బావులు తవ్వారు. రాతిలో తొలిచిన తొట్లలో వాన నీరు నిల్వ చేసేవారు.",
    "as_of": "2026",
    "kind": "reported",
-   "page": 1
+   "page": 1,
+   "by": "b6",
+   "checked_by": "c1"
   },
   {
    "en": "Lines towards Guntakal, Dhone, Renigunta and Dharmavaram meet at Gooty Junction. The town also has a diesel loco shed.",
    "te": "గుంతకల్లు, డోన్, రేణిగుంట, ధర్మవరం వైపు వెళ్లే రైలు మార్గాలు గుత్తి జంక్షన్‌లో కలుస్తాయి. ఇక్కడ డీజిల్ లోకో షెడ్ కూడా ఉంది.",
    "as_of": "2026",
    "kind": "reported",
-   "page": 2
+   "page": 2,
+   "by": "b6",
+   "checked_by": "c1"
   },
   {
    "en": "A bypass line of 3.2 km was opened in 2022, so that trains between Dharmavaram and Renigunta need not turn round at Gooty.",
    "te": "ధర్మవరం, రేణిగుంట మధ్య రైళ్లు గుత్తిలో దిశ మార్చుకోకుండా వెళ్లేందుకు 3.2 కి.మీ. బైపాస్ రైలు మార్గాన్ని 2022లో ప్రారంభించారు.",
    "as_of": "2022",
    "kind": "reported",
-   "page": 2
+   "page": 2,
+   "by": "b6",
+   "checked_by": "c1"
   }
  ],
  "projects": [],
@@ -185,8 +195,8 @@
     "te": "కొండ మీద కోట"
    },
    "text": {
-    "en": "Can you find the highest point of the fort? Its citadel stands on the westernmost hill. The hills rise to 680 m above sea level.",
-    "te": "కోటలో అన్నిటికంటే ఎత్తైన చోటు ఏది? పడమటి చివర ఉన్న కొండపైనే ప్రధాన దుర్గం ఉంది. ఈ కొండల ఎత్తు సముద్ర మట్టం నుంచి 680 మీటర్ల వరకు ఉంది."
+    "en": "Can you find the citadel of the fort? It stands on the westernmost hill. The hills rise to 680 m above sea level.",
+    "te": "కోటలోని ప్రధాన దుర్గం ఎక్కడుందో కనిపెట్టగలరా? అది పడమటి చివరన ఉన్న కొండపై ఉంది. ఈ కొండల ఎత్తు సముద్ర మట్టం నుంచి 680 మీటర్ల వరకు ఉంది."
    },
    "at": [
     77.65078,
@@ -364,5 +374,15 @@
    "opened": "2026-12-31"
   }
  ],
- "mistakes": []
+ "mistakes": [],
+ "read": {
+  "tour": {
+   "by": "b6",
+   "checked_by": "c1"
+  },
+  "ride": {
+   "by": "b6",
+   "checked_by": "c1"
+  }
+ }
 }

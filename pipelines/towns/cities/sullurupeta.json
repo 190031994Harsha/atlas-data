@@ -9,7 +9,8 @@
     80.01862,
     13.69685
    ],
-   "by": "b8"
+   "by": "b8",
+   "checked_by": "c8"
   },
   {
    "id": "o:n10840265327",
@@ -20,7 +21,8 @@
     80.01459,
     13.69888
    ],
-   "by": "b8"
+   "by": "b8",
+   "checked_by": "c8"
   },
   {
    "id": "o:w627118123",
@@ -31,7 +33,8 @@
     80.01893,
     13.70054
    ],
-   "by": "b8"
+   "by": "b8",
+   "checked_by": "c8"
   },
   {
    "id": "o:w627116239",
@@ -43,7 +46,8 @@
     80.01303,
     13.69125
    ],
-   "by": "b8"
+   "by": "b8",
+   "checked_by": "c8"
   },
   {
    "id": "o:w627118120",
@@ -54,7 +58,8 @@
     80.01472,
     13.70064
    ],
-   "by": "b8"
+   "by": "b8",
+   "checked_by": "c8"
   },
   {
    "id": "o:w627118124",
@@ -64,7 +69,8 @@
     80.02082,
     13.70118
    ],
-   "by": "b8"
+   "by": "b8",
+   "checked_by": "c8"
   },
   {
    "id": "o:n5421750039",
@@ -74,7 +80,8 @@
     79.99123,
     13.72002
    ],
-   "by": "b8"
+   "by": "b8",
+   "checked_by": "c8"
   },
   {
    "id": "o:w1001772935",
@@ -84,17 +91,8 @@
     79.99604,
     13.69218
    ],
-   "by": "b8"
-  },
-  {
-   "id": "o:w712977486",
-   "en": "Mizpah Trinity God Prayer House",
-   "k": "worship",
-   "at": [
-    80.02984,
-    13.70078
-   ],
-   "by": "b8"
+   "by": "b8",
+   "checked_by": "c8"
   },
   {
    "id": "o:w117609818",
@@ -105,7 +103,8 @@
     80.06122,
     13.69577
    ],
-   "by": "b8"
+   "by": "b8",
+   "checked_by": "c8"
   }
  ],
  "quarters": [
@@ -117,7 +116,8 @@
     80.0104,
     13.6995
    ],
-   "by": "b8"
+   "by": "b8",
+   "checked_by": "c8"
   },
   {
    "id": "v:592738",
@@ -127,7 +127,8 @@
     80.0311,
     13.6992
    ],
-   "by": "b8"
+   "by": "b8",
+   "checked_by": "c8"
   },
   {
    "id": "v:592736",
@@ -137,7 +138,8 @@
     80.0037,
     13.707
    ],
-   "by": "b8"
+   "by": "b8",
+   "checked_by": "c8"
   },
   {
    "id": "v:592765",
@@ -147,7 +149,8 @@
     80.014,
     13.7086
    ],
-   "by": "b8"
+   "by": "b8",
+   "checked_by": "c8"
   },
   {
    "id": "o:n5421749200",
@@ -157,7 +160,8 @@
     80.0284,
     13.70598
    ],
-   "by": "b8"
+   "by": "b8",
+   "checked_by": "c8"
   },
   {
    "id": "o:n13607403229",
@@ -166,7 +170,8 @@
     80.03719,
     13.69579
    ],
-   "by": "b8"
+   "by": "b8",
+   "checked_by": "c8"
   },
   {
    "id": "v:592739",
@@ -176,38 +181,46 @@
     80.0396,
     13.6991
    ],
-   "by": "b8"
+   "by": "b8",
+   "checked_by": "c8"
   }
  ],
  "tall": [],
  "facts": [
   {
    "en": "Pulicat Lake lies east of the town. About 15,000 greater flamingos are reported there every year, along with pelicans and storks.",
-   "te": "ఊరికి తూర్పున పులికాట్ సరస్సు ఉంది. ఏటా సుమారు 15,000 ఫ్లెమింగోలు, వాటితో పాటు పెలికాన్లు, కొంగలు ఇక్కడికి వస్తాయని అంచనా.",
+   "te": "ఊరికి తూర్పున పులికాట్ సరస్సు ఉంది. ఏటా సుమారు 15,000 ఫ్లెమింగోలు, వాటితో పాటు పెలికాన్లు, కొంగలు ఇక్కడికి వస్తాయని చెబుతారు.",
    "as_of": "2026",
    "kind": "reported",
-   "page": 3
+   "page": 3,
+   "by": "b8",
+   "checked_by": "c8"
   },
   {
-   "en": "The two-day Flamingo Festival at Pulicat Lake is planned for 9 and 10 January 2027.",
-   "te": "పులికాట్ సరస్సు దగ్గర రెండు రోజుల ఫ్లెమింగో ఫెస్టివల్‌ను 2027 జనవరి 9, 10 తేదీల్లో జరపాలని నిర్ణయించారు.",
+   "en": "The next Flamingo Festival is planned for 9 and 10 January 2027. The district administration has begun to prepare it.",
+   "te": "వచ్చే ఫ్లెమింగో ఫెస్టివల్‌ను 2027 జనవరి 9, 10 తేదీల్లో జరపాలని అనుకుంటున్నారు. జిల్లా యంత్రాంగం ఏర్పాట్లు మొదలుపెట్టింది.",
    "as_of": "2026-12",
    "kind": "reported",
-   "page": 4
+   "page": 4,
+   "by": "b8",
+   "checked_by": "c8"
   },
   {
    "en": "Suburban trains from Chennai run as far as Sullurupeta, across the state border.",
    "te": "చెన్నై సబర్బన్ రైళ్లు రాష్ట్ర సరిహద్దు దాటి సూళ్లూరుపేట వరకు వస్తాయి.",
    "as_of": "2026",
    "kind": "reported",
-   "page": 2
+   "page": 2,
+   "by": "b8",
+   "checked_by": "c8"
   },
   {
    "en": "The Chengalamma temple stands south of the bus stand, north of the river Kalangi.",
    "te": "చెంగాళమ్మ గుడి బస్టాండ్‌కు దక్షిణాన, కాళంగి నదికి ఉత్తరాన ఉంది.",
    "as_of": "2026",
    "kind": "reported",
-   "page": 0
+   "page": 0,
+   "by": "b8"
   }
  ],
  "projects": [],
@@ -232,7 +245,8 @@
     0,
     "src:osm"
    ],
-   "spot": "o:w627116239"
+   "spot": "o:w627116239",
+   "checked_by": "c8"
   },
   {
    "title": {
@@ -253,7 +267,8 @@
    "pages": [
     2
    ],
-   "spot": "o:n5311732630"
+   "spot": "o:n5311732630",
+   "checked_by": "c8"
   },
   {
    "title": {
@@ -274,7 +289,8 @@
    "pages": [
     "src:osm"
    ],
-   "spot": "o:w627118123"
+   "spot": "o:w627118123",
+   "checked_by": "c8"
   },
   {
    "title": {
@@ -283,7 +299,7 @@
    },
    "text": {
     "en": "Look east: Pulicat Lake begins here. About 15,000 greater flamingos are reported there every year.",
-    "te": "తూర్పు వైపు చూడండి: పులికాట్ సరస్సు ఇక్కడి నుంచి మొదలవుతుంది. ఏటా సుమారు 15,000 ఫ్లెమింగోలు వస్తాయని అంచనా."
+    "te": "తూర్పు వైపు చూడండి: పులికాట్ సరస్సు ఇక్కడి నుంచి మొదలవుతుంది. ఏటా సుమారు 15,000 ఫ్లెమింగోలు వస్తాయని చెబుతారు."
    },
    "at": [
     80.057,
@@ -296,7 +312,8 @@
     3,
     "src:osm"
    ],
-   "spot": "o:w117609818"
+   "spot": "o:w117609818",
+   "checked_by": "c8"
   }
  ],
  "ride": {
@@ -369,11 +386,11 @@
    },
    {
     "at": [
-     80.0209,
-     13.7039
+     80.0219,
+     13.7027
     ],
-    "en": "Eastern side of the town",
-    "te": "ఊరికి తూర్పు వైపు"
+    "en": "Near the court",
+    "te": "కోర్టు దగ్గర"
    },
    {
     "at": [
@@ -383,7 +400,8 @@
     "en": "Road towards Pulicat Lake",
     "te": "పులికాట్ సరస్సు వైపు దారి"
    }
-  ]
+  ],
+  "checked_by": "c8"
  },
  "pages": [
   {
@@ -411,9 +429,9 @@
    "opened": "2026-12-31"
   },
   {
-   "title": "Flamingo Festival To Showcase Pulicat's Ecological Wealth, Tourism Potential",
-   "publisher": "Deccan Chronicle",
-   "url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/flamingo-festival-to-showcase-pulicats-ecological-wealth-tourism-potential-2018450",
+   "title": "Preparations begin for Flamingo Festival 2027",
+   "publisher": "The Hans India",
+   "url": "https://www.thehansindia.com/news/cities/tirupathi/preparations-begin-for-flamingo-festival-2027-1150625",
    "opened": "2026-12-31"
   }
  ],

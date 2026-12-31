@@ -9,7 +9,8 @@
     79.68567,
     15.77413
    ],
-   "by": "b1"
+   "by": "b1",
+   "checked_by": "c2"
   },
   {
    "id": "o:n7008025337",
@@ -20,7 +21,8 @@
     79.68038,
     15.76993
    ],
-   "by": "b1"
+   "by": "b1",
+   "checked_by": "c2"
   },
   {
    "id": "o:w1254895962",
@@ -31,7 +33,8 @@
     79.65503,
     15.7891
    ],
-   "by": "b1"
+   "by": "b1",
+   "checked_by": "c2"
   },
   {
    "id": "o:w732944675",
@@ -41,7 +44,8 @@
     79.67672,
     15.77216
    ],
-   "by": "b1"
+   "by": "b1",
+   "checked_by": "c2"
   },
   {
    "id": "o:w173727085",
@@ -52,7 +56,8 @@
     79.65989,
     15.77653
    ],
-   "by": "b1"
+   "by": "b1",
+   "checked_by": "c2"
   },
   {
    "id": "o:n7008024111",
@@ -62,7 +67,8 @@
     79.67623,
     15.77383
    ],
-   "by": "b1"
+   "by": "b1",
+   "checked_by": "c2"
   },
   {
    "id": "o:n7008015423",
@@ -72,7 +78,8 @@
     79.68591,
     15.77287
    ],
-   "by": "b1"
+   "by": "b1",
+   "checked_by": "c2"
   },
   {
    "id": "o:n7008023979",
@@ -82,7 +89,8 @@
     79.68188,
     15.76769
    ],
-   "by": "b1"
+   "by": "b1",
+   "checked_by": "c2"
   }
  ],
  "quarters": [
@@ -93,75 +101,47 @@
     79.68883,
     15.77604
    ],
-   "by": "b1"
-  },
-  {
-   "id": "o:n5630291404",
-   "en": "Shivraj Nagar",
-   "at": [
-    79.65758,
-    15.7858
-   ],
-   "by": "b1"
-  },
-  {
-   "id": "o:n13340299054",
-   "en": "Sai Nagar",
-   "at": [
-    79.65148,
-    15.79284
-   ],
-   "by": "b1"
-  },
-  {
-   "id": "o:n4568220720",
-   "en": "Kothareddypalem",
-   "at": [
-    79.6693,
-    15.74643
-   ],
-   "by": "b1"
-  },
-  {
-   "id": "o:n4568220721",
-   "en": "Lankojanapalle",
-   "te": "లంకోజనపల్లి",
-   "at": [
-    79.65218,
-    15.75952
-   ],
-   "by": "b1"
+   "by": "b1",
+   "checked_by": "c2"
   }
  ],
  "tall": [],
  "facts": [
   {
-   "en": "A new railway line of 27 km between Gundlakamma and Darsi was commissioned. It is part of the Nadikudi - Srikalahasti line; the next section leads on to Kanigiri.",
-   "te": "గుండ్లకమ్మ - దర్శి మధ్య 27 కి.మీ. కొత్త రైలు మార్గం ప్రారంభమైంది. ఇది నడికుడి - శ్రీకాళహస్తి మార్గంలో భాగం. తర్వాతి భాగం కనిగిరి వరకు ఉంటుంది.",
-   "as_of": "2024",
+   "en": "A new railway line of 27 km between Gundlakamma and Darsi was commissioned in 2024. It is part of the Nadikudi - Srikalahasti line; the next section is to lead on to Kanigiri.",
+   "te": "గుండ్లకమ్మ - దర్శి మధ్య 27 కి.మీ. కొత్త రైలు మార్గం 2024లో ప్రారంభమైంది. ఇది నడికుడి - శ్రీకాళహస్తి మార్గంలో భాగం. తర్వాతి భాగం కనిగిరి వరకు ఉంటుంది.",
+   "as_of": "2024-03-29",
    "kind": "reported",
-   "page": 0
+   "page": 0,
+   "by": "b1",
+   "checked_by": "c2"
   },
   {
    "en": "Farming is the main occupation. Many also keep dairy cattle, and milk processing centres send milk as far as Hyderabad.",
    "te": "ఇక్కడ ప్రధాన వృత్తి వ్యవసాయం. పాడి పశువులను పెంచేవారూ ఎక్కువే. పాల కేంద్రాల నుంచి హైదరాబాద్ వరకు పాలు వెళ్తాయి.",
    "as_of": "2026",
    "kind": "reported",
-   "page": 1
+   "page": 1,
+   "by": "b1",
+   "checked_by": "c2"
   },
   {
    "en": "A canal of the Nagarjuna Sagar project passes through Darsi and brings water for fields and for drinking.",
    "te": "నాగార్జునసాగర్ ప్రాజెక్టు కాలువ దర్శి మీదుగా వెళ్తుంది. పొలాలకు, తాగడానికి నీళ్లు దీని నుంచే వస్తాయి.",
    "as_of": "2026",
    "kind": "reported",
-   "page": 1
+   "page": 1,
+   "by": "b1",
+   "checked_by": "c2"
   },
   {
    "en": "The old name was Darsanapuram, which became Darsi over time.",
    "te": "ఊరి పాత పేరు దర్శనపురం. కాలక్రమంలో అది దర్శిగా మారింది.",
    "as_of": "2026",
    "kind": "reported",
-   "page": 2
+   "page": 2,
+   "by": "b1",
+   "checked_by": "c2"
   }
  ],
  "projects": [],
@@ -186,7 +166,8 @@
     1,
     "src:osm"
    ],
-   "spot": "o:w732944675"
+   "spot": "o:w732944675",
+   "checked_by": "c2"
   },
   {
    "title": {
@@ -205,9 +186,10 @@
    "pitch": 55,
    "bearing": 0,
    "pages": [
-    1,
+    2,
     "src:osm"
-   ]
+   ],
+   "checked_by": "c2"
   },
   {
    "title": {
@@ -229,7 +211,8 @@
     1,
     "src:osm"
    ],
-   "spot": "o:n10833634141"
+   "spot": "o:n10833634141",
+   "checked_by": "c2"
   },
   {
    "title": {
@@ -250,7 +233,8 @@
    "pages": [
     "src:osm"
    ],
-   "spot": "o:w1254895962"
+   "spot": "o:w1254895962",
+   "checked_by": "c2"
   }
  ],
  "ride": {
@@ -333,7 +317,8 @@
     "en": "Towards the Model School",
     "te": "మోడల్ స్కూల్ వైపు"
    }
-  ]
+  ],
+  "checked_by": "c2"
  },
  "pages": [
   {

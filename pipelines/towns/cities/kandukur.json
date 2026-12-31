@@ -9,7 +9,8 @@
     79.89938,
     15.21817
    ],
-   "by": "b1"
+   "by": "b1",
+   "checked_by": "c2"
   },
   {
    "id": "o:n5095250095",
@@ -19,7 +20,8 @@
     79.90663,
     15.21476
    ],
-   "by": "b1"
+   "by": "b1",
+   "checked_by": "c2"
   },
   {
    "id": "o:n7116063074",
@@ -30,7 +32,8 @@
     79.90141,
     15.21332
    ],
-   "by": "b1"
+   "by": "b1",
+   "checked_by": "c2"
   },
   {
    "id": "o:n13754395901",
@@ -41,18 +44,8 @@
     79.91021,
     15.21447
    ],
-   "by": "b1"
-  },
-  {
-   "id": "ov:d1afab81-ecdd-4959-b156-53224c1ed9af",
-   "en": "Government Polytechnic College",
-   "te": "ప్రభుత్వ పాలిటెక్నిక్ కళాశాల",
-   "k": "learn",
-   "at": [
-    79.9118,
-    15.218
-   ],
-   "by": "b1"
+   "by": "b1",
+   "checked_by": "c2"
   },
   {
    "id": "o:w962813754",
@@ -64,7 +57,8 @@
     79.87451,
     15.22879
    ],
-   "by": "b1"
+   "by": "b1",
+   "checked_by": "c2"
   },
   {
    "id": "o:w962810343",
@@ -74,7 +68,8 @@
     79.90586,
     15.23357
    ],
-   "by": "b1"
+   "by": "b1",
+   "checked_by": "c2"
   }
  ],
  "quarters": [
@@ -85,7 +80,8 @@
     79.90717,
     15.21559
    ],
-   "by": "b1"
+   "by": "b1",
+   "checked_by": "c2"
   },
   {
    "id": "o:n13190111695",
@@ -94,7 +90,8 @@
     79.90767,
     15.21629
    ],
-   "by": "b1"
+   "by": "b1",
+   "checked_by": "c2"
   },
   {
    "id": "o:n13190111693",
@@ -103,7 +100,8 @@
     79.90063,
     15.21677
    ],
-   "by": "b1"
+   "by": "b1",
+   "checked_by": "c2"
   },
   {
    "id": "o:n13190111691",
@@ -112,7 +110,8 @@
     79.90877,
     15.21075
    ],
-   "by": "b1"
+   "by": "b1",
+   "checked_by": "c2"
   },
   {
    "id": "o:n13190111694",
@@ -121,7 +120,8 @@
     79.8975,
     15.22123
    ],
-   "by": "b1"
+   "by": "b1",
+   "checked_by": "c2"
   },
   {
    "id": "o:n13190111697",
@@ -130,7 +130,8 @@
     79.91034,
     15.221
    ],
-   "by": "b1"
+   "by": "b1",
+   "checked_by": "c2"
   },
   {
    "id": "o:n13190111696",
@@ -139,7 +140,8 @@
     79.91416,
     15.21974
    ],
-   "by": "b1"
+   "by": "b1",
+   "checked_by": "c2"
   },
   {
    "id": "o:n13190111690",
@@ -148,7 +150,8 @@
     79.90401,
     15.20887
    ],
-   "by": "b1"
+   "by": "b1",
+   "checked_by": "c2"
   }
  ],
  "tall": [],
@@ -158,28 +161,36 @@
    "te": "ఇక్కడ పొగాకును వేలంలో అమ్ముతారు. కందుకూరు-I, కందుకూరు-II అనే రెండు వేలం కేంద్రాలు ఉన్నాయి.",
    "as_of": "2023",
    "kind": "reported",
-   "page": 2
+   "page": 2,
+   "by": "b1",
+   "checked_by": "c2"
   },
   {
    "en": "Kandukur became a municipality in 1987.",
    "te": "కందుకూరు 1987లో మున్సిపాలిటీ అయింది.",
    "as_of": "1987",
    "kind": "reported",
-   "page": 0
+   "page": 0,
+   "by": "b1",
+   "checked_by": "c2"
   },
   {
-   "en": "In April 2022 the Kandukur division went to Nellore district. It is now in Prakasam district again.",
-   "te": "2022 ఏప్రిల్‌లో కందుకూరు డివిజన్ నెల్లూరు జిల్లాలో చేరింది. ఇప్పుడు మళ్లీ ప్రకాశం జిల్లాలో ఉంది.",
-   "as_of": "2026",
+   "en": "In April 2022 the Kandukur division went to Nellore district. On 31 December 2025 it returned to Prakasam district.",
+   "te": "2022 ఏప్రిల్‌లో కందుకూరు డివిజన్ నెల్లూరు జిల్లాలో చేరింది. 2025 డిసెంబర్ 31న తిరిగి ప్రకాశం జిల్లాలోకి వచ్చింది.",
+   "as_of": "2025-12-31",
    "kind": "reported",
-   "page": 3
+   "page": 3,
+   "by": "b1",
+   "checked_by": "c2"
   },
   {
    "en": "The town has no railway station of its own. The nearest is Singarayakonda.",
    "te": "ఊళ్లో రైల్వే స్టేషన్ లేదు. దగ్గరి స్టేషన్ సింగరాయకొండ.",
    "as_of": "2026",
    "kind": "reported",
-   "page": 0
+   "page": 0,
+   "by": "b1",
+   "checked_by": "c2"
   }
  ],
  "projects": [],
@@ -203,7 +214,8 @@
    "pages": [
     2,
     "src:osm"
-   ]
+   ],
+   "checked_by": "c2"
   },
   {
    "title": {
@@ -225,7 +237,8 @@
     0,
     "src:osm"
    ],
-   "spot": "o:n10833620075"
+   "spot": "o:n10833620075",
+   "checked_by": "c2"
   },
   {
    "title": {
@@ -246,7 +259,8 @@
    "pages": [
     "src:osm"
    ],
-   "spot": "o:n5095250095"
+   "spot": "o:n5095250095",
+   "checked_by": "c2"
   },
   {
    "title": {
@@ -267,7 +281,8 @@
    "pages": [
     "src:osm"
    ],
-   "spot": "o:w962810343"
+   "spot": "o:w962810343",
+   "checked_by": "c2"
   }
  ],
  "ride": {
@@ -331,21 +346,14 @@
    },
    {
     "at": [
-     79.9117,
-     15.2193
-    ],
-    "en": "Near the Government Polytechnic College",
-    "te": "ప్రభుత్వ పాలిటెక్నిక్ కళాశాల దగ్గర"
-   },
-   {
-    "at": [
      79.9155,
      15.2212
     ],
     "en": "DV Nagar, road to Singarayakonda",
     "te": "సింగరాయకొండ రోడ్డు"
    }
-  ]
+  ],
+  "checked_by": "c2"
  },
  "pages": [
   {

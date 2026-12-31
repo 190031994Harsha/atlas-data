@@ -97,21 +97,24 @@
    "te": "ఊరి చుట్టూ తొమ్మిది నంది విగ్రహాలు ఉన్నాయని చెబుతారు. అందుకే మొదట దీన్ని నవ నందికొట్కూరు అనేవారు.",
    "as_of": "2026",
    "kind": "reported",
-   "page": 1
+   "page": 1,
+   "by": "b2"
   },
   {
    "en": "The town lies 27 km from Kurnool. The road from Kurnool to Srisailam passes through it.",
    "te": "ఈ ఊరు కర్నూలుకు 27 కి.మీ. దూరంలో ఉంది. కర్నూలు నుంచి శ్రీశైలం వెళ్లే దారి ఇటుగా పోతుంది.",
    "as_of": "2026",
    "kind": "reported",
-   "page": 0
+   "page": 0,
+   "by": "b2"
   },
   {
    "en": "The widened Handri-Neeva canal starts at the Malyala pumping station in Nandikotkur mandal. Water was released into it on 17 July 2025.",
    "te": "వెడల్పు చేసిన హంద్రీ-నీవా కాలువ నందికొట్కూరు మండలంలోని మల్యాల పంపింగ్ స్టేషన్ దగ్గర మొదలవుతుంది. 2025 జూలై 17న అందులోకి నీరు వదిలారు.",
    "as_of": "2025-07-17",
    "kind": "reported",
-   "page": 2
+   "page": 2,
+   "by": "b2"
   }
  ],
  "projects": [],

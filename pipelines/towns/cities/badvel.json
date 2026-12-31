@@ -108,21 +108,24 @@
    "te": "ఒక కథనం ప్రకారం, మూడు వాగులు కలిసే చోట ఉన్న భద్రపల్లె అనే ఊరే బద్వేలుగా మారింది. అక్కడ ఒక పెద్ద చెరువు కూడా కట్టారు.",
    "as_of": "2026",
    "kind": "reported",
-   "page": 0
+   "page": 0,
+   "by": "b3"
   },
   {
    "en": "Badvel has been the headquarters of a revenue division since 2021.",
    "te": "2021 నుంచి బద్వేలు ఒక రెవెన్యూ డివిజన్‌కు కేంద్రంగా ఉంది.",
    "as_of": "2021",
    "kind": "reported",
-   "page": 1
+   "page": 1,
+   "by": "b3"
   },
   {
    "en": "A factory for wood panels opened at Gopavaram near Badvel in December 2023.",
    "te": "బద్వేలు దగ్గర గోపవరంలో 2023 డిసెంబరులో చెక్క ప్యానెళ్ల ఫ్యాక్టరీ ప్రారంభమైంది.",
    "as_of": "2023",
    "kind": "reported",
-   "page": 2
+   "page": 2,
+   "by": "b3"
   }
  ],
  "projects": [],

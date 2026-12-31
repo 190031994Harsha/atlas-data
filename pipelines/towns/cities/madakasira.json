@@ -9,7 +9,8 @@
     77.26866,
     13.94401
    ],
-   "by": "b5"
+   "by": "b5",
+   "checked_by": "c5"
   },
   {
    "id": "o:n10833345559",
@@ -20,7 +21,8 @@
     77.27725,
     13.94465
    ],
-   "by": "b5"
+   "by": "b5",
+   "checked_by": "c5"
   },
   {
    "id": "o:n13503248843",
@@ -31,7 +33,8 @@
     77.27624,
     13.94154
    ],
-   "by": "b5"
+   "by": "b5",
+   "checked_by": "c5"
   },
   {
    "id": "o:n11966785038",
@@ -41,7 +44,8 @@
     77.26261,
     13.92106
    ],
-   "by": "b5"
+   "by": "b5",
+   "checked_by": "c5"
   }
  ],
  "quarters": [
@@ -52,7 +56,8 @@
     77.26948,
     13.93182
    ],
-   "by": "b5"
+   "by": "b5",
+   "checked_by": "c5"
   },
   {
    "id": "o:n5474944062",
@@ -61,7 +66,8 @@
     77.28265,
     13.93716
    ],
-   "by": "b5"
+   "by": "b5",
+   "checked_by": "c5"
   },
   {
    "id": "o:n5474944063",
@@ -70,16 +76,8 @@
     77.28641,
     13.94259
    ],
-   "by": "b5"
-  },
-  {
-   "id": "o:n12292177863",
-   "en": "Chennakesavapuram",
-   "at": [
-    77.2572,
-    13.94167
-   ],
-   "by": "b5"
+   "by": "b5",
+   "checked_by": "c5"
   }
  ],
  "tall": [],
@@ -89,21 +87,27 @@
    "te": "మడకశిర కొండ కోట జాతీయ ప్రాముఖ్యత ఉన్న రక్షిత కట్టడం.",
    "as_of": "2026",
    "kind": "reported",
-   "page": 0
+   "page": 0,
+   "by": "b5",
+   "checked_by": "c5"
   },
   {
    "en": "The fort has seven gates, caves, temples and a well. Its other name is Simhagiri.",
    "te": "కోటకు ఏడు ద్వారాలు ఉన్నాయి. గుహలు, ఆలయాలు, బావి కూడా ఉన్నాయి. దీనికి సింహగిరి అనే మరో పేరు ఉంది.",
    "as_of": "2026",
    "kind": "reported",
-   "page": 0
+   "page": 0,
+   "by": "b5",
+   "checked_by": "c5"
   },
   {
    "en": "Hyder Ali of Mysore took the fort in 1762 after a siege of 4 days.",
    "te": "మైసూరు పాలకుడు హైదర్ అలీ 1762లో 4 రోజుల ముట్టడి తర్వాత ఈ కోటను స్వాధీనం చేసుకున్నాడు.",
    "as_of": "1762",
    "kind": "reported",
-   "page": 0
+   "page": 0,
+   "by": "b5",
+   "checked_by": "c5"
   }
  ],
  "projects": [],
@@ -127,7 +131,8 @@
    "spot": "wd:Q17278417",
    "pages": [
     0
-   ]
+   ],
+   "checked_by": "c5"
   },
   {
    "title": {
@@ -149,7 +154,8 @@
    "pages": [
     0,
     1
-   ]
+   ],
+   "checked_by": "c5"
   },
   {
    "title": {
@@ -157,8 +163,8 @@
     "te": "క్రాస్ రోడ్స్"
    },
    "text": {
-    "en": "Roads from Penukonda, Kalyandurg and Amarapuram come together near this bus stop. Which one would you take?",
-    "te": "పెనుకొండ, కళ్యాణదుర్గం, అమరాపురం రోడ్లు ఈ బస్ స్టాప్ దగ్గర కలుస్తాయి. మీరు ఏ దారిలో వెళ్తారు?"
+    "en": "Roads from Penukonda and Kalyandurg meet at this bus stop. The road to Amarapuram begins a short way to the south-west. Which one would you take?",
+    "te": "పెనుకొండ, కళ్యాణదుర్గం రోడ్లు ఈ బస్ స్టాప్ దగ్గర కలుస్తాయి. కొంచెం నైరుతి వైపు అమరాపురం రోడ్డు మొదలవుతుంది. మీరు ఏ దారిలో వెళ్తారు?"
    },
    "at": [
     77.27624,
@@ -190,7 +196,8 @@
    "bearing": 0,
    "pages": [
     "src:osm"
-   ]
+   ],
+   "checked_by": "c5"
   }
  ],
  "ride": {
@@ -264,7 +271,8 @@
     "en": "Bus stand",
     "te": "బస్టాండ్"
    }
-  ]
+  ],
+  "checked_by": "c5"
  },
  "pages": [
   {

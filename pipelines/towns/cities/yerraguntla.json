@@ -9,7 +9,8 @@
     78.53382,
     14.64357
    ],
-   "by": "b4"
+   "by": "b4",
+   "checked_by": "c6"
   },
   {
    "id": "o:n10833452432",
@@ -20,7 +21,8 @@
     78.54077,
     14.63702
    ],
-   "by": "b4"
+   "by": "b4",
+   "checked_by": "c6"
   },
   {
    "id": "o:n12710217041",
@@ -31,7 +33,8 @@
     78.53947,
     14.63875
    ],
-   "by": "b4"
+   "by": "b4",
+   "checked_by": "c6"
   },
   {
    "id": "o:n12697057666",
@@ -41,7 +44,8 @@
     78.54,
     14.64009
    ],
-   "by": "b4"
+   "by": "b4",
+   "checked_by": "c6"
   },
   {
    "id": "o:n12710217042",
@@ -52,18 +56,18 @@
     78.54085,
     14.64018
    ],
-   "by": "b4"
+   "by": "b4",
+   "checked_by": "c6"
   },
   {
-   "id": "c:yerraguntla-highway-bridge",
+   "id": "o:w205622090",
    "en": "Highway 67 bridge",
    "k": "road",
    "at": [
     78.54221,
     14.64171
    ],
-   "page": "src:osm",
-   "by": "b4"
+   "by": "c6"
   }
  ],
  "quarters": [
@@ -74,7 +78,8 @@
     78.53195,
     14.63944
    ],
-   "by": "b4"
+   "by": "b4",
+   "checked_by": "c6"
   },
   {
    "id": "o:n13503664012",
@@ -83,7 +88,8 @@
     78.54491,
     14.63548
    ],
-   "by": "b4"
+   "by": "b4",
+   "checked_by": "c6"
   }
  ],
  "tall": [],
@@ -93,28 +99,36 @@
    "te": "యర్రగుంట్ల వైఎస్సార్ కడప జిల్లాలోని పారిశ్రామిక పట్టణం. ఇక్కడి నగర పంచాయతీ 2012లో ఏర్పాటైంది.",
    "as_of": "2012",
    "kind": "reported",
-   "page": 0
+   "page": 0,
+   "by": "b4",
+   "checked_by": "c6"
   },
   {
-   "en": "India Cements bought the Yerraguntla cement plant from the Cement Corporation of India in 1998. UltraTech took over India Cements in December 2024.",
-   "te": "యర్రగుంట్ల సిమెంట్ కర్మాగారాన్ని ఇండియా సిమెంట్స్ 1998లో సిమెంట్ కార్పొరేషన్ ఆఫ్ ఇండియా నుంచి కొన్నది. 2024 డిసెంబర్‌లో ఇండియా సిమెంట్స్‌ను అల్ట్రాటెక్ తీసుకుంది.",
+   "en": "India Cements bought a cement plant at Yerraguntla from the Cement Corporation of India in 1998. UltraTech took over India Cements in December 2024.",
+   "te": "యర్రగుంట్లలోని ఒక సిమెంట్ కర్మాగారాన్ని ఇండియా సిమెంట్స్ 1998లో సిమెంట్ కార్పొరేషన్ ఆఫ్ ఇండియా నుంచి కొన్నది. 2024 డిసెంబర్‌లో ఇండియా సిమెంట్స్‌ను అల్ట్రాటెక్ తీసుకుంది.",
    "as_of": "2024-12",
    "kind": "reported",
-   "page": 1
+   "page": 1,
+   "by": "b4",
+   "checked_by": "c6"
   },
   {
    "en": "Zuari Cement's Yerraguntla plant dates from 1985. Its capacity is given as 4.6 million tonnes a year.",
    "te": "జువారీ సిమెంట్ యర్రగుంట్ల కర్మాగారం 1985 నాటిది. దాని సామర్థ్యం ఏడాదికి 4.6 మిలియన్ టన్నులని నమోదైంది.",
    "as_of": "2026",
    "kind": "reported",
-   "page": 2
+   "page": 2,
+   "by": "b4",
+   "checked_by": "c6"
   },
   {
    "en": "The railway to Nandyal leaves the line from Guntakal to Chennai here.",
    "te": "గుంతకల్లు–చెన్నై రైలు మార్గం నుంచి నంద్యాల మార్గం ఇక్కడే విడిపోతుంది.",
    "as_of": "2026",
    "kind": "reported",
-   "page": 0
+   "page": 0,
+   "by": "b4",
+   "checked_by": "c6"
   }
  ],
  "projects": [],
@@ -139,7 +153,8 @@
     "src:osm",
     0
    ],
-   "spot": "o:n738220569"
+   "spot": "o:n738220569",
+   "checked_by": "c6"
   },
   {
    "title": {
@@ -160,7 +175,8 @@
    "pages": [
     "src:osm"
    ],
-   "spot": "o:n10833452432"
+   "spot": "o:n10833452432",
+   "checked_by": "c6"
   },
   {
    "title": {
@@ -181,7 +197,8 @@
    "pages": [
     "src:osm"
    ],
-   "spot": "o:n12710217041"
+   "spot": "o:n12710217041",
+   "checked_by": "c6"
   },
   {
    "title": {
@@ -201,7 +218,8 @@
    "bearing": -60,
    "pages": [
     1
-   ]
+   ],
+   "checked_by": "c6"
   }
  ],
  "ride": {
@@ -280,7 +298,8 @@
     "en": "On the road to Proddatur the ride ends.",
     "te": "ప్రొద్దుటూరు రోడ్డు మీద ప్రయాణం ముగుస్తుంది."
    }
-  ]
+  ],
+  "checked_by": "c6"
  },
  "pages": [
   {

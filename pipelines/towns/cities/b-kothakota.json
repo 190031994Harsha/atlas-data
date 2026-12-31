@@ -9,7 +9,8 @@
     78.25379,
     13.63719
    ],
-   "by": "b4"
+   "by": "b4",
+   "checked_by": "c6"
   },
   {
    "id": "o:w1435294030",
@@ -19,18 +20,18 @@
     78.25281,
     13.63612
    ],
-   "by": "b4"
+   "by": "b4",
+   "checked_by": "c6"
   },
   {
-   "id": "c:b-kothakota-mulakalacheruvu-road-bridge",
+   "id": "o:w818256294",
    "en": "Bridge on the Mulakalacheruvu road",
    "k": "road",
    "at": [
     78.25207,
     13.66461
    ],
-   "page": "src:osm",
-   "by": "b4"
+   "by": "c6"
   }
  ],
  "quarters": [],
@@ -41,14 +42,18 @@
    "te": "బి.కొత్తకోట అంటే బీరంగి కొత్తకోట. ఇది అన్నమయ్య జిల్లాలోని నగర పంచాయతీ.",
    "as_of": "2026",
    "kind": "reported",
-   "page": 0
+   "page": 0,
+   "by": "b4",
+   "checked_by": "c6"
   },
   {
    "en": "The town lies about 716 metres above the sea, near the border with Karnataka.",
    "te": "ఈ ఊరు సముద్ర మట్టానికి సుమారు 716 మీటర్ల ఎత్తులో, కర్ణాటక సరిహద్దు దగ్గర ఉంది.",
    "as_of": "2023",
    "kind": "reported",
-   "page": 0
+   "page": 0,
+   "by": "b4",
+   "checked_by": "c6"
   }
  ],
  "projects": [],
@@ -71,7 +76,8 @@
    "bearing": 0,
    "pages": [
     0
-   ]
+   ],
+   "checked_by": "c6"
   },
   {
    "title": {
@@ -91,7 +97,8 @@
    "bearing": 0,
    "pages": [
     "src:osm"
-   ]
+   ],
+   "checked_by": "c6"
   },
   {
    "title": {
@@ -112,7 +119,8 @@
    "pages": [
     "src:osm"
    ],
-   "spot": "c:b-kothakota-mulakalacheruvu-road-bridge"
+   "spot": "o:w818256294",
+   "checked_by": "c6"
   },
   {
    "title": {
@@ -132,7 +140,8 @@
    "bearing": 90,
    "pages": [
     1
-   ]
+   ],
+   "checked_by": "c6"
   }
  ],
  "ride": {
@@ -203,7 +212,8 @@
     "en": "End of the ride",
     "te": "ఇక్కడితో ప్రయాణం ముగిసింది"
    }
-  ]
+  ],
+  "checked_by": "c6"
  },
  "pages": [
   {

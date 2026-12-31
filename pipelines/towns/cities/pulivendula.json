@@ -9,18 +9,20 @@
     78.22553,
     14.41502
    ],
-   "by": "b4"
+   "by": "b4",
+   "checked_by": "c6"
   },
   {
    "id": "o:n10833452427",
    "en": "New bus stand (APSRTC)",
-   "te": "ఆర్టీసీ బస్టాండ్",
+   "te": "కొత్త బస్టాండ్",
    "k": "bus",
    "at": [
     78.23234,
     14.43398
    ],
-   "by": "b4"
+   "by": "b4",
+   "checked_by": "c6"
   },
   {
    "id": "o:n7113914083",
@@ -31,7 +33,8 @@
     78.23166,
     14.4254
    ],
-   "by": "b4"
+   "by": "b4",
+   "checked_by": "c6"
   },
   {
    "id": "o:n10836276677",
@@ -42,7 +45,8 @@
     78.22571,
     14.4206
    ],
-   "by": "b4"
+   "by": "b4",
+   "checked_by": "c6"
   },
   {
    "id": "o:w1435589294",
@@ -52,7 +56,8 @@
     78.23664,
     14.44951
    ],
-   "by": "b4"
+   "by": "b4",
+   "checked_by": "c6"
   },
   {
    "id": "o:w1471596494",
@@ -62,7 +67,8 @@
     78.23295,
     14.4172
    ],
-   "by": "b4"
+   "by": "b4",
+   "checked_by": "c6"
   },
   {
    "id": "o:w1263277674",
@@ -72,18 +78,8 @@
     78.20127,
     14.43195
    ],
-   "by": "b4"
-  },
-  {
-   "id": "o:n11737240715",
-   "en": "Boys Residential School",
-   "te": "బాలుర గురుకుల పాఠశాల",
-   "k": "learn",
-   "at": [
-    78.24788,
-    14.38574
-   ],
-   "by": "b4"
+   "by": "b4",
+   "checked_by": "c6"
   },
   {
    "id": "o:w1152231852",
@@ -93,7 +89,8 @@
     78.21857,
     14.46356
    ],
-   "by": "b4"
+   "by": "b4",
+   "checked_by": "c6"
   },
   {
    "id": "o:n10836276631",
@@ -103,7 +100,8 @@
     78.22407,
     14.41757
    ],
-   "by": "b4"
+   "by": "b4",
+   "checked_by": "c6"
   }
  ],
  "quarters": [
@@ -115,7 +113,8 @@
     78.23319,
     14.41043
    ],
-   "by": "b4"
+   "by": "b4",
+   "checked_by": "c6"
   },
   {
    "id": "o:n13503683772",
@@ -124,7 +123,8 @@
     78.22646,
     14.41722
    ],
-   "by": "b4"
+   "by": "b4",
+   "checked_by": "c6"
   },
   {
    "id": "o:n13503683773",
@@ -133,7 +133,8 @@
     78.21917,
     14.42364
    ],
-   "by": "b4"
+   "by": "b4",
+   "checked_by": "c6"
   },
   {
    "id": "o:n13503683761",
@@ -142,7 +143,8 @@
     78.23798,
     14.42269
    ],
-   "by": "b4"
+   "by": "b4",
+   "checked_by": "c6"
   }
  ],
  "tall": [],
@@ -152,21 +154,27 @@
    "te": "పులివెందుల 2008లో మున్సిపాలిటీ అయింది. అంతకు ముందు నగర పంచాయతీగా ఉండేది.",
    "as_of": "2008",
    "kind": "reported",
-   "page": 0
+   "page": 0,
+   "by": "b4",
+   "checked_by": "c6"
   },
   {
    "en": "The town is the headquarters of its mandal and of the Pulivendula revenue division in YSR Kadapa district.",
    "te": "వైఎస్సార్ కడప జిల్లాలో పులివెందుల మండలానికి, రెవెన్యూ డివిజన్‌కు ఈ ఊరే కేంద్రం.",
    "as_of": "2026",
    "kind": "reported",
-   "page": 0
+   "page": 0,
+   "by": "b4",
+   "checked_by": "c6"
   },
   {
    "en": "The Indira Gandhi livestock research centre stands here. A newspaper wrote in 2016 that research had begun, five years after the centre was set up.",
    "te": "ఇందిరా గాంధీ పశు పరిశోధన కేంద్రం ఇక్కడే ఉంది. ఏర్పాటైన ఐదేళ్లకు అక్కడ పరిశోధన మొదలైందని 2016లో ఒక పత్రిక రాసింది.",
    "as_of": "2016",
    "kind": "reported",
-   "page": 1
+   "page": 1,
+   "by": "b4",
+   "checked_by": "c6"
   }
  ],
  "projects": [],
@@ -190,7 +198,8 @@
    "pages": [
     "src:osm"
    ],
-   "spot": "o:n13476006467"
+   "spot": "o:n13476006467",
+   "checked_by": "c6"
   },
   {
    "title": {
@@ -198,8 +207,8 @@
     "te": "మెయిన్ రోడ్డు పక్కన గుడి"
    },
    "text": {
-    "en": "The Venkateswara Swamy temple stands beside the same road, north of the circle. Can you find where the road to Parnapalli turns off to the west?",
-    "te": "అదే రోడ్డు పక్కన, సర్కిల్‌కు ఉత్తరాన వేంకటేశ్వరస్వామి గుడి ఉంది. పార్నపల్లి రోడ్డు పడమరకు ఎక్కడ మలుపు తిరుగుతుందో కనిపెట్టగలరా?"
+    "en": "The Venkateswara Swamy temple stands beside the same road, north of the circle. Can you find where the road to Parnapalle turns off to the west?",
+    "te": "అదే రోడ్డు పక్కన, సర్కిల్‌కు ఉత్తరాన వేంకటేశ్వరస్వామి గుడి ఉంది. పార్ణపల్లె రోడ్డు పడమరకు ఎక్కడ మలుపు తిరుగుతుందో కనిపెట్టగలరా?"
    },
    "at": [
     78.22571,
@@ -211,7 +220,8 @@
    "pages": [
     "src:osm"
    ],
-   "spot": "o:n10836276677"
+   "spot": "o:n10836276677",
+   "checked_by": "c6"
   },
   {
    "title": {
@@ -232,7 +242,8 @@
    "pages": [
     "src:osm"
    ],
-   "spot": "o:n10833452427"
+   "spot": "o:n10833452427",
+   "checked_by": "c6"
   },
   {
    "title": {
@@ -254,7 +265,8 @@
     "src:osm",
     2
    ],
-   "spot": "o:w1435589294"
+   "spot": "o:w1435589294",
+   "checked_by": "c6"
   },
   {
    "title": {
@@ -276,7 +288,8 @@
     "src:osm",
     1
    ],
-   "spot": "o:w1152231852"
+   "spot": "o:w1152231852",
+   "checked_by": "c6"
   }
  ],
  "ride": {
@@ -351,7 +364,8 @@
     "en": "New bus stand: end of the ride",
     "te": "కొత్త బస్టాండ్: ఇక్కడితో ప్రయాణం ముగిసింది"
    }
-  ]
+  ],
+  "checked_by": "c6"
  },
  "pages": [
   {

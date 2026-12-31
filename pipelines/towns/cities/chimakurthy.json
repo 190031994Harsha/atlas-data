@@ -9,7 +9,8 @@
     79.86275,
     15.58633
    ],
-   "by": "b1"
+   "by": "b1",
+   "checked_by": "c2"
   },
   {
    "id": "o:n2332927438",
@@ -19,7 +20,8 @@
     79.86755,
     15.58763
    ],
-   "by": "b1"
+   "by": "b1",
+   "checked_by": "c2"
   },
   {
    "id": "o:n2392802984",
@@ -30,7 +32,8 @@
     79.86684,
     15.58806
    ],
-   "by": "b1"
+   "by": "b1",
+   "checked_by": "c2"
   },
   {
    "id": "o:n2392801481",
@@ -40,7 +43,8 @@
     79.87908,
     15.58122
    ],
-   "by": "b1"
+   "by": "b1",
+   "checked_by": "c2"
   },
   {
    "id": "o:n2332962422",
@@ -50,7 +54,8 @@
     79.87935,
     15.57899
    ],
-   "by": "b1"
+   "by": "b1",
+   "checked_by": "c2"
   },
   {
    "id": "o:n2332922518",
@@ -60,42 +65,11 @@
     79.86748,
     15.58599
    ],
-   "by": "b1"
-  },
-  {
-   "id": "o:n7116063059",
-   "en": "Government Hospital, Bandlamudi",
-   "te": "బండ్లమూడి ప్రభుత్వ ఆసుపత్రి",
-   "k": "health",
-   "at": [
-    79.90046,
-    15.60797
-   ],
-   "by": "b1"
+   "by": "b1",
+   "checked_by": "c2"
   }
  ],
- "quarters": [
-  {
-   "id": "o:n5476384302",
-   "en": "Kandurivari Agraharam",
-   "te": "కందూరివారి అగ్రహారం",
-   "at": [
-    79.88417,
-    15.59729
-   ],
-   "by": "b1"
-  },
-  {
-   "id": "o:n5448475035",
-   "en": "Kunamnenivaripalem",
-   "te": "కె.వి.పాలెం",
-   "at": [
-    79.86875,
-    15.56468
-   ],
-   "by": "b1"
-  }
- ],
+ "quarters": [],
  "tall": [],
  "facts": [
   {
@@ -103,21 +77,27 @@
    "te": "చీమకుర్తి మండలం బ్లాక్ గెలాక్సీ గ్రానైట్‌కు పేరు పొందింది. నల్లటి ఈ రాతిలో బంగారు రంగు చుక్కలు ఉంటాయి. 'ఒక జిల్లా ఒక ఉత్పత్తి' కింద జిల్లా దీన్నే ఎంచుకుంది.",
    "as_of": "2026",
    "kind": "official",
-   "page": 0
+   "page": 0,
+   "by": "b1",
+   "checked_by": "c2"
   },
   {
    "en": "Quarrying of the Galaxy granite started in 1987, by the district's account. The deposit lies in Chimakurthy, R.L.Puram, Budawada and Devarapalem.",
    "te": "గెలాక్సీ గ్రానైట్ తవ్వకం 1987లో మొదలైందని జిల్లా వెబ్‌సైట్ చెబుతోంది. ఈ రాయి చీమకుర్తి, ఆర్.ఎల్.పురం, బూదవాడ, దేవరపాలెం గ్రామాల్లో ఉంది.",
    "as_of": "1987",
    "kind": "official",
-   "page": 0
+   "page": 0,
+   "by": "b1",
+   "checked_by": "c2"
   },
   {
    "en": "Much of the granite produced here is exported.",
    "te": "ఇక్కడ తీసిన గ్రానైట్‌లో చాలా భాగం విదేశాలకు వెళ్తుంది.",
    "as_of": "2026",
    "kind": "reported",
-   "page": 1
+   "page": 1,
+   "by": "b1",
+   "checked_by": "c2"
   }
  ],
  "projects": [],
@@ -141,7 +121,8 @@
    "pages": [
     0,
     "src:osm"
-   ]
+   ],
+   "checked_by": "c2"
   },
   {
    "title": {
@@ -163,7 +144,8 @@
     1,
     "src:osm"
    ],
-   "spot": "o:n10833512347"
+   "spot": "o:n10833512347",
+   "checked_by": "c2"
   },
   {
    "title": {
@@ -171,8 +153,8 @@
     "te": "దర్శి రోడ్డు మొదలయ్యే చోటు"
    },
    "text": {
-    "en": "At this corner the road to Darsi leaves the main road. Rachamitta Centre and the Sai Baba Temple are a short walk away.",
-    "te": "ఈ మలుపులో ప్రధాన రోడ్డు నుంచి దర్శి రోడ్డు చీలుతుంది. సాయిబాబా గుడి ఇక్కడికి దగ్గరే, నడిచి వెళ్లొచ్చు."
+    "en": "Near this corner the road to Darsi leaves the main road. Rachamitta Centre and the Sai Baba Temple are a short walk away.",
+    "te": "ఇక్కడికి దగ్గర్లోనే ప్రధాన రోడ్డు నుంచి దర్శి రోడ్డు చీలుతుంది. సాయిబాబా గుడి ఇక్కడికి దగ్గరే, నడిచి వెళ్లొచ్చు."
    },
    "at": [
     79.8674,
@@ -184,7 +166,8 @@
    "pages": [
     "src:osm"
    ],
-   "spot": "o:n2332927438"
+   "spot": "o:n2332927438",
+   "checked_by": "c2"
   },
   {
    "title": {
@@ -205,7 +188,8 @@
    "pages": [
     "src:osm"
    ],
-   "spot": "o:n2392801481"
+   "spot": "o:n2392801481",
+   "checked_by": "c2"
   }
  ],
  "ride": {
@@ -276,7 +260,8 @@
     "en": "Engineering college south of the road",
     "te": "రోడ్డుకు దక్షిణాన ఇంజినీరింగ్ కళాశాల"
    }
-  ]
+  ],
+  "checked_by": "c2"
  },
  "pages": [
   {

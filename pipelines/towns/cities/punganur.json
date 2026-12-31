@@ -9,7 +9,8 @@
     78.56917,
     13.3683
    ],
-   "by": "b4"
+   "by": "b4",
+   "checked_by": "c6"
   },
   {
    "id": "ov:39768916-f82c-4dd0-81a3-f9d767212fa5",
@@ -41,7 +42,8 @@
     78.56961,
     13.37288
    ],
-   "by": "b4"
+   "by": "b4",
+   "checked_by": "c6"
   },
   {
    "id": "o:n13805675908",
@@ -50,7 +52,8 @@
     78.56732,
     13.37948
    ],
-   "by": "b4"
+   "by": "b4",
+   "checked_by": "c6"
   },
   {
    "id": "o:n13805675913",
@@ -59,7 +62,8 @@
     78.56654,
     13.37436
    ],
-   "by": "b4"
+   "by": "b4",
+   "checked_by": "c6"
   },
   {
    "id": "o:n13805675909",
@@ -68,7 +72,8 @@
     78.57176,
     13.37669
    ],
-   "by": "b4"
+   "by": "b4",
+   "checked_by": "c6"
   },
   {
    "id": "o:n13805675906",
@@ -77,7 +82,8 @@
     78.56311,
     13.3596
    ],
-   "by": "b4"
+   "by": "b4",
+   "checked_by": "c6"
   }
  ],
  "tall": [],
@@ -87,21 +93,26 @@
    "te": "పుంగనూరు ఆవుకు, ఈ ఊరికి ఒకటే పేరు. మూపురం ఉన్న పశువుల్లో అతి చిన్న జాతుల్లో ఇదొకటి. ఆవు ఎత్తు సుమారు 97 సెం.మీ., ఎద్దు ఎత్తు సుమారు 107 సెం.మీ.",
    "as_of": "2026",
    "kind": "reported",
-   "page": 1
+   "page": 1,
+   "by": "b4",
+   "checked_by": "c6"
   },
   {
-   "en": "Punganur was the seat of a zamindari. The palace of the ruling family was built in 1866.",
-   "te": "పుంగనూరు ఒకప్పటి జమీందారీ కేంద్రం. పాలక కుటుంబం ఉన్న రాజభవనాన్ని 1866లో కట్టారు.",
+   "en": "Punganur was the seat of a zamindari estate. Wikipedia dates its palace to 1866; a news report called it 200 years old.",
+   "te": "పుంగనూరు ఒకప్పటి జమీందారీ కేంద్రం. రాజభవనాన్ని 1866లో కట్టారని వికీపీడియా చెబుతోంది; అది 200 ఏళ్ల నాటిదని ఒక వార్తా కథనం చెప్పింది.",
    "as_of": "1866",
    "kind": "reported",
-   "page": 2
+   "page": 2,
+   "by": "b4"
   },
   {
    "en": "Punganur became a municipality on 19 January 1985. It was raised to the second grade on 11 August 2023.",
    "te": "పుంగనూరు 1985 జనవరి 19న మున్సిపాలిటీ అయింది. 2023 ఆగస్టు 11న రెండో గ్రేడ్‌కు పెరిగింది.",
    "as_of": "2023-08-11",
    "kind": "reported",
-   "page": 0
+   "page": 0,
+   "by": "b4",
+   "checked_by": "c6"
   }
  ],
  "projects": [],
@@ -124,7 +135,8 @@
    "bearing": 0,
    "pages": [
     1
-   ]
+   ],
+   "checked_by": "c6"
   },
   {
    "title": {
@@ -145,7 +157,8 @@
    "pages": [
     "src:osm"
    ],
-   "spot": "o:n10833340764"
+   "spot": "o:n10833340764",
+   "checked_by": "c6"
   },
   {
    "title": {
@@ -153,8 +166,8 @@
     "te": "జమీందారుల ఊరు"
    },
    "text": {
-    "en": "Punganur was the seat of a zamindari. The family's palace was built in 1866, and the Someswara temple stands within its grounds.",
-    "te": "పుంగనూరు ఒకప్పటి జమీందారీ కేంద్రం. రాజభవనాన్ని 1866లో కట్టారు. సోమేశ్వర ఆలయం ఆ ఆవరణలోనే ఉంది."
+    "en": "Punganur was the seat of a zamindari estate. The palace dates from 1866 or earlier, sources differ. The Someswara temple stands within its grounds.",
+    "te": "పుంగనూరు ఒకప్పటి జమీందారీ కేంద్రం. రాజభవనం 1866 నాటిది లేదా అంతకంటే పాతది, ఆధారాలు వేర్వేరు. సోమేశ్వర ఆలయం ఆ ఆవరణలోనే ఉంది."
    },
    "at": [
     78.571,
@@ -165,7 +178,8 @@
    "bearing": -30,
    "pages": [
     2,
-    0
+    0,
+    3
    ]
   },
   {
@@ -186,7 +200,8 @@
    "bearing": -60,
    "pages": [
     "src:osm"
-   ]
+   ],
+   "checked_by": "c6"
   }
  ],
  "ride": {
@@ -250,8 +265,8 @@
      78.56961,
      13.37288
     ],
-    "en": "Kotapeta quarter",
-    "te": "కోటపేట ప్రాంతం"
+    "en": "Through the northern part of the town",
+    "te": "ఊరి ఉత్తర భాగం మీదుగా వెళ్తున్నాం."
    },
    {
     "at": [
@@ -261,7 +276,8 @@
     "en": "End of the ride",
     "te": "ఇక్కడితో ప్రయాణం ముగిసింది"
    }
-  ]
+  ],
+  "checked_by": "c6"
  },
  "pages": [
   {
@@ -280,6 +296,12 @@
    "title": "Punganur Estate (Wikipedia)",
    "publisher": "Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Punganur_Estate",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Rains leave Punganur palace in state of ruin",
+   "publisher": "inkl",
+   "url": "https://www.inkl.com/news/rains-leave-punganur-palace-in-state-of-ruin",
    "opened": "2026-12-31"
   }
  ],

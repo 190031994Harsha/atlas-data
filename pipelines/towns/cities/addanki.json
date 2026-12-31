@@ -9,7 +9,8 @@
     79.97549,
     15.80958
    ],
-   "by": "b1"
+   "by": "b1",
+   "checked_by": "c2"
   },
   {
    "id": "o:n13341738193",
@@ -25,7 +26,8 @@
     "te": "తొలినాటి తెలుగు పద్య శాసనం ఈ గుడి దగ్గరే దొరికింది."
    },
    "page": 1,
-   "by": "b1"
+   "by": "b1",
+   "checked_by": "c2"
   },
   {
    "id": "o:n5356441149",
@@ -37,7 +39,8 @@
     79.97127,
     15.81477
    ],
-   "by": "b1"
+   "by": "b1",
+   "checked_by": "c2"
   },
   {
    "id": "o:n6884663258",
@@ -48,7 +51,8 @@
     79.9591,
     15.8528
    ],
-   "by": "b1"
+   "by": "b1",
+   "checked_by": "c2"
   },
   {
    "id": "o:n11019037765",
@@ -65,7 +69,8 @@
     "te": "ఈ విగ్రహం ఎత్తు 99 అడుగులు. దీన్ని 2014లో ఆవిష్కరించారు."
    },
    "page": 1,
-   "by": "b1"
+   "by": "b1",
+   "checked_by": "c2"
   }
  ],
  "quarters": [
@@ -76,7 +81,8 @@
     79.97633,
     15.81426
    ],
-   "by": "b1"
+   "by": "b1",
+   "checked_by": "c2"
   },
   {
    "id": "o:n13055714929",
@@ -85,7 +91,8 @@
     79.96789,
     15.81135
    ],
-   "by": "b1"
+   "by": "b1",
+   "checked_by": "c2"
   },
   {
    "id": "o:n13055714928",
@@ -95,7 +102,8 @@
     79.9688,
     15.81423
    ],
-   "by": "b1"
+   "by": "b1",
+   "checked_by": "c2"
   },
   {
    "id": "o:n11501956263",
@@ -104,7 +112,8 @@
     79.96764,
     15.81617
    ],
-   "by": "b1"
+   "by": "b1",
+   "checked_by": "c2"
   },
   {
    "id": "o:n11501956262",
@@ -113,7 +122,8 @@
     79.97485,
     15.81808
    ],
-   "by": "b1"
+   "by": "b1",
+   "checked_by": "c2"
   },
   {
    "id": "o:n13055677465",
@@ -122,7 +132,8 @@
     79.97875,
     15.80539
    ],
-   "by": "b1"
+   "by": "b1",
+   "checked_by": "c2"
   },
   {
    "id": "o:n13055717424",
@@ -131,18 +142,8 @@
     79.97408,
     15.80435
    ],
-   "by": "b1"
-  },
-  {
-   "id": "o:n10833634164",
-   "en": "Singarakonda",
-   "te": "సింగరకొండ",
-   "te_page": 2,
-   "at": [
-    79.96232,
-    15.85177
-   ],
-   "by": "b1"
+   "by": "b1",
+   "checked_by": "c2"
   }
  ],
  "tall": [],
@@ -150,30 +151,38 @@
   {
    "en": "Addanki was the first capital of the Reddi kings in the 14th century, under Prolaya Vema Reddy. Later the capital moved to Kondaveedu.",
    "te": "14వ శతాబ్దంలో ప్రోలయ వేమారెడ్డి కాలంలో అద్దంకి రెడ్డిరాజుల తొలి రాజధాని. తర్వాత రాజధాని కొండవీడుకు మారింది.",
-   "as_of": "1355",
+   "as_of": "1324",
    "kind": "reported",
-   "page": 1
+   "page": 1,
+   "by": "b1",
+   "checked_by": "c2"
   },
   {
    "en": "A stone inscription in Telugu verse, set up by Panduranga and dated to the 9th century, came to light at Addanki. It is counted among the earliest of its kind.",
    "te": "పాండురంగడు వేయించిన తెలుగు పద్య శాసనం అద్దంకిలో బయటపడింది. ఇది 9వ శతాబ్దానిదని చెబుతారు. తొలి తెలుగు పద్య శాసనాల్లో దీన్ని ఒకటిగా లెక్కిస్తారు.",
    "as_of": "2026",
    "kind": "reported",
-   "page": 1
+   "page": 1,
+   "by": "b1",
+   "checked_by": "c2"
   },
   {
    "en": "The poet Errapragada, of the court of Prolaya Vema Reddy, completed the Telugu Mahabharata here, by Telugu Wikipedia's account.",
    "te": "ప్రోలయ వేమారెడ్డి ఆస్థాన కవి ఎర్రాప్రగడ తెలుగు మహాభారతాన్ని ఇక్కడే పూర్తి చేశారని తెలుగు వికీపీడియా చెబుతోంది.",
    "as_of": "2026",
    "kind": "reported",
-   "page": 1
+   "page": 1,
+   "by": "b1",
+   "checked_by": "c2"
   },
   {
    "en": "The town stands on the bank of the Gundlakamma. The river is its main source of drinking water.",
    "te": "ఊరు గుండ్లకమ్మ నది ఒడ్డున ఉంది. ఊరికి తాగునీరు ప్రధానంగా ఈ నది నుంచే వస్తుంది.",
    "as_of": "2026",
    "kind": "reported",
-   "page": 0
+   "page": 0,
+   "by": "b1",
+   "checked_by": "c2"
   }
  ],
  "projects": [],
@@ -197,7 +206,8 @@
    "pages": [
     0,
     "src:osm"
-   ]
+   ],
+   "checked_by": "c2"
   },
   {
    "title": {
@@ -219,7 +229,8 @@
     1,
     "src:osm"
    ],
-   "spot": "o:n13341738193"
+   "spot": "o:n13341738193",
+   "checked_by": "c2"
   },
   {
    "title": {
@@ -241,7 +252,8 @@
     0,
     "src:osm"
    ],
-   "spot": "o:n11501956264"
+   "spot": "o:n11501956264",
+   "checked_by": "c2"
   },
   {
    "title": {
@@ -262,7 +274,8 @@
    "pages": [
     "src:osm",
     0
-   ]
+   ],
+   "checked_by": "c2"
   },
   {
    "title": {
@@ -286,7 +299,8 @@
     3,
     "src:osm"
    ],
-   "spot": "o:n6884663258"
+   "spot": "o:n6884663258",
+   "checked_by": "c2"
   }
  ],
  "ride": {
@@ -357,7 +371,8 @@
     "en": "Long bridge west of the town",
     "te": "ఊరికి పడమర పొడవాటి వంతెన"
    }
-  ]
+  ],
+  "checked_by": "c2"
  },
  "pages": [
   {
@@ -379,9 +394,9 @@
    "opened": "2026-12-31"
   },
   {
-   "title": "Singarakonda",
-   "publisher": "Wikimedia contributors",
-   "url": "https://en.wikipedia.org/wiki/Singarakonda",
+   "title": "Singarakonda Temple",
+   "publisher": "Bapatla District, Government of Andhra Pradesh",
+   "url": "https://bapatla.ap.gov.in/?p=27926",
    "opened": "2026-12-31"
   }
  ],

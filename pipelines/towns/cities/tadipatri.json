@@ -15,7 +15,8 @@
     "en": "On the southern bank of the Penna, probably built between 1490 and 1509.",
     "te": "పెన్నా దక్షిణ ఒడ్డున ఉంది. 1490, 1509 మధ్య కట్టి ఉంటారని భావిస్తున్నారు."
    },
-   "page": 2
+   "page": 2,
+   "checked_by": "c7"
   },
   {
    "id": "o:w884010057",
@@ -32,7 +33,8 @@
     "en": "Built in the middle of the 16th century, in the time of the Vijayanagara empire.",
     "te": "విజయనగర సామ్రాజ్య కాలంలో, 16వ శతాబ్దం మధ్యలో కట్టిన ఆలయం."
    },
-   "page": 1
+   "page": 1,
+   "checked_by": "c7"
   },
   {
    "id": "o:n4534716397",
@@ -48,7 +50,8 @@
     "en": "On the Guntakal–Renigunta line, in Nandalapadu.",
     "te": "గుంతకల్లు–రేణిగుంట మార్గంలో, నందలపాడులో ఉంది."
    },
-   "page": 3
+   "page": 3,
+   "checked_by": "c7"
   },
   {
    "id": "o:n10833452443",
@@ -59,7 +62,8 @@
     78.01557,
     14.90639
    ],
-   "by": "b7"
+   "by": "b7",
+   "checked_by": "c7"
   },
   {
    "id": "o:w1546656064",
@@ -70,7 +74,8 @@
     78.01634,
     14.90695
    ],
-   "by": "b7"
+   "by": "b7",
+   "checked_by": "c7"
   },
   {
    "id": "o:w1546656065",
@@ -80,7 +85,8 @@
     78.00165,
     14.91044
    ],
-   "by": "b7"
+   "by": "b7",
+   "checked_by": "c7"
   },
   {
    "id": "o:n7113926665",
@@ -91,7 +97,8 @@
     78.00436,
     14.90872
    ],
-   "by": "b7"
+   "by": "b7",
+   "checked_by": "c7"
   },
   {
    "id": "o:w1175876979",
@@ -102,7 +109,8 @@
     78.0136,
     14.90865
    ],
-   "by": "b7"
+   "by": "b7",
+   "checked_by": "c7"
   },
   {
    "id": "o:n9410916717",
@@ -113,7 +121,8 @@
     78.00169,
     14.91059
    ],
-   "by": "b7"
+   "by": "b7",
+   "checked_by": "c7"
   },
   {
    "id": "o:n12022092069",
@@ -124,7 +133,8 @@
     78.0075,
     14.91016
    ],
-   "by": "b7"
+   "by": "b7",
+   "checked_by": "c7"
   },
   {
    "id": "o:w1175876974",
@@ -134,7 +144,8 @@
     78.01051,
     14.90904
    ],
-   "by": "b7"
+   "by": "b7",
+   "checked_by": "c7"
   },
   {
    "id": "o:w1413405344",
@@ -145,7 +156,8 @@
     78.00759,
     14.91852
    ],
-   "by": "b7"
+   "by": "b7",
+   "checked_by": "c7"
   },
   {
    "id": "o:n2527201657",
@@ -156,7 +168,8 @@
     78.034,
     14.87621
    ],
-   "by": "b7"
+   "by": "b7",
+   "checked_by": "c7"
   },
   {
    "id": "o:w1188755166",
@@ -166,7 +179,8 @@
     78.04543,
     14.8753
    ],
-   "by": "b7"
+   "by": "b7",
+   "checked_by": "c7"
   }
  ],
  "quarters": [
@@ -177,7 +191,8 @@
     78.00017,
     14.91175
    ],
-   "by": "b7"
+   "by": "b7",
+   "checked_by": "c7"
   },
   {
    "id": "o:n14067519014",
@@ -186,7 +201,8 @@
     77.99351,
     14.9073
    ],
-   "by": "b7"
+   "by": "b7",
+   "checked_by": "c7"
   },
   {
    "id": "o:n14067519015",
@@ -195,7 +211,8 @@
     77.99958,
     14.90456
    ],
-   "by": "b7"
+   "by": "b7",
+   "checked_by": "c7"
   },
   {
    "id": "o:n14067519017",
@@ -204,7 +221,8 @@
     78.00887,
     14.90082
    ],
-   "by": "b7"
+   "by": "b7",
+   "checked_by": "c7"
   },
   {
    "id": "o:n14067519025",
@@ -214,7 +232,8 @@
     78.01397,
     14.90279
    ],
-   "by": "b7"
+   "by": "b7",
+   "checked_by": "c7"
   },
   {
    "id": "o:n14067519016",
@@ -224,7 +243,8 @@
     77.99915,
     14.89564
    ],
-   "by": "b7"
+   "by": "b7",
+   "checked_by": "c7"
   },
   {
    "id": "o:n14067519012",
@@ -233,7 +253,8 @@
     77.97737,
     14.91131
    ],
-   "by": "b7"
+   "by": "b7",
+   "checked_by": "c7"
   },
   {
    "id": "o:n14067519011",
@@ -242,7 +263,8 @@
     77.98712,
     14.91126
    ],
-   "by": "b7"
+   "by": "b7",
+   "checked_by": "c7"
   }
  ],
  "tall": [],
@@ -252,28 +274,36 @@
    "te": "పెన్నా దక్షిణ ఒడ్డున ఉన్న బుగ్గ రామలింగేశ్వర ఆలయాన్ని 1490, 1509 మధ్య కట్టి ఉంటారని భావిస్తున్నారు.",
    "as_of": "1509",
    "kind": "reported",
-   "page": 2
+   "page": 2,
+   "by": "b7",
+   "checked_by": "c7"
   },
   {
    "en": "The Chintala Venkataramana temple dates from the middle of the 16th century, the time of the Vijayanagara empire.",
    "te": "చింతల వెంకటరమణ ఆలయం 16వ శతాబ్దం మధ్యలో, విజయనగర సామ్రాజ్య కాలంలో కట్టినది.",
-   "as_of": "1550",
+   "as_of": "2026",
    "kind": "reported",
-   "page": 1
+   "page": 1,
+   "by": "b7",
+   "checked_by": "c7"
   },
   {
    "en": "Tadipatri became a municipality in 1920.",
    "te": "తాడిపత్రి 1920లో మున్సిపాలిటీ అయింది.",
    "as_of": "1920",
    "kind": "reported",
-   "page": 0
+   "page": 0,
+   "by": "b7",
+   "checked_by": "c7"
   },
   {
-   "en": "Older forms of the name are Tatipalli and Tatiparti.",
+   "en": "The place was first called Tatipalli and later Tatiparti; today it is Tadipatri.",
    "te": "ఊరి పేరు మొదట తాటిపల్లి, తర్వాత తాటిపర్తి. ఇప్పుడు తాడిపత్రి.",
    "as_of": "2026",
    "kind": "reported",
-   "page": 4
+   "page": 4,
+   "by": "b7",
+   "checked_by": "c7"
   }
  ],
  "projects": [],
@@ -284,14 +314,14 @@
     "te": "పెన్నా ఒడ్డున ఊరు"
    },
    "text": {
-    "en": "The Penna runs along the northern side of Tadipatri. Two long road bridges lead over it. Can you find both?",
-    "te": "తాడిపత్రికి ఉత్తరాన పెన్నా నది ఉంది. దానిపై రెండు పొడవైన రోడ్డు వంతెనలున్నాయి. రెండూ కనిపిస్తున్నాయా?"
+    "en": "The Penna runs along the northern side of Tadipatri. Two long road bridges lead over it from the town; the highway crosses it further east. Can you find all three?",
+    "te": "తాడిపత్రికి ఉత్తరాన పెన్నా నది ఉంది. ఊరి నుంచి దానిపై రెండు పొడవైన రోడ్డు వంతెనలున్నాయి; ఇంకా తూర్పున హైవే నదిని దాటుతుంది. మూడూ కనిపిస్తున్నాయా?"
    },
    "at": [
-    78.0078,
-    14.9145
+    78.0145,
+    14.9155
    ],
-   "zoom": 14.2,
+   "zoom": 13.7,
    "pitch": 48,
    "bearing": 0,
    "pages": [
@@ -369,12 +399,12 @@
     "te": "ఉక్కు కర్మాగారం"
    },
    "text": {
-    "en": "South-east of the town, near Challavaripalli station, lies the Arjas steel plant. Can you find its long halls?",
-    "te": "ఊరికి ఆగ్నేయాన, చల్లావారిపల్లి స్టేషన్ దగ్గర అర్జాస్ ఉక్కు కర్మాగారం ఉంది. దాని పొడవాటి షెడ్లు కనిపిస్తున్నాయా?"
+    "en": "South-east of the town, near Challavaripalli station, lies the Arjas steel plant. Can you follow the railway sidings that lead into it?",
+    "te": "ఊరికి ఆగ్నేయాన, చల్లావారిపల్లి స్టేషన్ దగ్గర అర్జాస్ ఉక్కు కర్మాగారం ఉంది. దాని లోపలికి వెళ్లే రైలు పట్టాలు కనిపిస్తున్నాయా?"
    },
    "at": [
-    78.0393,
-    14.8775
+    78.0425,
+    14.876
    ],
    "zoom": 14.9,
    "pitch": 52,
@@ -490,5 +520,15 @@
    "opened": "2026-12-31"
   }
  ],
- "mistakes": []
+ "mistakes": [],
+ "read": {
+  "tour": {
+   "by": "b7",
+   "checked_by": "c7"
+  },
+  "ride": {
+   "by": "b7",
+   "checked_by": "c7"
+  }
+ }
 }

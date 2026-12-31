@@ -9,7 +9,8 @@
     79.58573,
     13.319
    ],
-   "by": "b7"
+   "by": "b7",
+   "checked_by": "c7"
   },
   {
    "id": "o:n5311732454",
@@ -20,7 +21,8 @@
     79.57961,
     13.30699
    ],
-   "by": "b7"
+   "by": "b7",
+   "checked_by": "c7"
   },
   {
    "id": "o:n2527952352",
@@ -31,7 +33,8 @@
     79.57302,
     13.31918
    ],
-   "by": "b7"
+   "by": "b7",
+   "checked_by": "c7"
   },
   {
    "id": "o:n7113926833",
@@ -42,7 +45,8 @@
     79.57995,
     13.34198
    ],
-   "by": "b7"
+   "by": "b7",
+   "checked_by": "c7"
   },
   {
    "id": "o:n6781942690",
@@ -52,18 +56,19 @@
     79.59008,
     13.31917
    ],
-   "by": "b7"
+   "by": "b7",
+   "checked_by": "c7"
   },
   {
    "id": "ov:27d5a26a-1d77-4eee-9cd6-8787eb76fa7d",
-   "en": "Government Degree College and Polytechnic College",
-   "te": "ప్రభుత్వ డిగ్రీ కళాశాల, పాలిటెక్నిక్ కళాశాల",
+   "en": "Government Degree College",
+   "te": "ప్రభుత్వ డిగ్రీ కళాశాల",
    "k": "learn",
    "at": [
     79.5819,
     13.3355
    ],
-   "by": "b7"
+   "by": "c7"
   },
   {
    "id": "o:n5660132324",
@@ -73,7 +78,8 @@
     79.59301,
     13.32038
    ],
-   "by": "b7"
+   "by": "b7",
+   "checked_by": "c7"
   },
   {
    "id": "o:n11704152495",
@@ -84,18 +90,8 @@
     79.5782,
     13.34392
    ],
-   "by": "b7"
-  },
-  {
-   "id": "o:w1530023197",
-   "en": "Nagari River",
-   "te": "నగరి నది",
-   "k": "water",
-   "at": [
-    79.55954,
-    13.3167
-   ],
-   "by": "b7"
+   "by": "b7",
+   "checked_by": "c7"
   },
   {
    "id": "o:n13020947983",
@@ -106,7 +102,19 @@
     79.54997,
     13.31954
    ],
-   "by": "b7"
+   "by": "b7",
+   "checked_by": "c7"
+  },
+  {
+   "id": "o:w1530023197",
+   "en": "Nagari River",
+   "k": "water",
+   "at": [
+    79.5831,
+    13.31497
+   ],
+   "by": "c7",
+   "checked_by": "lead-b"
   }
  ],
  "quarters": [
@@ -118,7 +126,8 @@
     79.56679,
     13.31655
    ],
-   "by": "b7"
+   "by": "b7",
+   "checked_by": "c7"
   },
   {
    "id": "o:n11622841637",
@@ -127,7 +136,8 @@
     79.57975,
     13.32047
    ],
-   "by": "b7"
+   "by": "b7",
+   "checked_by": "c7"
   },
   {
    "id": "o:n5518552515",
@@ -136,7 +146,8 @@
     79.58765,
     13.31319
    ],
-   "by": "b7"
+   "by": "b7",
+   "checked_by": "c7"
   },
   {
    "id": "o:n5518552512",
@@ -146,7 +157,8 @@
     79.59487,
     13.34116
    ],
-   "by": "b7"
+   "by": "b7",
+   "checked_by": "c7"
   },
   {
    "id": "o:n4121590620",
@@ -156,7 +168,8 @@
     79.54986,
     13.32061
    ],
-   "by": "b7"
+   "by": "b7",
+   "checked_by": "c7"
   },
   {
    "id": "o:n5518552504",
@@ -166,7 +179,8 @@
     79.58181,
     13.30426
    ],
-   "by": "b7"
+   "by": "b7",
+   "checked_by": "c7"
   },
   {
    "id": "o:n5518552514",
@@ -175,7 +189,8 @@
     79.57789,
     13.31457
    ],
-   "by": "b7"
+   "by": "b7",
+   "checked_by": "c7"
   },
   {
    "id": "o:n5518552511",
@@ -184,7 +199,8 @@
     79.58259,
     13.33803
    ],
-   "by": "b7"
+   "by": "b7",
+   "checked_by": "c7"
   }
  ],
  "tall": [],
@@ -194,28 +210,36 @@
    "te": "1976లో నగరికి మరమగ్గాలు వచ్చాయి. చేనేత నుంచి చాలామంది వాటికి మారారు.",
    "as_of": "1976",
    "kind": "reported",
-   "page": 0
+   "page": 0,
+   "by": "b7",
+   "checked_by": "c7"
   },
   {
-   "en": "A newspaper counts nearly 16,000 power looms, on which about 25,000 families depend. It says the trade has shrunk.",
-   "te": "నగరిలో దాదాపు 16,000 మరమగ్గాలున్నాయని, వాటిపై సుమారు 25,000 కుటుంబాలు ఆధారపడ్డాయని ఒక పత్రిక రాసింది. ఈ పరిశ్రమ తగ్గిందని కూడా చెప్పింది.",
+   "en": "In April 2026 a newspaper counted nearly 16,000 power looms in Nagari, on which about 25,000 families depend. It wrote that the trade was once much stronger.",
+   "te": "నగరిలో దాదాపు 16,000 మరమగ్గాలున్నాయని, వాటిపై సుమారు 25,000 కుటుంబాలు ఆధారపడ్డాయని 2026 ఏప్రిల్‌లో ఒక పత్రిక రాసింది. ఒకప్పుడు ఈ పరిశ్రమ ఇంకా బాగా నడిచేదని చెప్పింది.",
    "as_of": "2026",
    "kind": "reported",
-   "page": 0
+   "page": 0,
+   "by": "b7",
+   "checked_by": "c7"
   },
   {
-   "en": "Another newspaper spoke of 40,000 power looms in and around Nagari before the lockdown of 2020. They make shirt cloth, chudidar material and lungis.",
-   "te": "2020 లాక్‌డౌన్‌కు ముందు నగరి, చుట్టుపక్కల 40,000 మరమగ్గాలు నడిచేవని మరో పత్రిక రాసింది. చొక్కా గుడ్డ, చుడీదార్ గుడ్డ, లుంగీలు నేస్తారు.",
+   "en": "In April 2020 another newspaper wrote of 40,000 power looms in Nagari and the villages around it, until the lockdown stopped them. They made shirt cloth, chudidar material and lungis.",
+   "te": "నగరిలో, చుట్టుపక్కల ఊళ్లలో కలిపి 40,000 మరమగ్గాలు నడిచేవని, లాక్‌డౌన్‌తో ఆగిపోయాయని 2020 ఏప్రిల్‌లో మరో పత్రిక రాసింది. వాటిపై చొక్కా గుడ్డ, చుడీదార్ గుడ్డ, లుంగీలు నేసేవారు.",
    "as_of": "2020",
    "kind": "reported",
-   "page": 1
+   "page": 1,
+   "by": "b7",
+   "checked_by": "c7"
   },
   {
    "en": "Nagari is the headquarters of a mandal in the Nagari revenue division.",
    "te": "నగరి మండల కేంద్రం. ఇది నగరి రెవెన్యూ డివిజన్‌లో ఉంది.",
    "as_of": "2026",
    "kind": "reported",
-   "page": 2
+   "page": 2,
+   "by": "b7",
+   "checked_by": "c7"
   }
  ],
  "projects": [],
@@ -238,8 +262,10 @@
    "bearing": 0,
    "pages": [
     0,
+    1,
     "src:osm"
-   ]
+   ],
+   "checked_by": "c7"
   },
   {
    "title": {
@@ -247,8 +273,8 @@
     "te": "బస్టాండ్ చుట్టూ"
    },
    "text": {
-    "en": "The roads from Pallipattu and Nagalapuram meet beside the bus stand of Nagari. Can you find the open yard for the buses?",
-    "te": "పళ్లిపట్టు, నాగలాపురం నుంచి వచ్చే రోడ్లు నగరి బస్టాండ్ పక్కన కలుస్తాయి. బస్సులు ఆగే ఖాళీ స్థలం కనిపిస్తోందా?"
+    "en": "The roads from Pallipattu and Nagalapuram meet beside the bus stand of Nagari. Which road leads to the railway, which one to the highway?",
+    "te": "పళ్లిపట్టు, నాగలాపురం నుంచి వచ్చే రోడ్లు నగరి బస్టాండ్ పక్కన కలుస్తాయి. రైలు పట్టాల వైపు వెళ్లేది ఏది, హైవే వైపు వెళ్లేది ఏది?"
    },
    "at": [
     79.58573,
@@ -260,7 +286,8 @@
    "pages": [
     "src:osm"
    ],
-   "spot": "o:w1250353887"
+   "spot": "o:w1250353887",
+   "checked_by": "c7"
   },
   {
    "title": {
@@ -268,8 +295,8 @@
     "te": "ఏకాంబరకుప్పం"
    },
    "text": {
-    "en": "West of the railway lies Ekambarakuppam. A newspaper names it among the places where families live from weaving. It has its own railway station.",
-    "te": "పట్టాలకు పడమరన ఏకాంబరకుప్పం ఉంది. నేతపై బతికే కుటుంబాలున్న ఊళ్లలో దీన్నీ ఒక పత్రిక పేర్కొంది. ఇక్కడ రైల్వే స్టేషన్ కూడా ఉంది."
+    "en": "West of the railway lies Ekambarakuppam. It has its own railway station, about 1.5 km north-west of Nagari station. Can you follow the tracks from one to the other?",
+    "te": "రైలు పట్టాలకు పడమరన ఏకాంబరకుప్పం ఉంది. ఇక్కడ రైల్వే స్టేషన్ కూడా ఉంది; నగరి స్టేషన్‌కు వాయవ్యంగా సుమారు 1.5 కి.మీ. దూరం. ఒక స్టేషన్ నుంచి మరోదాని వరకు పట్టాలు చూడగలరా?"
    },
    "at": [
     79.569,
@@ -279,10 +306,10 @@
    "pitch": 52,
    "bearing": -20,
    "pages": [
-    1,
     "src:osm"
    ],
-   "spot": "o:n2527952352"
+   "spot": "o:n2527952352",
+   "checked_by": "c7"
   },
   {
    "title": {
@@ -303,7 +330,7 @@
    "pages": [
     "src:osm"
    ],
-   "spot": "o:w1530023197"
+   "checked_by": "c7"
   },
   {
    "title": {
@@ -323,7 +350,8 @@
    "bearing": 30,
    "pages": [
     "src:osm"
-   ]
+   ],
+   "checked_by": "c7"
   }
  ],
  "ride": {
@@ -396,7 +424,8 @@
     "en": "Ekambarakuppam",
     "te": "ఏకాంబరకుప్పం"
    }
-  ]
+  ],
+  "checked_by": "c7"
  },
  "pages": [
   {

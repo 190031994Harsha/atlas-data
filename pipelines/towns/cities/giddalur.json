@@ -9,7 +9,8 @@
     78.92633,
     15.37938
    ],
-   "by": "b5"
+   "by": "b5",
+   "checked_by": "c5"
   },
   {
    "id": "o:n10833540650",
@@ -20,7 +21,8 @@
     78.93386,
     15.37883
    ],
-   "by": "b5"
+   "by": "b5",
+   "checked_by": "c5"
   },
   {
    "id": "o:w1500257926",
@@ -31,17 +33,8 @@
     78.93388,
     15.38484
    ],
-   "by": "b5"
-  },
-  {
-   "id": "o:w1500227853",
-   "en": "Vinaya Temple",
-   "k": "worship",
-   "at": [
-    78.9237,
-    15.37236
-   ],
-   "by": "b5"
+   "by": "b5",
+   "checked_by": "c5"
   },
   {
    "id": "o:w1499914458",
@@ -52,7 +45,8 @@
     78.94286,
     15.39783
    ],
-   "by": "b5"
+   "by": "b5",
+   "checked_by": "c5"
   },
   {
    "id": "o:w1500216147",
@@ -62,7 +56,8 @@
     78.93112,
     15.38095
    ],
-   "by": "b5"
+   "by": "b5",
+   "checked_by": "c5"
   },
   {
    "id": "o:w1500228298",
@@ -72,7 +67,8 @@
     78.92358,
     15.37219
    ],
-   "by": "b5"
+   "by": "b5",
+   "checked_by": "c5"
   },
   {
    "id": "o:n11489999547",
@@ -82,7 +78,8 @@
     78.92566,
     15.37647
    ],
-   "by": "b5"
+   "by": "b5",
+   "checked_by": "c5"
   },
   {
    "id": "o:n11485653599",
@@ -92,7 +89,8 @@
     78.92403,
     15.37817
    ],
-   "by": "b5"
+   "by": "b5",
+   "checked_by": "c5"
   }
  ],
  "quarters": [
@@ -103,7 +101,8 @@
     78.93192,
     15.3805
    ],
-   "by": "b5"
+   "by": "b5",
+   "checked_by": "c5"
   },
   {
    "id": "o:n13203228425",
@@ -112,7 +111,8 @@
     78.92229,
     15.38113
    ],
-   "by": "b5"
+   "by": "b5",
+   "checked_by": "c5"
   },
   {
    "id": "o:n13203123898",
@@ -121,7 +121,8 @@
     78.92712,
     15.37179
    ],
-   "by": "b5"
+   "by": "b5",
+   "checked_by": "c5"
   },
   {
    "id": "o:n13203123899",
@@ -130,36 +131,8 @@
     78.91818,
     15.36893
    ],
-   "by": "b5"
-  },
-  {
-   "id": "o:n5761182947",
-   "en": "Kondapeta",
-   "at": [
-    78.90859,
-    15.38287
-   ],
-   "by": "b5"
-  },
-  {
-   "id": "o:n5761182959",
-   "en": "Modam Palle",
-   "te": "మోడంపల్లి",
-   "at": [
-    78.90619,
-    15.367
-   ],
-   "by": "b5"
-  },
-  {
-   "id": "o:n5761182963",
-   "en": "Kongala Veedu",
-   "te": "కొంగలవీడు",
-   "at": [
-    78.92591,
-    15.35369
-   ],
-   "by": "b5"
+   "by": "b5",
+   "checked_by": "c5"
   }
  ],
  "tall": [],
@@ -169,33 +142,39 @@
    "te": "గిద్దలూరు 1969 వరకు కర్నూలు జిల్లాలో ఉండేది. 1970లో ప్రకాశం జిల్లాలో చేరింది. ఇప్పుడు మార్కాపురం జిల్లాలో ఉంది.",
    "as_of": "2026",
    "kind": "reported",
-   "page": 0
+   "page": 0,
+   "by": "b5",
+   "checked_by": "c5"
   },
   {
    "en": "The town lies in the region of the Nallamala forest. Nandyal is 60 km away, on the other side of the hills.",
    "te": "ఊరు నల్లమల అడవి ప్రాంతంలో ఉంది. కొండలకు అవతల ఉన్న నంద్యాల 60 కి.మీ. దూరం.",
    "as_of": "2026",
    "kind": "reported",
-   "page": 0
+   "page": 0,
+   "by": "b5",
+   "checked_by": "c5"
   },
   {
    "en": "The railway from Vijayawada to Guntakal passes through Giddalur.",
    "te": "విజయవాడ–గుంతకల్లు రైలు మార్గం గిద్దలూరు మీదుగా వెళ్తుంది.",
    "as_of": "2026",
    "kind": "reported",
-   "page": 0
+   "page": 0,
+   "by": "b5",
+   "checked_by": "c5"
   }
  ],
  "projects": [],
  "tour": [
   {
    "title": {
-    "en": "Below the Nallamala",
-    "te": "నల్లమల దగ్గర"
+    "en": "Towards the Nallamala",
+    "te": "నల్లమల వైపు"
    },
    "text": {
-    "en": "Which hills are these? The Nallamala. Nandyal lies on their other side, 60 km from Giddalur.",
-    "te": "ఇవి ఏ కొండలు? నల్లమల. వాటికి అవతల వైపు నంద్యాల ఉంది. గిద్దలూరు నుంచి 60 కి.మీ."
+    "en": "You are looking west. In this direction lies Nandyal, 60 km from Giddalur. The Nallamala hills stand between the two towns.",
+    "te": "మీరు ఇప్పుడు పడమర వైపు చూస్తున్నారు. ఆ దిశలో 60 కి.మీ. దూరంలో నంద్యాల ఉంది. రెండు ఊళ్ల మధ్య నల్లమల కొండలు ఉన్నాయి."
    },
    "at": [
     78.9265,
@@ -205,7 +184,8 @@
    "pitch": 58,
    "bearing": -90,
    "pages": [
-    0
+    0,
+    "src:osm"
    ]
   },
   {
@@ -236,8 +216,8 @@
     "te": "రాచర్ల గేట్"
    },
    "text": {
-    "en": "Here the road to Cumbum leaves the town. The Krishna Theatre and the bus stand are close by.",
-    "te": "కంభం రోడ్డు ఇక్కడి నుంచే ఊరు దాటుతుంది. కృష్ణా థియేటర్, బస్టాండ్ దగ్గరలోనే ఉన్నాయి."
+    "en": "The road to Cumbum passes here on its way north. The Krishna Theatre and the bus stand are close by. Can you find them?",
+    "te": "కంభం రోడ్డు ఇక్కడి నుంచే ఉత్తరానికి వెళ్తుంది. కృష్ణా థియేటర్, బస్టాండ్ దగ్గరలోనే ఉన్నాయి. కనిపిస్తున్నాయా?"
    },
    "at": [
     78.9319,
@@ -345,5 +325,15 @@
    "opened": "2026-12-31"
   }
  ],
- "mistakes": []
+ "mistakes": [],
+ "read": {
+  "tour": {
+   "by": "b5",
+   "checked_by": "c5"
+  },
+  "ride": {
+   "by": "b5",
+   "checked_by": "c5"
+  }
+ }
 }

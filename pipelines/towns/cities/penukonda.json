@@ -9,7 +9,8 @@
     77.58345,
     14.07045
    ],
-   "by": "b5"
+   "by": "b5",
+   "checked_by": "c5"
   },
   {
    "id": "o:n389475369",
@@ -20,7 +21,8 @@
     77.59458,
     14.10007
    ],
-   "by": "b5"
+   "by": "b5",
+   "checked_by": "c5"
   },
   {
    "id": "o:n10833319921",
@@ -31,17 +33,8 @@
     77.59896,
     14.08237
    ],
-   "by": "b5"
-  },
-  {
-   "id": "o:n6040743107",
-   "en": "Sri Krishna Devarayalu",
-   "k": "sight",
-   "at": [
-    77.60557,
-    14.07203
-   ],
-   "by": "b5"
+   "by": "b5",
+   "checked_by": "c5"
   },
   {
    "id": "o:n12708118012",
@@ -51,7 +44,8 @@
     77.59443,
     14.07825
    ],
-   "by": "b5"
+   "by": "b5",
+   "checked_by": "c5"
   }
  ],
  "quarters": [
@@ -62,56 +56,46 @@
     77.60187,
     14.08755
    ],
-   "by": "b5"
-  },
-  {
-   "id": "o:n5489232698",
-   "en": "Islapuram",
-   "at": [
-    77.58839,
-    14.1033
-   ],
-   "by": "b5"
-  },
-  {
-   "id": "o:n5489232705",
-   "en": "Timmapuram",
-   "at": [
-    77.59518,
-    14.10645
-   ],
-   "by": "b5"
+   "by": "b5",
+   "checked_by": "c5"
   }
  ],
  "tall": [],
  "facts": [
   {
-   "en": "After Vijayanagara was destroyed, its emperors moved their rule to Penukonda for some time.",
-   "te": "విజయనగరం ధ్వంసమైన తర్వాత చక్రవర్తులు కొంతకాలం పెనుకొండ నుంచి పాలించారు.",
-   "as_of": "2026",
+   "en": "After the Battle of Talikota in 1565, Penukonda became the capital of the Vijayanagara empire. It stayed the capital until 1592.",
+   "te": "1565 తళ్ళికోట యుద్ధం తర్వాత పెనుకొండ విజయనగర సామ్రాజ్యానికి రాజధాని అయింది. 1592 వరకు రాజధానిగా ఉంది.",
+   "as_of": "1592",
    "kind": "reported",
-   "page": 0
+   "page": 5,
+   "by": "b5"
   },
   {
    "en": "The Gagan Mahal was the summer palace of the Vijayanagara rulers.",
    "te": "గగన్ మహల్ విజయనగర పాలకుల వేసవి విడిది.",
    "as_of": "2021",
    "kind": "reported",
-   "page": 1
+   "page": 1,
+   "by": "b5",
+   "checked_by": "c5"
   },
   {
    "en": "The car maker Kia has its Indian headquarters and a factory of 536 acres at Penukonda. The company was founded in 2017.",
    "te": "కార్ల సంస్థ కియా భారత ప్రధాన కార్యాలయం, 536 ఎకరాల ఫ్యాక్టరీ పెనుకొండలో ఉన్నాయి. ఈ కంపెనీ 2017లో ఏర్పాటైంది.",
    "as_of": "2026",
    "kind": "reported",
-   "page": 3
+   "page": 3,
+   "by": "b5",
+   "checked_by": "c5"
   },
   {
    "en": "A tar road up the Penukonda hill was made in 2012.",
    "te": "పెనుకొండ కొండ పైకి 2012లో తారు రోడ్డు వేశారు.",
    "as_of": "2012",
    "kind": "reported",
-   "page": 0
+   "page": 0,
+   "by": "b5",
+   "checked_by": "c5"
   }
  ],
  "projects": [],
@@ -122,8 +106,8 @@
     "te": "కొంతకాలం రాజధాని"
    },
    "text": {
-    "en": "Why is there such a large fort here? After Vijayanagara was destroyed, its emperors ruled from Penukonda for some time.",
-    "te": "ఇక్కడ ఇంత పెద్ద కోట ఎందుకు? విజయనగరం ధ్వంసమైన తర్వాత చక్రవర్తులు కొంతకాలం పెనుకొండ నుంచి పాలించారు."
+    "en": "Did you know that this was once a capital? After the Battle of Talikota, Penukonda was the seat of the Vijayanagara empire from 1565 to 1592. The fort stands at the marked point.",
+    "te": "ఈ ఊరు ఒకప్పుడు రాజధాని అని తెలుసా? తళ్ళికోట యుద్ధం తర్వాత 1565 నుంచి 1592 వరకు విజయనగర సామ్రాజ్యానికి పెనుకొండే రాజధాని. గుర్తు ఉన్న చోటే కోట ఉంది."
    },
    "at": [
     77.58345,
@@ -134,7 +118,7 @@
    "bearing": -30,
    "spot": "o:n12483070267",
    "pages": [
-    0,
+    5,
     "src:osm"
    ]
   },
@@ -157,7 +141,8 @@
    "pages": [
     0,
     "src:osm"
-   ]
+   ],
+   "checked_by": "c5"
   },
   {
    "title": {
@@ -180,7 +165,8 @@
     2,
     4,
     "src:osm"
-   ]
+   ],
+   "checked_by": "c5"
   },
   {
    "title": {
@@ -198,10 +184,10 @@
    "zoom": 15.6,
    "pitch": 50,
    "bearing": 0,
-   "spot": "o:n6040743107",
    "pages": [
     "src:osm"
-   ]
+   ],
+   "checked_by": "c5"
   }
  ],
  "ride": {
@@ -268,7 +254,8 @@
     "en": "Towards the highway",
     "te": "హైవే వైపు"
    }
-  ]
+  ],
+  "checked_by": "c5"
  },
  "pages": [
   {
@@ -299,6 +286,12 @@
    "title": "Dharmavaram Junction railway station",
    "publisher": "Wikimedia contributors",
    "url": "https://en.wikipedia.org/wiki/Dharmavaram_Junction_railway_station",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Vijayanagara Empire",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Vijayanagara_Empire",
    "opened": "2026-12-31"
   }
  ],

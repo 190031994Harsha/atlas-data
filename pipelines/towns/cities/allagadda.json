@@ -9,7 +9,8 @@
     78.50457,
     15.13163
    ],
-   "by": "b1"
+   "by": "b1",
+   "checked_by": "c2"
   },
   {
    "id": "o:n11036875798",
@@ -20,17 +21,18 @@
     78.50039,
     15.15011
    ],
-   "by": "b1"
+   "by": "b1",
+   "checked_by": "c2"
   },
   {
-   "id": "ov:8d2a627c-78d5-49e5-b3a4-01abd38231ec",
-   "en": "K.V. Subba Reddy Degree College",
-   "k": "learn",
+   "id": "o:w1240927910",
+   "en": "Bridge on the Ahobilam road",
+   "k": "road",
    "at": [
-    78.5051,
-    15.1331
+    78.51876,
+    15.13573
    ],
-   "by": "b1"
+   "by": "c2"
   }
  ],
  "quarters": [
@@ -41,7 +43,8 @@
     78.51211,
     15.13426
    ],
-   "by": "b1"
+   "by": "b1",
+   "checked_by": "c2"
   },
   {
    "id": "o:n13197223362",
@@ -50,7 +53,8 @@
     78.50677,
     15.13115
    ],
-   "by": "b1"
+   "by": "b1",
+   "checked_by": "c2"
   },
   {
    "id": "o:n5610015030",
@@ -60,27 +64,8 @@
     78.52194,
     15.14091
    ],
-   "by": "b1"
-  },
-  {
-   "id": "o:n5610015031",
-   "en": "Pedda Chintakunta",
-   "te": "పెద్ద చింతకుంట",
-   "at": [
-    78.48733,
-    15.15192
-   ],
-   "by": "b1"
-  },
-  {
-   "id": "o:n5610015028",
-   "en": "Devarayapuram",
-   "te": "దెవరాయపురం",
-   "at": [
-    78.48872,
-    15.14702
-   ],
-   "by": "b1"
+   "by": "b1",
+   "checked_by": "c2"
   }
  ],
  "tall": [],
@@ -90,28 +75,36 @@
    "te": "ఆళ్లగడ్డ రాతి శిల్పాలకు పేరు పొందింది. ఈ కళ 16వ శతాబ్దంలో విజయనగర రాజుల కాలం నుంచి ఉంది.",
    "as_of": "2025",
    "kind": "reported",
-   "page": 0
+   "page": 0,
+   "by": "b1",
+   "checked_by": "c2"
   },
   {
    "en": "Allagadda stone carving received a Geographical Indication (GI) tag in 2018. Nearly 1,500 sculptors are linked with the craft.",
    "te": "ఆళ్లగడ్డ రాతి శిల్పాలకు 2018లో భౌగోళిక గుర్తింపు (జీఐ ట్యాగ్) వచ్చింది. దాదాపు 1,500 మంది శిల్పులు ఈ పనిలో ఉన్నారు.",
    "as_of": "2025",
    "kind": "reported",
-   "page": 0
+   "page": 0,
+   "by": "b1",
+   "checked_by": "c2"
   },
   {
    "en": "The Sarada Shilpakala Mandiram, a centre of stone carving, was founded in the town in 1950.",
    "te": "రాతి శిల్పాల కేంద్రం శారదా శిల్పకళా మందిరం 1950లో ఈ ఊళ్లో మొదలైంది.",
    "as_of": "1950",
    "kind": "reported",
-   "page": 0
+   "page": 0,
+   "by": "b1",
+   "checked_by": "c2"
   },
   {
    "en": "Ahobilam, a centre of worship of Narasimha in the Eastern Ghats, is in Allagadda mandal.",
    "te": "తూర్పు కనుమల్లోని నరసింహస్వామి క్షేత్రం అహోబిలం ఆళ్లగడ్డ మండలంలోనే ఉంది.",
    "as_of": "2026",
    "kind": "reported",
-   "page": 2
+   "page": 2,
+   "by": "b1",
+   "checked_by": "c2"
   }
  ],
  "projects": [],
@@ -134,7 +127,8 @@
    "bearing": 0,
    "pages": [
     0
-   ]
+   ],
+   "checked_by": "c2"
   },
   {
    "title": {
@@ -156,7 +150,8 @@
     1,
     "src:osm"
    ],
-   "spot": "o:n10833452454"
+   "spot": "o:n10833452454",
+   "checked_by": "c2"
   },
   {
    "title": {
@@ -164,8 +159,8 @@
     "te": "అహోబిలం దారి"
    },
    "text": {
-    "en": "This road leads north-east to Ahobilam, where Narasimha is worshipped. Can you find the bridge? It is about 151 m long.",
-    "te": "ఈ రోడ్డు ఈశాన్యంగా నరసింహస్వామి క్షేత్రం అహోబిలం వైపు వెళ్తుంది. వంతెన కనిపిస్తోందా? దాని పొడవు సుమారు 151 మీటర్లు."
+    "en": "This road leads out of the town and on to Ahobilam, where Narasimha is worshipped. Can you find the bridge? It is about 151 m long.",
+    "te": "ఈ రోడ్డు ఊరి నుంచి నరసింహస్వామి క్షేత్రం అహోబిలం వైపు వెళ్తుంది. వంతెన కనిపిస్తోందా? దాని పొడవు సుమారు 151 మీటర్లు."
    },
    "at": [
     78.5188,
@@ -177,7 +172,8 @@
    "pages": [
     2,
     "src:osm"
-   ]
+   ],
+   "checked_by": "c2"
   },
   {
    "title": {
@@ -198,7 +194,8 @@
    "pages": [
     "src:osm"
    ],
-   "spot": "o:n11036875798"
+   "spot": "o:n11036875798",
+   "checked_by": "c2"
   }
  ],
  "ride": {
@@ -273,7 +270,8 @@
     "en": "Padakandla",
     "te": "పడకండ్ల"
    }
-  ]
+  ],
+  "checked_by": "c2"
  },
  "pages": [
   {

@@ -9,7 +9,8 @@
     79.90083,
     13.90868
    ],
-   "by": "b8"
+   "by": "b8",
+   "checked_by": "c8"
   },
   {
    "id": "o:n10833403779",
@@ -20,7 +21,8 @@
     79.90092,
     13.90606
    ],
-   "by": "b8"
+   "by": "b8",
+   "checked_by": "c8"
   },
   {
    "id": "o:n7116149239",
@@ -31,7 +33,8 @@
     79.89974,
     13.90766
    ],
-   "by": "b8"
+   "by": "b8",
+   "checked_by": "c8"
   },
   {
    "id": "o:w1066667353",
@@ -42,7 +45,8 @@
     79.89186,
     13.90629
    ],
-   "by": "b8"
+   "by": "b8",
+   "checked_by": "c8"
   },
   {
    "id": "o:w136726663",
@@ -54,7 +58,8 @@
     79.875,
     13.898
    ],
-   "by": "b8"
+   "by": "b8",
+   "checked_by": "c8"
   },
   {
    "id": "o:w1566994166",
@@ -65,17 +70,8 @@
     79.92095,
     13.87479
    ],
-   "by": "b8"
-  },
-  {
-   "id": "o:n14269683590",
-   "en": "Hanuman Statue",
-   "k": "sight",
-   "at": [
-    79.92141,
-    13.8746
-   ],
-   "by": "b8"
+   "by": "b8",
+   "checked_by": "c8"
   },
   {
    "id": "o:w1566994168",
@@ -85,7 +81,8 @@
     79.91847,
     13.88879
    ],
-   "by": "b8"
+   "by": "b8",
+   "checked_by": "c8"
   }
  ],
  "quarters": [
@@ -97,7 +94,8 @@
     79.90837,
     13.90712
    ],
-   "by": "b8"
+   "by": "b8",
+   "checked_by": "c8"
   },
   {
    "id": "o:n5489367583",
@@ -107,7 +105,8 @@
     79.90294,
     13.8962
    ],
-   "by": "b8"
+   "by": "b8",
+   "checked_by": "c8"
   },
   {
    "id": "o:n5489367582",
@@ -117,7 +116,8 @@
     79.91444,
     13.88825
    ],
-   "by": "b8"
+   "by": "b8",
+   "checked_by": "c8"
   },
   {
    "id": "o:n11436265017",
@@ -126,17 +126,8 @@
     79.91404,
     13.8977
    ],
-   "by": "b8"
-  },
-  {
-   "id": "o:n5609849276",
-   "en": "Thimmaji Khandrika",
-   "te": "తిమ్మాజీ ఖండ్రిగ",
-   "at": [
-    79.87779,
-    13.91459
-   ],
-   "by": "b8"
+   "by": "b8",
+   "checked_by": "c8"
   }
  ],
  "tall": [],
@@ -146,21 +137,26 @@
    "te": "నాయుడుపేట స్వర్ణముఖి నది పక్కన ఉంది. ఈ నది పాకాల దగ్గర పుట్టి సుమారు 130 కి.మీ. ప్రవహిస్తుంది.",
    "as_of": "2026",
    "kind": "reported",
-   "page": 3
+   "page": 3,
+   "by": "b8",
+   "checked_by": "c8"
   },
   {
    "en": "National Highway 71 ends near Naidupeta. It comes from Madanapalle through Tirupati and is 190.6 km long.",
    "te": "జాతీయ రహదారి 71 నాయుడుపేట దగ్గర ముగుస్తుంది. మదనపల్లె నుంచి తిరుపతి మీదుగా వచ్చే ఈ దారి పొడవు 190.6 కి.మీ.",
    "as_of": "2026",
    "kind": "reported",
-   "page": 1
+   "page": 1,
+   "by": "b8",
+   "checked_by": "c8"
   },
   {
    "en": "The railway station is on the line between Chennai and Vijayawada.",
    "te": "ఇక్కడి రైల్వే స్టేషన్ చెన్నై-విజయవాడ మార్గంలో ఉంది.",
    "as_of": "2026",
    "kind": "reported",
-   "page": 0
+   "page": 0,
+   "by": "b8"
   }
  ],
  "projects": [],
@@ -184,7 +180,8 @@
    "pages": [
     1,
     "src:osm"
-   ]
+   ],
+   "checked_by": "c8"
   },
   {
    "title": {
@@ -205,7 +202,8 @@
    "pages": [
     "src:osm"
    ],
-   "spot": "o:n5311732632"
+   "spot": "o:n5311732632",
+   "checked_by": "c8"
   },
   {
    "title": {
@@ -213,8 +211,8 @@
     "te": "క్లాక్ టవర్ రోడ్డు, పార్కు"
    },
    "text": {
-    "en": "From the Government Hospital the Clock Tower Road runs west. Follow it with your eyes: Naidupeta Park lies near its end.",
-    "te": "ప్రభుత్వ ఆసుపత్రి దగ్గర నుంచి క్లాక్ టవర్ రోడ్డు పడమరకు వెళ్తుంది. దాని వెంట చూడండి: చివర దగ్గర నాయుడుపేట పార్కు ఉంది."
+    "en": "Clock Tower Road begins near the Government Hospital and runs west. Follow it with your eyes: Naidupeta Park lies near its end.",
+    "te": "ప్రభుత్వ ఆసుపత్రికి దగ్గర్లో మొదలయ్యే క్లాక్ టవర్ రోడ్డు పడమరకు వెళ్తుంది. దాని వెంట చూడండి: చివర దగ్గర నాయుడుపేట పార్కు ఉంది."
    },
    "at": [
     79.8945,
@@ -226,7 +224,8 @@
    "pages": [
     "src:osm"
    ],
-   "spot": "o:w1066667353"
+   "spot": "o:w1066667353",
+   "checked_by": "c8"
   },
   {
    "title": {
@@ -248,7 +247,8 @@
     2,
     "src:osm"
    ],
-   "spot": "o:w136726663"
+   "spot": "o:w136726663",
+   "checked_by": "c8"
   }
  ],
  "ride": {
@@ -339,7 +339,8 @@
     "en": "Bridge on the road west",
     "te": "పడమటి దారిలో వంతెన"
    }
-  ]
+  ],
+  "checked_by": "c8"
  },
  "pages": [
   {

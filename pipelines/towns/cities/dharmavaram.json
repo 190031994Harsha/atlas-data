@@ -9,7 +9,8 @@
     77.71523,
     14.42606
    ],
-   "by": "b5"
+   "by": "b5",
+   "checked_by": "c5"
   },
   {
    "id": "o:n10833343365",
@@ -20,7 +21,8 @@
     77.71512,
     14.40965
    ],
-   "by": "b5"
+   "by": "b5",
+   "checked_by": "c5"
   },
   {
    "id": "o:n4488085186",
@@ -31,29 +33,8 @@
     77.71396,
     14.41213
    ],
-   "by": "b5"
-  },
-  {
-   "id": "o:n7113926825",
-   "en": "Government Hospital (west)",
-   "te": "ప్రభుత్వ ఆసుపత్రి",
-   "k": "health",
-   "at": [
-    77.71004,
-    14.41191
-   ],
-   "by": "b5"
-  },
-  {
-   "id": "o:n7113926787",
-   "en": "Government Hospital (centre)",
-   "te": "ప్రభుత్వ ఆసుపత్రి",
-   "k": "health",
-   "at": [
-    77.72085,
-    14.41294
-   ],
-   "by": "b5"
+   "by": "b5",
+   "checked_by": "c5"
   },
   {
    "id": "o:n7113926726",
@@ -63,7 +44,8 @@
     77.73176,
     14.42532
    ],
-   "by": "b5"
+   "by": "b5",
+   "checked_by": "c5"
   },
   {
    "id": "o:w1493556727",
@@ -74,7 +56,8 @@
     77.70733,
     14.42988
    ],
-   "by": "b5"
+   "by": "b5",
+   "checked_by": "c5"
   },
   {
    "id": "o:w1174305730",
@@ -84,7 +67,8 @@
     77.71313,
     14.41229
    ],
-   "by": "b5"
+   "by": "b5",
+   "checked_by": "c5"
   },
   {
    "id": "o:w599840231",
@@ -94,19 +78,11 @@
     77.71324,
     14.42175
    ],
-   "by": "b5"
+   "by": "b5",
+   "checked_by": "c5"
   }
  ],
  "quarters": [
-  {
-   "id": "o:n5489232625",
-   "en": "Chennakesavapuram",
-   "at": [
-    77.70837,
-    14.39059
-   ],
-   "by": "b5"
-  },
   {
    "id": "o:n5411389540",
    "en": "Guttakindapalli",
@@ -114,7 +90,8 @@
     77.70567,
     14.43242
    ],
-   "by": "b5"
+   "by": "b5",
+   "checked_by": "c5"
   },
   {
    "id": "o:n5411385706",
@@ -123,7 +100,8 @@
     77.69965,
     14.39198
    ],
-   "by": "b5"
+   "by": "b5",
+   "checked_by": "c5"
   },
   {
    "id": "o:n5411385691",
@@ -132,47 +110,46 @@
     77.69539,
     14.42247
    ],
-   "by": "b5"
-  },
-  {
-   "id": "o:n5411450272",
-   "en": "Chinnuru",
-   "at": [
-    77.74187,
-    14.40513
-   ],
-   "by": "b5"
+   "by": "b5",
+   "checked_by": "c5"
   }
  ],
  "tall": [],
  "facts": [
   {
-   "en": "The town lives mainly from weaving: silk saris made on handlooms.",
-   "te": "ఊరి ప్రధాన జీవనాధారం నేత పని. చేనేత మగ్గాలపై పట్టు చీరలు నేస్తారు.",
+   "en": "By the 19th century, weaving silk on handlooms had become the main occupation here.",
+   "te": "19వ శతాబ్దం నాటికే చేనేత మగ్గాలపై పట్టు నేయడం ఇక్కడ ప్రధాన వృత్తిగా మారింది.",
    "as_of": "2026",
    "kind": "reported",
-   "page": 0
+   "page": 1,
+   "by": "b5"
   },
   {
    "en": "Dharmavaram silk saris are woven by hand from mulberry silk and zari. They are registered as a geographical indication.",
    "te": "ధర్మవరం పట్టు చీరలను మల్బరీ పట్టు, జరీతో చేతితో నేస్తారు. వీటికి భౌగోళిక గుర్తింపు (జీఐ) ఉంది.",
    "as_of": "2026",
    "kind": "reported",
-   "page": 1
+   "page": 1,
+   "by": "b5",
+   "checked_by": "c5"
   },
   {
    "en": "Dharmavaram became a municipality on 1 April 1964.",
    "te": "ధర్మవరం 1964 ఏప్రిల్ 1న మున్సిపాలిటీ అయింది.",
    "as_of": "1964",
    "kind": "reported",
-   "page": 0
+   "page": 0,
+   "by": "b5",
+   "checked_by": "c5"
   },
   {
    "en": "Dharmavaram Junction has 5 platforms. The line to Pakala branches off here from the Guntakal–Bengaluru line.",
    "te": "ధర్మవరం జంక్షన్‌లో 5 ప్లాట్‌ఫారాలు ఉన్నాయి. గుంతకల్లు–బెంగళూరు మార్గం నుంచి పాకాల వైపు రైలు మార్గం ఇక్కడే విడిపోతుంది.",
    "as_of": "2026",
    "kind": "reported",
-   "page": 2
+   "page": 2,
+   "by": "b5",
+   "checked_by": "c5"
   }
  ],
  "projects": [],
@@ -183,8 +160,8 @@
     "te": "పట్టు చీరల ఊరు"
    },
    "text": {
-    "en": "What is made in the lanes of this town? Silk saris. They are woven by hand from mulberry silk and zari.",
-    "te": "ఈ ఊరి వీధుల్లో ఏం తయారవుతుంది? పట్టు చీరలు. మల్బరీ పట్టు, జరీతో చేతితో నేస్తారు."
+    "en": "What is made in this town? Silk saris. They are woven by hand from mulberry silk and zari.",
+    "te": "ఈ ఊళ్లో ఏం తయారవుతుంది? పట్టు చీరలు. మల్బరీ పట్టు, జరీతో చేతితో నేస్తారు."
    },
    "at": [
     77.7185,
@@ -196,7 +173,8 @@
    "pages": [
     0,
     1
-   ]
+   ],
+   "checked_by": "c5"
   },
   {
    "title": {
@@ -218,7 +196,8 @@
    "pages": [
     2,
     "src:osm"
-   ]
+   ],
+   "checked_by": "c5"
   },
   {
    "title": {
@@ -226,19 +205,20 @@
     "te": "పొడవైన వంతెన"
    },
    "text": {
-    "en": "The road to Kalyandurg leaves the town over a long bridge. On the map it measures about 800 metres. Can you follow it from end to end?",
-    "te": "కళ్యాణదుర్గం రోడ్డు పొడవైన వంతెన మీదుగా ఊరు దాటుతుంది. మ్యాప్‌లో దీని పొడవు సుమారు 800 మీటర్లు. చివరి వరకు చూడగలరా?"
+    "en": "The road to Kalyandurg runs over a long bridge. On the map it measures about 800 metres. Can you follow it from end to end?",
+    "te": "కళ్యాణదుర్గం రోడ్డు పొడవైన వంతెన మీదుగా వెళ్తుంది. మ్యాప్‌లో దీని పొడవు సుమారు 800 మీటర్లు. ఈ చివరి నుంచి ఆ చివరి వరకు చూడగలరా?"
    },
    "at": [
-    77.71388,
-    14.41386
+    77.7139,
+    14.4129
    ],
-   "zoom": 16,
+   "zoom": 15.6,
    "pitch": 55,
    "bearing": 0,
    "pages": [
     "src:osm"
-   ]
+   ],
+   "checked_by": "c5"
   },
   {
    "title": {
@@ -259,7 +239,8 @@
    "spot": "o:n4488085186",
    "pages": [
     "src:osm"
-   ]
+   ],
+   "checked_by": "c5"
   }
  ],
  "ride": {
@@ -319,11 +300,11 @@
    },
    {
     "at": [
-     77.7205,
-     14.413
+     77.7185,
+     14.4124
     ],
-    "en": "Government Hospital",
-    "te": "ప్రభుత్వ ఆసుపత్రి"
+    "en": "Kalyandurg road turns off",
+    "te": "కళ్యాణదుర్గం రోడ్డు మలుపు"
    },
    {
     "at": [

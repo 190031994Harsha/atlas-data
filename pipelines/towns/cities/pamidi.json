@@ -9,7 +9,8 @@
     77.59306,
     14.94991
    ],
-   "by": "b6"
+   "by": "b6",
+   "checked_by": "c1"
   },
   {
    "id": "o:n7113926835",
@@ -20,7 +21,8 @@
     77.58971,
     14.94439
    ],
-   "by": "b6"
+   "by": "b6",
+   "checked_by": "c1"
   },
   {
    "id": "o:n737723661",
@@ -31,7 +33,8 @@
     77.58154,
     14.92502
    ],
-   "by": "b6"
+   "by": "b6",
+   "checked_by": "c1"
   },
   {
    "id": "o:n4447080747",
@@ -41,7 +44,8 @@
     77.58647,
     14.946
    ],
-   "by": "b6"
+   "by": "b6",
+   "checked_by": "c1"
   },
   {
    "id": "o:n1825047241",
@@ -51,21 +55,11 @@
     77.59768,
     14.96284
    ],
-   "by": "b6"
+   "by": "b6",
+   "checked_by": "c1"
   }
  ],
- "quarters": [
-  {
-   "id": "o:n5419527691",
-   "en": "Kalluru",
-   "te": "కల్లూరు",
-   "at": [
-    77.58389,
-    14.92283
-   ],
-   "by": "b6"
-  }
- ],
+ "quarters": [],
  "tall": [],
  "facts": [
   {
@@ -73,21 +67,27 @@
    "te": "పామిడి దుస్తులు, వస్త్రాల టోకు మార్కెట్. ఇక్కడ సుమారు 140 షోరూములు ఉన్నాయి. పొరుగు రాష్ట్రాల వ్యాపారులు ఇక్కడ కొంటారు.",
    "as_of": "2018-03",
    "kind": "reported",
-   "page": 0
+   "page": 0,
+   "by": "b6",
+   "checked_by": "c1"
   },
   {
-   "en": "At least 40 percent of the families lived from the clothes trade, a newspaper wrote in 2018.",
-   "te": "కనీసం 40 శాతం కుటుంబాలు దుస్తుల వ్యాపారం మీద ఆధారపడ్డాయని 2018లో ఒక పత్రిక రాసింది.",
+   "en": "At least 40 percent of the families were in the clothes trade, a newspaper wrote in 2018.",
+   "te": "కనీసం 40 శాతం కుటుంబాలు దుస్తుల వ్యాపారంలో ఉన్నాయని 2018లో ఒక పత్రిక రాసింది.",
    "as_of": "2018-03",
    "kind": "reported",
-   "page": 0
+   "page": 0,
+   "by": "b6",
+   "checked_by": "c1"
   },
   {
    "en": "The Bhogeswara Swamy temple stands on the Penna. The legend tells of a Shiva lingam with a serpent found under an anthill; the old name of the town, Pamumudi, comes from it.",
    "te": "భోగేశ్వరస్వామి ఆలయం పెన్నా ఒడ్డున ఉంది. పుట్ట కింద పాము చుట్టుకున్న శివలింగం దొరికిందని స్థలపురాణం. ఊరి పాత పేరు పాముముడి దాని నుంచే వచ్చింది.",
    "as_of": "2026",
    "kind": "official",
-   "page": 1
+   "page": 1,
+   "by": "b6",
+   "checked_by": "c1"
   }
  ],
  "projects": [],
@@ -271,5 +271,15 @@
    "opened": "2026-12-31"
   }
  ],
- "mistakes": []
+ "mistakes": [],
+ "read": {
+  "tour": {
+   "by": "b6",
+   "checked_by": "c1"
+  },
+  "ride": {
+   "by": "b6",
+   "checked_by": "c1"
+  }
+ }
 }

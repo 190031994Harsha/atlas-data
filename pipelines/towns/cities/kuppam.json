@@ -14,7 +14,8 @@
     "en": "On the line from Chennai to Bengaluru.",
     "te": "చెన్నై–బెంగళూరు రైలు మార్గంలో ఉంది."
    },
-   "page": 1
+   "page": 1,
+   "checked_by": "c7"
   },
   {
    "id": "o:n10833384871",
@@ -25,18 +26,19 @@
     78.34553,
     12.74891
    ],
-   "by": "b7"
+   "by": "b7",
+   "checked_by": "c7"
   },
   {
-   "id": "o:n8770757336",
-   "en": "Area Hospital",
-   "te": "ఏరియా ఆసుపత్రి",
+   "id": "o:n7113926842",
+   "en": "Government General Hospital",
+   "te": "ప్రభుత్వ జనరల్ ఆసుపత్రి",
    "k": "health",
    "at": [
-    78.3423,
-    12.74582
+    78.34958,
+    12.76515
    ],
-   "by": "b7"
+   "by": "c7"
   },
   {
    "id": "o:w1483677674",
@@ -46,7 +48,8 @@
     78.34474,
     12.7496
    ],
-   "by": "b7"
+   "by": "b7",
+   "checked_by": "c7"
   },
   {
    "id": "o:w1483677778",
@@ -56,7 +59,8 @@
     78.33978,
     12.75041
    ],
-   "by": "b7"
+   "by": "b7",
+   "checked_by": "c7"
   },
   {
    "id": "o:w1031494604",
@@ -72,7 +76,8 @@
     "en": "Established in 2001.",
     "te": "2001లో ఏర్పాటైంది."
    },
-   "page": 0
+   "page": 0,
+   "checked_by": "c7"
   },
   {
    "id": "o:n13459509809",
@@ -83,7 +88,8 @@
     78.35976,
     12.72374
    ],
-   "by": "b7"
+   "by": "b7",
+   "checked_by": "c7"
   },
   {
    "id": "o:w1414836337",
@@ -93,7 +99,8 @@
     78.31835,
     12.74449
    ],
-   "by": "b7"
+   "by": "b7",
+   "checked_by": "c7"
   },
   {
    "id": "o:n2961090433",
@@ -103,7 +110,8 @@
     78.33963,
     12.74896
    ],
-   "by": "b7"
+   "by": "b7",
+   "checked_by": "c7"
   },
   {
    "id": "o:n2961083534",
@@ -113,7 +121,8 @@
     78.33584,
     12.75041
    ],
-   "by": "b7"
+   "by": "b7",
+   "checked_by": "c7"
   },
   {
    "id": "o:w1476361822",
@@ -124,7 +133,8 @@
     78.3285,
     12.71679
    ],
-   "by": "b7"
+   "by": "b7",
+   "checked_by": "c7"
   },
   {
    "id": "o:w1031494606",
@@ -134,18 +144,18 @@
     78.35647,
     12.72765
    ],
-   "by": "b7"
+   "by": "b7",
+   "checked_by": "c7"
   },
   {
-   "id": "ov:4f96a1cf-959d-4c31-ac8c-c0a818e20739",
-   "en": "Government Degree College",
-   "te": "ప్రభుత్వ డిగ్రీ కళాశాల",
+   "id": "o:w1483677936",
+   "en": "MFC Government Junior College",
    "k": "learn",
    "at": [
-    78.3382,
-    12.7453
+    78.33861,
+    12.7458
    ],
-   "by": "b7"
+   "by": "c7"
   }
  ],
  "quarters": [
@@ -156,7 +166,8 @@
     78.34787,
     12.7528
    ],
-   "by": "b7"
+   "by": "b7",
+   "checked_by": "c7"
   },
   {
    "id": "o:n13001195849",
@@ -165,7 +176,8 @@
     78.34274,
     12.75126
    ],
-   "by": "b7"
+   "by": "b7",
+   "checked_by": "c7"
   },
   {
    "id": "o:n5493388711",
@@ -175,7 +187,8 @@
     78.34003,
     12.74433
    ],
-   "by": "b7"
+   "by": "b7",
+   "checked_by": "c7"
   },
   {
    "id": "o:n13001195848",
@@ -184,7 +197,8 @@
     78.34237,
     12.74838
    ],
-   "by": "b7"
+   "by": "b7",
+   "checked_by": "c7"
   },
   {
    "id": "o:n13001189696",
@@ -193,37 +207,8 @@
     78.32109,
     12.74418
    ],
-   "by": "b7"
-  },
-  {
-   "id": "o:n5493388701",
-   "en": "Kamathamur",
-   "te": "కమతమూరు",
-   "at": [
-    78.35971,
-    12.74391
-   ],
-   "by": "b7"
-  },
-  {
-   "id": "o:n12292229146",
-   "en": "Lakshmipuram",
-   "te": "లక్ష్మీపురం",
-   "at": [
-    78.34415,
-    12.76765
-   ],
-   "by": "b7"
-  },
-  {
-   "id": "o:n5493388690",
-   "en": "Chammaguttapalle",
-   "te": "చమ్మగుట్టపల్లె",
-   "at": [
-    78.35437,
-    12.7669
-   ],
-   "by": "b7"
+   "by": "b7",
+   "checked_by": "c7"
   }
  ],
  "tall": [],
@@ -233,28 +218,36 @@
    "te": "కుప్పం గ్రానైట్ క్వారీలకు, ఫ్యాక్టరీలకు పేరున్న ఊరు. 'కుప్పం గ్రీన్' అనే ఆకుపచ్చ గ్రానైట్‌కు ఈ ఊరి పేరే పెట్టారు.",
    "as_of": "2026",
    "kind": "reported",
-   "page": 0
+   "page": 0,
+   "by": "b7",
+   "checked_by": "c7"
   },
   {
    "en": "Dravidian University was established at Kuppam in 1997 to promote Dravidian languages, history and culture.",
    "te": "ద్రావిడ భాషలు, చరిత్ర, సంస్కృతిని ప్రోత్సహించేందుకు కుప్పంలో 1997లో ద్రావిడ విశ్వవిద్యాలయం ఏర్పాటైంది.",
    "as_of": "1997",
    "kind": "official",
-   "page": 2
+   "page": 2,
+   "by": "b7",
+   "checked_by": "c7"
   },
   {
    "en": "The P.E.S. Institute of Medical Sciences and Research and the Kuppam Engineering College were both established in 2001.",
    "te": "పీఈఎస్ వైద్య కళాశాల, కుప్పం ఇంజినీరింగ్ కళాశాల రెండూ 2001లో ఏర్పాటయ్యాయి.",
    "as_of": "2001",
    "kind": "reported",
-   "page": 0
+   "page": 0,
+   "by": "b7",
+   "checked_by": "c7"
   },
   {
    "en": "The railway from Chennai to Bengaluru passes through Kuppam. The station belongs to the Bengaluru division of the South Western Railway.",
    "te": "చెన్నై–బెంగళూరు రైలు మార్గం కుప్పం మీదుగా వెళ్తుంది. ఈ స్టేషన్ నైరుతి రైల్వే బెంగళూరు డివిజన్‌లో ఉంది.",
    "as_of": "2026",
    "kind": "reported",
-   "page": 0
+   "page": 0,
+   "by": "b7",
+   "checked_by": "c7"
   }
  ],
  "projects": [],
@@ -265,8 +258,8 @@
     "te": "బెంగళూరు రైలు దారిలో"
    },
    "text": {
-    "en": "Kuppam lies on the railway from Chennai to Bengaluru. Can you find the tracks and see how the town has grown on both sides?",
-    "te": "కుప్పం చెన్నై–బెంగళూరు రైలు మార్గంలో ఉంది. పట్టాలు కనిపిస్తున్నాయా? వాటికి రెండు వైపులా ఊరు ఎలా పెరిగిందో చూడండి."
+    "en": "Kuppam lies on the railway from Chennai to Bengaluru. Can you find the tracks, with the town on both sides of them?",
+    "te": "కుప్పం చెన్నై–బెంగళూరు రైలు మార్గంలో ఉంది. పట్టాలు కనిపిస్తున్నాయా? వాటికి రెండు వైపులా ఊరు ఉంది."
    },
    "at": [
     78.3425,
@@ -279,7 +272,8 @@
     0,
     "src:osm"
    ],
-   "spot": "o:n248543645"
+   "spot": "o:n248543645",
+   "checked_by": "c7"
   },
   {
    "title": {
@@ -287,8 +281,8 @@
     "te": "ఊరి నడిబొడ్డు"
    },
    "text": {
-    "en": "The bus stand and Kuppam Central Park are side by side. Look for the open patch between the roofs: that is the park.",
-    "te": "బస్టాండ్, కుప్పం సెంట్రల్ పార్క్ పక్కపక్కనే ఉన్నాయి. ఇళ్ల మధ్య ఖాళీగా కనిపించే స్థలం కోసం వెతకండి: అదే పార్కు."
+    "en": "The bus stand and Kuppam Central Park are side by side, a little over 100 m apart. Which of the two lies further north?",
+    "te": "బస్టాండ్, కుప్పం సెంట్రల్ పార్క్ పక్కపక్కనే, 100 మీటర్లకు కాస్త ఎక్కువ దూరంలో ఉన్నాయి. రెండింటిలో ఉత్తరం వైపు ఉన్నది ఏది?"
    },
    "at": [
     78.3451,
@@ -300,7 +294,8 @@
    "pages": [
     "src:osm"
    ],
-   "spot": "o:w1483677674"
+   "spot": "o:w1483677674",
+   "checked_by": "c7"
   },
   {
    "title": {
@@ -308,8 +303,8 @@
     "te": "కుప్పం ప్యాలెస్"
    },
    "text": {
-    "en": "The map marks Kuppam Palace here, a few hundred metres north of the railway station. Can you find the large plot?",
-    "te": "రైల్వే స్టేషన్‌కు ఉత్తరంగా కొన్ని వందల మీటర్ల దూరంలో కుప్పం ప్యాలెస్ ఉన్నట్లు మ్యాప్ చూపిస్తోంది. ఆ పెద్ద స్థలం కనిపిస్తోందా?"
+    "en": "The map marks Kuppam Palace here, about 350 m north of the railway station. Can you find your way from the station to it?",
+    "te": "రైల్వే స్టేషన్‌కు ఉత్తరంగా సుమారు 350 మీటర్ల దూరంలో కుప్పం ప్యాలెస్ ఉన్నట్లు మ్యాప్ చూపిస్తోంది. స్టేషన్ నుంచి అక్కడికి దారి కనిపిస్తోందా?"
    },
    "at": [
     78.33978,
@@ -321,7 +316,8 @@
    "pages": [
     "src:osm"
    ],
-   "spot": "o:w1483677778"
+   "spot": "o:w1483677778",
+   "checked_by": "c7"
   },
   {
    "title": {
@@ -343,7 +339,8 @@
     0,
     "src:osm"
    ],
-   "spot": "o:w1031494604"
+   "spot": "o:w1031494604",
+   "checked_by": "c7"
   },
   {
    "title": {
@@ -364,7 +361,8 @@
    "pages": [
     "src:osm"
    ],
-   "spot": "o:w1031494606"
+   "spot": "o:w1031494606",
+   "checked_by": "c7"
   }
  ],
  "ride": {
@@ -408,8 +406,8 @@
      78.3428,
      12.7469
     ],
-    "en": "Between the railway station and the Area Hospital",
-    "te": "రైల్వే స్టేషన్, ఏరియా ఆసుపత్రి మధ్య"
+    "en": "Near the railway station",
+    "te": "రైల్వే స్టేషన్ దగ్గర"
    },
    {
     "at": [
@@ -450,7 +448,8 @@
     "en": "Towards Gudipalli",
     "te": "గుడిపల్లి వైపు"
    }
-  ]
+  ],
+  "checked_by": "c7"
  },
  "pages": [
   {

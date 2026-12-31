@@ -9,7 +9,8 @@
     79.6066,
     15.60244
    ],
-   "by": "b6"
+   "by": "b6",
+   "checked_by": "c1"
   },
   {
    "id": "o:n7116063051",
@@ -20,7 +21,8 @@
     79.61307,
     15.60821
    ],
-   "by": "b6"
+   "by": "b6",
+   "checked_by": "c1"
   },
   {
    "id": "o:w671319641",
@@ -31,7 +33,8 @@
     79.60379,
     15.60018
    ],
-   "by": "b6"
+   "by": "b6",
+   "checked_by": "c1"
   },
   {
    "id": "o:w671847828",
@@ -41,7 +44,8 @@
     79.60407,
     15.59982
    ],
-   "by": "b6"
+   "by": "b6",
+   "checked_by": "c1"
   },
   {
    "id": "o:w701034616",
@@ -52,7 +56,8 @@
     79.6057,
     15.60037
    ],
-   "by": "b6"
+   "by": "b6",
+   "checked_by": "c1"
   },
   {
    "id": "o:n6583644823",
@@ -63,7 +68,8 @@
     79.60649,
     15.597
    ],
-   "by": "b6"
+   "by": "b6",
+   "checked_by": "c1"
   },
   {
    "id": "o:w701034617",
@@ -73,7 +79,8 @@
     79.60485,
     15.60277
    ],
-   "by": "b6"
+   "by": "b6",
+   "checked_by": "c1"
   },
   {
    "id": "o:n6575795881",
@@ -84,7 +91,8 @@
     79.60486,
     15.59813
    ],
-   "by": "b6"
+   "by": "b6",
+   "checked_by": "c1"
   },
   {
    "id": "o:w701034619",
@@ -94,7 +102,8 @@
     79.6076,
     15.59755
    ],
-   "by": "b6"
+   "by": "b6",
+   "checked_by": "c1"
   }
  ],
  "quarters": [
@@ -106,7 +115,8 @@
     79.60202,
     15.60267
    ],
-   "by": "b6"
+   "by": "b6",
+   "checked_by": "c1"
   },
   {
    "id": "o:n13475785449",
@@ -116,26 +126,8 @@
     79.60232,
     15.59904
    ],
-   "by": "b6"
-  },
-  {
-   "id": "o:n13475785450",
-   "en": "Ram Nagar",
-   "at": [
-    79.62281,
-    15.61644
-   ],
-   "by": "b6"
-  },
-  {
-   "id": "o:n5476384256",
-   "en": "Rajupalem",
-   "te": "రాజుపాలెం",
-   "at": [
-    79.61779,
-    15.59018
-   ],
-   "by": "b6"
+   "by": "b6",
+   "checked_by": "c1"
   },
   {
    "id": "o:n5476384265",
@@ -144,7 +136,8 @@
     79.62448,
     15.60298
    ],
-   "by": "b6"
+   "by": "b6",
+   "checked_by": "c1"
   },
   {
    "id": "o:n5476384262",
@@ -154,38 +147,46 @@
     79.58794,
     15.61068
    ],
-   "by": "b6"
+   "by": "b6",
+   "checked_by": "c1"
   }
  ],
  "tall": [],
  "facts": [
   {
-   "en": "Podili became an urban body in 2020, when the villages of Kambhalapadu, Madalavaripalem and Nandipalem were merged into it.",
-   "te": "కంభాలపాడు, మాదాలవారిపాలెం, నందిపాలెం గ్రామాలను కలిపి 2020లో పొదిలిని పట్టణ సంస్థగా చేశారు.",
+   "en": "In 2020 the villages of Kambhalapadu, Madalavaripalem and Nandipalem were merged into the municipal body of Podili.",
+   "te": "కంభాలపాడు, మాదాలవారిపాలెం, నందిపాలెం గ్రామాలను 2020లో పొదిలి పురపాలక సంస్థలో విలీనం చేశారు.",
    "as_of": "2020",
    "kind": "reported",
-   "page": 0
+   "page": 0,
+   "by": "c1"
   },
   {
    "en": "In the 15th century the Saluvas ruled the area with Podili as their capital.",
    "te": "15వ శతాబ్దంలో సాళువులు పొదిలిని రాజధానిగా చేసుకుని ఈ ప్రాంతాన్ని పాలించారు.",
    "as_of": "2026",
    "kind": "reported",
-   "page": 0
+   "page": 0,
+   "by": "b6",
+   "checked_by": "c1"
   },
   {
    "en": "A hill stands south of the town. On its top there are a temple and a temple tank.",
    "te": "పట్టణానికి దక్షిణాన ఒక కొండ ఉంది. కొండపైన గుడి, కోనేరు ఉన్నాయి.",
    "as_of": "2026",
    "kind": "reported",
-   "page": 0
+   "page": 0,
+   "by": "b6",
+   "checked_by": "c1"
   },
   {
    "en": "The Nadikudi–Srikalahasti railway line is being built through Podili.",
    "te": "నడికుడి–శ్రీకాళహస్తి రైలు మార్గాన్ని పొదిలి మీదుగా నిర్మిస్తున్నారు.",
    "as_of": "2026",
    "kind": "reported",
-   "page": 0
+   "page": 0,
+   "by": "b6",
+   "checked_by": "c1"
   }
  ],
  "projects": [],
@@ -208,7 +209,8 @@
    "bearing": 0,
    "pages": [
     "src:osm"
-   ]
+   ],
+   "checked_by": "c1"
   },
   {
    "title": {
@@ -229,7 +231,8 @@
    "pages": [
     "src:osm"
    ],
-   "spot": "o:n10833561940"
+   "spot": "o:n10833561940",
+   "checked_by": "c1"
   },
   {
    "title": {
@@ -251,7 +254,8 @@
     "src:osm",
     0
    ],
-   "spot": "o:w671319641"
+   "spot": "o:w671319641",
+   "checked_by": "c1"
   },
   {
    "title": {
@@ -272,7 +276,8 @@
    "pages": [
     "src:osm",
     0
-   ]
+   ],
+   "checked_by": "c1"
   }
  ],
  "ride": {
@@ -347,7 +352,8 @@
     "en": "The road to Tanguturu turns off",
     "te": "టంగుటూరు రోడ్డు ఇక్కడ మొదలు"
    }
-  ]
+  ],
+  "checked_by": "c1"
  },
  "pages": [
   {

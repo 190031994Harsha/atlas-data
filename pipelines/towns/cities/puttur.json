@@ -9,7 +9,8 @@
     79.55278,
     13.43985
    ],
-   "by": "b8"
+   "by": "b8",
+   "checked_by": "c8"
   },
   {
    "id": "o:n1141197878",
@@ -20,7 +21,8 @@
     79.55288,
     13.43521
    ],
-   "by": "b8"
+   "by": "b8",
+   "checked_by": "c8"
   },
   {
    "id": "o:w1435228157",
@@ -31,7 +33,8 @@
     79.56654,
     13.44925
    ],
-   "by": "b8"
+   "by": "b8",
+   "checked_by": "c8"
   },
   {
    "id": "ov:51b5ece6-4980-4663-b1cd-7af2f7675db4",
@@ -41,28 +44,8 @@
     79.5757,
     13.4275
    ],
-   "by": "b8"
-  },
-  {
-   "id": "o:n7806946567",
-   "en": "Bone Setting Hospital, Rachapalem",
-   "k": "health",
-   "at": [
-    79.54403,
-    13.45376
-   ],
-   "by": "b8"
-  },
-  {
-   "id": "o:n7113926810",
-   "en": "Government Hospital, Narayanavanam",
-   "te": "నారాయణవనం ప్రభుత్వ ఆసుపత్రి",
-   "k": "health",
-   "at": [
-    79.58508,
-    13.42327
-   ],
-   "by": "b8"
+   "by": "b8",
+   "checked_by": "c8"
   }
  ],
  "quarters": [
@@ -74,7 +57,8 @@
     79.54722,
     13.44001
    ],
-   "by": "b8"
+   "by": "b8",
+   "checked_by": "c8"
   },
   {
    "id": "o:n13494946527",
@@ -83,7 +67,8 @@
     79.55531,
     13.44264
    ],
-   "by": "b8"
+   "by": "b8",
+   "checked_by": "c8"
   },
   {
    "id": "o:n13494946528",
@@ -92,7 +77,8 @@
     79.55359,
     13.43322
    ],
-   "by": "b8"
+   "by": "b8",
+   "checked_by": "c8"
   },
   {
    "id": "o:n13494946537",
@@ -101,7 +87,8 @@
     79.54226,
     13.43931
    ],
-   "by": "b8"
+   "by": "b8",
+   "checked_by": "c8"
   },
   {
    "id": "o:n5518552448",
@@ -111,7 +98,8 @@
     79.53831,
     13.43372
    ],
-   "by": "b8"
+   "by": "b8",
+   "checked_by": "c8"
   },
   {
    "id": "o:n5597171234",
@@ -121,7 +109,8 @@
     79.54424,
     13.45421
    ],
-   "by": "b8"
+   "by": "b8",
+   "checked_by": "c8"
   },
   {
    "id": "o:n5518552446",
@@ -130,24 +119,29 @@
     79.56362,
     13.44557
    ],
-   "by": "b8"
+   "by": "b8",
+   "checked_by": "c8"
   }
  ],
  "tall": [],
  "facts": [
   {
-   "en": "Puttur Kattu, a traditional way of setting broken bones with bandages, carries the name of the town. A journal described it in 2011.",
-   "te": "విరిగిన ఎముకలకు కట్టు కట్టే సంప్రదాయ పద్ధతి 'పుత్తూరు కట్టు'కు ఈ ఊరి పేరే వచ్చింది. 2011లో ఒక పత్రిక దీనిపై వ్యాసం ప్రచురించింది.",
+   "en": "Puttur Kattu, a traditional way of setting broken bones with bandages, carries the name of the town. A medical journal described it in 2011.",
+   "te": "విరిగిన ఎముకలకు కట్టు కట్టే సంప్రదాయ పద్ధతిని ఈ ఊరి పేరుతోనే 'పుత్తూరు కట్టు' అంటారు. 2011లో ఒక వైద్య పత్రిక దీనిపై వ్యాసం ప్రచురించింది.",
    "as_of": "2011",
    "kind": "reported",
-   "page": 0
+   "page": 0,
+   "by": "b8",
+   "checked_by": "c8"
   },
   {
    "en": "Puttur is on the railway route between Mumbai and Chennai, about 100 km from Chennai and 40 km from Tirupati.",
    "te": "పుత్తూరు ముంబై-చెన్నై రైలు మార్గంలో ఉంది. చెన్నై నుంచి సుమారు 100 కి.మీ., తిరుపతి నుంచి 40 కి.మీ. దూరం.",
    "as_of": "2026",
    "kind": "reported",
-   "page": 0
+   "page": 0,
+   "by": "b8",
+   "checked_by": "c8"
   }
  ],
  "projects": [],
@@ -172,7 +166,8 @@
     0,
     "src:osm"
    ],
-   "spot": "o:n5311732456"
+   "spot": "o:n5311732456",
+   "checked_by": "c8"
   },
   {
    "title": {
@@ -192,29 +187,29 @@
    "bearing": -20,
    "pages": [
     "src:osm"
-   ]
+   ],
+   "checked_by": "c8"
   },
   {
    "title": {
-    "en": "Rachapalem and Puttur Kattu",
-    "te": "రాచపాలెం, పుత్తూరు కట్టు"
+    "en": "Two roads and a bandage",
+    "te": "రెండు రోడ్లు, పుత్తూరు కట్టు"
    },
    "text": {
-    "en": "Beside the Tirupati road lies Rachapalem. The map marks a bone-setting hospital here; the traditional treatment is known as Puttur Kattu.",
-    "te": "తిరుపతి రోడ్డు పక్కనే రాచపాలెం ఉంది. ఇక్కడ ఎముకల కట్టు ఆసుపత్రి ఉన్నట్లు మ్యాప్ చూపిస్తోంది. ఈ సంప్రదాయ వైద్యాన్ని పుత్తూరు కట్టు అంటారు."
+    "en": "The road to Chittoor begins here, in the middle of the town. A traditional way of setting broken bones is named after the town: Puttur Kattu.",
+    "te": "ఊరి మధ్యలోని ఈ చోటు నుంచి చిత్తూరు రోడ్డు మొదలవుతుంది. విరిగిన ఎముకలకు కట్టు కట్టే సంప్రదాయ పద్ధతికి ఈ ఊరి పేరే ఉంది: పుత్తూరు కట్టు."
    },
    "at": [
-    79.5447,
-    13.454
+    79.5522,
+    13.4381
    ],
-   "zoom": 15.6,
+   "zoom": 15.8,
    "pitch": 52,
-   "bearing": -15,
+   "bearing": -60,
    "pages": [
-    1,
+    0,
     "src:osm"
-   ],
-   "spot": "o:n7806946567"
+   ]
   },
   {
    "title": {
@@ -235,7 +230,8 @@
    "pages": [
     "src:osm"
    ],
-   "spot": "o:w1435228157"
+   "spot": "o:w1435228157",
+   "checked_by": "c8"
   }
  ],
  "ride": {
@@ -330,19 +326,14 @@
     "en": "Rachapalem",
     "te": "రాచపాలెం"
    }
-  ]
+  ],
+  "checked_by": "c8"
  },
  "pages": [
   {
    "title": "Puttur, Andhra Pradesh",
    "publisher": "Wikimedia contributors",
    "url": "https://en.wikipedia.org/wiki/Puttur,_Andhra_Pradesh",
-   "opened": "2026-12-31"
-  },
-  {
-   "title": "This Traditional, Ayurvedic Bone Setting Technique Is Still Preferred Over Modern Ways By Many In South",
-   "publisher": "ED Times",
-   "url": "https://edtimes.in/?p=145608",
    "opened": "2026-12-31"
   }
  ],
