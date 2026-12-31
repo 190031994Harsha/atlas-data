@@ -1,0 +1,89 @@
+[
+ {
+  "n": 0,
+  "url": "https://thesouthfirst.com/andhrapradesh/andhra-cabinet-approves-amendments-to-capital-land-pooling-rules-leases-50-cents-to-tdp/",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 131173,
+  "text": 6404
+ },
+ {
+  "n": 1,
+  "url": "https://developingtelecoms.com/telecom-technology/data-centres-networks/21131-airtrunk-signs-mou-for-two-data-centre-projects-in-andhra-pradesh.html.md",
+  "status": 200,
+  "type": "text/markdown; charset=utf-8",
+  "bytes": 6777,
+  "text": 0
+ },
+ {
+  "n": 2,
+  "url": "https://newsmeter.in/nation/kothapatnam-fishing-harbour-in-ap-to-be-ready-by-dec-2027-cost-revised-to-rs-442-crore-762920",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 196930,
+  "text": 3705
+ },
+ {
+  "n": 3,
+  "url": "https://www.projectstoday.com/News/Kothapatnam-fishing-harbour-project-to-be-completed-by-2027",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 47289,
+  "text": 2633
+ },
+ {
+  "n": 4,
+  "url": "https://eparlib.sansad.in/bitstream/123456789/3017719/1/AU2239_Tuah9Q.pdf",
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "n": 5,
+  "url": "https://rsdebate.nic.in/bitstream/123456789/759071/1/PQ_267_11032025_U1435_p485_p495.pdf",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 280353,
+  "text": 455
+ },
+ {
+  "n": 6,
+  "url": "https://nicdc.in/projects/12-new-projects/orvakal-andhra-pradesh",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain "
+ },
+ {
+  "n": 7,
+  "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2190198",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 104465,
+  "text": 17044
+ },
+ {
+  "n": 8,
+  "url": "https://egov.eletsonline.com/?p=108037",
+  "error": "http 404"
+ },
+ {
+  "n": 9,
+  "url": "https://swarajyamag.com/news-brief/jsw-infrastructure-wins-ramayapatnam-port-concession-in-andhra-pradesh-with-rs-1500-crore-upfront-premium",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 268610,
+  "text": 3079
+ },
+ {
+  "n": 10,
+  "url": "https://www.theprint.in/x",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 1853,
+  "text": 84
+ },
+ {
+  "n": 11,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-cabinet-clears-over-30-agenda-items-2003293",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 371218,
+  "text": 5172
+ }
+]
