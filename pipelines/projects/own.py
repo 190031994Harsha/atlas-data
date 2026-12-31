@@ -32,7 +32,7 @@ ENRICH = {
         disagree=[{"topic": L("How much is done", "ఎంత పూర్తయింది"), "views": [{"text": L("MoSPI: 95.88% (October 2026)"), "source": MO},
                   {"text": L("State survey: main project 84.77%, Gajapathinagaram branch canal 43.90% (December 2024)"), "source": SES}]}]),
     "amaravati-railway": dict(name_te="అమరావతి రైలు మార్గం: ఎర్రుపాలెం, అమరావతి, నంబూరు, 57 కి.మీ.",
-        today=L("Approved, no physical work reported: 0% in October 2026, ₹155 crore spent.", "ఆమోదించారు; క్షేత్రంలో పని జరిగినట్లు నివేదిక లేదు: 2026 అక్టోబర్‌లో 0%, ₹155 కోట్లు ఖర్చు చేశారు."),
+        today=L("Approved, no physical work reported: 0% in October 2026, ₹155 crore spent.", "ఆమోదించారు; క్షేత్రస్థాయిలో పని జరిగినట్లు నివేదికలో లేదు: 2026 అక్టోబర్‌లో 0%, ₹155 కోట్లు ఖర్చు చేశారు."),
         future={**L("A new 57 km line from Errupalem through Amaravati to Namburu.", "ఎర్రుపాలెం నుంచి అమరావతి మీదుగా నంబూరుకు 57 కి.మీ. కొత్త రైలు మార్గం."), "source": MO}),
     "krishnapatnam-node": dict(name_te="కృష్ణపట్నం పారిశ్రామిక నోడ్, మొదటి దశ", future={**L("Start-up area of 2,500 acres in an industrial node of 10,834.5 acres on the Chennai–Bengaluru corridor."), "source": SES}),
     "orvakal-node": dict(name_te="ఓర్వకల్లు పారిశ్రామిక ప్రాంతం", future={**L("Phase 1 covers 2,621 acres on the Hyderabad–Bengaluru corridor."), "source": SES},

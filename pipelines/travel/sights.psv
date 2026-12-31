@@ -38,13 +38,13 @@ Q24946142|beach|Rushikonda Beach|రుషికొండ బీచ్|Beach bet
 Q60760239|monument|Ambedkar Statue, Vijayawada|అంబేద్కర్ విగ్రహం, విజయవాడ|Very tall statue of B. R. Ambedkar with a memorial park.|డా. బి.ఆర్. అంబేద్కర్ చాలా ఎత్తైన విగ్రహం, స్మృతి వనం.
 Q12995435|hill|Gandhi Hill, Vijayawada|గాంధీ హిల్, విజయవాడ|Hill behind the railway station with a Gandhi memorial and a view of the city.|రైల్వే స్టేషన్ వెనుక ఉన్న కొండ. ఇక్కడ గాంధీ స్మారకం ఉంది. ఇక్కడి నుంచి నగరం కనిపిస్తుంది.
 Q7918127|monument|Paritala Hanuman Statue|పరిటాల ఆంజనేయ విగ్రహం|Very tall statue of Hanuman beside the road from Vijayawada to Hyderabad.|విజయవాడ - హైదరాబాద్ దారి పక్కన ఉన్న చాలా ఎత్తైన ఆంజనేయ విగ్రహం.
-Q154651|buddhist|Bavikonda|బావికొండ|Remains of a Buddhist monastery on a hill above the sea. The name means hill of wells.|సముద్రం పైన కొండ మీద బౌద్ధ విహార శిథిలాలు. బావికొండ అంటే బావుల కొండ అని అర్థం.
+Q154651|buddhist|Bavikonda|బావికొండ|Remains of a Buddhist monastery on a hill above the sea. The name means hill of wells.|సముద్రం పక్కనే ఉన్న కొండ మీద బౌద్ధ విహార శిథిలాలు. బావికొండ అంటే బావుల కొండ అని అర్థం.
 Q7796914|buddhist|Thotlakonda|తొట్లకొండ|Remains of a Buddhist monastery with water tanks cut into the rock, above the coast.|సముద్ర తీరం పైన ఎత్తులో బౌద్ధ విహార శిథిలాలు. ఇక్కడ రాతిలో తొలిచిన నీటి తొట్లు ఉన్నాయి.
 Q190985|buddhist|Pavurallakonda|పావురాళ్లకొండ|Hill near Bheemunipatnam with the remains of a large Buddhist monastery.|భీమునిపట్నం దగ్గర కొండపై పెద్ద బౌద్ధ విహార శిథిలాలు.
 Q4938681|buddhist|Bojjannakonda|బొజ్జన్నకొండ|Rock-cut Buddhist caves and stupas near Anakapalli.|అనకాపల్లి దగ్గర రాతిలో తొలిచిన బౌద్ధ గుహలు, స్తూపాలు.
 Q6434370|buddhist|Kotturu Dhanadibbalu|కొత్తూరు ధనదిబ్బలు|Buddhist mounds near Kotturu in Anakapalli district.|అనకాపల్లి జిల్లా కొత్తూరు దగ్గరి బౌద్ధ దిబ్బలు.
 Q22330090|buddhist|Chandavaram|చందవరం బౌద్ధ క్షేత్రం|Buddhist site of the Satavahana time on the bank of the Gundlakamma.|గుండ్లకమ్మ ఒడ్డున శాతవాహనుల కాలం నాటి బౌద్ధ క్షేత్రం.
-Q18171046|buddhist|Salihundam|శాలిహుండం|Buddhist remains on a hill above the Vamsadhara, close to the sea.|వంశధార నది పైన ఉన్న కొండపై బౌద్ధ శిథిలాలు. సముద్రం దగ్గరలోనే ఉంది.
+Q18171046|buddhist|Salihundam|శాలిహుండం|Buddhist remains on a hill above the Vamsadhara, close to the sea.|వంశధార నది పక్కనే ఉన్న కొండపై బౌద్ధ శిథిలాలు. సముద్రం దగ్గరలోనే ఉంది.
 Q17351147|buddhist|Bhattiprolu Stupa|భట్టిప్రోలు స్తూపం|Mound of an early Buddhist stupa in the Krishna delta.|కృష్ణా డెల్టాలో తొలి కాలపు బౌద్ధ స్తూపం దిబ్బ.
 Q17783344|buddhist|Ghantasala|ఘంటసాల బౌద్ధ స్తూపం|Buddhist mound in the Krishna delta.|కృష్ణా డెల్టాలోని బౌద్ధ దిబ్బ.
 Q17986832|buddhist|Jaggayyapeta Stupa|జగ్గయ్యపేట బౌద్ధ స్తూపం|Remains of a Buddhist stupa on a hill.|కొండపై ఉన్న బౌద్ధ స్తూప శిథిలాలు.
@@ -90,7 +90,7 @@ Q25568667|fort|Siddavatam Fort|సిద్ధవటం కోట|River fort on 
 Q18170624|fort|Udayagiri Fort|ఉదయగిరి కోట|Hill fort with ruins of temples and mosques, in the west of Nellore district.|నెల్లూరు జిల్లా పడమర భాగంలో, ఆలయాలు, మసీదుల శిథిలాలున్న కొండ కోట.
 Q17986860|fort|Adoni Fort|ఆదోని కోట|Fort on the rocky hills above Adoni.|ఆదోని పైన రాతి కొండల మీది కోట.
 Q97016557|fort|Bellamkonda Fort|బెల్లంకొండ కోట|Small hill fort in Palnadu.|పల్నాడులోని చిన్న కొండ కోట.
-Q24705966|fort|Vizianagaram Fort|విజయనగరం కోట|Square fort in the middle of the town, begun in 1713.|పట్టణం మధ్యలో చతురస్రాకారపు కోట. 1713లో మొదలైంది.
+Q24705966|fort|Vizianagaram Fort|విజయనగరం కోట|Square fort in the middle of the town, begun in 1713.|పట్టణం మధ్యలో చతురస్రాకారపు కోట. దీని నిర్మాణం 1713లో మొదలైంది.
 Q17284847|temple|Appalayagunta Temple|అప్పలాయగుంట ప్రసన్న వేంకటేశ్వర ఆలయం|Temple of Venkateswara south-east of Tirupati, with the right hand raised in blessing.|తిరుపతికి ఆగ్నేయంగా ఉన్న వేంకటేశ్వర స్వామి ఆలయం. స్వామి కుడి చేతితో అభయమిస్తూ దర్శనమిస్తారు.
 Q24908589|temple|Padmavathi Temple, Tiruchanur|పద్మావతి అమ్మవారి ఆలయం, తిరుచానూరు|Temple of the goddess Padmavathi, consort of Venkateswara.|శ్రీ వేంకటేశ్వరుని దేవేరి పద్మావతి అమ్మవారి ఆలయం.
 Q24945876|temple|Govindaraja Temple, Tirupati|గోవిందరాజ స్వామి ఆలయం, తిరుపతి|Large old temple with a high gate tower in the middle of Tirupati.|తిరుపతి మధ్యలో ఎత్తైన గోపురం గల పెద్ద ప్రాచీన ఆలయం.

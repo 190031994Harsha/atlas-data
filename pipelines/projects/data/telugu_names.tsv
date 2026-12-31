@@ -92,11 +92,11 @@ p:cbr-right-canal	సీబీఆర్ కుడి కాలువ	CBR right c
 p:pbc-modernisation	పీబీసీ కాలువల వ్యవస్థ ఆధునికీకరణ	Modernisation of the PBC canal system
 p:pabr-stage-2	పీఏబీఆర్ రెండో దశ	PABR stage II
 p:kanpur-canal	కనుపూరు కాలువ ఆధునికీకరణ	Modernisation of the Kanpur canal
-p:srbc-lining-1	ఎస్‌ఆర్‌బీసీ, జీఎన్‌ఎస్‌ఎస్ కాలువ లైనింగ్, గోరుకల్లు వరకు	SRBC and GNSS canal lining up to Gorukallu
-p:srbc-lining-2	ఎస్‌ఆర్‌బీసీ, జీఎన్‌ఎస్‌ఎస్ కాలువ లైనింగ్, గోరుకల్లు–ఔకు	SRBC and GNSS canal lining, Gorukallu to Owk
+p:srbc-lining-1	ఎస్‌ఆర్‌బీసీ, గాలేరు-నగరి కాలువ లైనింగ్, గోరుకల్లు వరకు	SRBC and GNSS canal lining up to Gorukallu
+p:srbc-lining-2	ఎస్‌ఆర్‌బీసీ, గాలేరు-నగరి కాలువ లైనింగ్, గోరుకల్లు–ఔకు	SRBC and GNSS canal lining, Gorukallu to Owk
 p:rds-right-canal	ఆర్‌డీఎస్ కుడి కాలువ	RDS right canal
-p:owk-gandikota-canal	జీఎన్‌ఎస్‌ఎస్ వరద కాలువ విస్తరణ, ఔకు–గండికోట	Wider GNSS flood canal, Owk to Gandikota
-p:gnss-canal-56	జీఎన్‌ఎస్‌ఎస్ కాలువ అభివృద్ధి, 0–56 కి.మీ.	Improved GNSS canal, km 0 to 56
+p:owk-gandikota-canal	గాలేరు-నగరి వరద కాలువ విస్తరణ, ఔకు–గండికోట	Wider GNSS flood canal, Owk to Gandikota
+p:gnss-canal-56	గాలేరు-నగరి కాలువ అభివృద్ధి, 0–56 కి.మీ.	Improved GNSS canal, km 0 to 56
 p:krishna-barrage-12	ప్రకాశం బ్యారేజీకి 12 కి.మీ. దిగువన కృష్ణాపై కొత్త బ్యారేజీ	New Krishna barrage 12 km below Prakasam Barrage
 p:krishna-barrage-62	ప్రకాశం బ్యారేజీకి 62 కి.మీ. దిగువన కృష్ణాపై కొత్త బ్యారేజీ	New Krishna barrage 62 km below Prakasam Barrage
 p:nhai-2-nh-16-service-road-opposite-kaza	NH-16: కాజ ఎదురుగా సర్వీస్ రోడ్డు	NH-16: service road opposite Kaza
@@ -113,7 +113,7 @@ p:nhai-14-nh-16-underpass-at-golagamudi-and-flyove	NH-16: గొలగమూడ�
 p:nhai-15-nh-16-and-nh-216a-solar-lights-at-18-pla	NH-16, NH-216A: 18 చోట్ల సౌర దీపాలు	NH-16 and NH-216A: solar lights at 18 places
 p:nhai-17-nh-44-underpasses-km-376-to-438-package	NH-44: అండర్‌పాస్‌లు, 376–438 కి.మీ. మధ్య (ప్యాకేజీ 3)	NH-44: underpasses, km 376 to 438 (package 3)
 p:nhai-18-nh-44-underpasses-km-212-to-326-package	NH-44: అండర్‌పాస్‌లు, 212–326 కి.మీ. మధ్య (ప్యాకేజీ 1)	NH-44: underpasses, km 212 to 326 (package 1)
-p:nhai-19-nh-216a-safer-junctions-at-madiki-choppe	NH-216A: మదికి, చొప్పెల, రావులపాలెం వద్ద సురక్షితమైన జంక్షన్లు	NH-216A: safer junctions at Madiki, Choppella and Ravulapalem
+p:nhai-19-nh-216a-safer-junctions-at-madiki-choppe	NH-216A: మడికి, చొప్పెల్ల, రావులపాలెం వద్ద సురక్షితమైన జంక్షన్లు	NH-216A: safer junctions at Madiki, Choppella and Ravulapalem
 p:nhai-20-nh-4-road-safety-works-tamil-nadu-border	NH-4: రహదారి భద్రతా పనులు, తమిళనాడు సరిహద్దు–నలగంపల్లె	NH-4: road safety works, Tamil Nadu border to Nalagampalli
 p:nhai-21-nh-216a-service-roads-at-three-flyovers	NH-216A: మూడు ఫ్లైఓవర్ల వద్ద సర్వీస్ రోడ్లు	NH-216A: service roads at three flyovers
 p:nhai-22-nh-16-five-accident-spots-km-1223-to-125	NH-16: ప్రమాదాలు జరిగే ఐదు చోట్ల పనులు, 1223–1255 కి.మీ. మధ్య	NH-16: five accident spots, km 1223 to 1255

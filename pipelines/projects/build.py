@@ -118,10 +118,10 @@ for r in data("mospi_ap.json"):
         n = months(first, target) if first else 0
         if n > 0 or changes:
             head = (f"The date in the {said(LAST)[0]} report is {n} months later than the earliest date in the reports" if n > 0 else "The date is not later than the earliest date in the reports") if first else "Promised date"
-            head_te = (f"ఇప్పటి గడువు నివేదికల్లోని తొలి గడువు కంటే {n} నెలలు వెనక్కి జరిగింది" if n > 0 else "ఇప్పటి గడువు నివేదికల్లోని తొలి గడువు కంటే వెనక్కి జరగలేదు") if first else "చెప్పిన గడువు"
+            head_te = (f"ఇప్పటి గడువు నివేదికల్లోని తొలి గడువు కంటే {n} నెలలు ఆలస్యం" if n > 0 else "ఇప్పటి గడువు నివేదికల్లోని తొలి గడువు కంటే ఆలస్యం కాలేదు") if first else "చెప్పిన గడువు"
             k = len(changes)
             e["timeline"].append({"date": changes[-1]["date"] if k else LAST, "type": "delayed" if n > 0 else "other", "source": changes[-1]["source"] if k else MO,
-                                  "text": {"en": head + (f"; changed {'once' if k == 1 else f'{k} times'} in the reports since July 2025" if k else ""), "te": head_te + (f"; 2025 జూలై నుంచి {'ఒకసారి' if k == 1 else f'{k} సార్లు'} మారింది" if k else "")}})
+                                  "text": {"en": head + (f"; changed {'once' if k == 1 else f'{k} times'} in the reports since July 2025" if k else ""), "te": head_te + (f"; 2025 జూలై నుంచి నివేదికల్లో {'ఒకసారి' if k == 1 else f'{k} సార్లు'} మారింది" if k else "")}})
     views = {x["first"]: x for x in reversed(dates)}  # the oldest report of each date
     if len(views) > 1:
         e["disagree"] = [{"topic": {"en": "Original completion date", "te": "మొదట చెప్పిన గడువు"}, "views": [

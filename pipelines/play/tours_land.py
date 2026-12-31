@@ -16,7 +16,7 @@ krishna = tour("krishna", ("The Krishna: who drinks it?", "కృష్ణా �
           "నాగార్జున సాగర్ డ్యామ్‌ను 1955 నుంచి 1967 వరకు కట్టారు. అది రెండు రాష్ట్రాల సరిహద్దులో ఉంది; రెండు వైపులా కాలువలు బయలుదేరతాయి."), [WIKI], spot="o:w101362710"),
     step([80.605, 16.503], 13.7, 50, 0, ("Water, then sand", "ఇటు నీళ్లు, అటు ఇసుక"),
          ("At Vijayawada, Prakasam Barrage holds the river back: green water on one side, pale sand on the other. Look for the canals that start beside it.",
-          "విజయవాడలో ప్రకాశం బ్యారేజీ నదిని ఆపుతుంది: ఒక వైపు ఆకుపచ్చని నీళ్లు, మరో వైపు లేత ఇసుక. దాని పక్కనే మొదలయ్యే కాలువల కోసం చూడండి."), ["src:osm", "src:sentinel-2", WIKI], spot="o:w146363785"),
+          "విజయవాడలో ప్రకాశం బ్యారేజీ నదిని ఆపుతుంది: ఒక వైపు ఆకుపచ్చని నీళ్లు, మరో వైపు లేత ఇసుక. దాని పక్కనే మొదలయ్యే కాలువలను వెతకండి."), ["src:osm", "src:sentinel-2", WIKI], spot="o:w146363785"),
     step([81.0, 16.25], 10.3, 40, -20, ("Fields that drink", "నీళ్లు తాగే పొలాలు"),
          (f"The biggest drinkers are not people but fields. In Krishna district {district('Krishna', 'irrigated_share', year24):g}% of the sown land was irrigated in 2023-24: it did not live on rain alone.",
           f"ఎక్కువ నీళ్లు తాగేది మనుషులు కాదు, పొలాలు. 2023-24లో కృష్ణా జిల్లాలో సాగు చేసిన భూమిలో {district('Krishna', 'irrigated_share', year24):g}%కు సాగునీరు అందింది: అది వానపైనే ఆధారపడలేదు."), [ABS]),
@@ -40,7 +40,7 @@ godavari = tour("godavari", ("Down the Godavari", "గోదావరి వె�
           "రాజమహేంద్రవరంలో నదిని దాటే గీతలను లెక్కపెట్టండి. ఇక్కడి రైలు వంతెనల్లో హేవలాక్ వంతెన అన్నిటికంటే పాతది; ఇప్పుడు దానిపై రైళ్లు నడవవు."), [WIKI], spot="wd:Q15263787"),
     step([81.765, 16.93], 12.7, 45, 0, ("The river splits", "నది చీలుతుంది"),
          ("At Dowleswaram a barrage has stood since 1852, rebuilt since then; it waters the delta. See how the river splits right below it.",
-          "ధవళేశ్వరంలో 1852 నుంచి ఆనకట్ట ఉంది; తర్వాత దాన్ని మళ్లీ కట్టారు. అది డెల్టాకు నీళ్లు ఇస్తుంది. దాని కిందే నది ఎలా చీలిందో చూడండి."), [WIKI], spot="wd:Q5302740"),
+          "ధవళేశ్వరంలో 1852 నుంచి ఆనకట్ట ఉంది; తర్వాత దాన్ని మళ్లీ కట్టారు. అది డెల్టాకు నీళ్లు ఇస్తుంది. దాని దిగువనే నది ఎలా చీలిందో చూడండి."), [WIKI], spot="wd:Q5302740"),
     step([82.0, 16.62], 10, 40, -15, ("Many ends", "ఎన్నో ముగింపులు"),
          ("It does not end at one point: it splits into two big branches and five smaller ones, with green Konaseema between them. Which one would you follow?",
           "నది ఒక్క చోట ముగియదు. అది రెండు పెద్ద పాయలుగా, ఐదు చిన్న పాయలుగా చీలుతుంది; వాటి మధ్య పచ్చని కోనసీమ ఉంది. మీరైతే ఏ పాయ వెంట వెళ్తారు?"), [WIKI], spot="o:r12896752"))
@@ -89,7 +89,7 @@ ghats = tour("ghats", ("Up into the Ghats", "తూర్పు కనుమల 
           f"2024లో అల్లూరి సీతారామరాజు జిల్లాలో {wood:g}% నేల అడవే. మొత్తం రాష్ట్రంలో అది {wood_all:g}%."), [ABS]),
     step([82.4927, 17.8182], 12, 55, -20, ("Yes, very cold", "అవును, చాలా చలి"),
          ("Yes, it can be cold: the village of Lambasingi is known for cold winter mornings and mist. What would you pack for a January morning here?",
-          "అవును, చలి ఉంటుంది: లంబసింగి గ్రామం శీతాకాలపు చల్లని ఉదయాలకు, పొగమంచుకు పేరు. జనవరిలో ఇక్కడికి వస్తే మీరు ఏం తెచ్చుకుంటారు?"), [WIKI], spot="o:n3085811995"))
+          "అవును, చలి ఉంటుంది: లంబసింగి గ్రామం శీతాకాలపు చల్లని ఉదయాలకు, పొగమంచుకు ప్రసిద్ధి. జనవరిలో ఒక ఉదయం ఇక్కడ గడపాలంటే మీరు ఏం తెచ్చుకుంటారు?"), [WIKI], spot="o:n3085811995"))
 
 ps = [f["properties"] for f in read("projects/capital/theme_cities.geojson")["features"]]
 jobs = sum(p["jobs"] for p in ps) / 1e5
@@ -107,7 +107,7 @@ amaravati = tour("amaravati", ("Amaravati, today and planned", "అమరావ�
     step(core, 14, 58, -20, ("Glass boxes", "గాజు పెట్టెలు"),
          ("Now the plan: 152 plots on 6.77 km², room for more than 900 football fields. The glass boxes show how much the rules allow, not a design.",
           "ఇప్పుడు ప్రణాళిక చూద్దాం: 6.77 చదరపు కిలోమీటర్లలో 152 ప్లాట్లు; అందులో 900కు పైగా ఫుట్‌బాల్ మైదానాలు పడతాయి. నిబంధనల ప్రకారం ఎంత వరకు కట్టవచ్చో గాజు పెట్టెలు చూపుతాయి; అవి డిజైన్ కాదు."), [GIS], ["projects-capital"], "p:amaravati-government-complex", 2035),
-    step([80.52, 16.5], 11.4, 40, 35, ("Nine planned cities", "తొమ్మిది థీమ్ నగరాలు"),
+    step([80.52, 16.5], 11.4, 40, 35, ("Nine planned cities", "ప్రణాళికలో తొమ్మిది నగరాలు"),
          (f"Nine theme cities are planned, with {jobs:.2f} lakh jobs. That is more than all the people Vijayawada had in 2011, but it is a plan, not a count.",
           f"తొమ్మిది థీమ్ నగరాలు, {jobs:.2f} లక్షల ఉద్యోగాలు ప్రణాళికలో ఉన్నాయి. ఇది 2011లో విజయవాడ మొత్తం జనాభా కంటే ఎక్కువ; కానీ ఇది ప్రణాళిక, లెక్కించిన సంఖ్య కాదు."), [GIS, CENSUS], ["projects-capital"], year=2035),
     step(line["at"], 10.6, 35, 0, ("Rails not laid yet", "ఇంకా వేయని పట్టాలు"),
@@ -126,7 +126,7 @@ rayalaseema = tour("rayalaseema", ("Rayalaseema: every drop counts", "రాయ�
           f"2023 జూన్ నుంచి 2024 మే వరకు అనంతపురం జిల్లాలో {dry:g} మిల్లీమీటర్ల వాన పడింది. కృష్ణా జిల్లాలో {wet:,.0f} మిల్లీమీటర్లు పడింది, అంటే దాదాపు మూడింతలు. వాన రాకపోతే నీళ్లు ఎక్కడి నుంచి వస్తాయి?"), [ABS]),
     step([77.8, 14.185], 12, 50, 10, ("A wall for rain", "వాన కోసం ఒక గట్టు"),
          ("Find the long wall that holds this lake back. It is a tank: people made it to catch rain and streams, so in a dry year it can stay empty.",
-          "ఈ జలాశయం నీళ్లను ఆపే పొడవైన గట్టును కనుక్కోండి. ఇది చెరువు: వాన నీళ్లు, వాగుల నీళ్లు పట్టడానికి మనుషులు కట్టారు. అందుకే వానలు లేని ఏడాది అది ఖాళీగా ఉండవచ్చు."), [CROP, "src:sentinel-2"]),
+          "ఈ నీళ్లను ఆపే పొడవైన గట్టును కనుక్కోండి. ఇది చెరువు: వాన నీళ్లు, వాగుల నీళ్లు పట్టడానికి మనుషులు కట్టారు. అందుకే వానలు లేని ఏడాది అది ఖాళీగా ఉండవచ్చు."), [CROP, "src:sentinel-2"]),
     step([77.55, 14.6], 11, 45, -20, ("Water from below", "నేల కింది నీళ్లు"),
          (f"Many fields here drink from wells. In 2023-24, in {over} of the state's 679 mandals more water was pumped up than came back in a year.",
           f"ఇక్కడ చాలా పొలాలకు నీళ్లు బావుల నుంచే వస్తాయి. 2023-24లో రాష్ట్రంలోని 679 మండలాల్లో {over} చోట్ల, ఏడాదిలో తిరిగి చేరిన దాని కంటే ఎక్కువ నీళ్లు తోడారు."), [CROP, SES]),
@@ -149,7 +149,7 @@ crops = tour("crops", ("What Andhra grows", "ఆంధ్రాలో ఏం ప
           "ఆంధ్రప్రదేశ్‌లో అన్నిటికంటే ఎక్కువ నేలలో పండే పంట ఏది: మిర్చి, వేరుశనగ, వరి? ఇప్పుడే ఊహించండి; జవాబు చివరి చోట వస్తుంది."), [CROP]),
     step([81.35, 16.6], 12.2, 45, 10, ("Farms made of water", "నీళ్లతో చేసిన పొలాలు"),
          ("Look for dark squares packed side by side: many of them are ponds. Of all the shrimp India sells abroad, 31% comes from Andhra Pradesh, says the survey of 2024-25.",
-          "పక్కపక్కనే ఉన్న ముదురు రంగు గడుల కోసం చూడండి: వాటిలో చాలా గడులు చెరువులు. దేశం విదేశాలకు అమ్మే రొయ్యల్లో 31% ఆంధ్రప్రదేశ్‌వే అని 2024-25 సర్వే చెబుతోంది."), [SES]),
+          "పక్కపక్కనే ఉన్న ముదురు రంగు గడులను వెతకండి: వాటిలో చాలా గడులు చెరువులు. దేశం విదేశాలకు అమ్మే రొయ్యల్లో 31% ఆంధ్రప్రదేశ్‌వే అని 2024-25 సర్వే చెబుతోంది."), [SES]),
     step([82.0, 16.6], 11, 45, -20, ("Coconuts for everyone", "అందరికీ కొబ్బరికాయలు"),
          ("Konaseema is green with coconut groves. The state grows 1,709 million nuts a year, says the survey of 2024-25: about 32 for each person who lives here.",
           "కోనసీమ కొబ్బరి తోటలతో పచ్చగా ఉంటుంది. రాష్ట్రంలో ఏడాదికి 170.9 కోట్ల కొబ్బరికాయలు పండుతాయని 2024-25 సర్వే చెబుతోంది. అంటే ఇక్కడ ఉండే ఒక్కొక్కరికీ సుమారు 32 కాయలు."), [SES, DDP, WIKI], spot="o:r12896752"),
