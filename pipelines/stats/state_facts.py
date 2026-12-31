@@ -48,7 +48,7 @@ LINES = [
     line("state-debt", (1, 0), "Debt of the state in 2025-26: **₹ {0} crore** in the state budget, **₹ {1} crore** in the handbook of the Reserve Bank.",
          "2025-26లో రాష్ట్ర అప్పు: రాష్ట్ర బడ్జెట్ ప్రకారం **₹{0} కోట్లు**, రిజర్వ్ బ్యాంక్ హ్యాండ్‌బుక్ ప్రకారం **₹{1} కోట్లు**."),
     line("state-income-2025-26", (0, 3), "Size of the economy in 2025-26 in a new series (base year 2022-23): **₹ {0} crore**; income per person ₹ {1}. Do not compare it with the figures above, which have the base year 2011-12.",
-         "కొత్త లెక్క (ఆధార సంవత్సరం 2022-23) ప్రకారం 2025-26లో ఆర్థిక వ్యవస్థ పరిమాణం: **₹{0} కోట్లు**; తలసరి ఆదాయం ₹{1}. పై అంకెల ఆధార సంవత్సరం 2011-12; వాటితో పోల్చవద్దు."),
+         "కొత్త లెక్క (ఆధార సంవత్సరం 2022-23) ప్రకారం 2025-26లో ఆర్థిక వ్యవస్థ పరిమాణం: **₹{0} కోట్లు**; తలసరి ఆదాయం ₹{1}. పై లెక్కల ఆధార సంవత్సరం 2011-12; వాటితో పోల్చవద్దు."),
     line("investment-board-approvals", (0, 1, 3, 4), "The investment board of the state approved **{0} projects** for ₹ {1} crore up to 24 November 2026 and {2} more for ₹ {3} crore on 18 December. An approval does not say that anything is being built.",
          "రాష్ట్ర పెట్టుబడుల బోర్డు 2026 నవంబర్ 24 వరకు ₹{1} కోట్ల **{0} ప్రాజెక్టులను**, డిసెంబర్ 18న ₹{3} కోట్ల మరో {2} ప్రాజెక్టులను ఆమోదించింది. ఆమోదం అంటే నిర్మాణం జరుగుతోందని కాదు."),
     line("foreign-investment", (0, 1), "Foreign direct investment in 2025-26: **{0} million US dollars**, the year before {1} million.", "2025-26లో విదేశీ ప్రత్యక్ష పెట్టుబడి: **{0} మిలియన్ అమెరికా డాలర్లు**; అంతకు ముందు ఏడాది {1} మిలియన్లు."),

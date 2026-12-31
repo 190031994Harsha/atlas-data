@@ -17,6 +17,7 @@ key = lambda en: re.sub(r"[^a-z]", "", en.lower())
 units = [u for f in sorted((ROOT / "out/units/villages").glob("*.json")) for u in json.loads(f.read_text(encoding="utf-8"))["units"]]
 rules = NoLabel()
 measured = json.loads((ROOT / "pipelines/names/measure.json").read_text(encoding="utf-8"))["model"]
+known = measured["names"] + measured["left_out"]
 
 # The same English name, written in one and the same way in at least three sourced villages, and in three of five or more of all of them.
 same: dict[str, Counter] = defaultdict(Counter)
@@ -39,10 +40,11 @@ percent = lambda x: round(100 * x)
 out = {
     "as_of": datetime.date.today().isoformat(), "source": "src:lgd", "kind": "estimated",
     "method": {
-        "en": f"Written by us from the English spelling, because no source has the Telugu name. Learned from {measured['names']:,} villages with a sourced name; "
-              f"tested on villages it had not seen, {percent(measured['exact'])} of 100 names came out exactly as in the source, {percent(measured['exact_but_length_and_retroflex'])} of 100 "
+        "en": f"Written by us from the English spelling, because no source has the Telugu name. Learned from {known:,} villages with a sourced name; "
+              f"tested on villages it had not seen, {percent(measured['left_out'] / known)} of 100 got no name because the spelling or the result is not like Telugu names; "
+              f"of the others {percent(measured['exact'])} of 100 came out exactly as in the source, {percent(measured['exact_but_length_and_retroflex'])} of 100 "
               "if long and short vowels, similar letters (ట/త, డ/ద, ణ/న, ళ/ల) and the endings పల్లె and పల్లి are not told apart.",
-        "te": f"ఏ ఆధారంలోనూ తెలుగు పేరు లేనందున, ఇంగ్లిష్ స్పెల్లింగ్‌ను బట్టి మేము రాసిన పేరు. తెలుగు పేరు తెలిసిన {measured['names']:,} గ్రామాల నుంచి ఈ పద్ధతి తయారైంది. పరీక్షలో 100 పేర్లలో "
+        "te": f"ఏ ఆధారంలోనూ తెలుగు పేరు లేనందున, ఇంగ్లిష్ స్పెల్లింగ్‌ను బట్టి మేము రాసిన పేరు. తెలుగు పేరు తెలిసిన {known:,} గ్రామాల నుంచి ఈ పద్ధతి తయారైంది. పరీక్షలో 100లో {percent(measured['left_out'] / known)} పేర్లు తెలుగు పేర్లలా లేనందున వాటిని రాయలేదు; మిగిలిన 100 పేర్లలో "
               f"{percent(measured['exact'])} ఆధారంలో ఉన్నట్టే వచ్చాయి; హ్రస్వ, దీర్ఘ తేడాలు, ట/త, డ/ద, ణ/న, ళ/ల తేడాలు, పల్లె/పల్లి తేడా లెక్కించకపోతే {percent(measured['exact_but_length_and_retroflex'])} సరిపోయాయి.",
     },
     "accuracy": measured,

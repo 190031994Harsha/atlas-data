@@ -23,9 +23,9 @@ SMALL = {"en": "By car, one way, dry road, to the nearest one known to our map. 
 
 def _m(key, of, what, en, te, group): return {"key": key, "of": of, "what": what, "label": {"en": en, "te": te}, "group": group}
 METRICS = [
-    _m("reach_care", "care", "median", "Minutes to a larger government hospital", "పెద్ద ప్రభుత్వ ఆసుపత్రికి పట్టే నిమిషాలు", "health"),
-    _m("reach_care_over30", "care", 30, "Village people over 30 minutes from a larger government hospital", "పెద్ద ప్రభుత్వ ఆసుపత్రికి 30 నిమిషాలకు పైగా పట్టే గ్రామాల ప్రజలు", "health"),
-    _m("reach_care_over60", "care", 60, "Village people over 60 minutes from a larger government hospital", "పెద్ద ప్రభుత్వ ఆసుపత్రికి 60 నిమిషాలకు పైగా పట్టే గ్రామాల ప్రజలు", "health"),
+    _m("reach_care", "care", "median", "Minutes to a government community health centre or larger hospital", "సామాజిక ఆరోగ్య కేంద్రానికి లేదా పెద్ద ప్రభుత్వ ఆసుపత్రికి పట్టే నిమిషాలు", "health"),
+    _m("reach_care_over30", "care", 30, "Village people over 30 minutes from a government community health centre or larger hospital", "సామాజిక ఆరోగ్య కేంద్రానికి లేదా పెద్ద ప్రభుత్వ ఆసుపత్రికి 30 నిమిషాలకు పైగా పట్టే గ్రామాల ప్రజలు", "health"),
+    _m("reach_care_over60", "care", 60, "Village people over 60 minutes from a government community health centre or larger hospital", "సామాజిక ఆరోగ్య కేంద్రానికి లేదా పెద్ద ప్రభుత్వ ఆసుపత్రికి 60 నిమిషాలకు పైగా పట్టే గ్రామాల ప్రజలు", "health"),
     _m("reach_health_centre", "health_centre", "median", "Minutes to a health centre", "ఆరోగ్య కేంద్రానికి పట్టే నిమిషాలు", "health"),
     _m("reach_college", "college_degree", "median", "Minutes to a degree college", "డిగ్రీ కళాశాలకు పట్టే నిమిషాలు", "learning"),
     _m("reach_school_high", "school_high", "median", "Minutes to a high school", "ఉన్నత పాఠశాలకు పట్టే నిమిషాలు", "learning"),

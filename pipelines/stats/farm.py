@@ -36,7 +36,7 @@ NAMES = {"paddy": ("Paddy", "వరి"), "groundnut": ("Groundnut", "వేర�
 Y25 = ("June 2024 to May 2025", "జూన్ 2024 నుంచి మే 2025 వరకు")
 Y24 = ("2023-24", "2023-24")
 TWICE = ("Out of every 100 hectares sown in the year. A field sown twice counts twice.", "ఏడాదిలో సాగైన ప్రతి 100 హెక్టార్లలో. రెండు పంటలు వేసిన పొలం రెండుసార్లు లెక్కలోకి వస్తుంది.")
-OLD = (" The report uses the 26 old districts: 12 districts whose borders changed have no figure.", " నివేదికలో పాత 26 జిల్లాలే ఉన్నాయి: సరిహద్దులు మారిన 12 జిల్లాలకు అంకెలు లేవు.")
+OLD = (" The report uses the 26 old districts: 12 districts whose borders changed have no figure.", " నివేదికలో పాత 26 జిల్లాలే ఉన్నాయి: సరిహద్దులు మారిన 12 జిల్లాలకు లెక్కలు లేవు.")
 
 
 def districts(rep, ab):

@@ -270,7 +270,7 @@ class Atlas:
         return f"<h2>{two('ఆధారాలు', 'Sources')}</h2><p>{' · '.join(links)}"
 
     def source_page(self) -> str:
-        out = (f"<p><a href=../>ఆంధ్రప్రదేశ్</a><h1>ఆధారాలు {en('Sources')}</h1><p>అంచనా: ఆధారంలోని అంకెల నుంచి మేము లెక్కించినది. అధికారికం: ప్రభుత్వం ప్రచురించినది.<p lang=en>Estimated: worked out by us from the figures of the source. Official: published by a government body.<p>అక్షరాస్యత: 7 ఏళ్లు నిండినవారిలో. వ్యవసాయంలో పని చేసేవారు: మొత్తం పనిచేసేవారిలో రైతులు, వ్యవసాయ కూలీలు. మొదట ఏ ఏడాది కనిపించాయో స్పష్టంగా లేని భవనాలను అన్ని సంవత్సరాల్లో లెక్కించాం. కుళాయి: నీరు ఎన్నిసార్లు వస్తుందో ఈ అంకెతో తెలియదు."
+        out = (f"<p><a href=../>ఆంధ్రప్రదేశ్</a><h1>ఆధారాలు {en('Sources')}</h1><p>అంచనా: ఆధారంలోని సంఖ్యల నుంచి మేము లెక్కించినది. అధికారికం: ప్రభుత్వం ప్రచురించినది.<p lang=en>Estimated: worked out by us from the figures of the source. Official: published by a government body.<p>అక్షరాస్యత: 7 ఏళ్లు నిండినవారిలో. వ్యవసాయంలో పని చేసేవారు: మొత్తం పనిచేసేవారిలో రైతులు, వ్యవసాయ కూలీలు. మొదట ఏ ఏడాది కనిపించాయో స్పష్టంగా లేని భవనాలను అన్ని సంవత్సరాల్లో లెక్కించాం. కుళాయి: నీరు ఎన్నిసార్లు వస్తుందో ఈ లెక్కతో తెలియదు."
                "<p lang=en>Literacy: of people aged 7 and older. Workers in farming: farmers and farm labourers, of all workers. Buildings whose first year is not clear count in every year. Tap: the figure does not say how often water comes.<ul lang=en>")
         for sid in sorted(self.village_sources, key=self.src):
             r = self.sources.get(sid)
@@ -452,7 +452,7 @@ class Atlas:
         if not rows:
             return ""
         head = f"<tr><td><td><td>{under(*cmp)}" if cmp else ""
-        return f"<h2>{two('అంకెలు', 'Numbers')}</h2><table>{head}{rows}</table>"
+        return f"<h2>{two('లెక్కలు', 'Numbers')}</h2><table>{head}{rows}</table>"
 
     def picture(self, uid: str | None) -> str | None:
         return f"{uid[0]}/{num(uid)}/p.jpg" if uid and num(uid) in self.have else None
@@ -476,7 +476,7 @@ class Atlas:
         if h and h[3]:
             te.append(f"2023 ఉపగ్రహ చిత్రాల్లో {group(h[3])} భవనాలు (షెడ్లతో సహా)"); e.append(f"{group(h[3])} buildings, sheds too, in satellite pictures of 2023")
         if not te:
-            te.append("ఈ గ్రామం గురించి ఇంకా అంకెలు లేవు"); e.append("No figures about this village yet")
+            te.append("ఈ గ్రామం గురించి ఇంకా లెక్కలు లేవు"); e.append("No figures about this village yet")
         line_te, line_en = "; ".join(te) + ".", "; ".join(e) + "."
         body = self.crumbs(uid, [d, m], up) + self.headline(u) + f"<p>{line_te}<p lang=en>{line_en}"
         if u.get("doubtful"):       # the map shows it at a wrong place: do not say that it shows the middle of the mandal
@@ -587,7 +587,7 @@ class Atlas:
         # All numbers of a district do not fit beside its lists: they stand on a page of their own.
         mine_used: list[str] = ["src:lgd"] + (["src:wikipedia-units"] if u.get("headquarters") else [])
         rest = self.in_district(uid, 6, mine_used) + self.problem_part(uid, mine_used)
-        link = f"<p><a class=b href=2/>{two('జిల్లా అంకెలన్నీ ఒకే పట్టికలో', 'All numbers of the district: table')}</a>"
+        link = f"<p><a class=b href=2/>{two('జిల్లా లెక్కలన్నీ ఒకే పట్టికలో', 'All numbers of the district: table')}</a>"
         pic = self.picture(uid)
         self.write(out, f"d/{num(uid)}", self.titles(u, []), line_te, pic, body + link + lists + rest + self.source_list(mine_used + ["src:des-ddp-2025"]))
         parts: list[str] = [""]                 # whole groups of the table, as many as fit on one page
@@ -598,7 +598,7 @@ class Atlas:
         for k, p in enumerate(parts, 2):
             notes = [f"<sup>{i}</sup> {n}" for i, n in enumerate(mine, 1) if f"<sup>{i}</sup>" in p]
             more = "".join(f"<p><a href=../{j}/>{two('పట్టిక', 'Table')} {j - 1}</a>" for j in range(2, len(parts) + 2) if j != k)
-            self.write(out, f"d/{num(uid)}/{k}", self.titles(u, []) + [f"అంకెలు {k - 1}"], line_te, pic, self.crumbs(uid, [u], "../../../") + self.table(p, None)
+            self.write(out, f"d/{num(uid)}/{k}", self.titles(u, []) + [f"లెక్కలు {k - 1}"], line_te, pic, self.crumbs(uid, [u], "../../../") + self.table(p, None)
                        + ("<p>" + "<br>".join(notes) if notes else "") + more + (self.none_line(uid, f, self.houses.get(uid)) if k == len(parts) + 1 else "") + self.source_list(used))
 
     def town(self, out: Path, u: dict) -> None:
@@ -610,7 +610,7 @@ class Atlas:
         if h and h[3]:
             te.append(f"2023 ఉపగ్రహ చిత్రాల్లో {group(h[3])} భవనాలు (షెడ్లతో సహా)"); e.append(f"{group(h[3])} buildings, sheds too, in satellite pictures of 2023")
         if not te:
-            te.append("ఈ పట్టణం గురించి ఇంకా అంకెలు లేవు"); e.append("No figures about this town yet")
+            te.append("ఈ పట్టణం గురించి ఇంకా లెక్కలు లేవు"); e.append("No figures about this town yet")
         line_te, line_en = "; ".join(te) + ".", "; ".join(e) + "."
         chain = [d] + ([m] if m else [])
         body = self.crumbs(uid, chain, up) + self.headline(u)
@@ -630,7 +630,7 @@ class Atlas:
         body = (f"<h1>ఆంధ్రప్రదేశ్<br>{en('Andhra Pradesh')}</h1><p>{line}<br>{en(f'{len(self.D)} districts, {len(self.M)} mandals, {group(len(self.V))} villages.')}"
                 f"<p><a class=b href=\"../#s=s:28&amp;lang=te\">3D మ్యాప్‌లో చూడండి</a><p><a class=b lang=en href=\"../#s=s:28\">See it in the 3D world</a>"
                 f"<h2>{two('జిల్లాలు', 'Districts')}</h2><ul>" + "".join(self.link_list(sorted(self.D.values(), key=lambda u: u["name"]["en"]), "../")) + "</ul>" + self.source_list(["src:lgd"]))
-        self.write(out, "places/sources", ["ఆధారాలు (Sources)"], "ఈ పేజీల్లోని అంకెల ఆధారాలు.", None, self.source_page())
+        self.write(out, "places/sources", ["ఆధారాలు (Sources)"], "ఈ పేజీల్లోని లెక్కల ఆధారాలు.", None, self.source_page())
         self.write(out, "places", ["ఆంధ్రప్రదేశ్ (Andhra Pradesh)", "జిల్లాలు"], line, None, body)
 
     def run(self, out: Path) -> None:

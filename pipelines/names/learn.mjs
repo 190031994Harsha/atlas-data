@@ -104,7 +104,7 @@ export function learn(list, { depth = 5, least = [1, 2, 2, 2, 2] } = {}) {
     }
   };
   pack(root, 0);
-  return { table: { tokens: tokens.join(' '), trie, counts, words: '' }, good, dropped: words.length - good.length, pairs: words.length };
+  return { table: { tokens: tokens.join(' '), trie, counts, words: '', pairs: '', stacks: '' }, good, dropped: words.length - good.length, pairs: words.length };
 }
 /** Words that at least three sourced names write in one same way (three of four times or more). */
 export function habits(good) {

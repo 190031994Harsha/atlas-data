@@ -1,30 +1,33 @@
 {
  "model": {
-  "names": 16368,
-  "exact": 0.581,
-  "exact_palle_either": 0.614,
-  "exact_but_length_and_retroflex": 0.883,
-  "edits_per_name": 0.662,
-  "edits_per_sound": 0.062
+  "names": 15879,
+  "left_out": 908,
+  "exact": 0.593,
+  "exact_palle_either": 0.627,
+  "exact_but_length_and_retroflex": 0.896,
+  "edits_per_name": 0.608,
+  "edits_per_sound": 0.057
  },
  "rules": {
-  "names": 16368,
-  "exact": 0.27,
-  "exact_palle_either": 0.288,
-  "exact_but_length_and_retroflex": 0.817,
-  "edits_per_name": 1.33,
-  "edits_per_sound": 0.124
+  "names": 16787,
+  "left_out": 0,
+  "exact": 0.266,
+  "exact_palle_either": 0.283,
+  "exact_but_length_and_retroflex": 0.803,
+  "edits_per_name": 1.364,
+  "edits_per_sound": 0.127
  },
  "model, parts 1 to 9 (part 0 was used to choose the settings)": {
-  "names": 14759,
-  "exact": 0.58,
-  "exact_palle_either": 0.613,
-  "exact_but_length_and_retroflex": 0.884,
-  "edits_per_name": 0.661,
-  "edits_per_sound": 0.062
+  "names": 14326,
+  "left_out": 821,
+  "exact": 0.592,
+  "exact_palle_either": 0.626,
+  "exact_but_length_and_retroflex": 0.896,
+  "edits_per_name": 0.61,
+  "edits_per_sound": 0.057
  },
  "sources_agree_with_themselves": {
-  "names": 4775,
-  "share": 0.767
+  "names": 4884,
+  "share": 0.761
  }
 }

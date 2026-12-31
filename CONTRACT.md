@@ -261,3 +261,4 @@ other than the Survey of India outline; text or pictures copied from newspapers 
   and the entry disappears. `accuracy` is measured on sourced villages that the speller had not seen. Program: `pipelines/names/` (`train.mjs`, `own.py`); the reading side of the model is part of the app.
 - 2026-12-31, telugu, `out/stats/methods.json` (app id `stats-methods`): `{"<method, letter for letter>": "<Telugu>"}` for every `method` in `out/stats`. `method` itself stays one English sentence. An app that shows Telugu looks the
   sentence up here and leaves the line out if it is missing. Written by `python -m pipelines.stats.methods`, which names a method without Telugu; run it after a new method text.
+- 2026-12-31, telugu, `sources_te.csv` (beside `sources.csv`, same `id`): `id, title_te, publisher_te`. Optional for each source; years and numbers as in the English title. The app takes it in when it is built; without a row the English name stays. New sources need no row here.

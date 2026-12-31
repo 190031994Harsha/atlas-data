@@ -13,14 +13,23 @@ const SPELL = resolve(process.env.ATLAS_APP ?? resolve(ROOT, '../atlas/app'), 's
 // The app writes './model' without the ending; Node wants './model.ts'.
 registerHooks({ resolve: (what, context, next) => next(/^\.\/\w+$/.test(what) ? `${what}.ts` : what, context) });
 const app = (file) => import(pathToFileURL(resolve(SPELL, file)).href);
-const { open, sound, spellWord, write } = await app('model.ts');
+const { open, pairsOf, sound, spellWord, stacksOf, write } = await app('model.ts'), { SURE_UNIT } = await app('spell.ts');
 const folder = resolve(ROOT, 'out/units/villages');
 const villages = readdirSync(folder).sort().flatMap((f) => JSON.parse(readFileSync(resolve(folder, f), 'utf8')).units).map((u) => u.name);
 const sourced = villages.filter((n) => n.te);
 
-/** Table of the app: the n-grams, and the words with a fixed habit that the n-grams would write otherwise. */
+/** What at least three of the learned words have: three, because one or two are English or a slip of the source ("Walfordpeta", "Stafordpeta"). */
+function common(good, partsOf) {
+  const count = new Map();
+  for (const x of good) for (const y of new Set(partsOf(x))) count.set(y, (count.get(y) ?? 0) + 1);
+  return [...count].filter(([, n]) => n >= 3).map(([y]) => y).sort().join(' ');
+}
+/** Table of the app: the n-grams, what a name may look like, and the words with a fixed habit that the n-grams would write otherwise. */
 function tableOf(list) {
-  const { table, good, dropped } = learn(list, { least: [1, 2, 2, 2, 2] }), model = open(table);
+  const { table, good, dropped } = learn(list, { least: [1, 2, 2, 2, 2] });
+  table.pairs = common(good, ([w]) => pairsOf(w));
+  table.stacks = common(good, ([, t]) => stacksOf(write(t)));
+  const model = open(table);
   table.words = habits(good).filter(([w, t]) => sound(model, w)?.sounds !== t).map(([w, t]) => `${w}=${write(t)}`).join(' ');
   return { table, good, dropped };
 }
@@ -58,16 +67,18 @@ const part = (k) => { let x = 2166136261; for (const c of k) x = Math.imul(x ^ c
 function measure() {
   const usable = sourced.filter((n) => !/[/([\d]/.test(n.en)), sum = {};
   const add = (who, got, ref) => {
-    const s = (sum[who] ??= { names: 0, exact: 0, exact_palle: 0, exact_loose: 0, edits: 0, sounds: 0 });
+    const s = (sum[who] ??= { names: 0, exact: 0, exact_palle: 0, exact_loose: 0, edits: 0, sounds: 0, none: 0 });
+    if (got === null) { s.none++; return; }
     s.names++; s.exact += got === ref; s.exact_palle += palle(got) === palle(ref); s.exact_loose += loose(palle(got)) === loose(palle(ref)); s.edits += distance(got, ref); s.sounds += ref.length;
   };
   for (let fold = 0; fold < 10; fold++) {
     const model = open(tableOf(sourced.filter((n) => part(key(n)) !== fold)).table);
     for (const n of usable.filter((x) => part(key(x)) === fold)) {
       const ref = sounds(n.te), words = letters(n.en).split(/[^a-z]+/).filter(Boolean);
-      add('model', sounds(words.map((w) => spellWord(model, w) ?? '').join('')), ref);
+      const told = words.map((w) => spellWord(model, w, SURE_UNIT)), got = told.includes(null) ? null : sounds(told.join(''));
+      add('model', got, ref);
       add('rules', words.map(plain).join(''), ref);
-      if (fold) add('model, parts 1 to 9 (part 0 was used to choose the settings)', sounds(words.map((w) => spellWord(model, w) ?? '').join('')), ref);
+      if (fold) add('model, parts 1 to 9 (part 0 was used to choose the settings)', got, ref);
     }
     console.error(fold, sum.model);
   }
@@ -77,7 +88,7 @@ function measure() {
   let two = 0, agree = 0;
   for (const g of same.values()) if (g.length > 1) for (let i = 0; i < g.length; i++) { two++; agree += g.filter((x, j) => j !== i && x === g[i]).length / (g.length - 1); }
   const share = (x, n) => Math.round((1000 * x) / n) / 1000;
-  const out = Object.fromEntries(Object.entries(sum).map(([who, s]) => [who, { names: s.names, exact: share(s.exact, s.names), exact_palle_either: share(s.exact_palle, s.names), exact_but_length_and_retroflex: share(s.exact_loose, s.names), edits_per_name: share(s.edits, s.names), edits_per_sound: share(s.edits, s.sounds) }]));
+  const out = Object.fromEntries(Object.entries(sum).map(([who, s]) => [who, { names: s.names, left_out: s.none, exact: share(s.exact, s.names), exact_palle_either: share(s.exact_palle, s.names), exact_but_length_and_retroflex: share(s.exact_loose, s.names), edits_per_name: share(s.edits, s.names), edits_per_sound: share(s.edits, s.sounds) }]));
   out.sources_agree_with_themselves = { names: two, share: share(agree, two) };
   mkdirSync(resolve(ROOT, 'work/names'), { recursive: true });
   writeFileSync(resolve(ROOT, 'pipelines/names/measure.json'), JSON.stringify(out, null, 1));
