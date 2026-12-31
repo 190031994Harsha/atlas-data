@@ -1,0 +1,86 @@
+[
+ {
+  "n": 0,
+  "url": "https://en.wikipedia.org/wiki/Bhimavaram",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 287364,
+  "text": 25992
+ },
+ {
+  "n": 1,
+  "url": "https://en.wikipedia.org/wiki/Somarama",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 167844,
+  "text": 12433
+ },
+ {
+  "n": 2,
+  "url": "https://en.wikipedia.org/wiki/Bhimavaram_Town_railway_station",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 246473,
+  "text": 13000
+ },
+ {
+  "n": 3,
+  "url": "https://en.wikipedia.org/wiki/Bhimavaram_Junction_railway_station",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 123815,
+  "text": 9286
+ },
+ {
+  "n": 4,
+  "url": "https://en.wikipedia.org/wiki/Sagi_Rama_Krishnam_Raju_Engineering_College",
+  "error": "http 404"
+ },
+ {
+  "n": 5,
+  "url": "https://web.archive.org/web/2025/https://westgodavari.ap.gov.in/history/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 123011,
+  "text": 4075
+ },
+ {
+  "n": 6,
+  "url": "https://westgodavari.ap.gov.in/odop-processed-shrimp",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 7,
+  "url": "https://www.pmindia.gov.in/en/news_updates/pm-launches-year-long-125th-birth-anniversary-celebration-of-legendary-freedom-fighter-alluri-sitarama-raju-in-bhimavaram-andhra-pradesh/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 81681,
+  "text": 14836
+ },
+ {
+  "n": 8,
+  "url": "https://www.thenewsminute.com/andhra-pradesh/pm-modi-unveils-30-ft-bronze-statue-alluri-sitarama-raju-ap-165526",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 583042,
+  "text": 5558
+ },
+ {
+  "n": 9,
+  "url": "https://en.wikipedia.org/wiki/Mavullamma_Temple",
+  "error": "http 404"
+ },
+ {
+  "n": 10,
+  "url": "https://srkrec.edu.in/",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 126769,
+  "text": 8313
+ },
+ {
+  "n": 11,
+  "url": "https://web.archive.org/web/2025/https://westgodavari.ap.gov.in/fisheries/",
+  "error": "URLError: <urlopen error [Errno 111] Connection refused>"
+ }
+]
