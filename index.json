@@ -1,0 +1,92 @@
+[
+ {
+  "n": 0,
+  "url": "https://en.wikipedia.org/wiki/Peddapuram",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 183540,
+  "text": 17463
+ },
+ {
+  "n": 1,
+  "url": "https://en.wikipedia.org/wiki/Pithapuram",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 319718,
+  "text": 29676
+ },
+ {
+  "n": 2,
+  "url": "https://en.wikipedia.org/wiki/Samarlakota",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 185521,
+  "text": 16802
+ },
+ {
+  "n": 3,
+  "url": "https://en.wikipedia.org/wiki/Tuni",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 190513,
+  "text": 20178
+ },
+ {
+  "n": 4,
+  "url": "https://en.wikipedia.org/wiki/Yeleswaram",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 108822,
+  "text": 8035
+ },
+ {
+  "n": 5,
+  "url": "https://en.wikipedia.org/wiki/Gollaprolu",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 130053,
+  "text": 10223
+ },
+ {
+  "n": 6,
+  "url": "https://en.wikipedia.org/wiki/Samalkot_Junction_railway_station",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 289874,
+  "text": 19573
+ },
+ {
+  "n": 7,
+  "url": "https://en.wikipedia.org/wiki/Kumararama",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 198333,
+  "text": 17104
+ },
+ {
+  "n": 8,
+  "url": "https://en.wikipedia.org/wiki/Kukkuteswara_Temple,_Pithapuram",
+  "error": "http 404"
+ },
+ {
+  "n": 9,
+  "url": "https://en.wikipedia.org/wiki/Yeleru_Reservoir",
+  "error": "http 404"
+ },
+ {
+  "n": 10,
+  "url": "https://en.wikipedia.org/wiki/Tuni_railway_station",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 52120,
+  "text": 2374
+ },
+ {
+  "n": 11,
+  "url": "https://kakinada.ap.gov.in/tourist-places/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 146665,
+  "text": 10855
+ }
+]
