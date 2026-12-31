@@ -1,0 +1,45 @@
+[
+ {
+  "n": 0,
+  "url": "https://cwc.gov.in/en/reservoir-storage",
+  "error": "http 401"
+ },
+ {
+  "n": 1,
+  "url": "https://cwc.gov.in/copyright-policy",
+  "error": "http 401"
+ },
+ {
+  "n": 2,
+  "url": "https://cwc.gov.in/en/copyright-policy",
+  "error": "http 401"
+ },
+ {
+  "n": 3,
+  "url": "https://apwrims.ap.gov.in/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 26595,
+  "text": 14
+ },
+ {
+  "n": 4,
+  "url": "https://ffs.india-water.gov.in/",
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "n": 5,
+  "url": "https://indiawris.gov.in/wris/",
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "n": 6,
+  "url": "https://irrigationap.cgg.gov.in/wrd/dashBoard",
+  "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+ },
+ {
+  "n": 7,
+  "url": "https://www.data.gov.in/government-open-data-license-india",
+  "error": "robots.txt says no"
+ }
+]
