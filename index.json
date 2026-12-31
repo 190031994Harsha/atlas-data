@@ -1,0 +1,71 @@
+[
+ {
+  "n": 0,
+  "url": "https://hindutemples-india.blogspot.com/2023/09/kapotesvara-temple-chejarla-temple.html",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 118960,
+  "text": 10224
+ },
+ {
+  "n": 1,
+  "url": "https://en.wikipedia.org/wiki/Chejerla,_Palnadu_district",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 135829,
+  "text": 13649
+ },
+ {
+  "n": 2,
+  "url": "https://hindutemples-india.blogspot.com/2021/05/kothanda-rama-swamy-temple-motupalli-andhra-pradesh.html",
+  "error": "http 429"
+ },
+ {
+  "n": 3,
+  "url": "https://hindutemples-india.blogspot.com/2021/05/veerabhadra-swamy-temple-motupalli-andhra-pradesh.html",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 133638,
+  "text": 14968
+ },
+ {
+  "n": 4,
+  "url": "https://en.wikipedia.org/wiki/Chebrolu,_Guntur_district",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 201547,
+  "text": 18404
+ },
+ {
+  "n": 5,
+  "url": "https://templesinindiainfo.com/?p=120009",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 76169,
+  "text": 3993
+ },
+ {
+  "n": 6,
+  "url": "https://www.wikidata.org/wiki/Q17351161",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 86291,
+  "text": 3347
+ },
+ {
+  "n": 7,
+  "url": "https://www.wikidata.org/wiki/Q18171029",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 87657,
+  "text": 3517
+ },
+ {
+  "n": 8,
+  "url": "https://www.astroved.com/astropedia/en/temples/south-india/ponnur-anjaneya-swamy-temple",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 282967,
+  "text": 5635
+ }
+]
