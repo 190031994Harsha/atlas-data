@@ -9,7 +9,7 @@ from collections import defaultdict
 from pathlib import Path
 import numpy as np
 from pipelines.reach.graph import SPEED
-from pipelines.reach.words import KINDS, finding, METRICS, METHOD, SMALL, small
+from pipelines.reach.words import FOR_ALL, KINDS, finding, METRICS, METHOD, SMALL, small
 
 ROOT = Path(__file__).resolve().parents[2]; OUT = ROOT / "out/reach"; W = ROOT / "work/reach"
 read = lambda p: json.loads(Path(p).read_text("utf-8"))
@@ -55,7 +55,7 @@ states = [(shape(f["geometry"]), f["properties"]["id"]) for f in read(ROOT / "ou
 state_name = {x["id"]: x["name"] for x in read(ROOT / "out/units/states.json")["units"]}
 telugu = {fold(u["name"]["en"].split("(")[0]): u["name"]["te"] for f in sorted((ROOT / "out/units/villages").glob("*.json")) for u in read(f)["units"] if u["name"].get("te")}
 telugu |= {fold(u["name"]["en"]): u["name"]["te"] for u in [*mandals.values(), *towns.values()] if u["name"].get("te")}
-FORMS = [(r"(?:community health cent(?:re|er)|chc)", "సామాజిక ఆరోగ్య కేంద్రం"), (r"(?:primary health cent(?:re|er)|phc)", "ప్రాథమిక ఆరోగ్య కేంద్రం"), (r"area hospital", "ఏరియా ఆసుపత్రి"), (r"district hospital", "జిల్లా ఆసుపత్రి"), (r"government hospital", "ప్రభుత్వ ఆసుపత్రి")]
+FORMS = [(r"mother and child hospital", "మాతా శిశు ఆసుపత్రి"), (r"(?:community health cent(?:re|er)|chc)", "సామాజిక ఆరోగ్య కేంద్రం"), (r"(?:primary health cent(?:re|er)|phc)", "ప్రాథమిక ఆరోగ్య కేంద్రం"), (r"area hospital", "ఏరియా ఆసుపత్రి"), (r"district hospital", "జిల్లా ఆసుపత్రి"), (r"government hospital", "ప్రభుత్వ ఆసుపత్రి")]
 crossed = 0
 for k, l in places.items():
     for q in l:
@@ -81,7 +81,7 @@ for i, r in enumerate(rows):
 index = {"seats": {m: [round(c, 4) for c in at] for m, at in raw["seat"].items()}, "as_of": day, "sources": sources, "method": METHOD, "spread": [0.88, 1.6], "kinds": [], "districts": {}}
 for k in kinds:
     v, s = verdict(k); c = (cover.get(k) or {}).get("state", {})
-    index["kinds"].append({"id": k, "label": KINDS[k], "mapped": c.get("mapped", len(places.get(k, []))) if k not in ("highway", "seat") else None, "official": c.get("official"), "share": s, "verdict": v})
+    index["kinds"].append({"id": k, "label": KINDS[k], "mapped": c.get("mapped", len(places.get(k, []))) if k not in ("highway", "seat") else None, "official": c.get("official"), "share": s, "verdict": v, **({"note": {t: FOR_ALL[t].strip() for t in FOR_ALL}} if k == "care" else {})})
 
 size = 0; far, farthest = [], {}
 for d in districts:
