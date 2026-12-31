@@ -1,0 +1,39 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.newsbytesapp.com/news/business/proterial-to-invest-rs2250cr-in-ndfeb-magnet-plant-andhra-pradesh/tldr",
+  "error": "http 403"
+ },
+ {
+  "n": 1,
+  "url": "https://www.indiandefensenews.in/2026/06/japans-proterial-to-invest-2250-crore.html",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 111384,
+  "text": 11368
+ },
+ {
+  "n": 2,
+  "url": "https://myind.net/Home/viewArticle/japans-proterial-bets-big-on-india-with-2250-crore-rare-earth-manufacturing-facility-in-andhra-pradesh",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 78448,
+  "text": 8751
+ },
+ {
+  "n": 3,
+  "url": "https://www.opindia.com/?p=1257393",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 512294,
+  "text": 11905
+ },
+ {
+  "n": 4,
+  "url": "https://tradebrains.in/money/?p=10414",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 222876,
+  "text": 11577
+ }
+]
