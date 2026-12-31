@@ -27,6 +27,9 @@ def page(url):
 PHONE = re.compile(r"(?<!\d)(?:\+?91[-_ ]?)?[6-9]\d{4}[-_ ]?\d{5}(?!\d)|@")  # private details in titles
 
 
+only = re.compile(job['only'], re.I) if job.get('only') else None  # hand over nothing else
+
+
 def fine(t): return rules.name_ok(t) and not bad.search(t) and not PHONE.search(t)
 def save():
     (out / "tree.json").write_text(json.dumps(tree, ensure_ascii=False, indent=0), "utf-8")
@@ -44,7 +47,7 @@ while line and n < job["pages"] and time.time() - began < 1500:
         got = set()
         for m in re.finditer(r'/commons/thumb/([0-9a-f]/[0-9a-f]{2}/([^/"?]+))/', g or b):
             f = urllib.parse.unquote(html.unescape(m[2])).replace("_", " ")
-            if f not in got and fine(f): got.add(f); files.append([f, html.unescape(m[1])])
+            if f not in got and fine(f) and (not only or only.search(f)): got.add(f); files.append([f, html.unescape(m[1])])
         if n == 3: i = b.find("gallerybox"); print("sample", b[i:i + 700].replace("\n", " "), flush=True)
         nx = re.search(r'href="(/w/index\.php\?title=Category:[^"]+filefrom=[^"]+)"', g)
         if not nx or True: break
