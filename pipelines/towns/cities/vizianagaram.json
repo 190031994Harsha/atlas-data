@@ -1,0 +1,938 @@
+{
+ "places": [
+  {
+   "id": "o:n600748572",
+   "en": "Vizianagaram Junction railway station",
+   "te": "విజయనగరం జంక్షన్ రైల్వే స్టేషన్",
+   "k": "rail",
+   "at": [
+    83.39633,
+    18.11146
+   ],
+   "about": {
+    "en": "Five platforms; the line to Raipur leaves the Howrah–Chennai main line here.",
+    "te": "ఐదు ప్లాట్‌ఫారాలు ఉన్నాయి. హౌరా–చెన్నై మెయిన్ లైన్ నుంచి రాయ్‌పూర్ లైన్ ఇక్కడ విడిపోతుంది."
+   },
+   "page": 3
+  },
+  {
+   "id": "o:w1330126334",
+   "en": "RTC Complex (bus stand)",
+   "te": "ఆర్టీసీ కాంప్లెక్స్ (బస్టాండ్)",
+   "k": "bus",
+   "at": [
+    83.3988,
+    18.10866
+   ]
+  },
+  {
+   "id": "l:vizianagaram-fort",
+   "en": "Vizianagaram Fort",
+   "te": "విజయనగరం కోట",
+   "k": "sight",
+   "at": [
+    83.410863,
+    18.110935
+   ],
+   "about": {
+    "en": "Built in 1713.",
+    "te": "1713లో కట్టారు."
+   },
+   "page": 0
+  },
+  {
+   "id": "l:vizianagaram-clock-tower",
+   "en": "Clock Tower (Ganta Stambham)",
+   "te": "గంట స్తంభం",
+   "k": "sight",
+   "at": [
+    83.409473,
+    18.115993
+   ],
+   "about": {
+    "en": "Built of sandstone in 1885, with eight sides.",
+    "te": "1885లో ఇసుకరాయితో ఎనిమిది వైపులుగా కట్టారు."
+   },
+   "page": 1
+  },
+  {
+   "id": "o:n1597359907",
+   "en": "Three Lamps Junction (Moodu Lanterlu)",
+   "te": "మూడు లాంతర్లు",
+   "k": "circle",
+   "at": [
+    83.41315,
+    18.11379
+   ],
+   "about": {
+    "en": "The Sirimanu pole is brought here on the day of the festival.",
+    "te": "పండుగ రోజు సిరిమానును ఇక్కడికి తీసుకొస్తారు."
+   },
+   "page": 2
+  },
+  {
+   "id": "o:w1315366160",
+   "en": "Pydithalli Ammavari Temple",
+   "te": "పైడితల్లి అమ్మవారి గుడి",
+   "k": "worship",
+   "at": [
+    83.41273,
+    18.11393
+   ]
+  },
+  {
+   "id": "o:n1597359879",
+   "en": "Kota Junction",
+   "te": "కోట జంక్షన్",
+   "k": "circle",
+   "at": [
+    83.41281,
+    18.11158
+   ]
+  },
+  {
+   "id": "o:n8205722257",
+   "en": "Balaji Junction",
+   "te": "బాలాజీ జంక్షన్",
+   "k": "circle",
+   "at": [
+    83.40796,
+    18.10987
+   ]
+  },
+  {
+   "id": "o:n1597359745",
+   "en": "Mayuri Junction",
+   "te": "మయూరి జంక్షన్",
+   "k": "circle",
+   "at": [
+    83.39675,
+    18.10724
+   ]
+  },
+  {
+   "id": "o:n10094815771",
+   "en": "Ettu Bridge Junction",
+   "te": "ఎత్తు బ్రిడ్జి జంక్షన్",
+   "k": "circle",
+   "at": [
+    83.39547,
+    18.10651
+   ]
+  },
+  {
+   "id": "o:n8182377497",
+   "en": "Ambati Satram Junction",
+   "te": "అంబటి సత్రం జంక్షన్",
+   "k": "circle",
+   "at": [
+    83.41465,
+    18.11577
+   ]
+  },
+  {
+   "id": "o:n8205492762",
+   "en": "Collectorate Junction",
+   "te": "కలెక్టరేట్ జంక్షన్",
+   "k": "circle",
+   "at": [
+    83.38773,
+    18.11882
+   ]
+  },
+  {
+   "id": "o:w146445870",
+   "en": "Pedda Cheruvu",
+   "te": "పెద్ద చెరువు",
+   "k": "water",
+   "at": [
+    83.40273,
+    18.11315
+   ],
+   "about": {
+    "en": "154 acres in the state's list of town tanks.",
+    "te": "రాష్ట్ర పట్టణ చెరువుల జాబితాలో దీని విస్తీర్ణం 154 ఎకరాలు."
+   },
+   "page": 5
+  },
+  {
+   "id": "o:w146445874",
+   "en": "Ayya Koneru",
+   "te": "అయ్యకోనేరు",
+   "k": "water",
+   "at": [
+    83.41688,
+    18.10953
+   ]
+  },
+  {
+   "id": "o:w292512468",
+   "en": "Maharajah's Government College of Music and Dance",
+   "te": "మహారాజా ప్రభుత్వ సంగీత, నృత్య కళాశాల",
+   "k": "learn",
+   "at": [
+    83.4086,
+    18.11059
+   ],
+   "about": {
+    "en": "Established in 1919.",
+    "te": "1919లో ఏర్పాటైంది."
+   },
+   "page": 4
+  },
+  {
+   "id": "o:w1331851106",
+   "en": "Maharajah's College (M.R. College)",
+   "te": "మహారాజా కళాశాల (ఎం.ఆర్. కాలేజీ)",
+   "k": "learn",
+   "at": [
+    83.40978,
+    18.11438
+   ],
+   "about": {
+    "en": "A middle school in 1857, a high school in 1868, a college since 1879.",
+    "te": "1857లో మిడిల్ స్కూల్, 1868లో హైస్కూల్, 1879 నుంచి కళాశాల."
+   },
+   "page": 10
+  },
+  {
+   "id": "o:w314055656",
+   "en": "Gurajada Apparao's house",
+   "te": "గురజాడ అప్పారావు ఇల్లు",
+   "k": "sight",
+   "at": [
+    83.41196,
+    18.11214
+   ],
+   "about": {
+    "en": "The writer of Kanyasulkam lived here; the house is now a memorial library.",
+    "te": "కన్యాశుల్కం రాసిన గురజాడ ఇల్లు. ఇప్పుడు ఇది స్మారక గ్రంథాలయం."
+   },
+   "page": 7
+  },
+  {
+   "id": "o:w331621860",
+   "en": "Municipal Corporation",
+   "te": "నగరపాలక సంస్థ",
+   "k": "office",
+   "at": [
+    83.41028,
+    18.11642
+   ],
+   "about": {
+    "en": "A municipality since 1888, a corporation since 2015.",
+    "te": "1888 నుంచి మున్సిపాలిటీ, 2015 నుంచి కార్పొరేషన్."
+   },
+   "page": 8
+  },
+  {
+   "id": "o:w1433556864",
+   "en": "Collectorate",
+   "te": "కలెక్టరేట్",
+   "k": "office",
+   "at": [
+    83.38726,
+    18.11785
+   ]
+  },
+  {
+   "id": "o:w1340214412",
+   "en": "Rythu Bazaar, Dasannapeta",
+   "te": "రైతు బజార్, దాసన్నపేట",
+   "k": "market",
+   "at": [
+    83.42073,
+    18.10992
+   ]
+  },
+  {
+   "id": "o:w1244288527",
+   "en": "Ananda Gajapathi Auditorium",
+   "te": "ఆనంద గజపతి ఆడిటోరియం",
+   "k": "hall",
+   "at": [
+    83.41041,
+    18.10801
+   ]
+  },
+  {
+   "id": "o:w1259737997",
+   "en": "Rajiv Gandhi Sports Complex",
+   "te": "రాజీవ్ గాంధీ క్రీడా ప్రాంగణం",
+   "k": "stadium",
+   "at": [
+    83.41124,
+    18.1198
+   ]
+  },
+  {
+   "id": "o:w1330181732",
+   "en": "Sir Vizzy Stadium",
+   "te": "విజ్జీ స్టేడియం",
+   "k": "stadium",
+   "at": [
+    83.43363,
+    18.11321
+   ]
+  },
+  {
+   "id": "o:n7114008153",
+   "en": "Government General Hospital",
+   "te": "ప్రభుత్వ సర్వజన ఆసుపత్రి",
+   "k": "health",
+   "at": [
+    83.38658,
+    18.11074
+   ]
+  },
+  {
+   "id": "o:n7114008120",
+   "en": "Ghosha Hospital (mother and child)",
+   "te": "ఘోషా ఆసుపత్రి (మాతా శిశు ఆసుపత్రి)",
+   "k": "health",
+   "at": [
+    83.41638,
+    18.11707
+   ]
+  },
+  {
+   "id": "o:n13179802584",
+   "en": "Government Medical College",
+   "te": "ప్రభుత్వ వైద్య కళాశాల",
+   "k": "learn",
+   "at": [
+    83.39838,
+    18.14279
+   ],
+   "about": {
+    "en": "Built on 70 acres at Gajularega.",
+    "te": "గాజులరేగలో 70 ఎకరాల్లో కట్టారు."
+   },
+   "page": 12
+  },
+  {
+   "id": "o:w1244186684",
+   "en": "JNTU-GV University",
+   "te": "జేఎన్‌టీయూ-జీవీ విశ్వవిద్యాలయం",
+   "k": "learn",
+   "at": [
+    83.37427,
+    18.15
+   ]
+  },
+  {
+   "id": "o:w1290051750",
+   "en": "MIMS (Maharajah's Institute of Medical Sciences)",
+   "te": "మిమ్స్ వైద్య కళాశాల",
+   "k": "learn",
+   "at": [
+    83.44373,
+    18.14704
+   ]
+  },
+  {
+   "id": "l:ramanarayanam",
+   "en": "Ramanarayanam",
+   "te": "రామనారాయణం",
+   "k": "worship",
+   "at": [
+    83.369516,
+    18.074927
+   ],
+   "about": {
+    "en": "Laid out like a bow and arrow on 15 acres.",
+    "te": "15 ఎకరాల్లో విల్లు, బాణం ఆకారంలో ఉంది."
+   },
+   "page": 6
+  }
+ ],
+ "quarters": [
+  {
+   "en": "Kothagraharam",
+   "te": "కొత్త అగ్రహారం",
+   "at": [
+    83.4036,
+    18.12282
+   ]
+  },
+  {
+   "en": "Gajularega",
+   "te": "గాజులరేగ",
+   "at": [
+    83.40263,
+    18.12731
+   ]
+  },
+  {
+   "en": "Phool Bagh",
+   "te": "పూల్‌బాగ్",
+   "at": [
+    83.4231,
+    18.12406
+   ]
+  },
+  {
+   "en": "Ambati Satram",
+   "te": "అంబటి సత్రం",
+   "at": [
+    83.41743,
+    18.11742
+   ]
+  },
+  {
+   "en": "Palli Veedhi",
+   "te": "పల్లి వీధి",
+   "at": [
+    83.41621,
+    18.12148
+   ]
+  },
+  {
+   "en": "Kanapaka",
+   "te": "కనపాక",
+   "at": [
+    83.38146,
+    18.12154
+   ]
+  },
+  {
+   "en": "K.L. Puram",
+   "te": "కె.ఎల్.పురం",
+   "at": [
+    83.38564,
+    18.12329
+   ]
+  },
+  {
+   "en": "VUDA Colony",
+   "te": "వుడా కాలనీ",
+   "at": [
+    83.38492,
+    18.11206
+   ]
+  },
+  {
+   "en": "Ayyannapeta",
+   "te": "అయ్యన్నపేట",
+   "at": [
+    83.37407,
+    18.11436
+   ]
+  },
+  {
+   "en": "V.T. Agraharam",
+   "te": "వి.టి. అగ్రహారం",
+   "at": [
+    83.39182,
+    18.08659
+   ]
+  },
+  {
+   "en": "Dharmapuri",
+   "te": "ధర్మపురి",
+   "at": [
+    83.41249,
+    18.08752
+   ]
+  },
+  {
+   "en": "Jammu Narayanapuram",
+   "te": "జమ్ము నారాయణపురం",
+   "at": [
+    83.43154,
+    18.09548
+   ]
+  },
+  {
+   "en": "Padmavathi Nagar",
+   "te": "పద్మావతి నగర్",
+   "at": [
+    83.40818,
+    18.0995
+   ]
+  },
+  {
+   "en": "BC Colony",
+   "te": "బీసీ కాలనీ",
+   "at": [
+    83.38711,
+    18.09471
+   ]
+  },
+  {
+   "en": "Srinagar Colony",
+   "te": "శ్రీనగర్ కాలనీ",
+   "at": [
+    83.39805,
+    18.12151
+   ]
+  },
+  {
+   "en": "YSR Nagar",
+   "te": "వైఎస్సార్ నగర్",
+   "at": [
+    83.41747,
+    18.13782
+   ]
+  },
+  {
+   "en": "Dwarakanagar",
+   "te": "ద్వారకానగర్",
+   "at": [
+    83.42742,
+    18.11177
+   ]
+  },
+  {
+   "en": "Natraj Colony",
+   "te": "నటరాజ్ కాలనీ",
+   "at": [
+    83.40648,
+    18.10476
+   ]
+  },
+  {
+   "en": "Old Bus Stand area",
+   "te": "పాత బస్టాండ్ ప్రాంతం",
+   "at": [
+    83.41149,
+    18.12184
+   ]
+  },
+  {
+   "en": "Duppada",
+   "te": "దుప్పాడ",
+   "at": [
+    83.37348,
+    18.10486
+   ]
+  }
+ ],
+ "tall": [],
+ "facts": [
+  {
+   "en": "The stone fort was built in 1713. It is a square with sides of 240 m, with bastions at its four corners and two main gates.",
+   "te": "రాతి కోటను 1713లో కట్టారు. అది చతురస్రంగా ఉంటుంది: ఒక్కో వైపు 240 మీటర్లు, నాలుగు మూలలా బురుజులు, రెండు ప్రధాన ద్వారాలు.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 1
+  },
+  {
+   "en": "Sirimanu is held every year on the first Tuesday after Vijayadasami. A priest of Pydithalli temple rides on a tall tree trunk, three times between the temple and the fort.",
+   "te": "ఏటా విజయదశమి తర్వాత వచ్చే మొదటి మంగళవారం సిరిమాను పండుగ. పొడవాటి మానుపై కూర్చున్న పైడితల్లి గుడి పూజారి, గుడికీ కోటకీ మధ్య మూడు సార్లు తిరుగుతారు.",
+   "as_of": "2026",
+   "kind": "official",
+   "page": 11
+  },
+  {
+   "en": "Maharajah's College began as a middle school in 1857, became a high school in 1868 and a college in 1879.",
+   "te": "మహారాజా కళాశాల 1857లో మిడిల్ స్కూల్‌గా మొదలైంది. 1868లో హైస్కూల్, 1879లో కళాశాల అయింది.",
+   "as_of": "1879",
+   "kind": "reported",
+   "page": 10
+  },
+  {
+   "en": "The music college was established on 5 February 1919. Its first principal was Ajjada Adibhatla Narayana Dasu, until 1936.",
+   "te": "సంగీత కళాశాల 1919 ఫిబ్రవరి 5న ఏర్పాటైంది. దీని మొదటి ప్రిన్సిపాల్ అజ్జాడ ఆదిభట్ల నారాయణ దాసు, 1936 వరకు.",
+   "as_of": "1936",
+   "kind": "reported",
+   "page": 4
+  },
+  {
+   "en": "Two railway lines part here. The 79 km line from Vizianagaram to Parvathipuram opened in 1908–09 and is now part of the way to Raipur.",
+   "te": "ఇక్కడ రెండు రైలు మార్గాలు విడిపోతాయి. విజయనగరం–పార్వతీపురం 79 కి.మీ. లైన్ 1908–09లో మొదలైంది. ఇప్పుడు అది రాయ్‌పూర్ దారిలో భాగం.",
+   "as_of": "1909",
+   "kind": "reported",
+   "page": 3
+  }
+ ],
+ "projects": [
+  "p:vizianagaram-titlagarh-third-line",
+  "p:vizianagaram-medical-college",
+  "p:bhogapuram-airport"
+ ],
+ "tour": [
+  {
+   "title": {
+    "en": "A lake in the town",
+    "te": "ఊరి మధ్య చెరువు"
+   },
+   "text": {
+    "en": "What lies between the railway station and the old town? Water: Pedda Cheruvu. The station is to the west, the fort and the markets are to the east.",
+    "te": "రైల్వే స్టేషన్‌కు, పాత ఊరికి మధ్య ఏముంది? నీళ్లు: పెద్ద చెరువు. పడమరన స్టేషన్, తూర్పున కోట, మార్కెట్లు."
+   },
+   "at": [
+    83.4035,
+    18.1128
+   ],
+   "zoom": 14.7,
+   "pitch": 50,
+   "bearing": 0,
+   "hour": 12,
+   "pages": [
+    "src:osm"
+   ],
+   "spot": "o:w146445870"
+  },
+  {
+   "title": {
+    "en": "The square fort",
+    "te": "చతురస్రపు కోట"
+   },
+   "text": {
+    "en": "Can you find the square? Each side of the stone fort of 1713 is 240 m long. The east gate is the main one; drums were beaten in the tower above it.",
+    "te": "చతురస్రం కనిపిస్తోందా? 1713 నాటి రాతి కోట ఒక్కో వైపు 240 మీటర్లు. తూర్పు ద్వారమే ప్రధానం. దాని పైన గోపురంలో నగారాలు మోగించేవారు."
+   },
+   "at": [
+    83.4109,
+    18.1109
+   ],
+   "zoom": 16.4,
+   "pitch": 55,
+   "bearing": -60,
+   "hour": 12,
+   "pages": [
+    0,
+    1
+   ],
+   "spot": "o:w1265495108"
+  },
+  {
+   "title": {
+    "en": "Where the Sirimanu goes",
+    "te": "సిరిమాను తిరిగే దారి"
+   },
+   "text": {
+    "en": "Follow the road from Three Lamps to the fort. On Sirimanu day a priest of Pydithalli temple passes here three times, sitting high on a tree trunk.",
+    "te": "మూడు లాంతర్ల నుంచి కోట వరకు దారి చూడండి. సిరిమాను రోజు పైడితల్లి గుడి పూజారి ఎత్తైన మానుపై కూర్చుని ఈ దారిలో మూడు సార్లు తిరుగుతారు."
+   },
+   "at": [
+    83.4129,
+    18.113
+   ],
+   "zoom": 16.5,
+   "pitch": 58,
+   "bearing": 0,
+   "hour": 12,
+   "pages": [
+    11,
+    13
+   ],
+   "spot": "o:w1315366160"
+  },
+  {
+   "title": {
+    "en": "Clock Tower",
+    "te": "గంట స్తంభం"
+   },
+   "text": {
+    "en": "How many sides does the Clock Tower have? Eight. It was built of sandstone in 1885. The Municipal Corporation is close by.",
+    "te": "గంట స్తంభానికి ఎన్ని వైపులు ఉన్నాయి? ఎనిమిది. 1885లో ఇసుకరాయితో కట్టారు. దగ్గరలోనే నగరపాలక సంస్థ ఉంది."
+   },
+   "at": [
+    83.40947,
+    18.11599
+   ],
+   "zoom": 17.1,
+   "pitch": 62,
+   "bearing": -35,
+   "hour": 12,
+   "pages": [
+    1,
+    "src:osm"
+   ],
+   "spot": "l:vizianagaram-clock-tower"
+  },
+  {
+   "title": {
+    "en": "Songs and a play",
+    "te": "పాటలు, ఒక నాటకం"
+   },
+   "text": {
+    "en": "West of the fort is the music college of 1919. North-east of the fort stands the house of Gurajada Apparao, who wrote the play Kanyasulkam in 1892.",
+    "te": "కోటకు పడమరన 1919 నాటి సంగీత కళాశాల ఉంది. కోటకు ఈశాన్యాన, 1892లో కన్యాశుల్కం నాటకం రాసిన గురజాడ అప్పారావు ఇల్లు ఉంది."
+   },
+   "at": [
+    83.4103,
+    18.1114
+   ],
+   "zoom": 16.3,
+   "pitch": 50,
+   "bearing": 20,
+   "hour": 12,
+   "pages": [
+    4,
+    7
+   ],
+   "spot": "o:w314055656"
+  },
+  {
+   "title": {
+    "en": "A bow and an arrow",
+    "te": "విల్లు, బాణం"
+   },
+   "text": {
+    "en": "From above, what does this temple look like? Ramanarayanam, south-west of the town, is laid out like a bow and arrow on 15 acres.",
+    "te": "పై నుంచి ఈ గుడి ఎలా కనిపిస్తోంది? ఊరికి నైరుతిలో ఉన్న రామనారాయణాన్ని 15 ఎకరాల్లో విల్లు, బాణం ఆకారంలో కట్టారు."
+   },
+   "at": [
+    83.3696,
+    18.075
+   ],
+   "zoom": 16.4,
+   "pitch": 45,
+   "bearing": 0,
+   "hour": 12,
+   "pages": [
+    6
+   ],
+   "spot": "o:w879376594"
+  }
+ ],
+ "ride": {
+  "via": [
+   [
+    83.397367,
+    18.110702
+   ],
+   [
+    83.396732,
+    18.107296
+   ],
+   [
+    83.400776,
+    18.108288
+   ],
+   [
+    83.408961,
+    18.109837
+   ],
+   [
+    83.412595,
+    18.110644
+   ],
+   [
+    83.41265,
+    18.111942
+   ],
+   [
+    83.413146,
+    18.113793
+   ],
+   [
+    83.409832,
+    18.115909
+   ]
+  ],
+  "say": [
+   {
+    "at": [
+     83.39705,
+     18.1109
+    ],
+    "en": "Railway station",
+    "te": "రైల్వే స్టేషన్"
+   },
+   {
+    "at": [
+     83.39675,
+     18.10724
+    ],
+    "en": "Mayuri Junction",
+    "te": "మయూరి జంక్షన్"
+   },
+   {
+    "at": [
+     83.3988,
+     18.1078
+    ],
+    "en": "RTC Complex, the bus stand",
+    "te": "ఆర్టీసీ కాంప్లెక్స్, బస్టాండ్"
+   },
+   {
+    "at": [
+     83.4035,
+     18.1088
+    ],
+    "en": "Pedda Cheruvu on the left",
+    "te": "ఎడమ వైపు పెద్ద చెరువు"
+   },
+   {
+    "at": [
+     83.40796,
+     18.10987
+    ],
+    "en": "Balaji Junction; the music college is close by",
+    "te": "బాలాజీ జంక్షన్; దగ్గరలోనే సంగీత కళాశాల"
+   },
+   {
+    "at": [
+     83.4125,
+     18.1106
+    ],
+    "en": "The fort is on the left",
+    "te": "ఎడమ వైపు కోట"
+   },
+   {
+    "at": [
+     83.41315,
+     18.11379
+    ],
+    "en": "Three Lamps and Pydithalli temple",
+    "te": "మూడు లాంతర్లు, పైడితల్లి గుడి"
+   },
+   {
+    "at": [
+     83.40985,
+     18.1159
+    ],
+    "en": "Clock Tower",
+    "te": "గంట స్తంభం"
+   }
+  ]
+ },
+ "pages": [
+  {
+   "title": "Vizianagaram Fort",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Vizianagaram_Fort",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Fort",
+   "publisher": "Maharajah Alak Narayan Society of Arts and Science (MANSAS)",
+   "url": "https://mansasedu.org/fort.html",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Fairs and festivals",
+   "publisher": "District Administration Vizianagaram, Government of Andhra Pradesh (archived copy)",
+   "url": "https://web.archive.org/web/2025/https://vizianagaram.ap.gov.in/flairs-and-festivals/",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Vizianagaram Junction railway station",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Vizianagaram_Junction_railway_station",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Maharajah's Government College of Music and Dance",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Maharajah%27s_Government_College_of_Music_and_Dance",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Mapping of urban tanks, Vizianagaram: table",
+   "publisher": "Andhra Pradesh Space Applications Centre",
+   "url": "https://apsac.ap.gov.in/wp-content/uploads/2025/04/Mapping%20of%20Urban%20Tanks%20or%20Rivers%20Changes/Vizianagaram/Vizianagaram_ULB%20Table.pdf",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Ramanarayanam",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Ramanarayanam",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Gurajada Apparao",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Gurajada_Apparao",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Vizianagaram",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Vizianagaram",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Sirimanothsavam",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Sirimanothsavam",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Maharajah's College",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Maharajah%27s_College",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Pydithalli Ammavari Jatara",
+   "publisher": "Incredible India, Ministry of Tourism, Government of India",
+   "url": "https://www.incredibleindia.gov.in/en/festivals-and-events/andhra-pradesh/pydithalli-ammavari-jatara",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Vizianagaram medical college built at a cost of Rs 500 cr",
+   "publisher": "The Hans India",
+   "url": "https://thehansindia.com/andhra-pradesh/vizianagaram-medical-college-built-at-a-cost-of-rs-500-cr-822815",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Devotional fervour marks Sirimanu Utsav",
+   "publisher": "The Hans India",
+   "url": "https://thehansindia.com/andhra-pradesh/devotional-fervour-marks-sirimanu-utsav-914687",
+   "opened": "2026-12-31"
+  }
+ ],
+ "mistakes": [
+  {
+   "for": "near",
+   "at": [
+    83.406,
+    18.1159
+   ],
+   "what": "Project p:vizianagaram-medical-college stands on the north shore of Pedda Cheruvu (centre of the town article). Right: the college at Gajularega, about [83.39838, 18.14279] (o:n13179802584; press page opened says Gajularega)."
+  },
+  {
+   "for": "landmarks2",
+   "at": [
+    83.41215,
+    18.11096
+   ],
+   "what": "Two names 'Vizianagaram Fort': the model in the middle and the sight at the east gate (o:w1265495108, on the map 'Fort Main Entrance')."
+  },
+  {
+   "for": "telugu",
+   "at": [
+    83.36041,
+    18.09305
+   ],
+   "what": "Quarter 'Jonnavalasa' (o:n5520550780) carries the Telugu name of another village (reads Jagannadhapuram)."
+  },
+  {
+   "for": "telugu",
+   "at": [
+    83.44047,
+    18.08486
+   ],
+   "what": "Map spelling 'Pedda Tadivagu'; its own Telugu name reads Pedatadivada."
+  },
+  {
+   "for": "telugu",
+   "at": [
+    83.41848,
+    18.1
+   ],
+   "what": "Map spelling 'dipolama college'; a diploma college without a real name, better not shown."
+  },
+  {
+   "for": "landmarks2",
+   "at": [
+    83.40955,
+    18.116
+   ],
+   "what": "The name of the clock tower model comes only near zoom 17; at 16.8 the only sign there is 'Clock Tower Junction' of the base map."
+  },
+  {
+   "for": "telugu",
+   "at": [
+    83.4086,
+    18.11196
+   ],
+   "what": "A sign 'MIMS' (o:n13183495911) beside the fort doubles the name of the medical college, which stands at [83.44373, 18.14704]. What is here was not proved."
+  }
+ ]
+}

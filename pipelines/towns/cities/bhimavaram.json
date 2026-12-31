@@ -1,0 +1,811 @@
+{
+ "places": [
+  {
+   "id": "o:n726284289",
+   "en": "Bhimavaram Town railway station",
+   "k": "rail",
+   "at": [
+    81.51956,
+    16.54722
+   ],
+   "te": "భీమవరం టౌన్ రైల్వే స్టేషన్"
+  },
+  {
+   "id": "o:n726284442",
+   "en": "Bhimavaram Junction railway station",
+   "k": "rail",
+   "at": [
+    81.53764,
+    16.54439
+   ],
+   "te": "భీమవరం జంక్షన్ రైల్వే స్టేషన్",
+   "about": {
+    "en": "Opened on 17 September 1928; it has five platforms.",
+    "te": "1928 సెప్టెంబర్ 17న ప్రారంభమైంది; ఐదు ప్లాట్‌ఫారాలు ఉన్నాయి."
+   },
+   "page": 2
+  },
+  {
+   "id": "o:n10833869574",
+   "en": "APSRTC bus stand",
+   "k": "bus",
+   "at": [
+    81.52976,
+    16.54503
+   ],
+   "te": "ఆర్టీసీ బస్టాండ్"
+  },
+  {
+   "id": "o:n7947237096",
+   "en": "Old Bus Stand",
+   "k": "bus",
+   "at": [
+    81.52117,
+    16.54427
+   ],
+   "te": "పాత బస్టాండ్"
+  },
+  {
+   "id": "l:bhimavaram-somarama",
+   "en": "Someswara temple, Gunupudi (Somaramam)",
+   "k": "worship",
+   "at": [
+    81.535465,
+    16.541378
+   ],
+   "te": "గునుపూడి సోమేశ్వరస్వామి ఆలయం (సోమారామం)",
+   "about": {
+    "en": "One of the five Pancharama temples of Shiva.",
+    "te": "శివుడి పంచారామ క్షేత్రాల్లో ఇది ఒకటి."
+   },
+   "page": 1
+  },
+  {
+   "id": "o:n2333118724",
+   "en": "Mavullamma temple",
+   "k": "worship",
+   "at": [
+    81.52551,
+    16.54281
+   ],
+   "te": "మావుళ్ళమ్మ ఆలయం",
+   "about": {
+    "en": "Its recorded history begins in 1880.",
+    "te": "దీని నమోదైన చరిత్ర 1880 నుంచి మొదలవుతుంది."
+   },
+   "page": 6
+  },
+  {
+   "id": "o:w851081636",
+   "en": "S.R.K.R. Engineering College",
+   "k": "learn",
+   "at": [
+    81.49638,
+    16.54445
+   ],
+   "te": "ఎస్.ఆర్.కె.ఆర్. ఇంజినీరింగ్ కళాశాల"
+  },
+  {
+   "id": "o:w1026080505",
+   "en": "D.N.R. College",
+   "k": "learn",
+   "at": [
+    81.51992,
+    16.53608
+   ],
+   "te": "డి.ఎన్.ఆర్. కళాశాల",
+   "about": {
+    "en": "Established in 1945; it has carried this name since 1964.",
+    "te": "1945లో ఏర్పాటైంది; 1964 నుంచి ఈ పేరుతో ఉంది."
+   },
+   "page": 5
+  },
+  {
+   "id": "o:w567348091",
+   "en": "D.N.R. College grounds",
+   "k": "stadium",
+   "at": [
+    81.51761,
+    16.53757
+   ],
+   "te": "డి.ఎన్.ఆర్. కళాశాల మైదానం"
+  },
+  {
+   "id": "o:w1268943550",
+   "en": "K.G.R.L. College",
+   "k": "learn",
+   "at": [
+    81.52469,
+    16.52732
+   ],
+   "te": "కె.జి.ఆర్.ఎల్. కళాశాల"
+  },
+  {
+   "id": "o:w371756379",
+   "en": "Shri Vishnu Engineering College for Women",
+   "k": "learn",
+   "at": [
+    81.5222,
+    16.56833
+   ],
+   "te": "శ్రీ విష్ణు మహిళా ఇంజినీరింగ్ కళాశాల"
+  },
+  {
+   "id": "o:w1268942414",
+   "en": "Lutheran High School",
+   "k": "learn",
+   "at": [
+    81.52413,
+    16.53945
+   ],
+   "te": "లూథరన్ హైస్కూల్"
+  },
+  {
+   "id": "o:w517761256",
+   "en": "Municipal library",
+   "k": "hall",
+   "at": [
+    81.52761,
+    16.53868
+   ],
+   "te": "మున్సిపల్ గ్రంథాలయం"
+  },
+  {
+   "id": "o:w851984203",
+   "en": "Budhavaram Santha (Wednesday market)",
+   "k": "market",
+   "at": [
+    81.5189,
+    16.54385
+   ],
+   "te": "బుధవారం సంత"
+  },
+  {
+   "id": "o:n6204825288",
+   "en": "Fish market",
+   "k": "market",
+   "at": [
+    81.52321,
+    16.53312
+   ],
+   "te": "చేపల మార్కెట్"
+  },
+  {
+   "id": "o:w910872008",
+   "en": "Reliance Mart",
+   "k": "market",
+   "at": [
+    81.52546,
+    16.54504
+   ],
+   "te": "రిలయన్స్ మార్ట్"
+  },
+  {
+   "id": "o:w408524781",
+   "en": "Geetha Multiplex",
+   "k": "hall",
+   "at": [
+    81.51745,
+    16.54683
+   ],
+   "te": "గీతా మల్టీప్లెక్స్"
+  },
+  {
+   "id": "o:w851120187",
+   "en": "Natraj Theatre",
+   "k": "hall",
+   "at": [
+    81.51895,
+    16.54439
+   ],
+   "te": "నటరాజ్ థియేటర్"
+  },
+  {
+   "id": "o:w907039799",
+   "en": "Kishore Theatre",
+   "k": "hall",
+   "at": [
+    81.51772,
+    16.54539
+   ],
+   "te": "కిషోర్ థియేటర్"
+  },
+  {
+   "id": "o:w1026085439",
+   "en": "Vijayalakshmi and Mahalakshmi theatres",
+   "k": "hall",
+   "at": [
+    81.52254,
+    16.5475
+   ],
+   "te": "విజయలక్ష్మి, మహాలక్ష్మి థియేటర్లు"
+  },
+  {
+   "id": "o:w344424202",
+   "en": "Padmalaya Theatre",
+   "k": "hall",
+   "at": [
+    81.51181,
+    16.54251
+   ],
+   "te": "పద్మాలయ థియేటర్"
+  },
+  {
+   "id": "o:w1026078599",
+   "en": "Cosmo Club",
+   "k": "hall",
+   "at": [
+    81.5084,
+    16.54597
+   ],
+   "te": "కాస్మో క్లబ్"
+  },
+  {
+   "id": "o:w851097350",
+   "en": "Ananda Function Hall",
+   "k": "hall",
+   "at": [
+    81.51329,
+    16.54403
+   ],
+   "te": "ఆనంద ఫంక్షన్ హాల్"
+  },
+  {
+   "id": "o:w517755138",
+   "en": "B.V. Raju Municipal Park",
+   "k": "park",
+   "at": [
+    81.5303,
+    16.54219
+   ],
+   "te": "బి.వి. రాజు మున్సిపల్ పార్కు"
+  },
+  {
+   "id": "o:w517755136",
+   "en": "Sunni Jamia Masjid",
+   "k": "worship",
+   "at": [
+    81.52928,
+    16.5429
+   ],
+   "te": "సున్నీ జామియా మసీదు"
+  },
+  {
+   "id": "o:w517710711",
+   "en": "Bethel Church",
+   "k": "worship",
+   "at": [
+    81.53445,
+    16.54461
+   ]
+  },
+  {
+   "id": "o:n7939098212",
+   "en": "Tahsildar's (MRO) office",
+   "k": "office",
+   "at": [
+    81.5229,
+    16.54245
+   ],
+   "te": "తహసీల్దార్ కార్యాలయం"
+  },
+  {
+   "id": "o:n5051609255",
+   "en": "Fire station",
+   "k": "office",
+   "at": [
+    81.53403,
+    16.54318
+   ],
+   "te": "అగ్నిమాపక కేంద్రం"
+  },
+  {
+   "id": "o:w851097351",
+   "en": "RTO office",
+   "k": "office",
+   "at": [
+    81.49744,
+    16.55105
+   ],
+   "te": "ఆర్టీఓ కార్యాలయం"
+  },
+  {
+   "id": "o:w1026074017",
+   "en": "Bhimavaram Hospitals",
+   "k": "health",
+   "at": [
+    81.49601,
+    16.54097
+   ],
+   "te": "భీమవరం హాస్పిటల్స్"
+  }
+ ],
+ "quarters": [
+  {
+   "en": "Gunupudi",
+   "te": "గునుపూడి",
+   "at": [
+    81.53978,
+    16.53178
+   ]
+  },
+  {
+   "en": "Sivaraopeta",
+   "te": "శివరావుపేట",
+   "at": [
+    81.51392,
+    16.54667
+   ]
+  },
+  {
+   "en": "Balusumudi",
+   "te": "బలుసుమూడి",
+   "at": [
+    81.51593,
+    16.53667
+   ]
+  },
+  {
+   "en": "Gandhi Nagar",
+   "te": "గాంధీ నగర్",
+   "at": [
+    81.52961,
+    16.54413
+   ]
+  },
+  {
+   "en": "Narasimhapuram",
+   "te": "నరసింహాపురం",
+   "at": [
+    81.52176,
+    16.5506
+   ]
+  },
+  {
+   "en": "Narasa Agraharam",
+   "at": [
+    81.53533,
+    16.55089
+   ]
+  },
+  {
+   "en": "Housing Board Colony",
+   "te": "హౌసింగ్ బోర్డ్ కాలనీ",
+   "at": [
+    81.54395,
+    16.5458
+   ]
+  },
+  {
+   "en": "Sriramapuram",
+   "te": "శ్రీరామపురం",
+   "at": [
+    81.50399,
+    16.54104
+   ]
+  },
+  {
+   "en": "Chinna Amiram",
+   "te": "చిన అమిరం",
+   "at": [
+    81.49238,
+    16.53726
+   ]
+  },
+  {
+   "en": "Pedda Amiram",
+   "te": "పెద అమిరం",
+   "at": [
+    81.48231,
+    16.54668
+   ]
+  },
+  {
+   "en": "Vempadu",
+   "te": "వేంపాడు",
+   "at": [
+    81.48268,
+    16.5323
+   ]
+  },
+  {
+   "en": "Vissakoderu",
+   "te": "విస్సాకోడేరు",
+   "at": [
+    81.56459,
+    16.5504
+   ]
+  },
+  {
+   "en": "Kovvada",
+   "te": "కొవ్వాడ",
+   "at": [
+    81.51598,
+    16.56778
+   ]
+  },
+  {
+   "en": "Vishnupur",
+   "te": "విష్ణుపూర్",
+   "at": [
+    81.52399,
+    16.56768
+   ]
+  },
+  {
+   "en": "Kumudavalli",
+   "te": "కుముదవల్లి",
+   "at": [
+    81.53928,
+    16.56679
+   ]
+  }
+ ],
+ "tall": [],
+ "facts": [
+  {
+   "en": "The name is explained as “the gift of Bhima”. By legend the Eastern Chalukya king Chalukya Bhima built a Shiva temple here around 890 to 918; the place was first called Bhimapuram.",
+   "te": "భీమవరం అంటే “భీముడి వరం” అని చెబుతారు. తూర్పు చాళుక్య రాజు చాళుక్య భీముడు సుమారు 890–918 మధ్య ఇక్కడ శివాలయం కట్టించారని కథనం. మొదట ఈ ఊరి పేరు భీమపురం.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 0
+  },
+  {
+   "en": "Bhimavaram became a municipality in April 1948.",
+   "te": "1948 ఏప్రిల్‌లో భీమవరం పురపాలక సంఘంగా ఏర్పడింది.",
+   "as_of": "1948",
+   "kind": "reported",
+   "page": 0
+  },
+  {
+   "en": "Bhimavaram Junction opened on 17 September 1928. The metre-gauge line was converted to broad gauge in 1961.",
+   "te": "భీమవరం జంక్షన్ 1928 సెప్టెంబర్ 17న ప్రారంభమైంది. మీటర్ గేజ్ మార్గాన్ని 1961లో బ్రాడ్ గేజ్‌గా మార్చారు.",
+   "as_of": "1961",
+   "kind": "reported",
+   "page": 2
+  },
+  {
+   "en": "Shrimp production and fish farming are main activities in West Godavari district; Bhimavaram is its headquarters.",
+   "te": "పశ్చిమ గోదావరి జిల్లాలో రొయ్యల ఉత్పత్తి, చేపల పెంపకం ప్రధాన కార్యకలాపాలు. భీమవరం ఈ జిల్లా కేంద్రం.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 4
+  },
+  {
+   "en": "A 30-foot bronze statue of the freedom fighter Alluri Sitarama Raju was unveiled in Bhimavaram on 4 July 2022. It weighs 15 tonnes.",
+   "te": "స్వాతంత్ర్య సమరయోధుడు అల్లూరి సీతారామరాజు 30 అడుగుల కాంస్య విగ్రహాన్ని 2022 జూలై 4న భీమవరంలో ఆవిష్కరించారు. దాని బరువు 15 టన్నులు.",
+   "as_of": "2022",
+   "kind": "reported",
+   "page": 3
+  }
+ ],
+ "projects": [],
+ "tour": [
+  {
+   "title": {
+    "en": "Whose gift?",
+    "te": "ఎవరి వరం?"
+   },
+   "text": {
+    "en": "Whose gift is this town? By legend, Bhima’s: the king Chalukya Bhima built a Shiva temple here. Can you find the Someswara temple before the last stop?",
+    "te": "ఈ ఊరు ఎవరి వరం? భీముడి వరం అని చెబుతారు: చాళుక్య భీముడు ఇక్కడ శివాలయం కట్టించారని కథనం. చివరి మజిలీ లోపు సోమేశ్వరస్వామి ఆలయాన్ని కనిపెట్టగలరా?"
+   },
+   "at": [
+    81.5255,
+    16.543
+   ],
+   "zoom": 14,
+   "pitch": 48,
+   "bearing": 0,
+   "pages": [
+    0
+   ]
+  },
+  {
+   "title": {
+    "en": "A college since 1945",
+    "te": "1945 నుంచి కళాశాల"
+   },
+   "text": {
+    "en": "The open ground in the middle belongs to D.N.R. College. It was established in 1945, before Independence, by the freedom fighter Dantuluri Narayana Raju.",
+    "te": "మధ్యలో ఉన్న ఖాళీ మైదానం డి.ఎన్.ఆర్. కళాశాలది. స్వాతంత్ర్యానికి ముందే, 1945లో, సమరయోధుడు దంతులూరి నారాయణరాజు దీన్ని స్థాపించారు."
+   },
+   "at": [
+    81.5184,
+    16.5372
+   ],
+   "zoom": 15.8,
+   "pitch": 55,
+   "bearing": -10,
+   "pages": [
+    5,
+    "src:osm"
+   ],
+   "spot": "o:w1026080505"
+  },
+  {
+   "title": {
+    "en": "Water through the middle",
+    "te": "ఊరి మధ్యలో నీళ్లు"
+   },
+   "text": {
+    "en": "Which water splits the town in two? The Yanamadurru Drain. The highway crosses it here. After heavy rain it can overflow.",
+    "te": "ఊరిని రెండుగా చీల్చే నీళ్లు ఏవి? యనమదుర్రు డ్రెయిన్. హైవే దాన్ని ఇక్కడ దాటుతుంది. భారీ వర్షాలు పడితే ఇది పొంగవచ్చు."
+   },
+   "at": [
+    81.5229,
+    16.5449
+   ],
+   "zoom": 16.3,
+   "pitch": 52,
+   "bearing": 10,
+   "pages": [
+    7,
+    "src:osm"
+   ]
+  },
+  {
+   "title": {
+    "en": "Mother of the mango trees",
+    "te": "మామిడి చెట్ల అమ్మ"
+   },
+   "text": {
+    "en": "This is the temple of Mavullamma, the goddess of the town. One story takes her name from the mango trees that stood here. Written history begins in 1880.",
+    "te": "ఇది ఊరి దేవత మావుళ్ళమ్మ ఆలయం. ఇక్కడ ఉన్న మామిడి చెట్ల వల్లే ఆ పేరు వచ్చిందని ఒక కథ. నమోదైన చరిత్ర 1880 నుంచి మొదలవుతుంది."
+   },
+   "at": [
+    81.52551,
+    16.54281
+   ],
+   "zoom": 16.7,
+   "pitch": 55,
+   "bearing": 0,
+   "pages": [
+    6
+   ],
+   "spot": "o:n2333118724"
+  },
+  {
+   "title": {
+    "en": "The second station",
+    "te": "రెండో స్టేషన్"
+   },
+   "text": {
+    "en": "The town has two stations. This is the Junction, opened in 1928, with five platforms. The Town station lies about 2 km to the west.",
+    "te": "ఈ ఊరికి రెండు స్టేషన్లు. ఇది 1928లో ప్రారంభమైన జంక్షన్; ఐదు ప్లాట్‌ఫారాలు ఉన్నాయి. టౌన్ స్టేషన్ పడమర వైపు సుమారు 2 కి.మీ. దూరంలో ఉంది."
+   },
+   "at": [
+    81.5372,
+    16.5446
+   ],
+   "zoom": 16,
+   "pitch": 55,
+   "bearing": 20,
+   "pages": [
+    2,
+    "src:osm"
+   ],
+   "spot": "o:n726284442"
+  },
+  {
+   "title": {
+    "en": "The temple of the moon",
+    "te": "చంద్రుడి గుడి"
+   },
+   "text": {
+    "en": "Here it is: the Someswara temple at Gunupudi, one of the five Pancharamas. Its linga is said to be white at full moon and dark at new moon.",
+    "te": "ఇదే గునుపూడి సోమేశ్వరస్వామి ఆలయం, పంచారామాల్లో ఒకటి. ఇక్కడి లింగం పౌర్ణమికి తెల్లగా, అమావాస్యకు నల్లగా కనిపిస్తుందని చెబుతారు."
+   },
+   "at": [
+    81.535465,
+    16.541378
+   ],
+   "zoom": 16.8,
+   "pitch": 58,
+   "bearing": -20,
+   "pages": [
+    1,
+    0
+   ],
+   "spot": "l:bhimavaram-somarama"
+  }
+ ],
+ "ride": {
+  "via": [
+   [
+    81.5118,
+    16.5428
+   ],
+   [
+    81.519,
+    16.5447
+   ],
+   [
+    81.52232,
+    16.5452
+   ],
+   [
+    81.52356,
+    16.54461
+   ],
+   [
+    81.526138,
+    16.542922
+   ],
+   [
+    81.5303,
+    16.5414
+   ],
+   [
+    81.535111,
+    16.541039
+   ]
+  ],
+  "say": [
+   {
+    "at": [
+     81.5118,
+     16.5428
+    ],
+    "en": "Padmalaya Theatre",
+    "te": "పద్మాలయ థియేటర్"
+   },
+   {
+    "at": [
+     81.5151,
+     16.5439
+    ],
+    "en": "The road from Gudivada comes into the town",
+    "te": "గుడివాడ వైపు నుంచి ఊళ్లోకి వచ్చే రోడ్డు"
+   },
+   {
+    "at": [
+     81.519,
+     16.5447
+    ],
+    "en": "Natraj Theatre and the Wednesday market",
+    "te": "నటరాజ్ థియేటర్, బుధవారం సంత"
+   },
+   {
+    "at": [
+     81.5229,
+     16.5449
+    ],
+    "en": "Bridge over the Yanamadurru Drain",
+    "te": "యనమదుర్రు డ్రెయిన్ మీద వంతెన"
+   },
+   {
+    "at": [
+     81.5247,
+     16.5446
+    ],
+    "en": "Reliance Mart",
+    "te": "రిలయన్స్ మార్ట్"
+   },
+   {
+    "at": [
+     81.5261,
+     16.5429
+    ],
+    "en": "Mavullamma temple",
+    "te": "మావుళ్ళమ్మ ఆలయం"
+   },
+   {
+    "at": [
+     81.5303,
+     16.5414
+    ],
+    "en": "B.V. Raju Municipal Park",
+    "te": "బి.వి. రాజు మున్సిపల్ పార్కు"
+   },
+   {
+    "at": [
+     81.5351,
+     16.541
+    ],
+    "en": "Someswara temple, Gunupudi",
+    "te": "గునుపూడి సోమేశ్వరస్వామి ఆలయం"
+   }
+  ]
+ },
+ "pages": [
+  {
+   "title": "Bhimavaram",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Bhimavaram",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Somarama",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Somarama",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Bhimavaram Junction railway station",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Bhimavaram_Junction_railway_station",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "PM Modi unveils 30-ft bronze statue of Alluri Sitarama Raju in AP",
+   "publisher": "The News Minute",
+   "url": "https://www.thenewsminute.com/andhra-pradesh/pm-modi-unveils-30-ft-bronze-statue-alluri-sitarama-raju-ap-165526",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "West Godavari district",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/West_Godavari_district",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "History of the college",
+   "publisher": "D.N.R. College, Bhimavaram",
+   "url": "https://dnrcollege.org/en/?p=1189",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Mavullamma Temple, Bhimavaram",
+   "publisher": "Chai Bisket",
+   "url": "https://chaibisket.com/bhimavaram-mavullamma-temple",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Flood alert issued to Bhimavaram as Yanamadurru drain overflows",
+   "publisher": "The Hans India",
+   "url": "https://www.thehansindia.com/andhra-pradesh/flood-alert-issued-to-bhimavaram-as-yanamadurru-drain-overflows-1139857",
+   "opened": "2026-12-31"
+  }
+ ],
+ "mistakes": [
+  {
+   "for": "telugu",
+   "at": [
+    81.52551,
+    16.54281
+   ],
+   "what": "Map spelling 'Mavullama Temple'; right is Mavullamma temple."
+  },
+  {
+   "for": "telugu",
+   "at": [
+    81.5189,
+    16.54385
+   ],
+   "what": "Map spelling 'Budavaram santha market'; right is Budhavaram Santha (Wednesday market)."
+  },
+  {
+   "for": "telugu",
+   "at": [
+    81.51593,
+    16.53667
+   ],
+   "what": "Map spelling 'balasumudi'; right is Balusumudi."
+  },
+  {
+   "for": "near",
+   "at": [
+    81.5232,
+    16.547
+   ],
+   "what": "The underpass of SH254 (Bhimavaram - Pippara Road) below the railway is drawn as a plain yellow strip without asphalt and ends abruptly; right is a road that dips under the line."
+  },
+  {
+   "for": "landmarks2",
+   "at": [
+    81.535465,
+    16.541378
+   ],
+   "what": "Two names over one temple at zoom 16 and 16.8: 'Someswara Temple (Somarama), Bhimavaram' (model) and 'Somarama, Bhimavaram' (sight). One is enough."
+  },
+  {
+   "for": "telugu",
+   "at": [
+    81.53332,
+    16.55099
+   ],
+   "what": "Map spelling 'Bhupathiraju Tamamurthy Raju Nagar' looks like a typing error for 'Ramamurthy'; not proved by a page."
+  }
+ ]
+}

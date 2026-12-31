@@ -1,0 +1,687 @@
+{
+ "places": [
+  {
+   "id": "o:n10833346207",
+   "en": "APSRTC bus stand",
+   "k": "bus",
+   "at": [
+    78.50789,
+    13.55792
+   ],
+   "te": "ఆర్టీసీ బస్టాండ్"
+  },
+  {
+   "id": "ov:ef30bb00-0c4d-4b5f-9ac2-720baf963bd6",
+   "en": "Besant Theosophical College (B.T. College)",
+   "k": "learn",
+   "at": [
+    78.499,
+    13.5552
+   ],
+   "te": "బీసెంట్ థియోసాఫికల్ కళాశాల (బీటీ కాలేజీ)",
+   "about": {
+    "en": "Started on 19 July 1915.",
+    "te": "1915 జూలై 19న మొదలైంది."
+   },
+   "page": 1
+  },
+  {
+   "id": "o:n8479004264",
+   "en": "Jiddu Krishnamurti house and study centre",
+   "k": "sight",
+   "at": [
+    78.50229,
+    13.55019
+   ],
+   "te": "జిడ్డు కృష్ణమూర్తి ఇల్లు, అధ్యయన కేంద్రం",
+   "about": {
+    "en": "The old house of the philosopher Jiddu Krishnamurti, who was born in the town.",
+    "te": "ఈ ఊరిలో పుట్టిన తత్వవేత్త జిడ్డు కృష్ణమూర్తి పాత ఇల్లు."
+   },
+   "page": 2
+  },
+  {
+   "id": "o:n7808878928",
+   "en": "Government Hospital",
+   "k": "health",
+   "at": [
+    78.50141,
+    13.55465
+   ],
+   "te": "ప్రభుత్వ ఆసుపత్రి"
+  },
+  {
+   "id": "o:n6576960278",
+   "en": "Arogyavaram Medical Centre",
+   "k": "health",
+   "at": [
+    78.53033,
+    13.59758
+   ],
+   "te": "ఆరోగ్యవరం మెడికల్ సెంటర్",
+   "about": {
+    "en": "Formerly the Union Mission Tuberculosis Sanatorium, now a general hospital.",
+    "te": "ఒకప్పుడు యూనియన్ మిషన్ క్షయ ఆసుపత్రి, ఇప్పుడు జనరల్ ఆసుపత్రి."
+   },
+   "page": 2
+  },
+  {
+   "id": "o:n7808878920",
+   "en": "MLL Hospital",
+   "k": "health",
+   "at": [
+    78.5103,
+    13.54908
+   ],
+   "te": "ఎంఎల్ఎల్ ఆసుపత్రి"
+  },
+  {
+   "id": "o:n7808878975",
+   "en": "ESIC Hospital",
+   "k": "health",
+   "at": [
+    78.49974,
+    13.55759
+   ],
+   "te": "ఈఎస్ఐ ఆసుపత్రి"
+  },
+  {
+   "id": "o:w197625869",
+   "en": "Komati Cheruvu",
+   "k": "water",
+   "at": [
+    78.50701,
+    13.55978
+   ],
+   "te": "కోమటి చెరువు"
+  },
+  {
+   "id": "o:w197625847",
+   "en": "Tattivaripalle Cheruvu",
+   "k": "water",
+   "at": [
+    78.51654,
+    13.57657
+   ],
+   "te": "తట్టివారిపల్లె చెరువు"
+  },
+  {
+   "id": "o:n6299623702",
+   "en": "Basinikonda",
+   "k": "sight",
+   "at": [
+    78.52125,
+    13.54706
+   ],
+   "te": "బసినికొండ"
+  },
+  {
+   "id": "o:w1471538621",
+   "en": "Zilla Parishad High School",
+   "k": "learn",
+   "at": [
+    78.50493,
+    13.55674
+   ],
+   "te": "జిల్లా పరిషత్ ఉన్నత పాఠశాల",
+   "about": {
+    "en": "Founded in 1924.",
+    "te": "1924లో ఏర్పాటైంది."
+   },
+   "page": 0
+  },
+  {
+   "id": "o:n4446466424",
+   "en": "Giri Rao Theosophical School",
+   "k": "learn",
+   "at": [
+    78.49802,
+    13.55547
+   ]
+  },
+  {
+   "id": "o:n4446404691",
+   "en": "Hope Municipal High School",
+   "k": "learn",
+   "at": [
+    78.50496,
+    13.55305
+   ],
+   "te": "హోప్ మున్సిపల్ హైస్కూల్"
+  },
+  {
+   "id": "o:n4446041492",
+   "en": "Vivekananda Municipal High School",
+   "k": "learn",
+   "at": [
+    78.49853,
+    13.57082
+   ],
+   "te": "వివేకానంద మున్సిపల్ హైస్కూల్"
+  },
+  {
+   "id": "o:n11204223487",
+   "en": "DMart",
+   "k": "market",
+   "at": [
+    78.51358,
+    13.5637
+   ],
+   "te": "డీమార్ట్"
+  },
+  {
+   "id": "o:n4446363128",
+   "en": "One Town Police Station",
+   "k": "office",
+   "at": [
+    78.49694,
+    13.55612
+   ],
+   "te": "వన్ టౌన్ పోలీస్ స్టేషన్"
+  },
+  {
+   "id": "o:n4446366045",
+   "en": "Two Town Police Station",
+   "k": "office",
+   "at": [
+    78.50905,
+    13.558
+   ],
+   "te": "టూ టౌన్ పోలీస్ స్టేషన్"
+  },
+  {
+   "id": "o:n1316896939",
+   "en": "MITS (Madanapalle Institute of Technology and Science)",
+   "k": "learn",
+   "at": [
+    78.4786,
+    13.6299
+   ],
+   "te": "మిట్స్ కళాశాల",
+   "about": {
+    "en": "Established in 1998; a deemed university since 2025.",
+    "te": "1998లో ఏర్పాటైంది; 2025 నుంచి డీమ్డ్ విశ్వవిద్యాలయం."
+   },
+   "page": 7
+  },
+  {
+   "id": "o:n732235112",
+   "en": "Madanapalle Road railway station",
+   "k": "rail",
+   "at": [
+    78.5557,
+    13.6444
+   ],
+   "te": "మదనపల్లె రోడ్ రైల్వే స్టేషన్"
+  }
+ ],
+ "quarters": [
+  {
+   "en": "Neerugattuvaripalle",
+   "te": "నీరుగట్టువారిపల్లె",
+   "at": [
+    78.49877,
+    13.57188
+   ]
+  },
+  {
+   "en": "Kammapalle",
+   "te": "కమ్మపల్లె",
+   "at": [
+    78.51167,
+    13.56711
+   ]
+  },
+  {
+   "en": "Society Colony",
+   "te": "సొసైటీ కాలనీ",
+   "at": [
+    78.49496,
+    13.56653
+   ]
+  },
+  {
+   "en": "Maruthi Nagar",
+   "te": "మారుతి నగర్",
+   "at": [
+    78.49664,
+    13.5701
+   ]
+  },
+  {
+   "en": "Saraswati Nagar",
+   "te": "సరస్వతి నగర్",
+   "at": [
+    78.48919,
+    13.56487
+   ]
+  },
+  {
+   "en": "Teachers Colony",
+   "te": "టీచర్స్ కాలనీ",
+   "at": [
+    78.48879,
+    13.55169
+   ]
+  },
+  {
+   "en": "East Peta",
+   "te": "ఈస్ట్ పేట",
+   "at": [
+    78.50439,
+    13.54867
+   ]
+  },
+  {
+   "en": "Eswaramma Colony",
+   "te": "ఈశ్వరమ్మ కాలనీ",
+   "at": [
+    78.49885,
+    13.54725
+   ]
+  },
+  {
+   "en": "Kotha Indlu",
+   "te": "కొత్త ఇండ్లు",
+   "at": [
+    78.50874,
+    13.54351
+   ]
+  },
+  {
+   "en": "Basinikonda",
+   "te": "బసినికొండ",
+   "at": [
+    78.52604,
+    13.54957
+   ]
+  },
+  {
+   "en": "Seshappa Thota",
+   "te": "శేషప్ప తోట",
+   "at": [
+    78.51475,
+    13.54954
+   ]
+  },
+  {
+   "en": "Kattubavi",
+   "te": "కట్టుబావి",
+   "at": [
+    78.50206,
+    13.5828
+   ]
+  },
+  {
+   "en": "Amaravathi Colony",
+   "te": "అమరావతి కాలనీ",
+   "at": [
+    78.50342,
+    13.58909
+   ]
+  },
+  {
+   "en": "Tarigondlapalle",
+   "at": [
+    78.51732,
+    13.57106
+   ]
+  },
+  {
+   "en": "Isukanutapalle",
+   "te": "ఇసుకనూతపల్లె",
+   "at": [
+    78.52248,
+    13.56387
+   ]
+  }
+ ],
+ "tall": [],
+ "facts": [
+  {
+   "en": "Rabindranath Tagore stayed at Besant Theosophical College in 1919. There he put Jana Gana Mana into English, and Margaret Cousins wrote down the notes of the tune.",
+   "te": "రవీంద్రనాథ్ ఠాగూర్ 1919లో బీసెంట్ థియోసాఫికల్ కళాశాలలో ఉన్నారు. ఇక్కడే జనగణమనను ఇంగ్లిష్‌లోకి అనువదించారు. మార్గరెట్ కజిన్స్ ఆ బాణీకి స్వరాలు రాశారు.",
+   "as_of": "1919",
+   "kind": "reported",
+   "page": 1
+  },
+  {
+   "en": "Madanapalle became the headquarters of Annamayya district at the turn of the year from 2025 to 2026. The final notification was published on 30 December 2025.",
+   "te": "2025 ముగిసి 2026 మొదలయ్యే వేళ మదనపల్లె అన్నమయ్య జిల్లా కేంద్రమైంది. తుది నోటిఫికేషన్ 2025 డిసెంబర్ 30న వెలువడింది.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 3
+  },
+  {
+   "en": "The tuberculosis hospital at Arogyavaram was started in 1912. A local college gives 1915 as the year of its formal opening. Today it is a general hospital.",
+   "te": "ఆరోగ్యవరంలోని క్షయ ఆసుపత్రి 1912లో మొదలైంది. 1915లో అధికారికంగా ప్రారంభమైందని ఒక స్థానిక కళాశాల చెబుతోంది. ఇప్పుడు అది జనరల్ ఆసుపత్రి.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 4
+  },
+  {
+   "en": "Weavers here make Madanapalle silk sarees, mostly from mulberry silk. Most are sent for sale to Dharmavaram, Kanchipuram and Bengaluru.",
+   "te": "ఇక్కడి నేతన్నలు ఎక్కువగా మల్బరీ పట్టుతో మదనపల్లె పట్టు చీరలు నేస్తారు. వాటిలో ఎక్కువ భాగం ధర్మవరం, కాంచీపురం, బెంగళూరుకు అమ్మకానికి వెళ్తాయి.",
+   "as_of": "2025",
+   "kind": "official",
+   "page": 5
+  },
+  {
+   "en": "A press report of 2022 describes the tomato market here as the largest in Asia, with more than 20,000 farmers.",
+   "te": "ఇక్కడి టమాటా మార్కెట్ ఆసియాలోనే అతి పెద్దదని, 20,000 మందికి పైగా రైతులు ఉన్నారని 2022 నాటి ఒక పత్రికా కథనం చెబుతోంది.",
+   "as_of": "2022",
+   "kind": "reported",
+   "page": 6
+  }
+ ],
+ "projects": [
+  "p:madanapalle-medical-college",
+  "p:madanapalle-pileru-road"
+ ],
+ "tour": [
+  {
+   "title": {
+    "en": "Which crop?",
+    "te": "ఏ పంట?"
+   },
+   "text": {
+    "en": "Which crop goes from Madanapalle to most of the southern states? Tomatoes. The town lies about 695 m above sea level.",
+    "te": "మదనపల్లె నుంచి చాలా దక్షిణాది రాష్ట్రాలకు వెళ్లే పంట ఏది? టమాటా. ఊరు సముద్ర మట్టానికి సుమారు 695 మీటర్ల ఎత్తులో ఉంది."
+   },
+   "at": [
+    78.5045,
+    13.559
+   ],
+   "zoom": 14,
+   "pitch": 50,
+   "bearing": 0,
+   "pages": [
+    0
+   ]
+  },
+  {
+   "title": {
+    "en": "A song in English",
+    "te": "ఇంగ్లిష్‌లో ఒక పాట"
+   },
+   "text": {
+    "en": "Which song did Rabindranath Tagore put into English at this college in 1919? Jana Gana Mana, later the national anthem.",
+    "te": "1919లో రవీంద్రనాథ్ ఠాగూర్ ఈ కళాశాలలో ఏ పాటను ఇంగ్లిష్‌లోకి అనువదించారు? జనగణమన. తర్వాత అదే జాతీయ గీతమైంది."
+   },
+   "at": [
+    78.499,
+    13.5552
+   ],
+   "zoom": 16.4,
+   "pitch": 58,
+   "bearing": 0,
+   "pages": [
+    1
+   ],
+   "spot": "ov:ef30bb00-0c4d-4b5f-9ac2-720baf963bd6"
+  },
+  {
+   "title": {
+    "en": "A philosopher's house",
+    "te": "తత్వవేత్త ఇల్లు"
+   },
+   "text": {
+    "en": "In these narrow streets stands the old house of Jiddu Krishnamurti. The philosopher was born in this town.",
+    "te": "ఈ ఇరుకు వీధుల్లో జిడ్డు కృష్ణమూర్తి పాత ఇల్లు ఉంది. ఆ తత్వవేత్త పుట్టింది ఈ ఊరిలోనే."
+   },
+   "at": [
+    78.50229,
+    13.55019
+   ],
+   "zoom": 16.6,
+   "pitch": 58,
+   "bearing": 20,
+   "pages": [
+    2
+   ],
+   "spot": "o:n8479004264"
+  },
+  {
+   "title": {
+    "en": "Streets of silk",
+    "te": "పట్టు నేసే వీధులు"
+   },
+   "text": {
+    "en": "What is made behind these doors? In Neerugattuvaripalle hundreds of families weave silk sarees.",
+    "te": "ఈ ఇళ్లలో ఏం తయారవుతుంది? నీరుగట్టువారిపల్లెలో వందల కుటుంబాలు పట్టు చీరలు నేస్తాయి."
+   },
+   "at": [
+    78.49877,
+    13.57188
+   ],
+   "zoom": 16,
+   "pitch": 55,
+   "bearing": -20,
+   "pages": [
+    0
+   ]
+  },
+  {
+   "title": {
+    "en": "Hospital outside the town",
+    "te": "ఊరి బయట ఆసుపత్రి"
+   },
+   "text": {
+    "en": "Why does a hospital stand so far outside? Arogyavaram began in 1912 as a place to treat tuberculosis. Today it is a general hospital.",
+    "te": "ఊరికి ఇంత దూరంగా ఆసుపత్రి ఎందుకు? ఆరోగ్యవరం 1912లో క్షయ చికిత్స కోసం మొదలైంది. ఇప్పుడు అది జనరల్ ఆసుపత్రి."
+   },
+   "at": [
+    78.53033,
+    13.59758
+   ],
+   "zoom": 15.8,
+   "pitch": 55,
+   "bearing": 0,
+   "pages": [
+    4
+   ],
+   "spot": "o:n6576960278"
+  },
+  {
+   "title": {
+    "en": "Up to Horsley Hills",
+    "te": "హార్సిలీ హిల్స్ పైకి"
+   },
+   "text": {
+    "en": "Follow the winding road up to Horsley Hills, north-west of the town. The hills lie at around 1,265 to 1,290 m.",
+    "te": "ఊరికి వాయవ్యంలో ఉన్న హార్సిలీ హిల్స్ పైకి వెళ్లే మెలికల రోడ్డును చూడండి. ఈ కొండలు దాదాపు 1,265 నుంచి 1,290 మీటర్ల ఎత్తులో ఉన్నాయి."
+   },
+   "at": [
+    78.3965,
+    13.6509
+   ],
+   "zoom": 13.4,
+   "pitch": 60,
+   "bearing": -45,
+   "pages": [
+    8
+   ],
+   "spot": "o:n732234962"
+  }
+ ],
+ "ride": {
+  "via": [
+   [
+    78.51191,
+    13.54975
+   ],
+   [
+    78.50605,
+    13.55221
+   ],
+   [
+    78.50889,
+    13.5566
+   ],
+   [
+    78.50739,
+    13.55831
+   ],
+   [
+    78.50501,
+    13.55744
+   ],
+   [
+    78.50272,
+    13.55605
+   ],
+   [
+    78.50109,
+    13.55502
+   ],
+   [
+    78.49979,
+    13.55584
+   ],
+   [
+    78.497,
+    13.5559
+   ]
+  ],
+  "say": [
+   {
+    "at": [
+     78.5117,
+     13.5498
+    ],
+    "en": "MLL Hospital is close by",
+    "te": "దగ్గర్లోనే ఎంఎల్ఎల్ ఆసుపత్రి"
+   },
+   {
+    "at": [
+     78.50605,
+     13.55221
+    ],
+    "en": "Three main roads meet",
+    "te": "మూడు ప్రధాన రోడ్లు కలిసే చోటు"
+   },
+   {
+    "at": [
+     78.50889,
+     13.5566
+    ],
+    "en": "Main road to the bus stand",
+    "te": "బస్టాండ్‌కు వెళ్లే ప్రధాన రోడ్డు"
+   },
+   {
+    "at": [
+     78.5074,
+     13.5583
+    ],
+    "en": "RTC bus stand; Komati Cheruvu to the right",
+    "te": "ఆర్టీసీ బస్టాండ్; కుడి వైపు కోమటి చెరువు"
+   },
+   {
+    "at": [
+     78.50493,
+     13.5574
+    ],
+    "en": "Zilla Parishad High School",
+    "te": "జిల్లా పరిషత్ ఉన్నత పాఠశాల"
+   },
+   {
+    "at": [
+     78.5011,
+     13.55502
+    ],
+    "en": "Government Hospital",
+    "te": "ప్రభుత్వ ఆసుపత్రి"
+   },
+   {
+    "at": [
+     78.499,
+     13.5558
+    ],
+    "en": "Besant Theosophical College",
+    "te": "బీసెంట్ థియోసాఫికల్ కళాశాల"
+   }
+  ]
+ },
+ "pages": [
+  {
+   "title": "Madanapalle",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Madanapalle",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Besant Theosophical College",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Besant_Theosophical_College",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "About Madanapalle",
+   "publisher": "Aditya College of Engineering, Madanapalle",
+   "url": "https://acem.ac.in/about-madanapalle/",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Annamayya district",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Annamayya_district",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Arogyavaram",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Arogyavaram",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Madanapalle Handloom Silk Sarees",
+   "publisher": "Annamayya District, Government of Andhra Pradesh (archived copy)",
+   "url": "https://web.archive.org/web/20251214014724/https://annamayya.ap.gov.in/madanapalle-silk-sarees/",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Madanapalle tomato market losing its sheen?",
+   "publisher": "The Hindu (on inkl)",
+   "url": "https://inkl.com/news/madanapalle-tomato-market-losing-its-sheen",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Madanapalle Institute of Technology and Science",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Madanapalle_Institute_of_Technology_and_Science",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Horsley Hills",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Horsley_Hills",
+   "opened": "2026-12-31"
+  }
+ ],
+ "mistakes": [
+  {
+   "for": "telugu",
+   "at": [
+    78.49877,
+    13.57188
+   ],
+   "what": "Map name 'Nirugattupalle'; right is Neerugattuvaripalle (short: Neerugattupalle)."
+  },
+  {
+   "for": "far",
+   "at": [
+    78.50149,
+    13.55582
+   ],
+   "what": "The signs of the two projects (approximate positions) lie on the town name and hide it at zoom 14."
+  },
+  {
+   "for": "near",
+   "at": [
+    78.50701,
+    13.55978
+   ],
+   "what": "Komati Cheruvu, a tank, carries a factory-like sign at zoom 14; right is a water sign."
+  }
+ ]
+}

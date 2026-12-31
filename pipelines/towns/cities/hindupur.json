@@ -1,0 +1,568 @@
+{
+ "places": [
+  {
+   "id": "o:n1435161926",
+   "en": "Hindupur railway station",
+   "te": "హిందూపురం రైల్వే స్టేషన్",
+   "k": "rail",
+   "at": [
+    77.49994,
+    13.81878
+   ]
+  },
+  {
+   "id": "o:n10833352181",
+   "en": "APSRTC bus station",
+   "te": "ఆర్టీసీ బస్టాండ్",
+   "k": "bus",
+   "at": [
+    77.4967,
+    13.83545
+   ]
+  },
+  {
+   "id": "o:w316180680",
+   "en": "Old bus stand (Parigi bus stand)",
+   "te": "పాత బస్టాండ్ (పరిగి బస్టాండ్)",
+   "k": "bus",
+   "at": [
+    77.49244,
+    13.83121
+   ]
+  },
+  {
+   "id": "o:w1151949339",
+   "en": "Government Hospital",
+   "te": "ప్రభుత్వ ఆసుపత్రి",
+   "k": "health",
+   "at": [
+    77.49188,
+    13.83282
+   ]
+  },
+  {
+   "id": "o:w1486454257",
+   "en": "Guddam Ranganatha Swamy Temple",
+   "te": "గుడ్డం రంగనాథస్వామి ఆలయం",
+   "k": "worship",
+   "at": [
+    77.50506,
+    13.83026
+   ]
+  },
+  {
+   "id": "o:w1486454255",
+   "en": "Government Polytechnic Women's College",
+   "te": "ప్రభుత్వ మహిళా పాలిటెక్నిక్ కళాశాల",
+   "k": "learn",
+   "at": [
+    77.50377,
+    13.83147
+   ]
+  },
+  {
+   "id": "o:w736446765",
+   "en": "Chinmaya Vidyalaya",
+   "te": "చిన్మయ విద్యాలయ",
+   "k": "learn",
+   "at": [
+    77.50516,
+    13.82211
+   ]
+  },
+  {
+   "id": "c:hindupur-lepakshi-road-roundabout",
+   "en": "Lepakshi Road roundabout",
+   "te": "లేపాక్షి రోడ్ రౌండ్‌అబౌట్",
+   "k": "circle",
+   "at": [
+    77.49926,
+    13.82275
+   ],
+   "page": "src:osm"
+  },
+  {
+   "id": "c:hindupur-old-bus-stand-crossing",
+   "en": "Penukonda Road crossing, old bus stand",
+   "te": "పెనుకొండ రోడ్ కూడలి, పాత బస్టాండ్",
+   "k": "circle",
+   "at": [
+    77.49318,
+    13.83164
+   ],
+   "page": "src:osm"
+  },
+  {
+   "id": "c:hindupur-rail-underbridge",
+   "en": "Railway underbridge, Lepakshi Road",
+   "te": "రైల్వే అండర్‌బ్రిడ్జి, లేపాక్షి రోడ్",
+   "k": "road",
+   "at": [
+    77.50082,
+    13.82228
+   ],
+   "page": "src:osm"
+  },
+  {
+   "id": "c:hindupur-penna-bridge",
+   "en": "Penna bridge",
+   "te": "పెన్నా వంతెన",
+   "k": "road",
+   "at": [
+    77.48252,
+    13.8504
+   ],
+   "page": "src:osm"
+  },
+  {
+   "id": "o:w1151949342",
+   "en": "Industrial area by the station",
+   "te": "స్టేషన్ దగ్గరి పారిశ్రామిక ప్రాంతం",
+   "k": "work",
+   "at": [
+    77.49829,
+    13.81446
+   ],
+   "page": "src:osm"
+  },
+  {
+   "id": "o:w1024337926",
+   "en": "Super Spinning Mills, Kotnur",
+   "te": "సూపర్ స్పిన్నింగ్ మిల్స్, కొట్నూరు",
+   "k": "work",
+   "at": [
+    77.52955,
+    13.86928
+   ],
+   "page": 5,
+   "about": {
+    "en": "The company's second unit; it had 51,840 spindles in 1991.",
+    "te": "కంపెనీ రెండో యూనిట్. 1991లో ఇక్కడ 51,840 కదుళ్లు ఉండేవి."
+   }
+  }
+ ],
+ "quarters": [
+  {
+   "en": "Srikantapuram",
+   "te": "శ్రీకంఠపురం",
+   "at": [
+    77.50463,
+    13.81968
+   ]
+  },
+  {
+   "en": "Suguru",
+   "te": "సూగూరు",
+   "at": [
+    77.48716,
+    13.8056
+   ]
+  },
+  {
+   "en": "Sadlapalli",
+   "te": "సడ్లపల్లి",
+   "at": [
+    77.48745,
+    13.79982
+   ]
+  },
+  {
+   "en": "Nimakampalli",
+   "te": "నిమ్మకంపల్లి",
+   "at": [
+    77.48151,
+    13.82834
+   ]
+  },
+  {
+   "en": "Motukapalli",
+   "te": "మోతుకపల్లి",
+   "at": [
+    77.48207,
+    13.84628
+   ]
+  },
+  {
+   "en": "Sevamandir",
+   "te": "సేవామందిర్",
+   "at": [
+    77.47975,
+    13.85895
+   ]
+  },
+  {
+   "en": "Kotnur",
+   "te": "కొట్నూరు",
+   "at": [
+    77.51851,
+    13.84985
+   ]
+  },
+  {
+   "en": "Kollakunta",
+   "te": "కొల్లకుంట",
+   "at": [
+    77.52169,
+    13.86696
+   ]
+  },
+  {
+   "en": "Balareddipalli",
+   "te": "బాలారెడ్డిపల్లి",
+   "at": [
+    77.49516,
+    13.86701
+   ]
+  },
+  {
+   "en": "Kodigenahalli",
+   "te": "కొడిగెనహళ్లి",
+   "at": [
+    77.47231,
+    13.869
+   ]
+  },
+  {
+   "en": "Pochinapalli",
+   "te": "పోచనపల్లి",
+   "at": [
+    77.47093,
+    13.80343
+   ]
+  }
+ ],
+ "tall": [],
+ "facts": [
+  {
+   "en": "Jaggery, cloth and grain made the trade of Hindupur: so says the Imperial Gazetteer of 1908. The town had 19,575 people in 1901.",
+   "te": "బెల్లం, బట్టలు, ధాన్యం: 1908 నాటి ఇంపీరియల్ గెజిటీర్ ప్రకారం ఇదే హిందూపురం వ్యాపారం. 1901లో ఊరి జనాభా 19,575.",
+   "as_of": "1908",
+   "kind": "official",
+   "page": 3
+  },
+  {
+   "en": "Tamarind from Andhra Pradesh and Karnataka is sold at the market yard. A newspaper called it the biggest tamarind market of Rayalaseema in 2019.",
+   "te": "ఆంధ్రప్రదేశ్, కర్ణాటక చింతపండు ఇక్కడి మార్కెట్ యార్డులో అమ్ముతారు. రాయలసీమలో ఇదే అతిపెద్ద చింతపండు మార్కెట్ అని 2019లో ఒక పత్రిక రాసింది.",
+   "as_of": "2019",
+   "kind": "reported",
+   "page": 2
+  },
+  {
+   "en": "Two railways once met here: the metre gauge line from Guntakal joined the Mysore State Railway at Hindupur.",
+   "te": "ఒకప్పుడు రెండు రైల్వేలు ఇక్కడ కలిసేవి: గుంతకల్లు నుంచి వచ్చిన మీటర్ గేజ్ లైను హిందూపురంలో మైసూరు స్టేట్ రైల్వేతో కలిసేది.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 4
+  },
+  {
+   "en": "The Penna passes the town. Near Hindupur, 82 km from its source, the river Jayamangali joins it.",
+   "te": "పెన్నా నది ఊరి పక్కగా వెళ్తుంది. పుట్టిన చోటు నుంచి 82 కి.మీ. దూరంలో, హిందూపురం దగ్గర, జయమంగళి నది దీనిలో కలుస్తుంది.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 1
+  },
+  {
+   "en": "The story goes that the town is named after Hindu Rao, father of the Maratha general Murari Rao. The municipality dates from 1920.",
+   "te": "మరాఠా సేనాని మురారి రావు తండ్రి హిందూ రావు పేరే ఊరికి వచ్చిందని చెబుతారు. మున్సిపాలిటీ 1920లో ఏర్పడింది.",
+   "as_of": "1920",
+   "kind": "reported",
+   "page": 0
+  }
+ ],
+ "projects": [
+  "p:berger-paints-hindupur",
+  "p:gorantla-hindupur-road"
+ ],
+ "tour": [
+  {
+   "title": {
+    "en": "Whose name is it?",
+    "te": "ఎవరి పేరు ఇది?"
+   },
+   "text": {
+    "en": "Whose name does Hindupur carry? The story says Hindu Rao, father of the Maratha general Murari Rao. The town has had a municipality since 1920.",
+    "te": "హిందూపురానికి ఎవరి పేరు వచ్చింది? మరాఠా సేనాని మురారి రావు తండ్రి హిందూ రావు పేరని చెబుతారు. 1920 నుంచి ఇది మున్సిపాలిటీ."
+   },
+   "at": [
+    77.495,
+    13.8285
+   ],
+   "zoom": 13.8,
+   "pitch": 50,
+   "bearing": -15,
+   "pages": [
+    0
+   ]
+  },
+  {
+   "title": {
+    "en": "Old bus stand",
+    "te": "పాత బస్టాండ్"
+   },
+   "text": {
+    "en": "Find the wide roof between three streets. Beside it is the old bus stand, also called Parigi bus stand. The Government Hospital is just north.",
+    "te": "మూడు వీధుల మధ్య వెడల్పాటి పైకప్పు కనిపెట్టండి. దాని పక్కనే పాత బస్టాండ్, పరిగి బస్టాండ్ అని కూడా అంటారు. కాస్త ఉత్తరాన ప్రభుత్వ ఆసుపత్రి ఉంది."
+   },
+   "at": [
+    77.49244,
+    13.8316
+   ],
+   "zoom": 16.5,
+   "pitch": 55,
+   "bearing": 0,
+   "pages": [
+    "src:osm"
+   ],
+   "spot": "o:w316180680"
+  },
+  {
+   "title": {
+    "en": "Jaggery and tamarind",
+    "te": "బెల్లం, చింతపండు"
+   },
+   "text": {
+    "en": "What did these streets live on? In 1908: jaggery, cloth and grain. Today the town's market yard is known for tamarind from Andhra Pradesh and Karnataka.",
+    "te": "ఈ వీధుల్లో ఏ వ్యాపారం సాగేది? 1908లో బెల్లం, బట్టలు, ధాన్యం. ఇప్పుడు ఊరి మార్కెట్ యార్డు ఆంధ్రప్రదేశ్, కర్ణాటక చింతపండుకు పేరు పొందింది."
+   },
+   "at": [
+    77.4958,
+    13.8272
+   ],
+   "zoom": 16.2,
+   "pitch": 56,
+   "bearing": -35,
+   "pages": [
+    3,
+    2
+   ]
+  },
+  {
+   "title": {
+    "en": "Where two railways met",
+    "te": "రెండు రైల్వేలు కలిసిన చోటు"
+   },
+   "text": {
+    "en": "Follow the tracks to the station. The metre gauge line from Guntakal once met the Mysore State Railway in Hindupur. South of the station lie the long halls of an industrial area.",
+    "te": "పట్టాల వెంట స్టేషన్ వరకు చూడండి. గుంతకల్లు నుంచి వచ్చిన మీటర్ గేజ్ లైను ఒకప్పుడు హిందూపురంలోనే మైసూరు స్టేట్ రైల్వేతో కలిసేది. స్టేషన్‌కు దక్షిణాన పారిశ్రామిక ప్రాంతం పొడవైన షెడ్లు ఉన్నాయి."
+   },
+   "at": [
+    77.49994,
+    13.81878
+   ],
+   "zoom": 16,
+   "pitch": 56,
+   "bearing": 10,
+   "pages": [
+    4,
+    "src:osm"
+   ],
+   "spot": "o:n1435161926"
+  },
+  {
+   "title": {
+    "en": "Temple of Ranganatha",
+    "te": "రంగనాథస్వామి గుడి"
+   },
+   "text": {
+    "en": "Find the bend of the railway. Just north of it stands the Guddam Ranganatha Swamy temple, one of the known temples of the town. The women's polytechnic is its neighbour.",
+    "te": "రైలు పట్టాల మలుపు కనిపెట్టండి. దానికి కాస్త ఉత్తరాన గుడ్డం రంగనాథస్వామి ఆలయం ఉంది. ఊళ్లో పేరున్న గుళ్లలో ఇది ఒకటి. పక్కనే మహిళా పాలిటెక్నిక్ కళాశాల."
+   },
+   "at": [
+    77.50506,
+    13.83026
+   ],
+   "zoom": 16.5,
+   "pitch": 56,
+   "bearing": -20,
+   "pages": [
+    0,
+    "src:osm"
+   ],
+   "spot": "o:w1486454257"
+  },
+  {
+   "title": {
+    "en": "The seasonal river",
+    "te": "వానల్లో పారే నది"
+   },
+   "text": {
+    "en": "Where is the Penna? Here, north-west of the town, under the road bridge. The map also calls it Uttara Pinakini. It is a seasonal river; near Hindupur the Jayamangali joins it.",
+    "te": "పెన్నా ఎక్కడ ఉంది? ఇక్కడే, ఊరికి వాయవ్యాన, రోడ్డు వంతెన కింద. దీన్ని ఉత్తర పినాకిని అని కూడా అంటారు. ఇది వానల మీద ఆధారపడే నది. హిందూపురం దగ్గర జయమంగళి దీనిలో కలుస్తుంది."
+   },
+   "at": [
+    77.48252,
+    13.8504
+   ],
+   "zoom": 15.6,
+   "pitch": 55,
+   "bearing": -30,
+   "pages": [
+    1,
+    "src:osm"
+   ],
+   "spot": "c:hindupur-penna-bridge"
+  }
+ ],
+ "ride": {
+  "via": [
+   [
+    77.4984,
+    13.8391
+   ],
+   [
+    77.4972,
+    13.8367
+   ],
+   [
+    77.4948,
+    13.8343
+   ],
+   [
+    77.4929,
+    13.8307
+   ],
+   [
+    77.4949,
+    13.828
+   ],
+   [
+    77.498,
+    13.8241
+   ],
+   [
+    77.4992,
+    13.8222
+   ],
+   [
+    77.4982,
+    13.819
+   ],
+   [
+    77.498,
+    13.8182
+   ]
+  ],
+  "say": [
+   {
+    "at": [
+     77.4972,
+     13.8367
+    ],
+    "en": "APSRTC bus station on the left",
+    "te": "ఎడమ వైపు ఆర్టీసీ బస్టాండ్"
+   },
+   {
+    "at": [
+     77.4937,
+     13.8326
+    ],
+    "en": "Penukonda Road; the Government Hospital is to the right",
+    "te": "పెనుకొండ రోడ్డు; కుడి వైపు ప్రభుత్వ ఆసుపత్రి"
+   },
+   {
+    "at": [
+     77.4929,
+     13.8307
+    ],
+    "en": "Old bus stand",
+    "te": "పాత బస్టాండ్"
+   },
+   {
+    "at": [
+     77.4964,
+     13.8261
+    ],
+    "en": "Through the middle of the town",
+    "te": "ఊరి మధ్య నుంచి"
+   },
+   {
+    "at": [
+     77.49926,
+     13.82275
+    ],
+    "en": "Lepakshi Road roundabout; the railway underbridge is to the left",
+    "te": "లేపాక్షి రోడ్ రౌండ్‌అబౌట్; ఎడమ వైపు రైల్వే అండర్‌బ్రిడ్జి"
+   },
+   {
+    "at": [
+     77.498,
+     13.8183
+    ],
+    "en": "The railway station is to the left",
+    "te": "ఎడమ వైపు రైల్వే స్టేషన్"
+   }
+  ]
+ },
+ "pages": [
+  {
+   "title": "Hindupur",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Hindupur",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Penna River",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Penna_River",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Anantapur: tamarind farmers incur losses with price fluctuation",
+   "publisher": "Deccan Chronicle",
+   "url": "https://www.deccanchronicle.com/amp/nation/current-affairs/070219/anantapur-tamarind-farmers-incur-losses-with-price-fluctuation.html",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "The Imperial Gazetteer of India, volume XIII (1908), article Hindupur",
+   "publisher": "Clarendon Press, Oxford (scan at the Internet Archive)",
+   "url": "https://archive.org/stream/imperialgazettee13greauoft/imperialgazettee13greauoft_djvu.txt",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Guntakal-Mysore Frontier Railway",
+   "publisher": "FIBIS wiki, Families in British India Society",
+   "url": "https://wiki.fibis.org/w/Guntakal-Mysore_Frontier_Railway",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Super Spinning Mills Ltd., company history",
+   "publisher": "Goodreturns",
+   "url": "https://www.goodreturns.in/company/super-spinning-mills/history.html",
+   "opened": "2026-12-31"
+  }
+ ],
+ "mistakes": [
+  {
+   "for": "near",
+   "at": [
+    77.50082,
+    13.82228
+   ],
+   "what": "The Lepakshi road is drawn across the top of the rails. The map has the railway on the bridge (w108339079, bridge=yes, layer=1) and the road below."
+  },
+  {
+   "for": "telugu",
+   "at": [
+    77.52955,
+    13.86928
+   ],
+   "what": "Map spelling 'Kollakunta Super Spiing Mills'; right is Super Spinning Mills."
+  },
+  {
+   "for": "near",
+   "at": [
+    77.49,
+    13.83
+   ],
+   "what": "SBVV Jr & Degree College is in the search twice (two ov: ids, at 77.49,13.83 and 77.4938,13.8333); the first is only the rounded middle of the town."
+  },
+  {
+   "for": "far",
+   "at": [
+    77.49,
+    13.83
+   ],
+   "what": "The pin of Berger Paints stands on the rounded middle of the town; the position of the factory is unknown (approximate)."
+  }
+ ]
+}

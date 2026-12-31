@@ -1,0 +1,834 @@
+{
+ "places": [
+  {
+   "id": "o:w1063494651",
+   "en": "Tenali Junction",
+   "k": "rail",
+   "at": [
+    80.64055,
+    16.24179
+   ],
+   "te": "తెనాలి జంక్షన్"
+  },
+  {
+   "id": "o:n10833811943",
+   "en": "APSRTC bus stand",
+   "k": "bus",
+   "at": [
+    80.64433,
+    16.24455
+   ],
+   "te": "ఆర్టీసీ బస్టాండ్"
+  },
+  {
+   "id": "o:n2524027668",
+   "en": "Chinnaravuru railway station",
+   "k": "rail",
+   "at": [
+    80.6563,
+    16.22382
+   ],
+   "te": "చినరావూరు రైల్వే స్టేషన్"
+  },
+  {
+   "id": "o:n936682055",
+   "en": "Gandhi Chowk",
+   "k": "circle",
+   "at": [
+    80.64958,
+    16.23811
+   ],
+   "te": "గాంధీ చౌక్"
+  },
+  {
+   "id": "c:tenali-shivaji-chowk",
+   "en": "Shivaji Junction",
+   "k": "circle",
+   "at": [
+    80.652571,
+    16.238626
+   ],
+   "te": "శివాజీ జంక్షన్",
+   "page": "src:osm"
+  },
+  {
+   "id": "o:n936693247",
+   "en": "Ranarang Chowk, martyrs' memorial",
+   "k": "sight",
+   "at": [
+    80.64329,
+    16.23796
+   ],
+   "te": "రణరంగ చౌక్, అమరవీరుల స్థూపాలు",
+   "about": {
+    "en": "Seven pillars recall the seven people killed by police fire on 12 August 1942.",
+    "te": "1942 ఆగస్టు 12న పోలీసు కాల్పుల్లో చనిపోయిన ఏడుగురి గుర్తుగా ఇక్కడ ఏడు స్తంభాలు ఉన్నాయి."
+   },
+   "page": 4
+  },
+  {
+   "id": "o:w204616754",
+   "en": "Tenali Municipal Complex",
+   "k": "office",
+   "at": [
+    80.64531,
+    16.23834
+   ],
+   "te": "తెనాలి మున్సిపల్ కాంప్లెక్స్"
+  },
+  {
+   "id": "o:w748807858",
+   "en": "Vegetable market",
+   "k": "market",
+   "at": [
+    80.64513,
+    16.23744
+   ],
+   "te": "కూరగాయల మార్కెట్"
+  },
+  {
+   "id": "o:w884274590",
+   "en": "Rythu Bazaar",
+   "k": "market",
+   "at": [
+    80.65406,
+    16.23833
+   ],
+   "te": "రైతు బజార్"
+  },
+  {
+   "id": "o:n4344118608",
+   "en": "Agricultural market yard",
+   "k": "market",
+   "at": [
+    80.63077,
+    16.24129
+   ],
+   "te": "వ్యవసాయ మార్కెట్ యార్డు"
+  },
+  {
+   "id": "o:w540203253",
+   "en": "Government Hospital",
+   "k": "health",
+   "at": [
+    80.63129,
+    16.24455
+   ],
+   "te": "ప్రభుత్వ ఆసుపత్రి"
+  },
+  {
+   "id": "o:w875666875",
+   "en": "Old Government Hospital",
+   "k": "health",
+   "at": [
+    80.65154,
+    16.23784
+   ],
+   "te": "పాత ప్రభుత్వ ఆసుపత్రి"
+  },
+  {
+   "id": "o:w309032044",
+   "en": "Vaikuntapuram Venkateswara Temple",
+   "k": "worship",
+   "at": [
+    80.64884,
+    16.22745
+   ],
+   "te": "వైకుంఠపురం వేంకటేశ్వర స్వామి ఆలయం",
+   "about": {
+    "en": "Developed in 1961; the idols were installed in 1972.",
+    "te": "1961లో ఆలయాన్ని అభివృద్ధి చేశారు; 1972లో విగ్రహాలను ప్రతిష్ఠించారు."
+   },
+   "page": 7
+  },
+  {
+   "id": "ov:7cd7d5fc-8e96-4861-88a4-825e15794ac2",
+   "en": "Panchamukha Anjaneya Swamy Temple",
+   "k": "worship",
+   "at": [
+    80.6505,
+    16.2339
+   ],
+   "te": "పంచముఖ ఆంజనేయ స్వామి ఆలయం"
+  },
+  {
+   "id": "ov:1476fefd-ce0b-4ce4-8a2d-5dacbb93accf",
+   "en": "Kanyaka Parameswari Temple",
+   "k": "worship",
+   "at": [
+    80.6494,
+    16.2361
+   ],
+   "te": "కన్యకా పరమేశ్వరి ఆలయం"
+  },
+  {
+   "id": "o:w309031286",
+   "en": "Chinaravuru Park",
+   "k": "park",
+   "at": [
+    80.65219,
+    16.22671
+   ],
+   "te": "చినరావూరు పార్కు",
+   "about": {
+    "en": "Also called Satyanarayana UDA Lake Park.",
+    "te": "దీన్ని సత్యనారాయణ ఉడా లేక్ పార్కు అని కూడా అంటారు."
+   },
+   "page": 0
+  },
+  {
+   "id": "o:w868317130",
+   "en": "Kavi Raja Park",
+   "k": "park",
+   "at": [
+    80.65237,
+    16.24022
+   ],
+   "te": "కవిరాజ పార్కు"
+  },
+  {
+   "id": "o:w1569783061",
+   "en": "Swarna Andhra Park",
+   "k": "park",
+   "at": [
+    80.64279,
+    16.2522
+   ],
+   "te": "స్వర్ణాంధ్ర పార్కు"
+  },
+  {
+   "id": "o:w309949689",
+   "en": "Chakali Cheruvu (tank)",
+   "k": "water",
+   "at": [
+    80.64913,
+    16.24194
+   ],
+   "te": "చాకలి చెరువు"
+  },
+  {
+   "id": "o:w667126481",
+   "en": "Indoor stadium",
+   "k": "stadium",
+   "at": [
+    80.63319,
+    16.24766
+   ],
+   "te": "ఇండోర్ స్టేడియం"
+  },
+  {
+   "id": "o:w80252275",
+   "en": "VSR & NVR College",
+   "k": "learn",
+   "at": [
+    80.64361,
+    16.25018
+   ],
+   "te": "వీఎస్‌ఆర్ అండ్ ఎన్‌వీఆర్ కళాశాల",
+   "about": {
+    "en": "Set up in 1951.",
+    "te": "1951లో ఏర్పాటైంది."
+   },
+   "page": 9
+  },
+  {
+   "id": "o:n4343924900",
+   "en": "JMJ College for Women",
+   "k": "learn",
+   "at": [
+    80.61776,
+    16.24036
+   ],
+   "te": "జేఎంజే మహిళా కళాశాల"
+  },
+  {
+   "id": "o:w309031189",
+   "en": "Taluk Junior College",
+   "k": "learn",
+   "at": [
+    80.65285,
+    16.23252
+   ],
+   "te": "తాలూకా జూనియర్ కళాశాల"
+  },
+  {
+   "id": "o:w223374957",
+   "en": "Koganti Sivaiah High School",
+   "k": "learn",
+   "at": [
+    80.63726,
+    16.24014
+   ],
+   "te": "కోగంటి శివయ్య హైస్కూల్"
+  },
+  {
+   "id": "o:w878587817",
+   "en": "NTR Kalavedika",
+   "k": "hall",
+   "at": [
+    80.65321,
+    16.2358
+   ],
+   "te": "ఎన్టీఆర్ కళావేదిక"
+  },
+  {
+   "id": "o:w780200367",
+   "en": "Lakshmi Theatre",
+   "k": "hall",
+   "at": [
+    80.64571,
+    16.24348
+   ],
+   "te": "లక్ష్మి థియేటర్"
+  },
+  {
+   "id": "o:w878588199",
+   "en": "Pemmasani Theatre",
+   "k": "hall",
+   "at": [
+    80.64966,
+    16.23476
+   ],
+   "te": "పెమ్మసాని థియేటర్"
+  },
+  {
+   "id": "o:w309031938",
+   "en": "Venus Theatre",
+   "k": "hall",
+   "at": [
+    80.64953,
+    16.23607
+   ],
+   "te": "వీనస్ థియేటర్"
+  },
+  {
+   "id": "o:w900399425",
+   "en": "Goutham Grand Hotel",
+   "k": "hall",
+   "at": [
+    80.64239,
+    16.2396
+   ],
+   "te": "గౌతమ్ గ్రాండ్ హోటల్"
+  },
+  {
+   "id": "o:n8173470878",
+   "en": "NTR Statue",
+   "k": "sight",
+   "at": [
+    80.65155,
+    16.24175
+   ],
+   "te": "ఎన్టీఆర్ విగ్రహం"
+  }
+ ],
+ "quarters": [
+  {
+   "en": "Chenchupet",
+   "te": "చెంచుపేట",
+   "at": [
+    80.63778,
+    16.24041
+   ]
+  },
+  {
+   "en": "Morrispet",
+   "te": "మారీసుపేట",
+   "at": [
+    80.6428,
+    16.2374
+   ]
+  },
+  {
+   "en": "Kothapet",
+   "te": "కొత్తపేట",
+   "at": [
+    80.6513,
+    16.2358
+   ]
+  },
+  {
+   "en": "Ramalingeswarapet",
+   "te": "రామలింగేశ్వరపేట",
+   "at": [
+    80.6509,
+    16.2338
+   ]
+  },
+  {
+   "en": "Ithanagar",
+   "te": "ఐతానగర్",
+   "at": [
+    80.65156,
+    16.25178
+   ]
+  },
+  {
+   "en": "Chinaravuru",
+   "te": "చినరావూరు",
+   "at": [
+    80.65422,
+    16.22461
+   ]
+  },
+  {
+   "en": "Pinapadu",
+   "te": "పినపాడు",
+   "at": [
+    80.63828,
+    16.22323
+   ]
+  },
+  {
+   "en": "Jaggadiguntapalem",
+   "te": "జగ్గడిగుంటపాలెం",
+   "at": [
+    80.65698,
+    16.22184
+   ]
+  },
+  {
+   "en": "Pedaravuru",
+   "te": "పెదరావూరు",
+   "at": [
+    80.65573,
+    16.21347
+   ]
+  },
+  {
+   "en": "Katevaram",
+   "te": "కఠెవరం",
+   "at": [
+    80.63731,
+    16.25977
+   ]
+  },
+  {
+   "en": "Somasundarapalem",
+   "te": "సోమసుందరపాలెం",
+   "at": [
+    80.64041,
+    16.26486
+   ]
+  },
+  {
+   "en": "Autonagar",
+   "te": "ఆటోనగర్",
+   "at": [
+    80.64089,
+    16.27122
+   ]
+  }
+ ],
+ "tall": [],
+ "facts": [
+  {
+   "en": "Three canals of the Krishna run through Tenali. One used to carry boats; the other two water the rice fields.",
+   "te": "తెనాలి మీదుగా మూడు కృష్ణా కాలువలు పారుతాయి. ఒకటి ఒకప్పటి పడవల కాలువ; మిగతా రెండూ వరి పొలాలకు నీరిస్తాయి.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 8
+  },
+  {
+   "en": "Tenali became a municipality in 1909.",
+   "te": "తెనాలి 1909లో మున్సిపాలిటీ అయింది.",
+   "as_of": "1909",
+   "kind": "reported",
+   "page": 0
+  },
+  {
+   "en": "The railway from Guntur through Tenali to Repalle opened in 1916. It crosses the main line to Chennai here.",
+   "te": "గుంటూరు నుంచి తెనాలి మీదుగా రేపల్లెకు రైలు మార్గం 1916లో మొదలైంది. చెన్నై వెళ్లే ప్రధాన మార్గాన్ని ఇది ఇక్కడే దాటుతుంది.",
+   "as_of": "1916",
+   "kind": "reported",
+   "page": 2
+  },
+  {
+   "en": "The Andhra Nataka Kala Parishad, a body for Telugu theatre, was formed in Tenali in 1929.",
+   "te": "తెలుగు నాటక రంగ సంస్థ ఆంధ్ర నాటక కళా పరిషత్ 1929లో తెనాలిలో ఏర్పడింది.",
+   "as_of": "1929",
+   "kind": "reported",
+   "page": 0
+  },
+  {
+   "en": "Sculptors in Tenali make statues from iron scrap. One from 2021 is 14 feet tall.",
+   "te": "తెనాలి శిల్పులు పాత ఇనుముతో విగ్రహాలు చేస్తారు. 2021లో చేసిన ఒక విగ్రహం ఎత్తు 14 అడుగులు.",
+   "as_of": "2021",
+   "kind": "reported",
+   "page": 5
+  }
+ ],
+ "projects": [
+  "p:vijayawada-gudur-third-line",
+  "p:krishna-delta",
+  "p:amaravati-outer-ring-road",
+  "p:burripalem-3d-printed-houses"
+ ],
+ "tour": [
+  {
+   "title": {
+    "en": "Andhra Paris",
+    "te": "ఆంధ్రా ప్యారిస్"
+   },
+   "text": {
+    "en": "Why is Tenali called Andhra Paris? Some say for its three Krishna canals: find them side by side in the picture. Others say for its many stage and film artists.",
+    "te": "తెనాలిని ఆంధ్రా ప్యారిస్ అని ఎందుకంటారు? పక్కపక్కనే పారే మూడు కృష్ణా కాలువల వల్ల అని కొందరు, ఇక్కడి నాటక, సినిమా కళాకారుల వల్ల అని కొందరు అంటారు."
+   },
+   "at": [
+    80.6438,
+    16.2405
+   ],
+   "zoom": 15.2,
+   "pitch": 52,
+   "bearing": -10,
+   "pages": [
+    0,
+    8
+   ]
+  },
+  {
+   "title": {
+    "en": "Where the lines meet",
+    "te": "రైలు మార్గాలు కలిసే చోటు"
+   },
+   "text": {
+    "en": "Tenali Junction: the main line from Vijayawada to Chennai meets the line from Guntur to Repalle, opened in 1916.",
+    "te": "ఇది తెనాలి జంక్షన్. విజయవాడ–చెన్నై ప్రధాన మార్గం, 1916లో మొదలైన గుంటూరు–రేపల్లె మార్గం ఇక్కడ కలుస్తాయి."
+   },
+   "at": [
+    80.64055,
+    16.24179
+   ],
+   "zoom": 16,
+   "pitch": 55,
+   "bearing": -20,
+   "pages": [
+    1,
+    2,
+    3
+   ],
+   "spot": "o:w1063494651"
+  },
+  {
+   "title": {
+    "en": "Seven pillars",
+    "te": "ఏడు స్తంభాలు"
+   },
+   "text": {
+    "en": "Ranarang Chowk, 12 August 1942: police fired on people during the Quit India movement, and seven died. Seven pillars stand here in their memory.",
+    "te": "రణరంగ చౌక్, 1942 ఆగస్టు 12: క్విట్ ఇండియా ఉద్యమంలో పోలీసుల కాల్పుల్లో ఏడుగురు చనిపోయారు. వారి గుర్తుగా ఇక్కడ ఏడు స్తంభాలు ఉన్నాయి."
+   },
+   "at": [
+    80.64329,
+    16.23796
+   ],
+   "zoom": 16.7,
+   "pitch": 58,
+   "bearing": 20,
+   "pages": [
+    4
+   ],
+   "spot": "o:n936693247"
+  },
+  {
+   "title": {
+    "en": "The poet's town",
+    "te": "వికటకవి ఊరు"
+   },
+   "text": {
+    "en": "Tenali Ramakrishna, poet at the court of Krishnadevaraya, came from here. His statue stands near the municipal office.",
+    "te": "శ్రీకృష్ణదేవరాయల ఆస్థాన కవి తెనాలి రామకృష్ణుడిది ఈ ఊరే. మున్సిపల్ ఆఫీసు దగ్గర ఆయన విగ్రహం ఉంది."
+   },
+   "at": [
+    80.6453,
+    16.2382
+   ],
+   "zoom": 16.6,
+   "pitch": 58,
+   "bearing": 60,
+   "pages": [
+    0,
+    6
+   ],
+   "spot": "o:w204616754"
+  },
+  {
+   "title": {
+    "en": "A town of theatre",
+    "te": "నాటకాల ఊరు"
+   },
+   "text": {
+    "en": "Around Gandhi Chowk and Kothapet are the cinemas and the NTR Kalavedika stage. The Andhra Nataka Kala Parishad was formed in Tenali in 1929.",
+    "te": "గాంధీ చౌక్, కొత్తపేట చుట్టూ సినిమా హాళ్లు, ఎన్టీఆర్ కళావేదిక ఉన్నాయి. ఆంధ్ర నాటక కళా పరిషత్ 1929లో తెనాలిలోనే ఏర్పడింది."
+   },
+   "at": [
+    80.6514,
+    16.2364
+   ],
+   "zoom": 16.2,
+   "pitch": 55,
+   "bearing": 30,
+   "pages": [
+    0,
+    "src:osm"
+   ],
+   "spot": "o:w878587817"
+  },
+  {
+   "title": {
+    "en": "Vaikuntapuram",
+    "te": "వైకుంఠపురం"
+   },
+   "text": {
+    "en": "At the south end of the town is the Venkateswara temple of Vaikuntapuram. To the east, across the Repalle line, lies Chinaravuru Park with its lake.",
+    "te": "ఊరికి దక్షిణాన వైకుంఠపురం వేంకటేశ్వర స్వామి ఆలయం ఉంది. తూర్పున, రేపల్లె రైలు మార్గం అవతల చెరువుతో చినరావూరు పార్కు ఉంది."
+   },
+   "at": [
+    80.65,
+    16.2272
+   ],
+   "zoom": 16,
+   "pitch": 55,
+   "bearing": 20,
+   "pages": [
+    7,
+    "src:osm"
+   ],
+   "spot": "o:w309032044"
+  }
+ ],
+ "ride": {
+  "via": [
+   [
+    80.642092,
+    16.242287
+   ],
+   [
+    80.643747,
+    16.242648
+   ],
+   [
+    80.649723,
+    16.243012
+   ],
+   [
+    80.649582,
+    16.238111
+   ],
+   [
+    80.650098,
+    16.235358
+   ],
+   [
+    80.647468,
+    16.235331
+   ],
+   [
+    80.645143,
+    16.235594
+   ],
+   [
+    80.644397,
+    16.237883
+   ],
+   [
+    80.643374,
+    16.237828
+   ]
+  ],
+  "say": [
+   {
+    "at": [
+     80.6423,
+     16.2423
+    ],
+    "en": "From the station towards Prakasam Road",
+    "te": "స్టేషన్ నుంచి ప్రకాశం రోడ్డు వైపు"
+   },
+   {
+    "at": [
+     80.644,
+     16.2427
+    ],
+    "en": "Over the canals",
+    "te": "కాలువల మీదుగా"
+   },
+   {
+    "at": [
+     80.647,
+     16.2428
+    ],
+    "en": "Prakasam Road",
+    "te": "ప్రకాశం రోడ్డు"
+   },
+   {
+    "at": [
+     80.64965,
+     16.242
+    ],
+    "en": "Nehru Road; the tank Chakali Cheruvu is on the right",
+    "te": "నెహ్రూ రోడ్డు; కుడి వైపు చాకలి చెరువు"
+   },
+   {
+    "at": [
+     80.64958,
+     16.23811
+    ],
+    "en": "Gandhi Chowk",
+    "te": "గాంధీ చౌక్"
+   },
+   {
+    "at": [
+     80.6499,
+     16.236
+    ],
+    "en": "Bose Road and its cinemas",
+    "te": "బోస్ రోడ్డు, సినిమా హాళ్లు"
+   },
+   {
+    "at": [
+     80.64747,
+     16.23533
+    ],
+    "en": "Towards the canals again",
+    "te": "మళ్లీ కాలువల వైపు"
+   },
+   {
+    "at": [
+     80.6447,
+     16.2371
+    ],
+    "en": "Vegetable market",
+    "te": "కూరగాయల మార్కెట్"
+   },
+   {
+    "at": [
+     80.6434,
+     16.23783
+    ],
+    "en": "Ranarang Chowk, the martyrs' memorial",
+    "te": "రణరంగ చౌక్, అమరవీరుల స్థూపాలు"
+   }
+  ]
+ },
+ "pages": [
+  {
+   "title": "Tenali",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Tenali",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Tenali Junction railway station",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Tenali_Junction_railway_station",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Tenali-Repalle branch line",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Tenali%E2%80%93Repalle_branch_line",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Guntur-Tenali section",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Guntur%E2%80%93Tenali_section",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Tenali people to remember its seven martyrs today",
+   "publisher": "Deccan Chronicle",
+   "url": "https://www.deccanchronicle.com/amp/nation/politics/120817/tenali-people-to-remember-its-seven-martyrs-today.html",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Tenali metal sculptors craft PM's 14-foot iron statue",
+   "publisher": "Deccan Chronicle",
+   "url": "https://www.deccanchronicle.com/nation/in-other-news/150921/tenali-metal-sculptors-craft-pms-14-foot-iron-statue.html",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Tenali Ramakrishna",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Tenali_Ramakrishna",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Venkateswara Temple, Tenali",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Venkateswara_Temple,_Tenali",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "తెనాలి (Telugu)",
+   "publisher": "Wikimedia contributors",
+   "url": "https://te.wikipedia.org/wiki/%E0%B0%A4%E0%B1%86%E0%B0%A8%E0%B0%BE%E0%B0%B2%E0%B0%BF",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "The building of the college",
+   "publisher": "VSR & NVR College, Tenali",
+   "url": "https://vsrnvr.ac.in/vnvr/building.php",
+   "opened": "2026-12-31"
+  }
+ ],
+ "mistakes": [
+  {
+   "for": "telugu",
+   "at": [
+    80.64329,
+    16.23796
+   ],
+   "what": "Map name 'Amara Virula Stupalu' is the martyrs' memorial at Ranarang Chowk; use that name."
+  },
+  {
+   "for": "telugu",
+   "at": [
+    80.65156,
+    16.25178
+   ],
+   "what": "Quarter: map Telugu ఇతనగర్; people write ఐతానగర్ (from knowledge, no page opened)."
+  },
+  {
+   "for": "telugu",
+   "at": [
+    80.64189,
+    16.24973
+   ],
+   "what": "o:w1335303810 'GANESHA TEMPLE' carries denomination=catholic in the open map; the denomination is wrong."
+  },
+  {
+   "for": "telugu",
+   "at": [
+    80.65233,
+    16.22665
+   ],
+   "what": "Chinaravuru Park is drawn twice (o:w309031286 and o:n12690447067); one name is enough."
+  },
+  {
+   "for": "telugu",
+   "at": [
+    80.6354,
+    16.23968
+   ],
+   "what": "One label with two names joined by a semicolon: 'TTD Function Hall;Rythu Bazaar'."
+  },
+  {
+   "for": "near",
+   "at": [
+    80.65,
+    16.2293
+   ],
+   "what": "Tenali-Repalle railway (single line, in use): at zoom 16 only a grass strip shows between the Vaikuntapuram temple and Chinaravuru Park; no rails seen in the picture. At zoom 14 the line is drawn."
+  },
+  {
+   "for": "far",
+   "at": [
+    80.6509,
+    16.2338
+   ],
+   "what": "Quarter names Ramalingeswarapet and Morrispet (80.6428, 16.2374) do not appear at zoom 15.6: the signs of places beside them take the room. Kothapet does appear."
+  }
+ ]
+}
