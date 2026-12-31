@@ -1,0 +1,74 @@
+[
+ {
+  "n": 0,
+  "url": "https://en.wikipedia.org/wiki/Ichchapuram",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 173920,
+  "text": 15064
+ },
+ {
+  "n": 1,
+  "url": "https://en.wikipedia.org/wiki/Ichchapuram_railway_station",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 397479,
+  "text": 8033
+ },
+ {
+  "n": 2,
+  "url": "https://en.wikipedia.org/wiki/Palasa",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 227109,
+  "text": 20665
+ },
+ {
+  "n": 3,
+  "url": "https://en.wikipedia.org/wiki/Palasa_railway_station",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 190483,
+  "text": 12050
+ },
+ {
+  "n": 4,
+  "url": "https://en.wikipedia.org/wiki/Rajam",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 136043,
+  "text": 10995
+ },
+ {
+  "n": 5,
+  "url": "https://en.wikipedia.org/wiki/GMR_Institute_of_Technology",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 115761,
+  "text": 7599
+ },
+ {
+  "n": 6,
+  "url": "https://en.wikipedia.org/wiki/Amalapuram",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 200917,
+  "text": 18176
+ },
+ {
+  "n": 7,
+  "url": "https://konaseema.ap.gov.in/?p=30963",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 335693,
+  "text": 86283
+ },
+ {
+  "n": 8,
+  "url": "https://en.wikipedia.org/wiki/Mummidivaram",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 122291,
+  "text": 9865
+ }
+]
