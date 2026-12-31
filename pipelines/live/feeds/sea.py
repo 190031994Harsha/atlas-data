@@ -1,7 +1,8 @@
 """Waves along the coast (Open-Meteo marine model) and swell or high-wave alerts of INCOIS for Andhra Pradesh."""
 from __future__ import annotations
 import datetime as dt, gzip, json
-from ..common import FeedError, IST, feed, fetch, fetch_json, iso, unit_named
+from ..common import FeedError, IST, feed, fetch, fetch_json, iso, now, unit_named
+from ..history import span
 
 NAME = "sea"
 EVERY = 55
@@ -64,10 +65,13 @@ def alerts() -> list:
         time = dt.datetime.strptime(r["Issue Date"], "%d-%m-%Y").replace(tzinfo=IST)
         if dt.datetime.now(IST) - time > dt.timedelta(days=3):
             continue
+        during = span(r["Message"])
+        if during and during[1] <= iso(now()):  # INCOIS leaves notices on the list after their end
+            continue
         en, te, x, y, districts = coast; watch = "WATCH" in r["Alert"].upper()
         out.append({"id": f"incois:{en.lower().replace(' ', '-')}:{'swell' if kind is KINDS['SWELL SURGE'] else 'high'}:{time.date()}", "title": {"en": f"{kind[0]} {'watch' if watch else 'alert'}: coast of {en}", "te": f"{te} తీరం: {kind[1]} {'ముందస్తు సూచన' if watch else 'హెచ్చరిక'}"},
                     "text": {"en": r["Message"].strip()}, "time": time.date().isoformat(), "level": {"red": 3, "orange": 2}.get(color, 1), "at": [x, y],
-                    "units": [u for u in map(unit_named, districts) if u], "kind": "alert", "color": color, "by": "src:incois",
+                    "units": [u for u in map(unit_named, districts) if u], "kind": "alert", "color": color, "by": "src:incois", **({"until": during[1]} if during else {}),
                     "url": "https://incois.gov.in/site/services/hwassa.jsp"})
     return out
 

@@ -105,6 +105,16 @@ class Parsers(unittest.TestCase):
         self.assertIsNotNone(news.entry(row("Vizag's Kailasagiri set for new 1.25-km ropeway by 2028", False), False))
         dwaraka = news.entry(row("రేపటి నుంచి ద్వారకా తిరుమల ఆలయంలో దర్శనానికి డ్రెస్ కోడ్"), True); self.assertIsNotNone(dwaraka); self.assertNotIn("at", dwaraka)
 
+    def test_notice_of_the_coast_ends(self):
+        def answer(end):
+            t = common.now().astimezone(common.IST); row = {"STATE": "ANDHRA PRADESH", "District": "KRISHNA", "Alert": "SWELL SURGE WATCH", "Color": "Yellow", "Issue Date": t.strftime("%d-%m-%Y"),
+                "Message": f"Swell waves are forecasted during  17:30 hours on 01-12-2026 to {(t + end).strftime('%H:%M hours on %d-%m-%Y')}. It"}
+            return json.dumps({"HWAJson": "[]", "SSAJson": json.dumps([row])}).encode()
+        import datetime as dt
+        with mock.patch.object(sea, "fetch", lambda *a, **k: answer(dt.timedelta(hours=5))): (i,) = sea.alerts()
+        self.assertGreater(i["until"], common.iso(common.now())); self.assertIn("ముందస్తు సూచన", i["title"]["te"])
+        with mock.patch.object(sea, "fetch", lambda *a, **k: answer(dt.timedelta(hours=-1))): self.assertEqual(sea.alerts(), [])
+
     def test_air_index(self):
         self.assertEqual([air.sub_index(v, air.PM25) for v in (30, 60, 90, 120, 250, 999)], [50, 100, 200, 300, 400, 500])
 
