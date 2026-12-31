@@ -1,0 +1,95 @@
+[
+ {
+  "n": 0,
+  "url": "https://en.wikipedia.org/wiki/Padmavathi_Temple",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 227681,
+  "text": 17854
+ },
+ {
+  "n": 1,
+  "url": "https://en.wikipedia.org/wiki/Kapila_Theertham",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 233596,
+  "text": 18770
+ },
+ {
+  "n": 2,
+  "url": "https://en.wikipedia.org/wiki/Kalyana_Venkateswara_Temple,_Srinivasamangapuram",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 152207,
+  "text": 12508
+ },
+ {
+  "n": 3,
+  "url": "https://en.wikipedia.org/wiki/Kuppam",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 202152,
+  "text": 19593
+ },
+ {
+  "n": 4,
+  "url": "https://en.wikipedia.org/wiki/Sullurpeta",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 167851,
+  "text": 12917
+ },
+ {
+  "n": 5,
+  "url": "https://en.wikipedia.org/wiki/Kodandarama_Temple,_Buchireddipalem",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 101436,
+  "text": 6480
+ },
+ {
+  "n": 6,
+  "url": "https://en.wikipedia.org/wiki/Vedanarayana_Temple,_Nagalapuram",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 128477,
+  "text": 9387
+ },
+ {
+  "n": 7,
+  "url": "https://en.wikipedia.org/wiki/Pallikondeswara_Temple,_Surutupalle",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 105458,
+  "text": 8735
+ },
+ {
+  "n": 8,
+  "url": "https://en.wikipedia.org/wiki/Parasurameswara_Temple,_Gudimallam",
+  "error": "http 404"
+ },
+ {
+  "n": 9,
+  "url": "https://en.wikipedia.org/wiki/Bhairavakona",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 118842,
+  "text": 7971
+ },
+ {
+  "n": 10,
+  "url": "https://en.wikipedia.org/wiki/Jonnawada",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 131677,
+  "text": 7752
+ },
+ {
+  "n": 11,
+  "url": "https://en.wikipedia.org/wiki/Prasanna_Venkateswara_Temple,_Appalayagunta",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 147959,
+  "text": 10980
+ }
+]
