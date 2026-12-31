@@ -1,0 +1,64 @@
+[
+ {
+  "n": 0,
+  "url": "https://en.wikipedia.org/wiki/India_Gate",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 375724,
+  "text": 38796
+ },
+ {
+  "n": 1,
+  "url": "https://delhitourism.gov.in/dt/explore_the_city/india_gate.html",
+  "status": 200,
+  "type": "text/html",
+  "bytes": 14459,
+  "text": 1982
+ },
+ {
+  "n": 2,
+  "url": "https://www.jktdc.co.in/hazratbal-shrine.aspx",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 60980,
+  "text": 5961
+ },
+ {
+  "n": 3,
+  "url": "https://srinagar.nic.in/tourist-place/hazratbal/",
+  "error": "http 404"
+ },
+ {
+  "n": 4,
+  "url": "https://www.jktourism.jk.gov.in/hazratbal",
+  "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+ },
+ {
+  "n": 5,
+  "url": "https://www.britannica.com/topic/Gateway-of-India",
+  "error": "http 403"
+ },
+ {
+  "n": 6,
+  "url": "https://www.britannica.com/topic/India-Gate",
+  "error": "http 403"
+ },
+ {
+  "n": 7,
+  "url": "https://www.britannica.com/place/Hazratbal",
+  "error": "http 403"
+ },
+ {
+  "n": 8,
+  "url": "https://www.maharashtratourism.gov.in/monuments/gateway-of-india/",
+  "error": "http 404"
+ },
+ {
+  "n": 9,
+  "url": "https://en.wikivoyage.org/wiki/Srinagar",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 461917,
+  "text": 46557
+ }
+]
