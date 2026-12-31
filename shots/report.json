@@ -1,0 +1,85 @@
+[
+ {
+  "name": "07-state-phone-te",
+  "ready": false,
+  "errors": [
+   "gave up after 109 s"
+  ]
+ },
+ {
+  "name": "16-godavari-8-night",
+  "ready": true,
+  "readyMs": 5703,
+  "megabytes": 8.84,
+  "kilobytes": {
+   "localhost:4173": 5912,
+   "gibs.earthdata.nasa.gov": 1569,
+   "tiles.maps.eox.at": 407,
+   "tiles.mapterhorn.com": 955
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "CHK0|{\"zoom\":8,\"marks\":16,\"real\":16,\"all\":159,\"groups\":{\"landmarks\":6,\"projects\":6,\"districts\":2,\"sights\":2},\"nameOverBody\":1,\"pairs\":[[\"base-label-city\",\"l:machilipatnam-lighthouse\",[321,481,374,503],[334,491,372,559]]],\"bodyOverBody\":0,\"names\":22,\"by\":{\"base-label-city\":10",
+   "CHK1|,\"units-district-name\":8,\"india-names\":3,\"projects-alone\":1},\"flat\":[[\"projects-pin\",5],[\"projects-alone\",1],[\"projects-district\",2],[\"travel-sights\",2]],\"solid\":7,\"off\":[3,6,38,10,6,19,0,0,0,0,8,0,0,0,0,0],\"missing\":[],\"extra\":[],\"chip\":\"16 of 159 shown \u00b7 list\",\"hid\":f",
+   "CHK2|alse,\"waited\":70234}"
+  ]
+ },
+ {
+  "name": "08-state-day",
+  "ready": false,
+  "errors": [
+   "gave up after 109 s"
+  ]
+ },
+ {
+  "name": "28-vijayawada-12",
+  "ready": true,
+  "readyMs": 4444,
+  "megabytes": 7.21,
+  "kilobytes": {
+   "localhost:4173": 5772,
+   "gibs.earthdata.nasa.gov": 26,
+   "tiles.maps.eox.at": 452,
+   "tiles.mapterhorn.com": 955
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "CHK0|{\"zoom\":12,\"marks\":15,\"real\":15,\"all\":52,\"groups\":{\"landmarks\":1,\"projects\":5,\"places\":4,\"sights\":5},\"nameOverBody\":0,\"pairs\":[],\"bodyOverBody\":0,\"names\":47,\"by\":{\"base-label-city\":1,\"base-label-town\":2,\"solid-names\":1,\"travel-sights\":3,\"base-label-village\":29,\"base-lab",
+   "CHK1|el-shield\":6,\"projects-pin\":1,\"places\":4},\"flat\":[[\"projects-pin\",3],[\"projects-alone\",2],[\"travel-sights\",5],[\"places\",4]],\"solid\":3,\"off\":[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],\"missing\":[],\"extra\":[],\"chip\":\"15 of 52 shown \u00b7 list\",\"hid\":false,\"waited\":31065}"
+  ]
+ },
+ {
+  "name": "13-north-coast-8",
+  "ready": true,
+  "readyMs": 6939,
+  "megabytes": 8.31,
+  "kilobytes": {
+   "localhost:4173": 6165,
+   "gibs.earthdata.nasa.gov": 286,
+   "tiles.maps.eox.at": 482,
+   "tiles.mapterhorn.com": 1376
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "CHK0|{\"zoom\":8,\"marks\":16,\"real\":16,\"all\":90,\"groups\":{\"landmarks\":6,\"projects\":7,\"districts\":1,\"sights\":2},\"nameOverBody\":0,\"pairs\":[],\"bodyOverBody\":0,\"names\":15,\"by\":{\"base-label-city\":4,\"solid-names\":3,\"units-district-name\":3,\"india-names\":5},\"flat\":[[\"projects-pin\",7],[",
+   "CHK1|\"projects-district\",1],[\"travel-sights\",2]],\"solid\":6,\"off\":[1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0],\"missing\":[],\"extra\":[],\"chip\":\"16 of 90 shown \u00b7 list\",\"hid\":false,\"waited\":42019}"
+  ]
+ },
+ {
+  "name": "15-rayalaseema-8",
+  "ready": true,
+  "readyMs": 4584,
+  "megabytes": 8.63,
+  "kilobytes": {
+   "localhost:4173": 6603,
+   "gibs.earthdata.nasa.gov": 322,
+   "tiles.maps.eox.at": 597,
+   "tiles.mapterhorn.com": 1110
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "CHK0|{\"zoom\":8,\"marks\":16,\"real\":16,\"all\":211,\"groups\":{\"landmarks\":6,\"projects\":6,\"districts\":2,\"sights\":2},\"nameOverBody\":0,\"pairs\":[],\"bodyOverBody\":0,\"names\":57,\"by\":{\"base-label-city\":23,\"solid-names\":6,\"units-district-name\":10,\"india-names\":14,\"base-label-shield\":4},\"f",
+   "CHK1|lat\":[[\"projects-pin\",4],[\"projects-alone\",2],[\"projects-district\",2],[\"travel-sights\",2]],\"solid\":8,\"off\":[0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,1],\"missing\":[],\"extra\":[],\"chip\":\"16 of 211 shown \u00b7 list\",\"hid\":false,\"waited\":63678}"
+  ]
+ }
+]
