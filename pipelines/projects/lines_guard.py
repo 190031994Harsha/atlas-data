@@ -3,8 +3,7 @@
     python -m pipelines.projects.lines_guard work/raw.osm.pbf KEY.pem hand/answer.cms
 
 Runs only in a job of GitHub (`spare-2.yml` of the branch), because the areas come from the raw extract and stay in memory. The answer is encrypted for the
-machine that asked: which project was refused is written nowhere in the open, neither in the log nor on the branch. lines.py then leaves the project out with
-the same plain words as others ("course not drawn").
+machine that asked: which project was refused is written nowhere in the open, neither in the log nor on the branch. Such a project then gets `out` in its entry.
 """
 import json, subprocess, sys
 from pathlib import Path

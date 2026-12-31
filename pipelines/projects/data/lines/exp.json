@@ -1,0 +1,1688 @@
+{
+ "blr-vijayawada-1": {
+  "result": "course",
+  "net": "road",
+  "refs": [
+   "NH544G"
+  ],
+  "names": [
+   "Bengaluru - Vijayawada Expressway"
+  ],
+  "cut": [
+   0,
+   24.3
+  ],
+  "chain_km": 343.24,
+  "note": "The whole new road is in the map; its 342.7 km fit the 343.24 km of the paper, so the kilometres of the paper give the ends of the package.",
+  "legs": [
+   [
+    {
+     "at": [
+      77.712685,
+      13.884588
+     ],
+     "en": "Kodur, junction with NH-44",
+     "osm": "way/215053643"
+    },
+    {
+     "at": [
+      80.047863,
+      15.834856
+     ],
+     "en": "Muppavaram, junction with NH-16",
+     "osm": "way/103422501"
+    }
+   ]
+  ],
+  "length_km": 24.3,
+  "length_from": "official_name",
+  "by": "exp",
+  "checked_by": ""
+ },
+ "blr-vijayawada-2": {
+  "result": "course",
+  "net": "road",
+  "refs": [
+   "NH544G"
+  ],
+  "names": [
+   "Bengaluru - Vijayawada Expressway"
+  ],
+  "cut": [
+   24.3,
+   45.7
+  ],
+  "chain_km": 343.24,
+  "note": "The whole new road is in the map; its 342.7 km fit the 343.24 km of the paper, so the kilometres of the paper give the ends of the package.",
+  "legs": [
+   [
+    {
+     "at": [
+      77.712685,
+      13.884588
+     ],
+     "en": "Kodur, junction with NH-44",
+     "osm": "way/215053643"
+    },
+    {
+     "at": [
+      80.047863,
+      15.834856
+     ],
+     "en": "Muppavaram, junction with NH-16",
+     "osm": "way/103422501"
+    }
+   ]
+  ],
+  "length_km": 21.4,
+  "length_from": "official_name",
+  "by": "exp",
+  "checked_by": ""
+ },
+ "blr-vijayawada-3": {
+  "result": "course",
+  "net": "road",
+  "refs": [
+   "NH544G"
+  ],
+  "names": [
+   "Bengaluru - Vijayawada Expressway"
+  ],
+  "cut": [
+   45.7,
+   72
+  ],
+  "chain_km": 343.24,
+  "note": "The whole new road is in the map; its 342.7 km fit the 343.24 km of the paper, so the kilometres of the paper give the ends of the package.",
+  "legs": [
+   [
+    {
+     "at": [
+      77.712685,
+      13.884588
+     ],
+     "en": "Kodur, junction with NH-44",
+     "osm": "way/215053643"
+    },
+    {
+     "at": [
+      80.047863,
+      15.834856
+     ],
+     "en": "Muppavaram, junction with NH-16",
+     "osm": "way/103422501"
+    }
+   ]
+  ],
+  "length_km": 26.3,
+  "length_from": "official_name",
+  "by": "exp",
+  "checked_by": ""
+ },
+ "blr-vijayawada-4": {
+  "result": "course",
+  "net": "road",
+  "refs": [
+   "NH544G"
+  ],
+  "names": [
+   "Bengaluru - Vijayawada Expressway"
+  ],
+  "cut": [
+   72,
+   96.3
+  ],
+  "chain_km": 343.24,
+  "note": "The whole new road is in the map; its 342.7 km fit the 343.24 km of the paper, so the kilometres of the paper give the ends of the package.",
+  "legs": [
+   [
+    {
+     "at": [
+      77.712685,
+      13.884588
+     ],
+     "en": "Kodur, junction with NH-44",
+     "osm": "way/215053643"
+    },
+    {
+     "at": [
+      80.047863,
+      15.834856
+     ],
+     "en": "Muppavaram, junction with NH-16",
+     "osm": "way/103422501"
+    }
+   ]
+  ],
+  "length_km": 24.3,
+  "length_from": "official_name",
+  "by": "exp",
+  "checked_by": ""
+ },
+ "blr-vijayawada-5": {
+  "result": "course",
+  "net": "road",
+  "refs": [
+   "NH544G"
+  ],
+  "names": [
+   "Bengaluru - Vijayawada Expressway"
+  ],
+  "cut": [
+   96.3,
+   129
+  ],
+  "chain_km": 343.24,
+  "note": "The whole new road is in the map; its 342.7 km fit the 343.24 km of the paper, so the kilometres of the paper give the ends of the package.",
+  "legs": [
+   [
+    {
+     "at": [
+      77.712685,
+      13.884588
+     ],
+     "en": "Kodur, junction with NH-44",
+     "osm": "way/215053643"
+    },
+    {
+     "at": [
+      80.047863,
+      15.834856
+     ],
+     "en": "Muppavaram, junction with NH-16",
+     "osm": "way/103422501"
+    }
+   ]
+  ],
+  "length_km": 32.7,
+  "length_from": "official_name",
+  "by": "exp",
+  "checked_by": ""
+ },
+ "blr-vijayawada-6": {
+  "result": "course",
+  "net": "road",
+  "refs": [
+   "NH544G"
+  ],
+  "names": [
+   "Bengaluru - Vijayawada Expressway"
+  ],
+  "cut": [
+   129,
+   160
+  ],
+  "chain_km": 343.24,
+  "note": "The whole new road is in the map; its 342.7 km fit the 343.24 km of the paper, so the kilometres of the paper give the ends of the package.",
+  "legs": [
+   [
+    {
+     "at": [
+      77.712685,
+      13.884588
+     ],
+     "en": "Kodur, junction with NH-44",
+     "osm": "way/215053643"
+    },
+    {
+     "at": [
+      80.047863,
+      15.834856
+     ],
+     "en": "Muppavaram, junction with NH-16",
+     "osm": "way/103422501"
+    }
+   ]
+  ],
+  "length_km": 31,
+  "length_from": "official_name",
+  "by": "exp",
+  "checked_by": ""
+ },
+ "blr-vijayawada-7": {
+  "result": "course",
+  "net": "road",
+  "refs": [
+   "NH544G"
+  ],
+  "names": [
+   "Bengaluru - Vijayawada Expressway"
+  ],
+  "cut": [
+   160,
+   176
+  ],
+  "chain_km": 343.24,
+  "note": "The whole new road is in the map; its 342.7 km fit the 343.24 km of the paper, so the kilometres of the paper give the ends of the package.",
+  "legs": [
+   [
+    {
+     "at": [
+      77.712685,
+      13.884588
+     ],
+     "en": "Kodur, junction with NH-44",
+     "osm": "way/215053643"
+    },
+    {
+     "at": [
+      80.047863,
+      15.834856
+     ],
+     "en": "Muppavaram, junction with NH-16",
+     "osm": "way/103422501"
+    }
+   ]
+  ],
+  "length_km": 16,
+  "length_from": "official_name",
+  "by": "exp",
+  "checked_by": ""
+ },
+ "blr-vijayawada-8": {
+  "result": "course",
+  "net": "road",
+  "refs": [
+   "NH544G"
+  ],
+  "names": [
+   "Bengaluru - Vijayawada Expressway"
+  ],
+  "cut": [
+   176,
+   196
+  ],
+  "chain_km": 343.24,
+  "note": "The whole new road is in the map; its 342.7 km fit the 343.24 km of the paper, so the kilometres of the paper give the ends of the package.",
+  "legs": [
+   [
+    {
+     "at": [
+      77.712685,
+      13.884588
+     ],
+     "en": "Kodur, junction with NH-44",
+     "osm": "way/215053643"
+    },
+    {
+     "at": [
+      80.047863,
+      15.834856
+     ],
+     "en": "Muppavaram, junction with NH-16",
+     "osm": "way/103422501"
+    }
+   ]
+  ],
+  "length_km": 20,
+  "length_from": "official_name",
+  "by": "exp",
+  "checked_by": ""
+ },
+ "blr-vijayawada-9": {
+  "result": "course",
+  "net": "road",
+  "refs": [
+   "NH544G"
+  ],
+  "names": [
+   "Bengaluru - Vijayawada Expressway"
+  ],
+  "cut": [
+   196,
+   203.5
+  ],
+  "chain_km": 343.24,
+  "note": "The whole new road is in the map; its 342.7 km fit the 343.24 km of the paper, so the kilometres of the paper give the ends of the package.",
+  "legs": [
+   [
+    {
+     "at": [
+      77.712685,
+      13.884588
+     ],
+     "en": "Kodur, junction with NH-44",
+     "osm": "way/215053643"
+    },
+    {
+     "at": [
+      80.047863,
+      15.834856
+     ],
+     "en": "Muppavaram, junction with NH-16",
+     "osm": "way/103422501"
+    }
+   ]
+  ],
+  "length_km": 7.5,
+  "length_from": "official_name",
+  "by": "exp",
+  "checked_by": ""
+ },
+ "blr-vijayawada-10": {
+  "result": "course",
+  "net": "road",
+  "refs": [
+   "NH544G"
+  ],
+  "names": [
+   "Bengaluru - Vijayawada Expressway"
+  ],
+  "cut": [
+   203.5,
+   228
+  ],
+  "chain_km": 343.24,
+  "note": "The whole new road is in the map; its 342.7 km fit the 343.24 km of the paper, so the kilometres of the paper give the ends of the package.",
+  "legs": [
+   [
+    {
+     "at": [
+      77.712685,
+      13.884588
+     ],
+     "en": "Kodur, junction with NH-44",
+     "osm": "way/215053643"
+    },
+    {
+     "at": [
+      80.047863,
+      15.834856
+     ],
+     "en": "Muppavaram, junction with NH-16",
+     "osm": "way/103422501"
+    }
+   ]
+  ],
+  "length_km": 24.5,
+  "length_from": "official_name",
+  "by": "exp",
+  "checked_by": ""
+ },
+ "blr-vijayawada-11": {
+  "result": "course",
+  "net": "road",
+  "refs": [
+   "NH544G"
+  ],
+  "names": [
+   "Bengaluru - Vijayawada Expressway"
+  ],
+  "cut": [
+   228,
+   260
+  ],
+  "chain_km": 343.24,
+  "note": "The whole new road is in the map; its 342.7 km fit the 343.24 km of the paper, so the kilometres of the paper give the ends of the package.",
+  "legs": [
+   [
+    {
+     "at": [
+      77.712685,
+      13.884588
+     ],
+     "en": "Kodur, junction with NH-44",
+     "osm": "way/215053643"
+    },
+    {
+     "at": [
+      80.047863,
+      15.834856
+     ],
+     "en": "Muppavaram, junction with NH-16",
+     "osm": "way/103422501"
+    }
+   ]
+  ],
+  "length_km": 32,
+  "length_from": "official_name",
+  "by": "exp",
+  "checked_by": ""
+ },
+ "blr-vijayawada-12": {
+  "result": "course",
+  "net": "road",
+  "refs": [
+   "NH544G"
+  ],
+  "names": [
+   "Bengaluru - Vijayawada Expressway"
+  ],
+  "cut": [
+   260,
+   285.5
+  ],
+  "chain_km": 343.24,
+  "note": "The whole new road is in the map; its 342.7 km fit the 343.24 km of the paper, so the kilometres of the paper give the ends of the package.",
+  "legs": [
+   [
+    {
+     "at": [
+      77.712685,
+      13.884588
+     ],
+     "en": "Kodur, junction with NH-44",
+     "osm": "way/215053643"
+    },
+    {
+     "at": [
+      80.047863,
+      15.834856
+     ],
+     "en": "Muppavaram, junction with NH-16",
+     "osm": "way/103422501"
+    }
+   ]
+  ],
+  "length_km": 25.5,
+  "length_from": "official_name",
+  "by": "exp",
+  "checked_by": ""
+ },
+ "blr-vijayawada-13": {
+  "result": "course",
+  "net": "road",
+  "refs": [
+   "NH544G"
+  ],
+  "names": [
+   "Bengaluru - Vijayawada Expressway"
+  ],
+  "cut": [
+   285.5,
+   314.6
+  ],
+  "chain_km": 343.24,
+  "note": "The whole new road is in the map; its 342.7 km fit the 343.24 km of the paper, so the kilometres of the paper give the ends of the package.",
+  "legs": [
+   [
+    {
+     "at": [
+      77.712685,
+      13.884588
+     ],
+     "en": "Kodur, junction with NH-44",
+     "osm": "way/215053643"
+    },
+    {
+     "at": [
+      80.047863,
+      15.834856
+     ],
+     "en": "Muppavaram, junction with NH-16",
+     "osm": "way/103422501"
+    }
+   ]
+  ],
+  "length_km": 29.1,
+  "length_from": "official_name",
+  "by": "exp",
+  "checked_by": ""
+ },
+ "blr-vijayawada-14": {
+  "result": "course",
+  "net": "road",
+  "refs": [
+   "NH544G"
+  ],
+  "names": [
+   "Bengaluru - Vijayawada Expressway"
+  ],
+  "cut": [
+   314.6,
+   343.24
+  ],
+  "chain_km": 343.24,
+  "note": "The whole new road is in the map; its 342.7 km fit the 343.24 km of the paper, so the kilometres of the paper give the ends of the package.",
+  "legs": [
+   [
+    {
+     "at": [
+      77.712685,
+      13.884588
+     ],
+     "en": "Kodur, junction with NH-44",
+     "osm": "way/215053643"
+    },
+    {
+     "at": [
+      80.047863,
+      15.834856
+     ],
+     "en": "Muppavaram, junction with NH-16",
+     "osm": "way/103422501"
+    }
+   ]
+  ],
+  "length_km": 28.64,
+  "length_from": "official_name",
+  "by": "exp",
+  "checked_by": ""
+ },
+ "blr-chennai-expressway-2-1": {
+  "result": "course",
+  "net": "road",
+  "refs": [
+   "NE7"
+  ],
+  "names": [
+   "Bengaluru - Chennai Expressway"
+  ],
+  "cut": [
+   43,
+   68
+  ],
+  "note": "The ends of the package are estimated: the kilometres are fitted to the borders of Andhra Pradesh (about km 75 and km 168) and may be off by several km.",
+  "legs": [
+   [
+    {
+     "at": [
+      78.041842,
+      13.035
+     ],
+     "en": "Expressway near Nidaramangala (about km 28)",
+     "osm": "way/1208196585"
+    },
+    {
+     "at": [
+      79.708509,
+      12.932369
+     ],
+     "en": "Expressway near Kancheepuram (about km 227)",
+     "osm": "way/1088549858"
+    }
+   ]
+  ],
+  "length_km": 25,
+  "length_from": "official_name",
+  "by": "exp",
+  "checked_by": ""
+ },
+ "blr-chennai-expressway-2-2": {
+  "result": "course",
+  "net": "road",
+  "refs": [
+   "NE7"
+  ],
+  "names": [
+   "Bengaluru - Chennai Expressway"
+  ],
+  "cut": [
+   68,
+   99
+  ],
+  "note": "The ends of the package are estimated: the kilometres are fitted to the borders of Andhra Pradesh (about km 75 and km 168) and may be off by several km.",
+  "legs": [
+   [
+    {
+     "at": [
+      78.041842,
+      13.035
+     ],
+     "en": "Expressway near Nidaramangala (about km 28)",
+     "osm": "way/1208196585"
+    },
+    {
+     "at": [
+      79.708509,
+      12.932369
+     ],
+     "en": "Expressway near Kancheepuram (about km 227)",
+     "osm": "way/1088549858"
+    }
+   ]
+  ],
+  "length_km": 31,
+  "length_from": "official_name",
+  "by": "exp",
+  "checked_by": ""
+ },
+ "blr-chennai-expressway-2-3": {
+  "result": "course",
+  "net": "road",
+  "refs": [
+   "NE7"
+  ],
+  "names": [
+   "Bengaluru - Chennai Expressway"
+  ],
+  "cut": [
+   99,
+   128
+  ],
+  "note": "The ends of the package are estimated: the kilometres are fitted to the borders of Andhra Pradesh (about km 75 and km 168) and may be off by several km.",
+  "legs": [
+   [
+    {
+     "at": [
+      78.041842,
+      13.035
+     ],
+     "en": "Expressway near Nidaramangala (about km 28)",
+     "osm": "way/1208196585"
+    },
+    {
+     "at": [
+      79.708509,
+      12.932369
+     ],
+     "en": "Expressway near Kancheepuram (about km 227)",
+     "osm": "way/1088549858"
+    }
+   ]
+  ],
+  "length_km": 29,
+  "length_from": "official_name",
+  "by": "exp",
+  "checked_by": ""
+ },
+ "blr-chennai-expressway-3-1": {
+  "result": "course",
+  "net": "road",
+  "refs": [
+   "NE7"
+  ],
+  "names": [
+   "Bengaluru - Chennai Expressway"
+  ],
+  "cut": [
+   128,
+   152
+  ],
+  "note": "The ends of the package are estimated: the kilometres are fitted to the borders of Andhra Pradesh (about km 75 and km 168) and may be off by several km.",
+  "legs": [
+   [
+    {
+     "at": [
+      78.041842,
+      13.035
+     ],
+     "en": "Expressway near Nidaramangala (about km 28)",
+     "osm": "way/1208196585"
+    },
+    {
+     "at": [
+      79.708509,
+      12.932369
+     ],
+     "en": "Expressway near Kancheepuram (about km 227)",
+     "osm": "way/1088549858"
+    }
+   ]
+  ],
+  "length_km": 24,
+  "length_from": "official_name",
+  "by": "exp",
+  "checked_by": ""
+ },
+ "chittoor-thatchur-1": {
+  "result": "course",
+  "net": "road",
+  "refs": [
+   "NH716B"
+  ],
+  "names": [
+   "Chitoor-Thatchur Expressway"
+  ],
+  "cut": [
+   0,
+   43.8
+  ],
+  "legs": [
+   [
+    {
+     "at": [
+      79.074644,
+      13.146496
+     ],
+     "en": "Expressway junction near Varadarajulapalle",
+     "osm": "way/1231873988"
+    },
+    {
+     "at": [
+      80.071683,
+      13.284307
+     ],
+     "en": "Thatchur, junction with NH-16",
+     "osm": "way/1310006960"
+    }
+   ]
+  ],
+  "length_km": 43.8,
+  "length_from": "official_name",
+  "by": "exp",
+  "checked_by": ""
+ },
+ "chittoor-thatchur-2": {
+  "result": "course",
+  "net": "road",
+  "refs": [
+   "NH716B"
+  ],
+  "names": [
+   "Chitoor-Thatchur Expressway"
+  ],
+  "cut": [
+   43.8,
+   61.38
+  ],
+  "legs": [
+   [
+    {
+     "at": [
+      79.074644,
+      13.146496
+     ],
+     "en": "Expressway junction near Varadarajulapalle",
+     "osm": "way/1231873988"
+    },
+    {
+     "at": [
+      80.071683,
+      13.284307
+     ],
+     "en": "Thatchur, junction with NH-16",
+     "osm": "way/1310006960"
+    }
+   ]
+  ],
+  "length_km": 17.58,
+  "length_from": "official_name",
+  "by": "exp",
+  "checked_by": ""
+ },
+ "pondavakkam-road": {
+  "result": "course",
+  "net": "road",
+  "refs": [
+   "NH716B"
+  ],
+  "names": [
+   "Chitoor-Thatchur Expressway"
+  ],
+  "cut": [
+   61.38,
+   96.04
+  ],
+  "legs": [
+   [
+    {
+     "at": [
+      79.074644,
+      13.146496
+     ],
+     "en": "Expressway junction near Varadarajulapalle",
+     "osm": "way/1231873988"
+    },
+    {
+     "at": [
+      80.071683,
+      13.284307
+     ],
+     "en": "Thatchur, junction with NH-16",
+     "osm": "way/1310006960"
+    }
+   ]
+  ],
+  "length_km": 34.66,
+  "length_from": "official_name",
+  "by": "exp",
+  "checked_by": ""
+ },
+ "raipur-vizag-1": {
+  "result": "course",
+  "net": "road",
+  "refs": [
+   "NH130CD"
+  ],
+  "names": [
+   "Raipur - Visakhapatnam Expressway"
+  ],
+  "cut": [
+   0.983,
+   32.75
+  ],
+  "note": "Kilometres counted back from the junction with NH-16 at Sabbavaram (km 464.662); km 365.033 then falls on the border of Odisha.",
+  "legs": [
+   [
+    {
+     "at": [
+      83.040193,
+      18.427995
+     ],
+     "en": "Border of Odisha near Aluru",
+     "osm": "way/848621295"
+    },
+    {
+     "at": [
+      83.141037,
+      17.802948
+     ],
+     "en": "Sabbavaram, junction with NH-16",
+     "osm": "way/878073343"
+    }
+   ]
+  ],
+  "length_km": 31.767,
+  "length_from": "official_name",
+  "by": "exp",
+  "checked_by": ""
+ },
+ "raipur-vizag-2": {
+  "result": "course",
+  "net": "road",
+  "refs": [
+   "NH130CD"
+  ],
+  "names": [
+   "Raipur - Visakhapatnam Expressway"
+  ],
+  "cut": [
+   32.75,
+   57.05
+  ],
+  "note": "Kilometres counted back from the junction with NH-16 at Sabbavaram (km 464.662); km 365.033 then falls on the border of Odisha.",
+  "legs": [
+   [
+    {
+     "at": [
+      83.040193,
+      18.427995
+     ],
+     "en": "Border of Odisha near Aluru",
+     "osm": "way/848621295"
+    },
+    {
+     "at": [
+      83.141037,
+      17.802948
+     ],
+     "en": "Sabbavaram, junction with NH-16",
+     "osm": "way/878073343"
+    }
+   ]
+  ],
+  "length_km": 24.3,
+  "length_from": "official_name",
+  "by": "exp",
+  "checked_by": ""
+ },
+ "raipur-vizag-3": {
+  "result": "course",
+  "net": "road",
+  "refs": [
+   "NH130CD"
+  ],
+  "names": [
+   "Raipur - Visakhapatnam Expressway"
+  ],
+  "cut": [
+   57.05,
+   81.05
+  ],
+  "note": "Kilometres counted back from the junction with NH-16 at Sabbavaram (km 464.662); km 365.033 then falls on the border of Odisha.",
+  "legs": [
+   [
+    {
+     "at": [
+      83.040193,
+      18.427995
+     ],
+     "en": "Border of Odisha near Aluru",
+     "osm": "way/848621295"
+    },
+    {
+     "at": [
+      83.141037,
+      17.802948
+     ],
+     "en": "Sabbavaram, junction with NH-16",
+     "osm": "way/878073343"
+    }
+   ]
+  ],
+  "length_km": 24.0,
+  "length_from": "official_name",
+  "by": "exp",
+  "checked_by": ""
+ },
+ "raipur-vizag-4": {
+  "result": "course",
+  "net": "road",
+  "refs": [
+   "NH130CD"
+  ],
+  "names": [
+   "Raipur - Visakhapatnam Expressway"
+  ],
+  "cut": [
+   81.05,
+   100.612
+  ],
+  "note": "Kilometres counted back from the junction with NH-16 at Sabbavaram (km 464.662); km 365.033 then falls on the border of Odisha.",
+  "legs": [
+   [
+    {
+     "at": [
+      83.040193,
+      18.427995
+     ],
+     "en": "Border of Odisha near Aluru",
+     "osm": "way/848621295"
+    },
+    {
+     "at": [
+      83.141037,
+      17.802948
+     ],
+     "en": "Sabbavaram, junction with NH-16",
+     "osm": "way/878073343"
+    }
+   ]
+  ],
+  "length_km": 19.562,
+  "length_from": "official_name",
+  "by": "exp",
+  "checked_by": ""
+ },
+ "khammam-devarapalle-3": {
+  "result": "course",
+  "net": "road",
+  "refs": [
+   "NH365BG"
+  ],
+  "names": [
+   "Khammam - Devarapalli Expressway"
+  ],
+  "cut": [
+   55.591,
+   97.71
+  ],
+  "note": "Kilometres counted back from the end at Devarapalle (km 162.126).",
+  "legs": [
+   [
+    {
+     "at": [
+      80.116289,
+      17.20823
+     ],
+     "en": "Expressway near Khammam (km 7.5)",
+     "osm": "way/1351531273"
+    },
+    {
+     "at": [
+      81.531329,
+      17.048041
+     ],
+     "en": "Devarapalle, end of the expressway",
+     "osm": "way/1321666799"
+    }
+   ]
+  ],
+  "length_km": 42.119,
+  "length_from": "official_name",
+  "by": "exp",
+  "checked_by": ""
+ },
+ "khammam-devarapalle-4": {
+  "result": "course",
+  "net": "road",
+  "refs": [
+   "NH365BG"
+  ],
+  "names": [
+   "Khammam - Devarapalli Expressway"
+  ],
+  "cut": [
+   97.71,
+   125.138
+  ],
+  "note": "Kilometres counted back from the end at Devarapalle (km 162.126).",
+  "legs": [
+   [
+    {
+     "at": [
+      80.116289,
+      17.20823
+     ],
+     "en": "Expressway near Khammam (km 7.5)",
+     "osm": "way/1351531273"
+    },
+    {
+     "at": [
+      81.531329,
+      17.048041
+     ],
+     "en": "Devarapalle, end of the expressway",
+     "osm": "way/1321666799"
+    }
+   ]
+  ],
+  "length_km": 27.428,
+  "length_from": "official_name",
+  "by": "exp",
+  "checked_by": ""
+ },
+ "khammam-devarapalle-5": {
+  "result": "course",
+  "net": "road",
+  "refs": [
+   "NH365BG"
+  ],
+  "names": [
+   "Khammam - Devarapalli Expressway"
+  ],
+  "cut": [
+   125.138,
+   154.6
+  ],
+  "note": "Kilometres counted back from the end at Devarapalle (km 162.126).",
+  "legs": [
+   [
+    {
+     "at": [
+      80.116289,
+      17.20823
+     ],
+     "en": "Expressway near Khammam (km 7.5)",
+     "osm": "way/1351531273"
+    },
+    {
+     "at": [
+      81.531329,
+      17.048041
+     ],
+     "en": "Devarapalle, end of the expressway",
+     "osm": "way/1321666799"
+    }
+   ]
+  ],
+  "length_km": 29.462,
+  "length_from": "official_name",
+  "by": "exp",
+  "checked_by": ""
+ },
+ "khammam-vijayawada-2": {
+  "result": "course",
+  "net": "road",
+  "refs": [
+   "NH163G"
+  ],
+  "names": [
+   "NH163G"
+  ],
+  "cut": [
+   25.781,
+   55.581
+  ],
+  "note": "Kilometres counted back from the end at Jakkampudi (km 309.909).",
+  "legs": [
+   [
+    {
+     "at": [
+      80.225116,
+      17.224328
+     ],
+     "en": "Start of NH-163G in the map, near Khammam",
+     "osm": "way/1518750779"
+    },
+    {
+     "at": [
+      80.609348,
+      16.572036
+     ],
+     "en": "Jakkampudi, junction with NH-16",
+     "osm": "way/1518750778"
+    }
+   ]
+  ],
+  "length_km": 29.8,
+  "length_from": "official_name",
+  "by": "exp",
+  "checked_by": ""
+ },
+ "khammam-vijayawada-3": {
+  "result": "course",
+  "net": "road",
+  "refs": [
+   "NH163G"
+  ],
+  "names": [
+   "NH163G"
+  ],
+  "cut": [
+   55.581,
+   85.29
+  ],
+  "note": "Kilometres counted back from the end at Jakkampudi (km 309.909).",
+  "legs": [
+   [
+    {
+     "at": [
+      80.225116,
+      17.224328
+     ],
+     "en": "Start of NH-163G in the map, near Khammam",
+     "osm": "way/1518750779"
+    },
+    {
+     "at": [
+      80.609348,
+      16.572036
+     ],
+     "en": "Jakkampudi, junction with NH-16",
+     "osm": "way/1518750778"
+    }
+   ]
+  ],
+  "length_km": 29.709,
+  "length_from": "official_name",
+  "by": "exp",
+  "checked_by": ""
+ },
+ "julekal-dinnedevarapadu-road": {
+  "result": "course",
+  "net": "road",
+  "refs": [
+   "NH150C"
+  ],
+  "names": [
+   "Solapur–Chennai Economic Corridor"
+  ],
+  "cut": [
+   40.27,
+   78.47
+  ],
+  "note": "Kilometres counted back from the end at Dinnedevarapadu (km 280.4).",
+  "legs": [
+   [
+    {
+     "at": [
+      77.484581,
+      16.211907
+     ],
+     "en": "Start of the new road in the map",
+     "osm": "way/1457985724"
+    },
+    {
+     "at": [
+      78.028271,
+      15.759658
+     ],
+     "en": "Dinnedevarapadu, end of the new road",
+     "osm": "way/1427245700"
+    }
+   ]
+  ],
+  "length_km": 38.2,
+  "length_from": "official_name",
+  "by": "exp",
+  "checked_by": ""
+ },
+ "vijayawada-bypass-3": {
+  "result": "course",
+  "net": "road",
+  "refs": [],
+  "names": [
+   "Vijayawada West Bypass"
+  ],
+  "cut": [
+   0,
+   30
+  ],
+  "chain_km": 47.881,
+  "legs": [
+   [
+    {
+     "at": [
+      80.829964,
+      16.553895
+     ],
+     "en": "Chinna Avutapalli, junction with NH-16",
+     "osm": "way/1316819415"
+    },
+    {
+     "at": [
+      80.55073,
+      16.404919
+     ],
+     "en": "Chinakakani, junction with NH-16",
+     "osm": "way/1509826131"
+    }
+   ]
+  ],
+  "length_km": 30,
+  "length_from": "official_name",
+  "by": "exp",
+  "checked_by": ""
+ },
+ "vijayawada-bypass-4": {
+  "result": "course",
+  "net": "road",
+  "refs": [],
+  "names": [
+   "Vijayawada West Bypass"
+  ],
+  "cut": [
+   30,
+   47.881
+  ],
+  "chain_km": 47.881,
+  "legs": [
+   [
+    {
+     "at": [
+      80.829964,
+      16.553895
+     ],
+     "en": "Chinna Avutapalli, junction with NH-16",
+     "osm": "way/1316819415"
+    },
+    {
+     "at": [
+      80.55073,
+      16.404919
+     ],
+     "en": "Chinakakani, junction with NH-16",
+     "osm": "way/1509826131"
+    }
+   ]
+  ],
+  "length_km": 17.881,
+  "length_from": "official_name",
+  "by": "exp",
+  "checked_by": ""
+ },
+ "anandapuram-anakapalli-road": {
+  "result": "course",
+  "net": "road",
+  "refs": [
+   "NH16"
+  ],
+  "names": [
+   "Visakhapatnam Bypass"
+  ],
+  "cut": [
+   0,
+   50.78
+  ],
+  "legs": [
+   [
+    {
+     "at": [
+      83.375113,
+      17.893599
+     ],
+     "en": "Anandapuram junction",
+     "osm": "way/1086853794"
+    },
+    {
+     "at": [
+      82.984714,
+      17.683318
+     ],
+     "en": "NH-16 west of Anakapalle",
+     "osm": "way/218802074"
+    }
+   ]
+  ],
+  "length_km": 50.78,
+  "length_from": "official_name",
+  "by": "exp",
+  "checked_by": ""
+ },
+ "sabbavaram-sheelanagar-road": {
+  "result": "course",
+  "net": "road",
+  "names": [
+   "Sabbavaram – Sheelanagar"
+  ],
+  "legs": [
+   [
+    {
+     "at": [
+      83.13391,
+      17.782416
+     ],
+     "en": "Sabbavaram, junction with NH-16",
+     "osm": "way/1354035200"
+    },
+    {
+     "at": [
+      83.207308,
+      17.719335
+     ],
+     "en": "Sheelanagar",
+     "osm": "way/604748913"
+    }
+   ]
+  ],
+  "length_km": 12.7,
+  "length_from": "src:nhai-2026-12",
+  "by": "exp",
+  "checked_by": ""
+ },
+ "vakalapudi-annavaram-road": {
+  "result": "course",
+  "net": "road",
+  "names": [
+   "NH-516F"
+  ],
+  "legs": [
+   [
+    {
+     "at": [
+      82.284099,
+      17.014337
+     ],
+     "en": "Vakalapudi",
+     "osm": "way/852285470"
+    },
+    {
+     "at": [
+      82.40809,
+      17.270161
+     ],
+     "en": "Annavaram",
+     "osm": "way/834614967"
+    }
+   ]
+  ],
+  "length_km": 40.621,
+  "length_from": "official_name",
+  "by": "exp",
+  "checked_by": ""
+ },
+ "convent-sheelanagar-road": {
+  "result": "course",
+  "net": "road",
+  "legs": [
+   [
+    {
+     "at": [
+      83.203607,
+      17.719588
+     ],
+     "en": "Sheelanagar junction",
+     "osm": "way/90800137"
+    },
+    {
+     "at": [
+      83.272351,
+      17.716044
+     ],
+     "en": "Port Main Road flyover, west end",
+     "osm": "way/90800129"
+    },
+    {
+     "at": [
+      83.288274,
+      17.716413
+     ],
+     "en": "Port Main Road flyover, east end",
+     "osm": "way/90800129"
+    },
+    {
+     "at": [
+      83.289518,
+      17.71737
+     ],
+     "en": "Convent junction",
+     "osm": "way/1262057206"
+    }
+   ]
+  ],
+  "length_km": 9.58,
+  "length_from": "src:nhai-2026-12",
+  "by": "exp",
+  "checked_by": ""
+ },
+ "naidupeta-turpukanupur-road": {
+  "result": "course",
+  "net": "road",
+  "names": [
+   "Krishnapatnam - Naidupet Highway"
+  ],
+  "legs": [
+   [
+    {
+     "at": [
+      79.913016,
+      13.900015
+     ],
+     "en": "Naidupeta junction",
+     "osm": "way/1347845728"
+    },
+    {
+     "at": [
+      80.085772,
+      14.142709
+     ],
+     "en": "Turpu Kanupur, junction of the new roads",
+     "osm": "way/1347845728"
+    }
+   ]
+  ],
+  "length_km": 34.881,
+  "length_from": "official_name",
+  "by": "exp",
+  "checked_by": ""
+ },
+ "chillakuru-turpukanupur-road": {
+  "result": "course",
+  "net": "road",
+  "refs": [
+   "SH367"
+  ],
+  "names": [
+   "Krishnapatnam - Naidupet Highway"
+  ],
+  "legs": [
+   [
+    {
+     "at": [
+      79.8742,
+      14.118607
+     ],
+     "en": "Chillakuru cross road, NH-16",
+     "osm": "way/205734079"
+    },
+    {
+     "at": [
+      80.085772,
+      14.142709
+     ],
+     "en": "Turpu Kanupur, junction of the new roads",
+     "osm": "way/1347845728"
+    },
+    {
+     "at": [
+      80.106059,
+      14.209622
+     ],
+     "en": "South end at Krishnapatnam port",
+     "osm": "way/477188455"
+    }
+   ]
+  ],
+  "length_km": 36.065,
+  "length_from": "src:nhai-2026-12",
+  "by": "exp",
+  "checked_by": ""
+ },
+ "krishnapatnam-port-road-1": {
+  "result": "course",
+  "net": "road",
+  "refs": [
+   "NH67"
+  ],
+  "names": [
+   "Krishnapatnam Port Road"
+  ],
+  "cut": [
+   0,
+   18
+  ],
+  "legs": [
+   [
+    {
+     "at": [
+      79.907562,
+      14.280813
+     ],
+     "en": "Junction with NH-16",
+     "osm": "way/707551358"
+    },
+    {
+     "at": [
+      80.1101,
+      14.25598
+     ],
+     "en": "Krishnapatnam port",
+     "osm": "way/803829608"
+    }
+   ]
+  ],
+  "length_km": 18,
+  "length_from": "official_name",
+  "by": "exp",
+  "checked_by": ""
+ },
+ "thamminapatnam-mollur-road": {
+  "result": "course",
+  "net": "road",
+  "note": "Part I (16.046 km) is the new road, part II is km 18.0 to 19.3 of the port road.",
+  "legs": [
+   [
+    {
+     "at": [
+      80.099727,
+      14.196283
+     ],
+     "en": "Thamminapatnam",
+     "osm": "way/1347845728"
+    },
+    {
+     "at": [
+      80.084999,
+      14.30421
+     ],
+     "en": "Mollur",
+     "osm": "way/315760847"
+    }
+   ],
+   [
+    {
+     "at": [
+      80.059704,
+      14.258238
+     ],
+     "en": "Port road NH-67, km 18.0",
+     "osm": "way/136146090"
+    },
+    {
+     "at": [
+      80.070346,
+      14.263191
+     ],
+     "en": "Port road NH-67, km 19.3",
+     "osm": "way/136146090"
+    }
+   ]
+  ],
+  "length_km": 17.346,
+  "length_from": "official_name",
+  "by": "exp",
+  "checked_by": ""
+ },
+ "puttur-border-road": {
+  "result": "course",
+  "net": "road",
+  "refs": [
+   "NH716",
+   "NH71"
+  ],
+  "names": [
+   "Tirupati Bypass",
+   "Chennai - Tirupati Highway"
+  ],
+  "legs": [
+   [
+    {
+     "at": [
+      79.582234,
+      13.259198
+     ],
+     "en": "Border of Tamil Nadu",
+     "osm": "way/632282797"
+    },
+    {
+     "at": [
+      79.560708,
+      13.435589
+     ],
+     "en": "Puttur, NH-716",
+     "osm": "way/631785285"
+    }
+   ],
+   [
+    {
+     "at": [
+      79.34965,
+      13.597356
+     ],
+     "en": "Mallavaram",
+     "osm": "way/583487073"
+    },
+    {
+     "at": [
+      79.514464,
+      13.629481
+     ],
+     "en": "Renigunta",
+     "osm": "way/1337306210"
+    }
+   ]
+  ],
+  "length_km": 37.43,
+  "length_from": "src:nhai-2026-12",
+  "by": "exp",
+  "checked_by": ""
+ },
+ "samarlakota-achampeta-road": {
+  "result": "course",
+  "net": "road",
+  "legs": [
+   [
+    {
+     "at": [
+      82.150645,
+      17.046253
+     ],
+     "en": "Samarlakota, start of the new bypass",
+     "osm": "way/852269318"
+    },
+    {
+     "at": [
+      82.20335,
+      17.029479
+     ],
+     "en": "End of the new bypass",
+     "osm": "way/103390608"
+    },
+    {
+     "at": [
+      82.248847,
+      17.022534
+     ],
+     "en": "Junction with the Kakinada - Pithapuram road",
+     "osm": "way/851583833"
+    }
+   ]
+  ],
+  "length_km": 12.25,
+  "length_from": "src:nhai-2026-12",
+  "by": "exp",
+  "checked_by": ""
+ }
+}

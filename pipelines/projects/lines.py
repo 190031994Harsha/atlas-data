@@ -13,6 +13,7 @@ Entries: pipelines/projects/data/lines/*.json, {slug: entry}. An entry:
     net      road | rail | water            refs    ["NH544G"]   road numbers      names  ["HNSS Main Canal"]  part of the name of the way
     legs     [[stop, stop, ...], ...]       a leg runs through its stops in this order; stop = {"at": [lon, lat], "en": "Muddanur", "osm": "node/1"}
     all      true: every way with this name (canal systems); `box` [w, s, e, n] limits it
+    plan     {"file", "feature", "parts"}: the course as an authority published it, already in out/ (then no net, no legs)
     cut      [from_km, to_km]               only this part of the leg, counted from its first stop, scaled to `chain_km` (length of the leg in the paper)
     length_km, length_from                  length in the paper and where it stands; checked, more than 15 % apart stops the build unless `why_length` explains it
     by, checked_by, reason, note
@@ -46,13 +47,13 @@ def length(line) -> float:
 
 class Net:
     def __init__(self, path):
-        self.raw = pickle.load(gzip.open(path)); self.cache = Path(str(path) + ".graph"); self.made, self.ends = {}, {}
-        if self.cache.exists() and self.cache.stat().st_mtime > Path(path).stat().st_mtime: self.made, self.ends = pickle.loads(self.cache.read_bytes())
+        self.raw = pickle.load(gzip.open(path)); self.cache = Path(str(path) + ".graph2"); self.made, self.ends, self.boxes = {}, {}, {}
+        if self.cache.exists() and self.cache.stat().st_mtime > Path(path).stat().st_mtime: self.made, self.ends, self.boxes = pickle.loads(self.cache.read_bytes())
 
     def warm(self):
         """Keeps the cut ways for the next start."""
         for s in ("road", "rail", "water"): self.graph(s)
-        self.cache.write_bytes(pickle.dumps((self.made, self.ends), 5))
+        self.cache.write_bytes(pickle.dumps((self.made, self.ends, self.boxes), 5))
 
     def graph(self, sort):
         """Ways cut at every shared corner."""
@@ -71,14 +72,16 @@ class Net:
                 if seen[w[3][i]] > 1 or i == len(w[3]) - 1:
                     a, b = (node.setdefault(p, len(node)) for p in (w[3][start], w[3][i]))
                     edges.append((a, b, w, w[3][start:i + 1])); start = i
+        self.boxes[sort] = np.array([[min(p[0] for p in e[3]), min(p[1] for p in e[3]), max(p[0] for p in e[3]), max(p[1] for p in e[3])] for e in edges])
         got = self.made[sort] = (node, edges, np.array([length(e[3]) for e in edges])); self.ends[sort] = tuple(np.array([e[3][i] for e in edges]) for i in (0, -1))
         return got
 
-    def wanted(self, sort, refs, names):
+    def wanted(self, sort, refs, names, near):
         """1 for ways that carry the number or name, else the price of leaving it."""
         refs, names = {norm(r) for r in refs or []}, [n.lower() for n in names or []]
-        memo, price = {}, np.empty(len(self.graph(sort)[1]))
-        for n, (_, _, w, _) in enumerate(self.graph(sort)[1]):
+        memo, price, edges = {}, {}, self.graph(sort)[1]
+        for n in near:
+            w = edges[n][2]
             if w[0] not in memo:
                 t = w[2]
                 have = {norm(x) for k in ("ref", "name", "old_ref", "alt_name", "official_name") for x in re.split(r"[;,/]", t.get(k, "")) if x}
@@ -98,20 +101,18 @@ class Net:
         """The cheapest way through the stops. Returns corners, share on the wanted ways, metres from each stop to the way."""
         from scipy.sparse import csr_matrix
         from scipy.sparse.csgraph import dijkstra
-        node, edges, long = self.graph(sort); price, memo = self.wanted(sort, refs, names)
+        node, edges, long = self.graph(sort)
         x, y = [s[0] for s in stops], [s[1] for s in stops]; room = max(0.25, 0.35 * max(max(x) - min(x), max(y) - min(y)))
         a, b = self.ends[sort]; inside = lambda q: (q[:, 0] > (min(x) - room) * 1e6) & (q[:, 0] < (max(x) + room) * 1e6) & (q[:, 1] > (min(y) - room) * 1e6) & (q[:, 1] < (max(y) + room) * 1e6)  # noqa: E731
         near = np.flatnonzero(inside(a) | inside(b)).tolist()
-        any_hit = any(memo[edges[n][2][0]][1] for n in near)
+        price, memo = self.wanted(sort, refs, names, near); any_hit = any(h for _, h in memo.values())
         extra, count, snapped, off = [], len(node), [], []
         for s in stops:
             p = (round(s[0] * 1e6), round(s[1] * 1e6)); best = None
             dx, dy = reach / 0.111195 / math.cos(math.radians(s[1])), reach / 0.111195
-            for n in near:
+            q = self.boxes[sort][near]; close = (q[:, 0] < p[0] + dx) & (q[:, 2] > p[0] - dx) & (q[:, 1] < p[1] + dy) & (q[:, 3] > p[1] - dy)
+            for n in np.array(near)[close].tolist():
                 e = edges[n]; hit = memo[e[2][0]][1] or not any_hit
-                a, b = e[3][0], e[3][-1]
-                if not hit and abs(a[0] - p[0]) > dx: continue
-                if min(abs(a[0] - p[0]), abs(b[0] - p[0])) > 3 * dx or min(abs(a[1] - p[1]), abs(b[1] - p[1])) > 3 * dy: continue
                 for i, q in enumerate(e[3]):
                     if abs(q[0] - p[0]) > dx or abs(q[1] - p[1]) > dy: continue
                     m = metres(p, q); v = m * (1 if hit else 6)
@@ -177,6 +178,10 @@ def course(net: Net, e: dict) -> dict:
     if e["result"] == "straight":
         lines = [[tuple(round(c * 1e6) for c in s["at"]) for s in leg] for leg in e["legs"]]
         return {"lines": lines, "km": sum(map(length, lines)) / 1000, "share": 1.0, "off": []}
+    if e.get("plan"):
+        g = json.loads((ROOT / e["plan"]["file"]).read_text("utf-8"))["features"][e["plan"]["feature"]]["geometry"]; got = g["coordinates"] if g["type"] == "MultiLineString" else [g["coordinates"]]
+        lines = [[(round(x * 1e6), round(y * 1e6)) for x, y in got[i]] for i in e["plan"].get("parts", range(len(got)))]
+        return {"lines": lines, "km": sum(map(length, lines)) / 1000, "share": 1.0, "off": []}
     lines, shares, offs = [], [], []
     if e.get("all"): lines = net.named(e["net"], e["names"], e.get("box")); shares = [1.0]
     for leg in e.get("legs", []):
@@ -186,6 +191,25 @@ def course(net: Net, e: dict) -> dict:
         lines.append(line); shares.append(share); offs.append(off)
     if not lines: raise ValueError("no way found")
     return {"lines": lines, "km": sum(map(length, lines)) / 1000, "share": min(shares), "off": offs}
+
+
+def one(e: dict):
+    try: return course(NET, e)
+    except ValueError as x: return str(x)
+
+
+def courses(net: Net, todo: dict, keep: Path) -> dict:
+    """All courses, four at a time; an entry that has not changed is not worked out again (as long as this file and the map are the same)."""
+    global NET
+    import hashlib, multiprocessing
+    NET = net; sign = lambda e: hashlib.sha1((json.dumps([e.get(k) for k in ("result", "net", "refs", "names", "legs", "all", "box", "cut", "chain_km", "reach_m", "plan")]) + Path(__file__).read_text("utf-8").split("def one(")[0]).encode()).hexdigest()  # noqa: E731
+    known = pickle.loads(keep.read_bytes()) if keep.exists() else {}
+    keys = {k: sign(e) for k, e in todo.items() if e["result"] in ("course", "straight")}
+    new = [k for k, h in keys.items() if h not in known]
+    for s in ("road", "rail", "water"): net.graph(s)
+    with multiprocessing.get_context("fork").Pool(3) as pool: known.update(zip([keys[k] for k in new], pool.map(one, [todo[k] for k in new], 1)))
+    keep.write_bytes(pickle.dumps(known, 5))
+    return {k: known[h] for k, h in keys.items()}
 
 
 def entries() -> dict:
@@ -225,30 +249,31 @@ def middle(lines):
     return part_of(line, 0, half)[-1]
 
 
-def build(net: Net) -> None:
+def build(net: Net, loose: bool = False) -> None:
     rows = {r["id"][2:]: r for r in json.loads((OUT / "index.json").read_text("utf-8")) if r["kind"] in KINDS}
     todo, near, far, marks, listed, stop = entries(), [], [], {}, [], []
-    refused = set(json.loads((DATA / "line_refused.json").read_text("utf-8"))) if (DATA / "line_refused.json").exists() else set()
+    done = courses(net, todo, net.cache.with_suffix(".courses"))
     for slug in sorted(rows):
         e = todo.get(slug)
         if not e: stop.append(f"{slug}: no entry"); continue
         result, km = e["result"], None
-        if slug in refused: result, e = "out", {**e, "reason": "not drawn"}
         if result in ("course", "straight"):
-            try: c = course(net, e)
-            except ValueError as x: stop.append(f"{slug}: {x}"); continue
+            c = done[slug]
+            if isinstance(c, str): stop.append(f"{slug}: {c}"); continue
             if "<<<" in verdict(e, c) and not e.get("why_length"): stop.append(f"{slug}: {verdict(e, c)}")
             km = round(c["km"], 1)
-            for tol, to, digits in ((5, near, 5), (250, far, 3)):
+            for tol, to, digits in ((2.5, near, 5), (250, far, 3)):
                 shape = [[[round(x / 1e6, digits), round(y / 1e6, digits)] for x, y in simple(l, tol)] for l in c["lines"]]
                 shape = [[p for i, p in enumerate(l) if not i or p != l[i - 1]] for l in shape]; shape = [l for l in shape if len(l) > 1]
                 props = {"id": "p:" + slug, "km": km}
                 if result == "straight": props["dash"] = 1
+                if e.get("plan"): props["plan"] = 1
+                if e.get("cut"): props["cut"] = 1
                 if shape: to.append({"type": "Feature", "properties": props, "geometry": {"type": "MultiLineString", "coordinates": shape} if len(shape) > 1 else {"type": "LineString", "coordinates": shape[0]}})
             if result == "course":
                 m = middle(c["lines"]); marks["p:" + slug] = {"at": [round(m[0] / 1e6, 5), round(m[1] / 1e6, 5)], "how": "course", "km": km}
         elif result == "point" and e.get("at"):
-            marks["p:" + slug] = {"at": e["at"], "how": "point", "osm": e.get("osm"), "place": e.get("place"), "exact": bool(e.get("exact"))}
+            marks["p:" + slug] = {"at": [round(c, 5) for c in e["at"]], "how": "point", "osm": e.get("osm"), "exact": bool(e.get("exact")), **({"pin": {"en": e["place"]}, "pin_source": "src:osm"} if e.get("place") else {})}
         listed.append([slug, rows[slug]["name"]["en"], result, "" if km is None else str(km), str(e.get("length_km") or ""), e.get("why_length") or e.get("reason") or "", e.get("by") or "", e.get("checked_by") or ""])
     for s in stop: print("STOP", s)
     dump = lambda f, x: f.write_text(json.dumps(x, ensure_ascii=False, separators=(",", ":")) + "\n", "utf-8")  # noqa: E731
@@ -259,7 +284,7 @@ def build(net: Net) -> None:
     count = defaultdict(int)
     for r in listed: count[r[2]] += 1
     print(dict(count), "of", len(rows), "packed KB", size, len(stop), "to repair")
-    if stop: raise SystemExit(1)
+    if stop and not loose: raise SystemExit(1)
 
 
 def find(net: Net, word: str) -> None:
@@ -276,7 +301,7 @@ def find(net: Net, word: str) -> None:
 if __name__ == "__main__":
     cmd, net = sys.argv[1], Net(sys.argv[2])
     if cmd == "warm": net.warm()
-    elif cmd == "build": build(net)
+    elif cmd == "build": build(net, "--loose" in sys.argv)
     elif cmd == "find":
         for word in sys.argv[3:]: print("==", word); find(net, word)
     else:

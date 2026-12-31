@@ -1,0 +1,574 @@
+{
+ "amaravati-outer-ring-road": {
+  "result": "course",
+  "plan": {
+   "file": "out/projects/capital/lines.geojson",
+   "feature": 0,
+   "parts": [
+    0
+   ]
+  },
+  "length_km": 189.93,
+  "length_from": "item",
+  "note": "Draft course published by the capital authority.",
+  "by": "lines",
+  "checked_by": ""
+ },
+ "nhai-1-nh-67-bridge-repair-near-kadirinayunipal": {
+  "result": "point",
+  "at": [
+   79.24038,
+   14.6585
+  ],
+  "osm": "way/1164786348",
+  "place": "Kadirinayunipalle",
+  "exact": false,
+  "reason": "The mark stands on highway 67 beside the village named in the contract; the bridge itself is not marked in the map.",
+  "by": "works",
+  "checked_by": ""
+ },
+ "nhai-2-nh-16-service-road-opposite-kaza": {
+  "result": "point",
+  "at": [
+   80.53931,
+   16.390685
+  ],
+  "osm": "way/845261048",
+  "place": "Kaza",
+  "exact": false,
+  "reason": "The mark stands on highway 16 beside Kaza; the service road is only 240 m long.",
+  "by": "works",
+  "checked_by": ""
+ },
+ "nhai-3-nh-565-underpass-for-the-iiser-campus": {
+  "result": "out",
+  "reason": "The underpass is named only by a kilometre mark, and the campus is not in the map.",
+  "by": "works",
+  "checked_by": ""
+ },
+ "nhai-4-nh-565-new-high-level-bridge-at-km-466": {
+  "result": "out",
+  "reason": "The bridge is named only by its kilometre mark.",
+  "by": "works",
+  "checked_by": ""
+ },
+ "nhai-5-nh-16-interchange-for-bhogapuram-airport": {
+  "result": "point",
+  "at": [
+   83.471339,
+   17.994933
+  ],
+  "osm": "way/1546370546",
+  "place": "Airport approach road at NH-16",
+  "exact": true,
+  "reason": "One interchange, where the approach road of the airport leaves highway 16.",
+  "by": "works",
+  "checked_by": ""
+ },
+ "nhai-6-nh-30-railway-bridge-near-ibrahimpatnam": {
+  "result": "point",
+  "at": [
+   80.54741,
+   16.62803
+  ],
+  "osm": "way/1534787538",
+  "place": "Railway bridge on NH-30 near Ibrahimpatnam",
+  "exact": true,
+  "reason": "One bridge: the place where highway 30 crosses the railway, 5.4 km from Ibrahimpatnam.",
+  "note": "Paper: km 5.467; 5.40 km on the map from the start of NH-30; the only crossing with a railway there, second bridge mapped as under construction.",
+  "by": "works",
+  "checked_by": ""
+ },
+ "nhai-7-nh-16-railway-bridge-at-km-406-chilakalu": {
+  "result": "out",
+  "reason": "The contract names only the kilometre of the road, not a place.",
+  "by": "works"
+ },
+ "nhai-8-nh-16-railway-bridge-at-km-431-chilakalu": {
+  "result": "out",
+  "reason": "The contract names only the kilometre of the road, not a place.",
+  "by": "works"
+ },
+ "nhai-9-nh-16-underpasses-at-nagulauppalapadu-an": {
+  "result": "out",
+  "reason": "Two underpasses 67 km apart, not one course.",
+  "by": "works",
+  "checked_by": ""
+ },
+ "nhai-10-nh-16-underpasses-at-rajupalem-and-jonna": {
+  "result": "out",
+  "reason": "Two underpasses at two crossroads 6 km apart; the second crossroads is not named in the map.",
+  "by": "works",
+  "checked_by": ""
+ },
+ "nhai-12-nh-565-road-lighting-at-venkatagiri": {
+  "result": "point",
+  "at": [
+   79.595754,
+   13.954597
+  ],
+  "osm": "way/1292552895",
+  "place": "Venkatagiri",
+  "exact": false,
+  "reason": "Lights on 2.45 km of highway 565 at Venkatagiri; the mark stands on the highway beside the town.",
+  "by": "works",
+  "checked_by": ""
+ },
+ "nhai-13-nh-44-interchange-at-yerramanchi-and-gud": {
+  "result": "out",
+  "reason": "The two villages at the interchange are not found in the map beside highway 44.",
+  "by": "works",
+  "checked_by": ""
+ },
+ "nhai-14-nh-16-underpass-at-golagamudi-and-flyove": {
+  "result": "out",
+  "reason": "Three separate junctions near Nellore, not one course; the junctions are not named in the map.",
+  "by": "works",
+  "checked_by": ""
+ },
+ "nhai-15-nh-16-and-nh-216a-solar-lights-at-18-pla": {
+  "result": "out",
+  "reason": "Lights at 18 separate places along 280 km of road.",
+  "by": "works",
+  "checked_by": ""
+ },
+ "nhai-17-nh-44-underpasses-km-376-to-438-package": {
+  "result": "out",
+  "reason": "Separate underpasses along 63 km of road; the contract names only kilometre marks.",
+  "by": "works",
+  "checked_by": ""
+ },
+ "nhai-18-nh-44-underpasses-km-212-to-326-package": {
+  "result": "out",
+  "reason": "Separate underpasses along 114 km of road; the contract names only kilometre marks.",
+  "by": "works",
+  "checked_by": ""
+ },
+ "nhai-19-nh-216a-safer-junctions-at-madiki-choppe": {
+  "result": "out",
+  "reason": "Six separate junctions along 63 km of road.",
+  "by": "works",
+  "checked_by": ""
+ },
+ "nhai-20-nh-4-road-safety-works-tamil-nadu-border": {
+  "result": "out",
+  "reason": "Separate works at several places, 5.5 km in all, along 37 km of road.",
+  "by": "works",
+  "checked_by": ""
+ },
+ "nhai-21-nh-216a-service-roads-at-three-flyovers": {
+  "result": "out",
+  "reason": "Service roads at three separate flyovers along 56 km of road.",
+  "by": "works",
+  "checked_by": ""
+ },
+ "nhai-22-nh-16-five-accident-spots-km-1223-to-125": {
+  "result": "out",
+  "reason": "Five separate places along 32 km of road, named only by kilometre marks.",
+  "by": "works",
+  "checked_by": ""
+ },
+ "nhai-23-nh-216a-flyovers-at-jonnada-undrajavaram": {
+  "result": "out",
+  "reason": "Five separate junctions along 96 km of road.",
+  "by": "works",
+  "checked_by": ""
+ },
+ "nhai-24-nh-44-underpasses-km-339-to-370-package": {
+  "result": "out",
+  "reason": "Separate underpasses along 31 km of road; the contract names only kilometre marks.",
+  "by": "works",
+  "checked_by": ""
+ },
+ "nhai-26-nh-16-eight-accident-spots-km-1272-to-13": {
+  "result": "out",
+  "reason": "Eight separate places along 80 km of road, named only by kilometre marks.",
+  "by": "works",
+  "checked_by": ""
+ },
+ "nhai-28-nh-67-road-strengthening-mydukur-to-badv": {
+  "result": "course",
+  "net": "road",
+  "refs": [
+   "NH67"
+  ],
+  "legs": [
+   [
+    {
+     "at": [
+      78.73152,
+      14.72578
+     ],
+     "en": "Mydukur",
+     "osm": "node/2476343456"
+    },
+    {
+     "at": [
+      79.06104,
+      14.74336
+     ],
+     "en": "Badvel",
+     "osm": "node/245628716"
+    }
+   ]
+  ],
+  "length_km": 42.625,
+  "length_from": "official_name",
+  "note": "The kilometres of the name (585.930 to 628.555); the contract itself renews 11.96 km inside this section.",
+  "by": "works",
+  "checked_by": ""
+ },
+ "nhai-31-nh-516f-achampeta-junction-port-road-fou": {
+  "result": "course",
+  "net": "road",
+  "refs": [
+   "NH516F"
+  ],
+  "names": [
+   "Kakinada - Rajanagaram (ADB) Road"
+  ],
+  "legs": [
+   [
+    {
+     "at": [
+      82.24883,
+      17.022705
+     ],
+     "en": "Achampeta junction (former NH-216)",
+     "osm": "way/851583838"
+    },
+    {
+     "at": [
+      82.244074,
+      16.942522
+     ],
+     "en": "Kakinada anchorage port, end of NH-516F",
+     "osm": "way/362424467"
+    }
+   ]
+  ],
+  "length_km": 13.198,
+  "length_from": "official_name",
+  "note": "The junction is where the port road meets the main road Kakinada - Pithapuram, which was the coastal highway before the bypass.",
+  "by": "works",
+  "checked_by": ""
+ },
+ "nhai-33-nh-544d-strengthening-of-old-road-parts": {
+  "result": "out",
+  "reason": "Several parts of the old road that the new highway passes by; the contract does not say which.",
+  "by": "works",
+  "checked_by": ""
+ },
+ "nhai-35-nh-340c-strengthening-of-old-road-parts": {
+  "result": "out",
+  "reason": "Several parts of the old road that the new highway passes by; the contract does not say which.",
+  "by": "works",
+  "checked_by": ""
+ },
+ "nhai-37-nh-16-and-nh-216a-solar-lights-at-104-pl": {
+  "result": "out",
+  "reason": "Lights at 104 separate places on several highways.",
+  "by": "works",
+  "checked_by": ""
+ },
+ "nhai-40-nh-71-strengthening-of-old-road-parts-re": {
+  "result": "out",
+  "reason": "Sixteen separate parts of the old road; the contract does not say where they lie.",
+  "by": "works",
+  "checked_by": ""
+ },
+ "nhai-51-nh-71-strengthening-of-old-road-parts-ma": {
+  "result": "out",
+  "reason": "Fourteen separate parts of the old road; the contract does not say where they lie.",
+  "by": "works",
+  "checked_by": ""
+ },
+ "nhai-52-nh-69-lighting-and-road-safety-nalagampa": {
+  "result": "out",
+  "reason": "Lights and safety works at 20 separate places along 48 km of road.",
+  "by": "works",
+  "checked_by": ""
+ },
+ "nhai-55-nh-44-road-renewal-km-211-to-358": {
+  "result": "out",
+  "reason": "The contract names only kilometre marks, and only 65 of the 147 km are renewed.",
+  "by": "works",
+  "checked_by": ""
+ },
+ "nhai-56-nh-16-safety-works-at-accident-spots-chi": {
+  "result": "out",
+  "reason": "Works at 59 separate accident spots along 79 km of road.",
+  "by": "works",
+  "checked_by": ""
+ },
+ "nhai-57-nh-67-strengthening-chunchuluru-to-nello": {
+  "result": "course",
+  "net": "road",
+  "refs": [
+   "NH67"
+  ],
+  "legs": [
+   [
+    {
+     "at": [
+      79.286798,
+      14.651408
+     ],
+     "en": "Road junction at Chunchulur",
+     "osm": "way/1164786347"
+    },
+    {
+     "at": [
+      79.990437,
+      14.47842
+     ],
+     "en": "Nellore, end of NH-67 at the city",
+     "osm": "way/287755639"
+    }
+   ]
+  ],
+  "length_km": 86.32,
+  "length_from": "official_name",
+  "by": "works",
+  "checked_by": ""
+ },
+ "nhai-58-nh-716-strengthening-renigunta-to-kadapa": {
+  "result": "course",
+  "net": "road",
+  "refs": [
+   "NH716"
+  ],
+  "legs": [
+   [
+    {
+     "at": [
+      79.510519,
+      13.638451
+     ],
+     "en": "Renigunta",
+     "osm": "node/335866163"
+    },
+    {
+     "at": [
+      78.857257,
+      14.477509
+     ],
+     "en": "Kadapa bypass",
+     "osm": "way/1218473986"
+    }
+   ]
+  ],
+  "length_km": 123.6,
+  "length_from": "official_name",
+  "by": "works",
+  "checked_by": ""
+ },
+ "nhai-60-nh-65-accident-spots-and-crossings-hyder": {
+  "result": "out",
+  "reason": "Separate accident spots and crossings along 181 km of road.",
+  "by": "works",
+  "checked_by": ""
+ },
+ "amaravati-seed-access-road": {
+  "result": "out",
+  "reason": "shown in the plan of the capital",
+  "by": "works",
+  "checked_by": ""
+ },
+ "amaravati-krishna-iconic-bridge": {
+  "result": "straight",
+  "legs": [
+   [
+    {
+     "at": [
+      80.48073,
+      16.54785
+     ],
+     "en": "Rayapudi",
+     "osm": "node/5382677905"
+    },
+    {
+     "at": [
+      80.46833,
+      16.61166
+     ],
+     "en": "Mulapadu",
+     "osm": "node/3521447059"
+    }
+   ]
+  ],
+  "length_km": 5,
+  "length_from": "src:o-swarajyamag-com-c49cc1",
+  "why_length": "The line joins the centres of the two villages; the bridge itself is to be about 5 km long.",
+  "reason": "The bridge is only an idea so far; the line joins the two villages it is to connect.",
+  "by": "works",
+  "checked_by": ""
+ },
+ "hyderabad-amaravati-expressway": {
+  "result": "out",
+  "reason": "Only a plan so far; no course is approved, and the starting point near Hyderabad lies outside this map.",
+  "by": "works",
+  "checked_by": ""
+ },
+ "amaravati-inner-ring-road": {
+  "result": "out",
+  "reason": "A planned ring; the papers we read name only the ends of its first part, not its course.",
+  "by": "works",
+  "checked_by": ""
+ },
+ "amaravati-trunk-roads-layouts": {
+  "result": "out",
+  "reason": "shown in the plan of the capital",
+  "by": "works",
+  "checked_by": ""
+ },
+ "vijayawada-eastern-bypass": {
+  "result": "out",
+  "reason": "Only a plan so far; the official list names neither the two ends nor the course.",
+  "by": "works",
+  "checked_by": ""
+ },
+ "vijayawada-machilipatnam-six-lanes": {
+  "result": "course",
+  "net": "road",
+  "refs": [
+   "NH65"
+  ],
+  "legs": [
+   [
+    {
+     "at": [
+      80.654065,
+      16.497902
+     ],
+     "en": "Start of NH-65 at Benz Circle, Vijayawada",
+     "osm": "way/374387203"
+    },
+    {
+     "at": [
+      81.134818,
+      16.181737
+     ],
+     "en": "Machilipatnam",
+     "osm": "node/3478288118"
+    }
+   ]
+  ],
+  "length_km": 59.7,
+  "length_from": "src:o-nhai-gov-in-4e1fc5",
+  "by": "works",
+  "checked_by": ""
+ },
+ "vijayawada-nidamanuru-mahanadu-flyover": {
+  "result": "course",
+  "net": "road",
+  "names": [
+   "Old NH16 Road",
+   "Pedda Avutapalli Road"
+  ],
+  "legs": [
+   [
+    {
+     "at": [
+      80.72151,
+      16.51263
+     ],
+     "en": "Nidamanuru railway bridge",
+     "osm": "way/178648667"
+    },
+    {
+     "at": [
+      80.669877,
+      16.515104
+     ],
+     "en": "Mahanadu Junction",
+     "osm": "way/845534641"
+    }
+   ]
+  ],
+  "length_km": 7,
+  "length_from": "src:o-nhai-gov-in-4e1fc5",
+  "by": "works",
+  "checked_by": ""
+ },
+ "visakhapatnam-bhogapuram-coastal-highway": {
+  "result": "out",
+  "reason": "Only a plan so far; the course between the named places is not published in the papers we read.",
+  "by": "works",
+  "checked_by": ""
+ },
+ "nh-216h-nuzvid-laxmipuram": {
+  "result": "course",
+  "net": "road",
+  "refs": [
+   "NH216H"
+  ],
+  "names": [
+   "Nuzvid - Kalluru Road"
+  ],
+  "legs": [
+   [
+    {
+     "at": [
+      80.84761,
+      16.7907
+     ],
+     "en": "Nuzvid",
+     "osm": "node/1950499782"
+    },
+    {
+     "at": [
+      80.62418,
+      17.07869
+     ],
+     "en": "Laxmipuram",
+     "osm": "node/4751269542"
+    }
+   ]
+  ],
+  "length_km": 47,
+  "length_from": "src:o-newsonair-gov-in-62fbfa",
+  "by": "works",
+  "checked_by": ""
+ },
+ "hyderabad-vijayawada-nh-65-six-lanes": {
+  "result": "course",
+  "net": "road",
+  "refs": [
+   "NH65"
+  ],
+  "legs": [
+   [
+    {
+     "at": [
+      79.738414,
+      17.104493
+     ],
+     "en": "NH-65 at the edge of the map",
+     "osm": "way/589898673"
+    },
+    {
+     "at": [
+      80.285528,
+      16.773473
+     ],
+     "en": "Nandigama",
+     "osm": "node/245638443"
+    },
+    {
+     "at": [
+      80.62382,
+      16.519152
+     ],
+     "en": "Vijayawada",
+     "osm": "node/1880441437"
+    }
+   ]
+  ],
+  "length_km": 226.3,
+  "length_from": "src:o-ddindia-co-in-1ada55",
+  "why_length": "Only the part inside the map of the state is drawn, along the present road. The new bypasses near Nandigama and Ibrahimpatnam are not in the map.",
+  "by": "works",
+  "checked_by": ""
+ }
+}

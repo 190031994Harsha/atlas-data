@@ -1,0 +1,762 @@
+{
+ "adoni-bypass": {
+  "result": "course",
+  "net": "road",
+  "refs": [
+   "NH167"
+  ],
+  "legs": [
+   [
+    {
+     "at": [
+      77.265043,
+      15.594006
+     ],
+     "en": "Adoni, south-west: the new road leaves the old one",
+     "osm": "way/1569310720"
+    },
+    {
+     "at": [
+      77.363576,
+      15.656988
+     ],
+     "en": "NH-167 north-east of Adoni",
+     "osm": "way/814308800"
+    }
+   ]
+  ],
+  "length_km": 8.7,
+  "length_from": "official_name",
+  "cut": [
+   0,
+   8.7
+  ],
+  "note": "The first stop lies 62.7 km from the Hagari junction along NH-167, as in the paper (km 62.700). The bypass meets the old road after 7.2 km; the paper counts to km 71.400, 1.5 km further on NH-167.",
+  "by": "road1",
+  "checked_by": ""
+ },
+ "anantapur-muchukota-road": {
+  "result": "course",
+  "net": "road",
+  "refs": [
+   "NH544D"
+  ],
+  "legs": [
+   [
+    {
+     "at": [
+      77.605909,
+      14.731178
+     ],
+     "en": "NH-44 north of Anantapur",
+     "osm": "way/1352527662"
+    },
+    {
+     "at": [
+      77.87487,
+      14.84936
+     ],
+     "en": "Muchukota",
+     "osm": "node/245629452"
+    }
+   ]
+  ],
+  "length_km": 37.0,
+  "length_from": "official_name",
+  "by": "road1",
+  "checked_by": ""
+ },
+ "atmakur-nandyal-road": {
+  "result": "course",
+  "net": "road",
+  "refs": [
+   "NH167K"
+  ],
+  "legs": [
+   [
+    {
+     "at": [
+      78.572511,
+      15.720388
+     ],
+     "en": "Velugodu",
+     "osm": "node/3039746739"
+    },
+    {
+     "at": [
+      78.48477,
+      15.484855
+     ],
+     "en": "Nandyal",
+     "osm": "node/13045438552"
+    }
+   ]
+  ],
+  "length_km": 70.3,
+  "length_from": "official_name",
+  "why_length": "Only the part from Velugodu to Nandyal is drawn. The map shows neither the new Nandyal bypass nor which road from Sangameswaram to Atmakur has the 28 km of the paper.",
+  "note": "Paper: 28.0 km (km 96 to 124) + 42.3 km (km 143.6 to 185.9). On the map the only road Sangameswaram village - Atmakur (MDR0200, MDR097) is 38 km long.",
+  "by": "road1",
+  "checked_by": ""
+ },
+ "bellary-byrapura-road": {
+  "result": "course",
+  "net": "road",
+  "refs": [
+   "NH150A"
+  ],
+  "legs": [
+   [
+    {
+     "at": [
+      76.917328,
+      15.143022
+     ],
+     "en": "Ballari",
+     "osm": "node/3944758059"
+    },
+    {
+     "at": [
+      76.729164,
+      14.781909
+     ],
+     "en": "Bairapura (Byrapura)",
+     "osm": "node/2905324753"
+    }
+   ]
+  ],
+  "length_km": 54.95,
+  "length_from": "official_name",
+  "note": "At Halakundi the map leads NH-150A over the junction with NH-67.",
+  "by": "road1",
+  "checked_by": ""
+ },
+ "bhadrachalam-konta-road": {
+  "result": "course",
+  "net": "road",
+  "refs": [
+   "NH30"
+  ],
+  "legs": [
+   [
+    {
+     "at": [
+      80.894008,
+      17.668802
+     ],
+     "en": "Bhadrachalam",
+     "osm": "node/571122172"
+    },
+    {
+     "at": [
+      81.383021,
+      17.811011
+     ],
+     "en": "Konta",
+     "osm": "node/245642117"
+    }
+   ]
+  ],
+  "length_km": 63.867,
+  "length_from": "official_name",
+  "by": "road1",
+  "checked_by": ""
+ },
+ "chaparathipalem-lambasingi-road": {
+  "result": "course",
+  "net": "road",
+  "refs": [
+   "NH516E"
+  ],
+  "legs": [
+   [
+    {
+     "at": [
+      82.288787,
+      17.766318
+     ],
+     "en": "Chaparatipalem",
+     "osm": "node/5732124525"
+    },
+    {
+     "at": [
+      82.492717,
+      17.818181
+     ],
+     "en": "Lambasingi",
+     "osm": "node/3085811995"
+    }
+   ]
+  ],
+  "length_km": 39.5,
+  "length_from": "official_name",
+  "by": "road1",
+  "checked_by": ""
+ },
+ "chennai-tada-road": {
+  "result": "course",
+  "net": "road",
+  "refs": [
+   "NH16"
+  ],
+  "legs": [
+   [
+    {
+     "at": [
+      80.17231,
+      13.20916
+     ],
+     "en": "NH-16 at Nallur",
+     "osm": "way/176035956"
+    },
+    {
+     "at": [
+      80.036145,
+      13.588567
+     ],
+     "en": "Tada",
+     "osm": "node/5311732628"
+    }
+   ]
+  ],
+  "length_km": 33.0,
+  "length_from": "official_name",
+  "cut": [
+   0,
+   33
+  ],
+  "note": "km 21.4 is taken at Nallur: reports on the neighbouring stretch give 10.3 km from Madhavaram (km 11) to the Outer Ring Road near Nallur; from there 33 km lead to the state border before Tada.",
+  "by": "road1",
+  "checked_by": ""
+ },
+ "chilakaluripet-nekarikallu-road": {
+  "result": "course",
+  "net": "road",
+  "refs": [
+   "NH167A"
+  ],
+  "legs": [
+   [
+    {
+     "at": [
+      80.165878,
+      16.09495
+     ],
+     "en": "Chilakaluripet",
+     "osm": "node/7003730622"
+    },
+    {
+     "at": [
+      79.941845,
+      16.371615
+     ],
+     "en": "Nekarikallu",
+     "osm": "node/5375826818"
+    }
+   ]
+  ],
+  "length_km": 38.08,
+  "length_from": "official_name",
+  "note": "Drawn along the present road; the paper gives design kilometres, so new pieces beside it are possible.",
+  "by": "road1",
+  "checked_by": ""
+ },
+ "chintakunta-adoni-road": {
+  "result": "course",
+  "net": "road",
+  "refs": [
+   "NH167"
+  ],
+  "legs": [
+   [
+    {
+     "at": [
+      77.142337,
+      15.225128
+     ],
+     "en": "NH-167 at km 14.9 from the Hagari junction, before Chintakunta",
+     "osm": "way/375669871"
+    },
+    {
+     "at": [
+      77.156364,
+      15.23919
+     ],
+     "en": "Chintakunta",
+     "osm": "node/245630877"
+    },
+    {
+     "at": [
+      77.265043,
+      15.594006
+     ],
+     "en": "Adoni, south-west: start of the bypass",
+     "osm": "way/1569310720"
+    }
+   ]
+  ],
+  "length_km": 54.8,
+  "length_from": "official_name",
+  "note": "Drawn to the edge of Adoni (km 62.7); which streets the last 7 km took in the town the map does not show.",
+  "by": "road1",
+  "checked_by": ""
+ },
+ "dindi-digamarru-losari-road": {
+  "result": "course",
+  "net": "road",
+  "refs": [
+   "NH216"
+  ],
+  "legs": [
+   [
+    {
+     "at": [
+      81.787528,
+      16.448138
+     ],
+     "en": "Dindi",
+     "osm": "node/11687257322"
+    },
+    {
+     "at": [
+      81.725445,
+      16.485335
+     ],
+     "en": "Digamarru",
+     "osm": "node/4772749288"
+    },
+    {
+     "at": [
+      81.467486,
+      16.401043
+     ],
+     "en": "Losari",
+     "osm": "node/4773374378"
+    }
+   ]
+  ],
+  "length_km": 43.46,
+  "length_from": "official_name",
+  "by": "road1",
+  "checked_by": ""
+ },
+ "gammon-junction-flyover": {
+  "result": "point",
+  "at": [
+   81.837736,
+   17.040406
+  ],
+  "osm": "way/288592363",
+  "place": "Gammon Junction, NH-16",
+  "exact": true,
+  "reason": "A flyover at one junction: where the road to the Gammon bridge leaves the old highway, one kilometre from Diwancheruvu junction.",
+  "by": "road1",
+  "checked_by": ""
+ },
+ "gondiguda-araku-road": {
+  "result": "course",
+  "net": "road",
+  "refs": [
+   "NH516E"
+  ],
+  "legs": [
+   [
+    {
+     "at": [
+      82.79056,
+      18.265824
+     ],
+     "en": "Gondiguda",
+     "osm": "node/12088673083"
+    },
+    {
+     "at": [
+      82.939092,
+      18.283882
+     ],
+     "en": "Bhalluguda",
+     "osm": "node/5719644490"
+    }
+   ]
+  ],
+  "length_km": null,
+  "by": "road1",
+  "checked_by": ""
+ },
+ "gorantla-hindupur-road": {
+  "result": "course",
+  "net": "road",
+  "refs": [
+   "NH716G"
+  ],
+  "legs": [
+   [
+    {
+     "at": [
+      77.772258,
+      13.984563
+     ],
+     "en": "Gorantla",
+     "osm": "node/5474945026"
+    },
+    {
+     "at": [
+      77.492635,
+      13.830613
+     ],
+     "en": "Hindupur",
+     "osm": "node/245625010"
+    }
+   ]
+  ],
+  "length_km": 44.7,
+  "length_from": "official_name",
+  "why_length": "Drawn along the present road between the two towns the paper names; its kilometres run on to a point it does not name.",
+  "by": "road1",
+  "checked_by": ""
+ },
+ "gudivada-rail-bridges": {
+  "result": "course",
+  "net": "road",
+  "refs": [],
+  "legs": [
+   [
+    {
+     "at": [
+      81.000896,
+      16.42855
+     ],
+     "en": "Gudivada, north of the first railway line",
+     "osm": "way/1534158987"
+    },
+    {
+     "at": [
+      81.002058,
+      16.416942
+     ],
+     "en": "Gudivada, south of the second railway line",
+     "osm": "way/1534158987"
+    }
+   ]
+  ],
+  "length_km": null,
+  "note": "Way 1534158987, under construction in the map; it crosses two railway lines on NH-165.",
+  "by": "road1",
+  "checked_by": ""
+ },
+ "jammalamadugu-road-1": {
+  "result": "course",
+  "net": "road",
+  "refs": [
+   "NH167K"
+  ],
+  "legs": [
+   [
+    {
+     "at": [
+      78.4041,
+      14.971105
+     ],
+     "en": "District border south of Nossam",
+     "osm": "way/1445379809"
+    },
+    {
+     "at": [
+      78.382172,
+      14.847346
+     ],
+     "en": "Jammalamadugu",
+     "osm": "node/3047891188"
+    }
+   ]
+  ],
+  "length_km": 21.89,
+  "length_from": "official_name",
+  "why_length": "Drawn from the district border to Jammalamadugu town, the two places the paper names; its kilometres run on beyond the town to a point it does not name.",
+  "by": "road1",
+  "checked_by": ""
+ },
+ "kadapa-orampadu-road": {
+  "result": "out",
+  "length_km": 64.2,
+  "reason": "A new road; its course and its exact ends are not in the map.",
+  "by": "road1",
+  "checked_by": "check-doubts"
+ },
+ "kalyandurg-molakalmuru-road": {
+  "result": "course",
+  "net": "road",
+  "refs": [
+   "NH544DD"
+  ],
+  "legs": [
+   [
+    {
+     "at": [
+      77.11197,
+      14.551796
+     ],
+     "en": "Kalyandurgam",
+     "osm": "node/245627947"
+    },
+    {
+     "at": [
+      76.745457,
+      14.717316
+     ],
+     "en": "Molakalmuru",
+     "osm": "node/1129216695"
+    }
+   ]
+  ],
+  "length_km": 46.2,
+  "length_from": "official_name",
+  "cut": [
+   0,
+   46.2
+  ],
+  "note": "Kilometre 56 of NH-544DD from Anantapur is Kalyandurgam on the map; the 46.2 km of the paper end about 2.5 km before the state border.",
+  "by": "road1",
+  "checked_by": ""
+ },
+ "kondamodu-perecherla-road": {
+  "result": "course",
+  "net": "road",
+  "refs": [
+   "NH167AG"
+  ],
+  "legs": [
+   [
+    {
+     "at": [
+      79.918601,
+      16.461825
+     ],
+     "en": "Kondamodu",
+     "osm": "node/11167811198"
+    },
+    {
+     "at": [
+      80.339803,
+      16.319165
+     ],
+     "en": "Perecherla",
+     "osm": "node/2526734808"
+    }
+   ]
+  ],
+  "length_km": 49.917,
+  "length_from": "official_name",
+  "by": "road1",
+  "checked_by": ""
+ },
+ "kothapalli-gorantla-road": {
+  "result": "course",
+  "net": "road",
+  "refs": [
+   "NH716G"
+  ],
+  "legs": [
+   [
+    {
+     "at": [
+      78.203105,
+      14.278841
+     ],
+     "en": "B. Kothapalli",
+     "osm": "node/5477389355"
+    },
+    {
+     "at": [
+      78.15423,
+      14.16458
+     ],
+     "en": "Kadiri bypass, north end",
+     "osm": "way/1444409121"
+    }
+   ],
+   [
+    {
+     "at": [
+      78.13589,
+      14.10834
+     ],
+     "en": "Kadiri bypass, south end",
+     "osm": "way/1454058381"
+    },
+    {
+     "at": [
+      77.772258,
+      13.984563
+     ],
+     "en": "Gorantla",
+     "osm": "node/5474945026"
+    }
+   ]
+  ],
+  "length_km": 56.995,
+  "length_from": "official_name",
+  "note": "km 56.4 to 120.3 without the Kadiri bypass (km 70.2 to 77.105).",
+  "by": "road1",
+  "checked_by": ""
+ },
+ "koyyuru-chaparathipalem-road": {
+  "result": "course",
+  "net": "road",
+  "refs": [
+   "NH516E"
+  ],
+  "legs": [
+   [
+    {
+     "at": [
+      82.23492,
+      17.64135
+     ],
+     "en": "Junction with the road to Koyyuru",
+     "osm": "way/604001070"
+    },
+    {
+     "at": [
+      82.288787,
+      17.766318
+     ],
+     "en": "Chaparatipalem",
+     "osm": "node/5732124525"
+    }
+   ]
+  ],
+  "length_km": 45.5,
+  "length_from": "official_name",
+  "by": "road1",
+  "checked_by": ""
+ },
+ "lambasingi-paderu-road": {
+  "result": "course",
+  "net": "road",
+  "refs": [
+   "NH516E"
+  ],
+  "legs": [
+   [
+    {
+     "at": [
+      82.492717,
+      17.818181
+     ],
+     "en": "Lambasingi",
+     "osm": "node/3085811995"
+    },
+    {
+     "at": [
+      82.663223,
+      18.079153
+     ],
+     "en": "Paderu",
+     "osm": "node/245643475"
+    }
+   ]
+  ],
+  "length_km": null,
+  "by": "road1",
+  "checked_by": ""
+ },
+ "losari-machavaram-road": {
+  "result": "course",
+  "net": "road",
+  "refs": [
+   "NH216"
+  ],
+  "legs": [
+   [
+    {
+     "at": [
+      81.467486,
+      16.401043
+     ],
+     "en": "Losari",
+     "osm": "node/4773374378"
+    },
+    {
+     "at": [
+      81.11249,
+      16.1857
+     ],
+     "en": "NH-216 west of Machilipatnam",
+     "osm": "way/762106918"
+    }
+   ]
+  ],
+  "length_km": 50.32,
+  "length_from": "official_name",
+  "cut": [
+   0,
+   50.32
+  ],
+  "note": "The end is the 50.32nd kilometre of the paper from Losari, west of Machilipatnam; Machavaram itself is not in the map at the road.",
+  "by": "road1",
+  "checked_by": ""
+ },
+ "macherla-dachepalli-road": {
+  "result": "course",
+  "net": "road",
+  "refs": [
+   "NH167AD"
+  ],
+  "legs": [
+   [
+    {
+     "at": [
+      79.41837,
+      16.45894
+     ],
+     "en": "Macherla, junction with NH-565",
+     "osm": "way/1523446402"
+    },
+    {
+     "at": [
+      79.72549,
+      16.60115
+     ],
+     "en": "Junction with NH-167A before Dachepalli",
+     "osm": "way/1044670579"
+    }
+   ]
+  ],
+  "length_km": 43.659,
+  "length_from": "official_name",
+  "by": "road1",
+  "checked_by": ""
+ },
+ "madanapalle-pileru-road": {
+  "result": "course",
+  "net": "road",
+  "refs": [
+   "NH71"
+  ],
+  "legs": [
+   [
+    {
+     "at": [
+      78.52102,
+      13.58073
+     ],
+     "en": "Madanapalle, junction with NH-42",
+     "osm": "way/818470523"
+    },
+    {
+     "at": [
+      78.94838,
+      13.655388
+     ],
+     "en": "Pileru",
+     "osm": "node/2476290702"
+    }
+   ]
+  ],
+  "length_km": 55.9,
+  "length_from": "official_name",
+  "by": "road1",
+  "checked_by": ""
+ }
+}
