@@ -31,6 +31,7 @@ MOVED = {"d:517": ["d:790"], "d:745": ["d:791"], "d:753": ["d:504", "d:752"], "d
 ESTATES = [(re.compile(w, re.I), o) for w, o in (  # estates that papers name without a village -> object of the open map
     (r"\bsri ?city\b", "node/2077919813"), (r"naidupeta (?:mpsez|sez|industrial park|phase)", "way/1575667409"), (r"kakinada sez|\bksez\b", "way/1305155081"), (r"pharma city", "way/398535446"), (r"brandix", "way/1514769059"),
     (r"kopparth[iy]", "way/591311245"), (r"it sez", "node/13586469143"), (r"millennium tower|it hill no\. ?3", "node/14182496086"), (r"iffco", "node/5484247307"), (r"attivaram", "way/1575667410"))]
+TIDY = {"Google-Adani Data Center U/C": "Google and Adani data centre, building site", "KIA": "Kia factory", "Nizampatam Harbour": "Nizampatnam harbour", "Greenko PSP": "Greenko pumped storage plant"}  # names of the map in full words
 SEATS = re.compile(r"orvakal|bobbili", re.I)  # estates beside the seat of the mandal of the same name, not on the open map: the mark stands at the seat
 RESULT, HOW = {"site", "estate", "village", "town", "area", "not_found"}, {"paper_coordinates", "osm_object", "open_dataset", "named_place_only"}
 MAPS = re.compile(r"(?:^|\.)(?:google\.|goo\.gl|bing\.|apple\.|waze\.|here\.com)|maps\.app", re.I)
@@ -402,7 +403,7 @@ def look(r, project):
            "district": now or district_of(at), "url": url or f"https://www.openstreetmap.org/{r['osm']}", "publisher": r.get("publisher") or ("OpenStreetMap" if not url else None), "page_date": r.get("page_date")}
     if radius and level in ("site", "estate"):
         out["radius_m"] = round(radius)
-    if kind == "press":
+    if kind == "press" and not (how == "osm_object" and level == "site"):  # there the open map itself shows the thing
         out["reported"] = True
     if r.get("osm") and how == "osm_object":
         out["osm"] = r["osm"]
@@ -565,6 +566,7 @@ def apply(items, *_):
     te = json.loads((HERE / "data/pins_te.json").read_text("utf-8"))  # names of places that the map has only in Latin letters
 
     def both(p):
+        p = {**p, "en": TIDY.get(p["en"], p["en"])}
         return p if p.get("te") or p["en"] not in te else {**p, "te": te[p["en"]]}
 
     def of(url, who, day):
@@ -582,8 +584,10 @@ def apply(items, *_):
             m = lines.get(e["id"])
             if m:
                 m = m if isinstance(m, dict) else {"at": m}
-                e.update(at=m["at"], position="approximate", site={"result": "line"})
-                e.pop("pin", None); e.pop("pin_source", None)
+                e.update(at=m["at"], position="exact" if m.get("exact") else "approximate")
+                e.pop("pin", None); e.pop("pin_source", None); e.pop("site", None)
+                if m.get("how", "course") == "course":
+                    e["site"] = {"result": "line"}
                 if m.get("pin"):
                     e["pin"], e["pin_source"] = m["pin"], m.get("pin_source", "src:osm")
             continue
