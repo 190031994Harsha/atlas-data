@@ -1,0 +1,83 @@
+[
+ {
+  "n": 0,
+  "url": "https://en.wikipedia.org/wiki/Bobbili_veena",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 90027,
+  "text": 4829
+ },
+ {
+  "n": 1,
+  "url": "https://vizianagaram.ap.gov.in/tourist-place/bobbili-veena-artisans/",
+  "error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
+ },
+ {
+  "n": 2,
+  "url": "https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/203",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 49654,
+  "text": 2244
+ },
+ {
+  "n": 3,
+  "url": "https://cdma.ap.gov.in/en/node/719",
+  "error": "http 404"
+ },
+ {
+  "n": 4,
+  "url": "https://cdma.ap.gov.in/en/node/106",
+  "error": "http 404"
+ },
+ {
+  "n": 5,
+  "url": "https://en.wikipedia.org/wiki/Tenali%E2%80%93Repalle_branch_line",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 136943,
+  "text": 5537
+ },
+ {
+  "n": 6,
+  "url": "https://thehansindia.com/featured/sunday-hans/the-glory-and-story-of-chirala-770849",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 916407,
+  "text": 8555
+ },
+ {
+  "n": 7,
+  "url": "https://templesinindiainfo.com/?p=16561",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 79794,
+  "text": 6640
+ },
+ {
+  "n": 8,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/andhra-pradesh-nellimarla-jute-mill-shut-down-employees-in-trouble-1309275",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 368372,
+  "text": 3381
+ },
+ {
+  "n": 9,
+  "url": "https://en.wikipedia.org/wiki/Bhavanarayana_Temple,_Bapatla",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 245846,
+  "text": 19205
+ },
+ {
+  "n": 10,
+  "url": "https://en.wikipedia.org/wiki/Maharajah%27s_Institute_of_Medical_Sciences",
+  "error": "http 404"
+ },
+ {
+  "n": 11,
+  "url": "https://angrau.ac.in/angrau/agri_bapatla.php",
+  "error": "URLError: <urlopen error timed out>"
+ }
+]
