@@ -1,0 +1,95 @@
+[
+ {
+  "n": 0,
+  "url": "https://en.vikaspedia.in/viewcontent/aspirational-districts/arunachal-pradesh/namsai/know-your-district/places-to-visit-in-namsai-district?lgn=en",
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "n": 1,
+  "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/apr/doc2025415540301.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 213233,
+  "text": 6799
+ },
+ {
+  "n": 2,
+  "url": "https://thehillstimes.in/?p=258161",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 626953,
+  "text": 10512
+ },
+ {
+  "n": 3,
+  "url": "https://www.beontheroad.com/2026/04/golden-pagoda-namsai-arunachal-pradesh-india.html",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 271521,
+  "text": 17530
+ },
+ {
+  "n": 4,
+  "url": "https://dnaindia.com/india/report-arunachal-s-golden-pagoda-is-state-s-rich-buddhist-heritage-2341333",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 319624,
+  "text": 11679
+ },
+ {
+  "n": 5,
+  "url": "https://commons.wikimedia.org/wiki/File:Shri_Krishna_Chariot.jpg",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 104509,
+  "text": 6186
+ },
+ {
+  "n": 6,
+  "url": "https://incredibleindia.gov.in/en/haryana/kurukshetra/brahma-sarovar",
+  "status": 200,
+  "type": "text/html;charset=utf-8",
+  "bytes": 438363,
+  "text": 20642
+ },
+ {
+  "n": 7,
+  "url": "https://en.wikipedia.org/wiki/Brahma_Sarovar",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 158775,
+  "text": 12240
+ },
+ {
+  "n": 8,
+  "url": "https://yappe.in/haryana/thanesar/shree-krishan-arjun-rath/88704",
+  "status": 200,
+  "type": "text/html;charset=UTF-8",
+  "bytes": 50537,
+  "text": 7712
+ },
+ {
+  "n": 9,
+  "url": "https://wanderlog.com/place/details/331252",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 253030,
+  "text": 16273
+ },
+ {
+  "n": 10,
+  "url": "https://commons.wikimedia.org/wiki/Category:Brahma_Sarovar",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 83671,
+  "text": 3967
+ },
+ {
+  "n": 11,
+  "url": "https://namsai.nic.in/?p=22867",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 124905,
+  "text": 3455
+ }
+]
