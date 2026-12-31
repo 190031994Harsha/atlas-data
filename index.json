@@ -1,0 +1,62 @@
+[
+ {
+  "n": 0,
+  "url": "https://sanatanavibes.blogspot.com/2025/07/maddileti-kshetram-hidden-gem-of.html",
+  "error": "http 429"
+ },
+ {
+  "n": 1,
+  "url": "https://temple.dinamalar.com/en/new_en.php?id=1617",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 76808,
+  "text": 9186
+ },
+ {
+  "n": 2,
+  "url": "https://en.wikipedia.org/wiki/Bethamcherla",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 134101,
+  "text": 7994
+ },
+ {
+  "n": 3,
+  "url": "https://te.wikipedia.org/wiki/\u0c2c\u0c47\u0c24\u0c02\u0c1a\u0c46\u0c30\u0c4d\u0c32",
+  "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 10-18: ordinal not in range(128)"
+ },
+ {
+  "n": 4,
+  "url": "https://te.wikipedia.org/wiki/\u0c2c\u0c47\u0c24\u0c02\u0c1a\u0c46\u0c30\u0c4d\u0c32_\u0c2e\u0c02\u0c21\u0c32\u0c02",
+  "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 10-18: ordinal not in range(128)"
+ },
+ {
+  "n": 5,
+  "url": "https://commons.wikimedia.org/wiki/File:Sri_Maddileti_Narasimhaswamy_Temple,_Rangapur.jpg",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 117619,
+  "text": 6468
+ },
+ {
+  "n": 6,
+  "url": "https://en.wikipedia.org/wiki/Nandyal_district",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 274934,
+  "text": 24564
+ },
+ {
+  "n": 7,
+  "url": "https://en.wikipedia.org/wiki/Yaganti",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 168474,
+  "text": 13376
+ },
+ {
+  "n": 8,
+  "url": "https://nandyal.ap.gov.in/tourism/",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ }
+]
