@@ -1,0 +1,95 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.pmindia.gov.in/en/news_updates/cabinet-approves-development-of-an-all-weather-greenfield-deepdraft-major-port-at-vadhavan-in-maharashtra/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 61385,
+  "text": 5345
+ },
+ {
+  "n": 1,
+  "url": "https://www.newsonair.gov.in/pm-modi-unveils-%E2%82%B919650-cr-navi-mumbai-airport-a-new-milestone-in-indias-aviation-sector",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 81584,
+  "text": 6212
+ },
+ {
+  "n": 2,
+  "url": "https://www.theweek.in/news/maritime/2026/09/27/big-developments-at-voc-port-indian-rupee17167-crore-outer-harbour-project-approved-40000-sqm-earmarked-for-container-cargo-handling.html",
+  "status": 200,
+  "type": "text/html",
+  "bytes": 5298,
+  "text": 381
+ },
+ {
+  "n": 3,
+  "url": "https://www.deccanherald.com/business/companies/cabinet-approves-near-doubling-of-rajasthan-oil-refinery-cost-to-rs-79459-crore-3960670",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 1346279,
+  "text": 5281
+ },
+ {
+  "n": 4,
+  "url": "https://angelone.in/news/economy/india-dedicates-first-integrated-refinery-cum-petrochemical-complex-projects-worth-1-06-lakh-crore",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 245495,
+  "text": 18473
+ },
+ {
+  "n": 5,
+  "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2010132",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 129726,
+  "text": 18035
+ },
+ {
+  "n": 6,
+  "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1858088",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 96956,
+  "text": 13669
+ },
+ {
+  "n": 7,
+  "url": "https://www.oneindia.com/india/dharavi-redevelopment-homes-matunga-project-timeline-012-8232871.html",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 561974,
+  "text": 10712
+ },
+ {
+  "n": 8,
+  "url": "https://www.thehansindia.com/mumbai/dharavi-rehabilitation-construction-starts-officially-with-bhoomi-poojan-1131764",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 920125,
+  "text": 8178
+ },
+ {
+  "n": 9,
+  "url": "https://www.computerweekly.com/news/366639653/Micron-opens-275bn-chip-assembly-plant-in-India",
+  "status": 200,
+  "type": "text/html;charset=UTF-8",
+  "bytes": 375794,
+  "text": 11535
+ },
+ {
+  "n": 10,
+  "url": "https://en.wikipedia.org/wiki/HPCL_Rajasthan_Refinery_Limited",
+  "error": "http 404"
+ },
+ {
+  "n": 11,
+  "url": "https://www.pmindia.gov.in/en/news_updates/pm-inaugurates-kartavya-path-and-unveils-the-statue-of-netaji-subhas-chandra-bose-at-india-gate/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 92749,
+  "text": 21943
+ }
+]
