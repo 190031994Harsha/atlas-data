@@ -32,6 +32,7 @@ SHARED = {"5010": ["6863", "6864", "6865"], "6836": ["6837", "6838", "6839"], "5
 SHARED_NAME = {"5010": ("Vijayawada city mandals", "విజయవాడ నగర మండలాలు"), "6836": ("Visakhapatnam city mandals", "విశాఖపట్నం నగర మండలాలు"), "5074": ("Guntur East and West", "గుంటూరు తూర్పు, పశ్చిమ"),
                "5034": ("Machilipatnam North and South", "మచిలీపట్నం ఉత్తర, దక్షిణ"), "4886": ("Y. Ramavaram and Gurthedu", None)}
 PLACE = {"749": "NTR", "504": "YSR Kadapa"}      # spelling of capitals only
+PLACE_TE = {"504": "వైఎస్సార్ కడప"}               # one spelling in the whole atlas; the open map writes వైయస్ఆర్
 
 
 TOWN = {"Cuddapah": "Kadapa", "Rajahmundry": "Rajamahendravaram", "Palacole": "Palakollu", "Jaggiahpet": "Jaggayyapeta", "Ysr Tadigadapa": "YSR Tadigadapa", "Madanapalli": "Madanapalle"}   # today's spelling
@@ -167,7 +168,7 @@ per_d, per_v = Counter(district_of.values()), Counter(r["Sub-District Code"] for
 note_shared = lambda n: {"en": f"The map shows one outline for {n} mandals; the line between them is not in any open source.", "te": f"పటంలో {n} మండలాలకు ఒకే సరిహద్దు చూపించాం."}
 units_d, units_m, feats = [], [], defaultdict(list)
 for d in sorted(D, key=int):
-    name = text(PLACE.get(d) or tidy(D[d]["District Name(In English)"]), osm_d[d][1])
+    name = text(PLACE.get(d) or tidy(D[d]["District Name(In English)"]), PLACE_TE.get(d) or osm_d[d][1])
     units_d.append({"id": f"d:{d}", "name": name, "parent": "s:28", "centre": inner(dist[d]), "bbox": box(dist[d]), "area_km2": area_d[d], "headquarters": HQ[d], "mandals": per_d[d],
                     "villages": sum(per_v[m] for m in M if district_of[m] == d)})
     feats["district"].append(({"id": f"d:{d}", **name, "p": "s:28", "a": area_d[d]}, dist[d]))

@@ -134,15 +134,15 @@ def counted():
 # metric: (side that says something, least or most value worth telling, sentence). {m} = "this mandal" or "its mandal".
 HIGH, LOW, RAIN = 1, -1, ("June 2023 to May 2024", "2023 జూన్ - 2024 మే:")
 TELL = [
-    ("forest_share", HIGH, 30, "Forest covered {v} % of {m} in 2023-24.", "2023-24లో {t} {v} % అడవి."),
-    ("sown_share", HIGH, 55, "Crops were sown on {v} % of {m} in 2023-24.", "2023-24లో {t} {v} % భూమిలో పంటలు వేశారు."),
-    ("irrigated_share", HIGH, 90, "In {m}, {v} % of the sown land was irrigated in 2023-24.", "2023-24లో {t} సాగు భూమిలో {v} % కు సాగునీరు అందింది."),
-    ("irrigated_share", LOW, 25, "In {m}, only {v} % of the sown land was irrigated in 2023-24.", "2023-24లో {t} సాగు భూమిలో {v} % కు మాత్రమే సాగునీరు అందింది."),
+    ("forest_share", HIGH, 30, "Forest covered {v} % of {m} in 2023-24.", "2023-24లో {t} {v}% అడవి."),
+    ("sown_share", HIGH, 55, "Crops were sown on {v} % of {m} in 2023-24.", "2023-24లో {t} {v}% భూమిలో పంటలు వేశారు."),
+    ("irrigated_share", HIGH, 90, "In {m}, {v} % of the sown land was irrigated in 2023-24.", "2023-24లో {t} సాగు భూమిలో {v}%కు సాగునీరు అందింది."),
+    ("irrigated_share", LOW, 25, "In {m}, only {v} % of the sown land was irrigated in 2023-24.", "2023-24లో {t} సాగు భూమిలో {v}%కు మాత్రమే సాగునీరు అందింది."),
     ("paddy_area", HIGH, 6000, "Paddy grew on {v} hectares of {m} in 2023-24, all seasons.", "2023-24లో అన్ని సీజన్లు కలిపి {t} {v} హెక్టార్లలో వరి పండించారు."),
     ("rainfall", HIGH, 1100, "{V} mm of rain fell in {m} from " + RAIN[0] + ".", RAIN[1] + " {t} {v} మి.మీ. వర్షం కురిసింది."),
     ("rainfall", LOW, 500, "Only {v} mm of rain fell in {m} from " + RAIN[0] + ".", RAIN[1] + " {t} {v} మి.మీ. వర్షమే కురిసింది."),
-    ("rainfall_change", LOW, -35, "Rain in {m} was {v} % below normal from " + RAIN[0] + ".", RAIN[1] + " {t} సాధారణం కంటే {v} % తక్కువ వర్షం కురిసింది."),
-    ("rainfall_change", HIGH, 20, "Rain in {m} was {v} % above normal from " + RAIN[0] + ".", RAIN[1] + " {t} సాధారణం కంటే {v} % ఎక్కువ వర్షం కురిసింది."),
+    ("rainfall_change", LOW, -35, "Rain in {m} was {v} % below normal from " + RAIN[0] + ".", RAIN[1] + " {t} సాధారణం కంటే {v}% తక్కువ వర్షం కురిసింది."),
+    ("rainfall_change", HIGH, 20, "Rain in {m} was {v} % above normal from " + RAIN[0] + ".", RAIN[1] + " {t} సాధారణం కంటే {v}% ఎక్కువ వర్షం కురిసింది."),
     ("groundwater_depth", HIGH, 15, "Ground water lay {v} m deep in {m} in November 2023.", "2023 నవంబర్‌లో {t} భూగర్భ జలం {v} మీ. లోతున ఉంది."),
 ]
 RANKED = {("rainfall", HIGH): ("Among the ten mandals with the most rain (of {n} with figures): {v} mm, " + RAIN[0] + ".", "లెక్కలు ఉన్న {n} మండలాల్లో, అత్యధిక వర్షం కురిసిన పది మండలాల్లో ఒకటి: 2023 జూన్ - 2024 మే, {v} మి.మీ."),
@@ -200,7 +200,7 @@ def f_work(i):
         p, status = item["progress"][-1], STATUS[item["status"]]
         y, m = p["date"].split("-")
         assert p["percent"] < 100 and (item["status"] != "preparation" or p["percent"] == 0), slug
-        return fact(f"{en}: {status[0]} in {MONTHS[m][0]} {y}, {p['percent']:g} % done.", f"{te}: {y} {MONTHS[m][1]} నాటికి {status[1]}, {p['percent']:g} % పూర్తి.", p["source"])
+        return fact(f"{en}: {status[0]} in {MONTHS[m][0]} {y}, {p['percent']:g} % done.", f"{te}: {y} {MONTHS[m][1]} నాటికి {status[1]}, {p['percent']:g}% పూర్తి.", p["source"])
 
 
 def f_what(kind, district, en):

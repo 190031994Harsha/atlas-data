@@ -159,7 +159,7 @@ P = [
       [f("road_repairs_planned", 1256, "works", "2024-12"), f("road_repairs_done", 567, "works", "2024-12")],
       "Heavy rain and floods from July to September 2024 damaged state highways and culverts. Of 1,256 repair works 567 were complete and 689 in progress when the survey was written. This entry speaks of roads only.",
       "2024 జూలై నుంచి సెప్టెంబర్ వరకు భారీ వర్షాలు, వరదల వల్ల రాష్ట్ర రహదారులు, కల్వర్టులు దెబ్బతిన్నాయి. సర్వే రాసే నాటికి 1,256 మరమ్మతు పనుల్లో 567 పూర్తయ్యాయి, 689 జరుగుతున్నాయి. ఈ వివరాలు రోడ్లకు మాత్రమే సంబంధించినవి."),
-    x("cyclone-michaung", "cyclone", "Cyclone Michaung, December 2023", "మిచాంగ్ తుఫాను, డిసెంబర్ 2023", ["s:28"], 2, "2023-12", "easing", {"en": "December 2023, repairs as of December 2024", "te": "డిసెంబర్ 2023; మరమ్మతులు డిసెంబర్ 2024 నాటికి"},
+    x("cyclone-michaung", "cyclone", "Cyclone Michaung, December 2023", "మిచౌంగ్ తుఫాను, డిసెంబర్ 2023", ["s:28"], 2, "2023-12", "easing", {"en": "December 2023, repairs as of December 2024", "te": "డిసెంబర్ 2023; మరమ్మతులు డిసెంబర్ 2024 నాటికి"},
       [f("road_repairs_sanctioned", 273, "works", "2024-12"), f("road_repair_money", 62, "crore rupees", "2024-12")],
       "The state sanctioned ₹62 crore for 273 repair works on state roads and culverts. This entry speaks of roads only; the survey does not list the districts.",
       "దెబ్బతిన్న రాష్ట్ర రహదారులు, కల్వర్టుల 273 మరమ్మతు పనులకు ప్రభుత్వం ₹62 కోట్లు మంజూరు చేసింది. ఈ వివరాలు రోడ్లకు మాత్రమే సంబంధించినవి; జిల్లాల జాబితా సర్వేలో లేదు."),

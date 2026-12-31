@@ -59,8 +59,8 @@ METRICS = [
     M("population_2011", "people", "Population 2011", "జనాభా 2011", "people", "2011-03-01", CEN, period=C11, method=G),
     M("households_2011", "people", "Households 2011", "కుటుంబాలు 2011", "households", "2011-03-01", CEN, period=C11, method=G),
     M("urban_2011", "people", "People in towns", "పట్టణ జనాభా వాటా", "%", "2011-03-01", CEN, format="0.0", period=C11, method=OWN),
-    M("sex_ratio_2011", "people", "Women per 1,000 men", "1,000 మంది పురుషులకు స్త్రీలు", "women", "2011-03-01", CEN, format="0", period=C11, method=OWN),
-    M("child_sex_ratio_2011", "people", "Girls per 1,000 boys, age 0 to 6", "1,000 మంది బాలురకు బాలికలు (0-6 ఏళ్లు)", "girls", "2011-03-01", CEN, "none", "0", period=C11, method=OWN),
+    M("sex_ratio_2011", "people", "Women per 1,000 men", "ప్రతి 1,000 మంది పురుషులకు స్త్రీలు", "women", "2011-03-01", CEN, format="0", period=C11, method=OWN),
+    M("child_sex_ratio_2011", "people", "Girls per 1,000 boys, age 0 to 6", "ప్రతి 1,000 మంది బాలురకు బాలికలు (0-6 ఏళ్లు)", "girls", "2011-03-01", CEN, "none", "0", period=C11, method=OWN),
     M("sc_2011", "people", "Scheduled Castes", "షెడ్యూల్డ్ కులాలు", "%", "2011-03-01", CEN, format="0.0", period=C11, method=OWN),
     M("st_2011", "people", "Scheduled Tribes", "షెడ్యూల్డ్ తెగలు", "%", "2011-03-01", CEN, format="0.0", period=C11, method=OWN),
     M("literacy_2011", "learning", "People who can read and write", "అక్షరాస్యత", "%", "2011-03-01", CEN, "high", "0.0", period=C11,
@@ -114,7 +114,7 @@ PER_10000 = {"schools": ("Schools", "పాఠశాలలు"), "schools_high":
 _by = {m.key: m for m in METRICS}
 for _k, (_en, _te) in PER_10000.items():
     _m = _by[_k]
-    METRICS.insert(METRICS.index(_m) + 1, M(_k + "_rate", _m.group, f"{_en} per 10,000 people of 2011", f"2011 జనాభాలో 10,000 మందికి {_te}", "per 10,000", _m.as_of, _m.source,
+    METRICS.insert(METRICS.index(_m) + 1, M(_k + "_rate", _m.group, f"{_en} per 10,000 people of 2011", f"ప్రతి 10,000 మందికి {_te} (2011 జనాభా ప్రకారం)", "per 10,000", _m.as_of, _m.source,
         "high" if _k in ("schools", "schools_high", "anganwadis", "bank_branches", "health_centres") else "none", "0" if _k in ("pensions", "ration_cards", "vehicles") else "0.0", "estimated",
         (_m.period[0] + ", people of 2011", _m.period[1] + ", 2011 జనాభా"), method=f"Count of {_m.period[0]} divided by the population of Census 2011 in today's borders, times 10,000. There is no newer count of people for every mandal."))
 for _m in METRICS:  # the contract: everything we work out ourselves is `estimated` and says how
@@ -130,10 +130,10 @@ STATE = [
     M("s_population_2011", "people", "Population 2011", "జనాభా 2011", "people", "2011-03-01", ABS, period=("Census 2011", "జనాభా లెక్కలు 2011")),
     M("s_density_2011", "people", "People per square kilometre", "చదరపు కి.మీ.కు జనాభా", "people/km2", "2011-03-01", ABS, format="0", period=("Census 2011", "జనాభా లెక్కలు 2011"), method="Population divided by the area printed in the same table."),
     M("s_urban_2011", "people", "People in towns", "పట్టణ జనాభా వాటా", "%", "2011-03-01", ABS, format="0.0", period=("Census 2011", "జనాభా లెక్కలు 2011"), method=OWN),
-    M("s_sex_ratio_2011", "people", "Women per 1,000 men", "1,000 మంది పురుషులకు స్త్రీలు", "women", "2011-03-01", ABS, period=("Census 2011", "జనాభా లెక్కలు 2011")),
+    M("s_sex_ratio_2011", "people", "Women per 1,000 men", "ప్రతి 1,000 మంది పురుషులకు స్త్రీలు", "women", "2011-03-01", ABS, period=("Census 2011", "జనాభా లెక్కలు 2011")),
     M("s_literacy_2011", "learning", "People who can read and write", "అక్షరాస్యత", "%", "2011-03-01", ABS, "high", "0.0", period=("Census 2011", "జనాభా లెక్కలు 2011"), note=("Of all people aged 7 and older", "7 ఏళ్లు, అంతకంటే ఎక్కువ వయసున్న వారిలో")),
     M("s_literacy_women_2011", "learning", "Women who can read and write", "స్త్రీల అక్షరాస్యత", "%", "2011-03-01", ABS, "high", "0.0", period=("Census 2011", "జనాభా లెక్కలు 2011"), note=("Of all women aged 7 and older", "7 ఏళ్లు, అంతకంటే ఎక్కువ వయసున్న స్త్రీలలో")),
-    M("s_infant_deaths", "health", "Babies who die before their first birthday, per 1,000", "మొదటి పుట్టినరోజుకు ముందే చనిపోయే శిశువులు, 1,000 మందికి", "per 1,000 live births", "2020", ABS, "low", "0", period=("2020, sample registration", "2020, నమూనా నమోదు"), unit_label=("per 1,000 live births", "సజీవంగా పుట్టిన 1,000 మందికి")),
+    M("s_infant_deaths", "health", "Babies who die before their first birthday, per 1,000", "మొదటి పుట్టినరోజుకు ముందే చనిపోయే శిశువులు, ప్రతి 1,000 మందికి", "per 1,000 live births", "2020", ABS, "low", "0", period=("2020, sample registration", "2020, నమూనా నమోదు"), unit_label=("per 1,000 live births", "సజీవంగా పుట్టిన 1,000 మందికి")),
 ]
 for _m in STATE:
     if _m.method:

@@ -259,3 +259,5 @@ other than the Survey of India outline; text or pictures copied from newspapers 
 - 2026-12-31, telugu, `out/names/own.json` (app id `names-own`): `{as_of, source, kind: "estimated", method {en, te}, accuracy, from, names: {"v:<code>": Telugu}}`: villages that have no Telugu name in any source, **written by us**
   from the English spelling. Only for the inside of a card, with the note that it is ours. Never copy it into a field `te`, a tile, the search, a label, a list, a page or a story; as soon as a source has the name, the source wins
   and the entry disappears. `accuracy` is measured on sourced villages that the speller had not seen. Program: `pipelines/names/` (`train.mjs`, `own.py`); the reading side of the model is part of the app.
+- 2026-12-31, telugu, `out/stats/methods.json` (app id `stats-methods`): `{"<method, letter for letter>": "<Telugu>"}` for every `method` in `out/stats`. `method` itself stays one English sentence. An app that shows Telugu looks the
+  sentence up here and leaves the line out if it is missing. Written by `python -m pipelines.stats.methods`, which names a method without Telugu; run it after a new method text.

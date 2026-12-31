@@ -90,7 +90,7 @@ ports = tour("ports", ("What a port needs", "పోర్టుకు ఏం క
 
 works, crore = problem("x:cyclone-michaung", "road_repairs_sanctioned"), problem("x:cyclone-michaung", "road_repair_money")
 assert 22 < crore / works * 100 < 23.5
-cyclone = tour("cyclone", ("When the cyclone came", "ఆ తుఫాను వచ్చినప్పుడు"), ("Michaung, December 2023, and what the files say.", "మిచౌంగ్, 2023 డిసెంబర్: పత్రాల్లో ఏముంది?"),
+cyclone = tour("cyclone", ("When the cyclone came", "ఆ తుఫాను వచ్చినప్పుడు"), ("Michaung, December 2023, and what the files say.", "మిచౌంగ్, డిసెంబర్ 2023: పత్రాల్లో ఏముంది?"),
     step([81.3, 15.55], 7.4, 30, 0, ("A storm gets ready", "తుఫాను రూపుదిద్దుకుంది"),
          ("What stays on paper after a storm has gone? On 1 December 2023 the weather office saw one growing over the Bay of Bengal; it was named Michaung.",
           "తుఫాను వెళ్లిపోయాక కాగితాల్లో ఏం మిగులుతుంది? 2023 డిసెంబర్ 1న బంగాళాఖాతంలో ఒకటి బలపడుతోందని వాతావరణ శాఖ గుర్తించింది; దానికి మిచౌంగ్ అని పేరు పెట్టారు."), [WIKI]),
