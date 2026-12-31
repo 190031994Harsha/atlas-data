@@ -1,0 +1,48 @@
+[
+ {
+  "n": 0,
+  "url": "https://cea.nic.in/wp-content/uploads/ptcc_route_app/2026/05/AND_795_to_801_RAC.pdf",
+  "error": "http 404"
+ },
+ {
+  "n": 1,
+  "url": "https://cea.nic.in/wp-content/uploads/ptcc_route_app/2026/05/AND_809.pdf",
+  "error": "http 404"
+ },
+ {
+  "n": 2,
+  "url": "https://cea.nic.in/wp-content/uploads/ptcc_route_app/2026/05/AND_814_to_817_RAC.pdf",
+  "error": "http 404"
+ },
+ {
+  "n": 3,
+  "url": "https://cea.nic.in/wp-content/uploads/ptcc_route_app/2026/04/AND_803_FRAC.pdf",
+  "error": "http 404"
+ },
+ {
+  "n": 4,
+  "url": "https://deccanchronicle.com/southern-states/andhra-pradesh/ap-govt-clears-2250-mw-adani-pumped-storage-project-in-kadapa-1957943",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 367812,
+  "text": 3400
+ },
+ {
+  "n": 5,
+  "url": "https://uniindia.com/ap-adani-green-to-develop-2-250-mw-gandikota-2-pumped-storage-project/south/news/3848982.html",
+  "error": "http 404"
+ },
+ {
+  "n": 6,
+  "url": "https://powerpeakdigest.com/andhra-pradesh-adani-gandikota-2-psp-approved/",
+  "error": "http 403"
+ },
+ {
+  "n": 7,
+  "url": "https://swarajyamag.com/amp/story/news-brief/andhra-pradesh-clears-adanis-2250-mw-gandikota-2-pumped-storage-project-in-ysr-kadapa",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 62807,
+  "text": 3827
+ }
+]
