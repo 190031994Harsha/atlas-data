@@ -1,0 +1,63 @@
+[
+ {
+  "n": 0,
+  "url": "https://propnewstime.com/getdetailsStories/Mjg0OTk=/amaravati-government-complex-works-reviewed-focus-on-quality-and-timelines",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 206208,
+  "text": 18465
+ },
+ {
+  "n": 1,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/narayana-starts-raft-foundation-for-high-court-building-in-amaravati-1926352",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 368321,
+  "text": 3917
+ },
+ {
+  "n": 2,
+  "url": "https://theprint.in/india/crda-meeting-approves-loa-for-construction-of-andhra-assembly-high-court-buildings/2579780",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 1853,
+  "text": 84
+ },
+ {
+  "n": 3,
+  "url": "https://www.thehansindia.com/andhra-pradesh/andhra-pradesh-centre-gives-nod-for-ysr-emc-2-scheme-in-kadapa-sanctions-rs-350-crore-as-grant-678202",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 916764,
+  "text": 6940
+ },
+ {
+  "n": 4,
+  "url": "https://www.sakshipost.com/news/andhrapradesh/kopparthy-ysr-emc-cluster-gets-centres-nod-and-grant-rs-350-crore-132455",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 46256,
+  "text": 5467
+ },
+ {
+  "n": 5,
+  "url": "https://menglish.sakshi.com/news/andhrapradesh/cm-inaugurates-ysr-jagananna-mega-industrial-hub-148700",
+  "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+ },
+ {
+  "n": 6,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-cm-clears-rs-88625-crore-investments-54419-jobs-promised-2007667",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 369695,
+  "text": 4459
+ },
+ {
+  "n": 7,
+  "url": "https://www.thehansindia.com/andhra-pradesh/world-class-amaravati-core-to-be-built-with-high-rise-landmarks-1059084",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 910642,
+  "text": 5435
+ }
+]
