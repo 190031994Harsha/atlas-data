@@ -1,0 +1,92 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-cm-to-inaugurate-the-new-crda-office-in-amaravati-today-1909742",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 368861,
+  "text": 3707
+ },
+ {
+  "n": 1,
+  "url": "https://www.deccanherald.com/india/andhra-pradesh/first-building-inaugurated-in-grand-amaravati-project-3762842",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 1347897,
+  "text": 7213
+ },
+ {
+  "n": 2,
+  "url": "https://newsmeter.in/regional/andhra-pradesh/cm-naidu-opens-crda-complexfirst-completed-building-in-amaravati-capital-region-756490",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 196946,
+  "text": 3550
+ },
+ {
+  "n": 3,
+  "url": "https://www.pmindia.gov.in/en/news_updates/pm-lays-foundation-stone-inaugurates-development-works-worth-over-rs-58000-crore-in-amaravati-andhra-pradesh/?comment=disable",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 83105,
+  "text": 18331
+ },
+ {
+  "n": 4,
+  "url": "https://www.thenewsminute.com/andhra-pradesh/pm-modi-re-launches-amaravati-capital-works",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 582209,
+  "text": 3820
+ },
+ {
+  "n": 5,
+  "url": "https://www.deccanherald.com/india/ap-capital-naidu-lays-foundation-2049190",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 1332364,
+  "text": 4336
+ },
+ {
+  "n": 6,
+  "url": "https://www.business-standard.com/article/pti-stories/chandrababu-inaugurates-ap-secretariat-complex-in-amaravati-116042500190_1.html",
+  "error": "http 403"
+ },
+ {
+  "n": 7,
+  "url": "https://aphc.gov.in/docs/ANNUALREPORT/files/basic-html/page20.html",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 8565,
+  "text": 894
+ },
+ {
+  "n": 8,
+  "url": "https://aphc.gov.in/docs/ANNUALREPORT/files/basic-html/page74.html",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 11435,
+  "text": 3409
+ },
+ {
+  "n": 9,
+  "url": "https://en.wikipedia.org/wiki/Sakhamuru",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 103281,
+  "text": 6880
+ },
+ {
+  "n": 10,
+  "url": "https://en.wikipedia.org/wiki/Mandadam",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 113013,
+  "text": 8325
+ },
+ {
+  "n": 11,
+  "url": "https://en.wikipedia.org/wiki/Rayapudi,_Guntur_district",
+  "error": "http 404"
+ }
+]
