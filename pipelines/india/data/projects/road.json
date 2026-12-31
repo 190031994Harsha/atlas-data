@@ -261,16 +261,6 @@
    "publish": "figures"
   },
   {
-   "id": "src:in-road-rj-tbt",
-   "title": "Thane–Borivali twin tunnel, 20 November 2026 (quotes the progress page of MMRDA)",
-   "publisher": "Rustomjee",
-   "url": "https://www.rustomjee.com/blog/thane-borivali-twin-tunnel-majiwada/",
-   "licence": "link only",
-   "terms_note": "Page opened on 31 December 2026; own words, single figures with a link",
-   "retrieved_at": "2026-12-31",
-   "publish": "figures"
-  },
-  {
    "id": "src:in-road-sw-tbt",
    "title": "Thane-Borivali tunnel, 5 December 2026",
    "publisher": "Swarajya",
@@ -389,6 +379,46 @@
    "terms_note": "Page opened on 31 December 2026; own words, single figures with a link",
    "retrieved_at": "2026-12-31",
    "publish": "figures"
+  },
+  {
+   "id": "src:in-road-fpj-tbt",
+   "title": "Thane-Borivali Twin Tunnel Project Gains Momentum With TBM Nayak Launch Milestone",
+   "publisher": "The Free Press Journal",
+   "url": "https://www.freepressjournal.in/mumbai/thane-borivali-twin-tunnel-project-gains-momentum-with-tbm-nayak-launch-milestone",
+   "licence": "link only",
+   "terms_note": "Page opened on 31 December 2026; own words, single figures with a link",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-road-mm-way07",
+   "title": "Wayanad landslip: Govt forms expert panel to guide debris removal, prepare action plan",
+   "publisher": "Onmanorama",
+   "url": "https://www.onmanorama.com/news/kerala/2026/07/10/wayanad-landslip-expert-committee.html",
+   "licence": "link only",
+   "terms_note": "Page opened on 31 December 2026; own words, single figures with a link",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-road-dh-way",
+   "title": "Wayanad tunnel road project's fate hangs in balance as expert panel flags lapses",
+   "publisher": "Deccan Herald",
+   "url": "https://www.deccanherald.com/india/wayanad-tunnel-road-projects-fate-hangs-in-balance-as-expert-panel-flags-lapses-4244327",
+   "licence": "link only",
+   "terms_note": "Page opened on 31 December 2026; own words, single figures with a link",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-road-dg-dme26",
+   "title": "Delhi-Mumbai Expressway Dahod Package 26 Opened Unofficially, Delhi to Navsari Now Continuous",
+   "publisher": "DeshGujarat",
+   "url": "https://deshgujarat.com/2026/12/28/delhi-mumbai-expressway-dahod-package-26-opened-unofficially-delhi-to-navsari-now-continuous/",
+   "licence": "link only",
+   "terms_note": "Page opened on 31 December 2026; own words, single figures with a link",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
   }
  ],
  "items": [
@@ -480,8 +510,8 @@
     ]
    ],
    "status": "partly_operating",
-   "status_as_of": "2026-11-05",
-   "status_source": "src:in-road-bt-dme",
+   "status_as_of": "2026-12-28",
+   "status_source": "src:in-road-dg-dme26",
    "percent": null,
    "money": [
     {
@@ -553,6 +583,14 @@
       "te": "గుజరాత్‌లో లింఖేడా నుంచి గోధ్రా వరకు ప్రారంభం"
      },
      "source": "src:in-road-bt-dme"
+    },
+    {
+     "date": "2026-12-28",
+     "text": {
+      "en": "Press report: the last gap before Navsari, in Dahod district, is open to traffic unofficially; work there is not finished",
+      "te": "పత్రికా కథనం: నవ్‌సారి వరకు మిగిలిన చివరి ఖాళీ భాగంలో (దాహోద్ జిల్లా) అనధికారికంగా వాహనాలు తిరుగుతున్నాయి; అక్కడ పనులు ఇంకా పూర్తి కాలేదు"
+     },
+     "source": "src:in-road-dg-dme26"
     }
    ],
    "target": {
@@ -669,6 +707,14 @@
    ],
    "timeline": [
     {
+     "date": "2019-02",
+     "text": {
+      "en": "Deadline set: 2023",
+      "te": "2023 నాటికి పూర్తి చేయాలని గడువు"
+     },
+     "source": "src:in-road-w-bce"
+    },
+    {
      "date": "2022-05",
      "text": {
       "en": "Foundation stone laid",
@@ -774,7 +820,7 @@
    "money": [
     {
      "crore": 36230,
-     "what": "spent",
+     "what": "built",
      "as_of": "2026-04-29",
      "source": "src:in-road-gt-ganga"
     }
@@ -880,7 +926,7 @@
    "money": [
     {
      "crore": 12000,
-     "what": "spent",
+     "what": "built",
      "as_of": "2026-06-14",
      "source": "src:in-road-pib-nh"
     }
@@ -996,7 +1042,7 @@
    "money": [
     {
      "crore": 55335,
-     "what": "spent",
+     "what": "built",
      "as_of": "2025-06",
      "source": "src:in-road-hi-samruddhi"
     }
@@ -1083,7 +1129,7 @@
    "money": [
     {
      "crore": 17840,
-     "what": "spent",
+     "what": "built",
      "as_of": "2024-01-12",
      "source": "src:in-road-pib-atal"
     }
@@ -1162,7 +1208,7 @@
    "money": [
     {
      "crore": 13984,
-     "what": "spent",
+     "what": "built",
      "as_of": "2025-08",
      "source": "src:in-road-fpj-coastal"
     }
@@ -1250,7 +1296,7 @@
    "money": [
     {
      "crore": 9000,
-     "what": "spent",
+     "what": "built",
      "as_of": "2026-06-14",
      "source": "src:in-road-pib-nh"
     }
@@ -1348,7 +1394,7 @@
    "money": [
     {
      "crore": 4280,
-     "what": "estimate",
+     "what": "built",
      "as_of": "2026-11-21",
      "source": "src:in-road-open-nitish"
     }
@@ -1435,7 +1481,7 @@
    "money": [
     {
      "crore": 979,
-     "what": "spent",
+     "what": "built",
      "as_of": "2024-02",
      "source": "src:in-road-w-sudarshan"
     }
@@ -1499,27 +1545,13 @@
    "status": "construction",
    "status_as_of": "2026-12-04",
    "status_source": "src:in-road-sw-tbt",
-   "percent": {
-    "value": 13.73,
-    "as_of": "2026-08",
-    "source": "src:in-road-rj-tbt",
-    "note": {
-     "en": "Figure of MMRDA, quoted by a builder’s page",
-     "te": "ఎంఎంఆర్‌డీఏ లెక్క; ఒక నిర్మాణ సంస్థ పేజీ నుంచి"
-    }
-   },
+   "percent": null,
    "money": [
     {
      "crore": 16600.4,
      "what": "approved",
      "as_of": "2026-12-05",
      "source": "src:in-road-sw-tbt"
-    },
-    {
-     "crore": 18838,
-     "what": "estimate",
-     "as_of": "2026-11-20",
-     "source": "src:in-road-rj-tbt"
     }
    ],
    "size": [
@@ -1541,8 +1573,8 @@
      },
      "value": 10.25,
      "unit": "km",
-     "as_of": "2026-11-20",
-     "source": "src:in-road-rj-tbt",
+     "as_of": "2026-04-07",
+     "source": "src:in-road-fpj-tbt",
      "kind": "reported"
     }
    ],
@@ -1561,7 +1593,7 @@
       "en": "First tunnelling machine started at Thane",
       "te": "ఠాణేలో మొదటి సొరంగ యంత్రం పని మొదలు"
      },
-     "source": "src:in-road-rj-tbt"
+     "source": "src:in-road-fpj-tbt"
     },
     {
      "date": "2026-12-04",
@@ -1768,7 +1800,7 @@
      },
      "value": 610,
      "unit": "km",
-     "as_of": "2025",
+     "as_of": "2025-08",
      "source": "src:in-road-cw-vrk",
      "kind": "reported"
     },
@@ -1883,12 +1915,12 @@
      "source": "src:in-road-mm-way25"
     },
     {
-     "date": "2026-07",
+     "date": "2026-07-07",
      "text": {
       "en": "Landslide at Kalladi, work stopped",
       "te": "కల్లాడి దగ్గర కొండచరియలు విరిగిపడ్డాయి; పనులు ఆగాయి"
      },
-     "source": "src:in-road-mm-way12"
+     "source": "src:in-road-mm-way07"
     },
     {
      "date": "2026-11",
@@ -1897,12 +1929,20 @@
       "te": "ఆలస్యం వల్ల వ్యయం 3,000 కోట్లకు, గడువు నాలుగు నుంచి ఆరేళ్లకు పెరగవచ్చని ప్రజా పనుల శాఖ అంచనా"
      },
      "source": "src:in-road-mm-way11"
+    },
+    {
+     "date": "2026-12",
+     "text": {
+      "en": "Press report: the expert panel has given its report to the government and asks for more studies before work goes on",
+      "te": "పత్రికా కథనం: నిపుణుల కమిటీ ప్రభుత్వానికి నివేదిక ఇచ్చింది; పనులు కొనసాగించే ముందు మరిన్ని అధ్యయనాలు అవసరమని చెప్పింది"
+     },
+     "source": "src:in-road-dh-way"
     }
    ],
    "target": null,
    "about": {
-    "en": "Twin road tunnels through the Western Ghats between Kozhikode and Wayanad districts, planned to shorten 42 km to about 22 km. Work has been stopped since a landslide in July 2026; the state waits for the report of an expert panel.",
-    "te": "కోజికోడ్, వయనాడ్ జిల్లాల మధ్య పశ్చిమ కనుమల గుండా జంట రోడ్డు సొరంగాలు; 42 కి.మీ. దూరాన్ని సుమారు 22 కి.మీ.కు తగ్గించడం లక్ష్యం. 2026 జూలైలో కొండచరియలు విరిగిపడినప్పటి నుంచి పనులు ఆగాయి; నిపుణుల కమిటీ నివేదిక కోసం రాష్ట్ర ప్రభుత్వం ఎదురుచూస్తోంది."
+    "en": "Twin road tunnels through the Western Ghats between Kozhikode and Wayanad districts, planned to shorten 42 km to about 22 km. Work has been stopped since a landslide on 7 July 2026; an expert panel has given its report, and the state government has not yet decided whether work goes on.",
+    "te": "కోజికోడ్, వయనాడ్ జిల్లాల మధ్య పశ్చిమ కనుమల గుండా జంట రోడ్డు సొరంగాలు; 42 కి.మీ. దూరాన్ని సుమారు 22 కి.మీ.కు తగ్గించడం లక్ష్యం. 2026 జూలై 7న కొండచరియలు విరిగిపడినప్పటి నుంచి పనులు ఆగాయి; నిపుణుల కమిటీ నివేదిక ఇచ్చింది, పనులు కొనసాగించాలా అన్నది రాష్ట్ర ప్రభుత్వం ఇంకా నిర్ణయించలేదు."
    },
    "mospi": null,
    "confidence": "high"

@@ -41,6 +41,7 @@ for n, c in enumerate(cands):
         if p.get("pageimage"): names.insert(0, "File:" + p["pageimage"].replace("_", " "))
         names += [i["title"] for i in p.get("images", [])]
     names = [x for x in dict.fromkeys(names) if not dull.search(x) and rules.name_ok(x) and not bad.search(x)][:8]
+    names = c.get("files", []) + names
     pages = api("commons.wikimedia.org", titles="|".join(names), **ASK) if names else []
     pages.sort(key=lambda p: names.index(p["title"]) if p["title"] in names else 99)
     if len([p for p in pages if p.get("imageinfo")]) < 5:

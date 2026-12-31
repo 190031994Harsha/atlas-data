@@ -449,6 +449,36 @@
    "terms_note": "Facts only; no text copied",
    "retrieved_at": "2026-12-31",
    "publish": "figures"
+  },
+  {
+   "id": "src:in-cag-kaleshwaram",
+   "title": "Performance audit of the Kaleshwaram project, executive summary (report of 2024)",
+   "publisher": "Comptroller and Auditor General of India",
+   "url": "https://cag.gov.in/uploads/download_audit_report/2024/03_Executive-Summary-065cdab561be1e6.64616893.pdf",
+   "licence": "government report",
+   "terms_note": "Single figures and facts with a link",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-hans-rewa",
+   "title": "750 MW solar project at Rewa dedicated to the nation, 10 July 2020",
+   "publisher": "The Hans India",
+   "url": "https://www.thehansindia.com/news/national/prime-minister-narendra-modi-inaugurates-750-mw-solar-power-project-in-madhya-pradeshs-rewa-632837",
+   "licence": "press report, all rights reserved",
+   "terms_note": "Single figures and facts with a link",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-sq-omkareshwar",
+   "title": "Madhya Pradesh approves a 200 MW second phase at Omkareshwar, 24 November 2026",
+   "publisher": "SolarQuarter",
+   "url": "https://solarquarter.com/2026/11/24/madhya-pradesh-approves-200-mw-omkareshwar-floating-solar-expansion-with-800-mw-battery-storage/",
+   "licence": "press report, all rights reserved",
+   "terms_note": "Single figures and facts with a link",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
   }
  ],
  "items": [
@@ -682,10 +712,16 @@
    "percent": null,
    "money": [
     {
-     "crore": 80190,
+     "crore": 147427.41,
      "what": "estimate",
-     "as_of": "2026-12-31",
-     "source": "src:in-wp-kaleshwaram"
+     "as_of": "2022-03",
+     "source": "src:in-cag-kaleshwaram"
+    },
+    {
+     "crore": 86788.06,
+     "what": "spent",
+     "as_of": "2022-03",
+     "source": "src:in-cag-kaleshwaram"
     }
    ],
    "size": [
@@ -1232,8 +1268,8 @@
    "position": "exact",
    "line": null,
    "status": "operating",
-   "status_as_of": "2020-03-19",
-   "status_source": "src:in-mercom-bhadla",
+   "status_as_of": "2024",
+   "status_source": "src:in-wp-bhadla",
    "percent": null,
    "money": [
     {
@@ -1311,8 +1347,8 @@
    "position": "exact",
    "line": null,
    "status": "partly_operating",
-   "status_as_of": "2025-01-04",
-   "status_source": "src:in-pib-omkareshwar",
+   "status_as_of": "2026-11-24",
+   "status_source": "src:in-sq-omkareshwar",
    "percent": null,
    "money": [
     {
@@ -1341,9 +1377,20 @@
      },
      "value": 278,
      "unit": "MW",
-     "as_of": "2025-01-04",
-     "source": "src:in-pib-omkareshwar",
-     "kind": "official"
+     "as_of": "2026-11-24",
+     "source": "src:in-sq-omkareshwar",
+     "kind": "reported"
+    },
+    {
+     "label": {
+      "en": "Planned after the second phase",
+      "te": "రెండో దశ తర్వాత ప్రణాళిక సామర్థ్యం"
+     },
+     "value": 478,
+     "unit": "MW",
+     "as_of": "2026-11-24",
+     "source": "src:in-sq-omkareshwar",
+     "kind": "reported"
     }
    ],
    "timeline": [
@@ -1362,12 +1409,20 @@
       "te": "278 మెగావాట్లు అందుబాటులోకి వచ్చాయి"
      },
      "source": "src:in-pib-omkareshwar"
+    },
+    {
+     "date": "2026-11",
+     "text": {
+      "en": "State Cabinet approves a second phase of 200 MW with battery storage",
+      "te": "బ్యాటరీ నిల్వతో పాటు 200 మెగావాట్ల రెండో దశను రాష్ట్ర క్యాబినెట్ ఆమోదించింది"
+     },
+     "source": "src:in-sq-omkareshwar"
     }
    ],
    "target": null,
    "about": {
-    "en": "Solar panels float on the lake of the Omkareshwar dam on the Narmada river. The cost shown is for developing the park, not for the power plants.",
-    "te": "నర్మదా నదిపై ఉన్న ఓంకారేశ్వర్ డ్యామ్ జలాశయంపై సౌర ఫలకాలు తేలుతూ ఉంటాయి. ఇక్కడి వ్యయం పార్క్ అభివృద్ధిది మాత్రమే, విద్యుత్ కేంద్రాలది కాదు."
+    "en": "Solar panels float on the lake of the Omkareshwar dam on the Narmada river. The first phase of 278 MW works; the cost shown is for developing the park, not for the power plants.",
+    "te": "నర్మదా నదిపై ఉన్న ఓంకారేశ్వర్ డ్యామ్ జలాశయంపై సౌర ఫలకాలు తేలుతూ ఉంటాయి. 278 మెగావాట్ల మొదటి దశ పనిచేస్తోంది; ఇక్కడి వ్యయం పార్క్ అభివృద్ధిది మాత్రమే, విద్యుత్ కేంద్రాలది కాదు."
    },
    "mospi": null,
    "confidence": "medium"
@@ -1390,13 +1445,19 @@
    "position": "exact",
    "line": null,
    "status": "operating",
-   "status_as_of": "2020-07",
-   "status_source": "src:in-pib-rewa",
+   "status_as_of": "2020-07-10",
+   "status_source": "src:in-hans-rewa",
    "percent": null,
    "money": [
     {
+     "crore": 4000,
+     "what": "built",
+     "as_of": "2020-07-10",
+     "source": "src:in-hans-rewa"
+    },
+    {
      "crore": 4500,
-     "what": "estimate",
+     "what": "built",
      "as_of": "2026-12-31",
      "source": "src:in-wp-rewa"
     }
@@ -1445,10 +1506,10 @@
     {
      "date": "2020-07-10",
      "text": {
-      "en": "Date set for the dedication to the nation",
-      "te": "జాతికి అంకితం చేయడానికి నిర్ణయించిన తేదీ"
+      "en": "Dedicated to the nation",
+      "te": "జాతికి అంకితం చేశారు"
      },
-     "source": "src:in-pib-rewa"
+     "source": "src:in-hans-rewa"
     }
    ],
    "target": null,
@@ -1653,8 +1714,8 @@
     "s:18"
    ],
    "at": [
-    93.73,
-    26.59
+    93.75,
+    26.633
    ],
    "position": "approximate",
    "line": null,
@@ -1746,8 +1807,8 @@
    "position": "approximate",
    "line": null,
    "status": "partly_operating",
-   "status_as_of": "2025-05-02",
-   "status_source": "src:in-southfirst-palamuru",
+   "status_as_of": "2026-07-26",
+   "status_source": "src:in-tt-palamuru",
    "percent": null,
    "money": [
     {

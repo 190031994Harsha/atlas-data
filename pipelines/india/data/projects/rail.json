@@ -1,46 +1,6 @@
 {
  "sources": [
   {
-   "id": "src:in-rail-wp-jiribam-station",
-   "title": "Jiribam railway station (article)",
-   "publisher": "Wikipedia",
-   "url": "https://en.wikipedia.org/wiki/Jiribam_railway_station",
-   "licence": "CC BY-SA 4.0",
-   "terms_note": "Facts and coordinates only; no text copied",
-   "retrieved_at": "2026-12-31",
-   "publish": "figures"
-  },
-  {
-   "id": "src:in-rail-wp-khongsang",
-   "title": "Khongsang railway station (article)",
-   "publisher": "Wikipedia",
-   "url": "https://en.wikipedia.org/wiki/Khongsang_railway_station",
-   "licence": "CC BY-SA 4.0",
-   "terms_note": "Facts and coordinates only; no text copied",
-   "retrieved_at": "2026-12-31",
-   "publish": "figures"
-  },
-  {
-   "id": "src:in-rail-wp-bairabi-station",
-   "title": "Bairabi railway station (article)",
-   "publisher": "Wikipedia",
-   "url": "https://en.wikipedia.org/wiki/Bairabi_railway_station",
-   "licence": "CC BY-SA 4.0",
-   "terms_note": "Facts and coordinates only; no text copied",
-   "retrieved_at": "2026-12-31",
-   "publish": "figures"
-  },
-  {
-   "id": "src:in-rail-wp-sahnewal",
-   "title": "Sahnewal (article)",
-   "publisher": "Wikipedia",
-   "url": "https://en.wikipedia.org/wiki/Sahnewal",
-   "licence": "CC BY-SA 4.0",
-   "terms_note": "Facts and coordinates only; no text copied",
-   "retrieved_at": "2026-12-31",
-   "publish": "figures"
-  },
-  {
    "id": "src:in-rail-wp-mahsr",
    "title": "Mumbai–Ahmedabad high-speed rail corridor (article)",
    "publisher": "Wikipedia",
@@ -241,16 +201,6 @@
    "publish": "figures"
   },
   {
-   "id": "src:in-rail-wp-majlis-park",
-   "title": "Majlis Park metro station (article)",
-   "publisher": "Wikipedia",
-   "url": "https://en.wikipedia.org/wiki/Majlis_Park_metro_station",
-   "licence": "CC BY-SA 4.0",
-   "terms_note": "Facts and coordinates only; no text copied",
-   "retrieved_at": "2026-12-31",
-   "publish": "figures"
-  },
-  {
    "id": "src:in-rail-dh-bengaluru",
    "title": "Karnataka cabinet approves higher cost for Namma Metro Phase 2",
    "publisher": "Deccan Herald",
@@ -297,16 +247,6 @@
    "url": "https://indianinfrastructure.com/2026/10/12/poonamallee-vadapalani-stretch-under-chennai-metro-project-phase-ii-gets-inaugurated/",
    "licence": "link only",
    "terms_note": "Page opened on 31 December 2026; own words, single figures with a link",
-   "retrieved_at": "2026-12-31",
-   "publish": "figures"
-  },
-  {
-   "id": "src:in-rail-wp-poonamallee",
-   "title": "Poonamallee Bus Stand metro station (article)",
-   "publisher": "Wikipedia",
-   "url": "https://en.wikipedia.org/wiki/Poonamallee_metro_station",
-   "licence": "CC BY-SA 4.0",
-   "terms_note": "Facts and coordinates only; no text copied",
    "retrieved_at": "2026-12-31",
    "publish": "figures"
   },
@@ -431,16 +371,6 @@
    "publish": "figures"
   },
   {
-   "id": "src:in-rail-wp-noney",
-   "title": "Noney Bridge (article)",
-   "publisher": "Wikipedia",
-   "url": "https://en.wikipedia.org/wiki/Noney_Bridge",
-   "licence": "CC BY-SA 4.0",
-   "terms_note": "Facts and coordinates only; no text copied",
-   "retrieved_at": "2026-12-31",
-   "publish": "figures"
-  },
-  {
    "id": "src:in-rail-pib-bairabi",
    "title": "Bairabi-Sairang railway line completes one year",
    "publisher": "Ministry of Railways (Press Information Bureau)",
@@ -455,16 +385,6 @@
    "title": "Bairabi–Sairang line (article)",
    "publisher": "Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Bairabi%E2%80%93Sairang_line",
-   "licence": "CC BY-SA 4.0",
-   "terms_note": "Facts and coordinates only; no text copied",
-   "retrieved_at": "2026-12-31",
-   "publish": "figures"
-  },
-  {
-   "id": "src:in-rail-wp-sairang",
-   "title": "Sairang railway station (article)",
-   "publisher": "Wikipedia",
-   "url": "https://en.wikipedia.org/wiki/Sairang_railway_station",
    "licence": "CC BY-SA 4.0",
    "terms_note": "Facts and coordinates only; no text copied",
    "retrieved_at": "2026-12-31",
@@ -511,16 +431,6 @@
    "publish": "figures"
   },
   {
-   "id": "src:in-rail-wp-howrah",
-   "title": "Howrah metro station (article)",
-   "publisher": "Wikipedia",
-   "url": "https://en.wikipedia.org/wiki/Howrah_metro_station",
-   "licence": "CC BY-SA 4.0",
-   "terms_note": "Facts and coordinates only; no text copied",
-   "retrieved_at": "2026-12-31",
-   "publish": "figures"
-  },
-  {
    "id": "src:in-rail-wp-kolkata-tunnel",
    "title": "East West Metro Tunnel (article)",
    "publisher": "Wikipedia",
@@ -531,22 +441,22 @@
    "publish": "figures"
   },
   {
-   "id": "src:in-rail-hexahome-surat",
-   "title": "Surat metro Dream City to Althan: opening status on 24 November 2026",
-   "publisher": "HexaHome",
-   "url": "https://www.hexahome.in/blog/guides/surat-metro-dream-city-althan-opening-stations/",
-   "licence": "link only",
-   "terms_note": "Page opened on 31 December 2026; own words, single figures with a link",
-   "retrieved_at": "2026-12-31",
-   "publish": "figures"
-  },
-  {
    "id": "src:in-rail-wp-surat",
    "title": "Surat Metro (article)",
    "publisher": "Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Surat_Metro",
    "licence": "CC BY-SA 4.0",
    "terms_note": "Facts and coordinates only; no text copied",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-rail-gr-bengaluru",
+   "title": "Bengaluru Metro Pink Line Trial Runs Begin: When Will Underground Metro Open?",
+   "publisher": "Goodreturns",
+   "url": "https://www.goodreturns.in/news/bengaluru-metro-pink-line-trial-runs-begin-when-will-underground-metro-open-check-route-stations-1551761.html",
+   "licence": "link only",
+   "terms_note": "Page opened on 31 December 2026; own words, single figures with a link",
    "retrieved_at": "2026-12-31",
    "publish": "figures"
   }
@@ -1039,7 +949,7 @@
    "money": [
     {
      "crore": 550,
-     "what": "estimate",
+     "what": "built",
      "as_of": "2025-04-06",
      "source": "src:in-rail-statesman-pamban"
     }
@@ -1439,6 +1349,14 @@
       "te": "పింక్ లైన్‌లో మొదటి 7.5 కి.మీ. ప్రారంభం; మరుసటి రోజు నుంచి ప్రయాణికులకు అందుబాటు"
      },
      "source": "src:in-rail-outlook-bengaluru"
+    },
+    {
+     "date": "2026-12-05",
+     "text": {
+      "en": "Trial runs began on the underground part of the Pink Line",
+      "te": "పింక్ లైన్ భూగర్భ భాగంలో ట్రయల్ రన్‌లు మొదలు"
+     },
+     "source": "src:in-rail-gr-bengaluru"
     }
    ],
    "target": {
@@ -1905,9 +1823,9 @@
     }
    ],
    "target": {
-    "date": "2028-12",
+    "date": "2029-12",
     "first_target": "2026-12",
-    "source": "src:mospi-2026-10"
+    "source": "src:in-rail-swarajya-rishikesh"
    },
    "about": {
     "en": "A 125 km new line in the Himalaya of Uttarakhand, most of it in tunnels: 16 main tunnels with 104 km. It is meant to bring the railway closer to the four Char Dham shrines.",
@@ -2076,7 +1994,7 @@
    "money": [
     {
      "crore": 8071,
-     "what": "spent",
+     "what": "built",
      "as_of": "2025-09",
      "source": "src:in-rail-wp-bairabi"
     }
@@ -2248,8 +2166,8 @@
    "position": "approximate",
    "line": null,
    "status": "construction",
-   "status_as_of": "2026-11-24",
-   "status_source": "src:in-rail-hexahome-surat",
+   "status_as_of": "2026-10-31",
+   "status_source": "src:mospi-2026-10",
    "percent": {
     "value": 83.7,
     "as_of": "2026-10-31",
@@ -2315,12 +2233,12 @@
    ],
    "target": {
     "date": "2027-03",
-    "first_target": "2024-03",
+    "first_target": "2024",
     "source": "src:mospi-2026-10"
    },
    "about": {
-    "en": "The first metro of Surat: two corridors with 40.35 km and 38 stations. Trials are running on 8.5 km between Dream City and Althan; no opening was reported up to 24 November 2026.",
-    "te": "సూరత్ నగరానికి మొదటి మెట్రో: 40.35 కి.మీ., 38 స్టేషన్లతో రెండు కారిడార్లు. డ్రీమ్ సిటీ–అల్థాన్ మధ్య 8.5 కి.మీ.లో ట్రయల్స్ జరుగుతున్నాయి; 2026 నవంబర్ 24 వరకు ప్రారంభమైనట్లు సమాచారం లేదు."
+    "en": "The first metro of Surat: two corridors with 40.35 km and 38 stations. Trial runs began in March 2026 on 8.5 km between Dream City and Althan, the part that is to open first.",
+    "te": "సూరత్ నగరానికి మొదటి మెట్రో: 40.35 కి.మీ., 38 స్టేషన్లతో రెండు కారిడార్లు. డ్రీమ్ సిటీ–అల్థాన్ మధ్య 8.5 కి.మీ.లో 2026 మార్చిలో ట్రయల్ రన్‌లు మొదలయ్యాయి; మొదట ప్రారంభం కావాల్సిన భాగం ఇదే."
    },
    "mospi": "p:in-702630",
    "confidence": "high"

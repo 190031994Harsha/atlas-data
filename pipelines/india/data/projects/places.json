@@ -519,6 +519,46 @@
    "terms_note": "Single figures and facts with a link",
    "retrieved_at": "2026-12-31",
    "publish": "figures"
+  },
+  {
+   "id": "src:in-pib-noida-licence",
+   "title": "Aerodrome licence granted to Noida International Airport, 6 March 2026 (release 2236062)",
+   "publisher": "Press Information Bureau",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2236062",
+   "licence": "government release",
+   "terms_note": "Single figures and facts with a link",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-air-parandur",
+   "title": "Chief Minister announces dropping of the Parandur airport project, 24 August 2026",
+   "publisher": "Akashvani News",
+   "url": "https://newsonair.gov.in/tamil-nadu-cm-c-joseph-vijay-announces-dropping-of-parandur-greenfield-airport-project/",
+   "licence": "government news service",
+   "terms_note": "Single figures and facts with a link",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-dtn-parandur-aai",
+   "title": "State tells the Airports Authority that the Parandur project is off, October 2026",
+   "publisher": "DT Next",
+   "url": "https://www.dtnext.in/news/tamilnadu/tn-govt-tells-aai-parandur-airport-project-is-off-no-new-site-finalised-yet",
+   "licence": "press report, all rights reserved",
+   "terms_note": "Single figures and facts with a link",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-asianet-lothal",
+   "title": "National Maritime Heritage Complex: phase 1 to be ready by July 2026 (6 May 2026)",
+   "publisher": "Asianet Newsable (ANI)",
+   "url": "https://newsable.asianetnews.com/india/national-maritime-heritage-complex-phase-1-to-be-ready-by-july-2026-articleshow-7zed5vv",
+   "licence": "press report, all rights reserved",
+   "terms_note": "Single figures and facts with a link",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
   }
  ],
  "items": [
@@ -546,7 +586,7 @@
    "money": [
     {
      "crore": 19650,
-     "what": "spent",
+     "what": "built",
      "as_of": "2025-10-08",
      "source": "src:in-air-nmia"
     }
@@ -641,7 +681,7 @@
    "money": [
     {
      "crore": 11282,
-     "what": "spent",
+     "what": "built",
      "as_of": "2026-03-28",
      "source": "src:in-bt-noida"
     },
@@ -691,7 +731,7 @@
       "en": "Aerodrome licence granted",
       "te": "విమానాశ్రయ లైసెన్సు మంజూరు"
      },
-     "source": "src:in-wp-noida-airport"
+     "source": "src:in-pib-noida-licence"
     },
     {
      "date": "2026-03-28",
@@ -820,7 +860,7 @@
    ],
    "target": {
     "date": "2026-12",
-    "first_target": null,
+    "first_target": "2026-06",
     "source": "src:mospi-2026-10"
    },
    "about": {
@@ -893,18 +933,34 @@
      "source": "src:in-dh-parandur"
     },
     {
+     "date": "2026-08-24",
+     "text": {
+      "en": "Chief Minister announces in the Assembly that the project is dropped",
+      "te": "ప్రాజెక్టును వదిలేస్తున్నట్టు ముఖ్యమంత్రి శాసనసభలో ప్రకటించారు"
+     },
+     "source": "src:in-air-parandur"
+    },
+    {
+     "date": "2026-10",
+     "text": {
+      "en": "State tells the Airports Authority of India that the project is dropped; studies for another site begin",
+      "te": "ప్రాజెక్టును వదిలేసినట్టు రాష్ట్రం ఎయిర్‌పోర్ట్స్ అథారిటీకి తెలిపింది; వేరే స్థలం కోసం అధ్యయనాలు మొదలయ్యాయి"
+     },
+     "source": "src:in-dtn-parandur-aai"
+    },
+    {
      "date": "2026-12-24",
      "text": {
-      "en": "State Cabinet drops the project",
-      "te": "ప్రాజెక్టును రద్దు చేసిన రాష్ట్ర క్యాబినెట్"
+      "en": "State Cabinet approves the scrapping of the project",
+      "te": "ప్రాజెక్టు రద్దును రాష్ట్ర క్యాబినెట్ ఆమోదించింది"
      },
      "source": "src:in-dh-parandur"
     }
    ],
    "target": null,
    "about": {
-    "en": "A second airport for Chennai was planned here. The Tamil Nadu Cabinet dropped the site on 24 December 2026; the state wants to build the airport elsewhere.",
-    "te": "చెన్నైకి రెండో విమానాశ్రయం ఇక్కడ కట్టాలని అనుకున్నారు. 2026 డిసెంబర్ 24న తమిళనాడు క్యాబినెట్ ఈ స్థలాన్ని రద్దు చేసింది; విమానాశ్రయాన్ని వేరే చోట కట్టాలని రాష్ట్రం భావిస్తోంది."
+    "en": "A second airport for Chennai was planned here. The Chief Minister announced on 24 August 2026 that the project is dropped, and the Tamil Nadu Cabinet approved this on 24 December 2026; the state is looking for another site.",
+    "te": "చెన్నైకి రెండో విమానాశ్రయం ఇక్కడ కట్టాలని అనుకున్నారు. ఈ ప్రాజెక్టును వదిలేస్తున్నట్టు ముఖ్యమంత్రి 2026 ఆగస్టు 24న ప్రకటించారు; తమిళనాడు క్యాబినెట్ 2026 డిసెంబర్ 24న దీన్ని ఆమోదించింది. రాష్ట్రం వేరే స్థలం కోసం చూస్తోంది."
    },
    "mospi": null,
    "confidence": "medium"
@@ -927,7 +983,7 @@
    "position": "approximate",
    "line": null,
    "status": "construction",
-   "status_as_of": "2026-06",
+   "status_as_of": "2026-06-25",
    "status_source": "src:in-fpj-vadhvan-hc",
    "percent": null,
    "money": [
@@ -1357,7 +1413,7 @@
    "money": [
     {
      "crore": 971,
-     "what": "approved",
+     "what": "estimate",
      "as_of": "2026-12-21",
      "source": "src:in-oi-parliament"
     },
@@ -1369,7 +1425,7 @@
     },
     {
      "crore": 1275,
-     "what": "spent",
+     "what": "built",
      "as_of": "2026-12-21",
      "source": "src:in-oi-parliament"
     }
@@ -1580,28 +1636,16 @@
       "te": "మొదటి టవర్ల నిర్మాణం మొదలు"
      },
      "source": "src:in-oi-dharavi"
-    },
-    {
-     "date": "2029-03",
-     "text": {
-      "en": "First five towers to be handed over (planned)",
-      "te": "మొదటి ఐదు టవర్ల అప్పగింత (ప్రణాళిక)"
-     },
-     "source": "src:in-oi-dharavi"
-    },
-    {
-     "date": "2030-08",
-     "text": {
-      "en": "Last three of these towers to be handed over (planned)",
-      "te": "వీటిలో చివరి మూడు టవర్ల అప్పగింత (ప్రణాళిక)"
-     },
-     "source": "src:in-oi-dharavi"
     }
    ],
-   "target": null,
+   "target": {
+    "date": "2030-08",
+    "first_target": null,
+    "source": "src:in-sw-dharavi"
+   },
    "about": {
-    "en": "Dharavi, one of the largest informal settlements in Mumbai, is to be rebuilt. The first ten towers with new homes for eligible residents are being built on railway land at Matunga.",
-    "te": "ముంబైలోని అతిపెద్ద మురికివాడల్లో ఒకటైన ధారావిని కొత్తగా నిర్మిస్తారు. అర్హులైన నివాసితుల కోసం కొత్త ఇళ్లతో మొదటి పది టవర్లను మాటుంగాలోని రైల్వే భూమిలో కడుతున్నారు."
+    "en": "Dharavi, one of the largest informal settlements in Mumbai, is to be rebuilt. The first ten towers with new homes for eligible residents are being built on railway land at Matunga; they are to be handed over in phases until August 2030.",
+    "te": "ముంబైలోని అతిపెద్ద మురికివాడల్లో ఒకటైన ధారావిని కొత్తగా నిర్మిస్తారు. అర్హులైన నివాసితుల కోసం కొత్త ఇళ్లతో మొదటి పది టవర్లను మాటుంగాలోని రైల్వే భూమిలో కడుతున్నారు; వీటిని 2030 ఆగస్టు వరకు దశలవారీగా అప్పగిస్తారు."
    },
    "mospi": null,
    "confidence": "high"
@@ -1813,8 +1857,8 @@
     "as_of": "2026-11-30",
     "source": "src:in-dtn-aiims",
     "note": {
-     "en": "First phase 90 percent, second phase 38 percent. The central report for October 2026 says 60 percent.",
-     "te": "మొదటి దశ 90 శాతం, రెండో దశ 38 శాతం. 2026 అక్టోబర్ కేంద్ర నివేదిక ప్రకారం 60 శాతం."
+     "en": "First phase 90 percent, second phase 38 percent. The central report for October 2026 says 60 percent. A reply under the Right to Information Act named February 2027 for completion.",
+     "te": "మొదటి దశ 90 శాతం, రెండో దశ 38 శాతం. 2026 అక్టోబర్ కేంద్ర నివేదిక ప్రకారం 60 శాతం. సమాచార హక్కు చట్టం కింద వచ్చిన జవాబులో పూర్తికి 2027 ఫిబ్రవరి అని ఉంది."
     }
    },
    "money": [
@@ -1867,18 +1911,18 @@
      "source": "src:in-md-aiims"
     },
     {
-     "date": "2027-01-15",
+     "date": "2026-12",
      "text": {
-      "en": "Outpatient services to begin (planned)",
-      "te": "ఓపీ సేవలు మొదలు (ప్రణాళిక)"
+      "en": "Health minister: outpatient services from 15 January 2027, inpatient services from 14 April 2027, both building phases by December 2027",
+      "te": "ఆరోగ్య మంత్రి: 2027 జనవరి 15 నుంచి ఓపీ సేవలు, 2027 ఏప్రిల్ 14 నుంచి ఇన్‌పేషెంట్ సేవలు; రెండు దశల నిర్మాణం 2027 డిసెంబర్ నాటికి"
      },
      "source": "src:in-dtn-aiims-opd"
     }
    ],
    "target": {
-    "date": "2027-02",
+    "date": "2027-12",
     "first_target": null,
-    "source": "src:in-dtn-aiims"
+    "source": "src:in-dtn-aiims-opd"
    },
    "about": {
     "en": "A large public hospital with a medical college for the southern districts of Tamil Nadu. Outpatient services are announced for 15 January 2027, before the whole campus is finished.",
