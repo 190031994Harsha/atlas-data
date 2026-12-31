@@ -116,7 +116,7 @@ for m, how in state_of.items():
         for k, x in census_facts(mandal[m], urban[m]).items():
             put("mandal", m, k, x)
     elif how == "handbook only" or (how == "differs" and not any(x not in hb11 for ms in CEN["succ"].values() if m in ms for x in ms)):
-        put("mandal", m, "population_2011", hb11[m], note=("Printed in the District Handbook 2024", "జిల్లా హ్యాండ్‌బుక్ 2024లో ముద్రితం"))
+        put("mandal", m, "population_2011", hb11[m], note=("Printed in the District Handbook 2024", "జిల్లా హ్యాండ్‌బుక్ 2024లో అచ్చయినది"))
     if how in ("differs", "open", "handbook only"):
         log.append(f"census mandal {name} ({DIST[SUBS[m]['d']]}): {how}, sum of villages {mandal[m][K['TOT_P']]}, handbook {hb11.get(m)}")
 districts_2011 = {}
@@ -136,7 +136,8 @@ for d, ms in MND.items():
         if ds == {d}:
             urb += t["v"][K["TOT_P"]]
     urb += sum(v["v"][K["TOT_P"]] for v in CEN["villages"].values() if v["town"] and SUBS[v["m"]]["d"] == d)
-    missing = [SUBS[m]["name"] for m in ms if SUBS[m]["name"] in ("Chinturu", "Kunavaram", "Vararamachandrapuram", "Kukunoor", "Velairpadu", "Yetapaka")]
+    KHAMMAM = {"Kunavaram": "కూనవరం", "Chinturu": "చింతూరు", "Vararamachandrapuram": "వరరామచంద్రపురం", "Velairpadu": "వేలేరుపాడు", "Kukunoor": "కుక్కునూరు", "Yetapaka": "ఎటపాక"}
+    missing = [SUBS[m]["name"] for m in ms if SUBS[m]["name"] in KHAMMAM]
     districts_2011[d] = (tot, urb, missing)
 print("2011 population of the 28 districts", sum(t[0][K["TOT_P"]] for t in districts_2011.values()), "of", CEN["state13"], "in the 13 census files")
 extra = sum(hb11.get(m, 0) for m in SUBS if SUBS[m]["name"] in ("Chinturu", "Kunavaram", "Vararamachandrapuram", "Kukunoor", "Velairpadu", "Yetapaka"))
@@ -146,7 +147,7 @@ for d, (tot, urb, missing) in districts_2011.items():
     if missing:
         add_p = sum(hb11.get(m, 0) for m in MND[d] if SUBS[m]["name"] in missing)
         put("district", d, "population_2011", tot[K["TOT_P"]] + add_p, note=("With the mandals that were in Khammam district in 2011", "2011లో ఖమ్మం జిల్లాలో ఉన్న మండలాలతో కలిపి"))
-        n = ("Without " + ", ".join(missing) + ", which were in Khammam district in 2011", "2011లో ఖమ్మం జిల్లాలో ఉన్న మండలాలు లేకుండా")
+        n = ("Without " + ", ".join(missing) + ", which were in Khammam district in 2011", "2011లో ఖమ్మం జిల్లాలో ఉన్న మండలాలు లేకుండా: " + ", ".join(KHAMMAM[m] for m in missing))
     if missing and add_p > 0.1 * tot[K["TOT_P"]]:  # shares without so many people would mislead
         continue
     for k, x in census_facts(tot, urb).items():
@@ -566,7 +567,7 @@ for c in range(1, 39):
         f["s_population"] = int(a * 1000); f["s_population_change"] = round(100 * (b / a - 1), 1)
         ab = sum(p["projection_abstract"]["2026"] for p in parts)
         if abs(ab - a) > 2:
-            n["s_population"] = (f"Two official papers differ: the report of 2019 prints {a * 1000:,.0f}, the Statistical Abstract 2024 of Andhra Pradesh prints {ab * 1000:,.0f}.", "రెండు అధికారిక పత్రాల్లో సంఖ్యలు వేరుగా ఉన్నాయి: 2019 నాటి నివేదికలో ఒకటి, ఆంధ్రప్రదేశ్ గణాంకాల పుస్తకం 2024లో మరొకటి.")
+            n["s_population"] = (f"Two official papers differ: the report of 2019 prints {a * 1000:,.0f}, the Statistical Abstract 2024 of Andhra Pradesh prints {ab * 1000:,.0f}.", f"రెండు అధికారిక పత్రాల్లో సంఖ్యలు వేరుగా ఉన్నాయి: 2019 నాటి నివేదికలో {a * 1000:,.0f}, ఆంధ్రప్రదేశ్ గణాంకాల పుస్తకం 2024లో {ab * 1000:,.0f}.")
     if all("pop" in p for p in parts):
         p = sum(q["pop"][0] for q in parts); f["s_population_2011"] = int(p); f["s_density_2011"] = round(p / sum(q["area"] for q in parts)) if c not in (1,) else None
         f["s_urban_2011"] = round(100 * sum(q["urban"][0] for q in parts) / p, 1)

@@ -280,7 +280,7 @@ def extra(by, people):
          "method": "Amounts of the entries shown here from the state's list in the district added up."},
         {"key": "p_announced_jobs", "label": T("Jobs announced", "ప్రకటించిన ఉద్యోగాలు"), "unit": "jobs", **base, "as_of": "2026-11", "source": ST, "kind": "estimated", "period": list_p, "note": whole,
          "method": "Promised jobs of the entries shown here from the state's list in the district added up."},
-        {"key": "p_announced_per_person", "label": T("Investment announced per person", "ఒక్కొక్కరికి ప్రకటించిన పెట్టుబడి"), "unit": "INR", **base, "format": "inr", "as_of": "2026-11", "source": ST, "kind": "estimated", "period": list_p, "note": whole,
+        {"key": "p_announced_per_person", "label": T("Investment announced per person", "ప్రకటించిన పెట్టుబడి, తలసరి"), "unit": "INR", **base, "format": "inr", "as_of": "2026-11", "source": ST, "kind": "estimated", "period": list_p, "note": whole,
          "method": "Announced amounts of the state's list in the district divided by the state's population projection of 1 October 2025."},
         {"key": "p_central_cost", "label": T("Cost of ongoing central projects", "కొనసాగుతున్న కేంద్ర ప్రాజెక్టుల అంచనా వ్యయం"), "unit": "crore INR", **base, "as_of": "2026-10", "source": MO, "kind": "estimated", "period": mo_p, "note": line,
          "method": "Present cost of the ongoing projects of the central report in the district added up."},
