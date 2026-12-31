@@ -1,0 +1,63 @@
+[
+ {
+  "n": 0,
+  "url": "https://en.wikipedia.org/wiki/List_of_Monuments_of_National_Importance_in_Andhra_Pradesh",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 661350,
+  "text": 38132
+ },
+ {
+  "n": 1,
+  "url": "https://hindutone.com/temples/india/andhra-pradesh/palnadu/",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 192425,
+  "text": 13362
+ },
+ {
+  "n": 2,
+  "url": "https://hindutemples-india.blogspot.com/2021/05/kothanda-rama-swamy-temple-motupalli-andhra-pradesh.html?m=1",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 48422,
+  "text": 2886
+ },
+ {
+  "n": 3,
+  "url": "https://gotirupati.com/?p=14215",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 76938,
+  "text": 2914
+ },
+ {
+  "n": 4,
+  "url": "https://www.hindu-blog.com/2020/09/chejerla-kapoteswara-swamy-temple-shiva.html",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 169337,
+  "text": 15227
+ },
+ {
+  "n": 5,
+  "url": "https://en.wikipedia.org/wiki/Gurazala",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 154774,
+  "text": 13099
+ },
+ {
+  "n": 6,
+  "url": "https://commons.wikimedia.org/wiki/Category:Chola_Temple,_Motu_Palle",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 68645,
+  "text": 3372
+ },
+ {
+  "n": 7,
+  "url": "https://commons.wikimedia.org/wiki/Category:Kapoteswara_Temple",
+  "error": "http 404"
+ }
+]
