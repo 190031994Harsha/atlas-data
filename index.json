@@ -1,0 +1,89 @@
+[
+ {
+  "n": 0,
+  "url": "https://en.wikipedia.org/wiki/States_of_India_by_Malayalam_speakers",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 83191,
+  "text": 6971
+ },
+ {
+  "n": 1,
+  "url": "https://en.wikipedia.org/wiki/States_of_India_by_Tamil_speakers",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 152982,
+  "text": 11869
+ },
+ {
+  "n": 2,
+  "url": "https://lakshadweep.gov.in/about-lakshadweep/demography/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 131523,
+  "text": 3366
+ },
+ {
+  "n": 3,
+  "url": "https://cdnbbsr.s3waas.gov.in/s395192c98732387165bf8e396c0f2dad2/uploads/2022/09/2022091389.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 1407337,
+  "text": 64932
+ },
+ {
+  "n": 4,
+  "url": "https://cdnbbsr.s3waas.gov.in/s395192c98732387165bf8e396c0f2dad2/uploads/2026/02/202602281743527900.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 509228,
+  "text": 7320
+ },
+ {
+  "n": 5,
+  "url": "https://eparlib.nic.in/bitstream/123456789/1043282/1/3318.pdf",
+  "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+ },
+ {
+  "n": 6,
+  "url": "https://villageinfo.in/dadra-and-nagar-haveli-and-daman-and-diu/",
+  "error": "http 403"
+ },
+ {
+  "n": 7,
+  "url": "https://en.wikipedia.org/wiki/Languages_of_Kerala",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 2447777,
+  "text": 239862
+ },
+ {
+  "n": 8,
+  "url": "https://www.mapsofindia.com/lakshadweep/languages.html",
+  "status": 200,
+  "type": "text/html",
+  "bytes": 42052,
+  "text": 7433
+ },
+ {
+  "n": 9,
+  "url": "https://en.wikipedia.org/wiki/List_of_state_and_union_territory_capitals_in_India",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 206764,
+  "text": 12783
+ },
+ {
+  "n": 10,
+  "url": "https://en.wikipedia.org/wiki/States_of_India_by_Gujarati_speakers",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 82031,
+  "text": 4358
+ },
+ {
+  "n": 11,
+  "url": "https://www.wikiwand.com/en/articles/Dadra_and_Nagar_Haveli_and_Daman_and_Diu",
+  "error": "http 403"
+ }
+]
