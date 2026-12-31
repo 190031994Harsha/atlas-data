@@ -1,0 +1,190 @@
+{
+ "places": [
+  {
+   "id": "o:n13028417797",
+   "en": "APSRTC bus stand",
+   "te": "ఆర్టీసీ బస్టాండ్",
+   "k": "bus",
+   "at": [
+    80.61024,
+    17.11727
+   ],
+   "by": "a5"
+  },
+  {
+   "id": "o:n7116293040",
+   "en": "Government Hospital",
+   "te": "ప్రభుత్వ ఆసుపత్రి",
+   "k": "health",
+   "at": [
+    80.61011,
+    17.11447
+   ],
+   "by": "a5"
+  },
+  {
+   "id": "o:n13584199303",
+   "en": "Ganesh temple",
+   "te": "వినాయకుడి గుడి",
+   "k": "worship",
+   "at": [
+    80.61106,
+    17.12416
+   ],
+   "by": "a5"
+  },
+  {
+   "id": "o:w903019046",
+   "en": "Sri Krishna Picture Palace",
+   "k": "hall",
+   "at": [
+    80.60954,
+    17.11221
+   ],
+   "by": "a5"
+  },
+  {
+   "id": "o:w903019045",
+   "en": "Sri Venkateshwara Picture Palace",
+   "k": "hall",
+   "at": [
+    80.60955,
+    17.11249
+   ],
+   "by": "a5"
+  }
+ ],
+ "quarters": [
+  {
+   "en": "Chinthagudem",
+   "at": [
+    80.61824,
+    17.13469
+   ],
+   "by": "a5"
+  },
+  {
+   "en": "PT Kotturu",
+   "at": [
+    80.60007,
+    17.09299
+   ],
+   "by": "a5"
+  }
+ ],
+ "facts": [
+  {
+   "en": "Most people here live from farming. Banginapalli and Totapuri mangoes grow in the orchards and are also exported.",
+   "te": "ఇక్కడ వ్యవసాయమే ప్రధాన వృత్తి. తోటల్లో బంగినపల్లి, తోతాపురి మామిడి పండుతుంది; ఎగుమతి కూడా అవుతుంది.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 0,
+   "by": "a5"
+  },
+  {
+   "en": "The municipality was formed in 2011 and covers 27.67 sq km.",
+   "te": "తిరువూరు మున్సిపాలిటీ 2011లో ఏర్పడింది. దాని విస్తీర్ణం 27.67 చ.కి.మీ.",
+   "as_of": "2011",
+   "kind": "reported",
+   "page": 0,
+   "by": "a5"
+  },
+  {
+   "en": "National Highway 30 runs past Tiruvuru to Vijayawada.",
+   "te": "జాతీయ రహదారి 30 తిరువూరు మీదుగా విజయవాడకు వెళ్తుంది.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 1,
+   "by": "a5"
+  }
+ ],
+ "ride": {
+  "via": [
+   [
+    80.614084,
+    17.102489
+   ],
+   [
+    80.611499,
+    17.106801
+   ],
+   [
+    80.609266,
+    17.110284
+   ],
+   [
+    80.60891,
+    17.113933
+   ],
+   [
+    80.60915,
+    17.117523
+   ],
+   [
+    80.611713,
+    17.12364
+   ]
+  ],
+  "say": [
+   {
+    "at": [
+     80.614084,
+     17.102489
+    ],
+    "en": "Main Road",
+    "te": "మెయిన్ రోడ్డు"
+   },
+   {
+    "at": [
+     80.609266,
+     17.1119
+    ],
+    "en": "Cinema halls",
+    "te": "సినిమా హాళ్లు"
+   },
+   {
+    "at": [
+     80.609,
+     17.1146
+    ],
+    "en": "Government Hospital",
+    "te": "ప్రభుత్వ ఆసుపత్రి"
+   },
+   {
+    "at": [
+     80.60915,
+     17.1175
+    ],
+    "en": "APSRTC bus stand",
+    "te": "ఆర్టీసీ బస్టాండ్"
+   },
+   {
+    "at": [
+     80.6109,
+     17.1241
+    ],
+    "en": "Ganesh temple",
+    "te": "వినాయకుడి గుడి"
+   }
+  ]
+ },
+ "read": {
+  "ride": {
+   "by": "a5"
+  }
+ },
+ "pages": [
+  {
+   "title": "Tiruvuru",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Tiruvuru",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "National Highway 30 (India)",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/National_Highway_30_(India)",
+   "opened": "2026-12-31"
+  }
+ ]
+}

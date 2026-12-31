@@ -1,0 +1,393 @@
+{
+ "places": [
+  {
+   "id": "o:n10833796092",
+   "en": "APSRTC bus stand",
+   "te": "ఆర్టీసీ బస్టాండ్",
+   "k": "bus",
+   "at": [
+    80.84804,
+    16.78151
+   ],
+   "by": "a5"
+  },
+  {
+   "id": "o:w823478276",
+   "en": "RGUKT (IIIT) campus",
+   "te": "ఆర్జీయూకేటీ (ట్రిపుల్ ఐటీ) ప్రాంగణం",
+   "k": "learn",
+   "at": [
+    80.82443,
+    16.79276
+   ],
+   "by": "a5"
+  },
+  {
+   "id": "o:w823478275",
+   "en": "Giffard Memorial Hospital",
+   "te": "గిఫర్డ్ మెమోరియల్ ఆసుపత్రి",
+   "k": "health",
+   "at": [
+    80.84304,
+    16.78944
+   ],
+   "by": "a5"
+  },
+  {
+   "id": "o:w1467101038",
+   "en": "METAS Adventist College of Nursing",
+   "te": "మెటాస్ అడ్వెంటిస్ట్ నర్సింగ్ కళాశాల",
+   "k": "learn",
+   "at": [
+    80.84065,
+    16.78975
+   ],
+   "by": "a5"
+  },
+  {
+   "id": "ov:1b1e500b-24d0-4527-b434-ab3f0f171238",
+   "en": "Seventh-day Adventist Church",
+   "te": "సెవెంత్ డే అడ్వెంటిస్ట్ చర్చి",
+   "k": "worship",
+   "at": [
+    80.84107,
+    16.78958
+   ],
+   "by": "a5"
+  },
+  {
+   "id": "o:n13456408028",
+   "en": "Adbhutha Siluvagattu Shrine",
+   "k": "worship",
+   "at": [
+    80.82784,
+    16.77072
+   ],
+   "by": "a5"
+  },
+  {
+   "id": "o:w1246241897",
+   "en": "Moghal Cheruvu",
+   "te": "మొఘల్ చెరువు",
+   "k": "water",
+   "at": [
+    80.85617,
+    16.78516
+   ],
+   "by": "a5"
+  },
+  {
+   "id": "ov:ceb1c402-82af-4f63-8cbc-1e6b7c9b095e",
+   "en": "Dharma Apparao College",
+   "k": "learn",
+   "at": [
+    80.84903,
+    16.78986
+   ],
+   "by": "a5"
+  },
+  {
+   "id": "ov:d09374bf-c8e0-43ff-86e2-f0a4d5567cb4",
+   "en": "SRR ZP High School",
+   "k": "learn",
+   "at": [
+    80.8472,
+    16.78846
+   ],
+   "by": "a5"
+  }
+ ],
+ "quarters": [
+  {
+   "en": "Employees Colony",
+   "te": "ఉద్యోగుల కాలనీ",
+   "at": [
+    80.85222,
+    16.79412
+   ],
+   "by": "a5"
+  },
+  {
+   "en": "NSP Colony",
+   "at": [
+    80.85343,
+    16.78979
+   ],
+   "by": "a5"
+  },
+  {
+   "en": "Ramanagaram",
+   "at": [
+    80.85161,
+    16.78468
+   ],
+   "by": "a5"
+  },
+  {
+   "en": "Dandamudi",
+   "at": [
+    80.85989,
+    16.78523
+   ],
+   "by": "a5"
+  },
+  {
+   "en": "Nandamuri Peta",
+   "at": [
+    80.84702,
+    16.7791
+   ],
+   "by": "a5"
+  },
+  {
+   "en": "Goduguvarigudem",
+   "at": [
+    80.82893,
+    16.79729
+   ],
+   "by": "a5"
+  },
+  {
+   "en": "Tukkuluru Center",
+   "te": "తుక్కులూరు సెంటర్",
+   "at": [
+    80.87633,
+    16.7768
+   ],
+   "by": "a5"
+  },
+  {
+   "en": "Pothureddipalle",
+   "te": "పోతురెడ్డిపల్లి",
+   "at": [
+    80.87232,
+    16.80521
+   ],
+   "by": "a5"
+  }
+ ],
+ "facts": [
+  {
+   "en": "Nuzvid is known for mangoes: Chinna Rasalu, Banginapalli and Totapuri grow in the orchards around, and some are exported.",
+   "te": "నూజివీడు మామిడికి పేరు: చుట్టుపక్కల తోటల్లో చిన్న రసాలు, బంగినపల్లి, తోతాపురి పండుతాయి. కొన్ని ఎగుమతి అవుతాయి.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 0,
+   "by": "a5"
+  },
+  {
+   "en": "The Nuzvid campus of Rajiv Gandhi University of Knowledge Technologies was founded in 2008.",
+   "te": "రాజీవ్ గాంధీ వైజ్ఞానిక సాంకేతిక విశ్వవిద్యాలయం నూజివీడు ప్రాంగణం 2008లో ఏర్పడింది.",
+   "as_of": "2008",
+   "kind": "reported",
+   "page": 1,
+   "by": "a5"
+  },
+  {
+   "en": "The Nuzvid zamindari of the Madras Presidency comprised about 288 villages.",
+   "te": "మద్రాసు ప్రెసిడెన్సీలోని నూజివీడు జమీందారీలో సుమారు 288 గ్రామాలు ఉండేవి.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 3,
+   "by": "a5"
+  },
+  {
+   "en": "The municipality was formed in 1983.",
+   "te": "నూజివీడు మున్సిపాలిటీ 1983లో ఏర్పడింది.",
+   "as_of": "1983",
+   "kind": "reported",
+   "page": 0,
+   "by": "a5"
+  }
+ ],
+ "tour": [
+  {
+   "title": {
+    "en": "Mango town",
+    "te": "మామిడి పండ్ల ఊరు"
+   },
+   "text": {
+    "en": "Nuzvid is known for mangoes. Chinna Rasalu, Banginapalli and Totapuri grow in the orchards around the town.",
+    "te": "నూజివీడు మామిడికి పేరు. ఊరి చుట్టూ ఉన్న తోటల్లో చిన్న రసాలు, బంగినపల్లి, తోతాపురి పండుతాయి."
+   },
+   "at": [
+    80.8476,
+    16.787
+   ],
+   "zoom": 13.4,
+   "pitch": 45,
+   "bearing": 0,
+   "pages": [
+    0,
+    2
+   ]
+  },
+  {
+   "title": {
+    "en": "A university campus",
+    "te": "విశ్వవిద్యాలయ ప్రాంగణం"
+   },
+   "text": {
+    "en": "On the western edge lies the Nuzvid campus of Rajiv Gandhi University of Knowledge Technologies, founded in 2008.",
+    "te": "ఊరికి పడమటి అంచున రాజీవ్ గాంధీ వైజ్ఞానిక సాంకేతిక విశ్వవిద్యాలయం నూజివీడు ప్రాంగణం ఉంది. ఇది 2008లో ఏర్పడింది."
+   },
+   "at": [
+    80.8244,
+    16.7928
+   ],
+   "zoom": 15.5,
+   "pitch": 50,
+   "bearing": 0,
+   "pages": [
+    1,
+    "src:osm"
+   ],
+   "spot": "o:w823478276"
+  },
+  {
+   "title": {
+    "en": "Giffard Memorial Hospital",
+    "te": "గిఫర్డ్ మెమోరియల్ ఆసుపత్రి"
+   },
+   "text": {
+    "en": "Next to Giffard Memorial Hospital stands the METAS Adventist College of Nursing.",
+    "te": "గిఫర్డ్ మెమోరియల్ ఆసుపత్రి పక్కనే మెటాస్ అడ్వెంటిస్ట్ నర్సింగ్ కళాశాల ఉంది."
+   },
+   "at": [
+    80.842,
+    16.7896
+   ],
+   "zoom": 16.1,
+   "pitch": 55,
+   "bearing": 0,
+   "pages": [
+    "src:osm"
+   ],
+   "spot": "o:w823478275"
+  },
+  {
+   "title": {
+    "en": "Moghal Cheruvu",
+    "te": "మొఘల్ చెరువు"
+   },
+   "text": {
+    "en": "This tank, Moghal Cheruvu, lies on the eastern side of the town, close to the road to Eluru.",
+    "te": "ఈ మొఘల్ చెరువు ఊరికి తూర్పున, ఏలూరు రోడ్డుకు దగ్గరలో ఉంది."
+   },
+   "at": [
+    80.8562,
+    16.7852
+   ],
+   "zoom": 15.6,
+   "pitch": 55,
+   "bearing": 0,
+   "pages": [
+    "src:osm"
+   ],
+   "spot": "o:w1246241897"
+  }
+ ],
+ "ride": {
+  "via": [
+   [
+    80.847535,
+    16.781966
+   ],
+   [
+    80.849006,
+    16.787597
+   ],
+   [
+    80.846894,
+    16.791406
+   ],
+   [
+    80.842868,
+    16.790764
+   ],
+   [
+    80.839113,
+    16.791394
+   ],
+   [
+    80.829088,
+    16.795224
+   ]
+  ],
+  "say": [
+   {
+    "at": [
+     80.84804,
+     16.7815
+    ],
+    "en": "APSRTC bus stand",
+    "te": "ఆర్టీసీ బస్టాండ్"
+   },
+   {
+    "at": [
+     80.8485,
+     16.7885
+    ],
+    "en": "SRR ZP High School"
+   },
+   {
+    "at": [
+     80.842868,
+     16.790764
+    ],
+    "en": "Giffard Memorial Hospital",
+    "te": "గిఫర్డ్ మెమోరియల్ ఆసుపత్రి"
+   },
+   {
+    "at": [
+     80.839113,
+     16.791394
+    ],
+    "en": "Mylavaram Road",
+    "te": "మైలవరం రోడ్డు"
+   },
+   {
+    "at": [
+     80.8285,
+     16.7935
+    ],
+    "en": "RGUKT (IIIT) campus",
+    "te": "ఆర్జీయూకేటీ (ట్రిపుల్ ఐటీ) ప్రాంగణం"
+   }
+  ]
+ },
+ "read": {
+  "tour": {
+   "by": "a5"
+  },
+  "ride": {
+   "by": "a5"
+  }
+ },
+ "pages": [
+  {
+   "title": "Nuzvid",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Nuzvid",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Rajiv Gandhi University of Knowledge Technologies, Nuzvid",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Rajiv_Gandhi_University_of_Knowledge_Technologies,_Nuzvid",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Meka dynasty dominates Nuzvid, the land of zamindars",
+   "publisher": "The Hans India",
+   "url": "https://www.thehansindia.com/andhra-pradesh/meka-dynasty-dominates-nuzvid-the-land-of-zamindars-846401",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Nuzvid Estate",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Nuzvid_Estate",
+   "opened": "2026-12-31"
+  }
+ ]
+}

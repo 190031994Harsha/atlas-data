@@ -1,0 +1,314 @@
+{
+ "places": [
+  {
+   "id": "o:n10834383307",
+   "en": "APSRTC bus stand",
+   "te": "ఆర్టీసీ బస్టాండ్",
+   "k": "bus",
+   "at": [
+    80.99038,
+    17.0782
+   ],
+   "by": "a5"
+  },
+  {
+   "id": "o:n2332958446",
+   "en": "Government Hospital",
+   "te": "ప్రభుత్వ ఆసుపత్రి",
+   "k": "health",
+   "at": [
+    80.98361,
+    17.07042
+   ],
+   "by": "a5"
+  },
+  {
+   "id": "o:n2333114038",
+   "en": "Market yard",
+   "te": "మార్కెట్ యార్డ్",
+   "k": "market",
+   "at": [
+    80.98308,
+    17.05741
+   ],
+   "by": "a5"
+  },
+  {
+   "id": "o:n2332958451",
+   "en": "Shiva temple",
+   "te": "శివాలయం",
+   "k": "worship",
+   "at": [
+    80.98397,
+    17.07049
+   ],
+   "by": "a5"
+  },
+  {
+   "id": "o:n2333114037",
+   "en": "Sai Baba temple",
+   "te": "సాయిబాబా గుడి",
+   "k": "worship",
+   "at": [
+    80.9828,
+    17.06161
+   ],
+   "by": "a5"
+  },
+  {
+   "id": "o:n5424079524",
+   "en": "Mosque",
+   "te": "మసీదు",
+   "k": "worship",
+   "at": [
+    80.989,
+    17.07522
+   ],
+   "by": "a5"
+  },
+  {
+   "id": "o:n5424082287",
+   "en": "Tahsildar (MRO) office",
+   "te": "ఎమ్మార్వో కార్యాలయం",
+   "k": "office",
+   "at": [
+    80.98952,
+    17.0749
+   ],
+   "by": "a5"
+  },
+  {
+   "id": "o:n2332958474",
+   "en": "Government school",
+   "te": "ప్రభుత్వ పాఠశాల",
+   "k": "learn",
+   "at": [
+    80.98914,
+    17.07602
+   ],
+   "by": "a5"
+  },
+  {
+   "id": "o:n2332958479",
+   "en": "Junior College",
+   "te": "జూనియర్ కళాశాల",
+   "k": "learn",
+   "at": [
+    80.98869,
+    17.07623
+   ],
+   "by": "a5"
+  }
+ ],
+ "quarters": [
+  {
+   "en": "Patha Chintalapudi",
+   "te": "పాత చింతలపూడి",
+   "at": [
+    80.9687,
+    17.06814
+   ],
+   "by": "a5"
+  },
+  {
+   "en": "Urlagudem",
+   "te": "ఉర్లగూడెం",
+   "at": [
+    81.0043,
+    17.05526
+   ],
+   "by": "a5"
+  }
+ ],
+ "facts": [
+  {
+   "en": "The Chintalapudi Lift Irrigation Scheme is meant to bring Godavari water to 2.1 lakh acres. It is not finished yet.",
+   "te": "చింతలపూడి ఎత్తిపోతల పథకం గోదావరి నీటిని 2.1 లక్షల ఎకరాలకు అందించడానికి ఉద్దేశించింది. అది ఇంకా పూర్తి కాలేదు.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 0,
+   "by": "a5"
+  },
+  {
+   "en": "Eluru, the nearest city, is 47 km away. Buses also run to Jangareddygudem, Nuzvid and Sattupalli.",
+   "te": "దగ్గరి నగరం ఏలూరు 47 కి.మీ. దూరంలో ఉంది. జంగారెడ్డిగూడెం, నూజివీడు, సత్తుపల్లికి కూడా బస్సులు ఉన్నాయి.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 1,
+   "by": "a5"
+  }
+ ],
+ "tour": [
+  {
+   "title": {
+    "en": "Chintalapudi",
+    "te": "చింతలపూడి"
+   },
+   "text": {
+    "en": "The town gives its name to a lift irrigation scheme. It is meant to bring Godavari water to 2.1 lakh acres and is not finished yet.",
+    "te": "ఒక ఎత్తిపోతల పథకానికి ఈ ఊరి పేరే ఉంది. గోదావరి నీటిని 2.1 లక్షల ఎకరాలకు అందించడం దాని లక్ష్యం. అది ఇంకా పూర్తి కాలేదు."
+   },
+   "at": [
+    80.985,
+    17.0687
+   ],
+   "zoom": 13.7,
+   "pitch": 45,
+   "bearing": 0,
+   "pages": [
+    0
+   ]
+  },
+  {
+   "title": {
+    "en": "Hospital and temple",
+    "te": "ఆసుపత్రి, గుడి"
+   },
+   "text": {
+    "en": "The Government Hospital and the Shiva temple stand next to each other in the middle of the town.",
+    "te": "ప్రభుత్వ ఆసుపత్రి, శివాలయం ఊరి మధ్యలో పక్కపక్కనే ఉన్నాయి."
+   },
+   "at": [
+    80.9838,
+    17.07045
+   ],
+   "zoom": 16.5,
+   "pitch": 55,
+   "bearing": 0,
+   "pages": [
+    "src:osm"
+   ],
+   "spot": "o:n2332958446"
+  },
+  {
+   "title": {
+    "en": "School and college",
+    "te": "పాఠశాల, కళాశాల"
+   },
+   "text": {
+    "en": "The Government school, the Junior College and the mosque are all close together near the road to the bus stand.",
+    "te": "ప్రభుత్వ పాఠశాల, జూనియర్ కళాశాల, మసీదు బస్టాండ్ రోడ్డు దగ్గర ఒకదానికొకటి దగ్గరగా ఉన్నాయి."
+   },
+   "at": [
+    80.9889,
+    17.0758
+   ],
+   "zoom": 16.3,
+   "pitch": 55,
+   "bearing": 0,
+   "pages": [
+    "src:osm"
+   ],
+   "spot": "o:n2332958474"
+  },
+  {
+   "title": {
+    "en": "The bus stand",
+    "te": "బస్టాండ్"
+   },
+   "text": {
+    "en": "Buses link Chintalapudi with Eluru, 47 km away, and with Jangareddygudem, Nuzvid and Sattupalli.",
+    "te": "చింతలపూడి నుంచి 47 కి.మీ. దూరంలోని ఏలూరుకు, జంగారెడ్డిగూడెం, నూజివీడు, సత్తుపల్లికి బస్సులు ఉన్నాయి."
+   },
+   "at": [
+    80.99038,
+    17.0782
+   ],
+   "zoom": 16.4,
+   "pitch": 55,
+   "bearing": 0,
+   "pages": [
+    1
+   ],
+   "spot": "o:n10834383307"
+  }
+ ],
+ "ride": {
+  "via": [
+   [
+    80.98377,
+    17.057708
+   ],
+   [
+    80.983803,
+    17.068802
+   ],
+   [
+    80.98379,
+    17.069561
+   ],
+   [
+    80.987558,
+    17.075066
+   ],
+   [
+    80.990309,
+    17.078706
+   ]
+  ],
+  "say": [
+   {
+    "at": [
+     80.9833,
+     17.0574
+    ],
+    "en": "Market yard",
+    "te": "మార్కెట్ యార్డ్"
+   },
+   {
+    "at": [
+     80.9831,
+     17.0616
+    ],
+    "en": "Sai Baba temple",
+    "te": "సాయిబాబా గుడి"
+   },
+   {
+    "at": [
+     80.9839,
+     17.0704
+    ],
+    "en": "Government Hospital",
+    "te": "ప్రభుత్వ ఆసుపత్రి"
+   },
+   {
+    "at": [
+     80.98755,
+     17.07506
+    ],
+    "en": "Mosque",
+    "te": "మసీదు"
+   },
+   {
+    "at": [
+     80.990309,
+     17.0783
+    ],
+    "en": "APSRTC bus stand",
+    "te": "ఆర్టీసీ బస్టాండ్"
+   }
+  ]
+ },
+ "read": {
+  "tour": {
+   "by": "a5"
+  },
+  "ride": {
+   "by": "a5"
+  }
+ },
+ "pages": [
+  {
+   "title": "NSP Committee Urges Early Completion Of Chintalapudi Lift Scheme",
+   "publisher": "Deccan Chronicle",
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/nsp-committee-urges-early-completion-of-chintalapudi-lift-scheme-1968418",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Chintalapudi, Eluru district",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Chintalapudi,_Eluru_district",
+   "opened": "2026-12-31"
+  }
+ ]
+}

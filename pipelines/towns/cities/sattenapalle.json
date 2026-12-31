@@ -1,0 +1,334 @@
+{
+ "places": [
+  {
+   "id": "o:n2747618661",
+   "en": "Sattenapalle railway station",
+   "te": "సత్తెనపల్లి రైల్వే స్టేషన్",
+   "k": "rail",
+   "at": [
+    80.153,
+    16.405
+   ],
+   "by": "a5"
+  },
+  {
+   "id": "o:n10833689968",
+   "en": "APSRTC bus stand",
+   "te": "ఆర్టీసీ బస్టాండ్",
+   "k": "bus",
+   "at": [
+    80.15644,
+    16.39308
+   ],
+   "by": "a5"
+  },
+  {
+   "id": "o:n7113913962",
+   "en": "Government Hospital",
+   "te": "ప్రభుత్వ ఆసుపత్రి",
+   "k": "health",
+   "at": [
+    80.14867,
+    16.39509
+   ],
+   "by": "a5"
+  },
+  {
+   "id": "ov:c43bbbf0-7b9e-4f5b-8402-7987c1017e31",
+   "en": "Municipal office",
+   "te": "మున్సిపల్ కార్యాలయం",
+   "k": "office",
+   "at": [
+    80.14699,
+    16.39291
+   ],
+   "by": "a5"
+  },
+  {
+   "id": "ov:e28f16dc-095c-4226-83af-ab4483837a31",
+   "en": "Public library",
+   "te": "గ్రంథాలయం",
+   "k": "hall",
+   "at": [
+    80.15103,
+    16.39475
+   ],
+   "by": "a5"
+  },
+  {
+   "id": "ov:4fd97d0d-9fed-4538-8d78-879c3953cc82",
+   "en": "ZP Girls High School",
+   "te": "జడ్పీ బాలికల ఉన్నత పాఠశాల",
+   "k": "learn",
+   "at": [
+    80.1502,
+    16.39417
+   ],
+   "by": "a5"
+  }
+ ],
+ "quarters": [
+  {
+   "en": "Vaddavalli",
+   "te": "వడ్డవల్లి",
+   "at": [
+    80.14622,
+    16.39167
+   ],
+   "by": "a5"
+  },
+  {
+   "en": "Nagarjuna Nagar",
+   "at": [
+    80.15933,
+    16.39728
+   ],
+   "by": "a5"
+  },
+  {
+   "en": "Nirmala Nagar",
+   "at": [
+    80.14435,
+    16.40008
+   ],
+   "by": "a5"
+  },
+  {
+   "en": "Raghuram Nagar",
+   "at": [
+    80.15986,
+    16.39141
+   ],
+   "by": "a5"
+  },
+  {
+   "en": "Irukupalem",
+   "te": "ఇరుకుపాలెం",
+   "at": [
+    80.13368,
+    16.37598
+   ],
+   "by": "a5"
+  },
+  {
+   "en": "Kankanalapalli",
+   "te": "కంకణాలపల్లి",
+   "at": [
+    80.12966,
+    16.41446
+   ],
+   "by": "a5"
+  },
+  {
+   "en": "Bhimavaram",
+   "te": "భీమవరం",
+   "at": [
+    80.17022,
+    16.42092
+   ],
+   "by": "a5"
+  }
+ ],
+ "facts": [
+  {
+   "en": "The Guntur–Macherla railway opened in 1930. Since 1989 the line through Sattenapalle has also led on to Secunderabad.",
+   "te": "గుంటూరు–మాచర్ల రైలు మార్గం 1930లో ప్రారంభమైంది. 1989 నుంచి సత్తెనపల్లి మీదుగా సికింద్రాబాద్‌కు కూడా రైలు మార్గం ఉంది.",
+   "as_of": "1989",
+   "kind": "reported",
+   "page": 1,
+   "by": "a5"
+  },
+  {
+   "en": "Sattenapalle is the headquarters of a mandal and gives its name to a revenue division of Palnadu district.",
+   "te": "సత్తెనపల్లి మండల కేంద్రం. పల్నాడు జిల్లాలోని ఒక రెవెన్యూ డివిజన్‌కు కూడా ఈ ఊరి పేరే ఉంది.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 0,
+   "by": "a5"
+  },
+  {
+   "en": "National Highway 167AG passes through the town.",
+   "te": "జాతీయ రహదారి 167AG ఈ పట్టణం మీదుగా వెళ్తుంది.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 0,
+   "by": "a5"
+  }
+ ],
+ "tour": [
+  {
+   "title": {
+    "en": "Road and railway",
+    "te": "రోడ్డు, రైలు"
+   },
+   "text": {
+    "en": "National Highway 167AG passes through the town. The railway from Guntur runs north of the centre.",
+    "te": "జాతీయ రహదారి 167AG పట్టణం మీదుగా వెళ్తుంది. గుంటూరు నుంచి వచ్చే రైలు మార్గం ఊరి మధ్యభాగానికి ఉత్తరాన ఉంది."
+   },
+   "at": [
+    80.15,
+    16.3965
+   ],
+   "zoom": 13.7,
+   "pitch": 45,
+   "bearing": 0,
+   "pages": [
+    0,
+    1,
+    "src:osm"
+   ]
+  },
+  {
+   "title": {
+    "en": "The station",
+    "te": "రైల్వే స్టేషన్"
+   },
+   "text": {
+    "en": "The railway from Guntur to Macherla opened in 1930. Since 1989 trains can go on from here to Secunderabad.",
+    "te": "గుంటూరు–మాచర్ల రైలు మార్గం 1930లో ప్రారంభమైంది. 1989 నుంచి ఇక్కడి నుంచి సికింద్రాబాద్ వరకు రైళ్లు వెళ్లగలవు."
+   },
+   "at": [
+    80.153,
+    16.405
+   ],
+   "zoom": 15.9,
+   "pitch": 55,
+   "bearing": 0,
+   "pages": [
+    1,
+    2
+   ],
+   "spot": "o:n2747618661"
+  },
+  {
+   "title": {
+    "en": "The bus stand",
+    "te": "బస్టాండ్"
+   },
+   "text": {
+    "en": "From the APSRTC bus stand buses go to Macherla, Amaravati, Narasaraopet and Piduguralla, among other towns.",
+    "te": "ఆర్టీసీ బస్టాండ్ నుంచి మాచర్ల, అమరావతి, నరసరావుపేట, పిడుగురాళ్ల వంటి ఊళ్లకు బస్సులు వెళ్తాయి."
+   },
+   "at": [
+    80.15644,
+    16.39308
+   ],
+   "zoom": 16.4,
+   "pitch": 55,
+   "bearing": 0,
+   "pages": [
+    0
+   ],
+   "spot": "o:n10833689968"
+  },
+  {
+   "title": {
+    "en": "Government Hospital",
+    "te": "ప్రభుత్వ ఆసుపత్రి"
+   },
+   "text": {
+    "en": "The Government Hospital stands by the highway in the middle of the town, west of the bus stand.",
+    "te": "ప్రభుత్వ ఆసుపత్రి ఊరి మధ్యలో, రహదారి పక్కన, బస్టాండ్‌కు పడమరన ఉంది."
+   },
+   "at": [
+    80.14867,
+    16.39509
+   ],
+   "zoom": 16.4,
+   "pitch": 55,
+   "bearing": 0,
+   "pages": [
+    "src:osm"
+   ],
+   "spot": "o:n7113913962"
+  }
+ ],
+ "ride": {
+  "via": [
+   [
+    80.1564,
+    16.3933
+   ],
+   [
+    80.149249,
+    16.394648
+   ],
+   [
+    80.145819,
+    16.395121
+   ],
+   [
+    80.147973,
+    16.406027
+   ]
+  ],
+  "say": [
+   {
+    "at": [
+     80.1564,
+     16.3933
+    ],
+    "en": "APSRTC bus stand",
+    "te": "ఆర్టీసీ బస్టాండ్"
+   },
+   {
+    "at": [
+     80.15103,
+     16.39475
+    ],
+    "en": "Public library",
+    "te": "గ్రంథాలయం"
+   },
+   {
+    "at": [
+     80.14867,
+     16.39495
+    ],
+    "en": "Government Hospital",
+    "te": "ప్రభుత్వ ఆసుపత్రి"
+   },
+   {
+    "at": [
+     80.1455,
+     16.4001
+    ],
+    "en": "Nirmala Nagar"
+   },
+   {
+    "at": [
+     80.14797,
+     16.40603
+    ],
+    "en": "Madipadu Road"
+   }
+  ]
+ },
+ "read": {
+  "tour": {
+   "by": "a5"
+  },
+  "ride": {
+   "by": "a5"
+  }
+ },
+ "pages": [
+  {
+   "title": "Sattenapalle",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Sattenapalle",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Pagidipalli–Nallapadu section",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Pagidipalli%E2%80%93Nallapadu_section",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Sattenapalle railway station",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Sattenapalle_railway_station",
+   "opened": "2026-12-31"
+  }
+ ]
+}
