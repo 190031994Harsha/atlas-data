@@ -1,0 +1,191 @@
+A Neo2308 https://github.com/Neo2308
+A apsrtc-gtfs https://github.com/Neo2308/apsrtc-gtfs
+A Code https://github.com/Neo2308/apsrtc-gtfs
+A Issues https://github.com/Neo2308/apsrtc-gtfs/issues
+A Pull requests https://github.com/Neo2308/apsrtc-gtfs/pulls
+A Actions https://github.com/Neo2308/apsrtc-gtfs/actions
+A Projects https://github.com/Neo2308/apsrtc-gtfs/projects
+A Security and quality https://github.com/Neo2308/apsrtc-gtfs/security
+A Insights https://github.com/Neo2308/apsrtc-gtfs/pulse
+A  https://github.com/Neo2308/apsrtc-gtfs
+A apsrtc-gtfs https://github.com/Neo2308/apsrtc-gtfs
+A Notifications https://github.com/login?return_to=%2FNeo2308%2Fapsrtc-gtfs
+A Fork0 (0) https://github.com/login?return_to=%2FNeo2308%2Fapsrtc-gtfs
+A Star2 (2) https://github.com/login?return_to=%2FNeo2308%2Fapsrtc-gtfs
+A Readme https://github.com/Neo2308/apsrtc-gtfs#readme-ov-file
+A Activity https://github.com/Neo2308/apsrtc-gtfs/activity
+A 0 forks https://github.com/Neo2308/apsrtc-gtfs/forks
+A Report repository https://github.com/contact/report-content?content_url=https%3A%2F%2Fgithub.com%2FNeo2308%2Fapsrtc-gtfs&report=Neo2308+%28user%29
+A 1 Branch https://github.com/Neo2308/apsrtc-gtfs/branches
+A 0 Tags https://github.com/Neo2308/apsrtc-gtfs/tags
+
+=== https://github.com/Neo2308/apsrtc-gtfs -> https://github.com/Neo2308/apsrtc-gtfs 200 1408 letters
+apsrtc-gtfs
+apsrtc-gtfs
+Update GTFS August 2026
+gtfs
+Update GTFS August 2026
+GTFS review report (from transport.data.gouv.fr) https://transport.data.gouv.fr/validation/530910?token=464fce3e-9236-422f-87e2-e495107777dc
+© 2026 GitHub, Inc.
+Terms
+
+A View Coverage Information https://www.here.com/docs/bundle/coverage-information-coverage-information/page/README.html
+A See the projects https://github.com/heremaps
+
+=== https://developer.here.com/pricing -> https://www.here.com/developer 200 4494 letters
+Get started for free
+Turn your map into a location-based application by layering it with data from other sources.
+Plan stress-free journeys.
+How IPG Automotive built a winning agentic AI solution at the AWS SDV Accelerator Hackathon
+Turn your map into a location-based application by layering it with data from other sources.
+Plan stress-free journeys.
+Plan stress-free journeys.
+GitHub
+Get started for free
+Terms
+We use technology such as cookies on HERE websites to provide a better user experience, deliver personalized content and promote relevant offers to you, on both HERE and selected third party websites.
+
+A Market Coverage https://docs.tomtom.com/traffic-api/documentation/tomtom-maps/v1/product-information/market-coverage
+
+=== https://docs.tomtom.com/traffic-api/documentation/traffic-flow/vector-flow-tiles -> https://docs.tomtom.com/traffic-api/documentation/tomtom-maps/v1/traffic-flow/vector-flow-tiles 200 20871 letters
+Traffic API
+Traffic Incidents
+Traffic Flow
+Traffic Flow service
+The Traffic Vector Flow Tiles API endpoint provides data on zoom levels ranging from 0 to 22.
+The service delivers traffic flow data packaged in a vector representation of squared sections called vector tiles.
+Each tile includes a pre-defined collection of road shapes with traffic flow data.
+It shows either the current speed of traffic on different road segments, or the difference between current speed and the free-flow speed on the road segment.
+The Vector format is a binary format created by using Google Protocol Buffers to serialize the data according to this defined vector schema.
+The data is mapped to a protobuf layer called “Traffic flow”.
+Besides the protobuf layers, the protobuf tags are also used to further describe the traffic.
+Currently, the following Traffic flow tags are used.
+traffic_level
+The tag value indicates the traffic speed.
+Absolute values in kph (kilometers per hour) are used when the traffic type is set to absolute.
+Fractional values are used when the traffic type is set to relative or relative-delay.
+See the traffic flow types section for details.
+traffic_road_coverage
+The tag value describes if the traffic is assigned to the whole road (one way road), or only to one side (two-way road).
+one_side
+full
+left_hand_traffic
+The tag presence indicates if the road has left-hand traffic.
+If the tag is not present the road has right-hand traffic.
+road_closure
+The tag presence indicates if the road is closed to traffic.
+https://{baseURL}/traffic/map/{versionNumber}/tile/flow/{type}/{zoom}/{x}/{y}.{format}?key={Your_API_Key}&roadTypes={roadTypes[]}
+https://api.tomtom.com/traffic/map/4/tile/flow/relative/12/2104/1346.pbf?key={Your_API_Key}&roadTypes=[2,4,5]
+curl -g 'https://api.tomtom.com/traffic/map/4/tile/flow/relative/12/2104/1346.pbf?key={Your_API_Key}&roadTypes=[2,4,5]'
+These elements are used in calls to generate all vector tile layers.
+Types of traffic flow.
+See the Traffic flow types section for details.
+trafficLevelStep
+The step value, describing the minimum difference between values of the traffic_level protobuf tag.
+In the case of the relative traffic type, for trafficLevelStep to equal 0.1, the allowed values of traffic_level are: 0.0, 0.1, 0.2..
+In the case of the absolute traffic type, for trafficLevelStep to equal 10, the allowed values of traffic_level are: 0, 10, 20, etc.
+for relative and relative-delay traffic types: 0.0 < trafficLevelStep < 1.0
+for absolute traffic type: 0 < trafficLevelStep
+traffic_level
+traffic_road_coverage
+left_hand_traffic
+road_closure
+Types of traffic flow
+There are various types of traffic flow to use.
+relative: this is the speed relative to free-flow, highlighting areas of congestion.
+relative-delay: this is the speed relative to free-flow (the same as relative), but it only shows areas of high congestion.
+If your client uses HTTP/1.1, the number of parallel connections per host is limited (typically to six).
+Each alias has its own connection limit, so the client can load more tiles at the same time.
+https://a.api.tomtom.com/traffic/map/4/tile/flow/relative/1/0/0.pbf?key={Your_API_Key}
+https://b.api.tomtom.com/traffic/map/4/tile/flow/relative/1/0/0.pbf?key={Your_API_Key}
+The value must match the regular expression '^[a-zA-Z0-9-]{10,50}$'.
+The Traffic Vector Flow Tiles API endpoint, for a single request, returns a binary response body which must be deserialized by client code generated by the Google Protocol Buffers compiler.
+https://api.tomtom.com/traffic/map/4/tile/flow/absolute/17/64989/42178.pbf?key={Your_API_Key}
+layer: 0
+name: Traffic flow
+1: traffic_level
+2: traffic_road_coverage
+3: left_hand_traffic
+2: "one_side" [string]
+traffic_level=0 [double]
+traffic_road_coverage="one_side" [string]
+left_hand_traffic=1 [bool]
+traffic_level=45 [double]
+traffic_road_coverage="one_side" [string]
+left_hand_traffic=1 [bool]
+traffic_level=50 [double]
+traffic_road_coverage="one_side" [string]
+left_hand_traffic=1 [bool]
+https://api.tomtom.com/traffic/map/4/tile/flow/relative/17/64989/42178.pbf?key={Your_API_Key}
+layer: 0
+name: Traffic flow
+1: traffic_level
+2: traffic_road_coverage
+3: left_hand_traffic
+2: "one_side" [string]
+traffic_level=0 [double]
+traffic_road_coverage="one_side" [string]
+left_hand_traffic=1 [bool]
+traffic_level=0.7 [double]
+traffic_road_coverage="one_side" [string]
+left_hand_traffic=1 [bool]
+traffic_level=0.767 [double]
+traffic_road_coverage="one_side" [string]
+left_hand_traffic=1 [bool]
+traffic_level=1 [double]
+traffic_road_coverage="one_side" [string]
+left_hand_traffic=1 [bool]
+https://api.tomtom.com/traffic/map/4/tile/flow/relative-delay/17/64989/42178.pbf?key={Your_API_Key}
+layer: 0
+name: Traffic flow
+1: traffic_level
+2: traffic_road_coverage
+3: left_hand_traffic
+2: "one_side" [string]
+traffic_level=0 [double]
+traffic_road_coverage="one_side" [string]
+left_hand_traffic=1 [bool]
+traffic_level=0.694 [double]
+traffic_road_coverage="one_side" [string]
+left_hand_traffic=1 [bool]
+traffic_level=0.767 [double]
+traffic_road_coverage="one_side" [string]
+left_hand_traffic=1 [bool]
+The Traffic Vector Flow Tiles API endpoint for an invalid single request returns a response body in JSON format.
+The combination of layer, type, and query parameters is not supported.
+403
+429
+Internal Server Error: There is a problem with the TomTom Traffic Vector Flow Tiles API endpoint.
+The following table lists HTTP response headers of particular interest to clients of the Traffic Vector Flow Tiles API endpoint.
+Terms and conditions
+That's why we use cookies to improve our sites, to improve your browsing experience, to offer social media functionalities, to streamline and personalize our marketing content and to show you personalized advertisements based on your interests (including on third party websites).
+
+A Market Coverage https://docs.tomtom.com/traffic-api/documentation/tomtom-maps/v1/product-information/market-coverage
+A Definitions https://docs.tomtom.com/traffic-api/documentation/tomtom-maps/v1/product-information/market-coverage#definitions
+A Codes https://docs.tomtom.com/traffic-api/documentation/tomtom-maps/v1/product-information/market-coverage#codes
+A Legend https://docs.tomtom.com/traffic-api/documentation/tomtom-maps/v1/product-information/market-coverage#legend
+A Africa https://docs.tomtom.com/traffic-api/documentation/tomtom-maps/v1/product-information/market-coverage#africa
+A Americas https://docs.tomtom.com/traffic-api/documentation/tomtom-maps/v1/product-information/market-coverage#americas
+A Asia https://docs.tomtom.com/traffic-api/documentation/tomtom-maps/v1/product-information/market-coverage#asia
+A Australia https://docs.tomtom.com/traffic-api/documentation/tomtom-maps/v1/product-information/market-coverage#australia
+A Europe https://docs.tomtom.com/traffic-api/documentation/tomtom-maps/v1/product-information/market-coverage#europe
+
+=== https://docs.tomtom.com/traffic-api/documentation/product-information/market-coverage -> https://docs.tomtom.com/traffic-api/documentation/tomtom-maps/v1/product-information/market-coverage 200 3766 letters
+Traffic API
+Traffic Incidents
+Traffic Flow
+Traffic API Market Coverage
+If you need more information, feel free to contact us by clicking on this link Contact Us.
+Traffic Incidents API
+Traffic Flow API
+Traffic Incidents API
+Traffic Flow API
+Traffic Incidents API
+Traffic Flow API
+India	IN/IND	✔	✔
+Traffic Incidents API
+Traffic Flow API
+Traffic Incidents API
+Traffic Flow API
+Terms and conditions
+That's why we use cookies to improve our sites, to improve your browsing experience, to offer social media functionalities, to streamline and personalize our marketing content and to show you personalized advertisements based on your interests (including on third party websites).
