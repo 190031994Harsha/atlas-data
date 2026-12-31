@@ -241,9 +241,9 @@ for k, s in place.items():
 assert sites.plain("Atchuthapuram") == sites.plain("Achutapuram") or sites.plain("Tutipala") == sites.plain("Thootipala")
 assert sites.village("Regulapadu", "d:743")[0] is None and sites.village("Thullur", "d:506", "Thullur")[0]  # a name that repeats needs its mandal
 assert sites.village("Neradi", "d:519", "Bhamini")[0] is None  # the other village of this name, in another mandal
-assert sites.look({"id": "p:x", "result": "village", "how": "named_place_only", "village": "Neradi", "mandal": "Bhamini", "url": "https://paper.test/x"}, {"id": "p:x", "kind": "dam", "district": "d:519"})[1]["district"] == "d:743"  # old border
+assert sites.look({"id": "p:x", "result": "village", "how": "named_place_only", "village": "Neradi", "mandal": "Bhamini", "url": "https://paper.test/x"}, {"id": "p:x", "name": {"en": "X"}, "kind": "dam", "district": "d:519"})[1]["district"] == "d:743"  # old border
 probe = {"id": "p:x", "result": "site", "at": [79.9, 14.4], "how": "paper_coordinates", "radius_m": 200, "url": "https://paper.test/x", "publisher": "x", "kind": "company"}
-own_ = lambda **k: sites.look({**probe, **k}, {"id": "p:x", "kind": "industry", "district": "d:515"})  # noqa: E731
+own_ = lambda **k: sites.look({**probe, **k}, {"id": "p:x", "name": {"en": "X"}, "kind": "industry", "district": "d:515"})  # noqa: E731
 assert own_()[0] == ["place missing"] and own_(place="Plant")[1]["position"] == "exact" and own_(place="Plant", kind="press")[1]["position"] == "approximate" and own_(place="Plant", radius_m=900)[1]["position"] == "approximate"
 assert own_(at=[82.0, 17.0], place="Plant")[0] and own_(url="https://maps.google.com/x", place="Plant")[0] and own_(place="Plant", note="Sy. No. 12")[0] and sites.look(probe, {"id": "p:x", "kind": "road"})[0]
 print(f"fine: {len(index)} entries, {len(ran_out)} with a passed date (all with lateness), {seen_break} with a break, {len(check)} rows in the check, {len(cells)} cells, {len(groups)} groups")

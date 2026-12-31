@@ -24,7 +24,7 @@ r = subprocess.run(["gh", "api", "-X", "POST", f"repos/{repo}/actions/workflows/
 if r.returncode:
     sys.exit(r.stderr.decode()[-200:])
 run = json.loads(r.stdout or b"{}").get("workflow_run_id")
-end = time.time() + 420
+end = time.time() + 570
 while time.time() < end:
     time.sleep(10)
     if git("ls-remote", "--exit-code", "origin", f"refs/heads/{branch}").returncode == 0:
@@ -32,7 +32,7 @@ while time.time() < end:
     if run and json.loads(subprocess.run(["gh", "api", f"repos/{repo}/actions/runs/{run}"], capture_output=True, timeout=60).stdout or b"{}").get("conclusion") == "failure":
         sys.exit("the run failed")
 else:
-    sys.exit("not ready after 7 minutes")
+    sys.exit("not ready after 9 minutes")
 for _ in range(4):  # several helpers fetch at the same time
     if git("fetch", "-q", "--no-write-fetch-head", "origin", f"+refs/heads/{branch}:refs/facts/{name}").returncode == 0:
         break

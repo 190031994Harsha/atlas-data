@@ -281,7 +281,8 @@ def first_village(r, d):
     why = ""
     town = r["result"] == "town"
     d_all = [d, *MOVED.get(d, [])]
-    for v in names_of(r.get("village") or (r.get("place") if r["result"] in ("village", "town") else "")):
+    single = names_of(r.get("village")) if r.get("mandal") else []
+    for v in names_of(r.get("village") or (r.get("place") if r["result"] in ("village", "town") else "")) + [re.sub(r"^[A-Z]\.? ?(?=[A-Z])", "", v) for v in single if re.match(r"[A-Z]\.? ?[A-Z]", v)]:  # "S. Uppalapadu"
         for m in names_of(r.get("mandal")) or [None]:
             for x in d_all if m else d_all[:1]:  # in a neighbour only with the mandal
                 p, reason = village(v, x, m, "town" if town else "village")
@@ -324,11 +325,15 @@ def look(r, project):
     if r["result"] == "area":
         return f, None if f else {"result": "area", "url": url, "publisher": r.get("publisher"), "page_date": r.get("page_date")}
     named = r["result"] in ("village", "town")
+    if named and re.search(r"\bprobabl|\bperhaps|\blikely\b", f"{r.get('village')} {r.get('mandal')}", re.I):
+        return f + ["a guess is no reading"], None
+    if named and not d and not r.get("mandal") and not r.get("osm"):
+        return f + ["no district known: name the mandal"], None
     found, why = first_village(r, d) if r.get("village") or named else (None, "")
     o = by_osm().get(r["osm"]) if r.get("osm") else None
     if r.get("osm") and not o and how == "osm_object" and not found:
         say("this map object is not in the cleaned map")
-    settlement = o and o["tags"].get("place")
+    settlement = o and (o["tags"].get("place") or named and o["tags"].get("railway") == "station")  # the station that bears the name of the village
     at, pin, radius = r.get("at"), None, r.get("radius_m")
     if named or how == "named_place_only" or how == "osm_object" and not o:
         how = "named_place_only"
@@ -356,7 +361,9 @@ def look(r, project):
         say(f"{metres(at, found['at']) / 1000:.1f} km from the village it names")
     if f:
         return f, None
-    exact = r["result"] == "site" and radius is not None and radius <= 300 and (how == "osm_object" and not settlement or how == "paper_coordinates" and kind != "press")
+    own = lambda t: {w for w in re.findall(r"[a-z]{4,}", t.lower()) if w not in COMMON}  # noqa: E731
+    like = lambda: bool(own(o["name"] if o else "") & own(project["name"]["en"] + " " + " ".join(project.get("also") or [])))  # noqa: E731  a neighbour or a host is not the project
+    exact = r["result"] == "site" and r.get("exact") is not False and r.get("use") in (None, "exact") and (how != "osm_object" or like()) and radius is not None and radius <= 300 and (how == "osm_object" and not settlement or how == "paper_coordinates" and kind != "press")
     level = "village" if how == "named_place_only" and r["result"] in ("site", "estate") else r["result"]
     given = r.get("place") if how != "named_place_only" and r["result"] in ("site", "estate") else None
     given = given if given and len(given) <= 60 else None
@@ -380,6 +387,17 @@ OURS = "sites_2026-12-31_readings.json"
 
 
 def readings():
+    """All rows; what a second reader put right (data/second_sites.json) stands in place of every first reading of that project."""
+    path = HERE / "data/second_sites.json"
+    second = {r["id"]: r for r in json.loads(path.read_text("utf-8"))["rows"]} if path.exists() else {}
+    for name, r in first_readings():
+        if r.get("id") not in second:
+            yield name, r
+    for r in second.values():
+        yield "second", r
+
+
+def first_readings():
     """All rows of all files, file by file. Drafts of helpers in work/sites/out are taken in place of the joined file of our own."""
     drafts = sorted((WORK / "out").glob("*.json"))
     for p in [p for p in sorted((HERE / "data").glob("sites_*.json")) if not (drafts and p.name == OURS)] + drafts:
@@ -389,7 +407,10 @@ def readings():
 
 
 def projects():
-    return {r["id"]: r for r in read("out/projects/index.json")}
+    """The rows of the last build, with the district that their own papers name (a mark may have given or changed it)."""
+    path = HERE / "data/site_districts.json"
+    named = json.loads(path.read_text("utf-8")) if path.exists() else {}
+    return {r["id"]: {**r, "district": named.get(r["id"], r["district"])} for r in read("out/projects/index.json")}
 
 
 def check(path):
@@ -456,7 +477,7 @@ def join(files):
     known, take, n, ours = projects(), defaultdict(list), Counter(), []
     for name, r in readings():
         faults, got = look(r, known.get(r.get("id")))
-        if "sites_" not in name:
+        if "sites_" not in name and name != "second":
             ours.append((r, got))
         n["readings"] += 1; n["without a point"] += not got and not faults
         n["left out by the checks"] += bool(faults)
@@ -527,6 +548,7 @@ def apply(items, *_):
                 who = who or urlsplit(url).netloc
                 new[i] = [i, ", ".join(x for x in (who, day) if x), who, url, "link only", "Page opened on 31 December 2026; own words, single figures with a link", "2026-12-31", "figures"]
         return have[url]
+    named = {e["id"]: e.get("district") for e in items}
     for e in items:
         if e["kind"] in LINES:
             m = lines.get(e["id"])
@@ -556,6 +578,8 @@ def apply(items, *_):
         if s.get("other"):
             o = s["other"]
             e["site"]["other"] = {"pin": both(o["pin"]), "source": of(o["url"], o.get("publisher"), o.get("page_date"))}
+    changed = {e["id"]: named[e["id"]] for e in items if e.get("district") != named[e["id"]]}
+    (HERE / "data/site_districts.json").write_text(json.dumps(changed, indent=0, sort_keys=True) + "\n", "utf-8")
     if new:
         with (ROOT / "sources.csv").open("a", encoding="utf-8", newline="") as f:
             csv.writer(f, lineterminator="\n").writerows(new[k] for k in sorted(new))
