@@ -1,0 +1,36 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.srigcsrcollege.org/",
+  "status": 200,
+  "type": "text/html",
+  "bytes": 44259,
+  "text": 2575
+ },
+ {
+  "n": 1,
+  "url": "https://www.careers360.com/colleges/sri-gcsr-college-rajam",
+  "error": "http 403"
+ },
+ {
+  "n": 2,
+  "url": "https://targetstudy.com/institute/23807/sri-gcsr-degree-college/",
+  "status": 200,
+  "type": "text/html",
+  "bytes": 114,
+  "text": 1
+ },
+ {
+  "n": 3,
+  "url": "https://uatxyz.gmrgroup.in/foundation/education/sgcsr-college-rajam",
+  "error": "robots.txt says no"
+ },
+ {
+  "n": 4,
+  "url": "https://konaseema.ap.gov.in/?p=30963",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 335693,
+  "text": 86283
+ }
+]
