@@ -1,0 +1,20 @@
+[
+ {
+  "n": 0,
+  "url": "https://archdioceseofvisakhapatnam.org/parstannchurchkakinada1.html",
+  "error": "URLError: <urlopen error [Errno -5] No address associated with hostname>"
+ },
+ {
+  "n": 1,
+  "url": "http://www.inkakinada.com/list/stanns-church",
+  "error": "robots.txt says no"
+ },
+ {
+  "n": 2,
+  "url": "https://utsav.gov.in/public/view-event/christmas-celebrations-at-st-anns-roman-catholic-church-church-square-centre-jagannaickpur-kakinada-andhra-pradesh-533002-1",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 39202,
+  "text": 7838
+ }
+]
