@@ -1,0 +1,73 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.m9.news/politics/hilton-itc-hotels-suryalanka-beach-bapatla/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 173249,
+  "text": 6065
+ },
+ {
+  "n": 1,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/anantapur-to-get-rs-75-crore-four-star-royal-orchid-hotel-2010877",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 367595,
+  "text": 3747
+ },
+ {
+  "n": 2,
+  "url": "https://www.hotel-online.com/news/minor-hotels-debuts-avani-in-india",
+  "error": "http 403"
+ },
+ {
+  "n": 3,
+  "url": "https://www.bwhotelier.com/article/building-a-global-tourism-powerhouse-597723",
+  "error": "http 403"
+ },
+ {
+  "n": 4,
+  "url": "https://www.telugu360.com/?p=343407",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 191445,
+  "text": 6367
+ },
+ {
+  "n": 5,
+  "url": "https://in.hotels.com/ho1143569792/sunray-village-resort-puspatirega-india/",
+  "error": "http 429"
+ },
+ {
+  "n": 6,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/raj-bhavan-sipb-projects-get-cabinet-nod-1909307",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 370111,
+  "text": 4941
+ },
+ {
+  "n": 7,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-cabinet-gives-green-signal-to-28-major-investment-proposals-1880194",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 372958,
+  "text": 5699
+ },
+ {
+  "n": 8,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/suryalanka-set-for-rs98-crore-global-tourism-push-as-bay-of-bapatla-1956309",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 370888,
+  "text": 4884
+ },
+ {
+  "n": 9,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/hotels-resorts-guest-houses-to-boost-tourism-in-nandyal-district-1880690",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 370261,
+  "text": 4499
+ }
+]
