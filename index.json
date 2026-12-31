@@ -1,0 +1,44 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.icra.in/Rating/GetRationalReportFilePdf?id=140632",
+  "error": "http 404"
+ },
+ {
+  "n": 1,
+  "url": "https://www.icra.in/Rating/GetRationalReportFilePdf?id=133803",
+  "error": "http 502"
+ },
+ {
+  "n": 2,
+  "url": "https://www.ndb.int/wp-content/uploads/2025/12/Projects_Summary-for-Public-Disclosure_SAEL.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 132653,
+  "text": 5530
+ },
+ {
+  "n": 3,
+  "url": "https://mercomindia.com/sael-commissions-600-mw-solar-projects-in-andhra-pradesh",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 66656,
+  "text": 4032
+ },
+ {
+  "n": 4,
+  "url": "https://www.saurenergy.com/solar-energy-news/andhra-pradesh-saels-600-mw-kadapa-solar-project-to-be-formally-inaugurated-on-may-22-11857896",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 165227,
+  "text": 5334
+ },
+ {
+  "n": 5,
+  "url": "https://www.devdiscourse.com/article/headlines/3917899-andhra-min-lokesh-inaugurates-600-mw-solar-projects-in-kadapa",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 92937,
+  "text": 5849
+ }
+]
