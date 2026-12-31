@@ -1,0 +1,98 @@
+[
+ {
+  "n": 0,
+  "url": "https://en.wikipedia.org/wiki/Chilakaluripet",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 179134,
+  "text": 14963
+ },
+ {
+  "n": 1,
+  "url": "https://en.wikipedia.org/wiki/National_Highway_167A_%28India%29",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 222449,
+  "text": 10018
+ },
+ {
+  "n": 2,
+  "url": "https://en.wikipedia.org/wiki/Dachepalle",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 133196,
+  "text": 9782
+ },
+ {
+  "n": 3,
+  "url": "https://en.wikipedia.org/wiki/Nadikudi_Junction_railway_station",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 177208,
+  "text": 11503
+ },
+ {
+  "n": 4,
+  "url": "https://en.wikipedia.org/wiki/Pagidipalli%E2%80%93Nallapadu_section",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 160431,
+  "text": 7288
+ },
+ {
+  "n": 5,
+  "url": "https://en.wikipedia.org/wiki/Nadikudi",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 107431,
+  "text": 8517
+ },
+ {
+  "n": 6,
+  "url": "https://en.wikipedia.org/wiki/Gurazala",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 154773,
+  "text": 13099
+ },
+ {
+  "n": 7,
+  "url": "https://en.wikipedia.org/wiki/Battle_of_Palnadu",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 97884,
+  "text": 8854
+ },
+ {
+  "n": 8,
+  "url": "https://en.wikipedia.org/wiki/Macherla",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 165214,
+  "text": 11692
+ },
+ {
+  "n": 9,
+  "url": "https://en.wikipedia.org/wiki/Palnadu_district",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 252017,
+  "text": 20771
+ },
+ {
+  "n": 10,
+  "url": "https://templesinindiainfo.com/?p=126116",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 76303,
+  "text": 4167
+ },
+ {
+  "n": 11,
+  "url": "https://en.wikipedia.org/wiki/Macherla_railway_station",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 157286,
+  "text": 9406
+ }
+]
