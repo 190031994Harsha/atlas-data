@@ -1,0 +1,39 @@
+[
+ {
+  "n": 0,
+  "url": "https://assets.thehansindia.com/andhra-pradesh/renewable-power-projects-worth-rs-25000-cr-to-be-set-up-in-ap-1015090",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 911236,
+  "text": 6498
+ },
+ {
+  "n": 1,
+  "url": "https://www.constructionworld.in/energy-infrastructure/power-and-renewable-energy/andhra-approves-rs-250-billion-green-energy-projects/80334",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 301310,
+  "text": 17525
+ },
+ {
+  "n": 2,
+  "url": "https://adrnewsbullet.blogspot.com/2025/04/andhra-approved-two-renewable-energy.html",
+  "error": "http 429"
+ },
+ {
+  "n": 3,
+  "url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/ntpc-plans-1200-mw-solar-park-in-anantapur-1969136",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 71806,
+  "text": 2571
+ },
+ {
+  "n": 4,
+  "url": "https://www.saurenergy.com/solar-energy-news/andhra-pradesh-ntpc-rel-issues-epc-tender-for-1-gw-solar-project-in-kambadur-12593119",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 158953,
+  "text": 3926
+ }
+]
