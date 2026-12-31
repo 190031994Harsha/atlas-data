@@ -1,0 +1,25 @@
+[
+ {
+  "n": 0,
+  "url": "https://cdsarc.cds.unistra.fr/viz-bin/ReadMe/V/50?format=html&tex=true",
+  "error": "http 404"
+ },
+ {
+  "n": 1,
+  "url": "https://vizier.cds.unistra.fr/viz-bin/VizieR-3?-source=V/50/catalog",
+  "error": "http 404"
+ },
+ {
+  "n": 2,
+  "url": "https://cds.unistra.fr/vizier-org/licences_vizier.html",
+  "error": "http 404"
+ },
+ {
+  "n": 3,
+  "url": "https://heasarc.gsfc.nasa.gov/docs/heasarc/acknow.html",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 23567,
+  "text": 2019
+ }
+]
