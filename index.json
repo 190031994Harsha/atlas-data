@@ -1,0 +1,83 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.meetings-conventions-asia.com/Meeting-Event-Venues/Kakinada-India/Convention-Hotel/SVN-Grand-p55725689",
+  "error": "http 403"
+ },
+ {
+  "n": 1,
+  "url": "https://www.travelweekly-asia.com/Hotels/Kakinada-India/SVN-Grand-p50941257",
+  "error": "http 403"
+ },
+ {
+  "n": 2,
+  "url": "https://www.sarovarhotels.com/paradigm-sarovar-kakinada",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 425977,
+  "text": 10010
+ },
+ {
+  "n": 3,
+  "url": "https://www.amimagazine.global/Meeting-Event-Venues/Kakinada-India/Convention-Hotel/Paradigm-Sarovar-Portico-p58002065",
+  "error": "http 403"
+ },
+ {
+  "n": 4,
+  "url": "https://sea-seek.com/en/Vakalapudi-Lighthouse-Andhra-Pradesh-NE-India-",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 20500,
+  "text": 3753
+ },
+ {
+  "n": 5,
+  "url": "https://www.incredibleindia.gov.in/en/andhra-pradesh/kakinada",
+  "status": 200,
+  "type": "text/html;charset=utf-8",
+  "bytes": 529553,
+  "text": 23423
+ },
+ {
+  "n": 6,
+  "url": "https://rmckakinada.com/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 80993,
+  "text": 15415
+ },
+ {
+  "n": 7,
+  "url": "https://prgc.ac.in/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 43611,
+  "text": 5909
+ },
+ {
+  "n": 8,
+  "url": "https://andhrapolytechnic.in/",
+  "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+ },
+ {
+  "n": 9,
+  "url": "https://www.grthotels.com/grand-kakinada/",
+  "status": 200,
+  "type": "text/html",
+  "bytes": 7512230,
+  "text": 14772
+ },
+ {
+  "n": 10,
+  "url": "https://en.wikipedia.org/wiki/Coromandel_International",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 142583,
+  "text": 10818
+ },
+ {
+  "n": 11,
+  "url": "https://dgll.nic.in/DGLL-light-house-location/about-vishakhapatnam/vakalapudi-lighthouse",
+  "error": "TimeoutError: The read operation timed out"
+ }
+]
