@@ -1,0 +1,98 @@
+[
+ {
+  "n": 0,
+  "url": "https://en.wikipedia.org/wiki/Bapatla",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 294544,
+  "text": 27810
+ },
+ {
+  "n": 1,
+  "url": "https://en.wikipedia.org/wiki/Chirala",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 209284,
+  "text": 16164
+ },
+ {
+  "n": 2,
+  "url": "https://en.wikipedia.org/wiki/Repalle",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 232168,
+  "text": 18577
+ },
+ {
+  "n": 3,
+  "url": "https://en.wikipedia.org/wiki/Ponnur",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 199103,
+  "text": 17320
+ },
+ {
+  "n": 4,
+  "url": "https://en.wikipedia.org/wiki/Bobbili",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 178425,
+  "text": 14502
+ },
+ {
+  "n": 5,
+  "url": "https://en.wikipedia.org/wiki/Nellimarla",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 143485,
+  "text": 11726
+ },
+ {
+  "n": 6,
+  "url": "https://en.wikipedia.org/wiki/Battle_of_Bobbili",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 101926,
+  "text": 9577
+ },
+ {
+  "n": 7,
+  "url": "https://en.wikipedia.org/wiki/Bobbili_Fort",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 152666,
+  "text": 16066
+ },
+ {
+  "n": 8,
+  "url": "https://en.wikipedia.org/wiki/Bapatla_Engineering_College",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 295051,
+  "text": 27883
+ },
+ {
+  "n": 9,
+  "url": "https://en.wikipedia.org/wiki/Agricultural_College,_Bapatla",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 87585,
+  "text": 7727
+ },
+ {
+  "n": 10,
+  "url": "https://en.wikipedia.org/wiki/Repalle_railway_station",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 182845,
+  "text": 11817
+ },
+ {
+  "n": 11,
+  "url": "https://bapatla.ap.gov.in/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 199125,
+  "text": 5583
+ }
+]
