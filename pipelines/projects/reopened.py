@@ -72,12 +72,12 @@ ROWS = [
     ("5.47", "bulk-drug-park", "views", "Progress of the works", {}),
 ]
 
-# The paper that tells the stage of an entry of the state's list that was checked in the first round (31 December 2026: 26 had none). Every page was asked for again; only a page
-# that already stands in the timeline of the entry and says the stage itself is named, and the day of the stage is the day of that page.
+# The paper that tells the stage of an entry that was checked in the first round (31 December 2026: 26 of the state's list had none). Every page was asked for again; only a page
+# that already stands in the entry and says the stage itself is named. (paper, day): the day is that of the paper, or of a later page of the entry that still speaks of the same plan.
 # Without one, on purpose:
-#   page not readable: cognizant-technology-solutions-india (403); ail-dixon-technologies and infosys have no page in their timeline;
-#   the page does not say the stage of this entry: averon-panels, hwaseung-enterprise, npspl-advanced-materials (foundation stones "for several projects", none named), lulu-group ("will start soon"),
-#   tata-consultancy-services-2 (the stone is only planned), advanced-system-in-package-technologies (written the day before the ceremony).
+#   page not readable: cognizant-technology-solutions-india (403); ail-dixon-technologies: only in a figure;
+#   the page does not say the stage of this entry: averon-panels, hwaseung-enterprise, npspl-advanced-materials (foundation stones "for several projects", none named),
+#   advanced-system-in-package-technologies (written the day before the ceremony).
 STAGE_PAPER = {
     "chettinad-cement-corporation-expansion": ("src:o-psuwatch-com-956175", "2026-05-14"),       # the cabinet approves the enlargement
     "infinx-technology-solutions": ("src:o-deccanchronicle-com-231e8f", "2026-06-29"),            # the state gives its nod and the land
@@ -86,18 +86,31 @@ STAGE_PAPER = {
     "sify-data-centre": ("src:o-deccanchronicle-com-231e8f", "2026-06-29"),                       # land for the second phase allotted in two parts: preparation
     "adani-hydro-energy-eleven": ("src:o-deccanchronicle-com-ddfc6e", "2026-05-20"),              # the investment board clears the allotment
     "arcelormittal-nippon-steel-plant": ("src:o-constructionworld-in-f09c20", "2026-03-26"),      # building began on 25 March
-    "raymond-jk-maini-precision-technology-ltd": ("src:o-deccanchronicle-com-2110ec", "2026-10-12"),  # still planned, on schedule
+    "raymond-jk-maini-precision-technology-ltd": ("src:o-deccanchronicle-com-e02ae8", "2026-10-12"),  # foundation stone in November 2025; on 12 October 2026 the company still speaks of the planned factory
     "silverspark-apparel-raymond-group": ("src:o-deccanchronicle-com-e02ae8", "2025-11-15"),      # foundation stone
-    "shree-cement": ("src:o-thehansindia-com-e13781", "2026-12-02"),                              # the state approves the plant in Kadapa district
     "waaree-energy-storage-systems-wesspl": ("src:o-powerline-net-in-226115", "2026-02-20"),      # approved in principle by the investment board
     "royal-enfield": ("src:o-thehansindia-com-5836f1", "2026-05-08"),                             # cleared by the investment board; the page of 18 May speaks of a plan only
     "am-ai-factory": ("src:o-deccanchronicle-com-b1c9bd", "2026-11-10"),                          # cleared by the cabinet
     "data-centre-holdings-india": ("src:o-aptopnews-com-563043", "2026-08-12"),                   # approved by the investment board
-    "reliance-industries": ("src:o-devdiscourse-com-edd684", "2026-05-20"),                       # land allotted, paid as it is acquired: preparation; the page of 10 November that is to tell of 25 more acres shows no word of it to our reader (31 December)
+    "reliance-industries": ("src:o-thehansindia-com-a1692e", "2026-11-10"),                      # about 25 acres more by the cabinet; it was credited to another paper until the page was found
     "tillman": ("src:o-analyticsindiamag-com-4becba", "2025-11-13"),                              # memorandum: announced
     "dalmia-cement-bharat-expansion-2": ("src:o-nbmcw-com-3c5de2", "2026-07-15"),                 # foundation stone laid, no building reported: preparation, as in all entries of this kind
 }
-STAGE = {"dalmia-cement-bharat-expansion-2": "preparation"}  # was "approved"; no page speaks of an approval
+# CONTRACT.md: preparation = land, clearance, tender. Land counts when an order, the cabinet or an authority has given it, not when a company asks for it or a board clears a plan "on 200 acres".
+# A foundation stone without a word of building is preparation too. Read one by one on 31 December 2026: (paper, day), or None = paper and day stay as they are.
+PREPARATION = {
+    "dalmia-cement-bharat-expansion-2": None, "infinx-technology-solutions": None, "eclat-health-solutions": None, "ctrls-datacenters": None, "royal-enfield": None,
+    "dixon-technologies-india": None, "skicorp": None, "jakson-integrated-solar": None, "renaissance-solar-and-electronic-material": None,  # the cabinet clears the land
+    "shree-cement": ("src:o-defence-newsd-in-e3437d", "2026-12-02"),              # 452 acres by the cabinet in October
+    "shree-cement-anakapalli": None, "ferno-glass-tirupati": None, "aero-grid-airtrunk-anakapalli": None,
+    "reliance-consumer-orvakal": ("src:o-thehansindia-com-cb6fe8", "2026-12-24"),
+    "nielit-quantum-ai-campus-nidamarru": None,                                   # 8.5 acres from the capital authority
+    "wind-119mw-tadipatri": None,                                                 # government land leased
+    "infosys": ("src:o-thehansindia-com-205531", "2026-10-26"),                   # 20 acres allotted
+    "tata-consultancy-services-2": ("src:o-outlookbusiness-com-3bf0a9", "2025-12-20"),  # land by the cabinet in April 2025; the page of December plans the foundation stone
+    "burripalem-3d-printed-houses": ("src:o-newsonair-gov-in-0bc0b3", "2026-10-04"), "uddanam-water-phase-2": ("src:o-deccanchronicle-com-0ac686", "2025-06-29"),  # foundation stone
+}
+ANNOUNCED = {"lulu-group": ("src:o-channeliam-com-0070b3", "2026-01-27")}  # a memorandum, and building "soon": no land, clearance or tender in the page
 
 
 def found(e, what, key):
@@ -143,12 +156,49 @@ def apply(items):
         print("   ", no, id_, what, key or "", show(before), "->", show({k: v for k, v in new.items() if k != "te"}))
 
 
+LINES = {"shree-cement": {"date": "2026-10-29", "type": "milestone", "text": {"en": "Cabinet clears the land.", "te": "భూమి ఇవ్వడాన్ని మంత్రివర్గం ఆమోదించింది."}, "source": "src:o-defence-newsd-in-e3437d"}}
+# Sentences set right after the pages were read once more on 31 December 2026: (entry, old English) -> new text.
+WORDS = {
+    # The page prints 1.99 lakh acres, but its own parts add up to 1.00 lakh, and it calls that 97 percent.
+    ("polavaram", "1.99 lakh acres, with 97,120 acres bought and 2,979 acres missing (18 December 2026)."): {
+        "en": "97,120 acres bought and 2,979 missing, together 1.00 lakh acres; the same page also prints 1.99 lakh as the need (18 December 2026).",
+        "te": "97,120 ఎకరాలు సేకరించారు, 2,979 ఎకరాలు మిగిలాయి: మొత్తం 1.00 లక్ష ఎకరాలు; అదే పేజీలో అవసరం 1.99 లక్షల ఎకరాలు అని కూడా ఉంది (2026 డిసెంబర్ 18)."},
+    ("polavaram", "Share of the 1.99 lakh acres needed that has been acquired; the rest is due by January 2027."): {
+        "en": "Share of the land needed that has been acquired; the rest is due by January 2027.", "te": "కావాల్సిన భూమిలో సేకరించిన భాగం; మిగతాది 2027 జనవరి నాటికి రావాలి."},
+    ("amaravati-outer-ring-road", "195.13 km including the 5.2 km link road."): {
+        "en": "195.13 km: a ring of 189.93 km and a link road of 5.2 km.", "te": "195.13 కి.మీ.: 189.93 కి.మీ. రింగ్ రోడ్డు, 5.2 కి.మీ. లింకు రోడ్డు."},
+}
+
+
+def set_right(items):
+    have = {e["id"][2:]: e for e in items}
+    for (id_, old), new in WORDS.items():
+        e = have[id_]
+        places = [v["text"] for d in e.get("disagree") or [] for v in d["views"]] + [f["note"] for f in e.get("facts") or [] if f.get("note")]
+        hit = [t for t in places if t.get("en") == old]
+        assert hit, (id_, old)
+        for t in hit:
+            t.clear()
+            t.update(new)
+
+
 def stage_papers(items):
     have = {e["id"][2:]: e for e in items}
+    for id_, line in LINES.items():
+        have[id_]["timeline"].append(dict(line))
+    set_right(items)
     for id_, (paper, day) in STAGE_PAPER.items():
+        have[id_].update(status_source=paper, status_as_of=day, checked=day)
+    for stage, rows in (("preparation", PREPARATION), ("announced", ANNOUNCED)):
+        for id_, told in rows.items():
+            e = have[id_]
+            e["status"] = stage
+            if told:
+                e.update(status_source=told[0], status_as_of=told[1], **({"checked": told[1]} if e.get("checked") else {}))
+    have["arcelormittal-nippon-steel-plant"]["confidence"] = "medium"  # one trade magazine tells of the start of building
+    for id_ in [*STAGE_PAPER, *PREPARATION, *ANNOUNCED]:
         e = have[id_]
-        assert paper in {t.get("source") for t in e["timeline"]}, id_
-        e.update(status=STAGE.get(id_, e["status"]), status_source=paper, status_as_of=day, checked=day)
+        assert not e.get("status_source") or f'"{e["status_source"]}"' in json.dumps([e.get("timeline"), e.get("facts")]), id_
 
 
 def holds(e, what, key, new):

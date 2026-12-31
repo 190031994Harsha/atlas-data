@@ -150,7 +150,7 @@
 "p:ongole-airport":{"name":"Ongole airport (proposed)","district":"d:517","kind":"airport","sec":"state"},
 "p:bulk-drug-park":{"name":"Bulk drug park","district":"d:744","kind":"industry","sec":"state"},
 "p:mallavalli-food-park":{"name":"Mallavalli mega food park","district":"d:510","kind":"industry","sec":"state"},
-"p:polavaram-hydro":{"name":"Polavaram hydropower plant, 960 MW","district":"d:748","kind":"energy","sec":"state"},
+"p:polavaram-hydro":{"name":"Polavaram hydropower plant, 960 MW","district":"d:791","kind":"energy","sec":"state"},
 "p:upper-sileru-psp":{"name":"Upper Sileru pumped storage, 1,350 MW","district":"d:745","kind":"energy","sec":"state"},
 "p:kamalapadu-psp":{"name":"Kamalapadu pumped storage, 950 MW","district":null,"kind":"energy","sec":"state"},
 "p:yaganti-psp":{"name":"Yaganti pumped storage, 1,000 MW","district":null,"kind":"energy","sec":"state"},
