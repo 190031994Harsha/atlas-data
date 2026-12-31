@@ -1,0 +1,86 @@
+[
+ {
+  "n": 0,
+  "url": "https://web.archive.org/web/2025/https://nandyal.ap.gov.in/about-district/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 118340,
+  "text": 8717
+ },
+ {
+  "n": 1,
+  "url": "https://nandyal.ap.gov.in/temple-tourism/",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 2,
+  "url": "https://nandyal.ap.gov.in/?p=2733",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 3,
+  "url": "https://en.wikipedia.org/wiki/Nandyal",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 264187,
+  "text": 26387
+ },
+ {
+  "n": 4,
+  "url": "https://en.wikipedia.org/wiki/Nandyal_Junction_railway_station",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 177214,
+  "text": 12984
+ },
+ {
+  "n": 5,
+  "url": "https://cdma.ap.gov.in/en/about-us-6",
+  "error": "http 404"
+ },
+ {
+  "n": 6,
+  "url": "https://countercurrents.org/2026/08/nandyal-rars-land-diversion-undermines-regional-agricultural-research/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 224575,
+  "text": 14648
+ },
+ {
+  "n": 7,
+  "url": "https://www.hindu-blog.com/2022/07/nine-nandi-temples-in-andhra-pradesh.html",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 175703,
+  "text": 17321
+ },
+ {
+  "n": 8,
+  "url": "https://deccanchronicle.com/southern-states/andhra-pradesh/nandyal-yet-to-acquire-orderliness-of-city-cum-district-headquarters-1826255",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 369133,
+  "text": 4162
+ },
+ {
+  "n": 9,
+  "url": "https://www.thehansindia.com/news/cities/kurnool/smooth-road-turns-into-safety-concern-for-nandyal-residents-1153685",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 915274,
+  "text": 7436
+ },
+ {
+  "n": 10,
+  "url": "https://en.wikipedia.org/wiki/Nandyal_district",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 274935,
+  "text": 24564
+ },
+ {
+  "n": 11,
+  "url": "https://nandyal.ap.gov.in/?p=2784",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ }
+]
