@@ -1,0 +1,27 @@
+{
+  "title": "Vegetation Index (L3, 16-Day)",
+  "subtitle": "NOAA-20 / VIIRS",
+  "ongoing": true,
+  "measurement": "Vegetation Indices",
+  "retentionPeriod": -1,
+  "daynight": [
+    "day"
+  ],
+  "orbitTracks": [
+    "OrbitTracks_NOAA-20_Ascending"
+  ],
+  "orbitDirection": [
+    "ascending"
+  ],
+  "conceptIds": [
+    {
+      "type": "STD",
+      "value": "C2519122065-LPCLOUD",
+      "shortName": "VJ113A1",
+      "title": "VIIRS/JPSS1 Vegetation Indices 16-Day L3 Global 500m SIN Grid V002",
+      "version": "002",
+      "dataCenter": "LPCLOUD"
+    }
+  ],
+  "layerPeriod": "8-Day"
+}

@@ -1,0 +1,28 @@
+[
+ {
+  "n": 0,
+  "url": "https://nasa-gibs.github.io/gibs-api-docs/",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 14822,
+  "text": 3380
+ },
+ {
+  "n": 1,
+  "url": "https://gibs.earthdata.nasa.gov/layer-metadata/v1.0/VIIRS_NOAA20_L3_NDVI_16Day.json",
+  "status": 200,
+  "type": "application/json",
+  "bytes": 585,
+  "text": 0
+ },
+ {
+  "n": 2,
+  "url": "https://www.earthdata.nasa.gov/data/catalog/lpcloud-vj113a1-002",
+  "error": "http 403"
+ },
+ {
+  "n": 3,
+  "url": "https://www.earthdata.nasa.gov/engage/open-data-services-software/data-use-policy",
+  "error": "http 403"
+ }
+]
