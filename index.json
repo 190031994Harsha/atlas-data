@@ -1,0 +1,76 @@
+[
+ {
+  "n": 0,
+  "url": "https://lighthouse.nic.in/vishakhapatnam/santapalli-lighthouse",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 45301,
+  "text": 3734
+ },
+ {
+  "n": 1,
+  "url": "https://lighthouse.nic.in/hi/node/303",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 33472,
+  "text": 1102
+ },
+ {
+  "n": 2,
+  "url": "https://www.yovizag.com/this-dutch-bungalow-in-vizag-is-now-a-museum-has-an-unexploded-ww2-bomb-shell",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 194126,
+  "text": 7488
+ },
+ {
+  "n": 3,
+  "url": "https://museumsofindia.org/museum/9962/visakha-museum",
+  "error": "http 503"
+ },
+ {
+  "n": 4,
+  "url": "https://www.holidify.com/places/visakhapatnam/ross-hill-church-sightseeing-124851.html",
+  "status": 200,
+  "type": "text/html;charset=UTF-8",
+  "bytes": 262878,
+  "text": 6219
+ },
+ {
+  "n": 5,
+  "url": "https://gsa.gitam.edu/assets/pdf/Five_houses_of_Bheemili.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 18565007,
+  "text": 32199
+ },
+ {
+  "n": 6,
+  "url": "https://news.hellovizag.in/5-historic-sites-and-monuments-in-bheemunipatnam-aka-bheemli",
+  "error": "http 404"
+ },
+ {
+  "n": 7,
+  "url": "https://yovizag.com/lighthouses-in-vizag-remnants-of-city-maritime-history",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 187524,
+  "text": 5908
+ },
+ {
+  "n": 8,
+  "url": "https://www.yovizag.com/visakhapatnam-mystery-a-place-that-opens-only-once-in-an-year",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 193306,
+  "text": 6782
+ },
+ {
+  "n": 9,
+  "url": "https://yovizag.com/?p=48818",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 190039,
+  "text": 5758
+ }
+]
