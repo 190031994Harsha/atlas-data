@@ -227,8 +227,8 @@
    ]
   },
   {
-   "en": "Enumulapalli",
-   "te": "యనుములపల్లి",
+   "en": "Yenumulapalli",
+   "te": "యెనుమలపల్లె",
    "at": [
     77.81461,
     14.14537
@@ -329,8 +329,8 @@
    "page": 3
   },
   {
-   "en": "The railway station opened on 23 November 2000. It lies around 8 km west of the town.",
-   "te": "రైల్వే స్టేషన్ 2000 నవంబర్ 23న ప్రారంభమైంది. ఇది ఊరికి పడమరన సుమారు 8 కి.మీ. దూరంలో ఉంది.",
+   "en": "The railway station opened on 23 November 2000. It lies outside the town, to the west.",
+   "te": "రైల్వే స్టేషన్ 2000 నవంబర్ 23న ప్రారంభమైంది. ఇది ఊరి బయట, పడమర వైపు ఉంది.",
    "as_of": "2000",
    "kind": "reported",
    "page": 4
@@ -433,7 +433,7 @@
    },
    "text": {
     "en": "West of the town stands the super speciality hospital, opened on 22 November 1991. Can you find its group of large roofs?",
-    "te": "ఊరికి పడమరన సూపర్ స్పెషాలిటీ ఆసుపత్రి ఉంది. ఇది 1991 నవంబర్ 22న ప్రారంభమైంది. దాని పెద్ద కప్పుల వరుస కనిపిస్తోందా?"
+    "te": "ఊరికి పడమరన సూపర్ స్పెషాలిటీ ఆసుపత్రి ఉంది. ఇది 1991 నవంబర్ 22న ప్రారంభమైంది. దాని పెద్ద పెద్ద కప్పులు కనిపిస్తున్నాయా?"
    },
    "at": [
     77.777,
@@ -454,8 +454,8 @@
     "te": "ఊరి బయట స్టేషన్"
    },
    "text": {
-    "en": "Why is there no railway in the town? The line passes farther west. The station opened there on 23 November 2000, around 8 km away.",
-    "te": "ఊళ్లో రైలు మార్గం ఎందుకు లేదు? అది ఇంకా పడమరగా వెళ్తుంది. అక్కడే 2000 నవంబర్ 23న స్టేషన్ ప్రారంభమైంది, సుమారు 8 కి.మీ. దూరంలో."
+    "en": "Why is there no railway in the town? The line passes farther west. The station opened there on 23 November 2000.",
+    "te": "ఊళ్లో రైలు మార్గం ఎందుకు లేదు? అది ఇంకా పడమరగా వెళ్తుంది. అక్కడే 2000 నవంబర్ 23న స్టేషన్ ప్రారంభమైంది."
    },
    "at": [
     77.7589,
@@ -504,8 +504,8 @@
      77.8133,
      14.1483
     ],
-    "en": "Enumulapalli",
-    "te": "యనుములపల్లి"
+    "en": "Yenumulapalli",
+    "te": "యెనుమలపల్లె"
    },
    {
     "at": [

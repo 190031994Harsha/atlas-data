@@ -21,26 +21,14 @@
    ]
   },
   {
-   "id": "c:nandyal-srinivasa-centre",
-   "en": "Srinivasa Centre",
-   "te": "శ్రీనివాస సెంటర్",
-   "k": "circle",
+   "id": "o:n13068997044",
+   "en": "Atmakur bus stop",
+   "te": "ఆత్మకూరు బస్టాప్",
+   "k": "bus",
    "at": [
-    78.48636,
-    15.48515
-   ],
-   "page": 5
-  },
-  {
-   "id": "c:nandyal-sanjeeva-nagar-gate",
-   "en": "Sanjeeva Nagar Gate",
-   "te": "సంజీవ నగర్ గేట్",
-   "k": "circle",
-   "at": [
-    78.47781,
-    15.48772
-   ],
-   "page": 5
+    78.48643,
+    15.48522
+   ]
   },
   {
    "id": "ov:9fe5c9d7-082f-4194-b4d1-8d83ab5368e9",
@@ -147,8 +135,8 @@
     15.47974
    ],
    "about": {
-    "en": "Stores drinking water for the days when the canal is closed.",
-    "te": "కాలువ మూసి ఉన్న రోజుల కోసం తాగునీటిని ఇక్కడ నిల్వ చేస్తారు."
+    "en": "Stores drinking water for the town.",
+    "te": "ఊరికి తాగునీటిని ఇక్కడ నిల్వ చేస్తారు."
    },
    "page": 4
   },
@@ -458,6 +446,14 @@
     78.47558,
     15.44927
    ]
+  },
+  {
+   "en": "Sanjeeva Nagar",
+   "te": "సంజీవ నగర్",
+   "at": [
+    78.4817,
+    15.4865
+   ]
   }
  ],
  "tall": [
@@ -497,8 +493,8 @@
    "page": 2
   },
   {
-   "en": "Drinking water waits in two storage tanks for the days when the canal is closed. The new one, at the bund of Pedda Cheruvu, can hold 2,730 million litres.",
-   "te": "కాలువ మూసి ఉన్న రోజుల కోసం రెండు చెరువుల్లో తాగునీరు నిల్వ చేస్తారు. పెద్ద చెరువు కట్ట దగ్గరి కొత్త చెరువులో 2,730 మిలియన్ లీటర్లు పడతాయి.",
+   "en": "Drinking water is stored in two tanks. The new one, at the bund of Pedda Cheruvu, has room for 2,730 million litres, but storage there was limited to 1,660 million.",
+   "te": "తాగునీటిని రెండు చెరువుల్లో నిల్వ చేస్తారు. పెద్ద చెరువు కట్ట దగ్గరి కొత్త చెరువు సామర్థ్యం 2,730 మిలియన్ లీటర్లు, కానీ నిల్వను 1,660 మిలియన్లకే పరిమితం చేశారు.",
    "as_of": "2019",
    "kind": "reported",
    "page": 4
@@ -605,12 +601,12 @@
   },
   {
    "title": {
-    "en": "From the Gate to the Centre",
-    "te": "గేట్ నుంచి సెంటర్ దాకా"
+    "en": "Along Atmakur Road",
+    "te": "ఆత్మకూరు రోడ్డు వెంట"
    },
    "text": {
-    "en": "Shops line this road from Sanjeeva Nagar Gate to Srinivasa Centre. At rush hour parked vehicles and carts make it tight.",
-    "te": "సంజీవ నగర్ గేట్ నుంచి శ్రీనివాస సెంటర్ దాకా ఈ రోడ్డు పొడవునా దుకాణాలే. రద్దీ వేళల్లో ఆగిన వాహనాలు, బండ్లతో దారి ఇరుకవుతుంది."
+    "en": "This is Atmakur Road at Sanjeeva Nagar. At rush hour, parked vehicles and street sellers make the main roads here tight.",
+    "te": "ఇది సంజీవ నగర్ దగ్గర ఆత్మకూరు రోడ్డు. రద్దీ వేళల్లో ఆగిన వాహనాలు, రోడ్డు పక్క అమ్మకాలతో ఇక్కడి ప్రధాన రోడ్లు ఇరుకవుతాయి."
    },
    "at": [
     78.4822,
@@ -620,10 +616,10 @@
    "pitch": 55,
    "bearing": 100,
    "pages": [
-    5,
-    9
+    9,
+    10
    ],
-   "spot": "c:nandyal-srinivasa-centre"
+   "spot": "o:n11991786361"
   },
   {
    "title": {
@@ -631,8 +627,8 @@
     "te": "తూర్పున రెండు చెరువులు"
    },
    "text": {
-    "en": "Look for the tank with straight sides. It keeps drinking water for the days when the canal is closed. The wide water behind it is Pedda Cheruvu.",
-    "te": "నాలుగు పక్కలా తిన్నని గట్లున్న చెరువు కనిపిస్తోందా? కాలువ మూసినప్పుడు తాగడానికి నీళ్లు అందులో ఉంటాయి. దాని వెనుక ఉన్నది పెద్ద చెరువు."
+    "en": "Look for the tank with straight sides: it stores drinking water for the town. The wide water behind it is Pedda Cheruvu.",
+    "te": "నాలుగు పక్కలా తిన్నని గట్లున్న చెరువు కనిపిస్తోందా? ఊరికి తాగునీరు అందులో నిల్వ ఉంటుంది. దాని వెనుక ఉన్నది పెద్ద చెరువు."
    },
    "at": [
     78.5055,
@@ -709,24 +705,24 @@
      78.4777,
      15.4877
     ],
-    "en": "Sanjeeva Nagar Gate; the bus stand is to the left",
-    "te": "సంజీవ నగర్ గేట్; ఎడమ వైపు బస్టాండ్"
+    "en": "Straight on to the bus stand; we turn right",
+    "te": "నేరుగా వెళ్తే బస్టాండ్; మనం కుడి వైపు"
    },
    {
     "at": [
      78.4817,
      15.4866
     ],
-    "en": "Shops along Atmakur Road",
-    "te": "ఆత్మకూరు రోడ్డు దుకాణాలు"
+    "en": "Atmakur Road, Sanjeeva Nagar",
+    "te": "ఆత్మకూరు రోడ్డు, సంజీవ నగర్"
    },
    {
     "at": [
      78.48636,
      15.48515
     ],
-    "en": "Srinivasa Centre; now south",
-    "te": "శ్రీనివాస సెంటర్; ఇక దక్షిణం వైపు"
+    "en": "Atmakur bus stop; now south",
+    "te": "ఆత్మకూరు బస్టాప్; ఇక దక్షిణం వైపు"
    },
    {
     "at": [
@@ -805,6 +801,12 @@
    "title": "Nandyal yet to acquire orderliness of city-cum-district headquarters",
    "publisher": "Deccan Chronicle",
    "url": "https://deccanchronicle.com/southern-states/andhra-pradesh/nandyal-yet-to-acquire-orderliness-of-city-cum-district-headquarters-1826255",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Branch in Sanjeev Nagar, Nandyal: address and position",
+   "publisher": "Tata Capital",
+   "url": "https://branches.tatacapital.com/tata-capital-housing-finance-limited-nandyal-sanjeev-nagar-financial-institutions-sanjeev-nagar-nandyal-370836/Map",
    "opened": "2026-12-31"
   }
  ],

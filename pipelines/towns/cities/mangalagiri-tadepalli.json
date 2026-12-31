@@ -194,7 +194,7 @@
   {
    "id": "o:w1266176925",
    "en": "CK Conventions",
-   "te": "సీకే కన్వెన్షన్",
+   "te": "సీకే కన్వెన్షన్స్",
    "k": "hall",
    "at": [
     80.59122,
@@ -623,7 +623,7 @@
     "te": "కొండ వెనుక ఆసుపత్రి"
    },
    "text": {
-    "en": "Beyond the hill spreads the AIIMS campus. Outpatients came from March 2019; by December 2026 all 960 beds were commissioned.",
+    "en": "Beyond the hill spreads the AIIMS campus. Outpatients have been seen since March 2019; by December 2026 all 960 beds were commissioned.",
     "te": "కొండ అవతల ఎయిమ్స్ ప్రాంగణం. 2019 మార్చిలో ఓపీ మొదలైంది; 2026 డిసెంబర్ నాటికి మొత్తం 960 పడకలు అందుబాటులోకి వచ్చాయి."
    },
    "at": [
@@ -649,12 +649,12 @@
     "te": "ఉండవల్లి: ఈ గుహలను 4, 5 శతాబ్దాల్లో ఇసుకరాతి కొండలో చెక్కారు. పెద్ద గుహలో పడుకున్న విష్ణుమూర్తి విగ్రహం ఉంది."
    },
    "at": [
-    80.5825,
-    16.4965
+    80.5817,
+    16.4967
    ],
-   "zoom": 15.8,
+   "zoom": 16.4,
    "pitch": 55,
-   "bearing": 200,
+   "bearing": 215,
    "pages": [
     4
    ],

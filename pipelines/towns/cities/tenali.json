@@ -42,13 +42,13 @@
   },
   {
    "id": "c:tenali-shivaji-chowk",
-   "en": "Shivaji Chowk",
+   "en": "Shivaji Junction",
    "k": "circle",
    "at": [
     80.652571,
     16.238626
    ],
-   "te": "శివాజీ చౌక్",
+   "te": "శివాజీ జంక్షన్",
    "page": "src:osm"
   },
   {
@@ -184,7 +184,7 @@
     80.65237,
     16.24022
    ],
-   "te": "కవిరాజు పార్కు"
+   "te": "కవిరాజ పార్కు"
   },
   {
    "id": "o:w1569783061",
@@ -303,7 +303,7 @@
   },
   {
    "id": "o:w900399425",
-   "en": "Goutham Grand hotel",
+   "en": "Goutham Grand Hotel",
    "k": "hall",
    "at": [
     80.64239,
@@ -335,24 +335,24 @@
    "en": "Morrispet",
    "te": "మారీసుపేట",
    "at": [
-    80.6422,
-    16.2368
+    80.6428,
+    16.2374
    ]
   },
   {
    "en": "Kothapet",
    "te": "కొత్తపేట",
    "at": [
-    80.6521,
-    16.2349
+    80.6513,
+    16.2358
    ]
   },
   {
    "en": "Ramalingeswarapet",
    "te": "రామలింగేశ్వరపేట",
    "at": [
-    80.6506,
-    16.2332
+    80.6509,
+    16.2338
    ]
   },
   {
@@ -536,8 +536,8 @@
     "te": "వికటకవి ఊరు"
    },
    "text": {
-    "en": "Tenali Ramakrishna, poet at the court of Krishnadevaraya, came from here. His statue stands near the municipal office, by the market.",
-    "te": "శ్రీకృష్ణదేవరాయల ఆస్థాన కవి తెనాలి రామకృష్ణుడిది ఈ ఊరే. మార్కెట్ దగ్గర మున్సిపల్ ఆఫీసు సమీపంలో ఆయన విగ్రహం ఉంది."
+    "en": "Tenali Ramakrishna, poet at the court of Krishnadevaraya, came from here. His statue stands near the municipal office.",
+    "te": "శ్రీకృష్ణదేవరాయల ఆస్థాన కవి తెనాలి రామకృష్ణుడిది ఈ ఊరే. మున్సిపల్ ఆఫీసు దగ్గర ఆయన విగ్రహం ఉంది."
    },
    "at": [
     80.6453,
@@ -825,10 +825,10 @@
   {
    "for": "far",
    "at": [
-    80.6521,
-    16.2349
+    80.6509,
+    16.2338
    ],
-   "what": "Quarter names Kothapet and Ramalingeswarapet do not appear in the pictures at zoom 16 to 16.7."
+   "what": "Quarter names Ramalingeswarapet and Morrispet (80.6428, 16.2374) do not appear at zoom 15.6: the signs of places beside them take the room. Kothapet does appear."
   }
  ]
 }

@@ -23,12 +23,7 @@
    "at": [
     77.36004,
     15.17457
-   ],
-   "about": {
-    "en": "Started in 1964 as a metre-gauge shed.",
-    "te": "1964లో మీటర్ గేజ్ షెడ్‌గా మొదలైంది."
-   },
-   "page": 1
+   ]
   },
   {
    "id": "o:n8767069714",
@@ -296,11 +291,11 @@
    "page": 0
   },
   {
-   "en": "The loco shed was started in 1964 for metre-gauge engines; a broad-gauge shed was opened in 1995.",
-   "te": "లోకో షెడ్ 1964లో మీటర్ గేజ్ ఇంజిన్ల కోసం మొదలైంది; 1995లో బ్రాడ్ గేజ్ షెడ్ ప్రారంభమైంది.",
-   "as_of": "1995",
+   "en": "The diesel loco shed of Guntakal was started in 1964 as a metre-gauge shed.",
+   "te": "గుంతకల్లు డీజిల్ లోకో షెడ్ 1964లో మీటర్ గేజ్ షెడ్‌గా మొదలైంది.",
+   "as_of": "1964",
    "kind": "reported",
-   "page": 0
+   "page": 1
   },
   {
    "en": "Guntakal is the headquarters of a railway division, now in the South Coast Railway zone.",
@@ -369,8 +364,8 @@
     "te": "ఇంజిన్ల షెడ్"
    },
    "text": {
-    "en": "Where do the engines go between two journeys? To the loco shed west of the station, started in 1964 for metre-gauge engines.",
-    "te": "ప్రయాణాల మధ్య ఇంజిన్లు ఎక్కడికి వెళ్తాయి? స్టేషన్‌కు పడమరన ఉన్న లోకో షెడ్‌కు. ఇది 1964లో మీటర్ గేజ్ ఇంజిన్ల కోసం మొదలైంది."
+    "en": "Where are the engines looked after? In the loco shed west of the station. Can you find its large roofs near the tracks?",
+    "te": "ఇంజిన్లను ఎక్కడ చూసుకుంటారు? స్టేషన్‌కు పడమరన ఉన్న లోకో షెడ్‌లో. పట్టాల దగ్గర దాని పెద్ద కప్పులు కనిపిస్తున్నాయా?"
    },
    "at": [
     77.3604,
@@ -380,7 +375,6 @@
    "pitch": 55,
    "bearing": -20,
    "pages": [
-    1,
     "src:osm"
    ],
    "spot": "o:w100019100"
