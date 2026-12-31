@@ -1,0 +1,47 @@
+[
+ {
+  "n": 0,
+  "url": "https://en.wikipedia.org/wiki/Baidyanath_Temple",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 341306,
+  "text": 28859
+ },
+ {
+  "n": 1,
+  "url": "https://deoghar.nic.in/baidyanath-temple/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 128269,
+  "text": 3611
+ },
+ {
+  "n": 2,
+  "url": "https://deoghar.nic.in/tourist-places/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 169734,
+  "text": 4149
+ },
+ {
+  "n": 3,
+  "url": "https://deoghar.nic.in/tourist-place/baidyanath-dham/",
+  "error": "http 404"
+ },
+ {
+  "n": 4,
+  "url": "https://wehindu.in/temples/baidyanath-dham-deoghar",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 263283,
+  "text": 22587
+ },
+ {
+  "n": 5,
+  "url": "https://divyadarshan360.com/blog/temple/popular/baidyanath-deoghar-jharkhand",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 23358,
+  "text": 5883
+ }
+]
