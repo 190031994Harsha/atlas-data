@@ -1,0 +1,80 @@
+[
+ {
+  "n": 0,
+  "url": "https://cdma.ap.gov.in/en/about-ichapuram-municipality",
+  "error": "http 404"
+ },
+ {
+  "n": 1,
+  "url": "https://en.wikipedia.org/wiki/Ichchapuram",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 173920,
+  "text": 15064
+ },
+ {
+  "n": 2,
+  "url": "https://en.wikipedia.org/wiki/Ichchapuram_railway_station",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 397479,
+  "text": 8033
+ },
+ {
+  "n": 3,
+  "url": "https://cdma.ap.gov.in/en/node/703",
+  "error": "http 404"
+ },
+ {
+  "n": 4,
+  "url": "https://srikakulam.ap.gov.in/district-produce/palasa-cashew-nuts",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 5,
+  "url": "https://en.wikipedia.org/wiki/Palasa",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 227109,
+  "text": 20665
+ },
+ {
+  "n": 6,
+  "url": "https://en.wikipedia.org/wiki/Palasa_railway_station",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 190482,
+  "text": 12050
+ },
+ {
+  "n": 7,
+  "url": "https://en.wikipedia.org/wiki/Rajam",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 136042,
+  "text": 10995
+ },
+ {
+  "n": 8,
+  "url": "https://en.wikipedia.org/wiki/GMR_Institute_of_Technology",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 115761,
+  "text": 7599
+ },
+ {
+  "n": 9,
+  "url": "https://cdma.ap.gov.in/en/about-rajam-municipality",
+  "error": "http 404"
+ },
+ {
+  "n": 10,
+  "url": "https://cdma.ap.gov.in/en/gmr-it",
+  "error": "http 404"
+ },
+ {
+  "n": 11,
+  "url": "https://cdma.ap.gov.in/en/node/440",
+  "error": "http 404"
+ }
+]
