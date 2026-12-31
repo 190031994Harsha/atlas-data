@@ -1,0 +1,89 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/cm-naidu-announces-state-level-jaldhara-awards-from-next-year-2014313",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 371376,
+  "text": 5114
+ },
+ {
+  "n": 1,
+  "url": "https://amaravatipatrika.in/article/andhra-pradesh-mulapeta-port-august-2027-completion-4362-crore/",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 20831,
+  "text": 10832
+ },
+ {
+  "n": 2,
+  "url": "https://tradebrains.in/money/andhra-pradesh-approves-1-77-lakh-crore-investment-by-rmz-group-and-colt-data-centre-check-the-location-of-1-25-gw-digital-mega-campus/",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 233465,
+  "text": 7104
+ },
+ {
+  "n": 3,
+  "url": "https://fisheriesindia.com/2026/12/budagatlapalem-fishing-harbour-444-crore-srikakulam.html",
+  "error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+ },
+ {
+  "n": 4,
+  "url": "https://businesstoday.in/latest/corporate/story/renew-announces-rs80000-crore-investment-in-andhra-pradesh-including-rs67000-crore-green-data-centre-567193-2026-11-12",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 774661,
+  "text": 8782
+ },
+ {
+  "n": 5,
+  "url": "https://aptopnews.com/en/articles/sipb-clears-rs-2-08-lakh-crore-investments-in-25-projects",
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "n": 6,
+  "url": "https://www.etvbharat.com/te/state/nizampatnam-harbor-development-stalled-due-to-pending-forest-clearances-and-unpaid-bills-aps26061801331",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 266188,
+  "text": 5096
+ },
+ {
+  "n": 7,
+  "url": "https://www.etvbharat.com/te/state/delay-in-construction-works-of-gilakaladindi-fishing-harbour-and-progress-has-stalled-despite-three-deadlines-having-passed-aps26060600893",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 277611,
+  "text": 6085
+ },
+ {
+  "n": 8,
+  "url": "https://www.businesstoday.in/technology/news/story/lgs-next-big-india-bet-new-factory-and-automotive-electronics-business-566211-2026-11-06",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 765295,
+  "text": 7764
+ },
+ {
+  "n": 9,
+  "url": "https://www.pv-magazine.com/2026/12/14/pinnapuram",
+  "error": "http 404"
+ },
+ {
+  "n": 10,
+  "url": "https://www.sricity.in/",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 7153,
+  "text": 82
+ },
+ {
+  "n": 11,
+  "url": "https://www.bizzbuzz.news/national/andhrapradesh/reliance-asked-expedite-cbg-plants-in-ap-1368188",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 259511,
+  "text": 2787
+ }
+]
