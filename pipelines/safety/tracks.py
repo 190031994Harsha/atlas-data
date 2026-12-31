@@ -14,7 +14,7 @@ from pipelines.safety.common import ROOT, cut_track, km, kmh, storm_name, streng
 
 URL = "https://www.ncei.noaa.gov/products/international-best-track-archive"
 METHOD = {"en": "Cyclones and depressions since 1975 whose centre came within 150 km of the state; the line is drawn up to about 400 km around it. The position is that of the centre; wind and rain reach much farther. Wind: highest mean of 3 minutes, from the India Meteorological Department; missing for many early storms and for the newest ones. Tracks of the current year are provisional.",
-          "te": "1975 నుంచి, కేంద్రం రాష్ట్రానికి 150 కి.మీ. లోపు వచ్చిన తుఫానులు, వాయుగుండాలు; గీతను రాష్ట్రం చుట్టూ సుమారు 400 కి.మీ. వరకు గీశాం. చూపిన చోటు తుఫాను కేంద్రం మాత్రమే; గాలి, వాన ఇంకా చాలా దూరం చేరతాయి. గాలి వేగం: 3 నిమిషాల సగటుల్లో అత్యధికం, భారత వాతావరణ శాఖ లెక్క; చాలా పాత తుఫానులకు, అన్నిటికంటే కొత్త వాటికి ఇది లేదు. ఈ ఏడాది తుఫానుల దారులు తాత్కాలికం, తర్వాత మారవచ్చు."}
+          "te": "1975 నుంచి, కేంద్రం రాష్ట్రానికి 150 కి.మీ. లోపు వచ్చిన తుఫానులు, వాయుగుండాలు; గీతను రాష్ట్రం చుట్టూ సుమారు 400 కి.మీ. వరకు గీశాం. చూపిన చోటు తుఫాను కేంద్రం మాత్రమే; గాలి, వాన ఇంకా చాలా దూరం చేరతాయి. గాలి వేగం: 3 నిమిషాల సగటుల్లో అత్యధికం, భారత వాతావరణ శాఖ లెక్క; పాత తుఫానుల్లో చాలావాటికి, అన్నిటికంటే కొత్త వాటికి ఇది లేదు. ఈ ఏడాది తుఫానుల దారులు తాత్కాలికం, తర్వాత మారవచ్చు."}
 SINCE, NEAR, KEEP = 1975, 150, 400
 TOWNS = {"Visakhapatnam": (83.30, 17.70), "Kakinada": (82.24, 16.96), "Amalapuram": (82.00, 16.58), "Machilipatnam": (81.14, 16.18), "Bapatla": (80.47, 15.90), "Repalle": (80.83, 16.02), "Nellore": (79.99, 14.44), "Srikakulam": (83.90, 18.30)}
 

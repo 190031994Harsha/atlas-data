@@ -38,7 +38,7 @@ ADVICE = [
    "Get extra food, especially things which can be eaten without cooking or with very little preparation. Store extra drinking water in suitably covered vessel.", C),
   ("Even if wind and rain stop for half an hour or more, stay in a safe place. The eye of the storm may be passing; strong wind can come back from the opposite direction.", "గాలి, వాన అరగంట లేదా అంతకంటే ఎక్కువ సేపు ఆగినా సురక్షితమైన చోటే ఉండండి. తుఫాను కన్ను మీ మీదుగా వెళ్తూ ఉండవచ్చు; ఎదురు దిశ నుంచి బలమైన గాలి మళ్లీ రావచ్చు.",
    "If the centre of the 'eye' of the storm passes directly over your place, there will be a lull in the wind and rain, lasting for half an hour or more. During this period stay in safe place. ... opposite direction, frequently with even greater violence.", C),
-  ("Do not touch loose or hanging wires; they may carry current. Fishermen: do not go out to sea.", "వదులుగా ఉన్న లేదా వేలాడుతున్న తీగలను తాకకండి; వాటిలో కరెంటు ఉండవచ్చు. మత్స్యకారులు సముద్రంలో వేటకు వెళ్లవద్దు.",
+  ("Do not touch loose or hanging wires; they may carry current. Fishermen: do not go out to sea.", "వదులుగా ఉన్న లేదా వేలాడుతున్న తీగలను తాకకండి; వాటిలో కరెంటు ఉండవచ్చు. మత్స్యకారులు సముద్రంలోకి వెళ్లవద్దు.",
    "Don't touch the loose and dangling wire from lamp post, it may have electric current. / Don't venture in the sea because of cyclonic storm and tidal waves (for fishermen).", C)]),
  ("flood", "Flood", "వరద", S, [
   ("If a sudden flood is possible, move to higher ground at once. Do not wait for instructions.", "హఠాత్తుగా వరద వచ్చే అవకాశం ఉంటే వెంటనే ఎత్తైన చోటికి వెళ్లండి. ఎవరైనా చెప్పే వరకు ఆగకండి.",
@@ -54,7 +54,7 @@ ADVICE = [
   ("Drink boiled or chlorinated water. Do not eat food that flood water has touched.", "కాచిన లేదా క్లోరిన్ కలిపిన నీరు తాగండి. వరద నీరు తగిలిన ఆహారం తినకండి.",
    "Drink chlorinated or boiled water. / Don't eat any food that has come into contact with flood water.", S)]),
  ("heat", "Heat", "ఎండ తీవ్రత", S, [
-  ("Avoid going out in the sun, above all between 12 noon and 3 p.m.", "ఎండలోకి వెళ్లకండి, ముఖ్యంగా మధ్యాహ్నం 12 నుంచి 3 గంటల మధ్య.", "Avoid going out in the sun, especially between 12.00 noon and 3.00 p.m.", S),
+  ("Avoid going out in the sun, above all between 12 noon and 3 p.m.", "ఎండలోకి వెళ్లకుండా చూసుకోండి, ముఖ్యంగా మధ్యాహ్నం 12 నుంచి 3 గంటల మధ్య.", "Avoid going out in the sun, especially between 12.00 noon and 3.00 p.m.", S),
   ("Drink enough water, as often as possible, even if you are not thirsty.", "దాహం వేయకపోయినా వీలైనన్ని సార్లు సరిపడా నీరు తాగండి.", "Drink sufficient water and as often as possible, even if not thirsty", S),
   ("ORS, lassi, rice water, lemon water and buttermilk also help the body to regain water.", "ఓఆర్‌ఎస్, లస్సీ, గంజి, నిమ్మకాయ నీళ్లు, మజ్జిగ కూడా ఒంట్లో తగ్గిన నీటిని తిరిగి నింపడానికి సాయపడతాయి.",
    "Use ORS, homemade drinks like lassi, torani (rice water), lemon water, buttermilk, etc. which helps to re-hydrate the body.", S),
@@ -70,7 +70,7 @@ ADVICE = [
   ("If you are swimming or in a boat, get out of the water as quickly as possible and take shelter.", "ఈత కొడుతున్నా, పడవలో ఉన్నా వీలైనంత త్వరగా నీటి నుంచి బయటికి వచ్చి, సురక్షితమైన చోట తలదాచుకోండి.", "If boating or swimming, get out of the water as quickly as possible and take shelter.", C),
   ("If there is no shelter, squat down with your feet together, head lowered and ears covered. Do not lie flat on the ground.", "తలదాచుకునే చోటు లేకపోతే పాదాలు దగ్గరగా పెట్టి, తల వంచి, చెవులు మూసుకుని గొంతుక్కూర్చోండి. నేల మీద పడుకోకండి.",
    "If no shelter is available, immediately get into the lightning crouch: (Squat or sit in a tight ball, arms wrapped around your legs. Keep your feet together (touching), head lowered, ears covered, and eyes closed. / Do not lie flat on the ground, as this will make a bigger target.", C),
-  ("At home: unplug electrical appliances well before the storm arrives. During the storm do not use them, keep away from doors and windows, do not bathe and keep away from running water.", "ఇంట్లో ఉంటే: ఉరుముల వాన వచ్చే చాలా ముందే కరెంటు పరికరాల ప్లగ్‌లు తీసేయండి. వాన సమయంలో వాటిని వాడకండి. తలుపులు, కిటికీలకు దూరంగా ఉండండి. స్నానం చేయకండి, పారే నీటికి దూరంగా ఉండండి.",
+  ("At home: unplug electrical appliances well before the storm arrives. During the storm do not use them, keep away from doors and windows, do not bathe and keep away from running water.", "ఇంట్లో ఉంటే: ఉరుముల వాన వచ్చే చాలా ముందే కరెంటు పరికరాల ప్లగ్‌లు తీసేయండి. ఉరుములు, మెరుపులు ఉన్నంత సేపు వాటిని వాడకండి, తలుపులు, కిటికీలకు దూరంగా ఉండండి, స్నానం చేయకండి, పారే నీటికి దూరంగా ఉండండి.",
    "Unplug electrical/ electronic appliances / Keep away from doors, windows, porches, and concrete floors / Avoid taking a bath or a shower, wash dishes, or have any other contact with water and stay away from running water.", C),
   ("A person struck by lightning carries no electrical charge and can be touched safely. Take them to a hospital.", "పిడుగు తగిలిన వ్యక్తి ఒంట్లో కరెంటు ఉండదు; వారిని తాకినా ప్రమాదం లేదు. వారిని ఆసుపత్రికి తీసుకెళ్లండి.",
    "People struck by lightning carry no electrical charge and can be handled safely. / Take the person who is struck by lightning to a hospital.", C)]),

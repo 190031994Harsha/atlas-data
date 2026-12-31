@@ -95,7 +95,7 @@ def main() -> None:
              "unit_label": {"en": "million units (kWh)", "te": "మిలియన్ యూనిట్లు (kWh)"},
              "method": "The kilowatts of all roofs (half of the roof area, 12 square metres each) times the units that 1 kW gives there in an average year.",
              "note": {"en": "The kilowatts of all roofs (half of the roof area, 12 square metres each) times the units that 1 kW gives there in an average year. " + no_check["en"],
-                      "te": "అన్ని పైకప్పుల కిలోవాట్లను (పైకప్పుల్లో సగం, ఒక్కో కిలోవాట్‌కు 12 చదరపు మీటర్లు) అక్కడ 1 kW సగటు ఏడాదిలో ఇచ్చే యూనిట్లతో గుణించాం. " + no_check["te"]}},
+                      "te": "అన్ని పైకప్పుల కిలోవాట్లను (పైకప్పుల విస్తీర్ణంలో సగం, ఒక్కో కిలోవాట్‌కు 12 చదరపు మీటర్లు) అక్కడ 1 kW సగటు ఏడాదిలో ఇచ్చే యూనిట్లతో గుణించాం. " + no_check["te"]}},
         ],
         "matrix": matrix, "note": no_check,
     })
