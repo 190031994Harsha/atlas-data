@@ -1,0 +1,79 @@
+[
+ {
+  "n": 0,
+  "url": "https://ananthapuramu.ap.gov.in/?p=40451",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 138634,
+  "text": 4107
+ },
+ {
+  "n": 1,
+  "url": "https://ananthapuramu.ap.gov.in/?p=40486",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 138281,
+  "text": 3876
+ },
+ {
+  "n": 2,
+  "url": "https://gotirupati.com/?p=11070",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 71271,
+  "text": 3122
+ },
+ {
+  "n": 3,
+  "url": "https://www.bharattemples.com/?p=14067",
+  "status": 200,
+  "type": "text/html",
+  "bytes": 74292,
+  "text": 5333
+ },
+ {
+  "n": 4,
+  "url": "https://sadashree.substack.com/p/penukonda",
+  "error": "http 403"
+ },
+ {
+  "n": 5,
+  "url": "https://srik-journey.blogspot.com/2018/12",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 107870,
+  "text": 9330
+ },
+ {
+  "n": 6,
+  "url": "https://www.trawell.in/andhra/anantapur/rayadurgam-fort",
+  "status": 200,
+  "type": "text/html;charset=ISO-8859-1",
+  "bytes": 87134,
+  "text": 8457
+ },
+ {
+  "n": 7,
+  "url": "https://mana-raayalaseema.blogspot.com/2011/07/penukonda-fort.html",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 78313,
+  "text": 4585
+ },
+ {
+  "n": 8,
+  "url": "https://www.ioa.uni-bonn.de/aik/de/forschung/projekte-1/jainism-in-karnataka-history-architecture-and-religion/image-database/andhra-pradesh-images/kambadur",
+  "status": 200,
+  "type": "text/html;charset=utf-8",
+  "bytes": 53399,
+  "text": 1492
+ },
+ {
+  "n": 9,
+  "url": "https://ananthapuramu.ap.gov.in/?p=2811",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 170004,
+  "text": 28359
+ }
+]
