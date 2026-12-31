@@ -1,0 +1,92 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.gdcatp.ac.in/home/collegehistory",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 83760,
+  "text": 19742
+ },
+ {
+  "n": 1,
+  "url": "https://gdcatp.ac.in/home/collegehistory",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 83120,
+  "text": 19742
+ },
+ {
+  "n": 2,
+  "url": "https://en.wikipedia.org/wiki/Sri_Krishnadevaraya_University",
+  "error": "http 404"
+ },
+ {
+  "n": 3,
+  "url": "https://cavac.at/cavacopedia/Sri%20Krishnadevaraya%20University",
+  "status": 200,
+  "type": "text/html",
+  "bytes": 8897,
+  "text": 2598
+ },
+ {
+  "n": 4,
+  "url": "https://mdwiki.org/wiki/Sri_Krishna_Devaraya_University",
+  "error": "http 403"
+ },
+ {
+  "n": 5,
+  "url": "https://ananthapuramu.ap.gov.in/heritage-tourism/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 144161,
+  "text": 8365
+ },
+ {
+  "n": 6,
+  "url": "https://ananthapuramu.ap.gov.in/?p=36476",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 154536,
+  "text": 7090
+ },
+ {
+  "n": 7,
+  "url": "https://en.wikivoyage.org/wiki/Anantapur",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 174714,
+  "text": 10199
+ },
+ {
+  "n": 8,
+  "url": "https://www.padayatra.com/padayatra-new/?p=2038",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 80603,
+  "text": 4533
+ },
+ {
+  "n": 9,
+  "url": "https://thehansindia.com/posts/index/Andhra-Pradesh/2017-02-12/Govt-Arts-College-centenary-celebrations-in-July/280110",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 915322,
+  "text": 6098
+ },
+ {
+  "n": 10,
+  "url": "https://www.deccanchronicle.com/nation/politics/051022/anantapur-city-sees-rapid-development-of-roads-and-bridges.html",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 371108,
+  "text": 4878
+ },
+ {
+  "n": 11,
+  "url": "https://www.sssihl.edu.in/campuses/anantapur-campus/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 141581,
+  "text": 7196
+ }
+]
