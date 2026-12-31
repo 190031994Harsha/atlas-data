@@ -1,0 +1,52 @@
+[
+ {
+  "n": 0,
+  "url": "https://cea.nic.in/wp-content/uploads/ptcc_route_app/2026/04/AND_803_FRAC.pdf",
+  "error": "http 404"
+ },
+ {
+  "n": 1,
+  "url": "https://cea.nic.in/wp-content/uploads/ptcc_route_app/2026/01/AND_803_P.pdf",
+  "error": "http 404"
+ },
+ {
+  "n": 2,
+  "url": "https://nsearchives.nseindia.com/corporate/HINDALCOIND_07082026150857_Reg30_Capacity_Addition_signed.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 218056,
+  "text": 2816
+ },
+ {
+  "n": 3,
+  "url": "https://tradebrains.in/hindalco-announces-808-crore-capacity-expansion-at-kuppam-plant/",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 237802,
+  "text": 8614
+ },
+ {
+  "n": 4,
+  "url": "https://mercomindia.com/seci-invites-bids-for-600-mw-1200-mwh-bess-in-andhra-pradesh",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 61084,
+  "text": 2121
+ },
+ {
+  "n": 5,
+  "url": "https://www.cmch-vellore.edu/chittoor-campus/",
+  "status": 200,
+  "type": "text/html",
+  "bytes": 46150,
+  "text": 2657
+ },
+ {
+  "n": 6,
+  "url": "https://www.seci.co.in/uploads/tenders/Amendment-01_(AC_package).pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 290684,
+  "text": 23283
+ }
+]
