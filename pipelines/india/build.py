@@ -3,13 +3,15 @@
 landmarks.json   one landmark for each state and territory (cards; the models beside it are made by the app: modules/india/models/make.ts)
 projects.json    the big projects of the country
 states.json      what each state is known for
+../search/india.json  rows for the search box (names of landmarks and projects; other spellings: data/search_names.json)
 sources.csv      our own sources (ids `src:in-...`) are written anew at its end; all other lines stay as they are
 """
-import csv, datetime, json, math, sys
+import csv, datetime, io, json, math, re, sys
 from pathlib import Path
 import shapely
 from shapely.geometry import Point, shape
 from pipelines.common.no_label import NoLabel
+from pipelines.projects.derive import LAST  # month of the newest report of the ministry in out/projects/india.json
 
 ROOT = Path(__file__).resolve().parents[2]
 DATA, OUT = ROOT / "pipelines/india/data", ROOT / "out/india"
@@ -118,7 +120,8 @@ marks.sort(key=lambda m: order.get(m["state"], 99))
 
 # ---------------------------------------------------------------- projects
 central = {r["id"]: r for r in json.loads((ROOT / "out/projects/india.json").read_text("utf-8"))}
-projects = []
+report, projects = f"src:mospi-{LAST}", []
+month_end = (datetime.date(int(LAST[:4]) + (LAST[5:7] == "12"), int(LAST[5:7]) % 12 + 1, 1) - datetime.timedelta(1)).isoformat()
 for p in sorted((DATA / "projects").glob("*.json")):
     d = json.loads(p.read_text("utf-8")); take(p.name, d.get("sources", []))
     for r in d["items"]:
@@ -131,7 +134,11 @@ for p in sorted((DATA / "projects").glob("*.json")):
             if border_km(at) < RIM_KM: bad.append(f"{r['id']}: {border_km(at):.0f} km from a land border: {at}")
         m = r.get("mospi")
         if m and m not in central: bad.append(f"{r['id']}: {m} is not in india.json")
-        if m and m in central and (r.get("percent") or {}).get("source") == "src:mospi-2026-10" and r["percent"]["value"] != central[m]["percent"]: bad.append(f"{r['id']}: percent differs from the report")
+        done, now = r.get("percent") or {}, central.get(m, {}).get("percent")
+        # A share of work that comes from the ministry's report follows its newest month. One that falls, or carries a note on its month, is for a person to read.
+        if now is not None and re.fullmatch(r"src:mospi-\d{4}-\d\d", done.get("source", "")) and done["source"] < report:
+            if now < done["value"] or done.get("note") and now != done["value"]: bad.append(f"{r['id']}: percent {done['value']} of {done['source']} against {now} in the report of {LAST}, look at it")
+            elif not done.get("note"): r["percent"] = {"value": now, "as_of": month_end, "source": report}
         if r["status"] in ("announced", "approved", "preparation") and (r.get("percent") or {}).get("value", 0) > 20: bad.append(f"{r['id']}: {r['status']} with {r['percent']['value']} per cent")
 ids = [r["id"] for r in projects]
 bad += [f"{i}: twice" for i in set(ids) if ids.count(i) > 1]
@@ -143,6 +150,16 @@ bad += [f"states: {i} is missing" for i in units if i != "s:28" and i not in wor
 for extra in ("names_sources.json", "metric_sources.json", "tour_sources.json"):
     if (DATA / extra).exists():
         d = read(extra); take(extra, d["sources"] if isinstance(d, dict) else d)
+# ---------------------------------------------------------------- search: [id, en, te, lon, lat, rank, state, other names]
+# Rank 9 is behind every row of the state: a name that exists in both opens the place in Andhra Pradesh first.
+also = read("search_names.json"); also.pop("about")
+rows = [[f"il:{m['id']}", m["name"]["en"], m["name"]["te"], *(round(x, 4) for x in m["at"]), 9, m["state"]] for m in marks]
+rows += [[r["id"], r["name"]["en"], r["name"]["te"], *(round(x, 4) for x in r["at"]), 9, r["states"][0] if len(r["states"]) == 1 else ""] for r in projects]
+bad += [f"search_names.json: {i} is neither a landmark nor a project" for i in sorted(set(also) - {r[0] for r in rows})]
+bad += [f"search_names.json: {i}: a name touches the no-label rules" for i, x in also.items() if not all(map(rules.name_ok, x.split("|")))]
+for r in rows:
+    r.append(also.get(r[0], ""))
+    while r[-1] == "": r.pop()
 used = set(sources_in(marks)) | set(sources_in(projects)) | set(sources_in(words["states"]))
 bad += [f"source {s} is nowhere listed" for s in sorted(used - set(known) - set(new))]
 
@@ -152,12 +169,14 @@ OUT.mkdir(parents=True, exist_ok=True)
 today = datetime.date.today().isoformat()
 for name, body in (("landmarks", {"as_of": today, "items": marks}), ("projects", {"as_of": today, "items": projects}), ("states", {"as_of": today, "states": words["states"]})):
     (OUT / f"{name}.json").write_text(json.dumps(body, ensure_ascii=False, separators=(",", ":")), "utf-8")
+(ROOT / "out/search/india.json").write_text(json.dumps({"rows": rows}, ensure_ascii=False, separators=(",", ":")), "utf-8")
 if new:
     path = ROOT / "sources.csv"
     keep = [l for l in path.read_text("utf-8").splitlines(keepends=True) if not l.startswith("src:in-")]
-    with path.open("w", encoding="utf-8", newline="") as f:
-        f.writelines(keep); f.write("" if keep[-1].endswith("\n") else "\n")
-        w = csv.DictWriter(f, fields, lineterminator="\n"); [w.writerow(new[k]) for k in sorted(new)]
+    text = io.StringIO(); w = csv.DictWriter(text, fields, lineterminator="\n"); [w.writerow(new[k]) for k in sorted(new)]
+    ours = text.getvalue().splitlines(keepends=True)
+    if sorted(ours) != sorted(l for l in path.read_text("utf-8").splitlines(keepends=True) if l.startswith("src:in-")):  # the same lines at another place are no change
+        path.write_text("".join(keep) + ("" if keep[-1].endswith("\n") else "\n") + "".join(ours), "utf-8", newline="")
 everything = {**{k: v for k, v in known.items()}, **new}
 now = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 entries = []
