@@ -21,6 +21,17 @@
    ],
    "by": "a2",
    "checked_by": "a6"
+  },
+  {
+   "id": "o:n7116293204",
+   "en": "Community Health Centre",
+   "te": "సామాజిక ఆరోగ్య కేంద్రం",
+   "k": "health",
+   "at": [
+    82.09992,
+    16.63919
+   ],
+   "by": "t1"
   }
  ],
  "quarters": [
@@ -110,13 +121,12 @@
    "checked_by": "a6"
   },
   {
-   "en": "The highway NH216 passes the town.",
-   "te": "జాతీయ రహదారి 216 ఈ ఊరి మీదుగా వెళ్తుంది.",
+   "en": "The Balayogi temple is a main sight of Mummidivaram. It is named after a yogi who began his penance here in the 1950s.",
+   "te": "ముమ్మిడివరంలో బాలయోగి దేవాలయం ముఖ్య పర్యాటక ఆకర్షణ. 1950 దశాబ్దంలో ఇక్కడ తపస్సు మొదలుపెట్టిన యోగి పేరు దీనికి ఉంది.",
    "as_of": "2026",
    "kind": "reported",
-   "page": 0,
-   "by": "a2",
-   "checked_by": "a6"
+   "page": 1,
+   "by": "t1"
   }
  ],
  "ride": {
@@ -187,6 +197,12 @@
    "title": "Mummidivaram",
    "publisher": "Wikimedia contributors",
    "url": "https://en.wikipedia.org/wiki/Mummidivaram",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "ముమ్మిడివరం",
+   "publisher": "Wikimedia contributors",
+   "url": "https://te.wikipedia.org/wiki/%E0%B0%AE%E0%B1%81%E0%B0%AE%E0%B1%8D%E0%B0%AE%E0%B0%BF%E0%B0%A1%E0%B0%BF%E0%B0%B5%E0%B0%B0%E0%B0%82",
    "opened": "2026-12-31"
   }
  ]

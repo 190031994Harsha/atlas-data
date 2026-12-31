@@ -257,13 +257,12 @@
  ],
  "facts": [
   {
-   "en": "Rajam is linked with Tandra Paparayudu, the Bobbili commander known from the Battle of Bobbili in 1757.",
-   "te": "1757 నాటి బొబ్బిలి యుద్ధంతో పేరు పొందిన బొబ్బిలి సేనాని తాండ్ర పాపారాయుడితో రాజాంకు అనుబంధం ఉంది.",
+   "en": "Rajam is linked with Tandra Paparayudu, a commander of Bobbili. He is said to have killed the Maharaja of Vizianagaram at the end of the Battle of Bobbili in 1757.",
+   "te": "బొబ్బిలి సేనాని తాండ్ర పాపారాయుడితో రాజాంకు అనుబంధం ఉంది. 1757లో బొబ్బిలి యుద్ధం చివర ఆయన విజయనగరం మహారాజును చంపారని చెబుతారు.",
    "as_of": "1757",
    "kind": "reported",
    "page": 0,
-   "by": "a2",
-   "checked_by": "a6"
+   "by": "t1"
   },
   {
    "en": "GMR Institute of Technology was set up here in 1997 by the GMR Varalakshmi Foundation.",

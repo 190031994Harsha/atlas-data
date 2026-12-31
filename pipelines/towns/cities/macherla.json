@@ -82,11 +82,12 @@
     16.53765
    ],
    "about": {
-    "en": "On the Chandravanka river, 70 feet (21 m) high.",
-    "te": "చంద్రవంక నదిపై ఉంది. ఎత్తు 70 అడుగులు (21 మీ.)."
+    "en": "On the Chandravanka river, 70 feet (21 m) high. About 7 km from the town centre in a straight line.",
+    "te": "చంద్రవంక నదిపై ఉంది. ఎత్తు 70 అడుగులు (21 మీ.). పట్టణ కేంద్రం నుంచి నేరుగా సుమారు 7 కి.మీ. దూరం."
    },
    "page": 7,
-   "by": "t2"
+   "by": "t2",
+   "checked_by": "t4"
   }
  ],
  "quarters": [

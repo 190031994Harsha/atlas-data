@@ -258,15 +258,6 @@
    "checked_by": "a8"
   },
   {
-   "en": "Tanuku is given as the birthplace of Nannaya, regarded as the first poet of Telugu.",
-   "te": "తెలుగులో ఆదికవిగా భావించే నన్నయ తణుకులో పుట్టారని చెబుతారు.",
-   "as_of": "2026",
-   "kind": "reported",
-   "page": 0,
-   "by": "a1",
-   "checked_by": "a8"
-  },
-  {
    "en": "The Gosthani river flows through the town.",
    "te": "గోస్తనీ నది ఈ ఊరి గుండా ప్రవహిస్తుంది.",
    "as_of": "2026",
@@ -297,8 +288,8 @@
     "te": "గోస్తనీ ఒడ్డున ఊరు"
    },
    "text": {
-    "en": "The Gosthani river flows through Tanuku. The town is given as the birthplace of Nannaya, regarded as the first poet of Telugu.",
-    "te": "గోస్తనీ నది తణుకు గుండా ప్రవహిస్తుంది. ఆదికవి నన్నయ ఇక్కడే పుట్టారని చెబుతారు."
+    "en": "The Gosthani river flows through Tanuku. The Andhra Sugars company opened its sugar factory in the town in 1952.",
+    "te": "గోస్తనీ నది తణుకు గుండా ప్రవహిస్తుంది. ఆంధ్రా షుగర్స్ సంస్థ చక్కెర కర్మాగారం ఈ ఊళ్లో 1952లో మొదలైంది."
    },
    "at": [
     81.68,
@@ -308,7 +299,8 @@
    "pitch": 45,
    "bearing": 0,
    "pages": [
-    0
+    0,
+    1
    ]
   },
   {
@@ -435,8 +427,7 @@
  },
  "read": {
   "tour": {
-   "by": "a1",
-   "checked_by": "a8"
+   "by": "a1"
   },
   "ride": {
    "by": "a1",

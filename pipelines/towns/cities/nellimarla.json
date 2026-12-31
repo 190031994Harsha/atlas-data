@@ -69,7 +69,8 @@
     83.44762,
     18.16509
    ],
-   "by": "t2"
+   "by": "t2",
+   "checked_by": "t4"
   },
   {
    "id": "o:w1243726369",
@@ -80,7 +81,13 @@
     83.49173,
     18.16707
    ],
-   "by": "t2"
+   "by": "t2",
+   "about": {
+    "en": "In the village of Ramatheertham, about 5 km east of the town.",
+    "te": "ఊరికి తూర్పున సుమారు 5 కి.మీ. దూరంలోని రామతీర్థం గ్రామంలో ఉంది."
+   },
+   "page": "src:osm",
+   "checked_by": "t4"
   }
  ],
  "quarters": [
@@ -157,7 +164,8 @@
    "as_of": "2026",
    "kind": "reported",
    "page": 3,
-   "by": "t2"
+   "by": "t2",
+   "checked_by": "t4"
   }
  ],
  "ride": {

@@ -162,7 +162,8 @@
    "as_of": "1265",
    "kind": "reported",
    "page": 1,
-   "by": "t4"
+   "by": "t4",
+   "checked_by": "t2"
   },
   {
    "en": "The Kakatiya queen Rudrama Devi married Virabhadra, of the Chalukya family of Nidadavole.",
@@ -179,7 +180,8 @@
    "as_of": "1934",
    "kind": "reported",
    "page": 4,
-   "by": "t4"
+   "by": "t4",
+   "checked_by": "t2"
   }
  ],
  "tour": [
@@ -190,7 +192,7 @@
    },
    "text": {
     "en": "This town was once a fort with water all around, built by the Eastern Chalukya kings. According to a history of the Andhra country, King Mahadeva had his capital here from about 1265.",
-    "te": "ఈ ఊరు ఒకప్పుడు చుట్టూ నీరున్న కోట. తూర్పు చాళుక్య రాజులు కట్టారు. ఆంధ్ర దేశ చరిత్ర పుస్తకం ప్రకారం సుమారు 1265 నుంచి మహాదేవుని రాజధాని ఇదే."
+    "te": "ఈ ఊరు ఒకప్పుడు తూర్పు చాళుక్య రాజులు కట్టిన కోట. చుట్టూ నీరు ఉండేది. ఆంధ్రదేశ చరిత్రపై ఒక గ్రంథం ప్రకారం, సుమారు 1265 నుంచి మహాదేవుని రాజధాని ఇదే."
    },
    "at": [
     81.6725,
@@ -339,7 +341,8 @@
  },
  "read": {
   "tour": {
-   "by": "a8"
+   "by": "a8",
+   "checked_by": "t2"
   },
   "ride": {
    "by": "a8",
