@@ -1,0 +1,39 @@
+[
+ {
+  "n": 0,
+  "url": "https://en.wikipedia.org/wiki/Kangla_Fort",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 320103,
+  "text": 24482
+ },
+ {
+  "n": 1,
+  "url": "https://en.wikipedia.org/wiki/Kangl%C4%81_sh%C4%81",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 266422,
+  "text": 20780
+ },
+ {
+  "n": 2,
+  "url": "https://en.wikipedia.org/wiki/Living_root_bridge",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 246203,
+  "text": 21850
+ },
+ {
+  "n": 3,
+  "url": "https://en.wikipedia.org/wiki/Nongriat",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 109044,
+  "text": 7322
+ },
+ {
+  "n": 4,
+  "url": "https://www.openstreetmap.org/way/221",
+  "error": "robots.txt says no"
+ }
+]
