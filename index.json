@@ -1,0 +1,92 @@
+[
+ {
+  "n": 0,
+  "url": "https://en.wikipedia.org/wiki/Madanapalle",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 355480,
+  "text": 33876
+ },
+ {
+  "n": 1,
+  "url": "https://en.wikipedia.org/wiki/Annamayya_district",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 261459,
+  "text": 27252
+ },
+ {
+  "n": 2,
+  "url": "https://en.wikipedia.org/wiki/Besant_Theosophical_College",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 89547,
+  "text": 7671
+ },
+ {
+  "n": 3,
+  "url": "https://en.wikipedia.org/wiki/Arogyavaram",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 105162,
+  "text": 8808
+ },
+ {
+  "n": 4,
+  "url": "https://en.wikipedia.org/wiki/Horsley_Hills",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 132806,
+  "text": 10556
+ },
+ {
+  "n": 5,
+  "url": "https://annamayya.ap.gov.in/",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 6,
+  "url": "https://web.archive.org/web/2026/https://annamayya.ap.gov.in/about-district/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 132957,
+  "text": 10094
+ },
+ {
+  "n": 7,
+  "url": "https://thefederal.com/category/features/jana-gana-mana-national-anthem-madanapalle-besant-theosophical-college-rabindhranath-tagore-224599",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 729748,
+  "text": 11828
+ },
+ {
+  "n": 8,
+  "url": "https://archive.madrasmusings.com/Vol%2024%20No%208/two-enter-their-100th-year.html",
+  "error": "http 404"
+ },
+ {
+  "n": 9,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/annamayya-district-to-be-reshaped-as-madanapalle-emerges-new-hq-1927072",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 371084,
+  "text": 5098
+ },
+ {
+  "n": 10,
+  "url": "https://inkl.com/news/madanapalle-tomato-market-losing-its-sheen",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 66841,
+  "text": 8022
+ },
+ {
+  "n": 11,
+  "url": "https://acem.ac.in/about-madanapalle/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 237939,
+  "text": 17389
+ }
+]
