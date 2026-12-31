@@ -9,7 +9,8 @@
     79.7248,
     16.59083
    ],
-   "by": "a4"
+   "by": "a4",
+   "checked_by": "a5"
   },
   {
    "id": "o:n10833689932",
@@ -20,7 +21,8 @@
     79.74339,
     16.59181
    ],
-   "by": "a4"
+   "by": "a4",
+   "checked_by": "a5"
   },
   {
    "id": "o:w1254795751",
@@ -31,7 +33,8 @@
     79.74221,
     16.60291
    ],
-   "by": "a4"
+   "by": "a4",
+   "checked_by": "a5"
   }
  ],
  "quarters": [
@@ -42,7 +45,8 @@
     79.71733,
     16.59419
    ],
-   "by": "a4"
+   "by": "a4",
+   "checked_by": "a5"
   },
   {
    "en": "Gamalapadu",
@@ -51,7 +55,8 @@
     79.71439,
     16.61218
    ],
-   "by": "a4"
+   "by": "a4",
+   "checked_by": "a5"
   },
   {
    "en": "Kesanupalli",
@@ -59,7 +64,8 @@
     79.74001,
     16.58236
    ],
-   "by": "a4"
+   "by": "a4",
+   "checked_by": "a5"
   },
   {
    "en": "Irekepalli",
@@ -67,7 +73,8 @@
     79.71216,
     16.60669
    ],
-   "by": "a4"
+   "by": "a4",
+   "checked_by": "a5"
   }
  ],
  "facts": [
@@ -77,7 +84,8 @@
    "as_of": "2026",
    "kind": "reported",
    "page": 0,
-   "by": "a4"
+   "by": "a4",
+   "checked_by": "a5"
   },
   {
    "en": "The railway from Guntur to Macherla through Nadikudi opened in 1930. The line from Bibinagar to Nadikudi opened in 1989.",
@@ -85,7 +93,8 @@
    "as_of": "1989",
    "kind": "reported",
    "page": 2,
-   "by": "a4"
+   "by": "a4",
+   "checked_by": "a5"
   },
   {
    "en": "Dachepalli became a nagar panchayat in January 2020.",
@@ -93,7 +102,8 @@
    "as_of": "2020",
    "kind": "reported",
    "page": 3,
-   "by": "a4"
+   "by": "a4",
+   "checked_by": "a5"
   }
  ],
  "projects": [
@@ -246,10 +256,12 @@
  },
  "read": {
   "tour": {
-   "by": "a4"
+   "by": "a4",
+   "checked_by": "a5"
   },
   "ride": {
-   "by": "a4"
+   "by": "a4",
+   "checked_by": "a5"
   }
  },
  "pages": [

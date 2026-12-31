@@ -9,7 +9,8 @@
     79.87687,
     16.47823
    ],
-   "by": "a4"
+   "by": "a4",
+   "checked_by": "a5"
   },
   {
    "id": "o:n10833689949",
@@ -20,7 +21,8 @@
     79.87762,
     16.48174
    ],
-   "by": "a4"
+   "by": "a4",
+   "checked_by": "a5"
   },
   {
    "id": "o:n5445527423",
@@ -31,7 +33,8 @@
     79.88476,
     16.48144
    ],
-   "by": "a4"
+   "by": "a4",
+   "checked_by": "a5"
   },
   {
    "id": "o:n5451448966",
@@ -42,18 +45,8 @@
     79.89796,
     16.47857
    ],
-   "by": "a4"
-  },
-  {
-   "id": "ov:34d398ca-087e-4e9e-a6f8-704a6eb7783a",
-   "en": "Municipal Office",
-   "te": "మున్సిపల్ కార్యాలయం",
-   "k": "office",
-   "at": [
-    79.88285,
-    16.47897
-   ],
-   "by": "a4"
+   "by": "a4",
+   "checked_by": "a5"
   },
   {
    "id": "o:n5445302240",
@@ -64,7 +57,8 @@
     79.90369,
     16.47381
    ],
-   "by": "a4"
+   "by": "a4",
+   "checked_by": "a5"
   },
   {
    "id": "o:n5445605588",
@@ -75,7 +69,8 @@
     79.88551,
     16.48055
    ],
-   "by": "a4"
+   "by": "a4",
+   "checked_by": "a5"
   },
   {
    "id": "o:w1583240080",
@@ -86,7 +81,8 @@
     79.89815,
     16.49237
    ],
-   "by": "a4"
+   "by": "a4",
+   "checked_by": "a5"
   },
   {
    "id": "o:n5445302241",
@@ -97,7 +93,8 @@
     79.89915,
     16.47751
    ],
-   "by": "a4"
+   "by": "a4",
+   "checked_by": "a5"
   },
   {
    "id": "o:n5445508422",
@@ -108,7 +105,8 @@
     79.88433,
     16.47707
    ],
-   "by": "a4"
+   "by": "a4",
+   "checked_by": "a5"
   },
   {
    "id": "o:n5445842122",
@@ -118,7 +116,8 @@
     79.88275,
     16.48223
    ],
-   "by": "a4"
+   "by": "a4",
+   "checked_by": "a5"
   },
   {
    "id": "o:n5451047521",
@@ -129,7 +128,8 @@
     79.88622,
     16.48065
    ],
-   "by": "a4"
+   "by": "a4",
+   "checked_by": "a5"
   }
  ],
  "quarters": [
@@ -140,7 +140,8 @@
     79.86988,
     16.46199
    ],
-   "by": "a4"
+   "by": "a4",
+   "checked_by": "a5"
   },
   {
    "en": "Lenin Nagar",
@@ -148,7 +149,8 @@
     79.89419,
     16.49235
    ],
-   "by": "a4"
+   "by": "a4",
+   "checked_by": "a5"
   },
   {
    "en": "Rasoolpet",
@@ -156,7 +158,8 @@
     79.90237,
     16.47339
    ],
-   "by": "a4"
+   "by": "a4",
+   "checked_by": "a5"
   },
   {
    "en": "Srinivasa Colony",
@@ -164,7 +167,8 @@
     79.8915,
     16.47726
    ],
-   "by": "a4"
+   "by": "a4",
+   "checked_by": "a5"
   },
   {
    "en": "Sri Sai Vihar",
@@ -172,7 +176,8 @@
     79.88403,
     16.46615
    ],
-   "by": "a4"
+   "by": "a4",
+   "checked_by": "a5"
   }
  ],
  "facts": [
@@ -182,7 +187,8 @@
    "as_of": "2026",
    "kind": "reported",
    "page": 0,
-   "by": "a4"
+   "by": "a4",
+   "checked_by": "a5"
   },
   {
    "en": "Paddy, cotton and chillies grow around the town with water from the Nagarjuna Sagar canals. The town has rice and cotton mills.",
@@ -190,7 +196,8 @@
    "as_of": "2026",
    "kind": "reported",
    "page": 0,
-   "by": "a4"
+   "by": "a4",
+   "checked_by": "a5"
   },
   {
    "en": "The municipality was formed on 21 May 2005.",
@@ -198,7 +205,8 @@
    "as_of": "2005",
    "kind": "reported",
    "page": 0,
-   "by": "a4"
+   "by": "a4",
+   "checked_by": "a5"
   }
  ],
  "projects": [
@@ -363,10 +371,12 @@
  },
  "read": {
   "tour": {
-   "by": "a4"
+   "by": "a4",
+   "checked_by": "a5"
   },
   "ride": {
-   "by": "a4"
+   "by": "a4",
+   "checked_by": "a5"
   }
  },
  "pages": [

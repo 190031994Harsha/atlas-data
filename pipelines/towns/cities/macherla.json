@@ -9,7 +9,8 @@
     79.43877,
     16.47052
    ],
-   "by": "a4"
+   "by": "a4",
+   "checked_by": "a5"
   },
   {
    "id": "o:n10833689918",
@@ -20,7 +21,8 @@
     79.43927,
     16.47633
    ],
-   "by": "a4"
+   "by": "a4",
+   "checked_by": "a5"
   },
   {
    "id": "o:n7113914068",
@@ -31,7 +33,8 @@
     79.4356,
     16.47719
    ],
-   "by": "a4"
+   "by": "a4",
+   "checked_by": "a5"
   },
   {
    "id": "o:w1523446944",
@@ -42,7 +45,8 @@
     79.43266,
     16.47996
    ],
-   "by": "a4"
+   "by": "a4",
+   "checked_by": "a5"
   },
   {
    "id": "o:w101365721",
@@ -53,7 +57,8 @@
     79.43542,
     16.46891
    ],
-   "by": "a4"
+   "by": "a4",
+   "checked_by": "a5"
   },
   {
    "id": "o:w101365727",
@@ -64,7 +69,8 @@
     79.43508,
     16.49172
    ],
-   "by": "a4"
+   "by": "a4",
+   "checked_by": "a5"
   }
  ],
  "quarters": [
@@ -75,7 +81,8 @@
     79.42904,
     16.49828
    ],
-   "by": "a4"
+   "by": "a4",
+   "checked_by": "a5"
   },
   {
    "en": "Yadavula Bazar",
@@ -83,7 +90,8 @@
     79.43074,
     16.47672
    ],
-   "by": "a4"
+   "by": "a4",
+   "checked_by": "a5"
   }
  ],
  "facts": [
@@ -93,7 +101,8 @@
    "as_of": "2026",
    "kind": "reported",
    "page": 1,
-   "by": "a4"
+   "by": "a4",
+   "checked_by": "a5"
   },
   {
    "en": "Limestone of the district is used by the cement factories of Macherla.",
@@ -101,7 +110,8 @@
    "as_of": "2026",
    "kind": "reported",
    "page": 3,
-   "by": "a4"
+   "by": "a4",
+   "checked_by": "a5"
   },
   {
    "en": "The railway from Guntur to Macherla opened in 1930.",
@@ -109,7 +119,8 @@
    "as_of": "1930",
    "kind": "reported",
    "page": 2,
-   "by": "a4"
+   "by": "a4",
+   "checked_by": "a5"
   },
   {
    "en": "The municipality was formed in 1983.",
@@ -117,7 +128,8 @@
    "as_of": "1983",
    "kind": "reported",
    "page": 0,
-   "by": "a4"
+   "by": "a4",
+   "checked_by": "a5"
   }
  ],
  "projects": [],
@@ -148,8 +160,8 @@
     "te": "చెన్నకేశవస్వామి ఆలయం"
    },
    "text": {
-    "en": "How old is the Lakshmi Chennakesava temple? One temple guide gives two dates on the same page: the year 1113 and the 13th century.",
-    "te": "లక్ష్మీ చెన్నకేశవస్వామి ఆలయం ఎంత పాతది? ఒక ఆలయ సమాచార పేజీ రెండు కాలాలు చెబుతోంది: 1113వ సంవత్సరం, 13వ శతాబ్దం."
+    "en": "Sources disagree on the age of the Lakshmi Chennakesava temple. One temple guide names both the year 1113 and the 13th century; Telugu Wikipedia says it was built in the time of the Haihaya kings.",
+    "te": "లక్ష్మీ చెన్నకేశవస్వామి ఆలయం ఎంత పాతదో ఆధారాలు ఒకేలా చెప్పడం లేదు. ఒక ఆలయ సమాచార పేజీ 1113వ సంవత్సరం, 13వ శతాబ్దం రెండూ చెబుతోంది; తెలుగు వికీపీడియా హైహయ రాజుల కాలం అంటోంది."
    },
    "at": [
     79.4327,
@@ -159,7 +171,8 @@
    "pitch": 58,
    "bearing": 20,
    "pages": [
-    4
+    4,
+    6
    ],
    "spot": "o:w1523446944"
   },
@@ -305,10 +318,12 @@
  },
  "read": {
   "tour": {
-   "by": "a4"
+   "by": "a4",
+   "checked_by": "a5"
   },
   "ride": {
-   "by": "a4"
+   "by": "a4",
+   "checked_by": "a5"
   }
  },
  "pages": [
@@ -346,6 +361,12 @@
    "title": "Macherla railway station",
    "publisher": "Wikimedia contributors",
    "url": "https://en.wikipedia.org/wiki/Macherla_railway_station",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "మాచర్ల (Telugu Wikipedia)",
+   "publisher": "Wikimedia contributors",
+   "url": "https://te.wikipedia.org/wiki/%E0%B0%AE%E0%B0%BE%E0%B0%9A%E0%B1%86%E0%B0%B0%E0%B1%8D%E0%B0%B2",
    "opened": "2026-12-31"
   }
  ]

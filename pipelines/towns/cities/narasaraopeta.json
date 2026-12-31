@@ -9,7 +9,8 @@
     80.04038,
     16.23013
    ],
-   "by": "a4"
+   "by": "a4",
+   "checked_by": "a5"
   },
   {
    "id": "o:n10833689997",
@@ -20,7 +21,8 @@
     80.05037,
     16.22755
    ],
-   "by": "a4"
+   "by": "a4",
+   "checked_by": "a5"
   },
   {
    "id": "o:n7113913950",
@@ -31,7 +33,8 @@
     80.04851,
     16.23584
    ],
-   "by": "a4"
+   "by": "a4",
+   "checked_by": "a5"
   },
   {
    "id": "o:w1247606154",
@@ -42,7 +45,8 @@
     80.0458,
     16.23128
    ],
-   "by": "a4"
+   "by": "a4",
+   "checked_by": "a5"
   },
   {
    "id": "o:n11005327506",
@@ -53,7 +57,8 @@
     80.04288,
     16.23198
    ],
-   "by": "a4"
+   "by": "a4",
+   "checked_by": "a5"
   },
   {
    "id": "o:w565067936",
@@ -64,7 +69,8 @@
     80.04024,
     16.23755
    ],
-   "by": "a4"
+   "by": "a4",
+   "checked_by": "a5"
   },
   {
    "id": "o:w565066193",
@@ -74,7 +80,9 @@
     80.03973,
     16.2402
    ],
-   "by": "a4"
+   "by": "a4",
+   "te": "పి.యన్.సి. అండ్ కె.ఆర్. కళాశాల",
+   "checked_by": "a5"
   },
   {
    "id": "o:w565062181",
@@ -85,7 +93,8 @@
     80.03864,
     16.24004
    ],
-   "by": "a4"
+   "by": "a4",
+   "checked_by": "a5"
   },
   {
    "id": "o:w565323326",
@@ -96,7 +105,8 @@
     80.05538,
     16.24924
    ],
-   "by": "a4"
+   "by": "a4",
+   "checked_by": "a5"
   },
   {
    "id": "o:n5449809623",
@@ -107,7 +117,8 @@
     80.07497,
     16.23952
    ],
-   "by": "a4"
+   "by": "a4",
+   "checked_by": "a5"
   },
   {
    "id": "o:w565318935",
@@ -118,7 +129,8 @@
     80.05287,
     16.24507
    ],
-   "by": "a4"
+   "by": "a4",
+   "checked_by": "a5"
   },
   {
    "id": "o:n5444685822",
@@ -129,7 +141,8 @@
     80.05803,
     16.2325
    ],
-   "by": "a4"
+   "by": "a4",
+   "checked_by": "a5"
   },
   {
    "id": "o:w565330224",
@@ -140,7 +153,8 @@
     80.05749,
     16.25364
    ],
-   "by": "a4"
+   "by": "a4",
+   "checked_by": "a5"
   },
   {
    "id": "o:w615638363",
@@ -151,7 +165,8 @@
     80.05515,
     16.25768
    ],
-   "by": "a4"
+   "by": "a4",
+   "checked_by": "a5"
   }
  ],
  "quarters": [
@@ -161,7 +176,8 @@
     80.0366,
     16.23933
    ],
-   "by": "a4"
+   "by": "a4",
+   "checked_by": "a5"
   },
   {
    "en": "Barampeta",
@@ -169,7 +185,8 @@
     80.05272,
     16.24597
    ],
-   "by": "a4"
+   "by": "a4",
+   "checked_by": "a5"
   },
   {
    "en": "Islampet",
@@ -177,7 +194,8 @@
     80.05447,
     16.22747
    ],
-   "by": "a4"
+   "by": "a4",
+   "checked_by": "a5"
   },
   {
    "en": "Prakash Nagar",
@@ -185,7 +203,8 @@
     80.04832,
     16.23069
    ],
-   "by": "a4"
+   "by": "a4",
+   "checked_by": "a5"
   },
   {
    "en": "Ramreddypet",
@@ -193,7 +212,8 @@
     80.04563,
     16.24337
    ],
-   "by": "a4"
+   "by": "a4",
+   "checked_by": "a5"
   },
   {
    "en": "Lingamguntla",
@@ -201,7 +221,8 @@
     80.03244,
     16.22171
    ],
-   "by": "a4"
+   "by": "a4",
+   "checked_by": "a5"
   },
   {
    "en": "NGO Colony",
@@ -209,7 +230,8 @@
     80.04184,
     16.24384
    ],
-   "by": "a4"
+   "by": "a4",
+   "checked_by": "a5"
   },
   {
    "en": "Babapet",
@@ -217,17 +239,19 @@
     80.05869,
     16.23221
    ],
-   "by": "a4"
+   "by": "a4",
+   "checked_by": "a5"
   }
  ],
  "facts": [
   {
-   "en": "Narasaraopet has been the headquarters of Palnadu district since 4 April 2022.",
-   "te": "2022 ఏప్రిల్ 4 నుంచి నరసరావుపేట పల్నాడు జిల్లా కేంద్రం.",
+   "en": "Palnadu district was officially formed on 4 April 2022, out of Guntur district.",
+   "te": "గుంటూరు జిల్లాను విభజించి 2022 ఏప్రిల్ 4న పల్నాడు జిల్లాను అధికారికంగా ఏర్పాటు చేశారు.",
    "as_of": "2022",
-   "kind": "reported",
+   "kind": "official",
    "page": 0,
-   "by": "a4"
+   "by": "a4",
+   "checked_by": "a5"
   },
   {
    "en": "The municipality was formed in 1915.",
@@ -235,7 +259,8 @@
    "as_of": "1915",
    "kind": "reported",
    "page": 1,
-   "by": "a4"
+   "by": "a4",
+   "checked_by": "a5"
   },
   {
    "en": "A large fair is held at Kotappakonda hill near the town on Mahasivaratri.",
@@ -243,7 +268,8 @@
    "as_of": "2026",
    "kind": "reported",
    "page": 1,
-   "by": "a4"
+   "by": "a4",
+   "checked_by": "a5"
   }
  ],
  "projects": [],
@@ -317,7 +343,7 @@
    },
    "text": {
     "en": "Sri Subbaraya and Narayana College and PNC and KR College stand close to each other in the west of the town. The first of them began in 1950.",
-    "te": "శ్రీ సుబ్బరాయ అండ్ నారాయణ కళాశాల, పీఎన్‌సీ అండ్ కేఆర్ కళాశాల ఊరి పడమర వైపున దగ్గర దగ్గరే ఉన్నాయి. మొదటిది 1950లో మొదలైంది."
+    "te": "శ్రీ సుబ్బరాయ అండ్ నారాయణ కళాశాల, పి.యన్.సి. అండ్ కె.ఆర్. కళాశాల ఊరి పడమర వైపున దగ్గర దగ్గరే ఉన్నాయి. మొదటిది 1950లో మొదలైంది."
    },
    "at": [
     80.04,
@@ -430,17 +456,19 @@
  },
  "read": {
   "tour": {
-   "by": "a4"
+   "by": "a4",
+   "checked_by": "a5"
   },
   "ride": {
-   "by": "a4"
+   "by": "a4",
+   "checked_by": "a5"
   }
  },
  "pages": [
   {
-   "title": "Palnadu district",
-   "publisher": "Wikimedia contributors",
-   "url": "https://en.wikipedia.org/wiki/Palnadu_district",
+   "title": "About District",
+   "publisher": "Palnadu district, Government of Andhra Pradesh",
+   "url": "https://palnadu.ap.gov.in/about-district/",
    "opened": "2026-12-31"
   },
   {

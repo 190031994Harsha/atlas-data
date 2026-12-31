@@ -9,7 +9,8 @@
     80.16829,
     16.09836
    ],
-   "by": "a4"
+   "by": "a4",
+   "checked_by": "a5"
   },
   {
    "id": "o:n10833811956",
@@ -20,7 +21,8 @@
     80.16108,
     16.08621
    ],
-   "by": "a4"
+   "by": "a4",
+   "checked_by": "a5"
   },
   {
    "id": "o:w1247322356",
@@ -30,7 +32,8 @@
     80.17967,
     16.11703
    ],
-   "by": "a4"
+   "by": "a4",
+   "checked_by": "a5"
   },
   {
    "id": "o:w1186653428",
@@ -41,7 +44,8 @@
     80.15718,
     16.0796
    ],
-   "by": "a4"
+   "by": "a4",
+   "checked_by": "a5"
   },
   {
    "id": "o:w278815994",
@@ -51,7 +55,8 @@
     80.18303,
     16.09004
    ],
-   "by": "a4"
+   "by": "a4",
+   "checked_by": "a5"
   },
   {
    "id": "o:n6865474594",
@@ -62,7 +67,8 @@
     80.16833,
     16.09198
    ],
-   "by": "a4"
+   "by": "a4",
+   "checked_by": "a5"
   },
   {
    "id": "o:n11021339813",
@@ -72,7 +78,8 @@
     80.16493,
     16.09444
    ],
-   "by": "a4"
+   "by": "a4",
+   "checked_by": "a5"
   }
  ],
  "quarters": [
@@ -83,7 +90,8 @@
     80.15309,
     16.08672
    ],
-   "by": "a4"
+   "by": "a4",
+   "checked_by": "a5"
   },
   {
    "en": "Pandaripuram",
@@ -91,7 +99,8 @@
     80.15825,
     16.08951
    ],
-   "by": "a4"
+   "by": "a4",
+   "checked_by": "a5"
   },
   {
    "en": "Pasumarru",
@@ -100,7 +109,8 @@
     80.18308,
     16.06873
    ],
-   "by": "a4"
+   "by": "a4",
+   "checked_by": "a5"
   },
   {
    "en": "Raganapalem",
@@ -108,7 +118,8 @@
     80.16374,
     16.08221
    ],
-   "by": "a4"
+   "by": "a4",
+   "checked_by": "a5"
   },
   {
    "en": "Subhani Nagar",
@@ -116,7 +127,8 @@
     80.16238,
     16.08372
    ],
-   "by": "a4"
+   "by": "a4",
+   "checked_by": "a5"
   },
   {
    "en": "NTR Colony",
@@ -124,7 +136,8 @@
     80.16117,
     16.10338
    ],
-   "by": "a4"
+   "by": "a4",
+   "checked_by": "a5"
   },
   {
    "en": "CR Colony",
@@ -132,7 +145,8 @@
     80.16937,
     16.10033
    ],
-   "by": "a4"
+   "by": "a4",
+   "checked_by": "a5"
   },
   {
    "en": "Samba Siva Nagar",
@@ -140,7 +154,8 @@
     80.16174,
     16.09539
    ],
-   "by": "a4"
+   "by": "a4",
+   "checked_by": "a5"
   }
  ],
  "facts": [
@@ -150,7 +165,8 @@
    "as_of": "1964",
    "kind": "reported",
    "page": 0,
-   "by": "a4"
+   "by": "a4",
+   "checked_by": "a5"
   },
   {
    "en": "The town has no railway and depends mostly on roads. Narasaraopet station is about 21 km away.",
@@ -158,7 +174,8 @@
    "as_of": "2026",
    "kind": "reported",
    "page": 0,
-   "by": "a4"
+   "by": "a4",
+   "checked_by": "a5"
   },
   {
    "en": "National Highway 167A links the town with Piduguralla, Narasaraopet and Chirala.",
@@ -166,7 +183,8 @@
    "as_of": "2026",
    "kind": "reported",
    "page": 1,
-   "by": "a4"
+   "by": "a4",
+   "checked_by": "a5"
   }
  ],
  "projects": [
@@ -322,10 +340,12 @@
  },
  "read": {
   "tour": {
-   "by": "a4"
+   "by": "a4",
+   "checked_by": "a5"
   },
   "ride": {
-   "by": "a4"
+   "by": "a4",
+   "checked_by": "a5"
   }
  },
  "pages": [
