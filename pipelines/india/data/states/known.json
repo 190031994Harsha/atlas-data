@@ -1383,7 +1383,7 @@
   "s:9": {
    "known": {
     "en": "The Taj Mahal at Agra, built of white marble inlaid with semi-precious stones. Lucknow is a centre of delicate chikan hand embroidery, and Kannauj makes perfume from flowers such as jasmine.",
-    "te": "ఆగ్రాలో తెల్లని పాలరాయిలో విలువైన రంగురాళ్లు పొదిగి కట్టిన తాజ్ మహల్ ఉంది. లక్నో సున్నితమైన చికన్ చేతి ఎంబ్రాయిడరీకి కేంద్రం; కన్నౌజ్‌లో మల్లె వంటి పూలతో అత్తరు చేస్తారు."
+    "te": "ఆగ్రాలో తెల్లని పాలరాయిలో రంగురాళ్లు పొదిగి కట్టిన తాజ్ మహల్ ఉంది. లక్నో సున్నితమైన చికన్ చేతి ఎంబ్రాయిడరీకి కేంద్రం; కన్నౌజ్‌లో మల్లె వంటి పూలతో అత్తరు చేస్తారు."
    },
    "known_sources": [
     "src:in-known-taj-mahal",
@@ -1460,7 +1460,7 @@
    "wonder": {
     "text": {
      "en": "With only 17 people per square kilometre (2011 census), this is the most thinly populated state in India.",
-     "te": "ఇక్కడ చదరపు కిలోమీటరుకు 17 మందే ఉంటారు (2011 జనగణన). దేశంలో జనసాంద్రత అతి తక్కువగా ఉన్న రాష్ట్రం ఇదే."
+     "te": "ఇక్కడ చదరపు కిలోమీటరుకు 17 మందే ఉంటారు (2011 జనాభా లెక్కలు). దేశంలో జనసాంద్రత అతి తక్కువగా ఉన్న రాష్ట్రం ఇదే."
     },
     "source": "src:in-known-arunachal"
    },
@@ -1496,7 +1496,7 @@
   "s:14": {
    "known": {
     "en": "Loktak Lake, where fishing families live on floating islands of plants called phumdis. In Imphal, all the stalls of the Ima Keithel, the Mothers' Market, are run by women.",
-    "te": "లోక్‌తక్ సరస్సులో ‘ఫుమ్దీ’ అనే తేలే మొక్కల దీవుల మీద జాలర్ల కుటుంబాలు నివసిస్తాయి. ఇంఫాల్‌లోని ఇమా కైథెల్ (అమ్మల బజారు)లో దుకాణాలన్నీ మహిళలే నడుపుతారు."
+    "te": "లోక్‌తక్ సరస్సులో ‘ఫుమ్దీ’ అనే తేలే మొక్కల దీవుల మీద మత్స్యకారుల కుటుంబాలు నివసిస్తాయి. ఇంఫాల్‌లోని ఇమా కైథెల్ (అమ్మల బజారు)లో దుకాణాలన్నీ మహిళలే నడుపుతారు."
    },
    "known_sources": [
     "src:in-known-loktak",
@@ -1888,7 +1888,7 @@
    "wonder": {
     "text": {
      "en": "Yanam, in the Godavari delta, is surrounded by Andhra Pradesh. It was a French colony for nearly 200 years, and one canal is still called the French Channel.",
-     "te": "గోదావరి డెల్టాలోని యానాం చుట్టూ ఆంధ్ర ప్రదేశే ఉంది. దాదాపు 200 ఏళ్లు అది ఫ్రెంచి వలస; అక్కడి ఒక కాలువను ఇప్పటికీ ‘ఫ్రెంచ్ ఛానల్’ అంటారు."
+     "te": "గోదావరి డెల్టాలోని యానాం చుట్టూ ఆంధ్రప్రదేశే ఉంది. దాదాపు 200 ఏళ్లు అది ఫ్రెంచి వలస; అక్కడి ఒక కాలువను ఇప్పటికీ ‘ఫ్రెంచ్ ఛానల్’ అంటారు."
     },
     "source": "src:in-known-yanam"
    },
@@ -1968,7 +1968,7 @@
   "s:38": {
    "known": {
     "en": "Forests, hills and the Daman Ganga river around Silvassa, and the island of Diu, a fishing town with an old Portuguese fort and churches. Nagar Haveli is a home of the Warli people and their language.",
-    "te": "సిల్వాసా చుట్టూ అడవులు, కొండలు, దమన్ గంగా నది ఉన్నాయి; డయ్యూ దీవిలో పాత పోర్చుగీసు కోట, చర్చిలు ఉన్న జాలరుల పట్టణం ఉంది. నగర్ హవేలీలో వార్లీ ప్రజలు ఉంటారు; వారికి సొంత భాష ఉంది."
+    "te": "సిల్వాసా చుట్టూ అడవులు, కొండలు, దమన్ గంగా నది ఉన్నాయి; డయ్యూ దీవిలో పాత పోర్చుగీసు కోట, చర్చిలు ఉన్న మత్స్యకారుల పట్టణం ఉంది. నగర్ హవేలీలో వార్లీ ప్రజలు ఉంటారు; వారికి సొంత భాష ఉంది."
    },
    "known_sources": [
     "src:in-known-dnh",
