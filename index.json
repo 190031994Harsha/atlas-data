@@ -1,0 +1,86 @@
+[
+ {
+  "n": 0,
+  "url": "https://vizianagaram.ap.gov.in/tourist-place/venu-gopala-swamy-temple-bobbili/",
+  "error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
+ },
+ {
+  "n": 1,
+  "url": "https://en.wikipedia.org/wiki/Bobbili_Fort",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 152666,
+  "text": 16066
+ },
+ {
+  "n": 2,
+  "url": "https://utkrshtabharat.blogspot.com/2024/11/venugopala-swamy-temple-bobbili.html",
+  "error": "http 429"
+ },
+ {
+  "n": 3,
+  "url": "https://en.wikisource.org/wiki/A_Revised_and_Enlarged_Account_of_the_Bobbili_Zemindari/Chapter_9",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 170867,
+  "text": 30797
+ },
+ {
+  "n": 4,
+  "url": "https://en.wikipedia.org/wiki/Christ_Lutheran_Church,_Narsapur",
+  "error": "http 404"
+ },
+ {
+  "n": 5,
+  "url": "https://commons.wikimedia.org/wiki/File:Venugopala_Swamy_temple1.jpg",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 104322,
+  "text": 5794
+ },
+ {
+  "n": 6,
+  "url": "https://commons.wikimedia.org/wiki/File:Saluri_Rajeswara_Rao_statue_at_Salur.jpg",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 118491,
+  "text": 6594
+ },
+ {
+  "n": 7,
+  "url": "https://commons.wikimedia.org/wiki/File:Narsapurlutheranchurchfullview.jpg",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 100473,
+  "text": 5833
+ },
+ {
+  "n": 8,
+  "url": "https://en.wikipedia.org/wiki/Bobbili",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 178426,
+  "text": 14502
+ },
+ {
+  "n": 9,
+  "url": "https://commons.wikimedia.org/wiki/File:Venugopala_Swamy_Temple,_Sattenapalli.jpg",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 115354,
+  "text": 7293
+ },
+ {
+  "n": 10,
+  "url": "https://en.wikipedia.org/wiki/Saluri_Rajeswara_Rao",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 200090,
+  "text": 19762
+ },
+ {
+  "n": 11,
+  "url": "https://en.wikipedia.org/wiki/Salur,_Andhra_Pradesh",
+  "error": "http 404"
+ }
+]
