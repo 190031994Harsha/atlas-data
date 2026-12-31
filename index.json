@@ -1,0 +1,71 @@
+[
+ {
+  "n": 0,
+  "url": "https://ananthapuramu.ap.gov.in/?p=25350",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 167959,
+  "text": 22227
+ },
+ {
+  "n": 1,
+  "url": "https://www.greentribunal.gov.in/sites/default/files/news_updates/13721.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 42050902,
+  "text": 67539
+ },
+ {
+  "n": 2,
+  "url": "https://spsnellore.ap.gov.in/?p=30543",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 3,
+  "url": "https://cag.gov.in/uploads/download_audit_report/2012/Andhra_Pradesh_jalayagnam_report_2_2012_chapter_6.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 1827408,
+  "text": 65572
+ },
+ {
+  "n": 4,
+  "url": "https://cag.gov.in/uploads/download_audit_report/2012/Andhra_Pradesh_jalayagnam_report_2_2012_chapter_10_appendices.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 221952,
+  "text": 96044
+ },
+ {
+  "n": 5,
+  "url": "https://en.wikipedia.org/wiki/Handri-Neeva",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 176824,
+  "text": 16342
+ },
+ {
+  "n": 6,
+  "url": "https://www.slideshare.net/slideshow/nandyal-district-water-resources-development-and-monitoring-report-2026/288315562",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 3038,
+  "text": 237
+ },
+ {
+  "n": 7,
+  "url": "https://www.thehansindia.com/posts/index/Latest-News/2019-01-10/Story-on-GNSS-from-Kadapa/472992",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 913154,
+  "text": 6431
+ },
+ {
+  "n": 8,
+  "url": "https://www.thehansindia.com/posts/index/Andhra-Pradesh/2019-02-10/Govt-sanctions-292-crore-to-extend-SS-Link-Canal/491663",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 916479,
+  "text": 6359
+ }
+]
