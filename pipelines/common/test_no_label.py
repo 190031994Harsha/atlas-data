@@ -127,3 +127,19 @@ def test_osm_file(tmp_path):
     assert got == {("n", 6): {"shop": "yes", "name": "Melon Shop"}, ("w", 3): {"building": "yes"},
                    ("w", 4): {"highway": "primary", "ref": "LM 1"}, ("w", 6): {"highway": "service", "name": "Outer Road"}}
     assert not leaks(dst)
+
+
+def test_homes_lose_their_names():
+    from pipelines.common.no_label import without_home_names as f
+    assert f({"building": "house", "name": "Lemon Nilayam", "addr:street": "Melon Road"}) == {"building": "house"}
+    assert f({"building": "yes", "name": "Lemon's House"}) == {"building": "yes"}
+    for tags in ({"building": "house", "tourism": "museum", "name": "Lemon Birthplace"}, {"building": "apartments", "name": "Lemon Towers"}, {"highway": "residential", "name": "Lemon's Home"},
+                 {"building": "school", "name": "Lemon School"}, {"amenity": "social_facility", "name": "Lemon Old Age Home"}, {"place": "village", "name": "Lemon"}):
+        assert f(tags) == tags
+
+
+def test_ship_names_in_any_capitals():
+    for name in ("INS Lemon", "INS LEMON", "Ins Lemon", "ins lemon"):
+        assert not R.name_ok(name) and R.clean({"highway": "bus_stop", "name": name}) is None and R.clean({"amenity": "bus_station", "name": name}) is None
+        assert R.clean({"highway": "residential", "name": name + " Road"})
+    assert R.name_ok("Insurance Office") and R.name_ok("Lemon Inspection Bungalow")

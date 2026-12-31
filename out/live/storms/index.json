@@ -1,0 +1,37 @@
+{
+ "storms": [
+  {
+   "id": "arnab-2026",
+   "name": {
+    "en": "Arnab"
+   },
+   "from": "2026-10-26T00:00:00Z",
+   "to": "2026-10-29T06:00:00Z",
+   "provisional": true
+  },
+  {
+   "id": "murasu-2026",
+   "name": {
+    "en": "Murasu"
+   },
+   "from": "2026-11-01T00:00:00Z",
+   "to": "2026-11-03T06:00:00Z",
+   "provisional": true
+  },
+  {
+   "id": "montha-2025",
+   "name": {
+    "en": "Montha",
+    "te": "మొంథా"
+   },
+   "from": "2025-10-25T00:00:00Z",
+   "to": "2025-10-30T00:00:00Z",
+   "provisional": false
+  }
+ ],
+ "sources": [
+  "src:ibtracs",
+  "src:gdacs",
+  "src:jtwc"
+ ]
+}

@@ -12,7 +12,7 @@ LIMIT of the Statistical Abstract 2024 (tables 4.6, 4.10, 4.12; total cropped ar
 import json, sys
 from pathlib import Path
 from farm_books import column, pages, table
-import handbook
+import farm_lines, handbook
 
 OUT = Path(__file__).resolve().parents[2] / "out"
 SAME = [502, 506, 510, 511, 519, 520, 521, 523, 743, 744, 746, 748, 749, 751, 754, 755]
@@ -36,7 +36,7 @@ NAMES = {"paddy": ("Paddy", "వరి"), "groundnut": ("Groundnut", "వేర�
 Y25 = ("June 2024 to May 2025", "జూన్ 2024 నుంచి మే 2025 వరకు")
 Y24 = ("2023-24", "2023-24")
 TWICE = ("Out of every 100 hectares sown in the year. A field sown twice counts twice.", "ఏడాదిలో సాగైన ప్రతి 100 హెక్టార్లలో. రెండు పంటలు వేసిన పొలం రెండుసార్లు లెక్కలోకి వస్తుంది.")
-OLD = (" The report uses the 26 old districts: 12 districts whose borders changed have no figure.", " నివేదికలో పాత 26 జిల్లాలే ఉన్నాయి: సరిహద్దులు మారిన 12 జిల్లాలకు అంకెలు లేవు.")
+OLD = (" The report uses the 26 old districts: 12 districts whose borders changed have no figure.", " నివేదికలో పాత 26 జిల్లాలే ఉన్నాయి: సరిహద్దులు మారిన 12 జిల్లాలకు లెక్కలు లేవు.")
 
 
 def districts(rep, ab):
@@ -63,7 +63,7 @@ def districts(rep, ab):
             assert c not in SAME and c
     print("rain: deviations and the sum of the four seasons compared with the printed year")
     animals, birds = column(a(252), "6.5", 5, 1), column(a(252), "6.5", 5, 4)
-    roads = column(a(346), "11.4", 5, 4)
+    column(a(346), "11.4", 5, 4)  # length of roads: only the check; the figures are in the main table (regroup.py)
     cols, metrics = {}, []
 
     def add(metric, get):
@@ -86,20 +86,18 @@ def districts(rep, ab):
         add(m(f"rain_{key}_normal", f"{en}: normal rain", f"{te} సాధారణ వర్షం", "mm", CROP, day, per, ("The usual rain of these months, as the state prints it.", "ఈ నెలల్లో సాధారణంగా కురిసే వర్షం (ప్రభుత్వ లెక్క).")),
             lambda c, i=i: round(rain[c][i + 1], 1))
         add(m(f"rain_{key}_change", f"{en}: more or less rain than normal", f"{te} వర్షం: సాధారణం కంటే ఎక్కువ లేదా తక్కువ", "%", CROP, day, per,
-              ("Minus means less rain than normal.", "మైనస్ అంటే సాధారణం కంటే తక్కువ.")), lambda c, i=i: round(rain[c][i + 2], 1))
+              ("Minus means less rain than normal.", "మైనస్ అంటే సాధారణం కంటే తక్కువ వర్షం.")), lambda c, i=i: round(rain[c][i + 2], 1))
     add(m("livestock_2019", "Farm animals", "పశువులు, గొర్రెలు, మేకలు", "animals", ABS, "2019", ("Livestock census 2019", "పశుగణన 2019"),
           ("Cattle, buffaloes, sheep, goats and other farm animals; no dogs, rabbits or poultry.", "ఆవులు, గేదెలు, గొర్రెలు, మేకలు మొదలైనవి; కుక్కలు, కుందేళ్లు, కోళ్లు లెక్కలో లేవు.")),
         lambda c: round(animals[c]))
     add(m("poultry_2019", "Poultry", "కోళ్లు, ఇతర పెంపుడు పక్షులు", "birds", ABS, "2019", ("Livestock census 2019", "పశుగణన 2019"), None), lambda c: round(birds[c]))
-    add(m("roads_length", "Length of all roads", "రోడ్ల మొత్తం పొడవు", "km", ABS, "2024-03-31", ("31 March 2024", "31 మార్చి 2024"),
-          ("National, state and village roads together.", "జాతీయ, రాష్ట్ర, పంచాయతీ రోడ్లు కలిపి."), group="services"), lambda c: round(roads[c]))
     codes = sorted(int(u["id"][2:]) for u in json.loads((OUT / "units/districts.json").read_text("utf-8"))["units"])
     keys = list(cols)
     return metrics, {"state": {"metrics": keys, "units": ["s:28"], "values": [[cols[k](0) for k in keys]]},
                      "district": {"metrics": keys, "units": [f"d:{c}" for c in codes], "values": [[cols[k](c) if c in SAME else None for k in keys] for c in codes]}}
 
 
-NOT_TRUSTED = {"YSRDistrict"}  # build.py drops this volume: rows of some tables are in a wrong order, which a sum cannot show
+NOT_TRUSTED = set()  # the crop table of YSR is sound: food + other crops = gross area in every mandal (farm_lines.py), though other tables of the volume are not
 OTHER_YEAR = {"Kakinada"}  # its crop table is the kharif season of 2024-25 (86,538 ha of paddy, the same as in the crop report), not the year 2023-24
 
 
@@ -115,13 +113,14 @@ def mandals(ab, path, metrics, matrix):
     units = json.loads((OUT / "units/mandals.json").read_text("utf-8"))["units"]
     name = {u["id"][2:]: u["name"]["en"] for u in units}; home = {u["id"][2:]: int(u["parent"][2:]) for u in units}
     got, city, joined, listed = {k: {} for k in book}, {k: {} for k in book}, {k: set() for k in book}, set()
-    no_share = set()
+    no_share, paddy_ok = set(), []
     size = lambda x: sum(x["mandals"].values()) + sum(x["city"].values())  # noqa: E731
     for vol, keys in json.loads(Path(path).read_text()).items():
         # Total cropped area: table 5.4 ("gross area sown") before table 5.2. Ananthapuramu prints the column of 5.2 against the wrong mandals and Manyam swaps
         # Kurupam and Palakonda there; the totals are the same, so no sum can show it. 5.4 is used if its total is that of 5.2 or of the abstract.
         old, g = keys.get("land_cropped"), keys.get("gross_54"); net, table_no = keys.get("land_net"), "5.2"
-        if g and g["whole"] and (old and old["whole"] and abs(size(g) - size(old)) <= 1 or abs(size(g) - book["cropped"][handbook.V2D[vol][0]]) <= 1):
+        if g and g["whole"] and (old and old["whole"] and abs(size(g) - size(old)) <= 1 or abs(size(g) - book["cropped"][handbook.V2D[vol][0]]) <= 1
+                               or vol in farm_lines.FIXED and abs(size(g) / book["cropped"][handbook.V2D[vol][0]] - 1) <= LIMIT):
             differ = [f"{name[c]} {old['mandals'][c]:.0f} -> {v:.0f}" for c, v in g["mandals"].items() if old and old["whole"] and c in old["mandals"] and old["mandals"][c] != v]
             print(f"cropped area {vol}: table 5.4, different from 5.2 in {len(differ)} mandals", "; ".join(differ))
             keys["land_cropped"], net, table_no = g, keys.get("net_54") or net, "5.4"
@@ -150,6 +149,7 @@ def mandals(ab, path, metrics, matrix):
             if not ok or t != book[k][d]:
                 print(f"mandals {vol} {k}: {len(x['mandals'])} mandals, sum {t:.0f}, abstract {book[k][d]:.0f}: {'used' if ok else 'NOT USED'}")
             if ok:
+                paddy_ok += [vol] if k == "paddy" else []
                 got[k].update(x["mandals"])
                 for label, v in x["city"].items():
                     n = label[5:].split("|")[0]
@@ -158,6 +158,7 @@ def mandals(ab, path, metrics, matrix):
                         got[k][fit[0]] = v; continue
                     city[k][d] = city[k].get(d, 0) + v  # a town that is two mandals today, or one printed figure for two mandals
                     joined[k] |= set(n.split("+")) if "+" in n else set()
+    Path(path).with_name("paddy_books.json").write_text(json.dumps(paddy_ok))  # for regroup.py: books whose paddy table may be used
     split = {c for c, n in name.items() if n in ("Adoni", "Y. Ramavaram")}; assert len(split) == 2
     new = {c for c in name if c not in listed}
 

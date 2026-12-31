@@ -11,7 +11,9 @@ BASE = "https://sachet.ndma.gov.in/cap_public_website/"
 CAP = "{urn:oasis:names:tc:emergency:cap:1.2}"
 SEVERITY = {"extreme": 3, "severe": 2, "moderate": 1, "minor": 1, "unknown": 1}
 EVENTS = {"lightning": "పిడుగులు", "thunderstorm": "ఉరుములతో కూడిన వర్షం", "heavy rain": "భారీ వర్షం", "very heavy rain": "అతి భారీ వర్షం", "rain": "వర్షం", "flood": "వరద",
-          "cyclone": "తుఫాను", "heat wave": "వడగాలులు", "heatwave": "వడగాలులు", "high waves": "ఎత్తైన అలలు", "strong wind": "బలమైన గాలులు", "fog": "పొగమంచు"}
+          "cyclone": "తుఫాను", "heat wave": "వడగాల్పులు", "heatwave": "వడగాల్పులు", "high waves": "ఎత్తైన అలలు", "strong wind": "బలమైన గాలులు", "fog": "పొగమంచు",
+          "tsunami": "సునామీ", "hailstorm": "వడగళ్ల వాన", "hail": "వడగళ్ల వాన", "cold wave": "చలిగాలులు", "flash flood": "ఆకస్మిక వరద", "storm surge": "ఉప్పెన", "gusty winds": "ఈదురు గాలులు",
+          "landslide": "కొండచరియలు విరిగిపడటం", "earthquake": "భూకంపం", "drought": "కరవు"}
 MAX_NEW = 25  # files opened in one run
 
 

@@ -58,6 +58,8 @@ OILS = [(n, re.compile(p, I)) for n, p in [("Indian Oil", r"indian ?oil|\biocl?\
 
 
 SPECIAL = re.compile(r"mental|psychiat|\bt\.?b\b|chest|fever|cancer|matern|children|\bmch\b|\bent\b|infectious|leprosy|victoria|\bvims\b", I)      # counted on their own in the official table
+# For one kind of patient or illness: never the "nearest government hospital" for everybody. It stays in the wider kind "any hospital", under a name that says what it is for.
+ONE_KIND = re.compile(r"matern|\bwom[ae]n|\bmother|\bchild|\bmch\b|paediat|pediat|\beyes?\b|ophthal|\bdent|\bent\b|mental|psychiat|\bt\.?b\b|tubercul|\bchest\b|lepro|cancer|oncolog|\bfever\b|infectious|ప్రసూతి|మాతా|శిశు|పిల్లల|క్షయ|కుష్ఠు|క్యాన్సర్|మానసిక", I)
 CLOSED = re.compile(r"\besi\b|\be\.s\.i|railway|\bport hosp|\bjail\b|prison|\bpolice\b|steel plant|\bntpc\b|dispensar", I)                                     # not open to everybody
 BAD_CARE = {"ophthalmology", "dentist", "dental", "dentistry", "orthodontics", "dermatology", "fertility", "physiotherapy", "ayurveda", "homeopathy", "unani", "siddha", "naturopathy", "veterinary", "optometry", "pharmacy", "diagnostic_radiology", "plastic_surgery", "trichology", "acupuncture", "laboratory", "pathology", "radiology"}
 
@@ -71,6 +73,7 @@ def care(text: str) -> set[str]:
     if NOT_CARE.search(text) or OTHER_CARE.search(text): return set()
     if CLOSED.search(text): return {"hospital"}
     if re.search(r"ground|campus|^old rims|\bunit\b|philadelphia|hostel", text, I): return set()
+    if ONE_KIND.search(text) and not PHC.search(CHC.sub(" ", text)): return {"hospital"}
     if CHC.search(text): return {"hospital", "health_centre", "care"}
     if SUB.search(text): return set()
     if PHC.search(text): return {"health_centre"}
@@ -88,7 +91,7 @@ def of_osm(t: dict) -> set[str]:
         s = {x.strip() for x in t.get("healthcare:speciality", "").split(";") if x.strip()}
         if s and s <= BAD_CARE: out = set()
         STAT["hospital in OpenStreetMap, state and rim"] += 1
-        if "hospital" in out and "care" not in out and GOV.search(n): out.add("government?")
+        if "hospital" in out and "care" not in out and GOV.search(n) and not ONE_KIND.search(n): out.add("government?")
         if t.get("emergency") == "yes" and "hospital" in out: out.add("hospital_emergency")
     elif a in ("clinic", "health_post", "doctors") or h in ("centre", "yes"):
         out = care(n)
@@ -150,7 +153,7 @@ def osm(src: Path, near) -> dict[str, list]:
                 e = brand("fuel" if k == "fuel" else "bank", " ".join([en, t.get("brand", ""), t.get("operator", "")])) or (en if k != "fuel" else ""); l = te if en == e else ""
             if HOLDER.search(e + " " + l) or k == "fuel" and not brand("fuel", e): e = l = ""
             if k.startswith("hospital") and not e and not l: STAT[f"{k}: left out, no name to show"] += 1; continue
-            rows[k].append([float(x), float(y), e, l, "src:osm", "care" if k == "hospital" and "care" in kinds else "gov" if k == "hospital" and GOV.search(n_all(t)) else flag("bank" if k == "atm" else k, en + " " + te, t)])
+            rows[k].append([float(x), float(y), e, l, "src:osm", "care" if k == "hospital" and "care" in kinds else "gov" if k == "hospital" and GOV.search(n_all(t)) and not ONE_KIND.search(n_all(t)) else flag("bank" if k == "atm" else k, en + " " + te, t)])
     return rows
 
 
@@ -231,6 +234,8 @@ def seats() -> list:
 SHORT = {"buci": "Buchireddypalem", "muncingput": "Munchingi Puttu", "ckpali": "Chennekothapalle", "jmadugu": "Jammalamadugu", "lrpali": "Lakkireddypalle", "pvpalem": "Pittalavanipalem", "ipalem": "Yerragondapalem", "rcodavaram": "Rampachodavaram", "rlikodur": "Koduru", "aruku": "Araku Valley", "skota": "Srungavarapukota", "citor": "Chittoor", "rajolu": "Razole"}      # as the directory writes them
 BIG = re.compile(r"general|\bggh|medical|\bsvims|\brims|king george|\bfever|matern|district", I)
 GENERAL = re.compile(r"\bggh\b|gov\w*\.? general hosp", I)
+# The directory gives this hospital of the old Krishna district a position in Vizianagaram, 270 km away; OpenStreetMap has it at its true place.
+MISPLACED = {("s_t_h", fold("Gudiwada"))}
 # Districts of today that the districts of the directory (before 2022) were divided into.
 OLD = {"Srikakulam": "519 743 521", "Vizianagaram": "521 743", "Vishakapatnam": "520 744 745", "East Godavari": "505 746 747 745 791", "West Godavari": "523 748 505 791", "Krishna": "510 749 748",
        "Guntur": "506 750 751", "Prakasam": "517 790 750 515", "Nellore": "515 752", "Chittoor": "503 752 753", "Cuddapah": "504 753 752", "Anantapur": "502 754", "Kurnool": "511 755"}
@@ -250,8 +255,10 @@ def directory(file: Path, near, src: Path) -> dict[str, list]:
         raw, k = r["Facility Name"].strip(), r["Facility Type"]
         me = fold(raw); me = fold(SHORT[me]) if me in SHORT else me
         text = f"{raw} {TYPES[k]}"
+        if (k, me) in MISPLACED: continue
         if not me or not RULES.name_ok(raw) or NOT_CARE.search(raw) or OTHER_CARE.search(raw) or CLOSED.search(raw): continue
-        kind = "health_centre" if k == "phc" else "care"
+        one = k != "phc" and bool(ONE_KIND.search(raw))
+        kind = "health_centre" if k == "phc" else "hospital" if one else "care"
         p = np.array([x * SHRINK * KM, y * KM])
         old = r["State Name"].endswith("Old"); ALL.append((kind, me, p))
         if old and any(like(me, m) and np.hypot(*(q - p)) < 40 for m, q in seen[k]): continue
@@ -259,6 +266,10 @@ def directory(file: Path, near, src: Path) -> dict[str, list]:
         far = [float(np.hypot(a - p[0], b - p[1])) for a, b, m in heads if m == me]
         if far and 20 < min(far) < 90: fine = False            # the name of a mandal or town, but the position is at another place of that name
         exact = min(len(re.sub(r"0{3,}\d$|9{3,}\d?$", "", v).rstrip("0").split(".")[-1]) for v in (r["Longitude"], r["Latitude"])) >= 2
+        if one:                                                # "MCH Adoni" stands beside "AH Adoni": taken for one place, it would hide the hospital for everybody
+            STAT["directory: for one kind of patient, only in any hospital"] += 1
+            if fine and exact: rows[kind].append(entry(k, raw, x, y))
+            continue
         if not fine or not exact:
             LOST.append((kind, me, p, k, raw, r["District Name"])); bad.append((k, raw, r["District Name"], "position not near a settlement of this name" if not fine else "position too rough")); STAT[f"directory: {k} left out, position in doubt"] += 1; continue
         seen[k].append((me, p))
@@ -274,6 +285,9 @@ def entry(k: str, raw: str, x: float, y: float, urban: str = "") -> list:
     plain = plain.title() if plain.isupper() or plain.islower() else plain
     sure = re.search(r"\bGGH\b|general hosp|\bRIMS\b|\bKing George|\bSVRR|medical college", raw, I)
     name = (re.sub(r"\s+TH\b|\bTH\s+(?=[A-Z])", " ", raw).strip() if sure else f"{TYPES[k]}, {plain}") if plain and not HOLDER.search(raw) else TYPES[k]
+    if k != "phc" and ONE_KIND.search(raw):
+        name, plain = raw, re.sub(r"\s+", " ", re.sub(r"\bMCH\b|\bTH\b", " ", plain, flags=I)).strip()
+        if re.search(r"\bMCH\b", raw, I): name = "Mother and child hospital" + (f", {plain}" if plain else "")
     kind = "health_centre" if k == "phc" else "care"
     return [x, y, name, "", "src:health-directory", "urban" if k == "phc" and re.search(r"\bu\.?p?h\.?c|urban|colony|ufwc|pp unit", raw, I) else "special" if kind == "care" and SPECIAL.search(raw) else ""]
 
@@ -315,7 +329,7 @@ def overture(file: Path, near) -> dict[str, list]:
         if c in ("bank_or_credit_union", "atm", "financial_service"):
             if s >= .6 and brand("bank", n) and not OV_OUT.search(n): k = "bank"
         elif c in ("hospital", "health_care", "specialized_health_care", "government_office"):
-            if s >= .6 and (GOV.search(n) or GOV_SURE.search(n) or CHC.search(n)) and "care" in care(n) | ({"care"} if GOV.search(n) and care(n) == {"hospital"} else set()): k = "government?"
+            if s >= .6 and not ONE_KIND.search(n) and (GOV.search(n) or GOV_SURE.search(n) or CHC.search(n)) and "care" in care(n) | ({"care"} if GOV.search(n) and care(n) == {"hospital"} else set()): k = "government?"
         elif c == "gas_station":
             if s >= .7 and brand("fuel", n): k = "fuel"
         elif c == "police_station":

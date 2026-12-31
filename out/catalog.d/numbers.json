@@ -11,6 +11,16 @@
   ]
  },
  {
+  "id": "stats-methods",
+  "type": "json",
+  "path": "data/stats/methods.json",
+  "attribution": "Written by Bharat Atlas",
+  "sources": [
+   "src:des-ddp-2025",
+   "src:census-2011"
+  ]
+ },
+ {
   "id": "stats-district",
   "type": "json",
   "path": "data/stats/matrix/district.json",

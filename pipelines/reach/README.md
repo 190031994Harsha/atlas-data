@@ -18,3 +18,11 @@ outline), with the straight way to the nearest road at 10 km/h. One search from 
 **Not in it:** waiting, traffic jams, rain, the way of an ambulance to the village.
 
 **Places** come from OpenStreetMap, PMGSY's facility list, the Health Centres Directory and Overture. Below half of the official number a kind is left out (high schools: 6,148 of 12,631).
+
+**For everybody, not for one kind of patient** (31 December 2026). `ONE_KIND` in `places.py`: hospitals for mothers and children, eyes, teeth, ENT, mental illness, TB, chest, leprosy, cancer or fever are no "government hospital" (`care`); they stay in "any hospital" under a name that says what they are.
+Dropped from `care`: Government Maternity Hospital in Tirupati, MCH Adoni, Government Fever Hospital in Guntur, and three maternity hospitals beyond the state line (Ballari, Raichur, Kothagudem). MCH Adoni had hidden the Area hospital of Adoni, which the directory lists at the same address; that one stands there now.
+Also dropped: "Area hospital, Gudiwada" at a position in Vizianagaram; it belongs to the old Krishna district and is in the list at its true place (`MISPLACED`).
+The check stays at 252 of 260: the three special ones in the state were never counted in it, Gudiwada went, Adoni came.
+
+`recount.py OLD NEW graph.npz` puts such a change into the published files: `places.py` before and after on the same inputs, new minutes only where the nearest place is gone or a new one is nearer. EXTRA then: `geocode_health_centre.csv` of github.com/arka1985/Healthcare_Facility as `health.csv`, the zips of the PMGSY copy, Overture release 2026-12-16.
+With the roads of 30 December the old list gave the published minutes for 16,706 of 16,746 rows; the other 40 keep their figures of 22 December.

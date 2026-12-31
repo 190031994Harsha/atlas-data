@@ -6,7 +6,10 @@
    Nothing is concluded from the name of a company.
 """
 import json, random, re, sys
+from collections import Counter
 from pathlib import Path
+
+from derive import EN, grouped, said
 
 HERE = Path(__file__).resolve().parent
 FIELD = {"Industries": "పరిశ్రమల రంగం", "NREDCAP": "పునరుత్పాదక ఇంధన రంగం", "Tourism": "పర్యాటక రంగం", "IT & Electronics": "ఐటీ, ఎలక్ట్రానిక్స్ రంగం", "Food Processing": "ఫుడ్ ప్రాసెసింగ్ రంగం",
@@ -46,6 +49,88 @@ def apply(items):
         if not n.get("te"):
             left.append(e)
     return left
+
+
+# --- texts ------------------------------------------------------------------------------------------------------------------------
+# data/texts_te.tsv (English, Telugu; sorted): the words of the entries, written one by one. RULES: sentences of one form. Compared with Indian grouping of the figures, so that 100,000 and 1,00,000 are one text.
+WIKI = (re.compile(r"\s*\(from Wikipedia, its own source not opened\)\.?$"), " (వికీపీడియా నుంచి; దాని మూల పత్రాన్ని చూడలేదు).")
+MONTH = {m: said(f"2000-{i + 1:02d}")[1].split()[1] for i, m in enumerate(EN)}
+NAMED = "(" + "|".join(EN) + r") (20\d\d)"
+RULES = [(re.compile(p + r"\.?"), te) for p, te in (  # one sentence form each, with figures, dates and names taken over as they are
+    (r"Contract awarded to (.+?)", lambda m: f"{m[1]} సంస్థకు కాంట్రాక్టు ఇచ్చారు"),
+    (r"Cost in the railway ministry's answer in the Lok Sabha of 30 December 2026, for ([\d,]+) km", lambda m: f"2026 డిసెంబర్ 30న లోక్‌సభలో రైల్వే శాఖ సమాధానంలోని వ్యయం, {m[1]} కిలోమీటర్లకు."),
+    (r"([\d.]+) percent", lambda m: f"{m[1]} శాతం."),
+    (r"About ([\d.]+) percent", lambda m: f"సుమారు {m[1]} శాతం."),
+    (r"([\d,.]+) acres", lambda m: f"{m[1]} ఎకరాలు."),
+    (r"([\d,.]+) metres", lambda m: f"{m[1]} మీటర్లు."),
+    (r"(?:₹|Rs )?([\d,.]+) crore(?: rupees)?", lambda m: f"₹{m[1]} కోట్లు."),
+    (rf"(?:₹|Rs )?([\d,.]+) crore(?: rupees)? \({NAMED}\)", lambda m: f"₹{m[1]} కోట్లు ({m[3]} {MONTH[m[2]]})."),
+    (r"A state review gives ([\d.]+) percent", lambda m: f"రాష్ట్ర సమీక్ష ప్రకారం {m[1]} శాతం."),
+    (r"Progress is reported as ([\d.]+) percent", lambda m: f"నివేదిక ప్రకారం పురోగతి {m[1]} శాతం."),
+    (rf"The Chief Minister names {NAMED} as the target", lambda m: f"లక్ష్యం {m[2]} {MONTH[m[1]]} అని ముఖ్యమంత్రి చెప్పారు."),
+    (rf"The deadline is reported as extended to {NAMED}", lambda m: f"గడువును {m[2]} {MONTH[m[1]]} వరకు పొడిగించినట్లు నివేదిక."))]
+
+
+def indian(text):
+    """150,000 -> 1,50,000"""
+    return re.sub(r"(?<![\d,.])\d{1,3}(?:,\d{3})+(?![\d,]*\d)", lambda m: grouped(int(m[0].replace(",", ""))), text)
+
+
+def texts(e, path=""):
+    """(path, {en, te?}) of every text of an entry."""
+    if isinstance(e, dict):
+        if isinstance(e.get("en"), str):
+            yield path, e
+        for k, v in e.items():
+            yield from texts(v, f"{path}.{k}" if path else k)
+    elif isinstance(e, list):
+        for v in e:
+            yield from texts(v, path)
+
+
+def telugu(en, known):
+    en = indian(en)
+    if en in known:
+        return known[en]
+    if WIKI[0].search(en):
+        head = WIKI[0].sub("", en)
+        te = telugu(head, known) or telugu(head + ".", known)
+        return te and te.rstrip(" .") + WIKI[1]
+    head = re.match(r"([\d,.]+): (?=\D)", en)
+    if head:  # a figure of the entry in front of its own note
+        te = telugu(en[head.end():], known)
+        return te and head[0] + te
+    for pattern, te in RULES:
+        m = pattern.fullmatch(en)
+        if m:
+            return te(m)
+    return None
+
+
+def words(items):
+    """Gives every text its Telugu where the table or a rule has it. Called before the entries are compared (a topic and a view may become one line of the history) and again at the end."""
+    known = {indian(en): te for en, te in table("texts_te.tsv")}
+    for e in items:
+        for _, t in texts(e):
+            if not t.get("te"):
+                te = telugu(t["en"], known)
+                if te:
+                    t["te"] = te
+
+
+def finish(items):
+    """The last step before writing."""
+    words(items)
+    for e in items:
+        for _, t in texts(e):
+            for k in ("en", "te"):
+                if t.get(k):
+                    t[k] = indian(t[k])
+        for f in e.get("facts") or []:
+            if f.get("method"):
+                f["method"] = indian(f["method"])
+    left = Counter(p for e in items for p, t in texts(e) if not t.get("te"))
+    print("texts without Telugu:", sum(left.values()), dict(left), "| in important projects:", sum(not t.get("te") for e in items if e.get("flag") for p, t in texts(e) if p != "pin"))
 
 
 if __name__ == "__main__":

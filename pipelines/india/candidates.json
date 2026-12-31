@@ -1,0 +1,587 @@
+[
+{
+"id": "hazratbal",
+"state": "s:1",
+"wiki": [
+"Hazratbal Shrine"
+],
+"commons": [
+"Hazratbal Shrine Srinagar"
+],
+"at": [
+74.8421,
+34.1289
+],
+"osm": "hazratbal",
+"radius": 150
+},
+{
+"id": "christ-church-shimla",
+"state": "s:2",
+"wiki": [
+"Christ Church, Shimla"
+],
+"commons": [
+"Christ Church Shimla"
+],
+"at": [
+77.1758,
+31.1043
+],
+"osm": "christ-church-shimla",
+"radius": 150
+},
+{
+"id": "golden-temple",
+"state": "s:3",
+"wiki": [
+"Golden Temple"
+],
+"commons": [
+"Golden Temple Amritsar Harmandir Sahib"
+],
+"at": [
+74.8765,
+31.62
+],
+"osm": "golden-temple",
+"radius": 150
+},
+{
+"id": "open-hand",
+"state": "s:4",
+"wiki": [
+"Open Hand Monument"
+],
+"commons": [
+"Open Hand Monument Chandigarh"
+],
+"at": [
+76.8074,
+30.7589
+],
+"osm": "open-hand",
+"radius": 150
+},
+{
+"id": "kedarnath",
+"state": "s:5",
+"wiki": [
+"Kedarnath Temple"
+],
+"commons": [
+"Kedarnath Temple"
+],
+"at": [
+79.0669,
+30.7352
+],
+"osm": "kedarnath",
+"radius": 150
+},
+{
+"id": "brahma-sarovar",
+"state": "s:6",
+"wiki": [
+"Brahma Sarovar",
+"Kurukshetra"
+],
+"commons": [
+"Krishna Arjuna chariot Kurukshetra",
+"Brahma Sarovar Kurukshetra"
+],
+"at": [
+76.83,
+29.962
+],
+"osm": "brahma-sarovar",
+"radius": 150,
+"files": [
+"File:Shri Krishna Chariot.jpg",
+"File:Shri Krishna Chariot Front view.jpg"
+]
+},
+{
+"id": "india-gate",
+"state": "s:7",
+"wiki": [
+"India Gate"
+],
+"commons": [
+"India Gate New Delhi"
+],
+"at": [
+77.2295,
+28.6129
+],
+"osm": "india-gate",
+"radius": 150
+},
+{
+"id": "hawa-mahal",
+"state": "s:8",
+"wiki": [
+"Hawa Mahal"
+],
+"commons": [
+"Hawa Mahal Jaipur facade"
+],
+"at": [
+75.8267,
+26.9239
+],
+"osm": "hawa-mahal",
+"radius": 150
+},
+{
+"id": "taj-mahal",
+"state": "s:9",
+"wiki": [
+"Taj Mahal"
+],
+"commons": [
+"Taj Mahal Agra"
+],
+"at": [
+78.0421,
+27.175
+],
+"osm": "taj-mahal",
+"radius": 150
+},
+{
+"id": "mahabodhi",
+"state": "s:10",
+"wiki": [
+"Mahabodhi Temple"
+],
+"commons": [
+"Mahabodhi Temple Bodh Gaya"
+],
+"at": [
+84.9911,
+24.696
+],
+"osm": "mahabodhi",
+"radius": 150
+},
+{
+"id": "buddha-park-ravangla",
+"state": "s:11",
+"wiki": [
+"Buddha Park of Ravangla",
+"Tathagata Tsal"
+],
+"commons": [
+"Buddha Park Ravangla Sikkim"
+],
+"at": [
+88.364,
+27.304
+],
+"osm": "buddha-park-ravangla",
+"radius": 150
+},
+{
+"id": "golden-pagoda-namsai",
+"state": "s:12",
+"wiki": [
+"Golden Pagoda, Namsai",
+"Kongmu Kham"
+],
+"commons": [
+"Golden Pagoda Namsai Kongmu Kham"
+],
+"at": [
+95.866,
+27.69
+],
+"osm": "golden-pagoda-namsai",
+"radius": 150
+},
+{
+"id": "kohima-cathedral",
+"state": "s:13",
+"wiki": [
+"Mary Help of Christians Cathedral, Kohima"
+],
+"commons": [
+"Kohima Cathedral"
+],
+"at": [
+94.1036,
+25.6605
+],
+"osm": "kohima-cathedral",
+"radius": 150
+},
+{
+"id": "kangla-gate",
+"state": "s:14",
+"wiki": [
+"Kangla Palace",
+"Kangla Sha"
+],
+"commons": [
+"Kangla Sha Imphal",
+"Kangla Gate Imphal"
+],
+"at": [
+93.943,
+24.808
+],
+"osm": "kangla-gate",
+"radius": 150,
+"files": [
+"File:Kangla dragons imphal.JPG",
+"File:Kanglasha at Kangla.jpg",
+"File:Kangla Manipur Palace.jpg",
+"File:Uttra Sanglen.JPG"
+]
+},
+{
+"id": "solomons-temple",
+"state": "s:15",
+"wiki": [
+"Solomon's Temple, Aizawl"
+],
+"commons": [
+"Solomon's Temple Aizawl"
+],
+"at": [
+92.7,
+23.756
+],
+"osm": "solomons-temple",
+"radius": 150
+},
+{
+"id": "ujjayanta-palace",
+"state": "s:16",
+"wiki": [
+"Ujjayanta Palace"
+],
+"commons": [
+"Ujjayanta Palace Agartala"
+],
+"at": [
+91.2826,
+23.8376
+],
+"osm": "ujjayanta-palace",
+"radius": 150
+},
+{
+"id": "root-bridge",
+"state": "s:17",
+"wiki": [
+"Living root bridge"
+],
+"commons": [
+"Double decker living root bridge Nongriat"
+],
+"at": [
+91.671,
+25.251
+],
+"osm": "root-bridge",
+"radius": 150
+},
+{
+"id": "kamakhya",
+"state": "s:18",
+"wiki": [
+"Kamakhya Temple"
+],
+"commons": [
+"Kamakhya Temple Guwahati"
+],
+"at": [
+91.7056,
+26.1664
+],
+"osm": "kamakhya",
+"radius": 150
+},
+{
+"id": "howrah-bridge",
+"state": "s:19",
+"wiki": [
+"Howrah Bridge"
+],
+"commons": [
+"Howrah Bridge Kolkata"
+],
+"at": [
+88.3468,
+22.5851
+],
+"osm": "howrah-bridge",
+"radius": 150
+},
+{
+"id": "baidyanath",
+"state": "s:20",
+"wiki": [
+"Baidyanath Temple"
+],
+"commons": [
+"Baidyanath Temple Deoghar"
+],
+"at": [
+86.7,
+24.4925
+],
+"osm": "baidyanath",
+"radius": 150
+},
+{
+"id": "konark",
+"state": "s:21",
+"wiki": [
+"Konark Sun Temple"
+],
+"commons": [
+"Konark Sun Temple"
+],
+"at": [
+86.0945,
+19.8876
+],
+"osm": "konark",
+"radius": 150
+},
+{
+"id": "bhoramdeo",
+"state": "s:22",
+"wiki": [
+"Bhoramdeo Temple",
+"Laxman Temple"
+],
+"commons": [
+"Bhoramdeo Temple"
+],
+"at": [
+81.148,
+22.114
+],
+"osm": "bhoramdeo",
+"radius": 150
+},
+{
+"id": "sanchi",
+"state": "s:23",
+"wiki": [
+"Sanchi",
+"Great Stupa at Sanchi"
+],
+"commons": [
+"Great Stupa Sanchi"
+],
+"at": [
+77.7396,
+23.4793
+],
+"osm": "sanchi",
+"radius": 150
+},
+{
+"id": "statue-of-unity",
+"state": "s:24",
+"wiki": [
+"Statue of Unity"
+],
+"commons": [
+"Statue of Unity Kevadia"
+],
+"at": [
+73.7191,
+21.838
+],
+"osm": "statue-of-unity",
+"radius": 150
+},
+{
+"id": "gateway-of-india",
+"state": "s:27",
+"wiki": [
+"Gateway of India"
+],
+"commons": [
+"Gateway of India Mumbai"
+],
+"at": [
+72.8347,
+18.922
+],
+"osm": "gateway-of-india",
+"radius": 150
+},
+{
+"id": "mysore-palace",
+"state": "s:29",
+"wiki": [
+"Mysore Palace"
+],
+"commons": [
+"Mysore Palace front"
+],
+"at": [
+76.6552,
+12.3052
+],
+"osm": "mysore-palace",
+"radius": 150
+},
+{
+"id": "bom-jesus",
+"state": "s:30",
+"wiki": [
+"Basilica of Bom Jesus"
+],
+"commons": [
+"Basilica of Bom Jesus Goa"
+],
+"at": [
+73.9116,
+15.5009
+],
+"osm": "bom-jesus",
+"radius": 150
+},
+{
+"id": "minicoy-lighthouse",
+"state": "s:31",
+"wiki": [
+"Minicoy Lighthouse",
+"Minicoy Island Lighthouse"
+],
+"commons": [
+"Minicoy lighthouse"
+],
+"at": [
+73.019,
+8.27
+],
+"osm": "minicoy-lighthouse",
+"radius": 150
+},
+{
+"id": "padmanabhaswamy",
+"state": "s:32",
+"wiki": [
+"Padmanabhaswamy Temple"
+],
+"commons": [
+"Padmanabhaswamy Temple Thiruvananthapuram gopuram"
+],
+"at": [
+76.9436,
+8.4828
+],
+"osm": "padmanabhaswamy",
+"radius": 150
+},
+{
+"id": "thanjavur",
+"state": "s:33",
+"wiki": [
+"Brihadisvara Temple, Thanjavur"
+],
+"commons": [
+"Brihadeeswarar Temple Thanjavur vimana"
+],
+"at": [
+79.1318,
+10.7828
+],
+"osm": "thanjavur",
+"radius": 150
+},
+{
+"id": "aayi-mandapam",
+"state": "s:34",
+"wiki": [
+"Aayi Mandapam",
+"Bharathi Park"
+],
+"commons": [
+"Aayi Mandapam Puducherry"
+],
+"at": [
+79.8349,
+11.9335
+],
+"osm": "aayi-mandapam",
+"radius": 150
+},
+{
+"id": "cellular-jail",
+"state": "s:35",
+"wiki": [
+"Cellular Jail"
+],
+"commons": [
+"Cellular Jail Port Blair"
+],
+"at": [
+92.748,
+11.6739
+],
+"osm": "cellular-jail",
+"radius": 150,
+"files": [
+"File:Cellular Jail, Port Blair.jpg",
+"File:Cellular Jail Entrance.jpg",
+"File:Cellular Jail.jpg"
+]
+},
+{
+"id": "charminar",
+"state": "s:36",
+"wiki": [
+"Charminar"
+],
+"commons": [
+"Charminar Hyderabad"
+],
+"at": [
+78.4747,
+17.3616
+],
+"osm": "charminar",
+"radius": 150
+},
+{
+"id": "shanti-stupa-leh",
+"state": "s:37",
+"wiki": [
+"Shanti Stupa, Ladakh"
+],
+"commons": [
+"Shanti Stupa Leh"
+],
+"at": [
+77.571,
+34.1735
+],
+"osm": "shanti-stupa-leh",
+"radius": 150
+},
+{
+"id": "st-pauls-diu",
+"state": "s:38",
+"wiki": [
+"St. Paul's Church, Diu"
+],
+"commons": [
+"St Paul's Church Diu"
+],
+"at": [
+70.9873,
+20.714
+],
+"osm": "st-pauls-diu",
+"radius": 150
+}
+]

@@ -8,4 +8,5 @@ The above copyright notice and this permission notice shall be included in all c
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
-This licence covers the programs only. Data files name their own licence in out/catalog.json and sources.csv.
+This licence covers the programs only. out/catalog.json names the sources of each data file; the licence of each source stands in sources.csv.
+The outline of India by the Survey of India (rules/india_outline.geojson, src:soi-outline) is free for individual, educational, research and website use, no commercial use. OpenStreetMap data and databases derived from it (src:osm) are under the ODbL 1.0.

@@ -58,18 +58,19 @@ def tiles_test(tmp: Path) -> None:
     good = {"attribution": "invented"}
     first = lambda z: sum(4 ** i for i in range(z))
     expect("tile numbers are read correctly", [pm.tile_xyz(first(1) + i) for i in range(4)] == [(1, 0, 0), (1, 0, 1), (1, 1, 1), (1, 1, 0)] and pm.tile_xyz(19078479) == (12, 3423, 1763))
-    bad = layer("pois", [({"name": "Lemon Army Camp", "kind": "attraction"}, 1), ({"name": "Lemon Petroleum Depot", "kind": "fuel"}, 1), ({"name": "Terminal of Lemon", "kind": "industrial"}, 1), ({"name": "Lemon Depot", "kind": "fuel"}, 1), ({"name": "Lemon LPG Limited", "kind": "industrial"}, 1), ({"name": "Lemon Shop"}, 1), ({"name": "Lemon's House"}, 1)]) + \
+    bad = layer("stops", [({"name": n, "kind": "bus_stop"}, 1) for n in ("INS LEMON", "Ins Lemon", "ins lemon")]) + layer("pois", [({"name": "Lemon Army Camp", "kind": "attraction"}, 1), ({"name": "Lemon Petroleum Depot", "kind": "fuel"}, 1), ({"name": "Terminal of Lemon", "kind": "industrial"}, 1), ({"name": "Lemon Depot", "kind": "fuel"}, 1), ({"name": "Lemon LPG Limited", "kind": "industrial"}, 1), ({"name": "Lemon Shop"}, 1), ({"name": "Lemon's House"}, 1)]) + \
         layer("roads", [({"name": "Old Cantonment Road", "kind": "minor_road"}, 2)]) + layer("places", [({"name": "Lemon Cantonment", "kind": "locality", "kind_detail": "town"}, 1)]) + \
         layer("landuse", [({"kind": "naval_base"}, 3)]) + layer("boundaries", [({"kind": "country"}, 2), ({"kind": "region"}, 2)])
     clean = layer("pois", [({"name": "Lemon Shop"}, 1), ({"name": "Lemon Military Hotel", "kind": "restaurant"}, 1), ({"name": "Lemon Bus Depot", "kind": "industrial"}, 1), ({"name": "Lemon cold storage", "kind": "industrial"}, 1),
                            ({"name": "Lemon Depot", "kind": "bus_station"}, 1), ({"name": "Lemon Oil Petrol Pump", "kind": "fuel"}, 1), ({"name": "Lemon Auto LPG", "kind": "fuel"}, 1)])
-    archive(tmp / "base.pmtiles", {first(z): (bad if z == 9 else clean) for z in range(16)}, (0, 15), good)
+    archive(tmp / "base.pmtiles", {first(z): (bad if z == 9 else clean) for z in range(15)}, (0, 14), good)
     archive(tmp / "buildings.pmtiles", {first(13): layer("b", [({"h": 60, "a": 80, "t": 1}, 3)]), first(14): layer("b", [({"h": 60, "a": 80, "t": 77}, 3)])}, (13, 14), good | {"made": "C:\\Users\\Lemon\\x"})
     archive(tmp / "people.pmtiles", {first(z): layer("d", [({"n": 1000}, 1), ({"n": 500}, 1)]) for z in range(3, 13)}, (3, 12), good)
     r = cc.Report("t"); check_tiles.check(tmp, True, 50, r, 2, people=3000); f = {(b, c): (a, n) for (a, b, c), n in r.rows.items()}
     get = lambda file, part: next(((a, n) for (b, c), (a, n) in f.items() if b == file and part in c), None)
-    expect("forbidden name is found once, false friends are left alone", get("base.pmtiles", "name of the forbidden group military") == ("stop", 1))
+    expect("forbidden name is found once, false friends are left alone", get("base.pmtiles", "layer pois: name of the forbidden group military") == ("stop", 1))
     expect("stores of fuel are found in any order of words and with the tag of a pump; pumps, bus depots and cold stores are left alone", get("base.pmtiles", "name of the forbidden group fuel_storage") == ("stop", 4))
+    expect("ship names are found in any capitals, on a bus stop too", get("base.pmtiles", "layer stops: name of the forbidden group military") == ("stop", 3))
     expect("home of a person", get("base.pmtiles", "home with the name") == ("small", 1))
     expect("forbidden kind", get("base.pmtiles", "forbidden kind") == ("stop", 1))
     expect("foreign border is a stop, state line is not", get("base.pmtiles", "border of a country") == ("stop", 1) and get("base.pmtiles", "border tag") == ("soon", 1))
@@ -84,6 +85,28 @@ def privacy_test() -> None:
     c = cc.personal("mail lemon.person@post.test, builder@bharatatlas.invalid, call 81234 56780 or +91-8123456780, not 98765 43210; n9876543210 80.9876543210 id=9876543210 \"o:n7012345678\" C:\\Users\\lemon\\x /home/user/atlas/ sk-ant-" + "a" * 24)
     expect("one address, two numbers, one path, one key; map ids are no telephone numbers", (c["e-mail address"], c["mobile number"], c["private path"], c["Anthropic key"]) == (1, 2, 1, 1))
     expect("account of the owner in the private repository is allowed only in docs/", check_privacy.level("name or account of the owner", True, "docs/x.md") is None and check_privacy.level("name or account of the owner", True, "app/x.ts") == "soon" and check_privacy.level("name or account of the owner", False, "x") == "stop")
+
+
+def exceptions_test() -> None:
+    """Every exception has a neighbour that must still be found."""
+    look = lambda name, t: check_privacy.look(t.encode(), name, None)
+    page, press = {"url": "https://office.gov.in/x", "kind": "official"}, {"url": "https://paper.test/x", "kind": "press"}
+    office = lambda ways, pages=(page,), i="lemon", **k: {"id": i, "pages": list(pages), "ways": [{"way": w, "value": v} for w, v in ways]} | k
+    listed, line = "pipelines/report/data/channels_2026-12-23.json", ("whatsapp", "8123456780")
+    f = lambda *o, name=listed: look(name, json.dumps({"channels": o}))
+    expect("complaint line of an office with its official page is left alone", not f(office([line, ("mail", "help@gov.in")])))
+    expect("the same line without an official page is found", f(office([line], [press])).get("mobile number") == 1)
+    expect("a page that only calls itself official does not help", f(office([line], [press | {"kind": "official"}])).get("mobile number") == 1)
+    expect("the same line once more in a note is found", f(office([line], note="ask 8123456780")).get("mobile number") == 1)
+    expect("a private number beside it is found", f(office([line], officer={"value": "7123456780"})).get("mobile number") == 1)
+    expect("the same record in another file is found", f(office([line]), name="out/report/other.json").get("mobile number") == 1)
+    expect("an address of another house and an address with first and last name are found", f(office([("mail", "lemon@post.test")])).get("e-mail address") == 1 and f(office([("mail", "lemon.person@office.gov.in")])).get("e-mail address") == 1)
+    expect("the one line known from the press: only for this office, this way and this file", not f(office([line], [press], "power-east")) and f(office([("call", line[1])], [press], "power-east")) != {} and f(office([line], [press], "power-west")) != {}
+           and f(office([line], [press], "power-east"), name="out/report/index.json") != {})
+    copy = "app/src/modules/report/offices.ts"
+    real = next(v for v in check_privacy.desk_values((cc.ROOT / listed).read_text("utf-8"), listed) if len(v) == 10)
+    expect("the app may repeat a listed line, nothing else, and nowhere else", not look(copy, f"value: '{real}'") and look(copy, f"value: '{real}', x: '8123456780'") == {"mobile number": 1} and look("app/src/x.ts", f"value: '{real}'") == {"mobile number": 1})
+    expect("the counted-up number is allowed in a test only, its neighbour nowhere", not look("pipelines/x/test_x.py", "call 91234 56789") and look("pipelines/x/x.py", "call 91234 56789") == {"mobile number": 1} and look("pipelines/x/test_x.py", "call 91234 56780") == {"mobile number": 1})
 
 
 def facts_test(tmp: Path) -> None:
@@ -106,6 +129,12 @@ def facts_test(tmp: Path) -> None:
       "progress": [{"date": "2026-10", "percent": 86, "source": "src:press"}], "money": [{"crore": 550, "what": "announced", "as_of": "2020", "source": "src:press"}, {"crore": 55000, "what": "revised", "as_of": "2026", "source": "src:press"}]})
     (out / "search").mkdir(); w("out/search/l.json", [["o:n1", "Lemon Naval Dockyard"], ["v:12", "Lemon Cantonment"], ["o:n5", "Lemon Cantonment"], {"id": "o:n2", "en": "Lemon Army Camp"}, {"id": "o:n3", "en": "Lemon Shop", "k": "shop"}])
     (out / "travel").mkdir(); w("out/travel/fuel.json", {"kind": "fuel", "items": [[80.1, 15.1, "Lemon Terminal"], [80.2, 15.1, "Lemon Oil Petrol Pump"], [80.3, 15.1, "Melon Oil Company Railfed Depot"]]})
+    w("out/stats/radar2.json", {"items": [{"name": "Lemon Satellite Radar"}, {"name": {"en": "Lemon Radar Station"}}, {"period": {"en": "Satellite radar station Lemon"}}, {"period": {"en": "Satellite radar, beside Lemon Radar"}}]})
+    dear = lambda i, spent: w(f"out/projects/item/{i[2:]}.json", {"id": i, "status": "construction", "money": [{"crore": 432.91, "what": "revised", "as_of": "2026", "source": "src:office"}, {"crore": spent, "what": "spent", "as_of": "2026", "source": "src:office"}]})
+    dear("p:thimmapuram-gurajanapalli-road", 481.36); dear("p:lemon-road", 481.36)
+    (out / "stats/extra").mkdir(); extra = {"metrics": [{"key": "h", "label": {"en": "Lemon satellite radar"}, "period": {"en": "Satellite radar, 2011 to 2015", "te": "ఉపగ్రహ రాడార్, 2011-2015"}, "method": "Height from satellite radar."},
+        {"key": "i", "label": {"en": "I"}, "period": {"en": "Satellite radar station of Lemon"}, "method": "Satellite radar, and the Lemon radar."}]}
+    w("out/stats/extra/finder.json", extra); w("out/stats/extra/other.json", extra)
     r = cc.Report("f"); check_facts.run(root, r); lines = [f"{a} {b} {c}" for a, b, c in r.rows]
     has = lambda *x: any(all(s in l for s in x) for l in lines)
     for what, parts in {"area of districts and state": ("district areas add up",), "districts do not add up to the state": ("population: districts add up to 280",), "share over 100 in the matrix": ("matrix/district", "outside 0 to 100"),
@@ -115,7 +144,11 @@ def facts_test(tmp: Path) -> None:
         "status in the future": ("status is dated",), "party name": ("political party",), "praise": ("word of praise",), "high confidence from the press": ("confidence is high",), "India cut short": ("stop", "parts of India")}.items():
         expect(what, has(*parts))
     expect("forbidden names in short fields and rows, but not the village", r.rows[("stop", "out/search/l.json", "name of the forbidden group military")] == 2)
+    expect("a name with the word, a station, and a second mention are still found", r.rows[("stop", "out/stats/radar2.json", "name of the forbidden group radar")] == 4)
+    expect("more spent than the cost: found, except where the paper was looked up", has("item/lemon-road.json", "more spent") and not has("thimmapuram", "more spent"))
     expect("stores of fuel in a list of one kind, but not the pump", r.rows[("stop", "out/travel/fuel.json", "name of the forbidden group fuel_storage")] == 2)
+    radar = lambda file: (r.rows[("stop", f"out/stats/extra/{file}.json", "name of the forbidden group radar")], r.rows[("soon", f"out/stats/extra/{file}.json", "text mentions the group radar: read by hand")])
+    expect("satellite radar as a method is left alone, a label, a station and a second mention are found, in another file everything", radar("finder") == (2, 1) and radar("other") == (4, 2))
     expect("a marked projection is no error", r.rows[("soon", "out/stats/unit/state/28.json", "date in the future, but neither planned nor marked as a projection")] == 1)
     expect("package 3 and 4 are not called the same", sum("project twice" in l for l in lines) == 1)
 
@@ -140,7 +173,7 @@ def cut_test(tmp: Path) -> None:
 if __name__ == "__main__":
     t = Path(tempfile.mkdtemp())
     try:
-        (t / "tiles").mkdir(); tiles_test(t / "tiles"); privacy_test(); facts_test(t); (t / "cut").mkdir(); cut_test(t / "cut")
+        (t / "tiles").mkdir(); tiles_test(t / "tiles"); privacy_test(); exceptions_test(); facts_test(t); (t / "cut").mkdir(); cut_test(t / "cut")
     finally:
         shutil.rmtree(t)
     print("RESULT:", f"{len(FAILED)} missed" if FAILED else "every planted error was found"); sys.exit(bool(FAILED))

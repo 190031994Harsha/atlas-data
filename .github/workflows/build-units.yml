@@ -1,12 +1,14 @@
 # Districts, mandals, villages, towns. Result: units.pmtiles in the release, small files on try/base-units.
 name: build-units
-on: { workflow_dispatch: {} }
+on:
+  workflow_dispatch: { inputs: { to: { description: "release that takes the file", type: string, default: tiles-next } } }
+  workflow_call: { inputs: { to: { type: string, default: tiles-next } } }
 permissions: { contents: write }
 jobs:
   units:
     runs-on: ubuntu-latest
     timeout-minutes: 45
-    env: { GH_TOKEN: "${{ github.token }}" }
+    env: { GH_TOKEN: "${{ github.token }}", TO: "${{ inputs.to || 'tiles-next' }}" }
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-python@v7
@@ -15,7 +17,7 @@ jobs:
       - name: Sources
         run: |
           mkdir -p work/lgd
-          gh release download tiles -p ap.osm.pbf -D work &
+          (gh release download "$TO" -p ap.osm.pbf -D work || gh release download tiles -p ap.osm.pbf -D work) &
           gh release download villages -R ramSeraph/indian_admin_boundaries -p LGD_Villages.parquet -D work &
           gh release download urban -R ramSeraph/indian_admin_boundaries -p SBM_ULBs.parquet -D work &
           for n in districts subdistricts villages urban_local_bodies statewise_ulbs_coverage; do gh release download lgd-latest -R ramSeraph/opendata -p "$n.08Dec2026.csv.7z" -D work/lgd; done
@@ -27,6 +29,6 @@ jobs:
         run: |
           tippecanoe -q -o work/units.pmtiles -Z4 -z13 -pf -pk -S 4 --no-simplification-of-shared-nodes --no-tiny-polygon-reduction --attribution '© OpenStreetMap; LGD' work/units-*.ndjson
           ls -la work/units.pmtiles; python -m pipelines.common.tiles_check work/units.pmtiles
-      - run: gh release upload tiles work/units.pmtiles --clobber
+      - run: gh release upload "$TO" work/units.pmtiles --clobber
       - if: always()
         run: cp -r out/units hand/; bash pipelines/common/handover.sh hand try/base-units

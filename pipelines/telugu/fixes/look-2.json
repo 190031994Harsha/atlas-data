@@ -1,0 +1,20 @@
+[
+ {
+  "id": "data:projects/data/te_lines.json#A total of 1.99 lakh acres is named, yet 97,120 acres bought plus 2,979 acres missing make only about 1.00 lakh acres.",
+  "was": "మొత్తం 1.99 లక్షల ఎకరాలు అని చెప్పారు. కానీ కొన్న 97,120 ఎకరాలు, ఇంకా కొనాల్సిన 2,979 ఎకరాలు కలిపితే సుమారు 1.00 లక్ష ఎకరాలే అవుతుంది.",
+  "te": "మొత్తం 1.99 లక్షల ఎకరాలు అని చెప్పారు. కానీ సేకరించిన 97,120 ఎకరాలు, ఇంకా సేకరించాల్సిన 2,979 ఎకరాలు కలిపితే సుమారు 1.00 లక్ష ఎకరాలే అవుతుంది.",
+  "why": "Polavaram card: land for a dam is acquired by the government (the same card says భూసేకరణ); 'కొన్న' tells a land owner it was a free sale. The English line says 'bought': please check it against the source too."
+ },
+ {
+  "id": "data:projects/data/te_lines.json#1.99 lakh acres are needed, of which 97 percent are bought.",
+  "was": "1.99 లక్షల ఎకరాలు కావాలి; అందులో 97 శాతం కొన్నారు.",
+  "te": "1.99 లక్షల ఎకరాలు కావాలి; అందులో 97 శాతం సేకరించారు.",
+  "why": "same as above"
+ },
+ {
+  "id": "data:projects/data/te_lines.json#The state's survey of 2024-25 reports 23% progress \"considering land acquisition and rehabilitation and resettlement\"; it does not explain the figure further.",
+  "was": "\"భూసేకరణ, పునరావాసం పరిగణనలోకి తీసుకుంటే\" 23% పురోగతి అని రాష్ట్ర 2024-25 సర్వే చెబుతోంది; ఆ అంకెకు అంతకంటే వివరణ ఇవ్వలేదు.",
+  "te": "\"భూసేకరణ, పునరావాసం పరిగణనలోకి తీసుకుంటే\" 23% పురోగతి అని రాష్ట్ర 2024-25 సర్వే చెబుతోంది; ఆ లెక్కకు అంతకంటే వివరణ ఇవ్వలేదు.",
+  "why": "అంకె is a digit; look-1 changed it in the app, this one is left in the data"
+ }
+]

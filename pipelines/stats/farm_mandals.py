@@ -1,6 +1,6 @@
 """Crop area by mandal 2023-24 from the District Handbooks 2024, with the reader and the sum check of handbook.py.
 
-python farm_mandals.py PARTS_FOLDER OUT.json      PARTS_FOLDER comes from farm_tables.py. OUT.json stays on the building machine.
+python farm_mandals.py PARTS_FOLDER OUT.json [FOLDER_WITH_PDFS]      PARTS_FOLDER comes from farm_tables.py. OUT.json stays on the building machine.
 """
 import json, sys
 from pathlib import Path
@@ -35,3 +35,21 @@ if __name__ == "__main__":
     names = out.with_name("subs.json")
     names.write_text(json.dumps({"subs": {u["id"][2:]: {"name": u["name"]["en"], "d": u["parent"][2:]} for u in units}}))
     handbook.main(parts, names, out)
+    if len(sys.argv) > 3:  # tables the ruled-table reader cannot name, and the scanned volume of Prakasam
+        import farm_lines, scan_grid
+        subs = json.loads(names.read_text())["subs"]; result = json.loads(out.read_text())
+        for vol, got in farm_lines.fixed(sys.argv[3], subs).items():
+            result.setdefault(vol, {}).update(got)
+        who = farm_lines.names("Prakasam", subs); own = {"Ongoie": "Ongole"}; got = {}
+        cell = lambda c: who(own.get(c, c))  # noqa: E731
+        for key, (page, j) in {"paddy": (94, 2), "maize": (94, 11), "chilli": (97, 5), "cotton": (98, 8), "groundnut": (98, 11), "food": (98, 5), "other": (101, 2), "gross_54": (101, 5), "net_54": (101, 8)}.items():
+            _, vals, total, bad = scan_grid.column(sys.argv[3], out.parent, page, j, cell)
+            ok = not bad and total is not None and abs(sum(vals.values()) - total) <= 1
+            print(f"scan Prakasam {key}: page {page}, {len(vals)} mandals, sum {sum(vals.values()):.0f}, printed {total}: {'ok' if ok else f'NOT USED {bad}'}")
+            if ok:
+                got[key] = {"pages": [page], "total": total, "mandals": {m: v for m, v in vals.items() if m[:5] != "city:"}, "city": {f"{m}|{m[5:]}": v for m, v in vals.items() if m[:5] == "city:"}, "whole": True}
+        f, o, g = ({**got[k]["mandals"], **got[k]["city"]} for k in ("food", "other", "gross_54"))
+        off = [m for m in g if abs(f[m] + o[m] - g[m]) > 1]; print(f"scan Prakasam: food + other crops = gross area in {len(g) - len(off)} of {len(g)} mandals", off)
+        got["hb_pop2011"] = {"mandals": dict.fromkeys(got["gross_54"]["mandals"], 0)}  # only the list of mandals of the book
+        result["Prakasam"] = {k: v for k, v in got.items() if k not in ("food", "other")}
+        out.write_text(json.dumps(result))

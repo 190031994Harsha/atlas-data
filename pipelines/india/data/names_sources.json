@@ -1,0 +1,22 @@
+[
+ {
+  "id": "src:in-natural-earth",
+  "title": "Natural Earth 1:10m, physical themes: river courses, lakes, elevation points",
+  "publisher": "Natural Earth",
+  "url": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/",
+  "licence": "public domain",
+  "terms_note": "Courses of rivers, lakes and peaks only; no border and no country file used",
+  "retrieved_at": "2026-12-31",
+  "publish": "data"
+ },
+ {
+  "id": "src:in-wikipedia-names",
+  "title": "Titles of articles on rivers, hills and lakes in the Telugu, Hindi and English Wikipedia",
+  "publisher": "Wikipedia contributors",
+  "url": "https://te.wikipedia.org",
+  "licence": "CC BY-SA 4.0",
+  "terms_note": "Names and heights only; no text copied",
+  "retrieved_at": "2026-12-31",
+  "publish": "data"
+ }
+]

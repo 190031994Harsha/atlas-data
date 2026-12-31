@@ -1,7 +1,7 @@
 """Second opinion for the 20 test routes from two public routers (fair use: one call every three seconds), and what they allow a browser to do."""
 import json, time, urllib.parse, urllib.request, urllib.error
 from pathlib import Path
-OUT = Path("work/out"); H = {"User-Agent": "bharat-atlas-travel/0.1", "X-Client-Id": "bharat-atlas"}
+OUT = Path("work/out"); H = {"User-Agent": "map-data-build/1.0", "X-Client-Id": "bharat-atlas"}
 V = "https://valhalla1.openstreetmap.de"
 
 

@@ -1,0 +1,19 @@
+# What buildings and grounds are for, from the cleaned OpenStreetMap extract. Written by the builder `near`.
+# gh workflow run build-civic.yml --ref main (after the merge); on a branch it is started through the placeholder spare-1.yml
+name: build-civic
+on: { workflow_dispatch: {} }
+permissions: { contents: write }
+env: { GH_TOKEN: "${{ github.token }}" }
+jobs:
+  civic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with: { python-version: "3.13" }
+      - run: pip install -q osmium tippecanoe shapely pyyaml pytest pmtiles mapbox-vector-tile && python -m pytest -q pipelines/civic
+      - run: gh release download tiles -p ap.osm.pbf -D work
+      - run: python -m pipelines.civic.civic work/ap.osm.pbf work/civic.pmtiles
+      - run: mkdir -p check && cp work/civic.pmtiles check/ && python tools/check_tiles.py check --full
+      - run: gh release upload tiles work/civic.pmtiles --clobber

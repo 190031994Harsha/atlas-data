@@ -18,7 +18,7 @@ CODE = json.load(open(Path(__file__).parent / "data/districts.json"))["code"]
 TE = {519: "శ్రీకాకుళం", 521: "విజయనగరం", 743: "పార్వతీపురం మన్యం", 745: "అల్లూరి సీతారామరాజు", 791: "పోలవరం", 520: "విశాఖపట్నం", 744: "అనకాపల్లి",
       746: "కాకినాడ", 747: "డా. బి.ఆర్. అంబేద్కర్ కోనసీమ", 505: "తూర్పు గోదావరి", 523: "పశ్చిమ గోదావరి", 748: "ఏలూరు", 510: "కృష్ణా", 749: "ఎన్టీఆర్",
       506: "గుంటూరు", 750: "బాపట్ల", 751: "పల్నాడు", 790: "మార్కాపురం", 517: "ప్రకాశం", 515: "శ్రీ పొట్టి శ్రీరాములు నెల్లూరు", 511: "కర్నూలు",
-      755: "నంద్యాల", 502: "అనంతపురం", 754: "శ్రీ సత్యసాయి", 504: "వైఎస్ఆర్ కడప", 753: "అన్నమయ్య", 503: "చిత్తూరు", 752: "తిరుపతి"}
+      755: "నంద్యాల", 502: "అనంతపురం", 754: "శ్రీ సత్యసాయి", 504: "వైఎస్సార్ కడప", 753: "అన్నమయ్య", 503: "చిత్తూరు", 752: "తిరుపతి"}
 SUBS = CEN["subs"]
 DIST = {str(c): n for n, c in CODE.items()}
 MND = defaultdict(list)
@@ -116,7 +116,7 @@ for m, how in state_of.items():
         for k, x in census_facts(mandal[m], urban[m]).items():
             put("mandal", m, k, x)
     elif how == "handbook only" or (how == "differs" and not any(x not in hb11 for ms in CEN["succ"].values() if m in ms for x in ms)):
-        put("mandal", m, "population_2011", hb11[m], note=("Printed in the District Handbook 2024", "జిల్లా హ్యాండ్‌బుక్ 2024లో ముద్రితం"))
+        put("mandal", m, "population_2011", hb11[m], note=("Printed in the District Handbook 2024", "జిల్లా హ్యాండ్‌బుక్ 2024లో అచ్చయినది"))
     if how in ("differs", "open", "handbook only"):
         log.append(f"census mandal {name} ({DIST[SUBS[m]['d']]}): {how}, sum of villages {mandal[m][K['TOT_P']]}, handbook {hb11.get(m)}")
 districts_2011 = {}
@@ -136,7 +136,8 @@ for d, ms in MND.items():
         if ds == {d}:
             urb += t["v"][K["TOT_P"]]
     urb += sum(v["v"][K["TOT_P"]] for v in CEN["villages"].values() if v["town"] and SUBS[v["m"]]["d"] == d)
-    missing = [SUBS[m]["name"] for m in ms if SUBS[m]["name"] in ("Chinturu", "Kunavaram", "Vararamachandrapuram", "Kukunoor", "Velairpadu", "Yetapaka")]
+    KHAMMAM = {"Kunavaram": "కూనవరం", "Chinturu": "చింతూరు", "Vararamachandrapuram": "వరరామచంద్రపురం", "Velairpadu": "వేలేరుపాడు", "Kukunoor": "కుక్కునూరు", "Yetapaka": "ఎటపాక"}
+    missing = [SUBS[m]["name"] for m in ms if SUBS[m]["name"] in KHAMMAM]
     districts_2011[d] = (tot, urb, missing)
 print("2011 population of the 28 districts", sum(t[0][K["TOT_P"]] for t in districts_2011.values()), "of", CEN["state13"], "in the 13 census files")
 extra = sum(hb11.get(m, 0) for m in SUBS if SUBS[m]["name"] in ("Chinturu", "Kunavaram", "Vararamachandrapuram", "Kukunoor", "Velairpadu", "Yetapaka"))
@@ -146,7 +147,7 @@ for d, (tot, urb, missing) in districts_2011.items():
     if missing:
         add_p = sum(hb11.get(m, 0) for m in MND[d] if SUBS[m]["name"] in missing)
         put("district", d, "population_2011", tot[K["TOT_P"]] + add_p, note=("With the mandals that were in Khammam district in 2011", "2011లో ఖమ్మం జిల్లాలో ఉన్న మండలాలతో కలిపి"))
-        n = ("Without " + ", ".join(missing) + ", which were in Khammam district in 2011", "2011లో ఖమ్మం జిల్లాలో ఉన్న మండలాలు లేకుండా")
+        n = ("Without " + ", ".join(missing) + ", which were in Khammam district in 2011", "2011లో ఖమ్మం జిల్లాలో ఉన్న మండలాలు లేకుండా: " + ", ".join(KHAMMAM[m] for m in missing))
     if missing and add_p > 0.1 * tot[K["TOT_P"]]:  # shares without so many people would mislead
         continue
     for k, x in census_facts(tot, urb).items():
@@ -338,7 +339,7 @@ for m in SUBS:
                 put("mandal", m, "irrigated_share", r, 1)
             else:
                 log.append(f"irrigated more than sown: {SUBS[m]['name']} {r:.0f}%")
-REGROUPED = ("Sum of today's mandals from the District Handbooks 2024", "జిల్లా హ్యాండ్‌బుక్‌లు 2024 నుండి నేటి మండలాల మొత్తం")
+REGROUPED = ("Sum of today's mandals from the District Handbooks 2024", "జిల్లా హ్యాండ్‌బుక్‌లు 2024 ప్రకారం నేటి మండలాల మొత్తం")
 DIRECT = ["bank_branches", "ration_cards", "pensions", "colleges_junior", "anganwadis", "health_centres", "bank_deposits", "power_per_person", "vehicles",
           "schools", "hospitals", "hospital_beds"]
 
@@ -380,7 +381,7 @@ for d in DIST:
 for u in rd("base_districts.json")["units"]:
     d = u["id"][2:]
     if "density" not in vals["district"][d]:
-        put("district", d, "density", vals["district"][d]["population"] / u["area_km2"], 0, note=("Area measured from the outline of the map", "విస్తీర్ణం పటం సరిహద్దు నుండి"))
+        put("district", d, "density", vals["district"][d]["population"] / u["area_km2"], 0, note=("Area measured from the outline of the map", "మ్యాప్‌లోని సరిహద్దును బట్టి కొలిచిన విస్తీర్ణం"))
         src_of["district", d, "density"] = "src:des-ddp-2025"
 S = {k: v[1] for k, v in ABS26.items()}
 for key in DIRECT:
@@ -452,7 +453,7 @@ for u in csv.DictReader(open(next((W / "l8").glob("urban_local_bodies.*.csv")), 
     if u["State Code"] == "28" and u["Census 2011 Code"] in CEN["towns"]:
         towns[u["Local Body Code"]] = u["Local Body Name (In English)"]
         for k, x in census_facts(CEN["towns"][u["Census 2011 Code"]]).items():
-            put("town", u["Local Body Code"], k, x, note=("Borders of the town in 2011, with its outgrowths", "2011 నాటి పట్టణ సరిహద్దులు"))
+            put("town", u["Local Body Code"], k, x, note=("Borders of the town in 2011, with its outgrowths", "2011 నాటి పట్టణ సరిహద్దులు, పట్టణాన్ని ఆనుకుని పెరిగిన ప్రాంతాలతో కలిపి"))
 NAME = lambda s: {"Ntr": "NTR", "Y.S.R. Kadapa": "YSR Kadapa"}.get(s, s)  # noqa: E731
 
 order = [m.key for m in METRICS]
@@ -566,7 +567,7 @@ for c in range(1, 39):
         f["s_population"] = int(a * 1000); f["s_population_change"] = round(100 * (b / a - 1), 1)
         ab = sum(p["projection_abstract"]["2026"] for p in parts)
         if abs(ab - a) > 2:
-            n["s_population"] = (f"Two official papers differ: the report of 2019 prints {a * 1000:,.0f}, the Statistical Abstract 2024 of Andhra Pradesh prints {ab * 1000:,.0f}.", "రెండు అధికారిక పత్రాల్లో సంఖ్యలు వేరుగా ఉన్నాయి.")
+            n["s_population"] = (f"Two official papers differ: the report of 2019 prints {a * 1000:,.0f}, the Statistical Abstract 2024 of Andhra Pradesh prints {ab * 1000:,.0f}.", f"రెండు అధికారిక పత్రాల్లో సంఖ్యలు వేరుగా ఉన్నాయి: 2019 నాటి నివేదికలో {a * 1000:,.0f}, ఆంధ్రప్రదేశ్ గణాంకాల పుస్తకం 2024లో {ab * 1000:,.0f}.")
     if all("pop" in p for p in parts):
         p = sum(q["pop"][0] for q in parts); f["s_population_2011"] = int(p); f["s_density_2011"] = round(p / sum(q["area"] for q in parts)) if c not in (1,) else None
         f["s_urban_2011"] = round(100 * sum(q["urban"][0] for q in parts) / p, 1)
@@ -576,7 +577,7 @@ for c in range(1, 39):
         if c == 1:
             for k in list(f):
                 if k.endswith("_2011"):
-                    n[k] = ("Census 2011 counted Jammu and Kashmir together with Ladakh", "2011లో జమ్మూ కాశ్మీర్, లడఖ్ కలిపి లెక్కించారు")
+                    n[k] = ("Census 2011 counted Jammu and Kashmir together with Ladakh", "2011 జనాభా లెక్కల్లో జమ్మూ కాశ్మీర్‌ను, లడఖ్‌ను కలిపి లెక్కించారు")
     if x.get("imr") is not None:
         f["s_infant_deaths"] = x["imr"]
     if "2024-25" in x.get("income", {}):
@@ -624,7 +625,7 @@ for m in METRICS + STATE:
     rows.append(r)
 for no, (key, en, te, better) in HEALTH.items():
     rows.append({"key": key, "label": {"en": en, "te": te}, "unit": "%", "group": "health", "levels": [], "as_of": "2024", "source": NFHS, "better": better, "format": "0.0", "kind": "official",
-                 "period": {"en": "Health survey 2023-24, 13 old districts", "te": "ఆరోగ్య సర్వే 2023-24, 13 పాత జిల్లాలు"}})
+                 "period": {"en": "Health survey 2023-24, 13 old districts", "te": "ఆరోగ్య సర్వే 2023-24, పాత 13 జిల్లాలు"}})
 (OUT / "metrics.json").write_text(FMT(rows), encoding="utf-8")
 Path(W / "build.log").write_text("\n".join(log))
 if PEOPLE:
@@ -637,5 +638,5 @@ if PEOPLE:
     (OUT / "years/mandal.json").write_text(FMT({"years": [int(y) for y in ys], "units": ["m:" + m for m in mm], "values": [[round(PEOPLE["ghsl"][y][m], -2) for y in ys] for m in mm], **how}), encoding="utf-8")
     (OUT / "years/state.json").write_text(FMT({"years": [2011, 2016, 2021, 2026, 2031, 2036], "units": [f"s:{c}" for c in SK if "projection" in ST[str(c)]],
         "values": [[int(ST[str(c)]["projection"][str(y)] * 1000) for y in (2011, 2016, 2021, 2026, 2031, 2036)] for c in SK if "projection" in ST[str(c)]],
-        "source": "src:projection-2036", "kind": "official", "note": {"en": "Projection of 2019, 1 July of each year", "te": "2019 నాటి అంచనా, ప్రతి సంవత్సరం జూలై 1"}}), encoding="utf-8")
+        "source": "src:projection-2036", "kind": "official", "note": {"en": "Projection of 2019, 1 July of each year", "te": "2019లో వేసిన అంచనా, ప్రతి సంవత్సరం జూలై 1కి"}}), encoding="utf-8")
 print(len(rows), "metrics;", len(log), "remarks in build.log")

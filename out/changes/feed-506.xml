@@ -2,12 +2,132 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
  <id>urn:bharat-atlas:changes:506</id>
  <title>Bharat Atlas: what changed, Guntur | భారత్ అట్లాస్: ఏం మారింది, గుంటూరు</title>
- <updated>2026-12-23T00:00:00+05:30</updated>
+ <updated>2026-12-31T00:00:00+05:30</updated>
  <author>
   <name>Bharat Atlas</name>
  </author>
  <link rel="self" type="application/atom+xml" href="feed-506.xml" />
  <link rel="alternate" type="text/html" href="../../#s=d:506" />
+ <entry>
+  <id>urn:bharat-atlas:change:amaravati-sangamam-sakhamuru:status:2026-12-31</id>
+  <title>Amaravati Sangamam (state library, auditorium and institute), Sakhamuru: approved → preparation | అమరావతి సంగమం (రాష్ట్ర గ్రంథాలయం, ఆడిటోరియం, ఇన్‌స్టిట్యూట్), శాఖమూరు: ఆమోదించారు → సన్నాహాలు</title>
+  <updated>2026-12-31T00:00:00+05:30</updated>
+  <category term="status" />
+  <link rel="alternate" type="text/html" href="../../#s=p:amaravati-sangamam-sakhamuru" />
+  <link rel="via" href="https://propnewstime.com/latestnewsstories/NDIzMjc=/agicl-hands-over-inr-597-74-crore-amaravati-sangamam-project-to-kpc-projects" title="PropNewsTime, 10 December 2026" />
+  <content type="text">December 2026: approved → preparation. Compared with December 2026. Source: PropNewsTime, 10 December 2026, PropNewsTime.
+2026 డిసెంబర్: ఆమోదించారు → సన్నాహాలు. పోల్చినది: 2026 డిసెంబర్. ఆధారం: PropNewsTime, 10 December 2026, PropNewsTime.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:bits-pilani-amaravati:status:2026-12-31</id>
+  <title>BITS Pilani campus, Amaravati: announced → preparation | BITS Pilani క్యాంపస్, అమరావతి: ప్రకటించారు → సన్నాహాలు</title>
+  <updated>2026-12-31T00:00:00+05:30</updated>
+  <category term="status" />
+  <link rel="alternate" type="text/html" href="../../#s=p:bits-pilani-amaravati" />
+  <link rel="via" href="https://digitallearning.eletsonline.com/2026/12/bits-pilani-amaravati-ai-campus/" title="digitalLEARNING (Elets), 29 December 2026" />
+  <content type="text">December 2026: announced → preparation. Compared with December 2026. Source: digitalLEARNING (Elets), 29 December 2026, digitalLEARNING (Elets).
+2026 డిసెంబర్: ప్రకటించారు → సన్నాహాలు. పోల్చినది: 2026 డిసెంబర్. ఆధారం: digitalLEARNING (Elets), 29 December 2026, digitalLEARNING (Elets).</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:amaravati-data-centre-20mw:added:2026-12-31</id>
+  <title>Data centre of 20 MW, Amaravati: added to the atlas | 20 మెగావాట్ల డేటా సెంటర్, అమరావతి: అట్లాస్‌లో చేర్చాం</title>
+  <updated>2026-12-31T00:00:00+05:30</updated>
+  <category term="added" />
+  <link rel="alternate" type="text/html" href="../../#s=p:amaravati-data-centre-20mw" />
+  <link rel="via" href="https://www.deccanchronicle.com/southern-states/andhra-pradesh/apcrda-clears-rs-1205-cr-quantum-valley-towers-ropeway-projects-for-amaravati-1976667" title="Deccan Chronicle, 5 August 2026" />
+  <content type="text">August 2026: added to the atlas. Compared with December 2026. Source: Deccan Chronicle, 5 August 2026, Deccan Chronicle.
+2026 ఆగస్టు: అట్లాస్‌లో చేర్చాం. పోల్చినది: 2026 డిసెంబర్. ఆధారం: Deccan Chronicle, 5 August 2026, Deccan Chronicle.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:amaravati-flood-reservoirs:added:2026-12-31</id>
+  <title>Flood reservoirs Neerukonda, Krishnayapalem and Sakhamuru, Amaravati: added to the atlas | నీరుకొండ, కృష్ణాయపాలెం, శాఖమూరు వరద జలాశయాలు, అమరావతి: అట్లాస్‌లో చేర్చాం</title>
+  <updated>2026-12-31T00:00:00+05:30</updated>
+  <category term="added" />
+  <link rel="alternate" type="text/html" href="../../#s=p:amaravati-flood-reservoirs" />
+  <link rel="via" href="https://telugu.oneindia.com/news/andhra-pradesh/neerukonda-reservoir-amaravati-nears-completion-set-to-become-major-water-hub-for-amaravati-515779.html" title="Oneindia Telugu, 20 November 2026" />
+  <content type="text">November 2026: added to the atlas. Compared with December 2026. Source: Oneindia Telugu, 20 November 2026, Oneindia Telugu.
+2026 నవంబర్: అట్లాస్‌లో చేర్చాం. పోల్చినది: 2026 డిసెంబర్. ఆధారం: Oneindia Telugu, 20 November 2026, Oneindia Telugu.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:amaravati-inner-ring-road:added:2026-12-31</id>
+  <title>Amaravati Inner Ring Road: added to the atlas | అమరావతి ఇన్నర్ రింగ్ రోడ్: అట్లాస్‌లో చేర్చాం</title>
+  <updated>2026-12-31T00:00:00+05:30</updated>
+  <category term="added" />
+  <link rel="alternate" type="text/html" href="../../#s=p:amaravati-inner-ring-road" />
+  <link rel="via" href="https://www.thehansindia.com/andhra-pradesh/palnadu-collector-reviews-land-pooling-1153147" title="The Hans India, 19 December 2026" />
+  <content type="text">December 2026: added to the atlas. Compared with December 2026. Source: The Hans India, 19 December 2026, The Hans India.
+2026 డిసెంబర్: అట్లాస్‌లో చేర్చాం. పోల్చినది: 2026 డిసెంబర్. ఆధారం: The Hans India, 19 December 2026, The Hans India.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:amaravati-international-airport:added:2026-12-31</id>
+  <title>Amaravati international airport (proposal): added to the atlas | అమరావతి అంతర్జాతీయ విమానాశ్రయం (ప్రతిపాదన): అట్లాస్‌లో చేర్చాం</title>
+  <updated>2026-12-31T00:00:00+05:30</updated>
+  <category term="added" />
+  <link rel="alternate" type="text/html" href="../../#s=p:amaravati-international-airport" />
+  <link rel="via" href="https://en.wikipedia.org/wiki/Amaravati_International_Airport" title="Wikipedia, 2026" />
+  <content type="text">August 2026: added to the atlas. Compared with December 2026. Source: Wikipedia, 2026, Wikipedia.
+2026 ఆగస్టు: అట్లాస్‌లో చేర్చాం. పోల్చినది: 2026 డిసెంబర్. ఆధారం: Wikipedia, 2026, Wikipedia.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:amaravati-trunk-roads-layouts:added:2026-12-31</id>
+  <title>Trunk roads and plot layouts of Amaravati: added to the atlas | ట్రంక్ రోడ్లు, లేఅవుట్ రోడ్లు: అట్లాస్‌లో చేర్చాం</title>
+  <updated>2026-12-31T00:00:00+05:30</updated>
+  <category term="added" />
+  <link rel="alternate" type="text/html" href="../../#s=p:amaravati-trunk-roads-layouts" />
+  <link rel="via" href="https://www.andhrajyothy.com/2026/andhra-pradesh/krishna/amaravati-infrastructure-development-2028-vvnp-1586540.html" title="Andhra Jyothy, 17 December 2026" />
+  <content type="text">December 2026: added to the atlas. Compared with December 2026. Source: Andhra Jyothy, 17 December 2026, Andhra Jyothy.
+2026 డిసెంబర్: అట్లాస్‌లో చేర్చాం. పోల్చినది: 2026 డిసెంబర్. ఆధారం: Andhra Jyothy, 17 December 2026, Andhra Jyothy.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:green-hydrogen-live-laboratory-amaravati:added:2026-12-31</id>
+  <title>Green hydrogen laboratory, Amaravati: added to the atlas | గ్రీన్ హైడ్రోజన్ ప్రయోగశాల, అమరావతి: అట్లాస్‌లో చేర్చాం</title>
+  <updated>2026-12-31T00:00:00+05:30</updated>
+  <category term="added" />
+  <link rel="alternate" type="text/html" href="../../#s=p:green-hydrogen-live-laboratory-amaravati" />
+  <link rel="via" href="https://kashmirdespatch.com/andhra-pradesh-poised-to-emerge-as-a-major-green-hydrogen-hub-union-minister-pralhad-joshi/" title="Kashmir Despatch, 17 December 2026" />
+  <content type="text">December 2026: added to the atlas. Compared with December 2026. Source: Kashmir Despatch, 17 December 2026, Kashmir Despatch.
+2026 డిసెంబర్: అట్లాస్‌లో చేర్చాం. పోల్చినది: 2026 డిసెంబర్. ఆధారం: Kashmir Despatch, 17 December 2026, Kashmir Despatch.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:guntur-regional-library:added:2026-12-31</id>
+  <title>Government Regional Library, Guntur, new building: added to the atlas | ప్రభుత్వ ప్రాంతీయ గ్రంథాలయం కొత్త భవనం, గుంటూరు: అట్లాస్‌లో చేర్చాం</title>
+  <updated>2026-12-31T00:00:00+05:30</updated>
+  <category term="added" />
+  <link rel="alternate" type="text/html" href="../../#s=p:guntur-regional-library" />
+  <link rel="via" href="https://newsonair.gov.in/dr-pemmasani-chandrasekhar-announces-new-%E2%82%B920-crore-library-building-in-guntur/" title="News On AIR (All India Radio), 16 August 2026" />
+  <content type="text">August 2026: added to the atlas. Compared with December 2026. Source: News On AIR (All India Radio), 16 August 2026, News On AIR (All India Radio).
+2026 ఆగస్టు: అట్లాస్‌లో చేర్చాం. పోల్చినది: 2026 డిసెంబర్. ఆధారం: News On AIR (All India Radio), 16 August 2026, News On AIR (All India Radio).</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:lv-prasad-eye-institute-amaravati:added:2026-12-31</id>
+  <title>LV Prasad Eye Institute, Amaravati: added to the atlas | ఎల్వీ ప్రసాద్ నేత్ర వైద్య సంస్థ, అమరావతి: అట్లాస్‌లో చేర్చాం</title>
+  <updated>2026-12-31T00:00:00+05:30</updated>
+  <category term="added" />
+  <link rel="alternate" type="text/html" href="../../#s=p:lv-prasad-eye-institute-amaravati" />
+  <link rel="via" href="https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/amaravati-to-become-destination-for-world-class-living-standards-and-research-ap-cm-naidu-1989939" title="Deccan Chronicle, 23 September 2026" />
+  <content type="text">September 2026: added to the atlas. Compared with December 2026. Source: Deccan Chronicle, 23 September 2026, Deccan Chronicle.
+2026 సెప్టెంబర్: అట్లాస్‌లో చేర్చాం. పోల్చినది: 2026 డిసెంబర్. ఆధారం: Deccan Chronicle, 23 September 2026, Deccan Chronicle.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:nielit-quantum-ai-campus-nidamarru:added:2026-12-31</id>
+  <title>NIELIT quantum and AI campus, Amaravati: added to the atlas | NIELIT క్వాంటమ్, ఏఐ క్యాంపస్, అమరావతి: అట్లాస్‌లో చేర్చాం</title>
+  <updated>2026-12-31T00:00:00+05:30</updated>
+  <category term="added" />
+  <link rel="alternate" type="text/html" href="../../#s=p:nielit-quantum-ai-campus-nidamarru" />
+  <link rel="via" href="https://www.etvbharat.com/en/technology/amaravatis-quantum-ambition-indigenous-chip-global-exports-and-120-qubit-computer-planned-for-february-3-enn26122103040" title="ETV Bharat, 21 December 2026" />
+  <content type="text">December 2026: added to the atlas. Compared with December 2026. Source: ETV Bharat, 21 December 2026, ETV Bharat.
+2026 డిసెంబర్: అట్లాస్‌లో చేర్చాం. పోల్చినది: 2026 డిసెంబర్. ఆధారం: ETV Bharat, 21 December 2026, ETV Bharat.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:guntur-bibinagar-doubling:moved_on:2026-11</id>
+  <title>Guntur to Bibinagar: second track, 248 km: work 12% → 13% | గుంటూరు–బీబీనగర్ రెండో రైలు మార్గం, 248 కి.మీ.: పని 12% → 13%</title>
+  <updated>2026-12-31T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:guntur-bibinagar-doubling" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1798453252625_e4d97d93-5696-4bfc-8955-3a3ba97a9304_FlashReport_November_2026.pdf" title="Flash report on central sector projects, November 2026" />
+  <content type="text">November 2026: work 12% → 13%. Compared with October 2026. Source: Flash report on central sector projects, November 2026, Ministry of Statistics and Programme Implementation.
+2026 నవంబర్: పని 12% → 13%. పోల్చినది: అక్టోబర్ 2026. ఆధారం: Flash report on central sector projects, November 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
  <entry>
   <id>urn:bharat-atlas:change:guntur-bibinagar-doubling:moved_on:2026-10</id>
   <title>Guntur to Bibinagar: second track, 248 km: work 0% → 12% | గుంటూరు–బీబీనగర్ రెండో రైలు మార్గం, 248 కి.మీ.: పని 0% → 12%</title>
@@ -16,17 +136,17 @@
   <link rel="alternate" type="text/html" href="../../#s=p:guntur-bibinagar-doubling" />
   <link rel="via" href="https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf" title="Flash report on central sector projects, October 2026" />
   <content type="text">October 2026: work 0% → 12%. Compared with September 2026. Source: Flash report on central sector projects, October 2026, Ministry of Statistics and Programme Implementation.
-2026 అక్టోబర్: పని 0% → 12%. పోల్చినది: 2026 సెప్టెంబర్. మూలం: Flash report on central sector projects, October 2026, Ministry of Statistics and Programme Implementation.</content>
+అక్టోబర్ 2026: పని 0% → 12%. 2026 సెప్టెంబర్ నాటి వివరాలతో పోల్చాం. ఆధారం: Flash report on central sector projects, October 2026, Ministry of Statistics and Programme Implementation.</content>
  </entry>
  <entry>
   <id>urn:bharat-atlas:change:guntakal-guntur-doubling:cost_changed:2026-09</id>
-  <title>Guntakal to Guntur: second track, 401 km: cost in the report changed from ₹4,295 crore to ₹4,770.67 crore | గుంతకల్లు–గుంటూరు రెండో రైలు మార్గం, 401 కి.మీ.: నివేదికలో వ్యయం ₹4,295 కోట్ల నుంచి ₹4,770.67 కోట్లకు మారింది</title>
+  <title>Guntakal to Guntur: second track, 401 km: cost in the report changed from ₹4,295 crore to ₹4,770.67 crore | గుంతకల్లు–గుంటూరు రెండో రైలు మార్గం, 401 కి.మీ.: నివేదికలో అంచనా వ్యయం ₹4,295 కోట్ల నుంచి ₹4,770.67 కోట్లకు మారింది</title>
   <updated>2026-12-23T00:00:00+05:30</updated>
   <category term="cost_changed" />
   <link rel="alternate" type="text/html" href="../../#s=p:guntakal-guntur-doubling" />
   <link rel="via" href="https://paimana-proj.mospi.gov.in/ReportPage/ViewPdf?id=1324&amp;path=Content%5CArchiveReport%5Cflash%5C2026-27/FlashReport_September_2026.pdf" title="Flash report on central sector projects, September 2026" />
   <content type="text">September 2026: cost in the report changed from ₹4,295 crore to ₹4,770.67 crore. Compared with June 2026. Source: Flash report on central sector projects, September 2026, Ministry of Statistics and Programme Implementation.
-2026 సెప్టెంబర్: నివేదికలో వ్యయం ₹4,295 కోట్ల నుంచి ₹4,770.67 కోట్లకు మారింది. పోల్చినది: 2026 జూన్. మూలం: Flash report on central sector projects, September 2026, Ministry of Statistics and Programme Implementation.</content>
+2026 సెప్టెంబర్: నివేదికలో అంచనా వ్యయం ₹4,295 కోట్ల నుంచి ₹4,770.67 కోట్లకు మారింది. 2026 జూన్ నాటి వివరాలతో పోల్చాం. ఆధారం: Flash report on central sector projects, September 2026, Ministry of Statistics and Programme Implementation.</content>
  </entry>
  <entry>
   <id>urn:bharat-atlas:change:guntur-bibinagar-doubling:restated:2026-09</id>
@@ -36,7 +156,7 @@
   <link rel="alternate" type="text/html" href="../../#s=p:guntur-bibinagar-doubling" />
   <link rel="via" href="https://paimana-proj.mospi.gov.in/ReportPage/ViewPdf?id=1324&amp;path=Content%5CArchiveReport%5Cflash%5C2026-27/FlashReport_September_2026.pdf" title="Flash report on central sector projects, September 2026" />
   <content type="text">September 2026: figure restated in the report, 2.6% → 0%. Compared with June 2026. Source: Flash report on central sector projects, September 2026, Ministry of Statistics and Programme Implementation.
-2026 సెప్టెంబర్: నివేదికలో పని శాతాన్ని సవరించారు, 2.6% → 0%. పోల్చినది: 2026 జూన్. మూలం: Flash report on central sector projects, September 2026, Ministry of Statistics and Programme Implementation.</content>
+2026 సెప్టెంబర్: నివేదికలో పని శాతాన్ని సవరించారు, 2.6% → 0%. 2026 జూన్ నాటి వివరాలతో పోల్చాం. ఆధారం: Flash report on central sector projects, September 2026, Ministry of Statistics and Programme Implementation.</content>
  </entry>
  <entry>
   <id>urn:bharat-atlas:change:guntakal-guntur-doubling:moved_on:2026-05</id>
@@ -46,7 +166,7 @@
   <link rel="alternate" type="text/html" href="../../#s=p:guntakal-guntur-doubling" />
   <link rel="via" href="https://paimana-proj.mospi.gov.in/ReportPage/ViewPdf?id=1320&amp;path=Content%5CArchiveReport%5Cflash%5C2026-27/FlashReport_May2026.pdf" title="Flash report on central sector projects, May 2026" />
   <content type="text">May 2026: work 94.01% → 94.05%. Compared with April 2026. Source: Flash report on central sector projects, May 2026, Ministry of Statistics and Programme Implementation.
-2026 మే: పని 94.01% → 94.05%. పోల్చినది: 2026 ఏప్రిల్. మూలం: Flash report on central sector projects, May 2026, Ministry of Statistics and Programme Implementation.</content>
+2026 మే: పని 94.01% → 94.05%. 2026 ఏప్రిల్ నాటి వివరాలతో పోల్చాం. ఆధారం: Flash report on central sector projects, May 2026, Ministry of Statistics and Programme Implementation.</content>
  </entry>
  <entry>
   <id>urn:bharat-atlas:change:guntur-bibinagar-doubling:moved_on:2026-05</id>
@@ -56,7 +176,7 @@
   <link rel="alternate" type="text/html" href="../../#s=p:guntur-bibinagar-doubling" />
   <link rel="via" href="https://paimana-proj.mospi.gov.in/ReportPage/ViewPdf?id=1320&amp;path=Content%5CArchiveReport%5Cflash%5C2026-27/FlashReport_May2026.pdf" title="Flash report on central sector projects, May 2026" />
   <content type="text">May 2026: work 2.5% → 2.6%. Compared with April 2026. Source: Flash report on central sector projects, May 2026, Ministry of Statistics and Programme Implementation.
-2026 మే: పని 2.5% → 2.6%. పోల్చినది: 2026 ఏప్రిల్. మూలం: Flash report on central sector projects, May 2026, Ministry of Statistics and Programme Implementation.</content>
+2026 మే: పని 2.5% → 2.6%. 2026 ఏప్రిల్ నాటి వివరాలతో పోల్చాం. ఆధారం: Flash report on central sector projects, May 2026, Ministry of Statistics and Programme Implementation.</content>
  </entry>
  <entry>
   <id>urn:bharat-atlas:change:guntakal-guntur-doubling:moved_on:2026-04</id>
@@ -66,7 +186,7 @@
   <link rel="alternate" type="text/html" href="../../#s=p:guntakal-guntur-doubling" />
   <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1779688125413_332125c5-1fb9-4d23-87ca-dd89fc14cd15_Flash_Report_April_2026.pdf" title="Flash report on central sector projects, April 2026" />
   <content type="text">April 2026: work 94% → 94.01%. Compared with March 2026. Source: Flash report on central sector projects, April 2026, Ministry of Statistics and Programme Implementation.
-2026 ఏప్రిల్: పని 94% → 94.01%. పోల్చినది: 2026 మార్చి. మూలం: Flash report on central sector projects, April 2026, Ministry of Statistics and Programme Implementation.</content>
+2026 ఏప్రిల్: పని 94% → 94.01%. 2026 మార్చి నాటి వివరాలతో పోల్చాం. ఆధారం: Flash report on central sector projects, April 2026, Ministry of Statistics and Programme Implementation.</content>
  </entry>
  <entry>
   <id>urn:bharat-atlas:change:guntur-bibinagar-doubling:moved_on:2026-04</id>
@@ -76,7 +196,7 @@
   <link rel="alternate" type="text/html" href="../../#s=p:guntur-bibinagar-doubling" />
   <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1779688125413_332125c5-1fb9-4d23-87ca-dd89fc14cd15_Flash_Report_April_2026.pdf" title="Flash report on central sector projects, April 2026" />
   <content type="text">April 2026: work 2.4% → 2.5%. Compared with March 2026. Source: Flash report on central sector projects, April 2026, Ministry of Statistics and Programme Implementation.
-2026 ఏప్రిల్: పని 2.4% → 2.5%. పోల్చినది: 2026 మార్చి. మూలం: Flash report on central sector projects, April 2026, Ministry of Statistics and Programme Implementation.</content>
+2026 ఏప్రిల్: పని 2.4% → 2.5%. 2026 మార్చి నాటి వివరాలతో పోల్చాం. ఆధారం: Flash report on central sector projects, April 2026, Ministry of Statistics and Programme Implementation.</content>
  </entry>
  <entry>
   <id>urn:bharat-atlas:change:guntakal-guntur-doubling:moved_on:2026-03</id>
@@ -86,7 +206,7 @@
   <link rel="alternate" type="text/html" href="../../#s=p:guntakal-guntur-doubling" />
   <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1777023713556_6e42b5c9-26c0-4301-8b74-7a12428cc83d_FlashReport_March_2026.pdf" title="Flash report on central sector projects, March 2026" />
   <content type="text">March 2026: work 93% → 94%. Compared with February 2026. Source: Flash report on central sector projects, March 2026, Ministry of Statistics and Programme Implementation.
-2026 మార్చి: పని 93% → 94%. పోల్చినది: 2026 ఫిబ్రవరి. మూలం: Flash report on central sector projects, March 2026, Ministry of Statistics and Programme Implementation.</content>
+2026 మార్చి: పని 93% → 94%. 2026 ఫిబ్రవరి నాటి వివరాలతో పోల్చాం. ఆధారం: Flash report on central sector projects, March 2026, Ministry of Statistics and Programme Implementation.</content>
  </entry>
  <entry>
   <id>urn:bharat-atlas:change:guntur-bibinagar-doubling:moved_on:2026-03</id>
@@ -96,7 +216,7 @@
   <link rel="alternate" type="text/html" href="../../#s=p:guntur-bibinagar-doubling" />
   <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1777023713556_6e42b5c9-26c0-4301-8b74-7a12428cc83d_FlashReport_March_2026.pdf" title="Flash report on central sector projects, March 2026" />
   <content type="text">March 2026: work 2% → 2.4%. Compared with February 2026. Source: Flash report on central sector projects, March 2026, Ministry of Statistics and Programme Implementation.
-2026 మార్చి: పని 2% → 2.4%. పోల్చినది: 2026 ఫిబ్రవరి. మూలం: Flash report on central sector projects, March 2026, Ministry of Statistics and Programme Implementation.</content>
+2026 మార్చి: పని 2% → 2.4%. 2026 ఫిబ్రవరి నాటి వివరాలతో పోల్చాం. ఆధారం: Flash report on central sector projects, March 2026, Ministry of Statistics and Programme Implementation.</content>
  </entry>
  <entry>
   <id>urn:bharat-atlas:change:guntur-bibinagar-doubling:moved_on:2025-12</id>
@@ -106,7 +226,7 @@
   <link rel="alternate" type="text/html" href="../../#s=p:guntur-bibinagar-doubling" />
   <link rel="via" href="https://paimana-proj.mospi.gov.in/ReportPage/ViewPdf?id=1314&amp;path=Content%5CArchiveReport%5Cflash%5C2025-26%5CFlashReport_December_2025.pdf" title="Flash report on central sector projects, December 2025" />
   <content type="text">December 2025: work 1% → 2%. Compared with November 2025. Source: Flash report on central sector projects, December 2025, Ministry of Statistics and Programme Implementation.
-2025 డిసెంబర్: పని 1% → 2%. పోల్చినది: 2025 నవంబర్. మూలం: Flash report on central sector projects, December 2025, Ministry of Statistics and Programme Implementation.</content>
+2025 డిసెంబర్: పని 1% → 2%. 2025 నవంబర్ నాటి వివరాలతో పోల్చాం. ఆధారం: Flash report on central sector projects, December 2025, Ministry of Statistics and Programme Implementation.</content>
  </entry>
  <entry>
   <id>urn:bharat-atlas:change:guntakal-guntur-doubling:moved_on:2025-09</id>
@@ -116,6 +236,6 @@
   <link rel="alternate" type="text/html" href="../../#s=p:guntakal-guntur-doubling" />
   <link rel="via" href="https://paimana-proj.mospi.gov.in/ReportPage/ViewPdf?id=1159&amp;path=Content%5CArchiveReport%5Cflash%5C2025-26%5CFlashReport_September_2025.pdf" title="Flash report on central sector projects, September 2025" />
   <content type="text">September 2025: work 92% → 93%. Compared with August 2025. Source: Flash report on central sector projects, September 2025, Ministry of Statistics and Programme Implementation.
-2025 సెప్టెంబర్: పని 92% → 93%. పోల్చినది: 2025 ఆగస్టు. మూలం: Flash report on central sector projects, September 2025, Ministry of Statistics and Programme Implementation.</content>
+2025 సెప్టెంబర్: పని 92% → 93%. 2025 ఆగస్టు నాటి వివరాలతో పోల్చాం. ఆధారం: Flash report on central sector projects, September 2025, Ministry of Statistics and Programme Implementation.</content>
  </entry>
 </feed>

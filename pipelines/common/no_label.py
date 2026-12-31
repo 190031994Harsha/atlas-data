@@ -87,6 +87,26 @@ def without_border_names(tags: Mapping[str, str]) -> dict[str, str]:
     return {k: v for k, v in tags.items() if not (NAME_KEYS.match(k) and BORDER_NAME.search(v))}
 
 
+# A house is not a public place: its name is mostly the name of the people who live there.
+HOME_KINDS = {"house", "residential", "detached", "semidetached_house", "semidetached", "terrace", "bungalow", "hut", "cabin", "villa", "farm", "houseboat", "static_caravan"}
+HOME_NAME = re.compile(r"['’`]\s?s? (?:house|home|residence|room|flat)$|\bresidence of\b|\b(?:my|our) (?:own )?(?:sweet )?(?:home|house)$|\b(?:smt|mr|mrs|shri|sri)\b.{2,40}\b(?:residence|illu)$", re.I)
+PUBLIC_KEYS = ("amenity", "shop", "office", "tourism", "historic", "leisure", "healthcare", "craft", "place", "railway", "highway", "landuse", "man_made", "boundary", "heritage")
+
+
+def is_home(tags: Mapping[str, str]) -> bool:
+    """A dwelling, or a name that says so ("...'s house"), whatever else the feature claims to be; roads and settlements are never one."""
+    names = [v for k, v in tags.items() if NAME_KEYS.match(k)]
+    if not names or "highway" in tags or "place" in tags or "boundary" in tags:
+        return False
+    dwelling = tags.get("building") in HOME_KINDS or tags.get("landuse") == "residential" and "building" in tags
+    return dwelling and not any(k in tags for k in PUBLIC_KEYS) or any(HOME_NAME.search(v.strip()) for v in names)
+
+
+def without_home_names(tags: Mapping[str, str]) -> dict[str, str]:
+    """Privacy: a home keeps its outline and loses its name and its address."""
+    return {k: v for k, v in tags.items() if not (NAME_KEYS.match(k) or k.startswith("addr:"))} if is_home(tags) else dict(tags)
+
+
 def without_contacts(tags: Mapping[str, str]) -> dict[str, str]:
     """Drops telephone and mail tags, every name or address part that holds a number or an address, and names that contradict the outline of India."""
     def bad(k: str, v: str) -> bool:
