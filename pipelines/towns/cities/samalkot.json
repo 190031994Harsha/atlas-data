@@ -1,0 +1,362 @@
+{
+ "places": [
+  {
+   "id": "o:n726377237",
+   "en": "Samalkot Junction",
+   "te": "సామర్లకోట జంక్షన్",
+   "k": "rail",
+   "at": [
+    82.16899,
+    17.04532
+   ],
+   "by": "a6"
+  },
+  {
+   "id": "o:n10833934150",
+   "en": "APSRTC bus stand",
+   "te": "ఆర్టీసీ బస్టాండ్",
+   "k": "bus",
+   "at": [
+    82.16798,
+    17.0462
+   ],
+   "by": "a6"
+  },
+  {
+   "id": "o:w956541624",
+   "en": "Kumararama Bhimeswara Temple",
+   "te": "కుమారరామ భీమేశ్వరస్వామి దేవాలయం",
+   "k": "worship",
+   "at": [
+    82.17132,
+    17.04218
+   ],
+   "by": "a6"
+  },
+  {
+   "id": "o:n7787847510",
+   "en": "ESI Hospital",
+   "te": "ఈఎస్‌ఐ ఆసుపత్రి",
+   "k": "health",
+   "at": [
+    82.16462,
+    17.04825
+   ],
+   "by": "a6"
+  },
+  {
+   "id": "o:n7787847484",
+   "en": "Railway Health Unit",
+   "k": "health",
+   "at": [
+    82.16725,
+    17.04459
+   ],
+   "by": "a6"
+  },
+  {
+   "id": "o:w366335490",
+   "en": "Neelamma Lake",
+   "te": "నీలమ్మ చెరువు",
+   "k": "water",
+   "at": [
+    82.17087,
+    17.0517
+   ],
+   "by": "a6"
+  },
+  {
+   "id": "o:w1292781853",
+   "en": "Anusri Cinemas",
+   "te": "అనుశ్రీ సినిమాస్",
+   "k": "hall",
+   "at": [
+    82.16743,
+    17.04597
+   ],
+   "by": "a6"
+  },
+  {
+   "id": "o:w103390630",
+   "en": "Food Corporation of India",
+   "te": "భారత ఆహార సంస్థ (ఎఫ్‌సీఐ)",
+   "k": "work",
+   "at": [
+    82.1528,
+    17.0423
+   ],
+   "by": "a6"
+  },
+  {
+   "id": "o:n245639451",
+   "en": "ADB Road Junction",
+   "te": "ఏడీబీ రోడ్ జంక్షన్",
+   "k": "circle",
+   "at": [
+    82.18504,
+    17.03372
+   ],
+   "by": "a6"
+  },
+  {
+   "id": "o:r18506515",
+   "en": "Mary Immaculate High School",
+   "k": "learn",
+   "at": [
+    82.15955,
+    17.04233
+   ],
+   "by": "a6"
+  }
+ ],
+ "quarters": [
+  {
+   "en": "G. Ragampeta",
+   "te": "జీ.రాగంపేట",
+   "at": [
+    82.1674,
+    17.07724
+   ],
+   "by": "a6"
+  },
+  {
+   "en": "Hussainpuram",
+   "at": [
+    82.14998,
+    17.03312
+   ],
+   "by": "a6"
+  }
+ ],
+ "facts": [
+  {
+   "en": "The Kumararama Bhimeswara temple was built between 892 and 922 under the Chalukyas.",
+   "te": "కుమారరామ భీమేశ్వరస్వామి దేవాలయాన్ని చాళుక్యుల కాలంలో 892, 922 మధ్య నిర్మించారు.",
+   "as_of": "922",
+   "kind": "reported",
+   "page": 0,
+   "by": "a6"
+  },
+  {
+   "en": "It is one of the five Pancharama temples of Shiva.",
+   "te": "ఇది శివుని ఐదు పంచారామ క్షేత్రాల్లో ఒకటి.",
+   "as_of": "2026",
+   "kind": "official",
+   "page": 1,
+   "by": "a6"
+  },
+  {
+   "en": "The branch line to Kakinada Port leaves the Howrah to Chennai main line at Samalkot.",
+   "te": "హౌరా–చెన్నై ప్రధాన రైలు మార్గం నుంచి కాకినాడ పోర్ట్ శాఖా మార్గం సామర్లకోటలో విడిపోతుంది.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 2,
+   "by": "a6"
+  }
+ ],
+ "projects": [
+  "p:samarlakota-achampeta-road"
+ ],
+ "tour": [
+  {
+   "title": {
+    "en": "Where the line to the port begins",
+    "te": "పోర్టు రైలు మార్గం మొదలయ్యే ఊరు"
+   },
+   "text": {
+    "en": "At Samalkot the branch line to Kakinada Port leaves the main line from Howrah to Chennai.",
+    "te": "హౌరా–చెన్నై ప్రధాన రైలు మార్గం నుంచి కాకినాడ పోర్ట్ శాఖా మార్గం సామర్లకోటలో విడిపోతుంది."
+   },
+   "at": [
+    82.169,
+    17.048
+   ],
+   "zoom": 13.7,
+   "pitch": 45,
+   "bearing": 0,
+   "pages": [
+    2
+   ]
+  },
+  {
+   "title": {
+    "en": "Station and bus stand",
+    "te": "స్టేషన్, బస్టాండ్"
+   },
+   "text": {
+    "en": "Changing from train to bus is a short walk here: the APSRTC bus stand is close to Samalkot Junction.",
+    "te": "ఇక్కడ రైలు దిగి బస్సు ఎక్కడం సులువు: సామర్లకోట జంక్షన్ దగ్గరే ఆర్టీసీ బస్టాండ్ ఉంది."
+   },
+   "at": [
+    82.1685,
+    17.0458
+   ],
+   "zoom": 16.4,
+   "pitch": 55,
+   "bearing": 20,
+   "pages": [
+    "src:osm"
+   ],
+   "spot": "o:n726377237"
+  },
+  {
+   "title": {
+    "en": "Kumararama Temple",
+    "te": "కుమారరామ దేవాలయం"
+   },
+   "text": {
+    "en": "This temple of Shiva was built between 892 and 922 under the Chalukyas. It is one of the five Pancharama temples.",
+    "te": "ఈ శివాలయాన్ని చాళుక్యుల కాలంలో 892, 922 మధ్య నిర్మించారు. ఐదు పంచారామ క్షేత్రాల్లో ఇది ఒకటి."
+   },
+   "at": [
+    82.1713,
+    17.0422
+   ],
+   "zoom": 16.8,
+   "pitch": 58,
+   "bearing": 0,
+   "pages": [
+    0,
+    1
+   ],
+   "spot": "o:w956541624"
+  },
+  {
+   "title": {
+    "en": "Inside the temple",
+    "te": "ఆలయం లోపల"
+   },
+   "text": {
+    "en": "The linga is so tall that it rises from the ground floor through the roof into the upper floor.",
+    "te": "ఇక్కడి శివలింగం చాలా ఎత్తైనది. కింది అంతస్తు నుంచి కప్పును దాటి పై అంతస్తు వరకు ఉంటుంది."
+   },
+   "at": [
+    82.1713,
+    17.0422
+   ],
+   "zoom": 16.4,
+   "pitch": 60,
+   "bearing": 150,
+   "pages": [
+    0,
+    1
+   ],
+   "spot": "o:w956541624"
+  },
+  {
+   "title": {
+    "en": "Neelamma Lake",
+    "te": "నీలమ్మ చెరువు"
+   },
+   "text": {
+    "en": "Neelamma Lake lies north of the station, inside the town.",
+    "te": "స్టేషన్‌కు ఉత్తరాన, ఊళ్లోనే నీలమ్మ చెరువు ఉంది."
+   },
+   "at": [
+    82.1709,
+    17.0517
+   ],
+   "zoom": 15.9,
+   "pitch": 50,
+   "bearing": 0,
+   "pages": [
+    "src:osm"
+   ],
+   "spot": "o:w366335490"
+  }
+ ],
+ "ride": {
+  "via": [
+   [
+    82.1745,
+    17.0509
+   ],
+   [
+    82.1721,
+    17.0506
+   ],
+   [
+    82.1707,
+    17.0487
+   ],
+   [
+    82.1695,
+    17.0466
+   ],
+   [
+    82.1682,
+    17.0499
+   ],
+   [
+    82.1664,
+    17.0551
+   ],
+   [
+    82.1638,
+    17.0596
+   ]
+  ],
+  "say": [
+   {
+    "at": [
+     82.1721,
+     17.0506
+    ],
+    "en": "Neelamma Lake",
+    "te": "నీలమ్మ చెరువు"
+   },
+   {
+    "at": [
+     82.1695,
+     17.0466
+    ],
+    "en": "Near the railway station and bus stand",
+    "te": "రైల్వే స్టేషన్, బస్టాండ్ దగ్గర"
+   },
+   {
+    "at": [
+     82.1675,
+     17.0516
+    ],
+    "en": "Samalkot town",
+    "te": "సామర్లకోట ఊళ్లో"
+   },
+   {
+    "at": [
+     82.1645,
+     17.0585
+    ],
+    "en": "Road to Peddapuram",
+    "te": "పెద్దాపురం వెళ్లే రోడ్డు"
+   }
+  ]
+ },
+ "read": {
+  "tour": {
+   "by": "a6"
+  },
+  "ride": {
+   "by": "a6"
+  }
+ },
+ "pages": [
+  {
+   "title": "Kumararama",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Kumararama",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Tourist Places",
+   "publisher": "District Administration, Kakinada",
+   "url": "https://kakinada.ap.gov.in/tourist-places/",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Samalkot Junction railway station",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Samalkot_Junction_railway_station",
+   "opened": "2026-12-31"
+  }
+ ]
+}

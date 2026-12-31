@@ -14,7 +14,7 @@ while [ $i -lt 200 ]; do
   case "$state" in completed*) break;; esac
 done
 echo "run $run: $state"
-t=$(mktemp -d); git fetch -q --no-tags --depth 1 origin "refs/heads/try/$name-facts" && git archive FETCH_HEAD | tar -x -C "$t"
+t=$(mktemp -d); git fetch -q --no-tags --depth 1 origin "+refs/heads/try/$name-facts:refs/pages/$name" && git archive "refs/pages/$name" | tar -x -C "$t"   # an own ref: helpers work side by side
 python3 - "$t" <<'P'
 import json, sys
 from pathlib import Path

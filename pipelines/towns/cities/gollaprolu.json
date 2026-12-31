@@ -1,0 +1,210 @@
+{
+ "places": [
+  {
+   "id": "o:n10833934157",
+   "en": "APSRTC bus stand",
+   "te": "ఆర్టీసీ బస్టాండ్",
+   "k": "bus",
+   "at": [
+    82.28457,
+    17.15183
+   ],
+   "by": "a6"
+  },
+  {
+   "id": "o:n2592346581",
+   "en": "Gollaprolu railway station",
+   "te": "గొల్లప్రోలు రైల్వే స్టేషన్",
+   "k": "rail",
+   "at": [
+    82.29048,
+    17.15168
+   ],
+   "by": "a6"
+  },
+  {
+   "id": "o:n7116293087",
+   "en": "Government Hospital",
+   "te": "ప్రభుత్వ ఆసుపత్రి",
+   "k": "health",
+   "at": [
+    82.28939,
+    17.15702
+   ],
+   "by": "a6"
+  },
+  {
+   "id": "o:w254457590",
+   "en": "Ramalayam",
+   "te": "రామాలయం",
+   "k": "worship",
+   "at": [
+    82.28661,
+    17.15418
+   ],
+   "by": "a6"
+  },
+  {
+   "id": "o:n9612238381",
+   "en": "Sivalayam",
+   "te": "శివాలయం",
+   "k": "worship",
+   "at": [
+    82.28617,
+    17.15182
+   ],
+   "by": "a6"
+  },
+  {
+   "id": "o:n9612435608",
+   "en": "Sai Baba Temple",
+   "te": "సాయిబాబా గుడి",
+   "k": "worship",
+   "at": [
+    82.282,
+    17.15662
+   ],
+   "by": "a6"
+  },
+  {
+   "id": "o:w253303813",
+   "en": "Rangappa Cheruvu",
+   "k": "water",
+   "at": [
+    82.28976,
+    17.1555
+   ],
+   "by": "a6"
+  },
+  {
+   "id": "o:w253303811",
+   "en": "Ravi Cheruvu",
+   "k": "water",
+   "at": [
+    82.28636,
+    17.15061
+   ],
+   "by": "a6"
+  }
+ ],
+ "quarters": [],
+ "facts": [
+  {
+   "en": "Gollaprolu was raised from a nagar panchayat to a third-grade municipality on 7 April 2026.",
+   "te": "గొల్లప్రోలు 2026 ఏప్రిల్ 7న నగర పంచాయతీ నుంచి మూడో గ్రేడ్ మున్సిపాలిటీగా మారింది.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 0,
+   "by": "a6"
+  },
+  {
+   "en": "Chilli, onions, groundnuts, cotton and rice are grown around the town.",
+   "te": "ఊరి చుట్టుపక్కల మిరప, ఉల్లి, వేరుశనగ, పత్తి, వరి పండిస్తారు.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 0,
+   "by": "a6"
+  },
+  {
+   "en": "A drinking water scheme of Rs 82.03 crore is sanctioned for Gollaprolu; it includes a 38 km pipeline from the treatment plant at Yeleswaram.",
+   "te": "గొల్లప్రోలుకు రూ.82.03 కోట్ల తాగునీటి పథకం మంజూరైంది. ఏలేశ్వరంలోని నీటి శుద్ధి కేంద్రం నుంచి 38 కి.మీ. పైపులైన్ ఇందులో భాగం.",
+   "as_of": "2026",
+   "kind": "official",
+   "page": 1,
+   "by": "a6"
+  }
+ ],
+ "ride": {
+  "via": [
+   [
+    82.2764,
+    17.1428
+   ],
+   [
+    82.2815,
+    17.1485
+   ],
+   [
+    82.2832,
+    17.1507
+   ],
+   [
+    82.286,
+    17.1526
+   ],
+   [
+    82.2879,
+    17.1563
+   ],
+   [
+    82.2928,
+    17.1628
+   ],
+   [
+    82.2944,
+    17.1648
+   ]
+  ],
+  "say": [
+   {
+    "at": [
+     82.277,
+     17.1436
+    ],
+    "en": "Gollaprolu Main Road",
+    "te": "గొల్లప్రోలు మెయిన్ రోడ్"
+   },
+   {
+    "at": [
+     82.2846,
+     17.1517
+    ],
+    "en": "APSRTC bus stand",
+    "te": "ఆర్టీసీ బస్టాండ్"
+   },
+   {
+    "at": [
+     82.2868,
+     17.1542
+    ],
+    "en": "Ramalayam",
+    "te": "రామాలయం"
+   },
+   {
+    "at": [
+     82.2885,
+     17.1572
+    ],
+    "en": "Government Hospital",
+    "te": "ప్రభుత్వ ఆసుపత్రి"
+   },
+   {
+    "at": [
+     82.2943,
+     17.1646
+    ],
+    "en": "National Highway 216",
+    "te": "జాతీయ రహదారి 216"
+   }
+  ]
+ },
+ "read": {
+  "ride": {
+   "by": "a6"
+  }
+ },
+ "pages": [
+  {
+   "title": "Gollaprolu",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Gollaprolu",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Public Health Engineering Department",
+   "publisher": "District Administration, Kakinada",
+   "url": "https://kakinada.ap.gov.in/departments/public-health-engineering-department/",
+   "opened": "2026-12-31"
+  }
+ ]
+}
