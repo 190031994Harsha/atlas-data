@@ -1,0 +1,86 @@
+[
+ {
+  "n": 0,
+  "url": "https://en.wikipedia.org/wiki/Nandigama",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 178140,
+  "text": 14929
+ },
+ {
+  "n": 1,
+  "url": "https://en.wikipedia.org/wiki/Kovvur",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 222171,
+  "text": 18601
+ },
+ {
+  "n": 2,
+  "url": "https://en.wikipedia.org/wiki/Mandapeta",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 181926,
+  "text": 15850
+ },
+ {
+  "n": 3,
+  "url": "https://en.wikipedia.org/wiki/Nidadavolu",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 150782,
+  "text": 14158
+ },
+ {
+  "n": 4,
+  "url": "https://en.wikipedia.org/wiki/Narsipatnam",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 154144,
+  "text": 11433
+ },
+ {
+  "n": 5,
+  "url": "https://en.wikipedia.org/wiki/Nidadavolu_Junction_railway_station",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 200759,
+  "text": 14025
+ },
+ {
+  "n": 6,
+  "url": "https://en.wikipedia.org/wiki/Kotasattemma_Temple,_Nidadavolu",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 127518,
+  "text": 7591
+ },
+ {
+  "n": 7,
+  "url": "https://cdma.ap.gov.in/en/node/686",
+  "error": "http 404"
+ },
+ {
+  "n": 8,
+  "url": "https://cdma.ap.gov.in/en/about-mandapeta-municipality",
+  "error": "http 404"
+ },
+ {
+  "n": 9,
+  "url": "https://cdma.ap.gov.in/en/node/1844",
+  "error": "http 404"
+ },
+ {
+  "n": 10,
+  "url": "https://cdma.ap.gov.in/en/node/711",
+  "error": "http 404"
+ },
+ {
+  "n": 11,
+  "url": "https://theandhrasugars.com/history/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 161519,
+  "text": 3624
+ }
+]
