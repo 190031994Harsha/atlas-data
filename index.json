@@ -1,0 +1,34 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2238852&reg=3&lang=1",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 366181,
+  "text": 58968
+ },
+ {
+  "n": 1,
+  "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2237007&reg=3&lang=2",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 87826,
+  "text": 9369
+ },
+ {
+  "n": 2,
+  "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU810_IgxlsL.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 126835,
+  "text": 6679
+ },
+ {
+  "n": 3,
+  "url": "https://ejalshakti.gov.in/jjmreport/JJMState.aspx",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 183830,
+  "text": 7495
+ }
+]
