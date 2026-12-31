@@ -1,0 +1,34 @@
+[
+ {
+  "n": 0,
+  "url": "https://en.wikipedia.org/wiki/Lakshmi_Narasimha_Temple,_Mangalagiri",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 174791,
+  "text": 12182
+ },
+ {
+  "n": 1,
+  "url": "https://en.wikipedia.org/wiki/Mangalagiri",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 260581,
+  "text": 23403
+ },
+ {
+  "n": 2,
+  "url": "https://commons.wikimedia.org/wiki/File:Guntur_railway_station_02.jpg",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 110808,
+  "text": 5975
+ },
+ {
+  "n": 3,
+  "url": "https://commons.wikimedia.org/wiki/File:Mangalagiri,_laxminarasimha_hill_Temple_view.JPG",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 115881,
+  "text": 6249
+ }
+]
