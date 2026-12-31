@@ -1,0 +1,68 @@
+[
+ {
+  "n": 0,
+  "url": "https://prsindia.org/files/bills_acts/bills_states/andhra-pradesh/2025/Bill25of2025AP.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 464082,
+  "text": 3827
+ },
+ {
+  "n": 1,
+  "url": "https://www.kcpsugar.com/?p=894",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 180975,
+  "text": 5962
+ },
+ {
+  "n": 2,
+  "url": "https://te.wikipedia.org/wiki/\u0c17\u0c41\u0c21\u0c3f\u0c35\u0c3e\u0c21",
+  "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 10-16: ordinal not in range(128)"
+ },
+ {
+  "n": 3,
+  "url": "https://te.wikipedia.org/wiki/\u0c2a\u0c46\u0c21\u0c28",
+  "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 10-13: ordinal not in range(128)"
+ },
+ {
+  "n": 4,
+  "url": "https://te.wikipedia.org/wiki/\u0c09\u0c2f\u0c4d\u0c2f\u0c42\u0c30\u0c41",
+  "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 10-16: ordinal not in range(128)"
+ },
+ {
+  "n": 5,
+  "url": "https://te.wikipedia.org/wiki/\u0c15\u0c3e\u0c28\u0c42\u0c30\u0c41",
+  "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 10-15: ordinal not in range(128)"
+ },
+ {
+  "n": 6,
+  "url": "https://te.wikipedia.org/wiki/\u0c15\u0c4a\u0c02\u0c21\u0c2a\u0c32\u0c4d\u0c32\u0c3f",
+  "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 10-18: ordinal not in range(128)"
+ },
+ {
+  "n": 7,
+  "url": "https://te.wikipedia.org/wiki/\u0c1c\u0c17\u0c4d\u0c17\u0c2f\u0c4d\u0c2f\u0c2a\u0c47\u0c1f",
+  "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 10-19: ordinal not in range(128)"
+ },
+ {
+  "n": 8,
+  "url": "https://te.wikipedia.org/wiki/\u0c15\u0c4a\u0c02\u0c21\u0c2a\u0c32\u0c4d\u0c32\u0c3f_\u0c2c\u0c4a\u0c2e\u0c4d\u0c2e\u0c32\u0c41",
+  "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 10-18: ordinal not in range(128)"
+ },
+ {
+  "n": 9,
+  "url": "https://te.wikipedia.org/wiki/\u0c2a\u0c4b\u0c30\u0c02\u0c15\u0c3f",
+  "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 10-15: ordinal not in range(128)"
+ },
+ {
+  "n": 10,
+  "url": "https://te.wikipedia.org/wiki/\u0c24\u0c3e\u0c21\u0c3f\u0c17\u0c21\u0c2a",
+  "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 10-16: ordinal not in range(128)"
+ },
+ {
+  "n": 11,
+  "url": "https://te.wikipedia.org/wiki/\u0c15\u0c32\u0c02\u0c15\u0c3e\u0c30\u0c40",
+  "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 10-16: ordinal not in range(128)"
+ }
+]
