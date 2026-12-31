@@ -1,0 +1,89 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.dtnext.in/news/business/munoth-sets-up-li-cell-unit-for-rs-165-cr",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 749019,
+  "text": 2572
+ },
+ {
+  "n": 1,
+  "url": "https://www.qcintel.com/biofuels/article/saf-one-allotted-land-for-saf-plant-in-india-s-andhra-pradesh-67712.html",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 31209,
+  "text": 4988
+ },
+ {
+  "n": 2,
+  "url": "https://www.constructionworld.in/energy-infrastructure/oil-and-gas/rs-13562.2-mn-sustainable-aviation-fuel-unit-in-kakinada/96136",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 299526,
+  "text": 17256
+ },
+ {
+  "n": 3,
+  "url": "https://yovizag.com/vsez-gives-nod-to-expansion-proposal-of-deccan-fine-chemicals-in-vizag",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 187332,
+  "text": 5940
+ },
+ {
+  "n": 4,
+  "url": "https://www.projectstoday.com/News/Forty-percent-work-done-on-Kesavram-agro-chemicals-project",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 126379,
+  "text": 2360
+ },
+ {
+  "n": 5,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/iffcos-nellore-project-gains-fresh-momentum-with-multi-product-sez-1903535",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 385785,
+  "text": 5605
+ },
+ {
+  "n": 6,
+  "url": "https://www.gem.wiki/ArcelorMittal_Nippon_Steel_Visakhapatnam_pellet_plant",
+  "error": "http 404"
+ },
+ {
+  "n": 7,
+  "url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/ap-signs-ppas-for-four-waste-to-energy-plants-1925926",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 76750,
+  "text": 3755
+ },
+ {
+  "n": 8,
+  "url": "https://bizzbuzz.news/politics/ail-dixon-to-invest-rs-80-cr-on-expansion-at-kopparthi-emc-1232468",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 256787,
+  "text": 3011
+ },
+ {
+  "n": 9,
+  "url": "https://www.bizzbuzz.news/State/Telangana/us-fda-inspects-axxelent-pharma-unit-in-sri-city-1332729",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 256783,
+  "text": 2930
+ },
+ {
+  "n": 10,
+  "url": "https://fieo.globallinker.com/network/profile/ms-agarwal-foundries-pvt-ltd/587576",
+  "error": "http 403"
+ },
+ {
+  "n": 11,
+  "url": "https://www.amns.in/storage/statutory-documents%5CMay2025%5CPdxGqN2JJccump1dVe6O.pdf",
+  "error": "http 404"
+ }
+]
