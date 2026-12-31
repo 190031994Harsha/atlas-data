@@ -1,0 +1,407 @@
+{
+ "places": [
+  {
+   "id": "o:n2910876006",
+   "en": "Yelamanchili railway station",
+   "te": "ఎలమంచిలి రైల్వే స్టేషన్",
+   "k": "rail",
+   "at": [
+    82.8522,
+    17.55239
+   ],
+   "by": "a9"
+  },
+  {
+   "id": "o:n10834383508",
+   "en": "APSRTC bus stand",
+   "te": "ఆర్టీసీ బస్టాండ్",
+   "k": "bus",
+   "at": [
+    82.85399,
+    17.54707
+   ],
+   "by": "a9"
+  },
+  {
+   "id": "o:w1568683649",
+   "en": "Dimili Road Junction",
+   "k": "circle",
+   "at": [
+    82.8573,
+    17.54718
+   ],
+   "by": "a9"
+  },
+  {
+   "id": "o:w1346822841",
+   "en": "Government Junior College",
+   "te": "ప్రభుత్వ జూనియర్ కళాశాల",
+   "k": "learn",
+   "at": [
+    82.8548,
+    17.54558
+   ],
+   "by": "a9"
+  },
+  {
+   "id": "o:w1568684146",
+   "en": "Fire Station",
+   "te": "అగ్నిమాపక కేంద్రం",
+   "k": "office",
+   "at": [
+    82.85997,
+    17.55695
+   ],
+   "by": "a9"
+  },
+  {
+   "id": "o:w1346822835",
+   "en": "Sri Vedadri Venkateswara Temple",
+   "k": "worship",
+   "at": [
+    82.85851,
+    17.54419
+   ],
+   "by": "a9"
+  },
+  {
+   "id": "o:n12458292823",
+   "en": "Sri Venugopala Swamy Temple",
+   "k": "worship",
+   "at": [
+    82.85904,
+    17.54508
+   ],
+   "by": "a9"
+  },
+  {
+   "id": "o:n12458292848",
+   "en": "Andhra Centenary Baptist Church",
+   "k": "worship",
+   "at": [
+    82.85587,
+    17.545
+   ],
+   "by": "a9"
+  },
+  {
+   "id": "o:n14310370323",
+   "en": "Anna Canteen",
+   "te": "అన్న క్యాంటీన్",
+   "k": "hall",
+   "at": [
+    82.8554,
+    17.54692
+   ],
+   "by": "a9"
+  },
+  {
+   "id": "o:n10951393487",
+   "en": "Yelamanchili Bypass bus stop",
+   "te": "ఎలమంచిలి బైపాస్ బస్ స్టాప్",
+   "k": "bus",
+   "at": [
+    82.86099,
+    17.56469
+   ],
+   "by": "a9"
+  },
+  {
+   "id": "o:w1346822845",
+   "en": "Gurukula School, Kokkirapalle",
+   "k": "learn",
+   "at": [
+    82.86005,
+    17.56649
+   ],
+   "by": "a9"
+  },
+  {
+   "id": "o:w1346823166",
+   "en": "Sri Nookambika Ammavari Temple, Kokkirapalle",
+   "k": "worship",
+   "at": [
+    82.84965,
+    17.57036
+   ],
+   "by": "a9"
+  },
+  {
+   "id": "o:w1346823165",
+   "en": "Sri Ramachandra Swamy Temple, Kokkirapalle",
+   "k": "worship",
+   "at": [
+    82.8501,
+    17.57026
+   ],
+   "by": "a9"
+  }
+ ],
+ "quarters": [
+  {
+   "en": "Kokkirapalle",
+   "te": "కొక్కెరపల్లి",
+   "at": [
+    82.85083,
+    17.57087
+   ],
+   "by": "a9"
+  },
+  {
+   "en": "Kotthapeta",
+   "at": [
+    82.85026,
+    17.54744
+   ],
+   "by": "a9"
+  },
+  {
+   "en": "Old SBI Colony",
+   "at": [
+    82.85574,
+    17.55365
+   ],
+   "by": "a9"
+  },
+  {
+   "en": "State Bank Colony",
+   "at": [
+    82.8612,
+    17.55218
+   ],
+   "by": "a9"
+  },
+  {
+   "en": "Syamala Nagar",
+   "at": [
+    82.8499,
+    17.55468
+   ],
+   "by": "a9"
+  },
+  {
+   "en": "Tulasi Nagar",
+   "at": [
+    82.86045,
+    17.54642
+   ],
+   "by": "a9"
+  },
+  {
+   "en": "Ulkapeta",
+   "at": [
+    82.86236,
+    17.54914
+   ],
+   "by": "a9"
+  },
+  {
+   "en": "Yerravaram",
+   "te": "యెర్రవరం",
+   "at": [
+    82.84351,
+    17.54599
+   ],
+   "by": "a9"
+  }
+ ],
+ "facts": [
+  {
+   "en": "Yelamanchili was once called Yellamanchi and was the capital of the Madhyama Kalinga (Central Kalinga) kingdom.",
+   "te": "ఎలమంచిలిని ఒకప్పుడు యెల్లమంచి అనేవారు. ఇది మధ్యమ కళింగ రాజ్యానికి రాజధానిగా ఉండేది.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 0,
+   "by": "a9"
+  },
+  {
+   "en": "The East Coast State Railway between Vijayawada and Cuttack was opened between 1893 and 1896; Yelamanchili station lies on this route.",
+   "te": "విజయవాడ, కటక్ మధ్య ఈస్ట్ కోస్ట్ స్టేట్ రైల్వే మార్గం 1893, 1896 మధ్య ప్రారంభమైంది. ఎలమంచిలి స్టేషన్ ఈ మార్గంలోనే ఉంది.",
+   "as_of": "1896",
+   "kind": "reported",
+   "page": 1,
+   "by": "a9"
+  }
+ ],
+ "tour": [
+  {
+   "title": {
+    "en": "Railway, road and town",
+    "te": "రైలు, రోడ్డు, ఊరు"
+   },
+   "text": {
+    "en": "The railway and highway NH16 both pass Yelamanchili. The town was once the capital of the Central Kalinga kingdom.",
+    "te": "ఎలమంచిలి మీదుగా రైలు మార్గం, ఎన్‌హెచ్ 16 రహదారి వెళ్తాయి. ఈ ఊరు ఒకప్పుడు మధ్యమ కళింగ రాజ్యానికి రాజధాని."
+   },
+   "at": [
+    82.854,
+    17.551
+   ],
+   "zoom": 13.6,
+   "pitch": 45,
+   "bearing": 0,
+   "pages": [
+    0,
+    "src:osm"
+   ]
+  },
+  {
+   "title": {
+    "en": "The railway station",
+    "te": "రైల్వే స్టేషన్"
+   },
+   "text": {
+    "en": "The line between Vijayawada and Cuttack was opened between 1893 and 1896. Many express trains stop at Yelamanchili.",
+    "te": "విజయవాడ, కటక్ మధ్య రైలు మార్గం 1893, 1896 మధ్య ప్రారంభమైంది. ఎలమంచిలిలో చాలా ఎక్స్‌ప్రెస్ రైళ్లు ఆగుతాయి."
+   },
+   "at": [
+    82.8522,
+    17.5524
+   ],
+   "zoom": 16.2,
+   "pitch": 55,
+   "bearing": 20,
+   "pages": [
+    0,
+    1
+   ],
+   "spot": "o:n2910876006"
+  },
+  {
+   "title": {
+    "en": "Bus stand and college",
+    "te": "బస్టాండ్, కళాశాల"
+   },
+   "text": {
+    "en": "The APSRTC bus stand is on the main road. The Government Junior College lies just south of it.",
+    "te": "ఆర్టీసీ బస్టాండ్ మెయిన్ రోడ్డు మీద ఉంది. దానికి దక్షిణాన దగ్గరలోనే ప్రభుత్వ జూనియర్ కళాశాల ఉంది."
+   },
+   "at": [
+    82.8543,
+    17.5465
+   ],
+   "zoom": 16.4,
+   "pitch": 55,
+   "bearing": 0,
+   "pages": [
+    "src:osm"
+   ],
+   "spot": "o:n10834383508"
+  },
+  {
+   "title": {
+    "en": "The bypass",
+    "te": "బైపాస్"
+   },
+   "text": {
+    "en": "North of the town, highway NH16 runs past on the bypass. Buses have a stop of their own here.",
+    "te": "ఊరికి ఉత్తరాన ఎన్‌హెచ్ 16 రహదారి బైపాస్‌గా వెళ్తుంది. ఇక్కడ బస్సులకు వేరే స్టాప్ ఉంది."
+   },
+   "at": [
+    82.861,
+    17.5647
+   ],
+   "zoom": 16,
+   "pitch": 55,
+   "bearing": 30,
+   "pages": [
+    "src:osm"
+   ],
+   "spot": "o:n10951393487"
+  }
+ ],
+ "ride": {
+  "via": [
+   [
+    82.8522,
+    17.5522
+   ],
+   [
+    82.853,
+    17.5482
+   ],
+   [
+    82.8539,
+    17.5466
+   ],
+   [
+    82.8573,
+    17.5473
+   ],
+   [
+    82.8587,
+    17.5531
+   ],
+   [
+    82.8605,
+    17.5606
+   ],
+   [
+    82.8614,
+    17.5645
+   ]
+  ],
+  "say": [
+   {
+    "at": [
+     82.8522,
+     17.5524
+    ],
+    "en": "Yelamanchili railway station",
+    "te": "ఎలమంచిలి రైల్వే స్టేషన్"
+   },
+   {
+    "at": [
+     82.854,
+     17.5469
+    ],
+    "en": "APSRTC bus stand",
+    "te": "ఆర్టీసీ బస్టాండ్"
+   },
+   {
+    "at": [
+     82.8573,
+     17.5472
+    ],
+    "en": "Dimili Road Junction"
+   },
+   {
+    "at": [
+     82.8585,
+     17.5522
+    ],
+    "en": "State Bank Colony"
+   },
+   {
+    "at": [
+     82.8612,
+     17.5642
+    ],
+    "en": "Yelamanchili Bypass bus stop",
+    "te": "ఎలమంచిలి బైపాస్ బస్ స్టాప్"
+   }
+  ]
+ },
+ "read": {
+  "tour": {
+   "by": "a9"
+  },
+  "ride": {
+   "by": "a9"
+  }
+ },
+ "pages": [
+  {
+   "title": "Elamanchili",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Elamanchili",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Elamanchili railway station",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Elamanchili_railway_station",
+   "opened": "2026-12-31"
+  }
+ ]
+}
