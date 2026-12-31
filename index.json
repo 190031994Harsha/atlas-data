@@ -1,0 +1,39 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/groundwater-levels-in-ap-fall-further-at-the-end-of-sw-monsoon-1993073",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 372088,
+  "text": 4581
+ },
+ {
+  "n": 1,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/groundwater-alert-uranium-salinity-fluoride-taint-wells-in-27-samples-1929838",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 367953,
+  "text": 3710
+ },
+ {
+  "n": 2,
+  "url": "https://eparlib.sansad.in/bitstream/123456789/2988747/1/AU1461_drxYG2.pdf",
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "n": 3,
+  "url": "https://rsdebate.nic.in/bitstream/123456789/758239/1/PQ_267_07022025_S55_p57_p60.pdf",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 280353,
+  "text": 455
+ },
+ {
+  "n": 4,
+  "url": "https://gwdata.cgwb.gov.in/download/Bulletin/Andhra_WL%20Bulletin%20August%202025.pdf",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 221,
+  "text": 68
+ }
+]
