@@ -22,6 +22,7 @@ TELUGU = re.compile("[\u0c00-\u0c7f]")
 PRAISE = re.compile(r"\b(famous|renowned|iconic|beautiful|stunning|magnificent|best|finest|world-class|bustling|vibrant|must-see|must-visit|popular)\b", re.I)
 LAYERS = ("projects", "projects-capital", "problems", "base-names", "base-places", "towns-buildings")
 rules, labels = NoLabel(), Labels()
+ANY_CASE = [re.compile(x.replace('(?i)', ''), re.I) for g in labels.rules['groups'] for x in g.get('name_regex', [])]   # the map writes names in every case
 read = lambda p: json.loads(p.read_text("utf-8"))  # noqa: E731
 dump = lambda p, x: (p.parent.mkdir(parents=True, exist_ok=True), p.write_text(json.dumps(x, ensure_ascii=False, separators=(",", ":")), "utf-8"))  # noqa: E731
 
@@ -130,7 +131,7 @@ def check(slug, town, body, known, projects, sources, bad):
     w, s, e, n = body["bbox"]
     wide = lambda p, r=.06: w - r <= p[0] <= e + r and s - r <= p[1] <= n + r  # noqa: E731
     for path, text in texts(town):
-        if labels.hit(text) or not rules.name_ok(text): bad.append(f"{path}: not allowed on a map, take it out")   # never print the name
+        if labels.hit(text) or not rules.name_ok(text) or not path.endswith('/url') and any(x.search(text) for x in ANY_CASE): bad.append(f"{path}: not allowed on a map, take it out")   # never print the name
         if TELUGU.search(text) and path.endswith("/en"): bad.append(f"{path}: Telugu in an English field")
         if path.endswith("/te") and text and not TELUGU.search(text): bad.append(f"{path}: no Telugu letter")
         if re.search(r"(?<!\d)[6-9]\d{9}(?!\d)|@\w", text) and not re.search(r"/(id|spot|url)$", path): bad.append(f"{path}: telephone number or address?")

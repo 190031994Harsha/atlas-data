@@ -157,7 +157,7 @@
    "id": "c:hindupur-penna-bridge",
    "en": "Penna bridge",
    "te": "పెన్నా వంతెన",
-   "k": "water",
+   "k": "road",
    "at": [
     77.48252,
     13.8504
@@ -414,8 +414,8 @@
     "te": "రంగనాథస్వామి గుడి"
    },
    "text": {
-    "en": "East of the railway stands the Guddam Ranganatha Swamy temple, one of the known temples of the town. The women's polytechnic is its neighbour.",
-    "te": "రైలు పట్టాలకు తూర్పున గుడ్డం రంగనాథస్వామి ఆలయం ఉంది. ఊళ్లో పేరున్న గుళ్లలో ఇది ఒకటి. పక్కనే మహిళా పాలిటెక్నిక్ కళాశాల."
+    "en": "Find the bend of the railway. Just north of it stands the Guddam Ranganatha Swamy temple, one of the known temples of the town. The women's polytechnic is its neighbour.",
+    "te": "రైలు పట్టాల మలుపు కనిపెట్టండి. దానికి కాస్త ఉత్తరాన గుడ్డం రంగనాథస్వామి ఆలయం ఉంది. ఊళ్లో పేరున్న గుళ్లలో ఇది ఒకటి. పక్కనే మహిళా పాలిటెక్నిక్ కళాశాల."
    },
    "at": [
     77.50506,
@@ -582,6 +582,14 @@
   }
  ],
  "mistakes": [
+  {
+   "for": "near",
+   "at": [
+    77.50082,
+    13.82228
+   ],
+   "what": "The Lepakshi road is drawn across the top of the rails. The map has the railway on the bridge (w108339079, bridge=yes, layer=1) and the road below."
+  },
   {
    "for": "telugu",
    "at": [
