@@ -84,9 +84,223 @@
   }
  ],
  "tall": [],
- "facts": [],
+ "facts": [
+  {
+   "en": "After Vijayanagara was destroyed, its emperors moved their rule to Penukonda for some time.",
+   "te": "విజయనగరం ధ్వంసమైన తర్వాత చక్రవర్తులు కొంతకాలం పెనుకొండ నుంచి పాలించారు.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 0
+  },
+  {
+   "en": "The Gagan Mahal was the summer palace of the Vijayanagara rulers.",
+   "te": "గగన్ మహల్ విజయనగర పాలకుల వేసవి విడిది.",
+   "as_of": "2021",
+   "kind": "reported",
+   "page": 1
+  },
+  {
+   "en": "Penukonda is one of four old centres of learning in the Tamil Jain tradition.",
+   "te": "తమిళ జైన సంప్రదాయంలో పెనుకొండ నాలుగు పాత విద్యాకేంద్రాల్లో ఒకటి.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 3
+  },
+  {
+   "en": "A tar road up the Penukonda hill was made in 2012.",
+   "te": "పెనుకొండ కొండ పైకి 2012లో తారు రోడ్డు వేశారు.",
+   "as_of": "2012",
+   "kind": "reported",
+   "page": 0
+  }
+ ],
  "projects": [],
- "tour": [],
- "pages": [],
+ "tour": [
+  {
+   "title": {
+    "en": "Capital for a time",
+    "te": "కొంతకాలం రాజధాని"
+   },
+   "text": {
+    "en": "Why is there such a large fort here? After Vijayanagara was destroyed, its emperors ruled from Penukonda for some time.",
+    "te": "ఇక్కడ ఇంత పెద్ద కోట ఎందుకు? విజయనగరం ధ్వంసమైన తర్వాత చక్రవర్తులు కొంతకాలం పెనుకొండ నుంచి పాలించారు."
+   },
+   "at": [
+    77.58345,
+    14.07045
+   ],
+   "zoom": 14.6,
+   "pitch": 58,
+   "bearing": -30,
+   "spot": "o:n12483070267",
+   "pages": [
+    0,
+    "src:osm"
+   ]
+  },
+  {
+   "title": {
+    "en": "The road up the hill",
+    "te": "కొండ పైకి రోడ్డు"
+   },
+   "text": {
+    "en": "Can you follow the bends of the Fort Road? The tar road up the hill was made in 2012.",
+    "te": "కోట రోడ్డు మలుపులు చూడగలరా? కొండ పైకి ఈ తారు రోడ్డు 2012లో వేశారు."
+   },
+   "at": [
+    77.5915,
+    14.0705
+   ],
+   "zoom": 14.6,
+   "pitch": 58,
+   "bearing": -60,
+   "pages": [
+    0,
+    "src:osm"
+   ]
+  },
+  {
+   "title": {
+    "en": "The junction",
+    "te": "రైల్వే జంక్షన్"
+   },
+   "text": {
+    "en": "The station lies north of the town. The line from Puttaparthi and the line from Dharmavaram meet here.",
+    "te": "రైల్వే స్టేషన్ ఊరికి ఉత్తరాన ఉంది. పుట్టపర్తి నుంచి, ధర్మవరం నుంచి వచ్చే మార్గాలు ఇక్కడ కలుస్తాయి."
+   },
+   "at": [
+    77.59458,
+    14.10007
+   ],
+   "zoom": 15.2,
+   "pitch": 50,
+   "bearing": 0,
+   "spot": "o:n389475369",
+   "pages": [
+    2,
+    4,
+    "src:osm"
+   ]
+  },
+  {
+   "title": {
+    "en": "Beside the highway",
+    "te": "హైవే పక్కన"
+   },
+   "text": {
+    "en": "The road between Bengaluru and Hyderabad passes east of the town. Can you find where the town road leaves it?",
+    "te": "బెంగళూరు–హైదరాబాద్ హైవే ఊరికి తూర్పున వెళ్తుంది. అక్కడి నుంచి ఊళ్లోకి వచ్చే రోడ్డు ఎక్కడ మొదలవుతుందో కనిపిస్తోందా?"
+   },
+   "at": [
+    77.6056,
+    14.0725
+   ],
+   "zoom": 15.6,
+   "pitch": 50,
+   "bearing": 0,
+   "spot": "o:n6040743107",
+   "pages": [
+    "src:osm"
+   ]
+  }
+ ],
+ "ride": {
+  "via": [
+   [
+    77.5983,
+    14.101
+   ],
+   [
+    77.5961,
+    14.0891
+   ],
+   [
+    77.5973,
+    14.0844
+   ],
+   [
+    77.6005,
+    14.0784
+   ],
+   [
+    77.6054,
+    14.0716
+   ]
+  ],
+  "say": [
+   {
+    "at": [
+     77.5975,
+     14.0995
+    ],
+    "en": "Penukonda Junction lies to the west",
+    "te": "పడమర వైపు పెనుకొండ జంక్షన్"
+   },
+   {
+    "at": [
+     77.5961,
+     14.0891
+    ],
+    "en": "Into the town",
+    "te": "ఊళ్లోకి"
+   },
+   {
+    "at": [
+     77.59896,
+     14.08237
+    ],
+    "en": "Bus stand",
+    "te": "బస్టాండ్"
+   },
+   {
+    "at": [
+     77.6007,
+     14.0778
+    ],
+    "en": "Fort Road turns off here",
+    "te": "కోట రోడ్డు మలుపు"
+   },
+   {
+    "at": [
+     77.6054,
+     14.0716
+    ],
+    "en": "Towards the highway",
+    "te": "హైవే వైపు"
+   }
+  ]
+ },
+ "pages": [
+  {
+   "title": "పెనుకొండ",
+   "publisher": "Wikimedia contributors",
+   "url": "https://te.wikipedia.org/wiki/పెనుకొండ",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Pondering over Penukonda",
+   "publisher": "Deccan Herald",
+   "url": "https://www.deccanherald.com/features/pondering-over-penukonda-1056869.html",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Penukonda Junction railway station",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Penukonda_Junction_railway_station",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Penukonda",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Penukonda",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Dharmavaram Junction railway station",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Dharmavaram_Junction_railway_station",
+   "opened": "2026-12-31"
+  }
+ ],
  "mistakes": []
 }

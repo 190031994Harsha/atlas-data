@@ -1,0 +1,299 @@
+{
+ "places": [
+  {
+   "id": "o:n10833452454",
+   "en": "APSRTC bus stand",
+   "te": "ఆళ్లగడ్డ ఆర్టీసీ బస్ స్టేషన్",
+   "k": "bus",
+   "at": [
+    78.50457,
+    15.13163
+   ],
+   "by": "b1"
+  },
+  {
+   "id": "o:n11036875798",
+   "en": "Allagadda bypass bus stop",
+   "te": "ఆళ్లగడ్డ బైపాస్ బస్ స్టాప్",
+   "k": "bus",
+   "at": [
+    78.50039,
+    15.15011
+   ],
+   "by": "b1"
+  },
+  {
+   "id": "ov:8d2a627c-78d5-49e5-b3a4-01abd38231ec",
+   "en": "K.V. Subba Reddy Degree College",
+   "k": "learn",
+   "at": [
+    78.5051,
+    15.1331
+   ],
+   "by": "b1"
+  }
+ ],
+ "quarters": [
+  {
+   "id": "o:n13197223361",
+   "en": "S.V. Nagar",
+   "at": [
+    78.51211,
+    15.13426
+   ],
+   "by": "b1"
+  },
+  {
+   "id": "o:n13197223362",
+   "en": "Yesunadhapuram",
+   "at": [
+    78.50677,
+    15.13115
+   ],
+   "by": "b1"
+  },
+  {
+   "id": "o:n5610015030",
+   "en": "Padakandla",
+   "te": "పడకండ్ల",
+   "at": [
+    78.52194,
+    15.14091
+   ],
+   "by": "b1"
+  },
+  {
+   "id": "o:n5610015031",
+   "en": "Pedda Chintakunta",
+   "te": "పెద్ద చింతకుంట",
+   "at": [
+    78.48733,
+    15.15192
+   ],
+   "by": "b1"
+  },
+  {
+   "id": "o:n5610015028",
+   "en": "Devarayapuram",
+   "te": "దెవరాయపురం",
+   "at": [
+    78.48872,
+    15.14702
+   ],
+   "by": "b1"
+  }
+ ],
+ "tall": [],
+ "facts": [
+  {
+   "en": "Allagadda is known for its stone carving. The craft goes back to the Vijayanagara period in the 16th century.",
+   "te": "ఆళ్లగడ్డ రాతి శిల్పాలకు పేరు పొందింది. ఈ కళ 16వ శతాబ్దంలో విజయనగర రాజుల కాలం నుంచి ఉంది.",
+   "as_of": "2025",
+   "kind": "reported",
+   "page": 0
+  },
+  {
+   "en": "Allagadda stone carving received a Geographical Indication (GI) tag in 2018. Nearly 1,500 sculptors are linked with the craft.",
+   "te": "ఆళ్లగడ్డ రాతి శిల్పాలకు 2018లో భౌగోళిక గుర్తింపు (జీఐ ట్యాగ్) వచ్చింది. దాదాపు 1,500 మంది శిల్పులు ఈ పనిలో ఉన్నారు.",
+   "as_of": "2025",
+   "kind": "reported",
+   "page": 0
+  },
+  {
+   "en": "The Sarada Shilpakala Mandiram, a centre of stone carving, was founded in the town in 1950.",
+   "te": "రాతి శిల్పాల కేంద్రం శారదా శిల్పకళా మందిరం 1950లో ఈ ఊళ్లో మొదలైంది.",
+   "as_of": "1950",
+   "kind": "reported",
+   "page": 0
+  },
+  {
+   "en": "Ahobilam, a centre of worship of Narasimha in the Eastern Ghats, is in Allagadda mandal.",
+   "te": "తూర్పు కనుమల్లోని నరసింహస్వామి క్షేత్రం అహోబిలం ఆళ్లగడ్డ మండలంలోనే ఉంది.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 2
+  }
+ ],
+ "projects": [],
+ "tour": [
+  {
+   "title": {
+    "en": "The town of sculptors",
+    "te": "శిల్పుల ఊరు"
+   },
+   "text": {
+    "en": "Nearly 1,500 sculptors are linked with the stone carving of Allagadda. Their work stands in temples at Srisailam, Mahanandi and Yadadri. Where would you put a statue?",
+    "te": "ఆళ్లగడ్డ రాతి శిల్ప కళలో దాదాపు 1,500 మంది ఉన్నారు. శ్రీశైలం, మహానంది, యాదాద్రి ఆలయాల్లో వారి పనితనం చూడొచ్చు. మీరైతే విగ్రహాన్ని ఎక్కడ పెడతారు?"
+   },
+   "at": [
+    78.509,
+    15.133
+   ],
+   "zoom": 14,
+   "pitch": 45,
+   "bearing": 0,
+   "pages": [
+    0
+   ]
+  },
+  {
+   "title": {
+    "en": "The bus stand",
+    "te": "బస్టాండ్"
+   },
+   "text": {
+    "en": "The town's bus stand is close to the main road. Nandyal Junction, the railway station, is 38 km away.",
+    "te": "బస్టాండ్ మెయిన్ రోడ్డుకు దగ్గరే ఉంది. నంద్యాల జంక్షన్ రైల్వే స్టేషన్ 38 కి.మీ. దూరంలో ఉంది."
+   },
+   "at": [
+    78.5043,
+    15.1316
+   ],
+   "zoom": 16.2,
+   "pitch": 55,
+   "bearing": 0,
+   "pages": [
+    1,
+    "src:osm"
+   ],
+   "spot": "o:n10833452454"
+  },
+  {
+   "title": {
+    "en": "The way to Ahobilam",
+    "te": "అహోబిలం దారి"
+   },
+   "text": {
+    "en": "This road leads north-east to Ahobilam, where Narasimha is worshipped. Can you find the bridge? It is about 151 m long.",
+    "te": "ఈ రోడ్డు ఈశాన్యంగా నరసింహస్వామి క్షేత్రం అహోబిలం వైపు వెళ్తుంది. వంతెన కనిపిస్తోందా? దాని పొడవు సుమారు 151 మీటర్లు."
+   },
+   "at": [
+    78.5188,
+    15.1357
+   ],
+   "zoom": 15.6,
+   "pitch": 55,
+   "bearing": 40,
+   "pages": [
+    2,
+    "src:osm"
+   ]
+  },
+  {
+   "title": {
+    "en": "Two roads north",
+    "te": "ఉత్తరాన రెండు రోడ్లు"
+   },
+   "text": {
+    "en": "North of the town Allagadda Main Road meets the highway that passes the town by. Look for the bus stop at the corner.",
+    "te": "ఊరికి ఉత్తరాన ఆళ్లగడ్డ మెయిన్ రోడ్డు, ఊరి బయటి నుంచి వెళ్లే హైవే కలుస్తాయి. ఆ మలుపులో బస్ స్టాప్ ఉంది, చూడండి."
+   },
+   "at": [
+    78.5005,
+    15.15
+   ],
+   "zoom": 15.6,
+   "pitch": 52,
+   "bearing": 0,
+   "pages": [
+    "src:osm"
+   ],
+   "spot": "o:n11036875798"
+  }
+ ],
+ "ride": {
+  "via": [
+   [
+    78.502904,
+    15.136167
+   ],
+   [
+    78.503195,
+    15.134782
+   ],
+   [
+    78.510579,
+    15.132279
+   ],
+   [
+    78.512698,
+    15.130607
+   ],
+   [
+    78.51496,
+    15.133839
+   ],
+   [
+    78.520472,
+    15.137031
+   ],
+   [
+    78.522036,
+    15.140966
+   ]
+  ],
+  "say": [
+   {
+    "at": [
+     78.5029,
+     15.1361
+    ],
+    "en": "Main Road, from the north",
+    "te": "మెయిన్ రోడ్, ఉత్తరం నుంచి"
+   },
+   {
+    "at": [
+     78.5053,
+     15.1343
+    ],
+    "en": "Ahobilam road; bus stand to the south",
+    "te": "అహోబిలం రోడ్డు; దక్షిణాన బస్టాండ్"
+   },
+   {
+    "at": [
+     78.5126,
+     15.1308
+    ],
+    "en": "The road turns north",
+    "te": "రోడ్డు ఉత్తరానికి తిరుగుతుంది"
+   },
+   {
+    "at": [
+     78.51876,
+     15.13573
+    ],
+    "en": "Bridge, 151 m",
+    "te": "వంతెన, 151 మీటర్లు"
+   },
+   {
+    "at": [
+     78.52194,
+     15.14091
+    ],
+    "en": "Padakandla",
+    "te": "పడకండ్ల"
+   }
+  ]
+ },
+ "pages": [
+  {
+   "title": "Allagadda Sculptures Trace Roots To Vijayanagara Empire",
+   "publisher": "Deccan Chronicle",
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/allagadda-sculptures-trace-roots-to-vijayanagara-empire-1904821",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Allagadda",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Allagadda",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Ahobilam",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Ahobilam",
+   "opened": "2026-12-31"
+  }
+ ],
+ "mistakes": []
+}

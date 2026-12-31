@@ -1,0 +1,261 @@
+{
+ "places": [
+  {
+   "id": "o:n2527611118",
+   "en": "Kamalapuram railway station",
+   "te": "కమలాపురం రైల్వే స్టేషన్",
+   "k": "rail",
+   "at": [
+    78.66633,
+    14.59287
+   ],
+   "about": {
+    "en": "On the line from Guntakal to Renigunta.",
+    "te": "గుంతకల్లు-రేణిగుంట రైలు మార్గంలో ఉంది."
+   },
+   "page": 0,
+   "by": "b3"
+  },
+  {
+   "id": "o:n7809531419",
+   "en": "Government Hospital",
+   "te": "ప్రభుత్వ ఆసుపత్రి",
+   "k": "health",
+   "at": [
+    78.66925,
+    14.59688
+   ],
+   "by": "b3"
+  },
+  {
+   "id": "ov:e55b976f-b818-46bd-9d0b-856f36cb6899",
+   "en": "CSSR and SRRM Degree College",
+   "k": "learn",
+   "at": [
+    78.673,
+    14.5962
+   ],
+   "by": "b3"
+  }
+ ],
+ "quarters": [
+  {
+   "id": "o:n5423049679",
+   "en": "Appayapalle",
+   "at": [
+    78.65791,
+    14.58302
+   ],
+   "by": "b3"
+  },
+  {
+   "id": "o:n13042942605",
+   "en": "Papagni Nagar",
+   "at": [
+    78.6794,
+    14.57524
+   ],
+   "by": "b3"
+  }
+ ],
+ "tall": [],
+ "facts": [
+  {
+   "en": "The rivers Papagni and Kunderu join the Penna near Kamalapuram.",
+   "te": "పాపాగ్ని, కుందేరు నదులు కమలాపురం దగ్గర పెన్నా నదిలో కలుస్తాయి.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 1
+  },
+  {
+   "en": "Kamalapuram became a nagar panchayat in 2019, together with villages around it.",
+   "te": "చుట్టుపక్కల గ్రామాలను కలిపి 2019లో కమలాపురాన్ని నగర పంచాయతీగా మార్చారు.",
+   "as_of": "2019",
+   "kind": "reported",
+   "page": 2
+  },
+  {
+   "en": "The town has a station on the railway line from Guntakal to Renigunta.",
+   "te": "గుంతకల్లు-రేణిగుంట రైలు మార్గంలో ఈ ఊరికి స్టేషన్ ఉంది.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 0
+  }
+ ],
+ "projects": [],
+ "tour": [
+  {
+   "title": {
+    "en": "Between the rivers",
+    "te": "నదుల మధ్య ఊరు"
+   },
+   "text": {
+    "en": "Near Kamalapuram the Papagni and the Kunderu join the Penna. Can you find river beds east and north of the town?",
+    "te": "కమలాపురం దగ్గర పాపాగ్ని, కుందేరు నదులు పెన్నాలో కలుస్తాయి. ఊరికి తూర్పున, ఉత్తరాన నదులు కనిపిస్తున్నాయా?"
+   },
+   "at": [
+    78.672,
+    14.598
+   ],
+   "zoom": 13,
+   "pitch": 45,
+   "bearing": 0,
+   "pages": [
+    1,
+    "src:osm"
+   ]
+  },
+  {
+   "title": {
+    "en": "The town and its station",
+    "te": "ఊరు, రైల్వే స్టేషన్"
+   },
+   "text": {
+    "en": "The railway from Guntakal to Renigunta touches the town in the south-west. Can you follow the tracks to the station?",
+    "te": "గుంతకల్లు-రేణిగుంట రైలు మార్గం ఊరికి నైరుతి వైపు నుంచి వెళ్తుంది. పట్టాల వెంట చూస్తూ స్టేషన్‌ను కనిపెట్టగలరా?"
+   },
+   "at": [
+    78.6665,
+    14.5928
+   ],
+   "zoom": 15.6,
+   "pitch": 52,
+   "bearing": 0,
+   "pages": [
+    0,
+    "src:osm"
+   ],
+   "spot": "o:n2527611118"
+  },
+  {
+   "title": {
+    "en": "The highway bridge",
+    "te": "హైవే వంతెన"
+   },
+   "text": {
+    "en": "South-east of the town the highway crosses a river on a bridge of about 535 metres. Can you see how much of the bed is sand and how much water?",
+    "te": "ఊరికి ఆగ్నేయంగా హైవే సుమారు 535 మీటర్ల వంతెన మీదుగా నదిని దాటుతుంది. నదిలో నీళ్లు ఎంత, ఇసుక ఎంత కనిపిస్తున్నాయి?"
+   },
+   "at": [
+    78.6735,
+    14.5798
+   ],
+   "zoom": 15.3,
+   "pitch": 55,
+   "bearing": 10,
+   "pages": [
+    "src:osm"
+   ]
+  },
+  {
+   "title": {
+    "en": "The bridge to Khajipeta",
+    "te": "ఖాజీపేట వంతెన"
+   },
+   "text": {
+    "en": "North-east of the town the road to Khajipeta crosses the river. The map gives this bridge about 736 metres. Is it longer than the one in the south?",
+    "te": "ఊరికి ఈశాన్యంగా ఖాజీపేట రోడ్డు నదిని దాటుతుంది. మ్యాప్ ప్రకారం ఈ వంతెన సుమారు 736 మీటర్లు. దక్షిణాన ఉన్న వంతెన కంటే ఇది పొడవుగా ఉందా?"
+   },
+   "at": [
+    78.6864,
+    14.6237
+   ],
+   "zoom": 15.1,
+   "pitch": 55,
+   "bearing": 30,
+   "pages": [
+    "src:osm"
+   ]
+  }
+ ],
+ "ride": {
+  "via": [
+   [
+    78.6581,
+    14.5841
+   ],
+   [
+    78.6665,
+    14.5898
+   ],
+   [
+    78.6706,
+    14.6019
+   ],
+   [
+    78.6728,
+    14.6077
+   ]
+  ],
+  "say": [
+   {
+    "at": [
+     78.6583,
+     14.5842
+    ],
+    "en": "Appayapalle"
+   },
+   {
+    "at": [
+     78.6625,
+     14.5868
+    ],
+    "en": "Kamalapuram road",
+    "te": "కమలాపురం రోడ్డు"
+   },
+   {
+    "at": [
+     78.667,
+     14.5929
+    ],
+    "en": "Kamalapuram railway station",
+    "te": "కమలాపురం రైల్వే స్టేషన్"
+   },
+   {
+    "at": [
+     78.669,
+     14.5969
+    ],
+    "en": "Government Hospital",
+    "te": "ప్రభుత్వ ఆసుపత్రి"
+   },
+   {
+    "at": [
+     78.6706,
+     14.6019
+    ],
+    "en": "The north of the town",
+    "te": "ఊరి ఉత్తర భాగం"
+   },
+   {
+    "at": [
+     78.6728,
+     14.6077
+    ],
+    "en": "A small bridge ahead",
+    "te": "ముందు ఒక చిన్న వంతెన"
+   }
+  ]
+ },
+ "pages": [
+  {
+   "title": "Kamalapuram railway station",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Kamalapuram_railway_station",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Penna River",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Penna_River",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Kamalapuram, Kadapa",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Kamalapuram,_Kadapa",
+   "opened": "2026-12-31"
+  }
+ ],
+ "mistakes": []
+}

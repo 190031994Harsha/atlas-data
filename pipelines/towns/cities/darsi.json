@@ -1,0 +1,359 @@
+{
+ "places": [
+  {
+   "id": "o:n10833634141",
+   "en": "APSRTC bus stand",
+   "te": "దర్శి ఆర్టీసీ బస్ స్టేషన్",
+   "k": "bus",
+   "at": [
+    79.68567,
+    15.77413
+   ],
+   "by": "b1"
+  },
+  {
+   "id": "o:n7008025337",
+   "en": "Police station",
+   "te": "దర్శి పోలీస్ స్టేషన్",
+   "k": "office",
+   "at": [
+    79.68038,
+    15.76993
+   ],
+   "by": "b1"
+  },
+  {
+   "id": "o:w1254895962",
+   "en": "A.P. Model School and Junior College",
+   "te": "దర్శి ఏపీ మోడల్ స్కూల్, జూనియర్ కళాశాల",
+   "k": "learn",
+   "at": [
+    79.65503,
+    15.7891
+   ],
+   "by": "b1"
+  },
+  {
+   "id": "o:w732944675",
+   "en": "Ongole Branch Canal",
+   "k": "water",
+   "at": [
+    79.67672,
+    15.77216
+   ],
+   "by": "b1"
+  },
+  {
+   "id": "o:w173727085",
+   "en": "Gundlakamma river",
+   "te": "గుండ్లకమ్మ",
+   "k": "water",
+   "at": [
+    79.65989,
+    15.77653
+   ],
+   "by": "b1"
+  },
+  {
+   "id": "o:n7008024111",
+   "en": "Bhaskara cinema",
+   "k": "hall",
+   "at": [
+    79.67623,
+    15.77383
+   ],
+   "by": "b1"
+  },
+  {
+   "id": "o:n7008015423",
+   "en": "Venkateswara Picture Palace",
+   "k": "hall",
+   "at": [
+    79.68591,
+    15.77287
+   ],
+   "by": "b1"
+  },
+  {
+   "id": "o:n7008023979",
+   "en": "Srinivasa cinema",
+   "k": "hall",
+   "at": [
+    79.68188,
+    15.76769
+   ],
+   "by": "b1"
+  }
+ ],
+ "quarters": [
+  {
+   "id": "o:n5630291412",
+   "en": "Vennapusavaripalem",
+   "at": [
+    79.68883,
+    15.77604
+   ],
+   "by": "b1"
+  },
+  {
+   "id": "o:n5630291404",
+   "en": "Shivraj Nagar",
+   "at": [
+    79.65758,
+    15.7858
+   ],
+   "by": "b1"
+  },
+  {
+   "id": "o:n13340299054",
+   "en": "Sai Nagar",
+   "at": [
+    79.65148,
+    15.79284
+   ],
+   "by": "b1"
+  },
+  {
+   "id": "o:n4568220720",
+   "en": "Kothareddypalem",
+   "at": [
+    79.6693,
+    15.74643
+   ],
+   "by": "b1"
+  },
+  {
+   "id": "o:n4568220721",
+   "en": "Lankojanapalle",
+   "te": "లంకోజనపల్లి",
+   "at": [
+    79.65218,
+    15.75952
+   ],
+   "by": "b1"
+  }
+ ],
+ "tall": [],
+ "facts": [
+  {
+   "en": "A new railway line of 27 km between Gundlakamma and Darsi was commissioned. It is part of the Nadikudi - Srikalahasti line; the next section leads on to Kanigiri.",
+   "te": "గుండ్లకమ్మ - దర్శి మధ్య 27 కి.మీ. కొత్త రైలు మార్గం ప్రారంభమైంది. ఇది నడికుడి - శ్రీకాళహస్తి మార్గంలో భాగం. తర్వాతి భాగం కనిగిరి వరకు ఉంటుంది.",
+   "as_of": "2024",
+   "kind": "reported",
+   "page": 0
+  },
+  {
+   "en": "Farming is the main occupation. Many also keep dairy cattle, and milk processing centres send milk as far as Hyderabad.",
+   "te": "ఇక్కడ ప్రధాన వృత్తి వ్యవసాయం. పాడి పశువులను పెంచేవారూ ఎక్కువే. పాల కేంద్రాల నుంచి హైదరాబాద్ వరకు పాలు వెళ్తాయి.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 1
+  },
+  {
+   "en": "A canal of the Nagarjuna Sagar project passes through Darsi and brings water for fields and for drinking.",
+   "te": "నాగార్జునసాగర్ ప్రాజెక్టు కాలువ దర్శి మీదుగా వెళ్తుంది. పొలాలకు, తాగడానికి నీళ్లు దీని నుంచే వస్తాయి.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 1
+  },
+  {
+   "en": "The old name was Darsanapuram, which became Darsi over time.",
+   "te": "ఊరి పాత పేరు దర్శనపురం. కాలక్రమంలో అది దర్శిగా మారింది.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 2
+  }
+ ],
+ "projects": [],
+ "tour": [
+  {
+   "title": {
+    "en": "A canal through the town",
+    "te": "ఊరి మధ్య కాలువ"
+   },
+   "text": {
+    "en": "Can you follow the canal through Darsi? It carries water of the Nagarjuna Sagar project to fields and homes.",
+    "te": "దర్శి మీదుగా వెళ్లే కాలువను కనిపెట్టగలరా? నాగార్జునసాగర్ ప్రాజెక్టు నీళ్లు దీని ద్వారానే పొలాలకు, ఇళ్లకు వస్తాయి."
+   },
+   "at": [
+    79.6777,
+    15.7705
+   ],
+   "zoom": 14.2,
+   "pitch": 45,
+   "bearing": 0,
+   "pages": [
+    1,
+    "src:osm"
+   ],
+   "spot": "o:w732944675"
+  },
+  {
+   "title": {
+    "en": "Where the roads meet",
+    "te": "రోడ్లు కలిసే చోటు"
+   },
+   "text": {
+    "en": "In the middle of the town the roads to Podili, Vinukonda and Addanki come together. How many roads do you count?",
+    "te": "ఊరి మధ్యలో పొదిలి, వినుకొండ, అద్దంకి రోడ్లు కలుస్తాయి. మీకు ఎన్ని రోడ్లు కనిపిస్తున్నాయి?"
+   },
+   "at": [
+    79.6794,
+    15.7699
+   ],
+   "zoom": 16.2,
+   "pitch": 55,
+   "bearing": 0,
+   "pages": [
+    1,
+    "src:osm"
+   ]
+  },
+  {
+   "title": {
+    "en": "The bus stand",
+    "te": "బస్టాండ్"
+   },
+   "text": {
+    "en": "The APSRTC bus stand is on the road to Addanki, north-east of the centre.",
+    "te": "ఆర్టీసీ బస్టాండ్ అద్దంకి రోడ్డులో, ఊరి మధ్య నుంచి ఈశాన్యం వైపు ఉంది."
+   },
+   "at": [
+    79.6857,
+    15.7739
+   ],
+   "zoom": 16.3,
+   "pitch": 55,
+   "bearing": 30,
+   "pages": [
+    1,
+    "src:osm"
+   ],
+   "spot": "o:n10833634141"
+  },
+  {
+   "title": {
+    "en": "River and school",
+    "te": "నది, పాఠశాల"
+   },
+   "text": {
+    "en": "North-west of the town the Gundlakamma flows. Beside the road to Vinukonda is the A.P. Model School with its junior college.",
+    "te": "ఊరికి వాయవ్యంలో గుండ్లకమ్మ నది ఉంది. వినుకొండ రోడ్డు దగ్గర ఏపీ మోడల్ స్కూల్, జూనియర్ కళాశాల ఉన్నాయి."
+   },
+   "at": [
+    79.6575,
+    15.784
+   ],
+   "zoom": 14.4,
+   "pitch": 50,
+   "bearing": -30,
+   "pages": [
+    "src:osm"
+   ],
+   "spot": "o:w1254895962"
+  }
+ ],
+ "ride": {
+  "via": [
+   [
+    79.68841,
+    15.775886
+   ],
+   [
+    79.685933,
+    15.773753
+   ],
+   [
+    79.683739,
+    15.772227
+   ],
+   [
+    79.679432,
+    15.769925
+   ],
+   [
+    79.677215,
+    15.772981
+   ],
+   [
+    79.673842,
+    15.777277
+   ],
+   [
+    79.6636,
+    15.784707
+   ]
+  ],
+  "say": [
+   {
+    "at": [
+     79.6883,
+     15.7759
+    ],
+    "en": "Road to Addanki",
+    "te": "అద్దంకి రోడ్డు"
+   },
+   {
+    "at": [
+     79.68567,
+     15.77413
+    ],
+    "en": "APSRTC bus stand",
+    "te": "ఆర్టీసీ బస్టాండ్"
+   },
+   {
+    "at": [
+     79.6797,
+     15.7701
+    ],
+    "en": "Centre of the town, police station near by",
+    "te": "ఊరి మధ్య, దగ్గరే పోలీస్ స్టేషన్"
+   },
+   {
+    "at": [
+     79.6767,
+     15.7738
+    ],
+    "en": "Canal and Bhaskara cinema",
+    "te": "కాలువ, సినిమా హాలు"
+   },
+   {
+    "at": [
+     79.6705,
+     15.78
+    ],
+    "en": "Road to Vinukonda",
+    "te": "వినుకొండ రోడ్డు"
+   },
+   {
+    "at": [
+     79.6637,
+     15.7846
+    ],
+    "en": "Towards the Model School",
+    "te": "మోడల్ స్కూల్ వైపు"
+   }
+  ]
+ },
+ "pages": [
+  {
+   "title": "SCR Opens New Gundlakamma-Darsi Railway Line",
+   "publisher": "Deccan Chronicle",
+   "url": "https://www.deccanchronicle.com/nation/scr-opens-new-gundlakamma-darsi-railway-line-887759",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Darsi",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Darsi",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "దర్శి",
+   "publisher": "Wikimedia contributors",
+   "url": "https://te.wikipedia.org/wiki/%E0%B0%A6%E0%B0%B0%E0%B1%8D%E0%B0%B6%E0%B0%BF",
+   "opened": "2026-12-31"
+  }
+ ],
+ "mistakes": []
+}

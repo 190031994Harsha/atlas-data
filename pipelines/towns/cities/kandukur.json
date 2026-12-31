@@ -1,0 +1,377 @@
+{
+ "places": [
+  {
+   "id": "o:n10833620075",
+   "en": "APSRTC bus stand",
+   "te": "కందుకూరు ఆర్టీసీ బస్ స్టేషన్",
+   "k": "bus",
+   "at": [
+    79.89938,
+    15.21817
+   ],
+   "by": "b1"
+  },
+  {
+   "id": "o:n5095250095",
+   "en": "Potti Sriramulu Centre",
+   "k": "circle",
+   "at": [
+    79.90663,
+    15.21476
+   ],
+   "by": "b1"
+  },
+  {
+   "id": "o:n7116063074",
+   "en": "District Government Hospital",
+   "te": "ప్రభుత్వ ఆసుపత్రి",
+   "k": "health",
+   "at": [
+    79.90141,
+    15.21332
+   ],
+   "by": "b1"
+  },
+  {
+   "id": "o:n13754395901",
+   "en": "Sri Bangaramma Temple",
+   "te": "శ్రీ బంగారమ్మ ఆలయం",
+   "k": "worship",
+   "at": [
+    79.91021,
+    15.21447
+   ],
+   "by": "b1"
+  },
+  {
+   "id": "ov:d1afab81-ecdd-4959-b156-53224c1ed9af",
+   "en": "Government Polytechnic College",
+   "te": "ప్రభుత్వ పాలిటెక్నిక్ కళాశాల",
+   "k": "learn",
+   "at": [
+    79.9118,
+    15.218
+   ],
+   "by": "b1"
+  },
+  {
+   "id": "o:w962813754",
+   "en": "Prakasam Engineering College",
+   "te": "ప్రకాశం ఇంజినీరింగ్ కళాశాల",
+   "te_page": 1,
+   "k": "learn",
+   "at": [
+    79.87451,
+    15.22879
+   ],
+   "by": "b1"
+  },
+  {
+   "id": "o:w962810343",
+   "en": "YSR Summer Storage Tank",
+   "k": "water",
+   "at": [
+    79.90586,
+    15.23357
+   ],
+   "by": "b1"
+  }
+ ],
+ "quarters": [
+  {
+   "id": "o:n13190111692",
+   "en": "Pedda Bazar",
+   "at": [
+    79.90717,
+    15.21559
+   ],
+   "by": "b1"
+  },
+  {
+   "id": "o:n13190111695",
+   "en": "East Kamma Palem",
+   "at": [
+    79.90767,
+    15.21629
+   ],
+   "by": "b1"
+  },
+  {
+   "id": "o:n13190111693",
+   "en": "Kota Reddy Nagar",
+   "at": [
+    79.90063,
+    15.21677
+   ],
+   "by": "b1"
+  },
+  {
+   "id": "o:n13190111691",
+   "en": "Sri Nagar Colony",
+   "at": [
+    79.90877,
+    15.21075
+   ],
+   "by": "b1"
+  },
+  {
+   "id": "o:n13190111694",
+   "en": "Santhosh Nagar",
+   "at": [
+    79.8975,
+    15.22123
+   ],
+   "by": "b1"
+  },
+  {
+   "id": "o:n13190111697",
+   "en": "Sai Nagar",
+   "at": [
+    79.91034,
+    15.221
+   ],
+   "by": "b1"
+  },
+  {
+   "id": "o:n13190111696",
+   "en": "DV Nagar",
+   "at": [
+    79.91416,
+    15.21974
+   ],
+   "by": "b1"
+  },
+  {
+   "id": "o:n13190111690",
+   "en": "Kanchargunta",
+   "at": [
+    79.90401,
+    15.20887
+   ],
+   "by": "b1"
+  }
+ ],
+ "tall": [],
+ "facts": [
+  {
+   "en": "Tobacco is sold by auction here. Kandukur has two auction platforms, Kandukur-I and Kandukur-II.",
+   "te": "ఇక్కడ పొగాకును వేలంలో అమ్ముతారు. కందుకూరు-I, కందుకూరు-II అనే రెండు వేలం కేంద్రాలు ఉన్నాయి.",
+   "as_of": "2023",
+   "kind": "reported",
+   "page": 2
+  },
+  {
+   "en": "Kandukur became a municipality in 1987.",
+   "te": "కందుకూరు 1987లో మున్సిపాలిటీ అయింది.",
+   "as_of": "1987",
+   "kind": "reported",
+   "page": 0
+  },
+  {
+   "en": "In April 2022 the Kandukur division went to Nellore district. It is now in Prakasam district again.",
+   "te": "2022 ఏప్రిల్‌లో కందుకూరు డివిజన్ నెల్లూరు జిల్లాలో చేరింది. ఇప్పుడు మళ్లీ ప్రకాశం జిల్లాలో ఉంది.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 3
+  },
+  {
+   "en": "The town has no railway station of its own. The nearest is Singarayakonda.",
+   "te": "ఊళ్లో రైల్వే స్టేషన్ లేదు. దగ్గరి స్టేషన్ సింగరాయకొండ.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 0
+  }
+ ],
+ "projects": [],
+ "tour": [
+  {
+   "title": {
+    "en": "Tobacco and roads",
+    "te": "పొగాకు, రహదారులు"
+   },
+   "text": {
+    "en": "Farmers of the area bring their tobacco to the auction platforms of Kandukur. From above, can you find the main road that bends through the town?",
+    "te": "ఈ ప్రాంత రైతులు పొగాకును కందుకూరు వేలం కేంద్రాలకు తెస్తారు. ఊరి మధ్య మలుపు తిరిగే ప్రధాన రోడ్డు పై నుంచి కనిపిస్తోందా?"
+   },
+   "at": [
+    79.906,
+    15.215
+   ],
+   "zoom": 13.8,
+   "pitch": 45,
+   "bearing": 0,
+   "pages": [
+    2,
+    "src:osm"
+   ]
+  },
+  {
+   "title": {
+    "en": "The bus stand",
+    "te": "బస్టాండ్"
+   },
+   "text": {
+    "en": "The bus stand is in the west of the town. The nearest railway station is not here but at Singarayakonda.",
+    "te": "బస్టాండ్ ఊరికి పడమర వైపు ఉంది. దగ్గరి రైల్వే స్టేషన్ మాత్రం సింగరాయకొండలో ఉంది."
+   },
+   "at": [
+    79.8995,
+    15.218
+   ],
+   "zoom": 16.2,
+   "pitch": 55,
+   "bearing": 0,
+   "pages": [
+    0,
+    "src:osm"
+   ],
+   "spot": "o:n10833620075"
+  },
+  {
+   "title": {
+    "en": "Old bazaar streets",
+    "te": "బజారు వీధులు"
+   },
+   "text": {
+    "en": "Pedda Bazar and Potti Sriramulu Centre are in the heart of the town. How many streets can you count around them?",
+    "te": "పెద్ద బజారు, పొట్టి శ్రీరాములు సెంటర్ ఊరి నడిబొడ్డున ఉన్నాయి. వాటి చుట్టూ ఎన్ని వీధులు కనిపిస్తున్నాయి?"
+   },
+   "at": [
+    79.9068,
+    15.2152
+   ],
+   "zoom": 16.4,
+   "pitch": 55,
+   "bearing": 20,
+   "pages": [
+    "src:osm"
+   ],
+   "spot": "o:n5095250095"
+  },
+  {
+   "title": {
+    "en": "Water for the summer",
+    "te": "వేసవికి నీళ్లు"
+   },
+   "text": {
+    "en": "North of the town is a large tank, about 750 m long on the map. Its name says what it is for: summer storage.",
+    "te": "ఊరికి ఉత్తరాన పెద్ద చెరువు ఉంది. మ్యాప్‌లో దీని పొడవు సుమారు 750 మీటర్లు. వేసవి కోసం నీళ్లు నిల్వ చేసే చెరువు ఇది."
+   },
+   "at": [
+    79.9059,
+    15.2336
+   ],
+   "zoom": 14.8,
+   "pitch": 50,
+   "bearing": 0,
+   "pages": [
+    "src:osm"
+   ],
+   "spot": "o:w962810343"
+  }
+ ],
+ "ride": {
+  "via": [
+   [
+    79.900924,
+    15.208109
+   ],
+   [
+    79.902076,
+    15.212951
+   ],
+   [
+    79.903963,
+    15.216502
+   ],
+   [
+    79.907735,
+    15.217485
+   ],
+   [
+    79.911976,
+    15.219568
+   ],
+   [
+    79.916943,
+    15.221869
+   ]
+  ],
+  "say": [
+   {
+    "at": [
+     79.901,
+     15.2085
+    ],
+    "en": "Main Road, from the south",
+    "te": "మెయిన్ రోడ్, దక్షిణం నుంచి"
+   },
+   {
+    "at": [
+     79.9018,
+     15.2126
+    ],
+    "en": "Government Hospital",
+    "te": "ప్రభుత్వ ఆసుపత్రి"
+   },
+   {
+    "at": [
+     79.9041,
+     15.2164
+    ],
+    "en": "Corner of the road to the bus stand",
+    "te": "బస్టాండ్ రోడ్డు మలుపు"
+   },
+   {
+    "at": [
+     79.9077,
+     15.2174
+    ],
+    "en": "East Kamma Palem"
+   },
+   {
+    "at": [
+     79.9117,
+     15.2193
+    ],
+    "en": "Near the Government Polytechnic College",
+    "te": "ప్రభుత్వ పాలిటెక్నిక్ కళాశాల దగ్గర"
+   },
+   {
+    "at": [
+     79.9155,
+     15.2212
+    ],
+    "en": "DV Nagar, road to Singarayakonda",
+    "te": "సింగరాయకొండ రోడ్డు"
+   }
+  ]
+ },
+ "pages": [
+  {
+   "title": "Kandukur",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Kandukur",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "కందుకూరు",
+   "publisher": "Wikimedia contributors",
+   "url": "https://te.wikipedia.org/wiki/%E0%B0%95%E0%B0%82%E0%B0%A6%E0%B1%81%E0%B0%95%E0%B1%82%E0%B0%B0%E0%B1%81",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Tobacco auctions fetch average price of Rs 197 per kg",
+   "publisher": "Deccan Chronicle",
+   "url": "https://www.deccanchronicle.com/nation/current-affairs/020323/tobacco-auctions-fetch-average-price-of-rs-197-per-kg.html",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Kandukur revenue division",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Kandukur_revenue_division",
+   "opened": "2026-12-31"
+  }
+ ],
+ "mistakes": []
+}
