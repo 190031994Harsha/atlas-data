@@ -1,9 +1,9 @@
-"""Joins the hand-checked inputs of `data/` into `out/india/` and checks them. python -m pipelines.india.build   (needs shapely, pyyaml)
+"""Joins the hand-checked inputs of `data/` into `out/india/` and checks them. python -m pipelines.india.build [--check]   (needs shapely, pyyaml)
 
 landmarks.json   one landmark for each state and territory (cards; the models beside it are made by the app: modules/india/models/make.ts)
 projects.json    the big projects of the country
 states.json      what each state is known for
-sources.csv      new sources of these inputs are added at its end; lines that stand there are never changed
+sources.csv      our own sources (ids `src:in-...`) are written anew at its end; all other lines stay as they are
 """
 import csv, datetime, json, math, sys
 from pathlib import Path
@@ -78,13 +78,14 @@ def look(name, node):
 
 
 with (ROOT / "sources.csv").open(encoding="utf-8", newline="") as f:
-    known = {r["id"]: r for r in csv.DictReader(f)}
+    known = {r["id"]: r for r in csv.DictReader(f) if not r["id"].startswith("src:in-")}
 fields, new, urls = ["id", "title", "publisher", "url", "licence", "terms_note", "retrieved_at", "publish"], {}, {}
 
 
 def take(name, rows):
     for s in rows:
         s = {k: str(s.get(k, "") or "").strip() for k in fields}
+        s = {k: " ".join(v.split()) for k, v in s.items()}
         s["publish"] = s["publish"] or "figures"
         if not s["id"].startswith("src:") or not s["url"].startswith("http") or not s["title"] or not s["publisher"]: bad.append(f"{name}: source {s['id']} is not complete")
         if s["id"] in known: continue
@@ -144,10 +145,11 @@ OUT.mkdir(parents=True, exist_ok=True)
 today = datetime.date.today().isoformat()
 for name, body in (("landmarks", {"as_of": today, "items": marks}), ("projects", {"as_of": today, "items": projects}), ("states", {"as_of": today, "states": words["states"]})):
     (OUT / f"{name}.json").write_text(json.dumps(body, ensure_ascii=False, separators=(",", ":")), "utf-8")
-if new:
-    path = ROOT / "sources.csv"; text = path.read_text("utf-8")
-    with path.open("a", encoding="utf-8", newline="") as f:
-        if not text.endswith("\n"): f.write("\n")
+if "--check" not in sys.argv:
+    path = ROOT / "sources.csv"
+    keep = [l for l in path.read_text("utf-8").splitlines(keepends=True) if not l.startswith("src:in-")]
+    with path.open("w", encoding="utf-8", newline="") as f:
+        f.writelines(keep); f.write("" if keep[-1].endswith("\n") else "\n")
         w = csv.DictWriter(f, fields, lineterminator="\n"); [w.writerow(new[k]) for k in sorted(new)]
 everything = {**{k: v for k, v in known.items()}, **new}
 now = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")

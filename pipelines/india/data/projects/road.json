@@ -1,0 +1,2020 @@
+{
+ "sources": [
+  {
+   "id": "src:in-road-w-dme",
+   "title": "Delhi–Mumbai Expressway (Wikipedia)",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Delhi%E2%80%93Mumbai_Expressway",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Page opened on 31 December 2026; own words, single figures with a link",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-road-w-bce",
+   "title": "Bengaluru–Chennai Expressway (Wikipedia)",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Bengaluru%E2%80%93Chennai_Expressway",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Page opened on 31 December 2026; own words, single figures with a link",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-road-w-ganga",
+   "title": "Ganga Expressway (Wikipedia)",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Ganga_Expressway",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Page opened on 31 December 2026; own words, single figures with a link",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-road-w-dde",
+   "title": "Delhi–Dehradun Expressway (Wikipedia)",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Delhi%E2%80%93Dehradun_Expressway",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Page opened on 31 December 2026; own words, single figures with a link",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-road-w-atal",
+   "title": "Mumbai Trans Harbour Link (Wikipedia)",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Mumbai_Trans_Harbour_Link",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Page opened on 31 December 2026; own words, single figures with a link",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-road-w-coastal",
+   "title": "Coastal Road (Mumbai) (Wikipedia)",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Coastal_Road_(Mumbai)",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Page opened on 31 December 2026; own words, single figures with a link",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-road-w-dwarka",
+   "title": "Dwarka Expressway (Wikipedia)",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Dwarka_Expressway",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Page opened on 31 December 2026; own words, single figures with a link",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-road-w-sudarshan",
+   "title": "Sudarshan Setu (Wikipedia)",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Sudarshan_Setu",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Page opened on 31 December 2026; own words, single figures with a link",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-road-w-vrk",
+   "title": "Varanasi–Kolkata Expressway (Wikipedia)",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Varanasi%E2%80%93Kolkata_Expressway",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Page opened on 31 December 2026; own words, single figures with a link",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-road-pib-nh",
+   "title": "National highway network, 14 June 2026",
+   "publisher": "Press Information Bureau",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2272639",
+   "licence": "link only",
+   "terms_note": "Page opened on 31 December 2026; own words, single figures with a link",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-road-pib-bce",
+   "title": "Completion of Chennai-Bengaluru Expressway, 29 January 2026",
+   "publisher": "Press Information Bureau",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2220130",
+   "licence": "link only",
+   "terms_note": "Page opened on 31 December 2026; own words, single figures with a link",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-road-pib-dde",
+   "title": "Delhi–Dehradun Economic Corridor, inauguration",
+   "publisher": "Press Information Bureau",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2251855",
+   "licence": "link only",
+   "terms_note": "Page opened on 31 December 2026; own words, single figures with a link",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-road-pib-dwarka",
+   "title": "Highway projects in Delhi, 17 August 2025",
+   "publisher": "Press Information Bureau",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2157088",
+   "licence": "link only",
+   "terms_note": "Page opened on 31 December 2026; own words, single figures with a link",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-road-pib-atal",
+   "title": "Atal Setu, inauguration",
+   "publisher": "Press Information Bureau",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1995650",
+   "licence": "link only",
+   "terms_note": "Page opened on 31 December 2026; own words, single figures with a link",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-road-bt-dme",
+   "title": "Delhi-Mumbai Expressway: what is open, 5 November 2026",
+   "publisher": "Business Today",
+   "url": "https://www.businesstoday.in/latest/trends/photo/delhi-mumbai-expressway-whats-open-what-isnt-and-when-it-may-finish-565752-2026-11-05",
+   "licence": "link only",
+   "terms_note": "Page opened on 31 December 2026; own words, single figures with a link",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-road-bt-dme25",
+   "title": "Delhi-Mumbai Expressway completion moved to 2027-28, 19 December 2025",
+   "publisher": "Business Today",
+   "url": "https://www.businesstoday.in/india/story/delhi-mumbai-expressway-completion-pushed-to-2027-28-as-delays-hit-gujarat-stretches-507463-2025-12-19",
+   "licence": "link only",
+   "terms_note": "Page opened on 31 December 2026; own words, single figures with a link",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-road-dh-bce",
+   "title": "Chennai-Bengaluru Expressway work, 12 September 2026",
+   "publisher": "Deccan Herald",
+   "url": "https://www.deccanherald.com/india/chennai-bengaluru-expressway-work-likely-to-be-delayed-by-a-year-4143669",
+   "licence": "link only",
+   "terms_note": "Page opened on 31 December 2026; own words, single figures with a link",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-road-air-ganga",
+   "title": "Ganga Expressway inaugurated, 29 April 2026",
+   "publisher": "Akashvani News",
+   "url": "https://www.newsonair.gov.in/pm-narendra-modi-inaugurates-ganga-expressway-in-hardoi-district",
+   "licence": "link only",
+   "terms_note": "Page opened on 31 December 2026; own words, single figures with a link",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-road-gt-ganga",
+   "title": "Ganga Expressway opened, 29 April 2026 (quotes the official statement)",
+   "publisher": "Gulf Today",
+   "url": "https://www.gulftoday.ae/news/2026/04/29/4b-600km-6-lanes-modi-opens-ganga-expressway-in-uttar-pradesh",
+   "licence": "link only",
+   "terms_note": "Page opened on 31 December 2026; own words, single figures with a link",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-road-pib-mumbai",
+   "title": "Projects in Mumbai, 13 July 2024",
+   "publisher": "Press Information Bureau",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2033005",
+   "licence": "link only",
+   "terms_note": "Page opened on 31 December 2026; own words, single figures with a link",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-road-cw-vrk",
+   "title": "Varanasi–Kolkata Expressway work in West Bengal, 2025",
+   "publisher": "Construction World",
+   "url": "https://www.constructionworld.in/transport-infrastructure/highways-and-roads-infrastructure/varanasi--kolkata-expressway-work-stalls-in-west-bengal-due-to-revised-alignment-/78075",
+   "licence": "link only",
+   "terms_note": "Page opened on 31 December 2026; own words, single figures with a link",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-road-dh-samruddhi",
+   "title": "Samruddhi Mahamarg fully ready, June 2025",
+   "publisher": "Deccan Herald",
+   "url": "https://www.deccanherald.com/india/maharashtra/indias-longest-greenfield-road-project-samruddhi-mahamarg-fully-ready-now-3570712",
+   "licence": "link only",
+   "terms_note": "Page opened on 31 December 2026; own words, single figures with a link",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-road-hi-samruddhi",
+   "title": "Final phase of Samruddhi Mahamarg, June 2025",
+   "publisher": "The Hans India",
+   "url": "https://www.thehansindia.com/news/national/cm-fadnavis-inaugurates-final-phase-of-nagpur-mumbai-samruddhi-mahamarg-says-path-to-prosperity-delivered-977364",
+   "licence": "link only",
+   "terms_note": "Page opened on 31 December 2026; own words, single figures with a link",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-road-fpj-coastal",
+   "title": "Mumbai Coastal Road (South) open day and night, August 2025",
+   "publisher": "The Free Press Journal",
+   "url": "https://www.freepressjournal.in/mumbai/mumbai-coastal-road-south-now-open-24x7-cm-devendra-fadnavis-warns-youth-against-speeding-and-stunts",
+   "licence": "link only",
+   "terms_note": "Page opened on 31 December 2026; own words, single figures with a link",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-road-open-nitish",
+   "title": "Nitish Setu inaugurated, 21 November 2026",
+   "publisher": "Open",
+   "url": "https://openthemagazine.com/india/pm-modi-inaugurates-rs-4280-crore-nitish-setu-in-bihar",
+   "licence": "link only",
+   "terms_note": "Page opened on 31 December 2026; own words, single figures with a link",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-road-drishti-nitish",
+   "title": "Kachchi Dargah-Bidupur bridge named Nitish Setu, November 2026",
+   "publisher": "Drishti IAS",
+   "url": "https://www.drishtiias.com/state-pcs-current-affairs/kachchi-dargah-bidupur-bridge-named-nitish-setu",
+   "licence": "link only",
+   "terms_note": "Page opened on 31 December 2026; own words, single figures with a link",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-road-rj-tbt",
+   "title": "Thane–Borivali twin tunnel, 20 November 2026 (quotes the progress page of MMRDA)",
+   "publisher": "Rustomjee",
+   "url": "https://www.rustomjee.com/blog/thane-borivali-twin-tunnel-majiwada/",
+   "licence": "link only",
+   "terms_note": "Page opened on 31 December 2026; own words, single figures with a link",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-road-sw-tbt",
+   "title": "Thane-Borivali tunnel, 5 December 2026",
+   "publisher": "Swarajya",
+   "url": "https://swarajyamag.com/infrastructure/indias-longest-and-deepest-urban-road-tunnel-project-in-mumbai-crosses-1-km-tunneling-milestone-targets-20-minute-commute",
+   "licence": "link only",
+   "terms_note": "Page opened on 31 December 2026; own words, single figures with a link",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-road-fpj-gmlr28",
+   "title": "Goregaon-Mulund Link Road moved to 2028, 2 March 2026",
+   "publisher": "The Free Press Journal",
+   "url": "https://www.freepressjournal.in/mumbai/mumbai-infra-news-goregaon-mulund-link-road-delayed-till-2028-project-to-link-versova-dahisar-coastal-road",
+   "licence": "link only",
+   "terms_note": "Page opened on 31 December 2026; own words, single figures with a link",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-road-fpj-gmlr2",
+   "title": "Second machine digs the Goregaon-Mulund tunnels, 8 November 2026",
+   "publisher": "The Free Press Journal",
+   "url": "https://www.freepressjournal.in/mumbai/mumbais-gmlr-project-advances-as-2nd-tbm-joins-excavation-of-twin-tunnels",
+   "licence": "link only",
+   "terms_note": "Page opened on 31 December 2026; own words, single figures with a link",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-road-sw-gmlr",
+   "title": "Goregaon-Mulund tunnel, 27 August 2026",
+   "publisher": "Swarajya",
+   "url": "https://swarajyamag.com/news-brief/mumbais-rs-14000-crore-tunnel-project-crosses-major-milestone-as-tbm-tulsi-digs-under-sanjay-gandhi-national-park",
+   "licence": "link only",
+   "terms_note": "Page opened on 31 December 2026; own words, single figures with a link",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-road-to-gmlr",
+   "title": "Goregaon flyover opened, October 2026",
+   "publisher": "Time Out Mumbai",
+   "url": "https://www.timeout.com/mumbai/news/mumbais-sion-vidyavihar-and-goregaon-flyovers-finally-opens-for-commuters-102226",
+   "licence": "link only",
+   "terms_note": "Page opened on 31 December 2026; own words, single figures with a link",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-road-bt-vrk",
+   "title": "Varanasi–Kolkata Expressway, 11 May 2026",
+   "publisher": "Business Today",
+   "url": "https://www.businesstoday.in/india/story/kashi-bengal-expressway-put-on-fast-track-centre-may-tweak-bengal-stretch-over-wildlife-concerns-530742-2026-05-11",
+   "licence": "link only",
+   "terms_note": "Page opened on 31 December 2026; own words, single figures with a link",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-road-mm-way25",
+   "title": "Work on the Anakkampoyil–Kalladi tunnel begins, 31 August 2025",
+   "publisher": "Onmanorama",
+   "url": "https://www.onmanorama.com/news/kerala/2025/08/31/anakkampoyil-kalladi-tunnel-project-chief-minister-pinarayi-vijayan.amp.html",
+   "licence": "link only",
+   "terms_note": "Page opened on 31 December 2026; own words, single figures with a link",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-road-mm-way11",
+   "title": "Wayanad tunnel: cost of the delay, 21 November 2026",
+   "publisher": "Onmanorama",
+   "url": "https://www.onmanorama.com/news/kerala/2026/11/21/delay-after-landslide-may-push-wayanad-tunnel-cost-up-by-865-crore.html",
+   "licence": "link only",
+   "terms_note": "Page opened on 31 December 2026; own words, single figures with a link",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-road-mm-way12",
+   "title": "Wayanad tunnel work stopped, 8 December 2026",
+   "publisher": "Onmanorama",
+   "url": "https://www.onmanorama.com/news/kerala/2026/12/08/stalled-twin-tunnel-road-project-to-wayanad-cpm-to-agitate-for-resumption.html",
+   "licence": "link only",
+   "terms_note": "Page opened on 31 December 2026; own words, single figures with a link",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-road-dc-rrr",
+   "title": "Regional Ring Road, northern part: 2029 and cost, 6 May 2026",
+   "publisher": "Deccan Chronicle",
+   "url": "https://deccanchronicle.com/southern-states/telangana/centre-sets-2029-deadline-for-rrr-north-stretch-as-cost-escalates-by-rs9000-cr-due-to-delays-1954950",
+   "licence": "link only",
+   "terms_note": "Page opened on 31 December 2026; own words, single figures with a link",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-road-dc-rrrland",
+   "title": "Land for the northern Regional Ring Road, 9 October 2026",
+   "publisher": "Deccan Chronicle",
+   "url": "https://www.deccanchronicle.com/amp/southern-states/telangana/land-acquisition-for-rrr-north-completed-says-komatireddy-1994524",
+   "licence": "link only",
+   "terms_note": "Page opened on 31 December 2026; own words, single figures with a link",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-road-tt-rrr",
+   "title": "Tender date of the northern Regional Ring Road moved, 25 August 2026",
+   "publisher": "Telangana Today",
+   "url": "https://telanganatoday.com/nhai-extends-northern-rrr-tender-deadline-to-september-23",
+   "licence": "link only",
+   "terms_note": "Page opened on 31 December 2026; own words, single figures with a link",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  }
+ ],
+ "items": [
+  {
+   "slug": "delhi-mumbai-expressway",
+   "name": {
+    "en": "Delhi–Mumbai Expressway",
+    "te": "ఢిల్లీ–ముంబై ఎక్స్‌ప్రెస్‌వే"
+   },
+   "kind": "road",
+   "form": null,
+   "states": [
+    "s:7",
+    "s:6",
+    "s:8",
+    "s:23",
+    "s:24",
+    "s:27"
+   ],
+   "at": [
+    75.84,
+    25.18
+   ],
+   "position": "approximate",
+   "line": [
+    [
+     77.3,
+     28.55
+    ],
+    [
+     77.066,
+     28.247
+    ],
+    [
+     76.634,
+     27.553
+    ],
+    [
+     76.335,
+     26.893
+    ],
+    [
+     76.344,
+     26.02
+    ],
+    [
+     75.84,
+     25.18
+    ],
+    [
+     75.65,
+     24.32
+    ],
+    [
+     75.04,
+     23.33
+    ],
+    [
+     74.255,
+     22.835
+    ],
+    [
+     73.615,
+     22.777
+    ],
+    [
+     73.181,
+     22.307
+    ],
+    [
+     72.997,
+     21.705
+    ],
+    [
+     72.93,
+     20.95
+    ],
+    [
+     72.915,
+     20.37
+    ],
+    [
+     72.82,
+     19.455
+    ],
+    [
+     72.9,
+     19.08
+    ]
+   ],
+   "status": "partly_operating",
+   "status_as_of": "2026-11-05",
+   "status_source": "src:in-road-bt-dme",
+   "percent": null,
+   "money": [
+    {
+     "crore": 96547,
+     "what": "approved",
+     "as_of": "2025-12",
+     "source": "src:in-road-bt-dme"
+    },
+    {
+     "crore": 77558,
+     "what": "spent",
+     "as_of": "2025-12",
+     "source": "src:in-road-bt-dme"
+    }
+   ],
+   "size": [
+    {
+     "label": {
+      "en": "Planned length",
+      "te": "ప్రణాళిక పొడవు"
+     },
+     "value": 1386,
+     "unit": "km",
+     "as_of": "2026-06-14",
+     "source": "src:in-road-pib-nh",
+     "kind": "official"
+    },
+    {
+     "label": {
+      "en": "Open to traffic (of 1,445 km with side roads)",
+      "te": "రాకపోకలకు తెరిచినది (అనుబంధ రోడ్లతో కలిపి మొత్తం 1,445 కి.మీ.)"
+     },
+     "value": 929,
+     "unit": "km",
+     "as_of": "2026-03-25",
+     "source": "src:in-road-bt-dme",
+     "kind": "reported"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2019-03",
+     "text": {
+      "en": "Foundation stone laid",
+      "te": "శంకుస్థాపన"
+     },
+     "source": "src:in-road-w-dme"
+    },
+    {
+     "date": "2023-02-12",
+     "text": {
+      "en": "First section opened: Sohna to Dausa",
+      "te": "మొదటి భాగం ప్రారంభం: సోహ్నా నుంచి దౌసా వరకు"
+     },
+     "source": "src:in-road-pib-nh"
+    },
+    {
+     "date": "2025-12",
+     "text": {
+      "en": "Completion moved to 2027-28",
+      "te": "పూర్తి గడువు 2027-28కి మార్పు"
+     },
+     "source": "src:in-road-bt-dme25"
+    },
+    {
+     "date": "2026-10",
+     "text": {
+      "en": "Limkheda to Godhra opened in Gujarat",
+      "te": "గుజరాత్‌లో లింఖేడా నుంచి గోధ్రా వరకు ప్రారంభం"
+     },
+     "source": "src:in-road-bt-dme"
+    }
+   ],
+   "target": {
+    "date": "2028-03",
+    "first_target": "2024",
+    "source": "src:in-road-bt-dme"
+   },
+   "about": {
+    "en": "An eight-lane expressway from Delhi to Mumbai through Haryana, Rajasthan, Madhya Pradesh and Gujarat, open in parts. The last three packages, in south Gujarat, are due by March 2028.",
+    "te": "హర్యానా, రాజస్థాన్, మధ్యప్రదేశ్, గుజరాత్ మీదుగా ఢిల్లీ నుంచి ముంబైకి ఎనిమిది వరుసల ఎక్స్‌ప్రెస్‌వే; కొన్ని భాగాలు ఇప్పటికే తెరిచారు. దక్షిణ గుజరాత్‌లోని చివరి మూడు ప్యాకేజీలు 2028 మార్చి నాటికి పూర్తి కావాలి."
+   },
+   "mospi": null,
+   "confidence": "high"
+  },
+  {
+   "slug": "bengaluru-chennai-expressway",
+   "name": {
+    "en": "Bengaluru–Chennai Expressway",
+    "te": "బెంగళూరు–చెన్నై ఎక్స్‌ప్రెస్‌వే"
+   },
+   "kind": "road",
+   "form": null,
+   "states": [
+    "s:29",
+    "s:28",
+    "s:33"
+   ],
+   "at": [
+    78.178,
+    12.99
+   ],
+   "position": "approximate",
+   "line": [
+    [
+     77.798,
+     13.07
+    ],
+    [
+     77.938,
+     13.003
+    ],
+    [
+     78.178,
+     12.99
+    ],
+    [
+     78.33,
+     13.0
+    ],
+    [
+     78.505,
+     13.008
+    ],
+    [
+     78.747,
+     13.2
+    ],
+    [
+     79.1,
+     13.217
+    ],
+    [
+     79.333,
+     12.927
+    ],
+    [
+     79.67,
+     13.08
+    ],
+    [
+     79.7,
+     12.834
+    ],
+    [
+     79.94,
+     12.967
+    ]
+   ],
+   "status": "partly_operating",
+   "status_as_of": "2026-09-12",
+   "status_source": "src:in-road-dh-bce",
+   "percent": null,
+   "money": [
+    {
+     "crore": 17930,
+     "what": "estimate",
+     "as_of": "2018-12",
+     "source": "src:in-road-w-bce"
+    }
+   ],
+   "size": [
+    {
+     "label": {
+      "en": "Length",
+      "te": "పొడవు"
+     },
+     "value": 258,
+     "unit": "km",
+     "as_of": "2026-09-12",
+     "source": "src:in-road-dh-bce",
+     "kind": "reported"
+    },
+    {
+     "label": {
+      "en": "Karnataka part, fully open",
+      "te": "కర్ణాటక భాగం, పూర్తిగా తెరిచారు"
+     },
+     "value": 71,
+     "unit": "km",
+     "as_of": "2026-09-12",
+     "source": "src:in-road-dh-bce",
+     "kind": "reported"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2022-05",
+     "text": {
+      "en": "Foundation stone laid",
+      "te": "శంకుస్థాపన"
+     },
+     "source": "src:in-road-w-bce"
+    },
+    {
+     "date": "2024-12",
+     "text": {
+      "en": "Karnataka part opened",
+      "te": "కర్ణాటక భాగం ప్రారంభం"
+     },
+     "source": "src:in-road-w-bce"
+    },
+    {
+     "date": "2025-05",
+     "text": {
+      "en": "Work stopped on the 25.5 km package between Arakkonam and Kanchipuram",
+      "te": "అరక్కోణం–కాంచీపురం మధ్య 25.5 కి.మీ. ప్యాకేజీలో పనులు ఆగాయి"
+     },
+     "source": "src:in-road-pib-bce"
+    },
+    {
+     "date": "2026-06",
+     "text": {
+      "en": "First part in Andhra Pradesh opened: Bethamangala to Baireddypalle",
+      "te": "ఆంధ్రప్రదేశ్‌లో మొదటి భాగం ప్రారంభం: బేతమంగళ నుంచి బైరెడ్డిపల్లె వరకు"
+     },
+     "source": "src:in-road-w-bce"
+    }
+   ],
+   "target": {
+    "date": "2028",
+    "first_target": "2023",
+    "source": "src:in-road-dh-bce"
+   },
+   "about": {
+    "en": "A new four-lane expressway from Hoskote near Bengaluru to Sriperumbudur near Chennai, through Chittoor district. The Karnataka part is open; 25 km between Arakkonam and Kanchipuram were tendered again in 2026.",
+    "te": "బెంగళూరు దగ్గరి హోస్కోటె నుంచి చిత్తూరు జిల్లా మీదుగా చెన్నై దగ్గరి శ్రీపెరంబుదూరు వరకు కొత్త నాలుగు వరుసల ఎక్స్‌ప్రెస్‌వే. కర్ణాటక భాగం తెరిచారు; అరక్కోణం–కాంచీపురం మధ్య 25 కి.మీ. పనికి 2026లో మళ్లీ టెండర్ పిలిచారు."
+   },
+   "mospi": null,
+   "confidence": "high"
+  },
+  {
+   "slug": "ganga-expressway",
+   "name": {
+    "en": "Ganga Expressway",
+    "te": "గంగా ఎక్స్‌ప్రెస్‌వే"
+   },
+   "kind": "road",
+   "form": null,
+   "states": [
+    "s:9"
+   ],
+   "at": [
+    80.13,
+    27.395
+   ],
+   "position": "approximate",
+   "line": [
+    [
+     77.706,
+     28.984
+    ],
+    [
+     77.776,
+     28.73
+    ],
+    [
+     78.57,
+     28.585
+    ],
+    [
+     79.12,
+     28.035
+    ],
+    [
+     79.905,
+     27.88
+    ],
+    [
+     80.13,
+     27.395
+    ],
+    [
+     80.488,
+     26.54
+    ],
+    [
+     81.23,
+     26.23
+    ],
+    [
+     81.846,
+     25.436
+    ]
+   ],
+   "status": "operating",
+   "status_as_of": "2026-04-29",
+   "status_source": "src:in-road-air-ganga",
+   "percent": null,
+   "money": [
+    {
+     "crore": 36230,
+     "what": "spent",
+     "as_of": "2026-04-29",
+     "source": "src:in-road-gt-ganga"
+    }
+   ],
+   "size": [
+    {
+     "label": {
+      "en": "Length",
+      "te": "పొడవు"
+     },
+     "value": 594,
+     "unit": "km",
+     "as_of": "2026-04-29",
+     "source": "src:in-road-air-ganga",
+     "kind": "official"
+    },
+    {
+     "label": {
+      "en": "Lanes",
+      "te": "వరుసలు"
+     },
+     "value": 6,
+     "unit": "lanes",
+     "as_of": "2026-12-31",
+     "source": "src:in-road-w-ganga",
+     "kind": "reported"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2021-12-18",
+     "text": {
+      "en": "Foundation stone laid",
+      "te": "శంకుస్థాపన"
+     },
+     "source": "src:in-road-w-ganga"
+    },
+    {
+     "date": "2026-04-29",
+     "text": {
+      "en": "Opened from Meerut to Prayagraj",
+      "te": "మీరట్ నుంచి ప్రయాగ్‌రాజ్ వరకు ప్రారంభం"
+     },
+     "source": "src:in-road-air-ganga"
+    }
+   ],
+   "target": null,
+   "about": {
+    "en": "A six-lane expressway of 594 km across Uttar Pradesh, from Meerut in the west to Prayagraj in the east. Extensions to Haridwar and Ballia are being prepared.",
+    "te": "ఉత్తరప్రదేశ్‌లో పశ్చిమాన మీరట్ నుంచి తూర్పున ప్రయాగ్‌రాజ్ వరకు 594 కి.మీ. ఆరు వరుసల ఎక్స్‌ప్రెస్‌వే. హరిద్వార్, బలియా వరకు పొడిగింపులకు సన్నాహాలు జరుగుతున్నాయి."
+   },
+   "mospi": null,
+   "confidence": "high"
+  },
+  {
+   "slug": "delhi-dehradun-expressway",
+   "name": {
+    "en": "Delhi–Dehradun Expressway",
+    "te": "ఢిల్లీ–డెహ్రాడూన్ ఎక్స్‌ప్రెస్‌వే"
+   },
+   "kind": "road",
+   "form": null,
+   "states": [
+    "s:7",
+    "s:9",
+    "s:5"
+   ],
+   "at": [
+    77.546,
+    29.967
+   ],
+   "position": "approximate",
+   "line": [
+    [
+     77.277,
+     28.612
+    ],
+    [
+     77.218,
+     28.944
+    ],
+    [
+     77.263,
+     29.1
+    ],
+    [
+     77.31,
+     29.45
+    ],
+    [
+     77.546,
+     29.967
+    ],
+    [
+     78.032,
+     30.317
+    ]
+   ],
+   "status": "operating",
+   "status_as_of": "2026-06-14",
+   "status_source": "src:in-road-pib-nh",
+   "percent": null,
+   "money": [
+    {
+     "crore": 12000,
+     "what": "spent",
+     "as_of": "2026-06-14",
+     "source": "src:in-road-pib-nh"
+    }
+   ],
+   "size": [
+    {
+     "label": {
+      "en": "Length",
+      "te": "పొడవు"
+     },
+     "value": 213,
+     "unit": "km",
+     "as_of": "2026-06-14",
+     "source": "src:in-road-pib-nh",
+     "kind": "official"
+    },
+    {
+     "label": {
+      "en": "Raised road for wildlife",
+      "te": "వన్యప్రాణుల కోసం ఎత్తైన రోడ్డు"
+     },
+     "value": 12,
+     "unit": "km",
+     "as_of": "2026-04-14",
+     "source": "src:in-road-pib-dde",
+     "kind": "official"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2021-12",
+     "text": {
+      "en": "Foundation stone laid",
+      "te": "శంకుస్థాపన"
+     },
+     "source": "src:in-road-w-dde"
+    },
+    {
+     "date": "2026-04-14",
+     "text": {
+      "en": "Opened",
+      "te": "ప్రారంభం"
+     },
+     "source": "src:in-road-w-dde"
+    }
+   ],
+   "target": null,
+   "about": {
+    "en": "A six-lane road from Akshardham in Delhi past Baghpat, Shamli and Saharanpur to Dehradun. Near Dehradun it runs on pillars for almost 12 km, so that elephants and other animals can pass below.",
+    "te": "ఢిల్లీలోని అక్షరధామ్ నుంచి బాగ్‌పత్, శామ్లి, సహరన్‌పూర్ మీదుగా డెహ్రాడూన్ వరకు ఆరు వరుసల రోడ్డు. ఏనుగులు, ఇతర జంతువులు కింద నుంచి వెళ్లేలా డెహ్రాడూన్ దగ్గర దాదాపు 12 కి.మీ. స్తంభాలపై సాగుతుంది."
+   },
+   "mospi": null,
+   "confidence": "high"
+  },
+  {
+   "slug": "samruddhi-mahamarg",
+   "name": {
+    "en": "Samruddhi Mahamarg (Mumbai–Nagpur Expressway)",
+    "te": "సమృద్ధి మహామార్గ్ (ముంబై–నాగపూర్ ఎక్స్‌ప్రెస్‌వే)"
+   },
+   "kind": "road",
+   "form": null,
+   "states": [
+    "s:27"
+   ],
+   "at": [
+    75.343,
+    19.876
+   ],
+   "position": "approximate",
+   "line": [
+    [
+     79.088,
+     21.146
+    ],
+    [
+     78.6,
+     20.745
+    ],
+    [
+     77.488,
+     20.483
+    ],
+    [
+     75.88,
+     19.84
+    ],
+    [
+     75.343,
+     19.876
+    ],
+    [
+     74.477,
+     19.766
+    ],
+    [
+     73.56,
+     19.695
+    ],
+    [
+     73.33,
+     19.45
+    ],
+    [
+     73.13,
+     19.32
+    ]
+   ],
+   "status": "operating",
+   "status_as_of": "2025-06-05",
+   "status_source": "src:in-road-hi-samruddhi",
+   "percent": null,
+   "money": [
+    {
+     "crore": 55335,
+     "what": "spent",
+     "as_of": "2025-06",
+     "source": "src:in-road-hi-samruddhi"
+    }
+   ],
+   "size": [
+    {
+     "label": {
+      "en": "Length",
+      "te": "పొడవు"
+     },
+     "value": 701,
+     "unit": "km",
+     "as_of": "2025-06-05",
+     "source": "src:in-road-hi-samruddhi",
+     "kind": "reported"
+    },
+    {
+     "label": {
+      "en": "Longest tunnel, near Igatpuri",
+      "te": "అతి పొడవైన సొరంగం, ఇగత్‌పురి దగ్గర"
+     },
+     "value": 7.8,
+     "unit": "km",
+     "as_of": "2025-06",
+     "source": "src:in-road-dh-samruddhi",
+     "kind": "reported"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2022-12-11",
+     "text": {
+      "en": "Nagpur to Shirdi opened (520 km)",
+      "te": "నాగపూర్ నుంచి షిర్డీ వరకు ప్రారంభం (520 కి.మీ.)"
+     },
+     "source": "src:in-road-dh-samruddhi"
+    },
+    {
+     "date": "2023-05-26",
+     "text": {
+      "en": "Second part opened, from Shirdi towards Igatpuri",
+      "te": "రెండో భాగం ప్రారంభం, షిర్డీ నుంచి ఇగత్‌పురి వైపు"
+     },
+     "source": "src:in-road-dh-samruddhi"
+    },
+    {
+     "date": "2025-06-05",
+     "text": {
+      "en": "Last 76 km opened: Igatpuri to Amane",
+      "te": "చివరి 76 కి.మీ. ప్రారంభం: ఇగత్‌పురి నుంచి ఆమనే వరకు"
+     },
+     "source": "src:in-road-hi-samruddhi"
+    }
+   ],
+   "target": null,
+   "about": {
+    "en": "A six-lane expressway from Nagpur to Amane near Mumbai, through ten districts of Maharashtra. The trip between the two cities is given as eight hours instead of sixteen.",
+    "te": "నాగపూర్ నుంచి ముంబై దగ్గరి ఆమనే వరకు మహారాష్ట్రలోని పది జిల్లాల మీదుగా ఆరు వరుసల ఎక్స్‌ప్రెస్‌వే. రెండు నగరాల మధ్య ప్రయాణం పదహారు గంటల నుంచి ఎనిమిది గంటలకు తగ్గుతుందని చెబుతున్నారు."
+   },
+   "mospi": null,
+   "confidence": "high"
+  },
+  {
+   "slug": "atal-setu",
+   "name": {
+    "en": "Atal Setu (Mumbai Trans Harbour Link)",
+    "te": "అటల్ సేతు (ముంబై ట్రాన్స్ హార్బర్ లింక్)"
+   },
+   "kind": "road",
+   "form": "bridge",
+   "states": [
+    "s:27"
+   ],
+   "at": [
+    72.9169,
+    18.9811
+   ],
+   "position": "exact",
+   "line": null,
+   "status": "operating",
+   "status_as_of": "2024-01-12",
+   "status_source": "src:in-road-pib-atal",
+   "percent": null,
+   "money": [
+    {
+     "crore": 17840,
+     "what": "spent",
+     "as_of": "2024-01-12",
+     "source": "src:in-road-pib-atal"
+    }
+   ],
+   "size": [
+    {
+     "label": {
+      "en": "Length",
+      "te": "పొడవు"
+     },
+     "value": 21.8,
+     "unit": "km",
+     "as_of": "2024-01-12",
+     "source": "src:in-road-pib-atal",
+     "kind": "official"
+    },
+    {
+     "label": {
+      "en": "Over the sea",
+      "te": "సముద్రంపై"
+     },
+     "value": 16.5,
+     "unit": "km",
+     "as_of": "2024-01-12",
+     "source": "src:in-road-pib-atal",
+     "kind": "official"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2016-02",
+     "text": {
+      "en": "Japan’s agency JICA agrees to lend 80 % of the cost",
+      "te": "వ్యయంలో 80 % రుణం ఇచ్చేందుకు జపాన్ సంస్థ జైకా అంగీకారం"
+     },
+     "source": "src:in-road-w-atal"
+    },
+    {
+     "date": "2024-01-12",
+     "text": {
+      "en": "Opened",
+      "te": "ప్రారంభం"
+     },
+     "source": "src:in-road-pib-atal"
+    }
+   ],
+   "target": null,
+   "about": {
+    "en": "A six-lane bridge over the sea between Sewri in Mumbai and Nhava Sheva on the mainland. It gives Mumbai a direct road to Navi Mumbai across the bay.",
+    "te": "ముంబైలోని శివ్డీ నుంచి ప్రధాన భూభాగంలోని న్హావా షేవా వరకు సముద్రంపై ఆరు వరుసల వంతెన. ముంబై నుంచి నవీ ముంబైకి అఖాతం మీదుగా నేరుగా రోడ్డు మార్గం ఇస్తుంది."
+   },
+   "mospi": null,
+   "confidence": "high"
+  },
+  {
+   "slug": "mumbai-coastal-road",
+   "name": {
+    "en": "Mumbai Coastal Road (South)",
+    "te": "ముంబై కోస్టల్ రోడ్ (దక్షిణ భాగం)"
+   },
+   "kind": "road",
+   "form": null,
+   "states": [
+    "s:27"
+   ],
+   "at": [
+    72.8112,
+    18.977
+   ],
+   "position": "approximate",
+   "line": null,
+   "status": "operating",
+   "status_as_of": "2025-08-15",
+   "status_source": "src:in-road-fpj-coastal",
+   "percent": null,
+   "money": [
+    {
+     "crore": 13984,
+     "what": "spent",
+     "as_of": "2025-08",
+     "source": "src:in-road-fpj-coastal"
+    }
+   ],
+   "size": [
+    {
+     "label": {
+      "en": "Length",
+      "te": "పొడవు"
+     },
+     "value": 10.58,
+     "unit": "km",
+     "as_of": "2025-08",
+     "source": "src:in-road-fpj-coastal",
+     "kind": "reported"
+    },
+    {
+     "label": {
+      "en": "Twin tunnels",
+      "te": "జంట సొరంగాలు"
+     },
+     "value": 2.07,
+     "unit": "km",
+     "as_of": "2026-12-31",
+     "source": "src:in-road-w-coastal",
+     "kind": "reported"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2018-10-13",
+     "text": {
+      "en": "Work began",
+      "te": "పనులు మొదలు"
+     },
+     "source": "src:in-road-w-coastal"
+    },
+    {
+     "date": "2022-01-10",
+     "text": {
+      "en": "First tunnel dug through",
+      "te": "మొదటి సొరంగం తవ్వకం పూర్తి"
+     },
+     "source": "src:in-road-w-coastal"
+    },
+    {
+     "date": "2025-08-15",
+     "text": {
+      "en": "Open day and night, first 5.25 km of the seaside walk opened",
+      "te": "రాత్రీ పగలూ రాకపోకలు; తీరం వెంట నడక దారిలో మొదటి 5.25 కి.మీ. ప్రారంభం"
+     },
+     "source": "src:in-road-fpj-coastal"
+    }
+   ],
+   "target": null,
+   "about": {
+    "en": "An eight-lane road along the sea from Marine Drive to the Worli end of the Bandra–Worli Sea Link, partly in two tunnels. A walk and a cycle track run beside it.",
+    "te": "మెరైన్ డ్రైవ్ నుంచి బాంద్రా–వర్లీ సీ లింక్ వర్లీ చివర వరకు సముద్ర తీరం వెంట ఎనిమిది వరుసల రోడ్డు; కొంత భాగం రెండు సొరంగాల్లో వెళ్తుంది. పక్కనే నడక దారి, సైకిల్ దారి ఉన్నాయి."
+   },
+   "mospi": null,
+   "confidence": "high"
+  },
+  {
+   "slug": "dwarka-expressway",
+   "name": {
+    "en": "Dwarka Expressway",
+    "te": "ద్వారకా ఎక్స్‌ప్రెస్‌వే"
+   },
+   "kind": "road",
+   "form": null,
+   "states": [
+    "s:7",
+    "s:6"
+   ],
+   "at": [
+    77.02,
+    28.52
+   ],
+   "position": "approximate",
+   "line": null,
+   "status": "operating",
+   "status_as_of": "2026-06-14",
+   "status_source": "src:in-road-pib-nh",
+   "percent": null,
+   "money": [
+    {
+     "crore": 9000,
+     "what": "spent",
+     "as_of": "2026-06-14",
+     "source": "src:in-road-pib-nh"
+    }
+   ],
+   "size": [
+    {
+     "label": {
+      "en": "Length",
+      "te": "పొడవు"
+     },
+     "value": 29,
+     "unit": "km",
+     "as_of": "2026-06-14",
+     "source": "src:in-road-pib-nh",
+     "kind": "official"
+    },
+    {
+     "label": {
+      "en": "Delhi part",
+      "te": "ఢిల్లీ భాగం"
+     },
+     "value": 10.1,
+     "unit": "km",
+     "as_of": "2025-08",
+     "source": "src:in-road-pib-dwarka",
+     "kind": "official"
+    },
+    {
+     "label": {
+      "en": "Haryana part",
+      "te": "హర్యానా భాగం"
+     },
+     "value": 19,
+     "unit": "km",
+     "as_of": "2025-08",
+     "source": "src:in-road-pib-dwarka",
+     "kind": "official"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2019-03-08",
+     "text": {
+      "en": "Foundation stone laid",
+      "te": "శంకుస్థాపన"
+     },
+     "source": "src:in-road-w-dwarka"
+    },
+    {
+     "date": "2024-03",
+     "text": {
+      "en": "Haryana part opened",
+      "te": "హర్యానా భాగం ప్రారంభం"
+     },
+     "source": "src:in-road-pib-dwarka"
+    },
+    {
+     "date": "2025-08-17",
+     "text": {
+      "en": "Delhi part opened",
+      "te": "ఢిల్లీ భాగం ప్రారంభం"
+     },
+     "source": "src:in-road-pib-nh"
+    }
+   ],
+   "target": null,
+   "about": {
+    "en": "A road between Shiv Murti in Delhi and Kherki Daula in Gurugram, largely raised on pillars and partly in a tunnel. It is a second way between the two cities besides the old highway.",
+    "te": "ఢిల్లీలోని శివ్ మూర్తి నుంచి గురుగ్రామ్‌లోని ఖేర్కీ దౌలా వరకు రోడ్డు; ఎక్కువ భాగం స్తంభాలపై, కొంత సొరంగంలో సాగుతుంది. పాత హైవేతో పాటు రెండు నగరాల మధ్య ఇది రెండో దారి."
+   },
+   "mospi": null,
+   "confidence": "high"
+  },
+  {
+   "slug": "nitish-setu",
+   "name": {
+    "en": "Nitish Setu (Kacchi Dargah–Bidupur bridge)",
+    "te": "నితీష్ సేతు (కచ్చీ దర్గా–బిదుపూర్ వంతెన)"
+   },
+   "kind": "road",
+   "form": "bridge",
+   "states": [
+    "s:10"
+   ],
+   "at": [
+    85.310469,
+    25.596571
+   ],
+   "position": "exact",
+   "line": null,
+   "status": "operating",
+   "status_as_of": "2026-11-21",
+   "status_source": "src:in-road-open-nitish",
+   "percent": null,
+   "money": [
+    {
+     "crore": 4280,
+     "what": "estimate",
+     "as_of": "2026-11-21",
+     "source": "src:in-road-open-nitish"
+    }
+   ],
+   "size": [
+    {
+     "label": {
+      "en": "Main bridge",
+      "te": "ప్రధాన వంతెన"
+     },
+     "value": 9.76,
+     "unit": "km",
+     "as_of": "2026-11",
+     "source": "src:in-road-drishti-nitish",
+     "kind": "reported"
+    },
+    {
+     "label": {
+      "en": "With approach roads",
+      "te": "అనుసంధాన రోడ్లతో కలిపి"
+     },
+     "value": 19.7,
+     "unit": "km",
+     "as_of": "2026-11-21",
+     "source": "src:in-road-open-nitish",
+     "kind": "reported"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2015-08",
+     "text": {
+      "en": "Foundation stone laid",
+      "te": "శంకుస్థాపన"
+     },
+     "source": "src:in-road-drishti-nitish"
+    },
+    {
+     "date": "2025-06-23",
+     "text": {
+      "en": "First part opened: Kacchi Dargah to Raghopur",
+      "te": "మొదటి భాగం ప్రారంభం: కచ్చీ దర్గా నుంచి రాఘోపూర్ వరకు"
+     },
+     "source": "src:in-road-drishti-nitish"
+    },
+    {
+     "date": "2026-11-21",
+     "text": {
+      "en": "Whole bridge opened",
+      "te": "మొత్తం వంతెన ప్రారంభం"
+     },
+     "source": "src:in-road-open-nitish"
+    }
+   ],
+   "target": null,
+   "about": {
+    "en": "A six-lane bridge over the Ganga between Patna and Bidupur in Vaishali district. It also gives the river island of Raghopur a road.",
+    "te": "పట్నా, వైశాలి జిల్లాలోని బిదుపూర్ మధ్య గంగా నదిపై ఆరు వరుసల వంతెన. నది మధ్యలోని రాఘోపూర్ దీవికి కూడా రోడ్డు మార్గం ఇస్తుంది."
+   },
+   "mospi": null,
+   "confidence": "high"
+  },
+  {
+   "slug": "sudarshan-setu",
+   "name": {
+    "en": "Sudarshan Setu (Okha–Beyt Dwarka)",
+    "te": "సుదర్శన్ సేతు (ఓఖా–బేట్ ద్వారక)"
+   },
+   "kind": "road",
+   "form": "bridge",
+   "states": [
+    "s:24"
+   ],
+   "at": [
+    69.0847,
+    22.4519
+   ],
+   "position": "exact",
+   "line": null,
+   "status": "operating",
+   "status_as_of": "2024-02-25",
+   "status_source": "src:in-road-w-sudarshan",
+   "percent": null,
+   "money": [
+    {
+     "crore": 979,
+     "what": "spent",
+     "as_of": "2024-02",
+     "source": "src:in-road-w-sudarshan"
+    }
+   ],
+   "size": [
+    {
+     "label": {
+      "en": "Length",
+      "te": "పొడవు"
+     },
+     "value": 2.32,
+     "unit": "km",
+     "as_of": "2024-02-25",
+     "source": "src:in-road-w-sudarshan",
+     "kind": "reported"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2017-10-07",
+     "text": {
+      "en": "Foundation stone laid",
+      "te": "శంకుస్థాపన"
+     },
+     "source": "src:in-road-w-sudarshan"
+    },
+    {
+     "date": "2024-02-25",
+     "text": {
+      "en": "Opened",
+      "te": "ప్రారంభం"
+     },
+     "source": "src:in-road-w-sudarshan"
+    }
+   ],
+   "target": null,
+   "about": {
+    "en": "A cable-stayed bridge from Okha to the island of Beyt Dwarka. It serves about 8,500 islanders and some two million pilgrims.",
+    "te": "ఓఖా నుంచి బేట్ ద్వారక దీవికి తీగల వంతెన. దీవిలోని సుమారు 8,500 మందికి, దాదాపు 20 లక్షల మంది యాత్రికులకు ఉపయోగపడుతుంది."
+   },
+   "mospi": null,
+   "confidence": "medium"
+  },
+  {
+   "slug": "thane-borivali-tunnel",
+   "name": {
+    "en": "Thane–Borivali twin tunnels",
+    "te": "ఠాణే–బోరివలి జంట సొరంగాలు"
+   },
+   "kind": "road",
+   "form": "tunnel",
+   "states": [
+    "s:27"
+   ],
+   "at": [
+    72.915,
+    19.235
+   ],
+   "position": "approximate",
+   "line": null,
+   "status": "construction",
+   "status_as_of": "2026-12-04",
+   "status_source": "src:in-road-sw-tbt",
+   "percent": {
+    "value": 13.73,
+    "as_of": "2026-08",
+    "source": "src:in-road-rj-tbt",
+    "note": {
+     "en": "Figure of MMRDA, quoted by a builder’s page",
+     "te": "ఎంఎంఆర్‌డీఏ లెక్క; ఒక నిర్మాణ సంస్థ పేజీ నుంచి"
+    }
+   },
+   "money": [
+    {
+     "crore": 16600.4,
+     "what": "approved",
+     "as_of": "2026-12-05",
+     "source": "src:in-road-sw-tbt"
+    },
+    {
+     "crore": 18838,
+     "what": "estimate",
+     "as_of": "2026-11-20",
+     "source": "src:in-road-rj-tbt"
+    }
+   ],
+   "size": [
+    {
+     "label": {
+      "en": "Length",
+      "te": "పొడవు"
+     },
+     "value": 11.84,
+     "unit": "km",
+     "as_of": "2026-12-05",
+     "source": "src:in-road-sw-tbt",
+     "kind": "reported"
+    },
+    {
+     "label": {
+      "en": "Each tunnel",
+      "te": "ఒక్కో సొరంగం"
+     },
+     "value": 10.25,
+     "unit": "km",
+     "as_of": "2026-11-20",
+     "source": "src:in-road-rj-tbt",
+     "kind": "reported"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2024-07-13",
+     "text": {
+      "en": "Foundation stone laid",
+      "te": "శంకుస్థాపన"
+     },
+     "source": "src:in-road-pib-mumbai"
+    },
+    {
+     "date": "2026-04-07",
+     "text": {
+      "en": "First tunnelling machine started at Thane",
+      "te": "ఠాణేలో మొదటి సొరంగ యంత్రం పని మొదలు"
+     },
+     "source": "src:in-road-rj-tbt"
+    },
+    {
+     "date": "2026-12-04",
+     "text": {
+      "en": "One kilometre dug, both tunnels together",
+      "te": "రెండు సొరంగాల్లో కలిపి ఒక కిలోమీటరు తవ్వకం పూర్తి"
+     },
+     "source": "src:in-road-sw-tbt"
+    }
+   ],
+   "target": null,
+   "about": {
+    "en": "Two road tunnels under the Sanjay Gandhi National Park between Thane and Borivali. Today drivers go about 23 km around the park, which takes 60 to 90 minutes.",
+    "te": "ఠాణే, బోరివలి మధ్య సంజయ్ గాంధీ జాతీయ ఉద్యానవనం కింద రెండు రోడ్డు సొరంగాలు. ఇప్పుడు ఉద్యానవనం చుట్టూ సుమారు 23 కి.మీ. వెళ్లాలి; దీనికి 60 నుంచి 90 నిమిషాలు పడుతుంది."
+   },
+   "mospi": null,
+   "confidence": "medium"
+  },
+  {
+   "slug": "goregaon-mulund-link",
+   "name": {
+    "en": "Goregaon–Mulund Link Road",
+    "te": "గోరేగావ్–ములుంద్ లింక్ రోడ్"
+   },
+   "kind": "road",
+   "form": "tunnel",
+   "states": [
+    "s:27"
+   ],
+   "at": [
+    72.9,
+    19.165
+   ],
+   "position": "approximate",
+   "line": null,
+   "status": "construction",
+   "status_as_of": "2026-11-08",
+   "status_source": "src:in-road-fpj-gmlr2",
+   "percent": null,
+   "money": [
+    {
+     "crore": 14000,
+     "what": "estimate",
+     "as_of": "2026-08-27",
+     "source": "src:in-road-sw-gmlr"
+    }
+   ],
+   "size": [
+    {
+     "label": {
+      "en": "Length",
+      "te": "పొడవు"
+     },
+     "value": 12.2,
+     "unit": "km",
+     "as_of": "2026-11-08",
+     "source": "src:in-road-fpj-gmlr2",
+     "kind": "reported"
+    },
+    {
+     "label": {
+      "en": "Each tunnel, with ramps",
+      "te": "ఒక్కో సొరంగం, ర్యాంపులతో"
+     },
+     "value": 6.675,
+     "unit": "km",
+     "as_of": "2026-11-08",
+     "source": "src:in-road-fpj-gmlr2",
+     "kind": "reported"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2024-07-13",
+     "text": {
+      "en": "Foundation stone laid for the tunnels",
+      "te": "సొరంగాలకు శంకుస్థాపన"
+     },
+     "source": "src:in-road-pib-mumbai"
+    },
+    {
+     "date": "2026-08",
+     "text": {
+      "en": "First tunnelling machine at work",
+      "te": "మొదటి సొరంగ యంత్రం పని మొదలు"
+     },
+     "source": "src:in-road-sw-gmlr"
+    },
+    {
+     "date": "2026-10-22",
+     "text": {
+      "en": "Flyover of 1.26 km opened in Goregaon East",
+      "te": "గోరేగావ్ ఈస్ట్‌లో 1.26 కి.మీ. ఫ్లైఓవర్ ప్రారంభం"
+     },
+     "source": "src:in-road-to-gmlr"
+    },
+    {
+     "date": "2026-11",
+     "text": {
+      "en": "Second machine joins",
+      "te": "రెండో యంత్రం కూడా పనిలోకి"
+     },
+     "source": "src:in-road-fpj-gmlr2"
+    }
+   ],
+   "target": {
+    "date": "2028",
+    "first_target": null,
+    "source": "src:in-road-fpj-gmlr28"
+   },
+   "about": {
+    "en": "A road from the western to the eastern suburbs of Mumbai, with two tunnels under the Sanjay Gandhi National Park. The trip is expected to take about 20 minutes instead of 90.",
+    "te": "ముంబై పశ్చిమ శివార్ల నుంచి తూర్పు శివార్లకు రోడ్డు; సంజయ్ గాంధీ జాతీయ ఉద్యానవనం కింద రెండు సొరంగాలు ఉంటాయి. ప్రయాణం 90 నిమిషాల నుంచి సుమారు 20 నిమిషాలకు తగ్గుతుందని అంచనా."
+   },
+   "mospi": null,
+   "confidence": "high"
+  },
+  {
+   "slug": "varanasi-kolkata-expressway",
+   "name": {
+    "en": "Varanasi–Ranchi–Kolkata Expressway",
+    "te": "వారణాసి–రాంచీ–కోల్‌కతా ఎక్స్‌ప్రెస్‌వే"
+   },
+   "kind": "road",
+   "form": null,
+   "states": [
+    "s:9",
+    "s:10",
+    "s:20",
+    "s:19"
+   ],
+   "at": [
+    85.36,
+    23.99
+   ],
+   "position": "approximate",
+   "line": [
+    [
+     82.97,
+     25.318
+    ],
+    [
+     83.27,
+     25.26
+    ],
+    [
+     83.61,
+     25.04
+    ],
+    [
+     84.03,
+     24.95
+    ],
+    [
+     84.374,
+     24.752
+    ],
+    [
+     84.87,
+     24.21
+    ],
+    [
+     85.36,
+     23.99
+    ],
+    [
+     86.15,
+     23.67
+    ],
+    [
+     86.365,
+     23.332
+    ],
+    [
+     87.07,
+     23.232
+    ],
+    [
+     87.32,
+     23.07
+    ],
+    [
+     88.36,
+     22.57
+    ]
+   ],
+   "status": "construction",
+   "status_as_of": "2026-10-31",
+   "status_source": "src:mospi-2026-10",
+   "percent": null,
+   "money": [
+    {
+     "crore": 35000,
+     "what": "estimate",
+     "as_of": "2026-05-11",
+     "source": "src:in-road-bt-vrk"
+    }
+   ],
+   "size": [
+    {
+     "label": {
+      "en": "Length",
+      "te": "పొడవు"
+     },
+     "value": 610,
+     "unit": "km",
+     "as_of": "2025",
+     "source": "src:in-road-cw-vrk",
+     "kind": "reported"
+    },
+    {
+     "label": {
+      "en": "Length with the planned extension to Haldia",
+      "te": "హల్దియా వరకు ప్రతిపాదిత పొడిగింపుతో పొడవు"
+     },
+     "value": 710,
+     "unit": "km",
+     "as_of": "2026-12-31",
+     "source": "src:in-road-w-vrk",
+     "kind": "reported"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2024-02-23",
+     "text": {
+      "en": "Foundation stone laid",
+      "te": "శంకుస్థాపన"
+     },
+     "source": "src:in-road-w-vrk"
+    },
+    {
+     "date": "2026-05",
+     "text": {
+      "en": "Work under way in Uttar Pradesh and Bihar; detailed plan for West Bengal still being made",
+      "te": "ఉత్తరప్రదేశ్, బిహార్‌లలో పనులు; పశ్చిమ బెంగాల్ భాగానికి సమగ్ర నివేదిక ఇంకా తయారీలో"
+     },
+     "source": "src:in-road-bt-vrk"
+    }
+   ],
+   "target": {
+    "date": "2028-03",
+    "first_target": null,
+    "source": "src:in-road-bt-vrk"
+   },
+   "about": {
+    "en": "A six-lane expressway from Varanasi through Bihar and Jharkhand to Kolkata. Work goes on in the western states; the route in West Bengal may still change.",
+    "te": "వారణాసి నుంచి బిహార్, జార్ఖండ్ మీదుగా కోల్‌కతాకు ఆరు వరుసల ఎక్స్‌ప్రెస్‌వే. పశ్చిమాన ఉన్న రాష్ట్రాల్లో పనులు సాగుతున్నాయి; పశ్చిమ బెంగాల్‌లో మార్గం ఇంకా మారవచ్చు."
+   },
+   "mospi": null,
+   "confidence": "medium"
+  },
+  {
+   "slug": "wayanad-tunnel",
+   "name": {
+    "en": "Wayanad tunnel road (Anakkampoyil–Kalladi–Meppadi)",
+    "te": "వయనాడ్ సొరంగ రోడ్డు (అనక్కంపొయిల్–కల్లాడి–మెప్పాడి)"
+   },
+   "kind": "road",
+   "form": "tunnel",
+   "states": [
+    "s:32"
+   ],
+   "at": [
+    76.11,
+    11.48
+   ],
+   "position": "approximate",
+   "line": null,
+   "status": "stalled",
+   "status_as_of": "2026-12-08",
+   "status_source": "src:in-road-mm-way12",
+   "percent": null,
+   "money": [
+    {
+     "crore": 2134.5,
+     "what": "approved",
+     "as_of": "2025-08-31",
+     "source": "src:in-road-mm-way25"
+    },
+    {
+     "crore": 3000,
+     "what": "estimate",
+     "as_of": "2026-11-21",
+     "source": "src:in-road-mm-way11"
+    }
+   ],
+   "size": [
+    {
+     "label": {
+      "en": "Length",
+      "te": "పొడవు"
+     },
+     "value": 8.73,
+     "unit": "km",
+     "as_of": "2026-12-08",
+     "source": "src:in-road-mm-way12",
+     "kind": "reported"
+    },
+    {
+     "label": {
+      "en": "Tunnel",
+      "te": "సొరంగం"
+     },
+     "value": 8.1,
+     "unit": "km",
+     "as_of": "2026-12-08",
+     "source": "src:in-road-mm-way12",
+     "kind": "reported"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2025-08-31",
+     "text": {
+      "en": "Work officially began",
+      "te": "పనులు అధికారికంగా మొదలు"
+     },
+     "source": "src:in-road-mm-way25"
+    },
+    {
+     "date": "2026-07",
+     "text": {
+      "en": "Landslide at Kalladi, work stopped",
+      "te": "కల్లాడి దగ్గర కొండచరియలు విరిగిపడ్డాయి; పనులు ఆగాయి"
+     },
+     "source": "src:in-road-mm-way12"
+    },
+    {
+     "date": "2026-11",
+     "text": {
+      "en": "Public Works Department: the delay could raise the cost to 3,000 crore and the time from four to six years",
+      "te": "ఆలస్యం వల్ల వ్యయం 3,000 కోట్లకు, గడువు నాలుగు నుంచి ఆరేళ్లకు పెరగవచ్చని ప్రజా పనుల శాఖ అంచనా"
+     },
+     "source": "src:in-road-mm-way11"
+    }
+   ],
+   "target": null,
+   "about": {
+    "en": "Twin road tunnels through the Western Ghats between Kozhikode and Wayanad districts, planned to shorten 42 km to about 22 km. Work has been stopped since a landslide in July 2026; the state waits for the report of an expert panel.",
+    "te": "కోజికోడ్, వయనాడ్ జిల్లాల మధ్య పశ్చిమ కనుమల గుండా జంట రోడ్డు సొరంగాలు; 42 కి.మీ. దూరాన్ని సుమారు 22 కి.మీ.కు తగ్గించడం లక్ష్యం. 2026 జూలైలో కొండచరియలు విరిగిపడినప్పటి నుంచి పనులు ఆగాయి; నిపుణుల కమిటీ నివేదిక కోసం రాష్ట్ర ప్రభుత్వం ఎదురుచూస్తోంది."
+   },
+   "mospi": null,
+   "confidence": "high"
+  },
+  {
+   "slug": "hyderabad-regional-ring-road",
+   "name": {
+    "en": "Hyderabad Regional Ring Road, northern part",
+    "te": "హైదరాబాద్ రీజినల్ రింగ్ రోడ్, ఉత్తర భాగం"
+   },
+   "kind": "road",
+   "form": null,
+   "states": [
+    "s:36"
+   ],
+   "at": [
+    78.683,
+    17.85
+   ],
+   "position": "approximate",
+   "line": [
+    [
+     78.083,
+     17.62
+    ],
+    [
+     78.28,
+     17.737
+    ],
+    [
+     78.478,
+     17.846
+    ],
+    [
+     78.683,
+     17.85
+    ],
+    [
+     78.87,
+     17.8
+    ],
+    [
+     78.885,
+     17.515
+    ],
+    [
+     78.897,
+     17.25
+    ]
+   ],
+   "status": "preparation",
+   "status_as_of": "2026-10-09",
+   "status_source": "src:in-road-dc-rrrland",
+   "percent": null,
+   "money": [
+    {
+     "crore": 23935,
+     "what": "estimate",
+     "as_of": "2026-08-25",
+     "source": "src:in-road-tt-rrr"
+    }
+   ],
+   "size": [
+    {
+     "label": {
+      "en": "Length",
+      "te": "పొడవు"
+     },
+     "value": 161.5,
+     "unit": "km",
+     "as_of": "2026-10-09",
+     "source": "src:in-road-dc-rrrland",
+     "kind": "reported"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2025-11-11",
+     "text": {
+      "en": "Bids invited for the six-lane road",
+      "te": "ఆరు వరుసల రోడ్డుకు టెండర్ల ఆహ్వానం"
+     },
+     "source": "src:in-road-tt-rrr"
+    },
+    {
+     "date": "2026-08",
+     "text": {
+      "en": "Tender date moved again, to 23 September",
+      "te": "టెండర్ గడువు మళ్లీ సెప్టెంబర్ 23కి మార్పు"
+     },
+     "source": "src:in-road-tt-rrr"
+    },
+    {
+     "date": "2026-10-09",
+     "text": {
+      "en": "State minister: land acquired, new tenders to follow",
+      "te": "భూసేకరణ పూర్తయింది, కొత్త టెండర్లు పిలుస్తామని రాష్ట్ర మంత్రి ప్రకటన"
+     },
+     "source": "src:in-road-dc-rrrland"
+    }
+   ],
+   "target": {
+    "date": "2029",
+    "first_target": null,
+    "source": "src:in-road-dc-rrr"
+   },
+   "about": {
+    "en": "A planned six-lane ring far outside Hyderabad, from Sangareddy past Toopran, Gajwel and Bhongir to Choutuppal. Building had not begun in October 2026.",
+    "te": "హైదరాబాద్‌కు చాలా వెలుపల, సంగారెడ్డి నుంచి తూప్రాన్, గజ్వేల్, భువనగిరి మీదుగా చౌటుప్పల్ వరకు ప్రతిపాదిత ఆరు వరుసల రింగ్ రోడ్డు. 2026 అక్టోబర్ నాటికి నిర్మాణం మొదలు కాలేదు."
+   },
+   "mospi": null,
+   "confidence": "high"
+  }
+ ]
+}

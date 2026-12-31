@@ -120,10 +120,9 @@
     }
    ],
    "by_eye": {
-    "en": "Drawn without a photo: the arches, small domes and galleries are by eye.",
-    "te": "ఫోటో లేకుండా గీసినది: తోరణాలు, చిన్న గుమ్మటాలు, మినార్ల బాల్కనీలు అంచనాతో గీసినవి."
-   },
-   "unseen": true
+    "en": "The arches, small domes and galleries are by eye, from photos.",
+    "te": "తోరణాలు, చిన్న గుమ్మటాలు, మినార్ల బాల్కనీలు ఫోటోలు చూసి అంచనాతో గీసినవి."
+   }
   },
   {
    "id": "hazratbal",
@@ -135,12 +134,12 @@
    "kind": "monument",
    "year": "1979",
    "at": [
-    74.84249,
-    34.12896
+    74.84258,
+    34.129
    ],
    "bearing": 341.5,
    "look": 251.5,
-   "zoom": 16.8,
+   "zoom": 17.4,
    "pitch": 62,
    "about": {
     "en": "Shrine and mosque on the shore of Dal Lake in Srinagar; it keeps a relic traditionally believed to be a hair of the Prophet Muhammad. The first building dates from the 17th century; the marble one with a dome and one minaret came with the rebuilding of the 1970s.",
@@ -172,10 +171,9 @@
     }
    ],
    "by_eye": {
-    "en": "Drawn without a photo: the outline is from the map; all heights, the dome, the arches and the place of the minaret are by eye.",
-    "te": "ఫోటో లేకుండా గీసినది: ఆకారం మ్యాప్ నుంచి తీసుకున్నది; ఎత్తులు, గుమ్మటం, తోరణాలు, మినార్ ఉన్న చోటు అంచనాతో గీసినవి."
-   },
-   "unseen": true
+    "en": "Only the domed main hall is drawn, without the two side wings; all heights and the places of the dome and the minaret are by eye, from photos.",
+    "te": "గుమ్మటం ఉన్న ప్రధాన హాలు మాత్రమే గీశాం, రెండు పక్క భాగాలు లేవు; ఎత్తులు, గుమ్మటం, మినార్ ఉన్న చోట్లు ఫోటోలు చూసి అంచనాతో గీసినవి."
+   }
   },
   {
    "id": "charminar",
@@ -327,10 +325,9 @@
     }
    ],
    "by_eye": {
-    "en": "Drawn without a photo: the steps, the lettering and the side arches are by eye.",
-    "te": "ఫోటో లేకుండా గీసినది: పై మెట్లు, అక్షరాలు, పక్క తోరణాలు అంచనాతో గీసినవి."
-   },
-   "unseen": true
+    "en": "The steps and bands are by eye, from photos; the word INDIA is drawn larger than it is, the side arches are assumed.",
+    "te": "పై మెట్లు, అంచులు ఫోటోలు చూసి అంచనాతో గీసినవి; INDIA అనే పదం అసలు కంటే పెద్దగా గీశాం, పక్క తోరణాలు ఊహించి గీసినవి."
+   }
   }
  ]
 }

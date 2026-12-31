@@ -1,0 +1,289 @@
+{
+ "sources": [
+  {
+   "id": "src:in-wp-brihadisvara",
+   "title": "Brihadisvara Temple, Thanjavur",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Brihadisvara_Temple,_Thanjavur",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only; no text copied",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-wp-padmanabhaswamy",
+   "title": "Padmanabhaswamy Temple",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Padmanabhaswamy_Temple",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only; no text copied",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-wp-sanchi",
+   "title": "Sanchi",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Sanchi",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only; no text copied",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-wp-kamakhya",
+   "title": "Kamakhya Temple",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Kamakhya_Temple",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only; no text copied",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-wp-solomons-temple",
+   "title": "Solomon's Temple, Aizawl",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Solomon%27s_Temple,_Aizawl",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only; no text copied",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  }
+ ],
+ "items": [
+  {
+   "id": "thanjavur",
+   "state": "s:33",
+   "name": {
+    "en": "Brihadisvara Temple, Thanjavur",
+    "te": "బృహదీశ్వర దేవాలయం, తంజావూరు"
+   },
+   "kind": "temple",
+   "year": "1010",
+   "at": [
+    79.13141,
+    10.78259
+   ],
+   "bearing": 70,
+   "look": 300,
+   "zoom": 16.7,
+   "pitch": 64,
+   "about": {
+    "en": "Shiva temple of granite in Thanjavur, built by the Chola emperor Rajaraja I between 1003 and 1010. Thirteen storeys, each smaller than the one below, rise over the shrine; the temple is part of the World Heritage Site of the Great Living Chola Temples.",
+    "te": "తంజావూరులో గ్రానైట్ రాతితో కట్టిన శివాలయం ఇది; చోళ చక్రవర్తి మొదటి రాజరాజు 1003 నుంచి 1010 మధ్య దీన్ని కట్టించారు. గర్భగుడి మీద పైకి వెళ్లేకొద్దీ చిన్నవయ్యే పదమూడు అంతస్తుల గోపురం ఉంది; ఈ ఆలయం చోళుల గొప్ప ఆలయాల ప్రపంచ వారసత్వ ప్రదేశంలో భాగం."
+   },
+   "about_source": "src:in-wp-brihadisvara",
+   "sizes": [
+    {
+     "label": {
+      "en": "Height of the tower",
+      "te": "గోపురం ఎత్తు"
+     },
+     "value": 63.4,
+     "unit": "m",
+     "as_of": "2026-12-31",
+     "kind": "reported",
+     "source": "src:in-wp-brihadisvara"
+    },
+    {
+     "label": {
+      "en": "Height of the tower, another figure on the same page",
+      "te": "గోపురం ఎత్తు, అదే పేజీలో ఉన్న మరో లెక్క"
+     },
+     "value": 59.82,
+     "unit": "m",
+     "as_of": "2026-12-31",
+     "kind": "reported",
+     "source": "src:in-wp-brihadisvara"
+    },
+    {
+     "label": {
+      "en": "Side of the square under the tower",
+      "te": "గోపురం కింది చతురస్రం ఒక్కో వైపు"
+     },
+     "value": 30.18,
+     "unit": "m",
+     "as_of": "2026-12-31",
+     "kind": "reported",
+     "source": "src:in-wp-brihadisvara"
+    }
+   ],
+   "by_eye": {
+    "en": "Drawn without a photo: the ground plan follows the map, the storeys, niches and halls are by eye.",
+    "te": "ఫోటో లేకుండా గీసినది: నేల కొలతలు మ్యాప్ ప్రకారం ఉన్నాయి; అంతస్తులు, గూళ్లు, మండపాలు అంచనాతో గీసినవి."
+   },
+   "unseen": true
+  },
+  {
+   "id": "padmanabhaswamy",
+   "state": "s:32",
+   "name": {
+    "en": "Padmanabhaswamy Temple",
+    "te": "పద్మనాభస్వామి దేవాలయం"
+   },
+   "kind": "temple",
+   "year": "1566",
+   "at": [
+    76.94426,
+    8.48276
+   ],
+   "bearing": 0,
+   "look": 250,
+   "zoom": 17.4,
+   "pitch": 64,
+   "about": {
+    "en": "Vishnu temple in Thiruvananthapuram; the model shows its entrance tower, whose foundation was built in 1566. The tower has seven tiers in the Pandyan style, and the temple stands beside a tank called Padma Theertham, the lotus spring.",
+    "te": "తిరువనంతపురంలోని విష్ణు ఆలయం ఇది; ఈ నమూనా దాని ప్రవేశ గోపురాన్ని చూపిస్తుంది, ఆ గోపురానికి పునాది 1566లో కట్టారు. పాండ్య శైలిలో కట్టిన ఈ గోపురానికి ఏడు అంతస్తులు ఉన్నాయి; ఆలయం పక్కన పద్మ తీర్థం అనే కోనేరు ఉంది."
+   },
+   "about_source": "src:in-wp-padmanabhaswamy",
+   "sizes": [
+    {
+     "label": {
+      "en": "Height of the entrance tower",
+      "te": "ప్రవేశ గోపురం ఎత్తు"
+     },
+     "value": 30,
+     "unit": "m",
+     "as_of": "2026-12-31",
+     "kind": "reported",
+     "source": "src:in-wp-padmanabhaswamy"
+    }
+   ],
+   "by_eye": {
+    "en": "Drawn without a photo: windows, steps, the low side wings, colours and the depth of the tower are by eye.",
+    "te": "ఫోటో లేకుండా గీసినది: కిటికీలు, మెట్లు, పక్కనున్న చిన్న భవనాలు, రంగులు, గోపురం మందం అంచనాతో గీసినవి."
+   },
+   "unseen": true
+  },
+  {
+   "id": "sanchi",
+   "state": "s:23",
+   "name": {
+    "en": "Great Stupa, Sanchi",
+    "te": "సాంచి మహా స్థూపం"
+   },
+   "kind": "stupa",
+   "year": "3rd century BCE",
+   "at": [
+    77.7396,
+    23.47936
+   ],
+   "bearing": 90,
+   "look": 15,
+   "zoom": 17.6,
+   "pitch": 62,
+   "about": {
+    "en": "Buddhist stupa on a hilltop in Madhya Pradesh, first commissioned by Emperor Ashoka in the 3rd century BCE as a brick mound over relics of the Buddha. The four carved gateways and the railing around it were added in the 1st century BCE.",
+    "te": "మధ్యప్రదేశ్‌లో ఒక కొండపై ఉన్న బౌద్ధ స్థూపం ఇది; క్రీ.పూ. 3వ శతాబ్దంలో అశోక చక్రవర్తి బుద్ధుని అవశేషాల మీద ఇటుకలతో దీన్ని మొదట కట్టించారు. చెక్కడాలున్న నాలుగు తోరణాలు, చుట్టూ ఉన్న రాతి కంచె క్రీ.పూ. 1వ శతాబ్దంలో కట్టారు."
+   },
+   "about_source": "src:in-wp-sanchi",
+   "sizes": [
+    {
+     "label": {
+      "en": "Diameter of the dome",
+      "te": "గుమ్మటం వ్యాసం"
+     },
+     "value": 36.6,
+     "unit": "m",
+     "as_of": "2026-12-31",
+     "kind": "reported",
+     "source": "src:in-wp-sanchi"
+    },
+    {
+     "label": {
+      "en": "Height of the dome",
+      "te": "గుమ్మటం ఎత్తు"
+     },
+     "value": 16.46,
+     "unit": "m",
+     "as_of": "2026-12-31",
+     "kind": "reported",
+     "source": "src:in-wp-sanchi"
+    }
+   ],
+   "by_eye": {
+    "en": "Height of the gateways, number of railing posts and the shape of the stairs are by eye; the carvings are left out.",
+    "te": "తోరణాల ఎత్తు, కంచె స్తంభాల సంఖ్య, మెట్ల ఆకారం అంచనాతో గీసినవి; చెక్కడాలు చూపించలేదు."
+   }
+  },
+  {
+   "id": "kamakhya",
+   "state": "s:18",
+   "name": {
+    "en": "Kamakhya Temple",
+    "te": "కామాఖ్య దేవాలయం"
+   },
+   "kind": "temple",
+   "year": "1565",
+   "at": [
+    91.70532,
+    26.166433
+   ],
+   "bearing": 102.5,
+   "look": 45,
+   "zoom": 17.5,
+   "pitch": 62,
+   "about": {
+    "en": "Temple of the goddess Kamakhya on the Nilachal hills in Guwahati, rebuilt in 1565 under the Koch king Nara Narayan. Its beehive dome of brick on a base of older stone gave the local Nilachal style its name; the long hall with the rounded end was added under the Ahom kings.",
+    "te": "గువాహటిలోని నీలాచల్ కొండపై ఉన్న కామాఖ్య అమ్మవారి ఆలయం ఇది; కోచ్ రాజు నర నారాయణ్ కాలంలో 1565లో దీన్ని మళ్లీ కట్టారు. పాత రాతి పునాది మీద తేనెతుట్టె ఆకారంలో ఉన్న ఇటుక గుమ్మటం వల్ల ఈ శైలికి నీలాచల్ శైలి అనే పేరు వచ్చింది; చివర గుండ్రంగా ఉన్న పొడవైన మండపాన్ని అహోం రాజుల కాలంలో కట్టారు."
+   },
+   "about_source": "src:in-wp-kamakhya",
+   "sizes": [],
+   "by_eye": {
+    "en": "The length follows the outlines on the map; all heights and the shape of the shrine are estimated from one photo.",
+    "te": "పొడవు మ్యాప్‌లోని గీతల ప్రకారం ఉంది; ఎత్తులన్నీ, గర్భగుడి ఆకారం ఒక ఫోటో చూసి అంచనా వేసినవి."
+   }
+  },
+  {
+   "id": "solomons-temple",
+   "state": "s:15",
+   "name": {
+    "en": "Solomon's Temple, Aizawl",
+    "te": "సోలమన్ టెంపుల్, ఐజాల్"
+   },
+   "kind": "church",
+   "at": [
+    92.6884,
+    23.7479
+   ],
+   "bearing": 90,
+   "look": 12,
+   "zoom": 17.3,
+   "pitch": 62,
+   "about": {
+    "en": "Church of the group Kohhran Thianghlim on the western edge of Aizawl; its foundation stone was laid on 23 December 1996. The square building faces the four compass directions, has three doors in each wall, and four towers with seven stars of David each.",
+    "te": "ఐజాల్ పశ్చిమ అంచున ఉన్న కొహ్రాన్ థియాంగ్లిమ్ అనే క్రైస్తవ సమాజం చర్చి ఇది; 1996 డిసెంబర్ 23న దీనికి శంకుస్థాపన జరిగింది. చతురస్రాకారంలో ఉన్న ఈ భవనం నాలుగు దిక్కులకూ ఎదురుగా ఉంటుంది; ఒక్కో గోడకు మూడు తలుపులు, ఒక్కోదానిపై ఏడు దావీదు నక్షత్రాలున్న నాలుగు గోపురాలు ఉన్నాయి."
+   },
+   "about_source": "src:in-wp-solomons-temple",
+   "sizes": [
+    {
+     "label": {
+      "en": "Side of the square site (180 feet)",
+      "te": "చతురస్ర స్థలం ఒక్కో వైపు (180 అడుగులు)"
+     },
+     "value": 54.9,
+     "unit": "m",
+     "as_of": "2026-12-31",
+     "kind": "reported",
+     "source": "src:in-wp-solomons-temple"
+    },
+    {
+     "label": {
+      "en": "Side of the hall inside (120 feet)",
+      "te": "లోపలి హాలు ఒక్కో వైపు (120 అడుగులు)"
+     },
+     "value": 36.6,
+     "unit": "m",
+     "as_of": "2026-12-31",
+     "kind": "reported",
+     "source": "src:in-wp-solomons-temple"
+    }
+   ],
+   "by_eye": {
+    "en": "All heights and the roof are estimated from photos of the front, and the place on the map is approximate.",
+    "te": "ఎత్తులన్నీ, పైకప్పు ముందు వైపు ఫోటోలు చూసి అంచనా వేసినవి; మ్యాప్‌లో చూపిన స్థలం కూడా సుమారుగానే ఉంది."
+   }
+  }
+ ]
+}

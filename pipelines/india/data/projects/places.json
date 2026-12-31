@@ -31,16 +31,6 @@
    "publish": "figures"
   },
   {
-   "id": "src:in-wp-vadhvan",
-   "title": "Vadhavan Port (Wikipedia)",
-   "publisher": "Wikipedia contributors",
-   "url": "https://en.wikipedia.org/wiki/Vadhvan_Port",
-   "licence": "CC BY-SA 4.0",
-   "terms_note": "Single figures and facts with a link",
-   "retrieved_at": "2026-12-31",
-   "publish": "figures"
-  },
-  {
    "id": "src:in-wp-vizhinjam",
    "title": "Vizhinjam International Seaport (Wikipedia)",
    "publisher": "Wikipedia contributors",
@@ -186,16 +176,6 @@
    "publisher": "The News Minute",
    "url": "https://www.thenewsminute.com/tamil-nadu/tvk-govt-drops-parandur-airport-project-says-alternative-site-to-be-identified",
    "licence": "press report, all rights reserved",
-   "terms_note": "Single figures and facts with a link",
-   "retrieved_at": "2026-12-31",
-   "publish": "figures"
-  },
-  {
-   "id": "src:in-pmi-vadhvan",
-   "title": "Cabinet approves major port at Vadhavan",
-   "publisher": "Prime Minister's Office",
-   "url": "https://www.pmindia.gov.in/en/news_updates/cabinet-approves-development-of-an-all-weather-greenfield-deepdraft-major-port-at-vadhavan-in-maharashtra/",
-   "licence": "government release",
    "terms_note": "Single figures and facts with a link",
    "retrieved_at": "2026-12-31",
    "publish": "figures"
@@ -509,6 +489,36 @@
    "terms_note": "Single figures and facts with a link",
    "retrieved_at": "2026-12-31",
    "publish": "figures"
+  },
+  {
+   "id": "src:in-dh-vadhvan",
+   "title": "Cabinet approves port at Vadhavan, 19 June 2024",
+   "publisher": "Deccan Herald",
+   "url": "https://www.deccanherald.com/india/cabinet-approves-development-of-rs-76200-crore-greenfield-major-port-at-maharashtras-vadhavan-3072997",
+   "licence": "press report, all rights reserved",
+   "terms_note": "Single figures and facts with a link",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-air-micron",
+   "title": "Semiconductor plant at Sanand to be inaugurated, February 2026",
+   "publisher": "Akashvani News",
+   "url": "https://www.newsonair.gov.in/pm-modi-to-inaugurate-micron-technologys-state-of-the-art-semiconductor-atmp-facility-in-gujarat/",
+   "licence": "government release",
+   "terms_note": "Single figures and facts with a link",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-tf-micron",
+   "title": "Inside look at the Sanand plant, 4 March 2026",
+   "publisher": "TrendForce",
+   "url": "https://trendforce.com/news/2026/03/04/news-inside-look-at-microns-newly-opened-sanand-plant-10-of-global-output-key-products-and-clients/",
+   "licence": "press report, all rights reserved",
+   "terms_note": "Single figures and facts with a link",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
   }
  ],
  "items": [
@@ -742,7 +752,7 @@
     },
     {
      "crore": 1551,
-     "what": "revised",
+     "what": "estimate",
      "as_of": "2026-10-31",
      "source": "src:mospi-2026-10"
     }
@@ -922,33 +932,44 @@
    "percent": null,
    "money": [
     {
-     "crore": 76200,
+     "crore": 76220,
      "what": "approved",
-     "as_of": "2024-06",
-     "source": "src:in-pmi-vadhvan"
+     "as_of": "2024-06-19",
+     "source": "src:in-dh-vadhvan"
     }
    ],
    "size": [
     {
      "label": {
-      "en": "Containers a year when finished, up to (20-foot units)",
-      "te": "పూర్తయ్యాక ఏడాదికి గరిష్ఠంగా కంటైనర్లు (20 అడుగుల లెక్కలో)"
+      "en": "Containers a year when finished (20-foot units)",
+      "te": "పూర్తయ్యాక ఏడాదికి కంటైనర్లు (20 అడుగుల లెక్కలో)"
      },
-     "value": 24000000,
+     "value": 23200000,
      "unit": "TEU/year",
-     "as_of": "2026",
-     "source": "src:in-fpj-vadhvan",
+     "as_of": "2024-06-19",
+     "source": "src:in-dh-vadhvan",
+     "kind": "reported"
+    },
+    {
+     "label": {
+      "en": "All goods a year when finished",
+      "te": "పూర్తయ్యాక ఏడాదికి మొత్తం సరుకు"
+     },
+     "value": 298000000,
+     "unit": "t/year",
+     "as_of": "2024-06-19",
+     "source": "src:in-dh-vadhvan",
      "kind": "reported"
     }
    ],
    "timeline": [
     {
-     "date": "2024-06",
+     "date": "2024-06-19",
      "text": {
       "en": "Approved by the Union Cabinet",
       "te": "కేంద్ర క్యాబినెట్ ఆమోదం"
      },
-     "source": "src:in-wp-vadhvan"
+     "source": "src:in-dh-vadhvan"
     },
     {
      "date": "2024-08-30",
@@ -1174,8 +1195,27 @@
    "status_as_of": "2026-02-28",
    "status_source": "src:in-pmi-micron",
    "percent": null,
-   "money": [],
-   "size": [],
+   "money": [
+    {
+     "crore": 22500,
+     "what": "estimate",
+     "as_of": "2026-02-28",
+     "source": "src:in-air-micron"
+    }
+   ],
+   "size": [
+    {
+     "label": {
+      "en": "Clean hall for the work on chips",
+      "te": "చిప్ పనుల కోసం క్లీన్‌రూమ్"
+     },
+     "value": 500000,
+     "unit": "ft2",
+     "as_of": "2026-03-04",
+     "source": "src:in-tf-micron",
+     "kind": "reported"
+    }
+   ],
    "timeline": [
     {
      "date": "2023-06",
@@ -1184,6 +1224,14 @@
       "te": "కేంద్ర క్యాబినెట్ ఆమోదం"
      },
      "source": "src:in-pib-chips-2024"
+    },
+    {
+     "date": "2023-09",
+     "text": {
+      "en": "Ground-breaking",
+      "te": "శంకుస్థాపన"
+     },
+     "source": "src:in-air-micron"
     },
     {
      "date": "2026-02-28",
@@ -1390,7 +1438,7 @@
    "target": null,
    "about": {
     "en": "The new home of both Houses of Parliament, beside the old building, and the renewed avenue in front of it. The avenue has new footpaths, lawns and benches for visitors.",
-    "te": "పాత భవనం పక్కనే పార్లమెంట్ ఉభయ సభలకు కొత్త భవనం, దగ్గరలో పునరుద్ధరించిన రాజమార్గం. సందర్శకుల కోసం ఆ మార్గంలో కొత్త నడక దారులు, పచ్చిక మైదానాలు, బెంచీలు ఉన్నాయి."
+    "te": "పాత భవనం పక్కనే పార్లమెంట్ ఉభయ సభలకు కొత్త భవనం, దాని దగ్గర పునరుద్ధరించిన విశాలమైన మార్గం. సందర్శకుల కోసం ఆ మార్గంలో కొత్త నడక దారులు, పచ్చిక మైదానాలు, బెంచీలు ఉన్నాయి."
    },
    "mospi": null,
    "confidence": "high"
@@ -1772,7 +1820,7 @@
    "money": [
     {
      "crore": 2021.51,
-     "what": "revised",
+     "what": "estimate",
      "as_of": "2026-10-31",
      "source": "src:mospi-2026-10"
     }
