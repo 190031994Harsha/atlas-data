@@ -1,0 +1,95 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.newsdrum.in/national/cm-naidu-lays-foundation-for-rs-2203-cr-industrial-projects-in-kuppam-10639324",
+  "error": "http 403"
+ },
+ {
+  "n": 1,
+  "url": "https://swarajyamag.com/amp/story/news-brief/naidu-lays-foundation-for-seven-major-industries-worth-rs-2203-crore-in-kuppam-pitches-vision-for-100-per-cent-solar-powered-constituency",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 63694,
+  "text": 3863
+ },
+ {
+  "n": 2,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/industrial-push-to-generate-over-70000-jobs-in-kuppam-1968184",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 369985,
+  "text": 4771
+ },
+ {
+  "n": 3,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/cm-unveils-9322-crore-industrial-roadmap-for-kuppam-1968166",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 371161,
+  "text": 4819
+ },
+ {
+  "n": 4,
+  "url": "https://www.thehansindia.com/andhra-pradesh/cm-naidu-inaugurates-industrial-projects-to-boost-jobs-in-kuppam-1093514",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 914224,
+  "text": 6335
+ },
+ {
+  "n": 5,
+  "url": "https://deccanchronicle.com/southern-states/andhra-pradesh/11-firms-sign-mous-for-1279-crore-investments-in-kuppam-2013340",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 368535,
+  "text": 3871
+ },
+ {
+  "n": 6,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/cm-virtually-launches-7-major-industries-for-kuppams-transformative-growth-1915719",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 372796,
+  "text": 5019
+ },
+ {
+  "n": 7,
+  "url": "https://theprint.in/india/andhras-quantum-valley-attracts-nearly-rs-3000-crore-in-investments/2807840",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 1853,
+  "text": 84
+ },
+ {
+  "n": 8,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-proposes-29-mous-to-develop-amaravati-quantum-valley-2016138",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 367527,
+  "text": 3274
+ },
+ {
+  "n": 9,
+  "url": "https://thesouthfirst.com/andhrapradesh/massive-investment-boost-for-visakhapatnam-it-sector-236-acres-allotted-%E2%82%B949000-crore-investments/",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 137567,
+  "text": 9130
+ },
+ {
+  "n": 10,
+  "url": "https://chemindigest.com/?p=75498",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 470670,
+  "text": 12305
+ },
+ {
+  "n": 11,
+  "url": "https://telanganatoday.com/nod-for-major-industries-in-andhra-pradesh",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 119913,
+  "text": 3768
+ }
+]
