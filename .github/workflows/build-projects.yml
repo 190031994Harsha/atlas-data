@@ -1,9 +1,17 @@
-# Placeholder, so that `gh workflow run build-projects.yml --ref b/<builder>` works: GitHub only starts workflows by hand
-# whose file name exists on main. The builder replaces this file on the own branch.
+# facts3: finds the newest flash report of the ministry on a GitHub machine, reads it with the same program as the older ones,
+# and hands the extracted rows (no PDF) to the branch try/facts3-mospi. Start: gh workflow run build-projects.yml --ref d/facts3
 name: build-projects
-on: { workflow_dispatch: {} }
-permissions: { contents: read }
+on: { workflow_dispatch: { inputs: { url: { description: "address of the PDF, empty = look for it", required: false, default: "" }, month: { description: "yyyy-mm", required: false, default: "2026-11" } } } }
+permissions: { contents: write }
 jobs:
-  placeholder:
+  mospi:
     runs-on: ubuntu-latest
-    steps: [{ run: "echo placeholder" }]
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+      - run: pip install -q pymupdf shapely pyyaml
+      - env: { URL: "${{ inputs.url }}", MONTH: "${{ inputs.month }}" }
+        run: timeout 900 python3 pipelines/projects/fetch_flash.py "$MONTH" "$URL"
+      - if: always()
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: bash pipelines/common/handover.sh hand try/facts3-mospi
