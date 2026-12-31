@@ -1,0 +1,50 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/crop-prices-crash-rayalaseema-farmers-hit-hard-1950059",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 370613,
+  "text": 4576
+ },
+ {
+  "n": 1,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/banana-prices-crash-again-rayalaseema-farmers-sink-into-distress-1940528",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 371202,
+  "text": 4759
+ },
+ {
+  "n": 2,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/onion-arrivals-at-kurnool-market-fall-sharply-as-prices-surge-1994936",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 368349,
+  "text": 3477
+ },
+ {
+  "n": 3,
+  "url": "https://www.etvbharat.com/en/bharat/51-die-in-a-single-day-as-heatwave-turns-deadlier-in-telangana-enn26052401336",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 244239,
+  "text": 8108
+ },
+ {
+  "n": 4,
+  "url": "https://www.businesstoday.in/india/story/heatwave-in-india-andhra-reports-over-300-cases-maharashtra-over-200-cases-of-suspected-heatstroke-532894-2026-05-22",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 775260,
+  "text": 8774
+ },
+ {
+  "n": 5,
+  "url": "https://www.thehansindia.com/andhra-pradesh/ap-rolls-out-heatwave-action-plan-26-to-prevent-fatalities-1055494",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 909332,
+  "text": 5316
+ }
+]
