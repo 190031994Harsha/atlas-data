@@ -1,0 +1,55 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.infomerics.com/admin/uploads/pr-MaaMahamaya-Industries-22nov24.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 296395,
+  "text": 18388
+ },
+ {
+  "n": 1,
+  "url": "https://metaljunction.com/news/newsdetail/Now-steel-bars-that-can-withstand-heavy-wind-/22111",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 6972,
+  "text": 23
+ },
+ {
+  "n": 2,
+  "url": "https://news.metal.com/newscontent/103500687",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 54568,
+  "text": 26000
+ },
+ {
+  "n": 3,
+  "url": "https://www.constructionworld.in/steel-news/jsw--apmdc-form-rs-1.08-billion-iron-ore-jv-in-andhra/78120",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 297060,
+  "text": 16204
+ },
+ {
+  "n": 4,
+  "url": "https://scanx.trade/stock-market-news/corporate-actions/jsw-steel-forms-joint-venture-for-iron-ore-project-in-andhra-pradesh/17749098",
+  "error": "http 403"
+ },
+ {
+  "n": 5,
+  "url": "https://www.greentribunal.gov.in/sites/default/files/news_updates/Appeal%205%20of%202026%20%20Report%20filed%20by%20R4.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 6445996,
+  "text": 87599
+ },
+ {
+  "n": 6,
+  "url": "https://www.indianchemicalnews.com/technology/thyssenkrupp-nucera-to-expand-tgv-sraacls-caustic-soda-plant-in-andhra-pradesh-26521",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 131309,
+  "text": 17873
+ }
+]
