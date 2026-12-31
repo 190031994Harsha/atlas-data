@@ -1,4 +1,4 @@
-from pipelines.civic.civic import kind_of, props_of
+from pipelines.civic.civic import forbidden, kind_of, props_of
 from pipelines.common.no_label import NoLabel
 
 RULES = NoLabel()
@@ -24,3 +24,10 @@ def test_names():
 def test_numbers():
     p = props_of({"building:levels": "4", "height": "12.5 m", "roof:shape": "gabled"}, "house", RULES, NAMES)
     assert (p["l"], p["h"], p["r"]) == (4, 125, "gabled")
+
+
+def test_ship_names_in_every_spelling():
+    for n in ("INS Lemon", "Ins Lemon", "ins lemon", "INS LEMON stop"):
+        assert forbidden({"name": n})
+    assert not forbidden({"name": "Lemon Insurance"})
+    assert not forbidden({"name": "Inspection Bungalow"})

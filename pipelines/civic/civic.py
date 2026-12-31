@@ -82,6 +82,21 @@ HOME = re.compile(r"(?i)['’]s? (?:house|home|residence|room|flat)$|\bresidence
 DOCTOR = re.compile(r"(?i)^dr\b\.?\s*\w")
 
 
+def _ships() -> re.Pattern:
+    """The ship-style pattern of the rule file, blind to case: maps write such names in any spelling (found by a tester, 31 December 2026)."""
+    import yaml
+    from pipelines.common.no_label import RULES
+    raw = yaml.safe_load(RULES.read_text(encoding="utf-8"))
+    return re.compile("|".join(p for g in raw["groups"] for p in g.get("name_regex", []) if "INS" in p), re.I)
+
+
+SHIPS = _ships()
+
+
+def forbidden(t: dict[str, str]) -> bool:
+    return any(SHIPS.search(v) for k, v in t.items() if "name" in k)
+
+
 def number(v: str | None, factor: float, top: float) -> int | None:
     m = re.match(r"^\s*(\d{1,3}(?:\.\d+)?)\s*(?:m|metres?)?\s*$", v or "")
     return round(float(m[1]) * factor) if m and 0 < float(m[1]) <= top else None
@@ -132,7 +147,7 @@ def main(src: str, out: str) -> None:
         for o in osmium.FileProcessor(src).with_locations().with_areas().with_filter(keys):
             t = {x.k: x.v for x in o.tags}
             k = kind_of(t)
-            if not k: continue
+            if not k or forbidden(t): continue
             t = rules.clean(t)
             if t is None: continue
             p = props_of(t, k, rules, names)
