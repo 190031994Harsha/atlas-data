@@ -1,0 +1,95 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.shiksha.com/news/engineering-bits-pilani-amaravati-campus-foundation-stone-to-be-laid-on-january-28-blogId-250232",
+  "error": "http 403"
+ },
+ {
+  "n": 1,
+  "url": "https://swarajyamag.com/amp/story/news-brief%2Frailways-targets-dpr-completion-for-three-new-bullet-train-corridors-by-march-2027-report",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 62860,
+  "text": 3658
+ },
+ {
+  "n": 2,
+  "url": "https://www.businesstoday.in/india/story/hyderabad-chennai-bullet-train-via-amaravati-check-full-760-km-route-18-stations-proposed-here-548932-2026-08-13",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 774996,
+  "text": 8380
+ },
+ {
+  "n": 3,
+  "url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/gmr-group-to-develop-500-acre-aviation-and-aerospace-hub-in-ap-2003742",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 72535,
+  "text": 2308
+ },
+ {
+  "n": 4,
+  "url": "https://swarajyamag.com/infrastructure/nhai-achieves-breakthrough-on-368-km-tunnel-along-bengalurukadapavijayawada-economic-corridor",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 271097,
+  "text": 3114
+ },
+ {
+  "n": 5,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-cabinet-clears-9355-crore-drinking-water-projects-approves-key-policy-decisions-1969852",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 369535,
+  "text": 4122
+ },
+ {
+  "n": 6,
+  "url": "https://www.bizzbuzz.news/national/andhrapradesh/world-bank-releases-3200-cr-for-amaravati-capital-works-1388841",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 267881,
+  "text": 3615
+ },
+ {
+  "n": 7,
+  "url": "https://documents.worldbank.org/en/publication/documents-reports/documentlist?projid=P507508",
+  "status": 200,
+  "type": "text/html;charset=utf-8",
+  "bytes": 30442,
+  "text": 481
+ },
+ {
+  "n": 8,
+  "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P507508?tab=documents",
+  "status": 200,
+  "type": "text/html;charset=utf-8",
+  "bytes": 32136,
+  "text": 232
+ },
+ {
+  "n": 9,
+  "url": "https://www.thehansindia.com/tags/amaravati-outer-ring-road",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 849546,
+  "text": 2102
+ },
+ {
+  "n": 10,
+  "url": "https://www.oneindia.com/hyderabad/vijayawada-west-bypass-nears-full-completion-no-toll-fee-until-both-sides-are-fully-operational-7969743.html",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 559225,
+  "text": 8480
+ },
+ {
+  "n": 11,
+  "url": "https://www.constructionworld.in/transport-infrastructure/metro-rail-and-railways-infrastructure/visakhapatnam-metro-funding-plan-under-review/85156",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 299567,
+  "text": 16321
+ }
+]
