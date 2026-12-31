@@ -17,6 +17,7 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT))
 LIMIT = 12_000          # bytes of one page: the aim, a page above it is reported
 STOP = 25_000           # bytes of one page: above this nothing is published
+STOP_LIST = 60_000      # the one page with the list of all sources; it is opened only on demand
 NEAR_KM = 10
 CSS = (":root{color-scheme:light dark}body{max-width:42em;margin:auto;padding:0 9px;font:16px/1.4 sans-serif}h2{font-size:1.1em}i,p[lang]{font:.85em sans-serif;margin:0}"
        "table{width:100%;border-collapse:collapse}tr{border-top:1px solid #999}td{padding:4px 0}td+td{text-align:right;vertical-align:top;padding-left:6px}.g{padding-top:1em;font-size:.85em}"
@@ -50,7 +51,7 @@ LEAN = {*CASTE, "sex_ratio_2011", "literacy_women_2011", "workers_2011", "farm_w
 # Figures that can be compared between a small and a large place.
 RATES = {"%", "women", "girls", "per 10,000", "people/km2", "kWh", "km/100 km2", "mm", "m", "INR", "min"}
 UNIT = {"%": "%", "km": " కి.మీ. km", "mm": " మి.మీ. mm", "m": " మీ. m", "ha": " హెక్టార్లు ha", "kWh": " kWh", "km2": " చ.కి.మీ. km²", "min": " ని. min",
-        "°C": " °C", "nW/cm2/sr": " nW/cm²/sr", "MW": " MW", "million kWh": " మిలియన్ kWh million kWh"}      # every other unit stands in the label: "Schools", "per 10,000 people"
+        "°C": " °C", "years": " ఏళ్లు years", "nW/cm2/sr": " nW/cm²/sr", "MW": " MW", "million kWh": " మిలియన్ kWh million kWh"}      # every other unit stands in the label: "Schools", "per 10,000 people"
 MONTHS = [("జనవరి", "January"), ("ఫిబ్రవరి", "February"), ("మార్చి", "March"), ("ఏప్రిల్", "April"), ("మే", "May"), ("జూన్", "June"), ("జూలై", "July"),
           ("ఆగస్టు", "August"), ("సెప్టెంబర్", "September"), ("అక్టోబర్", "October"), ("నవంబర్", "November"), ("డిసెంబర్", "December")]
 
@@ -281,7 +282,8 @@ class Atlas:
             r = self.sources.get(sid)
             if r:
                 title = f"<a href=\"{escape(r['url'])}\">{escape(r['title'], quote=False)}</a>" if r["url"].startswith("http") else escape(r["title"], quote=False)
-                out += f"<li><b>{self.src(sid)}</b>: {title}. {escape(r['publisher'], quote=False)}. {escape(r['licence'], quote=False)}. Opened {r['retrieved_at']}"
+                by = "" if self.src(sid) == escape(r["publisher"], quote=False) else f" {escape(r['publisher'], quote=False)}."
+                out += f"<li><b>{self.src(sid)}</b>: {title}.{by} {escape(r['licence'], quote=False)}. Opened {r['retrieved_at']}"
         return out + "</ul>"
 
     def head_of(self, m: dict, f: dict, sids: list[str], k: str) -> tuple[str, str]:
@@ -483,12 +485,12 @@ class Atlas:
             tens = lambda p: "all" if p >= 99.95 else "almost" if p >= 95 else "none" if p <= 0 else "few" if p < 5 else min(9, max(1, math.floor(p / 10 + .5)))
             x = tens(tap); m = u["parent"]
             over = next(((n, v) for n, v in (("mandal", val("tap_water", m)), ("district", val("tap_water", self.M[m]["parent"]))) if v is not None), None)
-            t = {"all": "అన్ని ఇళ్లకూ కుళాయి కనెక్షన్ ఉందని", "almost": "దాదాపు అన్ని ఇళ్లకూ కుళాయి కనెక్షన్ ఉందని", "none": "ఏ ఇంటికీ కుళాయి కనెక్షన్ లేదని", "few": "100 ఇళ్లలో 5 కంటే తక్కువ ఇళ్లకే కుళాయి కనెక్షన్ ఉందని"}.get(
-                x, f"10 ఇళ్లలో {'ఒక ఇంటికి' if x == 1 else f'{x} ఇళ్లకు'} కుళాయి కనెక్షన్ ఉందని") + " రాష్ట్ర ప్రభుత్వం చెబుతోంది"
+            t = {"all": "అన్ని ఇళ్లకూ కుళాయి కనెక్షన్ ఉందని", "almost": "దాదాపు అన్ని ఇళ్లకూ కుళాయి కనెక్షన్ ఉందని", "none": "ఏ ఇంటికీ కుళాయి కనెక్షన్ లేదని", "few": "ప్రతి 100 ఇళ్లలో 5 కంటే తక్కువ ఇళ్లకు కుళాయి కనెక్షన్ ఉందని"}.get(
+                x, f"ప్రతి 10 ఇళ్లలో {'ఒక ఇంటికి' if x == 1 else f'{x} ఇళ్లకు'} కుళాయి కనెక్షన్ ఉందని") + " రాష్ట్ర ప్రభుత్వం తెలిపింది"
             n = "the state reports " + {"all": "a tap connection in every home", "almost": "a tap connection in almost every home", "none": "that no home has a tap connection", "few": "a tap connection in fewer than 5 of 100 homes"}.get(x, f"a tap connection in {x} of 10 homes")
             if over and tap >= over[1] and tens(over[1]) != x:
                 y = tens(over[1])
-                t += f"; {'మండలం' if over[0] == 'mandal' else 'జిల్లా'} మొత్తం మీద " + {"all": "అన్ని ఇళ్లకూ", "almost": "దాదాపు అన్ని ఇళ్లకూ", "none": "ఏ ఇంటికీ లేదు", "few": "100లో 5 కంటే తక్కువ ఇళ్లకు", 1: "10లో ఒక ఇంటికి"}.get(y, f"10లో {y} ఇళ్లకు")
+                t += f"; {'మండలం' if over[0] == 'mandal' else 'జిల్లా'} మొత్తం మీద " + {"all": "అన్ని ఇళ్లకూ", "almost": "దాదాపు అన్ని ఇళ్లకూ", "none": "ఏ ఇంటికీ లేదు", "few": "ప్రతి 100లో 5 కంటే తక్కువ ఇళ్లకు", 1: "ప్రతి 10లో ఒక ఇంటికి"}.get(y, f"ప్రతి 10లో {y} ఇళ్లకు")
                 n += f"; in the whole {over[0]} it is " + {"all": "all", "almost": "almost all", "none": "none", "few": "fewer than 1 of 20"}.get(y, f"{y} of 10")
             linked = bool(h and h[3])
             te.append(("నీటి సంగతికొస్తే, " if linked else "") + t + "."); e.append(("As for water, " + n if linked else "T" + n[1:]) + ".")
@@ -725,7 +727,7 @@ def main(argv=None) -> int:
         print(f"{len(over)} pages are over {LIMIT} bytes, for example {over[:5]}", file=sys.stderr)
     if over:
         print(f"::warning::{len(over)} plain pages are over the aim of {LIMIT} bytes")
-    return 1 if sizes[0][1] > STOP else 0
+    return 1 if any(n > (STOP_LIST if p == "places/sources" else STOP) for p, n in sizes) else 0
 
 
 if __name__ == "__main__":

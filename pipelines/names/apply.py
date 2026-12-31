@@ -23,6 +23,7 @@ def names() -> tuple[dict[str, str], set[str]]:
 
 def published() -> None:
     te, drop = names()
+    te = {k: v[0] for k, v in read(ROOT / "pipelines/base/telugu_villages.json")["names"].items()} | te      # the double names of Wikidata, too
     want = lambda i, now: te.get(i) or ("" if i in drop else now)
     n = {"villages": 0, "search": 0, "travel": 0, "reach": 0}
     for f in sorted((ROOT / "out/units/villages").glob("*.json")):
@@ -33,6 +34,7 @@ def published() -> None:
                 n["villages"] += 1
                 if new: u["name"]["te"] = new
                 else: del u["name"]["te"]
+            te[u["id"]] = u["name"].get("te", ""); drop |= {u["id"]} if not te[u["id"]] else set()      # the search shows the name of the card
         write(f, d)
     search, changed, full, point = ROOT / "out/search", {}, {}, {}
     for f in sorted((search / "id").glob("*.json")):

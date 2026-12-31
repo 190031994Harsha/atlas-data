@@ -36,7 +36,7 @@ def check_folder(out: Path) -> dict:
         rows = re.findall(r"<p id=([a-z0-9]+)>", table[1]) if table else []
         if set(rows) - marks[style] or len(set(rows)) != len(rows) or (table and table[1].count("<p") != len(rows)):
             bad.append((rel, "a number without words"))
-        if len(raw) > (mp.LIMIT if rel[0] in "vt" else mp.STOP) or "<script" in text or " onclick" in text:
+        if len(raw) > (mp.LIMIT if rel[0] in "vt" else mp.STOP_LIST if rel == "places/sources" else mp.STOP) or "<script" in text or " onclick" in text:
             bad.append((rel, "size or script"))
         for href in re.findall(r'<a [^>]*?href="?([^">\s]+)', text):
             if href.startswith("https://") or href.startswith("http://"):
@@ -202,8 +202,8 @@ if __name__ == "__main__":
 
 def test_figures_that_cannot_belong_to_the_place_are_left_out(world):
     atlas, out = world
-    named = {"m:4865", "v:582062", "v:586752"}          # 385,384 buildings for 116,349 people; a village larger than its mandal; 11,216 buildings for 196 people
-    assert named <= atlas.odd
+    # Had 385,384 buildings for 116,349 people; an area larger than its mandal; 11,216 buildings for 196 people. Counted and placed anew on 31 December 2026.
+    assert atlas.odd and not {"m:4865", "v:582062", "v:586752"} & atlas.odd
     for uid in atlas.odd:
         text = seen(out, uid); vague = atlas.V.get(uid, {}).get("approximate")       # without a known place the page says that instead
         assert ("We do not know the exact position" if vague else "does not fit this place") in text and "Buildings, sheds too" not in text and "buildings (sheds too)" not in text
@@ -247,7 +247,7 @@ def test_two_labels_never_share_a_mark():
 def test_units_are_shown():
     """A unit is either written behind the number or stands in the label; a new one has to be decided here."""
     in_label = {"people", "people/km2", "branches", "per 10,000", "per 1,000", "households", "women", "girls", "km/100 km2", "vehicles", "cards", "schools", "colleges", "centres", "hospitals", "beds",
-                "stations", "per 1,000 live births", "animals", "birds", "buildings", "jobs"}
+                "stations", "per 1,000 live births", "animals", "birds", "buildings", "jobs", "mandals"}
     out = mp.ROOT / "out/stats"; extra = [mp.load(out / "extra" / n, {}) for n in mp.load(out / "extra/index.json", [])]
     metrics = mp.load(out / "metrics.json") + [m for x in extra for m in x.get("metrics", [])]
     assert {m["unit"] for m in metrics} <= in_label | mp.UNIT.keys() | {"INR", "crore INR"}

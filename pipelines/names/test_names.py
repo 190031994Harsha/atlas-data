@@ -49,6 +49,8 @@ def test_no_two_villages_of_a_mandal_share_a_new_name():
 
 def test_published():
     te, _ = names()
+    towns = {p["id"] for f in (t.ROOT / "out/cities").glob("[0-9]*.json") for p in json.loads(f.read_text(encoding="utf-8"))["places"]}      # there the name written for the town wins
+    te = {k: v for k, v in te.items() if k not in towns}
     for f in (t.ROOT / "out/search/id").glob("*.json"):
         for r in json.loads(f.read_text(encoding="utf-8"))["rows"]:
             if r[0] in te: assert r[2] == te[r[0]]
