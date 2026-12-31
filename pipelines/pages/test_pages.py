@@ -172,6 +172,11 @@ def test_picture_only_where_it_exists(tmp_path):
     assert (tmp_path / "o/sitemap-places.xml").read_text().count("<loc>") == len(atlas.pages) < 50_000
 
 
+def test_density_of_the_plain_page_is_that_of_the_card(world):
+    _, out = world; page = "".join(re.sub(r"<[^>]+>", "\n", seen(out, u)) for u in ("d:519", "d:519/2")); lines = [x.strip() for x in page.split("\n") if x.strip()]
+    assert "534" in lines and "516" not in lines and not re.search(r"4,59[23]", page)
+
+
 def test_numbers():
     assert mp.group(1234567) == "12,34,567" and mp.group(999) == "999" and mp.group(100000) == "1,00,000"
     assert mp.number(17.45, "0.0") in ("17.4", "17.5") and mp.number(20.0, "0.0") == "20" and mp.number(-0.04, "0.0") == "0"
