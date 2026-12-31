@@ -1,0 +1,92 @@
+[
+ {
+  "n": 0,
+  "url": "https://theprint.in/india/andhra-records-progress-in-irrigation-industry-technology-and-welfare-in-2026/3136808/",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 1853,
+  "text": 84
+ },
+ {
+  "n": 1,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-sipb-clears-19-projects-worth-120826-crore-2015304",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 371695,
+  "text": 5155
+ },
+ {
+  "n": 2,
+  "url": "https://www.thehansindia.com/amp/news/cities/amaravati/cabinet-nod-for-rs-103l-cr-data-centre-investments-1155471",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 62398,
+  "text": 5081
+ },
+ {
+  "n": 3,
+  "url": "https://www.uniindia.com/south-india/project-approvals-ap-sipb/281567",
+  "status": 200,
+  "type": "text/html;charset=UTF-8",
+  "bytes": 149549,
+  "text": 3397
+ },
+ {
+  "n": 4,
+  "url": "https://www.ap7am.com/en/141715/andhra-pradesh-investment-promotion-board-clears-19-projects-worth-rs-120-lakh-crore",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 218489,
+  "text": 9072
+ },
+ {
+  "n": 5,
+  "url": "https://www.thehansindia.com/news/cities/amaravati/rs-3249l-cr-bet-post-cii-partnership-summit-2026-naidu-with-a-fire-in-the-belly-nudges-ap-towards-an-industrial-revolution-1147012",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 920760,
+  "text": 9986
+ },
+ {
+  "n": 6,
+  "url": "https://www.amns.in/Ap",
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "n": 7,
+  "url": "https://indiaseatradenews.com/?p=153711",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 1893874,
+  "text": 11597
+ },
+ {
+  "n": 8,
+  "url": "https://maritimegateway.com/staging/ap-embarks-on-significant-maritime-initiatives/",
+  "error": "robots.txt says no"
+ },
+ {
+  "n": 9,
+  "url": "https://theprint.in/india/governance/arcelormittal-nippon-steel-gets-started-on-building-indias-largest-greenfield-steel-plant-in-andhra/2887056",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 1853,
+  "text": 84
+ },
+ {
+  "n": 10,
+  "url": "https://www.outlookbusiness.com/deeptech/tech/google-to-invest-10-bn-in-building-1-gw-data-centre-cluster-at-visakhapatnam",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 152535,
+  "text": 9026
+ },
+ {
+  "n": 11,
+  "url": "https://thesouthfirst.com/andhrapradesh/andhra-investment-promotion-board-approves-19-projects-naidu-orders-continuous-monitoring/",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 134330,
+  "text": 7810
+ }
+]
