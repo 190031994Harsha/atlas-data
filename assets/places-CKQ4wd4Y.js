@@ -1,0 +1,1 @@
+function e(e,t,n){let r=e?.metrics.indexOf(t)??-1,i=r<0?void 0:e.values[e.units.indexOf(n)]?.[r];if(typeof i!=`number`)return null;let a=e.values.flatMap(e=>typeof e[r]==`number`?[e[r]]:[]);return{value:i,place:1+a.filter(e=>e>i).length,of:a.length}}export{e as t};
