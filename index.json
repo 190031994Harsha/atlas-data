@@ -1,0 +1,73 @@
+[
+ {
+  "n": 0,
+  "url": "https://en.wikipedia.org/wiki/Narasapuram",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 292948,
+  "text": 25703
+ },
+ {
+  "n": 1,
+  "url": "https://etvbharat.com/en/!state/andhra-pradesh-narasapur-crochet-lace-craft-bags-gi-tag-enn24072902835",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 191129,
+  "text": 3759
+ },
+ {
+  "n": 2,
+  "url": "https://www.epch.in/narsapur-glance",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 97088,
+  "text": 8927
+ },
+ {
+  "n": 3,
+  "url": "https://en.wikipedia.org/wiki/Palakollu",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 380980,
+  "text": 35158
+ },
+ {
+  "n": 4,
+  "url": "https://en.wikipedia.org/wiki/Ksheerarama",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 337210,
+  "text": 29870
+ },
+ {
+  "n": 5,
+  "url": "https://en.wikipedia.org/wiki/Pancharama_Kshetras",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 233211,
+  "text": 20910
+ },
+ {
+  "n": 6,
+  "url": "https://en.wikipedia.org/wiki/Sri_Y._N._College",
+  "error": "http 404"
+ },
+ {
+  "n": 7,
+  "url": "https://en.wikipedia.org/wiki/Swarnandhra_College_of_Engineering_and_Technology",
+  "error": "http 404"
+ },
+ {
+  "n": 8,
+  "url": "https://www.ynck.ac.in/",
+  "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+ },
+ {
+  "n": 9,
+  "url": "https://www.swarnandhra.ac.in/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 317477,
+  "text": 28026
+ }
+]
