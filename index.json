@@ -1,0 +1,50 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.powergrid.in/sites/default/files/press_document/PressReleaseTelanganaEvent.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 442101,
+  "text": 282022
+ },
+ {
+  "n": 1,
+  "url": "https://cercind.gov.in/2025/orders/470-TL-2025.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 278848,
+  "text": 40527
+ },
+ {
+  "n": 2,
+  "url": "https://cercind.gov.in/2024/orders/172-TL-2024-F.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 303302,
+  "text": 34746
+ },
+ {
+  "n": 3,
+  "url": "https://www.tndindia.com/pgcil-wins-kurnool-iii-ists-scheme-in-tbcb-mode/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 88207,
+  "text": 4473
+ },
+ {
+  "n": 4,
+  "url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/lokesh-to-lay-foundation-for-5350-crore-tata-power-renewable-projects-in-rayalaseema-1975081",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 76602,
+  "text": 3729
+ },
+ {
+  "n": 5,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/mega-5000mw-solar-power-project-proposed-in-puttaparthi-constituency-1936139",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 369271,
+  "text": 4190
+ }
+]
