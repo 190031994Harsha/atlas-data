@@ -204,7 +204,7 @@ def heights(core, attached: dict, refs: list, where: dict, pieces: list, length:
 
 def build(core, ways: list, where: dict) -> tuple[dict, dict, list]:
     """Tiles {(x, y): bytes before packing}, numbers for the report, and the streets that were kept."""
-    where = {**core.where, **where}
+    for r, c in core.where.items(): where.setdefault(r, c)                  # `where` grows: the ends of streets at gates come to it as well
     attached = {}                                                           # point inside a core edge -> (edge, share of its length from a to b)
     want = {r for refs, *_ in ways for r in refs}
     for e, (refs, *_r) in enumerate(core.pieces):
@@ -478,18 +478,18 @@ def main(src: Path, work: Path, out: Path, target: Path) -> None:
     print(len(ways), "small ways")
     lost = [(p, a[:4] + (names.clean(a[4]),) + a[5:], *w) for p, a, *w in core.lost if shapely.contains_xy(core.near, *core.where[p[len(p) // 2]])]
     print("main roads that hang on the core only over streets, or not at all:", len(lost))
-    tiles, info, kept = build(core, ways + lost, where); everywhere = {**core.where, **where}
+    tiles, info, kept = build(core, ways + lost, where)
     places = Localities(src / "search.osm.pbf", names); rows = []
     for refs, at, *_ in ways + [(p[0], p[1][:4] + (names.clean(p[1][4]),) + p[1][5:]) for p in core.pieces]:
         if not (at[4][1] or at[4][2]): continue
-        xy = np.array([everywhere[r] for r in refs]); m = xy[len(xy) // 2]
+        xy = np.array([where[r] for r in refs]); m = xy[len(xy) // 2]
         if shapely.contains_xy(core.near, *m): rows.append((at[4], *m, float(g.metres(xy[:-1, 0], xy[:-1, 1], xy[1:, 0], xy[1:, 1]).sum())))
     s, d = named_streets(rows, places), doors(src / "search.osm.pbf", core.near, names); search = defaultdict(lambda: {"s": [], "d": []})
     for r in sorted(s, key=lambda r: r[2:]): search[tile_of(r[0], r[1], Z_SEARCH)]["s"].append(r)
     for r in d: search[tile_of(r[0], r[1], Z_SEARCH)]["d"].append(r)
     search = {k: json.dumps(v, ensure_ascii=False, separators=(",", ":")).encode() for k, v in search.items()}
-    marks, count = landmarks(src / "marks.osm.pbf", core, kept, everywhere, places, names)
-    size = write(target, tiles, marks, search, {"name": "streets", "core": core.stamp, "osm": core.osm, "license": "ODbL", "attribution": "OpenStreetMap contributors (ODbL 1.0)"}, core.near.bounds)
+    marks, count = landmarks(src / "marks.osm.pbf", core, kept, where, places, names)
+    size = write(target, tiles, marks, search, {"name": "streets", "core": core.stamp, "osm": core.osm, "license": "ODbL", "attribution": "OpenStreetMap contributors (ODbL 1.0)"}, g.BOX)
     info = {"core": core.stamp, **info, "named streets": len(s), "doors": len(d), "landmarks": count, "names left out": names.dropped, **size}
     print(json.dumps(info, indent=1)); target.with_suffix(".json").write_text(json.dumps(info, indent=1))
 
