@@ -9,7 +9,8 @@
     84.68069,
     19.11147
    ],
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   },
   {
    "id": "o:n10831852884",
@@ -20,7 +21,8 @@
     84.68383,
     19.10881
    ],
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   },
   {
    "id": "o:n10834383660",
@@ -31,7 +33,8 @@
     84.68433,
     19.11307
    ],
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   },
   {
    "id": "o:n7115980691",
@@ -42,18 +45,8 @@
     84.68559,
     19.11136
    ],
-   "by": "a2"
-  },
-  {
-   "id": "ov:54f1cb99-baa5-4a4b-9c4b-c1b02d065f0f",
-   "en": "Swechavathi Ammavaru temple",
-   "te": "స్వేచ్ఛావతి అమ్మవారి ఆలయం",
-   "k": "worship",
-   "at": [
-    84.68975,
-    19.11822
-   ],
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   },
   {
    "id": "o:n11074993969",
@@ -63,7 +56,8 @@
     84.67529,
     19.09234
    ],
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   },
   {
    "id": "o:w793247983",
@@ -74,7 +68,8 @@
     84.67496,
     19.12828
    ],
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   },
   {
    "id": "o:w792575073",
@@ -85,7 +80,8 @@
     84.66585,
     19.1104
    ],
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   },
   {
    "id": "o:w792474498",
@@ -96,7 +92,8 @@
     84.66968,
     19.12312
    ],
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   }
  ],
  "quarters": [
@@ -107,7 +104,8 @@
     84.67995,
     19.11655
    ],
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   },
   {
    "en": "Rattakanna",
@@ -116,7 +114,8 @@
     84.66852,
     19.11048
    ],
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   },
   {
    "en": "Mandapalli",
@@ -125,7 +124,8 @@
     84.67172,
     19.12667
    ],
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   },
   {
    "en": "Munibhadra",
@@ -134,7 +134,8 @@
     84.67172,
     19.13101
    ],
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   },
   {
    "en": "Buddepupeta",
@@ -142,7 +143,8 @@
     84.66501,
     19.12288
    ],
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   }
  ],
  "facts": [
@@ -152,7 +154,8 @@
    "as_of": "2026",
    "kind": "reported",
    "page": 0,
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   },
   {
    "en": "The coastal railway from Cuttack to Vijayawada, which passes through the town, was built and opened between 1893 and 1896.",
@@ -160,7 +163,8 @@
    "as_of": "1896",
    "kind": "reported",
    "page": 1,
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   }
  ],
  "tour": [
@@ -316,10 +320,12 @@
  },
  "read": {
   "tour": {
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   },
   "ride": {
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   }
  },
  "pages": [

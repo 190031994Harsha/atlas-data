@@ -9,7 +9,8 @@
     82.04123,
     16.83653
    ],
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   },
   {
    "id": "o:n10833934144",
@@ -20,7 +21,8 @@
     82.03585,
     16.83611
    ],
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   },
   {
    "id": "o:n7116293167",
@@ -31,17 +33,8 @@
     82.03171,
     16.83326
    ],
-   "by": "a2"
-  },
-  {
-   "id": "ov:089b9212-f31a-4e71-9d94-4b5f16f747a8",
-   "en": "Rajgopal Centre",
-   "k": "circle",
-   "at": [
-    82.03504,
-    16.83207
-   ],
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   },
   {
    "id": "o:n7796539349",
@@ -52,7 +45,8 @@
     82.03039,
     16.83644
    ],
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   },
   {
    "id": "o:n7796497554",
@@ -62,7 +56,8 @@
     82.02934,
     16.83691
    ],
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   },
   {
    "id": "o:n7796539356",
@@ -73,7 +68,8 @@
     82.02995,
     16.83912
    ],
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   },
   {
    "id": "o:n7796539353",
@@ -84,7 +80,8 @@
     82.0304,
     16.83734
    ],
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   },
   {
    "id": "o:n7796539359",
@@ -95,18 +92,20 @@
     82.0291,
     16.83751
    ],
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   },
   {
    "id": "o:n7796539357",
    "en": "Gandhi statue",
    "te": "గాంధీ విగ్రహం",
-   "k": "circle",
+   "k": "sight",
    "at": [
     82.02979,
     16.8391
    ],
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   },
   {
    "id": "o:n7796539355",
@@ -116,18 +115,8 @@
     82.03087,
     16.83903
    ],
-   "by": "a2"
-  },
-  {
-   "id": "o:n7796539348",
-   "en": "Water tank",
-   "te": "నీళ్ల ట్యాంకు",
-   "k": "water",
-   "at": [
-    82.02938,
-    16.8374
-   ],
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   }
  ],
  "quarters": [
@@ -138,7 +127,8 @@
     82.0076,
     16.84659
    ],
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   },
   {
    "en": "Utrumilli",
@@ -147,7 +137,8 @@
     82.03239,
     16.81312
    ],
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   },
   {
    "en": "Yerupalle",
@@ -156,7 +147,8 @@
     82.05011,
     16.81877
    ],
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   },
   {
    "en": "Muchhumilli",
@@ -164,7 +156,8 @@
     82.01376,
     16.83274
    ],
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   },
   {
    "en": "Rajulagaruvu",
@@ -172,7 +165,8 @@
     82.02264,
     16.82767
    ],
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   },
   {
    "en": "Silamvari Savaram",
@@ -180,7 +174,8 @@
     82.04201,
     16.83022
    ],
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   },
   {
    "en": "Jallapeta",
@@ -188,7 +183,8 @@
     82.03793,
     16.82224
    ],
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   },
   {
    "en": "Kovalavari Savaram",
@@ -196,7 +192,8 @@
     82.00999,
     16.83535
    ],
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   }
  ],
  "facts": [
@@ -206,7 +203,8 @@
    "as_of": "1865",
    "kind": "official",
    "page": 0,
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   },
   {
    "en": "The Kakinada–Kotipalli railway was first laid in 1928 and taken up in 1940, during the Second World War. It was opened again in 2004.",
@@ -214,7 +212,8 @@
    "as_of": "2004",
    "kind": "reported",
    "page": 1,
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   },
   {
    "en": "Ramachandrapuram is the headquarters of a mandal and of a revenue division.",
@@ -222,7 +221,8 @@
    "as_of": "2026",
    "kind": "reported",
    "page": 2,
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   }
  ],
  "tour": [
@@ -264,7 +264,8 @@
    "bearing": 20,
    "pages": [
     1,
-    "src:osm"
+    "src:osm",
+    3
    ],
    "spot": "o:n6168961591"
   },
@@ -345,13 +346,6 @@
    },
    {
     "at": [
-     82.0348,
-     16.8324
-    ],
-    "en": "Rajgopal Centre"
-   },
-   {
-    "at": [
      82.0317,
      16.8339
     ],
@@ -378,10 +372,12 @@
  },
  "read": {
   "tour": {
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   },
   "ride": {
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   }
  },
  "pages": [
@@ -401,6 +397,12 @@
    "title": "Ramachandrapuram, Konaseema district",
    "publisher": "Wikimedia contributors",
    "url": "https://en.wikipedia.org/wiki/Ramachandrapuram,_Konaseema_district",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "77271 Kakinada Town - Kotipalli Rail Bus Route",
+   "publisher": "TravelKhana",
+   "url": "https://travelkhana.com/travelkhana/utilities/train-stations/77271",
    "opened": "2026-12-31"
   }
  ]

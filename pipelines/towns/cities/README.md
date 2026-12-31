@@ -1,6 +1,6 @@
 # 125 towns: one file each, `<slug>.json`
 
-**The first wave** (27, `FIRST` in `build.py`) is long; **the second** (98) is short: 3 to 15 places, up to 8 quarters, up to 4 facts, no tour or 4 to 5 stops, no ride or one. A town with three certain places is finished.
+**The first wave** (27, `FIRST` in `build.py`) is long; **the second** (98) is short: up to 15 places (3 make it finished, `build.py` takes 1), up to 8 quarters, up to 4 facts, no tour or 4 to 5 stops, no ride or one. A town with three certain places is finished.
 - In the second wave every place, quarter and fact carries `"by"` and `"checked_by"` (two different helpers, for example `"a3"`, `"a5"`), tour and ride carry them once: `"read": {"tour": {"by": "a3", "checked_by": "a5"}, "ride": {...}}`. `build.py` leaves out what nobody else has checked. The two names are not published.
 - `guard.py`: no point inside or at the edge (60 m) of a protected area; `dossier.py` and `build.py` ask it and say only how many. Nobody gets a list.
 - `around.py`: outline of every town and its mandal in `out/cities/around/`; from it the card says by itself what is built, promised and known there.

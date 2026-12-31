@@ -165,7 +165,7 @@ def check(slug, town, body, known, projects, sources, bad):
             if "page" not in p: bad.append(f"{where}: about without a page")
         if "page" in p: page(p["page"], where)
         if p["id"] in known and metres(known[p["id"]], p["at"]) > 250: bad.append(f"{where}: {metres(known[p['id']], p['at']):.0f} m from the place of the map")
-    least, most = (12, 40) if slug in FIRST else (3, 20)
+    least, most = (12, 40) if slug in FIRST else (1, 20)   # three certain places make a town finished; fewer are shown as well, true is better than many
     if not least <= len(seen) <= most: bad.append(f"places: {len(seen)}, wanted {least} to {most} (checked ones)")
     if slug in FIRST and not any(p["k"] in ("rail", "bus") for p in town.get("places", [])): bad.append("places: neither station nor bus stand")
     for i, q in enumerate(town.get("quarters", [])):
