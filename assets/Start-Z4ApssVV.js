@@ -1,0 +1,1 @@
+import{r as e}from"./words-DmQ7eXoR.js";import{t}from"./Examples-DHrMzTdu.js";import{t as n}from"./jsx-runtime-CI-1oTGG.js";var r=n();function i({atlas:n,onAsk:i}){return r.jsx(t,{atlas:n,title:n.t(e.examples),onAsk:i})}export{i as default};
