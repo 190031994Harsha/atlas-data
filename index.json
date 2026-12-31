@@ -1,0 +1,98 @@
+[
+ {
+  "n": 0,
+  "url": "https://en.wikipedia.org/wiki/Amaravati",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 612338,
+  "text": 64179
+ },
+ {
+  "n": 1,
+  "url": "https://en.wikipedia.org/wiki/Andhra_Pradesh_Secretariat",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 260499,
+  "text": 25085
+ },
+ {
+  "n": 2,
+  "url": "https://en.wikipedia.org/wiki/Andhra_Pradesh_High_Court",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 410474,
+  "text": 25276
+ },
+ {
+  "n": 3,
+  "url": "https://en.wikipedia.org/wiki/SRM_University,_Andhra_Pradesh",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 151677,
+  "text": 13166
+ },
+ {
+  "n": 4,
+  "url": "https://en.wikipedia.org/wiki/VIT-AP_University",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 296058,
+  "text": 28444
+ },
+ {
+  "n": 5,
+  "url": "https://www.inkl.com/news/andhra-pradesh-governor-inaugurates-sri-venkateswara-swamy-temple-in-amaravati",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 67729,
+  "text": 8037
+ },
+ {
+  "n": 6,
+  "url": "https://www.ap7am.com/en/115020/andhra-pradesh-cm-lays-foundation-for-rs-260-crore-temple-project-in-amaravati",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 219239,
+  "text": 9718
+ },
+ {
+  "n": 7,
+  "url": "https://en.wikipedia.org/wiki/Velagapudi",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 118765,
+  "text": 7995
+ },
+ {
+  "n": 8,
+  "url": "https://en.wikipedia.org/wiki/Thullur",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 124852,
+  "text": 8677
+ },
+ {
+  "n": 9,
+  "url": "https://aphc.gov.in/aboutus.php?abt=hc",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 44583,
+  "text": 5371
+ },
+ {
+  "n": 10,
+  "url": "https://www.thenewsminute.com/andhra-pradesh/andhra-high-court-moves-new-building-amaravati-inaugurated-cji-96143",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 574912,
+  "text": 3249
+ },
+ {
+  "n": 11,
+  "url": "https://en.wikipedia.org/wiki/Uddandarayunipalem",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 109199,
+  "text": 8150
+ }
+]
