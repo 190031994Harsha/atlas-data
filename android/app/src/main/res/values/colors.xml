@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- sky: behind the bars of the phone, the theme-color of the page. ground, ink, act: start picture and our own notes. -->
+    <color name="brand">#0b5d77</color>
+    <color name="pin">#f0866b</color>
+    <color name="sky">#060c17</color>
+    <color name="ground">#fbfcfa</color>
+    <color name="ink">#15201f</color>
+    <color name="act">#0b5d77</color>
+    <color name="on_act">#ffffff</color>
+</resources>
