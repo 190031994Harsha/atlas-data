@@ -1,0 +1,76 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.bizzbuzz.news/national/andhrapradesh/ap-govt-nod-to-chinta-green-energy-to-boost-capacity-of-koppolu-psp-to-2400-mw-1371845",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 266478,
+  "text": 5027
+ },
+ {
+  "n": 1,
+  "url": "https://www.saurenergy.com/solar-energy-news/ap-govt-scales-up-koppolu-psp-to-24-gw-from-360-mw-under-clean-energy-policy-11460777",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 161469,
+  "text": 5323
+ },
+ {
+  "n": 2,
+  "url": "https://www.constructionworld.in/energy-infrastructure/power-and-renewable-energy/andhra-approves-rs-250-billion-green-energy-projects/80334",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 301263,
+  "text": 17537
+ },
+ {
+  "n": 3,
+  "url": "https://cea.nic.in/wp-content/uploads/hpi/2026/08/PSP_Status_of_development.pdf",
+  "error": "http 404"
+ },
+ {
+  "n": 4,
+  "url": "https://powerline.net.in/2026/05/22/andhra-pradesh-approves-2250-mw-adani-pumped-storage-project-in-kadapa/",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 248896,
+  "text": 4883
+ },
+ {
+  "n": 5,
+  "url": "https://tradebrains.in/money/5-mega-renewable-energy-projects-transforming-andhra-pradeshs-kadapa-into-south-indias-clean-energy-hub/",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 243788,
+  "text": 12838
+ },
+ {
+  "n": 6,
+  "url": "https://ianslive.in/adani-hydro-energy-eleven-to-develop-2250-mw-pumped-storage-project-in-andhra--20260520110008",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 38914,
+  "text": 5503
+ },
+ {
+  "n": 7,
+  "url": "https://www.angelone.in/news/stocks/adani-group-to-develop-2-250-mw-gandikota-2-pumped-storage-project-in-andhra-pradesh",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 249162,
+  "text": 18003
+ },
+ {
+  "n": 8,
+  "url": "https://telanganatoday.com/adani-green-energy-to-develop-2250-mw-pumped-storage-project-in-andhra-pradesh",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 125222,
+  "text": 5860
+ },
+ {
+  "n": 9,
+  "url": "https://cea.nic.in/wp-content/uploads/hpi/2026/07/PSP_Annex_VI_PSP_Status_of_development_3-1.pdf",
+  "error": "http 404"
+ }
+]
