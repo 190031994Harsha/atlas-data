@@ -1,0 +1,81 @@
+[
+ {
+  "n": 0,
+  "url": "https://web.archive.org/web/2026id_/https://cea.nic.in/wp-content/uploads/hpi/2026/06/Status_of_PSP_Development_in_India.pdf",
+  "error": "http 404"
+ },
+ {
+  "n": 1,
+  "url": "https://web.archive.org/web/2026id_/https://cea.nic.in/wp-content/uploads/hpi/2024/08/PSPs_Development_in_the_country.pdf",
+  "error": "http 404"
+ },
+ {
+  "n": 2,
+  "url": "https://web.archive.org/web/2026id_/https://cea.nic.in/wp-content/uploads/pumpedstorage/2025/06/PSP_ToR_granted_to_PSPs_since_2019-3.pdf",
+  "error": "http 404"
+ },
+ {
+  "n": 3,
+  "url": "https://deccanchronicle.com/southern-states/andhra-pradesh/asr-district-adivasi-oppose-gujjili-chittivalasa-pumped-storage-projects-1964792",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 371431,
+  "text": 4988
+ },
+ {
+  "n": 4,
+  "url": "https://www.counterview.net/2025/04/balancing-energy-ambitions-and-tribal.html",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 199577,
+  "text": 21603
+ },
+ {
+  "n": 5,
+  "url": "https://thewire.in/environment/andhra-pradesh-pumped-storage-projects-spark-concerns-over-tribal-displacement-and-environmental-harm/",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 29238,
+  "text": 249
+ },
+ {
+  "n": 6,
+  "url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/tribal-villagers-protest-proposed-hydro-project-in-asr-district-1963803",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 74279,
+  "text": 3392
+ },
+ {
+  "n": 7,
+  "url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/adivasis-oppose-hydro-project-survey-1961433",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 70701,
+  "text": 2281
+ },
+ {
+  "n": 8,
+  "url": "https://peoplesdemocracy.in/node/12325",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 31601,
+  "text": 6339
+ },
+ {
+  "n": 9,
+  "url": "https://thesouthfirst.com/andhrapradesh/trouble-brews-against-pumped-storage-projects-in-schedule-5-region-as-tribals-are-up-in-arms",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 144950,
+  "text": 12326
+ },
+ {
+  "n": 10,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/asr-collector-hosts-key-meeting-on-pumped-storage-project-1913073",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 370539,
+  "text": 4615
+ }
+]
