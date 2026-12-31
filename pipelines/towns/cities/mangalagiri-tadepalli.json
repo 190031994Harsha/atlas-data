@@ -649,12 +649,12 @@
     "te": "ఉండవల్లి: ఈ గుహలను 4, 5 శతాబ్దాల్లో ఇసుకరాతి కొండలో చెక్కారు. పెద్ద గుహలో పడుకున్న విష్ణుమూర్తి విగ్రహం ఉంది."
    },
    "at": [
-    80.5817,
-    16.4967
+    80.5825,
+    16.4965
    ],
-   "zoom": 16.8,
-   "pitch": 58,
-   "bearing": 255,
+   "zoom": 15.8,
+   "pitch": 55,
+   "bearing": 200,
    "pages": [
     4
    ],
@@ -730,8 +730,8 @@
      80.56785,
      16.42865
     ],
-    "en": "Into Main Bazaar, the old shopping street",
-    "te": "పాత వ్యాపార వీధి మెయిన్ బజార్‌లోకి"
+    "en": "Into Main Bazaar",
+    "te": "మెయిన్ బజార్‌లోకి"
    },
    {
     "at": [
@@ -861,6 +861,38 @@
     16.44278
    ],
    "what": "Spellings of the open map: 'Nowluru' is Navuluru, 'Yerrupalem' (యర్రబాలె౦ written with a digit zero) is Yerrabalem / యర్రబాలెం, 'Haiiland' is Haailand."
+  },
+  {
+   "for": "telugu",
+   "at": [
+    80.5598,
+    16.4428
+   ],
+   "what": "One village written twice in the overview: 'Nowluru' and 'Navuluru' about 1 km apart. Right is Navuluru."
+  },
+  {
+   "for": "landmarks2",
+   "at": [
+    80.5817,
+    16.49667
+   ],
+   "what": "The model l:undavalli-caves is seen at zoom 15.8, bearing 200, but not at zoom 16.8, bearing 255 (picture tour6.jpg): only the sign of the open map stands on a bare slope. Not known whether it loads late or lies under the ground. At 15.8 two signs 'Undavalli Caves' stand one above the other."
+  },
+  {
+   "for": "near",
+   "at": [
+    80.5688,
+    16.4318
+   ],
+   "what": "The phone card says 1,07,197 people in 2011; our own out/towns/251752.json says 1,28,019 (sum of the two municipalities). One of them is wrong or counts another area."
+  },
+  {
+   "for": "tiles",
+   "at": [
+    80.5726,
+    16.4212
+   ],
+   "what": "At zoom 14.3 a short orange piece lies beside the old NH16 near the bridge o:w480403831, not joined to a road. Cause not known."
   }
  ]
 }

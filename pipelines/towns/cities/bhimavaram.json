@@ -355,7 +355,7 @@
   },
   {
    "en": "Narasimhapuram",
-   "te": "నరసింహపురం",
+   "te": "నరసింహాపురం",
    "at": [
     81.52176,
     16.5506
@@ -507,8 +507,8 @@
     "te": "1945 నుంచి కళాశాల"
    },
    "text": {
-    "en": "The open ground belongs to D.N.R. College. It was established in 1945, before Independence, by the freedom fighter Dantuluri Narayana Raju.",
-    "te": "ఈ ఖాళీ మైదానం డి.ఎన్.ఆర్. కళాశాలది. స్వాతంత్ర్యానికి ముందే, 1945లో, సమరయోధుడు దంతులూరి నారాయణరాజు దీన్ని స్థాపించారు."
+    "en": "The open ground in the middle belongs to D.N.R. College. It was established in 1945, before Independence, by the freedom fighter Dantuluri Narayana Raju.",
+    "te": "మధ్యలో ఉన్న ఖాళీ మైదానం డి.ఎన్.ఆర్. కళాశాలది. స్వాతంత్ర్యానికి ముందే, 1945లో, సమరయోధుడు దంతులూరి నారాయణరాజు దీన్ని స్థాపించారు."
    },
    "at": [
     81.5184,
@@ -774,6 +774,30 @@
     16.53667
    ],
    "what": "Map spelling 'balasumudi'; right is Balusumudi."
+  },
+  {
+   "for": "near",
+   "at": [
+    81.5232,
+    16.547
+   ],
+   "what": "The underpass of SH254 (Bhimavaram - Pippara Road) below the railway is drawn as a plain yellow strip without asphalt and ends abruptly; right is a road that dips under the line."
+  },
+  {
+   "for": "landmarks2",
+   "at": [
+    81.535465,
+    16.541378
+   ],
+   "what": "Two names over one temple at zoom 16 and 16.8: 'Someswara Temple (Somarama), Bhimavaram' (model) and 'Somarama, Bhimavaram' (sight). One is enough."
+  },
+  {
+   "for": "telugu",
+   "at": [
+    81.53332,
+    16.55099
+   ],
+   "what": "Map spelling 'Bhupathiraju Tamamurthy Raju Nagar' looks like a typing error for 'Ramamurthy'; not proved by a page."
   }
  ]
 }

@@ -842,12 +842,28 @@
  ],
  "mistakes": [
   {
+   "for": "near",
+   "at": [
+    77.619,
+    14.657
+   ],
+   "what": "South end of the big tank: a flat light-blue water sheet with straight edges lies east of the Sathya Sai campus, almost to the main road, where the satellite picture shows green land (seen at zoom 15.2)."
+  },
+  {
+   "for": "telugu",
+   "at": [
+    77.6065,
+    14.6783
+   ],
+   "what": "The town card says 2,67,161 people in 2011, out/towns/248112.json says 261,004 (municipal body without outgrowths): two numbers without a word on the difference."
+  },
+  {
    "for": "landmarks2",
    "at": [
     77.59622,
     14.68112
    ],
-   "what": "At zoom 16.8 the Clock Tower is hardly visible at its crossing and has no sign (place l:anantapur-clock-tower), while the theatres beside it have one."
+   "what": "At zoom 16.8 and 17.2 the Clock Tower is tiny, half under the road number NH544D at its crossing and has no sign (place l:anantapur-clock-tower), while the theatres beside it have one."
   },
   {
    "for": "tiles",
