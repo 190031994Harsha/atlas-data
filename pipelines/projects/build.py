@@ -107,9 +107,6 @@ for r in data("mospi_ap.json"):
     dates = sorted(FIRST.get(r["code"], []) + ([{"first": r["doc"], "report": last, "page": r["page"]}] if r["doc"] and r["doc"] not in {x["first"] for x in FIRST.get(r["code"], [])} else []), key=lambda x: (x["first"], x["report"]))
     use = [x for x in dates if not x.get("odd")] or dates  # a date a few months after the approval looks like a slip: shown, not used
     first, first_src = (use[0]["first"], source(use[0]["report"])) if use else (None, None)
-    promised = min(((t, m) for m, _, _, t, _ in r["series"] if t), default=None)  # earliest promise of the series: a report can print a date before the "original" one
-    if first and promised and promised[0] < first:
-        first, first_src = promised[0], source(promised[1])
     target = r["doc_revised"] or r["doc"]
     pct, open_ = r["percent"], r["percent"] < 100
     e = {"id": f"p:{slug}", "name": {"en": title}, "official_name": clean(r["name"]), "kind": kind, "status": "construction" if pct > 0 else "preparation", "status_as_of": last,
@@ -126,7 +123,7 @@ for r in data("mospi_ap.json"):
     if r["start"]:
         e["timeline"].append({"date": r["start"], "type": "started", "text": {"en": "Start date in the report", "te": "ప్రారంభ తేదీ"}, "source": mo})
     if first:
-        e["timeline"].append({"date": first, "type": "target", "text": {"en": "Earliest completion date given in the reports", "te": "నివేదికల్లో కనిపించిన తొలి గడువు"}, "source": first_src})
+        e["timeline"].append({"date": first, "type": "target", "text": {"en": "Original completion date in the reports", "te": "నివేదికల్లో ఉన్న అసలు గడువు"}, "source": first_src})
     before, changes = None, []
     for m, _, _, t, _ in r["series"]:
         if t and before and t != before:
@@ -137,8 +134,8 @@ for r in data("mospi_ap.json"):
         e["target"] = {"date": target, "first_target": first, "source": mo, **({"first_source": first_src} if first and first_src != mo else {})}
         n = months(first, target) if first else 0
         if n > 0 or changes:
-            head = (f"The date in the {said(last)[0]} report is {n} months later than the earliest date in the reports" if n > 0 else "The date is not later than the earliest date in the reports") if first else "Promised date"
-            head_te = (f"{said(last)[1]} నివేదికలోని గడువు, నివేదికల్లోని తొలి గడువు కంటే {n} నెలలు ఆలస్యం" if n > 0 else "నివేదికల్లోని తొలి గడువు కంటే ఆలస్యం లేదు") if first else "గడువు"
+            head = (f"The date in the {said(last)[0]} report is {n} months later than the original date in the reports" if n > 0 else "The date is not later than the original date in the reports") if first else "Promised date"
+            head_te = (f"{said(last)[1]} నివేదికలోని గడువు, నివేదికల్లోని అసలు గడువు కంటే {n} నెలలు ఆలస్యం" if n > 0 else "నివేదికల్లోని అసలు గడువు కంటే ఆలస్యం లేదు") if first else "గడువు"
             k = len(changes)
             e["timeline"].append({"date": changes[-1]["date"] if k else last, "type": "delayed" if n > 0 else "other", "source": changes[-1]["source"] if k else mo,
                                   "text": {"en": head + (f"; changed {'once' if k == 1 else f'{k} times'} in the reports since July 2025" if k else ""), "te": head_te + (f"; 2025 జూలై నుంచి {'ఒకసారి' if k == 1 else f'{k} సార్లు'} మారింది" if k else "")}})

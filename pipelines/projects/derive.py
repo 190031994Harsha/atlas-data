@@ -515,7 +515,7 @@ def write(items, india, root, code):
         source = {r["id"]: r for r in csv.DictReader(f)}
     by_id, text = {e["id"]: e for e in items}, io.StringIO()
     w = csv.writer(text, lineterminator="\n")
-    w.writerow(["Project", "District", "Kind", "Earliest promised date given in the reports", "Date promised today", "Late, months (up to the date of the report)", "Late is at least this (the promised date has passed)", "Times the promised date changed since July 2025", "Original cost in this report, crore rupees",
+    w.writerow(["Project", "District", "Kind", "Original date in the reports", "Date promised today", "Late, months (up to the date of the report)", "Late is at least this (the promised date has passed)", "Times the promised date changed since July 2025", "Original cost in this report, crore rupees",
                 "Cost today, crore rupees", "Spent so far, crore rupees", "Work done, percent (the agency's own figure)", "No change in the reports since", "Points gained", "in how many months", "Figures of", "Source", "Page of the source", "Link", "Id", "Listed as completed in the report of"])
     for r in rows:
         v, e = dict(zip(COLUMNS, r)), by_id[r[0]]

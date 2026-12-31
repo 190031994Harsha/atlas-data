@@ -30,7 +30,7 @@ ENRICH = {
             {"text": L("State survey: overall 53.47%; works alone 77%; land acquisition and resettlement 23% (December 2024)", "రాష్ట్ర సర్వే: మొత్తం 53.47%; పనులు మాత్రమే 77%; భూసేకరణ, పునరావాసం 23% (డిసెంబర్ 2024)"), "source": SES},
             {"text": L("Same survey, annexure 7.2: 78.64% of the work done, target 2027"), "source": SES}]}],
         problems=[{"text": L("The state's survey of 2024-25 reports 23% progress \"considering land acquisition and rehabilitation and resettlement\"; it does not explain the figure further."), "source": SES}]),
-    "thotapalli-barrage": dict(name_te="తోటపల్లి బ్యారేజీ", today=L("{percent}% complete by the MoSPI report of {month}; the earliest date in the reports is {first}.", "{month} నివేదిక ప్రకారం {percent}% పూర్తి; నివేదికల్లో కనిపించిన తొలి గడువు {first}."),
+    "thotapalli-barrage": dict(name_te="తోటపల్లి బ్యారేజీ", today=L("{percent}% complete by the MoSPI report of {month}; the original date in the reports is {first}.", "{month} నివేదిక ప్రకారం {percent}% పూర్తి; నివేదికల్లో ఉన్న అసలు గడువు {first}."),
         disagree=[{"topic": L("How much is done", "ఎంత పూర్తయింది"), "views": [{"text": L("MoSPI: {percent}% ({month})"), "source": MO},
                   {"text": L("State survey: main project 84.77%, Gajapathinagaram branch canal 43.90% (December 2024)"), "source": SES}]}]),
     "amaravati-railway": dict(name_te="అమరావతి రైలు మార్గం: ఎర్రుపాలెం, అమరావతి, నంబూరు, 57 కి.మీ.",
