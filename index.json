@@ -1,0 +1,92 @@
+[
+ {
+  "n": 0,
+  "url": "https://psuwatch.com/newsupdates/andhra-cabinet-clears-investments-worth-over-rs-14-lakh-crore-across-sectors",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 447600,
+  "text": 7258
+ },
+ {
+  "n": 1,
+  "url": "https://biginfo.in/news/proterial-to-set-up-new-manufacturing-facility-in-anakapalli",
+  "error": "http 404"
+ },
+ {
+  "n": 2,
+  "url": "https://myind.net/Home/viewArticle/japans-proterial-bets-big-on-india-with-2250-crore-rare-earth-manufacturing-facility-in-andhra-pradesh",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 78448,
+  "text": 8751
+ },
+ {
+  "n": 3,
+  "url": "https://www.ghar.tv/blog/andhra-pradesh-furniture-mega-cluster-targets-3500-crore-investment/artid6849",
+  "error": "http 403"
+ },
+ {
+  "n": 4,
+  "url": "https://www.m9.news/telugunews/nellore-mega-furniture-cluster-3500-crore/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 179360,
+  "text": 7403
+ },
+ {
+  "n": 5,
+  "url": "https://www.indianchemicalnews.com/energy/trualt-bioenergy-inks-mou-with-apedb-to-set-up-rs-2250-crore-saf-facility-in-andhra-pradesh-28196",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 131804,
+  "text": 18217
+ },
+ {
+  "n": 6,
+  "url": "https://deccanchronicle.com/southern-states/andhra-pradesh/ap-am-green-sign-mous-to-set-up-2-projects-at-54000-crore-1917766",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 368633,
+  "text": 3613
+ },
+ {
+  "n": 7,
+  "url": "https://www.gmraero.com/companies/bhogapuram-aerocity",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 22822,
+  "text": 2027
+ },
+ {
+  "n": 8,
+  "url": "https://www.renew.com/press-release/renew-to-set-up-6-5-gw-solar-ingot-wafer-facility-in-andhra-pradesh-with-investment-of-inr-4-200-crore",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 312004,
+  "text": 28991
+ },
+ {
+  "n": 9,
+  "url": "https://www.alcircle.com/news/am-green-sets-out-6b-plan-for-a-one-million-tonne-green-aluminium-complex-in-andhra-pradesh-116243",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 1979,
+  "text": 42
+ },
+ {
+  "n": 10,
+  "url": "https://assets.thehansindia.com/business/am-green-lines-up-54k-cr-for-green-aluminium-complex-in-ap-1024211",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 912183,
+  "text": 6301
+ },
+ {
+  "n": 11,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-approves-rs-4000-cr-renew-photovoltaics-solar-ingot-wafer-facility-1921796",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 367987,
+  "text": 3501
+ }
+]
