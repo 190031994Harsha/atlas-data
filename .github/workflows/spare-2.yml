@@ -1,13 +1,18 @@
-# Landmarks builder: gathers sizes, outlines and reference pictures (free licences, looked at only, never published) for hand-made models.
+# Are the lines of the projects clear of areas that may not be shown? The answer is encrypted for the machine that asked (pipelines/projects/lines_guard.py).
+#   gh workflow run spare-2.yml --ref e/lines      hand-over: branch try/lines-guard
 name: spare-2
-on: { workflow_dispatch: { inputs: { only: { description: "ids with | between, empty = all", default: "" }, list: { description: "candidate file", default: "candidates.json" }, name: { description: "hand-over branch try/<name>", default: "landmarks-refs" } } } }
+on: { workflow_dispatch: {} }
 permissions: { contents: write }
 jobs:
-  refs:
+  guard:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
-    env: { GH_TOKEN: "${{ github.token }}", ONLY: "${{ inputs.only }}", NAME: "${{ inputs.name }}", LIST: "${{ inputs.list }}" }
+    timeout-minutes: 60
+    env: { GH_TOKEN: "${{ github.token }}" }
     steps:
       - uses: actions/checkout@v7
-      - run: pip install -q pyyaml
-      - run: python3 -m pipelines.landmarks.refs "pipelines/landmarks/$LIST" refs
+      - uses: actions/setup-python@v7
+        with: { python-version: "3.13" }
+      - run: pip install -q -r pipelines/base/requirements.txt && sudo apt-get install -y -qq osmium-tool >/dev/null
+      - run: RAW_ONLY=1 bash pipelines/base/osm.sh
+      - run: timeout 30m python3 -m pipelines.projects.lines_guard work/raw.osm.pbf pipelines/projects/data/guard.pem hand/answer.cms
+      - run: bash pipelines/common/handover.sh hand try/lines-guard
