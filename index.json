@@ -1,0 +1,89 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2011622",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 84362,
+  "text": 8485
+ },
+ {
+  "n": 1,
+  "url": "https://swarajyamag.com/amp/story/news-brief/pm-modi-lays-foundation-stone-for-1600-mw-power-plant-expansion-in-chhattisgarh-heres-how-it-will-ensure-low-cost-electricity",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 62103,
+  "text": 3747
+ },
+ {
+  "n": 2,
+  "url": "https://en.wikipedia.org/wiki/LARA_Super_Thermal_Power_Station",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 120864,
+  "text": 7997
+ },
+ {
+  "n": 3,
+  "url": "https://en.wikipedia.org/wiki/Gevra_coal_mine",
+  "error": "http 404"
+ },
+ {
+  "n": 4,
+  "url": "https://en.wikipedia.org/wiki/Kavaratti",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 370912,
+  "text": 29251
+ },
+ {
+  "n": 5,
+  "url": "https://en.wikipedia.org/wiki/Khaltse",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 219442,
+  "text": 18742
+ },
+ {
+  "n": 6,
+  "url": "https://en.wikipedia.org/wiki/Baratang_Island",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 238623,
+  "text": 18538
+ },
+ {
+  "n": 7,
+  "url": "https://en.wikipedia.org/wiki/Byrnihat",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 327642,
+  "text": 42437
+ },
+ {
+  "n": 8,
+  "url": "https://en.wikipedia.org/wiki/Low-temperature_thermal_desalination",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 90581,
+  "text": 6888
+ },
+ {
+  "n": 9,
+  "url": "https://indianrailways.gov.in/railwayboard/uploads/directorate/prd/2024/PDF/Meghalaya_English.pdf",
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "n": 10,
+  "url": "https://en.wikipedia.org/wiki/Talcher",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 181302,
+  "text": 16091
+ },
+ {
+  "n": 11,
+  "url": "https://en.wikipedia.org/wiki/Bhanupli",
+  "error": "http 404"
+ }
+]
