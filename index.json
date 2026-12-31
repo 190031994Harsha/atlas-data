@@ -1,0 +1,92 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.opindia.com/?p=1257393",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 512294,
+  "text": 11905
+ },
+ {
+  "n": 1,
+  "url": "https://myind.net/Home/viewArticle/japans-proterial-bets-big-on-india-with-2250-crore-rare-earth-manufacturing-facility-in-andhra-pradesh",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 78448,
+  "text": 8751
+ },
+ {
+  "n": 2,
+  "url": "https://www.newsbytesapp.com/news/business/proterial-to-invest-rs2250cr-in-ndfeb-magnet-plant-andhra-pradesh/tldr",
+  "error": "http 403"
+ },
+ {
+  "n": 3,
+  "url": "https://www.indiandefensenews.in/2026/06/japans-proterial-to-invest-2250-crore.html",
+  "error": "http 429"
+ },
+ {
+  "n": 4,
+  "url": "https://tradebrains.in/money/?p=10414",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 222876,
+  "text": 11577
+ },
+ {
+  "n": 5,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/upcoming-vizag-international-airport-to-house-largest-mro-says-gmr-group-founder-rao-1917064",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 368203,
+  "text": 3378
+ },
+ {
+  "n": 6,
+  "url": "https://www.gktoday.in/gmr-develops-500-acre-aerospace-hub-in-andhra-pradesh/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 78367,
+  "text": 6538
+ },
+ {
+  "n": 7,
+  "url": "https://www.gmraero.com/companies/bhogapuram-aerocity",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 22822,
+  "text": 2027
+ },
+ {
+  "n": 8,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/rs-3678-crore-steel-plant-proposed-at-madamanur-over-3200-jobs-likely-1967956",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 367411,
+  "text": 3541
+ },
+ {
+  "n": 9,
+  "url": "https://newsarenaindia.com/states/andhra-farmers-oppose-land-acquisition-for-solar-power-plant/51732",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 159855,
+  "text": 4904
+ },
+ {
+  "n": 10,
+  "url": "https://tradebrains.in/money/andhra-pradesh-approves-land-for-data-centres-solar-parks-defence-hubs-tech-parks-check-locations-of-upcoming-projects-12768241",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 243155,
+  "text": 8948
+ },
+ {
+  "n": 11,
+  "url": "https://www.constructionworld.in/energy-infrastructure/coal-and-mining/andhra-pradesh-cabinet-clears-gold-mine-and-mega-industrial-projects/94437",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 300868,
+  "text": 18022
+ }
+]
