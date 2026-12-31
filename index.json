@@ -1,0 +1,83 @@
+[
+ {
+  "n": 0,
+  "url": "https://cdma.ap.gov.in/en/about-sattenapalli-municipality",
+  "error": "http 404"
+ },
+ {
+  "n": 1,
+  "url": "https://en.wikipedia.org/wiki/Sattenapalle",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 180177,
+  "text": 13417
+ },
+ {
+  "n": 2,
+  "url": "https://en.wikipedia.org/wiki/Vinukonda",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 188969,
+  "text": 15082
+ },
+ {
+  "n": 3,
+  "url": "https://en.wikipedia.org/wiki/Nuzvid",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 211164,
+  "text": 15997
+ },
+ {
+  "n": 4,
+  "url": "https://cdma.ap.gov.in/en/node/446",
+  "error": "http 404"
+ },
+ {
+  "n": 5,
+  "url": "https://en.wikipedia.org/wiki/Nuzvid_Estate",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 83373,
+  "text": 5080
+ },
+ {
+  "n": 6,
+  "url": "https://elurutourism.ap.gov.in/maddianjaneya.html",
+  "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+ },
+ {
+  "n": 7,
+  "url": "https://en.wikipedia.org/wiki/Jangareddygudem",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 148715,
+  "text": 11690
+ },
+ {
+  "n": 8,
+  "url": "https://tobaccoboard.com/aplatform.php",
+  "error": "URLError: <urlopen error [Errno 111] Connection refused>"
+ },
+ {
+  "n": 9,
+  "url": "https://cdma.ap.gov.in/en/node/680",
+  "error": "http 404"
+ },
+ {
+  "n": 10,
+  "url": "https://en.wikipedia.org/wiki/Tiruvuru",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 162229,
+  "text": 13770
+ },
+ {
+  "n": 11,
+  "url": "https://en.wikipedia.org/wiki/Chintalapudi,_Eluru_district",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 112425,
+  "text": 8816
+ }
+]
