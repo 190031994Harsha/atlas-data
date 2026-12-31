@@ -1,6 +1,6 @@
 # Colours of the season: usual greenness of every month, from NASA's vegetation pictures (pipelines/far/season.py).
 name: spare-2
-on: { workflow_dispatch: { inputs: { step: { description: "fetch (greenness of twelve months -> branch try/season-ndvi) or others (free pictures, to measure -> try/season-others)", default: "fetch" } } } }
+on: { workflow_dispatch: { inputs: { step: { description: "fetch (greenness of twelve months -> branch try/season-ndvi) or others (free pictures, to measure -> try/season-others) or source (pages of NASA to read -> try/season-pages)", default: "fetch" } } } }
 permissions: { contents: write }
 jobs:
   season:
@@ -24,3 +24,11 @@ jobs:
           git config user.name "Bharat Atlas" && git config user.email "builder@bharatatlas.invalid"
           git checkout -q --orphan others && git rm -r -q --cached . && git add -f others
           git commit -q -m "Colours of the free pictures, for measuring" && git push -q -f origin HEAD:refs/heads/try/season-others
+      - if: inputs.step == 'source'
+        run: |
+          set -euo pipefail
+          sudo apt-get install -y -qq poppler-utils >/dev/null
+          python3 tools/fetch.py pages https://nasa-gibs.github.io/gibs-api-docs/ https://gibs.earthdata.nasa.gov/layer-metadata/v1.0/VIIRS_NOAA20_L3_NDVI_16Day.json https://www.earthdata.nasa.gov/data/catalog/lpcloud-vj113a1-002 https://www.earthdata.nasa.gov/engage/open-data-services-software/data-use-policy
+          git config user.name "Bharat Atlas" && git config user.email "builder@bharatatlas.invalid"
+          git checkout -q --orphan pages && git rm -r -q --cached . && git add -f pages
+          git commit -q -m "Pages of the source, to read" && git push -q -f origin HEAD:refs/heads/try/season-pages
