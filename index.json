@@ -1,0 +1,54 @@
+[
+ {
+  "n": 0,
+  "url": "https://nominatim.openstreetmap.org/search?q=Parandur,Kancheepuram&format=jsonv2&limit=2",
+  "error": "robots.txt says no"
+ },
+ {
+  "n": 1,
+  "url": "https://nominatim.openstreetmap.org/search?q=GIFT+City,Gandhinagar&format=jsonv2&limit=2",
+  "error": "robots.txt says no"
+ },
+ {
+  "n": 2,
+  "url": "https://www.freepressjournal.in/mumbai/vadhvan-port-project-gets-major-boost-as-bombay-hc-clears-mangrove-removal-for-reclamation-works",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 108206,
+  "text": 4701
+ },
+ {
+  "n": 3,
+  "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2198056",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 83906,
+  "text": 8277
+ },
+ {
+  "n": 4,
+  "url": "https://ddnews.gov.in/en/nmhc-lothal-phase-1a-crosses-82-completion-13-nations-join-indias-maritime-heritage-project/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 59536,
+  "text": 7071
+ },
+ {
+  "n": 5,
+  "url": "https://indiashippingnews.com/ports/vadhvan-port-crosses-key-milestones-project-set-to-progress-in-full-swing/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 226438,
+  "text": 3961
+ },
+ {
+  "n": 6,
+  "url": "https://photon.komoot.io/api/?q=Parandur&limit=3",
+  "error": "robots.txt says no"
+ },
+ {
+  "n": 7,
+  "url": "https://photon.komoot.io/api/?q=GIFT+City+Gandhinagar&limit=3",
+  "error": "robots.txt says no"
+ }
+]
