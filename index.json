@@ -1,0 +1,80 @@
+[
+ {
+  "n": 0,
+  "url": "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Visakhapatnam",
+  "error": "http 404"
+ },
+ {
+  "n": 1,
+  "url": "https://en.wikipedia.org/wiki/Millennium_IT_Towers",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 152059,
+  "text": 12441
+ },
+ {
+  "n": 2,
+  "url": "https://en.wikipedia.org/wiki/King_George_Hospital,_Visakhapatnam",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 158557,
+  "text": 13193
+ },
+ {
+  "n": 3,
+  "url": "https://en.wikipedia.org/wiki/Telugu_Thalli_Flyover",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 143867,
+  "text": 9995
+ },
+ {
+  "n": 4,
+  "url": "https://vizagport.com/Template/navigateTemplate/gnt/T3VyIEhpc3Rvcnk=",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 606808,
+  "text": 10722
+ },
+ {
+  "n": 5,
+  "url": "https://www.andhrauniversity.edu.in/about/about-au.html",
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "n": 6,
+  "url": "https://visakhapatnam.ap.gov.in/about-district/",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 7,
+  "url": "https://www.successfulmeetings.com/Meeting-Event-Venues/Visakhapatnam-India/Convention-Hotel/Dolphin-Hotel-p5292975",
+  "error": "http 403"
+ },
+ {
+  "n": 8,
+  "url": "https://www.meetings-conventions.com/Meeting-Event-Venues/Visakhapatnam-India/Convention-Hotel/Four-Points-by-Sheraton-Visakhapatnam-p51531119",
+  "error": "http 403"
+ },
+ {
+  "n": 9,
+  "url": "https://www.travelweekly.com/Hotels/Visakhapatnam-India/Novotel-Visakhapatnam-Varun-Beach-p53919605",
+  "error": "http 403"
+ },
+ {
+  "n": 10,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/vmrdas-the-deck-sparks-fierce-bidding-war-for-prime-office-space-1906188",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 367759,
+  "text": 3543
+ },
+ {
+  "n": 11,
+  "url": "https://yovizag.com/list-of-flyovers-in-visakhapatnam-that-were-built-to-ease-the-traffic",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 192578,
+  "text": 6656
+ }
+]
