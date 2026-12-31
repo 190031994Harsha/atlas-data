@@ -1,0 +1,84 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/work-begins-on-five-star-crown-plaza-hotel-in-amaravati-1947129",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 366418,
+  "text": 2906
+ },
+ {
+  "n": 1,
+  "url": "https://www.hospitalitybizindia.com/?p=13395",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 370468,
+  "text": 14940
+ },
+ {
+  "n": 2,
+  "url": "https://travelworldonline.in/?p=20260",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 216336,
+  "text": 5478
+ },
+ {
+  "n": 3,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-signs-tourism-investment-deals-worth-1196-crore-at-cii-summit-2004188",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 369832,
+  "text": 4032
+ },
+ {
+  "n": 4,
+  "url": "https://www.outlookindia.com/announcements/ap-tourism-minister-kandula-durgesh-delivers-a-key-address-at-the-31st-cii-summit-announces-1196-crore-investments",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 233681,
+  "text": 14289
+ },
+ {
+  "n": 5,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/aptdc-signs-8-mous-worth-rs-1217-crore-at-tourism-summit-1857087",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 370832,
+  "text": 4818
+ },
+ {
+  "n": 6,
+  "url": "https://thehansindia.com/posts/index/Andhra-Pradesh/2018-06-08/Capital-Region-Development-Authority-allots-lands-to-star-hotels-in-Amaravati/387619",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 913034,
+  "text": 5107
+ },
+ {
+  "n": 7,
+  "url": "https://crda.ap.gov.in/APCRDADOCS/GOSACTSRULES/Capital%20City/01~17252026MAUD_MS1_E.pdf",
+  "error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
+ },
+ {
+  "n": 8,
+  "url": "https://crda.ap.gov.in/APCRDADOCS/GOSACTSRULES/Capital%20City/01~17102025MAUD_MS277_E.pdf",
+  "error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
+ },
+ {
+  "n": 9,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/apcrda-inks-deal-for-5-star-hotel-convention-centre-1940231",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 370419,
+  "text": 4774
+ },
+ {
+  "n": 10,
+  "url": "https://www.deccanchronicle.com/nation/in-other-news/130722/three-five-star-hotels-to-come-up-in-tirupati.html",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 366345,
+  "text": 3247
+ }
+]
