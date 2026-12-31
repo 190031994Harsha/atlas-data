@@ -8,7 +8,12 @@
    "at": [
     80.44313,
     16.30108
-   ]
+   ],
+   "about": {
+    "en": "The station has seven platforms and two entrances, east and west.",
+    "te": "ఈ స్టేషన్‌లో ఏడు ప్లాట్‌ఫాంలు, తూర్పు, పడమర రెండు ద్వారాలు ఉన్నాయి."
+   },
+   "page": 3
   },
   {
    "id": "o:n1179463209",
@@ -38,7 +43,12 @@
    "at": [
     80.4475,
     16.293472
-   ]
+   ],
+   "about": {
+    "en": "It stands on Mahatma Gandhi Road and rests on six pillars under a dome.",
+    "te": "ఇది మహాత్మా గాంధీ రోడ్డులో ఉంది. ఆరు స్తంభాల మీద గుమ్మటంతో కట్టారు."
+   },
+   "page": 2
   },
   {
    "id": "c:guntur-naaz-centre",
@@ -49,7 +59,7 @@
     80.44625,
     16.29717
    ],
-   "page": "src:osm"
+   "page": 8
   },
   {
    "id": "c:guntur-sankar-vilas-centre",
@@ -60,7 +70,7 @@
     80.43905,
     16.3019
    ],
-   "page": "src:osm"
+   "page": 6
   },
   {
    "id": "c:guntur-lodge-centre",
@@ -71,7 +81,7 @@
     80.43653,
     16.30655
    ],
-   "page": "src:osm"
+   "page": 8
   },
   {
    "id": "c:guntur-chuttugunta",
@@ -82,7 +92,7 @@
     80.42565,
     16.2908
    ],
-   "page": "src:osm"
+   "page": 8
   },
   {
    "id": "o:n1153117719",
@@ -182,7 +192,12 @@
    "at": [
     80.43783,
     16.29796
-   ]
+   ],
+   "about": {
+    "en": "The college was founded in 1946.",
+    "te": "ఈ కళాశాలను 1946లో స్థాపించారు."
+   },
+   "page": 1
   },
   {
    "id": "o:w100113791",
@@ -192,7 +207,12 @@
    "at": [
     80.44317,
     16.29672
-   ]
+   ],
+   "about": {
+    "en": "The college was founded in 1885.",
+    "te": "ఈ కళాశాలను 1885లో స్థాపించారు."
+   },
+   "page": 1
   },
   {
    "id": "o:w487998030",
@@ -202,7 +222,12 @@
    "at": [
     80.44396,
     16.29221
-   ]
+   ],
+   "about": {
+    "en": "The college was founded in 1930.",
+    "te": "ఈ కళాశాలను 1930లో స్థాపించారు."
+   },
+   "page": 4
   },
   {
    "id": "o:w491100851",
@@ -292,7 +317,12 @@
    "at": [
     80.44488,
     16.29855
-   ]
+   ],
+   "about": {
+    "en": "The open map gives 1951 as its opening year.",
+    "te": "ఓపెన్ మ్యాప్ ప్రకారం ఇది 1951లో మొదలైంది."
+   },
+   "page": "src:osm"
   },
   {
    "id": "o:w1390407040",
@@ -460,7 +490,43 @@
   }
  ],
  "tall": [],
- "facts": [],
+ "facts": [
+  {
+   "en": "Chillies from the villages around are sold at the Mirchi Yard. According to Wikipedia it is the largest chilli yard in Asia, with sales of more than ₹10,000 crore in the 2023 season.",
+   "te": "చుట్టుపక్కల ఊళ్ల మిరపకాయలు మిర్చి యార్డులో అమ్ముతారు. వికీపీడియా ప్రకారం ఇది ఆసియాలోనే అతిపెద్ద మిర్చి యార్డు; 2023 సీజన్‌లో ₹10,000 కోట్లకు పైగా అమ్మకాలు జరిగాయి.",
+   "as_of": "2023",
+   "kind": "reported",
+   "page": 0
+  },
+  {
+   "en": "The State High Court was set up in Guntur on 5 July 1954.",
+   "te": "1954 జూలై 5న రాష్ట్ర హైకోర్టును గుంటూరులో ఏర్పాటు చేశారు.",
+   "as_of": "1954-07-05",
+   "kind": "reported",
+   "page": 1
+  },
+  {
+   "en": "Guntur became a municipality in 1866 and a municipal corporation in 1994.",
+   "te": "గుంటూరు 1866లో మున్సిపాలిటీ అయింది, 1994లో నగరపాలక సంస్థ అయింది.",
+   "as_of": "1994",
+   "kind": "reported",
+   "page": 7
+  },
+  {
+   "en": "The foundation stone for a four-lane bridge over the railway towards Gorantla has been laid. It will be 668 metres long, cost ₹108 crore and replace level crossing 3.",
+   "te": "గోరంట్ల వైపు రైల్వే ట్రాక్ మీద నాలుగు లైన్ల వంతెనకు శంకుస్థాపన జరిగింది. పొడవు 668 మీటర్లు, ఖర్చు ₹108 కోట్లు. 3వ నంబరు రైల్వే గేటు స్థానంలో ఇది వస్తుంది.",
+   "as_of": "2026-09",
+   "kind": "official",
+   "page": 9
+  },
+  {
+   "en": "A new Shankar Vilas bridge over the railway was under construction in May 2026. Traffic in Brodipet and Arundelpet was diverted from 21 May 2026.",
+   "te": "రైల్వే ట్రాక్ మీద కొత్త శంకర్ విలాస్ వంతెన పనులు 2026 మేలో జరుగుతున్నాయి. 2026 మే 21 నుంచి బ్రాడీపేట, అరండల్‌పేటలో వాహనాలను దారి మళ్లించారు.",
+   "as_of": "2026-05-21",
+   "kind": "reported",
+   "page": 5
+  }
+ ],
  "projects": [
   "p:guntakal-guntur-doubling",
   "p:guntur-bibinagar-doubling"
@@ -472,8 +538,8 @@
     "te": "పట్టాలు ఎక్కడ కలుస్తాయి?"
    },
    "text": {
-    "en": "Find the rail lines: they come from several sides and meet at Guntur Junction, in the middle of the town.",
-    "te": "రైలు పట్టాలు చూడండి: పలు వైపుల నుంచి వచ్చి ఊరి మధ్యలో గుంటూరు జంక్షన్‌లో కలుస్తాయి."
+    "en": "Follow the rail lines: where do they meet? At Guntur Junction, in the middle of the town. The station has seven platforms.",
+    "te": "రైలు పట్టాలు ఎక్కడ కలుస్తాయో చూడండి. ఊరి మధ్యలో, గుంటూరు జంక్షన్‌లో! ఈ స్టేషన్‌లో ఏడు ప్లాట్‌ఫాంలు ఉన్నాయి."
    },
    "at": [
     80.4431,
@@ -483,6 +549,7 @@
    "pitch": 50,
    "bearing": 20,
    "pages": [
+    3,
     "src:osm"
    ],
    "spot": "o:n678453460"
@@ -493,8 +560,8 @@
     "te": "నంబర్ల వీధులు"
    },
    "text": {
-    "en": "Count the parallel streets north of the station: in Arundelpet and Brodipet they are called lines and have numbers.",
-    "te": "స్టేషన్‌కు ఉత్తరాన వరుస వీధులు చూడండి: అరండల్‌పేట, బ్రాడీపేటల్లో వీటిని లైన్లు అంటారు, ఒక్కో దానికి ఒక నంబరు."
+    "en": "See the straight parallel streets beside the station? In Arundelpet and Brodipet people call them lines, and each has a number.",
+    "te": "స్టేషన్ పక్కన వరుసగా ఉన్న వీధులు చూశారా? అరండల్‌పేట, బ్రాడీపేటలో వీటిని లైన్లు అంటారు, ఒక్కో లైన్‌కు ఒక నంబరు."
    },
    "at": [
     80.4395,
@@ -510,21 +577,23 @@
   },
   {
    "title": {
-    "en": "The missing bridge",
-    "te": "కనిపించని వంతెన"
+    "en": "Where is the bridge?",
+    "te": "వంతెన ఏది?"
    },
    "text": {
-    "en": "The wide road stops on both sides of the tracks.",
-    "te": "పెద్ద రోడ్డు పట్టాలకు రెండు వైపులా ఆగిపోతుంది."
+    "en": "The main road stops at the tracks. A new Shankar Vilas bridge is being built here in place of the old flyover (as of May 2026).",
+    "te": "పెద్ద రోడ్డు పట్టాల దగ్గర ఆగిపోతుంది. పాత ఫ్లైఓవర్ స్థానంలో ఇక్కడ కొత్త శంకర్ విలాస్ వంతెన కడుతున్నారు (2026 మే నాటికి)."
    },
    "at": [
     80.44,
-    16.3005
+    16.3008
    ],
-   "zoom": 16.3,
+   "zoom": 16.4,
    "pitch": 55,
-   "bearing": -25,
+   "bearing": 20,
    "pages": [
+    5,
+    6,
     "src:osm"
    ]
   },
@@ -534,8 +603,8 @@
     "te": "నాజ్ సెంటర్"
    },
    "text": {
-    "en": "Five streets meet at this round crossing. AC College and the general hospital lie just to the west.",
-    "te": "ఈ గుండ్రటి కూడలిలో ఐదు వీధులు కలుస్తాయి. ఏసీ కాలేజీ, ప్రభుత్వ ఆసుపత్రి పక్కనే పడమరన ఉన్నాయి."
+    "en": "Five streets meet at this round crossing. One leads to the station, one past AC College, and one to Jinnah Tower.",
+    "te": "ఈ గుండ్రటి కూడలిలో ఐదు వీధులు కలుస్తాయి. ఒకటి స్టేషన్‌కు, ఒకటి ఏసీ కాలేజీ వైపు, ఒకటి జిన్నా టవర్‌కు వెళ్తుంది."
    },
    "at": [
     80.4458,
@@ -551,12 +620,12 @@
   },
   {
    "title": {
-    "en": "Tower in the road",
-    "te": "రోడ్డు మధ్య టవర్"
+    "en": "Jinnah Tower",
+    "te": "జిన్నా టవర్"
    },
    "text": {
-    "en": "Look for the slim tower where the streets meet: Jinnah Tower. Gandhi Park is right beside it.",
-    "te": "వీధులు కలిసే చోట సన్నని టవర్ కనిపిస్తోందా? అదే జిన్నా టవర్. పక్కనే గాంధీ పార్కు ఉంది."
+    "en": "Look for the tower on six pillars. It is named after Muhammad Ali Jinnah and stands on Mahatma Gandhi Road, beside Gandhi Park.",
+    "te": "ఆరు స్తంభాల టవర్ కనిపిస్తోందా? మహమ్మద్ అలీ జిన్నా పేరున్న ఈ టవర్ మహాత్మా గాంధీ రోడ్డులో, గాంధీ పార్కు పక్కనే ఉంది."
    },
    "at": [
     80.4475,
@@ -564,8 +633,9 @@
    ],
    "zoom": 16.8,
    "pitch": 60,
-   "bearing": -20,
+   "bearing": -80,
    "pages": [
+    2,
     "src:osm"
    ],
    "spot": "l:jinnah-tower"
@@ -576,17 +646,18 @@
     "te": "మిర్చి యార్డు"
    },
    "text": {
-    "en": "Look for the long light roofs south of the highway: the chilli market yard.",
-    "te": "హైవేకు దక్షిణాన పొడవైన లేత రంగు కప్పులు చూడండి: ఇదే మిర్చి యార్డు."
+    "en": "South of the highway, look for the Mirchi Yard. Chillies from the villages around are sold here.",
+    "te": "హైవేకు దక్షిణాన మిర్చి యార్డు చూడండి. చుట్టుపక్కల ఊళ్ల మిరపకాయలు ఇక్కడ అమ్ముతారు."
    },
    "at": [
-    80.4131,
+    80.4133,
     16.293
    ],
-   "zoom": 16,
+   "zoom": 16.2,
    "pitch": 50,
    "bearing": 0,
    "pages": [
+    0,
     "src:osm"
    ],
    "spot": "o:n7246549560"
@@ -694,6 +765,122 @@
    }
   ]
  },
- "pages": [],
- "mistakes": []
+ "pages": [
+  {
+   "title": "Guntur",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Guntur",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Timeline of Guntur",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Timeline_of_Guntur",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Jinnah Tower",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Jinnah_Tower",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Guntur Junction railway station",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Guntur_Junction_railway_station",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Hindu College, Guntur",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Hindu_College,_Guntur",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Traffic diversions announced for Shankar Vilas bridge works in Guntur",
+   "publisher": "Deccan Chronicle",
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/traffic-diversions-announced-for-shankar-vilas-bridge-works-in-guntur-1958005",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Flyover at Sankar Vilas Centre in Guntur city",
+   "publisher": "The Hans India",
+   "url": "https://thehansindia.com/andhra-pradesh/centre-releases-rs-98-cr-for-new-flyover-in-guntur-city-914728",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Guntur Municipal Corporation",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Guntur_Municipal_Corporation",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Plan to widen roads at 14 centres in Guntur",
+   "publisher": "Deccan Chronicle",
+   "url": "https://www.deccanchronicle.com/nation/current-affairs/201216/plan-to-widen-roads-at-14-centres-in-guntur.html",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Foundation stone laid for 4-lane road over bridge between Guntur and Nambur",
+   "publisher": "Press Information Bureau, Ministry of Railways",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2315288",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Andhra Pradesh: Foundation stone laid for four-lane ROB between Guntur and Nambur",
+   "publisher": "Akashvani News",
+   "url": "https://newsonair.gov.in/andhra-pradesh-foundation-stone-laid-for-four-lane-rob-between-guntur-and-nambur/",
+   "opened": "2026-12-31"
+  }
+ ],
+ "mistakes": [
+  {
+   "for": "near",
+   "at": [
+    80.4397,
+    16.3
+   ],
+   "what": "Sankar Vilas overbridge: the road ends on both sides of the tracks. This is right for now (old flyover being replaced, work under way May 2026); do not draw a finished bridge here."
+  },
+  {
+   "for": "near",
+   "at": [
+    80.4132,
+    16.293
+   ],
+   "what": "Mirchi yard: the open map has only a point. If its halls appear as houses with windows they should be plain halls; not seen, the building tiles for the west of the town were missing on this machine."
+  },
+  {
+   "for": "tiles",
+   "at": [
+    80.44633,
+    16.29757
+   ],
+   "what": "Naaz theatre is in the open map five times, spelled 'Nazz' and 'naaz'; show once as Naaz."
+  },
+  {
+   "for": "tiles",
+   "at": [
+    80.44182,
+    16.3055
+   ],
+   "what": "General labels come out in poor spelling: 'pichikkala guntaa', 'munciple office', 'sims'; also shops shown as temples ('dmart', 'preeti service')."
+  },
+  {
+   "for": "tiles",
+   "at": [
+    80.45466,
+    16.29381
+   ],
+   "what": "A second 'Andhra Christian College' point 1.3 km east of the real campus (80.44317, 16.29672) is wrong."
+  },
+  {
+   "for": "tiles",
+   "at": [
+    80.43378,
+    16.297
+   ],
+   "what": "Collectorate missing: the open map has only the street 'Collector Office Road', no building."
+  }
+ ]
 }

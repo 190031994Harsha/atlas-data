@@ -74,7 +74,8 @@
  {"en":"King George Hospital began as a civil dispensary in 1845. Its new building was opened in 1923.","te":"కింగ్ జార్జ్ ఆసుపత్రి 1845లో ఒక చిన్న డిస్పెన్సరీగా మొదలైంది. దాని కొత్త భవనం 1923లో ప్రారంభమైంది.","as_of":"1923","kind":"reported","page":1},
  {"en":"The Beach Road was first built in 1847, so that bullock carts could carry rock from Ross Hill to protect the shore.","te":"తీరం కోతను ఆపడానికి రాస్ హిల్ నుంచి ఎడ్లబండ్లపై రాళ్లు తీసుకెళ్లేందుకు 1847లో బీచ్ రోడ్డును మొదట వేశారు.","as_of":"1847","kind":"reported","page":4},
  {"en":"Andhra University was founded on 26 April 1926 at Vijayawada. Settling where its headquarters should be took almost three years.","te":"ఆంధ్ర విశ్వవిద్యాలయం 1926 ఏప్రిల్ 26న విజయవాడలో ఏర్పడింది. ప్రధాన కేంద్రం ఎక్కడ ఉండాలో తేలడానికి దాదాపు మూడేళ్లు పట్టింది.","as_of":"1926-04-26","kind":"reported","page":4},
- {"en":"Kailasagiri hill is 173 m high. A 350 m ropeway leads up, and a glass walkway 55 m long stands on top.","te":"కైలాసగిరి కొండ ఎత్తు 173 మీటర్లు. పైకి 350 మీటర్ల రోప్‌వే ఉంది; కొండపైన 55 మీటర్ల పొడవైన గాజు వంతెన ఉంది.","as_of":"2026","kind":"reported","page":3}
+ {"en":"Kailasagiri hill is 173 m high. A 350 m ropeway leads up, and a glass walkway 55 m long stands on top.","te":"కైలాసగిరి కొండ ఎత్తు 173 మీటర్లు. పైకి 350 మీటర్ల రోప్‌వే ఉంది; కొండపైన 55 మీటర్ల పొడవైన గాజు వంతెన ఉంది.","as_of":"2026","kind":"reported","page":3},
+ {"en":"The city makes steel beside the sea. The company of the steel plant, RINL, was formed on 18 February 1982.","te":"సముద్రం పక్కనే ఈ నగరంలో ఉక్కు తయారవుతుంది. స్టీల్ ప్లాంట్ సంస్థ ఆర్‌ఐఎన్‌ఎల్ 1982 ఫిబ్రవరి 18న ఏర్పడింది.","as_of":"1982-02-18","kind":"reported","page":10}
 ],
 "projects":[
  "p:visakhapatnam-metro",
@@ -105,7 +106,8 @@
  {"title":"VMRDA's The Deck sparks fierce bidding war for prime office space","publisher":"Deccan Chronicle","url":"https://www.deccanchronicle.com/southern-states/andhra-pradesh/vmrdas-the-deck-sparks-fierce-bidding-war-for-prime-office-space-1906188","opened":"2026-12-31"},
  {"title":"Inorbit Mall","publisher":"Wikipedia","url":"https://en.wikipedia.org/wiki/Inorbit_Mall","opened":"2026-12-31"},
  {"title":"Visakha Museum","publisher":"Wikipedia","url":"https://en.wikipedia.org/wiki/Visakha_Museum","opened":"2026-12-31"},
- {"title":"Telugu Thalli Flyover","publisher":"Wikipedia","url":"https://en.wikipedia.org/wiki/Telugu_Thalli_Flyover","opened":"2026-12-31"}
+ {"title":"Telugu Thalli Flyover","publisher":"Wikipedia","url":"https://en.wikipedia.org/wiki/Telugu_Thalli_Flyover","opened":"2026-12-31"},
+ {"title":"Rashtriya Ispat Nigam (Visakhapatnam Steel Plant)","publisher":"Wikipedia","url":"https://en.wikipedia.org/wiki/Visakhapatnam_Steel_Plant","opened":"2026-12-31"}
 ],
 "mistakes":[
  {"for":"near","at":[83.31892,17.72139],"what":"VMRDA The Deck: our data has 1.5 m height for this 3,400 m2 outline; published are ground floor, 7 upper floors, terrace and 3 basements. The outline carries the name of one tenant, right is VMRDA The Deck."},
