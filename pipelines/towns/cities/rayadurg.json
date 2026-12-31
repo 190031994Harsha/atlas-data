@@ -1,0 +1,411 @@
+{
+ "places": [
+  {
+   "id": "o:n1153239712",
+   "en": "Rayadurg Junction",
+   "te": "రాయదుర్గం జంక్షన్",
+   "k": "rail",
+   "at": [
+    76.85692,
+    14.70519
+   ],
+   "by": "b6"
+  },
+  {
+   "id": "o:n10833345563",
+   "en": "APSRTC bus stand",
+   "te": "రాయదుర్గం ఆర్టీసీ బస్టాండ్",
+   "k": "bus",
+   "at": [
+    76.85956,
+    14.69568
+   ],
+   "by": "b6"
+  },
+  {
+   "id": "o:n4662278230",
+   "en": "Government Hospital",
+   "te": "ప్రభుత్వ ఆసుపత్రి",
+   "k": "health",
+   "at": [
+    76.85138,
+    14.69824
+   ],
+   "by": "b6"
+  },
+  {
+   "id": "o:n4677875803",
+   "en": "MRO Office",
+   "te": "ఎమ్మార్వో కార్యాలయం",
+   "k": "office",
+   "at": [
+    76.85799,
+    14.6966
+   ],
+   "by": "b6"
+  },
+  {
+   "id": "o:n4659127808",
+   "en": "Court",
+   "te": "కోర్టు",
+   "k": "office",
+   "at": [
+    76.85797,
+    14.69611
+   ],
+   "by": "b6"
+  },
+  {
+   "id": "o:w473739688",
+   "en": "Girls High School",
+   "te": "బాలికల ఉన్నత పాఠశాల",
+   "k": "learn",
+   "at": [
+    76.85131,
+    14.6974
+   ],
+   "by": "b6"
+  },
+  {
+   "id": "o:w472940897",
+   "en": "Government Junior College Ground",
+   "te": "ప్రభుత్వ జూనియర్ కళాశాల మైదానం",
+   "k": "stadium",
+   "at": [
+    76.85788,
+    14.70082
+   ],
+   "by": "b6"
+  },
+  {
+   "id": "o:w526743825",
+   "en": "Vatlukunta",
+   "k": "water",
+   "at": [
+    76.8481,
+    14.70328
+   ],
+   "by": "b6"
+  },
+  {
+   "id": "o:n4677931663",
+   "en": "Sri Venkateswara Temple",
+   "te": "వేంకటేశ్వరస్వామి గుడి",
+   "k": "worship",
+   "at": [
+    76.84349,
+    14.69828
+   ],
+   "by": "b6"
+  },
+  {
+   "id": "o:n4659121767",
+   "en": "Sai Baba Temple",
+   "te": "సాయిబాబా గుడి",
+   "k": "worship",
+   "at": [
+    76.85529,
+    14.69929
+   ],
+   "by": "b6"
+  },
+  {
+   "id": "o:n4662951436",
+   "en": "Krishna Temple",
+   "te": "కృష్ణుడి గుడి",
+   "k": "worship",
+   "at": [
+    76.85634,
+    14.70547
+   ],
+   "by": "b6"
+  },
+  {
+   "id": "o:n11502489724",
+   "en": "Kota Maremma Temple",
+   "k": "worship",
+   "at": [
+    76.84318,
+    14.6956
+   ],
+   "by": "b6"
+  },
+  {
+   "id": "o:n4662942649",
+   "en": "Bam Bam Swamy Temple",
+   "k": "worship",
+   "at": [
+    76.86403,
+    14.6999
+   ],
+   "by": "b6"
+  },
+  {
+   "id": "o:w473730199",
+   "en": "Sri Maddhaneswara Swamy Temple",
+   "k": "worship",
+   "at": [
+    76.87394,
+    14.67988
+   ],
+   "by": "b6"
+  },
+  {
+   "id": "o:n4662947768",
+   "en": "Madhu Theater",
+   "k": "hall",
+   "at": [
+    76.8531,
+    14.69598
+   ],
+   "by": "b6"
+  }
+ ],
+ "quarters": [
+  {
+   "id": "o:n13195505243",
+   "en": "Nesepet",
+   "at": [
+    76.85345,
+    14.70372
+   ],
+   "by": "b6"
+  },
+  {
+   "id": "o:n13195505242",
+   "en": "Santhi Nagar",
+   "at": [
+    76.84888,
+    14.70825
+   ],
+   "by": "b6"
+  },
+  {
+   "id": "o:n13503578912",
+   "en": "J.R.S Colony",
+   "at": [
+    76.85403,
+    14.69572
+   ],
+   "by": "b6"
+  },
+  {
+   "id": "o:n13503578902",
+   "en": "Kothigutta",
+   "at": [
+    76.85802,
+    14.69423
+   ],
+   "by": "b6"
+  }
+ ],
+ "tall": [],
+ "facts": [
+  {
+   "en": "Rayadurg is known for stitching jeans. The trade gives work to around 50,000 people, directly and indirectly.",
+   "te": "రాయదుర్గం జీన్స్ కుట్టుపనికి పేరున్న ఊరు. ఈ పరిశ్రమ ప్రత్యక్షంగా, పరోక్షంగా సుమారు 50,000 మందికి ఉపాధి ఇస్తోంది.",
+   "as_of": "2024",
+   "kind": "official",
+   "page": 0
+  },
+  {
+   "en": "Traders from Bengaluru, Hyderabad and Chennai come to the town to buy jeans for shops elsewhere, a newspaper reported in 2021.",
+   "te": "ఇతర ఊళ్లలో అమ్మేందుకు బెంగళూరు, హైదరాబాద్, చెన్నై వ్యాపారులు ఇక్కడికి వచ్చి జీన్స్ కొంటారని 2021లో ఒక పత్రిక రాసింది.",
+   "as_of": "2021",
+   "kind": "reported",
+   "page": 1
+  },
+  {
+   "en": "The municipality of Rayadurg was set up on 1 October 1963.",
+   "te": "రాయదుర్గం మున్సిపాలిటీ 1963 అక్టోబరు 1న ఏర్పడింది.",
+   "as_of": "1963-10-01",
+   "kind": "reported",
+   "page": 2
+  }
+ ],
+ "projects": [],
+ "tour": [
+  {
+   "title": {
+    "en": "The jeans town",
+    "te": "జీన్స్ ఊరు"
+   },
+   "text": {
+    "en": "Where were your jeans stitched? Perhaps here. Making jeans gives work to around 50,000 people in and around Rayadurg, directly and indirectly.",
+    "te": "మీ జీన్స్ ఎక్కడ కుట్టారు? ఇక్కడే కావచ్చు. జీన్స్ తయారీ ప్రత్యక్షంగా, పరోక్షంగా సుమారు 50,000 మందికి ఉపాధి ఇస్తోంది."
+   },
+   "at": [
+    76.854,
+    14.6985
+   ],
+   "zoom": 15.0,
+   "pitch": 50,
+   "bearing": 0,
+   "pages": [
+    0
+   ]
+  },
+  {
+   "title": {
+    "en": "The railway junction",
+    "te": "రైల్వే జంక్షన్"
+   },
+   "text": {
+    "en": "Which way will the new line go? From this junction a railway to Tumakuru in Karnataka is under construction.",
+    "te": "కొత్త రైలు మార్గం ఎటు వెళ్తుంది? ఈ జంక్షన్ నుంచి కర్ణాటకలోని తుమకూరుకు రైలు మార్గం నిర్మాణంలో ఉంది."
+   },
+   "at": [
+    76.85692,
+    14.70519
+   ],
+   "zoom": 15.6,
+   "pitch": 54,
+   "bearing": 20,
+   "pages": [
+    "src:mospi-2026-10"
+   ],
+   "spot": "o:n1153239712"
+  },
+  {
+   "title": {
+    "en": "Vatlukunta",
+    "te": "వట్లుకుంట నీళ్లు"
+   },
+   "text": {
+    "en": "Can you find the water among the houses? This is Vatlukunta, a small lake beside the Ballari road.",
+    "te": "ఇళ్ల మధ్య నీళ్లు ఎక్కడున్నాయో చూడండి. ఇది బళ్లారి రోడ్డు పక్కన ఉన్న వట్లుకుంట."
+   },
+   "at": [
+    76.8481,
+    14.70328
+   ],
+   "zoom": 16.0,
+   "pitch": 54,
+   "bearing": 0,
+   "pages": [
+    "src:osm"
+   ],
+   "spot": "o:w526743825"
+  },
+  {
+   "title": {
+    "en": "Temples on the western side",
+    "te": "పడమటి గుడులు"
+   },
+   "text": {
+    "en": "Two temples stand close together on the western side of the town: Venkateswara to the north and Kota Maremma to the south. Can you find both?",
+    "te": "పట్టణం పడమటి వైపున రెండు గుడులు దగ్గర దగ్గరగా ఉన్నాయి: ఉత్తరాన వేంకటేశ్వరస్వామి, దక్షిణాన కోట మారెమ్మ. రెండూ కనిపిస్తున్నాయా?"
+   },
+   "at": [
+    76.84349,
+    14.69828
+   ],
+   "zoom": 15.8,
+   "pitch": 56,
+   "bearing": -60,
+   "pages": [
+    "src:osm"
+   ],
+   "spot": "o:n4677931663"
+  }
+ ],
+ "ride": {
+  "via": [
+   [
+    76.84939,
+    14.70541
+   ],
+   [
+    76.84888,
+    14.699
+   ],
+   [
+    76.85228,
+    14.69754
+   ],
+   [
+    76.8551,
+    14.69752
+   ],
+   [
+    76.85606,
+    14.69959
+   ],
+   [
+    76.85771,
+    14.70263
+   ]
+  ],
+  "say": [
+   {
+    "at": [
+     76.84939,
+     14.70541
+    ],
+    "en": "Ballari road",
+    "te": "బళ్లారి రోడ్డు"
+   },
+   {
+    "at": [
+     76.84915,
+     14.70335
+    ],
+    "en": "Vatlukunta, to the west",
+    "te": "పడమర వట్లుకుంట"
+   },
+   {
+    "at": [
+     76.8512,
+     14.698
+    ],
+    "en": "Government Hospital",
+    "te": "ప్రభుత్వ ఆసుపత్రి"
+   },
+   {
+    "at": [
+     76.8551,
+     14.69752
+    ],
+    "en": "Madhu Theater lies to the south-west",
+    "te": "నైరుతి దిక్కున మధు థియేటర్"
+   },
+   {
+    "at": [
+     76.8556,
+     14.6993
+    ],
+    "en": "Sai Baba Temple",
+    "te": "సాయిబాబా గుడి"
+   },
+   {
+    "at": [
+     76.85771,
+     14.70263
+    ],
+    "en": "Rayadurg Junction lies to the north",
+    "te": "ఉత్తరాన రాయదుర్గం జంక్షన్"
+   }
+  ]
+ },
+ "pages": [
+  {
+   "title": "One District One Product",
+   "publisher": "Ananthapuramu district, Government of Andhra Pradesh",
+   "url": "https://ananthapuramu.ap.gov.in/?p=30698",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Coronavirus hits jeans garment industry hard in Rayadurg",
+   "publisher": "The Hans India",
+   "url": "https://www.thehansindia.com/andhra-pradesh/coronavirus-hits-jeans-garment-industry-hard-in-rayadurg-685430",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Rayadurg",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Rayadurg",
+   "opened": "2026-12-31"
+  }
+ ],
+ "mistakes": []
+}

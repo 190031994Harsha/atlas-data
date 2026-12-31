@@ -1,0 +1,153 @@
+{
+ "places": [
+  {
+   "id": "o:n5090393473",
+   "en": "Dharmavaram Junction",
+   "te": "ధర్మవరం జంక్షన్",
+   "k": "rail",
+   "at": [
+    77.71523,
+    14.42606
+   ],
+   "by": "b5"
+  },
+  {
+   "id": "o:n10833343365",
+   "en": "APSRTC bus stand",
+   "te": "ధర్మవరం ఆర్టీసీ బస్టాండ్",
+   "k": "bus",
+   "at": [
+    77.71512,
+    14.40965
+   ],
+   "by": "b5"
+  },
+  {
+   "id": "o:n4488085186",
+   "en": "Vegetable market",
+   "te": "కూరగాయల మార్కెట్",
+   "k": "market",
+   "at": [
+    77.71396,
+    14.41213
+   ],
+   "by": "b5"
+  },
+  {
+   "id": "o:n7113926825",
+   "en": "Government Hospital (west)",
+   "te": "ప్రభుత్వ ఆసుపత్రి",
+   "k": "health",
+   "at": [
+    77.71004,
+    14.41191
+   ],
+   "by": "b5"
+  },
+  {
+   "id": "o:n7113926787",
+   "en": "Government Hospital (centre)",
+   "te": "ప్రభుత్వ ఆసుపత్రి",
+   "k": "health",
+   "at": [
+    77.72085,
+    14.41294
+   ],
+   "by": "b5"
+  },
+  {
+   "id": "o:n7113926726",
+   "en": "Government Hospital, Sivanagar",
+   "k": "health",
+   "at": [
+    77.73176,
+    14.42532
+   ],
+   "by": "b5"
+  },
+  {
+   "id": "o:w1493556727",
+   "en": "AP Model School",
+   "te": "ధర్మవరం ఏపీ మోడల్ స్కూల్",
+   "k": "learn",
+   "at": [
+    77.70733,
+    14.42988
+   ],
+   "by": "b5"
+  },
+  {
+   "id": "o:w1174305730",
+   "en": "Jeevan Jyothi School",
+   "k": "learn",
+   "at": [
+    77.71313,
+    14.41229
+   ],
+   "by": "b5"
+  },
+  {
+   "id": "o:w599840231",
+   "en": "BSNL telephone office",
+   "k": "office",
+   "at": [
+    77.71324,
+    14.42175
+   ],
+   "by": "b5"
+  }
+ ],
+ "quarters": [
+  {
+   "id": "o:n5489232625",
+   "en": "Chennakesavapuram",
+   "at": [
+    77.70837,
+    14.39059
+   ],
+   "by": "b5"
+  },
+  {
+   "id": "o:n5411389540",
+   "en": "Guttakindapalli",
+   "at": [
+    77.70567,
+    14.43242
+   ],
+   "by": "b5"
+  },
+  {
+   "id": "o:n5411385706",
+   "en": "Upparavandlakottalu",
+   "at": [
+    77.69965,
+    14.39198
+   ],
+   "by": "b5"
+  },
+  {
+   "id": "o:n5411385691",
+   "en": "Potukunta",
+   "at": [
+    77.69539,
+    14.42247
+   ],
+   "by": "b5"
+  },
+  {
+   "id": "o:n5411450272",
+   "en": "Chinnuru",
+   "at": [
+    77.74187,
+    14.40513
+   ],
+   "by": "b5"
+  }
+ ],
+ "tall": [],
+ "facts": [],
+ "projects": [],
+ "tour": [],
+ "pages": [],
+ "mistakes": []
+}

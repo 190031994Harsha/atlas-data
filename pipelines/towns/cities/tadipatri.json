@@ -1,0 +1,255 @@
+{
+ "places": [
+  {
+   "id": "o:w1175876975",
+   "en": "Bugga Ramalingeswara Swamy Temple",
+   "te": "బుగ్గ రామలింగేశ్వర స్వామి ఆలయం",
+   "k": "worship",
+   "at": [
+    78.01008,
+    14.91843
+   ],
+   "by": "b7"
+  },
+  {
+   "id": "o:w884010057",
+   "en": "Chintala Venkataramana Temple",
+   "te": "చింతల వెంకటరమణ స్వామి ఆలయం",
+   "k": "worship",
+   "at": [
+    78.01045,
+    14.91116
+   ],
+   "by": "b7"
+  },
+  {
+   "id": "o:n4534716397",
+   "en": "Tadipatri railway station",
+   "te": "తాడిపత్రి రైల్వే స్టేషన్",
+   "k": "rail",
+   "at": [
+    77.97742,
+    14.90849
+   ],
+   "by": "b7"
+  },
+  {
+   "id": "o:n10833452443",
+   "en": "APSRTC bus stand",
+   "te": "ఆర్టీసీ బస్టాండ్",
+   "k": "bus",
+   "at": [
+    78.01557,
+    14.90639
+   ],
+   "by": "b7"
+  },
+  {
+   "id": "o:w1546656064",
+   "en": "RTC Circle",
+   "te": "ఆర్టీసీ సర్కిల్",
+   "k": "circle",
+   "at": [
+    78.01634,
+    14.90695
+   ],
+   "by": "b7"
+  },
+  {
+   "id": "o:w1546656065",
+   "en": "Ashok Pillar Junction",
+   "k": "circle",
+   "at": [
+    78.00165,
+    14.91044
+   ],
+   "by": "b7"
+  },
+  {
+   "id": "o:n7113926665",
+   "en": "Area Hospital",
+   "te": "ఏరియా ఆసుపత్రి",
+   "k": "health",
+   "at": [
+    78.00436,
+    14.90872
+   ],
+   "by": "b7"
+  },
+  {
+   "id": "o:w1175876979",
+   "en": "Market",
+   "te": "మార్కెట్",
+   "k": "market",
+   "at": [
+    78.0136,
+    14.90865
+   ],
+   "by": "b7"
+  },
+  {
+   "id": "o:n9410916717",
+   "en": "Dargah",
+   "te": "దర్గా",
+   "k": "worship",
+   "at": [
+    78.00169,
+    14.91059
+   ],
+   "by": "b7"
+  },
+  {
+   "id": "o:n12022092069",
+   "en": "Rama Temple",
+   "te": "రామాలయం",
+   "k": "worship",
+   "at": [
+    78.0075,
+    14.91016
+   ],
+   "by": "b7"
+  },
+  {
+   "id": "o:w1175876974",
+   "en": "Markandeya Swamy Temple",
+   "k": "worship",
+   "at": [
+    78.01051,
+    14.90904
+   ],
+   "by": "b7"
+  },
+  {
+   "id": "o:w1413405344",
+   "en": "Penna River",
+   "te": "పెన్నా నది",
+   "k": "water",
+   "at": [
+    78.00759,
+    14.91852
+   ],
+   "by": "b7"
+  },
+  {
+   "id": "o:n2527201657",
+   "en": "Challavaripalli railway station",
+   "te": "చల్లావారిపల్లి రైల్వే స్టేషన్",
+   "k": "rail",
+   "at": [
+    78.034,
+    14.87621
+   ],
+   "by": "b7"
+  },
+  {
+   "id": "o:w1188755166",
+   "en": "Arjas Steel Plant",
+   "k": "work",
+   "at": [
+    78.04543,
+    14.8753
+   ],
+   "by": "b7"
+  }
+ ],
+ "quarters": [
+  {
+   "id": "o:n14067519010",
+   "en": "Gandhi Katta",
+   "at": [
+    78.00017,
+    14.91175
+   ],
+   "by": "b7"
+  },
+  {
+   "id": "o:n14067519014",
+   "en": "Sanjeeva Nagar",
+   "at": [
+    77.99351,
+    14.9073
+   ],
+   "by": "b7"
+  },
+  {
+   "id": "o:n14067519015",
+   "en": "Vijayanagar Colony",
+   "at": [
+    77.99958,
+    14.90456
+   ],
+   "by": "b7"
+  },
+  {
+   "id": "o:n14067519017",
+   "en": "Krishna Puram",
+   "at": [
+    78.00887,
+    14.90082
+   ],
+   "by": "b7"
+  },
+  {
+   "id": "o:n14067519025",
+   "en": "Weavers Colony",
+   "te": "చేనేత కాలనీ",
+   "at": [
+    78.01397,
+    14.90279
+   ],
+   "by": "b7"
+  },
+  {
+   "id": "o:n14067519016",
+   "en": "Auto Nagar",
+   "te": "ఆటోనగర్",
+   "at": [
+    77.99915,
+    14.89564
+   ],
+   "by": "b7"
+  },
+  {
+   "id": "o:n14067519012",
+   "en": "Nandala Padu",
+   "at": [
+    77.97737,
+    14.91131
+   ],
+   "by": "b7"
+  },
+  {
+   "id": "o:n14067519011",
+   "en": "Sreenivasapuram",
+   "at": [
+    77.98712,
+    14.91126
+   ],
+   "by": "b7"
+  }
+ ],
+ "tall": [],
+ "facts": [],
+ "projects": [],
+ "pages": [
+  {
+   "title": "Tadipatri",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Tadipatri",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Chintalarayaswami Temple",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Chintalarayaswami_Temple",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Bugga Ramalingeswara Swamy Temple",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Bugga_Ramalingeswara_Swamy_Temple",
+   "opened": "2026-12-31"
+  }
+ ],
+ "mistakes": []
+}

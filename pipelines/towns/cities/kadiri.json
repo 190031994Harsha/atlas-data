@@ -1,0 +1,243 @@
+{
+ "places": [
+  {
+   "id": "o:r5781107",
+   "en": "Sri Kadiri Lakshmi Narasimha Swamy Temple",
+   "te": "కదిరి లక్ష్మీ నరసింహ స్వామి ఆలయం",
+   "k": "worship",
+   "at": [
+    78.15528,
+    14.10959
+   ],
+   "by": "b5"
+  },
+  {
+   "id": "o:r5503206",
+   "en": "Koneru (temple tank)",
+   "te": "కోనేరు",
+   "k": "water",
+   "at": [
+    78.15376,
+    14.10943
+   ],
+   "by": "b5"
+  },
+  {
+   "id": "o:n735126605",
+   "en": "Kadiri railway station",
+   "te": "కదిరి రైల్వే స్టేషన్",
+   "k": "rail",
+   "at": [
+    78.1654,
+    14.11461
+   ],
+   "by": "b5"
+  },
+  {
+   "id": "o:n11782419860",
+   "en": "APSRTC bus stand",
+   "te": "కదిరి ఆర్టీసీ బస్టాండ్",
+   "k": "bus",
+   "at": [
+    78.16112,
+    14.11564
+   ],
+   "by": "b5"
+  },
+  {
+   "id": "o:n2418717505",
+   "en": "Vemareddy Circle",
+   "k": "circle",
+   "at": [
+    78.15634,
+    14.11751
+   ],
+   "by": "b5"
+  },
+  {
+   "id": "o:n7113926753",
+   "en": "Government Hospital",
+   "te": "కదిరి ప్రభుత్వ ఆసుపత్రి",
+   "k": "health",
+   "at": [
+    78.15748,
+    14.11311
+   ],
+   "by": "b5"
+  },
+  {
+   "id": "o:w1495382077",
+   "en": "Market",
+   "te": "మార్కెట్",
+   "k": "market",
+   "at": [
+    78.16395,
+    14.1105
+   ],
+   "by": "b5"
+  },
+  {
+   "id": "o:w1292348841",
+   "en": "Shivalayam",
+   "te": "శివాలయం",
+   "k": "worship",
+   "at": [
+    78.15554,
+    14.10853
+   ],
+   "by": "b5"
+  },
+  {
+   "id": "o:w1292157172",
+   "en": "Panchamukha Anjaneya Swamy Temple",
+   "k": "worship",
+   "at": [
+    78.155,
+    14.11395
+   ],
+   "by": "b5"
+  },
+  {
+   "id": "o:w1292350350",
+   "en": "Sri Vasavi Kanyaka Parameshwari Temple",
+   "k": "worship",
+   "at": [
+    78.15693,
+    14.1088
+   ],
+   "by": "b5"
+  },
+  {
+   "id": "ov:129b1eac-d489-483e-a49a-cdcd558c1d71",
+   "en": "STSN Government Degree College",
+   "k": "learn",
+   "at": [
+    78.1541,
+    14.1316
+   ],
+   "by": "b5"
+  },
+  {
+   "id": "o:w1292052841",
+   "en": "Poura Library",
+   "k": "learn",
+   "at": [
+    78.15985,
+    14.11238
+   ],
+   "by": "b5"
+  },
+  {
+   "id": "o:w1292057718",
+   "en": "KVP Indoor Stadium",
+   "k": "stadium",
+   "at": [
+    78.15915,
+    14.11328
+   ],
+   "by": "b5"
+  },
+  {
+   "id": "o:w1292168478",
+   "en": "Fire station",
+   "te": "అగ్నిమాపక కేంద్రం",
+   "k": "office",
+   "at": [
+    78.15745,
+    14.11811
+   ],
+   "by": "b5"
+  },
+  {
+   "id": "o:w1264208177",
+   "en": "Itikirathi cheruvu",
+   "k": "water",
+   "at": [
+    78.18944,
+    14.10749
+   ],
+   "by": "b5"
+  }
+ ],
+ "quarters": [
+  {
+   "id": "o:n12483833569",
+   "en": "Poola Bazar",
+   "at": [
+    78.15847,
+    14.10802
+   ],
+   "by": "b5"
+  },
+  {
+   "id": "o:n12483833571",
+   "en": "Devara Street",
+   "at": [
+    78.16073,
+    14.10683
+   ],
+   "by": "b5"
+  },
+  {
+   "id": "o:n12483833570",
+   "en": "Revenue Colony",
+   "at": [
+    78.15501,
+    14.11241
+   ],
+   "by": "b5"
+  },
+  {
+   "id": "o:n12483833545",
+   "en": "Adapala Street",
+   "at": [
+    78.15788,
+    14.1204
+   ],
+   "by": "b5"
+  },
+  {
+   "id": "o:n5414290848",
+   "en": "Saidapuram",
+   "te": "సైదాపురం",
+   "at": [
+    78.15643,
+    14.12576
+   ],
+   "by": "b5"
+  },
+  {
+   "id": "o:n5414290854",
+   "en": "Gajjalareddipalle",
+   "at": [
+    78.16418,
+    14.10315
+   ],
+   "by": "b5"
+  },
+  {
+   "id": "o:n5414290853",
+   "en": "Murtipalle",
+   "at": [
+    78.15379,
+    14.1214
+   ],
+   "by": "b5"
+  },
+  {
+   "id": "o:n5414290846",
+   "en": "Kummaravandlapalle",
+   "at": [
+    78.17278,
+    14.11007
+   ],
+   "by": "b5"
+  }
+ ],
+ "tall": [],
+ "facts": [],
+ "projects": [],
+ "tour": [],
+ "pages": [],
+ "mistakes": []
+}

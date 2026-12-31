@@ -1,0 +1,361 @@
+{
+ "places": [
+  {
+   "id": "o:n10833561940",
+   "en": "APSRTC bus stand",
+   "te": "పొదిలి ఆర్టీసీ బస్టాండ్",
+   "k": "bus",
+   "at": [
+    79.6066,
+    15.60244
+   ],
+   "by": "b6"
+  },
+  {
+   "id": "o:n7116063051",
+   "en": "Government General Hospital",
+   "te": "పొదిలి ప్రభుత్వ జనరల్ ఆసుపత్రి",
+   "k": "health",
+   "at": [
+    79.61307,
+    15.60821
+   ],
+   "by": "b6"
+  },
+  {
+   "id": "o:w671319641",
+   "en": "Podili Panchayat Park",
+   "te": "పొదిలి పార్కు",
+   "k": "park",
+   "at": [
+    79.60379,
+    15.60018
+   ],
+   "by": "b6"
+  },
+  {
+   "id": "o:w671847828",
+   "en": "Podili Panchayat Pond",
+   "k": "water",
+   "at": [
+    79.60407,
+    15.59982
+   ],
+   "by": "b6"
+  },
+  {
+   "id": "o:w701034616",
+   "en": "Sai Baba Temple",
+   "te": "సాయిబాబా గుడి",
+   "k": "worship",
+   "at": [
+    79.6057,
+    15.60037
+   ],
+   "by": "b6"
+  },
+  {
+   "id": "o:n6583644823",
+   "en": "Mosque",
+   "te": "మసీదు",
+   "k": "worship",
+   "at": [
+    79.60649,
+    15.597
+   ],
+   "by": "b6"
+  },
+  {
+   "id": "o:w701034617",
+   "en": "Venkateswara cinema",
+   "k": "hall",
+   "at": [
+    79.60485,
+    15.60277
+   ],
+   "by": "b6"
+  },
+  {
+   "id": "o:n6575795881",
+   "en": "High School Ground",
+   "te": "ఉన్నత పాఠశాల మైదానం",
+   "k": "stadium",
+   "at": [
+    79.60486,
+    15.59813
+   ],
+   "by": "b6"
+  },
+  {
+   "id": "o:w701034619",
+   "en": "Nirmala Convent School Ground",
+   "k": "learn",
+   "at": [
+    79.6076,
+    15.59755
+   ],
+   "by": "b6"
+  }
+ ],
+ "quarters": [
+  {
+   "id": "o:n13475785451",
+   "en": "Bank Colony",
+   "te": "బ్యాంక్ కాలనీ",
+   "at": [
+    79.60202,
+    15.60267
+   ],
+   "by": "b6"
+  },
+  {
+   "id": "o:n13475785449",
+   "en": "Vishwanathapuram",
+   "te": "విశ్వనాథపురం",
+   "at": [
+    79.60232,
+    15.59904
+   ],
+   "by": "b6"
+  },
+  {
+   "id": "o:n13475785450",
+   "en": "Ram Nagar",
+   "at": [
+    79.62281,
+    15.61644
+   ],
+   "by": "b6"
+  },
+  {
+   "id": "o:n5476384256",
+   "en": "Rajupalem",
+   "te": "రాజుపాలెం",
+   "at": [
+    79.61779,
+    15.59018
+   ],
+   "by": "b6"
+  },
+  {
+   "id": "o:n5476384265",
+   "en": "Lakkishettipalem",
+   "at": [
+    79.62448,
+    15.60298
+   ],
+   "by": "b6"
+  },
+  {
+   "id": "o:n5476384262",
+   "en": "Madalavari Palem",
+   "te": "మాదాలవారిపాలెం",
+   "at": [
+    79.58794,
+    15.61068
+   ],
+   "by": "b6"
+  }
+ ],
+ "tall": [],
+ "facts": [
+  {
+   "en": "Podili became an urban body in 2020, when the villages of Kambhalapadu, Madalavaripalem and Nandipalem were merged into it.",
+   "te": "కంభాలపాడు, మాదాలవారిపాలెం, నందిపాలెం గ్రామాలను కలిపి 2020లో పొదిలిని పట్టణ సంస్థగా చేశారు.",
+   "as_of": "2020",
+   "kind": "reported",
+   "page": 0
+  },
+  {
+   "en": "In the 15th century the Saluvas ruled the area with Podili as their capital.",
+   "te": "15వ శతాబ్దంలో సాళువులు పొదిలిని రాజధానిగా చేసుకుని ఈ ప్రాంతాన్ని పాలించారు.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 0
+  },
+  {
+   "en": "A hill stands south of the town. On its top there are a temple and a temple tank.",
+   "te": "పట్టణానికి దక్షిణాన ఒక కొండ ఉంది. కొండపైన గుడి, కోనేరు ఉన్నాయి.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 0
+  },
+  {
+   "en": "The Nadikudi–Srikalahasti railway line is being built through Podili.",
+   "te": "నడికుడి–శ్రీకాళహస్తి రైలు మార్గాన్ని పొదిలి మీదుగా నిర్మిస్తున్నారు.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 0
+  }
+ ],
+ "projects": [],
+ "tour": [
+  {
+   "title": {
+    "en": "Where the roads meet",
+    "te": "రోడ్లు కలిసే ఊరు"
+   },
+   "text": {
+    "en": "How many main roads can you follow out of the town? They lead to Ongole, Nandyal, Vinukonda and Tanguturu.",
+    "te": "ఊరి నుంచి ఎన్ని ప్రధాన రోడ్లు బయటికి వెళ్తున్నాయి? అవి ఒంగోలు, నంద్యాల, వినుకొండ, టంగుటూరు వైపు వెళ్తాయి."
+   },
+   "at": [
+    79.615,
+    15.605
+   ],
+   "zoom": 13.8,
+   "pitch": 46,
+   "bearing": 0,
+   "pages": [
+    "src:osm"
+   ]
+  },
+  {
+   "title": {
+    "en": "Bus stand and cinema",
+    "te": "బస్టాండ్, సినిమా హాలు"
+   },
+   "text": {
+    "en": "Can you find the bus stand? It lies just south of the Ongole–Nandyal road. The Venkateswara cinema stands a short walk to the west.",
+    "te": "బస్టాండ్ ఎక్కడుందో కనిపెట్టగలరా? ఒంగోలు–నంద్యాల రోడ్డుకు కొంచెం దక్షిణాన ఉంది. పడమర వైపు కొద్ది దూరంలోనే వెంకటేశ్వర సినిమా హాలు."
+   },
+   "at": [
+    79.605,
+    15.6018
+   ],
+   "zoom": 16.2,
+   "pitch": 55,
+   "bearing": 20,
+   "pages": [
+    "src:osm"
+   ],
+   "spot": "o:n10833561940"
+  },
+  {
+   "title": {
+    "en": "A park with a pond",
+    "te": "పార్కు, పక్కనే కుంట"
+   },
+   "text": {
+    "en": "Look for the park and the small pond beside it. In the 15th century the Saluvas ruled the area from Podili.",
+    "te": "పార్కును, దాని పక్కనే ఉన్న చిన్న కుంటను చూడండి. 15వ శతాబ్దంలో సాళువులు పొదిలి నుంచే ఈ ప్రాంతాన్ని పాలించారు."
+   },
+   "at": [
+    79.60379,
+    15.60018
+   ],
+   "zoom": 16.4,
+   "pitch": 55,
+   "bearing": 0,
+   "pages": [
+    "src:osm",
+    0
+   ],
+   "spot": "o:w671319641"
+  },
+  {
+   "title": {
+    "en": "A new railway",
+    "te": "కొత్త రైలు మార్గం"
+   },
+   "text": {
+    "en": "The map shows a railway under construction here, south-west of the town. The line from Nadikudi to Srikalahasti is being built through Podili.",
+    "te": "పట్టణానికి నైరుతి దిక్కున ఇక్కడ రైలు మార్గం నిర్మాణంలో ఉన్నట్టు మ్యాప్ చూపిస్తోంది. నడికుడి–శ్రీకాళహస్తి మార్గాన్ని పొదిలి మీదుగా నిర్మిస్తున్నారు."
+   },
+   "at": [
+    79.5816,
+    15.5726
+   ],
+   "zoom": 14.2,
+   "pitch": 50,
+   "bearing": 30,
+   "pages": [
+    "src:osm",
+    0
+   ]
+  }
+ ],
+ "ride": {
+  "via": [
+   [
+    79.59516,
+    15.59525
+   ],
+   [
+    79.60616,
+    15.60274
+   ],
+   [
+    79.61432,
+    15.60704
+   ],
+   [
+    79.61796,
+    15.60665
+   ],
+   [
+    79.62494,
+    15.60188
+   ]
+  ],
+  "say": [
+   {
+    "at": [
+     79.59516,
+     15.59525
+    ],
+    "en": "Ongole–Nandyal Road",
+    "te": "ఒంగోలు–నంద్యాల రోడ్డు"
+   },
+   {
+    "at": [
+     79.60202,
+     15.6003
+    ],
+    "en": "Podili Panchayat Park, to the south",
+    "te": "దక్షిణాన పొదిలి పార్కు"
+   },
+   {
+    "at": [
+     79.6066,
+     15.60305
+    ],
+    "en": "APSRTC bus stand",
+    "te": "ఆర్టీసీ బస్టాండ్"
+   },
+   {
+    "at": [
+     79.6125,
+     15.6068
+    ],
+    "en": "Government hospital, to the north",
+    "te": "ఉత్తరాన ప్రభుత్వ ఆసుపత్రి"
+   },
+   {
+    "at": [
+     79.61796,
+     15.60665
+    ],
+    "en": "The road to Vinukonda turns off",
+    "te": "వినుకొండ రోడ్డు ఇక్కడ మొదలు"
+   },
+   {
+    "at": [
+     79.62494,
+     15.60188
+    ],
+    "en": "The road to Tanguturu turns off",
+    "te": "టంగుటూరు రోడ్డు ఇక్కడ మొదలు"
+   }
+  ]
+ },
+ "pages": [
+  {
+   "title": "Podili",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Podili",
+   "opened": "2026-12-31"
+  }
+ ],
+ "mistakes": []
+}

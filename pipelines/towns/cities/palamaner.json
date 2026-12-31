@@ -1,0 +1,167 @@
+{
+ "places": [
+  {
+   "id": "o:n10833318522",
+   "en": "APSRTC bus stand",
+   "te": "ఆర్టీసీ బస్టాండ్",
+   "k": "bus",
+   "at": [
+    78.74444,
+    13.20204
+   ],
+   "by": "b7"
+  },
+  {
+   "id": "o:w829070611",
+   "en": "Palamaner Hospital",
+   "te": "పలమనేరు ఆసుపత్రి",
+   "k": "health",
+   "at": [
+    78.74847,
+    13.19819
+   ],
+   "by": "b7"
+  },
+  {
+   "id": "o:n7808878962",
+   "en": "Government Hospital, Gangavaram",
+   "te": "గంగవరం ప్రభుత్వ ఆసుపత్రి",
+   "k": "health",
+   "at": [
+    78.73195,
+    13.21785
+   ],
+   "by": "b7"
+  },
+  {
+   "id": "o:w1486461985",
+   "en": "Government Polytechnic for Women",
+   "k": "learn",
+   "at": [
+    78.73,
+    13.20418
+   ],
+   "by": "b7"
+  },
+  {
+   "id": "o:w1486461987",
+   "en": "APSWREIS School",
+   "k": "learn",
+   "at": [
+    78.72659,
+    13.20356
+   ],
+   "by": "b7"
+  },
+  {
+   "id": "ov:59f1beff-ab38-426b-bd0e-2c5e5761d417",
+   "en": "Saint Francis Junior College",
+   "k": "learn",
+   "at": [
+    78.7433,
+    13.2012
+   ],
+   "by": "b7"
+  },
+  {
+   "id": "ov:589767f5-9d50-4c0d-aac9-5ab3785eafb5",
+   "en": "MVR Degree College",
+   "k": "learn",
+   "at": [
+    78.7403,
+    13.213
+   ],
+   "by": "b7"
+  },
+  {
+   "id": "o:w527933634",
+   "en": "Kaundinya River",
+   "k": "water",
+   "at": [
+    78.71552,
+    13.20447
+   ],
+   "by": "b7"
+  }
+ ],
+ "quarters": [
+  {
+   "id": "o:n5130998900",
+   "en": "Gangavaram",
+   "te": "గంగవరం",
+   "at": [
+    78.73817,
+    13.21938
+   ],
+   "by": "b7"
+  },
+  {
+   "id": "o:n5884490681",
+   "en": "Gunturu",
+   "at": [
+    78.76219,
+    13.1978
+   ],
+   "by": "b7"
+  },
+  {
+   "id": "o:n5884490680",
+   "en": "Gobbilikottur",
+   "at": [
+    78.75905,
+    13.19272
+   ],
+   "by": "b7"
+  },
+  {
+   "id": "o:n5884490809",
+   "en": "Nallagantlapalle",
+   "at": [
+    78.72853,
+    13.19675
+   ],
+   "by": "b7"
+  },
+  {
+   "id": "o:n5884490812",
+   "en": "Bommadaddi",
+   "at": [
+    78.72985,
+    13.19346
+   ],
+   "by": "b7"
+  },
+  {
+   "id": "o:n8265463557",
+   "en": "Handicapped Colony",
+   "at": [
+    78.74487,
+    13.22226
+   ],
+   "by": "b7"
+  },
+  {
+   "id": "o:n5130998902",
+   "en": "Ratlagunta",
+   "at": [
+    78.74579,
+    13.21734
+   ],
+   "by": "b7"
+  },
+  {
+   "id": "o:n5884490822",
+   "en": "Agraharam",
+   "at": [
+    78.7541,
+    13.18554
+   ],
+   "by": "b7"
+  }
+ ],
+ "tall": [],
+ "facts": [],
+ "projects": [],
+ "pages": [],
+ "mistakes": []
+}

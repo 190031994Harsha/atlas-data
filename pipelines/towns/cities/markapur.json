@@ -1,0 +1,401 @@
+{
+ "places": [
+  {
+   "id": "o:n7008035144",
+   "en": "APSRTC bus stand",
+   "te": "మార్కాపురం ఆర్టీసీ బస్టాండ్",
+   "k": "bus",
+   "at": [
+    79.26825,
+    15.73354
+   ],
+   "by": "b6"
+  },
+  {
+   "id": "o:n245632906",
+   "en": "Court Center",
+   "te": "కోర్టు సెంటర్",
+   "k": "circle",
+   "at": [
+    79.26916,
+    15.73592
+   ],
+   "by": "b6"
+  },
+  {
+   "id": "o:w319584586",
+   "en": "Chennakesava Swamy Temple",
+   "te": "చెన్నకేశవ స్వామి ఆలయం",
+   "k": "worship",
+   "at": [
+    79.27162,
+    15.73889
+   ],
+   "by": "b6"
+  },
+  {
+   "id": "o:w1434982474",
+   "en": "Gandhi Park",
+   "te": "గాంధీ పార్కు",
+   "k": "park",
+   "at": [
+    79.27069,
+    15.73859
+   ],
+   "by": "b6"
+  },
+  {
+   "id": "o:n7116063027",
+   "en": "Government Area Hospital",
+   "te": "ప్రభుత్వ ఏరియా ఆసుపత్రి",
+   "k": "health",
+   "at": [
+    79.25518,
+    15.741
+   ],
+   "by": "b6"
+  },
+  {
+   "id": "o:n8944554737",
+   "en": "L.V. Prasad Eye Hospital",
+   "k": "health",
+   "at": [
+    79.25987,
+    15.71645
+   ],
+   "by": "b6"
+  },
+  {
+   "id": "o:w1226642635",
+   "en": "Kamala High School",
+   "k": "learn",
+   "at": [
+    79.2487,
+    15.70209
+   ],
+   "by": "b6"
+  },
+  {
+   "id": "ov:0bcdcc10-ebcb-432b-bc68-dfaf2b05da48",
+   "en": "Sri Sadhana Degree College",
+   "k": "learn",
+   "at": [
+    79.274,
+    15.7441
+   ],
+   "by": "b6"
+  },
+  {
+   "id": "o:n8185877414",
+   "en": "A1 Global Institute of Engineering and Technology",
+   "k": "learn",
+   "at": [
+    79.27012,
+    15.77544
+   ],
+   "by": "b6"
+  }
+ ],
+ "quarters": [
+  {
+   "id": "o:n13475843314",
+   "en": "Gandhi Bazar",
+   "at": [
+    79.26903,
+    15.7314
+   ],
+   "by": "b6"
+  },
+  {
+   "id": "o:n13475843317",
+   "en": "N S Nagar",
+   "at": [
+    79.26607,
+    15.73938
+   ],
+   "by": "b6"
+  },
+  {
+   "id": "o:n13475843312",
+   "en": "PS Nagar",
+   "at": [
+    79.26214,
+    15.72631
+   ],
+   "by": "b6"
+  },
+  {
+   "id": "o:n13475843315",
+   "en": "Sri Nagar Colony",
+   "at": [
+    79.26425,
+    15.73245
+   ],
+   "by": "b6"
+  },
+  {
+   "id": "o:n13475843313",
+   "en": "Vidya Nagar",
+   "at": [
+    79.26609,
+    15.72584
+   ],
+   "by": "b6"
+  },
+  {
+   "id": "o:n5450980266",
+   "en": "Gundlakamma",
+   "te": "గుండ్లకమ్మ",
+   "at": [
+    79.25417,
+    15.74039
+   ],
+   "by": "b6"
+  },
+  {
+   "id": "o:n5450980297",
+   "en": "Ammavaripalle",
+   "at": [
+    79.25076,
+    15.73276
+   ],
+   "by": "b6"
+  },
+  {
+   "id": "o:n5450980296",
+   "en": "Chennarayudipalle",
+   "at": [
+    79.26782,
+    15.71406
+   ],
+   "by": "b6"
+  }
+ ],
+ "tall": [],
+ "facts": [
+  {
+   "en": "Markapuram is the main slate-making town of India.",
+   "te": "పలకల తయారీలో దేశంలో ప్రధాన పట్టణం మార్కాపురం.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 1
+  },
+  {
+   "en": "In 2014 only 60 of 300 slate units were working in Markapuram and three neighbouring mandals. Decorative slate for floors and house fronts had gone to China, Australia and Europe.",
+   "te": "2014లో మార్కాపురం, పొరుగున ఉన్న మూడు మండలాల్లోని 300 పలకల యూనిట్లలో 60 మాత్రమే నడుస్తున్నాయి. నేలకు, ఇంటి ముందు భాగానికి వాడే అలంకార పలకలు చైనా, ఆస్ట్రేలియా, యూరప్‌కు ఎగుమతయ్యేవి.",
+   "as_of": "2014",
+   "kind": "reported",
+   "page": 2
+  },
+  {
+   "en": "Markapuram district was formed in 2025 from the western part of Prakasam district. The town is its headquarters.",
+   "te": "ప్రకాశం జిల్లా పడమటి భాగంతో 2025లో మార్కాపురం జిల్లా ఏర్పడింది. ఈ పట్టణమే జిల్లా కేంద్రం.",
+   "as_of": "2025",
+   "kind": "reported",
+   "page": 1
+  },
+  {
+   "en": "The story of the name: a milkmaid called Marika built a small temple to Chennakesava, and the village around it became Marikapuram.",
+   "te": "పేరు వెనుక కథ: మారిక అనే పాలమ్మే మహిళ చెన్నకేశవునికి చిన్న గుడి కట్టింది. దాని చుట్టూ వెలసిన ఊరు మారికాపురం అయింది.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 0
+  }
+ ],
+ "projects": [],
+ "tour": [
+  {
+   "title": {
+    "en": "The temple of the name",
+    "te": "చెన్నకేశవుని గుడి"
+   },
+   "text": {
+    "en": "Can you find the temple in the middle of the town? The story goes that a milkmaid called Marika built a small temple here, and the town took her name.",
+    "te": "ఊరి మధ్యలో గుడిని గుర్తించగలరా? మారిక అనే మహిళ ఇక్కడ చిన్న గుడి కట్టిందని, ఆమె పేరే ఊరికి వచ్చిందని కథ."
+   },
+   "at": [
+    79.27162,
+    15.73889
+   ],
+   "zoom": 16.3,
+   "pitch": 55,
+   "bearing": 20,
+   "pages": [
+    0,
+    "src:osm"
+   ],
+   "spot": "o:w319584586"
+  },
+  {
+   "title": {
+    "en": "The slate town",
+    "te": "పలకల ఊరు"
+   },
+   "text": {
+    "en": "Did your grandparents write on a slate at school? Markapuram is India's main slate-making town. Slate from here also covers floors and house fronts.",
+    "te": "మీ తాతయ్య, నానమ్మ బడిలో పలక మీద రాశారా? పలకల తయారీలో దేశంలో ప్రధాన పట్టణం మార్కాపురం. ఇక్కడి పలకరాయిని నేలకు, ఇంటి ముందు భాగానికీ వాడతారు."
+   },
+   "at": [
+    79.2699,
+    15.738
+   ],
+   "zoom": 14.4,
+   "pitch": 50,
+   "bearing": 0,
+   "pages": [
+    1,
+    2
+   ]
+  },
+  {
+   "title": {
+    "en": "Across the Gundlakamma",
+    "te": "గుండ్లకమ్మ వంతెన"
+   },
+   "text": {
+    "en": "Where does the town road cross the river? This is the Gundlakamma, on the western side of the town. The bridge on the map is about 190 m long.",
+    "te": "ఊరి రోడ్డు నదిని ఎక్కడ దాటుతోంది? ఇది పట్టణానికి పడమర ఉన్న గుండ్లకమ్మ. మ్యాప్‌లో ఈ వంతెన పొడవు సుమారు 190 మీటర్లు."
+   },
+   "at": [
+    79.25787,
+    15.73977
+   ],
+   "zoom": 15.8,
+   "pitch": 55,
+   "bearing": 70,
+   "pages": [
+    "src:osm"
+   ]
+  },
+  {
+   "title": {
+    "en": "The big tank",
+    "te": "ఊరి చెరువు"
+   },
+   "text": {
+    "en": "How far does the tank reach? It lies south-east of the town. It is an irrigation tank that officially waters 1,000 acres.",
+    "te": "చెరువు ఎంత దూరం విస్తరించిందో చూడండి. ఇది పట్టణానికి ఆగ్నేయంగా ఉంది. ఈ సాగునీటి చెరువు అధికారిక ఆయకట్టు 1,000 ఎకరాలు."
+   },
+   "at": [
+    79.2829,
+    15.7263
+   ],
+   "zoom": 13.9,
+   "pitch": 48,
+   "bearing": 0,
+   "pages": [
+    3,
+    "src:osm"
+   ]
+  }
+ ],
+ "ride": {
+  "via": [
+   [
+    79.253358,
+    15.739912
+   ],
+   [
+    79.257473,
+    15.739942
+   ],
+   [
+    79.26994,
+    15.73764
+   ],
+   [
+    79.27253,
+    15.73772
+   ],
+   [
+    79.27332,
+    15.73895
+   ],
+   [
+    79.27396,
+    15.74128
+   ],
+   [
+    79.27553,
+    15.74408
+   ]
+  ],
+  "say": [
+   {
+    "at": [
+     79.2549,
+     15.7402
+    ],
+    "en": "Government Area Hospital, to the north",
+    "te": "ఉత్తరాన ప్రభుత్వ ఏరియా ఆసుపత్రి"
+   },
+   {
+    "at": [
+     79.25787,
+     15.73977
+    ],
+    "en": "Bridge over the Gundlakamma",
+    "te": "గుండ్లకమ్మ నదిపై వంతెన"
+   },
+   {
+    "at": [
+     79.26575,
+     15.73782
+    ],
+    "en": "Markapuram Town Road",
+    "te": "మార్కాపురం టౌన్ రోడ్డు"
+   },
+   {
+    "at": [
+     79.26994,
+     15.73764
+    ],
+    "en": "Court Center lies to the south",
+    "te": "దక్షిణాన కోర్టు సెంటర్"
+   },
+   {
+    "at": [
+     79.27253,
+     15.73772
+    ],
+    "en": "Chennakesava Swamy Temple Road",
+    "te": "చెన్నకేశవ స్వామి గుడి రోడ్డు"
+   },
+   {
+    "at": [
+     79.27396,
+     15.74128
+    ],
+    "en": "Behind us: the Chennakesava temple",
+    "te": "వెనుక చెన్నకేశవ స్వామి ఆలయం"
+   }
+  ]
+ },
+ "pages": [
+  {
+   "title": "Markapur",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Markapur",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Markapuram district",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Markapuram_district",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Slate industry in doldrums",
+   "publisher": "Deccan Chronicle",
+   "url": "https://www.deccanchronicle.com/140911/nation-current-affairs/article/slate-industry-doldrums",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "మార్కాపురం",
+   "publisher": "Wikimedia contributors",
+   "url": "https://te.wikipedia.org/wiki/మార్కాపురం",
+   "opened": "2026-12-31"
+  }
+ ],
+ "mistakes": []
+}
