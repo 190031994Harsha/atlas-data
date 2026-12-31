@@ -3,6 +3,7 @@
 # 2. gh workflow run shots.yml --ref main -f branch=try/<your name> [-f data=<branch with your out/ folder>]
 # 3. Fetch the artifact `shots` of that run through the REST interface and look at the pictures. Where the artifact store is not reachable
 #    (cloud sessions with limited internet): the same files are on the public branch `<branch>-pictures`: git fetch origin <branch>-pictures
+# The published site instead of a trial build: -f public=yes; the branch then needs only views.json. A page that answers 404 stands in the report.
 name: shots
 run-name: shots ${{ inputs.branch }}
 on:
@@ -11,6 +12,7 @@ on:
       branch: { description: "branch with the built app and views.json", required: true }
       data: { description: "branch whose out/ folder is used", default: main }
       tiles: { description: "add the tile files (slower)", default: "yes" }
+      public: { description: "yes = open the published site", default: "no" }
 permissions: { contents: write }
 jobs:
   shots:
@@ -29,6 +31,7 @@ jobs:
       - run: npm install --no-save --no-audit --no-fund playwright@1.66.1 && for i in 1 2 3; do timeout 90 npx playwright install --only-shell chromium && break; done
         timeout-minutes: 5
       - name: Add data and tiles
+        if: inputs.public != 'yes'
         env: { GH_TOKEN: "${{ github.token }}" }
         run: |
           set -euo pipefail
@@ -36,7 +39,9 @@ jobs:
           python3 data/tools/catalog.py && cp -r data/out/. _site/data/
           if [ "${{ inputs.tiles }}" = "yes" ]; then gh release download tiles --repo "$GITHUB_REPOSITORY" --dir _site/tiles --pattern '*.pmtiles' || echo "no tiles yet"; fi
       - name: Take every fourth picture
+        env: { PUBLIC: "${{ inputs.public }}" }
         run: |
+          if [ "$PUBLIC" = yes ]; then export SITE_BASE="https://${GITHUB_REPOSITORY%%/*}.github.io/${GITHUB_REPOSITORY#*/}/"; fi
           python3 - <<'PY'
           import json
           v = json.load(open("_site/views.json"))
