@@ -128,7 +128,8 @@
    "as_of": "2026-07-22",
    "kind": "official",
    "page": 2,
-   "by": "b5"
+   "by": "b5",
+   "checked_by": "t1"
   }
  ],
  "projects": [],
@@ -151,8 +152,7 @@
    "bearing": 0,
    "pages": [
     0
-   ],
-   "checked_by": "c5"
+   ]
   },
   {
    "title": {
@@ -173,8 +173,7 @@
    "spot": "o:n11780003754",
    "pages": [
     "src:osm"
-   ],
-   "checked_by": "c5"
+   ]
   },
   {
    "title": {
@@ -195,8 +194,7 @@
    "spot": "o:n12578773808",
    "pages": [
     "src:osm"
-   ],
-   "checked_by": "c5"
+   ]
   },
   {
    "title": {
@@ -217,8 +215,7 @@
    "pages": [
     0,
     "src:osm"
-   ],
-   "checked_by": "c5"
+   ]
   }
  ],
  "ride": {
@@ -297,8 +294,7 @@
     "en": "Road towards Kandukur",
     "te": "కందుకూరు వైపు రోడ్డు"
    }
-  ],
-  "checked_by": "c5"
+  ]
  },
  "pages": [
   {
@@ -320,5 +316,15 @@
    "opened": "2026-12-31"
   }
  ],
- "mistakes": []
+ "mistakes": [],
+ "read": {
+  "tour": {
+   "by": "b5",
+   "checked_by": "c5"
+  },
+  "ride": {
+   "by": "b5",
+   "checked_by": "c5"
+  }
+ }
 }

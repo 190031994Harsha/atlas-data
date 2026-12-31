@@ -1,0 +1,51 @@
+{
+ "places": [
+  {
+   "id": "o:n13475389176",
+   "en": "APSRTC bus stand",
+   "te": "ఆర్టీసీ బస్టాండ్",
+   "k": "bus",
+   "at": [
+    77.80094,
+    15.77701
+   ],
+   "by": "lead-b",
+   "checked_by": "t1"
+  },
+  {
+   "id": "o:n7813417191",
+   "en": "Primary Health Centre",
+   "te": "ప్రాథమిక ఆరోగ్య కేంద్రం",
+   "k": "health",
+   "at": [
+    77.80576,
+    15.77257
+   ],
+   "by": "lead-b",
+   "checked_by": "t1"
+  }
+ ],
+ "quarters": [],
+ "tall": [],
+ "facts": [
+  {
+   "en": "Gudur became a nagar panchayat, a small urban body, on 23 June 2011.",
+   "te": "గూడూరు 2011 జూన్ 23న నగర పంచాయతీ అయింది.",
+   "as_of": "2011-06-23",
+   "kind": "reported",
+   "page": 0,
+   "by": "lead-b",
+   "checked_by": "t1"
+  }
+ ],
+ "projects": [],
+ "pages": [
+  {
+   "title": "Gudur, Kurnool",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Gudur,_Kurnool",
+   "opened": "2026-12-31"
+  }
+ ],
+ "mistakes": []
+}

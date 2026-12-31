@@ -46,6 +46,18 @@
    ],
    "by": "b8",
    "checked_by": "c8"
+  },
+  {
+   "id": "o:n7113926724",
+   "en": "Community Health Centre",
+   "te": "పుత్తూరు సామాజిక ఆరోగ్య కేంద్రం",
+   "k": "health",
+   "at": [
+    79.55245,
+    13.43788
+   ],
+   "by": "lead-b",
+   "checked_by": "t1"
   }
  ],
  "quarters": [
@@ -166,8 +178,7 @@
     0,
     "src:osm"
    ],
-   "spot": "o:n5311732456",
-   "checked_by": "c8"
+   "spot": "o:n5311732456"
   },
   {
    "title": {
@@ -187,8 +198,7 @@
    "bearing": -20,
    "pages": [
     "src:osm"
-   ],
-   "checked_by": "c8"
+   ]
   },
   {
    "title": {
@@ -230,8 +240,7 @@
    "pages": [
     "src:osm"
    ],
-   "spot": "o:w1435228157",
-   "checked_by": "c8"
+   "spot": "o:w1435228157"
   }
  ],
  "ride": {
@@ -326,8 +335,7 @@
     "en": "Rachapalem",
     "te": "రాచపాలెం"
    }
-  ],
-  "checked_by": "c8"
+  ]
  },
  "pages": [
   {
@@ -337,5 +345,15 @@
    "opened": "2026-12-31"
   }
  ],
- "mistakes": []
+ "mistakes": [],
+ "read": {
+  "ride": {
+   "by": "b8",
+   "checked_by": "c8"
+  },
+  "tour": {
+   "by": "b8",
+   "checked_by": "c8"
+  }
+ }
 }

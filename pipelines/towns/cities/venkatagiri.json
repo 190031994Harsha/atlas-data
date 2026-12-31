@@ -70,6 +70,18 @@
    ],
    "by": "b8",
    "checked_by": "c8"
+  },
+  {
+   "id": "o:n7116149221",
+   "en": "Community Health Centre",
+   "te": "వెంకటగిరి సామాజిక ఆరోగ్య కేంద్రం",
+   "k": "health",
+   "at": [
+    79.57879,
+    13.95404
+   ],
+   "by": "lead-b",
+   "checked_by": "t1"
   }
  ],
  "quarters": [
@@ -163,7 +175,8 @@
    "as_of": "2011-05-11",
    "kind": "official",
    "page": 3,
-   "by": "c8"
+   "by": "c8",
+   "checked_by": "t1"
   },
   {
    "en": "The railway station is on the branch line between Gudur and Katpadi.",
@@ -195,8 +208,7 @@
    "bearing": 0,
    "pages": [
     1
-   ],
-   "checked_by": "c8"
+   ]
   },
   {
    "title": {
@@ -205,7 +217,7 @@
    },
    "text": {
     "en": "The state road crosses a bridge south of the centre and then passes the APSRTC bus stand. Can you find both?",
-    "te": "ఊరి నడుమ నుంచి దక్షిణంగా వచ్చే రోడ్డు వంతెన దాటి ఆర్టీసీ బస్టాండ్ ముందుకు వెళ్తుంది. రెండూ కనిపిస్తున్నాయా?"
+    "te": "ఊరి నడుమ నుంచి దక్షిణంగా వచ్చే రోడ్డు వంతెన దాటి ఆర్టీసీ బస్టాండ్ పక్క నుంచి వెళ్తుంది. రెండూ కనిపిస్తున్నాయా?"
    },
    "at": [
     79.5833,
@@ -217,8 +229,7 @@
    "pages": [
     "src:osm"
    ],
-   "spot": "o:n10833403781",
-   "checked_by": "c8"
+   "spot": "o:n10833403781"
   },
   {
    "title": {
@@ -240,8 +251,7 @@
     0,
     "src:osm"
    ],
-   "spot": "o:n1844931498",
-   "checked_by": "c8"
+   "spot": "o:n1844931498"
   },
   {
    "title": {
@@ -250,7 +260,7 @@
    },
    "text": {
     "en": "North-east of the town the map names this water Telugu Ganga. Can you follow it with your eyes?",
-    "te": "ఊరికి ఈశాన్యంలో ఉన్న ఈ నీటి మార్గాన్ని మ్యాప్ తెలుగు గంగ అని చూపిస్తోంది. దాని వెంట చూపు సాగించండి."
+    "te": "ఊరికి ఈశాన్యంలో ఉన్న ఈ నీటి మార్గాన్ని మ్యాప్ తెలుగు గంగ అని చూపిస్తోంది. అది ఎటు వెళ్తుందో చూడండి."
    },
    "at": [
     79.5976,
@@ -262,8 +272,7 @@
    "pages": [
     "src:osm"
    ],
-   "spot": "o:w325449364",
-   "checked_by": "c8"
+   "spot": "o:w325449364"
   }
  ],
  "ride": {
@@ -357,8 +366,7 @@
     "en": "Venkatagiri railway station",
     "te": "వెంకటగిరి రైల్వే స్టేషన్"
    }
-  ],
-  "checked_by": "c8"
+  ]
  },
  "pages": [
   {
@@ -386,5 +394,15 @@
    "opened": "2026-12-31"
   }
  ],
- "mistakes": []
+ "mistakes": [],
+ "read": {
+  "tour": {
+   "by": "b8",
+   "checked_by": "c8"
+  },
+  "ride": {
+   "by": "b8",
+   "checked_by": "c8"
+  }
+ }
 }

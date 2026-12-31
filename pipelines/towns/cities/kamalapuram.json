@@ -28,16 +28,6 @@
    ],
    "by": "b3",
    "checked_by": "c3"
-  },
-  {
-   "id": "ov:e55b976f-b818-46bd-9d0b-856f36cb6899",
-   "en": "CSSR and SRRM Degree College",
-   "k": "learn",
-   "at": [
-    78.673,
-    14.5962
-   ],
-   "by": "b3"
   }
  ],
  "quarters": [
@@ -103,8 +93,7 @@
    "pages": [
     1,
     "src:osm"
-   ],
-   "checked_by": "c3"
+   ]
   },
   {
    "title": {
@@ -126,8 +115,7 @@
     0,
     "src:osm"
    ],
-   "spot": "o:n2527611118",
-   "checked_by": "c3"
+   "spot": "o:n2527611118"
   },
   {
    "title": {
@@ -147,8 +135,7 @@
    "bearing": 10,
    "pages": [
     "src:osm"
-   ],
-   "checked_by": "c3"
+   ]
   },
   {
    "title": {
@@ -168,8 +155,7 @@
    "bearing": 30,
    "pages": [
     "src:osm"
-   ],
-   "checked_by": "c3"
+   ]
   }
  ],
  "ride": {
@@ -239,8 +225,7 @@
     "en": "A small bridge ahead",
     "te": "ముందు ఒక చిన్న వంతెన"
    }
-  ],
-  "checked_by": "c3"
+  ]
  },
  "pages": [
   {
@@ -262,5 +247,15 @@
    "opened": "2026-12-31"
   }
  ],
- "mistakes": []
+ "mistakes": [],
+ "read": {
+  "tour": {
+   "by": "b3",
+   "checked_by": "c3"
+  },
+  "ride": {
+   "by": "b3",
+   "checked_by": "c3"
+  }
+ }
 }

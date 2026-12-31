@@ -9,18 +9,8 @@
     79.62177,
     14.62494
    ],
-   "by": "b2"
-  },
-  {
-   "id": "o:n10833489353",
-   "en": "Old bus stand",
-   "te": "పాత బస్టాండ్",
-   "k": "bus",
-   "at": [
-    79.62603,
-    14.61867
-   ],
-   "by": "b2"
+   "by": "b2",
+   "checked_by": "c4"
   },
   {
    "id": "o:n7803454506",
@@ -31,7 +21,8 @@
     79.62203,
     14.63325
    ],
-   "by": "b2"
+   "by": "b2",
+   "checked_by": "c4"
   },
   {
    "id": "o:n12696068181",
@@ -42,17 +33,19 @@
     79.62461,
     14.62014
    ],
-   "by": "b2"
+   "by": "b2",
+   "checked_by": "c4"
   },
   {
-   "id": "ov:33b1cbff-6558-49f8-bb5d-2d00ba3b8637",
-   "en": "SV College",
+   "id": "o:n12696085641",
+   "en": "SV Degree College",
    "k": "learn",
    "at": [
-    79.6301,
-    14.6165
+    79.62531,
+    14.62505
    ],
-   "by": "b2"
+   "by": "c4",
+   "checked_by": "t1"
   },
   {
    "id": "o:n12696085646",
@@ -62,7 +55,8 @@
     79.62124,
     14.63134
    ],
-   "by": "b2"
+   "by": "b2",
+   "checked_by": "c4"
   },
   {
    "id": "o:n12696102525",
@@ -72,7 +66,8 @@
     79.62719,
     14.6226
    ],
-   "by": "b2"
+   "by": "b2",
+   "checked_by": "c4"
   },
   {
    "id": "o:n11030764647",
@@ -82,7 +77,8 @@
     79.61727,
     14.64552
    ],
-   "by": "b2"
+   "by": "b2",
+   "checked_by": "c4"
   }
  ],
  "quarters": [
@@ -93,7 +89,8 @@
     79.62382,
     14.62368
    ],
-   "by": "b2"
+   "by": "b2",
+   "checked_by": "c4"
   },
   {
    "id": "o:n13475853696",
@@ -102,17 +99,8 @@
     79.62254,
     14.61346
    ],
-   "by": "b2"
-  },
-  {
-   "id": "o:n5725090209",
-   "en": "Nellorepalem",
-   "te": "నెల్లూరుపాలెం",
-   "at": [
-    79.61403,
-    14.64742
-   ],
-   "by": "b2"
+   "by": "b2",
+   "checked_by": "c4"
   }
  ],
  "tall": [],
@@ -123,7 +111,8 @@
    "as_of": "2022-04-04",
    "kind": "reported",
    "page": 0,
-   "by": "b2"
+   "by": "b2",
+   "checked_by": "c4"
   },
   {
    "en": "Children from the villages around come to school here. Atmakur has about 50 schools, anganwadis included.",
@@ -131,7 +120,8 @@
    "as_of": "2026",
    "kind": "reported",
    "page": 1,
-   "by": "b2"
+   "by": "b2",
+   "checked_by": "c4"
   },
   {
    "en": "The Somasila dam on the Penna lies in Nellore district. It forms the largest reservoir in the Penna basin.",
@@ -139,7 +129,8 @@
    "as_of": "2026",
    "kind": "reported",
    "page": 2,
-   "by": "b2"
+   "by": "b2",
+   "checked_by": "c4"
   }
  ],
  "projects": [],
@@ -167,16 +158,16 @@
   },
   {
    "title": {
-    "en": "Old bus stand and temple",
-    "te": "పాత బస్టాండ్, గుడి"
+    "en": "The Venkateswara temple",
+    "te": "వెంకటేశ్వర స్వామి గుడి"
    },
    "text": {
-    "en": "The old bus stand and the Venkateswara Swamy temple lie only about 200 m apart. Can you see the street that joins them?",
-    "te": "పాత బస్టాండ్, వెంకటేశ్వర స్వామి గుడి మధ్య దూరం సుమారు 200 మీటర్లే. రెండింటినీ కలిపే వీధి కనిపించిందా?"
+    "en": "The temple of Venkateswara Swamy stands less than 200 m from the main road. Can you find it among the houses?",
+    "te": "వెంకటేశ్వర స్వామి గుడి ప్రధాన రహదారికి 200 మీటర్ల లోపే ఉంది. ఇళ్ల మధ్య అది ఎక్కడుందో కనిపించిందా?"
    },
    "at": [
-    79.6253,
-    14.6194
+    79.62461,
+    14.62014
    ],
    "zoom": 16.4,
    "pitch": 55,
@@ -279,8 +270,8 @@
      79.62603,
      14.61867
     ],
-    "en": "The old bus stand",
-    "te": "పాత బస్టాండ్"
+    "en": "We set off into the town",
+    "te": "ఊళ్లోకి బయల్దేరుతున్నాం"
    },
    {
     "at": [
@@ -344,5 +335,15 @@
    "opened": "2026-12-31"
   }
  ],
- "mistakes": []
+ "mistakes": [],
+ "read": {
+  "tour": {
+   "by": "b2",
+   "checked_by": "c4"
+  },
+  "ride": {
+   "by": "b2",
+   "checked_by": "c4"
+  }
+ }
 }

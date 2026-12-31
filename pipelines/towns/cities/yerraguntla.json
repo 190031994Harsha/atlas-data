@@ -1,7 +1,7 @@
 {
  "places": [
   {
-   "id": "o:n738220569",
+   "id": "l:yerraguntla-junction",
    "en": "Yerraguntla Junction railway station",
    "te": "యర్రగుంట్ల రైల్వే స్టేషన్",
    "k": "rail",
@@ -60,14 +60,16 @@
    "checked_by": "c6"
   },
   {
-   "id": "o:w205622090",
-   "en": "Highway 67 bridge",
-   "k": "road",
+   "id": "o:n7113914007",
+   "en": "Primary Health Centre",
+   "te": "యర్రగుంట్ల ప్రాథమిక ఆరోగ్య కేంద్రం",
+   "k": "health",
    "at": [
-    78.54221,
-    14.64171
+    78.53583,
+    14.64373
    ],
-   "by": "c6"
+   "by": "lead-b",
+   "checked_by": "t1"
   }
  ],
  "quarters": [
@@ -153,8 +155,7 @@
     "src:osm",
     0
    ],
-   "spot": "o:n738220569",
-   "checked_by": "c6"
+   "spot": "l:yerraguntla-junction"
   },
   {
    "title": {
@@ -175,8 +176,7 @@
    "pages": [
     "src:osm"
    ],
-   "spot": "o:n10833452432",
-   "checked_by": "c6"
+   "spot": "o:n10833452432"
   },
   {
    "title": {
@@ -197,8 +197,7 @@
    "pages": [
     "src:osm"
    ],
-   "spot": "o:n12710217041",
-   "checked_by": "c6"
+   "spot": "o:n12710217041"
   },
   {
    "title": {
@@ -218,8 +217,7 @@
    "bearing": -60,
    "pages": [
     1
-   ],
-   "checked_by": "c6"
+   ]
   }
  ],
  "ride": {
@@ -298,8 +296,7 @@
     "en": "On the road to Proddatur the ride ends.",
     "te": "ప్రొద్దుటూరు రోడ్డు మీద ప్రయాణం ముగుస్తుంది."
    }
-  ],
-  "checked_by": "c6"
+  ]
  },
  "pages": [
   {
@@ -321,5 +318,15 @@
    "opened": "2026-12-31"
   }
  ],
- "mistakes": []
+ "mistakes": [],
+ "read": {
+  "tour": {
+   "by": "b4",
+   "checked_by": "c6"
+  },
+  "ride": {
+   "by": "b4",
+   "checked_by": "c6"
+  }
+ }
 }

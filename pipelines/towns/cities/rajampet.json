@@ -74,6 +74,18 @@
    ],
    "by": "b4",
    "checked_by": "c6"
+  },
+  {
+   "id": "o:n10833403783",
+   "en": "Old bus stand",
+   "te": "రాజంపేట పాత బస్టాండ్",
+   "k": "bus",
+   "at": [
+    79.1631,
+    14.19497
+   ],
+   "by": "lead-b",
+   "checked_by": "t1"
   }
  ],
  "quarters": [
@@ -153,7 +165,7 @@
  "tall": [],
  "facts": [
   {
-   "en": "Rajampet was a village body until 2005. It became a nagar panchayat on 2 April 2005 and a municipality in 2017.",
+   "en": "Rajampet was a gram panchayat until 2005. It became a nagar panchayat on 2 April 2005 and a municipality in 2017.",
    "te": "2005 వరకు రాజంపేట గ్రామ పంచాయతీ. 2005 ఏప్రిల్ 2న నగర పంచాయతీ, 2017లో మున్సిపాలిటీ అయింది.",
    "as_of": "2017",
    "kind": "reported",

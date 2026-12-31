@@ -67,6 +67,30 @@
    ],
    "by": "b1",
    "checked_by": "c2"
+  },
+  {
+   "id": "o:n7116063076",
+   "en": "Community Health Centre",
+   "te": "చీమకుర్తి సామాజిక ఆరోగ్య కేంద్రం",
+   "k": "health",
+   "at": [
+    79.87418,
+    15.5843
+   ],
+   "by": "lead-b",
+   "checked_by": "t1"
+  },
+  {
+   "id": "o:n10833620053",
+   "en": "Old bus stand",
+   "te": "చీమకుర్తి పాత బస్టాండ్",
+   "k": "bus",
+   "at": [
+    79.86887,
+    15.58524
+   ],
+   "by": "lead-b",
+   "checked_by": "t1"
   }
  ],
  "quarters": [],

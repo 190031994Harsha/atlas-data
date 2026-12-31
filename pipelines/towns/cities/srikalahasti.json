@@ -1,7 +1,7 @@
 {
  "places": [
   {
-   "id": "o:w170707989",
+   "id": "l:srikalahasti",
    "en": "Srikalahasteeswara Temple",
    "te": "శ్రీకాళహస్తీశ్వర ఆలయం",
    "k": "worship",
@@ -290,7 +290,8 @@
    "as_of": "2017-02",
    "kind": "reported",
    "page": 3,
-   "by": "c8"
+   "by": "c8",
+   "checked_by": "t1"
   },
   {
    "en": "The cloth art Srikalahasti Kalamkari is registered as a geographical indication. The certificate is dated 12 January 2006.",
@@ -298,7 +299,8 @@
    "as_of": "2006-01-12",
    "kind": "official",
    "page": 6,
-   "by": "c8"
+   "by": "c8",
+   "checked_by": "t1"
   }
  ],
  "projects": [],
@@ -323,8 +325,7 @@
     0,
     4
    ],
-   "spot": "o:w170707989",
-   "checked_by": "c8"
+   "spot": "l:srikalahasti"
   },
   {
    "title": {
@@ -364,8 +365,7 @@
    "bearing": 60,
    "pages": [
     "src:osm"
-   ],
-   "checked_by": "c8"
+   ]
   },
   {
    "title": {
@@ -386,8 +386,7 @@
    "pages": [
     "src:osm"
    ],
-   "spot": "o:w170577800",
-   "checked_by": "c8"
+   "spot": "o:w170577800"
   },
   {
    "title": {
@@ -407,8 +406,7 @@
    "bearing": 0,
    "pages": [
     1
-   ],
-   "checked_by": "c8"
+   ]
   }
  ],
  "ride": {
@@ -507,8 +505,7 @@
     "en": "APSRTC bus stand",
     "te": "ఆర్టీసీ బస్టాండ్"
    }
-  ],
-  "checked_by": "c8"
+  ]
  },
  "pages": [
   {
@@ -554,5 +551,15 @@
    "opened": "2026-12-31"
   }
  ],
- "mistakes": []
+ "mistakes": [],
+ "read": {
+  "ride": {
+   "by": "b8",
+   "checked_by": "c8"
+  },
+  "tour": {
+   "by": "b8",
+   "checked_by": "c8"
+  }
+ }
 }

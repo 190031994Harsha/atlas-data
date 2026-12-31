@@ -9,7 +9,8 @@
     78.14845,
     15.44937
    ],
-   "by": "b2"
+   "by": "b2",
+   "checked_by": "c4"
   },
   {
    "id": "o:n10840265005",
@@ -20,7 +21,8 @@
     78.15224,
     15.45807
    ],
-   "by": "b2"
+   "by": "b2",
+   "checked_by": "c4"
   },
   {
    "id": "o:w1563813791",
@@ -31,22 +33,32 @@
     78.14999,
     15.45747
    ],
-   "by": "b2"
+   "by": "b2",
+   "checked_by": "c4"
   },
   {
    "id": "c:bethamcherla-billasurgam-caves",
    "en": "Billasurgam Caves",
    "k": "sight",
    "at": [
-    78.1853,
-    15.437
+    78.18531,
+    15.43539
    ],
-   "by": "b2",
-   "about": {
-    "en": "Stone tools of early people were found in these caves.",
-    "te": "ఈ గుహల్లో ఆదిమానవుల రాతి పనిముట్లు దొరికాయి."
-   },
-   "page": 2
+   "by": "c4",
+   "page": 1,
+   "checked_by": "t1"
+  },
+  {
+   "id": "o:n8778748858",
+   "en": "Primary Health Centre",
+   "te": "బేతంచర్ల ప్రాథమిక ఆరోగ్య కేంద్రం",
+   "k": "health",
+   "at": [
+    78.15112,
+    15.45726
+   ],
+   "by": "lead-b",
+   "checked_by": "t1"
   }
  ],
  "quarters": [
@@ -58,7 +70,8 @@
     78.14883,
     15.45101
    ],
-   "by": "b2"
+   "by": "b2",
+   "checked_by": "c4"
   },
   {
    "id": "o:n14235006265",
@@ -67,18 +80,20 @@
     78.15333,
     15.45377
    ],
-   "by": "b2"
+   "by": "b2",
+   "checked_by": "c4"
   }
  ],
  "tall": [],
  "facts": [
   {
    "en": "Stone slabs are polished here. A 2017 report says the town once had 500 polishing units; about 70 had closed as granite, marble and tiles took over.",
-   "te": "ఇక్కడ రాతి పలకలకు పాలిష్ పెడతారు. ఒకప్పుడు 500 యూనిట్లు ఉండేవని, గ్రానైట్, మార్బుల్, టైల్స్ రాకతో సుమారు 70 మూతపడ్డాయని 2017 కథనం చెబుతోంది.",
+   "te": "ఇక్కడ రాతి పలకలకు పాలిష్ పెడతారు. ఒకప్పుడు 500 పాలిష్ యూనిట్లు ఉండేవని, గ్రానైట్, మార్బుల్, టైల్స్ రాకతో సుమారు 70 మూతపడ్డాయని 2017 కథనం చెబుతోంది.",
    "as_of": "2017-12-22",
    "kind": "reported",
    "page": 0,
-   "by": "b2"
+   "by": "b2",
+   "checked_by": "c4"
   },
   {
    "en": "The Billasurgam caves near the town were noted by Captain Newbold in 1844. Robert Bruce Foote dug there in the late 1800s.",
@@ -86,7 +101,8 @@
    "as_of": "2025-04-08",
    "kind": "reported",
    "page": 2,
-   "by": "b2"
+   "by": "b2",
+   "checked_by": "c4"
   }
  ],
  "projects": [],
@@ -179,18 +195,17 @@
     "te": "ఆదిమానవుల గుహలు"
    },
    "text": {
-    "en": "The Billasurgam caves lie south-east of the town. Diggers found stone chisels, scrapers and arrow tips here. See the road that leads to them?",
-    "te": "బిల్లసర్గం గుహలు ఊరికి ఆగ్నేయంగా ఉన్నాయి. తవ్వకాల్లో రాతి ఉలులు, గీకుడు రాళ్లు, బాణపు మొనలు దొరికాయి. అక్కడికి వెళ్లే దారి కనిపించిందా?"
+    "en": "The Billasurgam caves lie south-east of the town. Diggers found chisels, scrapers and arrow tips here. See the road that leads to them?",
+    "te": "బిల్లసర్గం గుహలు ఊరికి ఆగ్నేయంగా ఉన్నాయి. తవ్వకాల్లో ఉలులు, గీకుడు పనిముట్లు, బాణపు మొనలు దొరికాయి. అక్కడికి వెళ్లే దారి కనిపించిందా?"
    },
    "at": [
-    78.1853,
-    15.437
+    78.18531,
+    15.43539
    ],
    "zoom": 15.5,
    "pitch": 55,
    "bearing": 0,
    "pages": [
-    1,
     2,
     "src:osm"
    ],
@@ -272,8 +287,8 @@
   },
   {
    "title": "Billa Surgam",
-   "publisher": "GrottoMap",
-   "url": "https://grottomap.org/entrance/7oLVyOoI/billa_surgam",
+   "publisher": "showcaves.com",
+   "url": "https://showcaves.com/english/in/showcaves/BillaSurgam.html",
    "opened": "2026-12-31"
   },
   {
@@ -283,5 +298,15 @@
    "opened": "2026-12-31"
   }
  ],
- "mistakes": []
+ "mistakes": [],
+ "read": {
+  "tour": {
+   "by": "b2",
+   "checked_by": "c4"
+  },
+  "ride": {
+   "by": "b2",
+   "checked_by": "c4"
+  }
+ }
 }

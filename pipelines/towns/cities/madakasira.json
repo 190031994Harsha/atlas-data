@@ -1,7 +1,7 @@
 {
  "places": [
   {
-   "id": "wd:Q17278417",
+   "id": "l:madakasira-fort",
    "en": "Madakasira Hill Fort",
    "te": "మడకశిర కోట",
    "k": "sight",
@@ -46,6 +46,18 @@
    ],
    "by": "b5",
    "checked_by": "c5"
+  },
+  {
+   "id": "o:n7113926668",
+   "en": "Community Health Centre",
+   "te": "మడకశిర సామాజిక ఆరోగ్య కేంద్రం",
+   "k": "health",
+   "at": [
+    77.26493,
+    13.94105
+   ],
+   "by": "lead-b",
+   "checked_by": "t1"
   }
  ],
  "quarters": [
@@ -128,11 +140,10 @@
    "zoom": 15.2,
    "pitch": 58,
    "bearing": 0,
-   "spot": "wd:Q17278417",
+   "spot": "l:madakasira-fort",
    "pages": [
     0
-   ],
-   "checked_by": "c5"
+   ]
   },
   {
    "title": {
@@ -150,12 +161,11 @@
    "zoom": 14.6,
    "pitch": 58,
    "bearing": 120,
-   "spot": "wd:Q17278417",
+   "spot": "l:madakasira-fort",
    "pages": [
     0,
     1
-   ],
-   "checked_by": "c5"
+   ]
   },
   {
    "title": {
@@ -196,8 +206,7 @@
    "bearing": 0,
    "pages": [
     "src:osm"
-   ],
-   "checked_by": "c5"
+   ]
   }
  ],
  "ride": {
@@ -271,8 +280,7 @@
     "en": "Bus stand",
     "te": "బస్టాండ్"
    }
-  ],
-  "checked_by": "c5"
+  ]
  },
  "pages": [
   {
@@ -288,5 +296,15 @@
    "opened": "2026-12-31"
   }
  ],
- "mistakes": []
+ "mistakes": [],
+ "read": {
+  "ride": {
+   "by": "b5",
+   "checked_by": "c5"
+  },
+  "tour": {
+   "by": "b5",
+   "checked_by": "c5"
+  }
+ }
 }

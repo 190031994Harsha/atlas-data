@@ -1,9 +1,9 @@
 {
  "places": [
   {
-   "id": "o:w1175876975",
+   "id": "l:tadipatri-bugga",
    "en": "Bugga Ramalingeswara Swamy Temple",
-   "te": "బుగ్గరామలింగేశ్వర స్వామి ఆలయం",
+   "te": "బుగ్గ రామలింగేశ్వర స్వామి ఆలయం",
    "k": "worship",
    "at": [
     78.01008,
@@ -19,7 +19,7 @@
    "checked_by": "c7"
   },
   {
-   "id": "o:w884010057",
+   "id": "l:tadipatri-chintala",
    "en": "Chintala Venkataramana Temple",
    "te": "శ్రీ చింతల వెంకటరమణ దేవాలయం",
    "k": "worship",
@@ -347,7 +347,7 @@
    "pages": [
     2
    ],
-   "spot": "o:w1175876975"
+   "spot": "l:tadipatri-bugga"
   },
   {
    "title": {
@@ -369,7 +369,7 @@
     1,
     "src:osm"
    ],
-   "spot": "o:w884010057"
+   "spot": "l:tadipatri-chintala"
   },
   {
    "title": {

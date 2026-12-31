@@ -9,7 +9,8 @@
     79.87307,
     14.53757
    ],
-   "by": "b2"
+   "by": "b2",
+   "checked_by": "c4"
   },
   {
    "id": "o:n10833561945",
@@ -20,7 +21,8 @@
     79.88165,
     14.53247
    ],
-   "by": "b2"
+   "by": "b2",
+   "checked_by": "c4"
   },
   {
    "id": "o:n7803454567",
@@ -31,10 +33,11 @@
     79.88315,
     14.54036
    ],
-   "by": "b2"
+   "by": "b2",
+   "checked_by": "c4"
   },
   {
-   "id": "wd:Q17069954",
+   "id": "l:buchireddypalem-rama",
    "en": "Kodandarama Swamy Temple",
    "te": "బుచ్చిరెడ్డిపాలెం కోదండరామ ఆలయం",
    "k": "worship",
@@ -47,7 +50,8 @@
     "en": "Begun in 1765 and completed in 1784.",
     "te": "నిర్మాణం 1765లో మొదలై 1784లో పూర్తయింది."
    },
-   "page": 0
+   "page": 0,
+   "checked_by": "c4"
   },
   {
    "id": "o:w1293964516",
@@ -57,7 +61,19 @@
     79.86457,
     14.5501
    ],
-   "by": "b2"
+   "by": "b2",
+   "checked_by": "c4"
+  },
+  {
+   "id": "ov:e2a00dcf-3c6c-4294-9275-c140e63b73a0",
+   "en": "DLNR Government High School",
+   "k": "learn",
+   "at": [
+    79.88475,
+    14.53934
+   ],
+   "by": "d1",
+   "checked_by": "t1"
   }
  ],
  "quarters": [
@@ -69,26 +85,8 @@
     79.89222,
     14.54169
    ],
-   "by": "b2"
-  },
-  {
-   "id": "o:n5760223800",
-   "en": "Gollapalem",
-   "te": "గొల్లపాలెం",
-   "at": [
-    79.89529,
-    14.54469
-   ],
-   "by": "b2"
-  },
-  {
-   "id": "o:n5760223793",
-   "en": "Vaddepalem",
-   "at": [
-    79.88103,
-    14.52123
-   ],
-   "by": "b2"
+   "by": "b2",
+   "checked_by": "c4"
   }
  ],
  "tall": [],
@@ -99,7 +97,8 @@
    "as_of": "1784",
    "kind": "reported",
    "page": 0,
-   "by": "b2"
+   "by": "b2",
+   "checked_by": "c4"
   },
   {
    "en": "The yearly Brahmotsavams begin on Sri Rama Navami. The temple chariot is 40 feet high.",
@@ -107,23 +106,26 @@
    "as_of": "2026-03-28",
    "kind": "reported",
    "page": 1,
-   "by": "b2"
+   "by": "b2",
+   "checked_by": "c4"
   },
   {
-   "en": "The Kanigiri reservoir lies beside the town. Its five main canals were laid out to water more than 1.5 lakh acres.",
-   "te": "కనిగిరి రిజర్వాయర్ ఊరి పక్కనే ఉంది. 1.5 లక్షల ఎకరాలకు పైగా నీరివ్వడానికి దీని ఐదు ప్రధాన కాలువలను నిర్మించారు.",
-   "as_of": "2025-05-27",
+   "en": "The Kanigiri reservoir lies beside the town. It is a main source of living for the people around here.",
+   "te": "కనిగిరి రిజర్వాయర్ ఊరి పక్కనే ఉంది. ఇక్కడి చుట్టుపక్కల ప్రజల ప్రధాన జీవనాధారాల్లో ఇది ఒకటి.",
+   "as_of": "2026",
    "kind": "reported",
    "page": 2,
-   "by": "b2"
+   "by": "c4",
+   "checked_by": "t1"
   },
   {
    "en": "Buchireddypalem became a nagar panchayat in 2020 and a grade 2 municipality in 2025.",
    "te": "బుచ్చిరెడ్డిపాలెం 2020లో నగర పంచాయతీ, 2025లో గ్రేడ్ 2 మున్సిపాలిటీ అయింది.",
    "as_of": "2025",
    "kind": "reported",
-   "page": 3,
-   "by": "b2"
+   "page": 2,
+   "by": "b2",
+   "checked_by": "c4"
   }
  ],
  "projects": [],
@@ -145,7 +147,7 @@
    "pitch": 45,
    "bearing": 0,
    "pages": [
-    3,
+    2,
     "src:osm"
    ]
   },
@@ -210,7 +212,7 @@
    "pages": [
     1
    ],
-   "spot": "wd:Q17069954"
+   "spot": "l:buchireddypalem-rama"
   }
  ],
  "ride": {
@@ -301,17 +303,21 @@
    "opened": "2026-12-31"
   },
   {
-   "title": "Cracks in Ageing Kanigiri Reservoir Demands Urgent Action",
-   "publisher": "Deccan Chronicle",
-   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/cracks-in-ageing-kanigiri-reservoir-demands-urgent-action-1881690",
-   "opened": "2026-12-31"
-  },
-  {
    "title": "Buchireddypalem",
    "publisher": "Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Buchireddypalem",
    "opened": "2026-12-31"
   }
  ],
- "mistakes": []
+ "mistakes": [],
+ "read": {
+  "tour": {
+   "by": "b2",
+   "checked_by": "c4"
+  },
+  "ride": {
+   "by": "b2",
+   "checked_by": "c4"
+  }
+ }
 }

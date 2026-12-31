@@ -122,7 +122,8 @@
    "as_of": "2026",
    "kind": "reported",
    "page": 1,
-   "by": "b5"
+   "by": "b5",
+   "checked_by": "t1"
   },
   {
    "en": "Dharmavaram silk saris are woven by hand from mulberry silk and zari. They are registered as a geographical indication.",
@@ -173,8 +174,7 @@
    "pages": [
     0,
     1
-   ],
-   "checked_by": "c5"
+   ]
   },
   {
    "title": {
@@ -196,8 +196,7 @@
    "pages": [
     2,
     "src:osm"
-   ],
-   "checked_by": "c5"
+   ]
   },
   {
    "title": {
@@ -217,8 +216,7 @@
    "bearing": 0,
    "pages": [
     "src:osm"
-   ],
-   "checked_by": "c5"
+   ]
   },
   {
    "title": {
@@ -239,8 +237,7 @@
    "spot": "o:n4488085186",
    "pages": [
     "src:osm"
-   ],
-   "checked_by": "c5"
+   ]
   }
  ],
  "ride": {
@@ -336,5 +333,15 @@
    "opened": "2026-12-31"
   }
  ],
- "mistakes": []
+ "mistakes": [],
+ "read": {
+  "tour": {
+   "by": "b5",
+   "checked_by": "c5"
+  },
+  "ride": {
+   "by": "b5",
+   "checked_by": "t1"
+  }
+ }
 }

@@ -159,7 +159,8 @@
    "as_of": "2020",
    "kind": "reported",
    "page": 0,
-   "by": "c1"
+   "by": "c1",
+   "checked_by": "t1"
   },
   {
    "en": "In the 15th century the Saluvas ruled the area with Podili as their capital.",
@@ -209,8 +210,7 @@
    "bearing": 0,
    "pages": [
     "src:osm"
-   ],
-   "checked_by": "c1"
+   ]
   },
   {
    "title": {
@@ -231,8 +231,7 @@
    "pages": [
     "src:osm"
    ],
-   "spot": "o:n10833561940",
-   "checked_by": "c1"
+   "spot": "o:n10833561940"
   },
   {
    "title": {
@@ -254,8 +253,7 @@
     "src:osm",
     0
    ],
-   "spot": "o:w671319641",
-   "checked_by": "c1"
+   "spot": "o:w671319641"
   },
   {
    "title": {
@@ -276,8 +274,7 @@
    "pages": [
     "src:osm",
     0
-   ],
-   "checked_by": "c1"
+   ]
   }
  ],
  "ride": {
@@ -352,8 +349,7 @@
     "en": "The road to Tanguturu turns off",
     "te": "టంగుటూరు రోడ్డు ఇక్కడ మొదలు"
    }
-  ],
-  "checked_by": "c1"
+  ]
  },
  "pages": [
   {
@@ -363,5 +359,15 @@
    "opened": "2026-12-31"
   }
  ],
- "mistakes": []
+ "mistakes": [],
+ "read": {
+  "tour": {
+   "by": "b6",
+   "checked_by": "c1"
+  },
+  "ride": {
+   "by": "b6",
+   "checked_by": "c1"
+  }
+ }
 }

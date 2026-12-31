@@ -3,7 +3,7 @@
   {
    "id": "o:w1435294029",
    "en": "AP Model School and Junior College",
-   "te": "బీ.కొత్తకోట ఏపీ మోడల్ స్కూల్, జూనియర్ కళాశాల",
+   "te": "బి.కొత్తకోట ఏపీ మోడల్ స్కూల్, జూనియర్ కళాశాల",
    "k": "learn",
    "at": [
     78.25379,
@@ -24,14 +24,16 @@
    "checked_by": "c6"
   },
   {
-   "id": "o:w818256294",
-   "en": "Bridge on the Mulakalacheruvu road",
-   "k": "road",
+   "id": "o:n7113926706",
+   "en": "Primary Health Centre",
+   "te": "బీ.కొత్తకోట ప్రాథమిక ఆరోగ్య కేంద్రం",
+   "k": "health",
    "at": [
-    78.25207,
-    13.66461
+    78.25847,
+    13.65961
    ],
-   "by": "c6"
+   "by": "lead-b",
+   "checked_by": "t1"
   }
  ],
  "quarters": [],
@@ -76,8 +78,7 @@
    "bearing": 0,
    "pages": [
     0
-   ],
-   "checked_by": "c6"
+   ]
   },
   {
    "title": {
@@ -97,8 +98,7 @@
    "bearing": 0,
    "pages": [
     "src:osm"
-   ],
-   "checked_by": "c6"
+   ]
   },
   {
    "title": {
@@ -118,9 +118,7 @@
    "bearing": -50,
    "pages": [
     "src:osm"
-   ],
-   "spot": "o:w818256294",
-   "checked_by": "c6"
+   ]
   },
   {
    "title": {
@@ -140,8 +138,7 @@
    "bearing": 90,
    "pages": [
     1
-   ],
-   "checked_by": "c6"
+   ]
   }
  ],
  "ride": {
@@ -212,8 +209,7 @@
     "en": "End of the ride",
     "te": "ఇక్కడితో ప్రయాణం ముగిసింది"
    }
-  ],
-  "checked_by": "c6"
+  ]
  },
  "pages": [
   {
@@ -229,5 +225,15 @@
    "opened": "2026-12-31"
   }
  ],
- "mistakes": []
+ "mistakes": [],
+ "read": {
+  "tour": {
+   "by": "b4",
+   "checked_by": "c6"
+  },
+  "ride": {
+   "by": "b4",
+   "checked_by": "c6"
+  }
+ }
 }

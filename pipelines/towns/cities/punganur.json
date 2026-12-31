@@ -20,18 +20,20 @@
     78.5536,
     13.361
    ],
-   "by": "b4"
+   "by": "b4",
+   "checked_by": "t1"
   },
   {
-   "id": "o:w1510219154",
-   "en": "Cold storage",
-   "te": "కోల్డ్ స్టోరేజీ",
-   "k": "work",
+   "id": "o:n7113926760",
+   "en": "Community Health Centre",
+   "te": "పుంగనూరు సామాజిక ఆరోగ్య కేంద్రం",
+   "k": "health",
    "at": [
-    78.54725,
-    13.36307
+    78.55978,
+    13.36252
    ],
-   "by": "b4"
+   "by": "lead-b",
+   "checked_by": "t1"
   }
  ],
  "quarters": [
@@ -103,11 +105,12 @@
    "as_of": "1866",
    "kind": "reported",
    "page": 2,
-   "by": "b4"
+   "by": "b4",
+   "checked_by": "t1"
   },
   {
    "en": "Punganur became a municipality on 19 January 1985. It was raised to the second grade on 11 August 2023.",
-   "te": "పుంగనూరు 1985 జనవరి 19న మున్సిపాలిటీ అయింది. 2023 ఆగస్టు 11న రెండో గ్రేడ్‌కు పెరిగింది.",
+   "te": "పుంగనూరు 1985 జనవరి 19న మున్సిపాలిటీ అయింది. 2023 ఆగస్టు 11న రెండో గ్రేడ్ మున్సిపాలిటీగా మారింది.",
    "as_of": "2023-08-11",
    "kind": "reported",
    "page": 0,
@@ -135,8 +138,7 @@
    "bearing": 0,
    "pages": [
     1
-   ],
-   "checked_by": "c6"
+   ]
   },
   {
    "title": {
@@ -145,7 +147,7 @@
    },
    "text": {
     "en": "The bus stand lies west of Main Road. Follow the short Bus Stand Road from one to the other.",
-    "te": "మెయిన్ రోడ్డుకు పడమరన బస్టాండ్ ఉంది. ఒకదాని నుంచి మరొకదానికి వెళ్లే చిన్న బస్టాండ్ రోడ్డును చూడండి."
+    "te": "మెయిన్ రోడ్డుకు పడమరన బస్టాండ్ ఉంది. రెండింటినీ కలిపే చిన్న బస్టాండ్ రోడ్డును చూడండి."
    },
    "at": [
     78.56917,
@@ -157,8 +159,7 @@
    "pages": [
     "src:osm"
    ],
-   "spot": "o:n10833340764",
-   "checked_by": "c6"
+   "spot": "o:n10833340764"
   },
   {
    "title": {
@@ -200,8 +201,7 @@
    "bearing": -60,
    "pages": [
     "src:osm"
-   ],
-   "checked_by": "c6"
+   ]
   }
  ],
  "ride": {
@@ -276,8 +276,7 @@
     "en": "End of the ride",
     "te": "ఇక్కడితో ప్రయాణం ముగిసింది"
    }
-  ],
-  "checked_by": "c6"
+  ]
  },
  "pages": [
   {
@@ -305,5 +304,15 @@
    "opened": "2026-12-31"
   }
  ],
- "mistakes": []
+ "mistakes": [],
+ "read": {
+  "ride": {
+   "by": "b4",
+   "checked_by": "c6"
+  },
+  "tour": {
+   "by": "b4",
+   "checked_by": "c6"
+  }
+ }
 }

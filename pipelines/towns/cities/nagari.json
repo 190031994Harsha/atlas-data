@@ -68,7 +68,8 @@
     79.5819,
     13.3355
    ],
-   "by": "c7"
+   "by": "c7",
+   "checked_by": "t1"
   },
   {
    "id": "o:n5660132324",
@@ -264,8 +265,7 @@
     0,
     1,
     "src:osm"
-   ],
-   "checked_by": "c7"
+   ]
   },
   {
    "title": {
@@ -286,8 +286,7 @@
    "pages": [
     "src:osm"
    ],
-   "spot": "o:w1250353887",
-   "checked_by": "c7"
+   "spot": "o:w1250353887"
   },
   {
    "title": {
@@ -308,8 +307,7 @@
    "pages": [
     "src:osm"
    ],
-   "spot": "o:n2527952352",
-   "checked_by": "c7"
+   "spot": "o:n2527952352"
   },
   {
    "title": {
@@ -329,8 +327,7 @@
    "bearing": 0,
    "pages": [
     "src:osm"
-   ],
-   "checked_by": "c7"
+   ]
   },
   {
    "title": {
@@ -350,8 +347,7 @@
    "bearing": 30,
    "pages": [
     "src:osm"
-   ],
-   "checked_by": "c7"
+   ]
   }
  ],
  "ride": {
@@ -424,8 +420,7 @@
     "en": "Ekambarakuppam",
     "te": "ఏకాంబరకుప్పం"
    }
-  ],
-  "checked_by": "c7"
+  ]
  },
  "pages": [
   {
@@ -447,5 +442,15 @@
    "opened": "2026-12-31"
   }
  ],
- "mistakes": []
+ "mistakes": [],
+ "read": {
+  "tour": {
+   "by": "b7",
+   "checked_by": "c7"
+  },
+  "ride": {
+   "by": "b7",
+   "checked_by": "c7"
+  }
+ }
 }

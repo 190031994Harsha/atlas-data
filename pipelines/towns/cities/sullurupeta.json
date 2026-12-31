@@ -37,7 +37,7 @@
    "checked_by": "c8"
   },
   {
-   "id": "o:w627116239",
+   "id": "l:sullurupeta-chengalamma",
    "en": "Sri Chengalamma Temple",
    "te": "చెంగాళమ్మ గుడి",
    "te_page": 1,
@@ -193,7 +193,8 @@
    "as_of": "2026",
    "kind": "reported",
    "page": 3,
-   "by": "c8"
+   "by": "c8",
+   "checked_by": "t1"
   },
   {
    "en": "The next Flamingo Festival is planned for 9 and 10 January 2027. The district administration has begun to prepare it.",
@@ -201,7 +202,8 @@
    "as_of": "2026-12",
    "kind": "reported",
    "page": 4,
-   "by": "c8"
+   "by": "c8",
+   "checked_by": "t1"
   },
   {
    "en": "Suburban trains from Chennai run as far as Sullurupeta, across the state border.",
@@ -244,8 +246,7 @@
     0,
     "src:osm"
    ],
-   "spot": "o:w627116239",
-   "checked_by": "c8"
+   "spot": "l:sullurupeta-chengalamma"
   },
   {
    "title": {
@@ -266,8 +267,7 @@
    "pages": [
     2
    ],
-   "spot": "o:n5311732630",
-   "checked_by": "c8"
+   "spot": "o:n5311732630"
   },
   {
    "title": {
@@ -288,8 +288,7 @@
    "pages": [
     "src:osm"
    ],
-   "spot": "o:w627118123",
-   "checked_by": "c8"
+   "spot": "o:w627118123"
   },
   {
    "title": {
@@ -311,8 +310,7 @@
     3,
     "src:osm"
    ],
-   "spot": "o:w117609818",
-   "checked_by": "c8"
+   "spot": "o:w117609818"
   }
  ],
  "ride": {
@@ -399,8 +397,7 @@
     "en": "Road towards Pulicat Lake",
     "te": "పులికాట్ సరస్సు వైపు దారి"
    }
-  ],
-  "checked_by": "c8"
+  ]
  },
  "pages": [
   {
@@ -434,5 +431,15 @@
    "opened": "2026-12-31"
   }
  ],
- "mistakes": []
+ "mistakes": [],
+ "read": {
+  "tour": {
+   "by": "b8",
+   "checked_by": "c8"
+  },
+  "ride": {
+   "by": "b8",
+   "checked_by": "c8"
+  }
+ }
 }

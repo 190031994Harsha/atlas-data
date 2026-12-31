@@ -199,7 +199,8 @@
    "as_of": "2026",
    "kind": "reported",
    "page": 2,
-   "by": "c2"
+   "by": "c2",
+   "checked_by": "t1"
   },
   {
    "en": "Atmakur became the seat of a revenue division on 4 April 2022, when Nandyal district was formed. The division has 10 mandals.",
@@ -232,8 +233,7 @@
    "pages": [
     0,
     "src:osm"
-   ],
-   "checked_by": "c2"
+   ]
   },
   {
    "title": {
@@ -254,8 +254,7 @@
    "pages": [
     "src:osm"
    ],
-   "spot": "o:n10833452419",
-   "checked_by": "c2"
+   "spot": "o:n10833452419"
   },
   {
    "title": {
@@ -276,8 +275,7 @@
    "pages": [
     "src:osm"
    ],
-   "spot": "o:w1562570573",
-   "checked_by": "c2"
+   "spot": "o:w1562570573"
   },
   {
    "title": {
@@ -298,8 +296,7 @@
    "pages": [
     "src:osm"
    ],
-   "spot": "o:w356964996",
-   "checked_by": "c2"
+   "spot": "o:w356964996"
   },
   {
    "title": {
@@ -320,8 +317,7 @@
    "pages": [
     "src:osm"
    ],
-   "spot": "o:w1562570568",
-   "checked_by": "c2"
+   "spot": "o:w1562570568"
   }
  ],
  "ride": {
@@ -387,8 +383,7 @@
     "en": "Koneru, the temple tank",
     "te": "కోనేరు"
    }
-  ],
-  "checked_by": "c2"
+  ]
  },
  "pages": [
   {
@@ -410,5 +405,15 @@
    "opened": "2026-12-31"
   }
  ],
- "mistakes": []
+ "mistakes": [],
+ "read": {
+  "tour": {
+   "by": "b1",
+   "checked_by": "c2"
+  },
+  "ride": {
+   "by": "b1",
+   "checked_by": "c2"
+  }
+ }
 }

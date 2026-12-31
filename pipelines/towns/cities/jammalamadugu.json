@@ -1,7 +1,7 @@
 {
  "places": [
   {
-   "id": "o:n2062017044",
+   "id": "l:jammalamadugu-station",
    "en": "Jammalamadugu railway station",
    "te": "జమ్మలమడుగు రైల్వే స్టేషన్",
    "k": "rail",
@@ -11,7 +11,7 @@
    ],
    "about": {
     "en": "On the line from Nandyal to Yerraguntla, opened in 2016.",
-    "te": "2016లో ప్రారంభమైన నంద్యాల-ఎర్రగుంట్ల రైలు మార్గంలో ఉంది."
+    "te": "2016లో ప్రారంభమైన నంద్యాల-యర్రగుంట్ల రైలు మార్గంలో ఉంది."
    },
    "page": 0,
    "by": "b3",
@@ -70,6 +70,18 @@
    "page": 2,
    "by": "b3",
    "checked_by": "c3"
+  },
+  {
+   "id": "o:n7113913978",
+   "en": "Government Hospital",
+   "te": "జమ్మలమడుగు ప్రభుత్వ ఆసుపత్రి",
+   "k": "health",
+   "at": [
+    78.38321,
+    14.84614
+   ],
+   "by": "lead-b",
+   "checked_by": "t1"
   }
  ],
  "quarters": [
@@ -118,7 +130,7 @@
   },
   {
    "en": "The railway line from Nandyal to Yerraguntla, on which the town has its station, opened on 23 August 2016.",
-   "te": "ఊరి స్టేషన్ ఉన్న నంద్యాల-ఎర్రగుంట్ల రైలు మార్గం 2016 ఆగస్టు 23న ప్రారంభమైంది.",
+   "te": "ఊరి స్టేషన్ ఉన్న నంద్యాల-యర్రగుంట్ల రైలు మార్గం 2016 ఆగస్టు 23న ప్రారంభమైంది.",
    "as_of": "2016",
    "kind": "reported",
    "page": 0,
@@ -127,7 +139,7 @@
   },
   {
    "en": "The town's name is said to come from a pool overgrown with reeds.",
-   "te": "రెల్లు మొక్కలతో నిండిన మడుగు వల్లే ఈ ఊరికి ఆ పేరు వచ్చిందని చెబుతారు.",
+   "te": "జమ్ము (రెల్లు లాంటి గడ్డి) నిండిన మడుగు వల్లే ఈ ఊరికి ఆ పేరు వచ్చిందని చెబుతారు.",
    "as_of": "2026",
    "kind": "reported",
    "page": 4,
@@ -164,8 +176,7 @@
    "bearing": 0,
    "pages": [
     "src:osm"
-   ],
-   "checked_by": "c3"
+   ]
   },
   {
    "title": {
@@ -185,8 +196,7 @@
    "bearing": 20,
    "pages": [
     "src:osm"
-   ],
-   "checked_by": "c3"
+   ]
   },
   {
    "title": {
@@ -208,8 +218,7 @@
     1,
     "src:osm"
    ],
-   "spot": "o:n7810163396",
-   "checked_by": "c3"
+   "spot": "o:n7810163396"
   },
   {
    "title": {
@@ -218,7 +227,7 @@
    },
    "text": {
     "en": "The temple of Narapura Venkateswara was rebuilt in 1919. Its yearly festival lasts nine days, usually in May.",
-    "te": "నారాపుర వేంకటేశ్వరస్వామి ఆలయాన్ని 1919లో తిరిగి కట్టారు. ఏటా మే నెలలో తొమ్మిది రోజులు బ్రహ్మోత్సవాలు జరుగుతాయి."
+    "te": "నారాపుర వేంకటేశ్వరస్వామి ఆలయాన్ని 1919లో తిరిగి కట్టారు. ఏటా, సాధారణంగా మే నెలలో, తొమ్మిది రోజులు బ్రహ్మోత్సవాలు జరుగుతాయి."
    },
    "at": [
     78.3837,
@@ -231,8 +240,7 @@
     2,
     3
    ],
-   "spot": "c:jammalamadugu-narapura-temple",
-   "checked_by": "c3"
+   "spot": "c:jammalamadugu-narapura-temple"
   },
   {
    "title": {
@@ -254,8 +262,7 @@
     0,
     "src:osm"
    ],
-   "spot": "o:n2062017044",
-   "checked_by": "c3"
+   "spot": "l:jammalamadugu-station"
   }
  ],
  "ride": {
@@ -334,8 +341,7 @@
     "en": "Road to the north",
     "te": "ఉత్తరం వైపు రోడ్డు"
    }
-  ],
-  "checked_by": "c3"
+  ]
  },
  "pages": [
   {
@@ -369,5 +375,15 @@
    "opened": "2026-12-31"
   }
  ],
- "mistakes": []
+ "mistakes": [],
+ "read": {
+  "tour": {
+   "by": "b3",
+   "checked_by": "c3"
+  },
+  "ride": {
+   "by": "b3",
+   "checked_by": "c3"
+  }
+ }
 }

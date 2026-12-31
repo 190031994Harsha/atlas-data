@@ -32,7 +32,19 @@
     79.0525,
     14.7352
    ],
-   "by": "c3"
+   "by": "c3",
+   "checked_by": "t1"
+  },
+  {
+   "id": "ov:6ec96643-4980-4d76-bc74-8d0ebfd1e787",
+   "en": "Our Lady of Fatima Shrine",
+   "k": "worship",
+   "at": [
+    79.06389,
+    14.73977
+   ],
+   "by": "d1",
+   "checked_by": "t1"
   }
  ],
  "quarters": [
@@ -150,8 +162,7 @@
    "pages": [
     3,
     "src:osm"
-   ],
-   "checked_by": "c3"
+   ]
   },
   {
    "title": {
@@ -171,8 +182,7 @@
    "bearing": 0,
    "pages": [
     "src:osm"
-   ],
-   "checked_by": "c3"
+   ]
   },
   {
    "title": {
@@ -193,8 +203,7 @@
    "pages": [
     "src:osm"
    ],
-   "spot": "o:n10833342544",
-   "checked_by": "c3"
+   "spot": "o:n10833342544"
   },
   {
    "title": {
@@ -214,8 +223,7 @@
    "bearing": 10,
    "pages": [
     "src:osm"
-   ],
-   "checked_by": "c3"
+   ]
   }
  ],
  "ride": {
@@ -289,8 +297,7 @@
     "en": "NH-67 bypass",
     "te": "జాతీయ రహదారి 67 బైపాస్"
    }
-  ],
-  "checked_by": "c3"
+  ]
  },
  "pages": [
   {
@@ -318,5 +325,15 @@
    "opened": "2026-12-31"
   }
  ],
- "mistakes": []
+ "mistakes": [],
+ "read": {
+  "tour": {
+   "by": "b3",
+   "checked_by": "c3"
+  },
+  "ride": {
+   "by": "b3",
+   "checked_by": "c3"
+  }
+ }
 }

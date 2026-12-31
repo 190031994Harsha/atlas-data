@@ -25,14 +25,16 @@
    "checked_by": "c2"
   },
   {
-   "id": "o:w1240927910",
-   "en": "Bridge on the Ahobilam road",
-   "k": "road",
+   "id": "o:n7113913973",
+   "en": "Community Health Centre",
+   "te": "ఆళ్లగడ్డ సామాజిక ఆరోగ్య కేంద్రం",
+   "k": "health",
    "at": [
-    78.51876,
-    15.13573
+    78.51416,
+    15.1332
    ],
-   "by": "c2"
+   "by": "lead-b",
+   "checked_by": "t1"
   }
  ],
  "quarters": [
@@ -127,8 +129,7 @@
    "bearing": 0,
    "pages": [
     0
-   ],
-   "checked_by": "c2"
+   ]
   },
   {
    "title": {
@@ -150,8 +151,7 @@
     1,
     "src:osm"
    ],
-   "spot": "o:n10833452454",
-   "checked_by": "c2"
+   "spot": "o:n10833452454"
   },
   {
    "title": {
@@ -172,8 +172,7 @@
    "pages": [
     2,
     "src:osm"
-   ],
-   "checked_by": "c2"
+   ]
   },
   {
    "title": {
@@ -194,8 +193,7 @@
    "pages": [
     "src:osm"
    ],
-   "spot": "o:n11036875798",
-   "checked_by": "c2"
+   "spot": "o:n11036875798"
   }
  ],
  "ride": {
@@ -270,8 +268,7 @@
     "en": "Padakandla",
     "te": "పడకండ్ల"
    }
-  ],
-  "checked_by": "c2"
+  ]
  },
  "pages": [
   {
@@ -293,5 +290,15 @@
    "opened": "2026-12-31"
   }
  ],
- "mistakes": []
+ "mistakes": [],
+ "read": {
+  "tour": {
+   "by": "b1",
+   "checked_by": "c2"
+  },
+  "ride": {
+   "by": "b1",
+   "checked_by": "c2"
+  }
+ }
 }

@@ -38,7 +38,8 @@
     78.34958,
     12.76515
    ],
-   "by": "c7"
+   "by": "c7",
+   "checked_by": "t1"
   },
   {
    "id": "o:w1483677674",
@@ -52,7 +53,7 @@
    "checked_by": "c7"
   },
   {
-   "id": "o:w1483677778",
+   "id": "l:kuppam-palace",
    "en": "Kuppam Palace",
    "k": "sight",
    "at": [
@@ -155,7 +156,8 @@
     78.33861,
     12.7458
    ],
-   "by": "c7"
+   "by": "c7",
+   "checked_by": "t1"
   }
  ],
  "quarters": [
@@ -272,8 +274,7 @@
     0,
     "src:osm"
    ],
-   "spot": "o:n248543645",
-   "checked_by": "c7"
+   "spot": "o:n248543645"
   },
   {
    "title": {
@@ -281,7 +282,7 @@
     "te": "ఊరి నడిబొడ్డు"
    },
    "text": {
-    "en": "The bus stand and Kuppam Central Park are side by side, a little over 100 m apart. Which of the two lies further north?",
+    "en": "The bus stand and Kuppam Central Park are close together, a little over 100 m apart. Which of the two lies further north?",
     "te": "బస్టాండ్, కుప్పం సెంట్రల్ పార్క్ పక్కపక్కనే, 100 మీటర్లకు కాస్త ఎక్కువ దూరంలో ఉన్నాయి. రెండింటిలో ఉత్తరం వైపు ఉన్నది ఏది?"
    },
    "at": [
@@ -294,8 +295,7 @@
    "pages": [
     "src:osm"
    ],
-   "spot": "o:w1483677674",
-   "checked_by": "c7"
+   "spot": "o:w1483677674"
   },
   {
    "title": {
@@ -316,8 +316,7 @@
    "pages": [
     "src:osm"
    ],
-   "spot": "o:w1483677778",
-   "checked_by": "c7"
+   "spot": "l:kuppam-palace"
   },
   {
    "title": {
@@ -339,8 +338,7 @@
     0,
     "src:osm"
    ],
-   "spot": "o:w1031494604",
-   "checked_by": "c7"
+   "spot": "o:w1031494604"
   },
   {
    "title": {
@@ -349,7 +347,7 @@
    },
    "text": {
     "en": "Not far from the college is the Hindalco site. Compare its roofs with the houses of the villages around it.",
-    "te": "కళాశాలకు కొద్ది దూరంలో హిండాల్కో ఫ్యాక్టరీ స్థలం ఉంది. దాని కప్పులను చుట్టుపక్కల ఊళ్ల ఇళ్లతో పోల్చి చూడండి."
+    "te": "కళాశాలకు కొద్ది దూరంలో హిండాల్కో ఫ్యాక్టరీ స్థలం ఉంది. దాని పైకప్పులను చుట్టుపక్కల ఊళ్ల ఇళ్లతో పోల్చి చూడండి."
    },
    "at": [
     78.35647,
@@ -361,8 +359,7 @@
    "pages": [
     "src:osm"
    ],
-   "spot": "o:w1031494606",
-   "checked_by": "c7"
+   "spot": "o:w1031494606"
   }
  ],
  "ride": {
@@ -448,8 +445,7 @@
     "en": "Towards Gudipalli",
     "te": "గుడిపల్లి వైపు"
    }
-  ],
-  "checked_by": "c7"
+  ]
  },
  "pages": [
   {
@@ -471,5 +467,15 @@
    "opened": "2026-12-31"
   }
  ],
- "mistakes": []
+ "mistakes": [],
+ "read": {
+  "tour": {
+   "by": "b7",
+   "checked_by": "c7"
+  },
+  "ride": {
+   "by": "b7",
+   "checked_by": "c7"
+  }
+ }
 }

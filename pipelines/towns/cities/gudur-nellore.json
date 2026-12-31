@@ -1,7 +1,7 @@
 {
  "places": [
   {
-   "id": "o:w817723541",
+   "id": "l:gudur-station",
    "en": "Gudur Junction",
    "te": "గూడూరు జంక్షన్",
    "k": "rail",
@@ -316,7 +316,7 @@
     0,
     "src:osm"
    ],
-   "spot": "o:w817723541"
+   "spot": "l:gudur-station"
   },
   {
    "title": {
@@ -345,7 +345,7 @@
     "te": "నిమ్మ మార్కెట్"
    },
    "text": {
-    "en": "West of the railway lies the lemon market. Normally 40 to 50 vehicles of limes come to Gudur's yard, a magazine reported in 2022.",
+    "en": "West of the railway lies the lime market. Normally 40 to 50 vehicles of limes come to Gudur's yard, a magazine reported in 2022.",
     "te": "రైలు మార్గానికి పడమరన నిమ్మ మార్కెట్ ఉంది. మామూలుగా గూడూరు యార్డుకు 40 నుంచి 50 వాహనాల నిమ్మకాయలు వస్తాయని 2022లో ఒక పత్రిక రాసింది."
    },
    "at": [

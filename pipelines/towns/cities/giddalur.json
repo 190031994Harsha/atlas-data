@@ -91,6 +91,18 @@
    ],
    "by": "b5",
    "checked_by": "c5"
+  },
+  {
+   "id": "o:n7803337035",
+   "en": "Community Health Centre",
+   "te": "సామాజిక ఆరోగ్య కేంద్రం",
+   "k": "health",
+   "at": [
+    78.91921,
+    15.36957
+   ],
+   "by": "lead-b",
+   "checked_by": "t1"
   }
  ],
  "quarters": [
@@ -237,7 +249,7 @@
     "te": "ఒకే ఊరు, మూడు జిల్లాలు"
    },
    "text": {
-    "en": "How many districts can one town know? Kurnool until 1969, Prakasam from 1970, and now Markapuram.",
+    "en": "How many districts has one town belonged to? Kurnool until 1969, Prakasam from 1970, and now Markapuram.",
     "te": "ఒక ఊరు ఎన్ని జిల్లాలు మారింది? 1969 వరకు కర్నూలు, 1970 నుంచి ప్రకాశం, ఇప్పుడు మార్కాపురం."
    },
    "at": [
@@ -282,7 +294,7 @@
      15.3756
     ],
     "en": "Highway NH544D",
-    "te": "ఎన్‌హెచ్544డి హైవే"
+    "te": "ఎన్‌హెచ్544డీ హైవే"
    },
    {
     "at": [

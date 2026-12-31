@@ -57,6 +57,29 @@
    ],
    "by": "b6",
    "checked_by": "c1"
+  },
+  {
+   "id": "o:n7113926778",
+   "en": "Community Health Centre",
+   "te": "కళ్యాణదుర్గం సామాజిక ఆరోగ్య కేంద్రం",
+   "k": "health",
+   "at": [
+    77.11129,
+    14.55541
+   ],
+   "by": "lead-b",
+   "checked_by": "t1"
+  },
+  {
+   "id": "ov:bfb8f8a0-fd0d-44bb-8cba-cf3c1a7623d4",
+   "en": "Shirdi Sai Baba Temple",
+   "k": "worship",
+   "at": [
+    77.11543,
+    14.55679
+   ],
+   "by": "d1",
+   "checked_by": "t1"
   }
  ],
  "quarters": [],

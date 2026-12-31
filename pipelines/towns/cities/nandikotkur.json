@@ -9,7 +9,8 @@
     78.261,
     15.85588
    ],
-   "by": "b2"
+   "by": "b2",
+   "checked_by": "c4"
   },
   {
    "id": "o:n14220026453",
@@ -19,7 +20,8 @@
     78.26144,
     15.85392
    ],
-   "by": "b2"
+   "by": "b2",
+   "checked_by": "c4"
   },
   {
    "id": "o:n14220026452",
@@ -29,7 +31,8 @@
     78.26157,
     15.85392
    ],
-   "by": "b2"
+   "by": "b2",
+   "checked_by": "c4"
   },
   {
    "id": "o:n14220026451",
@@ -39,7 +42,20 @@
     78.26801,
     15.85932
    ],
-   "by": "b2"
+   "by": "b2",
+   "checked_by": "c4"
+  },
+  {
+   "id": "o:n7812993700",
+   "en": "Community Health Centre",
+   "te": "సామాజిక ఆరోగ్య కేంద్రం",
+   "k": "health",
+   "at": [
+    78.25957,
+    15.84476
+   ],
+   "by": "lead-b",
+   "checked_by": "t1"
   }
  ],
  "quarters": [
@@ -50,7 +66,8 @@
     78.26258,
     15.86374
    ],
-   "by": "b2"
+   "by": "b2",
+   "checked_by": "c4"
   },
   {
    "id": "o:n14220026446",
@@ -59,7 +76,8 @@
     78.26172,
     15.85892
    ],
-   "by": "b2"
+   "by": "b2",
+   "checked_by": "c4"
   },
   {
    "id": "o:n14220026450",
@@ -68,7 +86,8 @@
     78.27644,
     15.86388
    ],
-   "by": "b2"
+   "by": "b2",
+   "checked_by": "c4"
   },
   {
    "id": "o:n14220026448",
@@ -77,7 +96,8 @@
     78.26637,
     15.84995
    ],
-   "by": "b2"
+   "by": "b2",
+   "checked_by": "c4"
   },
   {
    "id": "o:n14220026449",
@@ -87,7 +107,8 @@
     78.2668,
     15.85377
    ],
-   "by": "b2"
+   "by": "b2",
+   "checked_by": "c4"
   }
  ],
  "tall": [],
@@ -98,7 +119,8 @@
    "as_of": "2026",
    "kind": "reported",
    "page": 1,
-   "by": "b2"
+   "by": "b2",
+   "checked_by": "c4"
   },
   {
    "en": "The town lies 27 km from Kurnool. The road from Kurnool to Srisailam passes through it.",
@@ -106,7 +128,8 @@
    "as_of": "2026",
    "kind": "reported",
    "page": 0,
-   "by": "b2"
+   "by": "b2",
+   "checked_by": "c4"
   },
   {
    "en": "The widened Handri-Neeva canal starts at the Malyala pumping station in Nandikotkur mandal. Water was released into it on 17 July 2025.",
@@ -114,7 +137,8 @@
    "as_of": "2025-07-17",
    "kind": "reported",
    "page": 2,
-   "by": "b2"
+   "by": "b2",
+   "checked_by": "c4"
   }
  ],
  "projects": [],
@@ -147,7 +171,7 @@
    },
    "text": {
     "en": "The bus stand lies at the western end of the main street. Follow the street east from here: how far does the town go?",
-    "te": "ప్రధాన వీధికి పడమటి చివర బస్టాండ్ ఉంది. ఇక్కడి నుంచి తూర్పుకు వీధి వెంట చూడండి: ఊరు ఎంత దూరం ఉంది?"
+    "te": "ప్రధాన వీధికి పడమటి చివర బస్టాండ్ ఉంది. ఇక్కడి నుంచి తూర్పుకు వీధి వెంట చూడండి: ఊరు ఎంత దూరం వరకు ఉంది?"
    },
    "at": [
     78.261,
@@ -293,5 +317,15 @@
    "opened": "2026-12-31"
   }
  ],
- "mistakes": []
+ "mistakes": [],
+ "read": {
+  "tour": {
+   "by": "b2",
+   "checked_by": "c4"
+  },
+  "ride": {
+   "by": "b2",
+   "checked_by": "c4"
+  }
+ }
 }

@@ -1,7 +1,7 @@
 {
  "places": [
   {
-   "id": "o:r5781107",
+   "id": "l:kadiri-narasimha",
    "en": "Sri Kadiri Lakshmi Narasimha Swamy Temple",
    "te": "కదిరి లక్ష్మీ నరసింహ స్వామి ఆలయం",
    "k": "worship",
@@ -9,7 +9,8 @@
     78.15528,
     14.10959
    ],
-   "by": "c5"
+   "by": "c5",
+   "checked_by": "t1"
   },
   {
    "id": "o:r5503206",
@@ -293,12 +294,11 @@
    "zoom": 16.5,
    "pitch": 55,
    "bearing": 0,
-   "spot": "o:r5781107",
+   "spot": "l:kadiri-narasimha",
    "pages": [
     1,
     "src:osm"
-   ],
-   "checked_by": "c5"
+   ]
   },
   {
    "title": {
@@ -319,8 +319,7 @@
    "spot": "o:r5503206",
    "pages": [
     "src:osm"
-   ],
-   "checked_by": "c5"
+   ]
   },
   {
    "title": {
@@ -342,8 +341,7 @@
    "pages": [
     2,
     "src:osm"
-   ],
-   "checked_by": "c5"
+   ]
   },
   {
    "title": {
@@ -363,8 +361,7 @@
    "bearing": 0,
    "pages": [
     "src:osm"
-   ],
-   "checked_by": "c5"
+   ]
   }
  ],
  "ride": {
@@ -445,8 +442,7 @@
     "en": "Narasimha temple",
     "te": "నరసింహ స్వామి ఆలయం"
    }
-  ],
-  "checked_by": "c5"
+  ]
  },
  "pages": [
   {
@@ -468,5 +464,15 @@
    "opened": "2026-12-31"
   }
  ],
- "mistakes": []
+ "mistakes": [],
+ "read": {
+  "tour": {
+   "by": "b5",
+   "checked_by": "c5"
+  },
+  "ride": {
+   "by": "b5",
+   "checked_by": "c5"
+  }
+ }
 }

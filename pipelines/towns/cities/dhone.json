@@ -1,7 +1,7 @@
 {
  "places": [
   {
-   "id": "o:n603465469",
+   "id": "l:dhone-junction",
    "en": "Dhone Junction",
    "te": "డోన్ జంక్షన్",
    "k": "rail",
@@ -9,7 +9,8 @@
     77.86807,
     15.39533
    ],
-   "by": "b2"
+   "by": "b2",
+   "checked_by": "c4"
   },
   {
    "id": "o:n10833449004",
@@ -20,7 +21,8 @@
     77.87593,
     15.40369
    ],
-   "by": "b2"
+   "by": "b2",
+   "checked_by": "c4"
   },
   {
    "id": "o:n7813417210",
@@ -31,7 +33,8 @@
     77.8734,
     15.39324
    ],
-   "by": "b2"
+   "by": "b2",
+   "checked_by": "c4"
   },
   {
    "id": "o:w1254895995",
@@ -42,7 +45,8 @@
     77.88916,
     15.42063
    ],
-   "by": "b2"
+   "by": "b2",
+   "checked_by": "c4"
   },
   {
    "id": "o:w1254895993",
@@ -52,17 +56,8 @@
     77.8859,
     15.41659
    ],
-   "by": "b2"
-  },
-  {
-   "id": "o:n11665393825",
-   "en": "AP Model School indoor stadium",
-   "k": "stadium",
-   "at": [
-    77.88783,
-    15.41993
-   ],
-   "by": "b2"
+   "by": "b2",
+   "checked_by": "c4"
   }
  ],
  "quarters": [
@@ -75,7 +70,8 @@
     77.86739,
     15.39232
    ],
-   "by": "b2"
+   "by": "b2",
+   "checked_by": "c4"
   }
  ],
  "tall": [],
@@ -86,15 +82,17 @@
    "as_of": "2026",
    "kind": "reported",
    "page": 0,
-   "by": "b2"
+   "by": "b2",
+   "checked_by": "c4"
   },
   {
    "en": "The British laid the railway through Dhone in 1870. Today the Guntur–Guntakal and Kacheguda–Guntakal routes pass through its junction.",
    "te": "డోన్ మీదుగా వెళ్లే రైలు మార్గాన్ని బ్రిటిష్ వారు 1870లో నిర్మించారు. గుంటూరు–గుంతకల్లు, కాచిగూడ–గుంతకల్లు మార్గాలు ఈ జంక్షన్ మీదుగా వెళ్తాయి.",
-   "as_of": "1870",
+   "as_of": "2026",
    "kind": "reported",
    "page": 1,
-   "by": "b2"
+   "by": "b2",
+   "checked_by": "c4"
   },
   {
    "en": "There are limestone and granite quarries around the town. Works that use the stone, and cement, give many people their living.",
@@ -102,7 +100,8 @@
    "as_of": "2026",
    "kind": "reported",
    "page": 1,
-   "by": "b2"
+   "by": "b2",
+   "checked_by": "c4"
   },
   {
    "en": "Dhone became a municipality in 2005.",
@@ -110,7 +109,8 @@
    "as_of": "2005",
    "kind": "reported",
    "page": 0,
-   "by": "b2"
+   "by": "b2",
+   "checked_by": "c4"
   }
  ],
  "projects": [],
@@ -121,8 +121,8 @@
     "te": "రైలు మార్గం, హైవే"
    },
    "text": {
-    "en": "The railway runs through the town, and NH44 between Hyderabad and Bengaluru bends around its north side. Can you find both?",
-    "te": "రైలు మార్గం ఊరి మధ్య నుంచి, హైదరాబాద్–బెంగళూరు ఎన్‌హెచ్44 ఉత్తరం వైపు నుంచి వెళ్తాయి. రెండూ కనిపించాయా?"
+    "en": "The railway runs through the town, and NH44 between Hyderabad and Bengaluru bends around its north-west side. Can you find both?",
+    "te": "రైలు మార్గం ఊరి మధ్య నుంచి, హైదరాబాద్–బెంగళూరు ఎన్‌హెచ్44 వాయవ్యం వైపు నుంచి వెళ్తాయి. రెండూ కనిపించాయా?"
    },
    "at": [
     77.8715,
@@ -155,7 +155,7 @@
    "pages": [
     1
    ],
-   "spot": "o:n603465469"
+   "spot": "l:dhone-junction"
   },
   {
    "title": {
@@ -305,5 +305,15 @@
    "opened": "2026-12-31"
   }
  ],
- "mistakes": []
+ "mistakes": [],
+ "read": {
+  "tour": {
+   "by": "b2",
+   "checked_by": "c4"
+  },
+  "ride": {
+   "by": "b2",
+   "checked_by": "c4"
+  }
+ }
 }

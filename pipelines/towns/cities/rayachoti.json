@@ -59,18 +59,6 @@
    ],
    "by": "b4",
    "checked_by": "c6"
-  },
-  {
-   "id": "o:w165066845",
-   "en": "Mandavi River",
-   "k": "water",
-   "at": [
-    78.73127,
-    14.03545
-   ],
-   "by": "c6",
-   "te": "మాండవ్య నది",
-   "te_page": 2
   }
  ],
  "quarters": [
@@ -209,8 +197,7 @@
    "pages": [
     "src:osm"
    ],
-   "spot": "o:n2562484862",
-   "checked_by": "c6"
+   "spot": "o:n2562484862"
   },
   {
    "title": {
@@ -230,8 +217,7 @@
    "bearing": 0,
    "pages": [
     "src:osm"
-   ],
-   "checked_by": "c6"
+   ]
   },
   {
    "title": {
@@ -253,8 +239,7 @@
     "src:osm",
     0,
     2
-   ],
-   "checked_by": "c6"
+   ]
   },
   {
    "title": {
@@ -277,8 +262,7 @@
     0,
     3
    ],
-   "spot": "o:w1462395773",
-   "checked_by": "c6"
+   "spot": "o:w1462395773"
   }
  ],
  "ride": {
@@ -345,8 +329,7 @@
     "en": "Beyond the bridge the ride ends.",
     "te": "వంతెన దాటాక ప్రయాణం ముగుస్తుంది."
    }
-  ],
-  "checked_by": "c6"
+  ]
  },
  "pages": [
   {
@@ -374,5 +357,15 @@
    "opened": "2026-12-31"
   }
  ],
- "mistakes": []
+ "mistakes": [],
+ "read": {
+  "tour": {
+   "by": "b4",
+   "checked_by": "c6"
+  },
+  "ride": {
+   "by": "b4",
+   "checked_by": "c6"
+  }
+ }
 }
