@@ -1,0 +1,35 @@
+[
+ {
+  "n": 0,
+  "url": "https://kurnool.ap.gov.in/health/",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 1,
+  "url": "https://kurnool.ap.gov.in/hospitals/",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 2,
+  "url": "https://tirupati.ap.gov.in/health/",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 3,
+  "url": "https://en.wikipedia.org/wiki/Adoni",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 288758,
+  "text": 29982
+ },
+ {
+  "n": 4,
+  "url": "https://nandyal.ap.gov.in/health/",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 5,
+  "url": "https://vizianagaram.ap.gov.in/health/",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ }
+]
