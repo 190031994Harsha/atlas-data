@@ -12,7 +12,7 @@ Entries: pipelines/projects/data/lines/*.json, {slug: entry}. An entry:
              out       nothing is drawn, `reason` says why
     net      road | rail | water            refs    ["NH544G"]   road numbers      names  ["HNSS Main Canal"]  part of the name of the way
     legs     [[stop, stop, ...], ...]       a leg runs through its stops in this order; stop = {"at": [lon, lat], "en": "Muddanur", "osm": "node/1"}
-    all      true: every way with this name (canal systems); `box` [w, s, e, n] limits it
+    all      true: every way with one of these `names` in its name, or named exactly as one of `refs`; `box` [w, s, e, n] limits it
     plan     {"file", "feature", "parts"}: the course as an authority published it, already in out/ (then no net, no legs)
     cut      [from_km, to_km]               only this part of the leg, counted from its first stop, scaled to `chain_km` (length of the leg in the paper)
     length_km, length_from                  length in the paper and where it stands; checked, more than 15 % apart stops the build unless `why_length` explains it
@@ -153,11 +153,11 @@ class Net:
                 if cost[h] > 1.31 * length(part) + 1: off_way += length(part)
         return line, 1 - off_way / max(length(line), 1), off
 
-    def named(self, sort, names, box=None):
-        names, out = [n.lower() for n in names], []
+    def named(self, sort, names, box=None, refs=None):
+        names, refs, out = [n.lower() for n in names or []], {norm(x) for x in refs or []}, []
         for _, s, t, p in self.raw["ways"]:
             said = " ".join(t.get(k, "") for k in ("name", "name:en", "alt_name", "official_name")).lower()
-            if s == sort and any(n in said for n in names) and (not box or box[0] * 1e6 < p[0][0] < box[2] * 1e6 and box[1] * 1e6 < p[0][1] < box[3] * 1e6): out.append(p)
+            if s == sort and (any(n in said for n in names) or norm(t.get("name", "")) in refs) and (not box or box[0] * 1e6 < p[0][0] < box[2] * 1e6 and box[1] * 1e6 < p[0][1] < box[3] * 1e6): out.append(p)
         return out
 
 
@@ -183,7 +183,7 @@ def course(net: Net, e: dict) -> dict:
         lines = [[(round(x * 1e6), round(y * 1e6)) for x, y in got[i]] for i in e["plan"].get("parts", range(len(got)))]
         return {"lines": lines, "km": sum(map(length, lines)) / 1000, "share": 1.0, "off": []}
     lines, shares, offs = [], [], []
-    if e.get("all"): lines = net.named(e["net"], e["names"], e.get("box")); shares = [1.0]
+    if e.get("all"): lines = net.named(e["net"], e.get("names"), e.get("box"), e.get("refs")); shares = [1.0]
     for leg in e.get("legs", []):
         line, share, off = net.route(e["net"], [s["at"] for s in leg], e.get("refs"), e.get("names"), e.get("reach_m", 4000))
         if e.get("cut"):
