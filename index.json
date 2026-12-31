@@ -1,0 +1,46 @@
+[
+ {
+  "n": 0,
+  "url": "https://powerpeakdigest.com/eac-tor-2800mw-pumped-storage-projects-assam-ap/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 208628,
+  "text": 10931
+ },
+ {
+  "n": 1,
+  "url": "https://powerpeakdigest.com/?p=66978",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 208628,
+  "text": 10931
+ },
+ {
+  "n": 2,
+  "url": "https://powerpeakdigest.com/eac-clears-balimela-assam-psp-01-and-rajupalem-pumped-storage-projects/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 207473,
+  "text": 12363
+ },
+ {
+  "n": 3,
+  "url": "https://parivesh.nic.in/utildoc/136757334_1758545395687.pdf",
+  "error": "URLError: <urlopen error [Errno 111] Connection refused>"
+ },
+ {
+  "n": 4,
+  "url": "https://parivesh.nic.in/utildoc/136082698_1757588883868.pdf",
+  "error": "URLError: <urlopen error [Errno 111] Connection refused>"
+ },
+ {
+  "n": 5,
+  "url": "https://parivesh.nic.in/utildoc/1228700138_1779444670670.pdf",
+  "error": "URLError: <urlopen error [Errno 111] Connection refused>"
+ },
+ {
+  "n": 6,
+  "url": "https://parivesh.nic.in/utildoc/124785663_1744531423897.pdf",
+  "error": "URLError: <urlopen error [Errno 111] Connection refused>"
+ }
+]
