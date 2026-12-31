@@ -1,0 +1,90 @@
+[
+ {
+  "n": 0,
+  "url": "https://en.wikipedia.org/wiki/Gurram_Jashuva",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 166886,
+  "text": 15990
+ },
+ {
+  "n": 1,
+  "url": "https://en.wikipedia.org/wiki/List_of_urban_local_bodies_in_Andhra_Pradesh",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 205801,
+  "text": 20114
+ },
+ {
+  "n": 2,
+  "url": "https://en.wikipedia.org/wiki/List_of_Monuments_of_National_Importance_in_Andhra_Pradesh",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 661350,
+  "text": 38132
+ },
+ {
+  "n": 3,
+  "url": "https://en.wikipedia.org/wiki/Tiruvuru",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 162230,
+  "text": 13770
+ },
+ {
+  "n": 4,
+  "url": "https://en.wikipedia.org/wiki/Mango_Research_Station",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 98369,
+  "text": 4480
+ },
+ {
+  "n": 5,
+  "url": "https://en.wikipedia.org/wiki/Talupulamma_Temple,_Lova",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 162805,
+  "text": 9359
+ },
+ {
+  "n": 6,
+  "url": "https://sripada-srivallabha.org/te/web/places/the_mahasamsthanam",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 19208,
+  "text": 2467
+ },
+ {
+  "n": 7,
+  "url": "https://www.thehansindia.com/amp/andhra-pradesh/nabard-sanctions-rs1931-crore-loan-to-apwrdc-to-complete-chintalapudi-lift-irrigation-project-606192",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 53752,
+  "text": 2305
+ },
+ {
+  "n": 8,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/nsp-committee-urges-early-completion-of-chintalapudi-lift-scheme-1968418",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 370395,
+  "text": 4495
+ },
+ {
+  "n": 9,
+  "url": "https://en.wikipedia.org/wiki/Maddi_Anjaneya_Temple",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 108735,
+  "text": 8743
+ },
+ {
+  "n": 10,
+  "url": "https://en.wikisource.org/wiki/Page:The_Aristocracy_of_Southern_India.djvu/226",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 54025,
+  "text": 3335
+ }
+]
