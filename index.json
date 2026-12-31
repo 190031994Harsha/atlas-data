@@ -1,0 +1,76 @@
+[
+ {
+  "n": 0,
+  "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/189/AU1537_WxYLm1.pdf?source=lsapps",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 869455,
+  "text": 62771
+ },
+ {
+  "n": 1,
+  "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AS45_mfFCQ3.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 278486,
+  "text": 17182
+ },
+ {
+  "n": 2,
+  "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2069_tmZ7X4.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 256861,
+  "text": 10656
+ },
+ {
+  "n": 3,
+  "url": "https://d1iqs11s118g8j.cloudfront.net/uploads/index-docs/AP_Socio_Economic_Survey_2024_25.pdf",
+  "error": "http 403"
+ },
+ {
+  "n": 4,
+  "url": "https://ddnews.gov.in/en/cabinet-approves-five-railway-multitracking-projects-worth-rs-10021-crore-across-four-states/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 56591,
+  "text": 5014
+ },
+ {
+  "n": 5,
+  "url": "https://ddindia.co.in/2026/12/cabinet-approves-six-laning-of-hyderabad-vijayawada-highway-at-rs-10287-crore/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 65513,
+  "text": 5160
+ },
+ {
+  "n": 6,
+  "url": "https://www.siasat.com/andhra-floods-affect-10-lakh-people-damaged-crops-over-5-lakh-acres-3092807/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 175233,
+  "text": 8536
+ },
+ {
+  "n": 7,
+  "url": "https://news.cognizant.com/2025-12-12-Cognizant-breaks-ground-on-8000-seater-campus-in-Visakhapatnam",
+  "error": "http 403"
+ },
+ {
+  "n": 8,
+  "url": "https://www.thehansindia.com/news/cities/vijayawada/74-railway-stations-in-ap-selected-for-development-1155029",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 913715,
+  "text": 5865
+ },
+ {
+  "n": 9,
+  "url": "https://www.uniindia.com/south-india/aviation-ap-airport/290533",
+  "status": 200,
+  "type": "text/html;charset=UTF-8",
+  "bytes": 149619,
+  "text": 3417
+ }
+]
