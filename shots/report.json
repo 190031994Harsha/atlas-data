@@ -1,0 +1,121 @@
+[
+ {
+  "name": "01-globe-day",
+  "ready": true,
+  "readyMs": 5329,
+  "megabytes": 4.75,
+  "kilobytes": {
+   "localhost:4173": 4012,
+   "gibs.earthdata.nasa.gov": 737
+  },
+  "errors": [
+   "module did not start base Error: no answer within 3 s\n    at http://localhost:4173/assets/index-kKx9subo.js:976:32348",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "c11",
+  "ready": true,
+  "readyMs": 11401,
+  "megabytes": 6.64,
+  "kilobytes": {
+   "localhost:4173": 5432,
+   "gibs.earthdata.nasa.gov": 29,
+   "tiles.maps.eox.at": 327,
+   "tiles.mapterhorn.com": 848
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "05-india-night-phone",
+  "ready": true,
+  "readyMs": 7323,
+  "megabytes": 4.75,
+  "kilobytes": {
+   "localhost:4173": 4067,
+   "gibs.earthdata.nasa.gov": 679
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "c13",
+  "ready": true,
+  "readyMs": 9027,
+  "megabytes": 6.71,
+  "kilobytes": {
+   "localhost:4173": 5449,
+   "gibs.earthdata.nasa.gov": 14,
+   "tiles.maps.eox.at": 290,
+   "thumb.wikimedia.org": 110,
+   "tiles.mapterhorn.com": 844
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "09-state-dusk",
+  "ready": true,
+  "readyMs": 6576,
+  "megabytes": 9.71,
+  "kilobytes": {
+   "localhost:4173": 6537,
+   "gibs.earthdata.nasa.gov": 3172,
+   "tiles.mapterhorn.com": 0
+  },
+  "errors": [
+   "module did not start space Error: no answer within 10 s\n    at http://localhost:4173/assets/index-kKx9subo.js:976:32348",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "Failed to load resource: the server responded with a status of 404 ()"
+  ]
+ },
+ {
+  "name": "c22",
+  "ready": true,
+  "readyMs": 5607,
+  "megabytes": 7.29,
+  "kilobytes": {
+   "localhost:4173": 5843,
+   "gibs.earthdata.nasa.gov": 332,
+   "tiles.maps.eox.at": 341,
+   "tiles.mapterhorn.com": 770
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "22-delta-9.6-dusk",
+  "ready": true,
+  "readyMs": 8137,
+  "megabytes": 7.95,
+  "kilobytes": {
+   "localhost:4173": 6314,
+   "gibs.earthdata.nasa.gov": 384,
+   "tiles.maps.eox.at": 463,
+   "tiles.mapterhorn.com": 786
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "c7",
+  "ready": true,
+  "readyMs": 5717,
+  "megabytes": 8.77,
+  "kilobytes": {
+   "localhost:4173": 6384,
+   "gibs.earthdata.nasa.gov": 1957,
+   "tiles.maps.eox.at": 329,
+   "tiles.mapterhorn.com": 99
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ }
+]
