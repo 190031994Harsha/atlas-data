@@ -1,0 +1,83 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.inkl.com/news/tirupati-chittoor-still-reeling-under-flood-impact",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 66674,
+  "text": 8182
+ },
+ {
+  "n": 1,
+  "url": "https://www.inkl.com/news/one-dead-three-washed-away-in-chittoor",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 66820,
+  "text": 8170
+ },
+ {
+  "n": 2,
+  "url": "https://www.inkl.com/news/chittoor-water-bodies-need-170-crore-for-repairs",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 67003,
+  "text": 8248
+ },
+ {
+  "n": 3,
+  "url": "https://en.wikipedia.org/wiki/P._V._K._N._Government_College",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 335572,
+  "text": 32149
+ },
+ {
+  "n": 4,
+  "url": "https://apollouniversity.edu.in/about-us/",
+  "error": "http 404"
+ },
+ {
+  "n": 5,
+  "url": "https://en.wikipedia.org/wiki/The_Apollo_University",
+  "error": "http 404"
+ },
+ {
+  "n": 6,
+  "url": "https://web.archive.org/web/2025/https://chittoor.ap.gov.in/history",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 128134,
+  "text": 5164
+ },
+ {
+  "n": 7,
+  "url": "https://deccanherald.com/india/andhra-pradesh-cm-lays-foundation-for-chittoor-dairy-revival-amul-to-invest-rs-385-cr-1233907.html",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 1339248,
+  "text": 4754
+ },
+ {
+  "n": 8,
+  "url": "https://web.archive.org/web/2024/https://chittoor.cdma.ap.gov.in/en/about-municipal-corporation",
+  "error": "http 404"
+ },
+ {
+  "n": 9,
+  "url": "https://web.archive.org/web/2024/https://cdma.ap.gov.in/en/node/626",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 70269,
+  "text": 5716
+ },
+ {
+  "n": 10,
+  "url": "https://en.wikipedia.org/wiki/Ponnaiyar_River_(Palar)",
+  "error": "http 404"
+ },
+ {
+  "n": 11,
+  "url": "https://en.wikipedia.org/wiki/Ponnai_River",
+  "error": "http 404"
+ }
+]
