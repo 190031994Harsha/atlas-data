@@ -1,0 +1,18 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.gdacs.org/gdacsapi/api/events/geteventlist/SEARCH?eventlist=TC&fromdate=2025-10-20&todate=2025-11-05&alertlevel=red;orange;green",
+  "status": 200,
+  "type": "application/json; charset=utf-8",
+  "bytes": 10798,
+  "text": 0
+ },
+ {
+  "n": 1,
+  "url": "https://www.gdacs.org/gdacsapi/api/events/geteventlist/SEARCH?eventlist=TC&fromdate=2026-04-01&todate=2026-12-30&alertlevel=red;orange;green",
+  "status": 200,
+  "type": "application/json; charset=utf-8",
+  "bytes": 112916,
+  "text": 0
+ }
+]
