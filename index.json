@@ -1,0 +1,95 @@
+[
+ {
+  "n": 0,
+  "url": "https://en.wikipedia.org/wiki/Kakinada",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 646659,
+  "text": 69626
+ },
+ {
+  "n": 1,
+  "url": "https://jntucek.ac.in/history",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 39290,
+  "text": 6314
+ },
+ {
+  "n": 2,
+  "url": "https://kakinada.ap.gov.in/about-district/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 142413,
+  "text": 12040
+ },
+ {
+  "n": 3,
+  "url": "https://kakinada.ap.gov.in/tourist-places/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 146665,
+  "text": 10855
+ },
+ {
+  "n": 4,
+  "url": "https://en.wikipedia.org/wiki/Rangaraya_Medical_College",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 135396,
+  "text": 14818
+ },
+ {
+  "n": 5,
+  "url": "https://smartnet.niua.org/sites/default/files/webform/ANNEXURE-2%20(EX%20SYSTEM).pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 612840,
+  "text": 54342
+ },
+ {
+  "n": 6,
+  "url": "https://en.wikipedia.org/wiki/Subbayya_Gari_Hotel",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 109280,
+  "text": 8798
+ },
+ {
+  "n": 7,
+  "url": "https://lighthouse.nic.in/vishakhapatnam/vakalapudi-lighthouse",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 45295,
+  "text": 3544
+ },
+ {
+  "n": 8,
+  "url": "https://en.wikipedia.org/wiki/Vakalapudi_Lighthouse",
+  "error": "http 404"
+ },
+ {
+  "n": 9,
+  "url": "https://en.wikipedia.org/wiki/Kadapa_Airport",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 266350,
+  "text": 23584
+ },
+ {
+  "n": 10,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/kadapa-airport-set-for-infrastructure-upgrade-to-receive-bigger-aircraft-1964279",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 371069,
+  "text": 4790
+ },
+ {
+  "n": 11,
+  "url": "https://www.thehansindia.com/andhra-pradesh/cm-ys-jagan-mohan-reddy-inaugurates-srinivasa-setu-flyover-823845",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 905858,
+  "text": 5021
+ }
+]
