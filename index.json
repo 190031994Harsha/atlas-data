@@ -1,0 +1,95 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.thehansindia.com/news/cities/visakhapatnam/scor-gm-inspects-wagon-workshop-at-vadlapudi-1144144",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 910092,
+  "text": 5257
+ },
+ {
+  "n": 1,
+  "url": "https://www.etvbharat.com/en/bharat/south-coast-railway-zone-a-reality-centre-issues-gazette-operations-from-june-1-enn26050503800",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 195286,
+  "text": 4281
+ },
+ {
+  "n": 2,
+  "url": "https://www.itln.in/aviation/alluri-sitarama-raju-international-airport-begins-commercial-operations-1360358",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 217698,
+  "text": 3661
+ },
+ {
+  "n": 3,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/commercial-flight-operations-begin-at-bhogapuram-airport-naidu-congratulates-people-1979815",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 374970,
+  "text": 6065
+ },
+ {
+  "n": 4,
+  "url": "https://theprint.in/india/andhra-crda-clears-key-amaravati-projects-lt-bags-quantum-facility-contract/3005777/",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 1853,
+  "text": 84
+ },
+ {
+  "n": 5,
+  "url": "https://www.thehansindia.com/news/cities/amaravati/rs-30491-cr-amaravati-orr-takes-shape-1126336",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 916994,
+  "text": 8282
+ },
+ {
+  "n": 6,
+  "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P508203",
+  "status": 200,
+  "type": "text/html;charset=utf-8",
+  "bytes": 31583,
+  "text": 149
+ },
+ {
+  "n": 7,
+  "url": "https://projects.worldbank.org/en/projects-operations/document-detail/P508203",
+  "status": 200,
+  "type": "text/html;charset=utf-8",
+  "bytes": 22481,
+  "text": 46
+ },
+ {
+  "n": 8,
+  "url": "https://www.adb.org/projects/58358-001/main",
+  "error": "http 403"
+ },
+ {
+  "n": 9,
+  "url": "https://crda.ap.gov.in/apcrdav2/views/NotificationsView.aspx",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 44975,
+  "text": 5240
+ },
+ {
+  "n": 10,
+  "url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/cabinet-approves-rs-75979-crore-for-amaravati-sangamam-at-sakhamuru-1984671",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 81587,
+  "text": 5888
+ },
+ {
+  "n": 11,
+  "url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/cm-naidu-clears-1437-crore-infrastructure-push-for-amaravati-villages-1982803",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 78314,
+  "text": 4581
+ }
+]
