@@ -1,0 +1,89 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/mega-5000mw-solar-power-project-proposed-in-puttaparthi-constituency-1936139",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 369271,
+  "text": 4190
+ },
+ {
+  "n": 1,
+  "url": "https://cea.nic.in/wp-content/uploads/hpi/2026/08/PSP_Status_of_development.pdf",
+  "error": "http 404"
+ },
+ {
+  "n": 2,
+  "url": "https://cea.nic.in/wp-content/uploads/hpi/2026/05/PSP_Status_of_development-1.pdf",
+  "error": "http 404"
+ },
+ {
+  "n": 3,
+  "url": "https://solarquarter.com/2026/10/30/ntpc-rel-invites-bids-for-1200-mw-solar-epc-projects-in-andhra-pradesh/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 629038,
+  "text": 11723
+ },
+ {
+  "n": 4,
+  "url": "https://renewablewatch.in/2026/07/06/ntpc-rel-signs-1200-mw-solar-ppa-with-ptc-india/",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 227412,
+  "text": 3280
+ },
+ {
+  "n": 5,
+  "url": "https://www.constructionworld.in/policy-updates-and-economic-news/renewable-energy-investments-worth-rs.-438.71-bn-pledged-in-andhra/100435",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 298880,
+  "text": 16767
+ },
+ {
+  "n": 6,
+  "url": "https://www.projectstoday.com/News/Andhra-Pradesh-govt-signs-Rs-294-lakh-cr-MoUs-for-renewable-energy-projects",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 119614,
+  "text": 1051
+ },
+ {
+  "n": 7,
+  "url": "https://www.blackridgeresearch.com/news-releases/andhra-pradesh-signs-rs-3-lakh-crore-renewable-energy-agreements-india",
+  "status": 200,
+  "type": "text/html",
+  "bytes": 331882,
+  "text": 33534
+ },
+ {
+  "n": 8,
+  "url": "https://powerpeakdigest.com/adani-gandikota-pumped-storage-expansion-1800mw/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 205505,
+  "text": 9347
+ },
+ {
+  "n": 9,
+  "url": "https://powerpeakdigest.com/andhra-pradesh-adani-gandikota-2-psp-approved/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 199803,
+  "text": 6924
+ },
+ {
+  "n": 10,
+  "url": "https://environmentclearance.nic.in/writereaddata/Online/TOR/31_Aug_2021_12434652778776008PFR.pdf",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
+ },
+ {
+  "n": 11,
+  "url": "https://projectstoday.com/News/5000-MW-solar-power-project-to-be-set-up-in-Rayalaseema-first-phase-in-Amadagur",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 127235,
+  "text": 2739
+ }
+]
