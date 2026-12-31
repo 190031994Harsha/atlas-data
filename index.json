@@ -1,0 +1,89 @@
+[
+ {
+  "n": 0,
+  "url": "https://web.archive.org/web/2025/https://westgodavari.ap.gov.in/odop-processed-shrimp/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 140468,
+  "text": 31597
+ },
+ {
+  "n": 1,
+  "url": "https://www.inkl.com/news/brackishwater-aquaculture-will-drive-west-godavari-s-economy",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 67559,
+  "text": 8273
+ },
+ {
+  "n": 2,
+  "url": "https://en.wikipedia.org/wiki/S.R.K.R._Engineering_College",
+  "error": "http 404"
+ },
+ {
+  "n": 3,
+  "url": "https://cdma.ap.gov.in/en/node/80",
+  "error": "http 404"
+ },
+ {
+  "n": 4,
+  "url": "https://apsac.ap.gov.in/wp-content/uploads/2025/04/Mapping%20of%20Urban%20Tanks%20or%20Rivers%20Changes/West%20Godavari/Bhimavaram_WB.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 349458,
+  "text": 7998
+ },
+ {
+  "n": 5,
+  "url": "https://www.thehansindia.com/andhra-pradesh/flood-alert-issued-to-bhimavaram-as-yanamadurru-drain-overflows-1139857",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 911794,
+  "text": 4959
+ },
+ {
+  "n": 6,
+  "url": "https://www.thehansindia.com/andhra-pradesh/106-km-electrified-bza-uppaluru-bhimavaram-section-commissioned-667949",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 911502,
+  "text": 5826
+ },
+ {
+  "n": 7,
+  "url": "https://en.wikipedia.org/wiki/Bhimavaram_Town_railway_station",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 246473,
+  "text": 13000
+ },
+ {
+  "n": 8,
+  "url": "https://en.wikipedia.org/wiki/Bhimavaram_Junction_railway_station",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 123814,
+  "text": 9286
+ },
+ {
+  "n": 9,
+  "url": "https://web.archive.org/web/2025/https://westgodavari.ap.gov.in/history/",
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "n": 10,
+  "url": "https://en.wikipedia.org/wiki/Somarama",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 167844,
+  "text": 12433
+ },
+ {
+  "n": 11,
+  "url": "https://prayanamam.com/?p=2589",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 122049,
+  "text": 10381
+ }
+]
