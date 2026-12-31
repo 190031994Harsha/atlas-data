@@ -1,0 +1,70 @@
+[
+ {
+  "name": "kd16",
+  "ready": true,
+  "readyMs": 7351,
+  "megabytes": 11.98,
+  "kilobytes": {
+   "localhost:4173": 11549,
+   "tiles.mapterhorn.com": 299,
+   "gibs.earthdata.nasa.gov": 11,
+   "tiles.maps.eox.at": 58,
+   "thumb.wikimedia.org": 68
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "module did not start base Error: no answer within 3 s\n    at http://localhost:4173/assets/index-D_rV6vCc.js:976:11643"
+  ]
+ },
+ {
+  "name": "kd16b",
+  "ready": true,
+  "readyMs": 5207,
+  "megabytes": 11.98,
+  "kilobytes": {
+   "localhost:4173": 11549,
+   "tiles.mapterhorn.com": 299,
+   "gibs.earthdata.nasa.gov": 11,
+   "tiles.maps.eox.at": 58,
+   "thumb.wikimedia.org": 68
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "module did not start base Error: no answer within 3 s\n    at http://localhost:4173/assets/index-D_rV6vCc.js:976:11643"
+  ]
+ },
+ {
+  "name": "ti13",
+  "ready": true,
+  "readyMs": 6446,
+  "megabytes": 8.42,
+  "kilobytes": {
+   "localhost:4173": 6130,
+   "gibs.earthdata.nasa.gov": 14,
+   "tiles.maps.eox.at": 321,
+   "tiles.mapterhorn.com": 1897,
+   "thumb.wikimedia.org": 56
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "module did not start base Error: no answer within 3 s\n    at http://localhost:4173/assets/index-D_rV6vCc.js:976:11643"
+  ]
+ },
+ {
+  "name": "kd145",
+  "ready": true,
+  "readyMs": 5170,
+  "megabytes": 7.73,
+  "kilobytes": {
+   "localhost:4173": 7066,
+   "gibs.earthdata.nasa.gov": 11,
+   "tiles.maps.eox.at": 122,
+   "tiles.mapterhorn.com": 407,
+   "thumb.wikimedia.org": 126
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "module did not start towns Error: no answer within 10 s\n    at http://localhost:4173/assets/index-D_rV6vCc.js:976:11643"
+  ]
+ }
+]
