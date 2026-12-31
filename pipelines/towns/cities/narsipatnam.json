@@ -233,15 +233,6 @@
    "checked_by": "a1"
   },
   {
-   "en": "It is the headquarters of a revenue division in Anakapalli district.",
-   "te": "ఇది అనకాపల్లి జిల్లాలో ఒక రెవెన్యూ డివిజన్ కేంద్రం.",
-   "as_of": "2026",
-   "kind": "reported",
-   "page": 1,
-   "by": "a8",
-   "checked_by": "a1"
-  },
-  {
    "en": "The railway station named Narsipatnam Road is about 30 km from the town.",
    "te": "నర్సీపట్నం రోడ్ రైల్వే స్టేషన్ ఊరికి దాదాపు 30 కి.మీ. దూరంలో ఉంది.",
    "as_of": "2026",
@@ -258,6 +249,14 @@
    "page": 2,
    "by": "a8",
    "checked_by": "a1"
+  },
+  {
+   "en": "The tomb of the freedom fighter Alluri Sitarama Raju is in Krishnadevipeta, 28 km from Narsipatnam.",
+   "te": "స్వాతంత్ర్య సమరయోధుడు అల్లూరి సీతారామరాజు సమాధి నర్సీపట్నానికి 28 కి.మీ. దూరంలోని కృష్ణదేవిపేటలో ఉంది.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 4,
+   "by": "t4"
   }
  ],
  "projects": [
@@ -458,6 +457,12 @@
    "title": "Alluri Sitarama Raju",
    "publisher": "Wikimedia contributors",
    "url": "https://en.wikipedia.org/wiki/Alluri_Sitarama_Raju",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Krishnadevipeta",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Krishnadevipeta",
    "opened": "2026-12-31"
   }
  ]

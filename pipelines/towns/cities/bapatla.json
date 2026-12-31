@@ -278,15 +278,6 @@
    "checked_by": "a7"
   },
   {
-   "en": "Paddy farming and fish farming are the main work in the coastal parts of the town.",
-   "te": "ఊరి తీర ప్రాంతాల్లో వరి సాగు, చేపల పెంపకం ప్రధాన వృత్తులు.",
-   "as_of": "2026",
-   "kind": "reported",
-   "page": 0,
-   "by": "a3",
-   "checked_by": "a7"
-  },
-  {
    "en": "The Clock Tower of 1948 was taken down to widen the road. Rebuilding began in December 2017.",
    "te": "1948 నాటి క్లాక్ టవర్‌ను రోడ్డు విస్తరణ కోసం తొలగించారు. 2017 డిసెంబర్‌లో మళ్లీ కట్టడం మొదలైంది.",
    "as_of": "2017",
@@ -294,6 +285,14 @@
    "page": 0,
    "by": "a3",
    "checked_by": "a7"
+  },
+  {
+   "en": "Suryalanka beach on the Bay of Bengal is about 9 km from the town.",
+   "te": "బంగాళాఖాతం తీరంలోని సూర్యలంక బీచ్ ఊరికి సుమారు 9 కి.మీ. దూరంలో ఉంది.",
+   "as_of": "2026",
+   "kind": "official",
+   "page": 2,
+   "by": "t2"
   }
  ],
  "tour": [
@@ -487,6 +486,12 @@
    "title": "Agricultural College, Bapatla",
    "publisher": "Wikimedia contributors",
    "url": "https://en.wikipedia.org/wiki/Agricultural_College,_Bapatla",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Bapatla district: tourist places",
+   "publisher": "Bapatla district administration, Government of Andhra Pradesh",
+   "url": "https://bapatla.ap.gov.in/?p=2805",
    "opened": "2026-12-31"
   }
  ]

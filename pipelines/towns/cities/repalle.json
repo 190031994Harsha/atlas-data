@@ -139,6 +139,33 @@
    ],
    "by": "a3",
    "checked_by": "a7"
+  },
+  {
+   "id": "o:n7113914060",
+   "en": "Community Health Centre",
+   "te": "సామాజిక ఆరోగ్య కేంద్రం",
+   "k": "health",
+   "at": [
+    80.83499,
+    16.02117
+   ],
+   "by": "t2"
+  },
+  {
+   "id": "o:w91559451",
+   "en": "Krishna bridge, Penumudi",
+   "te": "కృష్ణా వంతెన, పెనుమూడి",
+   "k": "road",
+   "at": [
+    80.88472,
+    16.0389
+   ],
+   "about": {
+    "en": "It leads over the Krishna to Puligadda. In use since 27 May 2006.",
+    "te": "కృష్ణా నది మీదుగా పులిగడ్డకు వెళ్తుంది. 2006 మే 27 నుంచి వాడుకలో ఉంది."
+   },
+   "page": 2,
+   "by": "t2"
   }
  ],
  "quarters": [
@@ -404,6 +431,12 @@
    "title": "Tenali–Repalle branch line",
    "publisher": "Wikimedia contributors",
    "url": "https://en.wikipedia.org/wiki/Tenali%E2%80%93Repalle_branch_line",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Penumudi–Puligadda Bridge",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Penumudi%E2%80%93Puligadda_Bridge",
    "opened": "2026-12-31"
   }
  ]

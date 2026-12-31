@@ -251,6 +251,22 @@
    "page": 3,
    "by": "a7",
    "checked_by": "a1"
+  },
+  {
+   "en": "Vodarevu beach is 8 km from Chirala. Boat rides are offered there.",
+   "te": "వాడరేవు బీచ్ చీరాలకు 8 కి.మీ. దూరంలో ఉంది. అక్కడ పడవ ప్రయాణాలు కూడా ఉన్నాయి.",
+   "as_of": "2026",
+   "kind": "official",
+   "page": 4,
+   "by": "t2"
+  },
+  {
+   "en": "The protest against the joint municipality is known as the Chirala-Perala movement. Duggirala Gopalakrishnayya led it.",
+   "te": "ఉమ్మడి మున్సిపాలిటీకి వ్యతిరేకంగా సాగిన పోరాటమే చీరాల-పేరాల ఉద్యమం. దుగ్గిరాల గోపాలకృష్ణయ్య దీనికి నాయకత్వం వహించారు.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 5,
+   "by": "t2"
   }
  ],
  "tour": [
@@ -458,6 +474,18 @@
    "title": "Chirala-Perala movement was led by the pride of Andhra Duggirala Gopalakrishnayya",
    "publisher": "The Hans India",
    "url": "https://thehansindia.com/life-style/chirala-perala-movement-was-led-by-the-pride-of-andhra-duggirala-gopalakrishnayya-815807",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Bapatla district: tourist places",
+   "publisher": "Bapatla district administration, Government of Andhra Pradesh",
+   "url": "https://bapatla.ap.gov.in/?p=2805",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "చీరాల పేరాల ఉద్యమం (Telugu Wikipedia)",
+   "publisher": "Wikimedia contributors",
+   "url": "https://te.wikipedia.org/wiki/%E0%B0%9A%E0%B1%80%E0%B0%B0%E0%B0%BE%E0%B0%B2_%E0%B0%AA%E0%B1%87%E0%B0%B0%E0%B0%BE%E0%B0%B2_%E0%B0%89%E0%B0%A6%E0%B1%8D%E0%B0%AF%E0%B0%AE%E0%B0%82",
    "opened": "2026-12-31"
   }
  ]
