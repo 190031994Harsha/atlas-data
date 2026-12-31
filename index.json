@@ -1,0 +1,92 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.thehansindia.com/business/navi-mumbai-airport-handles-47-mn-passengers-44947-mt-of-cargo-ahead-of-first-anniversary-1155367",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 909905,
+  "text": 4987
+ },
+ {
+  "n": 1,
+  "url": "https://swarajyamag.com/news-brief/navi-mumbai-airport-merges-two-planned-terminals-into-one-50-million-capacity-hub-for-global-flights",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 273462,
+  "text": 3754
+ },
+ {
+  "n": 2,
+  "url": "https://newsonair.gov.in/noida-international-airport-in-jewar-begins-commercial-flight-operations-this-morning/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 79871,
+  "text": 4728
+ },
+ {
+  "n": 3,
+  "url": "https://www.businesstoday.in/india/story/pm-modi-inaugurates-noida-international-airport-what-it-means-for-delhi-ncr-flyers-522817-2026-03-28",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 777522,
+  "text": 9141
+ },
+ {
+  "n": 4,
+  "url": "https://newsonair.gov.in/gujarat-dholera-international-airport-to-be-operational-within-three-months-union-civil-aviation-minister/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 79263,
+  "text": 4015
+ },
+ {
+  "n": 5,
+  "url": "https://deccanherald.com/india/tamil-nadu/tamil-nadu-cabinet-approves-scrapping-of-parandur-airport-project-4266546",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 1350987,
+  "text": 6303
+ },
+ {
+  "n": 6,
+  "url": "https://www.thenewsminute.com/tamil-nadu/tvk-govt-drops-parandur-airport-project-says-alternative-site-to-be-identified",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 575797,
+  "text": 3897
+ },
+ {
+  "n": 7,
+  "url": "https://www.narendramodi.in/cabinet-approves-%E2%80%98development-of-an-all-weather-greenfield-deepdraft-major-port-at-vadhavan-in-maharashtra-",
+  "error": "TimeoutError: The read operation timed out"
+ },
+ {
+  "n": 8,
+  "url": "https://www.jnport.gov.in/uploads/media_center/1/1705/VPPL_PR_-_Vadhvan_Port_Development_Update.pdf",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
+ },
+ {
+  "n": 9,
+  "url": "https://www.aurumproptech.in/pulse/media/vadhvan-port-on-track-for-2030-completion-says-sonowal",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 230288,
+  "text": 6177
+ },
+ {
+  "n": 10,
+  "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2218315",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 105707,
+  "text": 15850
+ },
+ {
+  "n": 11,
+  "url": "https://www.onmanorama.com/news/kerala/2026/01/24/vizhinjam-port-expansion-adani.amp.html",
+  "status": 200,
+  "type": "text/html;charset=utf-8",
+  "bytes": 137814,
+  "text": 7641
+ }
+]
