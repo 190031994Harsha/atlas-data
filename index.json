@@ -1,0 +1,89 @@
+[
+ {
+  "n": 0,
+  "url": "https://kashmirvision.in/2025/06/03/hindi-bhoti-urdu-purgi-among-5-languages-notified-as-official-languages-of-ladakh/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 73116,
+  "text": 5873
+ },
+ {
+  "n": 1,
+  "url": "https://en.wikipedia.org/wiki/Purgi_language",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 214285,
+  "text": 11960
+ },
+ {
+  "n": 2,
+  "url": "https://www.goldentempleamritsar.org/langar-community-kitchen/langar-at-golden-temple.php",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 89993,
+  "text": 14950
+ },
+ {
+  "n": 3,
+  "url": "https://www.aljazeera.com/indepth/inpictures/2013/11/pictures-kitchen-feeds-100000-daily-20131117124238293396.html",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 229118,
+  "text": 5743
+ },
+ {
+  "n": 4,
+  "url": "https://aizawl.nic.in/district-produce/bamboo/",
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "n": 5,
+  "url": "https://en.wikipedia.org/wiki/Melocanna_baccifera",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 127825,
+  "text": 9060
+ },
+ {
+  "n": 6,
+  "url": "https://mizoculture.mizoram.gov.in/post/mizo-puan-panga-5-in-gi-registration-a-nei-fel-ta",
+  "error": "http 403"
+ },
+ {
+  "n": 7,
+  "url": "https://eastmojo.com/mizoram/2019/08/17/breaking-5-mizo-traditional-shawls-get-gi-tag/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 257833,
+  "text": 8520
+ },
+ {
+  "n": 8,
+  "url": "https://en.wikipedia.org/wiki/Ziro",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 234837,
+  "text": 21889
+ },
+ {
+  "n": 9,
+  "url": "https://en.wikipedia.org/wiki/Nyishi_language",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 176025,
+  "text": 11005
+ },
+ {
+  "n": 10,
+  "url": "https://en.wikipedia.org/wiki/Prunus_armeniaca",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 283470,
+  "text": 24696
+ },
+ {
+  "n": 11,
+  "url": "https://www.business-standard.com/article/pti-stories/sikkim-becomes-india-s-first-organic-state-116011400158_1.html",
+  "error": "http 403"
+ }
+]
