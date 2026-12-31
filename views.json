@@ -1,0 +1,302 @@
+[
+ {
+  "name": "01-globe-day",
+  "query": "?q=2",
+  "hash": "#v=1.6/16/80/0/0&h=11",
+  "width": 1280,
+  "height": 800,
+  "wait": 15000,
+  "alone": false,
+  "eval": "new Promise(r=>{const t=Date.now(),f=()=>(window.atlasSolid?.stats?.().drawn>0||Date.now()-t>25000)?r():setTimeout(f,500);f()})"
+ },
+ {
+  "name": "02-globe-dusk",
+  "query": "?q=2",
+  "hash": "#v=1.6/16/70/0/0&h=18.2",
+  "width": 1280,
+  "height": 800,
+  "wait": 15000,
+  "alone": false,
+  "eval": "new Promise(r=>{const t=Date.now(),f=()=>(window.atlasSolid?.stats?.().drawn>0||Date.now()-t>25000)?r():setTimeout(f,500);f()})"
+ },
+ {
+  "name": "03-globe-night-phone",
+  "query": "?q=1",
+  "hash": "#v=0.9/16/80/0/0&h=22",
+  "width": 390,
+  "height": 844,
+  "wait": 15000,
+  "alone": false,
+  "eval": "new Promise(r=>{const t=Date.now(),f=()=>(window.atlasSolid?.stats?.().drawn>0||Date.now()-t>25000)?r():setTimeout(f,500);f()})"
+ },
+ {
+  "name": "04-india-day",
+  "query": "?q=2",
+  "hash": "#v=4/21/80/0/20&h=11",
+  "width": 1280,
+  "height": 800,
+  "wait": 15000,
+  "alone": false,
+  "eval": "new Promise(r=>{const t=Date.now(),f=()=>(window.atlasSolid?.stats?.().drawn>0||Date.now()-t>25000)?r():setTimeout(f,500);f()})"
+ },
+ {
+  "name": "05-india-night-phone",
+  "query": "?q=1",
+  "hash": "#v=3.4/21/80/0/15&h=21&lang=te",
+  "width": 390,
+  "height": 844,
+  "wait": 15000,
+  "alone": false,
+  "eval": "new Promise(r=>{const t=Date.now(),f=()=>(window.atlasSolid?.stats?.().drawn>0||Date.now()-t>25000)?r():setTimeout(f,500);f()})"
+ },
+ {
+  "name": "06-state-phone",
+  "query": "?q=1",
+  "hash": "#v=4.98/15.6/80.6/0/42&h=10",
+  "width": 390,
+  "height": 844,
+  "wait": 15000,
+  "alone": false,
+  "eval": "new Promise(r=>{const t=Date.now(),f=()=>(window.atlasSolid?.stats?.().drawn>0||Date.now()-t>25000)?r():setTimeout(f,500);f()})"
+ },
+ {
+  "name": "07-state-phone-te",
+  "query": "?q=1",
+  "hash": "#v=5.6/15.9/80.2/0/46&h=10&lang=te",
+  "width": 390,
+  "height": 844,
+  "wait": 15000,
+  "alone": false,
+  "eval": "new Promise(r=>{const t=Date.now(),f=()=>(window.atlasSolid?.stats?.().drawn>0||Date.now()-t>25000)?r():setTimeout(f,500);f()})"
+ },
+ {
+  "name": "08-state-day",
+  "query": "?q=2",
+  "hash": "#v=6.4/15.9/80.6/0/50&h=11",
+  "width": 1280,
+  "height": 800,
+  "wait": 15000,
+  "alone": false,
+  "eval": "new Promise(r=>{const t=Date.now(),f=()=>(window.atlasSolid?.stats?.().drawn>0||Date.now()-t>25000)?r():setTimeout(f,500);f()})"
+ },
+ {
+  "name": "09-state-dusk",
+  "query": "?q=2",
+  "hash": "#v=6.4/15.9/80.6/0/50&h=18",
+  "width": 1280,
+  "height": 800,
+  "wait": 15000,
+  "alone": false,
+  "eval": "new Promise(r=>{const t=Date.now(),f=()=>(window.atlasSolid?.stats?.().drawn>0||Date.now()-t>25000)?r():setTimeout(f,500);f()})"
+ },
+ {
+  "name": "10-state-night",
+  "query": "?q=2",
+  "hash": "#v=6.4/15.9/80.6/0/50&h=21&lang=te",
+  "width": 1280,
+  "height": 800,
+  "wait": 15000,
+  "alone": false,
+  "eval": "new Promise(r=>{const t=Date.now(),f=()=>(window.atlasSolid?.stats?.().drawn>0||Date.now()-t>25000)?r():setTimeout(f,500);f()})"
+ },
+ {
+  "name": "11-krishna-7",
+  "query": "?q=2",
+  "hash": "#v=7.2/16.4/80.6/0/50&h=9",
+  "width": 1280,
+  "height": 800,
+  "wait": 15000,
+  "alone": false,
+  "eval": "new Promise(r=>{const t=Date.now(),f=()=>(window.atlasSolid?.stats?.().drawn>0||Date.now()-t>25000)?r():setTimeout(f,500);f()})"
+ },
+ {
+  "name": "12-krishna-7-phone",
+  "query": "?q=1",
+  "hash": "#v=7/16.3/80.6/0/50&h=9",
+  "width": 390,
+  "height": 844,
+  "wait": 15000,
+  "alone": false,
+  "eval": "new Promise(r=>{const t=Date.now(),f=()=>(window.atlasSolid?.stats?.().drawn>0||Date.now()-t>25000)?r():setTimeout(f,500);f()})"
+ },
+ {
+  "name": "13-north-coast-8",
+  "query": "?q=2",
+  "hash": "#v=8/18/83.3/-20/52&h=16",
+  "width": 1280,
+  "height": 800,
+  "wait": 15000,
+  "alone": false,
+  "eval": "new Promise(r=>{const t=Date.now(),f=()=>(window.atlasSolid?.stats?.().drawn>0||Date.now()-t>25000)?r():setTimeout(f,500);f()})"
+ },
+ {
+  "name": "14-north-coast-8-phone-te",
+  "query": "?q=1",
+  "hash": "#v=8/17.9/83.2/0/52&h=16&lang=te",
+  "width": 390,
+  "height": 844,
+  "wait": 15000,
+  "alone": false,
+  "eval": "new Promise(r=>{const t=Date.now(),f=()=>(window.atlasSolid?.stats?.().drawn>0||Date.now()-t>25000)?r():setTimeout(f,500);f()})"
+ },
+ {
+  "name": "15-rayalaseema-8",
+  "query": "?q=2",
+  "hash": "#v=8/14.6/78.4/0/52&h=10",
+  "width": 1280,
+  "height": 800,
+  "wait": 15000,
+  "alone": false,
+  "eval": "new Promise(r=>{const t=Date.now(),f=()=>(window.atlasSolid?.stats?.().drawn>0||Date.now()-t>25000)?r():setTimeout(f,500);f()})"
+ },
+ {
+  "name": "16-godavari-8-night",
+  "query": "?q=2",
+  "hash": "#v=8/16.8/81.9/0/52&h=20",
+  "width": 1280,
+  "height": 800,
+  "wait": 15000,
+  "alone": false,
+  "eval": "new Promise(r=>{const t=Date.now(),f=()=>(window.atlasSolid?.stats?.().drawn>0||Date.now()-t>25000)?r():setTimeout(f,500);f()})"
+ },
+ {
+  "name": "17-godavari-8-phone",
+  "query": "?q=1",
+  "hash": "#v=8/16.8/81.8/0/52&h=12",
+  "width": 390,
+  "height": 844,
+  "wait": 15000,
+  "alone": false,
+  "eval": "new Promise(r=>{const t=Date.now(),f=()=>(window.atlasSolid?.stats?.().drawn>0||Date.now()-t>25000)?r():setTimeout(f,500);f()})"
+ },
+ {
+  "name": "18-srisailam-8.6",
+  "query": "?q=2",
+  "hash": "#v=8.6/15.95/78.7/-10/52&h=17.3",
+  "width": 1280,
+  "height": 800,
+  "wait": 15000,
+  "alone": false,
+  "eval": "new Promise(r=>{const t=Date.now(),f=()=>(window.atlasSolid?.stats?.().drawn>0||Date.now()-t>25000)?r():setTimeout(f,500);f()})"
+ },
+ {
+  "name": "19-araku-9",
+  "query": "?q=2",
+  "hash": "#v=9/18.1/82.9/10/52&h=7",
+  "width": 1280,
+  "height": 800,
+  "wait": 15000,
+  "alone": false,
+  "eval": "new Promise(r=>{const t=Date.now(),f=()=>(window.atlasSolid?.stats?.().drawn>0||Date.now()-t>25000)?r():setTimeout(f,500);f()})"
+ },
+ {
+  "name": "20-tirupati-9-phone",
+  "query": "?q=1",
+  "hash": "#v=9/13.7/79.4/0/52&h=11",
+  "width": 390,
+  "height": 844,
+  "wait": 15000,
+  "alone": false,
+  "eval": "new Promise(r=>{const t=Date.now(),f=()=>(window.atlasSolid?.stats?.().drawn>0||Date.now()-t>25000)?r():setTimeout(f,500);f()})"
+ },
+ {
+  "name": "21-nellore-9",
+  "query": "?q=2",
+  "hash": "#v=9/14.4/80/-30/52&h=10&lang=te",
+  "width": 1280,
+  "height": 800,
+  "wait": 15000,
+  "alone": false,
+  "eval": "new Promise(r=>{const t=Date.now(),f=()=>(window.atlasSolid?.stats?.().drawn>0||Date.now()-t>25000)?r():setTimeout(f,500);f()})"
+ },
+ {
+  "name": "22-delta-9.6-dusk",
+  "query": "?q=2",
+  "hash": "#v=9.6/16.2/81/20/52&h=18.1",
+  "width": 1280,
+  "height": 800,
+  "wait": 15000,
+  "alone": false,
+  "eval": "new Promise(r=>{const t=Date.now(),f=()=>(window.atlasSolid?.stats?.().drawn>0||Date.now()-t>25000)?r():setTimeout(f,500);f()})"
+ },
+ {
+  "name": "23-vizag-10",
+  "query": "?q=2",
+  "hash": "#v=10/17.7/83.25/-40/54&h=11",
+  "width": 1280,
+  "height": 800,
+  "wait": 15000,
+  "alone": false,
+  "eval": "new Promise(r=>{const t=Date.now(),f=()=>(window.atlasSolid?.stats?.().drawn>0||Date.now()-t>25000)?r():setTimeout(f,500);f()})"
+ },
+ {
+  "name": "24-vizag-10-night-phone",
+  "query": "?q=1",
+  "hash": "#v=10/17.7/83.25/-40/54&h=20",
+  "width": 390,
+  "height": 844,
+  "wait": 15000,
+  "alone": false,
+  "eval": "new Promise(r=>{const t=Date.now(),f=()=>(window.atlasSolid?.stats?.().drawn>0||Date.now()-t>25000)?r():setTimeout(f,500);f()})"
+ },
+ {
+  "name": "25-vijayawada-10.5-phone-te",
+  "query": "?q=1",
+  "hash": "#v=10.5/16.5/80.6/0/54&h=11&lang=te",
+  "width": 390,
+  "height": 844,
+  "wait": 15000,
+  "alone": false,
+  "eval": "new Promise(r=>{const t=Date.now(),f=()=>(window.atlasSolid?.stats?.().drawn>0||Date.now()-t>25000)?r():setTimeout(f,500);f()})"
+ },
+ {
+  "name": "26-kurnool-11",
+  "query": "?q=2",
+  "hash": "#v=11/15.83/78.04/0/56&h=15",
+  "width": 1280,
+  "height": 800,
+  "wait": 15000,
+  "alone": false,
+  "eval": "new Promise(r=>{const t=Date.now(),f=()=>(window.atlasSolid?.stats?.().drawn>0||Date.now()-t>25000)?r():setTimeout(f,500);f()})"
+ },
+ {
+  "name": "27-kakinada-11.5",
+  "query": "?q=2",
+  "hash": "#v=11.5/16.96/82.25/-30/57&h=10",
+  "width": 1280,
+  "height": 800,
+  "wait": 15000,
+  "alone": false,
+  "eval": "new Promise(r=>{const t=Date.now(),f=()=>(window.atlasSolid?.stats?.().drawn>0||Date.now()-t>25000)?r():setTimeout(f,500);f()})"
+ },
+ {
+  "name": "28-vijayawada-12",
+  "query": "?q=2",
+  "hash": "#v=12/16.51/80.62/-15/58&h=9",
+  "width": 1280,
+  "height": 800,
+  "wait": 15000,
+  "alone": false,
+  "eval": "new Promise(r=>{const t=Date.now(),f=()=>(window.atlasSolid?.stats?.().drawn>0||Date.now()-t>25000)?r():setTimeout(f,500);f()})"
+ },
+ {
+  "name": "29-tirumala-12.5-phone",
+  "query": "?q=1",
+  "hash": "#v=12.5/13.66/79.38/0/58&h=16",
+  "width": 390,
+  "height": 844,
+  "wait": 15000,
+  "alone": false,
+  "eval": "new Promise(r=>{const t=Date.now(),f=()=>(window.atlasSolid?.stats?.().drawn>0||Date.now()-t>25000)?r():setTimeout(f,500);f()})"
+ },
+ {
+  "name": "30-rajahmundry-13-night",
+  "query": "?q=2",
+  "hash": "#v=12.9/17/81.78/30/60&h=20",
+  "width": 1280,
+  "height": 800,
+  "wait": 15000,
+  "alone": false,
+  "eval": "new Promise(r=>{const t=Date.now(),f=()=>(window.atlasSolid?.stats?.().drawn>0||Date.now()-t>25000)?r():setTimeout(f,500);f()})"
+ }
+]
