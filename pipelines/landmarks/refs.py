@@ -49,13 +49,17 @@ for n, c in enumerate(cands):
         for m in re.finditer(r'/commons/thumb/([0-9a-f]/[0-9a-f]{2}/([^/"?]+))/', b.split('id="mw-category-media"')[-1]):
             t = urllib.parse.unquote(html.unescape(m[2])).replace("_", " ")
             if t not in [f[0] for f in files] and not re.search("inscription|interior|inside", t, re.I): files.append([t, html.unescape(m[1])])
-    for t, path in files[:10]:
+    for t, path in files[:8]:
         if not rules.name_ok(t) or bad.search(t): continue
         if not path: q = t.replace(" ", "_"); h = hashlib.md5(q.encode()).hexdigest(); path = f"{h[0]}/{h[:2]}/{urllib.parse.quote(q)}"
-        name = path.split("/")[-1]; b = get(f"https://upload.wikimedia.org/wikipedia/commons/thumb/{path}/960px-{name}", 0.7) or get(f"https://upload.wikimedia.org/wikipedia/commons/{path}", 0.7)
+        name = path.split("/")[-1]; row = {"title": t, "page": "https://commons.wikimedia.org/wiki/File:" + name}
+        h = (get(row["page"], 1) or b"").decode("utf-8", "replace")
+        # the previews the page itself links; the one next to 960 pixels wide
+        sizes = {int(m[2]): html.unescape(m[1]) for m in re.finditer(r'((?:https:)?//thumb\.wikimedia\.org/wikipedia/commons/thumb/' + re.escape(path) + r'/(\d+)px-[^"\s,<>]+)', h)}
+        if not sizes: print("no preview", t[:60], flush=True); continue
+        u = sizes[min(sizes, key=lambda w: abs(w - 960))]; b = get(("https:" if u[0] == "/" else "") + u, 1)
         if not b: continue
-        f = f"{len(credit):02d}.jpg"; (d / f).write_bytes(b); row = {"file": f, "title": t, "page": "https://commons.wikimedia.org/wiki/File:" + name}; credit.append(row)
-        h = (get(row["page"], 0.7) or b"").decode("utf-8", "replace")
+        row["file"] = f = f"{len(credit):02d}.jpg"; (d / f).write_bytes(b); credit.append(row)
         g = re.search(r'class="geo"[^>]*>\s*(-?[\d.]+)\s*;\s*(-?[\d.]+)', h) or re.search(r'data-lat="(-?[\d.]+)"[^>]*data-lon="(-?[\d.]+)"', h)
         if g: row["camera"] = [float(g[2]), float(g[1])]
         x = re.search(r'(?s)<td class="description">(.*?)</td>', h)

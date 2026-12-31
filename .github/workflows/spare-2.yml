@@ -12,6 +12,5 @@ jobs:
       - run: pip install -q pyyaml
       - run: |
           case "$NAME" in landmarks2-*) ;; *) exit 1;; esac
-          if [ "$WHAT" = probe ]; then python3 -m pipelines.landmarks.probe; exit; fi
           if [ "$WHAT" = tree ]; then python3 -m pipelines.landmarks.tree "pipelines/landmarks/$LIST" out-l
           else python3 -m pipelines.landmarks.refs "pipelines/landmarks/$LIST" out-l; fi
