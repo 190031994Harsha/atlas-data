@@ -2,12 +2,13 @@
 # By hand: gh workflow run live.yml --ref main [-f only=weather,air] [-f force=yes]
 # GitHub starts timers late or not at all. So the end of any other workflow and every push to main start it as well; a run started like that
 # stops after seconds if the last good run is younger than 25 minutes. Nothing here starts itself again: no loop.
+# `facts`, `fetch` and `shots` are not listed: teams start them by the dozen (31 December: 10 useless starts of `live` a minute), and GitHub allows a repository 500 runs in 10 minutes.
 # A temporary home: later the same job runs as a Cloudflare worker (see the private repository, api/src/cron).
 name: live
 on:
   schedule: [{ cron: "11,41 * * * *" }]
   workflow_run:
-    workflows: [check, pages, shots, facts, fetch, build-base, build-buildings, build-imagery, build-india, build-land, build-people, build-places, build-projects,
+    workflows: [check, pages, build-base, build-buildings, build-imagery, build-india, build-land, build-people, build-places, build-projects,
                 build-scenery, build-skyline, build-travel, build-trees, build-units, build-years, spare-1, spare-2, spare-3]
     types: [completed]
   push: { branches: [main] }
@@ -16,11 +17,13 @@ on:
       only: { description: "feeds, separated by commas (empty = all)", default: "" }
       force: { description: "yes = fetch even if the last file is recent", default: "no" }
 permissions: { contents: write }
-# One at a time. Of several that wait GitHub keeps only the newest: the others show as "cancelled", which is no fault.
-concurrency: { group: live, cancel-in-progress: false }
+# Of several that wait GitHub keeps only the newest: the others show as "cancelled", which is no fault. A start by hand waits in its own line, so that
+# the end of some other workflow cannot throw it out; the group of the job below still lets only one of the two write at a time.
+concurrency: { group: "live-${{ github.event_name == 'workflow_dispatch' && 'by-hand' || 'others' }}", cancel-in-progress: false }
 jobs:
   live:
     runs-on: ubuntu-latest
+    concurrency: { group: live-write, cancel-in-progress: false }
     timeout-minutes: 12
     steps:
       - uses: actions/checkout@v7
