@@ -1,0 +1,469 @@
+[
+ {
+  "name": "assembly",
+  "ready": true,
+  "readyMs": 10809,
+  "megabytes": 7.21,
+  "kilobytes": {
+   "SITE": 6994,
+   "tiles.mapterhorn.com": 189,
+   "gibs.earthdata.nasa.gov": 11,
+   "tiles.maps.eox.at": 18
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "annavaram",
+  "ready": true,
+  "readyMs": 22947,
+  "megabytes": 6.93,
+  "kilobytes": {
+   "SITE": 6758,
+   "tiles.mapterhorn.com": 122,
+   "tiles.maps.eox.at": 25,
+   "gibs.earthdata.nasa.gov": 14,
+   "thumb.wikimedia.org": 14
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "govindaraja",
+  "ready": true,
+  "readyMs": 18867,
+  "megabytes": 9.19,
+  "kilobytes": {
+   "SITE": 8974,
+   "tiles.mapterhorn.com": 178,
+   "gibs.earthdata.nasa.gov": 14,
+   "tiles.maps.eox.at": 28
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "gandikota",
+  "ready": true,
+  "readyMs": 9042,
+  "megabytes": 6.93,
+  "kilobytes": {
+   "SITE": 6732,
+   "tiles.mapterhorn.com": 139,
+   "gibs.earthdata.nasa.gov": 14,
+   "tiles.maps.eox.at": 27,
+   "thumb.wikimedia.org": 16
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "kurnool-sangameswara",
+  "ready": true,
+  "readyMs": 28817,
+  "megabytes": 7.1,
+  "kilobytes": {
+   "SITE": 6944,
+   "tiles.mapterhorn.com": 112,
+   "gibs.earthdata.nasa.gov": 13,
+   "tiles.maps.eox.at": 28
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "kakinada-town-station",
+  "ready": true,
+  "readyMs": 28806,
+  "megabytes": 8.45,
+  "kilobytes": {
+   "SITE": 8218,
+   "tiles.mapterhorn.com": 195,
+   "gibs.earthdata.nasa.gov": 14,
+   "tiles.maps.eox.at": 20
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "hanuman-junction",
+  "ready": false,
+  "errors": [
+   "gave up after 102.5 s"
+  ]
+ },
+ {
+  "name": "tiruchanur-padmavathi",
+  "ready": false,
+  "errors": [
+   "gave up after 102.5 s"
+  ]
+ },
+ {
+  "name": "vizianagaram-fort",
+  "ready": true,
+  "readyMs": 6929,
+  "megabytes": 8.39,
+  "kilobytes": {
+   "SITE": 8126,
+   "tiles.mapterhorn.com": 208,
+   "gibs.earthdata.nasa.gov": 14,
+   "tiles.maps.eox.at": 28,
+   "thumb.wikimedia.org": 18
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "dwaraka-tirumala",
+  "ready": true,
+  "readyMs": 8811,
+  "megabytes": 6.99,
+  "kilobytes": {
+   "SITE": 6780,
+   "gibs.earthdata.nasa.gov": 16,
+   "tiles.maps.eox.at": 15,
+   "tiles.mapterhorn.com": 139,
+   "thumb.wikimedia.org": 40
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "srisailam-temple",
+  "ready": true,
+  "readyMs": 29477,
+  "megabytes": 7.14,
+  "kilobytes": {
+   "SITE": 6795,
+   "tiles.mapterhorn.com": 297,
+   "gibs.earthdata.nasa.gov": 14,
+   "tiles.maps.eox.at": 20,
+   "thumb.wikimedia.org": 17
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "havelock-bridge",
+  "ready": true,
+  "readyMs": 11942,
+  "megabytes": 7.33,
+  "kilobytes": {
+   "SITE": 7136,
+   "tiles.mapterhorn.com": 122,
+   "gibs.earthdata.nasa.gov": 14,
+   "tiles.maps.eox.at": 20,
+   "thumb.wikimedia.org": 35
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "yerraguntla-junction",
+  "ready": true,
+  "readyMs": 19551,
+  "megabytes": 7.1,
+  "kilobytes": {
+   "SITE": 6973,
+   "gibs.earthdata.nasa.gov": 14,
+   "tiles.mapterhorn.com": 98,
+   "tiles.maps.eox.at": 16
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "biccavolu-golingeswara",
+  "ready": true,
+  "readyMs": 23002,
+  "megabytes": 6.89,
+  "kilobytes": {
+   "SITE": 6775,
+   "tiles.mapterhorn.com": 90,
+   "gibs.earthdata.nasa.gov": 14,
+   "tiles.maps.eox.at": 12
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "kotappakonda",
+  "ready": true,
+  "readyMs": 22005,
+  "megabytes": 6.89,
+  "kilobytes": {
+   "SITE": 6711,
+   "tiles.mapterhorn.com": 105,
+   "gibs.earthdata.nasa.gov": 14,
+   "tiles.maps.eox.at": 29,
+   "thumb.wikimedia.org": 28
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "surutupalle-temple",
+  "ready": true,
+  "readyMs": 19638,
+  "megabytes": 6.97,
+  "kilobytes": {
+   "SITE": 6799,
+   "tiles.mapterhorn.com": 136,
+   "gibs.earthdata.nasa.gov": 14,
+   "tiles.maps.eox.at": 18
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "srikurmam",
+  "ready": true,
+  "readyMs": 7318,
+  "megabytes": 6.96,
+  "kilobytes": {
+   "SITE": 6825,
+   "tiles.mapterhorn.com": 90,
+   "gibs.earthdata.nasa.gov": 14,
+   "tiles.maps.eox.at": 16,
+   "thumb.wikimedia.org": 16
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "undavalli-caves",
+  "ready": true,
+  "readyMs": 11581,
+  "megabytes": 7.29,
+  "kilobytes": {
+   "SITE": 7148,
+   "tiles.mapterhorn.com": 105,
+   "gibs.earthdata.nasa.gov": 11,
+   "tiles.maps.eox.at": 6,
+   "thumb.wikimedia.org": 24
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "ongole-jewett-church",
+  "ready": true,
+  "readyMs": 14447,
+  "megabytes": 8.66,
+  "kilobytes": {
+   "SITE": 8540,
+   "tiles.mapterhorn.com": 94,
+   "gibs.earthdata.nasa.gov": 14,
+   "tiles.maps.eox.at": 9
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "ameen-peer-dargah",
+  "ready": true,
+  "readyMs": 6134,
+  "megabytes": 8.06,
+  "kilobytes": {
+   "SITE": 7892,
+   "tiles.mapterhorn.com": 120,
+   "gibs.earthdata.nasa.gov": 15,
+   "tiles.maps.eox.at": 29
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "bheemili-lighthouse",
+  "ready": true,
+  "readyMs": 32619,
+  "megabytes": 7.05,
+  "kilobytes": {
+   "SITE": 6959,
+   "tiles.mapterhorn.com": 78,
+   "gibs.earthdata.nasa.gov": 6,
+   "tiles.maps.eox.at": 3,
+   "thumb.wikimedia.org": 7
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "kotipalli-someswara",
+  "ready": true,
+  "readyMs": 14118,
+  "megabytes": 6.76,
+  "kilobytes": {
+   "SITE": 6615,
+   "tiles.mapterhorn.com": 124,
+   "gibs.earthdata.nasa.gov": 14,
+   "tiles.maps.eox.at": 12
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "chirala-st-marks",
+  "ready": true,
+  "readyMs": 24613,
+  "megabytes": 7.48,
+  "kilobytes": {
+   "SITE": 7380,
+   "tiles.mapterhorn.com": 81,
+   "gibs.earthdata.nasa.gov": 11,
+   "tiles.maps.eox.at": 11
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "punganur-palace",
+  "ready": true,
+  "readyMs": 11464,
+  "megabytes": 7.18,
+  "kilobytes": {
+   "SITE": 7025,
+   "tiles.mapterhorn.com": 128,
+   "gibs.earthdata.nasa.gov": 14,
+   "tiles.maps.eox.at": 11
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "puttaparthi",
+  "ready": true,
+  "readyMs": 9766,
+  "megabytes": 7.35,
+  "kilobytes": {
+   "SITE": 6961,
+   "tiles.mapterhorn.com": 351,
+   "gibs.earthdata.nasa.gov": 14,
+   "tiles.maps.eox.at": 22
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "markapur-chennakesava",
+  "ready": true,
+  "readyMs": 9799,
+  "megabytes": 7.31,
+  "kilobytes": {
+   "SITE": 7157,
+   "tiles.mapterhorn.com": 120,
+   "gibs.earthdata.nasa.gov": 14,
+   "tiles.maps.eox.at": 20
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "tirumala",
+  "ready": true,
+  "readyMs": 17689,
+  "megabytes": 7.69,
+  "kilobytes": {
+   "SITE": 7353,
+   "tiles.mapterhorn.com": 209,
+   "gibs.earthdata.nasa.gov": 14,
+   "tiles.maps.eox.at": 43,
+   "thumb.wikimedia.org": 73
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "iskcon-anantapur",
+  "ready": true,
+  "readyMs": 14808,
+  "megabytes": 7.21,
+  "kilobytes": {
+   "SITE": 7077,
+   "tiles.mapterhorn.com": 109,
+   "gibs.earthdata.nasa.gov": 14,
+   "tiles.maps.eox.at": 10
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "palakonda-kota-durga",
+  "ready": true,
+  "readyMs": 40190,
+  "megabytes": 7.02,
+  "kilobytes": {
+   "SITE": 6870,
+   "tiles.mapterhorn.com": 125,
+   "gibs.earthdata.nasa.gov": 14,
+   "tiles.maps.eox.at": 8
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "rajahmundry-kotilingeswara",
+  "ready": true,
+  "readyMs": 29252,
+  "megabytes": 7.88,
+  "kilobytes": {
+   "SITE": 7737,
+   "tiles.mapterhorn.com": 122,
+   "gibs.earthdata.nasa.gov": 14,
+   "tiles.maps.eox.at": 9
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "eluru-st-pauls",
+  "ready": false,
+  "errors": [
+   "gave up after 102.5 s"
+  ]
+ },
+ {
+  "name": "narsapur-church",
+  "ready": true,
+  "readyMs": 27064,
+  "megabytes": 6.99,
+  "kilobytes": {
+   "SITE": 6859,
+   "tiles.mapterhorn.com": 124,
+   "gibs.earthdata.nasa.gov": 5,
+   "tiles.maps.eox.at": 7
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ }
+]
