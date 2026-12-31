@@ -1,0 +1,86 @@
+[
+ {
+  "n": 0,
+  "url": "https://en.wikipedia.org/wiki/Sir_C.R.Reddy_Educational_Institutions",
+  "error": "http 404"
+ },
+ {
+  "n": 1,
+  "url": "https://news.ulektz.com/?p=62433",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 102954,
+  "text": 8940
+ },
+ {
+  "n": 2,
+  "url": "https://www.sircrreddycollege.ac.in/",
+  "status": 200,
+  "type": "text/html",
+  "bytes": 160816,
+  "text": 42
+ },
+ {
+  "n": 3,
+  "url": "https://web.archive.org/web/2024/https://krishna.ap.gov.in/irrigation-circle/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 118845,
+  "text": 17902
+ },
+ {
+  "n": 4,
+  "url": "https://prsindia.org/files/bills_acts/acts_parliament/2008/the-national-waterway-(kakinada-puducherry-stretch-of-canals-and-the-kaluvelly-tank,-bhadrachalam-rajahmundry-stretch-of-river-godavari-and-wazirabad-vijayawada-stretch-of-river-krishna)-act,-2008.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 13927,
+  "text": 4292
+ },
+ {
+  "n": 5,
+  "url": "https://apsac.ap.gov.in/wp-content/uploads/2025/04/Mapping%20of%20Urban%20Tanks%20or%20Rivers%20Changes/eluru/Eluru_WB.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 381452,
+  "text": 11166
+ },
+ {
+  "n": 6,
+  "url": "https://en.wikipedia.org/wiki/Tangellamudi",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 121727,
+  "text": 8105
+ },
+ {
+  "n": 7,
+  "url": "https://en.wikipedia.org/wiki/Government_Medical_College,_Eluru",
+  "error": "http 404"
+ },
+ {
+  "n": 8,
+  "url": "https://thehansindia.com/posts/index/Andhra-Pradesh/2017-12-13/Telugu-Nadu-Trade-Union-Congress-affiliated-Krishna-Hessian-Staff-and-Workers-Union-wins-election/344977",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 920531,
+  "text": 6885
+ },
+ {
+  "n": 9,
+  "url": "https://www.chsdsttheresacollege.edu.in/",
+  "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+ },
+ {
+  "n": 10,
+  "url": "https://school.careers360.com/schools/st-theresas-college-eluru",
+  "error": "http 403"
+ },
+ {
+  "n": 11,
+  "url": "https://web.archive.org/web/2024/https://eluru.ap.gov.in/tourist-places/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 89036,
+  "text": 3114
+ }
+]
