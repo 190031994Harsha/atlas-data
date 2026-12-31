@@ -1,0 +1,77 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.travelweekly.com/Hotels/Vijayawada-India/Novotel-Vijayawada-Varun-p52957105",
+  "error": "http 403"
+ },
+ {
+  "n": 1,
+  "url": "https://www.travelweekly.com/Hotels/Vijayawada-India/Fortune-Murali-Park-p4217173",
+  "error": "http 403"
+ },
+ {
+  "n": 2,
+  "url": "https://www.travelweekly.com/Hotels/Vijayawada-India/Vivanta-Vijayawada-MG-Road-p59978582",
+  "error": "http 403"
+ },
+ {
+  "n": 3,
+  "url": "https://www.travelweekly.com/Hotels/Vijayawada-India/Manorama-Hotel-p53870280",
+  "error": "http 403"
+ },
+ {
+  "n": 4,
+  "url": "https://www.northstarmeetingsgroup.com/Meeting-Event-Venues/Vijayawada-India/Convention-Hotel/Hyatt-Place-Vijayawada-p58735508",
+  "error": "http 403"
+ },
+ {
+  "n": 5,
+  "url": "https://www.northstarmeetingsgroup.com/Meeting-Event-Venues/Vijayawada-India/Convention-Hotel/Lemon-Tree-Premier-Vijayawada-p60889749",
+  "error": "http 403"
+ },
+ {
+  "n": 6,
+  "url": "https://www.ihg.com/spnd/hotels/us/en/vijayawada/vgavj/hoteldetail/amenities",
+  "error": "http 403"
+ },
+ {
+  "n": 7,
+  "url": "https://www.holidify.com/pages/malls-in-vijayawada-3088.html",
+  "status": 200,
+  "type": "text/html;charset=UTF-8",
+  "bytes": 255173,
+  "text": 7934
+ },
+ {
+  "n": 8,
+  "url": "https://en.wikipedia.org/wiki/Pandit_Nehru_Bus_Station",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 141174,
+  "text": 11137
+ },
+ {
+  "n": 9,
+  "url": "https://en.wikipedia.org/wiki/List_of_tourist_attractions_in_Vijayawada",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 92241,
+  "text": 8208
+ },
+ {
+  "n": 10,
+  "url": "https://en.wikipedia.org/wiki/Gunadala_Matha_Shrine",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 138050,
+  "text": 12213
+ },
+ {
+  "n": 11,
+  "url": "https://apsrtc.ap.gov.in/infrastructure.php",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 25702,
+  "text": 4561
+ }
+]
