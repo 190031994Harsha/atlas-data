@@ -1,0 +1,89 @@
+[
+ {
+  "n": 0,
+  "url": "https://tirupatipolice.ap.gov.in/Brieftraffic.html",
+  "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+ },
+ {
+  "n": 1,
+  "url": "https://nominatim.openstreetmap.org/search?q=TUDA+Tirupati&format=json&limit=10",
+  "error": "robots.txt says no"
+ },
+ {
+  "n": 2,
+  "url": "https://nominatim.openstreetmap.org/search?q=Municipal+Corporation+Tirupati&format=json&limit=10",
+  "error": "robots.txt says no"
+ },
+ {
+  "n": 3,
+  "url": "https://en.wikipedia.org/wiki/Alipiri",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 195144,
+  "text": 15667
+ },
+ {
+  "n": 4,
+  "url": "https://en.wikipedia.org/wiki/Sri_Venkateswara_Zoological_Park",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 149832,
+  "text": 10093
+ },
+ {
+  "n": 5,
+  "url": "https://en.wikipedia.org/wiki/National_Sanskrit_University",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 163701,
+  "text": 13939
+ },
+ {
+  "n": 6,
+  "url": "https://en.wikipedia.org/wiki/Sri_Venkateswara_Institute_of_Medical_Sciences",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 139993,
+  "text": 9545
+ },
+ {
+  "n": 7,
+  "url": "https://svuniversity.edu.in/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 387699,
+  "text": 21699
+ },
+ {
+  "n": 8,
+  "url": "https://www.constructionworld.in/transport-infrastructure/highways-and-roads-infrastructure/reddy-to-launch-rs-6.84-bn-srinivasa-setu-expressway/44308",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 298705,
+  "text": 15662
+ },
+ {
+  "n": 9,
+  "url": "https://www.siasat.com/andhra-cm-inaugurates-srinivasa-setu-expressway-in-tirupati-2699752",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 170560,
+  "text": 5437
+ },
+ {
+  "n": 10,
+  "url": "https://en.wikipedia.org/wiki/Tirupati_Urban_Development_Authority",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 141690,
+  "text": 9839
+ },
+ {
+  "n": 11,
+  "url": "https://en.wikipedia.org/wiki/Sri_Padmavati_Mahila_Visvavidyalayam",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 143231,
+  "text": 10794
+ }
+]
