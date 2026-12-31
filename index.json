@@ -1,0 +1,92 @@
+[
+ {
+  "n": 0,
+  "url": "https://en.wikipedia.org/wiki/Ameen_Peer_Dargah",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 94745,
+  "text": 5023
+ },
+ {
+  "n": 1,
+  "url": "https://web.archive.org/web/2025/https://kadapa.ap.gov.in/tourist-place/tourist-places/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 129721,
+  "text": 5204
+ },
+ {
+  "n": 2,
+  "url": "https://web.archive.org/web/2025/https://kadapa.ap.gov.in/about-district/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 130689,
+  "text": 5591
+ },
+ {
+  "n": 3,
+  "url": "https://web.archive.org/web/2025/https://kadapa.ap.gov.in/history/",
+  "status": 200,
+  "type": "text/html",
+  "bytes": 151522,
+  "text": 4765
+ },
+ {
+  "n": 4,
+  "url": "https://web.archive.org/web/2025/https://kadapa.ap.gov.in/cp-brown/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 136559,
+  "text": 6469
+ },
+ {
+  "n": 5,
+  "url": "https://web.archive.org/web/2025/https://www.kadapamunicipalcorporation.org/images/kadapabasicinformation.pdf",
+  "error": "URLError: <urlopen error [Errno 111] Connection refused>"
+ },
+ {
+  "n": 6,
+  "url": "https://en.wikipedia.org/wiki/Government_Medical_College,_Kadapa",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 176249,
+  "text": 16830
+ },
+ {
+  "n": 7,
+  "url": "https://en.wikipedia.org/wiki/Yogi_Vemana_University",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 138873,
+  "text": 10920
+ },
+ {
+  "n": 8,
+  "url": "https://cdma.ap.gov.in/en/about-kadapa-municipal-corporation",
+  "error": "http 404"
+ },
+ {
+  "n": 9,
+  "url": "https://en.wikipedia.org/wiki/Roman_Catholic_Diocese_of_Cuddapah",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 101043,
+  "text": 6061
+ },
+ {
+  "n": 10,
+  "url": "https://english.kadapa.info/?p=4545",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 166702,
+  "text": 10893
+ },
+ {
+  "n": 11,
+  "url": "https://english.kadapa.info/?p=85",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 175551,
+  "text": 13039
+ }
+]
