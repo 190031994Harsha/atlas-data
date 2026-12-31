@@ -26,7 +26,7 @@ CSS = (":root{color-scheme:light dark}body{max-width:42em;margin:auto;padding:0 
        "#n{display:block!important}#n p{display:flex;flex-wrap:wrap;column-gap:9px;border-top:1px solid #999;padding:4px 0;margin:0}#n p:before{flex:1;white-space:pre-line}"
        "#n p:after{order:-1;font-size:.85em;white-space:pre-line}#n i{font:inherit;min-width:5em;text-align:right}#n:before{font-weight:bold;font-size:1.1em;content:'సంఖ్యలు Numbers'}"
        "li{margin:.4em 0}.b,a[href*='#s=']{display:block;padding:.6em;border:2px solid;text-align:center;font-weight:bold}")
-# Village pages come 17,957 times: shorter heads for the groups of their table, same content.
+# Village pages come 17,956 times: shorter heads for the groups of their table, same content.
 VILLAGE_HEAD = {
     "tap_water": ("Jal Jeevan Mission, 22 డిసెంబర్ 2026: రాష్ట్రం తెలిపినది, కొలిచినది కాదు", "Reported by the state, not measured"),
     "km_station": ("OpenStreetMap, నేరుగా కొలిస్తే, అంచనా", "In a straight line, estimated"),
@@ -427,7 +427,7 @@ class Atlas:
             f'#{k}:before{{content:"{words(t)}"}}' + (f'#{k}:after{{content:"{words(h)}";flex:0 0 100%;padding-top:1em}}' if h else "") for k, (t, h) in sorted(self.labels[kind].items()))
 
     def write(self, out: Path, rel: str, titles: list[str], line: str, picture: str | None, body: str, short: bool = False) -> None:
-        """`short`: the head of a village page, which comes 17,957 times: what messengers and browsers need, no more."""
+        """`short`: the head of a village page, which comes 17,956 times: what messengers and browsers need, no more."""
         title = escape(" · ".join(titles))
         img = f'<meta property=og:image content="{self.base}/{picture}"><meta property=og:image:width content=600><meta property=og:image:height content=315><meta name=twitter:card content=summary_large_image>' if picture else "<meta name=twitter:card content=summary>"
         if short:
@@ -533,7 +533,7 @@ class Atlas:
         if not vague:
             body += self.neighbours(u)
         self.village_sources.update(used)
-        # The links of the sources stand on one common page: repeated 17,957 times they would take 8 MB.
+        # The links of the sources stand on one common page: repeated 17,956 times they would take 8 MB.
         self.write(out, f"v/{num(uid)}", self.titles(u, [d, m]), "; ".join(brief) + "." if brief else te[0], self.picture(m["id"]), body + f"<p><a href={up}places/sources/>{two('ఆధారాలు', 'Sources')}</a>", True)
 
     def house_group(self, uid: str, used: list[str]) -> list[tuple]:

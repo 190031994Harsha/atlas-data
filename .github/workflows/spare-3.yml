@@ -1,5 +1,5 @@
 # repair: writes files of the release `tiles` again without the features of rules/no_label.yaml, all groups. Prints only counts. Nothing is replaced before the check passes.
-#   gh workflow run spare-3.yml --ref BRANCH -f what=tiles     places.pmtiles (base and buildings are clean since the rebuild of 31 December)
+#   gh workflow run spare-3.yml --ref BRANCH -f what=tiles     places, civic and units (base and buildings are clean since the rebuild of 31 December); not while rebuild.yml runs
 #   gh workflow run spare-3.yml --ref BRANCH -f what=extract   ap.osm.pbf, the filtered extract from which other builds start
 name: spare-3
 on:
@@ -46,7 +46,7 @@ jobs:
         run: |
           set -euo pipefail
           mkdir old new report
-          for x in places:p; do
+          for x in places:p civic:c units:village; do
             f="${x%%:*}.pmtiles"
             gh release download tiles --repo "$GITHUB_REPOSITORY" --dir old --pattern "$f"
             python3 tools/strip_tiles.py "old/$f" "new/$f" "${x##*:}"
@@ -55,4 +55,5 @@ jobs:
             grep -q ' 0 features dropped' pass2.txt
           done
           python3 tools/check_tiles.py new --full --out report > check.txt 2>&1 || { echo "check failed, nothing replaced"; exit 1; }
-          for r in tiles tiles-next; do gh release upload $r new/places.pmtiles --repo "$GITHUB_REPOSITORY" --clobber; done
+          for r in tiles tiles-next; do gh release upload $r new/places.pmtiles new/units.pmtiles --repo "$GITHUB_REPOSITORY" --clobber; done
+          gh release upload tiles new/civic.pmtiles --repo "$GITHUB_REPOSITORY" --clobber        # rebuild.yml does not build it, so it is not in `tiles-next`
