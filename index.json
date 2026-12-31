@@ -1,0 +1,45 @@
+[
+ {
+  "n": 0,
+  "url": "https://te.wikipedia.org/wiki/\u0c2e\u0c3e\u0c1a\u0c30\u0c4d\u0c32",
+  "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 10-15: ordinal not in range(128)"
+ },
+ {
+  "n": 1,
+  "url": "https://te.wikipedia.org/wiki/\u0c17\u0c41\u0c30\u0c1c\u0c3e\u0c32",
+  "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 10-15: ordinal not in range(128)"
+ },
+ {
+  "n": 2,
+  "url": "https://te.wikipedia.org/wiki/\u0c28\u0c30\u0c38\u0c30\u0c3e\u0c35\u0c41\u0c2a\u0c47\u0c1f",
+  "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 10-19: ordinal not in range(128)"
+ },
+ {
+  "n": 3,
+  "url": "https://te.wikipedia.org/wiki/\u0c1a\u0c3f\u0c32\u0c15\u0c32\u0c42\u0c30\u0c3f\u0c2a\u0c47\u0c1f",
+  "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 10-20: ordinal not in range(128)"
+ },
+ {
+  "n": 4,
+  "url": "https://te.wikipedia.org/wiki/\u0c2a\u0c3f\u0c21\u0c41\u0c17\u0c41\u0c30\u0c3e\u0c33\u0c4d\u0c32",
+  "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 10-20: ordinal not in range(128)"
+ },
+ {
+  "n": 5,
+  "url": "https://te.wikipedia.org/wiki/\u0c26\u0c3e\u0c1a\u0c47\u0c2a\u0c32\u0c4d\u0c32\u0c3f",
+  "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 10-18: ordinal not in range(128)"
+ },
+ {
+  "n": 6,
+  "url": "https://te.wikipedia.org/wiki/\u0c2a\u0c32\u0c4d\u0c28\u0c3e\u0c1f\u0c3f_\u0c2f\u0c41\u0c26\u0c4d\u0c27\u0c02",
+  "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 10-16: ordinal not in range(128)"
+ },
+ {
+  "n": 7,
+  "url": "https://en.wikipedia.org/wiki/Nadikudi%E2%80%93Macherla_branch_line",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 97534,
+  "text": 3937
+ }
+]
