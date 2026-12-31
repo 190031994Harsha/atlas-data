@@ -302,7 +302,6 @@ CLEARER = {
         "Work already done: About 60 percent.": ("A report says about 60 percent of the scheme's works were done before the stop (November 2026).", "పనులు ఆగే ముందు పథకంలో సుమారు 60 శాతం పూర్తయిందని ఒక నివేదిక చెబుతోంది (2026 నవంబర్)."),
     },
 }
-MORE_TODAY = {"chintalapudi-lift": ("No report of a restart was found by the end of December 2026.", "2026 డిసెంబర్ చివరి వరకు పనులు మళ్లీ మొదలైనట్లు నివేదిక దొరకలేదు.")}
 
 
 def rename(items):
@@ -322,6 +321,3 @@ def clearer(items):
             new = CLEARER.get(e["id"][2:], {}).get(t["text"]["en"])
             if new:
                 t["text"] = L(*new)
-        more = MORE_TODAY.get(e["id"][2:])
-        if more and e["status"] == "stalled" and more[0] not in e["today"]["en"]:
-            e["today"] = {**e["today"], "en": f"{e['today']['en']} {more[0]}", "te": f"{e['today'].get('te', '')} {more[1]}".strip()}
