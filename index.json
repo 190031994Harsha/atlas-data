@@ -1,0 +1,86 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.energetica-india.net/news/andhra-pradesh-govt-clears-renewable-energy-projects-worth-inr-43358-crore",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 54491,
+  "text": 5503
+ },
+ {
+  "n": 1,
+  "url": "https://cea.nic.in/wp-content/uploads/hpi/2026/08/PSP_Status_of_development.pdf",
+  "error": "http 404"
+ },
+ {
+  "n": 2,
+  "url": "https://cea.nic.in/wp-content/uploads/pumpedstorage/2025/06/PSP_ToR_granted_to_PSPs_since_2019-3.pdf",
+  "error": "http 404"
+ },
+ {
+  "n": 3,
+  "url": "https://www.deccanherald.com/amp/story/india%2Fandhra-pradesh-bags-investments-worth-rs-24k-crore-in-steel-hydro-power-sectors-1171100.html",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 235409,
+  "text": 2462
+ },
+ {
+  "n": 4,
+  "url": "https://inkl.com/news/a-p-investment-board-gives-nod-for-projects-worth-rs-81-000-crore-mostly-in-green-energy-sector",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 66448,
+  "text": 6821
+ },
+ {
+  "n": 5,
+  "url": "https://www.pv-magazine-india.com/2025/05/24/bondada-engineering-secures-2-6-gwp-solar-project-in-andhra-pradesh",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 204311,
+  "text": 7639
+ },
+ {
+  "n": 6,
+  "url": "https://www.saurenergy.com/solar-energy-news/andhra-pradesh-bondada-wins-2-gw-solar-allocation",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 160817,
+  "text": 4751
+ },
+ {
+  "n": 7,
+  "url": "https://cea.nic.in/wp-content/uploads/ptcc_route_app/2026/02/AND_788_RAC.pdf",
+  "error": "http 404"
+ },
+ {
+  "n": 8,
+  "url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/kurnool-district-all-set-to-emerge-as-a-major-industrial-hub-1981622",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 78201,
+  "text": 4250
+ },
+ {
+  "n": 9,
+  "url": "https://www.magzter.com/en/stories/newspaper/The-New-Indian-Express-Tadepalligudem/TWO-RENEWABLE-ENERGY-PROJECTS-GET-NOD",
+  "error": "http 403"
+ },
+ {
+  "n": 10,
+  "url": "https://www.energetica-india.net/news/bondada-engineering-secures-inr-9000-crore-solar-power-project-in-andhra-pradesh",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 54844,
+  "text": 5527
+ },
+ {
+  "n": 11,
+  "url": "https://www.aiib.org/en/projects/details/2025/_download/India/ESCAR_Renew.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 4461431,
+  "text": 464232
+ }
+]
