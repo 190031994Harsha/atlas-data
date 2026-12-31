@@ -1,0 +1,42 @@
+[
+ {
+  "name": "06-state-phone",
+  "query": "?q=1",
+  "hash": "#v=4.98/15.6/80.6/0/42&h=10",
+  "width": 390,
+  "height": 844,
+  "wait": 25000,
+  "alone": true,
+  "eval": "new Promise(r=>{const t=Date.now(),f=()=>(window.atlasSolid?.stats?.().drawn>0||Date.now()-t>25000)?r():setTimeout(f,500);f()})"
+ },
+ {
+  "name": "08-state-day",
+  "query": "?q=2",
+  "hash": "#v=6.4/15.9/80.6/0/50&h=11",
+  "width": 1280,
+  "height": 800,
+  "wait": 25000,
+  "alone": true,
+  "eval": "new Promise(r=>{const t=Date.now(),f=()=>(window.atlasSolid?.stats?.().drawn>0||Date.now()-t>25000)?r():setTimeout(f,500);f()})"
+ },
+ {
+  "name": "11-krishna-7",
+  "query": "?q=2",
+  "hash": "#v=7.2/16.4/80.6/0/50&h=9",
+  "width": 1280,
+  "height": 800,
+  "wait": 25000,
+  "alone": true,
+  "eval": "new Promise(r=>{const t=Date.now(),f=()=>(window.atlasSolid?.stats?.().drawn>0||Date.now()-t>25000)?r():setTimeout(f,500);f()})"
+ },
+ {
+  "name": "15-rayalaseema-8",
+  "query": "?q=2",
+  "hash": "#v=8/14.6/78.4/0/52&h=10",
+  "width": 1280,
+  "height": 800,
+  "wait": 25000,
+  "alone": true,
+  "eval": "new Promise(r=>{const t=Date.now(),f=()=>(window.atlasSolid?.stats?.().drawn>0||Date.now()-t>25000)?r():setTimeout(f,500);f()})"
+ }
+]
