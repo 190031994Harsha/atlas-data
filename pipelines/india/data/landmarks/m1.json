@@ -1,0 +1,336 @@
+{
+ "sources": [
+  {
+   "id": "src:in-wp-taj-mahal",
+   "title": "Taj Mahal",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Taj_Mahal",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only; no text copied",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-wp-hazratbal",
+   "title": "Hazratbal Shrine",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Hazratbal_Shrine",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only; no text copied",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-wp-charminar",
+   "title": "Charminar",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Charminar",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only; no text copied",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-wp-gateway-of-india",
+   "title": "Gateway of India",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Gateway_of_India",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only; no text copied",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-wp-india-gate",
+   "title": "India Gate",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/India_Gate",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only; no text copied",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-hyd-charminar",
+   "title": "Charminar",
+   "publisher": "District Hyderabad, Government of Telangana",
+   "url": "https://hyderabad.telangana.gov.in/tourist-place/charminar/",
+   "licence": "Not stated",
+   "terms_note": "Facts only; no text copied",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  }
+ ],
+ "items": [
+  {
+   "id": "taj-mahal",
+   "state": "s:9",
+   "name": {
+    "en": "Taj Mahal",
+    "te": "తాజ్ మహల్"
+   },
+   "kind": "tomb",
+   "year": "1653",
+   "at": [
+    78.0421,
+    27.175
+   ],
+   "bearing": 90,
+   "look": 0,
+   "zoom": 16.4,
+   "pitch": 64,
+   "about": {
+    "en": "White marble tomb in Agra on the bank of the Yamuna, commissioned by Emperor Shah Jahan in 1631 for his wife Mumtaz Mahal. The tomb itself was completed in 1648; work on the rest of the complex went on for about five more years.",
+    "te": "ఆగ్రాలో యమునా నది ఒడ్డున ఉన్న తెల్లని పాలరాతి సమాధి ఇది; షాజహాన్ చక్రవర్తి తన భార్య ముంతాజ్ మహల్ కోసం 1631లో దీన్ని కట్టించడం మొదలుపెట్టారు. సమాధి 1648లో పూర్తయింది; మిగతా ప్రాంగణం పనులు మరో ఐదేళ్లు సాగాయి."
+   },
+   "about_source": "src:in-wp-taj-mahal",
+   "sizes": [
+    {
+     "label": {
+      "en": "Height",
+      "te": "ఎత్తు"
+     },
+     "value": 73,
+     "unit": "m",
+     "as_of": "2026-12-31",
+     "kind": "reported",
+     "source": "src:in-wp-taj-mahal"
+    },
+    {
+     "label": {
+      "en": "Side of the marble platform",
+      "te": "పాలరాతి వేదిక ఒక్కో వైపు"
+     },
+     "value": 95.5,
+     "unit": "m",
+     "as_of": "2026-12-31",
+     "kind": "reported",
+     "source": "src:in-wp-taj-mahal"
+    },
+    {
+     "label": {
+      "en": "Height of the main dome",
+      "te": "ప్రధాన గుమ్మటం ఎత్తు"
+     },
+     "value": 23,
+     "unit": "m",
+     "as_of": "2026-12-31",
+     "kind": "reported",
+     "source": "src:in-wp-taj-mahal"
+    }
+   ],
+   "by_eye": {
+    "en": "Drawn without a photo: the arches, small domes and galleries are by eye.",
+    "te": "ఫోటో లేకుండా గీసినది: తోరణాలు, చిన్న గుమ్మటాలు, మినార్ల బాల్కనీలు అంచనాతో గీసినవి."
+   },
+   "unseen": true
+  },
+  {
+   "id": "hazratbal",
+   "state": "s:1",
+   "name": {
+    "en": "Hazratbal Shrine",
+    "te": "హజ్రత్‌బల్ దర్గా"
+   },
+   "kind": "monument",
+   "year": "1979",
+   "at": [
+    74.84249,
+    34.12896
+   ],
+   "bearing": 341.5,
+   "look": 251.5,
+   "zoom": 16.8,
+   "pitch": 62,
+   "about": {
+    "en": "Shrine and mosque on the shore of Dal Lake in Srinagar; it keeps a relic traditionally believed to be a hair of the Prophet Muhammad. The first building dates from the 17th century; the marble one with a dome and one minaret came with the rebuilding of the 1970s.",
+    "te": "శ్రీనగర్‌లో దాల్ సరస్సు ఒడ్డున ఉన్న దర్గా, మసీదు ఇది; ముహమ్మద్ ప్రవక్త వెంట్రుకగా సంప్రదాయంగా నమ్మే పవిత్ర అవశేషం ఇక్కడ ఉంది. మొదటి కట్టడం 17వ శతాబ్దానిది; గుమ్మటం, ఒకే మినార్ ఉన్న ఈ పాలరాతి కట్టడం 1970లలో పునర్నిర్మించినది."
+   },
+   "about_source": "src:in-wp-hazratbal",
+   "sizes": [
+    {
+     "label": {
+      "en": "Length",
+      "te": "పొడవు"
+     },
+     "value": 105,
+     "unit": "m",
+     "as_of": "2026-12-31",
+     "kind": "reported",
+     "source": "src:in-wp-hazratbal"
+    },
+    {
+     "label": {
+      "en": "Width",
+      "te": "వెడల్పు"
+     },
+     "value": 25,
+     "unit": "m",
+     "as_of": "2026-12-31",
+     "kind": "reported",
+     "source": "src:in-wp-hazratbal"
+    }
+   ],
+   "by_eye": {
+    "en": "Drawn without a photo: the outline is from the map; all heights, the dome, the arches and the place of the minaret are by eye.",
+    "te": "ఫోటో లేకుండా గీసినది: ఆకారం మ్యాప్ నుంచి తీసుకున్నది; ఎత్తులు, గుమ్మటం, తోరణాలు, మినార్ ఉన్న చోటు అంచనాతో గీసినవి."
+   },
+   "unseen": true
+  },
+  {
+   "id": "charminar",
+   "state": "s:36",
+   "name": {
+    "en": "Charminar",
+    "te": "చార్మినార్"
+   },
+   "kind": "monument",
+   "year": "1591",
+   "at": [
+    78.47464,
+    17.3616
+   ],
+   "bearing": 100.6,
+   "look": 10.6,
+   "zoom": 17.9,
+   "pitch": 64,
+   "about": {
+    "en": "Monument with four minarets in Hyderabad, built by Sultan Muhammad Quli Qutb Shah in 1591. There is a mosque on its top floor, and the building is part of the emblem of Telangana.",
+    "te": "హైదరాబాద్‌లో నాలుగు మినార్లున్న కట్టడం ఇది; సుల్తాన్ ముహమ్మద్ కులీ కుతుబ్ షా 1591లో కట్టించారు. పై అంతస్తులో ఒక మసీదు ఉంది; తెలంగాణ రాష్ట్ర చిహ్నంలో ఈ కట్టడం కనిపిస్తుంది."
+   },
+   "about_source": "src:in-wp-charminar",
+   "sizes": [
+    {
+     "label": {
+      "en": "Height of the minarets (district website)",
+      "te": "మినార్ల ఎత్తు (జిల్లా వెబ్‌సైట్)"
+     },
+     "value": 48.7,
+     "unit": "m",
+     "as_of": "2026-12-31",
+     "kind": "official",
+     "source": "src:in-hyd-charminar"
+    },
+    {
+     "label": {
+      "en": "Height of the minarets (another figure, Wikipedia)",
+      "te": "మినార్ల ఎత్తు (మరో లెక్క, వికీపీడియా)"
+     },
+     "value": 56,
+     "unit": "m",
+     "as_of": "2026-12-31",
+     "kind": "reported",
+     "source": "src:in-wp-charminar"
+    },
+    {
+     "label": {
+      "en": "Length of each side",
+      "te": "ఒక్కో వైపు పొడవు"
+     },
+     "value": 20,
+     "unit": "m",
+     "as_of": "2026-12-31",
+     "kind": "reported",
+     "source": "src:in-wp-charminar"
+    }
+   ],
+   "by_eye": {
+    "en": "The heights of the storeys and galleries are by eye, from photos.",
+    "te": "అంతస్తులు, బాల్కనీల ఎత్తులు ఫోటోలు చూసి అంచనాతో గీసినవి."
+   }
+  },
+  {
+   "id": "gateway-of-india",
+   "state": "s:27",
+   "name": {
+    "en": "Gateway of India",
+    "te": "గేట్‌వే ఆఫ్ ఇండియా"
+   },
+   "kind": "gate",
+   "year": "1924",
+   "at": [
+    72.83456,
+    18.92196
+   ],
+   "bearing": 232,
+   "look": 142,
+   "zoom": 17.6,
+   "pitch": 63,
+   "about": {
+    "en": "Arch of yellow basalt and concrete on the waterfront of Mumbai, completed in 1924 and designed by the architect George Wittet. It recalls the landing of King George V in December 1911.",
+    "te": "ముంబై సముద్ర తీరంలో పసుపు బసాల్ట్ రాయి, కాంక్రీటుతో కట్టిన తోరణం ఇది; వాస్తుశిల్పి జార్జ్ విటెట్ రూపొందించగా 1924లో పూర్తయింది. 1911 డిసెంబరులో రాజు ఐదో జార్జ్ ఇక్కడ దిగిన సందర్భానికి గుర్తుగా దీన్ని కట్టారు."
+   },
+   "about_source": "src:in-wp-gateway-of-india",
+   "sizes": [
+    {
+     "label": {
+      "en": "Height",
+      "te": "ఎత్తు"
+     },
+     "value": 26,
+     "unit": "m",
+     "as_of": "2026-12-31",
+     "kind": "reported",
+     "source": "src:in-wp-gateway-of-india"
+    }
+   ],
+   "by_eye": {
+    "en": "Drawn without a photo: the plan is from the map; the side wings, turrets and colours are by eye.",
+    "te": "ఫోటో లేకుండా గీసినది: ఆకారం మ్యాప్ నుంచి తీసుకున్నది; పక్క భాగాలు, చిన్న బురుజులు, రంగులు అంచనాతో గీసినవి."
+   },
+   "unseen": true
+  },
+  {
+   "id": "india-gate",
+   "state": "s:7",
+   "name": {
+    "en": "India Gate",
+    "te": "ఇండియా గేట్"
+   },
+   "kind": "gate",
+   "year": "1931",
+   "at": [
+    77.22949,
+    28.61293
+   ],
+   "bearing": 182.3,
+   "look": 92.3,
+   "zoom": 17.9,
+   "pitch": 64,
+   "about": {
+    "en": "Memorial arch at the eastern end of Kartavya Path in New Delhi, designed by Edwin Lutyens. It stands on a low base of red Bharatpur stone and rises in steps to a wide cornice.",
+    "te": "న్యూఢిల్లీలో కర్తవ్య పథ్ తూర్పు చివర ఉన్న స్మారక తోరణం ఇది; ఎడ్విన్ లుట్యెన్స్ రూపొందించారు. ఎర్రని భరత్‌పూర్ రాతి పీఠంపై నిలిచి, మెట్లు మెట్లుగా పైకి లేచి వెడల్పైన అంచు వరకు చేరుతుంది."
+   },
+   "about_source": "src:in-wp-india-gate",
+   "sizes": [
+    {
+     "label": {
+      "en": "Height",
+      "te": "ఎత్తు"
+     },
+     "value": 42,
+     "unit": "m",
+     "as_of": "2026-12-31",
+     "kind": "reported",
+     "source": "src:in-wp-india-gate"
+    },
+    {
+     "label": {
+      "en": "Width of the large opening",
+      "te": "పెద్ద ద్వారం వెడల్పు"
+     },
+     "value": 9.1,
+     "unit": "m",
+     "as_of": "2026-12-31",
+     "kind": "reported",
+     "source": "src:in-wp-india-gate"
+    }
+   ],
+   "by_eye": {
+    "en": "Drawn without a photo: the steps, the lettering and the side arches are by eye.",
+    "te": "ఫోటో లేకుండా గీసినది: పై మెట్లు, అక్షరాలు, పక్క తోరణాలు అంచనాతో గీసినవి."
+   },
+   "unseen": true
+  }
+ ]
+}

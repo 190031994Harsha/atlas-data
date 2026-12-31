@@ -1179,6 +1179,16 @@
    "terms_note": "Page opened; single facts in own words, with a link",
    "retrieved_at": "2026-12-31",
    "publish": "figures"
+  },
+  {
+   "id": "src:in-known-puan",
+   "title": "5 Mizo traditional shawls get GI tag (17 August 2019)",
+   "publisher": "EastMojo",
+   "url": "https://eastmojo.com/mizoram/2019/08/17/breaking-5-mizo-traditional-shawls-get-gi-tag/",
+   "licence": "link only",
+   "terms_note": "Page opened; single facts in own words, with a link",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
   }
  ],
  "states": {
@@ -1208,7 +1218,7 @@
   "s:2": {
    "known": {
     "en": "Apple orchards on the hills, and the forests of the Great Himalayan National Park, a World Heritage Site. In Kullu, weavers make shawls with bright geometric patterns.",
-    "te": "కొండల మీద ఆపిల్ తోటలు, ప్రపంచ వారసత్వ స్థలమైన గ్రేట్ హిమాలయన్ నేషనల్ పార్క్ అడవులు ఇక్కడ ఉన్నాయి. కుల్లులో త్రిభుజాలు, చతురస్రాల వంటి డిజైన్లతో రంగురంగుల శాలువాలు నేస్తారు."
+    "te": "కొండల మీద ఆపిల్ తోటలు, ప్రపంచ వారసత్వ స్థలమైన గ్రేట్ హిమాలయన్ నేషనల్ పార్క్ అడవులు ఇక్కడ ఉన్నాయి. కుల్లులో జామెట్రీ డిజైన్లతో రంగురంగుల శాలువాలు నేస్తారు."
    },
    "known_sources": [
     "src:in-known-himachal",
@@ -1217,7 +1227,7 @@
    "wonder": {
     "text": {
      "en": "The narrow-gauge Kalka–Shimla railway goes through 102 tunnels on its way up into the hills.",
-     "te": "కల్కా–సిమ్లా చిన్న రైలు కొండల పైకి వెళ్లే దారిలో 102 సొరంగాల గుండా వెళ్తుంది."
+     "te": "కల్కా–సిమ్లా నారో గేజ్ రైలు కొండల పైకి వెళ్లే దారిలో 102 సొరంగాల గుండా వెళ్తుంది."
     },
     "source": "src:in-known-kalka-shimla"
    },
@@ -1230,7 +1240,7 @@
   "s:3": {
    "known": {
     "en": "The Sutlej, Beas and Ravi flow through the state, whose name means land of five rivers. Women embroider flowers on phulkari shawls, and bhangra music is known around the world.",
-    "te": "సట్లెజ్, బియాస్, రావి నదులు ఇక్కడ ప్రవహిస్తాయి; పంజాబ్ అంటే ఐదు నదుల నేల. ఇక్కడి స్త్రీలు శాలువాల మీద పూలు కుట్టి ఫుల్కారీ చేస్తారు. భాంగ్రా సంగీతం ప్రపంచమంతా తెలుసు."
+    "te": "సట్లెజ్, బియాస్, రావి నదులు ఇక్కడ ప్రవహిస్తాయి; పంజాబ్ అంటే ఐదు నదుల నేల. ఇక్కడి స్త్రీలు శాలువాల మీద పూలు కుట్టి ఫుల్కారీ చేస్తారు. భాంగ్రా సంగీతానికి ప్రపంచమంతటా పేరుంది."
    },
    "known_sources": [
     "src:in-known-punjab",
@@ -1238,8 +1248,8 @@
    ],
    "wonder": {
     "text": {
-     "en": "@@",
-     "te": "@@"
+     "en": "The Golden Temple in Amritsar serves a free vegetarian meal to more than 50,000 people every day, and to over 100,000 on major festivals.",
+     "te": "అమృత్‌సర్ స్వర్ణ దేవాలయంలో రోజూ 50,000 మందికి పైగా ఉచితంగా శాకాహార భోజనం పెడతారు. పెద్ద పండుగల రోజుల్లో ఈ సంఖ్య 1,00,000 దాటుతుంది."
     },
     "source": "src:in-known-langar"
    },
@@ -1327,8 +1337,8 @@
    ],
    "wonder": {
     "text": {
-     "en": "The iron pillar weighs more than six tonnes, and its metal strongly resists rust. Its inscription has been dated to the early 5th century.",
-     "te": "ఈ ఇనుప స్తంభం బరువు ఆరు టన్నులకు పైనే; దీని లోహం తుప్పును బాగా తట్టుకుంటుంది. దీని మీది శాసనం 5వ శతాబ్దం తొలి సగం నాటిదని అంచనా."
+     "en": "The iron pillar weighs more than six tonnes, and its metal strongly resists rust. Its inscription has been dated to the first half of the 5th century.",
+     "te": "ఈ ఇనుప స్తంభం బరువు ఆరు టన్నులకు పైనే; దీని లోహం తుప్పును బాగా తట్టుకుంటుంది. దీని మీది శాసనం 5వ శతాబ్దం మొదటి సగం నాటిదని అంచనా."
     },
     "source": "src:in-known-iron-pillar"
    },
@@ -1363,7 +1373,7 @@
   "s:9": {
    "known": {
     "en": "The Taj Mahal at Agra, built of white marble inlaid with semi-precious stones. Lucknow is a centre of delicate chikan hand embroidery, and Kannauj makes perfume from flowers such as jasmine.",
-    "te": "ఆగ్రాలో తెల్లని పాలరాయిలో రంగు రాళ్లు పొదిగి కట్టిన తాజ్ మహల్ ఉంది. లక్నో సున్నితమైన చికన్ చేతి ఎంబ్రాయిడరీకి కేంద్రం; కన్నౌజ్‌లో మల్లె వంటి పూలతో అత్తరు చేస్తారు."
+    "te": "ఆగ్రాలో తెల్లని పాలరాయిలో విలువైన రంగురాళ్లు పొదిగి కట్టిన తాజ్ మహల్ ఉంది. లక్నో సున్నితమైన చికన్ చేతి ఎంబ్రాయిడరీకి కేంద్రం; కన్నౌజ్‌లో మల్లె వంటి పూలతో అత్తరు చేస్తారు."
    },
    "known_sources": [
     "src:in-known-taj-mahal",
@@ -1373,7 +1383,7 @@
    "wonder": {
     "text": {
      "en": "Perfumers in Kannauj also use soil: it goes into mitti attar, a scent made for the monsoon season.",
-     "te": "కన్నౌజ్‌లో మట్టితో కూడా అత్తరు చేస్తారు! వానాకాలం కోసం చేసే ఆ పరిమళం పేరు ‘మిట్టీ అత్తర్’."
+     "te": "కన్నౌజ్‌లో మట్టితో కూడా అత్తరు చేస్తారు. వానాకాలం కోసం చేసే ఆ పరిమళం పేరు ‘మిట్టీ అత్తర్’."
     },
     "source": "src:in-known-kannauj"
    },
@@ -1394,8 +1404,8 @@
    ],
    "wonder": {
     "text": {
-     "en": "Over 90% of India's makhana (fox nuts) grows in Bihar. Harvesters traditionally dive to the bottom of ponds, without breathing equipment, to collect the seeds.",
-     "te": "మన దేశపు మఖానాలో 90 శాతానికి పైగా బీహార్‌లోనే పండుతుంది. సంప్రదాయంగా రైతులు శ్వాస పరికరాలు లేకుండా చెరువుల్లోకి మునిగి గింజలు తీస్తారు."
+     "en": "Over 90% of India's makhana (fox nuts) grows in Bihar. Harvesters traditionally dive up to 2.4 metres deep in ponds, without breathing equipment.",
+     "te": "మన దేశపు మఖానాలో 90 శాతానికి పైగా బీహార్‌లోనే పండుతుంది. సంప్రదాయంగా రైతులు శ్వాస పరికరాలు లేకుండా చెరువుల్లో 2.4 మీటర్ల లోతు వరకు మునిగి దాన్ని సేకరిస్తారు."
     },
     "source": "src:in-known-fox-nut"
    },
@@ -1430,7 +1440,7 @@
   "s:12": {
    "known": {
     "en": "Pine-covered hills around the Ziro valley, and the rainforests of Namdapha with six kinds of hornbill. The Apatani people grow rice on irrigated terraces, weave patterned cloth and work with cane and bamboo.",
-    "te": "జీరో లోయ చుట్టూ పైన్ చెట్ల కొండలు, ఆరు రకాల హార్న్‌బిల్ పక్షులున్న నందఫా అడవులు ఇక్కడ ఉన్నాయి. అపతానీ ప్రజలు నీరు పారే మెట్ల పొలాల్లో వరి పండిస్తారు, డిజైన్ల బట్టలు నేస్తారు, వెదురు, బెత్తంతో వస్తువులు చేస్తారు."
+    "te": "జీరో లోయ చుట్టూ పైన్ చెట్ల కొండలు, ఆరు రకాల హార్న్‌బిల్ పక్షులున్న నమ్‌దఫా అడవులు ఇక్కడ ఉన్నాయి. అపతానీ ప్రజలు నీరు పారే మెట్ల పొలాల్లో వరి పండిస్తారు, డిజైన్ల బట్టలు నేస్తారు, వెదురు, బెత్తంతో వస్తువులు చేస్తారు."
    },
    "known_sources": [
     "src:in-known-ziro",
@@ -1446,14 +1456,14 @@
    },
    "languages": {
     "en": "Nyishi (20.7%), Adi (17.4%), Nepali (6.9%)",
-    "te": "నిషీ (20.7%), ఆదీ (17.4%), నేపాలీ (6.9%)"
+    "te": "న్యీషీ (20.7%), ఆదీ (17.4%), నేపాలీ (6.9%)"
    },
    "languages_source": "src:in-known-arunachal"
   },
   "s:13": {
    "known": {
-    "en": "The Dzükou Valley, with rhododendrons, orchids and dwarf bamboo, lies high above Kohima. Weavers make patterned Naga shawls, and songs, dances and food fill the Hornbill Festival from 1 to 10 December.",
-    "te": "కోహిమా దగ్గర ఎత్తైన జుకో లోయలో రోడోడెండ్రాన్ పూలు, ఆర్కిడ్లు, పొట్టి వెదురు పెరుగుతాయి. ప్రత్యేక డిజైన్ల నాగా శాలువాలు నేస్తారు. డిసెంబర్ 1 నుంచి 10 వరకు హార్న్‌బిల్ పండుగలో పాటలు, నృత్యాలు, వంటకాలు ఉంటాయి."
+    "en": "The Dzükou Valley, with rhododendrons, orchids and dwarf bamboo, lies in the hills near Kohima. Weavers make patterned Naga shawls, and songs, dances and food fill the Hornbill Festival from 1 to 10 December.",
+    "te": "కోహిమా దగ్గరి కొండల్లోని జుకో లోయలో రోడోడెండ్రాన్ పూలు, ఆర్కిడ్లు, పొట్టి వెదురు పెరుగుతాయి. ప్రత్యేక డిజైన్ల నాగా శాలువాలు నేస్తారు. డిసెంబర్ 1 నుంచి 10 వరకు హార్న్‌బిల్ పండుగలో పాటలు, నృత్యాలు, వంటకాలు ఉంటాయి."
    },
    "known_sources": [
     "src:in-known-dzukou",
@@ -1463,7 +1473,7 @@
    "wonder": {
     "text": {
      "en": "Amur falcons stop at the village of Pangti on their way from Siberia and northern China to Africa.",
-     "te": "సైబీరియా, ఉత్తర చైనా నుంచి ఆఫ్రికాకు ఎగిరి వెళ్లే అముర్ డేగలు దారిలో పాంగ్తీ గ్రామం దగ్గర ఆగుతాయి."
+     "te": "సైబీరియా, ఉత్తర చైనా నుంచి ఆఫ్రికాకు ఎగిరి వెళ్లే అమూర్ ఫాల్కన్ డేగలు దారిలో పాంగ్తీ గ్రామం దగ్గర ఆగుతాయి."
     },
     "source": "src:in-known-amur-falcon"
    },
@@ -1497,17 +1507,18 @@
   },
   "s:15": {
    "known": {
-    "en": "@@",
-    "te": "@@"
+    "en": "Clumps of melocanna bamboo here can grow 10 to 25 metres tall. Weavers make puans, traditional patterned shawls, and in the Cheraw dance women step in and out between bamboo poles that men strike together in rhythm.",
+    "te": "ఇక్కడ పెరిగే మెలొకాన్నా వెదురు 10 నుంచి 25 మీటర్ల ఎత్తు వరకు పెరుగుతుంది. ‘పువాన్’ అనే సంప్రదాయ డిజైన్ల శాలువాలు నేస్తారు. చెరావ్ నృత్యంలో మగవాళ్లు లయగా కొట్టే వెదురు కర్రల మధ్య ఆడవాళ్లు అడుగులు వేస్తారు."
    },
    "known_sources": [
-    "src:in-known-mizoram",
+    "src:in-known-melocanna",
+    "src:in-known-puan",
     "src:in-known-cheraw"
    ],
    "wonder": {
     "text": {
-     "en": "@@",
-     "te": "@@"
+     "en": "The melocanna bamboo flowers almost everywhere at the same time, once every 48 years. The last time was in 2007.",
+     "te": "మెలొకాన్నా వెదురు 48 ఏళ్లకు ఒకసారి, దాదాపు అన్ని చోట్లా ఒకేసారి పూస్తుంది. చివరిసారి 2007లో పూసింది."
     },
     "source": "src:in-known-melocanna"
    },
@@ -1574,7 +1585,7 @@
    "wonder": {
     "text": {
      "en": "Muga silk can be washed by hand, and its shine increases with every wash. It received a geographical indication in 2007.",
-     "te": "ముగా పట్టును చేత్తో ఉతకవచ్చు; ఉతికిన కొద్దీ దాని మెరుపు పెరుగుతుంది. దీనికి 2007లో భౌగోళిక గుర్తింపు (GI) వచ్చింది."
+     "te": "ముగా పట్టును చేత్తో ఉతకవచ్చు; ఉతికిన కొద్దీ దాని మెరుపు పెరుగుతుంది. దీనికి 2007లో భౌగోళిక గుర్తింపు (జీఐ ట్యాగ్) వచ్చింది."
     },
     "source": "src:in-known-muga"
    },
@@ -1620,7 +1631,7 @@
    "wonder": {
     "text": {
      "en": "The village of Maluti once had 108 terracotta temples within 350 metres; 72 of them still stand.",
-     "te": "మలూటి గ్రామంలో ఒకప్పుడు 350 మీటర్ల పరిధిలోనే 108 టెర్రకోట గుడులు ఉండేవి. వాటిలో 72 ఇంకా నిలిచి ఉన్నాయి."
+     "te": "మలూటి గ్రామంలో ఒకప్పుడు 350 మీటర్ల పరిధిలోనే 108 టెర్రకోట (కాల్చిన మట్టి) గుడులు ఉండేవి. వాటిలో 72 ఇంకా నిలిచి ఉన్నాయి."
     },
     "source": "src:in-known-maluti"
    },
@@ -1632,8 +1643,8 @@
   },
   "s:21": {
    "known": {
-    "en": "Chilika, a lagoon of 900 to 1,165 square kilometres with over 225 kinds of birds and Irrawaddy dolphins. In the village of Raghurajpur near Puri, artists paint pattachitra scrolls with natural colours.",
-    "te": "చిలికా సరస్సు విస్తీర్ణం 900 నుంచి 1,165 చదరపు కిలోమీటర్లు; అక్కడ 225కు పైగా పక్షి జాతులు, ఇరావడి డాల్ఫిన్లు ఉన్నాయి. పూరీ దగ్గరి రఘురాజ్‌పూర్‌లో కళాకారులు సహజ రంగులతో పటచిత్రాలు వేస్తారు."
+    "en": "Chilika, a lagoon of 900 to 1,165 square kilometres depending on the season, with over 225 kinds of birds and Irrawaddy dolphins. In the village of Raghurajpur near Puri, artists paint pattachitra scrolls with natural colours.",
+    "te": "చిలికా సరస్సు విస్తీర్ణం కాలాన్ని బట్టి 900 నుంచి 1,165 చదరపు కిలోమీటర్లు; అక్కడ 225కు పైగా పక్షి జాతులు, ఇరావడి డాల్ఫిన్లు ఉన్నాయి. పూరీ దగ్గరి రఘురాజ్‌పూర్‌లో కళాకారులు సహజ రంగులతో పటచిత్రాలు వేస్తారు."
    },
    "known_sources": [
     "src:in-known-chilika",
@@ -1655,7 +1666,7 @@
   "s:22": {
    "known": {
     "en": "The Indravati, which joins the Godavari, falls 29 metres at Chitrakote and spreads nearly 300 metres wide in the monsoon. Known as India's rice bowl, the state also has dhokra metal casters who shape figures in wax.",
-    "te": "గోదావరిలో కలిసే ఇంద్రావతి నది చిత్రకోట్ దగ్గర 29 మీటర్లు కిందికి దూకుతుంది; వానాకాలంలో దాదాపు 300 మీటర్ల వెడల్పు ఉంటుంది. ఈ రాష్ట్రాన్ని దేశపు అన్నపు గిన్నె అంటారు; మైనంతో అచ్చు చేసి డోక్రా లోహపు బొమ్మలు పోస్తారు."
+    "te": "గోదావరిలో కలిసే ఇంద్రావతి నది చిత్రకోట్ దగ్గర 29 మీటర్లు కిందికి దూకుతుంది; వానాకాలంలో దాదాపు 300 మీటర్ల వెడల్పు ఉంటుంది. ఈ రాష్ట్రాన్ని ‘దేశపు ధాన్యాగారం’ అంటారు; మైనంతో అచ్చు చేసి డోక్రా లోహపు బొమ్మలు పోస్తారు."
    },
    "known_sources": [
     "src:in-known-chitrakote",
@@ -1722,7 +1733,7 @@
   },
   "s:27": {
    "known": {
-    "en": "Lonar, a salty lake in a crater 1.8 kilometres wide, made by a meteorite. Warli villagers paint life on red-earth walls with circles, triangles and squares; Kolhapur is famous for its spicy tambda-pandhra rassa.",
+    "en": "Lonar, a salty lake in a crater 1.8 kilometres wide, made by a meteorite. Warli villagers paint life on red-earth walls with circles, triangles and squares; Kolhapur is famous for a meat curry, tambda-pandhra rassa.",
     "te": "ఉల్క పడి ఏర్పడిన 1.8 కిలోమీటర్ల వెడల్పు గుంతలో లోణార్ ఉప్పు సరస్సు ఉంది. వార్లీ ప్రజలు ఎర్రమట్టి గోడల మీద వృత్తాలు, త్రిభుజాలు, చతురస్రాలతో బొమ్మలు వేస్తారు; కొల్హాపూర్ ‘తాంబ్డా–పాంఢ్రా రస్సా’ మాంసం కూరకు పేరు."
    },
    "known_sources": [
@@ -1791,8 +1802,8 @@
   },
   "s:31": {
    "known": {
-    "en": "Coral atolls with wide, shallow lagoons, 78 species of coral and more than 600 kinds of sea fish. Island families live from fishing, mostly tuna, from coconut palms and from tourism.",
-    "te": "ఇవి పగడపు దీవులు; చుట్టూ విశాలమైన లోతు తక్కువ నీళ్లు, 78 రకాల పగడాలు, 600కు పైగా రకాల సముద్రపు చేపలు ఉన్నాయి. ఇక్కడివారు చేపల వేట (ఎక్కువగా ట్యూనా), కొబ్బరి, పర్యాటకంతో జీవిస్తారు."
+    "en": "Coral atolls with wide lagoons, 78 species of coral and more than 600 kinds of sea fish. Island families live from fishing, mostly tuna, from coconut palms and from tourism.",
+    "te": "ఇవి పగడపు దీవులు; విశాలమైన లగూన్లు (దీవుల పక్కన సముద్రపు సరస్సులు), 78 రకాల పగడాలు, 600కు పైగా రకాల సముద్రపు చేపలు ఉన్నాయి. ఇక్కడివారు చేపల వేట (ఎక్కువగా ట్యూనా), కొబ్బరి, పర్యాటకంతో జీవిస్తారు."
    },
    "known_sources": [
     "src:in-known-lakshadweep"
@@ -1901,7 +1912,7 @@
   "s:36": {
    "known": {
     "en": "Kuntala Waterfall drops 150 feet in the forests of Adilabad. Pochampally weaves ikat saris with geometric patterns, and at Bathukamma women sing and circle around towers of seasonal flowers.",
-    "te": "ఆదిలాబాద్ అడవుల్లో కుంటాల జలపాతం 150 అడుగుల ఎత్తు నుంచి దూకుతుంది. పోచంపల్లిలో గళ్లు, గీతల డిజైన్లతో ఇక్కత్ చీరలు నేస్తారు. బతుకమ్మ పండుగలో స్త్రీలు పూల గోపురాల చుట్టూ తిరుగుతూ పాటలు పాడతారు."
+    "te": "ఆదిలాబాద్ అడవుల్లో కుంటాల జలపాతం 150 అడుగుల ఎత్తు నుంచి దూకుతుంది. పోచంపల్లిలో జామెట్రీ డిజైన్లతో ఇక్కత్ చీరలు నేస్తారు. బతుకమ్మ పండుగలో స్త్రీలు పూల గోపురాల చుట్టూ తిరుగుతూ పాటలు పాడతారు."
    },
    "known_sources": [
     "src:in-known-kuntala",
@@ -1934,13 +1945,13 @@
    "wonder": {
     "text": {
      "en": "Winter water is frozen into tall cones called ice stupas, to irrigate fields in spring. A prototype begun in October 2013 lasted until 18 May 2014.",
-     "te": "చలికాలపు నీటిని ‘ఐస్ స్తూపం’ అనే ఎత్తైన శంఖం ఆకారపు మంచు కుప్పగా గడ్డకట్టిస్తారు; వసంతంలో అది పొలాలకు నీరిస్తుంది. 2013 అక్టోబర్‌లో మొదలుపెట్టిన తొలి నమూనా 2014 మే 18 వరకు కరగలేదు."
+     "te": "చలికాలపు నీటిని ‘ఐస్ స్తూపం’ అనే ఎత్తైన శంఖం ఆకారపు మంచు కుప్పగా గడ్డకట్టిస్తారు; వసంతంలో అది పొలాలకు నీరిస్తుంది. 2013 అక్టోబర్‌లో మొదలుపెట్టిన తొలి నమూనా 2014 మే 18 వరకు పూర్తిగా కరగలేదు."
     },
     "source": "src:in-known-ice-stupa"
    },
    "languages": {
-    "en": "@@",
-    "te": "@@"
+    "en": "Bhoti, Purgi, Urdu, Hindi, English (official); also Ladakhi, Balti, Shina, Brokskat",
+    "te": "భోటీ, పుర్గీ, ఉర్దూ, హిందీ, ఇంగ్లీషు (అధికార భాషలు); ఇంకా లడఖీ, బల్టీ, షీనా, బ్రోక్‌స్కట్"
    },
    "languages_source": "src:in-known-ladakh-languages"
   },
