@@ -1,0 +1,36 @@
+[
+ {
+  "n": 0,
+  "url": "https://showcaves.com/english/in/showcaves/Borra.html",
+  "status": 200,
+  "type": "text/html",
+  "bytes": 13184,
+  "text": 3907
+ },
+ {
+  "n": 1,
+  "url": "https://parivesh.nic.in/utildoc/89858497_1722601778606.pdf",
+  "error": "URLError: <urlopen error [Errno 111] Connection refused>"
+ },
+ {
+  "n": 2,
+  "url": "https://www.gem.wiki/Upper_Sileru_Pumped_Storage_hydroelectric_plant",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 52825,
+  "text": 3513
+ },
+ {
+  "n": 3,
+  "url": "https://web.archive.org/web/2026/https://parivesh.nic.in/utildoc/89858497_1722601778606.pdf",
+  "status": 200,
+  "type": "text/html",
+  "bytes": 9056,
+  "text": 274
+ },
+ {
+  "n": 4,
+  "url": "https://cea.nic.in/wp-content/uploads/pumpedstorage/2026/08/PSP_Under_Construction_1-1.pdf",
+  "error": "http 404"
+ }
+]
