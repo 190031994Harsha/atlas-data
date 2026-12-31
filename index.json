@@ -1,0 +1,89 @@
+[
+ {
+  "n": 0,
+  "url": "https://en.wikipedia.org/wiki/Benz_Circle_Flyover",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 92234,
+  "text": 6376
+ },
+ {
+  "n": 1,
+  "url": "https://en.wikipedia.org/wiki/Kanakadurga_Flyover",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 110805,
+  "text": 7896
+ },
+ {
+  "n": 2,
+  "url": "https://en.wikipedia.org/wiki/Ryves_Canal",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 97089,
+  "text": 6023
+ },
+ {
+  "n": 3,
+  "url": "https://en.wikipedia.org/wiki/Jawaharlal_Nehru_Auto_Nagar_Industrial_Estate,_Vijayawada",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 86797,
+  "text": 6994
+ },
+ {
+  "n": 4,
+  "url": "https://en.wikipedia.org/wiki/Gandhi_Hill,_Vijayawada",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 108787,
+  "text": 5981
+ },
+ {
+  "n": 5,
+  "url": "https://cdma.ap.gov.in/about-us-35",
+  "error": "http 404"
+ },
+ {
+  "n": 6,
+  "url": "https://krishna.ap.gov.in/irrigation-circle/",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 7,
+  "url": "https://thehansindia.com/posts/index/Andhra-Pradesh/2014-10-25/Changing-skyline-of-Vijayawada/113027",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 915002,
+  "text": 6446
+ },
+ {
+  "n": 8,
+  "url": "https://en.wikipedia.org/wiki/Mahatma_Gandhi_Road,_Vijayawada",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 132366,
+  "text": 9256
+ },
+ {
+  "n": 9,
+  "url": "https://en.wikipedia.org/wiki/Bapu_Museum,_Vijayawada",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 132568,
+  "text": 8270
+ },
+ {
+  "n": 10,
+  "url": "https://ntr.ap.gov.in/?p=28158",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 11,
+  "url": "https://www.thehansindia.com/andhra-pradesh/vmc-building-will-be-ready-by-dasara-says-commissioner-827851",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 911809,
+  "text": 5682
+ }
+]
