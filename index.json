@@ -1,0 +1,73 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.projectstoday.com/News/299-tanks-filled-in-Rayalaseema-under-Handri-Neeva-Project",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 39915,
+  "text": 1014
+ },
+ {
+  "n": 1,
+  "url": "https://www.projectstoday.com/Project-Infographics/Monthly-Magazine/HNSS-Canals-revive-irrigation-in-Andhra-as-Krishna-waters-reach-Kuppam",
+  "error": "http 404"
+ },
+ {
+  "n": 2,
+  "url": "https://www.ctuap.ac.in/wp-content/uploads/2025/12/Annual-Report-A.Y-2024-25-English.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 13566937,
+  "text": 360709
+ },
+ {
+  "n": 3,
+  "url": "https://www.thehansindia.com/andhra-pradesh/andhra-pradesh-irrigation-water-release-1076939",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 914843,
+  "text": 6828
+ },
+ {
+  "n": 4,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/nimmala-reviews-krishna-water-diversion-to-nallamala-sagar-1977452",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 366153,
+  "text": 2908
+ },
+ {
+  "n": 5,
+  "url": "https://thesouthfirst.com/andhrapradesh/andhras-veligonda-project-remains-incomplete-even-30-years-after-foundation-stone",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 137104,
+  "text": 8402
+ },
+ {
+  "n": 6,
+  "url": "https://eparlib.sansad.in/bitstream/123456789/2988718/1/AU1442_5N9hCz.pdf",
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "n": 7,
+  "url": "https://www.outlookbusiness.com/news/andhra-govt-to-clear-86-lakh-tonnes-of-legacy-waste-by-oct-2",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 143343,
+  "text": 7380
+ },
+ {
+  "n": 8,
+  "url": "https://idsp.mohfw.gov.in/WriteReadData/l892s/81262998051763230366.pdf",
+  "error": "http 403"
+ },
+ {
+  "n": 9,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/madanapalle-turns-94-acre-dumpsite-into-green-space-removes-legacy-waste-1974693",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 373593,
+  "text": 5246
+ }
+]
