@@ -191,6 +191,9 @@ if bare:
 # 9. The facts opened again (reopened.py): every row of the file that asks for something has an entry in the table, and the new state is in the build
 import joined, reopened  # noqa: E402,E401
 assert reopened.numbers() == {r[0] for r in reopened.ROWS} and len(reopened.numbers()) == 29
+for id_, (paper_, day_) in reopened.STAGE_PAPER.items():
+    e = item["p:" + id_]
+    assert (e["status_source"], e["status_as_of"], e["checked"]) == (paper_, day_, day_) and paper_ in {t["source"] for t in e["timeline"]}, id_
 failed = [(no, id_, what, key) for no, id_, what, key, new in reopened.ROWS if not reopened.holds(item["p:" + id_], what, key, new)]
 assert not failed, failed
 assert not [k for k in [*joined.JOIN, *joined.LEFT_OUT] if "p:" + k in item]  # joined or left out: never a second entry

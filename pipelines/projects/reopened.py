@@ -72,9 +72,12 @@ ROWS = [
     ("5.47", "bulk-drug-park", "views", "Progress of the works", {}),
 ]
 
-# The paper that tells the stage of an entry of the state's list that was checked in the first round (31 December 2026: 26 had none). Every page was opened again; only a page
+# The paper that tells the stage of an entry of the state's list that was checked in the first round (31 December 2026: 26 had none). Every page was asked for again; only a page
 # that already stands in the timeline of the entry and says the stage itself is named, and the day of the stage is the day of that page.
-# Without one, on purpose (the page could not be opened, or it does not say the stage): see `NO_PAPER`.
+# Without one, on purpose:
+#   page not readable: cognizant-technology-solutions-india (403); ail-dixon-technologies and infosys have no page in their timeline;
+#   the page does not say the stage of this entry: averon-panels, hwaseung-enterprise, npspl-advanced-materials (foundation stones "for several projects", none named), lulu-group ("will start soon"),
+#   tata-consultancy-services-2 (the stone is only planned), advanced-system-in-package-technologies (written the day before the ceremony).
 STAGE_PAPER = {
     "chettinad-cement-corporation-expansion": ("src:o-psuwatch-com-956175", "2026-05-14"),       # the cabinet approves the enlargement
     "infinx-technology-solutions": ("src:o-deccanchronicle-com-231e8f", "2026-06-29"),            # the state gives its nod and the land
@@ -89,6 +92,9 @@ STAGE_PAPER = {
     "waaree-energy-storage-systems-wesspl": ("src:o-powerline-net-in-226115", "2026-02-20"),      # approved in principle by the investment board
     "royal-enfield": ("src:o-thehansindia-com-5836f1", "2026-05-08"),                             # cleared by the investment board; the page of 18 May speaks of a plan only
     "am-ai-factory": ("src:o-deccanchronicle-com-b1c9bd", "2026-11-10"),                          # cleared by the cabinet
+    "data-centre-holdings-india": ("src:o-aptopnews-com-563043", "2026-08-12"),                   # approved by the investment board
+    "reliance-industries": ("src:o-devdiscourse-com-edd684", "2026-05-20"),                       # land allotted, paid as it is acquired: preparation; the page of 10 November that is to tell of 25 more acres shows no word of it to our reader (31 December)
+    "tillman": ("src:o-analyticsindiamag-com-4becba", "2025-11-13"),                              # memorandum: announced
     "dalmia-cement-bharat-expansion-2": ("src:o-nbmcw-com-3c5de2", "2026-07-15"),                 # foundation stone laid, no building reported: preparation, as in all entries of this kind
 }
 STAGE = {"dalmia-cement-bharat-expansion-2": "preparation"}  # was "approved"; no page speaks of an approval
