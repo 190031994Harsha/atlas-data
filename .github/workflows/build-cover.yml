@@ -1,0 +1,18 @@
+# Land cover (ESA WorldCover 2021) for trees and fields close up. Written by the builder `near`.
+# gh workflow run build-cover.yml --ref main (after the merge)
+name: build-cover
+on: { workflow_dispatch: {} }
+permissions: { contents: write }
+env: { GH_TOKEN: "${{ github.token }}" }
+jobs:
+  cover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with: { python-version: "3.13" }
+      - run: pip install -q rasterio numpy shapely pmtiles pytest && python -m pytest -q pipelines/landcover
+      - run: python -m pipelines.landcover.landcover fetch out/units/ap.geojson work/landcover
+      - run: python -m pipelines.landcover.landcover pack out/units/ap.geojson work/landcover work/cover.pmtiles
+      - run: gh release upload tiles work/cover.pmtiles --clobber
