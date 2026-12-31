@@ -182,7 +182,7 @@ raipur-vizag-4	Raipur–Visakhapatnam highway, package 4 (Kantakapalle to Sabbav
 rajahmundry-railway-station	Rajahmundry (Rajamahendravaram) railway station upgrade	point			One station, not a line.	rail	
 rampachodavaram-koyyuru-road	Rampachodavaram to Koyyuru, NH-516E: wider road	course	70.9	70.12		road2	
 ranasthalam-elevated-road	Ranasthalam: elevated road, NH-16	point			The paper names the town and kilometres of NH-16, but no places at the two ends of the elevated road.	road2	
-ranipet-border-road	Walajahpet to Andhra border, NH-4	course	27.5	28.08		road2	
+ranipet-border-road	Walajahpet to Andhra border, NH-4	out			The paper does not say whether the work follows the old road or the new bypass of Ranipet.	road2	lines
 rayachoti-vempalli-road	Rayachoti to Vempalli: wider road, 53.6 km	course	53.8	53.59		road2	
 rayadurg-tumakuru-line	Rayadurg to Tumakuru railway, 213 km	course	115.0	213	Drawn from Rayadurg to the end of the works on the open map south of Pavagada; the course of the rest to Tumakuru is not published in a paper we read.	rail	
 rayalaseema-lift	Rayalaseema lift scheme	out			The canal of this scheme cannot be told apart from others in the map.	canal	
@@ -206,7 +206,7 @@ tadipatri-bypass	Tadipatri bypass, NH-67, 6.3 km	course	6.1	6.285		road2
 tadipudi-lift	Tadipudi lift irrigation	point			The canal carries no name in the map, so only the place of the intake is shown.	canal	
 telugu-ganga	Telugu Ganga project	course	414.1			canal	
 thamminapatnam-mollur-road	Thamminapatnam to Mollur: industrial road at Khandaleru creek	course	17.5	17.346		exp	
-thimmapuram-gurajanapalli-road	Thimmapuram to Gurajanapalli, NH-216: wider road	course	18.2	15.011		road2	
+thimmapuram-gurajanapalli-road	Thimmapuram to Gurajanapalli, NH-216: wider road	out			The paper gives 15.0 km, but NH-216 between the two places is 18.2 km long in the map, and we have not yet found an official paper that explains the difference.	road2	
 thotapalli-barrage	Thotapalli barrage	course	135.7			canal	
 thotapalli-old-canal	Modernisation of the old Thotapalli canals	point			The old canals carry no name in the map; the mark stands at the barrage where they begin.	canal	check-doubts
 tindivanam-nagari-line	Tindivanam to Nagari railway, 179 km	course	31.5	179.2	Only two pieces near Nagari and Walajah Road are on the open map as a line being built; the rest is not drawn, and Tindivanam lies outside the map of the state.	rail	

@@ -537,47 +537,10 @@
   "checked_by": ""
  },
  "ranipet-border-road": {
-  "result": "course",
-  "net": "road",
-  "refs": [
-   "NH40"
-  ],
-  "legs": [
-   [
-    {
-     "at": [
-      79.3808,
-      12.92009
-     ],
-     "en": "Walajapet, start of the Ranipet bypass",
-     "osm": "way/1456490592"
-    },
-    {
-     "at": [
-      79.3469,
-      12.9553
-     ],
-     "en": "Ranipet bypass",
-     "osm": "way/1456490591"
-    },
-    {
-     "at": [
-      79.189436,
-      13.043929
-     ],
-     "en": "border of Andhra Pradesh",
-     "osm": "way/1096784914"
-    }
-   ]
-  ],
-  "length_km": 28.08,
-  "length_from": "src:nhai-2026-12",
-  "names": [
-   "Ranipet Bypass"
-  ],
-  "note": "With the bypass under construction 27.5 km, along the old road 26.1 km; the paper says 28.08 km.",
+  "result": "out",
+  "reason": "The paper does not say whether the work follows the old road or the new bypass of Ranipet.",
   "by": "road2",
-  "checked_by": ""
+  "checked_by": "lines"
  },
  "rayachoti-vempalli-road": {
   "result": "course",

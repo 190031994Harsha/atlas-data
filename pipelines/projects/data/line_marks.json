@@ -1140,14 +1140,6 @@
 },
 "pin_source": "src:osm"
 },
-"p:ranipet-border-road": {
-"at": [
-79.28713,
-12.97028
-],
-"how": "course",
-"km": 27.5
-},
 "p:rayachoti-vempalli-road": {
 "at": [
 78.60837,
@@ -1298,14 +1290,6 @@
 ],
 "how": "course",
 "km": 17.5
-},
-"p:thimmapuram-gurajanapalli-road": {
-"at": [
-82.20694,
-16.98189
-],
-"how": "course",
-"km": 18.2
 },
 "p:thotapalli-barrage": {
 "at": [
