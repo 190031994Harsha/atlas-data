@@ -1,0 +1,87 @@
+[
+ {
+  "n": 0,
+  "url": "https://deccanchronicle.com/southern-states/andhra-pradesh/naidu-launches-2314-crore-industrial-projects-offering-3550-jobs-in-kuppam-2013366",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 371720,
+  "text": 4809
+ },
+ {
+  "n": 1,
+  "url": "https://www.hindalco.com/about-us/manufacturing/kuppam",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 85989,
+  "text": 5250
+ },
+ {
+  "n": 2,
+  "url": "https://www.cmch-vellore.edu/our-campuses/chittoorcampus/",
+  "status": 200,
+  "type": "text/html",
+  "bytes": 61788,
+  "text": 2548
+ },
+ {
+  "n": 3,
+  "url": "https://www.sakshipost.com/news/business/maruti-ispat-set-direct-rs-2000-cr-towards-steel-manufacturing-309578",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 43298,
+  "text": 3562
+ },
+ {
+  "n": 4,
+  "url": "https://projectxindia.com/2024/08/19/maruti-ispat-to-invest-rs-2000-crore-in-andhra-pradesh-steel-plant-expansion",
+  "error": "TimeoutError: The read operation timed out"
+ },
+ {
+  "n": 5,
+  "url": "https://www.thehansindia.com/andhra-pradesh/hindustan-coca-cola-to-invest-rs-1127-cr-in-ap-1144125",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 912441,
+  "text": 5792
+ },
+ {
+  "n": 6,
+  "url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/lokesh-to-lay-foundation-for-5350-crore-tata-power-renewable-projects-in-rayalaseema-1975081",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 76602,
+  "text": 3729
+ },
+ {
+  "n": 7,
+  "url": "https://www.tatapower.com/news-and-media/media-releases/800mw-renewable-energy-project-in-andhra-pradesh",
+  "status": 200,
+  "type": "text/html;charset=utf-8",
+  "bytes": 257584,
+  "text": 24084
+ },
+ {
+  "n": 8,
+  "url": "https://newsarenaindia.com/states/naidu-unveils-industrial-roadmap-for-home-constituency-kuppam/81721",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 163923,
+  "text": 5258
+ },
+ {
+  "n": 9,
+  "url": "https://www.deccanherald.com/india/andhra-pradesh/andhra-govt-approves-rs-2-550-cr-cathode-material-manufacturing-facility-in-chittoor-3971470",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 1344565,
+  "text": 5671
+ },
+ {
+  "n": 10,
+  "url": "https://www.projectstoday.com/News/Govt-announces-Rs-6339-cr-investment-plan-for-Kuppam-Andhra-Pradesh",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 119510,
+  "text": 1043
+ }
+]
