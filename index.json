@@ -1,0 +1,89 @@
+[
+ {
+  "n": 0,
+  "url": "https://environmentclearance.nic.in/writereaddata/Form-1A/Agenda/0208202118528413266AgendaEAC(Infra-1).pdf",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
+ },
+ {
+  "n": 1,
+  "url": "https://environmentclearance.nic.in/writereaddata/Online/EDS/0_0_05_Jan_2021_1236091001FinalUpload.pdf",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
+ },
+ {
+  "n": 2,
+  "url": "https://www.greentribunal.gov.in/sites/default/files/news_updates/2_175.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 40086474,
+  "text": 298826
+ },
+ {
+  "n": 3,
+  "url": "https://www.gem.wiki/Kakinada_Gateway_Port_Coal_Berth",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 50963,
+  "text": 3940
+ },
+ {
+  "n": 4,
+  "url": "https://www.tndindia.com/more-evacuation-infrastructure-planned-for-kurnool-re-zone-in-ap/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 89268,
+  "text": 4787
+ },
+ {
+  "n": 5,
+  "url": "https://www.tndindia.com/?p=32436",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 88207,
+  "text": 4473
+ },
+ {
+  "n": 6,
+  "url": "https://www.tndindia.com/augmentation-scheme-for-kurnool-pooling-station-planned/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 89108,
+  "text": 5033
+ },
+ {
+  "n": 7,
+  "url": "https://cea.nic.in/wp-content/uploads/comm_transmission/2025/12/35th_NCT_MoM-1.pdf",
+  "error": "http 404"
+ },
+ {
+  "n": 8,
+  "url": "https://cercind.gov.in/2024/orders/172-TL-2024-F.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 303302,
+  "text": 34746
+ },
+ {
+  "n": 9,
+  "url": "https://www.projectstoday.com/News/Mega-industries-set-to-rise-around-Andhras-Mulapeta-Port",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 119367,
+  "text": 1032
+ },
+ {
+  "n": 10,
+  "url": "https://deccanchronicle.com/southern-states/andhra-pradesh/kakinada-gateway-port-to-be-completed-by-june-2026-1875337",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 368361,
+  "text": 3854
+ },
+ {
+  "n": 11,
+  "url": "https://www.thehansindia.com/news/cities/amaravati/35-bn-bay-tech-city-to-turn-vizag-coast-into-global-investment-hub-1150672",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 917951,
+  "text": 7612
+ }
+]
