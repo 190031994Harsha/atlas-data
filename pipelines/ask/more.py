@@ -56,6 +56,18 @@ def build() -> dict:
     for f in sorted((ROOT / "out/cities").glob("*.json")):
         if f.stem == "index": continue
         c = json.loads(f.read_text(encoding="utf-8"))
+        town, te = c["name"]["en"], c["name"].get("te", "")
+        for kind, en_words, te_words in (("rail", ("railway station", "station", "junction"), ("రైల్వే స్టేషన్", "స్టేషన్")), ("bus", ("bus stand", "bus station", "RTC bus stand", "bus complex", "RTC complex"), ("బస్టాండ్", "బస్ స్టేషన్", "బస్ స్టాండ్"))):
+            # The first one in the list of the town is its main station; "Kakinada Town" is what people there say as well.
+            first = next((x for x in c["places"] if x["k"] == kind and x["id"].split(":")[0] in ("o", "ov", "wd")), None)
+            if not first or not all(rules.name_ok(v) for v in (first["en"], first.get("te")) if v): continue
+            towns = {town, *({"Rajahmundry"} if "Rajamah" in town else set()), *({"Vizag"} if town == "Visakhapatnam" else set())}
+            names = [f"{t} {w}" for t in sorted(towns) for w in en_words] + [f"{te} {w}" for w in te_words if te]
+            for x in c["places"]:   # "Kakinada Town station"
+                if kind == "rail" and x["id"].startswith("o:") and x is not first and "railway station" in x["en"] and rules.name_ok(x["en"]):
+                    rows.append([x["id"], x["en"], x.get("te", ""), *x["at"], 1, c["id"], "|".join(v for v in (x["en"].replace(" railway", ""), x.get("te", "").replace(" రైల్వే", "")) if v)])
+            names += [v for v in (first["en"].replace(" railway", ""), first.get("te", "").replace(" రైల్వే", "")) if v and v not in names and kind == "rail"]
+            rows.append([first["id"], f"{town}: {first['en']}" if town.split()[0] not in first["en"] else first["en"], first.get("te", ""), *first["at"], 0, c["id"], "|".join(n for n in names if n != first["en"])])
         for i, q in enumerate(c.get("quarters", [])):
             if not all(rules.name_ok(v) for v in (q["en"], q.get("te")) if v): refused += 1; continue
             rows.append([f"qu:{f.stem}-{i}", q["en"], q.get("te", ""), *q["at"], 3, c["id"], None])
