@@ -22,7 +22,6 @@ t:251782 | town | 10 | b=-30
 t:248112 | town | 10 | b=25
 t:251700 | town | 10 | b=130
 t:251709 | town | 10 | b=-40
-t:251739 | town | 10 | b=140
 t:251766 | town | 10 | b=100
 t:251795 | town | 10 | b=65
 o:w135953153 | dam | 10 | b=-60 p=60
@@ -37,7 +36,6 @@ wd:Q708366 | lake | 25 | z=11.3 b=30 v=80.158,13.566
 o:r14697169 | island | 10 | b=30
 o:r14697187 | forest | 12 | b=60
 o:w1104209060 | temple | 10 | b=150
-o:n11033768823 | delta | 15 | b=200 en=Hamsaladeevi,_mouth_of_the_Krishna
 t:x-amaravati | town | 12 | b=15
 o:r9282307 | forest | 20 | b=-40 p=60
 wd:Q21855118 | dam | 12 | b=-80 p=55
@@ -64,8 +62,6 @@ o:w1214067085 | lake | 10 | b=-30 p=58 te=తాండవ_జలాశయం
 o:w324949539 | lake | 8 | b=20 te=మద్దువలస_జలాశయం
 m:4731 | river | 10 | b=-40 p=58
 o:w45739536 | lake | 12 | b=40 p=60 te=ఎగువ_సీలేరు_జలాశయం en=Upper_Sileru_Reservoir
-t:251750 | town | 10 | b=120
-t:251742 | town | 8 | b=170
 t:251696 | town | 8 | sea=120
 """, 2: """
 t:251792 | town | 10 |
@@ -90,11 +86,9 @@ t:248116 | town | | p=57
 t:251722 | town | |
 t:251735 | town | |
 t:251760 | town | |
-t:251770 | town | | sea=90
 t:248124 | town | | p=57
 t:251762 | town | |
 t:251761 | town | |
-t:263068 | town | |
 t:251754 | town | | p=57
 t:251695 | town | | sea=130
 t:251751 | town | |
@@ -105,13 +99,9 @@ t:253102 | town | |
 t:251752 | town | |
 t:248111 | town | |
 o:r8493779 | lake | 8 | en=Rallapadu_Reservoir b=30
-o:w1257716716 | lake | 8 | b=-20 p=57
 o:w117102109 | lake | 8 | b=-60 te=మోపాడు_జలాశయం p=57
-o:w115707393 | lake | 8 | b=0
 o:w1212946148 | lake | 8 | b=-20 en=Thotapalli_Reservoir te=తోటపల్లి_జలాశయం
-o:w178103361 | dam | 8 | b=20
 o:r9225466 | lake | 8 | b=-30 te=వెలిగల్లు_జలాశయం p=57
-o:w164753508 | lake | 8 | b=40
 o:w366485790 | lake | 8 | b=40 te=కణేకల్లు_చెరువు en=Kanekal_Tank
 m:4732 | river | 10 | b=20 p=57
 m:4847 | hill | 10 | b=-30 p=60
@@ -208,7 +198,6 @@ t:251727 | town | |
 t:251702 | town | |
 t:251753 | town | |
 t:248120 | town | |
-t:248126 | town | | p=57
 t:251732 | town | |
 t:277319 | town | |
 t:251728 | town | |
@@ -223,14 +212,11 @@ t:254922 | town | |
 t:251737 | town | |
 t:251733 | town | |
 t:254924 | town | |
-t:251699 | town | |
 t:296260 | town | |
 t:253295 | town | |
 t:257869 | town | | p=57
 t:296257 | town | |
 t:296263 | town | |
-t:251781 | town | |
-t:251799 | town | |
 t:253272 | town | |
 t:299716 | town | |
 t:296261 | town | |
@@ -269,15 +255,12 @@ m:4887 | town | | p=57
 m:7562 | hill | | p=60
 m:4850 | hill | | p=60
 m:5235 | town | | p=57
-m:5368 | town | | p=57
-m:5372 | town | | p=57
 m:5208 | town | |
 m:5199 | town | | p=57
 m:5207 | town | |
 m:5245 | town | | p=57
 m:5402 | town | |
 m:5382 | town | | p=57
-m:5408 | town | | p=57
 m:5428 | town | |
 m:5175 | town | | p=57
 m:5172 | town | |
@@ -289,7 +272,6 @@ m:5143 | town | |
 m:5129 | town | |
 m:5127 | town | |
 m:5089 | town | |
-m:5043 | town | |
 m:5042 | town | | p=57
 m:5046 | town | | p=57
 m:4992 | town | |
@@ -318,7 +300,6 @@ m:5297 | town | | p=57
 m:5281 | town | |
 m:5303 | town | |
 m:5300 | town | |
-m:5328 | town | |
 m:5319 | river | 8 |
 m:5327 | town | |
 m:5345 | town | | p=57
