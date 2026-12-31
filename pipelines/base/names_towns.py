@@ -3,7 +3,7 @@
     python -m pipelines.base.names_towns work/ap.osm.pbf        (extract of the release; then `rebuild.yml -f what=base,places,units -f fresh=no`)
 
 A place of a list carries the number of its map object. A quarter has only a point: it takes the settlement of the map with the same sound (fold) within
-1.5 km, and only if there is exactly one. Objects that have a Telugu name keep it. Safe to run again: entries of this program are written anew.
+1.5 km, and only if there is exactly one. Objects that have a Telugu name keep it. Safe to run again: entries of before stay, also when the extract already carries them.
 The no-label rules look at every name when osm_telugu.py writes it.
 """
 import json, math, sys
@@ -42,7 +42,7 @@ def main(extract: str) -> None:
         if len(ids) == 1: found[ids[0]] = quarters[n][1]
     keep = {i: te for i, te in found.items() if ALL_TELUGU.fullmatch(te)}
     path = HERE / "names_te.json"
-    table = {k: v for k, v in json.loads(path.read_text(encoding="utf-8")).items() if not (isinstance(v, list) and v[1] == SOURCE)}
+    table = json.loads(path.read_text(encoding="utf-8"))   # entries of before stay: an extract that was named with them is skipped above
     lines = [f"{json.dumps(k, ensure_ascii=False)}: {json.dumps(v, ensure_ascii=False)}" for k, v in (table | {i: [keep[i], SOURCE] for i in sorted(keep)}).items()]
     path.write_text("{\n" + ",\n".join(lines) + "\n}\n", encoding="utf-8")
     print(f"places with a map number {len(by_id)}, quarters {len(quarters)}; new Telugu names: {len(keep)}, of them quarters {sum(len(v) == 1 for v in near.values())}; {len(found) - len(keep)} with other letters left out")
