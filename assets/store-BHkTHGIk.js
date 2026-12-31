@@ -1,0 +1,1 @@
+import{m as e}from"./steps-DRQU7kNP.js";import{d as t}from"./place-DCOQr-ML.js";var n=e(()=>({mine:t(),send:null,flying:!1,choosing:!1,note:null,first:!1})),r=n.setState,i=()=>n.getState().mine?.place??null;typeof window<`u`&&window.addEventListener(`storage`,e=>{(e.key===`atlas.place`||e.key===null)&&r({mine:t()})});export{r as n,n as r,i as t};
