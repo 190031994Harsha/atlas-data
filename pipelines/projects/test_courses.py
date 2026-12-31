@@ -1,4 +1,4 @@
-"""python -m pytest -q pipelines/projects/test_lines.py      the published lines against the index, the state and themselves. Needs no map file."""
+"""python -m pytest -q pipelines/projects/test_courses.py      the published lines against the index, the state and themselves. Needs no map file."""
 import json, math, re
 from pathlib import Path
 

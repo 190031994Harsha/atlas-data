@@ -1,9 +1,9 @@
 """Courses of the 241 roads, railways, canals and metros on the ground.
 
-    python -m pipelines.projects.lines_osm work/ap.osm.pbf work/net.pkl.gz     once: the ways of the open map
-    python -m pipelines.projects.lines probe NET SPEC.json [slug ...]          tries entries: length on the ground against the paper
-    python -m pipelines.projects.lines find NET "Muddanur"                     stations, places, waters and ways of a name with their position
-    python -m pipelines.projects.lines build NET                               writes out/projects/lines.geojson, lines-far.geojson, data/line_marks.json, data/line_list.tsv
+    python -m pipelines.projects.courses_osm work/ap.osm.pbf work/net.pkl.gz     once: the ways of the open map
+    python -m pipelines.projects.courses probe NET SPEC.json [slug ...]          tries entries: length on the ground against the paper
+    python -m pipelines.projects.courses find NET "Muddanur"                     stations, places, waters and ways of a name with their position
+    python -m pipelines.projects.courses build NET                               writes out/projects/lines.geojson, lines-far.geojson, data/line_marks.json, data/line_list.tsv
 
 Entries: pipelines/projects/data/lines/*.json, {slug: entry}. An entry:
     result   course    along ways of the open map

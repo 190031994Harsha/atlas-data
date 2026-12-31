@@ -1,4 +1,4 @@
-# Are the lines of the projects clear of areas that may not be shown? The answer is encrypted for the machine that asked (pipelines/projects/lines_guard.py).
+# Are the lines of the projects clear of areas that may not be shown? The answer is encrypted for the machine that asked (pipelines/projects/courses_guard.py).
 #   gh workflow run spare-2.yml --ref e/lines      hand-over: branch try/lines-guard
 name: spare-2
 on: { workflow_dispatch: {} }
@@ -14,5 +14,5 @@ jobs:
         with: { python-version: "3.13" }
       - run: pip install -q -r pipelines/base/requirements.txt && sudo apt-get install -y -qq osmium-tool >/dev/null
       - run: RAW_ONLY=1 bash pipelines/base/osm.sh
-      - run: timeout 30m python3 -m pipelines.projects.lines_guard work/raw.osm.pbf pipelines/projects/data/guard.pem hand/answer.cms
+      - run: timeout 30m python3 -m pipelines.projects.courses_guard work/raw.osm.pbf pipelines/projects/data/guard.pem hand/answer.cms
       - run: bash pipelines/common/handover.sh hand try/lines-guard

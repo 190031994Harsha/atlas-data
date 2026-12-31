@@ -1,6 +1,6 @@
-"""Roads, railways, canals, stations and settlements of the cleaned map extract as one small file for lines.py.
+"""Roads, railways, canals, stations and settlements of the cleaned map extract as one small file for courses.py.
 
-    python -m pipelines.projects.lines_osm work/ap.osm.pbf work/net.pkl.gz        (ap.osm.pbf: release `tiles`)
+    python -m pipelines.projects.courses_osm work/ap.osm.pbf work/net.pkl.gz        (ap.osm.pbf: release `tiles`)
 
 A way: (id, sort, tags, [(lon, lat) ...]) with corners in millionths of a degree, so that two ways that share a corner share the pair.
 """
