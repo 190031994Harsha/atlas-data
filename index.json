@@ -1,0 +1,30 @@
+[
+ {
+  "n": 0,
+  "url": "https://cdma.ap.gov.in/en/about-peddapuram-municipality",
+  "error": "http 404"
+ },
+ {
+  "n": 1,
+  "url": "https://eastgodavari.splenden.in/?p=2705",
+  "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+ },
+ {
+  "n": 2,
+  "url": "https://www.manavoice.in/news/peddapuram-maridamma-temple-guide-andhra-pradesh",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 48081,
+  "text": 6895
+ },
+ {
+  "n": 3,
+  "url": "https://eastgodavari.ap.gov.in/?p=7243",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 4,
+  "url": "https://eastgodavari.ap.gov.in/about-district/history/",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ }
+]
