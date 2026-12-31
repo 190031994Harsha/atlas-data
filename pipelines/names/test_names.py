@@ -54,3 +54,18 @@ def test_published():
             if r[0] in te: assert r[2] == te[r[0]]
     for r in json.loads((t.ROOT / "out/travel/places.json").read_text(encoding="utf-8"))["items"]:
         if r[5] in te: assert r[3] == te[r[5]]
+
+
+def test_list_of_the_directory(tmp_path):
+    from pipelines.names import lgd
+    head = "S No.,State Code,Village Code,Village Name (In English),Village Name (In Local language)"
+    (tmp_path / "a.csv").write_text("Villages of a state\n" + head + "\n1,28,581410,Akkivaram,అక్కివరం\n2,28,581411,Ramapuram,Ramapuram\n3,28,581412,Kothapeta,గుంటూరు\n", encoding="utf-8-sig")
+    cells = lambda r, t: "<tr>" + "".join(f"<{t}>{c}</{t}>" for c in r.split(",")) + "</tr>"
+    (tmp_path / "a.xls").write_text("<table>" + cells(head, "th") + cells("1,28,581410,Akkivaram,అక్కివరం", "td") + "</table>", encoding="utf-8")
+    assert lgd.read(tmp_path / "a.xls") == {"v:581410": "అక్కివరం"}
+    found = lgd.read(tmp_path / "a.csv")
+    units = [{"id": f"v:{c}", "name": {"en": n}} for c, n in ((581410, "Akkivaram"), (581411, "Ramapuram"), (581412, "Kothapeta"))]
+    new, count, _ = lgd.join(found, units)
+    assert new == {"v:581410": "అక్కివరం"} and sum(count.values()) == 2
+    units[0]["name"]["te"] = "అక్కివారం"          # a sourced name is never changed, only shown
+    assert lgd.join(found, units)[0] == {} and lgd.join(found, units)[2][0][0] == "v:581410"
