@@ -1,0 +1,33 @@
+[
+ {
+  "n": 0,
+  "url": "https://rsdebate.nic.in/bitstream/123456789/757655/1/PQ_267_12032025_U1545_p399_p402.pdf",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 280353,
+  "text": 455
+ },
+ {
+  "n": 1,
+  "url": "https://eparlib.sansad.in/bitstream/123456789/3018580/2/AU3157_HqyujL_hindi.pdf",
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "n": 2,
+  "url": "https://eparlib.sansad.in/bitstream/123456789/3015361/2/AU2388_uMq3f0_hindi.pdf",
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "n": 3,
+  "url": "https://morth.gov.in/sites/default/files/comprehensive_compendium_circular/112.106-28.03.2017-976.pdf",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 42539,
+  "text": 65
+ },
+ {
+  "n": 4,
+  "url": "https://eparlib.sansad.in/bitstream/123456789/2970497/1/AU1886.pdf",
+  "error": "URLError: <urlopen error timed out>"
+ }
+]
