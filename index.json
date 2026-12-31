@@ -1,0 +1,87 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-government-clears-iskcon-project-below-penukonda-hill-1929689",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 366599,
+  "text": 3214
+ },
+ {
+  "n": 1,
+  "url": "https://www.thehansindia.com/news/cities/visakhapatnam/16-star-hotels-to-be-established-in-ap-1120965",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 914452,
+  "text": 6963
+ },
+ {
+  "n": 2,
+  "url": "https://www.thehansindia.com/news/cities/amaravati/tourism-development-proposals-submitted-1146456",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 912640,
+  "text": 6000
+ },
+ {
+  "n": 3,
+  "url": "https://www.newprojectstracker.com/capex-news/andhra-pradesh-offers-incentives-for-hotel-projects-in-amaravati",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 3539889,
+  "text": 260888
+ },
+ {
+  "n": 4,
+  "url": "https://www.hospitalitynet.org/announcement/41011785.html",
+  "status": 200,
+  "type": "text/html",
+  "bytes": 208050,
+  "text": 6901
+ },
+ {
+  "n": 5,
+  "url": "https://www.m9.news/politics/hilton-itc-hotels-suryalanka-beach-bapatla/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 173249,
+  "text": 6065
+ },
+ {
+  "n": 6,
+  "url": "https://thesouthfirst.com/andhrapradesh/ap-cabinet-clears-investment-proposals-worth-rs-80000-crore-approves-metro-rail-projects/",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 136190,
+  "text": 8956
+ },
+ {
+  "n": 7,
+  "url": "https://thesouthfirst.com/andhrapradesh/andhra-pradesh-cabinet-approves-a-slew-of-proposals-including-approval-for-five-major-industrial-projects",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 137259,
+  "text": 9019
+ },
+ {
+  "n": 8,
+  "url": "https://propnewstime.com/getdetailsStories/MjgzMzU=/construction-begins-for-crowne-plaza-5-star-hotel-in-amaravati",
+  "error": "http 403"
+ },
+ {
+  "n": 9,
+  "url": "https://hospibuz.com/lemon-tree-hotels-signs-a-new-property-in-tirupathi-andhra-pradesh",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 197369,
+  "text": 6025
+ },
+ {
+  "n": 10,
+  "url": "https://www.projectstoday.com/News/Lemon-Tree-Hotels-to-open-Lemon-Tree-Suites-in-Tirupati-Andhra-Pradesh",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 127955,
+  "text": 2923
+ }
+]
