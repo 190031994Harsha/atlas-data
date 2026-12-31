@@ -1,0 +1,64 @@
+[
+ {
+  "n": 0,
+  "url": "https://crda.ap.gov.in/apcrdadocs/Environment/2018/AUG/CFE-HIGH%20COURT%20BUILDING%20PROJECT.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 310998,
+  "text": 15473
+ },
+ {
+  "n": 1,
+  "url": "https://parivesh.nic.in/utildoc/89858497_1722601778606.pdf",
+  "error": "URLError: <urlopen error [Errno 111] Connection refused>"
+ },
+ {
+  "n": 2,
+  "url": "https://en.wikipedia.org/wiki/Nellore_Airport",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 401795,
+  "text": 35402
+ },
+ {
+  "n": 3,
+  "url": "https://en.wikipedia.org/wiki/Dagadarthi_Airport",
+  "error": "http 404"
+ },
+ {
+  "n": 4,
+  "url": "https://en.wikipedia.org/wiki/Upper_Sileru_Project",
+  "error": "http 404"
+ },
+ {
+  "n": 5,
+  "url": "https://en.wikipedia.org/wiki/Andhra_Pradesh_High_Court",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 410473,
+  "text": 25276
+ },
+ {
+  "n": 6,
+  "url": "https://en.wikipedia.org/wiki/Borra_Guhalu_railway_station",
+  "error": "http 404"
+ },
+ {
+  "n": 7,
+  "url": "https://en.wikipedia.org/wiki/IFFCO_Kisan_SEZ",
+  "error": "http 404"
+ },
+ {
+  "n": 8,
+  "url": "https://en.wikipedia.org/wiki/Racharlapadu",
+  "error": "http 404"
+ },
+ {
+  "n": 9,
+  "url": "https://te.wikipedia.org/wiki/%E0%B0%AC%E0%B1%8A%E0%B0%B0%E0%B1%8D%E0%B0%B0%E0%B0%BE_%E0%B0%97%E0%B1%81%E0%B0%B9%E0%B0%B2%E0%B1%81",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 97697,
+  "text": 5798
+ }
+]
