@@ -1,0 +1,80 @@
+[
+ {
+  "n": 0,
+  "url": "https://overpass-api.de/api/interpreter?data=%5Bout%3Acsv%28%3A%3Atype%2C%3A%3Aid%2C%3A%3Alat%2C%3A%3Alon%2Cname%2Camenity%2Cshop%2Cleisure%2Cjunction%2Cman_made%2Cnatural%2Cplace%2C%22name%3Ate%22%3Btrue%3B%22%7C%22%29%5D%5Btimeout%3A60%5D%3B%28nwr%5Bname%5D%5Bamenity~%22marketplace%7Cplace_of_worship%7Ccollege%7Cschool%7Ccinema%7Ctownhall%7Clibrary%7Cbus_station%7Ccommunity_centre%22%5D%2813.79%2C77.465%2C13.86%2C77.525%29%3Bnwr%5Bname%5D%5Bleisure~%22park%7Cstadium%7Cpitch%22%5D%2813.79%2C77.465%2C13.86%2C77.525%29%3Bnwr%5Bname%5D%5Bnatural%3Dwater%5D%2813.78%2C77.45%2C13.88%2C77.53%29%3Bway%5Bname%5D%5Bwaterway%5D%2813.76%2C77.42%2C13.90%2C77.56%29%3Bnwr%5Bname%5D%5Bjunction%5D%2813.79%2C77.465%2C13.86%2C77.525%29%3Bnwr%5Bname%5D%5Bplace~%22suburb%7Cneighbourhood%7Cquarter%7Clocality%22%5D%2813.79%2C77.465%2C13.86%2C77.525%29%3B%29%3Bout%20center%3B",
+  "error": "robots.txt says no"
+ },
+ {
+  "n": 1,
+  "url": "https://en.wikipedia.org/wiki/Hindupur",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 200146,
+  "text": 17447
+ },
+ {
+  "n": 2,
+  "url": "https://cdma.ap.gov.in/en/node/1623",
+  "error": "http 404"
+ },
+ {
+  "n": 3,
+  "url": "https://cdma.ap.gov.in/en/node/688",
+  "error": "http 404"
+ },
+ {
+  "n": 4,
+  "url": "https://en.wikipedia.org/wiki/Hindupur_railway_station",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 157176,
+  "text": 9569
+ },
+ {
+  "n": 5,
+  "url": "https://en.wikipedia.org/wiki/Hindupur_bus_station",
+  "error": "http 404"
+ },
+ {
+  "n": 6,
+  "url": "https://en.wikipedia.org/wiki/Guntakal\u2013Bangalore_section",
+  "error": "UnicodeEncodeError: 'ascii' codec can't encode character '\\u2013' in position 18: ordinal not in range(128)"
+ },
+ {
+  "n": 7,
+  "url": "https://thesouthfirst.com/andhrapradesh/ground-report-while-industrial-hindupur-seeks-another-wave-of-development-ntrs-enduring-legacy-continues-to-favour-tdp/",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 155218,
+  "text": 14353
+ },
+ {
+  "n": 8,
+  "url": "https://srisathyasai.ap.gov.in/?p=29444",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 9,
+  "url": "https://web.archive.org/web/2025/https://srisathyasai.ap.gov.in/about-district/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 120119,
+  "text": 5225
+ },
+ {
+  "n": 10,
+  "url": "https://en.wikipedia.org/wiki/Lepakshi",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 116927,
+  "text": 7575
+ },
+ {
+  "n": 11,
+  "url": "https://en.wikipedia.org/wiki/Penna_River",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 234807,
+  "text": 27431
+ }
+]
