@@ -23,16 +23,16 @@ CSS = ("body{max-width:42em;margin:auto;padding:0 9px;font:16px/1.4 sans-serif}h
        "li{margin:.4em 0}.b{display:block;padding:.6em;border:2px solid;text-align:center;font-weight:bold}")
 # Village pages come 17,957 times: shorter heads for the groups of their table, same content.
 VILLAGE_HEAD = {
-    "tap_water": ("Jal Jeevan Mission, 22-12-2026: రాష్ట్రం నివేదించినది, కొలిచినది కాదు", "Reported by the state, not measured"),
-    "km_station": ("OpenStreetMap, సరళ రేఖలో, అంచనా", "In a straight line, estimated"),
-    "km_highway": ("OpenStreetMap, సరళ రేఖలో, అంచనా", "In a straight line, estimated")}
+    "tap_water": ("Jal Jeevan Mission, 22-12-2026: రాష్ట్రం తెలిపినది, కొలిచినది కాదు", "Reported by the state, not measured"),
+    "km_station": ("OpenStreetMap, నేరుగా కొలిస్తే, అంచనా", "In a straight line, estimated"),
+    "km_highway": ("OpenStreetMap, నేరుగా కొలిస్తే, అంచనా", "In a straight line, estimated")}
 STATUS = {
-    "announced": ("ప్రకటించారు", "announced"), "approved": ("ఆమోదించారు", "approved"), "preparation": ("సన్నాహాలు", "preparation"),
-    "construction": ("నిర్మాణంలో", "under construction"), "partly_operating": ("పాక్షికంగా పనిచేస్తోంది", "partly working"),
+    "announced": ("ప్రకటించారు", "announced"), "approved": ("ఆమోదించారు", "approved"), "preparation": ("సన్నాహాల్లో", "preparation"),
+    "construction": ("నిర్మాణంలో", "under construction"), "partly_operating": ("కొంత భాగం పనిచేస్తోంది", "partly working"),
     "operating": ("పనిచేస్తోంది", "working"), "stalled": ("ఆగిపోయింది", "stopped"), "cancelled": ("రద్దయింది", "cancelled")}
-KIND = {"official": ("అధికారిక", "official"), "estimated": ("అంచనా", "estimated"), "measured": ("కొలిచినది", "measured"),
-        "reported": ("నివేదిక", "reported"), "planned": ("లక్ష్యం", "planned")}
-REPORTED = ("రాష్ట్రం నివేదించినది, కొలిచినది కాదు", "as reported by the state, not measured")
+KIND = {"official": ("అధికారికం", "official"), "estimated": ("అంచనా", "estimated"), "measured": ("కొలిచినది", "measured"),
+        "reported": ("తెలిపిన సమాచారం", "reported"), "planned": ("ప్రణాళిక", "planned")}
+REPORTED = ("రాష్ట్రం తెలిపినది, కొలిచినది కాదు", "as reported by the state, not measured")
 LEVEL = {"v": ("గ్రామం", "Village"), "m": ("మండలం", "Mandal"), "d": ("జిల్లా", "District"), "t": ("పట్టణం", "Town")}
 SOURCE = {   # short names; every other source shows its publisher
     "src:osm": "OpenStreetMap", "src:census-2011": "Census of India 2011", "src:jjm": "Jal Jeevan Mission", "src:lgd": "Local Government Directory",
@@ -44,7 +44,7 @@ CASTE = ("sc_2011", "st_2011")
 LEAN = {*CASTE, "sex_ratio_2011", "literacy_women_2011", "workers_2011", "farm_workers_2011", "households_2011"}  # left out of village pages with --lean
 # Figures that can be compared between a small and a large place.
 RATES = {"%", "women", "girls", "per 10,000", "people/km2", "kWh", "km/100 km2", "mm", "m", "INR", "min"}
-UNIT = {"%": "%", "km": " కి.మీ. km", "mm": " మి.మీ. mm", "m": " మీ. m", "ha": " హెక్టార్లు ha", "kWh": " kWh", "km2": " చ.కి.మీ. km²", "min": " నిమిషాలు min"}
+UNIT = {"%": "%", "km": " కి.మీ. km", "mm": " మి.మీ. mm", "m": " మీ. m", "ha": " హెక్టార్లు ha", "kWh": " kWh", "km2": " చ.కి.మీ. km²", "min": " ని. min"}
 MONTHS = [("జనవరి", "January"), ("ఫిబ్రవరి", "February"), ("మార్చి", "March"), ("ఏప్రిల్", "April"), ("మే", "May"), ("జూన్", "June"), ("జూలై", "July"),
           ("ఆగస్టు", "August"), ("సెప్టెంబర్", "September"), ("అక్టోబర్", "October"), ("నవంబర్", "November"), ("డిసెంబర్", "December")]
 
@@ -270,9 +270,7 @@ class Atlas:
         return f"<h2>{two('ఆధారాలు', 'Sources')}</h2><p>{' · '.join(links)}"
 
     def source_page(self) -> str:
-        out = (f"<p><a href=../>ఆంధ్రప్రదేశ్</a><h1>ఆధారాలు {en('Sources')}</h1><p>అంచనా: ఆధారంలోని అంకెల నుంచి మేము లెక్కించినది. అధికారిక: ప్రభుత్వం ప్రచురించినది."
-               "<p lang=en>Estimated: worked out by us from the figures of the source. Official: published by a government body."
-               "<p>అక్షరాస్యత: 7 ఏళ్లు పైబడిన వారిలో. వ్యవసాయంలో పని చేసేవారు: మొత్తం పనివారిలో రైతులు, వ్యవసాయ కూలీలు. మొదటి సంవత్సరం స్పష్టంగా లేని భవనాలను అన్ని సంవత్సరాల్లో లెక్కించాం. కుళాయి: నీరు ఎంత తరచుగా వస్తుందో ఈ అంకె చెప్పదు."
+        out = (f"<p><a href=../>ఆంధ్రప్రదేశ్</a><h1>ఆధారాలు {en('Sources')}</h1><p>అంచనా: ఆధారంలోని అంకెల నుంచి మేము లెక్కించినది. అధికారికం: ప్రభుత్వం ప్రచురించినది.<p lang=en>Estimated: worked out by us from the figures of the source. Official: published by a government body.<p>అక్షరాస్యత: 7 ఏళ్లు నిండినవారిలో. వ్యవసాయంలో పని చేసేవారు: మొత్తం పనిచేసేవారిలో రైతులు, వ్యవసాయ కూలీలు. మొదట ఏ ఏడాది కనిపించాయో స్పష్టంగా లేని భవనాలను అన్ని సంవత్సరాల్లో లెక్కించాం. కుళాయి: నీరు ఎన్నిసార్లు వస్తుందో ఈ అంకెతో తెలియదు."
                "<p lang=en>Literacy: of people aged 7 and older. Workers in farming: farmers and farm labourers, of all workers. Buildings whose first year is not clear count in every year. Tap: the figure does not say how often water comes.<ul lang=en>")
         for sid in sorted(self.village_sources, key=self.src):
             r = self.sources.get(sid)
@@ -319,7 +317,7 @@ class Atlas:
         return out, notes
 
     def no_houses(self, uid: str) -> tuple[str, str]:
-        return ("భవనాలు (పటంలోని సరిహద్దు ఈ చోటికి సరిపోదు)", "buildings (the outline on the map does not fit this place)") if uid in self.odd else ("భవనాలు", "buildings")
+        return ("భవనాలు (మ్యాప్‌లోని సరిహద్దు ఈ చోటికి సరిపోలేదు)", "buildings (the outline on the map does not fit this place)") if uid in self.odd else ("భవనాలు", "buildings")
 
     def misfit(self, uid: str, n: int) -> bool:
         """The number of roofs cannot belong to this place; the same rule as `misfit` in the story of the app."""
@@ -344,8 +342,8 @@ class Atlas:
         if r[6] == 1:
             return head + f"<tr><td>{under('2023 ఉపగ్రహ చిత్రాల్లో భవనాలు, షెడ్లతో సహా', 'Buildings, sheds too, in satellite pictures of 2023')}<td>{group(r[3])}"
         unclear = round(r[4] * 100)
-        more = f" · first year not clear for {unclear}%, counted in every year<p>{unclear}% భవనాలకు మొదటి సంవత్సరం స్పష్టంగా లేదు; వాటిని అన్ని సంవత్సరాల్లో లెక్కించాం" if unclear >= (5 if uid[0] == "v" else 1) else ""
-        return (head + more + f"<tr><td>{under('2016, 2019, 2023 ఉపగ్రహ చిత్రాల్లో కనిపించిన భవనాలు, షెడ్లతో సహా', 'Buildings, sheds too, seen by 2016, 2019, 2023 in satellite pictures')}"
+        more = f" · first year not clear for {unclear}%, counted in every year<p>{unclear}% భవనాలు మొదట ఏ ఏడాది కనిపించాయో స్పష్టంగా లేదు; వాటిని అన్ని సంవత్సరాల్లో లెక్కించాం" if unclear >= (5 if uid[0] == "v" else 1) else ""
+        return (head + more + f"<tr><td>{under('2016, 2019, 2023 నాటికి ఉపగ్రహ చిత్రాల్లో కనిపించిన భవనాలు, షెడ్లతో సహా', 'Buildings, sheds too, seen by 2016, 2019, 2023 in satellite pictures')}"
                 f"<td>{group(r[1])}<br>{group(r[2])}<br>{group(r[3])}")
 
     def project(self, p: dict, dist: float | None, used: list[str]) -> str:
@@ -356,7 +354,7 @@ class Atlas:
         if p.get("crore"):
             bits.append(f"₹{group(p['crore']) if p['crore'] >= 1 else format(p['crore'], '.2f')} కోట్లు crore")
         if p.get("target") and p["status"] not in ("operating", "cancelled"):
-            bits.append(f"{two('లక్ష్యం', 'target')} {when(p['target'])}" + (f" ({two('గడువు దాటింది', 'date has passed')})" if p.get("passed") or str(p["target"]) < str(p["as_of"])[:len(str(p["target"]))] else ""))
+            bits.append(f"{two('చెప్పిన గడువు', 'target')} {when(p['target'])}" + (f" ({two('గడువు దాటింది', 'date has passed')})" if p.get("passed") or str(p["target"]) < str(p["as_of"])[:len(str(p["target"]))] else ""))
         if dist is not None:
             bits.append(f"{'' if p['position'] == 'exact' else '≈ '}{'&lt;1' if dist < 1 else int(dist + .5)}{UNIT['km']}")
         title = f"{escape(te, quote=False)} {en(e)}" if te else en(e)
@@ -368,8 +366,8 @@ class Atlas:
         if not found:
             return ""
         where = ("మండలం మధ్య నుంచి ", ", from the middle of the mandal") if mandal else ("", "")
-        head = f"<h2>{two(f'ప్రాజెక్టులు: {where[0]}10 కి.మీ. లోపు (సరళ రేఖలో)', f'Projects within 10 km, straight line{where[1]}')}</h2><ul>"
-        rest = f"<p>{two(f'మొత్తం {len(found)}; దగ్గరివి {most} ఇక్కడ.', f'{len(found)} in all; the nearest {most} are shown.')}" if len(found) > most else ""
+        head = f"<h2>{two(f'ప్రాజెక్టులు: {where[0]}10 కి.మీ. లోపు (నేరుగా కొలిస్తే)', f'Projects within 10 km, straight line{where[1]}')}</h2><ul>"
+        rest = f"<p>{two(f'మొత్తం {len(found)}; వాటిలో అన్నిటికంటే దగ్గరి {most} మాత్రమే ఇక్కడ ఉన్నాయి.', f'{len(found)} in all; the nearest {most} are shown.')}" if len(found) > most else ""
         return head + "".join(self.project(p, d, used) for d, p in found[:most]) + "</ul>" + rest
 
     def in_district(self, did: str, most: int, used: list[str]) -> str:
@@ -380,7 +378,7 @@ class Atlas:
         order = [s for s in STATUS if n[s]]
         top = sorted(rows, key=lambda p: -(p.get("crore") or 0))[:most]
         return (f"<h2>{two('జిల్లాలో ప్రాజెక్టులు', 'Projects in the district')}</h2><p>" + ", ".join(f"{STATUS[s][0]}: {n[s]}" for s in order)
-                + f"<br>{en(', '.join(f'{STATUS[s][1]}: {n[s]}' for s in order))}<p>" + two("ఖర్చు ప్రకారం పెద్దవి:", "Largest by cost:") + "<ul>"
+                + f"<br>{en(', '.join(f'{STATUS[s][1]}: {n[s]}' for s in order))}<p>" + two("అంచనా వ్యయం ప్రకారం పెద్దవి:", "Largest by cost:") + "<ul>"
                 + "".join(self.project(p, None, used) for p in top) + "</ul>")
 
     def problem_part(self, uid: str, used: list[str], full: bool = True) -> str:
@@ -406,7 +404,7 @@ class Atlas:
             near = sorted((km(u["centre"], v["centre"]), v["id"], v) for v in c)[:6]
             if len(near) == 6 and near[-1][0] <= r * 5.2:
                 break
-        return (f"<h2>{two('దగ్గరి గ్రామాలు (సరళ రేఖలో కి.మీ.)', 'Nearest villages, km as the crow flies')}</h2><p>"
+        return (f"<h2>{two('దగ్గరి గ్రామాలు (నేరుగా కొలిస్తే, కి.మీ.)', 'Nearest villages, km as the crow flies')}</h2><p>"
                 + " · ".join(f"<a href=../{num(i)}/>{self.short(v)}</a>\u00a0{'&lt;1' if d < 1 else int(d + .5)}" for d, i, v in near))
 
     def reach_part(self, uid: str, used: list[str]) -> str:
@@ -421,8 +419,7 @@ class Atlas:
         if not out:
             return ""
         used.append(head.get("source", "src:osm")); te, e = date(head["as_of"])
-        return (f"<tr><td class=g colspan=3>కారులో, రద్దీ లేకుండా · {te} · {KIND['estimated'][0]}<br>{en(f'By car, no traffic; nearest known to our map · {e} · ' + KIND['estimated'][1])}<br>"
-                f"అత్యవసరంలో 108 లేదా 112 {en('In an emergency call 108 or 112')}") + out
+        return (f"<tr><td class=g colspan=3>కారులో, ట్రాఫిక్ లేనప్పుడు; మా మ్యాప్‌కు తెలిసిన వాటిలో అన్నిటికంటే దగ్గరిది · {te} · {KIND['estimated'][0]}<br>{en(f'By car, no traffic; nearest known to our map · {e} · ' + KIND['estimated'][1])}<br>అత్యవసరమైతే 108కి లేదా 112కి ఫోన్ చేయండి {en('In an emergency call 108 or 112')}") + out
 
     def big_link(self, uid: str, up: str) -> str:
         return f"<p><a class=b href=\"{up}#s={uid}&amp;lang=te\">3D మ్యాప్‌లో చూడండి</a><p><a class=b lang=en href={up}#s={uid}>See it in the 3D world</a>"
@@ -474,7 +471,7 @@ class Atlas:
         elif people is not None:
             te.append(f"2011 జనాభా లెక్కల ప్రకారం {group(people)} మంది"); e.append(f"{group(people)} people in the census of 2011")
         if not empty and tap is not None and homes is not None and homes >= 20:
-            te.append(f"{number(tap, '0.0')}% ఇళ్లకు కుళాయి ఉందని రాష్ట్ర నివేదిక"); e.append(f"tap in {number(tap, '0.0')}% of homes, as reported by the state")
+            te.append(f"రాష్ట్ర నివేదిక ప్రకారం {number(tap, '0.0')}% ఇళ్లకు కుళాయి ఉంది"); e.append(f"tap in {number(tap, '0.0')}% of homes, as reported by the state")
         h = None if vague else self.houses.get(uid)
         if h and h[3]:
             te.append(f"2023 ఉపగ్రహ చిత్రాల్లో {group(h[3])} భవనాలు (షెడ్లతో సహా)"); e.append(f"{group(h[3])} buildings, sheds too, in satellite pictures of 2023")
@@ -483,9 +480,9 @@ class Atlas:
         line_te, line_en = "; ".join(te) + ".", "; ".join(e) + "."
         body = self.crumbs(uid, [d, m], up) + self.headline(u) + f"<p>{line_te}<p lang=en>{line_en}"
         if u.get("doubtful"):       # the map shows it at a wrong place: do not say that it shows the middle of the mandal
-            body += "<p>" + two("ఈ గ్రామం ఉన్న ఖచ్చితమైన చోటు మాకు తెలియదు; మ్యాప్‌లో కనిపించే చోటు తప్పు కావచ్చు.", "We do not know the exact position of this village; the place shown on the map may be wrong.")
+            body += "<p>" + two("ఈ గ్రామం ఖచ్చితమైన స్థానం మాకు తెలియదు; మ్యాప్‌లో చూపే చోటు తప్పు కావచ్చు.", "We do not know the exact position of this village; the place shown on the map may be wrong.")
         elif vague:
-            body += "<p>" + two("ఈ గ్రామం ఉన్న ఖచ్చితమైన చోటు మాకు తెలియదు; మ్యాప్‌లో మండలం మధ్య భాగం కనిపిస్తుంది.", "We do not know the exact position of this village; the map shows the middle of the mandal.")
+            body += "<p>" + two("ఈ గ్రామం ఖచ్చితమైన స్థానం మాకు తెలియదు; మ్యాప్‌లో మండలం మధ్య భాగాన్ని చూపిస్తున్నాం.", "We do not know the exact position of this village; the map shows the middle of the mandal.")
         body += self.big_link(uid, up)
         numbers, _ = self.rows(uid, m["id"], used, skip)
         area = ""
@@ -494,10 +491,10 @@ class Atlas:
             area = f"<tr><td>{under('విస్తీర్ణం (OpenStreetMap 2026, అంచనా)', 'Area on the map, estimated')}<td>{number(u['area_km2'], '0.0')}{UNIT['km2']}"
         houses = "" if vague else self.house_row(uid, True, used)
         body += self.table(("" if vague else self.reach_part(uid, used)) + area + houses + numbers, ("మండలం", "mandal"))
-        gone = [("జనాభా లెక్కలు 2011", "census 2011")] if people is None else []
+        gone = [("2011 జనాభా లెక్కలు", "census 2011")] if people is None else []
         if tap is None and not empty: gone.append(("కుళాయి నీరు", "tap water"))
         if not h and not vague: gone.append(self.no_houses(uid))
-        if "km_station" not in f and not vague: gone.append(("స్టేషన్, రహదారి దూరం", "distance to station and highway"))
+        if "km_station" not in f and not vague: gone.append(("దూరం (స్టేషన్, రహదారి)", "distance to station and highway"))
         if people and "literacy_2011" not in f: gone.append(("అక్షరాస్యత, పని", "literacy, work"))
         if gone:
             body += "<p>" + two("సమాచారం లేదు: " + ", ".join(g[0] for g in gone), "No data: " + ", ".join(g[1] for g in gone))
@@ -507,7 +504,7 @@ class Atlas:
             body += self.neighbours(u)
         self.village_sources.update(used)
         # The links of the sources stand on one common page: repeated 17,957 times they would take 8 MB.
-        self.write(out, f"v/{num(uid)}", self.titles(u, [d, m]), line_te, self.picture(m["id"]), body + f"<p><a href={up}places/sources/>{two('ఆధారాలు, లింకులు', 'Sources with links')}</a>")
+        self.write(out, f"v/{num(uid)}", self.titles(u, [d, m]), line_te, self.picture(m["id"]), body + f"<p><a href={up}places/sources/>{two('ఆధారాలు, వాటి లింక్‌లు', 'Sources with links')}</a>")
 
     def link_list(self, units: list[dict], up: str) -> list[str]:
         return [f"<li><a href={up}{u['id'][0]}/{num(u['id'])}/>{self.both(u)}</a>" for u in units]
@@ -573,7 +570,7 @@ class Atlas:
         villages = sum(len(self.children[m["id"]]) for m in kids)
         te, e = [], []
         if "population" in f:
-            n = group(f["population"]["value"]); te.append(f"సుమారు {n} మంది (అక్టోబర్ 2025, రాష్ట్ర అంచనా)"); e.append(f"about {n} people (October 2025, projection of the state)")
+            n = group(f["population"]["value"]); te.append(f"సుమారు {n} మంది (అక్టోబర్ 2025, రాష్ట్రం వేసిన అంచనా)"); e.append(f"about {n} people (October 2025, projection of the state)")
         te += [f"మండలాలు: {len(kids)}", f"గ్రామాలు: {group(villages)}"]; e += [f"mandals: {len(kids)}", f"villages: {group(villages)}"]
         if "income_per_person" in f:
             n = group(f["income_per_person"]["value"]); te.append(f"తలసరి వార్షిక ఆదాయం: ₹{n} (2025-26, ముందస్తు అంచనా)"); e.append(f"income per person and year: ₹{n} (2025-26, advance estimate)")
@@ -590,7 +587,7 @@ class Atlas:
         # All numbers of a district do not fit beside its lists: they stand on a page of their own.
         mine_used: list[str] = ["src:lgd"] + (["src:wikipedia-units"] if u.get("headquarters") else [])
         rest = self.in_district(uid, 6, mine_used) + self.problem_part(uid, mine_used)
-        link = f"<p><a class=b href=2/>{two('జిల్లా అంకెలన్నీ: పట్టిక', 'All numbers of the district: table')}</a>"
+        link = f"<p><a class=b href=2/>{two('జిల్లా అంకెలన్నీ ఒకే పట్టికలో', 'All numbers of the district: table')}</a>"
         pic = self.picture(uid)
         self.write(out, f"d/{num(uid)}", self.titles(u, []), line_te, pic, body + link + lists + rest + self.source_list(mine_used + ["src:des-ddp-2025"]))
         parts: list[str] = [""]                 # whole groups of the table, as many as fit on one page
@@ -622,7 +619,7 @@ class Atlas:
         body += f"<p>{line_te}<p lang=en>{line_en}" + self.big_link(uid, up)
         numbers, notes = self.rows(uid, None, used)
         body += self.table(self.house_row(uid, False, used) + numbers, None) + self.note_part(notes)
-        gone = [g for g, there in ((("జనాభా లెక్కలు 2011", "census 2011"), "population_2011" in f), (("భవనాలు", "buildings"), h)) if not there]
+        gone = [g for g, there in ((("2011 జనాభా లెక్కలు", "census 2011"), "population_2011" in f), (("భవనాలు", "buildings"), h)) if not there]
         if gone:
             body += "<p>" + two("సమాచారం లేదు: " + ", ".join(g[0] for g in gone), "No data: " + ", ".join(g[1] for g in gone))
         body += self.near(u["centre"], 6, used)

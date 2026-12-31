@@ -175,7 +175,7 @@ def where(x: float, y: float) -> tuple[str, str]:
     en, te, cx, cy = min(names, key=lambda c: km(x, y, c[2], c[3]))
     d = km(x, y, cx, cy)
     if d < 10:
-        return f"near {en}", f"{te} సమీపంలో"
+        return f"near {en}", f"{te} దగ్గరలో"
     turn = math.degrees(math.atan2((x - cx) * math.cos(math.radians(cy)), y - cy)) % 360
     e, t = COMPASS[round(turn / 45) % 8]
     d = round(d / 10) * 10 if d >= 50 else round(d / 5) * 5

@@ -209,7 +209,7 @@
 {"id": "data:pages/make_pages.py#Atlas.village.body.0", "was": "ఈ గ్రామం ఉన్న ఖచ్చితమైన చోటు మాకు తెలియదు; మ్యాప్‌లో కనిపించే చోటు తప్పు కావచ్చు.", "te": "ఈ గ్రామం ఖచ్చితమైన స్థానం మాకు తెలియదు; మ్యాప్‌లో చూపే చోటు తప్పు కావచ్చు.", "why": "shorter, natural"},
 {"id": "data:pages/make_pages.py#Atlas.village.body.0~2", "was": "ఈ గ్రామం ఉన్న ఖచ్చితమైన చోటు మాకు తెలియదు; మ్యాప్‌లో మండలం మధ్య భాగం కనిపిస్తుంది.", "te": "ఈ గ్రామం ఖచ్చితమైన స్థానం మాకు తెలియదు; మ్యాప్‌లో మండలం మధ్య భాగాన్ని చూపిస్తున్నాం.", "why": "shorter; says who"},
 {"id": "data:pages/make_pages.py#Atlas.village.gone.0", "was": "జనాభా లెక్కలు 2011", "te": "2011 జనాభా లెక్కలు", "why": "order as everywhere else"},
-{"id": "data:pages/make_pages.py#Atlas.village.gone.0~3", "was": "స్టేషన్, రహదారి దూరం", "te": "స్టేషన్‌కు, రహదారికి ఉన్న దూరం", "why": "in a list it read as station and distance of the road"},
+{"id": "data:pages/make_pages.py#Atlas.village.gone.0~3", "was": "స్టేషన్, రహదారి దూరం", "te": "దూరం (స్టేషన్, రహదారి)", "why": "in a list it read as station and distance of the road"},
 {"id": "data:pages/make_pages.py#Atlas.village.self.5.in.0", "was": "ఆధారాలు, లింకులు", "te": "ఆధారాలు, వాటి లింక్‌లు", "why": "glossary: link"},
 {"id": "data:pages/make_pages.py#Atlas.district.te", "was": "సుమారు {0} మంది (అక్టోబర్ 2025, రాష్ట్ర అంచనా)", "te": "సుమారు {0} మంది (అక్టోబర్ 2025, రాష్ట్రం వేసిన అంచనా)", "why": "who made it"},
 {"id": "data:pages/make_pages.py#Atlas.district.link.in.0", "was": "జిల్లా అంకెలన్నీ: పట్టిక", "te": "జిల్లా అంకెలన్నీ ఒకే పట్టికలో", "why": "button said nothing with the colon"},
