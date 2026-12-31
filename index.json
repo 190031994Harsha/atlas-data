@@ -1,0 +1,68 @@
+[
+ {
+  "n": 0,
+  "url": "https://srikakulam.ap.gov.in/departments/apepdcl/",
+  "error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
+ },
+ {
+  "n": 1,
+  "url": "https://srikakulam.ap.gov.in/public-utility-category/electricity/",
+  "error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
+ },
+ {
+  "n": 2,
+  "url": "https://vizianagaram.ap.gov.in/departments/apepdcl/",
+  "error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
+ },
+ {
+  "n": 3,
+  "url": "https://vizianagaram.ap.gov.in/public-utility-category/electricity/",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 4,
+  "url": "https://parvathipurammanyam.ap.gov.in/public-utility-category/electricity/",
+  "error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
+ },
+ {
+  "n": 5,
+  "url": "https://anakapalli.ap.gov.in/public-utility-category/electricity/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 125143,
+  "text": 2317
+ },
+ {
+  "n": 6,
+  "url": "https://allurisitharamaraju.ap.gov.in/public-utility-category/electricity/",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 7,
+  "url": "https://eluru.ap.gov.in/public-utility-category/electricity/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 156812,
+  "text": 3106
+ },
+ {
+  "n": 8,
+  "url": "https://eluru.ap.gov.in/departments/apepdcl/",
+  "error": "http 404"
+ },
+ {
+  "n": 9,
+  "url": "https://polavaram.ap.gov.in/",
+  "error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
+ },
+ {
+  "n": 10,
+  "url": "https://markapuram.ap.gov.in/",
+  "error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
+ },
+ {
+  "n": 11,
+  "url": "https://eastgodavari.ap.gov.in/dchs/",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ }
+]
