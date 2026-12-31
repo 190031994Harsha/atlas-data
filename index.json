@@ -1,0 +1,61 @@
+[
+ {
+  "n": 0,
+  "url": "https://incois.gov.in/portal/osf/tide.jsp",
+  "error": "http 404"
+ },
+ {
+  "n": 1,
+  "url": "https://incois.gov.in/site/policies.jsp",
+  "error": "http 404"
+ },
+ {
+  "n": 2,
+  "url": "https://www.data.gov.in/catalog/indian-railways-train-time-table-0",
+  "error": "robots.txt says no"
+ },
+ {
+  "n": 3,
+  "url": "https://www.data.gov.in/resource/indian-railways-time-table-trains-available-reservation-01112017",
+  "error": "robots.txt says no"
+ },
+ {
+  "n": 4,
+  "url": "https://open-meteo.com/en/docs/marine-weather-api",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 210352,
+  "text": 19691
+ },
+ {
+  "n": 5,
+  "url": "https://apsrtc.ap.gov.in/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 29751,
+  "text": 5191
+ },
+ {
+  "n": 6,
+  "url": "https://morth.nic.in/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 42539,
+  "text": 65
+ },
+ {
+  "n": 7,
+  "url": "https://rtgs.ap.gov.in/",
+  "error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+ },
+ {
+  "n": 8,
+  "url": "https://apsdma.ap.gov.in/",
+  "error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
+ },
+ {
+  "n": 9,
+  "url": "https://citizen.appolice.gov.in/",
+  "error": "URLError: <urlopen error timed out>"
+ }
+]

@@ -1,0 +1,17 @@
+Sea Level Height including tides (above global mean sea level)
+Note: Tides and ocean currents are computed at 0.08° (~8 km) resolution using numerical
+svg]:rotate-180 group border-border data-[state=open]:bg-accent flex cursor-pointer px-4 underline-offset-3 data-[state=open]:border-b xl:px-6 xl:py-5" id="bits-s62" aria-expanded="false" aria-disabled="false" data-state="closed" data-orientation="vertical" data-accordion-trigger="" tabindex="0"> Ad
+svg]:rotate-180 group border-border data-[state=open]:bg-accent flex cursor-pointer px-4 underline-offset-3 data-[state=open]:border-b xl:px-6 xl:py-5" id="bits-s66" aria-expanded="false" aria-disabled="false" data-state="closed" data-orientation="vertical" data-accordion-trigger="" tabindex="0"> We
+svg]:rotate-180 group border-border data-[state=open]:bg-accent flex cursor-pointer px-4 underline-offset-3 data-[state=open]:border-b xl:px-6 xl:py-5" id="bits-s70" aria-expanded="false" aria-disabled="false" data-state="closed" data-orientation="vertical" data-accordion-trigger="" tabindex="0"> 15
+Sea Level Height including tides (above global mean sea level)
+Usage licence:
+MeteoFrance SMOC Currents, Tides 🌍
+seconds since 1970-01-01 00:00 UTC. To reproduce the API's dates and times, format them using utc_offset_seconds .
+ocean_current_velocity Instant km/h (mph, m/s, knots) Velocity of ocean current considering Eulerian, Waves and Tides.
+sea_level_height_msl Instant metre The sea level height accounts for ocean tides, the inverted barometer effect, sea
+tide. Accuracy is limited in coastal areas—while it can be reasonably accurate near
+MeteoFrance MFWAM waves, SMOC currents and tides, and sea surface temperature: generated
+they use as well as a reference to Open-Meteo. The licences of all sources are listed on the licence page .
+Licence
+Terms & Privacy
+© 2022-2026 Copyright: Open-Meteo.com
