@@ -1,0 +1,68 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.constructionworld.in/steel-news/jsw--apmdc-form-rs-1.08-billion-iron-ore-jv-in-andhra/78120",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 297060,
+  "text": 16204
+ },
+ {
+  "n": 1,
+  "url": "https://www.projectstoday.com/News/JSW-Steel-APMDC-form-JV-for-iron-ore-project-in-Andhra-Pradesh",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 127586,
+  "text": 2831
+ },
+ {
+  "n": 2,
+  "url": "https://news.metal.com/newscontent/103500634",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 55516,
+  "text": 26996
+ },
+ {
+  "n": 3,
+  "url": "https://www.business-standard.com/article/companies/maa-mahamaya-to-double-capacity-108011501044_1.html",
+  "error": "http 403"
+ },
+ {
+  "n": 4,
+  "url": "https://www.infomerics.com/admin/uploads/pr-Maa-Mahamaya-Industries-7nov23.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 275839,
+  "text": 19768
+ },
+ {
+  "n": 5,
+  "url": "https://www.thehansindia.com/news/cities/visakhapatnam/cm-naidu-lays-stone-for-steel-plant-in-vizianagaram-says-beginning-of-industrial-growth-1154869",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 911547,
+  "text": 5079
+ },
+ {
+  "n": 6,
+  "url": "https://www.coromandel.biz/wp-content/uploads/2026/05/16-EC-Compliance-Parivesh-Coromandel-Kakinada.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 172025,
+  "text": 53447
+ },
+ {
+  "n": 7,
+  "url": "https://parivesh.nic.in/certificates/MAA_MAHAMAYA_INDUSTRIES_LTD/38/66566749/IA_AP_IND1_472204_2024_66566758_-signed.pdf",
+  "error": "URLError: <urlopen error [Errno 111] Connection refused>"
+ },
+ {
+  "n": 8,
+  "url": "https://metaljunction.com/news/newsdetail/Now-steel-bars-that-can-withstand-heavy-wind-/22111",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 6972,
+  "text": 23
+ }
+]
