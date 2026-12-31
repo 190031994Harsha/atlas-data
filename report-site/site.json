@@ -1,0 +1,110 @@
+{
+ "check": "site",
+ "facts": {
+  "phone, level 0": "ready after 5.9 s on 4 Mbit/s; app 0.81 MB, data 0.27 MB, tiles and pictures 1.11 MB",
+  "phone, level 1": "ready after 4.0 s on 4 Mbit/s; app 0.69 MB, data 0.29 MB, tiles and pictures 1.16 MB",
+  "laptop, level 2": "ready after 1.5 s; app 0.69 MB, data 0.29 MB, tiles and pictures 3.99 MB",
+  "laptop, level 2: controls reached with Tab": 2,
+  "Telugu: texts on the first page": "27, 0 still English",
+  "visitor, slow phone, Telugu: longest freeze, all loaded": "0.6 s, 2.2 MB (no graphics chip here: not a phone value)",
+  "address": "tested: address, first page, about, privacy, error page, manifest, service worker",
+  "outside servers": "gibs.earthdata.nasa.gov, raw.githubusercontent.com, tiles.mapterhorn.com"
+ },
+ "totals": {
+  "stop": 1,
+  "soon": 9,
+  "small": 7
+ },
+ "findings": [
+  {
+   "level": "stop",
+   "file": "address",
+   "what": "the address shows the account name of the owner: do not announce it, wait for the own domain",
+   "count": 1
+  },
+  {
+   "level": "soon",
+   "file": "laptop, level 2",
+   "what": "almost nothing can be reached with the keyboard",
+   "count": 1
+  },
+  {
+   "level": "soon",
+   "file": "laptop, level 2",
+   "what": "control smaller than 24 pixels",
+   "count": 1
+  },
+  {
+   "level": "soon",
+   "file": "laptop, level 2",
+   "what": "keyboard is caught in one control",
+   "count": 1
+  },
+  {
+   "level": "soon",
+   "file": "phone, Telugu",
+   "what": "control smaller than 24 pixels",
+   "count": 1
+  },
+  {
+   "level": "soon",
+   "file": "phone, level 0",
+   "what": "control smaller than 24 pixels",
+   "count": 1
+  },
+  {
+   "level": "soon",
+   "file": "phone, level 1",
+   "what": "control smaller than 24 pixels",
+   "count": 1
+  },
+  {
+   "level": "soon",
+   "file": "visitor, slow phone, Telugu",
+   "what": "error: module did not start base Error: no answer within 3 s at https://190031994harsha.github.io/atlas-data/assets/i",
+   "count": 1
+  },
+  {
+   "level": "soon",
+   "file": "visitor, slow phone, Telugu",
+   "what": "step not possible: open the search (TimeoutError)",
+   "count": 1
+  },
+  {
+   "level": "soon",
+   "file": "visitor, slow phone, Telugu",
+   "what": "the search stands only under 'More'",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "address",
+   "what": "no texts for sharing (og:title, og:description): a passed-on link has no title in messengers",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "address",
+   "what": "the privacy page does not name Anthropic yet (needed before photos open)",
+   "count": 1
+  },
+  {
+   "level": "small",
+   "file": "phone, Telugu",
+   "what": "control smaller than 36 pixels",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "phone, level 0",
+   "what": "control smaller than 36 pixels",
+   "count": 2
+  },
+  {
+   "level": "small",
+   "file": "visitor, slow phone, Telugu",
+   "what": "Travel stands only under 'More'",
+   "count": 1
+  }
+ ]
+}
