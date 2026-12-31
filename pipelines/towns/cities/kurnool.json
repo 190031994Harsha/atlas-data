@@ -1,44 +1,873 @@
-{"places": [
- {"id":"o:n603465550","en":"Kurnool City railway station","te":"కర్నూలు సిటీ రైల్వే స్టేషన్","k":"rail","at":[78.03262,15.8326]},
- {"id":"l:konda-reddy-fort","en":"Konda Reddy Fort","te":"కొండారెడ్డి బురుజు","k":"sight","at":[78.048646,15.833789]},
- {"id":"l:abdul-wahab-tomb","en":"Abdul Wahab Khan's tomb","te":"అబ్దుల్ వహాబ్ ఖాన్ సమాధి","k":"sight","at":[78.04656,15.82728]},
- {"id":"o:n5827270851","en":"Raj Vihar Circle","te":"రాజ్ విహార్ సర్కిల్","k":"circle","at":[78.03836,15.82874]},
- {"id":"o:n6184475414","en":"Sri Ram Circle","te":"శ్రీరామ్ సర్కిల్","k":"circle","at":[78.03457,15.82681]},
- {"id":"o:n5901847121","en":"Chennamma Circle","te":"చెన్నమ్మ సర్కిల్","k":"circle","at":[78.02591,15.81489]},
- {"id":"o:r10269519","en":"Collectorate","te":"కలెక్టరేట్","k":"office","at":[78.04211,15.81778]},
- {"id":"o:w659498636","en":"Kurnool Municipal Corporation","te":"కర్నూలు నగరపాలక సంస్థ","k":"office","at":[78.04072,15.83676]},
- {"id":"o:w265187248","en":"Zilla Parishad","te":"జిల్లా పరిషత్","k":"office","at":[78.03978,15.82865]},
- {"id":"o:n7813312610","en":"Government General Hospital","te":"ప్రభుత్వ సర్వజన ఆసుపత్రి","k":"health","at":[78.03979,15.81863]},
- {"id":"o:w265165619","en":"Kurnool Medical College","te":"కర్నూలు వైద్య కళాశాల","k":"learn","at":[78.03778,15.81975]},
- {"id":"o:w613354427","en":"Rayalaseema University","te":"రాయలసీమ విశ్వవిద్యాలయం","k":"learn","at":[78.06484,15.77482]},
- {"id":"o:w265416044","en":"Coles College","te":"కోల్స్ కళాశాల","k":"learn","at":[78.04663,15.83343]},
- {"id":"o:w265418623","en":"St. Joseph's College","k":"learn","at":[78.03436,15.84261]},
- {"id":"o:w627226001","en":"Rythu Bazaar, C Camp","te":"రైతు బజార్, సి క్యాంప్","k":"market","at":[78.04227,15.80823]},
- {"id":"o:w265077165","en":"Market yard","te":"మార్కెట్ యార్డు","k":"market","at":[78.0293,15.82659]},
- {"id":"o:w617365837","en":"Jyothi Mall","te":"జ్యోతి మాల్","k":"market","at":[78.04027,15.83043]},
- {"id":"o:w265618870","en":"TGV Square Mall","k":"market","at":[78.03536,15.82654]},
- {"id":"o:w265157415","en":"Outdoor stadium","te":"అవుట్‌డోర్ స్టేడియం","k":"stadium","at":[78.03989,15.83542]},
- {"id":"o:w265079815","en":"Exhibition Grounds","te":"ఎగ్జిబిషన్ గ్రౌండ్","k":"hall","at":[78.04361,15.8312]},
- {"id":"o:w620921173","en":"Archaeological Museum","te":"పురావస్తు ప్రదర్శనశాల","k":"sight","at":[78.0393,15.82461]},
- {"id":"o:w617351687","en":"Birla Mandir","te":"బిర్లా మందిరం","k":"worship","at":[78.03982,15.81391]},
- {"id":"o:w743376918","en":"Risaldar Masjid","te":"రిసల్దార్ మసీదు","k":"worship","at":[78.03683,15.82836]},
- {"id":"o:w742784120","en":"Syed Shah Kareemullah Qadri dargah","k":"worship","at":[78.04624,15.82711]}
-],
-"quarters":[
- {"en":"Budhwarpet","te":"బుధవారపేట","at":[78.04581,15.82315]},{"en":"Kallur","te":"కల్లూరు","at":[78.03169,15.79974]},{"en":"Joharapuram","te":"జోహరాపురం","at":[78.06105,15.81384]},
- {"en":"Kothapeta","te":"కొత్తపేట","at":[78.04166,15.84028]},{"en":"B Camp","te":"బి క్యాంప్","at":[78.04172,15.80186]},{"en":"C Camp","te":"సి క్యాంప్","at":[78.04313,15.80956]},
- {"en":"Ashok Nagar","te":"అశోక్ నగర్","at":[78.0283,15.83794]},{"en":"N R Peta","te":"ఎన్.ఆర్.పేట","at":[78.05098,15.83665]},{"en":"Balaji Nagar","te":"బాలాజీ నగర్","at":[78.01828,15.84396]},{"en":"Venkataramana Colony","te":"వెంకటరమణ కాలనీ","at":[78.02252,15.83444]}
-],
-"tall":[{"en":"TGV Square Mall","at":[[78.035295,15.826733]],"height":24,"measured":true}],
-"facts":[],"projects":["p:julekal-dinnedevarapadu-road","p:hyderabad-bengaluru-high-speed-rail"],
-"tour":[
- {"title":{"en":"A capital once","te":"ఒకప్పటి రాజధాని"},"text":{"en":"Which town was the capital of Andhra State from 1953 to 1956? You are above it: Kurnool, on the south bank of the Tungabhadra.","te":"1953 నుంచి 1956 వరకు ఆంధ్ర రాష్ట్రానికి రాజధాని ఏ ఊరు? మీరు దాని మీదే ఉన్నారు: తుంగభద్ర దక్షిణ ఒడ్డున ఉన్న కర్నూలు."},"at":[78.042,15.829],"zoom":13.6,"pitch":50,"bearing":-15,"pages":["src:wikipedia"]},
- {"title":{"en":"The old tower","te":"పాత బురుజు"},"text":{"en":"Look for the round tower between the trees: Konda Reddy Fort. It is what is left of a larger fort beside the river.","te":"చెట్ల మధ్య గుండ్రటి బురుజు కనిపిస్తోందా? అదే కొండారెడ్డి బురుజు. నది పక్కన ఉన్న పెద్ద కోటలో మిగిలిన భాగం ఇది."},"at":[78.04865,15.83379],"zoom":16.8,"pitch":60,"bearing":30,"spot":"o:w617360757","pages":["src:wikipedia"]},
- {"title":{"en":"Tomb by the Handri","te":"హంద్రి ఒడ్డున సమాధి"},"text":{"en":"Two domes stand here above the Handri: the tomb of Abdul Wahab Khan. The two rivers of the town meet a little farther north.","te":"హంద్రి ఒడ్డున రెండు గుమ్మటాలు ఉన్నాయి: అబ్దుల్ వహాబ్ ఖాన్ సమాధి. ఊరి రెండు నదులు కొంచెం ఉత్తరాన కలుస్తాయి."},"at":[78.04656,15.82728],"zoom":16.7,"pitch":60,"bearing":-20,"spot":"o:w742784121","pages":["src:osm"]},
- {"title":{"en":"Raj Vihar Circle","te":"రాజ్ విహార్ సర్కిల్"},"text":{"en":"Station, shops and offices are all a short walk from this crossing. Follow the street west to the station.","te":"స్టేషన్, దుకాణాలు, కార్యాలయాలు అన్నీ ఈ కూడలికి దగ్గరే. పడమర వైపు వీధి వెంట వెళ్తే స్టేషన్ వస్తుంది."},"at":[78.03836,15.82874],"zoom":16.3,"pitch":58,"bearing":-60,"pages":["src:osm"]},
- {"title":{"en":"Hospital and college","te":"ఆసుపత్రి, కళాశాల"},"text":{"en":"The large grounds on both sides belong to the Government General Hospital and the medical college.","te":"రెండు వైపులా ఉన్న పెద్ద ఆవరణ ప్రభుత్వ సర్వజన ఆసుపత్రి, వైద్య కళాశాలలది."},"at":[78.0392,15.8196],"zoom":16,"pitch":55,"bearing":15,"pages":["src:osm"]},
- {"title":{"en":"Canal through town","te":"ఊరి మధ్య కాలువ"},"text":{"en":"Find the straight band of water west of the station: the Kurnool Cuddapah Canal, which carries river water south.","te":"స్టేషన్‌కు పడమర నిటారుగా ఉన్న నీటి గీత చూడండి: కర్నూలు కడప కాలువ. ఇది నది నీటిని దక్షిణానికి తీసుకెళ్తుంది."},"at":[78.0266,15.8335],"zoom":15.2,"pitch":52,"bearing":-35,"pages":["src:osm"]}
-],
-"ride":{"via":[[78.03346,15.8324],[78.03836,15.82874],[78.0434,15.8300],[78.0483,15.8320],[78.0490,15.8341]],"say":[
- {"at":[78.0328,15.8318],"en":"The railway station","te":"రైల్వే స్టేషన్"},{"at":[78.03683,15.82836],"en":"Risaldar Masjid","te":"రిసల్దార్ మసీదు"},{"at":[78.03978,15.82865],"en":"Raj Vihar Circle and the Zilla Parishad","te":"రాజ్ విహార్ సర్కిల్, జిల్లా పరిషత్"},{"at":[78.04361,15.8312],"en":"Exhibition Grounds","te":"ఎగ్జిబిషన్ గ్రౌండ్"},{"at":[78.04865,15.83379],"en":"Konda Reddy Fort","te":"కొండారెడ్డి బురుజు"}]},
-"pages":[],"mistakes":[]}
+{
+ "places": [
+  {
+   "id": "o:n603465550",
+   "en": "Kurnool City railway station",
+   "te": "కర్నూలు సిటీ రైల్వే స్టేషన్",
+   "k": "rail",
+   "at": [
+    78.03262,
+    15.8326
+   ]
+  },
+  {
+   "id": "l:konda-reddy-fort",
+   "en": "Konda Reddy Fort",
+   "te": "కొండారెడ్డి బురుజు",
+   "k": "sight",
+   "at": [
+    78.048646,
+    15.833789
+   ]
+  },
+  {
+   "id": "l:abdul-wahab-tomb",
+   "en": "Tomb of Abdul Wahab Khan (Gol Gummaz)",
+   "te": "అబ్దుల్ వహాబ్ ఖాన్ సమాధి",
+   "k": "sight",
+   "at": [
+    78.04656,
+    15.82728
+   ]
+  },
+  {
+   "id": "o:n5827270851",
+   "en": "Raj Vihar Circle",
+   "te": "రాజ్ విహార్ సర్కిల్",
+   "k": "circle",
+   "at": [
+    78.03836,
+    15.82874
+   ]
+  },
+  {
+   "id": "o:n6184475414",
+   "en": "Sri Ram Circle",
+   "te": "శ్రీరామ్ సర్కిల్",
+   "k": "circle",
+   "at": [
+    78.03457,
+    15.82681
+   ]
+  },
+  {
+   "id": "o:n5901847121",
+   "en": "Chennamma Circle",
+   "te": "చెన్నమ్మ సర్కిల్",
+   "k": "circle",
+   "at": [
+    78.02591,
+    15.81489
+   ]
+  },
+  {
+   "id": "o:r10269519",
+   "en": "Collectorate",
+   "te": "కలెక్టరేట్",
+   "k": "office",
+   "at": [
+    78.04211,
+    15.81778
+   ]
+  },
+  {
+   "id": "o:w659498636",
+   "en": "Kurnool Municipal Corporation",
+   "te": "కర్నూలు నగరపాలక సంస్థ",
+   "k": "office",
+   "at": [
+    78.04072,
+    15.83676
+   ]
+  },
+  {
+   "id": "o:w265187248",
+   "en": "Zilla Parishad",
+   "te": "జిల్లా పరిషత్",
+   "k": "office",
+   "at": [
+    78.03978,
+    15.82865
+   ]
+  },
+  {
+   "id": "o:n7813312610",
+   "en": "Government General Hospital",
+   "te": "ప్రభుత్వ సర్వజన ఆసుపత్రి",
+   "k": "health",
+   "at": [
+    78.03979,
+    15.81863
+   ]
+  },
+  {
+   "id": "o:w265165619",
+   "en": "Kurnool Medical College",
+   "te": "కర్నూలు వైద్య కళాశాల",
+   "k": "learn",
+   "at": [
+    78.03778,
+    15.81975
+   ],
+   "about": {
+    "en": "Established in 1956.",
+    "te": "1956లో ఏర్పాటైంది."
+   },
+   "page": 5
+  },
+  {
+   "id": "o:w613354427",
+   "en": "Rayalaseema University",
+   "te": "రాయలసీమ విశ్వవిద్యాలయం",
+   "k": "learn",
+   "at": [
+    78.06484,
+    15.77482
+   ],
+   "about": {
+    "en": "A university since 2008; it grew out of a postgraduate centre started in 1977.",
+    "te": "1977లో మొదలైన పీజీ కేంద్రం 2008లో విశ్వవిద్యాలయంగా మారింది."
+   },
+   "page": 8
+  },
+  {
+   "id": "o:w265416044",
+   "en": "Coles College",
+   "te": "కోల్స్ కళాశాల",
+   "k": "learn",
+   "at": [
+    78.04663,
+    15.83343
+   ]
+  },
+  {
+   "id": "o:w265418623",
+   "en": "St. Joseph's College",
+   "k": "learn",
+   "at": [
+    78.03436,
+    15.84261
+   ],
+   "te": "సెయింట్ జోసెఫ్ కళాశాల"
+  },
+  {
+   "id": "o:w627226001",
+   "en": "Rythu Bazaar, C Camp",
+   "te": "రైతు బజార్, సి క్యాంప్",
+   "k": "market",
+   "at": [
+    78.04227,
+    15.80823
+   ]
+  },
+  {
+   "id": "o:w265077165",
+   "en": "Market yard",
+   "te": "మార్కెట్ యార్డు",
+   "k": "market",
+   "at": [
+    78.0293,
+    15.82659
+   ]
+  },
+  {
+   "id": "o:w617365837",
+   "en": "Jyothi Mall",
+   "te": "జ్యోతి మాల్",
+   "k": "market",
+   "at": [
+    78.04027,
+    15.83043
+   ]
+  },
+  {
+   "id": "o:w265618870",
+   "en": "TGV Square Mall",
+   "k": "market",
+   "at": [
+    78.03536,
+    15.82654
+   ],
+   "te": "టీజీవీ స్క్వేర్ మాల్"
+  },
+  {
+   "id": "o:w265157415",
+   "en": "Outdoor stadium",
+   "te": "అవుట్‌డోర్ స్టేడియం",
+   "k": "stadium",
+   "at": [
+    78.03989,
+    15.83542
+   ]
+  },
+  {
+   "id": "o:w265079815",
+   "en": "Exhibition Grounds",
+   "te": "ఎగ్జిబిషన్ గ్రౌండ్",
+   "k": "hall",
+   "at": [
+    78.04361,
+    15.8312
+   ]
+  },
+  {
+   "id": "o:w620921173",
+   "en": "Archaeological Museum",
+   "te": "పురావస్తు ప్రదర్శనశాల",
+   "k": "sight",
+   "at": [
+    78.0393,
+    15.82461
+   ]
+  },
+  {
+   "id": "o:w617351687",
+   "en": "Birla Mandir",
+   "te": "బిర్లా మందిరం",
+   "k": "worship",
+   "at": [
+    78.03982,
+    15.81391
+   ]
+  },
+  {
+   "id": "o:w743376918",
+   "en": "Risaldar Masjid",
+   "te": "రిసల్దార్ మసీదు",
+   "k": "worship",
+   "at": [
+    78.03683,
+    15.82836
+   ]
+  },
+  {
+   "id": "o:n10833452413",
+   "en": "New bus stand (APSRTC)",
+   "te": "కొత్త బస్టాండ్",
+   "k": "bus",
+   "at": [
+    78.02783,
+    15.824
+   ],
+   "about": {
+    "en": "Opened in 1985, with 25 platforms.",
+    "te": "1985లో ప్రారంభమైంది. 25 ప్లాట్‌ఫారాలు ఉన్నాయి."
+   },
+   "page": 6
+  },
+  {
+   "id": "c:kurnool-bellary-chowrasta",
+   "en": "Bellary Chowrasta",
+   "te": "బళ్లారి చౌరస్తా",
+   "k": "circle",
+   "at": [
+    78.0212,
+    15.82467
+   ],
+   "page": 9,
+   "about": {
+    "en": "The roads from Hyderabad, Bellary and Bengaluru meet here.",
+    "te": "హైదరాబాద్, బళ్లారి, బెంగళూరు రోడ్లు ఇక్కడ కలుస్తాయి."
+   }
+  },
+  {
+   "id": "c:kurnool-kotla-circle",
+   "en": "Kotla Circle",
+   "te": "కోట్ల సర్కిల్",
+   "k": "circle",
+   "at": [
+    78.04495,
+    15.83182
+   ],
+   "page": "src:osm"
+  },
+  {
+   "id": "o:w743818719",
+   "en": "Osmania College",
+   "te": "ఉస్మానియా కళాశాల",
+   "k": "learn",
+   "at": [
+    78.04753,
+    15.82638
+   ],
+   "about": {
+    "en": "Established in 1947.",
+    "te": "1947లో ఏర్పాటైంది."
+   },
+   "page": 7
+  },
+  {
+   "id": "o:r14209028",
+   "en": "G. Pulla Reddy Engineering College",
+   "te": "జి. పుల్లారెడ్డి ఇంజినీరింగ్ కళాశాల",
+   "k": "learn",
+   "at": [
+    78.05633,
+    15.77513
+   ]
+  },
+  {
+   "id": "o:w265080018",
+   "en": "Rockwood Memorial Baptist Church",
+   "te": "రాక్‌వుడ్ మెమోరియల్ బాప్టిస్ట్ చర్చి",
+   "k": "worship",
+   "at": [
+    78.03708,
+    15.83097
+   ]
+  },
+  {
+   "id": "o:w265156645",
+   "en": "Kids World",
+   "te": "కిడ్స్ వరల్డ్",
+   "k": "park",
+   "at": [
+    78.04356,
+    15.82877
+   ]
+  }
+ ],
+ "quarters": [
+  {
+   "en": "Budhwarpet",
+   "te": "బుధవారపేట",
+   "at": [
+    78.04581,
+    15.82315
+   ]
+  },
+  {
+   "en": "Kallur",
+   "te": "కల్లూరు",
+   "at": [
+    78.03169,
+    15.79974
+   ]
+  },
+  {
+   "en": "Joharapuram",
+   "te": "జోహరాపురం",
+   "at": [
+    78.06105,
+    15.81384
+   ]
+  },
+  {
+   "en": "Kothapeta",
+   "te": "కొత్తపేట",
+   "at": [
+    78.04166,
+    15.84028
+   ]
+  },
+  {
+   "en": "B Camp",
+   "te": "బి క్యాంప్",
+   "at": [
+    78.04172,
+    15.80186
+   ]
+  },
+  {
+   "en": "C Camp",
+   "te": "సి క్యాంప్",
+   "at": [
+    78.04313,
+    15.80956
+   ]
+  },
+  {
+   "en": "Ashok Nagar",
+   "te": "అశోక్ నగర్",
+   "at": [
+    78.0283,
+    15.83794
+   ]
+  },
+  {
+   "en": "N R Peta",
+   "te": "ఎన్.ఆర్.పేట",
+   "at": [
+    78.05098,
+    15.83665
+   ]
+  },
+  {
+   "en": "Balaji Nagar",
+   "te": "బాలాజీ నగర్",
+   "at": [
+    78.01828,
+    15.84396
+   ]
+  },
+  {
+   "en": "Venkataramana Colony",
+   "te": "వెంకటరమణ కాలనీ",
+   "at": [
+    78.02252,
+    15.83444
+   ]
+  },
+  {
+   "en": "Old Bus Stand area",
+   "te": "పాత బస్టాండ్ ప్రాంతం",
+   "at": [
+    78.04953,
+    15.83318
+   ]
+  },
+  {
+   "en": "Prakash Nagar",
+   "te": "ప్రకాష్ నగర్",
+   "at": [
+    78.03799,
+    15.83743
+   ]
+  },
+  {
+   "en": "Madhav Nagar",
+   "te": "మాధవ నగర్",
+   "at": [
+    78.04721,
+    15.79763
+   ]
+  },
+  {
+   "en": "Santosh Nagar",
+   "te": "సంతోష్ నగర్",
+   "at": [
+    78.01238,
+    15.8341
+   ]
+  },
+  {
+   "en": "Ram Nagar",
+   "te": "రామ్ నగర్",
+   "at": [
+    78.05167,
+    15.81153
+   ]
+  },
+  {
+   "en": "Dinnedevarapadu",
+   "te": "దిన్నెదేవరపాడు",
+   "at": [
+    78.03644,
+    15.77196
+   ]
+  },
+  {
+   "en": "Mamidalapadu",
+   "te": "మామిదాలపాడు",
+   "at": [
+    78.01457,
+    15.85352
+   ]
+  },
+  {
+   "en": "Munagalapadu",
+   "te": "మునగలపాడు",
+   "at": [
+    78.00198,
+    15.85859
+   ]
+  }
+ ],
+ "tall": [
+  {
+   "en": "TGV Square Mall",
+   "at": [
+    [
+     78.035295,
+     15.826733
+    ]
+   ],
+   "height": 24,
+   "measured": true
+  }
+ ],
+ "facts": [
+  {
+   "en": "Kurnool was a state capital from 1 October 1953: the seat of Andhra State until Andhra Pradesh was formed on 1 November 1956.",
+   "te": "కర్నూలు 1953 అక్టోబర్ 1 నుంచి రాష్ట్ర రాజధాని: 1956 నవంబర్ 1న ఆంధ్రప్రదేశ్ ఏర్పడే వరకు ఆంధ్ర రాష్ట్రానికి ఇదే రాజధాని.",
+   "as_of": "1956",
+   "kind": "official",
+   "page": 0
+  },
+  {
+   "en": "Two rivers meet at the town: the Handri, which rises near Maddikera, joins the Tungabhadra here.",
+   "te": "ఊరి దగ్గర రెండు నదులు కలుస్తాయి: మద్దికెర దగ్గర పుట్టిన హంద్రి ఇక్కడే తుంగభద్రలో కలుస్తుంది.",
+   "as_of": "2025",
+   "kind": "official",
+   "page": 0
+  },
+  {
+   "en": "The old name is Kandanavolu. The story goes that carts bringing stone for the temples of Alampur stopped here to grease their wheels before crossing the river.",
+   "te": "పాత పేరు కందనవోలు. అలంపురం గుడులకు రాళ్లు తెచ్చే బండ్లు నది దాటే ముందు ఇక్కడ ఆగి చక్రాలకు కందెన వేసుకునేవని చెబుతారు.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 3
+  },
+  {
+   "en": "The Kurnool Cuddapah (K.C.) Canal through the town was built between 1863 and 1870, for fields and for boats. Boat traffic ended in 1933.",
+   "te": "ఊరి మధ్య వెళ్లే కర్నూలు కడప (కేసీ) కాలువను 1863 నుంచి 1870 మధ్య సాగు కోసం, పడవల కోసం తవ్వారు. 1933లో పడవలు ఆగిపోయాయి.",
+   "as_of": "1933",
+   "kind": "reported",
+   "page": 1
+  },
+  {
+   "en": "In the flood of October 2009 the water reached 284 m above sea level on 2 October. Several areas were under more than 30 feet of water.",
+   "te": "2009 అక్టోబర్ వరదలో, అక్టోబర్ 2న నీరు సముద్ర మట్టానికి 284 మీటర్ల ఎత్తుకు చేరింది. కొన్ని ప్రాంతాల్లో 30 అడుగులకు పైగా నీరు నిలిచింది.",
+   "as_of": "2009",
+   "kind": "reported",
+   "page": 2
+  }
+ ],
+ "projects": [
+  "p:julekal-dinnedevarapadu-road",
+  "p:kurnool-flood-banks",
+  "p:hyderabad-bengaluru-high-speed-rail",
+  "p:kurnool-airport-city"
+ ],
+ "tour": [
+  {
+   "title": {
+    "en": "A capital once",
+    "te": "ఒకప్పటి రాజధాని"
+   },
+   "text": {
+    "en": "Which town was the capital of Andhra State from 1953 to 1956? You are above it: Kurnool, on the south bank of the Tungabhadra.",
+    "te": "1953 నుంచి 1956 వరకు ఆంధ్ర రాష్ట్రానికి రాజధాని ఏ ఊరు? మీరు దాని మీదే ఉన్నారు: తుంగభద్ర దక్షిణ ఒడ్డున ఉన్న కర్నూలు."
+   },
+   "at": [
+    78.042,
+    15.829
+   ],
+   "zoom": 13.6,
+   "pitch": 50,
+   "bearing": -15,
+   "pages": [
+    0,
+    11
+   ]
+  },
+  {
+   "title": {
+    "en": "The old tower",
+    "te": "పాత బురుజు"
+   },
+   "text": {
+    "en": "Look for the old tower by the road: Konda Reddy Fort. The fort dates from the 1530s; its name recalls a ruler of Alampur who was held prisoner here.",
+    "te": "రోడ్డు పక్కన పాత బురుజు కనిపిస్తోందా? అదే కొండారెడ్డి బురుజు. కోటను 1530ల్లో కట్టారు. ఇక్కడ బందీగా ఉన్న అలంపురం పాలకుడి పేరే దీనికి వచ్చింది."
+   },
+   "at": [
+    78.04865,
+    15.83379
+   ],
+   "zoom": 16.8,
+   "pitch": 60,
+   "bearing": 30,
+   "pages": [
+    4,
+    3
+   ],
+   "spot": "o:w617360757"
+  },
+  {
+   "title": {
+    "en": "Tomb by the Handri",
+    "te": "హంద్రి ఒడ్డున సమాధి"
+   },
+   "text": {
+    "en": "Abdul Wahab Khan, who ruled Kurnool for 16 years in the 17th century, is buried here above the Handri. Next door is Osmania College, established in 1947.",
+    "te": "17వ శతాబ్దంలో 16 ఏళ్లు కర్నూలును పాలించిన అబ్దుల్ వహాబ్ ఖాన్ సమాధి ఇది, హంద్రి ఒడ్డున ఉంది. పక్కనే 1947లో ఏర్పాటైన ఉస్మానియా కళాశాల."
+   },
+   "at": [
+    78.04656,
+    15.82728
+   ],
+   "zoom": 16.7,
+   "pitch": 60,
+   "bearing": -20,
+   "pages": [
+    11,
+    7
+   ],
+   "spot": "o:w742784121"
+  },
+  {
+   "title": {
+    "en": "Where two rivers meet",
+    "te": "రెండు నదులు కలిసే చోటు"
+   },
+   "text": {
+    "en": "Follow the Handri along the edge of the town. Where does it end? Here, in the Tungabhadra. In October 2009 water from both rivers entered the town.",
+    "te": "ఊరి అంచున హంద్రి వెంట చూడండి. అది ఎక్కడ ముగుస్తుంది? ఇక్కడే, తుంగభద్రలో. 2009 అక్టోబర్‌లో రెండు నదుల నీరూ ఊళ్లోకి వచ్చింది."
+   },
+   "at": [
+    78.06,
+    15.825
+   ],
+   "zoom": 14.2,
+   "pitch": 50,
+   "bearing": 60,
+   "pages": [
+    0,
+    10
+   ]
+  },
+  {
+   "title": {
+    "en": "Canal meets river",
+    "te": "కాలువ, నది ఎదురైన చోటు"
+   },
+   "text": {
+    "en": "Find the place where a canal crosses a river. The K.C. Canal, built between 1863 and 1870, passes the Handri here, beside the railway line.",
+    "te": "కాలువ నదిని దాటే చోటు కనిపెట్టండి. 1863 నుంచి 1870 మధ్య తవ్విన కేసీ కాలువ ఇక్కడ, రైలు పట్టాల పక్కన, హంద్రిని దాటుతుంది."
+   },
+   "at": [
+    78.0336,
+    15.8243
+   ],
+   "zoom": 16.2,
+   "pitch": 52,
+   "bearing": 10,
+   "pages": [
+    1,
+    "src:osm"
+   ]
+  },
+  {
+   "title": {
+    "en": "Hospital and college",
+    "te": "ఆసుపత్రి, కళాశాల"
+   },
+   "text": {
+    "en": "South of the Handri lie the wide grounds of the medical college, established in 1956, and of the Government General Hospital.",
+    "te": "హంద్రికి దక్షిణాన 1956లో ఏర్పాటైన వైద్య కళాశాల, ప్రభుత్వ సర్వజన ఆసుపత్రి పెద్ద ఆవరణలు ఉన్నాయి."
+   },
+   "at": [
+    78.0392,
+    15.8205
+   ],
+   "zoom": 15.7,
+   "pitch": 55,
+   "bearing": -10,
+   "pages": [
+    5,
+    "src:osm"
+   ],
+   "spot": "o:w265165619"
+  }
+ ],
+ "ride": {
+  "via": [
+   [
+    78.028079,
+    15.82526
+   ],
+   [
+    78.03335,
+    15.8248
+   ],
+   [
+    78.0344,
+    15.8269
+   ],
+   [
+    78.03628,
+    15.83103
+   ],
+   [
+    78.03842,
+    15.8287
+   ],
+   [
+    78.0438,
+    15.8295
+   ],
+   [
+    78.0449,
+    15.8318
+   ],
+   [
+    78.0482,
+    15.83345
+   ]
+  ],
+  "say": [
+   {
+    "at": [
+     78.0284,
+     15.8246
+    ],
+    "en": "New bus stand",
+    "te": "కొత్త బస్టాండ్"
+   },
+   {
+    "at": [
+     78.03457,
+     15.82681
+    ],
+    "en": "Sri Ram Circle and TGV Square Mall",
+    "te": "శ్రీరామ్ సర్కిల్, టీజీవీ స్క్వేర్ మాల్"
+   },
+   {
+    "at": [
+     78.0362,
+     15.8309
+    ],
+    "en": "Station Road Circle; the railway station is to the left",
+    "te": "స్టేషన్ రోడ్ సర్కిల్; ఎడమ వైపు రైల్వే స్టేషన్"
+   },
+   {
+    "at": [
+     78.0383,
+     15.8287
+    ],
+    "en": "Raj Vihar Circle",
+    "te": "రాజ్ విహార్ సర్కిల్"
+   },
+   {
+    "at": [
+     78.0438,
+     15.8296
+    ],
+    "en": "Park Road and the Exhibition Grounds",
+    "te": "పార్క్ రోడ్, ఎగ్జిబిషన్ గ్రౌండ్"
+   },
+   {
+    "at": [
+     78.0449,
+     15.8318
+    ],
+    "en": "Kotla Circle",
+    "te": "కోట్ల సర్కిల్"
+   },
+   {
+    "at": [
+     78.0482,
+     15.8335
+    ],
+    "en": "Konda Reddy Fort",
+    "te": "కొండారెడ్డి బురుజు"
+   }
+  ]
+ },
+ "pages": [
+  {
+   "title": "About the district",
+   "publisher": "District Administration Kurnool, Government of Andhra Pradesh (archived copy)",
+   "url": "https://web.archive.org/web/2025/https://kurnool.ap.gov.in/about-district/",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "K. C. Canal",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/K._C._Canal",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Lessons from the Kurnool Flood of 2009, Working Paper 118",
+   "publisher": "Centre for Economic and Social Studies, Hyderabad",
+   "url": "https://cess.ac.in/wp-content/uploads/2023/12/CESS-Working-Paper-No.118.pdf",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Kurnool district",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Kurnool_district",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Konda Reddy Fort",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Konda_Reddy_Fort",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Kurnool Medical College",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Kurnool_Medical_College",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Kurnool bus station",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Kurnool_bus_station",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Osmania College, Kurnool",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Osmania_College,_Kurnool",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Rayalaseema University",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Rayalaseema_University",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "New bypass eases Bellary Chowrasta traffic",
+   "publisher": "Deccan Chronicle",
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/new-bypass-eases-bellary-chowrasta-traffic-1883577",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Flood safety wall is still pending in Kurnool",
+   "publisher": "The Hans India",
+   "url": "https://www.thehansindia.com/andhra-pradesh/flood-safety-wall-is-still-pending-in-kurnool-550905",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Kurnool",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Kurnool",
+   "opened": "2026-12-31"
+  }
+ ],
+ "mistakes": [
+  {
+   "for": "telugu",
+   "at": [
+    78.04753,
+    15.82638
+   ],
+   "what": "The map names o:w743818719 'Osmania University'; right is Osmania College, Kurnool (page opened)."
+  },
+  {
+   "for": "telugu",
+   "at": [
+    78.06484,
+    15.77482
+   ],
+   "what": "Map spelling 'Rayalseema University'; right is Rayalaseema University."
+  },
+  {
+   "for": "landmarks2",
+   "at": [
+    78.048646,
+    15.833789
+   ],
+   "what": "Two names over one building at zoom 16.8: 'Konda Reddy Buruju' (model) and 'Konda Reddy Fort, Kurnool' (sight). One is enough."
+  },
+  {
+   "for": "telugu",
+   "at": [
+    78.04663,
+    15.83343
+   ],
+   "what": "Coles College has two signs about 20 m apart at zoom 16.8 (place of the town file and sign of the base map)."
+  },
+  {
+   "for": "far",
+   "at": [
+    78.05,
+    15.83
+   ],
+   "what": "The sign of the announced high-speed rail stands in the old town although its position is only approximate; it reads like a station there."
+  }
+ ]
+}

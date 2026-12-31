@@ -1,0 +1,699 @@
+{
+ "places": [
+  {
+   "id": "o:n678453460",
+   "en": "Guntur Junction",
+   "te": "గుంటూరు జంక్షన్",
+   "k": "rail",
+   "at": [
+    80.44313,
+    16.30108
+   ]
+  },
+  {
+   "id": "o:n1179463209",
+   "en": "New Guntur station",
+   "te": "న్యూ గుంటూరు స్టేషన్",
+   "k": "rail",
+   "at": [
+    80.45721,
+    16.3101
+   ]
+  },
+  {
+   "id": "o:w1294898868",
+   "en": "NTR Bus Stand",
+   "te": "ఎన్టీఆర్ బస్టాండ్",
+   "k": "bus",
+   "at": [
+    80.45637,
+    16.29603
+   ]
+  },
+  {
+   "id": "l:jinnah-tower",
+   "en": "Jinnah Tower",
+   "te": "జిన్నా టవర్",
+   "k": "sight",
+   "at": [
+    80.4475,
+    16.293472
+   ]
+  },
+  {
+   "id": "c:guntur-naaz-centre",
+   "en": "Naaz Centre",
+   "te": "నాజ్ సెంటర్",
+   "k": "circle",
+   "at": [
+    80.44625,
+    16.29717
+   ],
+   "page": "src:osm"
+  },
+  {
+   "id": "c:guntur-sankar-vilas-centre",
+   "en": "Sankar Vilas Centre",
+   "te": "శంకర్ విలాస్ సెంటర్",
+   "k": "circle",
+   "at": [
+    80.43905,
+    16.3019
+   ],
+   "page": "src:osm"
+  },
+  {
+   "id": "c:guntur-lodge-centre",
+   "en": "Lodge Centre",
+   "te": "లాడ్జి సెంటర్",
+   "k": "circle",
+   "at": [
+    80.43653,
+    16.30655
+   ],
+   "page": "src:osm"
+  },
+  {
+   "id": "c:guntur-chuttugunta",
+   "en": "Chuttugunta Circle",
+   "te": "చుట్టుగుంట సెంటర్",
+   "k": "circle",
+   "at": [
+    80.42565,
+    16.2908
+   ],
+   "page": "src:osm"
+  },
+  {
+   "id": "o:n1153117719",
+   "en": "Bose Centre",
+   "te": "బోస్ సెంటర్",
+   "k": "circle",
+   "at": [
+    80.4497,
+    16.29946
+   ]
+  },
+  {
+   "id": "o:n7246549560",
+   "en": "Mirchi Yard",
+   "te": "మిర్చి యార్డు",
+   "k": "market",
+   "at": [
+    80.41316,
+    16.29401
+   ]
+  },
+  {
+   "id": "o:w487998029",
+   "en": "Vegetable Market",
+   "te": "కూరగాయల మార్కెట్",
+   "k": "market",
+   "at": [
+    80.44516,
+    16.292
+   ]
+  },
+  {
+   "id": "o:w776417049",
+   "en": "Vasavi Cloth Market",
+   "te": "వాసవి క్లాత్ మార్కెట్",
+   "k": "market",
+   "at": [
+    80.46409,
+    16.30631
+   ]
+  },
+  {
+   "id": "o:n12865315424",
+   "en": "Phoenix Mall",
+   "te": "ఫీనిక్స్ మాల్",
+   "k": "market",
+   "at": [
+    80.43669,
+    16.29151
+   ]
+  },
+  {
+   "id": "o:w487998028",
+   "en": "Municipal Corporation office",
+   "te": "నగరపాలక సంస్థ కార్యాలయం",
+   "k": "office",
+   "at": [
+    80.44605,
+    16.29181
+   ]
+  },
+  {
+   "id": "o:w329901318",
+   "en": "Gandhi Park",
+   "te": "గాంధీ పార్కు",
+   "k": "park",
+   "at": [
+    80.44583,
+    16.29311
+   ]
+  },
+  {
+   "id": "o:w100113792",
+   "en": "Government General Hospital (GGH)",
+   "te": "ప్రభుత్వ సర్వజన ఆసుపత్రి (జీజీహెచ్)",
+   "k": "health",
+   "at": [
+    80.44298,
+    16.29836
+   ]
+  },
+  {
+   "id": "o:w412323470",
+   "en": "St. Joseph's General Hospital",
+   "te": "సెయింట్ జోసెఫ్ ఆసుపత్రి",
+   "k": "health",
+   "at": [
+    80.44082,
+    16.29763
+   ]
+  },
+  {
+   "id": "o:w487998039",
+   "en": "Guntur Medical College",
+   "te": "గుంటూరు వైద్య కళాశాల",
+   "k": "learn",
+   "at": [
+    80.43783,
+    16.29796
+   ]
+  },
+  {
+   "id": "o:w100113791",
+   "en": "Andhra Christian College (AC College)",
+   "te": "ఆంధ్ర క్రిస్టియన్ కళాశాల (ఏసీ కాలేజీ)",
+   "k": "learn",
+   "at": [
+    80.44317,
+    16.29672
+   ]
+  },
+  {
+   "id": "o:w487998030",
+   "en": "Hindu College",
+   "te": "హిందూ కళాశాల",
+   "k": "learn",
+   "at": [
+    80.44396,
+    16.29221
+   ]
+  },
+  {
+   "id": "o:w491100851",
+   "en": "Government College for Women",
+   "te": "ప్రభుత్వ మహిళా కళాశాల",
+   "k": "learn",
+   "at": [
+    80.44393,
+    16.29515
+   ]
+  },
+  {
+   "id": "o:w1227560506",
+   "en": "Agricultural University (ANGRAU), Lam",
+   "te": "వ్యవసాయ విశ్వవిద్యాలయం, లాం",
+   "k": "learn",
+   "at": [
+    80.4345,
+    16.362
+   ]
+  },
+  {
+   "id": "o:w767768577",
+   "en": "Brahmananda Reddy Stadium",
+   "te": "బ్రహ్మానందరెడ్డి స్టేడియం",
+   "k": "stadium",
+   "at": [
+    80.45435,
+    16.29029
+   ]
+  },
+  {
+   "id": "o:w144374322",
+   "en": "NTR Stadium",
+   "te": "ఎన్టీఆర్ స్టేడియం",
+   "k": "stadium",
+   "at": [
+    80.4232,
+    16.3122
+   ]
+  },
+  {
+   "id": "o:w411697456",
+   "en": "St. Matthew's Lutheran Church",
+   "te": "సెయింట్ మాథ్యూస్ లూథరన్ చర్చి",
+   "k": "worship",
+   "at": [
+    80.44259,
+    16.29175
+   ]
+  },
+  {
+   "id": "o:n2623132813",
+   "en": "Ayyappa Swamy Temple",
+   "te": "అయ్యప్ప స్వామి ఆలయం",
+   "k": "worship",
+   "at": [
+    80.41875,
+    16.31335
+   ]
+  },
+  {
+   "id": "o:n14255165801",
+   "en": "Habibiya Masjid",
+   "te": "హబీబియా మసీదు",
+   "k": "worship",
+   "at": [
+    80.45833,
+    16.29457
+   ]
+  },
+  {
+   "id": "o:w491100850",
+   "en": "Venkateswara Vignana Mandiram",
+   "te": "వేంకటేశ్వర విజ్ఞాన మందిరం",
+   "k": "hall",
+   "at": [
+    80.44438,
+    16.29331
+   ]
+  },
+  {
+   "id": "o:w411577228",
+   "en": "Saraswathi Picture Palace",
+   "te": "సరస్వతి పిక్చర్ ప్యాలెస్",
+   "k": "hall",
+   "at": [
+    80.44488,
+    16.29855
+   ]
+  },
+  {
+   "id": "o:w1390407040",
+   "en": "Silparamam",
+   "te": "శిల్పారామం",
+   "k": "park",
+   "at": [
+    80.42155,
+    16.3394
+   ]
+  }
+ ],
+ "quarters": [
+  {
+   "en": "Arundelpet",
+   "te": "అరండల్‌పేట",
+   "at": [
+    80.44024,
+    16.30511
+   ]
+  },
+  {
+   "en": "Brodipet",
+   "te": "బ్రాడీపేట",
+   "at": [
+    80.4345,
+    16.303
+   ]
+  },
+  {
+   "en": "Kothapeta",
+   "te": "కొత్తపేట",
+   "at": [
+    80.44909,
+    16.29916
+   ]
+  },
+  {
+   "en": "Lalapet",
+   "te": "లాలాపేట",
+   "at": [
+    80.45063,
+    16.29055
+   ]
+  },
+  {
+   "en": "Old Guntur",
+   "te": "పాత గుంటూరు",
+   "at": [
+    80.45629,
+    16.28711
+   ]
+  },
+  {
+   "en": "Nagarampalem",
+   "te": "నగరంపాలెం",
+   "at": [
+    80.42746,
+    16.29286
+   ]
+  },
+  {
+   "en": "Pattabhipuram",
+   "te": "పట్టాభిపురం",
+   "at": [
+    80.41391,
+    16.31137
+   ]
+  },
+  {
+   "en": "Syamala Nagar",
+   "te": "శ్యామలా నగర్",
+   "at": [
+    80.40872,
+    16.30928
+   ]
+  },
+  {
+   "en": "Brindavan Gardens",
+   "te": "బృందావన్ గార్డెన్స్",
+   "at": [
+    80.41566,
+    16.31406
+   ]
+  },
+  {
+   "en": "Koritepadu",
+   "te": "కొరిటెపాడు",
+   "at": [
+    80.43568,
+    16.31531
+   ]
+  },
+  {
+   "en": "Vidyanagar",
+   "te": "విద్యానగర్",
+   "at": [
+    80.4233,
+    16.3243
+   ]
+  },
+  {
+   "en": "Srinagar Colony",
+   "te": "శ్రీనగర్ కాలనీ",
+   "at": [
+    80.44029,
+    16.30993
+   ]
+  },
+  {
+   "en": "Sangadigunta",
+   "te": "సంగడిగుంట",
+   "at": [
+    80.4509,
+    16.28498
+   ]
+  },
+  {
+   "en": "R Agraharam",
+   "te": "ఆర్.అగ్రహారం",
+   "at": [
+    80.44107,
+    16.29047
+   ]
+  },
+  {
+   "en": "Stambalagaruvu",
+   "te": "స్తంభాలగరువు",
+   "at": [
+    80.411,
+    16.3136
+   ]
+  },
+  {
+   "en": "Gorantla",
+   "te": "గోరంట్ల",
+   "at": [
+    80.44109,
+    16.3431
+   ]
+  },
+  {
+   "en": "Reddypalem",
+   "te": "రెడ్డిపాలెం",
+   "at": [
+    80.44334,
+    16.32917
+   ]
+  },
+  {
+   "en": "Nallapadu",
+   "te": "నల్లపాడు",
+   "at": [
+    80.38774,
+    16.30074
+   ]
+  },
+  {
+   "en": "Autonagar",
+   "te": "ఆటోనగర్",
+   "at": [
+    80.48075,
+    16.32667
+   ]
+  }
+ ],
+ "tall": [],
+ "facts": [],
+ "projects": [
+  "p:guntakal-guntur-doubling",
+  "p:guntur-bibinagar-doubling"
+ ],
+ "tour": [
+  {
+   "title": {
+    "en": "Where do the tracks meet?",
+    "te": "పట్టాలు ఎక్కడ కలుస్తాయి?"
+   },
+   "text": {
+    "en": "Find the rail lines: they come from several sides and meet at Guntur Junction, in the middle of the town.",
+    "te": "రైలు పట్టాలు చూడండి: పలు వైపుల నుంచి వచ్చి ఊరి మధ్యలో గుంటూరు జంక్షన్‌లో కలుస్తాయి."
+   },
+   "at": [
+    80.4431,
+    16.3011
+   ],
+   "zoom": 15,
+   "pitch": 50,
+   "bearing": 20,
+   "pages": [
+    "src:osm"
+   ],
+   "spot": "o:n678453460"
+  },
+  {
+   "title": {
+    "en": "Streets with numbers",
+    "te": "నంబర్ల వీధులు"
+   },
+   "text": {
+    "en": "Count the parallel streets north of the station: in Arundelpet and Brodipet they are called lines and have numbers.",
+    "te": "స్టేషన్‌కు ఉత్తరాన వరుస వీధులు చూడండి: అరండల్‌పేట, బ్రాడీపేటల్లో వీటిని లైన్లు అంటారు, ఒక్కో దానికి ఒక నంబరు."
+   },
+   "at": [
+    80.4395,
+    16.3045
+   ],
+   "zoom": 15.7,
+   "pitch": 52,
+   "bearing": 30,
+   "pages": [
+    "src:osm"
+   ],
+   "spot": "c:guntur-sankar-vilas-centre"
+  },
+  {
+   "title": {
+    "en": "The missing bridge",
+    "te": "కనిపించని వంతెన"
+   },
+   "text": {
+    "en": "The wide road stops on both sides of the tracks.",
+    "te": "పెద్ద రోడ్డు పట్టాలకు రెండు వైపులా ఆగిపోతుంది."
+   },
+   "at": [
+    80.44,
+    16.3005
+   ],
+   "zoom": 16.3,
+   "pitch": 55,
+   "bearing": -25,
+   "pages": [
+    "src:osm"
+   ]
+  },
+  {
+   "title": {
+    "en": "Naaz Centre",
+    "te": "నాజ్ సెంటర్"
+   },
+   "text": {
+    "en": "Five streets meet at this round crossing. AC College and the general hospital lie just to the west.",
+    "te": "ఈ గుండ్రటి కూడలిలో ఐదు వీధులు కలుస్తాయి. ఏసీ కాలేజీ, ప్రభుత్వ ఆసుపత్రి పక్కనే పడమరన ఉన్నాయి."
+   },
+   "at": [
+    80.4458,
+    16.2972
+   ],
+   "zoom": 16.5,
+   "pitch": 55,
+   "bearing": -40,
+   "pages": [
+    "src:osm"
+   ],
+   "spot": "c:guntur-naaz-centre"
+  },
+  {
+   "title": {
+    "en": "Tower in the road",
+    "te": "రోడ్డు మధ్య టవర్"
+   },
+   "text": {
+    "en": "Look for the slim tower where the streets meet: Jinnah Tower. Gandhi Park is right beside it.",
+    "te": "వీధులు కలిసే చోట సన్నని టవర్ కనిపిస్తోందా? అదే జిన్నా టవర్. పక్కనే గాంధీ పార్కు ఉంది."
+   },
+   "at": [
+    80.4475,
+    16.2935
+   ],
+   "zoom": 16.8,
+   "pitch": 60,
+   "bearing": -20,
+   "pages": [
+    "src:osm"
+   ],
+   "spot": "l:jinnah-tower"
+  },
+  {
+   "title": {
+    "en": "Mirchi Yard",
+    "te": "మిర్చి యార్డు"
+   },
+   "text": {
+    "en": "Look for the long light roofs south of the highway: the chilli market yard.",
+    "te": "హైవేకు దక్షిణాన పొడవైన లేత రంగు కప్పులు చూడండి: ఇదే మిర్చి యార్డు."
+   },
+   "at": [
+    80.4131,
+    16.293
+   ],
+   "zoom": 16,
+   "pitch": 50,
+   "bearing": 0,
+   "pages": [
+    "src:osm"
+   ],
+   "spot": "o:n7246549560"
+  }
+ ],
+ "ride": {
+  "via": [
+   [
+    80.4556,
+    16.2963
+   ],
+   [
+    80.4543,
+    16.2937
+   ],
+   [
+    80.4474,
+    16.2937
+   ],
+   [
+    80.4459,
+    16.2921
+   ],
+   [
+    80.4435,
+    16.2931
+   ],
+   [
+    80.4426,
+    16.2953
+   ],
+   [
+    80.4461,
+    16.297
+   ],
+   [
+    80.444,
+    16.3001
+   ]
+  ],
+  "say": [
+   {
+    "at": [
+     80.4556,
+     16.2963
+    ],
+    "en": "NTR Bus Stand",
+    "te": "ఎన్టీఆర్ బస్టాండ్"
+   },
+   {
+    "at": [
+     80.4506,
+     16.293
+    ],
+    "en": "Lalapet on the left",
+    "te": "ఎడమ వైపు లాలాపేట"
+   },
+   {
+    "at": [
+     80.4474,
+     16.2937
+    ],
+    "en": "Jinnah Tower",
+    "te": "జిన్నా టవర్"
+   },
+   {
+    "at": [
+     80.4459,
+     16.2921
+    ],
+    "en": "Municipal office, Gandhi Park and vegetable market",
+    "te": "నగరపాలక సంస్థ, గాంధీ పార్కు, కూరగాయల మార్కెట్"
+   },
+   {
+    "at": [
+     80.4435,
+     16.2931
+    ],
+    "en": "Hindu College",
+    "te": "హిందూ కళాశాల"
+   },
+   {
+    "at": [
+     80.443,
+     16.2958
+    ],
+    "en": "AC College and the Women's College",
+    "te": "ఏసీ కాలేజీ, మహిళా కళాశాల"
+   },
+   {
+    "at": [
+     80.4462,
+     16.2972
+    ],
+    "en": "Naaz Centre",
+    "te": "నాజ్ సెంటర్"
+   },
+   {
+    "at": [
+     80.444,
+     16.3001
+    ],
+    "en": "Station Road and Guntur Junction",
+    "te": "స్టేషన్ రోడ్డు, గుంటూరు జంక్షన్"
+   }
+  ]
+ },
+ "pages": [],
+ "mistakes": []
+}

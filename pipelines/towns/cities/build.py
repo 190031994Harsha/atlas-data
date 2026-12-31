@@ -248,7 +248,7 @@ def main():
 
 def index(codes):
     towns = [read(OUT / f"cities/{t[2:]}.json") for t in codes.values() if (OUT / f"cities/{t[2:]}.json").exists()]
-    dump(OUT / "cities/index.json", {"towns": [{"id": t["id"], "slug": t["slug"], "bbox": t["bbox"]} for t in towns]})
+    dump(OUT / "cities/index.json", {"towns": [{"id": t["id"], "slug": t["slug"], "name": t["name"], "bbox": t["bbox"]} for t in towns]})
     return towns
 
 
