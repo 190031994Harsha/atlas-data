@@ -1,0 +1,47 @@
+[
+ {
+  "n": 0,
+  "url": "https://outlookindia.com/xhub/featured-insights/agastya-energy-industries-to-set-up-5-gw-solar-cell-and-5-gw-module-manufacturing-facility-in-kurnool-andhra-pradesh",
+  "error": "http 410"
+ },
+ {
+  "n": 1,
+  "url": "https://www.saurenergy.com/solar-energy-news/edible-oil-group-bn-groups-big-bet-on-solar-manufacturing-with-agastya-energy-12266545",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 160146,
+  "text": 6021
+ },
+ {
+  "n": 2,
+  "url": "https://www.indianchemicalnews.com/renewable/agastya-energy-unveils-rs-7800-crore-solar-manufacturing-expansion-in-kurnool-31522",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 132704,
+  "text": 18835
+ },
+ {
+  "n": 3,
+  "url": "https://www.pv-magazine-india.com/2026/08/17/agastya-energy-plans-12-gw-ingot-and-wafer-manufacturing-facility-in-andhra-pradesh/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 209202,
+  "text": 8768
+ },
+ {
+  "n": 4,
+  "url": "https://swarajyamag.com/amp/story/news-brief/us-based-carbonatik-inks-rs-31500-crore-mou-with-andhra-pradesh-for-aviation-port-and-waterway-projects",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 62309,
+  "text": 3601
+ },
+ {
+  "n": 5,
+  "url": "https://www.energetica-india.net/news/zelestra-india-signs-inr-6400-crore-mou-with-ap-govt-for-1-gw-renewable-energy-projects",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 54502,
+  "text": 5661
+ }
+]
