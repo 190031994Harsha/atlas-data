@@ -1,0 +1,128 @@
+[
+ {
+  "name": "srisailam-temple",
+  "ready": true,
+  "readyMs": 9005,
+  "megabytes": 7.13,
+  "kilobytes": {
+   "SITE": 6780,
+   "gibs.earthdata.nasa.gov": 14,
+   "tiles.maps.eox.at": 20,
+   "tiles.mapterhorn.com": 297,
+   "thumb.wikimedia.org": 17
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "ahobilam",
+  "ready": true,
+  "readyMs": 9526,
+  "megabytes": 6.94,
+  "kilobytes": {
+   "SITE": 6641,
+   "gibs.earthdata.nasa.gov": 14,
+   "tiles.mapterhorn.com": 229,
+   "tiles.maps.eox.at": 24,
+   "thumb.wikimedia.org": 35
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "vontimitta",
+  "ready": true,
+  "readyMs": 8803,
+  "megabytes": 7.04,
+  "kilobytes": {
+   "SITE": 6714,
+   "gibs.earthdata.nasa.gov": 15,
+   "tiles.mapterhorn.com": 281,
+   "tiles.maps.eox.at": 15,
+   "thumb.wikimedia.org": 12
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "govindaraja",
+  "ready": true,
+  "readyMs": 14409,
+  "megabytes": 9.16,
+  "kilobytes": {
+   "SITE": 8935,
+   "tiles.mapterhorn.com": 178,
+   "gibs.earthdata.nasa.gov": 14,
+   "tiles.maps.eox.at": 28
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "mahanandi",
+  "ready": true,
+  "readyMs": 9280,
+  "megabytes": 6.8,
+  "kilobytes": {
+   "SITE": 6600,
+   "tiles.mapterhorn.com": 158,
+   "gibs.earthdata.nasa.gov": 13,
+   "tiles.maps.eox.at": 8,
+   "thumb.wikimedia.org": 17
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "chandavaram",
+  "ready": true,
+  "readyMs": 9296,
+  "megabytes": 6.79,
+  "kilobytes": {
+   "SITE": 6627,
+   "tiles.mapterhorn.com": 110,
+   "gibs.earthdata.nasa.gov": 14,
+   "tiles.maps.eox.at": 24,
+   "thumb.wikimedia.org": 16
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "yaganti",
+  "ready": true,
+  "readyMs": 10517,
+  "megabytes": 6.88,
+  "kilobytes": {
+   "SITE": 6593,
+   "gibs.earthdata.nasa.gov": 13,
+   "tiles.mapterhorn.com": 239,
+   "tiles.maps.eox.at": 17,
+   "thumb.wikimedia.org": 17
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "nellore-ranganatha",
+  "ready": true,
+  "readyMs": 9281,
+  "megabytes": 8.13,
+  "kilobytes": {
+   "SITE": 7884,
+   "tiles.mapterhorn.com": 213,
+   "gibs.earthdata.nasa.gov": 15,
+   "tiles.maps.eox.at": 18
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ }
+]
