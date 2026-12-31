@@ -71,26 +71,6 @@
    "publish": "figures"
   },
   {
-   "id": "src:in-rail-air-dfc",
-   "title": "Minister's reply in the Lok Sabha on railways and freight corridors, December 2026",
-   "publisher": "Akashvani News",
-   "url": "https://newsonair.gov.in/govt-placed-special-emphasis-on-modernisation-of-railways-its-expansion-over-last-decade-ashwini-vaishnaw/",
-   "licence": "link only",
-   "terms_note": "Page opened on 31 December 2026; own words, single figures with a link",
-   "retrieved_at": "2026-12-31",
-   "publish": "figures"
-  },
-  {
-   "id": "src:in-rail-bt-dfc",
-   "title": "Completion of the 2,843 km Dedicated Freight Corridor",
-   "publisher": "Business Today",
-   "url": "https://www.businesstoday.in/india/story/from-files-to-final-track-pm-modi-hails-completion-of-indias-2843-km-dedicated-freight-corridor-554075-2026-09-08",
-   "licence": "link only",
-   "terms_note": "Page opened on 31 December 2026; own words, single figures with a link",
-   "retrieved_at": "2026-12-31",
-   "publish": "figures"
-  },
-  {
    "id": "src:in-rail-wp-wdfc",
    "title": "Western Dedicated Freight Corridor (article)",
    "publisher": "Wikipedia",
@@ -211,16 +191,6 @@
    "publish": "figures"
   },
   {
-   "id": "src:in-rail-outlook-bengaluru",
-   "title": "Pink Line of the Bengaluru metro inaugurated",
-   "publisher": "Outlook India",
-   "url": "https://www.outlookindia.com/national/pm-modi-inaugurates-metro-s-pink-line-in-bengaluru-travels-along-with-cm-shivakumar",
-   "licence": "link only",
-   "terms_note": "Page opened on 31 December 2026; own words, single figures with a link",
-   "retrieved_at": "2026-12-31",
-   "publish": "figures"
-  },
-  {
    "id": "src:in-rail-wp-jayadeva",
    "title": "Jayadeva Hospital metro station (article)",
    "publisher": "Wikipedia",
@@ -295,16 +265,6 @@
    "title": "Patliputra Bus Terminal metro station (article)",
    "publisher": "Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Patliputra_Bus_Terminal_metro_station",
-   "licence": "CC BY-SA 4.0",
-   "terms_note": "Facts and coordinates only; no text copied",
-   "retrieved_at": "2026-12-31",
-   "publish": "figures"
-  },
-  {
-   "id": "src:in-rail-wp-patna-metro",
-   "title": "Patna Metro (article)",
-   "publisher": "Wikipedia",
-   "url": "https://en.wikipedia.org/wiki/Patna_Metro",
    "licence": "CC BY-SA 4.0",
    "terms_note": "Facts and coordinates only; no text copied",
    "retrieved_at": "2026-12-31",
@@ -451,10 +411,150 @@
    "publish": "figures"
   },
   {
-   "id": "src:in-rail-gr-bengaluru",
-   "title": "Bengaluru Metro Pink Line Trial Runs Begin: When Will Underground Metro Open?",
-   "publisher": "Goodreturns",
-   "url": "https://www.goodreturns.in/news/bengaluru-metro-pink-line-trial-runs-begin-when-will-underground-metro-open-check-route-stations-1551761.html",
+   "id": "src:in-rail-dg-mahsr-feb",
+   "title": "Money spent on the bullet train up to December 2025; cost of the freight corridors (replies in the Lok Sabha)",
+   "publisher": "DeshGujarat",
+   "url": "https://deshgujarat.com/2026/02/12/%e2%82%b986939-crore-spent-on-mumbai-ahmedabad-bullet-train-project-till-dec-2025-govt/",
+   "licence": "link only",
+   "terms_note": "Page opened on 31 December 2026; own words, single figures with a link",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-rail-oneindia-mahsr",
+   "title": "Mumbai-Ahmedabad bullet train: reported new cost, March 2026",
+   "publisher": "Oneindia",
+   "url": "https://www.oneindia.com/india/mumbai-ahmedabad-bullet-train-cost-nears-2-lakh-crore-for-508-km-high-speed-rail-12-stations-planned-8017253.html",
+   "licence": "link only",
+   "terms_note": "Page opened on 31 December 2026; own words, single figures with a link",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-rail-bt-mahsr",
+   "title": "First bullet train run planned for 2027, December 2026",
+   "publisher": "Business Today",
+   "url": "https://www.businesstoday.in/india/story/indian-railways-update-india-to-get-its-first-bullet-train-in-2027-ashwini-vaishnaw-shares-big-update-574180-2026-12-18",
+   "licence": "link only",
+   "terms_note": "Page opened on 31 December 2026; own words, single figures with a link",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-rail-dd-review",
+   "title": "Railway ministry: review of the year 2026",
+   "publisher": "DD India",
+   "url": "https://ddindia.co.in/2026/12/railways-ministry-year-end-review-2026-354-stations-redeveloped-modern-train-services-expanded-and-safety-strengthened/",
+   "licence": "link only",
+   "terms_note": "Page opened on 31 December 2026; own words, single figures with a link",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-rail-ii-delhi-trial",
+   "title": "Trial run on a further section of Delhi Metro Phase IV, December 2026",
+   "publisher": "Indian Infrastructure",
+   "url": "https://indianinfrastructure.com/news/trial-run-commences-under-delhi-metro-project-phase-iv-12959296",
+   "licence": "link only",
+   "terms_note": "Page opened on 31 December 2026; own words, single figures with a link",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-rail-railzi-delhi",
+   "title": "Delhi Metro Magenta Line: openings and dates, December 2026",
+   "publisher": "Railzi",
+   "url": "https://railzi.com/stories/delhi-metro-magenta-line-keshopur-pushpanjali",
+   "licence": "link only",
+   "terms_note": "Page opened on 31 December 2026; own words, single figures with a link",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-rail-sw-pink",
+   "title": "Bengaluru Metro Pink Line: underground trial runs, 22 December 2026",
+   "publisher": "Swarajya",
+   "url": "https://swarajyamag.com/news-brief/bengaluru-metro-pink-line-southbound-underground-trial-reaches-dairy-circle-full-tunnel-section-targeted-for-mid-2027",
+   "licence": "link only",
+   "terms_note": "Page opened on 31 December 2026; own words, single figures with a link",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-rail-cw-pink",
+   "title": "Pink Line opened; Bengaluru metro longer than 100 km",
+   "publisher": "Construction World",
+   "url": "https://www.constructionworld.in/amp/transport-infrastructure/metro-rail-and-railways-infrastructure/pm-modi-flags-off-pink-line-as-bengaluru-metro-crosses-100-km/100409",
+   "licence": "link only",
+   "terms_note": "Page opened on 31 December 2026; own words, single figures with a link",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-rail-sw-chennai",
+   "title": "Chennai Metro Phase II: 31st tunnel breakthrough, December 2026",
+   "publisher": "Swarajya",
+   "url": "https://swarajyamag.com/amp/story/infrastructure%2Fchennai-metro-phase-ii-achieves-31st-tunnelling-breakthrough-completes-19-km-underground-stretch",
+   "licence": "link only",
+   "terms_note": "Page opened on 31 December 2026; own words, single figures with a link",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-rail-nt-chennai",
+   "title": "Chennai Metro Phase 2: state of work, June 2026",
+   "publisher": "News Today",
+   "url": "https://newstodaynet.com/2026/06/03/chennai-metro-phase-2-achieves-52-55-completion/",
+   "licence": "link only",
+   "terms_note": "Page opened on 31 December 2026; own words, single figures with a link",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-rail-cw-patna",
+   "title": "Patna Metro: next sections in 2027 and 2028, December 2026",
+   "publisher": "Construction World",
+   "url": "https://www.constructionworld.in/transport-infrastructure/metro-rail-and-railways-infrastructure/patna-metros-second-route-to-begin-operations-in-2027/101784",
+   "licence": "link only",
+   "terms_note": "Page opened on 31 December 2026; own words, single figures with a link",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-rail-sw-rishikesh-nov",
+   "title": "Rishikesh-Karnaprayag line: money spent, November 2026",
+   "publisher": "Swarajya",
+   "url": "https://swarajyamag.com/infrastructure/uttarakhands-strategic-rishikesh-karnaprayag-rail-project-over-rs-23000-crore-spent-so-far-physical-progress-nears-80-per-cent",
+   "licence": "link only",
+   "terms_note": "Page opened on 31 December 2026; own words, single figures with a link",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-rail-loktej-surat",
+   "title": "Surat Metro likely to start in March 2027",
+   "publisher": "Loktej",
+   "url": "https://english.loktej.com/article/35334/surat--metro-likely-to-start-in-march-2027--pm-modi-may-inaugurate-the-first-route",
+   "licence": "link only",
+   "terms_note": "Page opened on 31 December 2026; own words, single figures with a link",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-rail-etv-hyd",
+   "title": "Hyderabad Metro Phase 2: ways to pay for it, December 2026",
+   "publisher": "ETV Bharat",
+   "url": "https://www.etvbharat.com/en/state/hyderabad-metro-phase-2-telangana-explores-funding-options-targets-march-for-tender-process-enn26122407914",
+   "licence": "link only",
+   "terms_note": "Page opened on 31 December 2026; own words, single figures with a link",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-rail-mrn-hyd",
+   "title": "Hyderabad Metro Phase 2: what is approved, November 2026",
+   "publisher": "Metro Rail News",
+   "url": "https://metrorailnews.in/hyderabad-metro-phase-2-centre-275-crore/",
    "licence": "link only",
    "terms_note": "Page opened on 31 December 2026; own words, single figures with a link",
    "retrieved_at": "2026-12-31",
@@ -546,10 +646,10 @@
      "source": "src:in-rail-pib-mahsr"
     },
     {
-     "crore": 78839,
+     "crore": 86939,
      "what": "spent",
-     "as_of": "2025-08-06",
-     "source": "src:in-rail-pib-mahsr"
+     "as_of": "2025-12-31",
+     "source": "src:in-rail-dg-mahsr-feb"
     }
    ],
    "size": [
@@ -605,12 +705,28 @@
      "source": "src:in-rail-pib-mahsr"
     },
     {
+     "date": "2026-03",
+     "text": {
+      "en": "Press reports put the new cost at nearly 1,98,000 crore rupees; it is not an official final figure",
+      "te": "కొత్త వ్యయం సుమారు 1,98,000 కోట్ల రూపాయలని పత్రికా కథనాలు; ఇది అధికారిక తుది అంకె కాదు"
+     },
+     "source": "src:in-rail-oneindia-mahsr"
+    },
+    {
      "date": "2026-12",
      "text": {
       "en": "Civil works of the 97 km Surat–Vapi section complete, 80 percent of its track laid",
       "te": "97 కి.మీ. సూరత్–వాపి భాగంలో సివిల్ పనులు పూర్తి; 80 శాతం ట్రాక్ వేశారు"
      },
      "source": "src:in-rail-deshgujarat-mahsr"
+    },
+    {
+     "date": "2026-12-18",
+     "text": {
+      "en": "First run between Surat and Vapi planned for August or September 2027",
+      "te": "సూరత్–వాపి మధ్య మొదటి రైలు 2027 ఆగస్టు లేదా సెప్టెంబర్‌లో నడపాలని ప్రణాళిక"
+     },
+     "source": "src:in-rail-bt-mahsr"
     }
    ],
    "target": {
@@ -711,8 +827,8 @@
     ]
    ],
    "status": "operating",
-   "status_as_of": "2026-12-23",
-   "status_source": "src:in-rail-air-dfc",
+   "status_as_of": "2026-12-27",
+   "status_source": "src:in-rail-dd-review",
    "percent": null,
    "money": [],
    "size": [
@@ -732,10 +848,10 @@
       "en": "Goods trains a day, both corridors",
       "te": "రోజుకు గూడ్స్ రైళ్లు (రెండు కారిడార్లు)"
      },
-     "value": 430,
+     "value": 473,
      "unit": "trains",
-     "as_of": "2026-09-08",
-     "source": "src:in-rail-bt-dfc",
+     "as_of": "2026-12",
+     "source": "src:in-rail-dd-review",
      "kind": "reported"
     }
    ],
@@ -763,6 +879,14 @@
       "te": "నిర్మాణం పూర్తి"
      },
      "source": "src:in-rail-wp-edfc"
+    },
+    {
+     "date": "2026-02",
+     "text": {
+      "en": "Cost of both corridors together given to the Lok Sabha: 1,24,005 crore rupees",
+      "te": "రెండు కారిడార్ల మొత్తం వ్యయం 1,24,005 కోట్ల రూపాయలని లోక్‌సభకు తెలిపారు"
+     },
+     "source": "src:in-rail-dg-mahsr-feb"
     }
    ],
    "target": null,
@@ -771,7 +895,7 @@
     "te": "పంజాబ్‌లోని లుధియానా నుంచి బీహార్‌లోని సోన్‌నగర్ వరకు గూడ్స్ రైళ్లకు మాత్రమే ఉన్న 1,337 కి.మీ. రైలు మార్గం. ఈ దారిలో గూడ్స్ రైళ్లు రద్దీగా ఉండే ప్రయాణికుల మార్గాలను వాడాల్సిన అవసరం లేదు."
    },
    "mospi": null,
-   "confidence": "medium"
+   "confidence": "high"
   },
   {
    "slug": "western-dedicated-freight-corridor",
@@ -852,8 +976,8 @@
     ]
    ],
    "status": "operating",
-   "status_as_of": "2026-09-08",
-   "status_source": "src:in-rail-jica-wdfc",
+   "status_as_of": "2026-12-27",
+   "status_source": "src:in-rail-dd-review",
    "percent": null,
    "money": [],
    "size": [
@@ -884,10 +1008,10 @@
       "en": "Goods trains a day, both corridors",
       "te": "రోజుకు గూడ్స్ రైళ్లు (రెండు కారిడార్లు)"
      },
-     "value": 430,
+     "value": 473,
      "unit": "trains",
-     "as_of": "2026-09-08",
-     "source": "src:in-rail-bt-dfc",
+     "as_of": "2026-12",
+     "source": "src:in-rail-dd-review",
      "kind": "reported"
     }
    ],
@@ -899,6 +1023,14 @@
       "te": "మొదటి పెద్ద భాగం న్యూ రేవాడి–న్యూ మదార్ (306 కి.మీ.) ప్రారంభం"
      },
      "source": "src:in-rail-wp-wdfc"
+    },
+    {
+     "date": "2026-02",
+     "text": {
+      "en": "Cost of both corridors together given to the Lok Sabha: 1,24,005 crore rupees",
+      "te": "రెండు కారిడార్ల మొత్తం వ్యయం 1,24,005 కోట్ల రూపాయలని లోక్‌సభకు తెలిపారు"
+     },
+     "source": "src:in-rail-dg-mahsr-feb"
     },
     {
      "date": "2026-03-31",
@@ -999,6 +1131,14 @@
      "source": "src:in-rail-pib-pamban"
     },
     {
+     "date": "2022-12",
+     "text": {
+      "en": "Old bridge closed to trains because of rust",
+      "te": "తుప్పు కారణంగా పాత వంతెనపై రైళ్లు నిలిపివేత"
+     },
+     "source": "src:in-rail-wp-pamban"
+    },
+    {
      "date": "2024-10",
      "text": {
       "en": "Trial runs on the new bridge",
@@ -1071,8 +1211,8 @@
     ]
    ],
    "status": "operating",
-   "status_as_of": "2026-02-22",
-   "status_source": "src:in-rail-pm-rrts",
+   "status_as_of": "2026-11",
+   "status_source": "src:in-rail-wp-rrts",
    "percent": null,
    "money": [
     {
@@ -1096,14 +1236,14 @@
     },
     {
      "label": {
-      "en": "Of it underground",
-      "te": "ఇందులో భూగర్భ భాగం"
+      "en": "Passengers a day, November 2026",
+      "te": "రోజుకు ప్రయాణికులు, 2026 నవంబర్"
      },
-     "value": 14.12,
-     "unit": "km",
-     "as_of": "2019-02-19",
-     "source": "src:in-rail-pib-rrts",
-     "kind": "official"
+     "value": 114338,
+     "unit": "passengers",
+     "as_of": "2026-11",
+     "source": "src:in-rail-wp-rrts",
+     "kind": "reported"
     },
     {
      "label": {
@@ -1125,6 +1265,14 @@
       "te": "కేంద్ర మంత్రివర్గం ఆమోదం"
      },
      "source": "src:in-rail-pib-rrts"
+    },
+    {
+     "date": "2019-03-08",
+     "text": {
+      "en": "Foundation stone laid; full service was first planned for 2024",
+      "te": "శంకుస్థాపన; మొత్తం మార్గంలో 2024లో రైళ్లు నడపాలని మొదటి ప్రణాళిక"
+     },
+     "source": "src:in-rail-wp-rrts"
     },
     {
      "date": "2023-10-20",
@@ -1177,8 +1325,8 @@
    "position": "approximate",
    "line": null,
    "status": "partly_operating",
-   "status_as_of": "2026-10-31",
-   "status_source": "src:mospi-2026-10",
+   "status_as_of": "2026-12-29",
+   "status_source": "src:in-rail-ii-delhi-trial",
    "percent": {
     "value": 85.84,
     "as_of": "2026-10-31",
@@ -1193,6 +1341,17 @@
     }
    ],
    "size": [
+    {
+     "label": {
+      "en": "Three corridors together",
+      "te": "మూడు కారిడార్లు కలిపి"
+     },
+     "value": 65.19,
+     "unit": "km",
+     "as_of": "2026-12-29",
+     "source": "src:in-rail-ii-delhi-trial",
+     "kind": "reported"
+    },
     {
      "label": {
       "en": "Majlis Park–Maujpur",
@@ -1218,6 +1377,14 @@
    ],
    "timeline": [
     {
+     "date": "2025-01-05",
+     "text": {
+      "en": "First piece opened, to Krishna Park Extension",
+      "te": "కృష్ణా పార్క్ ఎక్స్‌టెన్షన్ వరకు మొదటి భాగం ప్రారంభం"
+     },
+     "source": "src:in-rail-railzi-delhi"
+    },
+    {
      "date": "2025-12-24",
      "text": {
       "en": "Government expects the three corridors in stages by December 2026",
@@ -1240,12 +1407,20 @@
       "te": "మిగిలిన భాగాలకు 2027 డిసెంబర్ గడువు"
      },
      "source": "src:in-rail-swarajya-delhi"
+    },
+    {
+     "date": "2026-12-26",
+     "text": {
+      "en": "Trial runs began on the next 6 km, Krishna Park Extension–Deepali Chowk; opening planned for March 2027",
+      "te": "కృష్ణా పార్క్ ఎక్స్‌టెన్షన్–దీపాలీ చౌక్ మధ్య 6 కి.మీ.లో ట్రయల్ రన్‌లు మొదలు; 2027 మార్చిలో ప్రారంభించాలని ప్రణాళిక"
+     },
+     "source": "src:in-rail-railzi-delhi"
     }
    ],
    "target": {
     "date": "2027-12",
-    "first_target": null,
-    "source": "src:mospi-2026-10"
+    "first_target": "2024",
+    "source": "src:in-rail-railzi-delhi"
    },
    "about": {
     "en": "Three new corridors of the Delhi Metro: Majlis Park–Maujpur, Janakpuri West–RK Ashram Marg and Aerocity–Tughlakabad. Three more corridors of Phase IV are at an earlier stage and counted separately.",
@@ -1272,8 +1447,8 @@
    "position": "approximate",
    "line": null,
    "status": "partly_operating",
-   "status_as_of": "2026-11-14",
-   "status_source": "src:in-rail-outlook-bengaluru",
+   "status_as_of": "2026-12-22",
+   "status_source": "src:in-rail-sw-pink",
    "percent": {
     "value": 96.2,
     "as_of": "2026-10-31",
@@ -1310,10 +1485,21 @@
       "en": "Pink Line",
       "te": "పింక్ లైన్"
      },
-     "value": 21.25,
+     "value": 21.26,
      "unit": "km",
-     "as_of": "2026-11-13",
-     "source": "src:in-rail-outlook-bengaluru",
+     "as_of": "2026-12-22",
+     "source": "src:in-rail-sw-pink",
+     "kind": "reported"
+    },
+    {
+     "label": {
+      "en": "Pink Line underground, not yet open",
+      "te": "పింక్ లైన్ భూగర్భ భాగం, ఇంకా తెరవలేదు"
+     },
+     "value": 13.76,
+     "unit": "km",
+     "as_of": "2026-12-22",
+     "source": "src:in-rail-sw-pink",
      "kind": "reported"
     }
    ],
@@ -1345,24 +1531,24 @@
     {
      "date": "2026-11-13",
      "text": {
-      "en": "First 7.5 km of the Pink Line inaugurated; open to all from the next day",
-      "te": "పింక్ లైన్‌లో మొదటి 7.5 కి.మీ. ప్రారంభం; మరుసటి రోజు నుంచి ప్రయాణికులకు అందుబాటు"
+      "en": "First 7.5 km of the Pink Line inaugurated, open to all from the next day; the city’s metro is now longer than 100 km",
+      "te": "పింక్ లైన్‌లో మొదటి 7.5 కి.మీ. ప్రారంభం, మరుసటి రోజు నుంచి ప్రయాణికులకు అందుబాటు; నగర మెట్రో ఇప్పుడు 100 కి.మీ. దాటింది"
      },
-     "source": "src:in-rail-outlook-bengaluru"
+     "source": "src:in-rail-cw-pink"
     },
     {
      "date": "2026-12-05",
      "text": {
-      "en": "Trial runs began on the underground part of the Pink Line",
-      "te": "పింక్ లైన్ భూగర్భ భాగంలో ట్రయల్ రన్‌లు మొదలు"
+      "en": "Trial runs began on the underground part of the Pink Line; opening planned for mid-2027",
+      "te": "పింక్ లైన్ భూగర్భ భాగంలో ట్రయల్ రన్‌లు మొదలు; 2027 మధ్యలో ప్రారంభించాలని ప్రణాళిక"
      },
-     "source": "src:in-rail-gr-bengaluru"
+     "source": "src:in-rail-sw-pink"
     }
    ],
    "target": {
-    "date": "2026-09",
+    "date": "2027",
     "first_target": "2020",
-    "source": "src:mospi-2026-10"
+    "source": "src:in-rail-sw-pink"
    },
    "about": {
     "en": "Phase 2 adds four extensions and two new lines, the Yellow and the Pink Line, about 75 km in all. The underground part of the Pink Line, with 12 stations, is still being built.",
@@ -1389,8 +1575,8 @@
    "position": "approximate",
    "line": null,
    "status": "partly_operating",
-   "status_as_of": "2026-10-31",
-   "status_source": "src:mospi-2026-10",
+   "status_as_of": "2026-12-20",
+   "status_source": "src:in-rail-sw-chennai",
    "percent": {
     "value": 58.08,
     "as_of": "2026-10-31",
@@ -1426,9 +1612,28 @@
      "as_of": "2024-10-03",
      "source": "src:in-rail-pib-chennai",
      "kind": "official"
+    },
+    {
+     "label": {
+      "en": "Of it underground",
+      "te": "అందులో భూగర్భ మార్గం"
+     },
+     "value": 42.6,
+     "unit": "km",
+     "as_of": "2026-12-20",
+     "source": "src:in-rail-sw-chennai",
+     "kind": "reported"
     }
    ],
    "timeline": [
+    {
+     "date": "2020-11",
+     "text": {
+      "en": "Construction began",
+      "te": "నిర్మాణం మొదలు"
+     },
+     "source": "src:in-rail-nt-chennai"
+    },
     {
      "date": "2024-10-03",
      "text": {
@@ -1444,6 +1649,14 @@
       "te": "మొదటి భాగం పూనమల్లి–వడపళని (14.64 కి.మీ.) ప్రారంభం"
      },
      "source": "src:in-rail-ii-chennai"
+    },
+    {
+     "date": "2026-12-20",
+     "text": {
+      "en": "31 tunnel drives finished; press report names the end of 2028 for the whole phase",
+      "te": "31 సొరంగ భాగాల తవ్వకం పూర్తి; మొత్తం దశ 2028 చివరికి పూర్తవుతుందని పత్రికా కథనం"
+     },
+     "source": "src:in-rail-sw-chennai"
     }
    ],
    "target": {
@@ -1611,8 +1824,8 @@
    "position": "approximate",
    "line": null,
    "status": "partly_operating",
-   "status_as_of": "2026-10-31",
-   "status_source": "src:mospi-2026-10",
+   "status_as_of": "2026-12-10",
+   "status_source": "src:in-rail-cw-patna",
    "percent": {
     "value": 55.0,
     "as_of": "2026-10-31",
@@ -1629,25 +1842,14 @@
    "size": [
     {
      "label": {
-      "en": "Danapur–Mithapur corridor, as approved",
-      "te": "దానాపూర్–మీఠాపూర్ కారిడార్ (ఆమోదం ప్రకారం)"
+      "en": "Both lines, planned",
+      "te": "రెండు లైన్లు, ప్రణాళిక ప్రకారం"
      },
-     "value": 16.94,
+     "value": 32.48,
      "unit": "km",
-     "as_of": "2019-02-13",
-     "source": "src:in-rail-pib-patna",
-     "kind": "official"
-    },
-    {
-     "label": {
-      "en": "Patna station–New ISBT corridor, as approved",
-      "te": "పట్నా స్టేషన్–న్యూ ఐఎస్‌బీటీ కారిడార్ (ఆమోదం ప్రకారం)"
-     },
-     "value": 14.45,
-     "unit": "km",
-     "as_of": "2019-02-13",
-     "source": "src:in-rail-pib-patna",
-     "kind": "official"
+     "as_of": "2026-12-10",
+     "source": "src:in-rail-cw-patna",
+     "kind": "reported"
     },
     {
      "label": {
@@ -1656,8 +1858,19 @@
      },
      "value": 6.2,
      "unit": "km",
-     "as_of": "2026-07-02",
-     "source": "src:in-rail-wp-patna-metro",
+     "as_of": "2026-12-10",
+     "source": "src:in-rail-cw-patna",
+     "kind": "reported"
+    },
+    {
+     "label": {
+      "en": "Underground, planned",
+      "te": "భూగర్భ మార్గం, ప్రణాళిక ప్రకారం"
+     },
+     "value": 18.46,
+     "unit": "km",
+     "as_of": "2026-12-10",
+     "source": "src:in-rail-cw-patna",
      "kind": "reported"
     }
    ],
@@ -1685,6 +1898,14 @@
       "te": "మలాహీ పక్రీ వరకు సేవల పొడిగింపు"
      },
      "source": "src:in-rail-gktoday-patna"
+    },
+    {
+     "date": "2026-12-10",
+     "text": {
+      "en": "Press report: branch to Mithapur planned for 2027, trains to Patna Junction for 2028",
+      "te": "పత్రికా కథనం: మీఠాపూర్ శాఖ 2027లో, పట్నా జంక్షన్‌కు రైళ్లు 2028లో ప్రారంభించాలని ప్రణాళిక"
+     },
+     "source": "src:in-rail-cw-patna"
     }
    ],
    "target": {
@@ -1746,8 +1967,8 @@
     ]
    ],
    "status": "construction",
-   "status_as_of": "2026-10-31",
-   "status_source": "src:mospi-2026-10",
+   "status_as_of": "2026-12-23",
+   "status_source": "src:in-rail-swarajya-rishikesh",
    "percent": {
     "value": 79.0,
     "as_of": "2026-10-31",
@@ -1759,6 +1980,12 @@
      "what": "revised",
      "as_of": "2026-10-31",
      "source": "src:mospi-2026-10"
+    },
+    {
+     "crore": 23041,
+     "what": "spent",
+     "as_of": "2026-10",
+     "source": "src:in-rail-sw-rishikesh-nov"
     }
    ],
    "size": [
@@ -2021,14 +2248,41 @@
      "as_of": "2026-09-13",
      "source": "src:in-rail-pib-bairabi",
      "kind": "official"
+    },
+    {
+     "label": {
+      "en": "Tunnels",
+      "te": "సొరంగాలు"
+     },
+     "value": 45,
+     "unit": "tunnels",
+     "as_of": "2025-12",
+     "source": "src:in-rail-wp-bairabi",
+     "kind": "reported"
     }
    ],
    "timeline": [
+    {
+     "date": "2008",
+     "text": {
+      "en": "Approved; first estimate 619 crore rupees",
+      "te": "ఆమోదం; మొదటి అంచనా 619 కోట్ల రూపాయలు"
+     },
+     "source": "src:in-rail-wp-bairabi"
+    },
     {
      "date": "2015",
      "text": {
       "en": "Construction started",
       "te": "నిర్మాణం మొదలు"
+     },
+     "source": "src:in-rail-wp-bairabi"
+    },
+    {
+     "date": "2023-08-23",
+     "text": {
+      "en": "A bridge span under construction collapsed; 26 workers died",
+      "te": "నిర్మాణంలో ఉన్న వంతెన భాగం కూలి 26 మంది కార్మికులు మరణించారు"
      },
      "source": "src:in-rail-wp-bairabi"
     },
@@ -2070,7 +2324,14 @@
    "status_as_of": "2025-08-22",
    "status_source": "src:in-rail-jica-kolkata",
    "percent": null,
-   "money": [],
+   "money": [
+    {
+     "crore": 8996.96,
+     "what": "revised",
+     "as_of": "2019",
+     "source": "src:in-rail-wp-kolkata"
+    }
+   ],
    "size": [
     {
      "label": {
@@ -2110,8 +2371,16 @@
     {
      "date": "2009",
      "text": {
-      "en": "Construction started",
-      "te": "నిర్మాణం మొదలు"
+      "en": "Construction started; opening was first planned for 2012",
+      "te": "నిర్మాణం మొదలు; 2012లో ప్రారంభించాలని మొదటి ప్రణాళిక"
+     },
+     "source": "src:in-rail-wp-kolkata"
+    },
+    {
+     "date": "2019",
+     "text": {
+      "en": "Ground sank at Bowbazar during tunnelling and damaged buildings; it happened again in 2022",
+      "te": "సొరంగం తవ్వుతుండగా బౌబజార్‌లో నేల కుంగి భవనాలు దెబ్బతిన్నాయి; 2022లో మళ్లీ జరిగింది"
      },
      "source": "src:in-rail-wp-kolkata"
     },
@@ -2166,8 +2435,8 @@
    "position": "approximate",
    "line": null,
    "status": "construction",
-   "status_as_of": "2026-10-31",
-   "status_source": "src:mospi-2026-10",
+   "status_as_of": "2026-12-01",
+   "status_source": "src:in-rail-loktej-surat",
    "percent": {
     "value": 83.7,
     "as_of": "2026-10-31",
@@ -2203,6 +2472,17 @@
      "as_of": "2026",
      "source": "src:in-rail-wp-surat",
      "kind": "reported"
+    },
+    {
+     "label": {
+      "en": "First section to open",
+      "te": "మొదట తెరిచే భాగం"
+     },
+     "value": 8.5,
+     "unit": "km",
+     "as_of": "2026-12-01",
+     "source": "src:in-rail-loktej-surat",
+     "kind": "reported"
     }
    ],
    "timeline": [
@@ -2229,11 +2509,19 @@
       "te": "డ్రీమ్ సిటీ–అల్థాన్ మధ్య ట్రయల్ రన్‌లు మొదలు"
      },
      "source": "src:in-rail-wp-surat"
+    },
+    {
+     "date": "2026-12-01",
+     "text": {
+      "en": "Press report: first 8.5 km almost ready, passenger service expected in March 2027",
+      "te": "పత్రికా కథనం: మొదటి 8.5 కి.మీ. దాదాపు సిద్ధం; 2027 మార్చిలో ప్రయాణికుల సేవలు మొదలయ్యే అవకాశం"
+     },
+     "source": "src:in-rail-loktej-surat"
     }
    ],
    "target": {
     "date": "2027-03",
-    "first_target": "2024",
+    "first_target": "2024-03",
     "source": "src:mospi-2026-10"
    },
    "about": {
@@ -2242,6 +2530,93 @@
    },
    "mospi": "p:in-702630",
    "confidence": "high"
+  },
+  {
+   "slug": "hyderabad-metro-phase-2",
+   "name": {
+    "en": "Hyderabad Metro Phase 2",
+    "te": "హైదరాబాద్ మెట్రో రెండో దశ"
+   },
+   "kind": "metro",
+   "form": null,
+   "states": [
+    "s:36"
+   ],
+   "at": [
+    78.4747,
+    17.3616
+   ],
+   "position": "approximate",
+   "line": null,
+   "status": "preparation",
+   "status_as_of": "2026-12-25",
+   "status_source": "src:in-rail-etv-hyd",
+   "percent": null,
+   "money": [
+    {
+     "crore": 38595,
+     "what": "estimate",
+     "as_of": "2026-12-25",
+     "source": "src:in-rail-etv-hyd"
+    }
+   ],
+   "size": [
+    {
+     "label": {
+      "en": "Seven planned lines",
+      "te": "ప్రణాళికలోని ఏడు లైన్లు"
+     },
+     "value": 122.9,
+     "unit": "km",
+     "as_of": "2026-12-25",
+     "source": "src:in-rail-etv-hyd",
+     "kind": "reported"
+    },
+    {
+     "label": {
+      "en": "Of it Nagole–Shamshabad airport",
+      "te": "అందులో నాగోల్–శంషాబాద్ విమానాశ్రయం"
+     },
+     "value": 36.8,
+     "unit": "km",
+     "as_of": "2026-12-25",
+     "source": "src:in-rail-etv-hyd",
+     "kind": "reported"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-05",
+     "text": {
+      "en": "State sends the project report for the wider plan to the Centre",
+      "te": "విస్తృత ప్రణాళిక నివేదికను రాష్ట్రం కేంద్రానికి పంపింది"
+     },
+     "source": "src:in-rail-mrn-hyd"
+    },
+    {
+     "date": "2026-10-28",
+     "text": {
+      "en": "Media report approval for five lines; no official statement",
+      "te": "ఐదు లైన్లకు ఆమోదం లభించిందని మీడియా కథనాలు; అధికారిక ప్రకటన లేదు"
+     },
+     "source": "src:in-rail-mrn-hyd"
+    },
+    {
+     "date": "2026-12-25",
+     "text": {
+      "en": "Centre agrees only in principle, final approval open; state aims to call tenders in March 2027",
+      "te": "కేంద్రం సూత్రప్రాయంగా మాత్రమే అంగీకరించింది, తుది ఆమోదం రావాలి; 2027 మార్చిలో టెండర్లు పిలవాలని రాష్ట్రం లక్ష్యం"
+     },
+     "source": "src:in-rail-etv-hyd"
+    }
+   ],
+   "target": null,
+   "about": {
+    "en": "Seven more metro lines planned by the state of Telangana, one of them from Nagole to Shamshabad airport. The project is waiting for final approval by the Centre; building has not begun.",
+    "te": "తెలంగాణ రాష్ట్రం ప్రణాళిక వేసిన మరో ఏడు మెట్రో లైన్లు; వాటిలో ఒకటి నాగోల్ నుంచి శంషాబాద్ విమానాశ్రయం వరకు. ప్రాజెక్టుకు కేంద్రం తుది ఆమోదం రావాలి; నిర్మాణం ఇంకా మొదలు కాలేదు."
+   },
+   "mospi": null,
+   "confidence": "medium"
   }
  ]
 }
