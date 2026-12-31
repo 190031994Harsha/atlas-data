@@ -1,0 +1,22 @@
+[
+ {
+  "n": 0,
+  "url": "https://overpass-api.de/api/interpreter?data=%5Bout%3Acsv%28%3A%3Atype%2C%3A%3Alat%2C%3A%3Alon%2Cname%2Cbuilding%2Chistoric%2Ctourism%2Camenity%2Cman_made%2Cheight%3Btrue%3B%22%7C%22%29%5D%5Btimeout%3A50%5D%3B%28nwr%28around%3A1500%2C27.7725%2C95.9749%29%5B%22name%22%5D%3Bnwr%28around%3A2500%2C27.69%2C95.866%29%5B%22name%22%5D%3Bnwr%28around%3A15000%2C27.72%2C95.9%29%5B%22name%22~%22Pagoda%7CKongmu%22%2Ci%5D%3B%29%3Bout%20center%2040%3B",
+  "error": "robots.txt says no"
+ },
+ {
+  "n": 1,
+  "url": "https://overpass-api.de/api/interpreter?data=%5Bout%3Acsv%28%3A%3Atype%2C%3A%3Alat%2C%3A%3Alon%2Cname%2Cbuilding%2Chistoric%2Ctourism%2Camenity%2Cman_made%2Cheight%3Btrue%3B%22%7C%22%29%5D%5Btimeout%3A50%5D%3B%28nwr%28around%3A1500%2C29.9625%2C76.8300%29%5B%22historic%22%5D%3Bnwr%28around%3A1500%2C29.9625%2C76.8300%29%5B%22tourism%22%5D%3Bnwr%28around%3A1500%2C29.9625%2C76.8300%29%5B%22man_made%22%5D%3Bnwr%28around%3A1500%2C29.9625%2C76.8300%29%5B%22name%22~%22rath%7Cchariot%7CKrishna%7CArjun%7CGita%7CBrahma%7CBagh%22%2Ci%5D%3B%29%3Bout%20center%2040%3B",
+  "error": "robots.txt says no"
+ },
+ {
+  "n": 2,
+  "url": "https://overpass-api.de/api/interpreter?data=%5Bout%3Acsv%28%3A%3Atype%2C%3A%3Alat%2C%3A%3Alon%2Cname%2Cbuilding%2Chistoric%2Ctourism%2Camenity%2Cman_made%2Cheight%3Btrue%3B%22%7C%22%29%5D%5Btimeout%3A50%5D%3B%28nwr%28around%3A900%2C27.304%2C88.364%29%5B%22name%22%5D%3Bnwr%28around%3A2500%2C27.3136%2C88.3636%29%5B%22name%22~%22Buddha%7CTathagata%22%2Ci%5D%3B%29%3Bout%20center%2040%3B",
+  "error": "robots.txt says no"
+ },
+ {
+  "n": 3,
+  "url": "https://overpass-api.de/api/interpreter?data=%5Bout%3Acsv%28%3A%3Atype%2C%3A%3Alat%2C%3A%3Alon%2Cname%2Cbuilding%2Chistoric%2Ctourism%2Camenity%2Cman_made%2Cheight%3Btrue%3B%22%7C%22%29%5D%5Btimeout%3A50%5D%3B%28nwr%28around%3A900%2C34.1735%2C77.571%29%5B%22name%22~%22Shanti%7CStupa%22%2Ci%5D%3Bnwr%28around%3A150%2C34.1736%2C77.5747%29%5B%22building%22%5D%3Bnwr%28around%3A150%2C34.1736%2C77.5747%29%5B%22historic%22%5D%3B%29%3Bout%20center%2040%3B",
+  "error": "robots.txt says no"
+ }
+]
