@@ -256,3 +256,6 @@ other than the Survey of India outline; text or pictures copied from newspapers 
   {way: call|portal|mail|visit|app, value, steps}, pages {url, kind: official|press}, checked_on`); `power` (district id: ids of the electricity companies that name the district themselves; missing = not confirmed).
 - 2026-12-23, report, `report/area/<district code>.json`: `mandals [[en, te]]`, `villages [[en, te, lon, lat, number of the mandal]]` (only with a known position), `towns {id, en, te, at, m, corp, o}`,
   `roads {number: [line]}` (national and state highways, 12 m). Rings and lines are flat whole numbers of 1e-5 degree: first point, then differences. From OpenStreetMap (ODbL) and LGD.
+- 2026-12-31, tiles: `units/villages/*.json`: optional `centre_source` (list of source ids): the position comes from sources of two or more kinds that agree within 1 km, the first gives the point. Missing = as before.
+- 2026-12-31, tiles: `base.pmtiles` ends at zoom 14 and holds the layers `earth, landcover, landuse, water, roads, places`; `buildings.pmtiles`: `h` in steps of 5 decimetres.
+- 2026-12-31, tiles: `towns/houses/mandals.json`: no row for mandals that share one outline.
