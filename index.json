@@ -1,0 +1,86 @@
+[
+ {
+  "n": 0,
+  "url": "https://elurutourism.ap.gov.in/gokulapani.html",
+  "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+ },
+ {
+  "n": 1,
+  "url": "https://westgodavari.ap.gov.in/wgtourism/",
+  "error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
+ },
+ {
+  "n": 2,
+  "url": "https://en.wikipedia.org/wiki/Rajiv_Gandhi_University_of_Knowledge_Technologies,_Nuzvid",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 94224,
+  "text": 5997
+ },
+ {
+  "n": 3,
+  "url": "https://www.thehansindia.com/andhra-pradesh/two-lakh-devotees-attend-vinukonda-tirunallu-752870",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 906648,
+  "text": 4426
+ },
+ {
+  "n": 4,
+  "url": "https://www.minatrustfund.ca/blog/our-causes-4/advancing-care-in-the-heart-of-nuzvid-55",
+  "error": "http 403"
+ },
+ {
+  "n": 5,
+  "url": "https://en.wikipedia.org/wiki/Nadikudi%E2%80%93Srikalahasti_section",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 184474,
+  "text": 7037
+ },
+ {
+  "n": 6,
+  "url": "https://en.wikipedia.org/wiki/Pagidipalli%E2%80%93Nallapadu_section",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 160412,
+  "text": 7288
+ },
+ {
+  "n": 7,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/nsp-committee-urges-early-completion-of-chintalapudi-lift-scheme-1968418",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 370395,
+  "text": 4495
+ },
+ {
+  "n": 8,
+  "url": "https://eluru.ap.gov.in/history/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 130665,
+  "text": 3516
+ },
+ {
+  "n": 9,
+  "url": "https://environmentclearance.nic.in/writereaddata/Online/TOR/0_0_22_Jun_2015_1817589071ExecutiveSummary.pdf",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
+ },
+ {
+  "n": 10,
+  "url": "https://en.wikipedia.org/wiki/Vinukonda_railway_station",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 158080,
+  "text": 9430
+ },
+ {
+  "n": 11,
+  "url": "https://en.wikipedia.org/wiki/Sattenapalle_railway_station",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 163932,
+  "text": 9647
+ }
+]
