@@ -1,0 +1,129 @@
+[
+ {
+  "name": "draksharamam",
+  "ready": true,
+  "readyMs": 9866,
+  "megabytes": 6.82,
+  "kilobytes": {
+   "localhost:4173": 6664,
+   "gibs.earthdata.nasa.gov": 14,
+   "tiles.maps.eox.at": 12,
+   "tiles.mapterhorn.com": 114,
+   "thumb.wikimedia.org": 12
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "ambedkar-statue",
+  "ready": true,
+  "readyMs": 14740,
+  "megabytes": 10.85,
+  "kilobytes": {
+   "localhost:4173": 10664,
+   "tiles.mapterhorn.com": 126,
+   "gibs.earthdata.nasa.gov": 11,
+   "tiles.maps.eox.at": 20,
+   "thumb.wikimedia.org": 30
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "annavaram",
+  "ready": true,
+  "readyMs": 15375,
+  "megabytes": 6.91,
+  "kilobytes": {
+   "localhost:4173": 6738,
+   "tiles.maps.eox.at": 25,
+   "gibs.earthdata.nasa.gov": 14,
+   "tiles.mapterhorn.com": 122,
+   "thumb.wikimedia.org": 14
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "palakollu",
+  "ready": true,
+  "readyMs": 11658,
+  "megabytes": 7.22,
+  "kilobytes": {
+   "localhost:4173": 7034,
+   "gibs.earthdata.nasa.gov": 5,
+   "tiles.maps.eox.at": 9,
+   "tiles.mapterhorn.com": 145,
+   "thumb.wikimedia.org": 25
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "antarvedi",
+  "ready": true,
+  "readyMs": 14440,
+  "megabytes": 6.69,
+  "kilobytes": {
+   "localhost:4173": 6578,
+   "gibs.earthdata.nasa.gov": 5,
+   "tiles.mapterhorn.com": 84,
+   "tiles.maps.eox.at": 6,
+   "thumb.wikimedia.org": 20
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "bhimavaram-somarama",
+  "ready": true,
+  "readyMs": 8862,
+  "megabytes": 7.49,
+  "kilobytes": {
+   "localhost:4173": 7350,
+   "gibs.earthdata.nasa.gov": 11,
+   "tiles.mapterhorn.com": 109,
+   "tiles.maps.eox.at": 9,
+   "thumb.wikimedia.org": 15
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "eluru-buddha",
+  "ready": true,
+  "readyMs": 16831,
+  "megabytes": 7.57,
+  "kilobytes": {
+   "localhost:4173": 7458,
+   "gibs.earthdata.nasa.gov": 16,
+   "tiles.mapterhorn.com": 86,
+   "tiles.maps.eox.at": 9
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "dwaraka-tirumala",
+  "ready": true,
+  "readyMs": 13146,
+  "megabytes": 6.94,
+  "kilobytes": {
+   "localhost:4173": 6731,
+   "gibs.earthdata.nasa.gov": 16,
+   "tiles.maps.eox.at": 15,
+   "tiles.mapterhorn.com": 139,
+   "thumb.wikimedia.org": 40
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ }
+]
