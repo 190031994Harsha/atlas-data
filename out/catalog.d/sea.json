@@ -1,2 +1,2 @@
-[{"id":"sea","type":"pmtiles","path":"tiles/sea.pmtiles","minzoom":4,"maxzoom":9,"attribution":"Sea depth: NOAA ETOPO1, not for navigation; coast © OpenStreetMap","sources":["src:etopo1","src:osm"],"built_at":"2026-12-31"},
+[{"id":"sea","type":"pmtiles","path":"tiles/sea.pmtiles","minzoom":4,"maxzoom":9,"attribution":"Sea depth: NOAA ETOPO1, not for navigation","sources":["src:etopo1","src:osm"],"built_at":"2026-12-31"},
  {"id":"sea-shore","type":"geojson","path":"data/far/shore.geojson","attribution":"© OpenStreetMap","sources":["src:osm"],"built_at":"2026-12-31"}]
