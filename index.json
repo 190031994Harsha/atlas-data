@@ -1,0 +1,92 @@
+[
+ {
+  "n": 0,
+  "url": "https://en.wikipedia.org/wiki/Akividu",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 121267,
+  "text": 8004
+ },
+ {
+  "n": 1,
+  "url": "https://en.wikipedia.org/wiki/Ksheerarama",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 337211,
+  "text": 29870
+ },
+ {
+  "n": 2,
+  "url": "https://fibre2fashion.com/news/textile-news/india-sets-up-international-lace-trade-centre-in-narsapur-249418-newsdetails.htm",
+  "error": "http 405"
+ },
+ {
+  "n": 3,
+  "url": "https://www.epch.in/narsapur-glance",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 97088,
+  "text": 8927
+ },
+ {
+  "n": 4,
+  "url": "https://www.bharatkheti.com/mandi/andhra-pradesh/west-godavari/tadepalligudem",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 327529,
+  "text": 23131
+ },
+ {
+  "n": 5,
+  "url": "https://www.bharatkheti.com/mandi/andhra%20pradesh/west%20godavari/tanuku",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 329879,
+  "text": 23779
+ },
+ {
+  "n": 6,
+  "url": "https://en.wikipedia.org/wiki/Dr._Y.S.R._Horticultural_University",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 118844,
+  "text": 9088
+ },
+ {
+  "n": 7,
+  "url": "https://en.wikipedia.org/wiki/Nannaya",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 138857,
+  "text": 9907
+ },
+ {
+  "n": 8,
+  "url": "https://en.wikipedia.org/wiki/Pancharama_Kshetras",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 233211,
+  "text": 20910
+ },
+ {
+  "n": 9,
+  "url": "https://en.wikipedia.org/wiki/Tadepalligudem_railway_station",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 172559,
+  "text": 12522
+ },
+ {
+  "n": 10,
+  "url": "https://westgodavari.ap.gov.in/tourist-places/",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 11,
+  "url": "https://en.wikipedia.org/wiki/Tanuku_railway_station",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 169471,
+  "text": 10258
+ }
+]
