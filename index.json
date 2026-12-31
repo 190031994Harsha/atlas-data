@@ -1,0 +1,34 @@
+[
+ {
+  "n": 0,
+  "url": "http://nredcap.in/PDFs/2026/RE_Projects_as_on_31_10_2026.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 1284149,
+  "text": 205967
+ },
+ {
+  "n": 1,
+  "url": "https://greenkogroup.com/assets/Investor%20pdf's/Greenko%20AP01%20IREP%20Environmental%20Compliance%20%20June%202026.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 7650599,
+  "text": 249079
+ },
+ {
+  "n": 2,
+  "url": "https://deccanchronicle.com/southern-states/andhra-pradesh/ap-sipb-clears-201-lakh-crore-investments-cm-chandrababu-stresses-time-bound-grounding-1955021",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 373650,
+  "text": 5660
+ },
+ {
+  "n": 3,
+  "url": "https://propnewstime.com/getdetailsStories/MzAyMDI=/andhra-pradesh-clears-inr-2-lakh-crore-investment-proposals-across-data-centres-energy-and-manufacturing-sectors",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 208173,
+  "text": 20015
+ }
+]
