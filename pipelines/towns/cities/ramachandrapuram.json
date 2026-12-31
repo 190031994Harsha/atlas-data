@@ -1,0 +1,409 @@
+{
+ "places": [
+  {
+   "id": "o:n6168961591",
+   "en": "Ramachandrapuram railway station",
+   "te": "రామచంద్రపురం రైల్వే స్టేషన్",
+   "k": "rail",
+   "at": [
+    82.04123,
+    16.83653
+   ],
+   "by": "a2",
+   "checked_by": "a6"
+  },
+  {
+   "id": "o:n10833934144",
+   "en": "APSRTC bus stand",
+   "te": "ఆర్టీసీ బస్టాండ్",
+   "k": "bus",
+   "at": [
+    82.03585,
+    16.83611
+   ],
+   "by": "a2",
+   "checked_by": "a6"
+  },
+  {
+   "id": "o:n7116293167",
+   "en": "Area Hospital",
+   "te": "ఏరియా ఆసుపత్రి",
+   "k": "health",
+   "at": [
+    82.03171,
+    16.83326
+   ],
+   "by": "a2",
+   "checked_by": "a6"
+  },
+  {
+   "id": "o:n7796539349",
+   "en": "Shivalayam",
+   "te": "శివాలయం",
+   "k": "worship",
+   "at": [
+    82.03039,
+    16.83644
+   ],
+   "by": "a2",
+   "checked_by": "a6"
+  },
+  {
+   "id": "o:n7796497554",
+   "en": "Shivalayam park",
+   "k": "park",
+   "at": [
+    82.02934,
+    16.83691
+   ],
+   "by": "a2",
+   "checked_by": "a6"
+  },
+  {
+   "id": "o:n7796539356",
+   "en": "Rama temple",
+   "te": "రామాలయం",
+   "k": "worship",
+   "at": [
+    82.02995,
+    16.83912
+   ],
+   "by": "a2",
+   "checked_by": "a6"
+  },
+  {
+   "id": "o:n7796539353",
+   "en": "Sai Baba temple",
+   "te": "సాయిబాబా గుడి",
+   "k": "worship",
+   "at": [
+    82.0304,
+    16.83734
+   ],
+   "by": "a2",
+   "checked_by": "a6"
+  },
+  {
+   "id": "o:n7796539359",
+   "en": "Durga temple",
+   "te": "దుర్గాదేవి గుడి",
+   "k": "worship",
+   "at": [
+    82.0291,
+    16.83751
+   ],
+   "by": "a2",
+   "checked_by": "a6"
+  },
+  {
+   "id": "o:n7796539357",
+   "en": "Gandhi statue",
+   "te": "గాంధీ విగ్రహం",
+   "k": "sight",
+   "at": [
+    82.02979,
+    16.8391
+   ],
+   "by": "a2",
+   "checked_by": "a6"
+  },
+  {
+   "id": "o:n7796539355",
+   "en": "Ambedkar memorial",
+   "k": "sight",
+   "at": [
+    82.03087,
+    16.83903
+   ],
+   "by": "a2",
+   "checked_by": "a6"
+  }
+ ],
+ "quarters": [
+  {
+   "en": "Pasalapudi",
+   "te": "పసలపూడి",
+   "at": [
+    82.0076,
+    16.84659
+   ],
+   "by": "a2",
+   "checked_by": "a6"
+  },
+  {
+   "en": "Utrumilli",
+   "te": "ఉట్రుమిల్లి",
+   "at": [
+    82.03239,
+    16.81312
+   ],
+   "by": "a2",
+   "checked_by": "a6"
+  },
+  {
+   "en": "Yerupalle",
+   "te": "యేరుపల్లి",
+   "at": [
+    82.05011,
+    16.81877
+   ],
+   "by": "a2",
+   "checked_by": "a6"
+  },
+  {
+   "en": "Muchhumilli",
+   "at": [
+    82.01376,
+    16.83274
+   ],
+   "by": "a2",
+   "checked_by": "a6"
+  },
+  {
+   "en": "Rajulagaruvu",
+   "at": [
+    82.02264,
+    16.82767
+   ],
+   "by": "a2",
+   "checked_by": "a6"
+  },
+  {
+   "en": "Silamvari Savaram",
+   "at": [
+    82.04201,
+    16.83022
+   ],
+   "by": "a2",
+   "checked_by": "a6"
+  },
+  {
+   "en": "Jallapeta",
+   "at": [
+    82.03793,
+    16.82224
+   ],
+   "by": "a2",
+   "checked_by": "a6"
+  },
+  {
+   "en": "Kovalavari Savaram",
+   "at": [
+    82.00999,
+    16.83535
+   ],
+   "by": "a2",
+   "checked_by": "a6"
+  }
+ ],
+ "facts": [
+  {
+   "en": "The town is also called Kota Ramachandrapuram, after its fort (kota). The fort was built in 1865.",
+   "te": "కోట ఉన్నందున ఈ ఊరిని కోట రామచంద్రపురం అని కూడా అంటారు. ఆ కోటను 1865లో కట్టారు.",
+   "as_of": "1865",
+   "kind": "official",
+   "page": 0,
+   "by": "a2",
+   "checked_by": "a6"
+  },
+  {
+   "en": "The Kakinada–Kotipalli railway was first laid in 1928; its rails were removed in 1940, during the Second World War. It was opened again in 2004.",
+   "te": "కాకినాడ–కోటిపల్లి రైలు మార్గాన్ని మొదట 1928లో వేశారు. రెండో ప్రపంచ యుద్ధ కాలంలో, 1940లో పట్టాలు తొలగించారు. 2004లో మార్గాన్ని మళ్లీ ప్రారంభించారు.",
+   "as_of": "2004",
+   "kind": "reported",
+   "page": 1,
+   "by": "a2",
+   "checked_by": "a6"
+  },
+  {
+   "en": "Ramachandrapuram is the headquarters of a mandal and of a revenue division.",
+   "te": "రామచంద్రపురం ఒక మండలానికి, ఒక రెవెన్యూ డివిజన్‌కు ప్రధాన కేంద్రం.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 2,
+   "by": "a2",
+   "checked_by": "a6"
+  }
+ ],
+ "tour": [
+  {
+   "title": {
+    "en": "Kota Ramachandrapuram",
+    "te": "కోట రామచంద్రపురం"
+   },
+   "text": {
+    "en": "People also call the town Kota Ramachandrapuram, after its fort (kota), which was built in 1865.",
+    "te": "కోట ఉన్నందున ఈ ఊరిని కోట రామచంద్రపురం అని కూడా అంటారు. ఆ కోటను 1865లో కట్టారు."
+   },
+   "at": [
+    82.031,
+    16.836
+   ],
+   "zoom": 13.8,
+   "pitch": 45,
+   "bearing": 0,
+   "pages": [
+    0
+   ]
+  },
+  {
+   "title": {
+    "en": "A railway laid twice",
+    "te": "రెండుసార్లు వేసిన రైలు మార్గం"
+   },
+   "text": {
+    "en": "The Kakinada–Kotipalli line was laid in 1928. Its rails were taken away in 1940, during the Second World War. The line was opened again in 2004.",
+    "te": "కాకినాడ–కోటిపల్లి మార్గాన్ని 1928లో వేశారు. రెండో ప్రపంచ యుద్ధ కాలంలో, 1940లో పట్టాలు తీసుకెళ్లారు. 2004లో మార్గం మళ్లీ ప్రారంభమైంది."
+   },
+   "at": [
+    82.04123,
+    16.83653
+   ],
+   "zoom": 16.1,
+   "pitch": 55,
+   "bearing": 20,
+   "pages": [
+    1,
+    "src:osm",
+    3
+   ],
+   "spot": "o:n6168961591"
+  },
+  {
+   "title": {
+    "en": "Temples side by side",
+    "te": "పక్కపక్కనే గుళ్లు"
+   },
+   "text": {
+    "en": "Around the Shivalayam the map shows several temples only a short walk apart, among them those of Durga and Sai Baba.",
+    "te": "శివాలయం చుట్టూ నడిచి వెళ్లేంత దూరంలో పలు గుళ్లు ఉన్నాయి. వాటిలో దుర్గాదేవి గుడి, సాయిబాబా గుడి ఉన్నాయి."
+   },
+   "at": [
+    82.0301,
+    16.837
+   ],
+   "zoom": 16.7,
+   "pitch": 55,
+   "bearing": 0,
+   "pages": [
+    "src:osm"
+   ],
+   "spot": "o:n7796539349"
+  },
+  {
+   "title": {
+    "en": "Bus stand",
+    "te": "బస్టాండ్"
+   },
+   "text": {
+    "en": "The APSRTC bus stand lies in the east of the town, about 600 metres from the railway station.",
+    "te": "ఆర్టీసీ బస్టాండ్ ఊరికి తూర్పు వైపు, రైల్వే స్టేషన్‌కు సుమారు 600 మీటర్ల దూరంలో ఉంది."
+   },
+   "at": [
+    82.03585,
+    16.83611
+   ],
+   "zoom": 16.2,
+   "pitch": 55,
+   "bearing": -20,
+   "pages": [
+    "src:osm"
+   ],
+   "spot": "o:n10833934144"
+  }
+ ],
+ "ride": {
+  "via": [
+   [
+    82.036742,
+    16.83619
+   ],
+   [
+    82.034776,
+    16.832406
+   ],
+   [
+    82.030437,
+    16.83485
+   ],
+   [
+    82.027198,
+    16.837029
+   ],
+   [
+    82.017793,
+    16.843685
+   ]
+  ],
+  "say": [
+   {
+    "at": [
+     82.0363,
+     16.8357
+    ],
+    "en": "Near the APSRTC bus stand",
+    "te": "ఆర్టీసీ బస్టాండ్ దగ్గర"
+   },
+   {
+    "at": [
+     82.0317,
+     16.8339
+    ],
+    "en": "Area Hospital",
+    "te": "ఏరియా ఆసుపత్రి"
+   },
+   {
+    "at": [
+     82.0272,
+     16.837
+    ],
+    "en": "Dwarapudi–Yanam Road",
+    "te": "ద్వారపూడి–యానాం రోడ్డు"
+   },
+   {
+    "at": [
+     82.0178,
+     16.8437
+    ],
+    "en": "Towards Pasalapudi",
+    "te": "పసలపూడి వైపు"
+   }
+  ]
+ },
+ "read": {
+  "tour": {
+   "by": "a2",
+   "checked_by": "a6"
+  },
+  "ride": {
+   "by": "a2",
+   "checked_by": "a6"
+  }
+ },
+ "pages": [
+  {
+   "title": "Places of tourist interest",
+   "publisher": "Dr. B.R. Ambedkar Konaseema district administration",
+   "url": "https://konaseema.ap.gov.in/places-of-tourist-2/",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Kotipalli railway station",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Kotipalli_railway_station",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Ramachandrapuram, Konaseema district",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Ramachandrapuram,_Konaseema_district",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "77271 Kakinada Town - Kotipalli Rail Bus Route",
+   "publisher": "TravelKhana",
+   "url": "https://travelkhana.com/travelkhana/utilities/train-stations/77271",
+   "opened": "2026-12-31"
+  }
+ ]
+}

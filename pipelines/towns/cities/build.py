@@ -1,8 +1,11 @@
-"""Checks the hand-written files of the 27 towns and writes what the app reads. Format: README.md beside this file.
+"""Checks the hand-written files of the towns and writes what the app reads. Format: README.md beside this file.
 
     python pipelines/towns/cities/build.py --roads FOLDER [slug ...]     --roads: the `<slug>.roads.json` of dossier.py; without it a ride keeps its line of the last build
     python pipelines/towns/cities/build.py --check slug                  only checks, writes nothing
+    python pipelines/towns/cities/build.py --draft --roads FOLDER slug   the same for the writer, before somebody else has checked it
     python pipelines/towns/cities/build.py --join --roads FOLDER         all towns, and the files they share: search, fixes.json, sources.csv. Again after every build of out/search
+A place, quarter or fact counts only with `by` and a different `checked_by` in the towns of the second wave (all but FIRST); what lacks them is left out and counted, never published.
+A point inside or at the edge of a protected area is taken out silently and only counted in total (guard.py).
 A town with a finding is not written; the others are. A name that no map may show is reported only by its place in the list.
 """
 import argparse, csv, heapq, io, json, math, re, sys
@@ -15,12 +18,15 @@ sys.path.insert(0, str(ROOT))
 from pipelines.base.fold import fold  # noqa: E402
 from pipelines.common.no_label import NoLabel  # noqa: E402
 from tools.check_common import Labels  # noqa: E402
+from pipelines.towns.cities.guard import Guard, ROAD  # noqa: E402
 
 OUT = ROOT / "out"
 KINDS = {"rail", "bus", "road", "circle", "worship", "sight", "water", "park", "stadium", "learn", "health", "office", "market", "hall", "work"}
 TELUGU = re.compile("[\u0c00-\u0c7f]")
 PRAISE = re.compile(r"\b(famous|renowned|iconic|beautiful|stunning|magnificent|best|finest|world-class|bustling|vibrant|must-see|must-visit|popular)\b", re.I)
 LAYERS = ("projects", "projects-capital", "problems", "base-names", "base-places", "towns-buildings")
+FIRST = {"visakhapatnam", "vijayawada", "guntur", "nellore", "kurnool", "rajamahendravaram", "tirupati", "kakinada", "kadapa", "anantapur", "eluru", "ongole", "vizianagaram", "machilipatnam", "srikakulam", "chittoor",
+         "mangalagiri-tadepalli", "amaravati", "nandyal", "tenali", "proddatur", "adoni", "hindupur", "bhimavaram", "madanapalle", "guntakal", "puttaparthi"}   # the first wave: longer, checked town by town
 rules, labels = NoLabel(), Labels()
 ANY_CASE = [re.compile(x.replace('(?i)', ''), re.I) for g in labels.rules['groups'] for x in g.get('name_regex', [])]   # the map writes names in every case
 read = lambda p: json.loads(p.read_text("utf-8"))  # noqa: E731
@@ -79,7 +85,7 @@ def thin(line, tolerance=2.5):
 
 def ride(town, slug, roads, old, bad):
     r = town.get("ride")
-    if not r: return bad.append("ride: missing")
+    if not r: return bad.append("ride: missing") if slug in FIRST else None
     file = roads and roads / f"{slug}.roads.json"
     if not file or not file.exists():
         if not old.get("ride"): bad.append("ride: needs --roads")
@@ -99,7 +105,7 @@ def ride(town, slug, roads, old, bad):
     long = sum(metres(a, b) for a, b in zip(line, line[1:]))
     ways = [s.name[a, b] for a, b in zip(nodes, nodes[1:])]
     print(f'    ride: {long:.0f} m along', ' > '.join(n for i, n in enumerate(ways) if not i or ways[i - 1] != n))
-    if not 1200 <= long <= 4500: bad.append(f"ride: {long:.0f} m, wanted 1,200 to 4,500 (60 seconds)")
+    if not (1200 if slug in FIRST else 700) <= long <= 4500: bad.append(f"ride: {long:.0f} m, wanted 1,200 to 4,500 (60 seconds)")
     if long > direct * 1.8: bad.append(f"ride: the way found is {long / direct:.1f} times the direct one; set more points")
     say = []
     for i, c in enumerate(r.get("say", [])):
@@ -110,7 +116,7 @@ def ride(town, slug, roads, old, bad):
             d += step
         if best[0] > 400: bad.append(f"ride: what is said at {i} lies {best[0]:.0f} m from the way")
         say.append({"m": round(best[1]), "at": c["at"], "en": c["en"], **({"te": c["te"]} if c.get("te") else {})})
-    if not 5 <= len(say) <= 10: bad.append(f"ride: {len(say)} captions, wanted 5 to 10")
+    if not (5 if slug in FIRST else 3) <= len(say) <= 10: bad.append(f"ride: {len(say)} captions, wanted 5 to 10, in a small town at least 3")
     say.sort(key=lambda c: c["m"])
     for a, b in zip(say, say[1:]):
         if (b["m"] - a["m"]) / long * 60 < 3.5: bad.append(f"ride: only {(b['m'] - a['m']) / long * 60:.1f} s between '{a['en']}' and '{b['en']}'; 4 s are needed to read")
@@ -127,11 +133,12 @@ def texts(node, path=""):
 
 
 def check(slug, town, body, known, projects, sources, bad):
-    if set(town) - {"places", "quarters", "tall", "facts", "projects", "tour", "ride", "pages", "mistakes", "note"}: bad.append("unknown part: " + ", ".join(set(town) - {"places", "quarters", "tall", "facts", "projects", "tour", "ride", "pages", "mistakes", "note"}))
+    if set(town) - {"places", "quarters", "tall", "facts", "projects", "tour", "ride", "read", "pages", "mistakes", "note"}: bad.append("unknown part: " + ", ".join(set(town) - {"places", "quarters", "tall", "facts", "projects", "tour", "ride", "read", "pages", "mistakes", "note"}))
     w, s, e, n = body["bbox"]
     wide = lambda p, r=.06: w - r <= p[0] <= e + r and s - r <= p[1] <= n + r  # noqa: E731
     for path, text in texts(town):
         if labels.hit(text) or not rules.name_ok(text) or not path.endswith('/url') and any(x.search(text) for x in ANY_CASE): bad.append(f"{path}: not allowed on a map, take it out")   # never print the name
+        if re.search(r"/(by|checked_by)$", path) and not re.fullmatch(r"[a-z0-9-]{1,24}", text): bad.append(f"{path}: the name of a helper, small letters")
         if TELUGU.search(text) and path.endswith("/en"): bad.append(f"{path}: Telugu in an English field")
         if path.endswith("/te") and text and not TELUGU.search(text): bad.append(f"{path}: no Telugu letter")
         if re.search(r"(?<!\d)[6-9]\d{9}(?!\d)|@\w", text) and not re.search(r"/(id|spot|url)$", path): bad.append(f"{path}: telephone number or address?")
@@ -158,8 +165,9 @@ def check(slug, town, body, known, projects, sources, bad):
             if "page" not in p: bad.append(f"{where}: about without a page")
         if "page" in p: page(p["page"], where)
         if p["id"] in known and metres(known[p["id"]], p["at"]) > 250: bad.append(f"{where}: {metres(known[p['id']], p['at']):.0f} m from the place of the map")
-    if not 12 <= len(seen) <= 40: bad.append(f"places: {len(seen)}, wanted up to 30, at least 12 real ones")
-    if not any(p["k"] in ("rail", "bus") for p in town.get("places", [])): bad.append("places: neither station nor bus stand")
+    least, most = (12, 40) if slug in FIRST else (1, 20)   # three certain places make a town finished; fewer are shown as well, true is better than many
+    if not least <= len(seen) <= most: bad.append(f"places: {len(seen)}, wanted {least} to {most} (checked ones)")
+    if slug in FIRST and not any(p["k"] in ("rail", "bus") for p in town.get("places", [])): bad.append("places: neither station nor bus stand")
     for i, q in enumerate(town.get("quarters", [])):
         if not q.get("en") or not wide(q["at"]): bad.append(f"quarters/{i}: name or place")
     for i, t in enumerate(town.get("tall", [])):
@@ -176,7 +184,7 @@ def check(slug, town, body, known, projects, sources, bad):
     for x in town.get("projects", []):
         if x not in projects: bad.append(f"projects: {x} is not in our data")
     steps = town.get("tour", [])
-    if len(steps) != 6: bad.append(f"tour: {len(steps)} stops, wanted 6")
+    if len(steps) != 6 if slug in FIRST else len(steps) not in (0, 4, 5, 6): bad.append(f"tour: {len(steps)} stops, wanted {'6' if slug in FIRST else 'none, 4 or 5'}")
     for i, t in enumerate(steps):
         for lang in ("en", "te"):
             a, b = t["title"].get(lang), t["text"].get(lang)
@@ -188,13 +196,40 @@ def check(slug, town, body, known, projects, sources, bad):
         if not (12 <= t["zoom"] <= 18.8 and 0 <= t["pitch"] <= 70 and wide(t["at"], .3)): bad.append(f"tour/{i}: view")
 
 
+def only_checked(slug, town, guard, left, draft=False):
+    """Takes out what no second helper has looked at, and what the guard refuses. `left` counts, without saying what."""
+    out = dict(town)
+    for part in ("places", "quarters", "facts"):
+        rows = town.get(part, [])
+        if slug not in FIRST:
+            good = [x for x in rows if x.get("by") and (draft or x.get("checked_by") and x["by"] != x["checked_by"])]
+            left["unchecked"] += len(rows) - len(good); rows = good
+        if part != "facts":
+            good = [x for x in rows if not guard.refused(*x["at"])]
+            left["guard"] += len(rows) - len(good); rows = good
+        out[part] = rows
+    lost = {x["id"] for x in town.get("places", [])} - {x["id"] for x in out["places"]}
+    whole = lambda x: x.get("by") and (draft or x.get("checked_by") and x["by"] != x["checked_by"])  # noqa: E731
+    if slug not in FIRST:
+        # Tour and ride carry the two names once, for the whole of it.
+        for part in ("tour", "ride"):
+            v = town.get(part)
+            if v and not (town.get("read", {}).get(part) and whole(town["read"][part])): left["unchecked"] += 1; out[part] = [] if part == "tour" else None
+    if out.get("tour") and (any(guard.refused(*t["at"]) for t in out["tour"]) or any(t.get("spot") in lost for t in out["tour"])): left["guard"] += 1; out["tour"] = []
+    r = out.get("ride")
+    if r and (any(guard.refused(*p, ROAD) for p in r["via"]) or any(guard.refused(*c["at"]) for c in r.get("say", []))): left["guard"] += 1; out["ride"] = None
+    if "tall" in town: out["tall"] = [t for t in town["tall"] if not any(guard.refused(*a) for a in t["at"])]
+    return out
+
+
 def numbers(text): return sorted(re.findall(r"\d+(?:[.,]\d+)*", text.replace(",", "")))
 
 
 def main():
     a = argparse.ArgumentParser()
     a.add_argument("slugs", nargs="*"); a.add_argument("--roads", type=Path); a.add_argument("--check", action="store_true"); a.add_argument("--join", action="store_true")
-    o = a.parse_args()
+    a.add_argument("--draft", action="store_true", help="for the writer: like --check, and rows that nobody has checked yet count")
+    o = a.parse_args(); o.check |= o.draft
     codes = read(HERE / "towns.json")
     with (ROOT / "sources.csv").open(encoding="utf-8", newline="") as f:
         rows = list(csv.reader(f))[1:]
@@ -205,24 +240,29 @@ def main():
         if f.name != "fold_test.json":
             for r in read(f).get("rows", []):
                 if len(r) > 4 and isinstance(r[3], (int, float)): known[r[0]] = (r[3], r[4])
-    failed, made = 0, []
+    guard, left = Guard(), {"unchecked": 0, "guard": 0}
+    failed, made, line = 0, [], None
+    heights = {**read(HERE / "heights.json"), **(read(HERE / "heights-b.json") if (HERE / "heights-b.json").exists() else {})}
     for slug, tid in codes.items():
         src = HERE / f"{slug}.json"
         if o.slugs and slug not in o.slugs or not src.exists(): continue
         bad, body, target = [], read(OUT / f"towns/{tid[2:]}.json"), OUT / f"cities/{tid[2:]}.json"
         try:
-            town = read(src)
+            town, line = only_checked(slug, read(src), guard, left, o.draft), None
             old = read(target) if target.exists() else {}
             check(slug, town, body, {k: v for k, v in known.items() if not k.startswith("c:")}, projects, sources, bad)
             line = ride(town, slug, o.roads, old, bad)
+            if line and (n := sum(guard.refused(*p, ROAD) for p in line["line"])):
+                if slug in FIRST: bad.append("ride: the way passes a place it must not pass; set other points")
+                else: left["guard"] += 1; line = None
         except (KeyError, TypeError, ValueError, IndexError) as e:
             bad.append(f"form: {type(e).__name__} {e}")
         print(f"{slug}: {'fine' if not bad else str(len(bad)) + ' findings'}")
         for b in bad: print("   ", b)
         if bad: failed += 1; continue
         if o.check: continue
-        high = read(HERE / "heights.json").get(slug)   # heights.py; the camera needs them until the map knows the land
-        line = {**line, **({"h": high} if high else {})}
+        high = heights.get(slug)   # heights.py; the camera needs them until the map knows the land
+        line = line and {**line, **({"h": high} if high else {})}
         cite = lambda x: x if isinstance(x, int) else {"src": x}  # noqa: E731
         clean = lambda d, *keys: {k: d[k] for k in keys if d.get(k) not in (None, "", {})}  # noqa: E731
         dump(target, {
@@ -231,27 +271,37 @@ def main():
             "quarters": [clean(q, "en", "te", "at") for q in town.get("quarters", [])],
             "tall": [{**clean(t, "en", "te", "at", "floors", "height", "as_of", "measured"), **({"page": cite(t["page"])} if "page" in t else {})} for t in town.get("tall", [])],
             "facts": [{**clean(f, "en", "te", "as_of", "kind"), "page": cite(f["page"])} for f in town.get("facts", [])],
-            "projects": town.get("projects", []), "ride": line, "pages": [clean(p, "title", "publisher", "url", "opened") for p in town.get("pages", [])]})
+            "projects": town.get("projects", []), "tour": len(town.get("tour", [])), "ride": line, "pages": [clean(p, "title", "publisher", "url", "opened") for p in town.get("pages", [])]})
         def sid(x):  # noqa: E306
             if isinstance(x, str): return x
             p, key = town["pages"][x], f"src:city-{slug}-{x}"
             sources[key] = [key, p["title"], p["publisher"], p["url"], "CC BY-SA 4.0" if "wikipedia.org/" in p["url"] else "link only", "Facts only", p["opened"], "figures"]
             return key
         for k in [k for k in sources if re.fullmatch(rf"src:city-{slug}-\d+", k)]: del sources[k]
-        dump(OUT / f"tours/city-{slug}.json", {
-            "id": f"city-{slug}", "title": {"en": f"{body['name']['en']} in six stops", "te": f"{body['name']['te']}: ఆరు చోట్లు"}, "text": {"en": "", "te": ""},
+        n = len(town.get("tour", [])); tour = OUT / f"tours/city-{slug}.json"
+        if not n: tour.unlink(missing_ok=True); made.append(slug); continue
+        dump(tour, {
+            "id": f"city-{slug}", "title": {"en": f"{body['name']['en']} in {({4: 'four', 5: 'five', 6: 'six'})[n]} stops", "te": f"{body['name']['te']}: {({4: 'నాలుగు', 5: 'ఐదు', 6: 'ఆరు'})[n]} చోట్లు"}, "text": {"en": "", "te": ""},
             "steps": [{"title": t["title"], "text": t["text"], "view": {"at": t["at"], "zoom": t["zoom"], "pitch": t["pitch"], "bearing": t["bearing"]}, "year": "now", "hour": t.get("hour", 12),
                        "layers": {x: x in ("base-names", "towns-buildings", "projects" if t.get("projects") else "") for x in LAYERS}, **({"spot": t["spot"]} if t.get("spot") else {}), "sources": [sid(x) for x in t["pages"]]} for t in town["tour"]]})
         made.append(slug)
     if not o.check: index(codes)
+    if not o.draft: print(f"left out: {left['unchecked']} not checked by a second helper, {left['guard']} refused by the guard")
     if o.join: join(codes, sources)
     print(f"{len(made)} written, {failed} with findings")
     return 1 if failed else 0
 
 
 def index(codes):
-    towns = [read(OUT / f"cities/{t[2:]}.json") for t in codes.values() if (OUT / f"cities/{t[2:]}.json").exists()]
-    dump(OUT / "cities/index.json", {"towns": [{"id": t["id"], "slug": t["slug"], "name": t["name"], "bbox": t["bbox"]} for t in towns]})
+    """All towns, also those that have only the part taken from the lists of projects and problems (`places: 0`)."""
+    towns, rows = [], []
+    for tid in codes.values():
+        f, body = OUT / f"cities/{tid[2:]}.json", read(OUT / f"towns/{tid[2:]}.json")
+        t = read(f) if f.exists() else None
+        if t: towns.append(t)
+        slug = next(s for s, i in codes.items() if i == tid)
+        rows.append({"id": tid, "slug": slug, "name": body["name"], "bbox": body["bbox"], "district": body["district"], "places": len(t["places"]) if t else 0, "tour": t.get("tour", 6) if t else 0, "ride": int(bool(t and t.get("ride")))})
+    dump(OUT / "cities/index.json", {"towns": rows})
     return towns
 
 

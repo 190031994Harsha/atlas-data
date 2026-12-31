@@ -1,0 +1,484 @@
+{
+ "places": [
+  {
+   "id": "o:n1880476914",
+   "en": "Gudivada Junction",
+   "te": "గుడివాడ జంక్షన్",
+   "k": "rail",
+   "at": [
+    80.98843,
+    16.43058
+   ],
+   "by": "a7",
+   "checked_by": "a3"
+  },
+  {
+   "id": "o:n10833861016",
+   "en": "APSRTC bus stand",
+   "te": "ఆర్టీసీ బస్టాండ్",
+   "k": "bus",
+   "at": [
+    80.99725,
+    16.43137
+   ],
+   "by": "a7",
+   "checked_by": "a3"
+  },
+  {
+   "id": "o:w596743613",
+   "en": "Rythu Bazaar",
+   "te": "రైతు బజార్",
+   "k": "market",
+   "at": [
+    80.99604,
+    16.43331
+   ],
+   "by": "a7",
+   "checked_by": "a3"
+  },
+  {
+   "id": "o:n7244137943",
+   "en": "Municipal office",
+   "te": "మున్సిపల్ కార్యాలయం",
+   "k": "office",
+   "at": [
+    80.99238,
+    16.4332
+   ],
+   "by": "a7",
+   "checked_by": "a3"
+  },
+  {
+   "id": "o:n7116293210",
+   "en": "Government Hospital",
+   "te": "ప్రభుత్వ ఆసుపత్రి",
+   "k": "health",
+   "at": [
+    80.99144,
+    16.43476
+   ],
+   "by": "a7",
+   "checked_by": "a3"
+  },
+  {
+   "id": "o:n12550861932",
+   "en": "NTR Stadium",
+   "k": "stadium",
+   "at": [
+    80.99497,
+    16.43235
+   ],
+   "by": "a7",
+   "te": "ఎన్టీఆర్ స్టేడియం",
+   "checked_by": "a3"
+  },
+  {
+   "id": "o:w184237882",
+   "en": "Akkineni Nageswara Rao College",
+   "te": "అక్కినేని నాగేశ్వరరావు కళాశాల",
+   "k": "learn",
+   "at": [
+    80.96917,
+    16.42911
+   ],
+   "by": "a7",
+   "checked_by": "a3"
+  },
+  {
+   "id": "o:n7244078693",
+   "en": "Homeopathy college",
+   "te": "హోమియోపతి కళాశాల",
+   "k": "learn",
+   "at": [
+    80.99161,
+    16.44207
+   ],
+   "by": "a7",
+   "checked_by": "a3"
+  },
+  {
+   "id": "o:w420494608",
+   "en": "Father Bianchi Girls High School",
+   "k": "learn",
+   "at": [
+    80.98958,
+    16.44317
+   ],
+   "by": "a7",
+   "checked_by": "a3"
+  },
+  {
+   "id": "o:n8110967652",
+   "en": "CSI Church",
+   "k": "worship",
+   "at": [
+    80.98814,
+    16.42586
+   ],
+   "by": "a7",
+   "checked_by": "a3"
+  },
+  {
+   "id": "o:w421011982",
+   "en": "Chinna Sivalayam",
+   "k": "worship",
+   "at": [
+    80.99437,
+    16.43596
+   ],
+   "by": "a7",
+   "checked_by": "a3"
+  },
+  {
+   "id": "o:n7244185779",
+   "en": "Shivalayam",
+   "te": "శివాలయం",
+   "k": "worship",
+   "at": [
+    80.98752,
+    16.42777
+   ],
+   "by": "a7",
+   "checked_by": "a3"
+  },
+  {
+   "id": "o:n6202831297",
+   "en": "Sri Vishweshwara Swamy Temple",
+   "k": "worship",
+   "at": [
+    80.99544,
+    16.43398
+   ],
+   "by": "a7",
+   "checked_by": "a3"
+  },
+  {
+   "id": "c:gudivada-buddhist-mound",
+   "en": "Buddhist mound",
+   "te": "బౌద్ధ అవశేషాల దిబ్బ",
+   "k": "sight",
+   "at": [
+    81.00311,
+    16.43231
+   ],
+   "about": {
+    "en": "On the list of the Archaeological Survey of India: a mound with Buddhist remains and an ancient village site.",
+    "te": "బౌద్ధ అవశేషాలు, పురాతన గ్రామ స్థలం ఉన్న దిబ్బగా భారత పురావస్తు సర్వేక్షణ సంస్థ జాబితాలో ఉంది."
+   },
+   "page": 3,
+   "by": "t3",
+   "checked_by": "t1"
+  }
+ ],
+ "quarters": [
+  {
+   "en": "Bethavolu",
+   "te": "బేతవోలు",
+   "at": [
+    80.98166,
+    16.43066
+   ],
+   "by": "a7",
+   "checked_by": "a3"
+  },
+  {
+   "en": "Gowri Sankarapuram",
+   "at": [
+    80.99362,
+    16.43595
+   ],
+   "by": "a7",
+   "checked_by": "a3"
+  },
+  {
+   "en": "Rajendra Nagar",
+   "at": [
+    80.99465,
+    16.44032
+   ],
+   "by": "a7",
+   "checked_by": "a3"
+  },
+  {
+   "en": "Nagavarappadu",
+   "te": "నాగవరప్పాడు",
+   "at": [
+    80.99108,
+    16.45044
+   ],
+   "by": "a7",
+   "checked_by": "a3"
+  },
+  {
+   "en": "Indira Colony",
+   "at": [
+    80.97163,
+    16.42939
+   ],
+   "by": "a7",
+   "checked_by": "a3"
+  },
+  {
+   "en": "Pedayerukapadu",
+   "te": "పెదయెరుకపాడు",
+   "at": [
+    80.97386,
+    16.42978
+   ],
+   "by": "a7",
+   "checked_by": "a3"
+  },
+  {
+   "en": "Mandapadu",
+   "at": [
+    80.98915,
+    16.41946
+   ],
+   "by": "a7",
+   "checked_by": "a3"
+  },
+  {
+   "en": "Billapadu",
+   "te": "బిల్లపాడు",
+   "at": [
+    80.99705,
+    16.41178
+   ],
+   "by": "a7",
+   "checked_by": "a3"
+  }
+ ],
+ "facts": [
+  {
+   "en": "The town's trade rests on farming: rice mills and workshops that build tractor trailers.",
+   "te": "ఊరి వ్యాపారానికి వ్యవసాయమే ఆధారం: బియ్యం మిల్లులు, ట్రాక్టర్ ట్రైలర్లు తయారు చేసే వర్క్‌షాపులు ఉన్నాయి.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 0,
+   "by": "a7",
+   "checked_by": "a3"
+  },
+  {
+   "en": "The railway from Vijayawada to Machilipatnam opened in 1908. The line from Gudivada to Bhimavaram followed in 1928.",
+   "te": "విజయవాడ - మచిలీపట్నం రైలు మార్గం 1908లో ప్రారంభమైంది. గుడివాడ - భీమవరం మార్గం 1928లో మొదలైంది.",
+   "as_of": "1928",
+   "kind": "reported",
+   "page": 1,
+   "by": "a7",
+   "checked_by": "a3"
+  },
+  {
+   "en": "Excavations found remains of Buddhist stupas here. Reliquaries from the Gudivada stupa are in the British Museum.",
+   "te": "ఇక్కడి తవ్వకాల్లో బౌద్ధ స్తూపాల అవశేషాలు దొరికాయి. గుడివాడ స్తూపంలోని ధాతు పేటికలు బ్రిటిష్ మ్యూజియంలో ఉన్నాయి.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 0,
+   "by": "a7",
+   "checked_by": "a3"
+  },
+  {
+   "en": "The government homoeopathic medical college of Gudivada was founded in 1945.",
+   "te": "గుడివాడలోని ప్రభుత్వ హోమియోపతి వైద్య కళాశాలను 1945లో స్థాపించారు.",
+   "as_of": "1945",
+   "kind": "reported",
+   "page": 2,
+   "by": "a7",
+   "checked_by": "a3"
+  }
+ ],
+ "tour": [
+  {
+   "title": {
+    "en": "Temple and settlement",
+    "te": "గుడి, వాడ"
+   },
+   "text": {
+    "en": "The name is explained from two Telugu words: gudi, temple, and vada, settlement. Rice mills and tractor trailer workshops are part of the town's trade.",
+    "te": "గుడి, వాడ అనే రెండు మాటల నుంచి ఈ పేరు వచ్చిందని చెబుతారు. బియ్యం మిల్లులు, ట్రాక్టర్ ట్రైలర్ల తయారీ ఊరి వ్యాపారంలో భాగం."
+   },
+   "at": [
+    80.9937,
+    16.433
+   ],
+   "zoom": 13.4,
+   "pitch": 45,
+   "bearing": 0,
+   "pages": [
+    0
+   ]
+  },
+  {
+   "title": {
+    "en": "The junction",
+    "te": "జంక్షన్"
+   },
+   "text": {
+    "en": "The line from Vijayawada to Machilipatnam opened in 1908, the line from Gudivada to Bhimavaram in 1928.",
+    "te": "విజయవాడ - మచిలీపట్నం మార్గం 1908లో, గుడివాడ - భీమవరం మార్గం 1928లో ప్రారంభమయ్యాయి."
+   },
+   "at": [
+    80.98843,
+    16.43058
+   ],
+   "zoom": 16,
+   "pitch": 55,
+   "bearing": 20,
+   "pages": [
+    1
+   ],
+   "spot": "o:n1880476914"
+  },
+  {
+   "title": {
+    "en": "Market, stadium, bus stand",
+    "te": "మార్కెట్, స్టేడియం, బస్టాండ్"
+   },
+   "text": {
+    "en": "The Rythu Bazaar, the NTR Stadium and the APSRTC bus stand lie close together, a few minutes apart on foot.",
+    "te": "రైతు బజార్, ఎన్టీఆర్ స్టేడియం, ఆర్టీసీ బస్టాండ్ దగ్గర దగ్గరే ఉన్నాయి. కొన్ని నిమిషాల్లో నడిచి వెళ్లొచ్చు."
+   },
+   "at": [
+    80.9958,
+    16.4325
+   ],
+   "zoom": 16.2,
+   "pitch": 55,
+   "bearing": 0,
+   "pages": [
+    "src:osm"
+   ],
+   "spot": "o:w596743613"
+  },
+  {
+   "title": {
+    "en": "College in the west",
+    "te": "పడమర కళాశాల"
+   },
+   "text": {
+    "en": "West of the railway, on the Kankipadu side, lies the campus of Akkineni Nageswara Rao College.",
+    "te": "రైలు మార్గానికి పడమరన, కంకిపాడు వైపు అక్కినేని నాగేశ్వరరావు కళాశాల ప్రాంగణం ఉంది."
+   },
+   "at": [
+    80.96917,
+    16.42911
+   ],
+   "zoom": 15.7,
+   "pitch": 55,
+   "bearing": 0,
+   "pages": [
+    "src:osm"
+   ],
+   "spot": "o:w184237882"
+  }
+ ],
+ "ride": {
+  "via": [
+   [
+    80.9902,
+    16.4297
+   ],
+   [
+    80.992,
+    16.4323
+   ],
+   [
+    80.993294,
+    16.434486
+   ],
+   [
+    80.996848,
+    16.430985
+   ],
+   [
+    81.000997,
+    16.427456
+   ]
+  ],
+  "say": [
+   {
+    "at": [
+     80.9902,
+     16.4297
+    ],
+    "en": "Road from Gudivada Junction",
+    "te": "గుడివాడ జంక్షన్ రోడ్డు"
+   },
+   {
+    "at": [
+     80.992,
+     16.4323
+    ],
+    "en": "Municipal office",
+    "te": "మున్సిపల్ కార్యాలయం"
+   },
+   {
+    "at": [
+     80.9933,
+     16.4345
+    ],
+    "en": "Nehru Chowk",
+    "te": "నెహ్రూ చౌక్"
+   },
+   {
+    "at": [
+     80.9952,
+     16.4323
+    ],
+    "en": "NTR Stadium",
+    "te": "ఎన్టీఆర్ స్టేడియం"
+   },
+   {
+    "at": [
+     80.9968,
+     16.431
+    ],
+    "en": "APSRTC bus stand",
+    "te": "ఆర్టీసీ బస్టాండ్"
+   },
+   {
+    "at": [
+     81.0009,
+     16.4276
+    ],
+    "en": "National Highway 165",
+    "te": "జాతీయ రహదారి 165"
+   }
+  ]
+ },
+ "read": {
+  "tour": {
+   "by": "a7",
+   "checked_by": "a3"
+  },
+  "ride": {
+   "by": "a7",
+   "checked_by": "a3"
+  }
+ },
+ "pages": [
+  {
+   "title": "Gudivada",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Gudivada",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Gudivada Junction railway station",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Gudivada_Junction_railway_station",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "గుడివాడ",
+   "publisher": "Wikimedia contributors",
+   "url": "https://te.wikipedia.org/wiki/%E0%B0%97%E0%B1%81%E0%B0%A1%E0%B0%BF%E0%B0%B5%E0%B0%BE%E0%B0%A1",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "List of Monuments of National Importance in Andhra Pradesh",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/List_of_Monuments_of_National_Importance_in_Andhra_Pradesh",
+   "opened": "2026-12-31"
+  }
+ ]
+}

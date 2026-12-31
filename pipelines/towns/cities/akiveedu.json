@@ -1,0 +1,210 @@
+{
+ "places": [
+  {
+   "id": "o:n2144250121",
+   "en": "Akiveedu railway station",
+   "te": "ఆకివీడు రైల్వే స్టేషన్",
+   "k": "rail",
+   "at": [
+    81.3692,
+    16.58283
+   ],
+   "by": "a1",
+   "checked_by": "a8"
+  },
+  {
+   "id": "o:n10834383326",
+   "en": "APSRTC bus stand",
+   "te": "ఆర్టీసీ బస్టాండ్",
+   "k": "bus",
+   "at": [
+    81.38225,
+    16.58113
+   ],
+   "by": "a1",
+   "checked_by": "a8"
+  },
+  {
+   "id": "o:w1266784550",
+   "en": "Cheruvu (tank)",
+   "te": "చెరువు",
+   "k": "water",
+   "at": [
+    81.37835,
+    16.57887
+   ],
+   "by": "a1",
+   "checked_by": "a8"
+  },
+  {
+   "id": "o:w1266782068",
+   "en": "Subrahmanya Swamy Temple",
+   "te": "సుబ్రహ్మణ్య స్వామి ఆలయం",
+   "k": "worship",
+   "at": [
+    81.37897,
+    16.57865
+   ],
+   "by": "a1",
+   "checked_by": "a8"
+  },
+  {
+   "id": "o:n7793082263",
+   "en": "Lions Club Rural Health Centre",
+   "k": "health",
+   "at": [
+    81.37176,
+    16.57812
+   ],
+   "by": "a1",
+   "checked_by": "a8"
+  },
+  {
+   "id": "o:n7114008165",
+   "en": "Community Health Centre",
+   "te": "సామాజిక ఆరోగ్య కేంద్రం",
+   "k": "health",
+   "at": [
+    81.38919,
+    16.58659
+   ],
+   "by": "t1",
+   "checked_by": "t2"
+  }
+ ],
+ "quarters": [
+  {
+   "en": "Dumpagadapa",
+   "te": "దుంపగడప",
+   "at": [
+    81.35397,
+    16.58413
+   ],
+   "by": "a1",
+   "checked_by": "a8"
+  },
+  {
+   "en": "Dharmapuram Agraharam",
+   "at": [
+    81.36571,
+    16.59594
+   ],
+   "by": "a1",
+   "checked_by": "a8"
+  },
+  {
+   "en": "Ai Bhimavaram",
+   "te": "అయిభీమవరం",
+   "at": [
+    81.3692,
+    16.56317
+   ],
+   "by": "a1",
+   "checked_by": "a8"
+  },
+  {
+   "en": "Kuppanapudi",
+   "te": "కుప్పనపూడి",
+   "at": [
+    81.39666,
+    16.56767
+   ],
+   "by": "a1",
+   "checked_by": "a8"
+  },
+  {
+   "en": "Ajjamuru",
+   "te": "అజ్జమూరు",
+   "at": [
+    81.39987,
+    16.57841
+   ],
+   "by": "a1",
+   "checked_by": "a8"
+  }
+ ],
+ "facts": [
+  {
+   "en": "Rice growing once kept many rice mills busy in Akiveedu. Fish and prawn farming took off in 1990, and the mills became fewer.",
+   "te": "ఒకప్పుడు వరి సాగు వల్ల ఆకివీడులో చాలా బియ్యం మిల్లులు ఉండేవి. 1990లో చేపలు, రొయ్యల పెంపకం జోరందుకుంది; ఆ తర్వాత మిల్లులు తగ్గాయి.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 0,
+   "by": "a9",
+   "checked_by": "a1"
+  },
+  {
+   "en": "Akiveedu lies 18 km west of Bhimavaram, the district headquarters, and about 45 km from the sea.",
+   "te": "ఆకివీడు జిల్లా కేంద్రమైన భీమవరానికి పడమరన 18 కి.మీ., సముద్ర తీరానికి సుమారు 45 కి.మీ. దూరంలో ఉంది.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 0,
+   "by": "a9",
+   "checked_by": "a1"
+  }
+ ],
+ "pages": [
+  {
+   "title": "ఆకివీడు (Telugu Wikipedia)",
+   "publisher": "Wikimedia contributors",
+   "url": "https://te.wikipedia.org/wiki/%E0%B0%86%E0%B0%95%E0%B0%BF%E0%B0%B5%E0%B1%80%E0%B0%A1%E0%B1%81",
+   "opened": "2026-12-31"
+  }
+ ],
+ "ride": {
+  "via": [
+   [
+    81.369001,
+    16.582139
+   ],
+   [
+    81.373904,
+    16.581381
+   ],
+   [
+    81.377695,
+    16.582284
+   ],
+   [
+    81.382551,
+    16.582867
+   ],
+   [
+    81.386802,
+    16.583229
+   ]
+  ],
+  "say": [
+   {
+    "at": [
+     81.369,
+     16.5821
+    ],
+    "en": "Akiveedu railway station",
+    "te": "ఆకివీడు రైల్వే స్టేషన్"
+   },
+   {
+    "at": [
+     81.376604,
+     16.581745
+    ],
+    "en": "National Highway 165",
+    "te": "జాతీయ రహదారి 165"
+   },
+   {
+    "at": [
+     81.381846,
+     16.582696
+    ],
+    "en": "Near the APSRTC bus stand",
+    "te": "ఆర్టీసీ బస్టాండ్ దగ్గర"
+   }
+  ]
+ },
+ "read": {
+  "ride": {
+   "by": "a1",
+   "checked_by": "a8"
+  }
+ }
+}

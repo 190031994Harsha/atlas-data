@@ -1,0 +1,430 @@
+{
+ "places": [
+  {
+   "id": "o:n827249542",
+   "en": "Palakollu railway station",
+   "te": "పాలకొల్లు రైల్వే స్టేషన్",
+   "k": "rail",
+   "at": [
+    81.71728,
+    16.52141
+   ],
+   "by": "a1",
+   "checked_by": "a8"
+  },
+  {
+   "id": "o:n10833869583",
+   "en": "APSRTC bus stand",
+   "te": "ఆర్టీసీ బస్టాండ్",
+   "k": "bus",
+   "at": [
+    81.72652,
+    16.51577
+   ],
+   "by": "a1",
+   "checked_by": "a8"
+  },
+  {
+   "id": "o:n6779951402",
+   "en": "Ksheera Ramalingeswara Swamy Temple",
+   "te": "క్షీర రామలింగేశ్వర స్వామి ఆలయం",
+   "k": "worship",
+   "at": [
+    81.72731,
+    16.51673
+   ],
+   "by": "a1",
+   "checked_by": "a8"
+  },
+  {
+   "id": "o:w1227757567",
+   "en": "Municipal Park",
+   "te": "మున్సిపల్ పార్కు",
+   "k": "park",
+   "at": [
+    81.72787,
+    16.51511
+   ],
+   "by": "a1",
+   "checked_by": "a8"
+  },
+  {
+   "id": "o:n7793049079",
+   "en": "Government Hospital",
+   "te": "ప్రభుత్వ ఆసుపత్రి",
+   "k": "health",
+   "at": [
+    81.72128,
+    16.51231
+   ],
+   "by": "a1",
+   "checked_by": "a8"
+  },
+  {
+   "id": "o:w1246305715",
+   "en": "St. Mark's Lutheran Church",
+   "te": "సెయింట్ మార్క్స్ లూథరన్ చర్చి",
+   "k": "worship",
+   "at": [
+    81.73875,
+    16.51841
+   ],
+   "by": "a1",
+   "checked_by": "a8"
+  },
+  {
+   "id": "o:w1246304502",
+   "en": "Sambhunipeta Lutheran Church",
+   "te": "శంభునిపేట లూథరన్ చర్చి",
+   "k": "worship",
+   "at": [
+    81.73834,
+    16.51537
+   ],
+   "by": "a1",
+   "checked_by": "a8"
+  },
+  {
+   "id": "o:w1246308291",
+   "en": "Catholic Church",
+   "te": "కేథలిక్ చర్చి",
+   "k": "worship",
+   "at": [
+    81.74392,
+    16.51249
+   ],
+   "by": "a1",
+   "checked_by": "a8"
+  },
+  {
+   "id": "o:w1324198452",
+   "en": "Shambhuni Cheruvu",
+   "k": "water",
+   "at": [
+    81.73731,
+    16.51686
+   ],
+   "by": "a1",
+   "checked_by": "a8"
+  },
+  {
+   "id": "o:w572132328",
+   "en": "Fresh Water Reservoir",
+   "te": "మంచినీటి రిజర్వాయర్",
+   "k": "water",
+   "at": [
+    81.73104,
+    16.52347
+   ],
+   "by": "a1",
+   "checked_by": "a8"
+  },
+  {
+   "id": "o:n6779982567",
+   "en": "Sai Baba Temple",
+   "te": "సాయిబాబా గుడి",
+   "k": "worship",
+   "at": [
+    81.73403,
+    16.51975
+   ],
+   "by": "a1",
+   "checked_by": "a8"
+  },
+  {
+   "id": "o:n6779816214",
+   "en": "Kanaka Durga Temple",
+   "te": "కనకదుర్గ ఆలయం",
+   "k": "worship",
+   "at": [
+    81.73623,
+    16.51668
+   ],
+   "by": "a1",
+   "checked_by": "a8"
+  },
+  {
+   "id": "o:n2965547431",
+   "en": "Chintaparru railway station",
+   "te": "చింతపర్రు రైల్వే స్టేషన్",
+   "k": "rail",
+   "at": [
+    81.69952,
+    16.53414
+   ],
+   "by": "a1",
+   "checked_by": "a8"
+  }
+ ],
+ "quarters": [
+  {
+   "en": "Brodipeta",
+   "at": [
+    81.7259,
+    16.52547
+   ],
+   "by": "a1",
+   "checked_by": "a8"
+  },
+  {
+   "en": "Lutheranpeta",
+   "at": [
+    81.74001,
+    16.51707
+   ],
+   "by": "a1",
+   "checked_by": "a8"
+  },
+  {
+   "en": "Pullapalle",
+   "at": [
+    81.71049,
+    16.52098
+   ],
+   "by": "a1",
+   "checked_by": "a8"
+  },
+  {
+   "en": "Ullamparru",
+   "at": [
+    81.72806,
+    16.53238
+   ],
+   "by": "a1",
+   "checked_by": "a8"
+  },
+  {
+   "en": "Chintaparru",
+   "te": "చింతపర్రు",
+   "at": [
+    81.69871,
+    16.53032
+   ],
+   "by": "a1",
+   "checked_by": "a8"
+  },
+  {
+   "en": "Konteru",
+   "te": "కొంతేరు",
+   "at": [
+    81.75425,
+    16.50427
+   ],
+   "by": "a1",
+   "checked_by": "a8"
+  },
+  {
+   "en": "Varidhanam",
+   "te": "వరిధనం",
+   "at": [
+    81.7334,
+    16.49626
+   ],
+   "by": "a1",
+   "checked_by": "a8"
+  },
+  {
+   "en": "Peddagunta",
+   "at": [
+    81.70831,
+    16.51029
+   ],
+   "by": "a1",
+   "checked_by": "a8"
+  }
+ ],
+ "facts": [
+  {
+   "en": "The Dutch set up a trading post at Palakollu in 1613. It dealt in textiles, lamp oil, timber, roof tiles and bricks.",
+   "te": "డచ్చివారు 1613లో పాలకొల్లులో వర్తక స్థావరం ఏర్పాటు చేశారు. బట్టలు, దీపం నూనె, కలప, పెంకులు, ఇటుకల వ్యాపారం జరిగేది.",
+   "as_of": "1613",
+   "kind": "reported",
+   "page": 0,
+   "by": "a1",
+   "checked_by": "a8"
+  },
+  {
+   "en": "The town lives mainly from farming, food processing, rice milling and trade.",
+   "te": "వ్యవసాయం, ఆహార శుద్ధి, బియ్యం మిల్లులు, వ్యాపారం ఈ ఊరికి ప్రధాన ఆధారం.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 0,
+   "by": "a1",
+   "checked_by": "a8"
+  },
+  {
+   "en": "The Ksheera Ramalingeswara temple is one of the five Pancharama temples of Shiva.",
+   "te": "క్షీర రామలింగేశ్వర ఆలయం శివుని పంచారామాల్లో ఒకటి.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 2,
+   "by": "a1",
+   "checked_by": "a8"
+  }
+ ],
+ "pages": [
+  {
+   "title": "Palakollu",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Palakollu",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Ksheerarama",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Ksheerarama",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Pancharama Kshetras",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Pancharama_Kshetras",
+   "opened": "2026-12-31"
+  }
+ ],
+ "tour": [
+  {
+   "title": {
+    "en": "Trading town",
+    "te": "వర్తక పట్టణం"
+   },
+   "text": {
+    "en": "The Dutch set up a trading post in Palakollu in 1613. Today the town lives mainly from farming, food processing, rice milling and trade.",
+    "te": "డచ్చివారు 1613లో పాలకొల్లులో వర్తక స్థావరం ఏర్పాటు చేశారు. ఇప్పుడు వ్యవసాయం, ఆహార శుద్ధి, బియ్యం మిల్లులు, వ్యాపారం ఈ ఊరికి ప్రధాన ఆధారం."
+   },
+   "at": [
+    81.7253,
+    16.518
+   ],
+   "zoom": 13.5,
+   "pitch": 45,
+   "bearing": 0,
+   "pages": [
+    0
+   ]
+  },
+  {
+   "title": {
+    "en": "Ksheerarama",
+    "te": "క్షీరారామం"
+   },
+   "text": {
+    "en": "The temple tower is given as 120 feet high, with 9 floors. Its age is given in two ways: 9th century or 14th century.",
+    "te": "ఆలయ గోపురం ఎత్తు 120 అడుగులు, 9 అంతస్తులు అని చెబుతారు. దాని కాలాన్ని రెండు రకాలుగా చెబుతారు: 9వ శతాబ్దం లేదా 14వ శతాబ్దం."
+   },
+   "at": [
+    81.72731,
+    16.51673
+   ],
+   "zoom": 16.8,
+   "pitch": 60,
+   "bearing": 20,
+   "pages": [
+    1
+   ],
+   "spot": "o:n6779951402"
+  },
+  {
+   "title": {
+    "en": "Bus stand and park",
+    "te": "బస్టాండ్, పార్కు"
+   },
+   "text": {
+    "en": "The APSRTC bus stand and the Municipal Park lie a short walk south of the temple.",
+    "te": "ఆర్టీసీ బస్టాండ్, మున్సిపల్ పార్కు గుడికి దక్షిణాన దగ్గరలోనే ఉన్నాయి."
+   },
+   "at": [
+    81.7272,
+    16.5154
+   ],
+   "zoom": 16.4,
+   "pitch": 55,
+   "bearing": 0,
+   "pages": [
+    "src:osm"
+   ],
+   "spot": "o:n10833869583"
+  },
+  {
+   "title": {
+    "en": "Shambhuni Cheruvu",
+    "te": "రోడ్డు పక్కన చెరువు"
+   },
+   "text": {
+    "en": "Can you find the tank beside the Achanta road? The map calls it Shambhuni Cheruvu.",
+    "te": "ఆచంట రోడ్డు పక్కన చెరువు కనిపిస్తోందా?"
+   },
+   "at": [
+    81.73731,
+    16.51686
+   ],
+   "zoom": 16.2,
+   "pitch": 50,
+   "bearing": -20,
+   "pages": [
+    "src:osm"
+   ],
+   "spot": "o:w1324198452"
+  }
+ ],
+ "ride": {
+  "via": [
+   [
+    81.716889,
+    16.521525
+   ],
+   [
+    81.720535,
+    16.517733
+   ],
+   [
+    81.725844,
+    16.517872
+   ],
+   [
+    81.731352,
+    16.517034
+   ],
+   [
+    81.736492,
+    16.51661
+   ]
+  ],
+  "say": [
+   {
+    "at": [
+     81.7169,
+     16.5215
+    ],
+    "en": "Palakollu railway station",
+    "te": "పాలకొల్లు రైల్వే స్టేషన్"
+   },
+   {
+    "at": [
+     81.727653,
+     16.517065
+    ],
+    "en": "Ksheera Ramalingeswara Temple",
+    "te": "క్షీర రామలింగేశ్వర ఆలయం"
+   },
+   {
+    "at": [
+     81.736492,
+     16.51661
+    ],
+    "en": "Kanaka Durga Temple",
+    "te": "కనకదుర్గ ఆలయం"
+   }
+  ]
+ },
+ "read": {
+  "tour": {
+   "by": "a1",
+   "checked_by": "a8"
+  },
+  "ride": {
+   "by": "a1",
+   "checked_by": "a8"
+  }
+ }
+}

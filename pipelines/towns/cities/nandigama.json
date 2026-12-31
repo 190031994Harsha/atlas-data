@@ -1,0 +1,245 @@
+{
+ "places": [
+  {
+   "id": "o:n7173902467",
+   "en": "APSRTC bus stand",
+   "te": "ఆర్టీసీ బస్టాండ్",
+   "k": "bus",
+   "at": [
+    80.28949,
+    16.77442
+   ],
+   "by": "a8",
+   "checked_by": "a1"
+  },
+  {
+   "id": "o:w1499896434",
+   "en": "Chandarlapadu bus stand",
+   "te": "చందర్లపాడు బస్టాండ్",
+   "k": "bus",
+   "at": [
+    80.28518,
+    16.77081
+   ],
+   "by": "a8",
+   "checked_by": "a1"
+  },
+  {
+   "id": "o:w1436669406",
+   "en": "ZPH school ground",
+   "k": "stadium",
+   "at": [
+    80.28336,
+    16.77075
+   ],
+   "by": "a8",
+   "checked_by": "a1"
+  },
+  {
+   "id": "o:w1500230019",
+   "en": "DVR College",
+   "k": "learn",
+   "at": [
+    80.29275,
+    16.77112
+   ],
+   "by": "a8",
+   "checked_by": "a1"
+  },
+  {
+   "id": "o:w1284622244",
+   "en": "GDMM College of Engineering and Technology",
+   "k": "learn",
+   "at": [
+    80.26903,
+    16.76816
+   ],
+   "by": "a8",
+   "checked_by": "a1"
+  },
+  {
+   "id": "o:w1486463485",
+   "en": "Government Polytechnic for Women",
+   "te": "ప్రభుత్వ మహిళా పాలిటెక్నిక్",
+   "k": "learn",
+   "at": [
+    80.27328,
+    16.77575
+   ],
+   "by": "a8",
+   "checked_by": "a1"
+  },
+  {
+   "id": "o:w1436664815",
+   "en": "Shiva Temple",
+   "te": "శివాలయం",
+   "k": "worship",
+   "at": [
+    80.2863,
+    16.77549
+   ],
+   "by": "a8",
+   "checked_by": "a1"
+  },
+  {
+   "id": "o:n13737272970",
+   "en": "Sai Baba Temple",
+   "te": "సాయిబాబా గుడి",
+   "k": "worship",
+   "at": [
+    80.28214,
+    16.76534
+   ],
+   "by": "a8",
+   "checked_by": "a1"
+  },
+  {
+   "id": "o:n13335602099",
+   "en": "Vijaya Talkies",
+   "te": "విజయ టాకీస్",
+   "k": "hall",
+   "at": [
+    80.28696,
+    16.76908
+   ],
+   "by": "a8",
+   "checked_by": "a1"
+  },
+  {
+   "id": "o:w1454105616",
+   "en": "Sai Lakshmi Prasanna Theatre",
+   "k": "hall",
+   "at": [
+    80.29096,
+    16.76835
+   ],
+   "by": "a8",
+   "checked_by": "a1"
+  }
+ ],
+ "quarters": [
+  {
+   "en": "Anasagaram",
+   "te": "అనాసాగరం",
+   "at": [
+    80.27376,
+    16.7898
+   ],
+   "by": "a8",
+   "checked_by": "a1"
+  },
+  {
+   "en": "Chandapuram",
+   "te": "చందాపురం",
+   "at": [
+    80.27505,
+    16.75772
+   ],
+   "by": "a8",
+   "checked_by": "a1"
+  }
+ ],
+ "facts": [
+  {
+   "en": "Nandigama was a gram panchayat until 2011. Then it was joined with the villages of Anasagaram and Hanumanthulapalem and became a nagar panchayat.",
+   "te": "నందిగామ 2011 వరకు గ్రామ పంచాయతీ. తర్వాత అనాసాగరం, హనుమంతులపాలెం గ్రామాలను కలిపి నగర పంచాయతీగా మార్చారు.",
+   "as_of": "2011",
+   "kind": "reported",
+   "page": 2,
+   "by": "t4",
+   "checked_by": "t2"
+  },
+  {
+   "en": "Nandigama is the headquarters of a revenue division of 7 mandals, formed on 4 April 2022.",
+   "te": "7 మండలాలున్న రెవెన్యూ డివిజన్‌కు నందిగామ కేంద్రం. ఇది 2022 ఏప్రిల్ 4న ఏర్పడింది.",
+   "as_of": "2022",
+   "kind": "reported",
+   "page": 1,
+   "by": "a8",
+   "checked_by": "a1"
+  }
+ ],
+ "ride": {
+  "via": [
+   [
+    80.2807,
+    16.7646
+   ],
+   [
+    80.2845,
+    16.769
+   ],
+   [
+    80.285,
+    16.7718
+   ],
+   [
+    80.2895,
+    16.7744
+   ],
+   [
+    80.2937,
+    16.772
+   ]
+  ],
+  "say": [
+   {
+    "at": [
+     80.28214,
+     16.76534
+    ],
+    "en": "Sai Baba Temple",
+    "te": "సాయిబాబా గుడి"
+   },
+   {
+    "at": [
+     80.28518,
+     16.77081
+    ],
+    "en": "Chandarlapadu bus stand",
+    "te": "చందర్లపాడు బస్టాండ్"
+   },
+   {
+    "at": [
+     80.28949,
+     16.77442
+    ],
+    "en": "APSRTC bus stand",
+    "te": "ఆర్టీసీ బస్టాండ్"
+   },
+   {
+    "at": [
+     80.29275,
+     16.77112
+    ],
+    "en": "DVR College"
+   }
+  ]
+ },
+ "read": {
+  "ride": {
+   "by": "a8",
+   "checked_by": "a1"
+  }
+ },
+ "pages": [
+  {
+   "title": "Nandigama",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Nandigama",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Nandigama revenue division",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Nandigama_revenue_division",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "నందిగామ (Telugu Wikipedia)",
+   "publisher": "Wikimedia contributors",
+   "url": "https://te.wikipedia.org/wiki/%E0%B0%A8%E0%B0%82%E0%B0%A6%E0%B0%BF%E0%B0%97%E0%B0%BE%E0%B0%AE",
+   "opened": "2026-12-31"
+  }
+ ]
+}

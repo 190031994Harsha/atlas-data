@@ -1,0 +1,396 @@
+{
+ "places": [
+  {
+   "id": "o:n6129860779",
+   "en": "APSRTC bus stand",
+   "te": "ఆర్టీసీ బస్టాండ్",
+   "k": "bus",
+   "at": [
+    83.76035,
+    18.59891
+   ],
+   "by": "a9",
+   "checked_by": "a5"
+  },
+  {
+   "id": "o:n8791581236",
+   "en": "Government Hospital",
+   "te": "ప్రభుత్వ ఆసుపత్రి",
+   "k": "health",
+   "at": [
+    83.763,
+    18.60085
+   ],
+   "by": "a9",
+   "checked_by": "a5"
+  },
+  {
+   "id": "o:n7002728808",
+   "en": "Kota Durga Temple",
+   "k": "worship",
+   "at": [
+    83.75381,
+    18.60221
+   ],
+   "by": "a9",
+   "checked_by": "a5"
+  },
+  {
+   "id": "o:n7002728807",
+   "en": "Vinayaka Temple",
+   "te": "వినాయకుడి గుడి",
+   "k": "worship",
+   "at": [
+    83.75364,
+    18.60394
+   ],
+   "by": "a9",
+   "checked_by": "a5"
+  },
+  {
+   "id": "o:w667298020",
+   "en": "Kurma Sagaram",
+   "te": "కూర్మ సాగరం",
+   "k": "water",
+   "at": [
+    83.77794,
+    18.60137
+   ],
+   "by": "a9",
+   "checked_by": "a5"
+  },
+  {
+   "id": "o:w770920268",
+   "en": "Kondamma Cheruvu",
+   "te": "కొండమ్మ చెరువు",
+   "k": "water",
+   "at": [
+    83.77152,
+    18.59368
+   ],
+   "by": "a9",
+   "checked_by": "a5"
+  },
+  {
+   "id": "o:w1238026888",
+   "en": "Narasimhuni Cheruvu",
+   "te": "నరసింహుని చెరువు",
+   "k": "water",
+   "at": [
+    83.77141,
+    18.62243
+   ],
+   "by": "a9",
+   "checked_by": "a5"
+  },
+  {
+   "id": "o:n11947311334",
+   "en": "Velagavada bus stop",
+   "te": "వెలగవాడ బస్ స్టాప్",
+   "k": "bus",
+   "at": [
+    83.7726,
+    18.61498
+   ],
+   "by": "a9",
+   "checked_by": "a5"
+  }
+ ],
+ "quarters": [
+  {
+   "en": "Indira Nagar",
+   "at": [
+    83.75585,
+    18.60505
+   ],
+   "by": "a9",
+   "checked_by": "a5"
+  },
+  {
+   "en": "Gayatri Nagar",
+   "at": [
+    83.76804,
+    18.59893
+   ],
+   "by": "a9",
+   "checked_by": "a5"
+  },
+  {
+   "en": "MM Nagar",
+   "at": [
+    83.76486,
+    18.598
+   ],
+   "by": "a9",
+   "checked_by": "a5"
+  },
+  {
+   "en": "Neellamma Colony",
+   "at": [
+    83.76186,
+    18.60084
+   ],
+   "by": "a9",
+   "checked_by": "a5"
+  },
+  {
+   "en": "Nandivada Kurmarajapuram",
+   "te": "నందివాడకూర్మరాజపురం",
+   "at": [
+    83.77137,
+    18.60059
+   ],
+   "by": "a9",
+   "checked_by": "a5"
+  },
+  {
+   "en": "Singanavalasa",
+   "te": "సింగన్నవలస",
+   "at": [
+    83.77311,
+    18.60844
+   ],
+   "by": "a9",
+   "checked_by": "a5"
+  },
+  {
+   "en": "Annavaram",
+   "te": "అన్నవరం",
+   "at": [
+    83.7557,
+    18.58835
+   ],
+   "by": "a9",
+   "checked_by": "a5"
+  },
+  {
+   "en": "Kondapuram",
+   "te": "కొండాపురం",
+   "at": [
+    83.77108,
+    18.59158
+   ],
+   "by": "a9",
+   "checked_by": "a5"
+  }
+ ],
+ "facts": [
+  {
+   "en": "Palakonda became a nagar panchayat in 2013.",
+   "te": "పాలకొండ 2013లో నగర పంచాయతీ అయింది.",
+   "as_of": "2013",
+   "kind": "reported",
+   "page": 0,
+   "by": "a9",
+   "checked_by": "a5"
+  },
+  {
+   "en": "Palakonda is the headquarters of a revenue division with seven mandals, one of two in Parvathipuram Manyam district.",
+   "te": "ఏడు మండలాలున్న రెవెన్యూ డివిజన్‌కు పాలకొండ ప్రధాన కేంద్రం. పార్వతీపురం మన్యం జిల్లాలోని రెండు డివిజన్లలో ఇది ఒకటి.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 1,
+   "by": "a9",
+   "checked_by": "a5"
+  },
+  {
+   "en": "The Imperial Gazetteer of India recorded that the fields of Palakonda taluk were irrigated by the Nagavali river.",
+   "te": "పాలకొండ తాలూకా పొలాలకు నాగావళి నది నీరు అందేదని ఇంపీరియల్ గెజిటీర్ ఆఫ్ ఇండియా పేర్కొంది.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 0,
+   "by": "a9",
+   "checked_by": "a5"
+  },
+  {
+   "en": "The Kota Durga Temple is dedicated to the goddess Durga. According to the district administration she was once the family deity of the Savara rajas.",
+   "te": "కోట దుర్గ ఆలయంలో దుర్గాదేవిని పూజిస్తారు. ఈ అమ్మవారు ఒకప్పుడు సవర రాజుల కులదేవత అని జిల్లా యంత్రాంగం తెలిపింది.",
+   "as_of": "2022-06-30",
+   "kind": "official",
+   "page": 2,
+   "by": "a9",
+   "checked_by": "a5"
+  }
+ ],
+ "tour": [
+  {
+   "title": {
+    "en": "Palakonda from above",
+    "te": "పై నుంచి పాలకొండ"
+   },
+   "text": {
+    "en": "Main roads from Srikakulam, Vizianagaram and Parvathipuram meet in Palakonda. The town became a nagar panchayat in 2013.",
+    "te": "శ్రీకాకుళం, విజయనగరం, పార్వతీపురం నుంచి వచ్చే ప్రధాన రహదారులు పాలకొండలో కలుస్తాయి. ఈ ఊరు 2013లో నగర పంచాయతీ అయింది."
+   },
+   "at": [
+    83.761,
+    18.602
+   ],
+   "zoom": 13.6,
+   "pitch": 45,
+   "bearing": 0,
+   "pages": [
+    0,
+    "src:osm"
+   ]
+  },
+  {
+   "title": {
+    "en": "Kota Durga Temple",
+    "te": "కోట దుర్గ ఆలయం"
+   },
+   "text": {
+    "en": "The Kota Durga Temple stands near the crossing of the main roads. In 2022 the district administration wrote that the goddess was once the family deity of the Savara rajas.",
+    "te": "ప్రధాన రహదారులు కలిసే చోటుకు దగ్గరలో కోట దుర్గ ఆలయం ఉంది. ఈ అమ్మవారు ఒకప్పుడు సవర రాజుల కులదేవత అని 2022లో జిల్లా యంత్రాంగం తెలిపింది."
+   },
+   "at": [
+    83.7538,
+    18.6024
+   ],
+   "zoom": 16.5,
+   "pitch": 55,
+   "bearing": 0,
+   "pages": [
+    2,
+    "src:osm"
+   ],
+   "spot": "o:n7002728808"
+  },
+  {
+   "title": {
+    "en": "Bus stand and hospital",
+    "te": "బస్టాండ్, ఆసుపత్రి"
+   },
+   "text": {
+    "en": "The APSRTC bus stand is on the main road towards Srikakulam. The Government Hospital lies a little to the north-east of it.",
+    "te": "ఆర్టీసీ బస్టాండ్ శ్రీకాకుళం వైపు వెళ్లే ప్రధాన రహదారి మీద ఉంది. దానికి ఈశాన్యంలో కొద్ది దూరంలో ప్రభుత్వ ఆసుపత్రి ఉంది."
+   },
+   "at": [
+    83.7615,
+    18.5997
+   ],
+   "zoom": 16.1,
+   "pitch": 55,
+   "bearing": 0,
+   "pages": [
+    "src:osm"
+   ],
+   "spot": "o:n6129860779"
+  },
+  {
+   "title": {
+    "en": "Kurma Sagaram",
+    "te": "కూర్మ సాగరం"
+   },
+   "text": {
+    "en": "This tank east of the town is called Kurma Sagaram. It is about 1 km long.",
+    "te": "ఊరికి తూర్పున ఉన్న ఈ చెరువు పేరు కూర్మ సాగరం. దీని పొడవు సుమారు 1 కి.మీ."
+   },
+   "at": [
+    83.7779,
+    18.6014
+   ],
+   "zoom": 15.5,
+   "pitch": 50,
+   "bearing": 20,
+   "pages": [
+    "src:osm"
+   ],
+   "spot": "o:w667298020"
+  }
+ ],
+ "ride": {
+  "via": [
+   [
+    83.7527,
+    18.601
+   ],
+   [
+    83.7604,
+    18.5984
+   ],
+   [
+    83.7655,
+    18.5967
+   ],
+   [
+    83.77,
+    18.6078
+   ],
+   [
+    83.7727,
+    18.615
+   ]
+  ],
+  "say": [
+   {
+    "at": [
+     83.753,
+     18.6012
+    ],
+    "en": "Kota Durga Temple"
+   },
+   {
+    "at": [
+     83.7604,
+     18.5986
+    ],
+    "en": "APSRTC bus stand",
+    "te": "ఆర్టీసీ బస్టాండ్"
+   },
+   {
+    "at": [
+     83.7665,
+     18.599
+    ],
+    "en": "Gayatri Nagar"
+   },
+   {
+    "at": [
+     83.7698,
+     18.607
+    ],
+    "en": "Singanavalasa",
+    "te": "సింగన్నవలస"
+   },
+   {
+    "at": [
+     83.7726,
+     18.6149
+    ],
+    "en": "Velagavada bus stop",
+    "te": "వెలగవాడ బస్ స్టాప్"
+   }
+  ]
+ },
+ "read": {
+  "tour": {
+   "by": "a9",
+   "checked_by": "a5"
+  },
+  "ride": {
+   "by": "a9",
+   "checked_by": "a5"
+  }
+ },
+ "pages": [
+  {
+   "title": "Palakonda",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Palakonda",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Palakonda revenue division",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Palakonda_revenue_division",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Sri Sri Sri Kota Durgamma Ammavaru (archived copy)",
+   "publisher": "Parvathipuram Manyam district administration",
+   "url": "https://web.archive.org/web/20220630063428/https://parvathipurammanyam.ap.gov.in/festival/sri-sri-sri-kota-durgamma-ammavaru/",
+   "opened": "2026-12-31"
+  }
+ ]
+}

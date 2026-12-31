@@ -1,9 +1,9 @@
 """Height of the street along each ride, eleven points from start to end, from Copernicus GLO-30 (src:copernicus-dem): heights.json {slug: [m, ...]}.
 
-    python pipelines/towns/cities/heights.py            reads only the needed pieces from the open bucket; needs rasterio; run it when a ride changes
+    python pipelines/towns/cities/heights.py [--b] [slug ...]     --b: writes heights-b.json (branch towns-b); only the named towns are made anew, without names all with a ride. Reads only the needed pieces from the open bucket; needs rasterio; run it when a ride changes
 The camera of a ride needs them until the map has loaded its own heights, otherwise it starts below the land.
 """
-import json, math
+import json, math, sys
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 import rasterio
@@ -37,6 +37,10 @@ def town(item):
 
 
 if __name__ == "__main__":
-    with ThreadPoolExecutor(4) as pool: got = dict(pool.map(town, json.loads((HERE / "towns.json").read_text()).items()))
-    (HERE / "heights.json").write_text("{\n" + ",\n".join(f' "{k}": {v}' for k, v in got.items()) + "\n}\n")
-    for k, v in got.items(): print(k, v)
+    names = [a for a in sys.argv[1:] if a != "--b"]
+    file = HERE / ("heights-b.json" if "--b" in sys.argv else "heights.json")
+    codes, had = json.loads((HERE / "towns.json").read_text()), json.loads(file.read_text()) if file.exists() else {}
+    want = {s: i for s, i in codes.items() if (s in names if names else True) and (OUT / f"{i[2:]}.json").exists() and json.loads((OUT / f"{i[2:]}.json").read_text("utf-8")).get("ride")}
+    with ThreadPoolExecutor(4) as pool: got = {**had, **dict(pool.map(town, want.items()))}
+    file.write_text("{\n" + ",\n".join(f' "{k}": {v}' for k, v in got.items()) + "\n}\n")
+    for k in want: print(k, got[k])

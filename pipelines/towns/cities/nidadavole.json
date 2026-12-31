@@ -1,0 +1,384 @@
+{
+ "places": [
+  {
+   "id": "o:n2887058133",
+   "en": "Nidadavolu Junction railway station",
+   "te": "నిడదవోలు జంక్షన్ రైల్వే స్టేషన్",
+   "k": "rail",
+   "at": [
+    81.67455,
+    16.89795
+   ],
+   "by": "a8",
+   "checked_by": "a1"
+  },
+  {
+   "id": "o:n10833934177",
+   "en": "APSRTC bus stand",
+   "te": "ఆర్టీసీ బస్టాండ్",
+   "k": "bus",
+   "at": [
+    81.67335,
+    16.90101
+   ],
+   "by": "a8",
+   "checked_by": "a1"
+  },
+  {
+   "id": "o:n7791668605",
+   "en": "Government Hospital",
+   "te": "ప్రభుత్వ ఆసుపత్రి",
+   "k": "health",
+   "at": [
+    81.67067,
+    16.90353
+   ],
+   "by": "a8",
+   "checked_by": "a1"
+  },
+  {
+   "id": "o:n245638920",
+   "en": "Ganesh Chowk",
+   "te": "గణేష్ చౌక్",
+   "k": "circle",
+   "at": [
+    81.67224,
+    16.90977
+   ],
+   "by": "a8",
+   "checked_by": "a1"
+  },
+  {
+   "id": "o:w1366477391",
+   "en": "Ramalayam",
+   "te": "రామాలయం",
+   "k": "worship",
+   "at": [
+    81.67446,
+    16.90726
+   ],
+   "by": "a8",
+   "checked_by": "a1"
+  },
+  {
+   "id": "o:w1366476740",
+   "en": "Sri Madana Gopala Swamy Temple",
+   "te": "మదనగోపాలస్వామి గుడి",
+   "k": "worship",
+   "at": [
+    81.67419,
+    16.90737
+   ],
+   "by": "a8",
+   "checked_by": "a1"
+  },
+  {
+   "id": "o:n7791668603",
+   "en": "Lions Eye Hospital",
+   "te": "లయన్స్ కంటి ఆసుపత్రి",
+   "k": "health",
+   "at": [
+    81.66788,
+    16.89353
+   ],
+   "by": "a8",
+   "checked_by": "a1"
+  },
+  {
+   "id": "o:n7791668601",
+   "en": "Holy Cross Hospital",
+   "k": "health",
+   "at": [
+    81.66664,
+    16.89855
+   ],
+   "by": "a8",
+   "checked_by": "a1"
+  }
+ ],
+ "quarters": [
+  {
+   "en": "Atlapadu",
+   "te": "అట్లపాడు",
+   "at": [
+    81.67749,
+    16.88764
+   ],
+   "by": "a8",
+   "checked_by": "a1"
+  },
+  {
+   "en": "Samvatsaragudem",
+   "at": [
+    81.68439,
+    16.90355
+   ],
+   "by": "a8",
+   "checked_by": "a1"
+  },
+  {
+   "en": "Singavaram",
+   "te": "సింగవరం",
+   "at": [
+    81.65927,
+    16.88595
+   ],
+   "by": "a8",
+   "checked_by": "a1"
+  },
+  {
+   "en": "Timmarajupalem",
+   "te": "తిమ్మరాజుపాలెం",
+   "at": [
+    81.65609,
+    16.91592
+   ],
+   "by": "a8",
+   "checked_by": "a1"
+  },
+  {
+   "en": "Lingampalle",
+   "at": [
+    81.6552,
+    16.91913
+   ],
+   "by": "a8",
+   "checked_by": "a1"
+  }
+ ],
+ "facts": [
+  {
+   "en": "Nidadavole was a fort surrounded by water, built by the Eastern Chalukya kings.",
+   "te": "నిడదవోలు తూర్పు చాళుక్య రాజులు కట్టిన జలదుర్గం. చుట్టూ నీరు ఉండేది.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 0,
+   "by": "a8",
+   "checked_by": "a1"
+  },
+  {
+   "en": "According to a history of the Andhra country, the Chalukya king Mahadeva had his capital here from about 1265. The town was then called Niravadyapura.",
+   "te": "ఆంధ్రదేశ చరిత్రపై ఒక గ్రంథం ప్రకారం, సుమారు 1265 నుంచి చాళుక్య రాజు మహాదేవుని రాజధాని ఇదే. అప్పటి పేరు నిరవద్యపురం.",
+   "as_of": "1265",
+   "kind": "reported",
+   "page": 1,
+   "by": "t4",
+   "checked_by": "t2"
+  },
+  {
+   "en": "The Kakatiya queen Rudrama Devi married Virabhadra, of the Chalukya family of Nidadavole.",
+   "te": "కాకతీయ రాణి రుద్రమదేవి నిడదవోలు చాళుక్య వంశానికి చెందిన వీరభద్రుని వివాహమాడారు.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 0,
+   "by": "a8",
+   "checked_by": "a1"
+  },
+  {
+   "en": "The Kotasattemma temple is a place of pilgrimage. The idol was found in 1934, and the present temple was built after that.",
+   "te": "కోట సత్తెమ్మ దేవాలయం ఒక పుణ్యక్షేత్రం. అమ్మవారి విగ్రహం 1934లో దొరికింది. ఆ తర్వాత ఇప్పటి ఆలయాన్ని కట్టారు.",
+   "as_of": "1934",
+   "kind": "reported",
+   "page": 4,
+   "by": "t4",
+   "checked_by": "t2"
+  }
+ ],
+ "tour": [
+  {
+   "title": {
+    "en": "A fort in the water",
+    "te": "నీటి మధ్య కోట"
+   },
+   "text": {
+    "en": "This town was once a fort with water all around, built by the Eastern Chalukya kings. According to a history of the Andhra country, King Mahadeva had his capital here from about 1265.",
+    "te": "ఈ ఊరు ఒకప్పుడు తూర్పు చాళుక్య రాజులు కట్టిన కోట. చుట్టూ నీరు ఉండేది. ఆంధ్రదేశ చరిత్రపై ఒక గ్రంథం ప్రకారం, సుమారు 1265 నుంచి మహాదేవుని రాజధాని ఇదే."
+   },
+   "at": [
+    81.6725,
+    16.904
+   ],
+   "zoom": 13.7,
+   "pitch": 45,
+   "bearing": 0,
+   "pages": [
+    0,
+    1
+   ]
+  },
+  {
+   "title": {
+    "en": "From boat to train",
+    "te": "పడవ దిగి రైలెక్కి"
+   },
+   "text": {
+    "en": "Here the line to Bhimavaram leaves the line to Vijayawada. In earlier times people came to Nidadavole by boat and took the train from here.",
+    "te": "భీమవరం మార్గం ఇక్కడే విజయవాడ మార్గం నుంచి విడిపోతుంది. పూర్వం ప్రజలు నిడదవోలు వరకు పడవలో వచ్చి ఇక్కడ రైలు ఎక్కేవారు."
+   },
+   "at": [
+    81.67455,
+    16.89795
+   ],
+   "zoom": 16,
+   "pitch": 55,
+   "bearing": 0,
+   "pages": [
+    0,
+    3
+   ],
+   "spot": "o:n2887058133"
+  },
+  {
+   "title": {
+    "en": "Ganesh Chowk",
+    "te": "గణేష్ చౌక్"
+   },
+   "text": {
+    "en": "This crossing is Ganesh Chowk. The Kakatiya queen Rudrama Devi married Virabhadra, a prince of this town.",
+    "te": "ఈ కూడలి గణేష్ చౌక్. కాకతీయ రాణి రుద్రమదేవి ఈ ఊరి రాకుమారుడు వీరభద్రుని వివాహమాడారు."
+   },
+   "at": [
+    81.67224,
+    16.90977
+   ],
+   "zoom": 16.2,
+   "pitch": 55,
+   "bearing": 0,
+   "pages": [
+    0,
+    2,
+    "src:osm"
+   ],
+   "spot": "o:n245638920"
+  },
+  {
+   "title": {
+    "en": "Two temples",
+    "te": "రెండు గుళ్లు"
+   },
+   "text": {
+    "en": "Two temples stand close together here: Ramalayam and the temple of Madana Gopala Swamy.",
+    "te": "ఇక్కడ రెండు గుళ్లు దగ్గర దగ్గరగా ఉన్నాయి: రామాలయం, మదనగోపాలస్వామి గుడి."
+   },
+   "at": [
+    81.6743,
+    16.9073
+   ],
+   "zoom": 16.7,
+   "pitch": 55,
+   "bearing": 0,
+   "pages": [
+    "src:osm"
+   ],
+   "spot": "o:w1366476740"
+  }
+ ],
+ "ride": {
+  "via": [
+   [
+    81.6727,
+    16.899
+   ],
+   [
+    81.67335,
+    16.90101
+   ],
+   [
+    81.67067,
+    16.90353
+   ],
+   [
+    81.67224,
+    16.90977
+   ],
+   [
+    81.675,
+    16.908
+   ]
+  ],
+  "say": [
+   {
+    "at": [
+     81.6732,
+     16.8986
+    ],
+    "en": "Railway station",
+    "te": "రైల్వే స్టేషన్"
+   },
+   {
+    "at": [
+     81.67335,
+     16.90101
+    ],
+    "en": "APSRTC bus stand",
+    "te": "ఆర్టీసీ బస్టాండ్"
+   },
+   {
+    "at": [
+     81.67067,
+     16.90353
+    ],
+    "en": "Government Hospital",
+    "te": "ప్రభుత్వ ఆసుపత్రి"
+   },
+   {
+    "at": [
+     81.67224,
+     16.90977
+    ],
+    "en": "Ganesh Chowk",
+    "te": "గణేష్ చౌక్"
+   },
+   {
+    "at": [
+     81.67446,
+     16.90726
+    ],
+    "en": "Ramalayam",
+    "te": "రామాలయం"
+   }
+  ]
+ },
+ "read": {
+  "tour": {
+   "by": "a8",
+   "checked_by": "t2"
+  },
+  "ride": {
+   "by": "a8",
+   "checked_by": "a1"
+  }
+ },
+ "pages": [
+  {
+   "title": "Nidadavolu",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Nidadavolu",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "The history of Andhra country (1000 AD - 1500 AD)",
+   "publisher": "Wisdom Library",
+   "url": "https://www.wisdomlib.org/hinduism/book/the-history-of-andhra-country/d/doc219875.html",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Rudrama Devi",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Rudrama_Devi",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "నిడదవోలు (Telugu Wikipedia)",
+   "publisher": "Wikimedia contributors",
+   "url": "https://te.wikipedia.org/wiki/%E0%B0%A8%E0%B0%BF%E0%B0%A1%E0%B0%A6%E0%B0%B5%E0%B1%8B%E0%B0%B2%E0%B1%81",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Kotasattemma Temple, Nidadavolu",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Kotasattemma_Temple,_Nidadavolu",
+   "opened": "2026-12-31"
+  }
+ ]
+}

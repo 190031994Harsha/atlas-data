@@ -1,0 +1,377 @@
+{
+ "places": [
+  {
+   "id": "o:n10833689920",
+   "en": "APSRTC bus stand",
+   "te": "ఆర్టీసీ బస్టాండ్",
+   "k": "bus",
+   "at": [
+    79.63841,
+    16.55902
+   ],
+   "by": "a4",
+   "checked_by": "a5"
+  },
+  {
+   "id": "o:n2962453671",
+   "en": "Gurajala railway station",
+   "te": "గురజాల రైల్వే స్టేషన్",
+   "k": "rail",
+   "at": [
+    79.6387,
+    16.54842
+   ],
+   "by": "a4",
+   "checked_by": "a5"
+  },
+  {
+   "id": "o:w1292875676",
+   "en": "Government High School Ground",
+   "te": "ప్రభుత్వ ఉన్నత పాఠశాల మైదానం",
+   "k": "stadium",
+   "at": [
+    79.63869,
+    16.55705
+   ],
+   "by": "a4",
+   "checked_by": "a5"
+  },
+  {
+   "id": "o:w1254795749",
+   "en": "AP Model School",
+   "te": "ఏపీ మోడల్ స్కూల్",
+   "k": "learn",
+   "at": [
+    79.64892,
+    16.54396
+   ],
+   "by": "a4",
+   "checked_by": "a5"
+  },
+  {
+   "id": "o:n7243980121",
+   "en": "Sri Patha Pateshwari Amma Temple",
+   "te": "శ్రీ పాతపాటేశ్వరి అమ్మవారి ఆలయం",
+   "k": "worship",
+   "at": [
+    79.63693,
+    16.55634
+   ],
+   "page": 3,
+   "by": "a4",
+   "checked_by": "t4"
+  },
+  {
+   "id": "o:w1292876677",
+   "en": "Sri Venkateswara Swamy Temple",
+   "te": "వేంకటేశ్వరస్వామి గుడి",
+   "k": "worship",
+   "at": [
+    79.62711,
+    16.55727
+   ],
+   "by": "a4",
+   "checked_by": "a5"
+  },
+  {
+   "id": "o:w1292875821",
+   "en": "Jamia Masjid",
+   "te": "జామియా మసీదు",
+   "k": "worship",
+   "at": [
+    79.6368,
+    16.55685
+   ],
+   "by": "a4",
+   "checked_by": "a5"
+  },
+  {
+   "id": "o:w1292878174",
+   "en": "Sri Vasavi Kanyaka Parameswari Temple",
+   "k": "worship",
+   "at": [
+    79.63456,
+    16.55513
+   ],
+   "by": "a4",
+   "checked_by": "a5"
+  },
+  {
+   "id": "o:w1292366959",
+   "en": "Shirdi Sai Baba Temple",
+   "te": "షిర్డీ సాయిబాబా గుడి",
+   "k": "worship",
+   "at": [
+    79.63757,
+    16.55206
+   ],
+   "by": "a4",
+   "checked_by": "a5"
+  },
+  {
+   "id": "o:w1292876289",
+   "en": "Veerabhadra Swamy Temple",
+   "k": "worship",
+   "at": [
+    79.63022,
+    16.55609
+   ],
+   "by": "a4",
+   "checked_by": "a5"
+  },
+  {
+   "id": "o:w1292876143",
+   "en": "Vinayaka Temple",
+   "te": "వినాయకుడి గుడి",
+   "k": "worship",
+   "at": [
+    79.63069,
+    16.55608
+   ],
+   "by": "a4",
+   "checked_by": "a5"
+  },
+  {
+   "id": "o:n7113914076",
+   "en": "Primary Health Centre",
+   "te": "ప్రాథమిక ఆరోగ్య కేంద్రం",
+   "k": "health",
+   "at": [
+    79.63822,
+    16.55587
+   ],
+   "by": "t2",
+   "checked_by": "t4"
+  }
+ ],
+ "quarters": [
+  {
+   "en": "Gangavaram",
+   "te": "గంగవరం",
+   "at": [
+    79.64375,
+    16.57519
+   ],
+   "by": "a4",
+   "checked_by": "a5"
+  }
+ ],
+ "facts": [
+  {
+   "en": "The Battle of Palnadu between the rulers of Gurajala and Macherla was fought at Karempudi in the 12th century.",
+   "te": "గురజాల, మాచెర్ల పాలకుల మధ్య పల్నాటి యుద్ధం 12వ శతాబ్దంలో కారంపూడిలో జరిగింది.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 1,
+   "by": "a4",
+   "checked_by": "a5"
+  },
+  {
+   "en": "The nagar panchayat was formed in 2020 from Gurajala and Jangamaheswarapuram.",
+   "te": "గురజాల, జంగమహేశ్వరపురం గ్రామాలను కలిపి 2020లో నగర పంచాయతీ ఏర్పాటు చేశారు.",
+   "as_of": "2020",
+   "kind": "reported",
+   "page": 0,
+   "by": "a4",
+   "checked_by": "a5"
+  },
+  {
+   "en": "Gurajala is the headquarters of a revenue division.",
+   "te": "గురజాల రెవెన్యూ డివిజన్ కేంద్రం.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 0,
+   "by": "a4",
+   "checked_by": "a5"
+  }
+ ],
+ "projects": [],
+ "tour": [
+  {
+   "title": {
+    "en": "One side of an old war",
+    "te": "పాత యుద్ధంలో ఒక పక్షం"
+   },
+   "text": {
+    "en": "In the 12th century the rulers of Gurajala and Macherla fought the Battle of Palnadu. The battlefield was Karempudi.",
+    "te": "12వ శతాబ్దంలో గురజాల, మాచెర్ల పాలకుల మధ్య పల్నాటి యుద్ధం జరిగింది. యుద్ధభూమి కారంపూడి."
+   },
+   "at": [
+    79.635,
+    16.557
+   ],
+   "zoom": 13.8,
+   "pitch": 45,
+   "bearing": 0,
+   "pages": [
+    1
+   ]
+  },
+  {
+   "title": {
+    "en": "Bus stand on Main Road",
+    "te": "మెయిన్ రోడ్డులో బస్టాండ్"
+   },
+   "text": {
+    "en": "The APSRTC bus stand lies just off Main Road. Can you follow the road west through the town?",
+    "te": "ఆర్టీసీ బస్టాండ్ మెయిన్ రోడ్డు పక్కనే ఉంది. ఊరి గుండా పడమర వైపు వెళ్లే ఆ రోడ్డు కనిపిస్తోందా?"
+   },
+   "at": [
+    79.6384,
+    16.5589
+   ],
+   "zoom": 16.5,
+   "pitch": 55,
+   "bearing": 0,
+   "pages": [
+    "src:osm"
+   ],
+   "spot": "o:n10833689920"
+  },
+  {
+   "title": {
+    "en": "School ground",
+    "te": "పాఠశాల మైదానం"
+   },
+   "text": {
+    "en": "Look for the open ground of the Government High School. The Jamia Masjid stands about 200 m west of it.",
+    "te": "ప్రభుత్వ ఉన్నత పాఠశాల మైదానం కనిపిస్తోందా? దానికి పడమరగా సుమారు 200 మీ. దూరంలో జామియా మసీదు ఉంది."
+   },
+   "at": [
+    79.6382,
+    16.557
+   ],
+   "zoom": 16.6,
+   "pitch": 55,
+   "bearing": 20,
+   "pages": [
+    "src:osm"
+   ],
+   "spot": "o:w1292875676"
+  },
+  {
+   "title": {
+    "en": "The railway",
+    "te": "రైలు మార్గం"
+   },
+   "text": {
+    "en": "The railway passes south of the town. The line from Guntur to Macherla opened in 1930.",
+    "te": "రైలు మార్గం ఊరికి దక్షిణంగా వెళ్తుంది. గుంటూరు–మాచెర్ల మార్గం 1930లో ప్రారంభమైంది."
+   },
+   "at": [
+    79.6387,
+    16.5484
+   ],
+   "zoom": 15.8,
+   "pitch": 55,
+   "bearing": -20,
+   "pages": [
+    2,
+    "src:osm"
+   ],
+   "spot": "o:n2962453671"
+  }
+ ],
+ "ride": {
+  "via": [
+   [
+    79.622,
+    16.5568
+   ],
+   [
+    79.630295,
+    16.556685
+   ],
+   [
+    79.637201,
+    16.55798
+   ],
+   [
+    79.637783,
+    16.553296
+   ],
+   [
+    79.638216,
+    16.549377
+   ]
+  ],
+  "say": [
+   {
+    "at": [
+     79.622,
+     16.5568
+    ],
+    "en": "Main Road",
+    "te": "మెయిన్ రోడ్డు"
+   },
+   {
+    "at": [
+     79.63069,
+     16.55608
+    ],
+    "en": "Vinayaka Temple",
+    "te": "వినాయకుడి గుడి"
+   },
+   {
+    "at": [
+     79.6372,
+     16.558
+    ],
+    "en": "Turn to the south",
+    "te": "దక్షిణం వైపు మలుపు"
+   },
+   {
+    "at": [
+     79.63757,
+     16.55206
+    ],
+    "en": "Shirdi Sai Baba Temple",
+    "te": "షిర్డీ సాయిబాబా గుడి"
+   },
+   {
+    "at": [
+     79.6387,
+     16.54842
+    ],
+    "en": "Gurajala railway station",
+    "te": "గురజాల రైల్వే స్టేషన్"
+   }
+  ]
+ },
+ "read": {
+  "tour": {
+   "by": "a4",
+   "checked_by": "a5"
+  },
+  "ride": {
+   "by": "a4",
+   "checked_by": "a5"
+  }
+ },
+ "pages": [
+  {
+   "title": "Gurazala",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Gurazala",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Battle of Palnadu",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Palnadu",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Pagidipalli–Nallapadu section",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Pagidipalli%E2%80%93Nallapadu_section",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "గురజాల (Telugu Wikipedia)",
+   "publisher": "Wikimedia contributors",
+   "url": "https://te.wikipedia.org/wiki/%E0%B0%97%E0%B1%81%E0%B0%B0%E0%B0%9C%E0%B0%BE%E0%B0%B2",
+   "opened": "2026-12-31"
+  }
+ ]
+}

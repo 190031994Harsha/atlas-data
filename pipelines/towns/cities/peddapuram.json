@@ -1,0 +1,328 @@
+{
+ "places": [
+  {
+   "id": "o:n10833934151",
+   "en": "APSRTC bus stand",
+   "te": "ఆర్టీసీ బస్టాండ్",
+   "k": "bus",
+   "at": [
+    82.14251,
+    17.07606
+   ],
+   "by": "a6",
+   "checked_by": "a2"
+  },
+  {
+   "id": "o:n7116293124",
+   "en": "Area Hospital",
+   "te": "ఏరియా ఆసుపత్రి",
+   "k": "health",
+   "at": [
+    82.12612,
+    17.08177
+   ],
+   "by": "a6",
+   "checked_by": "a2"
+  },
+  {
+   "id": "o:n4115259391",
+   "en": "Pandavula Metta",
+   "te": "పాండవుల మెట్ట",
+   "k": "sight",
+   "at": [
+    82.12221,
+    17.08344
+   ],
+   "by": "a6",
+   "checked_by": "a2"
+  },
+  {
+   "id": "l:peddapuram-maridamma",
+   "en": "Maridamma temple",
+   "te": "మరిడమ్మ అమ్మవారి ఆలయం",
+   "k": "worship",
+   "at": [
+    82.139657,
+    17.078793
+   ],
+   "by": "t3",
+   "checked_by": "t1"
+  }
+ ],
+ "quarters": [
+  {
+   "en": "Pata Peddapuram",
+   "at": [
+    82.13979,
+    17.09233
+   ],
+   "by": "a6",
+   "checked_by": "a2"
+  },
+  {
+   "en": "Ramarao Peta",
+   "at": [
+    82.14056,
+    17.07279
+   ],
+   "by": "a6",
+   "checked_by": "a2"
+  },
+  {
+   "en": "State Bank Colony",
+   "at": [
+    82.14774,
+    17.07633
+   ],
+   "by": "a6",
+   "checked_by": "a2"
+  },
+  {
+   "en": "Sudha Colony",
+   "at": [
+    82.15222,
+    17.07226
+   ],
+   "by": "a6",
+   "checked_by": "a2"
+  }
+ ],
+ "facts": [
+  {
+   "en": "Peddapuram weaves silk: dhotis, shirting and sarees made on handlooms.",
+   "te": "పెద్దాపురంలో చేతి మగ్గాలపై పట్టు ధోవతులు, చొక్కా బట్టలు, చీరలు నేస్తారు.",
+   "as_of": "2026",
+   "kind": "official",
+   "page": 0,
+   "by": "a6",
+   "checked_by": "a2"
+  },
+  {
+   "en": "A silk factory opened here in 1913. About 1,200 weavers once worked for it.",
+   "te": "ఇక్కడ 1913లో పట్టు కర్మాగారం మొదలైంది. ఒకప్పుడు దానిలో సుమారు 1,200 మంది నేత కార్మికులు పనిచేసేవారు.",
+   "as_of": "1913",
+   "kind": "reported",
+   "page": 1,
+   "by": "a6",
+   "checked_by": "a2"
+  },
+  {
+   "en": "The municipality of Peddapuram was set up in 1915.",
+   "te": "పెద్దాపురం మున్సిపాలిటీ 1915లో ఏర్పడింది.",
+   "as_of": "1915",
+   "kind": "reported",
+   "page": 2,
+   "by": "a6",
+   "checked_by": "a2"
+  },
+  {
+   "en": "The Maridamma fair is held every year from the new moon of Jyeshtha to the new moon of Ashadha.",
+   "te": "మరిడమ్మ తల్లి జాతర ఏటా జ్యేష్ఠ అమావాస్య నుంచి ఆషాఢ అమావాస్య వరకు జరుగుతుంది.",
+   "as_of": "2026",
+   "kind": "official",
+   "page": 4,
+   "by": "a2",
+   "checked_by": "a1"
+  }
+ ],
+ "tour": [
+  {
+   "title": {
+    "en": "A town of silk",
+    "te": "పట్టు నేసే ఊరు"
+   },
+   "text": {
+    "en": "Silk dhotis, shirting and sarees are woven on handlooms in Peddapuram. The municipality was set up in 1915.",
+    "te": "పెద్దాపురంలో చేతి మగ్గాలపై పట్టు ధోవతులు, చొక్కా బట్టలు, చీరలు నేస్తారు. ఇక్కడి మున్సిపాలిటీ 1915లో ఏర్పడింది."
+   },
+   "at": [
+    82.137,
+    17.078
+   ],
+   "zoom": 13.7,
+   "pitch": 45,
+   "bearing": 0,
+   "pages": [
+    0,
+    2
+   ]
+  },
+  {
+   "title": {
+    "en": "The middle of the town",
+    "te": "ఊరి మధ్యలో"
+   },
+   "text": {
+    "en": "Here is the APSRTC bus stand. In 1913 a silk factory opened in the town; about 1,200 weavers once worked for it.",
+    "te": "ఇక్కడ ఆర్టీసీ బస్టాండ్ ఉంది. 1913లో ఊళ్లో పట్టు కర్మాగారం మొదలైంది; ఒకప్పుడు దానిలో సుమారు 1,200 మంది నేత కార్మికులు పనిచేసేవారు."
+   },
+   "at": [
+    82.1427,
+    17.0758
+   ],
+   "zoom": 16.3,
+   "pitch": 55,
+   "bearing": 0,
+   "pages": [
+    "src:osm",
+    1
+   ],
+   "spot": "o:n10833934151"
+  },
+  {
+   "title": {
+    "en": "The fair of Maridamma",
+    "te": "మరిడమ్మ తల్లి జాతర"
+   },
+   "text": {
+    "en": "The fair is held every year from the new moon of Jyeshtha to the new moon of Ashadha. On Sundays the streets celebrate in turn.",
+    "te": "జాతర ఏటా జ్యేష్ఠ అమావాస్య నుంచి ఆషాఢ అమావాస్య వరకు జరుగుతుంది. ఆదివారాల్లో వీధులు వంతుల వారీగా సంబరాలు చేసుకుంటాయి."
+   },
+   "at": [
+    82.1386,
+    17.0769
+   ],
+   "zoom": 14.8,
+   "pitch": 50,
+   "bearing": 20,
+   "pages": [
+    4,
+    3
+   ]
+  },
+  {
+   "title": {
+    "en": "Pandavula Metta",
+    "te": "పాండవుల మెట్ట"
+   },
+   "text": {
+    "en": "This hill has old caves and a temple of Suryanarayana Swamy. Tradition links the caves with the Pandavas.",
+    "te": "ఈ మెట్టపై పురాతన గుహలు, సూర్యనారాయణ స్వామి దేవాలయం ఉన్నాయి. ఈ గుహలను పాండవులతో ముడిపెట్టి చెబుతారు."
+   },
+   "at": [
+    82.1222,
+    17.0834
+   ],
+   "zoom": 15.9,
+   "pitch": 58,
+   "bearing": -30,
+   "pages": [
+    3,
+    2
+   ],
+   "spot": "o:n4115259391"
+  }
+ ],
+ "ride": {
+  "via": [
+   [
+    82.1284,
+    17.0815
+   ],
+   [
+    82.1332,
+    17.0808
+   ],
+   [
+    82.1356,
+    17.0805
+   ],
+   [
+    82.1342,
+    17.0776
+   ],
+   [
+    82.1386,
+    17.0769
+   ],
+   [
+    82.1426,
+    17.0757
+   ],
+   [
+    82.1484,
+    17.0724
+   ],
+   [
+    82.1517,
+    17.0703
+   ]
+  ],
+  "say": [
+   {
+    "at": [
+     82.129,
+     17.0812
+    ],
+    "en": "From the Area Hospital into the town",
+    "te": "ఏరియా ఆసుపత్రి నుంచి ఊళ్లోకి"
+   },
+   {
+    "at": [
+     82.1386,
+     17.0769
+    ],
+    "en": "Peddapuram Main Road",
+    "te": "పెద్దాపురం మెయిన్ రోడ్డు"
+   },
+   {
+    "at": [
+     82.1424,
+     17.0758
+    ],
+    "en": "APSRTC bus stand",
+    "te": "ఆర్టీసీ బస్టాండ్"
+   },
+   {
+    "at": [
+     82.1512,
+     17.0706
+    ],
+    "en": "Road to Samalkot",
+    "te": "సామర్లకోట వెళ్లే రోడ్డు"
+   }
+  ]
+ },
+ "read": {
+  "tour": {
+   "by": "a2",
+   "checked_by": "a1"
+  },
+  "ride": {
+   "by": "a6",
+   "checked_by": "a2"
+  }
+ },
+ "pages": [
+  {
+   "title": "One District One Product",
+   "publisher": "District Administration, Kakinada",
+   "url": "https://kakinada.ap.gov.in/one-district-one-product1/",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Peddapuram Silk Products Shine With Their Brand Image",
+   "publisher": "Deccan Chronicle",
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/peddapuram-silk-products-shine-with-their-brand-image-1893720",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Peddapuram",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Peddapuram",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "పెద్దాపురం (Telugu Wikipedia)",
+   "publisher": "Wikimedia contributors",
+   "url": "https://te.wikipedia.org/wiki/%E0%B0%AA%E0%B1%86%E0%B0%A6%E0%B1%8D%E0%B0%A6%E0%B0%BE%E0%B0%AA%E0%B1%81%E0%B0%B0%E0%B0%82",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Maridamma Ammavari Ashadamasam Jathara Mahostavalu, Peddapuram",
+   "publisher": "Utsav portal, Government of India",
+   "url": "https://utsav.gov.in/view-event/maridamma-ammavari-ashadamasam-jathara-mahostavalu-peddapuram-kakinada-district-andhra-pradesh-pincode-533437-1",
+   "opened": "2026-12-31"
+  }
+ ]
+}

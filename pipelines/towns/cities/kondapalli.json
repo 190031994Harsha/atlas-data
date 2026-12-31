@@ -1,0 +1,374 @@
+{
+ "places": [
+  {
+   "id": "o:w1234479694",
+   "en": "Kondapalli Fort",
+   "te": "కొండపల్లి కోట",
+   "k": "sight",
+   "at": [
+    80.53039,
+    16.62505
+   ],
+   "by": "a7",
+   "checked_by": "a3"
+  },
+  {
+   "id": "o:n2323179472",
+   "en": "Kondapalli railway station",
+   "te": "కొండపల్లి రైల్వే స్టేషన్",
+   "k": "rail",
+   "at": [
+    80.54688,
+    16.62371
+   ],
+   "by": "a7",
+   "checked_by": "a3"
+  },
+  {
+   "id": "o:n7116293061",
+   "en": "Government Hospital",
+   "te": "ప్రభుత్వ ఆసుపత్రి",
+   "k": "health",
+   "at": [
+    80.53822,
+    16.62148
+   ],
+   "by": "a7",
+   "checked_by": "a3"
+  },
+  {
+   "id": "o:w1323785371",
+   "en": "Kondapalli lake",
+   "te": "కొండపల్లి చెరువు",
+   "k": "water",
+   "at": [
+    80.53738,
+    16.61175
+   ],
+   "by": "a7",
+   "checked_by": "a3"
+  },
+  {
+   "id": "o:n12282500254",
+   "en": "Jesus Christ statue",
+   "te": "యేసుక్రీస్తు విగ్రహం",
+   "k": "sight",
+   "at": [
+    80.53387,
+    16.62289
+   ],
+   "by": "a7",
+   "checked_by": "a3"
+  },
+  {
+   "id": "o:w242291926",
+   "en": "Dr Narla Tata Rao Thermal Power Station",
+   "k": "work",
+   "at": [
+    80.54069,
+    16.59986
+   ],
+   "by": "a7",
+   "te": "డాక్టర్ నార్ల తాతారావు థర్మల్ విద్యుత్ కేంద్రం",
+   "checked_by": "a3"
+  },
+  {
+   "id": "o:w242291892",
+   "en": "Lanco Kondapalli Power Plant",
+   "k": "work",
+   "at": [
+    80.55273,
+    16.6399
+   ],
+   "by": "a7",
+   "checked_by": "a3"
+  },
+  {
+   "id": "o:w766657333",
+   "en": "Kondapalli Industrial Development Area",
+   "k": "work",
+   "at": [
+    80.5553,
+    16.6473
+   ],
+   "by": "a7",
+   "checked_by": "a3"
+  }
+ ],
+ "quarters": [
+  {
+   "en": "New B Colony",
+   "at": [
+    80.53935,
+    16.61449
+   ],
+   "by": "a7",
+   "checked_by": "a3"
+  },
+  {
+   "en": "Old B Colony",
+   "at": [
+    80.54078,
+    16.61161
+   ],
+   "by": "a7",
+   "checked_by": "a3"
+  },
+  {
+   "en": "RCM New Colony",
+   "at": [
+    80.54271,
+    16.61933
+   ],
+   "by": "a7",
+   "checked_by": "a3"
+  },
+  {
+   "en": "Sivalayam B Colony",
+   "at": [
+    80.53714,
+    16.61628
+   ],
+   "by": "a7",
+   "checked_by": "a3"
+  },
+  {
+   "en": "VTPS A Colony",
+   "at": [
+    80.53155,
+    16.60426
+   ],
+   "by": "a7",
+   "checked_by": "a3"
+  },
+  {
+   "en": "VTPS B Colony",
+   "at": [
+    80.53923,
+    16.61615
+   ],
+   "by": "a7",
+   "checked_by": "a3"
+  },
+  {
+   "en": "Malkapuram",
+   "te": "మల్కాపురం",
+   "at": [
+    80.53879,
+    16.61141
+   ],
+   "by": "a7",
+   "checked_by": "a3"
+  }
+ ],
+ "facts": [
+  {
+   "en": "Kondapalli toys are carved from a soft wood called Tella Poniki and then painted. The wood comes from the hills nearby.",
+   "te": "కొండపల్లి బొమ్మలను తెల్ల పొణికి అనే మెత్తని కొయ్యతో చెక్కి, రంగులు వేస్తారు. ఈ కొయ్య దగ్గరలోని కొండల్లో దొరుకుతుంది.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 0,
+   "by": "a7",
+   "checked_by": "a3"
+  },
+  {
+   "en": "Kondapalli toys are registered as a Geographical Indication (GI).",
+   "te": "కొండపల్లి బొమ్మలకు భౌగోళిక గుర్తింపు (జీఐ) ఉంది.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 0,
+   "by": "a7",
+   "checked_by": "a3"
+  },
+  {
+   "en": "Kondapalli Fort, on the hill range beside the town, was built in the 14th century.",
+   "te": "ఊరి పక్కన కొండల్లో ఉన్న కొండపల్లి కోటను 14వ శతాబ్దంలో కట్టారు.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 1,
+   "by": "a7",
+   "checked_by": "a3"
+  },
+  {
+   "en": "The first unit of the Dr Narla Tata Rao Thermal Power Station was commissioned in 1979. Its capacity is now 2,560 MW.",
+   "te": "డాక్టర్ నార్ల తాతారావు థర్మల్ విద్యుత్ కేంద్రంలో మొదటి యూనిట్ 1979లో ప్రారంభమైంది. ఇప్పుడు దీని సామర్థ్యం 2,560 మెగావాట్లు.",
+   "as_of": "2023",
+   "kind": "reported",
+   "page": 2,
+   "by": "a7",
+   "checked_by": "a3"
+  }
+ ],
+ "tour": [
+  {
+   "title": {
+    "en": "The town of the toys",
+    "te": "బొమ్మల ఊరు"
+   },
+   "text": {
+    "en": "Artisans here carve toys from a soft wood called Tella Poniki. A paste of tamarind seed powder and sawdust joins the pieces.",
+    "te": "ఇక్కడి కళాకారులు తెల్ల పొణికి అనే మెత్తని కొయ్యతో బొమ్మలు చెక్కుతారు. చింతగింజల పొడి, రంపపు పొట్టు కలిపిన ముద్దతో భాగాలను అతికిస్తారు."
+   },
+   "at": [
+    80.541,
+    16.619
+   ],
+   "zoom": 13.6,
+   "pitch": 45,
+   "bearing": 0,
+   "pages": [
+    0
+   ]
+  },
+  {
+   "title": {
+    "en": "Kondapalli Fort",
+    "te": "కొండపల్లి కోట"
+   },
+   "text": {
+    "en": "The fort dates from the 14th century. Three gates stand one behind the other; the main one is called Dargha Darwaja.",
+    "te": "ఈ కోట 14వ శతాబ్దం నాటిది. ఒకదాని తర్వాత ఒకటిగా మూడు ద్వారాలు ఉన్నాయి. ప్రధాన ద్వారాన్ని దర్గా దర్వాజా అంటారు."
+   },
+   "at": [
+    80.53039,
+    16.62505
+   ],
+   "zoom": 16.2,
+   "pitch": 58,
+   "bearing": 0,
+   "pages": [
+    1
+   ],
+   "spot": "o:w1234479694"
+  },
+  {
+   "title": {
+    "en": "Kondapalli lake",
+    "te": "కొండపల్లి చెరువు"
+   },
+   "text": {
+    "en": "Kondapalli lake lies south of the town and north of the thermal power station.",
+    "te": "కొండపల్లి చెరువు ఊరికి దక్షిణాన, థర్మల్ విద్యుత్ కేంద్రానికి ఉత్తరాన ఉంది."
+   },
+   "at": [
+    80.53738,
+    16.61175
+   ],
+   "zoom": 15.6,
+   "pitch": 50,
+   "bearing": 0,
+   "pages": [
+    "src:osm"
+   ],
+   "spot": "o:w1323785371"
+  },
+  {
+   "title": {
+    "en": "The power station",
+    "te": "విద్యుత్ కేంద్రం"
+   },
+   "text": {
+    "en": "The Dr Narla Tata Rao Thermal Power Station has a capacity of 2,560 MW. Its first unit started in 1979, the eighth in 2023.",
+    "te": "డాక్టర్ నార్ల తాతారావు థర్మల్ విద్యుత్ కేంద్రం సామర్థ్యం 2,560 మెగావాట్లు. మొదటి యూనిట్ 1979లో, ఎనిమిదోది 2023లో ప్రారంభమయ్యాయి."
+   },
+   "at": [
+    80.54069,
+    16.59986
+   ],
+   "zoom": 15.5,
+   "pitch": 55,
+   "bearing": 0,
+   "pages": [
+    2
+   ],
+   "spot": "o:w242291926"
+  }
+ ],
+ "ride": {
+  "via": [
+   [
+    80.545059,
+    16.627736
+   ],
+   [
+    80.546311,
+    16.623998
+   ],
+   [
+    80.544118,
+    16.61855
+   ],
+   [
+    80.5406,
+    16.6208
+   ],
+   [
+    80.538308,
+    16.621765
+   ]
+  ],
+  "say": [
+   {
+    "at": [
+     80.5455,
+     16.6265
+    ],
+    "en": "Road from National Highway 30",
+    "te": "జాతీయ రహదారి 30 నుంచి వచ్చే రోడ్డు"
+   },
+   {
+    "at": [
+     80.5464,
+     16.6236
+    ],
+    "en": "Kondapalli railway station",
+    "te": "కొండపల్లి రైల్వే స్టేషన్"
+   },
+   {
+    "at": [
+     80.5441,
+     16.6186
+    ],
+    "en": "RCM New Colony"
+   },
+   {
+    "at": [
+     80.5384,
+     16.6217
+    ],
+    "en": "Government Hospital",
+    "te": "ప్రభుత్వ ఆసుపత్రి"
+   }
+  ]
+ },
+ "read": {
+  "tour": {
+   "by": "a7",
+   "checked_by": "a3"
+  },
+  "ride": {
+   "by": "a7",
+   "checked_by": "a3"
+  }
+ },
+ "pages": [
+  {
+   "title": "Kondapalli Toys",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Kondapalli_Toys",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Kondapalli Fort",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Kondapalli_Fort",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Dr. Narla Tata Rao Thermal Power Station",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Dr_Narla_Tata_Rao_Thermal_Power_Station",
+   "opened": "2026-12-31"
+  }
+ ]
+}

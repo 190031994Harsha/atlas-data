@@ -1,0 +1,511 @@
+{
+ "places": [
+  {
+   "id": "o:n2522658673",
+   "en": "Parvathipuram railway station",
+   "te": "పార్వతీపురం రైల్వే స్టేషన్",
+   "k": "rail",
+   "at": [
+    83.42716,
+    18.7699
+   ],
+   "by": "a9",
+   "checked_by": "a5"
+  },
+  {
+   "id": "o:n2522658689",
+   "en": "Parvathipuram Town railway station",
+   "te": "పార్వతీపురం టౌన్ రైల్వే స్టేషన్",
+   "k": "rail",
+   "at": [
+    83.43414,
+    18.78464
+   ],
+   "by": "a9",
+   "checked_by": "a5"
+  },
+  {
+   "id": "o:n8113887454",
+   "en": "APSRTC bus stand",
+   "te": "ఆర్టీసీ బస్టాండ్",
+   "k": "bus",
+   "at": [
+    83.42296,
+    18.77372
+   ],
+   "by": "a9",
+   "checked_by": "a5"
+  },
+  {
+   "id": "o:n7114008039",
+   "en": "Area Hospital",
+   "te": "ఏరియా ఆసుపత్రి",
+   "k": "health",
+   "at": [
+    83.42435,
+    18.77113
+   ],
+   "by": "a9",
+   "checked_by": "a5"
+  },
+  {
+   "id": "o:n13351720452",
+   "en": "Rythu Bazar",
+   "te": "రైతు బజార్",
+   "k": "market",
+   "at": [
+    83.422,
+    18.77148
+   ],
+   "by": "a9",
+   "checked_by": "a5"
+  },
+  {
+   "id": "o:n8120787714",
+   "en": "Municipal Office",
+   "te": "మున్సిపల్ కార్యాలయం",
+   "k": "office",
+   "at": [
+    83.42784,
+    18.78387
+   ],
+   "by": "a9",
+   "checked_by": "a5"
+  },
+  {
+   "id": "o:n8120815789",
+   "en": "MRO Office",
+   "te": "ఎమ్మార్వో కార్యాలయం",
+   "k": "office",
+   "at": [
+    83.42358,
+    18.77212
+   ],
+   "by": "a9",
+   "checked_by": "a5"
+  },
+  {
+   "id": "o:n8120850581",
+   "en": "Head Post Office",
+   "te": "హెడ్ పోస్టాఫీసు",
+   "k": "office",
+   "at": [
+    83.42418,
+    18.77268
+   ],
+   "by": "a9",
+   "checked_by": "a5"
+  },
+  {
+   "id": "o:w871875585",
+   "en": "Government Junior College",
+   "te": "ప్రభుత్వ జూనియర్ కళాశాల",
+   "k": "learn",
+   "at": [
+    83.42313,
+    18.76915
+   ],
+   "by": "a9",
+   "checked_by": "a5"
+  },
+  {
+   "id": "o:n8113850626",
+   "en": "Lutheran Church",
+   "k": "worship",
+   "at": [
+    83.42184,
+    18.7702
+   ],
+   "by": "a9",
+   "checked_by": "a5"
+  },
+  {
+   "id": "o:n8113930935",
+   "en": "Sai Baba Temple, Belagam",
+   "te": "బెలగాం సాయిబాబా గుడి",
+   "k": "worship",
+   "at": [
+    83.42858,
+    18.77647
+   ],
+   "by": "a9",
+   "checked_by": "a5"
+  },
+  {
+   "id": "o:n8113830842",
+   "en": "Hanuman Temple",
+   "te": "ఆంజనేయస్వామి గుడి",
+   "k": "worship",
+   "at": [
+    83.41778,
+    18.7656
+   ],
+   "by": "a9",
+   "checked_by": "a5"
+  },
+  {
+   "id": "o:n8113795577",
+   "en": "Durga Devi Temple",
+   "te": "దుర్గాదేవి గుడి",
+   "k": "worship",
+   "at": [
+    83.41699,
+    18.76382
+   ],
+   "by": "a9",
+   "checked_by": "a5"
+  },
+  {
+   "id": "o:w1248270010",
+   "en": "Ganga Sagaram",
+   "te": "గంగా సాగరం",
+   "k": "water",
+   "at": [
+    83.41876,
+    18.78723
+   ],
+   "by": "a9",
+   "checked_by": "a5"
+  },
+  {
+   "id": "o:n8120632169",
+   "en": "RTO Office",
+   "te": "ఆర్టీవో కార్యాలయం",
+   "k": "office",
+   "at": [
+    83.4312,
+    18.7989
+   ],
+   "by": "a9",
+   "checked_by": "a5"
+  }
+ ],
+ "quarters": [
+  {
+   "en": "Belagam",
+   "te": "బెలగాం",
+   "at": [
+    83.41499,
+    18.76049
+   ],
+   "by": "a9",
+   "checked_by": "a5"
+  },
+  {
+   "en": "Belagam Agraharam",
+   "at": [
+    83.42463,
+    18.771
+   ],
+   "by": "a9",
+   "checked_by": "a5"
+  },
+  {
+   "en": "Balagudaba",
+   "te": "బాలగుడబ",
+   "at": [
+    83.43378,
+    18.75131
+   ],
+   "by": "a9",
+   "checked_by": "a5"
+  },
+  {
+   "en": "Kottavalasa",
+   "te": "కొత్తవలస",
+   "at": [
+    83.44456,
+    18.78059
+   ],
+   "by": "a9",
+   "checked_by": "a5"
+  },
+  {
+   "en": "Krishnapalli",
+   "te": "కృష్ణపల్లి",
+   "at": [
+    83.41551,
+    18.78973
+   ],
+   "by": "a9",
+   "checked_by": "a5"
+  },
+  {
+   "en": "Laxminarayanapuram",
+   "at": [
+    83.44509,
+    18.78929
+   ],
+   "by": "a9",
+   "checked_by": "a5"
+  },
+  {
+   "en": "Sivini",
+   "te": "సివిని",
+   "at": [
+    83.43606,
+    18.80267
+   ],
+   "by": "a9",
+   "checked_by": "a5"
+  },
+  {
+   "en": "Addapuseela",
+   "te": "అడ్డపుశీల",
+   "at": [
+    83.45371,
+    18.7635
+   ],
+   "by": "a9",
+   "checked_by": "a5"
+  }
+ ],
+ "facts": [
+  {
+   "en": "Parvathipuram is the headquarters of Parvathipuram Manyam district, which began work on 4 April 2022.",
+   "te": "2022 ఏప్రిల్ 4న ఏర్పడిన పార్వతీపురం మన్యం జిల్లాకు పార్వతీపురం ప్రధాన కేంద్రం.",
+   "as_of": "2022",
+   "kind": "reported",
+   "page": 0,
+   "by": "a9",
+   "checked_by": "a5"
+  },
+  {
+   "en": "The municipality of Parvathipuram was formed in 1959.",
+   "te": "పార్వతీపురం మున్సిపాలిటీ 1959లో ఏర్పడింది.",
+   "as_of": "1959",
+   "kind": "reported",
+   "page": 1,
+   "by": "a9",
+   "checked_by": "a5"
+  },
+  {
+   "en": "The railway from Vizianagaram to Parvathipuram opened in 1908-09. The line on to Raipur was completed in 1931.",
+   "te": "విజయనగరం నుంచి పార్వతీపురం వరకు రైలు మార్గం 1908-09లో ప్రారంభమైంది. అక్కడి నుంచి రాయ్‌పూర్ వరకు మార్గం 1931లో పూర్తయింది.",
+   "as_of": "1931",
+   "kind": "reported",
+   "page": 2,
+   "by": "a9",
+   "checked_by": "a5"
+  },
+  {
+   "en": "Farmers around the town mainly grow paddy, cashew and mangoes.",
+   "te": "చుట్టుపక్కల రైతులు ప్రధానంగా వరి, జీడిమామిడి, మామిడి పండిస్తారు.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 3,
+   "by": "a9",
+   "checked_by": "a5"
+  }
+ ],
+ "tour": [
+  {
+   "title": {
+    "en": "A district town",
+    "te": "జిల్లా కేంద్రం"
+   },
+   "text": {
+    "en": "Parvathipuram has been the headquarters of a district of its own since 4 April 2022: Parvathipuram Manyam.",
+    "te": "2022 ఏప్రిల్ 4 నుంచి పార్వతీపురం మన్యం జిల్లాకు పార్వతీపురం ప్రధాన కేంద్రంగా ఉంది."
+   },
+   "at": [
+    83.427,
+    18.777
+   ],
+   "zoom": 13.4,
+   "pitch": 45,
+   "bearing": 0,
+   "pages": [
+    0
+   ]
+  },
+  {
+   "title": {
+    "en": "The railway of 1908-09",
+    "te": "1908-09 నాటి రైలు మార్గం"
+   },
+   "text": {
+    "en": "The line from Vizianagaram reached Parvathipuram in 1908-09. In 1931 it was completed as far as Raipur.",
+    "te": "విజయనగరం నుంచి రైలు మార్గం 1908-09లో పార్వతీపురం చేరింది. 1931లో అది రాయ్‌పూర్ వరకు పూర్తయింది."
+   },
+   "at": [
+    83.4272,
+    18.7699
+   ],
+   "zoom": 16.2,
+   "pitch": 55,
+   "bearing": 20,
+   "pages": [
+    2
+   ],
+   "spot": "o:n2522658673"
+  },
+  {
+   "title": {
+    "en": "Hospital and market",
+    "te": "ఆసుపత్రి, మార్కెట్"
+   },
+   "text": {
+    "en": "The Area Hospital, the Rythu Bazar and the head post office lie close together here, south of the APSRTC bus stand.",
+    "te": "ఏరియా ఆసుపత్రి, రైతు బజార్, హెడ్ పోస్టాఫీసు ఇక్కడ దగ్గర దగ్గరగా ఉన్నాయి. వీటికి ఉత్తరాన ఆర్టీసీ బస్టాండ్ ఉంది."
+   },
+   "at": [
+    83.4234,
+    18.7719
+   ],
+   "zoom": 16.2,
+   "pitch": 55,
+   "bearing": 0,
+   "pages": [
+    "src:osm"
+   ],
+   "spot": "o:n7114008039"
+  },
+  {
+   "title": {
+    "en": "Municipal Office",
+    "te": "మున్సిపల్ కార్యాలయం"
+   },
+   "text": {
+    "en": "The municipality of Parvathipuram was formed in 1959. Its office lies north of the APSRTC bus stand.",
+    "te": "పార్వతీపురం మున్సిపాలిటీ 1959లో ఏర్పడింది. దీని కార్యాలయం ఆర్టీసీ బస్టాండ్‌కు ఉత్తరాన ఉంది."
+   },
+   "at": [
+    83.4278,
+    18.7839
+   ],
+   "zoom": 16.4,
+   "pitch": 55,
+   "bearing": 0,
+   "pages": [
+    1,
+    "src:osm"
+   ],
+   "spot": "o:n8120787714"
+  },
+  {
+   "title": {
+    "en": "Bridge by the Town station",
+    "te": "టౌన్ స్టేషన్ దగ్గర వంతెన"
+   },
+   "text": {
+    "en": "Parvathipuram has two railway stations. Beside this one, Parvathipuram Town, a long road bridge crosses the tracks.",
+    "te": "పార్వతీపురంలో రెండు రైల్వే స్టేషన్లు ఉన్నాయి. ఇది పార్వతీపురం టౌన్. దీని పక్కనే పొడవైన రోడ్డు వంతెన పట్టాలను దాటుతుంది."
+   },
+   "at": [
+    83.4338,
+    18.784
+   ],
+   "zoom": 16,
+   "pitch": 55,
+   "bearing": 20,
+   "pages": [
+    2,
+    "src:osm"
+   ],
+   "spot": "o:n2522658689"
+  }
+ ],
+ "ride": {
+  "via": [
+   [
+    83.417,
+    18.7638
+   ],
+   [
+    83.4221,
+    18.7705
+   ],
+   [
+    83.4254,
+    18.7782
+   ],
+   [
+    83.4266,
+    18.7827
+   ],
+   [
+    83.4289,
+    18.7931
+   ]
+  ],
+  "say": [
+   {
+    "at": [
+     83.417,
+     18.7638
+    ],
+    "en": "Durga Devi Temple",
+    "te": "దుర్గాదేవి గుడి"
+   },
+   {
+    "at": [
+     83.418,
+     18.7657
+    ],
+    "en": "Hanuman Temple",
+    "te": "ఆంజనేయస్వామి గుడి"
+   },
+   {
+    "at": [
+     83.4224,
+     18.7711
+    ],
+    "en": "Rythu Bazar",
+    "te": "రైతు బజార్"
+   },
+   {
+    "at": [
+     83.4232,
+     18.7737
+    ],
+    "en": "APSRTC bus stand",
+    "te": "ఆర్టీసీ బస్టాండ్"
+   },
+   {
+    "at": [
+     83.4272,
+     18.7838
+    ],
+    "en": "Municipal Office",
+    "te": "మున్సిపల్ కార్యాలయం"
+   }
+  ]
+ },
+ "read": {
+  "tour": {
+   "by": "a9",
+   "checked_by": "a5"
+  },
+  "ride": {
+   "by": "a9",
+   "checked_by": "a5"
+  }
+ },
+ "pages": [
+  {
+   "title": "Parvathipuram Manyam district",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Parvathipuram_Manyam_district",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Parvathipuram Municipality",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Parvathipuram_Municipality",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Parvathipuram railway station",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Parvathipuram_railway_station",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Parvathipuram",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Parvathipuram,_Andhra_Pradesh",
+   "opened": "2026-12-31"
+  }
+ ]
+}

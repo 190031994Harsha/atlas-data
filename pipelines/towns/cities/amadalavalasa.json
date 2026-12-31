@@ -1,0 +1,417 @@
+{
+ "places": [
+  {
+   "id": "o:n2522874162",
+   "en": "Srikakulam Road railway station",
+   "te": "శ్రీకాకుళం రోడ్ రైల్వే స్టేషన్",
+   "k": "rail",
+   "at": [
+    83.90389,
+    18.40897
+   ],
+   "by": "a1",
+   "checked_by": "a8"
+  },
+  {
+   "id": "o:n10831678549",
+   "en": "APSRTC bus stand",
+   "te": "ఆర్టీసీ బస్టాండ్",
+   "k": "bus",
+   "at": [
+    83.8985,
+    18.40618
+   ],
+   "by": "a1",
+   "checked_by": "a8"
+  },
+  {
+   "id": "o:n10831747455",
+   "en": "Amadalavalasa bus stop",
+   "te": "ఆమదాలవలస బస్ స్టాప్",
+   "k": "bus",
+   "at": [
+    83.90341,
+    18.4111
+   ],
+   "by": "a1",
+   "checked_by": "a8"
+  },
+  {
+   "id": "o:n7115980657",
+   "en": "Government Hospital, Mettakkivalasa",
+   "te": "ప్రభుత్వ ఆసుపత్రి, మెట్టక్కివలస",
+   "k": "health",
+   "at": [
+    83.90316,
+    18.41144
+   ],
+   "by": "a1",
+   "checked_by": "a8"
+  },
+  {
+   "id": "o:w1251179657",
+   "en": "Pedda Cheruvu (tank)",
+   "te": "పెద్ద చెరువు",
+   "k": "water",
+   "at": [
+    83.89766,
+    18.40784
+   ],
+   "by": "a1",
+   "checked_by": "a8"
+  },
+  {
+   "id": "o:w397090499",
+   "en": "Akkamma Sagar",
+   "k": "water",
+   "at": [
+    83.88629,
+    18.40358
+   ],
+   "by": "a1",
+   "checked_by": "a8"
+  },
+  {
+   "id": "o:w1255483001",
+   "en": "Voora Cheruvu",
+   "te": "ఊర చెరువు",
+   "k": "water",
+   "at": [
+    83.88596,
+    18.41293
+   ],
+   "by": "a1",
+   "checked_by": "a8"
+  },
+  {
+   "id": "o:n3986430726",
+   "en": "Krishnapuram Junction",
+   "te": "కృష్ణాపురం జంక్షన్",
+   "k": "circle",
+   "at": [
+    83.90479,
+    18.41957
+   ],
+   "by": "a1",
+   "checked_by": "a8"
+  },
+  {
+   "id": "o:n3316803352",
+   "en": "Chintada Junction",
+   "te": "చింతాడ జంక్షన్",
+   "k": "circle",
+   "at": [
+    83.89886,
+    18.3888
+   ],
+   "by": "a1",
+   "checked_by": "a8"
+  },
+  {
+   "id": "o:n14096035567",
+   "en": "Krishi Vigyan Kendra",
+   "te": "కృషి విజ్ఞాన కేంద్రం",
+   "k": "office",
+   "at": [
+    83.89579,
+    18.39782
+   ],
+   "by": "a1",
+   "checked_by": "a8"
+  },
+  {
+   "id": "o:w1576308899",
+   "en": "TSR Degree College",
+   "k": "learn",
+   "at": [
+    83.89378,
+    18.40807
+   ],
+   "by": "a1",
+   "checked_by": "a8"
+  }
+ ],
+ "quarters": [
+  {
+   "en": "Krishnapuram",
+   "te": "కృష్ణాపురం",
+   "at": [
+    83.90471,
+    18.42168
+   ],
+   "by": "a1",
+   "checked_by": "a8"
+  },
+  {
+   "en": "Chintada",
+   "te": "చింతాడ",
+   "at": [
+    83.90164,
+    18.38967
+   ],
+   "by": "a1",
+   "checked_by": "a8"
+  },
+  {
+   "en": "Akkivalasa",
+   "te": "అక్కివలస",
+   "at": [
+    83.9093,
+    18.39488
+   ],
+   "by": "a1",
+   "checked_by": "a8"
+  },
+  {
+   "en": "Kanugulavalasa",
+   "te": "కనుగులవలస",
+   "at": [
+    83.88028,
+    18.38775
+   ],
+   "by": "a1",
+   "checked_by": "a8"
+  },
+  {
+   "en": "Boddapallipeta",
+   "at": [
+    83.891,
+    18.41397
+   ],
+   "by": "a1",
+   "checked_by": "a8"
+  },
+  {
+   "en": "Vasavanipeta",
+   "at": [
+    83.91357,
+    18.40925
+   ],
+   "by": "a1",
+   "checked_by": "a8"
+  },
+  {
+   "en": "Ravikantipeta",
+   "te": "రావికంటిపేట",
+   "at": [
+    83.88597,
+    18.41131
+   ],
+   "by": "a1",
+   "checked_by": "a8"
+  },
+  {
+   "en": "Kuddiram",
+   "te": "కుద్దిరాం",
+   "at": [
+    83.88396,
+    18.39612
+   ],
+   "by": "a1",
+   "checked_by": "a8"
+  }
+ ],
+ "facts": [
+  {
+   "en": "Srikakulam Road station is in this town. It lies on the main line between Howrah and Chennai and has four platforms.",
+   "te": "శ్రీకాకుళం రోడ్ స్టేషన్ ఈ ఊళ్లోనే ఉంది. ఇది హౌరా–చెన్నై ప్రధాన రైలు మార్గంలో ఉంది; నాలుగు ప్లాట్‌ఫారాలు ఉన్నాయి.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 1,
+   "by": "a1",
+   "checked_by": "a8"
+  },
+  {
+   "en": "The cooperative sugar factory of the town was sold in 2003. Its farmers went to the High Court and got an order in their favour, says a press report of 2017.",
+   "te": "ఈ ఊరి సహకార చక్కెర కర్మాగారాన్ని 2003లో అమ్మేశారు. రైతులు హైకోర్టుకు వెళ్లి తమకు అనుకూలంగా ఉత్తర్వు పొందారని 2017 నాటి పత్రికా కథనం చెబుతోంది.",
+   "as_of": "2017",
+   "kind": "reported",
+   "page": 2,
+   "by": "a1",
+   "checked_by": "a8"
+  },
+  {
+   "en": "The name of the town is explained as 'town of castor oil'.",
+   "te": "ఊరి పేరుకు 'ఆముదం ఊరు' అని అర్థం చెబుతారు.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 0,
+   "by": "a1",
+   "checked_by": "a8"
+  }
+ ],
+ "pages": [
+  {
+   "title": "Amudalavalasa",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Amudalavalasa",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Srikakulam Road railway station",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Srikakulam_Road_railway_station",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Revival of Amudalavalasa sugar factory on cards",
+   "publisher": "The Hans India",
+   "url": "https://thehansindia.com/posts/index/Andhra-Pradesh/2017-04-17/Revival-of-Amudalavalasa-sugar-factory-on-cards/293909",
+   "opened": "2026-12-31"
+  }
+ ],
+ "tour": [
+  {
+   "title": {
+    "en": "Town of castor oil",
+    "te": "ఆముదం ఊరు"
+   },
+   "text": {
+    "en": "The name Amadalavalasa is explained as 'town of castor oil'. The main line between Howrah and Chennai passes here.",
+    "te": "ఆమదాలవలస అంటే 'ఆముదం ఊరు' అని చెబుతారు. హౌరా–చెన్నై ప్రధాన రైలు మార్గం ఇక్కడి నుంచి వెళ్తుంది."
+   },
+   "at": [
+    83.8993,
+    18.4111
+   ],
+   "zoom": 13.6,
+   "pitch": 45,
+   "bearing": 0,
+   "pages": [
+    0,
+    1
+   ]
+  },
+  {
+   "title": {
+    "en": "Srikakulam Road station",
+    "te": "శ్రీకాకుళం రోడ్ స్టేషన్"
+   },
+   "text": {
+    "en": "The station has four platforms and two entrances: one on the Amadalavalasa side, one at Mettakkivalasa.",
+    "te": "ఈ స్టేషన్‌లో నాలుగు ప్లాట్‌ఫారాలు, రెండు ప్రవేశ ద్వారాలు ఉన్నాయి: ఒకటి ఆమదాలవలస వైపు, ఒకటి మెట్టక్కివలస వైపు."
+   },
+   "at": [
+    83.90389,
+    18.40897
+   ],
+   "zoom": 16.2,
+   "pitch": 55,
+   "bearing": 20,
+   "pages": [
+    1
+   ],
+   "spot": "o:n2522874162"
+  },
+  {
+   "title": {
+    "en": "Pedda Cheruvu",
+    "te": "పెద్ద చెరువు"
+   },
+   "text": {
+    "en": "Can you see the large tank near the bus stand? Its name means 'big tank'.",
+    "te": "బస్టాండ్ దగ్గర పెద్ద చెరువు కనిపిస్తోందా? దాని పేరే పెద్ద చెరువు."
+   },
+   "at": [
+    83.89766,
+    18.40784
+   ],
+   "zoom": 15.8,
+   "pitch": 50,
+   "bearing": 0,
+   "pages": [
+    "src:osm"
+   ],
+   "spot": "o:w1251179657"
+  },
+  {
+   "title": {
+    "en": "Krishi Vigyan Kendra",
+    "te": "కృషి విజ్ఞాన కేంద్రం"
+   },
+   "text": {
+    "en": "The Krishi Vigyan Kendra, a farm science centre, stands on the Srikakulam road south of the town.",
+    "te": "ఊరికి దక్షిణాన శ్రీకాకుళం రోడ్డు పక్కన కృషి విజ్ఞాన కేంద్రం ఉంది."
+   },
+   "at": [
+    83.89579,
+    18.39782
+   ],
+   "zoom": 16,
+   "pitch": 55,
+   "bearing": -20,
+   "pages": [
+    "src:osm"
+   ],
+   "spot": "o:n14096035567"
+  }
+ ],
+ "ride": {
+  "via": [
+   [
+    83.898668,
+    18.405884
+   ],
+   [
+    83.90372,
+    18.409496
+   ],
+   [
+    83.902907,
+    18.412421
+   ],
+   [
+    83.903613,
+    18.415381
+   ],
+   [
+    83.904789,
+    18.419574
+   ]
+  ],
+  "say": [
+   {
+    "at": [
+     83.898668,
+     18.405884
+    ],
+    "en": "APSRTC bus stand",
+    "te": "ఆర్టీసీ బస్టాండ్"
+   },
+   {
+    "at": [
+     83.903478,
+     18.409269
+    ],
+    "en": "Srikakulam Road railway station",
+    "te": "శ్రీకాకుళం రోడ్ రైల్వే స్టేషన్"
+   },
+   {
+    "at": [
+     83.90325,
+     18.411584
+    ],
+    "en": "Government Hospital",
+    "te": "ప్రభుత్వ ఆసుపత్రి"
+   },
+   {
+    "at": [
+     83.904789,
+     18.419574
+    ],
+    "en": "Krishnapuram Junction",
+    "te": "కృష్ణాపురం జంక్షన్"
+   }
+  ]
+ },
+ "read": {
+  "tour": {
+   "by": "a1",
+   "checked_by": "a8"
+  },
+  "ride": {
+   "by": "a1",
+   "checked_by": "a8"
+  }
+ }
+}

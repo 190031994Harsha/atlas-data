@@ -1,0 +1,211 @@
+{
+ "places": [
+  {
+   "id": "o:w653935814",
+   "en": "Pollam Cheruvu",
+   "k": "water",
+   "at": [
+    82.10094,
+    16.63909
+   ],
+   "by": "a2",
+   "checked_by": "a6"
+  },
+  {
+   "id": "o:w1087160397",
+   "en": "T.T.R. Kalyana Mandapam",
+   "k": "hall",
+   "at": [
+    82.09936,
+    16.64039
+   ],
+   "by": "a2",
+   "checked_by": "a6"
+  },
+  {
+   "id": "o:n7116293204",
+   "en": "Community Health Centre",
+   "te": "సామాజిక ఆరోగ్య కేంద్రం",
+   "k": "health",
+   "at": [
+    82.09992,
+    16.63919
+   ],
+   "by": "t1",
+   "checked_by": "t2"
+  }
+ ],
+ "quarters": [
+  {
+   "en": "Rajupalem",
+   "te": "రాజుపాలెం",
+   "at": [
+    82.10991,
+    16.66099
+   ],
+   "by": "a2",
+   "checked_by": "a6"
+  },
+  {
+   "en": "Agraharam",
+   "te": "అగ్రహారం",
+   "at": [
+    82.11704,
+    16.63613
+   ],
+   "by": "a2",
+   "checked_by": "a6"
+  },
+  {
+   "en": "Balayogi Agraharam",
+   "at": [
+    82.10339,
+    16.63926
+   ],
+   "by": "a2",
+   "checked_by": "a6"
+  },
+  {
+   "en": "Chintalameraka",
+   "at": [
+    82.10992,
+    16.6481
+   ],
+   "by": "a2",
+   "checked_by": "a6"
+  },
+  {
+   "en": "Mallayapalem",
+   "at": [
+    82.10181,
+    16.63582
+   ],
+   "by": "a2",
+   "checked_by": "a6"
+  },
+  {
+   "en": "Rayuduvaripalem",
+   "at": [
+    82.09239,
+    16.63745
+   ],
+   "by": "a2",
+   "checked_by": "a6"
+  },
+  {
+   "en": "Pallipalem",
+   "at": [
+    82.12047,
+    16.64822
+   ],
+   "by": "a2",
+   "checked_by": "a6"
+  },
+  {
+   "en": "Somidevarapalem",
+   "at": [
+    82.11361,
+    16.62101
+   ],
+   "by": "a2",
+   "checked_by": "a6"
+  }
+ ],
+ "facts": [
+  {
+   "en": "Mummidivaram was raised from a gram panchayat to a nagar panchayat on 23 June 2011.",
+   "te": "ముమ్మిడివరం 2011 జూన్ 23న గ్రామ పంచాయతీ నుంచి నగర పంచాయతీగా మారింది.",
+   "as_of": "2011",
+   "kind": "reported",
+   "page": 0,
+   "by": "a2",
+   "checked_by": "a6"
+  },
+  {
+   "en": "The Balayogi temple is a main sight of Mummidivaram. It is named after a yogi who began his penance here in the 1950s.",
+   "te": "ముమ్మిడివరంలో బాలయోగి దేవాలయం ముఖ్య పర్యాటక ఆకర్షణ. 1950 దశాబ్దంలో ఇక్కడ తపస్సు మొదలుపెట్టిన యోగి పేరు దీనికి ఉంది.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 1,
+   "by": "t1",
+   "checked_by": "t2"
+  }
+ ],
+ "ride": {
+  "via": [
+   [
+    82.095741,
+    16.63687
+   ],
+   [
+    82.100123,
+    16.640476
+   ],
+   [
+    82.107885,
+    16.644201
+   ],
+   [
+    82.109757,
+    16.647916
+   ],
+   [
+    82.112333,
+    16.649776
+   ]
+  ],
+  "say": [
+   {
+    "at": [
+     82.0962,
+     16.6374
+    ],
+    "en": "Mummidivaram Main Road",
+    "te": "ముమ్మిడివరం మెయిన్ రోడ్డు"
+   },
+   {
+    "at": [
+     82.1001,
+     16.6404
+    ],
+    "en": "Pollam Cheruvu near by"
+   },
+   {
+    "at": [
+     82.1079,
+     16.6442
+    ],
+    "en": "Middle of the town",
+    "te": "ఊరి మధ్య భాగం"
+   },
+   {
+    "at": [
+     82.1123,
+     16.6498
+    ],
+    "en": "Highway NH216",
+    "te": "జాతీయ రహదారి 216"
+   }
+  ]
+ },
+ "read": {
+  "ride": {
+   "by": "a2",
+   "checked_by": "a6"
+  }
+ },
+ "pages": [
+  {
+   "title": "Mummidivaram",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Mummidivaram",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "ముమ్మిడివరం",
+   "publisher": "Wikimedia contributors",
+   "url": "https://te.wikipedia.org/wiki/%E0%B0%AE%E0%B1%81%E0%B0%AE%E0%B1%8D%E0%B0%AE%E0%B0%BF%E0%B0%A1%E0%B0%BF%E0%B0%B5%E0%B0%B0%E0%B0%82",
+   "opened": "2026-12-31"
+  }
+ ]
+}

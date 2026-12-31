@@ -1,0 +1,500 @@
+{
+ "places": [
+  {
+   "id": "o:n5041287391",
+   "en": "Tuni railway station",
+   "te": "తుని రైల్వే స్టేషన్",
+   "k": "rail",
+   "at": [
+    82.54332,
+    17.36104
+   ],
+   "by": "a6",
+   "checked_by": "a2"
+  },
+  {
+   "id": "o:n10834383337",
+   "en": "APSRTC bus stand",
+   "te": "ఆర్టీసీ బస్టాండ్",
+   "k": "bus",
+   "at": [
+    82.54323,
+    17.36856
+   ],
+   "by": "a6",
+   "checked_by": "a2"
+  },
+  {
+   "id": "o:n10834383360",
+   "en": "Payakaraopeta bus stand",
+   "te": "పాయకరావుపేట బస్టాండ్",
+   "k": "bus",
+   "at": [
+    82.54919,
+    17.36282
+   ],
+   "by": "a6",
+   "checked_by": "a2"
+  },
+  {
+   "id": "o:n5073987044",
+   "en": "Government Area Hospital",
+   "te": "ప్రభుత్వ ఏరియా ఆసుపత్రి",
+   "k": "health",
+   "at": [
+    82.54066,
+    17.35502
+   ],
+   "by": "a6",
+   "checked_by": "a2"
+  },
+  {
+   "id": "o:w516276588",
+   "en": "Municipal Office",
+   "te": "మున్సిపల్ కార్యాలయం",
+   "k": "office",
+   "at": [
+    82.54561,
+    17.35873
+   ],
+   "by": "a6",
+   "checked_by": "a2"
+  },
+  {
+   "id": "o:w516368529",
+   "en": "Market Yard",
+   "te": "మార్కెట్ యార్డ్",
+   "k": "market",
+   "at": [
+    82.54016,
+    17.35394
+   ],
+   "by": "a6",
+   "checked_by": "a2"
+  },
+  {
+   "id": "o:w520630837",
+   "en": "Rythu Bazaar",
+   "te": "రైతు బజార్",
+   "k": "market",
+   "at": [
+    82.54373,
+    17.35727
+   ],
+   "by": "a6",
+   "checked_by": "a2"
+  },
+  {
+   "id": "o:w1245299349",
+   "en": "Raja Ground",
+   "k": "stadium",
+   "at": [
+    82.54175,
+    17.35606
+   ],
+   "by": "a6",
+   "checked_by": "a2"
+  },
+  {
+   "id": "o:w516274122",
+   "en": "Municipal Park",
+   "te": "మున్సిపల్ పార్కు",
+   "k": "park",
+   "at": [
+    82.54331,
+    17.35597
+   ],
+   "by": "a6",
+   "checked_by": "a2"
+  },
+  {
+   "id": "o:w516278002",
+   "en": "ZPP Raja High School",
+   "k": "learn",
+   "at": [
+    82.54619,
+    17.35837
+   ],
+   "by": "a6",
+   "checked_by": "a2"
+  },
+  {
+   "id": "o:w548687012",
+   "en": "Venkateswara Swamy Temple",
+   "te": "వేంకటేశ్వరస్వామి గుడి",
+   "k": "worship",
+   "at": [
+    82.54086,
+    17.34876
+   ],
+   "by": "a6",
+   "checked_by": "a2"
+  },
+  {
+   "id": "o:w516274119",
+   "en": "Scott Memorial Baptist Church",
+   "k": "worship",
+   "at": [
+    82.54019,
+    17.35751
+   ],
+   "by": "a6",
+   "checked_by": "a2"
+  },
+  {
+   "id": "o:w516415781",
+   "en": "Lakshmi Devi Cheruvu",
+   "te": "లక్ష్మీదేవి చెరువు",
+   "k": "water",
+   "at": [
+    82.54154,
+    17.36095
+   ],
+   "by": "a6",
+   "checked_by": "a2"
+  },
+  {
+   "id": "o:w548905067",
+   "en": "Payakaraopeta Bridge",
+   "te": "పాయకరావుపేట వంతెన",
+   "k": "road",
+   "at": [
+    82.54741,
+    17.36199
+   ],
+   "by": "a6",
+   "checked_by": "a2"
+  },
+  {
+   "id": "o:w1419003099",
+   "en": "Talupulamma Temple, Lova",
+   "te": "తలుపులమ్మ ఆలయం",
+   "k": "worship",
+   "at": [
+    82.4955,
+    17.3758
+   ],
+   "by": "lead",
+   "checked_by": "t1"
+  }
+ ],
+ "quarters": [
+  {
+   "en": "Payakaraopeta",
+   "te": "పాయకరావుపేట",
+   "at": [
+    82.5572,
+    17.3642
+   ],
+   "by": "a6",
+   "checked_by": "a2"
+  },
+  {
+   "en": "Kummarilova",
+   "at": [
+    82.53162,
+    17.37788
+   ],
+   "by": "a6",
+   "checked_by": "a2"
+  },
+  {
+   "en": "Rekhavanipalem",
+   "te": "రేఖవానిపాలెం",
+   "at": [
+    82.54259,
+    17.37737
+   ],
+   "by": "a6",
+   "checked_by": "a2"
+  },
+  {
+   "en": "S. Annavaram",
+   "te": "ఎస్. అన్నవరం",
+   "at": [
+    82.54311,
+    17.34566
+   ],
+   "by": "a6",
+   "checked_by": "a2"
+  },
+  {
+   "en": "Edlabiru",
+   "at": [
+    82.52071,
+    17.34856
+   ],
+   "by": "a6",
+   "checked_by": "a2"
+  }
+ ],
+ "facts": [
+  {
+   "en": "The Thandava river separates two towns: Tuni on the right bank, Payakaraopeta on the left.",
+   "te": "తాండవ నది రెండు ఊళ్లను విడదీస్తుంది: కుడి ఒడ్డున తుని, ఎడమ ఒడ్డున పాయకరావుపేట.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 0,
+   "by": "a6",
+   "checked_by": "a2"
+  },
+  {
+   "en": "Mangoes, jaggery, betel leaves and handloom cloth are the main products of Tuni.",
+   "te": "మామిడి పళ్లు, బెల్లం, తమలపాకులు, చేనేత బట్టలు తుని ప్రధాన ఉత్పత్తులు.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 0,
+   "by": "a6",
+   "checked_by": "a2"
+  },
+  {
+   "en": "Weavers in Payakaraopeta have made jamdani sarees since 1994.",
+   "te": "పాయకరావుపేట నేత కార్మికులు 1994 నుంచి జాందానీ చీరలు నేస్తున్నారు.",
+   "as_of": "1994",
+   "kind": "reported",
+   "page": 2,
+   "by": "a6",
+   "checked_by": "a2"
+  },
+  {
+   "en": "The Talupulamma temple at Lova, a place of pilgrimage, lies 5 km west of Tuni.",
+   "te": "పుణ్యక్షేత్రమైన లోవలోని తలుపులమ్మ ఆలయం తునికి పడమరన 5 కి.మీ. దూరంలో ఉంది.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 4,
+   "by": "t3",
+   "checked_by": "t1"
+  }
+ ],
+ "projects": [
+  "p:polavaram-left-main-canal"
+ ],
+ "tour": [
+  {
+   "title": {
+    "en": "Two towns, one river",
+    "te": "రెండు ఊళ్లు, ఒక నది"
+   },
+   "text": {
+    "en": "The Thandava river runs between them: Tuni lies on the right bank, Payakaraopeta on the left.",
+    "te": "మధ్యలో తాండవ నది ఉంది: కుడి ఒడ్డున తుని, ఎడమ ఒడ్డున పాయకరావుపేట."
+   },
+   "at": [
+    82.547,
+    17.361
+   ],
+   "zoom": 13.6,
+   "pitch": 45,
+   "bearing": 0,
+   "pages": [
+    0
+   ]
+  },
+  {
+   "title": {
+    "en": "The railway station",
+    "te": "రైల్వే స్టేషన్"
+   },
+   "text": {
+    "en": "Tuni station lies close to the river. Beside it is Lakshmi Devi Cheruvu, a tank.",
+    "te": "తుని స్టేషన్ నదికి దగ్గరలో ఉంది. దాని పక్కనే లక్ష్మీదేవి చెరువు ఉంది."
+   },
+   "at": [
+    82.5428,
+    17.361
+   ],
+   "zoom": 16.0,
+   "pitch": 55,
+   "bearing": 0,
+   "pages": [
+    "src:osm"
+   ],
+   "spot": "o:n5041287391"
+  },
+  {
+   "title": {
+    "en": "Market Yard",
+    "te": "మార్కెట్ యార్డ్"
+   },
+   "text": {
+    "en": "Tuni is the market town for more than 200 villages. Mangoes, jaggery and betel leaves are among its main products.",
+    "te": "200కు పైగా గ్రామాలకు తుని వాణిజ్య కేంద్రం. మామిడి పళ్లు, బెల్లం, తమలపాకులు ఇక్కడి ప్రధాన ఉత్పత్తుల్లో ఉన్నాయి."
+   },
+   "at": [
+    82.54016,
+    17.35394
+   ],
+   "zoom": 16.0,
+   "pitch": 55,
+   "bearing": 0,
+   "pages": [
+    1,
+    0
+   ],
+   "spot": "o:w516368529"
+  },
+  {
+   "title": {
+    "en": "Across the bridge",
+    "te": "వంతెన దాటితే"
+   },
+   "text": {
+    "en": "This bridge joins Tuni with Payakaraopeta. On one side is Kakinada district, on the other Anakapalli district.",
+    "te": "ఈ వంతెన తునిని పాయకరావుపేటతో కలుపుతుంది. ఒక వైపు కాకినాడ జిల్లా, మరో వైపు అనకాపల్లి జిల్లా."
+   },
+   "at": [
+    82.5474,
+    17.362
+   ],
+   "zoom": 16.5,
+   "pitch": 58,
+   "bearing": 70,
+   "pages": [
+    "src:osm",
+    1,
+    3
+   ],
+   "spot": "o:w548905067"
+  },
+  {
+   "title": {
+    "en": "Weavers of Payakaraopeta",
+    "te": "పాయకరావుపేట నేత కార్మికులు"
+   },
+   "text": {
+    "en": "Cotton and silk sarees are woven by hand here. Jamdani weaving was added in 1994.",
+    "te": "ఇక్కడ నూలు, పట్టు చీరలు చేతి మగ్గాలపై నేస్తారు. 1994లో జాందానీ నేత కూడా మొదలైంది."
+   },
+   "at": [
+    82.5555,
+    17.3628
+   ],
+   "zoom": 15.6,
+   "pitch": 50,
+   "bearing": 0,
+   "pages": [
+    2
+   ]
+  }
+ ],
+ "ride": {
+  "via": [
+   [
+    82.5348,
+    17.3557
+   ],
+   [
+    82.54,
+    17.3579
+   ],
+   [
+    82.543,
+    17.3599
+   ],
+   [
+    82.5459,
+    17.3617
+   ],
+   [
+    82.548,
+    17.3621
+   ],
+   [
+    82.5514,
+    17.3628
+   ],
+   [
+    82.5588,
+    17.363
+   ],
+   [
+    82.565,
+    17.3664
+   ]
+  ],
+  "say": [
+   {
+    "at": [
+     82.5366,
+     17.3563
+    ],
+    "en": "Tuni Town Road",
+    "te": "తుని టౌన్ రోడ్డు"
+   },
+   {
+    "at": [
+     82.5434,
+     17.3601
+    ],
+    "en": "Railway station",
+    "te": "రైల్వే స్టేషన్"
+   },
+   {
+    "at": [
+     82.5474,
+     17.362
+    ],
+    "en": "Over the Thandava to Payakaraopeta",
+    "te": "తాండవ నది దాటి పాయకరావుపేటకు"
+   },
+   {
+    "at": [
+     82.5514,
+     17.3628
+    ],
+    "en": "Payakaraopeta Main Road",
+    "te": "పాయకరావుపేట మెయిన్ రోడ్డు"
+   },
+   {
+    "at": [
+     82.5645,
+     17.3661
+    ],
+    "en": "National Highway 16 ahead",
+    "te": "ముందు జాతీయ రహదారి 16"
+   }
+  ]
+ },
+ "read": {
+  "tour": {
+   "by": "a6",
+   "checked_by": "a2"
+  },
+  "ride": {
+   "by": "a6",
+   "checked_by": "a2"
+  }
+ },
+ "pages": [
+  {
+   "title": "తుని (Telugu Wikipedia)",
+   "publisher": "Wikimedia contributors",
+   "url": "https://te.wikipedia.org/wiki/%E0%B0%A4%E0%B1%81%E0%B0%A8%E0%B0%BF",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Tuni",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Tuni",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Payakaraopeta Saris Win Markets, Weavers Lose Out",
+   "publisher": "Deccan Chronicle",
+   "url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/payakaraopeta-saris-win-markets-weavers-lose-out-1979526",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "పాయకరావుపేట (Telugu Wikipedia)",
+   "publisher": "Wikimedia contributors",
+   "url": "https://te.wikipedia.org/wiki/%E0%B0%AA%E0%B0%BE%E0%B0%AF%E0%B0%95%E0%B0%B0%E0%B0%BE%E0%B0%B5%E0%B1%81%E0%B0%AA%E0%B1%87%E0%B0%9F",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "తలుపులమ్మ లోవ (Telugu Wikipedia)",
+   "publisher": "Wikimedia contributors",
+   "url": "https://te.wikipedia.org/wiki/%E0%B0%A4%E0%B0%B2%E0%B1%81%E0%B0%AA%E0%B1%81%E0%B0%B2%E0%B0%AE%E0%B1%8D%E0%B0%AE_%E0%B0%B2%E0%B1%8B%E0%B0%B5",
+   "opened": "2026-12-31"
+  }
+ ]
+}
