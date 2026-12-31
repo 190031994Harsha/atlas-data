@@ -93,14 +93,15 @@ def own_names(t: dict) -> dict:
     """Without the names that osm_telugu.py put together from these very lists."""
     return {k: v for k, v in t.items() if k != "name:te"} if t.get("name:te:by") == "rule" else t
 osm_d, osm_m, places = {}, {}, []
+# Relations without an LGD code, by their number: names change ("Eluru Mandal" became "Eluru" on 31 December 2026). Kurnool, Nellore, Eluru, Guntur, Machilipatnam, Visakhapatnam Urban, Vijayawada Urban
+NO_CODE = {10179306: "5259", 10222914: "5177", 10143866: "4966", 10156634: "5074", 10154510: "5034", 10136099: "6836", 10154339: "5010"}
 admin = osmium.filter.TagFilter(("boundary", "administrative"))
 for a in osmium.FileProcessor(str(W / "ap.osm.pbf")).with_areas(admin).with_filter(admin):
     if not a.is_area(): continue
     t = own_names({x.k: x.v for x in a.tags})
     key, box_ = {"5": ("ref:LGD:district", osm_d), "6": ("ref:LGD:subdistrict", osm_m)}.get(t.get("admin_level"), (None, None))
     if key is None: continue
-    ident = t.get(key) or {"Kurnool Mandal": "5259", "Nellore Mandal": "5177", "Eluru Mandal": "4966", "Guntur Mandal": "5074", "Machilipatnam Mandal": "5034",
-                           "Visakhapatnam Urban Mandal": "6836", "Vijayawada Urban Mandal": "5010"}.get(t.get("name", ""))
+    ident = t.get(key) or (NO_CODE.get(a.orig_id()) if not a.from_way() else None)
     if ident: box_[ident] = (poly(shapely.from_wkb(make.create_multipolygon(a))), t.get("name:te"))
 for n in osmium.FileProcessor(str(W / "ap.osm.pbf"), osmium.osm.NODE).with_filter(osmium.filter.KeyFilter("place")):
     t = own_names({x.k: x.v for x in n.tags})
