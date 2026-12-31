@@ -1,0 +1,80 @@
+[
+ {
+  "n": 0,
+  "url": "https://cea.nic.in/wp-content/uploads/ptcc_route_app/2026/02/AND_788_RAC.pdf",
+  "error": "http 404"
+ },
+ {
+  "n": 1,
+  "url": "https://cea.nic.in/wp-content/uploads/ptcc_route_app/2026/02/AND_787_RAC.pdf",
+  "error": "http 404"
+ },
+ {
+  "n": 2,
+  "url": "https://cea.nic.in/wp-content/uploads/ptcc_route_app/2026/02/AND_786_RAC.pdf",
+  "error": "http 404"
+ },
+ {
+  "n": 3,
+  "url": "https://cea.nic.in/wp-content/uploads/ptcc_route_app/2026/02/AND_789_RAC.pdf",
+  "error": "http 404"
+ },
+ {
+  "n": 4,
+  "url": "https://cea.nic.in/wp-content/uploads/ptcc_route_app/2026/02/AND_785_RAC.pdf",
+  "error": "http 404"
+ },
+ {
+  "n": 5,
+  "url": "https://www.tatapower.com/news-and-media/media-releases/800mw-renewable-energy-project-in-andhra-pradesh",
+  "status": 200,
+  "type": "text/html;charset=utf-8",
+  "bytes": 257261,
+  "text": 24084
+ },
+ {
+  "n": 6,
+  "url": "https://thesouthfirst.com/pti/andhra-pradesh-state-investment-promotion-board-clears-proposals-worth-%E2%82%B922302-crore/",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 127695,
+  "text": 4370
+ },
+ {
+  "n": 7,
+  "url": "https://inkl.com/news/sipb-clears-proposals-worth-22-302-cr-for-setting-up-of-energy-units-in-a-p",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 66492,
+  "text": 7183
+ },
+ {
+  "n": 8,
+  "url": "https://mercomindia.com/andhra-pradesh-greenlights-%E2%82%B9158-billion-clean-energy-project-proposals",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 66823,
+  "text": 3800
+ },
+ {
+  "n": 9,
+  "url": "https://www.constructionworld.in/energy-infrastructure/power-and-renewable-energy/rayalaseema-to-emerge-as-solar-hub-after-sipb-clears-projects/90137",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 299871,
+  "text": 17222
+ },
+ {
+  "n": 10,
+  "url": "https://cea.nic.in/ptcc-route-approval/?lang=en",
+  "error": "http 404"
+ },
+ {
+  "n": 11,
+  "url": "https://ntpctender.ntpc.co.in/Uploads/tech_job_44301.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 109889,
+  "text": 5719
+ }
+]
