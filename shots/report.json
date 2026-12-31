@@ -1,0 +1,68 @@
+[
+ {
+  "name": "15-rayalaseema-8-sep",
+  "ready": false,
+  "errors": [
+   "gave up after 115 s"
+  ]
+ },
+ {
+  "name": "13-north-coast-8-sep",
+  "ready": true,
+  "readyMs": 5488,
+  "megabytes": 8.33,
+  "kilobytes": {
+   "localhost:4173": 6184,
+   "gibs.earthdata.nasa.gov": 286,
+   "tiles.maps.eox.at": 482,
+   "tiles.mapterhorn.com": 1376
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "15-rayalaseema-8-may",
+  "ready": false,
+  "errors": [
+   "gave up after 115 s"
+  ]
+ },
+ {
+  "name": "09-state-dusk-now",
+  "ready": false,
+  "errors": [
+   "gave up after 115 s"
+  ]
+ },
+ {
+  "name": "26-kurnool-11-sep",
+  "ready": true,
+  "readyMs": 3941,
+  "megabytes": 7.11,
+  "kilobytes": {
+   "localhost:4173": 5244,
+   "gibs.earthdata.nasa.gov": 13,
+   "tiles.maps.eox.at": 679,
+   "tiles.mapterhorn.com": 1176
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "26-kurnool-11-may",
+  "ready": true,
+  "readyMs": 5542,
+  "megabytes": 7.1,
+  "kilobytes": {
+   "localhost:4173": 5244,
+   "gibs.earthdata.nasa.gov": 13,
+   "tiles.maps.eox.at": 663,
+   "tiles.mapterhorn.com": 1177
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ }
+]
