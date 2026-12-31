@@ -771,12 +771,6 @@
    "publisher": "VSR & NVR College, Tenali",
    "url": "https://vsrnvr.ac.in/vnvr/building.php",
    "opened": "2026-12-31"
-  },
-  {
-   "title": "Showing his mettle in scrap metal",
-   "publisher": "Deccan Herald",
-   "url": "https://www.deccanherald.com/features/showing-his-mettle-scrap-metal-2174570",
-   "opened": "2026-12-31"
   }
  ],
  "mistakes": [
@@ -819,6 +813,22 @@
     16.23968
    ],
    "what": "One label with two names joined by a semicolon: 'TTD Function Hall;Rythu Bazaar'."
+  },
+  {
+   "for": "near",
+   "at": [
+    80.65,
+    16.2293
+   ],
+   "what": "Tenali-Repalle railway (single line, in use): at zoom 16 only a grass strip shows between the Vaikuntapuram temple and Chinaravuru Park; no rails seen in the picture. At zoom 14 the line is drawn."
+  },
+  {
+   "for": "far",
+   "at": [
+    80.6521,
+    16.2349
+   ],
+   "what": "Quarter names Kothapet and Ramalingeswarapet do not appear in the pictures at zoom 16 to 16.7."
   }
  ]
 }

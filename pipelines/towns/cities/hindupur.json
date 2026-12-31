@@ -165,6 +165,17 @@
    "page": "src:osm"
   },
   {
+   "id": "o:w1151949342",
+   "en": "Industrial area by the station",
+   "te": "స్టేషన్ దగ్గరి పారిశ్రామిక ప్రాంతం",
+   "k": "work",
+   "at": [
+    77.49829,
+    13.81446
+   ],
+   "page": "src:osm"
+  },
+  {
    "id": "o:w1024337926",
    "en": "Super Spinning Mills, Kotnur",
    "te": "సూపర్ స్పిన్నింగ్ మిల్స్, కొట్నూరు",
@@ -339,8 +350,8 @@
     "te": "పాత బస్టాండ్"
    },
    "text": {
-    "en": "Find the open yard between the houses: the old bus stand, also called Parigi bus stand. The Penukonda road starts beside it; the Government Hospital is just north.",
-    "te": "ఇళ్ల మధ్య ఖాళీ స్థలం కనిపెట్టండి: అదే పాత బస్టాండ్, పరిగి బస్టాండ్ అని కూడా అంటారు. పెనుకొండ రోడ్డు దీని పక్కనే మొదలవుతుంది. ఉత్తరాన ప్రభుత్వ ఆసుపత్రి ఉంది."
+    "en": "Find the wide roof between three streets. Beside it is the old bus stand, also called Parigi bus stand. The Government Hospital is just north.",
+    "te": "మూడు వీధుల మధ్య వెడల్పాటి పైకప్పు కనిపెట్టండి. దాని పక్కనే పాత బస్టాండ్, పరిగి బస్టాండ్ అని కూడా అంటారు. కాస్త ఉత్తరాన ప్రభుత్వ ఆసుపత్రి ఉంది."
    },
    "at": [
     77.49244,
@@ -381,8 +392,8 @@
     "te": "రెండు రైల్వేలు కలిసిన చోటు"
    },
    "text": {
-    "en": "Follow the tracks to the station. The metre gauge line from Guntakal once met the Mysore State Railway in Hindupur.",
-    "te": "పట్టాల వెంట స్టేషన్ వరకు చూడండి. గుంతకల్లు నుంచి వచ్చిన మీటర్ గేజ్ లైను ఒకప్పుడు హిందూపురంలోనే మైసూరు స్టేట్ రైల్వేతో కలిసేది."
+    "en": "Follow the tracks to the station. The metre gauge line from Guntakal once met the Mysore State Railway in Hindupur. South of the station lie the long halls of an industrial area.",
+    "te": "పట్టాల వెంట స్టేషన్ వరకు చూడండి. గుంతకల్లు నుంచి వచ్చిన మీటర్ గేజ్ లైను ఒకప్పుడు హిందూపురంలోనే మైసూరు స్టేట్ రైల్వేతో కలిసేది. స్టేషన్‌కు దక్షిణాన పారిశ్రామిక ప్రాంతం పొడవైన షెడ్లు ఉన్నాయి."
    },
    "at": [
     77.49994,
@@ -392,7 +403,8 @@
    "pitch": 56,
    "bearing": 10,
    "pages": [
-    4
+    4,
+    "src:osm"
    ],
    "spot": "o:n1435161926"
   },

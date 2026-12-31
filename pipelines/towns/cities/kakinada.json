@@ -319,13 +319,13 @@
    ]
   },
   {
-   "id": "o:w1551962916",
+   "id": "l:vakalapudi-lighthouse",
    "en": "Vakalapudi Lighthouse",
    "te": "వాకలపూడి లైట్‌హౌస్",
    "k": "sight",
    "at": [
-    82.28269,
-    17.0145
+    82.282703,
+    17.014514
    ],
    "about": {
     "en": "The tower is 45 m high and was put into service on 8 November 2004.",
@@ -639,8 +639,8 @@
     "te": "భానుగుడి జంక్షన్"
    },
    "text": {
-    "en": "Main Road crosses the railway on a flyover and comes down just south of this junction. Cinemas and food stalls stand close by.",
-    "te": "మెయిన్ రోడ్ రైలు పట్టాలను ఫ్లైఓవర్ మీద దాటి ఈ జంక్షన్‌కు కొంచెం దక్షిణాన దిగుతుంది. సినిమా హాళ్లు, తినుబండారాల దుకాణాలు దగ్గర్లోనే ఉన్నాయి."
+    "en": "Main Road crosses the railway on a flyover and comes down just south of this junction. Two cinemas, Anand and Geet, stand close by.",
+    "te": "మెయిన్ రోడ్ రైలు పట్టాలను ఫ్లైఓవర్ మీద దాటి ఈ జంక్షన్‌కు కొంచెం దక్షిణాన దిగుతుంది. ఆనంద్, గీత్ సినిమా హాళ్లు దగ్గర్లోనే ఉన్నాయి."
    },
    "at": [
     82.2366,
@@ -683,17 +683,17 @@
     "te": "లైట్‌హౌస్, బీచ్"
    },
    "text": {
-    "en": "The red and white lighthouse at Vakalapudi is 45 m high and has worked since 2004. Out at sea lies Hope Island, a sand spit 16 km long.",
-    "te": "ఎరుపు, తెలుపు చారల వాకలపూడి లైట్‌హౌస్ ఎత్తు 45 మీటర్లు; 2004 నుంచి పనిచేస్తోంది. సముద్రంలో 16 కి.మీ. పొడవైన ఇసుక దిబ్బ హోప్ ఐలాండ్ ఉంది."
+    "en": "The red and white lighthouse at Vakalapudi is 45 m high and has worked since 2004. Far out to the south-east lies Hope Island, a sand spit 16 km long.",
+    "te": "ఎరుపు, తెలుపు చారల వాకలపూడి లైట్‌హౌస్ ఎత్తు 45 మీటర్లు; 2004 నుంచి పనిచేస్తోంది. దూరంగా ఆగ్నేయాన సముద్రంలో 16 కి.మీ. ఇసుక దిబ్బ హోప్ ఐలాండ్ ఉంది."
    },
    "at": [
-    82.286,
-    17.0155
+    82.2836,
+    17.0143
    ],
-   "zoom": 15,
-   "pitch": 55,
-   "bearing": 60,
-   "spot": "o:w1551962916",
+   "zoom": 15.4,
+   "pitch": 60,
+   "bearing": 100,
+   "spot": "l:vakalapudi-lighthouse",
    "pages": [
     3,
     7

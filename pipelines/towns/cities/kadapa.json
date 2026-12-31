@@ -614,8 +614,8 @@
     "te": "బ్రౌన్ బంగ్లా"
    },
    "text": {
-    "en": "C. P. Brown learned Telugu in Kadapa and had old poems copied and collected. The library that bears his name stands where his bungalow was.",
-    "te": "సీపీ బ్రౌన్ కడపలో తెలుగు నేర్చుకుని, పాత కావ్యాలకు ప్రతులు రాయించి సేకరించారు. ఆయన బంగ్లా ఉన్న చోటే ఆయన పేరుతో గ్రంథాలయం ఉంది."
+    "en": "C. P. Brown became fluent in Telugu in Kadapa and had old poems copied and collected. The library that bears his name stands where his bungalow was.",
+    "te": "సీపీ బ్రౌన్ కడపలో తెలుగులో పట్టు సాధించి, పాత కావ్యాలకు ప్రతులు రాయించి సేకరించారు. ఆయన బంగ్లా ఉన్న చోటే ఆయన పేరుతో గ్రంథాలయం ఉంది."
    },
    "at": [
     78.81992,
@@ -639,10 +639,10 @@
     "te": "ఊరికి వాయువ్యంగా 1953లో కట్టిన విమానాశ్రయం ఉంది. పాత టెర్మినల్‌కు తూర్పున, దాని పక్కనే కొత్త టెర్మినల్ కడుతున్నారు."
    },
    "at": [
-    78.7683,
-    14.5162
+    78.7686,
+    14.5174
    ],
-   "zoom": 15.4,
+   "zoom": 16,
    "pitch": 52,
    "bearing": 0,
    "pages": [
@@ -854,7 +854,7 @@
     78.76923,
     14.51411
    ],
-   "what": "The sign of the new terminal stands on open ground beside the runway. In the picture the large bright building site and apron lie roughly 400 m north-west (estimated from a tilted view); please check the position, which is marked exact."
+   "what": "The sign of the new terminal (p:kadapa-airport-terminal, marked exact) stands on open ground about 100 m from the runway. The existing terminal is at 78.76805, 14.51833 on the open map (o:w824636557) and the new one is described as directly east of it: so the sign belongs about 430 m farther north, near 78.769, 14.518; the exact spot is not proven, mark it approximate."
   },
   {
    "for": "near",
@@ -863,6 +863,14 @@
     14.4557
    ],
    "what": "Bugga Vanka: north of the railway it is drawn bank to bank as water, south of the railway bridge it is suddenly a narrow strip; the step looks cut off."
+  },
+  {
+   "for": "tiles",
+   "at": [
+    78.7638,
+    14.5156
+   ],
+   "what": "The sign Kadapa Airport (o:w824636558) stands at the west end, about 550 m from the terminal; right: the terminal at 78.76805, 14.51833 (o:w824636557). The check of the towns allows at most 250 m, so it was not moved here."
   }
  ]
 }

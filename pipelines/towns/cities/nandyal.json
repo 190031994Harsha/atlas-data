@@ -133,8 +133,8 @@
    "te": "పెద్ద చెరువు",
    "k": "water",
    "at": [
-    78.50811,
-    15.4879
+    78.5061,
+    15.488
    ]
   },
   {
@@ -183,8 +183,8 @@
    "te": "కుందూ నది",
    "k": "water",
    "at": [
-    78.46754,
-    15.49615
+    78.4615,
+    15.482
    ]
   },
   {
@@ -613,10 +613,10 @@
     "te": "సంజీవ నగర్ గేట్ నుంచి శ్రీనివాస సెంటర్ దాకా ఈ రోడ్డు పొడవునా దుకాణాలే. రద్దీ వేళల్లో ఆగిన వాహనాలు, బండ్లతో దారి ఇరుకవుతుంది."
    },
    "at": [
-    78.4835,
-    15.486
+    78.4822,
+    15.4864
    ],
-   "zoom": 16.0,
+   "zoom": 15.7,
    "pitch": 55,
    "bearing": 100,
    "pages": [
@@ -809,6 +809,14 @@
   }
  ],
  "mistakes": [
+  {
+   "for": "near",
+   "at": [
+    78.4687,
+    15.4814
+   ],
+   "what": "The sign of Prathama Nandi (Overture point) stands in the Paleru stream at zoom 16.4; the temple itself must be on the bank. Right position not proven."
+  },
   {
    "for": "near",
    "at": [
