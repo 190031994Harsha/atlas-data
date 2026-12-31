@@ -1,0 +1,25 @@
+[
+ {
+  "n": 0,
+  "url": "https://en.wikipedia.org/wiki/List_of_State_Protected_Monuments_in_Andhra_Pradesh",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 613517,
+  "text": 102744
+ },
+ {
+  "n": 1,
+  "url": "https://en.wikipedia.org/w/index.php?title=List_of_State_Protected_Monuments_in_Andhra_Pradesh&action=raw",
+  "error": "robots.txt says no"
+ },
+ {
+  "n": 2,
+  "url": "https://commons.wikimedia.org/w/index.php?title=Special:Search&search=%22S-AP-125%22",
+  "error": "robots.txt says no"
+ },
+ {
+  "n": 3,
+  "url": "https://en.wikipedia.org/w/index.php?title=Vinukonda&action=raw",
+  "error": "robots.txt says no"
+ }
+]
