@@ -1,0 +1,125 @@
+[
+ {
+  "name": "buchireddypalem-rama",
+  "ready": true,
+  "readyMs": 10366,
+  "megabytes": 7.02,
+  "kilobytes": {
+   "SITE": 6877,
+   "tiles.mapterhorn.com": 86,
+   "tiles.maps.eox.at": 6,
+   "gibs.earthdata.nasa.gov": 15,
+   "thumb.wikimedia.org": 32
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "jonnawada-kamakshi",
+  "ready": true,
+  "readyMs": 10507,
+  "megabytes": 6.91,
+  "kilobytes": {
+   "SITE": 6791,
+   "tiles.mapterhorn.com": 97,
+   "tiles.maps.eox.at": 8,
+   "gibs.earthdata.nasa.gov": 15
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "surutupalle-temple",
+  "ready": true,
+  "readyMs": 16266,
+  "megabytes": 6.96,
+  "kilobytes": {
+   "SITE": 6788,
+   "gibs.earthdata.nasa.gov": 14,
+   "tiles.maps.eox.at": 18,
+   "tiles.mapterhorn.com": 136
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "appalayagunta-temple",
+  "ready": true,
+  "readyMs": 10723,
+  "megabytes": 7.02,
+  "kilobytes": {
+   "SITE": 6773,
+   "tiles.mapterhorn.com": 168,
+   "gibs.earthdata.nasa.gov": 14,
+   "tiles.maps.eox.at": 26,
+   "thumb.wikimedia.org": 39
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "nagalapuram-temple",
+  "ready": true,
+  "readyMs": 8899,
+  "megabytes": 7.17,
+  "kilobytes": {
+   "SITE": 6846,
+   "gibs.earthdata.nasa.gov": 14,
+   "tiles.maps.eox.at": 28,
+   "tiles.mapterhorn.com": 260,
+   "thumb.wikimedia.org": 19
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "srikakulam-umarudra",
+  "ready": true,
+  "readyMs": 11833,
+  "megabytes": 8.34,
+  "kilobytes": {
+   "SITE": 8212,
+   "tiles.mapterhorn.com": 99,
+   "gibs.earthdata.nasa.gov": 14,
+   "tiles.maps.eox.at": 19
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "krishnapatnam-lighthouse",
+  "ready": true,
+  "readyMs": 6057,
+  "megabytes": 6.88,
+  "kilobytes": {
+   "SITE": 6763,
+   "tiles.mapterhorn.com": 91,
+   "gibs.earthdata.nasa.gov": 15,
+   "tiles.maps.eox.at": 14
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "peddapuram-fort-house",
+  "ready": true,
+  "readyMs": 6067,
+  "megabytes": 7.09,
+  "kilobytes": {
+   "SITE": 6960,
+   "tiles.mapterhorn.com": 112,
+   "gibs.earthdata.nasa.gov": 14,
+   "tiles.maps.eox.at": 7
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ }
+]
