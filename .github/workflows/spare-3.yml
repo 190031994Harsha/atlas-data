@@ -55,5 +55,5 @@ jobs:
             grep -q ' 0 features dropped' pass2.txt
           done
           python3 tools/check_tiles.py new --full --out report > check.txt 2>&1 || { echo "check failed, nothing replaced"; exit 1; }
-          for r in tiles tiles-next; do gh release upload $r new/places.pmtiles new/units.pmtiles --repo "$GITHUB_REPOSITORY" --clobber; done
-          gh release upload tiles new/civic.pmtiles --repo "$GITHUB_REPOSITORY" --clobber        # rebuild.yml does not build it, so it is not in `tiles-next`
+          # only into `tiles`: `tiles-next` holds files that were built with the same rules and have newer names
+          gh release upload tiles new/places.pmtiles new/units.pmtiles new/civic.pmtiles --repo "$GITHUB_REPOSITORY" --clobber
