@@ -1,17 +1,16 @@
-# Landmarks: surveys free pictures and gathers references for hand-made models (looked at only, never published with the app).
+# Landmarks: lists free pictures and gathers references for hand-made models (looked at only, never published with the app).
 name: spare-2
-on: { workflow_dispatch: { inputs: { what: { description: "survey or refs", default: "refs" }, list: { description: "file in pipelines/landmarks", default: "round3.json" }, only: { description: "ids with | between, empty = all", default: "" }, name: { description: "hand-over branch try/<name>", default: "landmarks2-refs" } } } }
+on: { workflow_dispatch: { inputs: { what: { description: "tree or refs", default: "refs" }, list: { description: "file in pipelines/landmarks", default: "round3.json" }, only: { description: "ids with | between, empty = all", default: "" }, name: { description: "hand-over branch try/<name>", default: "landmarks2-refs" } } } }
 permissions: { contents: write }
 jobs:
   refs:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 90
     env: { GH_TOKEN: "${{ github.token }}", ONLY: "${{ inputs.only }}", NAME: "${{ inputs.name }}", LIST: "${{ inputs.list }}", WHAT: "${{ inputs.what }}" }
     steps:
       - uses: actions/checkout@v7
       - run: pip install -q pyyaml
       - run: |
           case "$NAME" in landmarks2-*) ;; *) exit 1;; esac
-          if [ "$WHAT" = survey ]; then python3 -m pipelines.landmarks.survey "pipelines/landmarks/$LIST" out-l
-          elif [ "$WHAT" = tree ]; then python3 -m pipelines.landmarks.tree "pipelines/landmarks/$LIST" out-l
+          if [ "$WHAT" = tree ]; then python3 -m pipelines.landmarks.tree "pipelines/landmarks/$LIST" out-l
           else python3 -m pipelines.landmarks.refs "pipelines/landmarks/$LIST" out-l; fi
