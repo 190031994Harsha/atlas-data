@@ -1,6 +1,6 @@
 # Colours of the season: usual greenness of every month, from NASA's vegetation pictures (pipelines/far/season.py).
 name: spare-2
-on: { workflow_dispatch: { inputs: { step: { description: "fetch (NASA -> branch try/season-ndvi) or build (that branch -> release)", default: "build" } } } }
+on: { workflow_dispatch: { inputs: { step: { description: "fetch (greenness of twelve months -> branch try/season-ndvi) or others (free pictures, to measure -> try/season-others)", default: "fetch" } } } }
 permissions: { contents: write }
 jobs:
   season:
@@ -17,3 +17,10 @@ jobs:
           git config user.name "Bharat Atlas" && git config user.email "builder@bharatatlas.invalid"
           git checkout -q --orphan ndvi && git rm -r -q --cached . && git add -f ndvi
           git commit -q -m "Usual greenness of the twelve months" && git push -q -f origin HEAD:refs/heads/try/season-ndvi
+      - if: inputs.step == 'others'
+        run: |
+          set -euo pipefail
+          python3 -m pipelines.far.season others others
+          git config user.name "Bharat Atlas" && git config user.email "builder@bharatatlas.invalid"
+          git checkout -q --orphan others && git rm -r -q --cached . && git add -f others
+          git commit -q -m "Colours of the free pictures, for measuring" && git push -q -f origin HEAD:refs/heads/try/season-others
