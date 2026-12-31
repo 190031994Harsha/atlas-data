@@ -1,0 +1,92 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.luthergarten.de/en/trees/saint-marks-lutheran-church-in-chirala-andhra-pradesh-india.html",
+  "status": 200,
+  "type": "text/html",
+  "bytes": 16517,
+  "text": 2236
+ },
+ {
+  "n": 1,
+  "url": "https://www.incredibleindia.gov.in/en/andhra-pradesh/guntur/kotappakonda",
+  "status": 200,
+  "type": "text/html;charset=utf-8",
+  "bytes": 457534,
+  "text": 20175
+ },
+ {
+  "n": 2,
+  "url": "https://ecoheritage.cpreec.org/kotappakonda/",
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "n": 3,
+  "url": "https://www.thehansindia.com/posts/index/Travel/2014-12-21/Kotappakonda-Guntur/122180",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 920776,
+  "text": 9589
+ },
+ {
+  "n": 4,
+  "url": "https://templesinindiainfo.com/?p=16561",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 79794,
+  "text": 6640
+ },
+ {
+  "n": 5,
+  "url": "https://indiantempleslist.blogspot.com/2016/03/ponnur-veera-anjaneya-swamy-temple-in-guntur-district.html",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 168063,
+  "text": 7584
+ },
+ {
+  "n": 6,
+  "url": "https://en.wikipedia.org/wiki/Chezarla",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 51939,
+  "text": 2258
+ },
+ {
+  "n": 7,
+  "url": "https://en.wikipedia.org/wiki/Kapoteswara_Temple,_Chezarla",
+  "error": "http 404"
+ },
+ {
+  "n": 8,
+  "url": "https://en.wikipedia.org/wiki/Motupalli",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 82479,
+  "text": 4749
+ },
+ {
+  "n": 9,
+  "url": "https://en.wikipedia.org/wiki/Chebrolu",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 52118,
+  "text": 2470
+ },
+ {
+  "n": 10,
+  "url": "https://en.wikipedia.org/wiki/Nagarjunakonda",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 282373,
+  "text": 29097
+ },
+ {
+  "n": 11,
+  "url": "https://en.wikipedia.org/wiki/Narasaraopet",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 208049,
+  "text": 18617
+ }
+]
