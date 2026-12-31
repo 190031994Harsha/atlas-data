@@ -41,7 +41,7 @@ def begin(outline: str | None) -> None:
         shapely.prepare(INDIA)
 
 
-TEXT = re.compile(rb'"((?:[^"\\\x00-\x1f]|\\.){3,200})"')
+TEXT = re.compile(rb'(?="((?:[^"\\\x00-\x1f]|\\.){3,200})")')      # from every quotation mark on: a single one among numbers must not shift the pairs
 
 
 def texts(raw: bytes) -> set[str]:
