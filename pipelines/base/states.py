@@ -20,7 +20,7 @@ NAMES = {  # LGD code: English, Telugu, union territory
     10: ("Bihar", "బీహార్", 0), 11: ("Sikkim", "సిక్కిం", 0), 12: ("Arunachal Pradesh", "అరుణాచల్ ప్రదేశ్", 0), 13: ("Nagaland", "నాగాలాండ్", 0), 14: ("Manipur", "మణిపూర్", 0),
     15: ("Mizoram", "మిజోరం", 0), 16: ("Tripura", "త్రిపుర", 0), 17: ("Meghalaya", "మేఘాలయ", 0), 18: ("Assam", "అస్సాం", 0), 19: ("West Bengal", "పశ్చిమ బెంగాల్", 0),
     20: ("Jharkhand", "జార్ఖండ్", 0), 21: ("Odisha", "ఒడిశా", 0), 22: ("Chhattisgarh", "ఛత్తీస్‌గఢ్", 0), 23: ("Madhya Pradesh", "మధ్య ప్రదేశ్", 0), 24: ("Gujarat", "గుజరాత్", 0),
-    27: ("Maharashtra", "మహారాష్ట్ర", 0), 28: ("Andhra Pradesh", "ఆంధ్ర ప్రదేశ్", 0), 29: ("Karnataka", "కర్ణాటక", 0), 30: ("Goa", "గోవా", 0), 31: ("Lakshadweep", "లక్షద్వీప్", 1),
+    27: ("Maharashtra", "మహారాష్ట్ర", 0), 28: ("Andhra Pradesh", "ఆంధ్రప్రదేశ్", 0), 29: ("Karnataka", "కర్ణాటక", 0), 30: ("Goa", "గోవా", 0), 31: ("Lakshadweep", "లక్షద్వీప్", 1),
     32: ("Kerala", "కేరళ", 0), 33: ("Tamil Nadu", "తమిళనాడు", 0), 34: ("Puducherry", "పుదుచ్చేరి", 1), 35: ("Andaman and Nicobar Islands", "అండమాన్ నికోబార్ దీవులు", 1),
     36: ("Telangana", "తెలంగాణ", 0), 37: ("Ladakh", "లడఖ్", 1), 38: ("Dadra and Nagar Haveli and Daman and Diu", "దాద్రా నగర్ హవేలీ, డామన్ డయ్యూ", 1),
 }

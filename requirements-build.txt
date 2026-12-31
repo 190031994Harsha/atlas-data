@@ -1,0 +1,13 @@
+# Only for building data, not for tools or tests:  pip install -r requirements.txt -r requirements-build.txt
+openpyxl
+rapidfuzz
+affine
+deflate
+pyshp
+zopfli
+# heavy
+geopandas
+pandas
+pymupdf
+rapidocr-onnxruntime
+opencv-python-headless

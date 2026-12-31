@@ -10,7 +10,7 @@ from pipelines.base.fold import fold
 from pipelines.common.no_label import CONTACT, NoLabel
 
 ROOT = Path(__file__).resolve().parents[2] / "out"
-ALSO = {"Visakhapatnam": "Vizag|Waltair|Vizagapatam", "Vijayawada": "Bezawada|బెజవాడ", "Rajamahendravaram": "Rajahmundry|Rajamundry|రాజమండ్రి", "YSR Kadapa": "Kadapa|Cuddapah", "Kadapa": "Cuddapah",
+ALSO = {"Visakhapatnam": "Vizag|Waltair|Vizagapatam", "Vijayawada": "Bezawada|బెజవాడ", "Rajamahendravaram": "Rajahmundry|Rajamundry|రాజమండ్రి", "YSR Kadapa": "Kadapa|Cuddapah|వైయస్ఆర్ కడప|వైఎస్ఆర్ కడప", "Kadapa": "Cuddapah",
         "Machilipatnam": "Masulipatnam|Bandar|బందరు", "Kakinada": "Cocanada", "Eluru": "Ellore", "Srikakulam": "Chicacole", "Ananthapuramu": "Anantapur", "Bheemunipatnam": "Bhimili|Bimlipatam|భీమిలి",
         "Sri Potti Sriramulu Nellore": "Nellore|SPSR Nellore", "NTR": "NTR Vijayawada", "Dr. B.R. Ambedkar Konaseema": "Konaseema|కోనసీమ", "Alluri Sitharama Raju": "ASR|Alluri Sitarama Raju", "Guntur": "Guntoor"}
 WEAK = {"of", "the", "and", "sri", "dr", "br", "st", "no", "in", "at", "near", "new", "old", "road"}

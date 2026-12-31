@@ -1,0 +1,2430 @@
+{
+ "sources": [
+  {
+   "id": "src:in-wp-sardar-sarovar",
+   "title": "Wikipedia: Sardar Sarovar Dam",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Sardar_Sarovar_Dam",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only; no text copied",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-wp-kaleshwaram",
+   "title": "Wikipedia: Kaleshwaram Lift Irrigation Project",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Kaleshwaram_Lift_Irrigation_Project",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only; no text copied",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-wp-subansiri",
+   "title": "Wikipedia: Subansiri Lower Dam",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Subansiri_Lower_Dam",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only; no text copied",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-wp-dibang",
+   "title": "Wikipedia: Dibang Dam",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Dibang_Dam",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only; no text copied",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-wp-tehri",
+   "title": "Wikipedia: Tehri Dam",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Tehri_Dam",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only; no text copied",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-wp-pakal-dul",
+   "title": "Wikipedia: Pakal Dul Dam",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Pakal_Dul_Dam",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only; no text copied",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-wp-rewa",
+   "title": "Wikipedia: Rewa Ultra Mega Solar",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Rewa_Ultra_Mega_Solar",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only; no text copied",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-wp-omkareshwar",
+   "title": "Wikipedia: Omkareshwar Floating Solar Power Park",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Omkareshwar_Floating_Solar_Power_Park",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only; no text copied",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-wp-gosikhurd",
+   "title": "Wikipedia: Gosi Khurd Irrigation Project",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Gosi_Khurd_Irrigation_Project",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only; no text copied",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-wp-medigadda",
+   "title": "Wikipedia: Medigadda Barrage",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Medigadda_Barrage",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only; no text copied",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-wp-palamuru",
+   "title": "Wikipedia: Palamuru-Rangareddy Lift Irrigation Scheme",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Palamuru-Rangareddy_Lift_Irrigation_Scheme",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only; no text copied",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-wp-ramjal-setu",
+   "title": "Wikipedia: Ramjal Setu Link Project",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Eastern_Rajasthan_Canal_Project",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only; no text copied",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-pib-ken-betwa-faq",
+   "title": "Ken-Betwa Link Project: questions and answers, 21 August 2026",
+   "publisher": "Press Information Bureau",
+   "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc2026821966401.pdf",
+   "licence": "government press release",
+   "terms_note": "Facts only; no text copied",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-ani-ken-betwa",
+   "title": "Ken-Betwa River Linking Project: expenditure hits over 12000 crore mark, 21 December 2026",
+   "publisher": "ANI, on Asianet Newsable",
+   "url": "https://newsable.asianetnews.com/india/ken-betwa-river-linking-project-expenditure-hits-over-12000-crore-mark-articleshow-gg49i01",
+   "licence": "copyright of the publisher",
+   "terms_note": "Facts only; no text copied",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-cavalier-ken-betwa",
+   "title": "Ken-Betwa Link: spending and completion year, 21 December 2026",
+   "publisher": "The Cavalier",
+   "url": "https://www.cavalier.in/cds-ota-current-affairs/2026-12-21/ken-betwa-link-project-progress-2026",
+   "licence": "copyright of the publisher",
+   "terms_note": "Facts only; no text copied",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-newsgram-sardar-sarovar",
+   "title": "Sardar Sarovar Dam: drinking water, irrigation and power, 21 March 2026",
+   "publisher": "NewsGram",
+   "url": "https://www.newsgram.com/india/2026/03/21/sardar-sarovar-dam-supplies-water-to-3-crore-people-irrigates-2038-lakh-hectares-in-gujarat-rajasthan",
+   "licence": "copyright of the publisher",
+   "terms_note": "Facts only; no text copied",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-tt-kaleshwaram-schedule",
+   "title": "Kaleshwaram barrages: schedule of the rehabilitation, September 2026",
+   "publisher": "Telangana Today",
+   "url": "https://telanganatoday.com/klis-barrage-rehabilitation-to-begin-in-november-and-will-completed-before-2027-monsoon-says-uttam",
+   "licence": "copyright of the publisher",
+   "terms_note": "Facts only; no text copied",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-pib-subansiri",
+   "title": "Commercial operation of the first unit of the Subansiri Lower project, December 2025",
+   "publisher": "Press Information Bureau",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2207797",
+   "licence": "government press release",
+   "terms_note": "Facts only; no text copied",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-indianpsu-subansiri",
+   "title": "Commercial operation of the fifth unit at Subansiri Lower, October 2026",
+   "publisher": "Indian PSU",
+   "url": "https://indianpsu.com/nhpc-subansiri-lower-project-unit-5-commercial-operation/",
+   "licence": "copyright of the publisher",
+   "terms_note": "Facts only; no text copied",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-ii-dibang",
+   "title": "Dibang multipurpose project: foundation stone, March 2024",
+   "publisher": "Indian Infrastructure",
+   "url": "https://indianinfrastructure.com/2024/03/20/prime-minister-inaugurates-2880-mw-dibang-multipurpose-hydroelectric-project-of-arunachal-pradesh-2/",
+   "licence": "copyright of the publisher",
+   "terms_note": "Facts only; no text copied",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-psuconnect-dibang",
+   "title": "Dibang project: visit of 13 October 2026",
+   "publisher": "PSU Connect",
+   "url": "https://www.psuconnect.in/psu-news/nhpc-dibang-project-witnesses-major-progress-during-high-level-visit",
+   "licence": "copyright of the publisher",
+   "terms_note": "Facts only; no text copied",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-renewablewatch-tehri",
+   "title": "Fourth unit of the Tehri pumped storage plant, 13 April 2026",
+   "publisher": "Renewable Watch",
+   "url": "https://renewablewatch.in/2026/04/13/thdc-commissions-fourth-250-mw-unit-of-1-gw-tehri-psp/",
+   "licence": "copyright of the publisher",
+   "terms_note": "Facts only; no text copied",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-oneindia-tehri",
+   "title": "Cabinet approves the Tehri pumped storage plant, 6 July 2006",
+   "publisher": "UNI, on Oneindia",
+   "url": "https://www.oneindia.com/2006/07/06/cabinet-okays-tehri-pumped-storage-plant-at-rs-165760-crores-1152185216.html",
+   "licence": "copyright of the publisher",
+   "terms_note": "Facts only; no text copied",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-energetica-pakal-dul",
+   "title": "Investment approval for the Pakal Dul project, 17 September 2014",
+   "publisher": "Energetica India",
+   "url": "https://www.energetica-india.net/news/investment-approval-for-construction-of-pakal-dul-hydroelectric-project",
+   "licence": "copyright of the publisher",
+   "terms_note": "Facts only; no text copied",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-gktoday-pakal-dul",
+   "title": "Pakal Dul and Kiru: new schedule for 2027, 26 December 2026",
+   "publisher": "GKToday",
+   "url": "https://www.gktoday.in/pakal-dul-and-kiru-hydropower-projects-rescheduled-for-2027/",
+   "licence": "copyright of the publisher",
+   "terms_note": "Facts only; no text copied",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-psuconnect-pakal-dul",
+   "title": "Pakal Dul: rotor of the fourth unit in place, 1 August 2026",
+   "publisher": "PSU Connect",
+   "url": "https://www.psuconnect.in/psu-news/nhpc-pakal-dul-hydro-project-achieves-major-milestone-as-unit-4-rotor-installation-completes",
+   "licence": "copyright of the publisher",
+   "terms_note": "Facts only; no text copied",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-pmo-jaipur-2024",
+   "title": "Projects opened and begun in Jaipur, 17 December 2024",
+   "publisher": "Prime Minister's Office",
+   "url": "https://www.pmindia.gov.in/en/news_updates/pm-participates-in-ek-varsh-parinaam-utkarsh-completion-of-one-year-of-state-government-programme-in-jaipur-rajasthan/",
+   "licence": "government press release",
+   "terms_note": "Facts only; no text copied",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-mercom-bhadla",
+   "title": "2,245 MW of solar projects at Bhadla, March 2020",
+   "publisher": "Mercom India",
+   "url": "https://www.mercomindia.com/world-largest-solar-park-bhadla",
+   "licence": "copyright of the publisher",
+   "terms_note": "Facts only; no text copied",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-pv-bhadla",
+   "title": "620 MW commissioned at the Bhadla solar park, 8 October 2018",
+   "publisher": "pv magazine",
+   "url": "https://www.pv-magazine.com/2018/10/08/620-mw-commissioned-at-indias-bhadla-solar-park/",
+   "licence": "copyright of the publisher",
+   "terms_note": "Facts only; no text copied",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-pib-omkareshwar",
+   "title": "Visit to the Omkareshwar floating solar park, January 2025",
+   "publisher": "Press Information Bureau",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2090177",
+   "licence": "government press release",
+   "terms_note": "Facts only; no text copied",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-pib-rewa",
+   "title": "The 750 MW Rewa solar project, July 2020",
+   "publisher": "Press Information Bureau",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1637549",
+   "licence": "government press release",
+   "terms_note": "Facts only; no text copied",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-pib-patratu",
+   "title": "Foundation stone of the Patratu super thermal power project, 25 May 2018",
+   "publisher": "Press Information Bureau",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1533525",
+   "licence": "government press release",
+   "terms_note": "Facts only; no text copied",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-powerline-patratu",
+   "title": "Commercial operation of the second unit at Patratu, 30 June 2026",
+   "publisher": "Powerline",
+   "url": "https://powerline.net.in/2026/06/30/ntpc-declares-commercial-operation-of-unit-2-of-pvunls-patratu-stpp-phase-i/",
+   "licence": "copyright of the publisher",
+   "terms_note": "Facts only; no text copied",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-psuconnect-patratu",
+   "title": "Patratu reaches 1,600 MW, May 2026",
+   "publisher": "PSU Connect",
+   "url": "https://www.psuconnect.in/psu-news/pvunl-reaches-1600-mw-capacity-ntpc-group-surpasses-90-gw-milestone/59711",
+   "licence": "copyright of the publisher",
+   "terms_note": "Facts only; no text copied",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-cw-gosikhurd",
+   "title": "Gosikhurd project: fourth administrative approval by the state",
+   "publisher": "Construction World",
+   "url": "https://www.constructionworld.in/urban-infrastructure/wastewater-and-sewage-treatment/gosikhurd-project-cost-rises-to-rs-259.73-billion-after-new-approval/72674",
+   "licence": "copyright of the publisher",
+   "terms_note": "Facts only; no text copied",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-hitavada-gosikhurd",
+   "title": "Last lift irrigation scheme on Gosikhurd, 17 August 2026",
+   "publisher": "The Hitavada",
+   "url": "https://www.thehitavada.com//Encyc/2026/8/17/last-lis-on-gosikhurd-to-pump-extra-water-in-ghodazari-dam.html",
+   "licence": "copyright of the publisher",
+   "terms_note": "Facts only; no text copied",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-pioneer-numaligarh",
+   "title": "Cabinet approves the expansion of the Numaligarh refinery, January 2019",
+   "publisher": "PTI, on The Pioneer",
+   "url": "https://www.dailypioneer.com/2019/business/cabinet-approves-rs-22-594-cr-expansion-of-numaligarh-refinery.html",
+   "licence": "copyright of the publisher",
+   "terms_note": "Facts only; no text copied",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-outlook-numaligarh",
+   "title": "Numaligarh refinery: staged completion, India Energy Week 2026",
+   "publisher": "Outlook Business",
+   "url": "https://www.outlookbusiness.com/news/numaligarh-refinery-capacity-expansion-to-be-completed-by-year-end-chairman",
+   "licence": "copyright of the publisher",
+   "terms_note": "Facts only; no text copied",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-southfirst-palamuru",
+   "title": "Palamuru-Rangareddy: new completion date December 2027, 2 May 2025",
+   "publisher": "The South First",
+   "url": "https://thesouthfirst.com/news/palamuru-rangareddy-lift-irrigation-scheme-in-telangana-gets-new-deadline-december-2027",
+   "licence": "copyright of the publisher",
+   "terms_note": "Facts only; no text copied",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-tt-palamuru",
+   "title": "Palamuru-Rangareddy: announced dates and state of the approvals, 26 July 2026",
+   "publisher": "Telangana Today",
+   "url": "https://telanganatoday.com/ground-reality-contradicts-telangana-governments-prlis-completion-claims",
+   "licence": "copyright of the publisher",
+   "terms_note": "Facts only; no text copied",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-cag-kaleshwaram",
+   "title": "Performance audit of the Kaleshwaram project, executive summary (report of 2024)",
+   "publisher": "Comptroller and Auditor General of India",
+   "url": "https://cag.gov.in/uploads/download_audit_report/2024/03_Executive-Summary-065cdab561be1e6.64616893.pdf",
+   "licence": "government report",
+   "terms_note": "Single figures and facts with a link",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-hans-rewa",
+   "title": "750 MW solar project at Rewa dedicated to the nation, 10 July 2020",
+   "publisher": "The Hans India",
+   "url": "https://www.thehansindia.com/news/national/prime-minister-narendra-modi-inaugurates-750-mw-solar-power-project-in-madhya-pradeshs-rewa-632837",
+   "licence": "press report, all rights reserved",
+   "terms_note": "Single figures and facts with a link",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-sq-omkareshwar",
+   "title": "Madhya Pradesh approves a 200 MW second phase at Omkareshwar, 24 November 2026",
+   "publisher": "SolarQuarter",
+   "url": "https://solarquarter.com/2026/11/24/madhya-pradesh-approves-200-mw-omkareshwar-floating-solar-expansion-with-800-mw-battery-storage/",
+   "licence": "press report, all rights reserved",
+   "terms_note": "Single figures and facts with a link",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-nwda-kbl-six",
+   "title": "Six-monthly environment report of the Ken-Betwa link, May 2026",
+   "publisher": "National Water Development Agency",
+   "url": "https://nwda.gov.in/upload/Six%20Monthly%20Environmental%20Clearance%20of%20KBLP.pdf",
+   "licence": "government release",
+   "terms_note": "Single figures and facts with a link",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-dg-narmada-2026",
+   "title": "Over 63,939 km of the Narmada canal network completed",
+   "publisher": "DeshGujarat",
+   "url": "https://deshgujarat.com/2026/03/26/over-63939-km-canal-network-completed-under-narmada-project/",
+   "licence": "copyright of the publisher",
+   "terms_note": "Single figures and facts with a link",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-siasat-kaleshwaram",
+   "title": "Telangana approves Rs 4,193 crore for Kaleshwaram barrage repairs",
+   "publisher": "Siasat",
+   "url": "https://www.siasat.com/telangana-okays-rs-4193-crore-kaleshwaram-barrage-repairs-3570572/",
+   "licence": "copyright of the publisher",
+   "terms_note": "Single figures and facts with a link",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-dc-medigadda",
+   "title": "Medigadda: Block 7 to be rebuilt",
+   "publisher": "Deccan Chronicle",
+   "url": "https://www.deccanchronicle.com/southern-states/telangana/medigadda-block-7-on-the-chopping-block-to-be-rebuilt-1995863",
+   "licence": "copyright of the publisher",
+   "terms_note": "Single figures and facts with a link",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-tribune-subansiri",
+   "title": "Parliamentary panel on the cost of the Subansiri project",
+   "publisher": "The Tribune (ANI)",
+   "url": "https://www.tribuneindia.com/news/business/parliamentary-panel-notes-345-cost-overrun-in-nhpcs-subansiri-project-seeks-tighter-monitoring/",
+   "licence": "copyright of the publisher",
+   "terms_note": "Single figures and facts with a link",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-care-thdc",
+   "title": "Rating report on THDC India, 12 January 2026",
+   "publisher": "CARE Ratings",
+   "url": "https://www.careratings.com/upload/CompanyFiles/PR/202601130137_THDC_India_Limited.pdf",
+   "licence": "copyright of the publisher",
+   "terms_note": "Single figures and facts with a link",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-ob-tehri",
+   "title": "THDC on the full operation of the Tehri pumped storage plant",
+   "publisher": "Outlook Business (PTI)",
+   "url": "https://www.outlookbusiness.com/news/thdc-india-looks-to-fully-operationalise-1000-mw-pumped-storage-project-in-jan-2026",
+   "licence": "copyright of the publisher",
+   "terms_note": "Single figures and facts with a link",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-pib-solar-2026",
+   "title": "Solar parks and solar power in India, August 2026",
+   "publisher": "Press Information Bureau",
+   "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc202682940901.pdf",
+   "licence": "government release",
+   "terms_note": "Single figures and facts with a link",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-ani-ramjal",
+   "title": "Rajasthan: review of the large water projects",
+   "publisher": "Asianet Newsable (ANI)",
+   "url": "https://newsable.asianetnews.com/india/rajasthan-cm-directs-timely-completion-of-rs-2-lakh-crore-water-projects-articleshow-rryg9qk",
+   "licence": "copyright of the publisher",
+   "terms_note": "Single figures and facts with a link",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-nwda-mpkc",
+   "title": "Modified Parbati-Kalisindh-Chambal link",
+   "publisher": "National Water Development Agency",
+   "url": "https://www.nwda.gov.in/upload/MPKC.pdf",
+   "licence": "government release",
+   "terms_note": "Single figures and facts with a link",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-wp-pavagada",
+   "title": "Wikipedia: Pavagada Solar Park",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Pavagada_Solar_Park",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Single figures and facts with a link",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-ani-upper-bhadra",
+   "title": "Upper Bhadra and Yettinahole projects: targets for 2027",
+   "publisher": "Webindia123 (ANI)",
+   "url": "https://news.webindia123.com/news/Articles/India/20261220/4535170.html",
+   "licence": "copyright of the publisher",
+   "terms_note": "Single figures and facts with a link",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-hans-upper-bhadra",
+   "title": "Request to release Rs 5,300 crore for the Upper Bhadra project",
+   "publisher": "The Hans India",
+   "url": "https://www.thehansindia.com/news/cities/bengaluru/release-rs-5300-cr-soon-for-upper-bhadra-project-1112000",
+   "licence": "copyright of the publisher",
+   "terms_note": "Single figures and facts with a link",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-wp-tungabhadra",
+   "title": "Wikipedia: Tungabhadra Dam",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Tungabhadra_Dam",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Single figures and facts with a link",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-dc-tungabhadra",
+   "title": "Tungabhadra dam ready for full storage",
+   "publisher": "Deccan Chronicle",
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/tungabhadra-dam-ready-for-full-storage-1962515",
+   "licence": "copyright of the publisher",
+   "terms_note": "Single figures and facts with a link",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-siasat-tungabhadra",
+   "title": "33 new spillway gates of the Tungabhadra dam inaugurated",
+   "publisher": "Siasat (PTI)",
+   "url": "https://www.siasat.com/cm-shivakumar-inaugurates-33-spillway-gates-of-tungabhadra-dam-3496221/amp/",
+   "licence": "copyright of the publisher",
+   "terms_note": "Single figures and facts with a link",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-dh-tungabhadra",
+   "title": "With 33 new crest gates, Tungabhadra dam gets fresh lease of life",
+   "publisher": "Deccan Herald",
+   "url": "https://www.deccanherald.com/india/karnataka/karnataka-with-33-new-crest-gates-tungabhadra-dam-gets-fresh-lease-of-life-4051296",
+   "licence": "copyright of the publisher",
+   "terms_note": "Single figures and facts with a link",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  }
+ ],
+ "items": [
+  {
+   "slug": "ken-betwa-link",
+   "name": {
+    "en": "Ken-Betwa river link",
+    "te": "కెన్-బేత్వా నదుల అనుసంధానం"
+   },
+   "kind": "canal",
+   "form": null,
+   "states": [
+    "s:23",
+    "s:9"
+   ],
+   "at": [
+    79.8417,
+    24.6142
+   ],
+   "position": "exact",
+   "line": null,
+   "status": "construction",
+   "status_as_of": "2026-11",
+   "status_source": "src:in-ani-ken-betwa",
+   "percent": null,
+   "money": [
+    {
+     "crore": 44605,
+     "what": "approved",
+     "as_of": "2026-08-21",
+     "source": "src:in-pib-ken-betwa-faq"
+    },
+    {
+     "crore": 12594.21,
+     "what": "spent",
+     "as_of": "2026-11",
+     "source": "src:in-ani-ken-betwa"
+    }
+   ],
+   "size": [
+    {
+     "label": {
+      "en": "Length of the link canal",
+      "te": "అనుసంధాన కాలువ పొడవు"
+     },
+     "value": 216.465,
+     "unit": "km",
+     "as_of": "2026-08-21",
+     "source": "src:in-pib-ken-betwa-faq",
+     "kind": "official"
+    },
+    {
+     "label": {
+      "en": "Land to be irrigated",
+      "te": "సాగునీరు అందాల్సిన భూమి"
+     },
+     "value": 1062000,
+     "unit": "ha",
+     "as_of": "2026-08-21",
+     "source": "src:in-pib-ken-betwa-faq",
+     "kind": "official"
+    },
+    {
+     "label": {
+      "en": "People to get drinking water",
+      "te": "తాగునీరు అందాల్సిన ప్రజలు"
+     },
+     "value": 6200000,
+     "unit": "people",
+     "as_of": "2026-08-21",
+     "source": "src:in-pib-ken-betwa-faq",
+     "kind": "official"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2021-03-22",
+     "text": {
+      "en": "The Union government, Madhya Pradesh and Uttar Pradesh sign the agreement",
+      "te": "కేంద్రం, మధ్యప్రదేశ్, ఉత్తరప్రదేశ్ ఒప్పందంపై సంతకాలు చేశాయి"
+     },
+     "source": "src:in-cavalier-ken-betwa"
+    },
+    {
+     "date": "2024-12-25",
+     "text": {
+      "en": "Foundation stone laid at Khajuraho",
+      "te": "ఖజురహోలో శంకుస్థాపన జరిగింది"
+     },
+     "source": "src:in-cavalier-ken-betwa"
+    },
+    {
+     "date": "2025-03-06",
+     "text": {
+      "en": "Work on the Daudhan dam begins; it is planned to end on 5 March 2031",
+      "te": "దౌధన్ డ్యామ్ పనులు మొదలు; 2031 మార్చి 5 నాటికి పూర్తి చేయాలని ప్రణాళిక"
+     },
+     "source": "src:in-nwda-kbl-six"
+    },
+    {
+     "date": "2026-08-21",
+     "text": {
+      "en": "The dam is under construction; work on the canal has not begun",
+      "te": "డ్యామ్ నిర్మాణంలో ఉంది; కాలువ పనులు ఇంకా మొదలుకాలేదు"
+     },
+     "source": "src:in-pib-ken-betwa-faq"
+    }
+   ],
+   "target": {
+    "date": "2030",
+    "first_target": null,
+    "source": "src:in-pib-ken-betwa-faq"
+   },
+   "about": {
+    "en": "A dam on the Ken river and a canal will carry water to the Betwa river. It is planned to bring irrigation and drinking water to Bundelkhand in Madhya Pradesh and Uttar Pradesh.",
+    "te": "కెన్ నదిపై డ్యామ్, ఒక కాలువ కట్టి బేత్వా నదికి నీళ్లు తీసుకెళ్తారు. మధ్యప్రదేశ్, ఉత్తరప్రదేశ్‌లలోని బుందేల్‌ఖండ్‌కు సాగునీరు, తాగునీరు ఇవ్వాలన్నది ప్రణాళిక."
+   },
+   "mospi": "p:in-701530",
+   "confidence": "high"
+  },
+  {
+   "slug": "sardar-sarovar",
+   "name": {
+    "en": "Sardar Sarovar dam and Narmada canals",
+    "te": "సర్దార్ సరోవర్ డ్యామ్, నర్మదా కాలువలు"
+   },
+   "kind": "dam",
+   "form": null,
+   "states": [
+    "s:24"
+   ],
+   "at": [
+    73.74722,
+    21.83028
+   ],
+   "position": "exact",
+   "line": null,
+   "status": "partly_operating",
+   "status_as_of": "2026-03-21",
+   "status_source": "src:in-newsgram-sardar-sarovar",
+   "percent": {
+    "value": 93.7,
+    "as_of": "2026-10-31",
+    "source": "src:mospi-2026-10"
+   },
+   "money": [
+    {
+     "crore": 33412.5,
+     "what": "revised",
+     "as_of": "2026-10-31",
+     "source": "src:mospi-2026-10"
+    }
+   ],
+   "size": [
+    {
+     "label": {
+      "en": "Height of the dam above its foundation",
+      "te": "పునాది నుంచి డ్యామ్ ఎత్తు"
+     },
+     "value": 163,
+     "unit": "m",
+     "as_of": "2026-12-31",
+     "source": "src:in-wp-sardar-sarovar",
+     "kind": "reported"
+    },
+    {
+     "label": {
+      "en": "Power capacity",
+      "te": "విద్యుత్ సామర్థ్యం"
+     },
+     "value": 1450,
+     "unit": "MW",
+     "as_of": "2026-03-21",
+     "source": "src:in-newsgram-sardar-sarovar",
+     "kind": "reported"
+    },
+    {
+     "label": {
+      "en": "Canals finished, of 69,830 km planned",
+      "te": "పూర్తయిన కాలువలు (ప్రణాళిక 69,830 కి.మీ.)"
+     },
+     "value": 63939.75,
+     "unit": "km",
+     "as_of": "2026-01-31",
+     "source": "src:in-dg-narmada-2026",
+     "kind": "reported"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "1961-04-05",
+     "text": {
+      "en": "Foundation stone laid",
+      "te": "శంకుస్థాపన జరిగింది"
+     },
+     "source": "src:in-wp-sardar-sarovar"
+    },
+    {
+     "date": "2017-06-17",
+     "text": {
+      "en": "The Narmada Control Authority allows the gates to be closed and the lake to be filled to its full height",
+      "te": "గేట్లు మూసి జలాశయాన్ని పూర్తి ఎత్తు వరకు నింపడానికి నర్మదా కంట్రోల్ అథారిటీ అనుమతి ఇచ్చింది"
+     },
+     "source": "src:in-wp-sardar-sarovar"
+    },
+    {
+     "date": "2017-09-17",
+     "text": {
+      "en": "Dam inaugurated",
+      "te": "డ్యామ్ ప్రారంభమైంది"
+     },
+     "source": "src:in-wp-sardar-sarovar"
+    }
+   ],
+   "target": {
+    "date": "2028-03",
+    "first_target": "2019-12",
+    "source": "src:mospi-2026-10"
+   },
+   "about": {
+    "en": "The dam on the Narmada river gives irrigation water, drinking water and electricity. The main canal is finished; smaller canals to the fields are still being built.",
+    "te": "నర్మదా నదిపై ఉన్న ఈ డ్యామ్ సాగునీరు, తాగునీరు, విద్యుత్ ఇస్తుంది. ప్రధాన కాలువ పూర్తయింది; పొలాలకు వెళ్లే చిన్న కాలువల పనులు ఇంకా సాగుతున్నాయి."
+   },
+   "mospi": "p:in-701372",
+   "confidence": "high"
+  },
+  {
+   "slug": "kaleshwaram",
+   "name": {
+    "en": "Kaleshwaram lift irrigation",
+    "te": "కాళేశ్వరం ఎత్తిపోతల పథకం"
+   },
+   "kind": "water",
+   "form": null,
+   "states": [
+    "s:36"
+   ],
+   "at": [
+    79.92417,
+    18.78778
+   ],
+   "position": "approximate",
+   "line": null,
+   "status": "partly_operating",
+   "status_as_of": "2026-11-06",
+   "status_source": "src:in-siasat-kaleshwaram",
+   "percent": null,
+   "money": [
+    {
+     "crore": 147427.41,
+     "what": "estimate",
+     "as_of": "2022-03",
+     "source": "src:in-cag-kaleshwaram"
+    },
+    {
+     "crore": 86788.06,
+     "what": "spent",
+     "as_of": "2022-03",
+     "source": "src:in-cag-kaleshwaram"
+    }
+   ],
+   "size": [
+    {
+     "label": {
+      "en": "Storage of the Mallanna Sagar reservoir",
+      "te": "మల్లన్న సాగర్ జలాశయం నిల్వ సామర్థ్యం"
+     },
+     "value": 50,
+     "unit": "TMC",
+     "as_of": "2026-12-31",
+     "source": "src:in-wp-kaleshwaram",
+     "kind": "reported"
+    },
+    {
+     "label": {
+      "en": "New land to be irrigated",
+      "te": "కొత్తగా సాగునీరు అందాల్సిన భూమి"
+     },
+     "value": 1826000,
+     "unit": "acres",
+     "as_of": "2022-03",
+     "source": "src:in-cag-kaleshwaram",
+     "kind": "official"
+    },
+    {
+     "label": {
+      "en": "New land irrigated by March 2022",
+      "te": "2022 మార్చి నాటికి కొత్తగా సాగునీరు అందిన భూమి"
+     },
+     "value": 40888,
+     "unit": "acres",
+     "as_of": "2022-03",
+     "source": "src:in-cag-kaleshwaram",
+     "kind": "official"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2019-06-21",
+     "text": {
+      "en": "Project inaugurated",
+      "te": "పథకం ప్రారంభమైంది"
+     },
+     "source": "src:in-wp-kaleshwaram"
+    },
+    {
+     "date": "2023-10-21",
+     "text": {
+      "en": "Part of the Medigadda barrage sinks",
+      "te": "మేడిగడ్డ బ్యారేజీలో కొంత భాగం కుంగింది"
+     },
+     "source": "src:in-wp-medigadda"
+    },
+    {
+     "date": "2026-09",
+     "text": {
+      "en": "The state says repairs of the three barrages should begin by mid-November and end before the monsoon of 2027",
+      "te": "మూడు బ్యారేజీల మరమ్మతులు నవంబర్ మధ్యలో మొదలై 2027 వానాకాలానికి ముందే పూర్తవుతాయని రాష్ట్ర ప్రభుత్వం చెప్పింది"
+     },
+     "source": "src:in-tt-kaleshwaram-schedule"
+    },
+    {
+     "date": "2026-10-14",
+     "text": {
+      "en": "Report: the repairs may take longer; rebuilding a part of Medigadda could need one to two years",
+      "te": "మరమ్మతులు ఆలస్యం కావచ్చని వార్త; మేడిగడ్డలో ఒక భాగం మళ్లీ కట్టడానికి ఏడాది నుంచి రెండేళ్లు పట్టవచ్చు"
+     },
+     "source": "src:in-dc-medigadda"
+    },
+    {
+     "date": "2026-11-05",
+     "text": {
+      "en": "State Cabinet clears 4,193 crore rupees for the repair of the three barrages",
+      "te": "మూడు బ్యారేజీల మరమ్మతులకు రాష్ట్ర మంత్రివర్గం 4,193 కోట్ల రూపాయలు ఆమోదించింది"
+     },
+     "source": "src:in-siasat-kaleshwaram"
+    }
+   ],
+   "target": null,
+   "about": {
+    "en": "Pumps lift water of the Godavari in steps to reservoirs and fields in Telangana. The Medigadda, Annaram and Sundilla barrages are to be used again only after repair and safety clearance.",
+    "te": "పంపులు గోదావరి నీటిని అంచెలంచెలుగా తెలంగాణలోని జలాశయాలకు, పొలాలకు ఎత్తిపోస్తాయి. మేడిగడ్డ, అన్నారం, సుందిళ్ల బ్యారేజీలను మరమ్మతులు, భద్రతా అనుమతుల తర్వాతే మళ్లీ వాడతారు."
+   },
+   "mospi": null,
+   "confidence": "medium"
+  },
+  {
+   "slug": "subansiri-lower",
+   "name": {
+    "en": "Subansiri Lower hydropower",
+    "te": "సుబన్‌సిరి లోయర్ జలవిద్యుత్ ప్రాజెక్టు"
+   },
+   "kind": "energy",
+   "form": null,
+   "states": [
+    "s:12",
+    "s:18"
+   ],
+   "at": [
+    94.25861,
+    27.55361
+   ],
+   "position": "exact",
+   "line": null,
+   "status": "partly_operating",
+   "status_as_of": "2026-10-23",
+   "status_source": "src:in-indianpsu-subansiri",
+   "percent": {
+    "value": 98.19,
+    "as_of": "2026-10-31",
+    "source": "src:mospi-2026-10"
+   },
+   "money": [
+    {
+     "crore": 6285.33,
+     "what": "approved",
+     "as_of": "2003-09",
+     "source": "src:in-tribune-subansiri"
+    },
+    {
+     "crore": 26075.54,
+     "what": "revised",
+     "as_of": "2026-10-31",
+     "source": "src:mospi-2026-10"
+    },
+    {
+     "crore": 27948.52,
+     "what": "estimate",
+     "as_of": "2026-08-09",
+     "source": "src:in-tribune-subansiri"
+    }
+   ],
+   "size": [
+    {
+     "label": {
+      "en": "Planned capacity",
+      "te": "ప్రణాళిక సామర్థ్యం"
+     },
+     "value": 2000,
+     "unit": "MW",
+     "as_of": "2025-12",
+     "source": "src:in-pib-subansiri",
+     "kind": "official"
+    },
+    {
+     "label": {
+      "en": "In operation",
+      "te": "నడుస్తున్న సామర్థ్యం"
+     },
+     "value": 1250,
+     "unit": "MW",
+     "as_of": "2026-10-23",
+     "source": "src:in-indianpsu-subansiri",
+     "kind": "reported"
+    },
+    {
+     "label": {
+      "en": "Height of the dam above the river bed",
+      "te": "నదీ గర్భం నుంచి డ్యామ్ ఎత్తు"
+     },
+     "value": 116,
+     "unit": "m",
+     "as_of": "2026-12-31",
+     "source": "src:in-wp-subansiri",
+     "kind": "reported"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2003-09",
+     "text": {
+      "en": "The Union government approves the project",
+      "te": "ప్రాజెక్టుకు కేంద్ర ప్రభుత్వం ఆమోదం"
+     },
+     "source": "src:in-tribune-subansiri"
+    },
+    {
+     "date": "2011-12",
+     "text": {
+      "en": "Work stops; it starts again in October 2019",
+      "te": "పనులు ఆగాయి; 2019 అక్టోబర్‌లో మళ్లీ మొదలయ్యాయి"
+     },
+     "source": "src:in-tribune-subansiri"
+    },
+    {
+     "date": "2025-12",
+     "text": {
+      "en": "First unit of 250 MW begins commercial operation",
+      "te": "250 మెగావాట్ల తొలి యూనిట్ వాణిజ్య ఉత్పత్తి మొదలుపెట్టింది"
+     },
+     "source": "src:in-pib-subansiri"
+    },
+    {
+     "date": "2026-10-23",
+     "text": {
+      "en": "Fifth of eight units in operation",
+      "te": "ఎనిమిదిలో ఐదో యూనిట్ ఉత్పత్తి మొదలుపెట్టింది"
+     },
+     "source": "src:in-indianpsu-subansiri"
+    }
+   ],
+   "target": {
+    "date": "2027-06",
+    "first_target": "2010-09",
+    "source": "src:mospi-2026-10"
+   },
+   "about": {
+    "en": "A dam and power station on the Subansiri river at the border of Arunachal Pradesh and Assam. It supplies electricity to 16 states; 1,000 MW are meant for the North-East.",
+    "te": "అరుణాచల్ ప్రదేశ్, అస్సాం సరిహద్దులో సుబన్‌సిరి నదిపై ఉన్న డ్యామ్, విద్యుత్ కేంద్రం. ఇది 16 రాష్ట్రాలకు విద్యుత్ ఇస్తుంది; అందులో 1,000 మెగావాట్లు ఈశాన్య రాష్ట్రాల కోసం."
+   },
+   "mospi": "p:in-602096",
+   "confidence": "high"
+  },
+  {
+   "slug": "dibang",
+   "name": {
+    "en": "Dibang multipurpose project",
+    "te": "దిబాంగ్ బహుళార్థసాధక ప్రాజెక్టు"
+   },
+   "kind": "dam",
+   "form": null,
+   "states": [
+    "s:12"
+   ],
+   "at": [
+    95.77083,
+    28.3375
+   ],
+   "position": "exact",
+   "line": null,
+   "status": "construction",
+   "status_as_of": "2026-10-31",
+   "status_source": "src:mospi-2026-10",
+   "percent": {
+    "value": 18.42,
+    "as_of": "2026-10-31",
+    "source": "src:mospi-2026-10"
+   },
+   "money": [
+    {
+     "crore": 31876.39,
+     "what": "approved",
+     "as_of": "2026-10-31",
+     "source": "src:mospi-2026-10"
+    }
+   ],
+   "size": [
+    {
+     "label": {
+      "en": "Planned capacity",
+      "te": "ప్రణాళిక సామర్థ్యం"
+     },
+     "value": 2880,
+     "unit": "MW",
+     "as_of": "2026-10-13",
+     "source": "src:in-psuconnect-dibang",
+     "kind": "reported"
+    },
+    {
+     "label": {
+      "en": "Planned height of the dam",
+      "te": "డ్యామ్ ప్రణాళిక ఎత్తు"
+     },
+     "value": 278,
+     "unit": "m",
+     "as_of": "2026-12-31",
+     "source": "src:in-wp-dibang",
+     "kind": "reported"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2008-01-31",
+     "text": {
+      "en": "First foundation stone laid",
+      "te": "తొలిసారి శంకుస్థాపన జరిగింది"
+     },
+     "source": "src:in-wp-dibang"
+    },
+    {
+     "date": "2024-03",
+     "text": {
+      "en": "Foundation stone laid for the present project",
+      "te": "ప్రస్తుత ప్రాజెక్టుకు శంకుస్థాపన జరిగింది"
+     },
+     "source": "src:in-ii-dibang"
+    },
+    {
+     "date": "2026-10-13",
+     "text": {
+      "en": "Launch of the Dibang bridge and final blast for the power house cavern",
+      "te": "దిబాంగ్ వంతెన అమరిక, భూగర్భ విద్యుత్ కేంద్రం కోసం చివరి పేలుడు పని జరిగాయి"
+     },
+     "source": "src:in-psuconnect-dibang"
+    }
+   ],
+   "target": {
+    "date": "2032-02",
+    "first_target": null,
+    "source": "src:mospi-2026-10"
+   },
+   "about": {
+    "en": "A concrete dam with a power station in the Lower Dibang Valley district. When it is finished it is to be the highest dam in the country.",
+    "te": "లోయర్ దిబాంగ్ వ్యాలీ జిల్లాలో కాంక్రీటు డ్యామ్, విద్యుత్ కేంద్రం కడుతున్నారు. పూర్తయితే ఇది దేశంలోనే ఎత్తైన డ్యామ్ అవుతుంది."
+   },
+   "mospi": "p:in-602182",
+   "confidence": "high"
+  },
+  {
+   "slug": "tehri-pumped-storage",
+   "name": {
+    "en": "Tehri pumped storage plant",
+    "te": "టెహ్రీ పంప్డ్ స్టోరేజ్ విద్యుత్ కేంద్రం"
+   },
+   "kind": "energy",
+   "form": null,
+   "states": [
+    "s:5"
+   ],
+   "at": [
+    78.48056,
+    30.37778
+   ],
+   "position": "approximate",
+   "line": null,
+   "status": "operating",
+   "status_as_of": "2026-04-12",
+   "status_source": "src:in-renewablewatch-tehri",
+   "percent": null,
+   "money": [
+    {
+     "crore": 1657.6,
+     "what": "approved",
+     "as_of": "2006-07-06",
+     "source": "src:in-oneindia-tehri"
+    },
+    {
+     "crore": 8182,
+     "what": "estimate",
+     "as_of": "2025-10-31",
+     "source": "src:in-care-thdc"
+    },
+    {
+     "crore": 8007,
+     "what": "spent",
+     "as_of": "2025-10-31",
+     "source": "src:in-care-thdc"
+    }
+   ],
+   "size": [
+    {
+     "label": {
+      "en": "Capacity",
+      "te": "సామర్థ్యం"
+     },
+     "value": 1000,
+     "unit": "MW",
+     "as_of": "2026-04-13",
+     "source": "src:in-renewablewatch-tehri",
+     "kind": "reported"
+    },
+    {
+     "label": {
+      "en": "Height of the Tehri dam",
+      "te": "టెహ్రీ డ్యామ్ ఎత్తు"
+     },
+     "value": 260.5,
+     "unit": "m",
+     "as_of": "2026-12-31",
+     "source": "src:in-wp-tehri",
+     "kind": "reported"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2006-07-06",
+     "text": {
+      "en": "The Union cabinet approves the plant",
+      "te": "కేంద్ర మంత్రివర్గం ఈ కేంద్రాన్ని ఆమోదించింది"
+     },
+     "source": "src:in-oneindia-tehri"
+    },
+    {
+     "date": "2025-06",
+     "text": {
+      "en": "First unit in operation; the second follows in July",
+      "te": "మొదటి యూనిట్ ఉత్పత్తి మొదలు; జూలైలో రెండోది"
+     },
+     "source": "src:in-ob-tehri"
+    },
+    {
+     "date": "2025-12",
+     "text": {
+      "en": "Third unit in operation",
+      "te": "మూడో యూనిట్ ఉత్పత్తి మొదలుపెట్టింది"
+     },
+     "source": "src:in-renewablewatch-tehri"
+    },
+    {
+     "date": "2026-04-12",
+     "text": {
+      "en": "Fourth and last unit in operation",
+      "te": "చివరిదైన నాలుగో యూనిట్ ఉత్పత్తి మొదలుపెట్టింది"
+     },
+     "source": "src:in-renewablewatch-tehri"
+    }
+   ],
+   "target": null,
+   "about": {
+    "en": "The plant pumps water up into the lake of the Tehri dam and lets it down again to make electricity when much is needed. All four units of 250 MW are in operation. The cost of 8,182 crore rupees is the company's own figure, not an approved one.",
+    "te": "ఈ కేంద్రం నీటిని టెహ్రీ డ్యామ్ జలాశయంలోకి ఎత్తిపోసి, విద్యుత్ ఎక్కువగా కావాల్సినప్పుడు ఆ నీటిని కిందికి వదిలి విద్యుత్ తయారు చేస్తుంది. 250 మెగావాట్ల నాలుగు యూనిట్లూ నడుస్తున్నాయి. 8,182 కోట్ల రూపాయల వ్యయం కంపెనీ చెప్పిన లెక్క; ఆమోదించిన వ్యయం కాదు."
+   },
+   "mospi": null,
+   "confidence": "high"
+  },
+  {
+   "slug": "pakal-dul",
+   "name": {
+    "en": "Pakal Dul hydropower",
+    "te": "పాకల్ దుల్ జలవిద్యుత్ ప్రాజెక్టు"
+   },
+   "kind": "energy",
+   "form": null,
+   "states": [
+    "s:1"
+   ],
+   "at": [
+    75.81361,
+    33.45716
+   ],
+   "position": "exact",
+   "line": null,
+   "status": "construction",
+   "status_as_of": "2026-10-31",
+   "status_source": "src:mospi-2026-10",
+   "percent": {
+    "value": 90.0,
+    "as_of": "2026-10-31",
+    "source": "src:mospi-2026-10"
+   },
+   "money": [
+    {
+     "crore": 8112.12,
+     "what": "approved",
+     "as_of": "2014-09",
+     "source": "src:in-energetica-pakal-dul"
+    },
+    {
+     "crore": 12728.0,
+     "what": "revised",
+     "as_of": "2026-10-31",
+     "source": "src:mospi-2026-10"
+    }
+   ],
+   "size": [
+    {
+     "label": {
+      "en": "Planned capacity",
+      "te": "ప్రణాళిక సామర్థ్యం"
+     },
+     "value": 1000,
+     "unit": "MW",
+     "as_of": "2026-08-01",
+     "source": "src:in-psuconnect-pakal-dul",
+     "kind": "reported"
+    },
+    {
+     "label": {
+      "en": "Height of the dam",
+      "te": "డ్యామ్ ఎత్తు"
+     },
+     "value": 167,
+     "unit": "m",
+     "as_of": "2026-12-31",
+     "source": "src:in-wp-pakal-dul",
+     "kind": "reported"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2014-09",
+     "text": {
+      "en": "The Union cabinet approves the investment",
+      "te": "కేంద్ర మంత్రివర్గం పెట్టుబడికి ఆమోదం తెలిపింది"
+     },
+     "source": "src:in-energetica-pakal-dul"
+    },
+    {
+     "date": "2026-08-01",
+     "text": {
+      "en": "Rotors of all four units are in place",
+      "te": "నాలుగు యూనిట్ల రోటర్లనూ అమర్చారు"
+     },
+     "source": "src:in-psuconnect-pakal-dul"
+    },
+    {
+     "date": "2026-12-26",
+     "text": {
+      "en": "Reported: full operation moves from December 2026 to June 2027; two units could start by March 2027",
+      "te": "పూర్తి ఉత్పత్తి 2026 డిసెంబర్ నుంచి 2027 జూన్‌కు మారిందని వార్త; రెండు యూనిట్లు 2027 మార్చి నాటికి మొదలు కావచ్చు"
+     },
+     "source": "src:in-gktoday-pakal-dul"
+    }
+   ],
+   "target": {
+    "date": "2027-06",
+    "first_target": null,
+    "source": "src:in-gktoday-pakal-dul"
+   },
+   "about": {
+    "en": "A dam and power station in the Kishtwar district of Jammu and Kashmir. Four units of 250 MW are to supply electricity.",
+    "te": "జమ్మూ కాశ్మీర్‌లోని కిష్త్వార్ జిల్లాలో డ్యామ్, విద్యుత్ కేంద్రం కడుతున్నారు. 250 మెగావాట్ల నాలుగు యూనిట్లు విద్యుత్ ఇవ్వాల్సి ఉంది."
+   },
+   "mospi": "p:in-602525",
+   "confidence": "high"
+  },
+  {
+   "slug": "ram-jal-setu",
+   "name": {
+    "en": "Parbati-Kalisindh-Chambal link (Ram Jal Setu)",
+    "te": "పార్వతి-కాళీసింధ్-చంబల్ అనుసంధానం (రామ్ జల్ సేతు)"
+   },
+   "kind": "canal",
+   "form": null,
+   "states": [
+    "s:8",
+    "s:23"
+   ],
+   "at": [
+    76.3,
+    25.35
+   ],
+   "position": "approximate",
+   "line": null,
+   "status": "construction",
+   "status_as_of": "2026-09-20",
+   "status_source": "src:in-ani-ramjal",
+   "percent": null,
+   "money": [
+    {
+     "crore": 92000,
+     "what": "estimate",
+     "as_of": "2026-09-20",
+     "source": "src:in-ani-ramjal"
+    }
+   ],
+   "size": [
+    {
+     "label": {
+      "en": "Districts of Rajasthan to get water",
+      "te": "నీళ్లు అందాల్సిన రాజస్థాన్ జిల్లాలు"
+     },
+     "value": 17,
+     "unit": "districts",
+     "as_of": "2026-09-20",
+     "source": "src:in-ani-ramjal",
+     "kind": "reported"
+    },
+    {
+     "label": {
+      "en": "Land to be irrigated in Rajasthan",
+      "te": "రాజస్థాన్‌లో సాగునీరు అందాల్సిన భూమి"
+     },
+     "value": 498000,
+     "unit": "ha",
+     "as_of": "2026-09-20",
+     "source": "src:in-ani-ramjal",
+     "kind": "reported"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2022-12",
+     "text": {
+      "en": "The link joined with the Eastern Rajasthan canal project becomes a priority of the national river plan",
+      "te": "తూర్పు రాజస్థాన్ కాలువ ప్రాజెక్టుతో కలిపిన ఈ అనుసంధానాన్ని జాతీయ నదుల ప్రణాళికలో ప్రాధాన్య ప్రాజెక్టుగా ప్రకటించారు"
+     },
+     "source": "src:in-wp-ramjal-setu"
+    },
+    {
+     "date": "2024-12-05",
+     "text": {
+      "en": "The Union government, Rajasthan and Madhya Pradesh sign the agreement",
+      "te": "కేంద్రం, రాజస్థాన్, మధ్యప్రదేశ్ ఒప్పందంపై సంతకాలు చేశాయి"
+     },
+     "source": "src:in-nwda-mpkc"
+    },
+    {
+     "date": "2024-12-17",
+     "text": {
+      "en": "Navnera barrage inaugurated; foundation stone laid for two more barrages and the aqueduct over the Chambal",
+      "te": "నవ్‌నేరా బ్యారేజీ ప్రారంభమైంది; మరో రెండు బ్యారేజీలకు, చంబల్‌పై నీటి వంతెనకు శంకుస్థాపన జరిగింది"
+     },
+     "source": "src:in-pmo-jaipur-2024"
+    },
+    {
+     "date": "2026-09-20",
+     "text": {
+      "en": "Report: Navnera barrage and Isarda dam finished; seven works for about 23,312 crore rupees under way",
+      "te": "నవ్‌నేరా బ్యారేజీ, ఇసర్దా డ్యామ్ పూర్తయ్యాయని వార్త; సుమారు 23,312 కోట్ల రూపాయలతో ఏడు పనులు జరుగుతున్నాయి"
+     },
+     "source": "src:in-ani-ramjal"
+    }
+   ],
+   "target": {
+    "date": "2028",
+    "first_target": null,
+    "source": "src:in-ani-ramjal"
+   },
+   "about": {
+    "en": "Barrages, pumps and canals are to bring river water to the dry east of Rajasthan. The cost shown is the approximate total for the part in Rajasthan.",
+    "te": "బ్యారేజీలు, పంపులు, కాలువలతో నదుల నీటిని నీటి కొరత ఉన్న తూర్పు రాజస్థాన్‌కు తీసుకెళ్లాలన్నది ప్రణాళిక. ఇక్కడి వ్యయం రాజస్థాన్‌లోని భాగానికి అయ్యే మొత్తం, సుమారుగా."
+   },
+   "mospi": null,
+   "confidence": "medium"
+  },
+  {
+   "slug": "bhadla-solar-park",
+   "name": {
+    "en": "Bhadla solar park",
+    "te": "భడ్లా సౌర విద్యుత్ పార్క్"
+   },
+   "kind": "energy",
+   "form": null,
+   "states": [
+    "s:8"
+   ],
+   "at": [
+    71.9153,
+    27.5397
+   ],
+   "position": "exact",
+   "line": null,
+   "status": "operating",
+   "status_as_of": "2026-08-02",
+   "status_source": "src:in-pib-solar-2026",
+   "percent": null,
+   "money": [
+    {
+     "crore": 10000,
+     "what": "estimate",
+     "as_of": "2018-10-08",
+     "source": "src:in-pv-bhadla"
+    }
+   ],
+   "size": [
+    {
+     "label": {
+      "en": "Capacity",
+      "te": "సామర్థ్యం"
+     },
+     "value": 2245,
+     "unit": "MW",
+     "as_of": "2026-08-02",
+     "source": "src:in-pib-solar-2026",
+     "kind": "official"
+    },
+    {
+     "label": {
+      "en": "Area, about",
+      "te": "విస్తీర్ణం, సుమారు"
+     },
+     "value": 5700,
+     "unit": "ha",
+     "as_of": "2026-08-02",
+     "source": "src:in-pib-solar-2026",
+     "kind": "official"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2017",
+     "text": {
+      "en": "Auction with 2.44 rupees a unit, the lowest price until then",
+      "te": "వేలంలో యూనిట్ ధర 2.44 రూపాయలు; అప్పటికి అదే అతి తక్కువ"
+     },
+     "source": "src:in-pib-solar-2026"
+    },
+    {
+     "date": "2018-10",
+     "text": {
+      "en": "1,365 MW in operation",
+      "te": "1,365 మెగావాట్లు అందుబాటులోకి వచ్చాయి"
+     },
+     "source": "src:in-pv-bhadla"
+    },
+    {
+     "date": "2020-03-19",
+     "text": {
+      "en": "The whole park is in operation",
+      "te": "పార్క్ మొత్తం ఉత్పత్తి మొదలుపెట్టింది"
+     },
+     "source": "src:in-mercom-bhadla"
+    }
+   ],
+   "target": null,
+   "about": {
+    "en": "Solar plants of several companies stand side by side in the Thar desert. Together they have a capacity of 2,245 MW.",
+    "te": "థార్ ఎడారిలో పలు కంపెనీల సౌర విద్యుత్ కేంద్రాలు పక్కపక్కనే ఉన్నాయి. వీటి మొత్తం సామర్థ్యం 2,245 మెగావాట్లు."
+   },
+   "mospi": null,
+   "confidence": "high"
+  },
+  {
+   "slug": "omkareshwar-floating-solar",
+   "name": {
+    "en": "Omkareshwar floating solar park",
+    "te": "ఓంకారేశ్వర్ తేలియాడే సౌర విద్యుత్ పార్క్"
+   },
+   "kind": "energy",
+   "form": null,
+   "states": [
+    "s:23"
+   ],
+   "at": [
+    76.18511,
+    22.21814
+   ],
+   "position": "exact",
+   "line": null,
+   "status": "partly_operating",
+   "status_as_of": "2026-11-24",
+   "status_source": "src:in-sq-omkareshwar",
+   "percent": null,
+   "money": [
+    {
+     "crore": 330,
+     "what": "estimate",
+     "as_of": "2025-01-04",
+     "source": "src:in-pib-omkareshwar"
+    }
+   ],
+   "size": [
+    {
+     "label": {
+      "en": "Planned capacity",
+      "te": "ప్రణాళిక సామర్థ్యం"
+     },
+     "value": 600,
+     "unit": "MW",
+     "as_of": "2025-01-04",
+     "source": "src:in-pib-omkareshwar",
+     "kind": "official"
+    },
+    {
+     "label": {
+      "en": "In operation",
+      "te": "నడుస్తున్న సామర్థ్యం"
+     },
+     "value": 278,
+     "unit": "MW",
+     "as_of": "2026-11-24",
+     "source": "src:in-sq-omkareshwar",
+     "kind": "reported"
+    },
+    {
+     "label": {
+      "en": "Planned after the second phase",
+      "te": "రెండో దశ తర్వాత ప్రణాళిక సామర్థ్యం"
+     },
+     "value": 478,
+     "unit": "MW",
+     "as_of": "2026-11-24",
+     "source": "src:in-sq-omkareshwar",
+     "kind": "reported"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2024-08",
+     "text": {
+      "en": "First 90 MW in operation",
+      "te": "తొలి 90 మెగావాట్లు అందుబాటులోకి వచ్చాయి"
+     },
+     "source": "src:in-wp-omkareshwar"
+    },
+    {
+     "date": "2025-01-04",
+     "text": {
+      "en": "278 MW in operation",
+      "te": "278 మెగావాట్లు అందుబాటులోకి వచ్చాయి"
+     },
+     "source": "src:in-pib-omkareshwar"
+    },
+    {
+     "date": "2026-11",
+     "text": {
+      "en": "State Cabinet approves a second phase of 200 MW with battery storage",
+      "te": "బ్యాటరీ నిల్వతో పాటు 200 మెగావాట్ల రెండో దశను రాష్ట్ర మంత్రివర్గం ఆమోదించింది"
+     },
+     "source": "src:in-sq-omkareshwar"
+    }
+   ],
+   "target": null,
+   "about": {
+    "en": "Solar panels float on the lake of the Omkareshwar dam on the Narmada river. The first phase of 278 MW works; the cost shown is for developing the park, not for the power plants.",
+    "te": "నర్మదా నదిపై ఉన్న ఓంకారేశ్వర్ డ్యామ్ జలాశయంపై సౌర ఫలకాలు తేలుతూ ఉంటాయి. 278 మెగావాట్ల మొదటి దశ పనిచేస్తోంది; ఇక్కడి వ్యయం పార్క్ అభివృద్ధిది మాత్రమే, విద్యుత్ కేంద్రాలది కాదు."
+   },
+   "mospi": null,
+   "confidence": "medium"
+  },
+  {
+   "slug": "rewa-solar",
+   "name": {
+    "en": "Rewa solar park",
+    "te": "రేవా సౌర విద్యుత్ పార్క్"
+   },
+   "kind": "energy",
+   "form": null,
+   "states": [
+    "s:23"
+   ],
+   "at": [
+    81.5744,
+    24.4802
+   ],
+   "position": "exact",
+   "line": null,
+   "status": "operating",
+   "status_as_of": "2026-08-02",
+   "status_source": "src:in-pib-solar-2026",
+   "percent": null,
+   "money": [
+    {
+     "crore": 4000,
+     "what": "built",
+     "as_of": "2020-07-10",
+     "source": "src:in-hans-rewa"
+    },
+    {
+     "crore": 4500,
+     "what": "built",
+     "as_of": "2026-12-31",
+     "source": "src:in-wp-rewa"
+    }
+   ],
+   "size": [
+    {
+     "label": {
+      "en": "Capacity",
+      "te": "సామర్థ్యం"
+     },
+     "value": 750,
+     "unit": "MW",
+     "as_of": "2020-07",
+     "source": "src:in-pib-rewa",
+     "kind": "official"
+    },
+    {
+     "label": {
+      "en": "Area of the park",
+      "te": "పార్క్ విస్తీర్ణం"
+     },
+     "value": 1500,
+     "unit": "ha",
+     "as_of": "2020-07",
+     "source": "src:in-pib-rewa",
+     "kind": "official"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2018-07-05",
+     "text": {
+      "en": "First power",
+      "te": "తొలిసారి విద్యుత్ ఉత్పత్తి"
+     },
+     "source": "src:in-wp-rewa"
+    },
+    {
+     "date": "2020-01",
+     "text": {
+      "en": "Full capacity reached",
+      "te": "పూర్తి సామర్థ్యానికి చేరింది"
+     },
+     "source": "src:in-wp-rewa"
+    },
+    {
+     "date": "2020-07-10",
+     "text": {
+      "en": "Dedicated to the nation",
+      "te": "జాతికి అంకితం చేశారు"
+     },
+     "source": "src:in-hans-rewa"
+    }
+   ],
+   "target": null,
+   "about": {
+    "en": "Three solar plants of 250 MW each stand in one park in Madhya Pradesh. In the first year the power cost 2.97 rupees a unit; the usual solar price in early 2017 was about 4.50 rupees. About 24 percent of the power goes to the Delhi Metro.",
+    "te": "మధ్యప్రదేశ్‌లోని ఒకే పార్క్‌లో 250 మెగావాట్ల చొప్పున మూడు సౌర కేంద్రాలు ఉన్నాయి. తొలి ఏడాది యూనిట్ ధర 2.97 రూపాయలు; 2017 ప్రారంభంలో సౌర విద్యుత్ సాధారణ ధర సుమారు 4.50 రూపాయలు. సుమారు 24 శాతం విద్యుత్ ఢిల్లీ మెట్రోకు వెళ్తుంది."
+   },
+   "mospi": null,
+   "confidence": "high"
+  },
+  {
+   "slug": "patratu-power",
+   "name": {
+    "en": "Patratu power station, phase one",
+    "te": "పత్రాతు విద్యుత్ కేంద్రం, మొదటి దశ"
+   },
+   "kind": "energy",
+   "form": null,
+   "states": [
+    "s:20"
+   ],
+   "at": [
+    85.28,
+    23.67
+   ],
+   "position": "approximate",
+   "line": null,
+   "status": "partly_operating",
+   "status_as_of": "2026-06-25",
+   "status_source": "src:in-powerline-patratu",
+   "percent": {
+    "value": 92.5,
+    "as_of": "2026-10-31",
+    "source": "src:mospi-2026-10"
+   },
+   "money": [
+    {
+     "crore": 21872,
+     "what": "revised",
+     "as_of": "2026-10-31",
+     "source": "src:mospi-2026-10"
+    }
+   ],
+   "size": [
+    {
+     "label": {
+      "en": "Planned capacity of phase one",
+      "te": "మొదటి దశ ప్రణాళిక సామర్థ్యం"
+     },
+     "value": 2400,
+     "unit": "MW",
+     "as_of": "2018-05-25",
+     "source": "src:in-pib-patratu",
+     "kind": "official"
+    },
+    {
+     "label": {
+      "en": "In operation",
+      "te": "నడుస్తున్న సామర్థ్యం"
+     },
+     "value": 1600,
+     "unit": "MW",
+     "as_of": "2026-06-25",
+     "source": "src:in-powerline-patratu",
+     "kind": "reported"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2018-05-25",
+     "text": {
+      "en": "Foundation stone laid",
+      "te": "శంకుస్థాపన జరిగింది"
+     },
+     "source": "src:in-pib-patratu"
+    },
+    {
+     "date": "2025-11-05",
+     "text": {
+      "en": "First unit of 800 MW in commercial operation",
+      "te": "800 మెగావాట్ల తొలి యూనిట్ వాణిజ్య ఉత్పత్తి మొదలుపెట్టింది"
+     },
+     "source": "src:in-psuconnect-patratu"
+    },
+    {
+     "date": "2026-06-25",
+     "text": {
+      "en": "Second unit in commercial operation",
+      "te": "రెండో యూనిట్ వాణిజ్య ఉత్పత్తి మొదలుపెట్టింది"
+     },
+     "source": "src:in-powerline-patratu"
+    }
+   ],
+   "target": {
+    "date": "2027-04",
+    "first_target": "2023-03",
+    "source": "src:mospi-2026-10"
+   },
+   "about": {
+    "en": "A coal power station in Jharkhand with three units of 800 MW in its first phase; the third is still being built. About 85 percent of the electricity is set aside for Jharkhand.",
+    "te": "జార్ఖండ్‌లోని ఈ బొగ్గు విద్యుత్ కేంద్రం మొదటి దశలో 800 మెగావాట్ల మూడు యూనిట్లు ఉన్నాయి; మూడోది ఇంకా కడుతున్నారు. దాదాపు 85 శాతం విద్యుత్‌ను జార్ఖండ్‌కు కేటాయించారు."
+   },
+   "mospi": "p:in-400261",
+   "confidence": "high"
+  },
+  {
+   "slug": "gosikhurd",
+   "name": {
+    "en": "Gosikhurd irrigation project",
+    "te": "గోసీఖుర్ద్ సాగునీటి ప్రాజెక్టు"
+   },
+   "kind": "dam",
+   "form": null,
+   "states": [
+    "s:27"
+   ],
+   "at": [
+    79.60818,
+    20.87382
+   ],
+   "position": "exact",
+   "line": null,
+   "status": "construction",
+   "status_as_of": "2026-10-31",
+   "status_source": "src:mospi-2026-10",
+   "percent": {
+    "value": 72.65,
+    "as_of": "2026-10-31",
+    "source": "src:mospi-2026-10"
+   },
+   "money": [
+    {
+     "crore": 25973,
+     "what": "approved",
+     "as_of": "2025-04-26",
+     "source": "src:in-cw-gosikhurd"
+    },
+    {
+     "crore": 12770.1,
+     "what": "revised",
+     "as_of": "2026-10-31",
+     "source": "src:mospi-2026-10"
+    }
+   ],
+   "size": [
+    {
+     "label": {
+      "en": "Land to be irrigated each year",
+      "te": "ఏటా సాగునీరు అందాల్సిన భూమి"
+     },
+     "value": 250800,
+     "unit": "ha",
+     "as_of": "2025-04-26",
+     "source": "src:in-cw-gosikhurd",
+     "kind": "reported"
+    },
+    {
+     "label": {
+      "en": "Length of the dam",
+      "te": "డ్యామ్ పొడవు"
+     },
+     "value": 11356,
+     "unit": "m",
+     "as_of": "2026-12-31",
+     "source": "src:in-wp-gosikhurd",
+     "kind": "reported"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "1983-03",
+     "text": {
+      "en": "Project first approved",
+      "te": "ప్రాజెక్టుకు తొలి ఆమోదం లభించింది"
+     },
+     "source": "src:in-cw-gosikhurd"
+    },
+    {
+     "date": "2026-08",
+     "text": {
+      "en": "An engineer of the project says its full potential should be reached within two years",
+      "te": "రెండేళ్లలో పూర్తి సామర్థ్యం అందుతుందని ప్రాజెక్టు ఇంజనీరు చెప్పారు"
+     },
+     "source": "src:in-hitavada-gosikhurd"
+    }
+   ],
+   "target": {
+    "date": "2028-06",
+    "first_target": "2019-12",
+    "source": "src:mospi-2026-10"
+   },
+   "about": {
+    "en": "A long earth dam with canals and pumping stations in the east of Maharashtra. It is meant to water fields in the Nagpur, Bhandara and Chandrapur districts.",
+    "te": "తూర్పు మహారాష్ట్రలో పొడవైన మట్టి డ్యామ్, కాలువలు, ఎత్తిపోతల కేంద్రాలు ఉన్న ప్రాజెక్టు ఇది. నాగ్‌పూర్, భండారా, చంద్రపూర్ జిల్లాల పొలాలకు నీళ్లు ఇవ్వడం దీని ఉద్దేశం."
+   },
+   "mospi": "p:in-701386",
+   "confidence": "medium"
+  },
+  {
+   "slug": "numaligarh-refinery",
+   "name": {
+    "en": "Numaligarh refinery expansion",
+    "te": "నుమలీగఢ్ రిఫైనరీ విస్తరణ"
+   },
+   "kind": "industry",
+   "form": null,
+   "states": [
+    "s:18"
+   ],
+   "at": [
+    93.75,
+    26.633
+   ],
+   "position": "approximate",
+   "line": null,
+   "status": "construction",
+   "status_as_of": "2026-10-31",
+   "status_source": "src:mospi-2026-10",
+   "percent": {
+    "value": 89.0,
+    "as_of": "2026-10-31",
+    "source": "src:mospi-2026-10"
+   },
+   "money": [
+    {
+     "crore": 25313,
+     "what": "revised",
+     "as_of": "2026-10-31",
+     "source": "src:mospi-2026-10"
+    }
+   ],
+   "size": [
+    {
+     "label": {
+      "en": "Capacity before the expansion",
+      "te": "విస్తరణకు ముందు సామర్థ్యం"
+     },
+     "value": 3,
+     "unit": "million tonnes a year",
+     "as_of": "2019-01",
+     "source": "src:in-pioneer-numaligarh",
+     "kind": "reported"
+    },
+    {
+     "label": {
+      "en": "Capacity after the expansion",
+      "te": "విస్తరణ తర్వాత సామర్థ్యం"
+     },
+     "value": 9,
+     "unit": "million tonnes a year",
+     "as_of": "2019-01",
+     "source": "src:in-pioneer-numaligarh",
+     "kind": "reported"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2019-01-16",
+     "text": {
+      "en": "The Union cabinet approves the expansion",
+      "te": "కేంద్ర మంత్రివర్గం విస్తరణకు ఆమోదం తెలిపింది"
+     },
+     "source": "src:in-pioneer-numaligarh"
+    },
+    {
+     "date": "2025-12-31",
+     "text": {
+      "en": "First crude oil enters the new unit for test runs",
+      "te": "పరీక్షల కోసం కొత్త యూనిట్‌లోకి తొలిసారి ముడి చమురు పంపారు"
+     },
+     "source": "src:in-outlook-numaligarh"
+    }
+   ],
+   "target": {
+    "date": "2027-03",
+    "first_target": "2024-07",
+    "source": "src:mospi-2026-10"
+   },
+   "about": {
+    "en": "The refinery in Assam is being enlarged from 3 to 9 million tonnes a year. The aim is to meet the fuel demand of the North-East.",
+    "te": "అస్సాంలోని ఈ రిఫైనరీ సామర్థ్యాన్ని ఏడాదికి 30 లక్షల టన్నుల నుంచి 90 లక్షల టన్నులకు పెంచుతున్నారు. ఈశాన్య రాష్ట్రాల ఇంధన అవసరాలు తీర్చడం దీని లక్ష్యం."
+   },
+   "mospi": "p:in-604791",
+   "confidence": "high"
+  },
+  {
+   "slug": "palamuru-rangareddy",
+   "name": {
+    "en": "Palamuru-Rangareddy lift irrigation",
+    "te": "పాలమూరు-రంగారెడ్డి ఎత్తిపోతల పథకం"
+   },
+   "kind": "water",
+   "form": null,
+   "states": [
+    "s:36"
+   ],
+   "at": [
+    78.14639,
+    15.96361
+   ],
+   "position": "approximate",
+   "line": null,
+   "status": "partly_operating",
+   "status_as_of": "2026-07-26",
+   "status_source": "src:in-tt-palamuru",
+   "percent": null,
+   "money": [
+    {
+     "crore": 35200,
+     "what": "approved",
+     "as_of": "2025-05-02",
+     "source": "src:in-southfirst-palamuru"
+    },
+    {
+     "crore": 65506,
+     "what": "estimate",
+     "as_of": "2025-05-02",
+     "source": "src:in-southfirst-palamuru"
+    },
+    {
+     "crore": 32305,
+     "what": "spent",
+     "as_of": "2025-05-02",
+     "source": "src:in-southfirst-palamuru"
+    }
+   ],
+   "size": [
+    {
+     "label": {
+      "en": "Land to be irrigated",
+      "te": "సాగునీరు అందాల్సిన భూమి"
+     },
+     "value": 1230000,
+     "unit": "acres",
+     "as_of": "2025-05-02",
+     "source": "src:in-southfirst-palamuru",
+     "kind": "reported"
+    },
+    {
+     "label": {
+      "en": "Main canal",
+      "te": "ప్రధాన కాలువ"
+     },
+     "value": 240,
+     "unit": "km",
+     "as_of": "2025-05-02",
+     "source": "src:in-southfirst-palamuru",
+     "kind": "reported"
+    },
+    {
+     "label": {
+      "en": "Tunnels",
+      "te": "సొరంగాలు"
+     },
+     "value": 95,
+     "unit": "km",
+     "as_of": "2025-05-02",
+     "source": "src:in-southfirst-palamuru",
+     "kind": "reported"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2015-06-11",
+     "text": {
+      "en": "Foundation stone laid",
+      "te": "శంకుస్థాపన జరిగింది"
+     },
+     "source": "src:in-wp-palamuru"
+    },
+    {
+     "date": "2023-09-16",
+     "text": {
+      "en": "First pumps started at Narlapur",
+      "te": "నార్లాపూర్‌లో తొలి పంపులు ప్రారంభమయ్యాయి"
+     },
+     "source": "src:in-southfirst-palamuru"
+    },
+    {
+     "date": "2025-05-02",
+     "text": {
+      "en": "Completion date moved from December 2026 to December 2027",
+      "te": "పూర్తి చేసే తేదీ 2026 డిసెంబర్ నుంచి 2027 డిసెంబర్‌కు మారింది"
+     },
+     "source": "src:in-southfirst-palamuru"
+    },
+    {
+     "date": "2026-06",
+     "text": {
+      "en": "The state says the works up to Udandapur will be done by June 2027 and the rest six months later",
+      "te": "ఉదండాపూర్ వరకు పనులు 2027 జూన్ నాటికి, మిగతావి మరో ఆరు నెలల్లో పూర్తవుతాయని రాష్ట్ర ప్రభుత్వం చెప్పింది"
+     },
+     "source": "src:in-tt-palamuru"
+    }
+   ],
+   "target": {
+    "date": "2027-12",
+    "first_target": null,
+    "source": "src:in-southfirst-palamuru"
+   },
+   "about": {
+    "en": "Pumps are to lift flood water of the Krishna from the Srisailam lake to dry districts in the south of Telangana. The first stage has started; the main canals and further stages are not finished.",
+    "te": "పంపులు శ్రీశైలం జలాశయం నుంచి కృష్ణా వరద నీటిని దక్షిణ తెలంగాణలోని కరువు జిల్లాలకు ఎత్తిపోయాలి. మొదటి దశ మొదలైంది; ప్రధాన కాలువలు, తర్వాతి దశలు ఇంకా పూర్తి కాలేదు."
+   },
+   "mospi": null,
+   "confidence": "medium"
+  },
+  {
+   "slug": "pavagada-solar-park",
+   "name": {
+    "en": "Pavagada solar park",
+    "te": "పావగడ సౌర విద్యుత్ పార్క్"
+   },
+   "kind": "energy",
+   "form": null,
+   "states": [
+    "s:29"
+   ],
+   "at": [
+    77.45,
+    14.25
+   ],
+   "position": "exact",
+   "line": null,
+   "status": "operating",
+   "status_as_of": "2026-08-02",
+   "status_source": "src:in-pib-solar-2026",
+   "percent": null,
+   "money": [
+    {
+     "crore": 14800,
+     "what": "estimate",
+     "as_of": "2026-12-31",
+     "source": "src:in-wp-pavagada"
+    }
+   ],
+   "size": [
+    {
+     "label": {
+      "en": "Approved capacity",
+      "te": "ఆమోదించిన సామర్థ్యం"
+     },
+     "value": 2000,
+     "unit": "MW",
+     "as_of": "2026-08-02",
+     "source": "src:in-pib-solar-2026",
+     "kind": "official"
+    },
+    {
+     "label": {
+      "en": "Area",
+      "te": "విస్తీర్ణం"
+     },
+     "value": 13000,
+     "unit": "acres",
+     "as_of": "2026-12-31",
+     "source": "src:in-wp-pavagada",
+     "kind": "reported"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2016-10",
+     "text": {
+      "en": "Construction begins",
+      "te": "నిర్మాణం మొదలు"
+     },
+     "source": "src:in-wp-pavagada"
+    },
+    {
+     "date": "2017-12-14",
+     "text": {
+      "en": "First 100 MW connected",
+      "te": "మొదటి 100 మెగావాట్లు గ్రిడ్‌కు అనుసంధానం"
+     },
+     "source": "src:in-wp-pavagada"
+    },
+    {
+     "date": "2019-11",
+     "text": {
+      "en": "About 1,850 MW in operation",
+      "te": "సుమారు 1,850 మెగావాట్లు నడుస్తున్నాయి"
+     },
+     "source": "src:in-wp-pavagada"
+    }
+   ],
+   "target": null,
+   "about": {
+    "en": "Solar plants of several companies in a dry part of Karnataka, close to Andhra Pradesh. The land is leased from farmers, not bought: the rent was set at 21,000 rupees an acre a year and rises by 5 percent every two years.",
+    "te": "ఆంధ్రప్రదేశ్‌కు దగ్గరలో, కర్ణాటకలోని కరువు ప్రాంతంలో పలు కంపెనీల సౌర విద్యుత్ కేంద్రాలు. భూమిని కొనలేదు, రైతుల నుంచి కౌలుకు తీసుకున్నారు: ఎకరానికి ఏడాదికి 21,000 రూపాయల కౌలు, రెండేళ్లకోసారి 5 శాతం పెరుగుతుంది."
+   },
+   "mospi": null,
+   "confidence": "medium"
+  },
+  {
+   "slug": "upper-bhadra",
+   "name": {
+    "en": "Upper Bhadra project",
+    "te": "అప్పర్ భద్ర ప్రాజెక్టు"
+   },
+   "kind": "canal",
+   "form": null,
+   "states": [
+    "s:29"
+   ],
+   "at": [
+    76.47694,
+    13.89056
+   ],
+   "position": "approximate",
+   "line": null,
+   "status": "partly_operating",
+   "status_as_of": "2026-12-20",
+   "status_source": "src:in-ani-upper-bhadra",
+   "percent": null,
+   "money": [
+    {
+     "crore": 21450,
+     "what": "revised",
+     "as_of": "2026-12-20",
+     "source": "src:in-ani-upper-bhadra"
+    }
+   ],
+   "size": [
+    {
+     "label": {
+      "en": "Chitradurga branch canal built, of 134 km",
+      "te": "పూర్తయిన చిత్రదుర్గ శాఖ కాలువ (మొత్తం 134 కి.మీ.)"
+     },
+     "value": 133,
+     "unit": "km",
+     "as_of": "2026-12-20",
+     "source": "src:in-ani-upper-bhadra",
+     "kind": "reported"
+    },
+    {
+     "label": {
+      "en": "Tumakuru branch canal built, of 159 km",
+      "te": "పూర్తయిన తుమకూరు శాఖ కాలువ (మొత్తం 159 కి.మీ.)"
+     },
+     "value": 58,
+     "unit": "km",
+     "as_of": "2026-12-20",
+     "source": "src:in-ani-upper-bhadra",
+     "kind": "reported"
+    },
+    {
+     "label": {
+      "en": "Water planned for the two districts",
+      "te": "రెండు జిల్లాలకు ప్రణాళికలో ఉన్న నీరు"
+     },
+     "value": 29.9,
+     "unit": "TMC",
+     "as_of": "2026-12-20",
+     "source": "src:in-ani-upper-bhadra",
+     "kind": "reported"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-08-21",
+     "text": {
+      "en": "The state asks for early release of the 5,300 crore rupees announced by the Union government",
+      "te": "కేంద్రం ప్రకటించిన 5,300 కోట్ల రూపాయలు త్వరగా విడుదల చేయాలని రాష్ట్రం కోరింది"
+     },
+     "source": "src:in-hans-upper-bhadra"
+    },
+    {
+     "date": "2026-12-20",
+     "text": {
+      "en": "The state says water already reaches the Vani Vilasa Sagara lake; the Chitradurga branch is to be ready by April 2027",
+      "te": "వాణీ విలాస సాగర్ జలాశయానికి నీళ్లు చేరుతున్నాయని రాష్ట్రం చెప్పింది; చిత్రదుర్గ శాఖ కాలువ 2027 ఏప్రిల్ నాటికి సిద్ధం కావాలి"
+     },
+     "source": "src:in-ani-upper-bhadra"
+    }
+   ],
+   "target": {
+    "date": "2027-12",
+    "first_target": null,
+    "source": "src:in-ani-upper-bhadra"
+   },
+   "about": {
+    "en": "Water of the Tunga and Bhadra rivers is taken through canals to the dry districts of Chitradurga and Tumakuru in Karnataka. The first branch carries water; much of the second is still to be built.",
+    "te": "తుంగ, భద్ర నదుల నీటిని కాలువల ద్వారా కర్ణాటకలోని కరువు జిల్లాలు చిత్రదుర్గ, తుమకూరుకు తీసుకెళ్తారు. మొదటి శాఖ కాలువలో నీళ్లు పారుతున్నాయి; రెండో దానిలో చాలా భాగం ఇంకా కట్టాలి."
+   },
+   "mospi": null,
+   "confidence": "medium"
+  },
+  {
+   "slug": "tungabhadra-dam-gates",
+   "name": {
+    "en": "New gates of the Tungabhadra dam",
+    "te": "తుంగభద్ర డ్యామ్ కొత్త గేట్లు"
+   },
+   "kind": "dam",
+   "form": null,
+   "states": [
+    "s:29"
+   ],
+   "at": [
+    76.337868,
+    15.2611979
+   ],
+   "position": "exact",
+   "line": null,
+   "status": "operating",
+   "status_as_of": "2026-06-25",
+   "status_source": "src:in-siasat-tungabhadra",
+   "percent": null,
+   "money": [
+    {
+     "crore": 51,
+     "what": "estimate",
+     "as_of": "2026-06",
+     "source": "src:in-dh-tungabhadra"
+    }
+   ],
+   "size": [
+    {
+     "label": {
+      "en": "New gates",
+      "te": "కొత్త గేట్లు"
+     },
+     "value": 33,
+     "unit": "gates",
+     "as_of": "2026-06-25",
+     "source": "src:in-siasat-tungabhadra",
+     "kind": "reported"
+    },
+    {
+     "label": {
+      "en": "Water the dam can hold again",
+      "te": "డ్యామ్‌లో మళ్లీ నిల్వ చేయగల నీరు"
+     },
+     "value": 105,
+     "unit": "TMC",
+     "as_of": "2026-06-10",
+     "source": "src:in-dc-tungabhadra",
+     "kind": "reported"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "1953",
+     "text": {
+      "en": "Dam opened",
+      "te": "డ్యామ్ ప్రారంభం"
+     },
+     "source": "src:in-wp-tungabhadra"
+    },
+    {
+     "date": "2024-08-10",
+     "text": {
+      "en": "Gate 19 is washed away",
+      "te": "19వ గేటు కొట్టుకుపోయింది"
+     },
+     "source": "src:in-dh-tungabhadra"
+    },
+    {
+     "date": "2026-06-10",
+     "text": {
+      "en": "Dry test of all 33 new gates succeeds",
+      "te": "33 కొత్త గేట్లకూ నీరు లేకుండా చేసిన పరీక్ష విజయవంతం"
+     },
+     "source": "src:in-dc-tungabhadra"
+    },
+    {
+     "date": "2026-06-25",
+     "text": {
+      "en": "New gates inaugurated",
+      "te": "కొత్త గేట్ల ప్రారంభోత్సవం"
+     },
+     "source": "src:in-siasat-tungabhadra"
+    }
+   ],
+   "target": null,
+   "about": {
+    "en": "All 33 gates of the dam were replaced after one was washed away; in 2025 only 68 TMC of water could be stored. Its canals also serve Anantapur, Sri Sathya Sai, Kurnool and parts of YSR Kadapa districts in Andhra Pradesh.",
+    "te": "ఒక గేటు కొట్టుకుపోయాక డ్యామ్ 33 గేట్లనూ మార్చారు; 2025లో 68 టీఎంసీల నీరే నిల్వ చేయగలిగారు. దీని కాలువలు ఆంధ్రప్రదేశ్‌లోని అనంతపురం, శ్రీ సత్యసాయి, కర్నూలు జిల్లాలకు, వైఎస్సార్ కడప జిల్లాలో కొన్ని ప్రాంతాలకు కూడా నీరిస్తాయి."
+   },
+   "mospi": null,
+   "confidence": "high"
+  }
+ ]
+}

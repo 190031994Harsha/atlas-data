@@ -1,0 +1,38 @@
+[
+ {
+  "id": "data:open/sets.json#[6].gaps[1].te",
+  "was": "{mandals_first_year_unclear} మండలాల్లో ఈ సంవత్సరాన్ని నమ్మలేం; అక్కడ మార్పును చూపించడం లేదు.",
+  "te": "{mandals_first_year_unclear} మండలాల్లో భవనాలు మొదట కనిపించిన సంవత్సరాన్ని నమ్మలేం; అక్కడ మార్పును చూపించడం లేదు.",
+  "why": "'this year' reads as the current year; meant is the year a building is first seen"
+ },
+ {
+  "id": "data:open/sets.json#[16].title.te",
+  "was": "అన్ని రాష్ట్రాల్లో పెద్ద కేంద్ర ప్రాజెక్టులు",
+  "te": "అన్ని రాష్ట్రాల్లో కేంద్ర ప్రభుత్వ పెద్ద ప్రాజెక్టులు",
+  "why": "'central' could be read as 'main'; meant is the central government"
+ },
+ {
+  "id": "data:open/sets.json#[11].gaps[1].te",
+  "was": "దాదాపు మూడో వంతు గ్రామాలకు సరిగ్గా 100 % అని ఉంది.",
+  "te": "సుమారు మూడో వంతు గ్రామాలకు సరిగ్గా 100 % అని ఉంది.",
+  "why": "'about', not 'almost'"
+ },
+ {
+  "id": "data:open/trust.py#UNIT.pictures.1",
+  "was": "చిత్రం ఉన్న ప్రదేశాలు",
+  "te": "చిత్రం ఉన్న చూడదగ్గ ప్రదేశాలు",
+  "why": "only sights are counted, not all places"
+ },
+ {
+  "id": "data:pages/make_pages.py#Atlas.neighbours.in.0",
+  "was": "దగ్గరి గ్రామాలు (నేరుగా కొలిస్తే, కి.మీ.)",
+  "te": "అన్నిటికంటే దగ్గరి గ్రామాలు (నేరుగా కొలిస్తే, కి.మీ.)",
+  "why": "'nearest', not only 'nearby'"
+ },
+ {
+  "id": "data:open/downloads.py#NAMES.id.2",
+  "was": "జిల్లా, మండలం, పట్టణం లేదా గ్రామం కోడ్: Local Government Directory (LGD) అక్షరం, సంఖ్య",
+  "te": "జిల్లా, మండలం, పట్టణం లేదా గ్రామం కోడ్: ఒక అక్షరం, Local Government Directory (LGD) సంఖ్య",
+  "why": "only the number comes from the directory; the letter is ours (v, m, d, t)"
+ }
+]

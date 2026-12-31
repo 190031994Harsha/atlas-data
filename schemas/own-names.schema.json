@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Telugu names written by us (out/names/own.json)",
+  "type": "object",
+  "required": ["as_of", "source", "kind", "method", "accuracy", "from", "names"],
+  "additionalProperties": false,
+  "properties": {
+    "as_of": {"type": "string", "pattern": "^\\d{4}-\\d\\d-\\d\\d$"},
+    "source": {"type": "string", "pattern": "^src:"},
+    "kind": {"const": "estimated"},
+    "method": {"type": "object", "required": ["en", "te"]},
+    "accuracy": {"type": "object", "required": ["names", "exact"]},
+    "from": {"type": "object", "required": ["same_name", "model", "left_out"]},
+    "names": {"type": "object", "propertyNames": {"pattern": "^v:\\d+$"}, "additionalProperties": {"type": "string", "pattern": "^[\\u0c00-\\u0c7fA-Z0-9 .,()/\\[\\]\\-\\u200c]+$"}}
+  }
+}

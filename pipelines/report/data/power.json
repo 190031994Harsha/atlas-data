@@ -1,5 +1,201 @@
-{"how": "Only districts that the company, the regulator or the district's own official page names. Read by facts.yml on 23 December 2026.",
- "sources": {"power-south": "https://apspdcl.in/company-profile.php", "power-east": "https://kakinada.ap.gov.in/departments/apepdcl/ (Kakinada, with 1912), https://westgodavari.ap.gov.in/apepdcl/ (West Godavari); the pages /departments/apepdcl/ of visakhapatnam, eastgodavari and konaseema.ap.gov.in"},
+{
+ "how": "Districts that the company, the regulator or the district's own official page names (facts.yml, 23 December 2026; pages opened from India on 31 December 2026, atlas docs/council/_ask-laptop.md E1 to E6). `from`: the page for each of the districts added on 31 December; kind 'notice' = recruitment notice of the company of 25 June 2026, read as a copy on a job site: the app says so. `mandals`: a district with two companies, the mandals of the second (spelling of out/units).",
+ "sources": {
+  "power-south": "https://apspdcl.in/company-profile.php",
+  "power-east": "https://kakinada.ap.gov.in/departments/apepdcl/ (Kakinada, with 1912), https://westgodavari.ap.gov.in/apepdcl/ (West Godavari); the pages /departments/apepdcl/ of visakhapatnam, eastgodavari and konaseema.ap.gov.in"
+ },
  "districts": {
-  "d:502": ["power-south"], "d:503": ["power-south"], "d:504": ["power-south"], "d:511": ["power-south"], "d:515": ["power-south"], "d:752": ["power-south"], "d:753": ["power-south"], "d:754": ["power-south"], "d:755": ["power-south"],
-  "d:746": ["power-east"], "d:523": ["power-east"], "d:520": ["power-east"], "d:505": ["power-east"], "d:747": ["power-east"]}}
+  "d:502": [
+   "power-south"
+  ],
+  "d:503": [
+   "power-south"
+  ],
+  "d:504": [
+   "power-south"
+  ],
+  "d:511": [
+   "power-south"
+  ],
+  "d:515": [
+   "power-south"
+  ],
+  "d:752": [
+   "power-south"
+  ],
+  "d:753": [
+   "power-south"
+  ],
+  "d:754": [
+   "power-south"
+  ],
+  "d:755": [
+   "power-south"
+  ],
+  "d:746": [
+   "power-east"
+  ],
+  "d:523": [
+   "power-east"
+  ],
+  "d:520": [
+   "power-east"
+  ],
+  "d:505": [
+   "power-east"
+  ],
+  "d:747": [
+   "power-east"
+  ],
+  "d:510": [
+   "power-central"
+  ],
+  "d:749": [
+   "power-central"
+  ],
+  "d:506": [
+   "power-central"
+  ],
+  "d:750": [
+   "power-central"
+  ],
+  "d:751": [
+   "power-central"
+  ],
+  "d:517": [
+   "power-central"
+  ],
+  "d:790": [
+   "power-central"
+  ],
+  "d:519": [
+   "power-east"
+  ],
+  "d:521": [
+   "power-east"
+  ],
+  "d:743": [
+   "power-east"
+  ],
+  "d:744": [
+   "power-east"
+  ],
+  "d:745": [
+   "power-east"
+  ],
+  "d:791": [
+   "power-east"
+  ],
+  "d:748": [
+   "power-east"
+  ]
+ },
+ "from": {
+  "d:510": {
+   "kind": "company",
+   "url": "https://apcpdcl.in/phone-numbers.php",
+   "checked_on": "2026-12-31"
+  },
+  "d:749": {
+   "kind": "company",
+   "url": "https://apcpdcl.in/phone-numbers.php",
+   "checked_on": "2026-12-31"
+  },
+  "d:506": {
+   "kind": "company",
+   "url": "https://apcpdcl.in/phone-numbers.php",
+   "checked_on": "2026-12-31"
+  },
+  "d:750": {
+   "kind": "company",
+   "url": "https://apcpdcl.in/phone-numbers.php",
+   "checked_on": "2026-12-31"
+  },
+  "d:751": {
+   "kind": "company",
+   "url": "https://apcpdcl.in/phone-numbers.php",
+   "checked_on": "2026-12-31",
+   "also": {
+    "url": "https://palnadu.ap.gov.in/public-utility-category/electricity/",
+    "text": {
+     "en": "The district's own page still lists an office of APSPDCL in Narasaraopet. 1912 is the number of both.",
+     "te": "జిల్లా పేజీలో ఇంకా నరసరావుపేటలో APSPDCL ఆఫీసు ఉంది. రెండింటికీ నంబర్ 1912."
+    }
+   }
+  },
+  "d:517": {
+   "kind": "company",
+   "url": "https://apcpdcl.in/phone-numbers.php",
+   "checked_on": "2026-12-31"
+  },
+  "d:790": {
+   "kind": "notice",
+   "url": "https://cdn.testbook.com/1782374495283-APCPDCL%20AEE%20Recruitment%202026.pdf/1782374496.pdf",
+   "date": "2026-06-25",
+   "checked_on": "2026-12-31"
+  },
+  "d:519": {
+   "kind": "notice",
+   "url": "https://www.adda247.com/jobs/wp-content/uploads/sites/12/2026/06/25165150/APEPDCL-AEE-Notification.pdf",
+   "date": "2026-06-25",
+   "checked_on": "2026-12-31"
+  },
+  "d:521": {
+   "kind": "notice",
+   "url": "https://www.adda247.com/jobs/wp-content/uploads/sites/12/2026/06/25165150/APEPDCL-AEE-Notification.pdf",
+   "date": "2026-06-25",
+   "checked_on": "2026-12-31"
+  },
+  "d:743": {
+   "kind": "notice",
+   "url": "https://www.adda247.com/jobs/wp-content/uploads/sites/12/2026/06/25165150/APEPDCL-AEE-Notification.pdf",
+   "date": "2026-06-25",
+   "checked_on": "2026-12-31"
+  },
+  "d:744": {
+   "kind": "notice",
+   "url": "https://www.adda247.com/jobs/wp-content/uploads/sites/12/2026/06/25165150/APEPDCL-AEE-Notification.pdf",
+   "date": "2026-06-25",
+   "checked_on": "2026-12-31"
+  },
+  "d:745": {
+   "kind": "notice",
+   "url": "https://www.adda247.com/jobs/wp-content/uploads/sites/12/2026/06/25165150/APEPDCL-AEE-Notification.pdf",
+   "date": "2026-06-25",
+   "checked_on": "2026-12-31"
+  },
+  "d:791": {
+   "kind": "notice",
+   "url": "https://www.adda247.com/jobs/wp-content/uploads/sites/12/2026/06/25165150/APEPDCL-AEE-Notification.pdf",
+   "date": "2026-06-25",
+   "checked_on": "2026-12-31"
+  },
+  "d:748": {
+   "kind": "district",
+   "url": "https://eluru.ap.gov.in/district-officers/",
+   "date": "2026-09-18",
+   "checked_on": "2026-12-31"
+  }
+ },
+ "mandals": {
+  "d:748": {
+   "office": "power-central",
+   "names": [
+    "Kaikaluru",
+    "Kalidindi",
+    "Mandavalli",
+    "Mudinepalle",
+    "Agiripalli",
+    "Chatrai",
+    "Musunuru",
+    "Nuzividu"
+   ],
+   "from": {
+    "kind": "notice",
+    "url": "https://cdn.testbook.com/1782374495283-APCPDCL%20AEE%20Recruitment%202026.pdf/1782374496.pdf",
+    "date": "2026-06-25",
+    "checked_on": "2026-12-31"
+   }
+  }
+ }
+}

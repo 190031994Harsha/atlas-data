@@ -1,9 +1,11 @@
 """Buildings of 2016, 2019 and 2023 per village, mandal, town and district, and as cells for the overview map (built.pmtiles).
 
 python pipelines/buildings/houses.py PARTS_FOLDER UNITS_FOLDER OUT_FOLDER
-UNITS_FOLDER holds units-village.ndjson and units-town.ndjson (made by pipelines/base/units.py; outlines are not published by this step).
+UNITS_FOLDER holds units-mandal.ndjson, units-village.ndjson and units-town.ndjson (made by pipelines/base/units.py; outlines are not published by this step).
 Writes OUT/mandals.tsv (check table), OUT/houses/<level or district>.json, OUT/built.geojsonl.
 
+A building belongs to the mandal whose outline holds it; village and town only help at the edge. Mandals that share one outline get no
+number of their own (no source has the line between them), but count for their district.
 A building without a clear first year counts in all three years. In mandals where the first year is not trustworthy (see UNCLEAR) every
 building counts in all three years and no change is given.
 """
@@ -38,7 +40,9 @@ def main(parts: Path, U: Path, out: Path):
     J = lambda f: json.loads((ROOT / f"out/units/{f}.json").read_text("utf-8"))["units"]
     M = {m["id"]: m for m in J("mandals")}; towns = {q["id"]: q for q in J("towns")}; mids = list(M); mi = {k: i for i, k in enumerate(mids)}
     vm = np.array([mi.get(p, -1) for p in vpar] + [-1], "i4"); tm = np.array([mi.get(towns.get(k, {}).get("mandal"), -1) for k in tid] + [-1], "i4")
-    m = np.where(v >= 0, vm[v], tm[t]); m = np.where(m < 0, tm[t], m)
+    oid, _, ogeo = units(U / "units-mandal.ndjson"); o = inside(ogeo, x, y); om = np.array([mi.get(k, -1) for k in oid] + [-1], "i4"); m = om[o]
+    m = np.where(m < 0, vm[v], m); m = np.where(m < 0, tm[t], m); print("in a mandal outline:", int((o >= 0).sum()))
+    shared = np.array(["outline" in M[k] for k in mids]); shared |= np.isin(mids, [M[k]["outline"] for k in mids if "outline" in M[k]])
     left = np.flatnonzero(m < 0)          # a few lie in no outline: nearest village within about 5 km
     if len(left):
         q = shapely.STRtree(vgeo).query_nearest(shapely.points(x[left], y[left]), max_distance=.05, all_matches=False); m[left[q[0]]] = vm[q[1]]
@@ -61,7 +65,7 @@ def main(parts: Path, U: Path, out: Path):
     dist = [M[k]["parent"] for k in mids]
     for d in sorted(set(dist)):
         keep = [i for i, p in enumerate(vpar) if p in mi and M[p]["parent"] == d]; mp = np.full(len(vid) + 1, -1, "i4"); mp[keep] = range(len(keep)); table(mp[v], [vid[i] for i in keep], "village", "villages-" + d[2:])
-    rm = table(m, mids, "mandal", "mandals"); table(t, tid, "town", "towns"); ds = sorted(set(dist)); dm = np.array([ds.index(d) for d in dist] + [-1]); rd = table(dm[m], ds, "district", "districts")
+    rm = table(np.where(np.append(shared, True)[m], -1, m), mids, "mandal", "mandals"); table(t, tid, "town", "towns"); ds = sorted(set(dist)); dm = np.array([ds.index(d) for d in dist] + [-1]); rd = table(dm[m], ds, "district", "districts")
     print("mandals:", len(rm), "sum", sum(r[3] for r in rm), "| districts:", len(rd), "sum", sum(r[3] for r in rd), "| without mandal:", int((m < 0).sum()))
     X = (x + 180) / 360; Y = (1 - np.arcsinh(np.tan(np.radians(y))) / math.pi) / 2; cells = {}; G = 48
     with (out / "built.geojsonl").open("w") as f:

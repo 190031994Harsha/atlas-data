@@ -1,0 +1,1797 @@
+{
+ "sources": [
+  {
+   "id": "src:in-more-powertech-teesta",
+   "title": "Teesta-VI Hydropower Project, Sikkim",
+   "publisher": "Power Technology",
+   "url": "https://www.power-technology.com/projects/teesta-vi-hydropower-project-sikkim-india/",
+   "licence": "press report",
+   "terms_note": "Figures with a link to the page",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-more-powerpeak-teesta",
+   "title": "NHPC achieves tunnel breakthrough at Teesta-VI project",
+   "publisher": "Power Peak Digest",
+   "url": "https://powerpeakdigest.com/nhpc-achieves-hrt-breakthrough-at-teesta-vi-project/",
+   "licence": "press report",
+   "terms_note": "Figures with a link to the page",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-more-morung-kohima",
+   "title": "Dimapur–Kohima railway project achieves 50% physical progress",
+   "publisher": "The Morung Express",
+   "url": "https://www.morungexpress.com/dimapurkohima-railway-project-achieves-50-physical-progress",
+   "licence": "press report",
+   "terms_note": "Figures with a link to the page",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-more-swarajya-kohima",
+   "title": "Work on the Dimapur–Kohima rail project, completion targeted by 2029",
+   "publisher": "Swarajya",
+   "url": "https://swarajyamag.com/infrastructure/indian-railways-advances-work-on-strategically-crucial-dimapurkohima-rail-project-full-completion-targeted-by-2029",
+   "licence": "press report",
+   "terms_note": "Figures with a link to the page",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-more-morung-tetelia",
+   "title": "NFR opens new line from Tetelia-Kamalajari",
+   "publisher": "The Morung Express",
+   "url": "https://morungexpress.com/nfr-opens-new-line-tetelia-kamalajari",
+   "licence": "press report",
+   "terms_note": "Figures with a link to the page",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-more-newsmill-byrnihat",
+   "title": "Engine rolls out on Tetelia-Kamlajari section of Byrnihat railway project",
+   "publisher": "The News Mill",
+   "url": "https://thenewsmill.com/2018/03/engine-rolls-out-on-tetelia-kamlajari-section-of-byrnihat-railway-project/",
+   "licence": "press report",
+   "terms_note": "Figures with a link to the page",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-more-shillongtimes-byrnihat",
+   "title": "NFR hopes to get Byrnihat railway project back on track",
+   "publisher": "The Shillong Times",
+   "url": "https://theshillongtimes.com/2019/12/25/nfr-hopes-to-get-byrnihat-railway-project-back-on-track",
+   "licence": "press report",
+   "terms_note": "Figures with a link to the page",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-more-ommcom-talcher",
+   "title": "Chief Secretary reviews the Talcher Fertilizers project, December 2027 completion",
+   "publisher": "Ommcom News",
+   "url": "https://ommcomnews.com/odisha-news/chief-secy-reviews-progress-of-talcher-fertilizers-limited-project-targets-december-2027-completion/",
+   "licence": "press report",
+   "terms_note": "Figures with a link to the page",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-more-uni-talcher",
+   "title": "Centre assures early commissioning of Talcher fertilizer plant",
+   "publisher": "United News of India",
+   "url": "https://www.uniindia.com/east-india/industry-odisha-talcher-fertilizer-plant/285742",
+   "licence": "press report",
+   "terms_note": "Figures with a link to the page",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-more-psuwatch-talcher",
+   "title": "Talcher fertiliser plant: reply in the Lok Sabha on progress and delay",
+   "publisher": "PSU Watch",
+   "url": "https://psuwatch.com/amp/story/newsupdates/talcher-fertiliser-plant-revival-faces-delays-due-to-covid-19-chinese-contractor-issues",
+   "licence": "press report",
+   "terms_note": "Figures with a link to the page",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-more-coal-talcher",
+   "title": "Talcher Fertilizers: presentation on the coal gasification project",
+   "publisher": "Ministry of Coal",
+   "url": "https://coal.gov.in/sites/default/files/ncgm/tft-sn-yadav.pdf",
+   "licence": "government release",
+   "terms_note": "Figures with a link to the release",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-more-pib-khurda",
+   "title": "Khurda Road–Balangir new line: all seven tunnels broken through",
+   "publisher": "Ministry of Railways (Press Information Bureau)",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2133180",
+   "licence": "government release",
+   "terms_note": "Figures with a link to the release",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-more-wp-khurda",
+   "title": "Wikipedia: Khurda Road–Bolangir line",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Khurda_Road%E2%80%93Bolangir_line",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts and coordinates only; no text copied",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-more-swarajya-lara",
+   "title": "Foundation stone for the 1,600 MW expansion of the Lara power station",
+   "publisher": "Swarajya",
+   "url": "https://swarajyamag.com/amp/story/news-brief/pm-modi-lays-foundation-stone-for-1600-mw-power-plant-expansion-in-chhattisgarh-heres-how-it-will-ensure-low-cost-electricity",
+   "licence": "press report",
+   "terms_note": "Figures with a link to the page",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-more-wp-lara",
+   "title": "Wikipedia: LARA Super Thermal Power Station",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/LARA_Super_Thermal_Power_Station",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts and coordinates only; no text copied",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-more-pib-gevra",
+   "title": "Gevra mine cleared for 70 million tonnes a year",
+   "publisher": "Ministry of Coal (Press Information Bureau)",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2011622",
+   "licence": "government release",
+   "terms_note": "Figures with a link to the release",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-more-cw-gevra",
+   "title": "Gevra mine expansion",
+   "publisher": "Construction World",
+   "url": "https://www.constructionworld.in/policy-updates-and-economic-news/gevra-mine-expansion-asias-largest-mine-in-the-making/52134",
+   "licence": "press report",
+   "terms_note": "Figures with a link to the page",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-more-gem-gevra",
+   "title": "Gevra coal mine",
+   "publisher": "Global Energy Monitor",
+   "url": "https://www.gem.wiki/Gevra_coal_mine",
+   "licence": "see the page",
+   "terms_note": "Facts with a link to the page",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-more-pib-zuari",
+   "title": "First phase of the New Zuari Bridge in Goa opened",
+   "publisher": "Ministry of Road Transport and Highways (Press Information Bureau)",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1887415",
+   "licence": "government release",
+   "terms_note": "Figures with a link to the release",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-more-swarajya-zuari",
+   "title": "Cable-stayed bridge opens on Zuari river in Goa",
+   "publisher": "Swarajya",
+   "url": "https://swarajyamag.com/amp/story/news-headlines/indias-second-largest-cable-stayed-bridge-opens-on-zuari-river-in-goa",
+   "licence": "press report",
+   "terms_note": "Figures with a link to the page",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-more-wp-zuari-new",
+   "title": "Wikipedia: New Zuari Bridge",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/New_Zuari_Bridge",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts and coordinates only; no text copied",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-more-wp-zuari",
+   "title": "Wikipedia: Zuari Bridge",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Zuari_Bridge",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts and coordinates only; no text copied",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-more-wp-karaikal",
+   "title": "Wikipedia: Peralam–Karaikal line",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Peralam%E2%80%93Karaikal_line",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts and coordinates only; no text copied",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-more-dtnext-karaikal",
+   "title": "Five redeveloped railway stations, one new line, three bridges inaugurated",
+   "publisher": "DT Next",
+   "url": "https://www.dtnext.in/news/tamilnadu/5-redeveloped-railway-stations-1-new-line-3-robs-inaugurated",
+   "licence": "press report",
+   "terms_note": "Figures with a link to the page",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-more-wp-chandigarh",
+   "title": "Wikipedia: Chandigarh Junction railway station",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Chandigarh_Junction_railway_station",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts and coordinates only; no text copied",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-more-swarajya-chandigarh",
+   "title": "Chandigarh railway station redevelopment gets new deadline of 31 December",
+   "publisher": "Swarajya",
+   "url": "https://swarajyamag.com/news-brief/chandigarh-railway-station-redevelopment-gets-new-deadline-of-31-december",
+   "licence": "press report",
+   "terms_note": "Figures with a link to the page",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-more-asianet-chandigarh",
+   "title": "Chandigarh railway station redevelopment 90% complete, nears finish",
+   "publisher": "Asianet Newsable",
+   "url": "https://newsable.asianetnews.com/india/chandigarh-railway-station-redevelopment-90-complete-nears-finish-articleshow-tfw8c7g",
+   "licence": "press report",
+   "terms_note": "Figures with a link to the page",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-more-pib-humphrey",
+   "title": "Bridge and other projects opened in the Andaman and Nicobar Islands",
+   "publisher": "Ministry of Home Affairs (Press Information Bureau)",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1764396",
+   "licence": "government release",
+   "terms_note": "Figures with a link to the release",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-more-sheekha-humphrey",
+   "title": "90 percent work of Humphrey Strait Creek Bridge completed",
+   "publisher": "Andaman Sheekha",
+   "url": "https://andamansheekha.com/91387/",
+   "licence": "press report",
+   "terms_note": "Figures with a link to the page",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-more-psuwatch-humphrey",
+   "title": "Longest bridge in Andamans to be inaugurated",
+   "publisher": "PSU Watch",
+   "url": "https://psuwatch.com/latestnews/nhidcl-built-longest-bridge-in-andamans-to-be-inaugurated-amit-shah",
+   "licence": "press report",
+   "terms_note": "Figures with a link to the page",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-more-wp-sindhu",
+   "title": "Wikipedia: Sindhu Central University",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Sindhu_Central_University",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts and coordinates only; no text copied",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-more-tribune-sindhu",
+   "title": "Ladakh's Sindhu Central University gets transit campus",
+   "publisher": "The Tribune",
+   "url": "https://www.tribuneindia.com/news/j-k/ladakhs-sindhu-central-university-gets-transit-campus",
+   "licence": "press report",
+   "terms_note": "Figures with a link to the page",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-more-pib-lttd",
+   "title": "Drinking water from the sea in Lakshadweep: visit to the Kavaratti plant",
+   "publisher": "Ministry of Earth Sciences (Press Information Bureau)",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2236133",
+   "licence": "government release",
+   "terms_note": "Figures with a link to the release",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-more-pib-lttd-2022",
+   "title": "Desalination plants in Lakshadweep",
+   "publisher": "Ministry of Earth Sciences (Press Information Bureau)",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1843523",
+   "licence": "government release",
+   "terms_note": "Figures with a link to the release",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-more-moes-lttd-2024",
+   "title": "Desalination plants in Lakshadweep: nine approved, seven working",
+   "publisher": "Ministry of Earth Sciences (Press Information Bureau)",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2033826",
+   "licence": "government release",
+   "terms_note": "Figures with a link to the release",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-more-pib-luhri",
+   "title": "Cabinet approves Rs 1810 crore investment proposal of 210 MW Luhri Stage-I hydro power project",
+   "publisher": "Cabinet Committee on Economic Affairs (Press Information Bureau)",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1670011",
+   "licence": "government release",
+   "terms_note": "Figures with a link to the release",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-more-nse-luhri",
+   "title": "Luhri Stage-1 Hydro Electric Project, Himachal Pradesh",
+   "publisher": "NS Energy",
+   "url": "https://www.nsenergybusiness.com/projects/luhri-stage-1-hydro-electric-project-himachal-pradesh-india/",
+   "licence": "press report",
+   "terms_note": "Figures with a link to the page",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-more-fpj-luhri",
+   "title": "Luhri-1 project: river diversion inaugurated",
+   "publisher": "The Free Press Journal",
+   "url": "https://www.freepressjournal.in/corporate-gallery/luhri-1-project-enters-advanced-stage-of-construction-cmd-sjvn-inaugurates-diversion-tunnel-of-the-project",
+   "licence": "press report",
+   "terms_note": "Figures with a link to the page",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-more-gem-teesta",
+   "title": "Teesta-VI hydroelectric plant",
+   "publisher": "Global Energy Monitor",
+   "url": "https://www.gem.wiki/Teesta-VI_hydroelectric_plant",
+   "licence": "CC BY 4.0",
+   "terms_note": "Facts and coordinates only; no text copied",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-more-tribune-chandigarh",
+   "title": "Railway ministers review the station overhaul",
+   "publisher": "The Tribune",
+   "url": "https://www.tribuneindia.com/news/chandigarh/vaishnaw-bittu-review-rly-station-overhaul",
+   "licence": "press report",
+   "terms_note": "Figures with a link to the page",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-more-bt-sindhu",
+   "title": "Cabinet approves central university in Ladakh; total project cost Rs 750 crore",
+   "publisher": "Business Today",
+   "url": "https://www.businesstoday.in/latest/economy/story/cabinet-approves-central-university-in-ladakh-total-project-cost-rs-750-cr-302070-2021-07-22",
+   "licence": "press report",
+   "terms_note": "Figures with a link to the page",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  }
+ ],
+ "items": [
+  {
+   "slug": "luhri-1-hydro",
+   "name": {
+    "en": "Luhri Stage-I hydroelectric project",
+    "te": "లుహ్రీ మొదటి దశ జలవిద్యుత్ ప్రాజెక్టు"
+   },
+   "kind": "energy",
+   "form": null,
+   "states": [
+    "s:2"
+   ],
+   "at": [
+    77.63306,
+    31.45
+   ],
+   "position": "approximate",
+   "line": null,
+   "status": "construction",
+   "status_as_of": "2026-10-31",
+   "status_source": "src:mospi-2026-10",
+   "percent": {
+    "value": 52.13,
+    "as_of": "2026-10-31",
+    "source": "src:mospi-2026-10"
+   },
+   "money": [
+    {
+     "crore": 4345.31,
+     "what": "revised",
+     "as_of": "2026-10-31",
+     "source": "src:mospi-2026-10"
+    },
+    {
+     "crore": 1810.56,
+     "what": "approved",
+     "as_of": "2020-11-04",
+     "source": "src:in-more-pib-luhri"
+    }
+   ],
+   "size": [
+    {
+     "label": {
+      "en": "Capacity",
+      "te": "సామర్థ్యం"
+     },
+     "value": 210,
+     "unit": "MW",
+     "as_of": "2020-11-04",
+     "source": "src:in-more-pib-luhri",
+     "kind": "official"
+    },
+    {
+     "label": {
+      "en": "Height of the dam",
+      "te": "డ్యామ్ ఎత్తు"
+     },
+     "value": 80,
+     "unit": "m",
+     "as_of": "2026-12-31",
+     "source": "src:in-more-nse-luhri",
+     "kind": "reported"
+    },
+    {
+     "label": {
+      "en": "Length of the reservoir",
+      "te": "జలాశయం పొడవు"
+     },
+     "value": 6,
+     "unit": "km",
+     "as_of": "2026-12-31",
+     "source": "src:in-more-nse-luhri",
+     "kind": "reported"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2020-11-04",
+     "text": {
+      "en": "The Union Cabinet committee approves 1,810.56 crore rupees; the station was to work within 62 months",
+      "te": "కేంద్ర మంత్రివర్గ సంఘం 1,810.56 కోట్ల రూపాయలకు ఆమోదం తెలిపింది; 62 నెలల్లో విద్యుత్ కేంద్రం పనిచేయాలన్నది అప్పటి ప్రణాళిక"
+     },
+     "source": "src:in-more-pib-luhri"
+    },
+    {
+     "date": "2021-12",
+     "text": {
+      "en": "Foundation stone laid",
+      "te": "శంకుస్థాపన"
+     },
+     "source": "src:in-more-nse-luhri"
+    },
+    {
+     "date": "2022-06",
+     "text": {
+      "en": "The river is led through the diversion tunnel of 617 m",
+      "te": "నదిని 617 మీ. మళ్లింపు సొరంగం గుండా మళ్లించారు"
+     },
+     "source": "src:in-more-fpj-luhri"
+    },
+    {
+     "date": "2026-10",
+     "text": {
+      "en": "Government report: 52 percent built, new target May 2030",
+      "te": "ప్రభుత్వ నివేదిక: 52 శాతం పూర్తి, కొత్త గడువు 2030 మే"
+     },
+     "source": "src:mospi-2026-10"
+    }
+   ],
+   "target": {
+    "date": "2030-05",
+    "first_target": "2026-01",
+    "source": "src:mospi-2026-10"
+   },
+   "about": {
+    "en": "A 210 MW hydroelectric station on the Satluj river near Nirath village, downstream of Rampur, in the districts of Shimla and Kullu; the public company SJVN builds it. An 80 m high dam holds the water, and the Union government says the state will get free power worth about 1,140 crore rupees.",
+    "te": "హిమాచల్ ప్రదేశ్‌లోని శిమ్లా, కులు జిల్లాల్లో, రాంపూర్‌కు దిగువన నిరథ్ గ్రామం దగ్గర సత్లజ్ నదిపై 210 మెగావాట్ల జలవిద్యుత్ కేంద్రం; ప్రభుత్వ రంగ సంస్థ ఎస్‌జేవీఎన్ కడుతోంది. 80 మీ. ఎత్తైన డ్యామ్ నీటిని నిలుపుతుంది; రాష్ట్రానికి సుమారు 1,140 కోట్ల రూపాయల విలువైన ఉచిత విద్యుత్ అందుతుందని కేంద్రం చెబుతోంది."
+   },
+   "mospi": "p:in-602593",
+   "confidence": "medium"
+  },
+  {
+   "slug": "teesta-6-hydro",
+   "name": {
+    "en": "Teesta VI hydroelectric project",
+    "te": "తీస్తా-6 జలవిద్యుత్ ప్రాజెక్టు"
+   },
+   "kind": "energy",
+   "form": null,
+   "states": [
+    "s:11"
+   ],
+   "at": [
+    88.4878,
+    27.126
+   ],
+   "position": "approximate",
+   "line": null,
+   "status": "construction",
+   "status_as_of": "2026-10-31",
+   "status_source": "src:mospi-2026-10",
+   "percent": {
+    "value": 74.62,
+    "as_of": "2026-10-31",
+    "source": "src:mospi-2026-10"
+   },
+   "money": [
+    {
+     "crore": 5748.04,
+     "what": "estimate",
+     "as_of": "2026-10-31",
+     "source": "src:mospi-2026-10"
+    }
+   ],
+   "size": [
+    {
+     "label": {
+      "en": "Capacity",
+      "te": "సామర్థ్యం"
+     },
+     "value": 500,
+     "unit": "MW",
+     "as_of": "2026-12-31",
+     "source": "src:in-more-gem-teesta",
+     "kind": "reported"
+    },
+    {
+     "label": {
+      "en": "Height of the barrage",
+      "te": "బ్యారేజీ ఎత్తు"
+     },
+     "value": 26.5,
+     "unit": "m",
+     "as_of": "2026-03-27",
+     "source": "src:in-more-powerpeak-teesta",
+     "kind": "reported"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2005",
+     "text": {
+      "en": "The state gives the project to a private company; power was expected by May 2012",
+      "te": "రాష్ట్రం ప్రాజెక్టును ఒక ప్రైవేటు సంస్థకు ఇచ్చింది; 2012 మే నాటికి విద్యుత్ వస్తుందని అంచనా"
+     },
+     "source": "src:in-more-powertech-teesta"
+    },
+    {
+     "date": "2026-03-27",
+     "text": {
+      "en": "Breakthrough in two more sections of the water tunnels",
+      "te": "నీటి సొరంగాల్లో మరో రెండు భాగాల తవ్వకం పూర్తి"
+     },
+     "source": "src:in-more-powerpeak-teesta"
+    }
+   ],
+   "target": {
+    "date": "2029-09",
+    "first_target": "2012-05",
+    "source": "src:mospi-2026-10"
+   },
+   "about": {
+    "en": "A 500 MW hydroelectric project on the Teesta river in Sikkim. A 26.5 m high barrage at Sirwani sends the water through two long tunnels to an underground power house.",
+    "te": "సిక్కింలో తీస్తా నదిపై 500 మెగావాట్ల జలవిద్యుత్ ప్రాజెక్టు. సిర్వానీ దగ్గర 26.5 మీ. ఎత్తైన బ్యారేజీ నుంచి నీరు రెండు పొడవైన సొరంగాల ద్వారా భూగర్భ విద్యుత్ కేంద్రానికి వెళ్తుంది."
+   },
+   "mospi": "p:in-602181",
+   "confidence": "high"
+  },
+  {
+   "slug": "dimapur-kohima-railway",
+   "name": {
+    "en": "Dimapur–Kohima railway",
+    "te": "దిమాపూర్–కోహిమా రైలు మార్గం"
+   },
+   "kind": "rail",
+   "form": null,
+   "states": [
+    "s:13",
+    "s:18"
+   ],
+   "at": [
+    94.0365,
+    25.715
+   ],
+   "position": "approximate",
+   "line": [
+    [
+     93.7282,
+     25.9058
+    ],
+    [
+     93.7125,
+     25.7604
+    ],
+    [
+     94.0365,
+     25.715
+    ]
+   ],
+   "status": "partly_operating",
+   "status_as_of": "2026-10-31",
+   "status_source": "src:mospi-2026-10",
+   "percent": {
+    "value": 50.0,
+    "as_of": "2026-10-31",
+    "source": "src:mospi-2026-10"
+   },
+   "money": [
+    {
+     "crore": 15310.23,
+     "what": "estimate",
+     "as_of": "2026-10-31",
+     "source": "src:mospi-2026-10"
+    },
+    {
+     "crore": 7176.48,
+     "what": "spent",
+     "as_of": "2026-10-31",
+     "source": "src:in-more-morung-kohima"
+    }
+   ],
+   "size": [
+    {
+     "label": {
+      "en": "Length",
+      "te": "పొడవు"
+     },
+     "value": 78.42,
+     "unit": "km",
+     "as_of": "2026-11-14",
+     "source": "src:in-more-morung-kohima",
+     "kind": "reported"
+    },
+    {
+     "label": {
+      "en": "Tunnels",
+      "te": "సొరంగాలు"
+     },
+     "value": 20,
+     "unit": "tunnels",
+     "as_of": "2026-11-14",
+     "source": "src:in-more-morung-kohima",
+     "kind": "reported"
+    },
+    {
+     "label": {
+      "en": "Stations",
+      "te": "స్టేషన్లు"
+     },
+     "value": 8,
+     "unit": "stations",
+     "as_of": "2026-11-14",
+     "source": "src:in-more-morung-kohima",
+     "kind": "reported"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2007-05",
+     "text": {
+      "en": "Project sanctioned",
+      "te": "ప్రాజెక్టుకు మంజూరు"
+     },
+     "source": "src:in-more-morung-kohima"
+    },
+    {
+     "date": "2021-10",
+     "text": {
+      "en": "Dhansiri–Shokhuvi, 16.5 km, commissioned",
+      "te": "ధన్‌సిరి–షోఖువి 16.5 కి.మీ. ప్రారంభం"
+     },
+     "source": "src:in-more-swarajya-kohima"
+    },
+    {
+     "date": "2025-03",
+     "text": {
+      "en": "Shokhuvi–Molvom, 14.64 km, commissioned",
+      "te": "షోఖువి–మోల్వోమ్ 14.64 కి.మీ. ప్రారంభం"
+     },
+     "source": "src:in-more-swarajya-kohima"
+    },
+    {
+     "date": "2026-11",
+     "text": {
+      "en": "8 of 20 tunnels finished",
+      "te": "20 సొరంగాల్లో 8 పూర్తి"
+     },
+     "source": "src:in-more-morung-kohima"
+    }
+   ],
+   "target": {
+    "date": "2029-12",
+    "first_target": null,
+    "source": "src:mospi-2026-10"
+   },
+   "about": {
+    "en": "A 78 km railway from Dhansiri near Dimapur to Zubza, close to Nagaland's capital Kohima. The first 31 km, up to Molvom, have been commissioned.",
+    "te": "దిమాపూర్ దగ్గరి ధన్‌సిరి నుంచి నాగాలాండ్ రాజధాని కోహిమా సమీపంలోని జుబ్జా వరకు 78 కి.మీ. రైలు మార్గం. మోల్వోమ్ వరకు మొదటి 31 కి.మీ. ప్రారంభమైంది."
+   },
+   "mospi": "p:in-705392",
+   "confidence": "high"
+  },
+  {
+   "slug": "tetelia-byrnihat-railway",
+   "name": {
+    "en": "Tetelia–Byrnihat railway",
+    "te": "తెతెలియా–బర్నీహాట్ రైలు మార్గం"
+   },
+   "kind": "rail",
+   "form": null,
+   "states": [
+    "s:17",
+    "s:18"
+   ],
+   "at": [
+    91.87,
+    26.0525
+   ],
+   "position": "approximate",
+   "line": null,
+   "status": "partly_operating",
+   "status_as_of": "2026-10-31",
+   "status_source": "src:mospi-2026-10",
+   "percent": {
+    "value": 87.0,
+    "as_of": "2026-10-31",
+    "source": "src:mospi-2026-10",
+    "note": {
+     "en": "Whole line, government report of October 2026. The newest report found on the stopped part is of December 2019.",
+     "te": "మొత్తం మార్గం; 2026 అక్టోబర్ ప్రభుత్వ నివేదిక. ఆగిన భాగం గురించి దొరికిన తాజా కథనం 2019 డిసెంబర్ నాటిది."
+    }
+   },
+   "money": [
+    {
+     "crore": 1432.14,
+     "what": "estimate",
+     "as_of": "2026-10-31",
+     "source": "src:mospi-2026-10"
+    }
+   ],
+   "size": [
+    {
+     "label": {
+      "en": "Length",
+      "te": "పొడవు"
+     },
+     "value": 21.5,
+     "unit": "km",
+     "as_of": "2018-03-30",
+     "source": "src:in-more-newsmill-byrnihat",
+     "kind": "reported"
+    },
+    {
+     "label": {
+      "en": "Part in Meghalaya",
+      "te": "మేఘాలయలోని భాగం"
+     },
+     "value": 2.3,
+     "unit": "km",
+     "as_of": "2018-03-30",
+     "source": "src:in-more-newsmill-byrnihat",
+     "kind": "reported"
+    },
+    {
+     "label": {
+      "en": "Open part",
+      "te": "తెరిచిన భాగం"
+     },
+     "value": 10.153,
+     "unit": "km",
+     "as_of": "2018-10-21",
+     "source": "src:in-more-morung-tetelia",
+     "kind": "reported"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2018-03",
+     "text": {
+      "en": "First engine runs on the Tetelia–Kamalajari section",
+      "te": "తెతెలియా–కమలాజరి భాగంలో మొదటి ఇంజిన్ నడిచింది"
+     },
+     "source": "src:in-more-newsmill-byrnihat"
+    },
+    {
+     "date": "2018-10-21",
+     "text": {
+      "en": "Tetelia–Kamalajari section, 10 km, opened",
+      "te": "10 కి.మీ. తెతెలియా–కమలాజరి భాగం ప్రారంభం"
+     },
+     "source": "src:in-more-morung-tetelia"
+    },
+    {
+     "date": "2019-12",
+     "text": {
+      "en": "A newspaper reports that work had stopped about two years earlier, after protests by local groups against the line",
+      "te": "ఈ మార్గాన్ని వ్యతిరేకిస్తూ స్థానిక సంఘాలు చేసిన నిరసనల తర్వాత, సుమారు రెండేళ్ల క్రితమే పనులు ఆగాయని ఒక పత్రిక రాసింది"
+     },
+     "source": "src:in-more-shillongtimes-byrnihat"
+    }
+   ],
+   "target": {
+    "date": "2027-06",
+    "first_target": null,
+    "source": "src:mospi-2026-10"
+   },
+   "about": {
+    "en": "A railway of 21.5 km from Tetelia in Assam to Byrnihat in Meghalaya; about 2.3 km of it lie in Meghalaya. The part from Tetelia to Kamalajari is open, the rest is unfinished.",
+    "te": "అస్సాంలోని తెతెలియా నుంచి మేఘాలయలోని బర్నీహాట్ వరకు 21.5 కి.మీ. రైలు మార్గం; ఇందులో సుమారు 2.3 కి.మీ. మేఘాలయలో ఉంది. తెతెలియా–కమలాజరి భాగం తెరిచారు, మిగతాది ఇంకా పూర్తి కాలేదు."
+   },
+   "mospi": "p:in-705394",
+   "confidence": "medium"
+  },
+  {
+   "slug": "talcher-fertilizer-plant",
+   "name": {
+    "en": "Talcher fertiliser plant",
+    "te": "తాల్చేర్ ఎరువుల కర్మాగారం"
+   },
+   "kind": "industry",
+   "form": null,
+   "states": [
+    "s:21"
+   ],
+   "at": [
+    85.2,
+    20.94
+   ],
+   "position": "approximate",
+   "line": null,
+   "status": "construction",
+   "status_as_of": "2026-12-22",
+   "status_source": "src:in-more-uni-talcher",
+   "percent": {
+    "value": 65.66,
+    "as_of": "2025-02-28",
+    "source": "src:in-more-psuwatch-talcher",
+    "note": {
+     "en": "Whole project on 28 February 2025, as told to Parliament; older than a year, no newer official figure found",
+     "te": "మొత్తం ప్రాజెక్టు, 2025 ఫిబ్రవరి 28 నాటికి; పార్లమెంటుకు చెప్పిన వివరం. ఏడాదికి పైగా పాతది; కొత్త అధికారిక అంకె దొరకలేదు"
+    }
+   },
+   "money": [
+    {
+     "crore": 13000,
+     "what": "estimate",
+     "as_of": "2026-12-22",
+     "source": "src:in-more-uni-talcher"
+    }
+   ],
+   "size": [
+    {
+     "label": {
+      "en": "Planned urea a year",
+      "te": "ఏటా యూరియా తయారీ లక్ష్యం"
+     },
+     "value": 1270000,
+     "unit": "tonnes",
+     "as_of": "2025-02-28",
+     "source": "src:in-more-psuwatch-talcher",
+     "kind": "reported"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2018-09-22",
+     "text": {
+      "en": "Foundation stone laid",
+      "te": "శంకుస్థాపన"
+     },
+     "source": "src:in-more-coal-talcher"
+    },
+    {
+     "date": "2019-09",
+     "text": {
+      "en": "Main contracts given",
+      "te": "ప్రధాన కాంట్రాక్టులు ఇచ్చారు"
+     },
+     "source": "src:in-more-psuwatch-talcher"
+    },
+    {
+     "date": "2026-12-22",
+     "text": {
+      "en": "The Union government promises Parliament daily monitoring of the delayed work",
+      "te": "ఆలస్యమైన పనులను రోజూ పర్యవేక్షిస్తామని కేంద్రం పార్లమెంటుకు హామీ ఇచ్చింది"
+     },
+     "source": "src:in-more-uni-talcher"
+    }
+   ],
+   "target": {
+    "date": "2027-12",
+    "first_target": null,
+    "source": "src:in-more-ommcom-talcher"
+   },
+   "about": {
+    "en": "A plant at Talcher in Odisha that will turn coal into gas and make urea from it, the first of its kind in India. It is planned for 12.7 lakh tonnes of urea a year.",
+    "te": "ఒడిశాలోని తాల్చేర్‌లో బొగ్గును గ్యాస్‌గా మార్చి యూరియా తయారు చేసే కర్మాగారం; దేశంలో ఇలాంటిది ఇదే మొదటిది. ఏటా 12.7 లక్షల టన్నుల యూరియా తయారీ లక్ష్యం."
+   },
+   "mospi": null,
+   "confidence": "medium"
+  },
+  {
+   "slug": "khurda-road-balangir-railway",
+   "name": {
+    "en": "Khurda Road–Balangir railway",
+    "te": "ఖుర్దా రోడ్–బలాంగీర్ రైలు మార్గం"
+   },
+   "kind": "rail",
+   "form": null,
+   "states": [
+    "s:21"
+   ],
+   "at": [
+    84.85,
+    20.35
+   ],
+   "position": "approximate",
+   "line": [
+    [
+     85.7,
+     20.15
+    ],
+    [
+     84.85,
+     20.35
+    ],
+    [
+     84.4333,
+     20.6333
+    ],
+    [
+     83.91,
+     20.84
+    ],
+    [
+     83.49,
+     20.71
+    ]
+   ],
+   "status": "partly_operating",
+   "status_as_of": "2025-06-20",
+   "status_source": "src:in-more-wp-khurda",
+   "percent": {
+    "value": 94.0,
+    "as_of": "2026-10-31",
+    "source": "src:mospi-2026-10"
+   },
+   "money": [
+    {
+     "crore": 6221.98,
+     "what": "estimate",
+     "as_of": "2026-10-31",
+     "source": "src:mospi-2026-10"
+    }
+   ],
+   "size": [
+    {
+     "label": {
+      "en": "Length",
+      "te": "పొడవు"
+     },
+     "value": 301,
+     "unit": "km",
+     "as_of": "2025-06-20",
+     "source": "src:in-more-wp-khurda",
+     "kind": "reported"
+    },
+    {
+     "label": {
+      "en": "Finished between Khurda Road and Daspalla",
+      "te": "ఖుర్దా రోడ్–దసపల్లా: పూర్తయినది"
+     },
+     "value": 106,
+     "unit": "km",
+     "as_of": "2025-05-30",
+     "source": "src:in-more-pib-khurda",
+     "kind": "official"
+    },
+    {
+     "label": {
+      "en": "Finished between Balangir and Purunakatak",
+      "te": "బలాంగీర్–పురునాకటక్: పూర్తయినది"
+     },
+     "value": 120,
+     "unit": "km",
+     "as_of": "2025-05-30",
+     "source": "src:in-more-pib-khurda",
+     "kind": "official"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "1994",
+     "text": {
+      "en": "Project sanctioned, in the financial year 1994-95",
+      "te": "1994-95 ఆర్థిక సంవత్సరంలో ప్రాజెక్టుకు మంజూరు"
+     },
+     "source": "src:in-more-wp-khurda"
+    },
+    {
+     "date": "2024-01-06",
+     "text": {
+      "en": "Nuagaon Road–Daspalla section opened",
+      "te": "నువాగావ్ రోడ్–దసపల్లా భాగం ప్రారంభం"
+     },
+     "source": "src:in-more-wp-khurda"
+    },
+    {
+     "date": "2025-05-30",
+     "text": {
+      "en": "Last of the seven tunnels broken through",
+      "te": "ఏడు సొరంగాల్లో చివరిదాని తవ్వకం పూర్తి"
+     },
+     "source": "src:in-more-pib-khurda"
+    },
+    {
+     "date": "2025-06-20",
+     "text": {
+      "en": "Sonepur–Purunakatak section, 73 km, opened",
+      "te": "73 కి.మీ. సోనేపూర్–పురునాకటక్ భాగం ప్రారంభం"
+     },
+     "source": "src:in-more-wp-khurda"
+    }
+   ],
+   "target": {
+    "date": "2026-12",
+    "first_target": null,
+    "source": "src:mospi-2026-10"
+   },
+   "about": {
+    "en": "A 301 km railway across Odisha that joins the coast with the west of the state. Trains run on both ends; the hilly middle part between Daspalla and Purunakatak is under construction.",
+    "te": "ఒడిశా తీరాన్ని రాష్ట్ర పశ్చిమ ప్రాంతంతో కలిపే 301 కి.మీ. రైలు మార్గం. రెండు చివర్లలో రైళ్లు నడుస్తున్నాయి; దసపల్లా–పురునాకటక్ మధ్య కొండ ప్రాంతంలో పనులు జరుగుతున్నాయి."
+   },
+   "mospi": "p:in-705358",
+   "confidence": "high"
+  },
+  {
+   "slug": "lara-power-stage-2",
+   "name": {
+    "en": "Lara power station, stage 2",
+    "te": "లారా విద్యుత్ కేంద్రం, రెండో దశ"
+   },
+   "kind": "energy",
+   "form": null,
+   "states": [
+    "s:22"
+   ],
+   "at": [
+    83.46556,
+    21.74917
+   ],
+   "position": "approximate",
+   "line": null,
+   "status": "construction",
+   "status_as_of": "2026-10-31",
+   "status_source": "src:mospi-2026-10",
+   "percent": {
+    "value": 38.0,
+    "as_of": "2026-10-31",
+    "source": "src:mospi-2026-10"
+   },
+   "money": [
+    {
+     "crore": 16106,
+     "what": "revised",
+     "as_of": "2026-10-31",
+     "source": "src:mospi-2026-10"
+    },
+    {
+     "crore": 15530,
+     "what": "estimate",
+     "as_of": "2024-02-24",
+     "source": "src:in-more-swarajya-lara"
+    }
+   ],
+   "size": [
+    {
+     "label": {
+      "en": "New capacity",
+      "te": "కొత్త సామర్థ్యం"
+     },
+     "value": 1600,
+     "unit": "MW",
+     "as_of": "2024-02-24",
+     "source": "src:in-more-swarajya-lara",
+     "kind": "reported"
+    },
+    {
+     "label": {
+      "en": "Working since 2020 (stage 1)",
+      "te": "2020 నుంచి పనిచేస్తున్నది (మొదటి దశ)"
+     },
+     "value": 1600,
+     "unit": "MW",
+     "as_of": "2020-07-20",
+     "source": "src:in-more-wp-lara",
+     "kind": "reported"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2019-09-30",
+     "text": {
+      "en": "First unit of stage 1 commissioned",
+      "te": "మొదటి దశలో తొలి యూనిట్ ప్రారంభం"
+     },
+     "source": "src:in-more-wp-lara"
+    },
+    {
+     "date": "2020-07-20",
+     "text": {
+      "en": "Second unit of stage 1 commissioned",
+      "te": "మొదటి దశలో రెండో యూనిట్ ప్రారంభం"
+     },
+     "source": "src:in-more-wp-lara"
+    },
+    {
+     "date": "2024-02-24",
+     "text": {
+      "en": "Foundation stone of stage 2 laid",
+      "te": "రెండో దశకు శంకుస్థాపన"
+     },
+     "source": "src:in-more-swarajya-lara"
+    }
+   ],
+   "target": {
+    "date": "2028-11",
+    "first_target": null,
+    "source": "src:mospi-2026-10"
+   },
+   "about": {
+    "en": "Two more units of 800 MW each at the coal power station of Lara in Raigarh district. They double the station from 1,600 to 3,200 MW and stand on land it already has.",
+    "te": "రాయగఢ్ జిల్లాలోని లారా బొగ్గు విద్యుత్ కేంద్రంలో మరో రెండు 800 మెగావాట్ల యూనిట్లు. వీటితో కేంద్రం సామర్థ్యం 1,600 నుంచి 3,200 మెగావాట్లకు పెరుగుతుంది; ఉన్న స్థలంలోనే కడుతున్నారు."
+   },
+   "mospi": "p:in-611930",
+   "confidence": "high"
+  },
+  {
+   "slug": "gevra-mine-expansion",
+   "name": {
+    "en": "Gevra coal mine expansion",
+    "te": "గెవ్రా బొగ్గు గని విస్తరణ"
+   },
+   "kind": "energy",
+   "form": null,
+   "states": [
+    "s:22"
+   ],
+   "at": [
+    82.55,
+    22.33
+   ],
+   "position": "approximate",
+   "line": null,
+   "status": "construction",
+   "status_as_of": "2026-10-31",
+   "status_source": "src:mospi-2026-10",
+   "percent": {
+    "value": 78.48,
+    "as_of": "2026-10-31",
+    "source": "src:mospi-2026-10"
+   },
+   "money": [
+    {
+     "crore": 11816.4,
+     "what": "estimate",
+     "as_of": "2026-10-31",
+     "source": "src:mospi-2026-10"
+    }
+   ],
+   "size": [
+    {
+     "label": {
+      "en": "Coal mined in 2022-23",
+      "te": "2022-23లో తీసిన బొగ్గు"
+     },
+     "value": 52.5,
+     "unit": "million tonnes",
+     "as_of": "2023-03",
+     "source": "src:in-more-pib-gevra",
+     "kind": "official"
+    },
+    {
+     "label": {
+      "en": "Cleared capacity a year",
+      "te": "ఏటా అనుమతించిన సామర్థ్యం"
+     },
+     "value": 70,
+     "unit": "million tonnes",
+     "as_of": "2024-03",
+     "source": "src:in-more-cw-gevra",
+     "kind": "reported"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "1981",
+     "text": {
+      "en": "Mine opened",
+      "te": "గని ప్రారంభం"
+     },
+     "source": "src:in-more-gem-gevra"
+    },
+    {
+     "date": "2024-03",
+     "text": {
+      "en": "Environmental clearance for 70 million tonnes a year",
+      "te": "ఏటా 7 కోట్ల టన్నులకు పర్యావరణ అనుమతి"
+     },
+     "source": "src:in-more-pib-gevra"
+    }
+   ],
+   "target": {
+    "date": "2028-03",
+    "first_target": null,
+    "source": "src:mospi-2026-10"
+   },
+   "about": {
+    "en": "The open coal mine of Gevra in Korba district is being enlarged from 52.5 to 70 million tonnes a year. It is about 10 km long and 4 km wide and was India's largest coal mine in 2022-23.",
+    "te": "కోర్బా జిల్లాలోని గెవ్రా ఉపరితల బొగ్గు గని సామర్థ్యాన్ని ఏటా 5.25 కోట్ల టన్నుల నుంచి 7 కోట్ల టన్నులకు పెంచుతున్నారు. సుమారు 10 కి.మీ. పొడవు, 4 కి.మీ. వెడల్పు ఉన్న ఈ గని 2022-23లో దేశంలోనే అతి పెద్ద బొగ్గు గని."
+   },
+   "mospi": "p:in-400424",
+   "confidence": "high"
+  },
+  {
+   "slug": "new-zuari-bridge",
+   "name": {
+    "en": "New Zuari bridge",
+    "te": "కొత్త జువారీ వంతెన"
+   },
+   "kind": "road",
+   "form": "bridge",
+   "states": [
+    "s:30"
+   ],
+   "at": [
+    73.906201,
+    15.411539
+   ],
+   "position": "exact",
+   "line": null,
+   "status": "operating",
+   "status_as_of": "2023-12-22",
+   "status_source": "src:in-more-wp-zuari-new",
+   "percent": null,
+   "money": [
+    {
+     "crore": 2530,
+     "what": "estimate",
+     "as_of": "2022-12-29",
+     "source": "src:in-more-swarajya-zuari"
+    }
+   ],
+   "size": [
+    {
+     "label": {
+      "en": "Main bridge",
+      "te": "ప్రధాన వంతెన"
+     },
+     "value": 640,
+     "unit": "m",
+     "as_of": "2023-12-22",
+     "source": "src:in-more-wp-zuari",
+     "kind": "reported"
+    },
+    {
+     "label": {
+      "en": "Whole road project",
+      "te": "మొత్తం రోడ్డు ప్రాజెక్టు"
+     },
+     "value": 13.2,
+     "unit": "km",
+     "as_of": "2022-12-29",
+     "source": "src:in-more-swarajya-zuari",
+     "kind": "reported"
+    },
+    {
+     "label": {
+      "en": "Lanes",
+      "te": "వరుసలు"
+     },
+     "value": 8,
+     "unit": "lanes",
+     "as_of": "2022-12-29",
+     "source": "src:in-more-swarajya-zuari",
+     "kind": "reported"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2016-01",
+     "text": {
+      "en": "Foundation stone laid; three years were planned",
+      "te": "శంకుస్థాపన; మూడేళ్లలో పూర్తి చేయాలన్నది ప్రణాళిక"
+     },
+     "source": "src:in-more-swarajya-zuari"
+    },
+    {
+     "date": "2022-12-29",
+     "text": {
+      "en": "First four lanes opened",
+      "te": "మొదటి నాలుగు వరుసలు ప్రారంభం"
+     },
+     "source": "src:in-more-pib-zuari"
+    },
+    {
+     "date": "2023-12-22",
+     "text": {
+      "en": "Second carriageway opened",
+      "te": "రెండో వైపు కూడా ప్రారంభం"
+     },
+     "source": "src:in-more-wp-zuari-new"
+    }
+   ],
+   "target": null,
+   "about": {
+    "en": "An eight-lane cable-stayed bridge over the Zuari river on the road between Panaji and Margao. It joins North and South Goa and takes the traffic that used to jam on the old two-lane bridge.",
+    "te": "పణజి–మడ్‌గావ్ రోడ్డులో జువారీ నదిపై ఎనిమిది వరుసల కేబుల్ వంతెన. ఉత్తర, దక్షిణ గోవాలను కలుపుతుంది; పాత రెండు వరుసల వంతెనపై నిలిచిపోయే వాహనాలు ఇప్పుడు దీని మీదుగా వెళ్తాయి."
+   },
+   "mospi": null,
+   "confidence": "high"
+  },
+  {
+   "slug": "karaikal-peralam-railway",
+   "name": {
+    "en": "Karaikal–Peralam railway",
+    "te": "కారైకాల్–పేరళం రైలు మార్గం"
+   },
+   "kind": "rail",
+   "form": null,
+   "states": [
+    "s:34",
+    "s:33"
+   ],
+   "at": [
+    79.84,
+    10.92
+   ],
+   "position": "approximate",
+   "line": null,
+   "status": "operating",
+   "status_as_of": "2026-10-11",
+   "status_source": "src:in-more-dtnext-karaikal",
+   "percent": null,
+   "money": [
+    {
+     "crore": 373,
+     "what": "built",
+     "as_of": "2026-05",
+     "source": "src:in-more-wp-karaikal"
+    }
+   ],
+   "size": [
+    {
+     "label": {
+      "en": "Length",
+      "te": "పొడవు"
+     },
+     "value": 23,
+     "unit": "km",
+     "as_of": "2026-10-11",
+     "source": "src:in-more-dtnext-karaikal",
+     "kind": "reported"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "1898",
+     "text": {
+      "en": "First line, in metre gauge, opened",
+      "te": "మీటర్ గేజ్‌తో మొదటి మార్గం ప్రారంభం"
+     },
+     "source": "src:in-more-wp-karaikal"
+    },
+    {
+     "date": "1987",
+     "text": {
+      "en": "Old line closed",
+      "te": "పాత మార్గం మూసివేత"
+     },
+     "source": "src:in-more-wp-karaikal"
+    },
+    {
+     "date": "2025-05",
+     "text": {
+      "en": "New line opened for goods trains",
+      "te": "కొత్త మార్గంలో సరకు రైళ్లు మొదలు"
+     },
+     "source": "src:in-more-wp-karaikal"
+    },
+    {
+     "date": "2026-05",
+     "text": {
+      "en": "Regular passenger trains start",
+      "te": "రెగ్యులర్ ప్రయాణికుల రైళ్లు మొదలు"
+     },
+     "source": "src:in-more-wp-karaikal"
+    },
+    {
+     "date": "2026-10-11",
+     "text": {
+      "en": "Formally inaugurated",
+      "te": "అధికారికంగా ప్రారంభోత్సవం"
+     },
+     "source": "src:in-more-dtnext-karaikal"
+    }
+   ],
+   "target": null,
+   "about": {
+    "en": "A 23 km railway between Karaikal in Puducherry and Peralam in Tamil Nadu, rebuilt in broad gauge. The old line was closed in 1987; regular passenger trains came back in May 2026.",
+    "te": "పుదుచ్చేరిలోని కారైకాల్, తమిళనాడులోని పేరళం మధ్య బ్రాడ్ గేజ్‌గా మళ్లీ నిర్మించిన 23 కి.మీ. రైలు మార్గం. పాత మార్గం 1987లో మూతపడింది; 2026 మేలో రెగ్యులర్ ప్రయాణికుల రైళ్లు మళ్లీ మొదలయ్యాయి."
+   },
+   "mospi": null,
+   "confidence": "medium"
+  },
+  {
+   "slug": "chandigarh-station",
+   "name": {
+    "en": "Chandigarh railway station redevelopment",
+    "te": "చండీగఢ్ రైల్వే స్టేషన్ పునర్నిర్మాణం"
+   },
+   "kind": "rail",
+   "form": null,
+   "states": [
+    "s:4",
+    "s:6"
+   ],
+   "at": [
+    76.822,
+    30.703
+   ],
+   "position": "exact",
+   "line": null,
+   "status": "construction",
+   "status_as_of": "2026-09-06",
+   "status_source": "src:in-more-swarajya-chandigarh",
+   "percent": {
+    "value": 90,
+    "as_of": "2026-08-14",
+    "source": "src:in-more-asianet-chandigarh",
+    "note": {
+     "en": "Around 90 percent, statement of the railway authority in the press; in November 2025 a minister had said 91 percent",
+     "te": "సుమారు 90 శాతం; రైల్వే సంస్థ ప్రకటన, పత్రికల ద్వారా. 2025 నవంబర్‌లో ఒక మంత్రి 91 శాతం అన్నారు"
+    }
+   },
+   "money": [
+    {
+     "crore": 462,
+     "what": "estimate",
+     "as_of": "2026-09",
+     "source": "src:in-more-swarajya-chandigarh"
+    }
+   ],
+   "size": [
+    {
+     "label": {
+      "en": "Width of the hall above the tracks",
+      "te": "పట్టాల పైన హాలు వెడల్పు"
+     },
+     "value": 72,
+     "unit": "m",
+     "as_of": "2026-08-14",
+     "source": "src:in-more-asianet-chandigarh",
+     "kind": "reported"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2023-01",
+     "text": {
+      "en": "Work starts",
+      "te": "పనులు మొదలు"
+     },
+     "source": "src:in-more-wp-chandigarh"
+    },
+    {
+     "date": "2025-11-28",
+     "text": {
+      "en": "Two railway ministers review the work; one of them says 91 percent is done",
+      "te": "ఇద్దరు రైల్వే మంత్రులు పనులను సమీక్షించారు; 91 శాతం పూర్తయిందని వారిలో ఒకరు చెప్పారు"
+     },
+     "source": "src:in-more-tribune-chandigarh"
+    },
+    {
+     "date": "2026-09-06",
+     "text": {
+      "en": "Deadline moved to 31 December 2026, after eight missed dates",
+      "te": "ఎనిమిది గడువులు దాటాక, కొత్త గడువు 2026 డిసెంబర్ 31"
+     },
+     "source": "src:in-more-swarajya-chandigarh"
+    }
+   ],
+   "target": {
+    "date": "2026-12-31",
+    "first_target": null,
+    "source": "src:in-more-swarajya-chandigarh"
+   },
+   "about": {
+    "en": "The railway station of Chandigarh is being rebuilt with a new building on each side, towards Chandigarh and towards Panchkula. A 72 m wide hall above the tracks is to join the two.",
+    "te": "చండీగఢ్ రైల్వే స్టేషన్‌ను చండీగఢ్ వైపు ఒకటి, పంచకుల వైపు ఒకటి చొప్పున కొత్త భవనాలతో మళ్లీ కడుతున్నారు. పట్టాల పైన 72 మీ. వెడల్పు హాలు ఈ రెండింటినీ కలుపుతుంది."
+   },
+   "mospi": null,
+   "confidence": "high"
+  },
+  {
+   "slug": "humphrey-strait-bridge",
+   "name": {
+    "en": "Humphrey Strait bridge",
+    "te": "హంఫ్రీ జలసంధి వంతెన"
+   },
+   "kind": "road",
+   "form": "bridge",
+   "states": [
+    "s:35"
+   ],
+   "at": [
+    92.79,
+    12.3
+   ],
+   "position": "approximate",
+   "line": null,
+   "status": "operating",
+   "status_as_of": "2021-10-16",
+   "status_source": "src:in-more-pib-humphrey",
+   "percent": null,
+   "money": [
+    {
+     "crore": 202,
+     "what": "built",
+     "as_of": "2021",
+     "source": "src:in-more-psuwatch-humphrey"
+    }
+   ],
+   "size": [
+    {
+     "label": {
+      "en": "Length",
+      "te": "పొడవు"
+     },
+     "value": 1.45,
+     "unit": "km",
+     "as_of": "2021-02-03",
+     "source": "src:in-more-sheekha-humphrey",
+     "kind": "reported"
+    },
+    {
+     "label": {
+      "en": "Space between the piers",
+      "te": "స్తంభాల మధ్య దూరం"
+     },
+     "value": 60,
+     "unit": "m",
+     "as_of": "2021-02-03",
+     "source": "src:in-more-sheekha-humphrey",
+     "kind": "reported"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2021-10-16",
+     "text": {
+      "en": "Bridge inaugurated",
+      "te": "వంతెన ప్రారంభోత్సవం"
+     },
+     "source": "src:in-more-pib-humphrey"
+    }
+   ],
+   "target": null,
+   "about": {
+    "en": "A 1.45 km road bridge over the Humphrey Strait, at Baratang in the Andaman Islands. Spans of 60 m between the piers leave room for small ships.",
+    "te": "అండమాన్ దీవుల్లోని బారాటాంగ్ దగ్గర హంఫ్రీ జలసంధిపై 1.45 కి.మీ. రోడ్డు వంతెన. చిన్న ఓడలు వెళ్లేందుకు స్తంభాల మధ్య 60 మీటర్ల ఖాళీ ఉంచారు."
+   },
+   "mospi": null,
+   "confidence": "medium"
+  },
+  {
+   "slug": "sindhu-central-university",
+   "name": {
+    "en": "Sindhu Central University campus",
+    "te": "సింధు సెంట్రల్ యూనివర్సిటీ ప్రాంగణం"
+   },
+   "kind": "education",
+   "form": null,
+   "states": [
+    "s:37"
+   ],
+   "at": [
+    76.8844,
+    34.3236
+   ],
+   "position": "approximate",
+   "line": null,
+   "status": "preparation",
+   "status_as_of": "2025-07-20",
+   "status_source": "src:in-more-tribune-sindhu",
+   "percent": null,
+   "money": [
+    {
+     "crore": 750,
+     "what": "approved",
+     "as_of": "2021-07-22",
+     "source": "src:in-more-bt-sindhu"
+    }
+   ],
+   "size": [
+    {
+     "label": {
+      "en": "Campus",
+      "te": "ప్రాంగణం"
+     },
+     "value": 110,
+     "unit": "acres",
+     "as_of": "2025-07",
+     "source": "src:in-more-tribune-sindhu",
+     "kind": "reported"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2021-07-22",
+     "text": {
+      "en": "The Union Cabinet approves the university",
+      "te": "విశ్వవిద్యాలయానికి కేంద్ర మంత్రివర్గం ఆమోదం"
+     },
+     "source": "src:in-more-bt-sindhu"
+    },
+    {
+     "date": "2021-08",
+     "text": {
+      "en": "Parliament passes the law",
+      "te": "పార్లమెంటు చట్టాన్ని ఆమోదించింది"
+     },
+     "source": "src:in-more-wp-sindhu"
+    },
+    {
+     "date": "2025-07-20",
+     "text": {
+      "en": "Temporary campus opened",
+      "te": "తాత్కాలిక ప్రాంగణం ప్రారంభం"
+     },
+     "source": "src:in-more-tribune-sindhu"
+    }
+   ],
+   "target": null,
+   "about": {
+    "en": "The first central university of Ladakh is to get a campus of 110 acres at Khaltsi, between Leh and Kargil, about 3,500 m above the sea. Since July 2025 it works from a temporary campus.",
+    "te": "లడఖ్‌లో మొదటి కేంద్రీయ విశ్వవిద్యాలయానికి లేహ్, కార్గిల్ మధ్య ఖల్త్సీలో, సముద్ర మట్టానికి సుమారు 3,500 మీ. ఎత్తున 110 ఎకరాల ప్రాంగణం కట్టనున్నారు. 2025 జూలై నుంచి ఇది తాత్కాలిక ప్రాంగణంలో పనిచేస్తోంది."
+   },
+   "mospi": null,
+   "confidence": "low"
+  },
+  {
+   "slug": "lakshadweep-desalination",
+   "name": {
+    "en": "Drinking water plants of Lakshadweep",
+    "te": "లక్షద్వీప్ తాగునీటి ప్లాంట్లు"
+   },
+   "kind": "water",
+   "form": null,
+   "states": [
+    "s:31"
+   ],
+   "at": [
+    72.64,
+    10.56
+   ],
+   "position": "approximate",
+   "line": null,
+   "status": "partly_operating",
+   "status_as_of": "2026-03",
+   "status_source": "src:in-more-pib-lttd",
+   "percent": null,
+   "money": [],
+   "size": [
+    {
+     "label": {
+      "en": "Islands with a working plant",
+      "te": "ప్లాంటు పనిచేస్తున్న దీవులు"
+     },
+     "value": 8,
+     "unit": "islands",
+     "as_of": "2026-03",
+     "source": "src:in-more-pib-lttd",
+     "kind": "official"
+    },
+    {
+     "label": {
+      "en": "Plants approved",
+      "te": "ఆమోదించిన ప్లాంట్లు"
+     },
+     "value": 9,
+     "unit": "plants",
+     "as_of": "2024-07-17",
+     "source": "src:in-more-moes-lttd-2024",
+     "kind": "official"
+    },
+    {
+     "label": {
+      "en": "Water a day from each of the six newer plants",
+      "te": "కొత్త ఆరు ప్లాంట్లలో ఒక్కోటి రోజుకు ఇచ్చే నీరు"
+     },
+     "value": 150000,
+     "unit": "litres",
+     "as_of": "2022",
+     "source": "src:in-more-pib-lttd-2022",
+     "kind": "official"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2005",
+     "text": {
+      "en": "First plant opened on Kavaratti",
+      "te": "కవరత్తిలో మొదటి ప్లాంటు ప్రారంభం"
+     },
+     "source": "src:in-more-pib-lttd"
+    },
+    {
+     "date": "2024-07-17",
+     "text": {
+      "en": "Seven of nine approved plants work",
+      "te": "ఆమోదించిన తొమ్మిదింటిలో ఏడు పనిచేస్తున్నాయి"
+     },
+     "source": "src:in-more-moes-lttd-2024"
+    },
+    {
+     "date": "2026-03",
+     "text": {
+      "en": "Plants work on eight islands",
+      "te": "ఎనిమిది దీవుల్లో ప్లాంట్లు పనిచేస్తున్నాయి"
+     },
+     "source": "src:in-more-pib-lttd"
+    }
+   ],
+   "target": null,
+   "about": {
+    "en": "Plants on eight islands of Lakshadweep make drinking water from the sea, using the difference between warm surface water and cold deep water. Local authorities report fewer water-borne diseases since then.",
+    "te": "లక్షద్వీప్‌లోని ఎనిమిది దీవుల్లో సముద్రపు నీటిని తాగునీరుగా మార్చే ప్లాంట్లు పనిచేస్తున్నాయి; ఉపరితలంలోని వెచ్చని నీటికి, లోతులోని చల్లని నీటికి ఉన్న తేడాతో ఇవి నడుస్తాయి. అప్పటి నుంచి నీటి ద్వారా వచ్చే వ్యాధులు తగ్గాయని స్థానిక అధికారులు చెబుతున్నారు."
+   },
+   "mospi": null,
+   "confidence": "high"
+  }
+ ]
+}

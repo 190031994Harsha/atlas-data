@@ -43,7 +43,7 @@ SAME = {
     "am-green-ammonia-kakinada": ("l", "am-green-ammonia-india"), "am-ai-data-centre-amanam": ("l", "am-ai-factory"), "asip-chip-packaging-visakhapatnam": ("l", "advanced-system-in-package-technologies"),
     "ail-dixon-kopparthi": ("l", "ail-dixon-technologies"), "reliance-compressed-biogas-andhra-pradesh": ("l", "reliance-industries-2"), "google-ai-hub-visakhapatnam": ("l", "raiden-infotech-india"), "raymond-apparel-raptadu": ("l", "silverspark-apparel-raymond-group"), "gandikota-2-pumped-storage-adani": ("l", "adani-hydro-energy-eleven"),
 }
-NAME = {"reliance-industries": ("Reliance AI data centre, Bhogapuram", "రిలయన్స్ ఏఐ డేటా సెంటర్, భోగాపురం"), "tata-consultancy-services-2": ("TCS campus, Visakhapatnam", "టీసీఎస్ క్యాంపస్, విశాఖపట్నం"), "data-centre-holdings-india": ("RMZ and Colt data centre, Jagannadhapuram (Data Centre Holdings India)", "RMZ, Colt డేటా సెంటర్, జగన్నాథపురం (Data Centre Holdings India)"), "raiden-infotech-india": ("Google AI hub (Raiden Infotech India)", "గూగుల్ ఏఐ హబ్ (Raiden Infotech India)")}
+NAME = {"reliance-industries": ("Reliance AI data centre, Bhogapuram", "రిలయన్స్ ఏఐ డేటా సెంటర్, భోగాపురం"), "tata-consultancy-services-2": ("TCS campus, Visakhapatnam", "టీసీఎస్ క్యాంపస్, విశాఖపట్నం"), "data-centre-holdings-india": ("RMZ and Colt data centre, Jagannadhapuram (Data Centre Holdings India)", "RMZ, Colt డేటా సెంటర్, జగన్నాధపురం (Data Centre Holdings India)"), "raiden-infotech-india": ("Google AI hub (Raiden Infotech India)", "గూగుల్ ఏఐ హబ్ (Raiden Infotech India)")}
 ALSO = {"reliance-data-centre-bhogapuram": ["Reliance", "రిలయన్స్"], "google-ai-hub-visakhapatnam": ["Google", "గూగుల్"], "aiims-mangalagiri": ["AIIMS", "ఎయిమ్స్"], "vijayawada-metro": ["metro", "మెట్రో"], "visakhapatnam-metro": ["Vizag metro", "metro", "మెట్రో"],
         "visakhapatnam-steel-plant": ["Vizag Steel", "RINL", "వైజాగ్ స్టీల్", "ఉక్కు కర్మాగారం"], "bhogapuram-airport": ["Bhogapuram airport", "Vizag airport", "భోగాపురం విమానాశ్రయం"], "tcs-campus-rushikonda": ["TCS", "టీసీఎస్"]}
 
@@ -71,22 +71,22 @@ DONATION = {"tirumala-meal-complex"}  # the sum is an offered donation, not the 
 TODAY = {  # texts without the parts that stayed unclear
     "veligonda-project": ("The first phase was opened on 31 August 2026, and Krishna water reached the Nallamala Sagar reservoir through the tunnels.", "మొదటి దశను 2026 ఆగస్టు 31న ప్రారంభించారు. కృష్ణా నీళ్లు సొరంగాల ద్వారా నల్లమల సాగర్ జలాశయానికి చేరాయి."),
     "handri-neeva-hnss": ("Lining of the canal and the rest of the second phase are not finished (September 2026).", "కాలువ లైనింగ్, రెండో దశలోని మిగతా పనులు ఇంకా పూర్తి కాలేదు (సెప్టెంబర్ 2026)."),
-    "maf-clothing-kuppam": ("MAF Clothing plans a garment factory in the Kuppam area with about 4,000 jobs.", "కుప్పం ప్రాంతంలో సుమారు 4,000 ఉద్యోగాలతో దుస్తుల ఫ్యాక్టరీ పెట్టాలని MAF Clothing ప్రణాళిక."),
-    "ibm-quantum-computer-amaravati": ("It was reported on 8 December 2026 that engineers have begun to put the IBM quantum computer together.", "IBM క్వాంటమ్ కంప్యూటర్‌ను ఇంజినీర్లు అమర్చడం మొదలుపెట్టారని 2026 డిసెంబర్ 8న నివేదిక వచ్చింది."),
+    "maf-clothing-kuppam": ("MAF Clothing plans a garment factory in the Kuppam area with about 4,000 jobs.", "కుప్పం ప్రాంతంలో సుమారు 4,000 ఉద్యోగాలతో దుస్తుల ఫ్యాక్టరీ పెట్టాలని MAF Clothing అనుకుంటోంది."),
+    "ibm-quantum-computer-amaravati": ("It was reported on 8 December 2026 that engineers have begun to put the IBM quantum computer together.", "IBM క్వాంటమ్ కంప్యూటర్‌ను ఇంజినీర్లు అమర్చడం మొదలుపెట్టారని 2026 డిసెంబర్ 8న వార్తా కథనం వచ్చింది."),
     "pinnapuram-pumped-storage-greenko": ("The plant pumps water uphill when power is plentiful and generates when demand is high. It has been working at least in part since June 2025.",
-                                          "విద్యుత్ ఎక్కువగా ఉన్నప్పుడు నీటిని పైకి పంపి, డిమాండ్ ఎక్కువగా ఉన్నప్పుడు విద్యుత్ తయారుచేస్తుంది. 2025 జూన్ నుంచి కనీసం పాక్షికంగా పనిచేస్తోంది."),
-    "tirupati-railway-station": ("The rebuilding was about 95 percent done in October 2025, according to South Central Railway. No newer progress report was found.", "దక్షిణ మధ్య రైల్వే ప్రకారం 2025 అక్టోబర్‌లో పునర్నిర్మాణం సుమారు 95 శాతం పూర్తయింది. అంతకంటే కొత్త పురోగతి నివేదిక దొరకలేదు."),
+                                          "ఈ కేంద్రం, విద్యుత్ ఎక్కువగా ఉన్నప్పుడు నీటిని పైకి పంపి, డిమాండ్ ఎక్కువగా ఉన్నప్పుడు విద్యుత్ తయారుచేస్తుంది. 2025 జూన్ నుంచి కనీసం కొంత భాగం పనిచేస్తోంది."),
+    "tirupati-railway-station": ("The rebuilding was about 95 percent done in October 2025, according to South Central Railway. No newer progress report was found.", "దక్షిణ మధ్య రైల్వే ప్రకారం 2025 అక్టోబర్‌లో పునర్నిర్మాణం సుమారు 95 శాతం పూర్తయింది. పురోగతిపై అంతకంటే కొత్త సమాచారం దొరకలేదు."),
     "reliance-compressed-biogas-andhra-pradesh": ("Reliance has agreed with the state to build 500 plants that make gas from Napier grass and other crops grown on waste land. The foundation stone of the first plant was laid at Kanigiri in April 2025.",
-                                                  "బీడు భూముల్లో పెంచే నేపియర్ గడ్డి, ఇతర పంటల నుంచి గ్యాస్ తయారుచేసే 500 ప్లాంట్లు కట్టేందుకు Reliance రాష్ట్రంతో ఒప్పందం చేసుకుంది. కనిగిరిలో మొదటి ప్లాంటుకు 2025 ఏప్రిల్‌లో శంకుస్థాపన జరిగింది."),
+                                                  "బీడు భూముల్లో పెంచే నేపియర్ గడ్డి, ఇతర పంటల నుంచి గ్యాస్ తయారుచేసే 500 ప్లాంట్లు కట్టేందుకు రిలయన్స్ రాష్ట్రంతో ఒప్పందం చేసుకుంది. కనిగిరిలో మొదటి ప్లాంటుకు 2025 ఏప్రిల్‌లో శంకుస్థాపన జరిగింది."),
     "lulu-mall-visakhapatnam": ("A new memorandum was signed in November 2025. In January 2026 the company said that building would begin soon.", "2025 నవంబర్‌లో కొత్త అవగాహన ఒప్పందం కుదిరింది. నిర్మాణం త్వరలో మొదలవుతుందని కంపెనీ 2026 జనవరిలో చెప్పింది."),
     "polavaram-nallamala-sagar-link": ("The state wants to move about 200 TMC of Godavari flood water a year towards Nallamala Sagar. In July 2026 the Central Water Commission was still examining the first study, and the detailed project report was being written.",
-                                       "ఏడాదికి సుమారు 200 టీఎంసీల గోదావరి వరద నీటిని నల్లమల సాగర్ వైపు తరలించాలని రాష్ట్రం అనుకుంటోంది. 2026 జూలైలో కేంద్ర జల సంఘం తొలి అధ్యయనాన్ని ఇంకా పరిశీలిస్తోంది; సమగ్ర ప్రాజెక్టు నివేదిక రాస్తున్నారు."),
+                                       "ఏడాదికి సుమారు 200 టీఎంసీల గోదావరి వరద నీటిని నల్లమల సాగర్ వైపు తరలించాలని రాష్ట్రం అనుకుంటోంది. 2026 జూలై నాటికి కేంద్ర జల సంఘం తొలి అధ్యయనాన్ని ఇంకా పరిశీలిస్తూనే ఉంది; సమగ్ర ప్రాజెక్టు నివేదిక తయారవుతూ ఉంది."),
     "adoni-medical-college": ("The state had partly built this college and now offers it to a private partner. Reports differ on whether a bid came in; no contract had been reported by mid-September 2026.",
-                              "ఈ కాలేజీని ప్రభుత్వం కొంతవరకు నిర్మించి, ఇప్పుడు ప్రైవేటు భాగస్వామికి ఇవ్వాలనుకుంటోంది. బిడ్ వచ్చిందా లేదా అనే దానిపై నివేదికల్లో తేడా ఉంది; 2026 సెప్టెంబర్ మధ్య నాటికి కాంట్రాక్టు కుదిరినట్లు నివేదికలు లేవు."),
+                              "ఈ కాలేజీని ప్రభుత్వం కొంతవరకు నిర్మించి, ఇప్పుడు ప్రైవేటు భాగస్వామికి ఇవ్వాలనుకుంటోంది. బిడ్ వచ్చిందా లేదా అనే దానిపై వార్తా కథనాల్లో తేడా ఉంది; 2026 సెప్టెంబర్ మధ్య నాటికి కాంట్రాక్టు కుదిరినట్లు సమాచారం లేదు."),
     "aero-grid-airtrunk-anakapalli": ("On 18 December 2026 the state's investment board approved a data centre proposal by Aero Grid Data Network and Data Dynamics in Anakapalli district. The reports name no village.",
-                                      "అనకాపల్లి జిల్లాలో ఏరో గ్రిడ్ డేటా నెట్‌వర్క్, డేటా డైనమిక్స్ సంస్థల డేటా సెంటర్ ప్రతిపాదనను రాష్ట్ర పెట్టుబడుల బోర్డు 2026 డిసెంబర్ 18న ఆమోదించింది. ఏ ఊళ్లో అనేది నివేదికల్లో లేదు."),
-    "atha-battery-material-kuppam": ("The Atha Group plans a factory for anode material, a part of batteries, in the Kuppam area.", "కుప్పం ప్రాంతంలో బ్యాటరీల్లో వాడే యానోడ్ పదార్థం తయారీ ఫ్యాక్టరీని అథా గ్రూప్ ప్లాన్ చేస్తోంది."),
-    "am-ai-data-centre-amanam": ("The cabinet cleared a data centre at Amanam in November 2026.", "అమనంలో డేటా సెంటర్‌ను మంత్రివర్గం 2026 నవంబర్‌లో ఆమోదించింది."),
+                                      "అనకాపల్లి జిల్లాలో ఏరో గ్రిడ్ డేటా నెట్‌వర్క్, డేటా డైనమిక్స్ సంస్థల డేటా సెంటర్ ప్రతిపాదనను రాష్ట్ర పెట్టుబడుల బోర్డు 2026 డిసెంబర్ 18న ఆమోదించింది. ఏ ఊళ్లో అనేది వార్తా కథనాల్లో లేదు."),
+    "atha-battery-material-kuppam": ("The Atha Group plans a factory for anode material, a part of batteries, in the Kuppam area.", "కుప్పం ప్రాంతంలో, బ్యాటరీల్లో వాడే యానోడ్ పదార్థం తయారుచేసే ఫ్యాక్టరీ పెట్టాలని అథా గ్రూప్ అనుకుంటోంది."),
+    "am-ai-data-centre-amanam": ("The cabinet cleared a data centre at Amanam in November 2026.", "అమనంలో డేటా సెంటర్‌ను క్యాబినెట్ 2026 నవంబర్‌లో ఆమోదించింది."),
 }
 NO_FUTURE = {"aero-grid-airtrunk-anakapalli", "chitravathi-pumped-storage-adani", "am-ai-data-centre-amanam", "kuppam-industrial-programme", "atha-battery-material-kuppam"}
 NEW_NAME = {"aero-grid-airtrunk-anakapalli": ("Aero Grid data centre, Anakapalli district", "ఏరో గ్రిడ్ డేటా సెంటర్, అనకాపల్లి జిల్లా")}
@@ -108,7 +108,7 @@ NO_COST = set("""kuppam-branch-canal amaravati-capital-city ntr-statue-neerukond
 COST = {"amaravati-seed-access-road": 1519, "vijayawada-metro": 11009, "amaravati-outer-ring-road": 30491}
 FLAG = set("""bhogapuram-airport visakhapatnam-metro vijayawada-metro visakhapatnam-steel-plant aiims-mangalagiri google-ai-hub-visakhapatnam amaravati-high-court amaravati-assembly amaravati-secretariat-towers ntpc-green-hydrogen-hub-pudimadaka
     pinnapuram-pumped-storage-greenko south-coast-railway-zone kia-penukonda sri-city veligonda-project reliance-data-centre-bhogapuram kurnool-ultra-mega-solar-park""".split())
-COMPLETED = {"bhogapuram-airport": ("2026-08-17", "Scheduled flights begin", "షెడ్యూల్ విమానాలు మొదలు")}
+COMPLETED = {"bhogapuram-airport": ("2026-08-17", "Scheduled flights begin", "షెడ్యూల్డ్ విమానాలు మొదలు")}
 DISTRICTS = {"SPSR Nellore": "Sri Potti Sri Ramulu Nellore", "Anantapur": "Anantapuramu", "Dr. B. R. Ambedkar Konaseema": "Konaseema", "Sri Potti Sriramulu Nellore": "Sri Potti Sri Ramulu Nellore"}
 
 ALSO_THERE = {"handri-neeva-hnss": ["handri-neeva-1"], "galeru-nagari-gnss": ["galeru-nagari-2"]}  # other phases of the same work, same districts
@@ -315,7 +315,7 @@ def apply(items, api):
                 if rows and now and not any(v["topic"]["en"].startswith(topic["en"]) or (what == "cost" and "nvest" in v["topic"]["en"]) for v in views):
                     listed = rows[0]["crore" if what == "cost" else "value"]
                     if abs(listed - now[0]["value"]) > 0.02 * listed:
-                        views.append({"topic": topic, "views": [{"text": L(f"{listed:,.0f} {'crore' if what == 'cost' else 'jobs'}, the state's list (November 2026)", f"{listed:,.0f} {'కోట్లు' if what == 'cost' else 'ఉద్యోగాలు'}, ప్రభుత్వ జాబితా (నవంబర్ 2026)"), "source": rows[0]["source"]},
+                        views.append({"topic": topic, "views": [{"text": L(f"{listed:,.0f} {'crore' if what == 'cost' else 'jobs'}, the state's list (November 2026)", f"{listed:,.0f} {'కోట్లు' if what == 'cost' else 'ఉద్యోగాలు'}, రాష్ట్ర ప్రభుత్వ జాబితా (నవంబర్ 2026)"), "source": rows[0]["source"]},
                                                               {"text": L(f"{now[0]['value']:,.0f}: {now[0]['note']['en']}"), "source": now[0]["source"]}]})
         if slug in COMPLETED:
             d, a, b = COMPLETED[slug]

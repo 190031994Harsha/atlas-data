@@ -1,7 +1,7 @@
-# Towns that stand up from far: buildings.pmtiles added up in squares -> skyline.pmtiles (pipelines/solid).
+# Towns that stand up from far: buildings.pmtiles added up in squares -> skyline.pmtiles, and as small bodies -> towns-far.pmtiles (pipelines/solid).
 # Goes into the release only after the independent test found nothing left inside areas that must be empty.
 name: build-skyline
-on: { workflow_dispatch: { inputs: { publish: { description: "yes = put skyline.pmtiles into the release", default: "no" } } } }
+on: { workflow_dispatch: { inputs: { publish: { description: "far = put towns-far.pmtiles into the release, yes = both files", default: "no" } } } }
 permissions: { contents: write }
 jobs:
   skyline:
@@ -19,6 +19,9 @@ jobs:
           wait $!
       - run: python pipelines/solid/grid.py /tmp/buildings.pmtiles grid.npz
       - run: mkdir new && python pipelines/solid/skyline.py grid.npz new/skyline.pmtiles /tmp/ap.osm.pbf && ls -l new
+      - run: python pipelines/solid/towns_far.py /tmp/buildings.pmtiles grid.npz new/towns-far.pmtiles /tmp/ap.osm.pbf && ls -l new && test $(cat new/*.pmtiles | wc -c) -le 8388608
       - run: python tools/check_cut.py /tmp/ap.osm.pbf new --out report
+      - if: inputs.publish == 'far' || inputs.publish == 'yes'
+        run: gh release upload tiles new/towns-far.pmtiles --clobber
       - if: inputs.publish == 'yes'
         run: gh release upload tiles new/skyline.pmtiles --clobber

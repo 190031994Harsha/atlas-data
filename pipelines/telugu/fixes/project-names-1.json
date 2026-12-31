@@ -1,0 +1,614 @@
+[
+ {
+  "id": "data:projects/data/done_ap.tsv#618696.3",
+  "was": "బళ్లారి–బైరాపుర రహదారి, ఎన్‌హెచ్-150ఏ",
+  "te": "బళ్లారి–బైరాపుర రహదారి, NH-150A",
+  "why": "road number as on the signs"
+ },
+ {
+  "id": "data:projects/data/done_ap.tsv#617907.3",
+  "was": "భద్రాచలం–కుంట, ఎన్‌హెచ్-30: రహదారి విస్తరణ",
+  "te": "భద్రాచలం–కుంట, NH-30: రహదారి విస్తరణ",
+  "why": "road number as on the signs"
+ },
+ {
+  "id": "data:projects/data/done_ap.tsv#617990.3",
+  "was": "ఆదోని బైపాస్, ఎన్‌హెచ్-167",
+  "te": "ఆదోని బైపాస్, NH-167",
+  "why": "road number as on the signs"
+ },
+ {
+  "id": "data:projects/data/done_ap.tsv#618145.3",
+  "was": "రంపచోడవరం–కొయ్యూరు, ఎన్‌హెచ్-516ఈ: రహదారి విస్తరణ",
+  "te": "రంపచోడవరం–కొయ్యూరు, NH-516E: రహదారి విస్తరణ",
+  "why": "road number as on the signs"
+ },
+ {
+  "id": "data:projects/data/done_ap.tsv#618161.3",
+  "was": "బి.కొత్తపల్లి–గోరంట్ల, ఎన్‌హెచ్-716జీ: నాలుగు వరుసలు",
+  "te": "బి.కొత్తపల్లి–గోరంట్ల, NH-716G: నాలుగు వరుసలు",
+  "why": "road number as on the signs"
+ },
+ {
+  "id": "data:projects/data/done_ap.tsv#618191.3",
+  "was": "మాచర్ల–దాచేపల్లి, ఎన్‌హెచ్-167ఏడీ: రహదారి విస్తరణ",
+  "te": "మాచర్ల–దాచేపల్లి, NH-167AD: రహదారి విస్తరణ",
+  "why": "road number as on the signs"
+ },
+ {
+  "id": "data:projects/data/done_ap.tsv#618237.3",
+  "was": "పాశర్లపూడి–దిండి, ఎన్‌హెచ్-216: రహదారి విస్తరణ",
+  "te": "పాశర్లపూడి–దిండి, NH-216: రహదారి విస్తరణ",
+  "why": "road number as on the signs"
+ },
+ {
+  "id": "data:projects/data/done_ap.tsv#618258.3",
+  "was": "గొందిగూడ–అరకు (భల్లగూడ), ఎన్‌హెచ్-516ఈ",
+  "te": "గొందిగుడ–అరకు (భల్లుగుడ), NH-516E",
+  "why": "villages spelled as in out/units; road number as on the signs"
+ },
+ {
+  "id": "data:projects/data/done_ap.tsv#618259.3",
+  "was": "పాడేరు–గొందిగూడ, ఎన్‌హెచ్-516ఈ",
+  "te": "పాడేరు–గొందిగుడ, NH-516E",
+  "why": "village spelled as in out/units; road number as on the signs"
+ },
+ {
+  "id": "data:projects/data/done_ap.tsv#618748.3",
+  "was": "ఖమ్మం–దేవరపల్లి రహదారి, ప్యాకేజీ 4 (రేచర్ల–గుర్వాయిగూడెం)",
+  "te": "ఖమ్మం–దేవరపల్లి రహదారి, ప్యాకేజీ 4 (రేచర్ల–గురవాయిగూడెం)",
+  "why": "village spelled as in out/units"
+ },
+ {
+  "id": "data:projects/data/done_ap.tsv#618919.3",
+  "was": "మండ్లెం–ఆత్మకూరు, ఎన్‌హెచ్-340సీ: నాలుగు వరుసలు",
+  "te": "మండ్లెం–ఆత్మకూరు, NH-340C: నాలుగు వరుసలు",
+  "why": "road number as on the signs"
+ },
+ {
+  "id": "data:projects/data/done_ap.tsv#618771.3",
+  "was": "చిత్తూరు–తచ్చూరు రహదారి, ఎన్‌హెచ్-716బీ, ప్యాకేజీ 1 (వరదరాజుల–కుమారరాజపేట)",
+  "te": "చిత్తూరు–తచ్చూరు రహదారి, NH-716B, ప్యాకేజీ 1 (వరదరాజుల–కుమారరాజపేట)",
+  "why": "road number as on the signs"
+ },
+ {
+  "id": "data:projects/data/done_ap.tsv#617949.3",
+  "was": "తాడిపత్రి బైపాస్, ఎన్‌హెచ్-67, 6.3 కి.మీ.",
+  "te": "తాడిపత్రి బైపాస్, NH-67, 6.3 కి.మీ.",
+  "why": "road number as on the signs"
+ },
+ {
+  "id": "data:projects/data/done_ap.tsv#618749.3",
+  "was": "ఖమ్మం–దేవరపల్లి రహదారి, ప్యాకేజీ 5 (గుర్వాయిగూడెం–దేవరపల్లి)",
+  "te": "ఖమ్మం–దేవరపల్లి రహదారి, ప్యాకేజీ 5 (గురవాయిగూడెం–దేవరపల్లి)",
+  "why": "village spelled as in out/units"
+ },
+ {
+  "id": "data:projects/data/done_ap.tsv#618238.3",
+  "was": "తిమ్మాపురం–గురజనాపల్లి, ఎన్‌హెచ్-216: రహదారి విస్తరణ",
+  "te": "తిమ్మాపురం–గురజనాపల్లి, NH-216: రహదారి విస్తరణ",
+  "why": "road number as on the signs"
+ },
+ {
+  "id": "data:projects/data/done_ap.tsv#618772.3",
+  "was": "చిత్తూరు–తచ్చూరు రహదారి, ఎన్‌హెచ్-716బీ, ప్యాకేజీ 2 (కుమారరాజపేట–వీర కావేరి రాజాపురం)",
+  "te": "చిత్తూరు–తచ్చూరు రహదారి, NH-716B, ప్యాకేజీ 2 (కుమారరాజపేట–వీర కావేరి రాజాపురం)",
+  "why": "road number as on the signs"
+ },
+ {
+  "id": "data:projects/data/groups.json#nh-44-underpasses.name.te",
+  "was": "NH-44: అండర్‌పాస్‌లు, కి.మీ. 212–438",
+  "te": "NH-44: అండర్‌పాస్‌లు, 212–438 కి.మీ. మధ్య",
+  "why": "same form as its three parts"
+ },
+ {
+  "id": "data:projects/data/opened_te.json#tcs-data-centre-site-anakapalli.name",
+  "was": "TCS డేటా సెంటర్ స్థలం, అనకాపల్లి జిల్లా",
+  "te": "టీసీఎస్ డేటా సెంటర్ స్థలం, అనకాపల్లి జిల్లా",
+  "why": "TCS written as on its campus"
+ },
+ {
+  "id": "data:projects/data/opened_te.json#suzlon-wind-rayadurgam-1325mw.name",
+  "was": "Suzlon పవన విద్యుత్ ప్రాజెక్టులు, రాయదుర్గం సమీపం",
+  "te": "Suzlon పవన విద్యుత్ ప్రాజెక్టులు, రాయదుర్గం దగ్గర",
+  "why": "near = దగ్గర in glossary"
+ },
+ {
+  "id": "data:projects/data/opened_te.json#amaravati-central-government-campus.name",
+  "was": "కేంద్ర ప్రభుత్వ గృహ, కార్యాలయ సముదాయం, అమరావతి",
+  "te": "కేంద్ర ప్రభుత్వ ఇళ్లు, కార్యాలయాల సముదాయం, అమరావతి",
+  "why": "bookish word for housing"
+ },
+ {
+  "id": "data:projects/data/opened_te.json#amaravati-legislators-officers-towers.name",
+  "was": "శాసనసభ్యులు, అఖిల భారత సర్వీసుల అధికారుల నివాస టవర్లు, అమరావతి",
+  "te": "చట్టసభల సభ్యులు, అఖిల భారత సర్వీసుల అధికారుల నివాస టవర్లు, అమరావతి",
+  "why": "శాసనసభ్యులు is only the lower house"
+ },
+ {
+  "id": "data:projects/data/opened_te.json#reliance-consumer-orvakal.name",
+  "was": "Reliance Consumer Products ఫ్యాక్టరీ, ఓర్వకల్లు",
+  "te": "రిలయన్స్ కన్స్యూమర్ ప్రొడక్ట్స్ ఫ్యాక్టరీ, ఓర్వకల్లు",
+  "why": "Reliance written as in its data centre"
+ },
+ {
+  "id": "data:projects/data/opened_te.json#tirumala-meal-complex.name",
+  "was": "రెండో ఉచిత అన్నదాన సముదాయం, కొత్త వంటశాల, తిరుమల",
+  "te": "రెండో అన్నదాన సముదాయం, కొత్త వంటశాల, తిరుమల",
+  "why": "అన్నదానం already means free meal"
+ },
+ {
+  "id": "data:projects/data/opened_te.json#tirumala-queue-complex-3.name",
+  "was": "మూడో వైకుంఠం క్యూ భవనం, తిరుమల",
+  "te": "మూడో వైకుంఠం క్యూ కాంప్లెక్స్, తిరుమల",
+  "why": "name that pilgrims use"
+ },
+ {
+  "id": "data:projects/data/telugu_names.tsv#vadlapudi-gate-line.1",
+  "was": "వడ్లపూడి–గేట్ జంక్షన్: మూడు, నాలుగో రైలు మార్గాలు, 12 కి.మీ.",
+  "te": "వడ్లపూడి–గేట్ జంక్షన్: మూడో, నాలుగో రైలు మార్గాలు, 12 కి.మీ.",
+  "why": "both ordinals need the ending"
+ },
+ {
+  "id": "data:projects/data/telugu_names.tsv#gudivada-rail-bridges.1",
+  "was": "గుడివాడ: రైలు మార్గంపై రెండు వంతెనలు, ఎన్‌హెచ్-165",
+  "te": "గుడివాడ: రైలు మార్గంపై రెండు వంతెనలు, NH-165",
+  "why": "road number as on the signs"
+ },
+ {
+  "id": "data:projects/data/telugu_names.tsv#pamarru-akividu-road.1",
+  "was": "పామర్రు–ఆకివీడు రహదారి విస్తరణ, ఎన్‌హెచ్-165",
+  "te": "పామర్రు–ఆకివీడు రహదారి విస్తరణ, NH-165",
+  "why": "road number as on the signs"
+ },
+ {
+  "id": "data:projects/data/telugu_names.tsv#jammalamadugu-road-1.1",
+  "was": "కర్నూలు/కడప సరిహద్దు–జమ్మలమడుగు రహదారి, ఎన్‌హెచ్-167కే",
+  "te": "కర్నూలు/కడప సరిహద్దు–జమ్మలమడుగు రహదారి, NH-167K",
+  "why": "road number as on the signs"
+ },
+ {
+  "id": "data:projects/data/telugu_names.tsv#nandyal-road-167k.1",
+  "was": "నంద్యాల–కర్నూలు/కడప సరిహద్దు రహదారి, ఎన్‌హెచ్-167కే",
+  "te": "నంద్యాల–కర్నూలు/కడప సరిహద్దు రహదారి, NH-167K",
+  "why": "road number as on the signs"
+ },
+ {
+  "id": "data:projects/data/telugu_names.tsv#atmakur-nandyal-road.1",
+  "was": "సంగమేశ్వరం–ఆత్మకూరు, వెలుగోడు–నంద్యాల రహదారులు, బైపాస్‌తో, ఎన్‌హెచ్-167కే",
+  "te": "సంగమేశ్వరం–ఆత్మకూరు, వెలుగోడు–నంద్యాల రహదారులు, బైపాస్‌తో, NH-167K",
+  "why": "road number as on the signs"
+ },
+ {
+  "id": "data:projects/data/telugu_names.tsv#chintakunta-adoni-road.1",
+  "was": "చింతకుంట–ఆదోని రహదారి విస్తరణ, ఎన్‌హెచ్-167",
+  "te": "చింతకుంట–ఆదోని రహదారి విస్తరణ, NH-167",
+  "why": "road number as on the signs"
+ },
+ {
+  "id": "data:projects/data/telugu_names.tsv#puttaparthi-kodur-road.1",
+  "was": "పుట్టపర్తి–కోడూరు నాలుగు వరుసల రహదారి, ఎన్‌హెచ్-342",
+  "te": "పుట్టపర్తి–కోడూరు నాలుగు వరుసల రహదారి, NH-342",
+  "why": "road number as on the signs"
+ },
+ {
+  "id": "data:projects/data/telugu_names.tsv#gorantla-hindupur-road.1",
+  "was": "గోరంట్ల–హిందూపురం రహదారి, ఎన్‌హెచ్-716జీ",
+  "te": "గోరంట్ల–హిందూపురం రహదారి, NH-716G",
+  "why": "road number as on the signs"
+ },
+ {
+  "id": "data:projects/data/telugu_names.tsv#muddanur-kothapalli-road.1",
+  "was": "ముద్దనూరు–బి.కొత్తపల్లి రహదారి, ఎన్‌హెచ్-716జీ, 56.5 కి.మీ.",
+  "te": "ముద్దనూరు–బి.కొత్తపల్లి రహదారి, NH-716G, 56.5 కి.మీ.",
+  "why": "road number as on the signs"
+ },
+ {
+  "id": "data:projects/data/telugu_names.tsv#kondamodu-perecherla-road.1",
+  "was": "కొండమోడు–పేరేచర్ల నాలుగు వరుసల రహదారి, ఎన్‌హెచ్-167ఏజీ",
+  "te": "కొండమోడు–పేరేచర్ల నాలుగు వరుసల రహదారి, NH-167AG",
+  "why": "road number as on the signs"
+ },
+ {
+  "id": "data:projects/data/telugu_names.tsv#porumamilla-road.1",
+  "was": "ముదిరెడ్డిపల్లె–నెల్లూరు సరిహద్దు రహదారి, పోరుమామిళ్ల మీదుగా, ఎన్‌హెచ్-167",
+  "te": "ముదిరెడ్డిపల్లె–నెల్లూరు సరిహద్దు రహదారి, పోరుమామిళ్ల మీదుగా, NH-167",
+  "why": "road number as on the signs"
+ },
+ {
+  "id": "data:projects/data/telugu_names.tsv#narasannapeta-odisha-road.1",
+  "was": "ఒడిశా సరిహద్దు–నరసన్నపేట రహదారి, ఎన్‌హెచ్-326ఏ",
+  "te": "ఒడిశా సరిహద్దు–నరసన్నపేట రహదారి, NH-326A",
+  "why": "road number as on the signs"
+ },
+ {
+  "id": "data:projects/data/telugu_names.tsv#road-365bb.1",
+  "was": "ఎన్‌హెచ్-365బీబీ: రహదారి విస్తరణ, రెండు భాగాలు",
+  "te": "NH-365BB: రహదారి విస్తరణ, రెండు భాగాలు",
+  "why": "road number as on the signs"
+ },
+ {
+  "id": "data:projects/data/telugu_names.tsv#kalyandurg-molakalmuru-road.1",
+  "was": "కళ్యాణదుర్గం–మొలకాల్మూరు రహదారి, ఎన్‌హెచ్-544డీడీ",
+  "te": "కళ్యాణదుర్గం–మొళకాల్మూరు రహదారి, NH-544DD",
+  "why": "town spelled as in places.json; road number as on the signs"
+ },
+ {
+  "id": "data:projects/data/telugu_names.tsv#dindi-digamarru-losari-road.1",
+  "was": "దిండి–దిగమర్రు–లోసరి రహదారి, ఎన్‌హెచ్-216",
+  "te": "దిండి–దిగమర్రు–లోసరి రహదారి, NH-216",
+  "why": "road number as on the signs"
+ },
+ {
+  "id": "data:projects/data/telugu_names.tsv#losari-machavaram-road.1",
+  "was": "లోసరి–మాచవరం రహదారి, ఎన్‌హెచ్-216",
+  "te": "లోసరి–మాచవరం రహదారి, NH-216",
+  "why": "road number as on the signs"
+ },
+ {
+  "id": "data:projects/data/telugu_names.tsv#paderu-bypass.1",
+  "was": "పాడేరు బైపాస్, ఎన్‌హెచ్-516ఈ, 13 కి.మీ.",
+  "te": "పాడేరు బైపాస్, NH-516E, 13 కి.మీ.",
+  "why": "road number as on the signs"
+ },
+ {
+  "id": "data:projects/data/telugu_names.tsv#lambasingi-paderu-road.1",
+  "was": "లంబసింగి–పాడేరు రహదారి, ఎన్‌హెచ్-516ఈ",
+  "te": "లంబసింగి–పాడేరు రహదారి, NH-516E",
+  "why": "road number as on the signs"
+ },
+ {
+  "id": "data:projects/data/telugu_names.tsv#chaparathipalem-lambasingi-road.1",
+  "was": "చాపరాతిపాలెం–లంబసింగి రహదారి, ఎన్‌హెచ్-516ఈ",
+  "te": "చాపరాతిపాలెం–లంబసింగి రహదారి, NH-516E",
+  "why": "road number as on the signs"
+ },
+ {
+  "id": "data:projects/data/telugu_names.tsv#koyyuru-chaparathipalem-road.1",
+  "was": "కొయ్యూరు–చాపరాతిపాలెం రహదారి, ఎన్‌హెచ్-516ఈ",
+  "te": "కొయ్యూరు–చాపరాతిపాలెం రహదారి, NH-516E",
+  "why": "road number as on the signs"
+ },
+ {
+  "id": "data:projects/data/telugu_names.tsv#ranasthalam-elevated-road.1",
+  "was": "రణస్థలం: ఎలివేటెడ్ రహదారి, ఎన్‌హెచ్-16",
+  "te": "రణస్థలం: ఎలివేటెడ్ రహదారి, NH-16",
+  "why": "road number as on the signs"
+ },
+ {
+  "id": "data:projects/data/telugu_names.tsv#gammon-junction-flyover.1",
+  "was": "రాజమహేంద్రవరం: గామన్ జంక్షన్ వద్ద ఫ్లైఓవర్, ఎన్‌హెచ్-16",
+  "te": "రాజమహేంద్రవరం: గామన్ జంక్షన్ వద్ద ఫ్లైఓవర్, NH-16",
+  "why": "road number as on the signs"
+ },
+ {
+  "id": "data:projects/data/telugu_names.tsv#anandapuram-anakapalli-road.1",
+  "was": "ఆనందపురం–పెందుర్తి–అనకాపల్లి ఆరు వరుసల రహదారి, ఎన్‌హెచ్-16",
+  "te": "ఆనందపురం–పెందుర్తి–అనకాపల్లి ఆరు వరుసల రహదారి, NH-16",
+  "why": "road number as on the signs"
+ },
+ {
+  "id": "data:projects/data/telugu_names.tsv#kadapa-orampadu-road.1",
+  "was": "కడప–చిన్న ఓరంపాడు నాలుగు వరుసల రహదారి, ఎన్‌హెచ్-716",
+  "te": "కడప–చిన్న ఓరంపాడు నాలుగు వరుసల రహదారి, NH-716",
+  "why": "road number as on the signs"
+ },
+ {
+  "id": "data:projects/data/telugu_names.tsv#renigunta-naidupeta-road.1",
+  "was": "రేణిగుంట–నాయుడుపేట రహదారి, ఎన్‌హెచ్-71",
+  "te": "రేణిగుంట–నాయుడుపేట రహదారి, NH-71",
+  "why": "road number as on the signs"
+ },
+ {
+  "id": "data:projects/data/telugu_names.tsv#mydukur-badvel-road.1",
+  "was": "మైదుకూరు–బద్వేలు నాలుగు వరుసల రహదారి, ఎన్‌హెచ్-67",
+  "te": "మైదుకూరు–బద్వేలు నాలుగు వరుసల రహదారి, NH-67",
+  "why": "road number as on the signs"
+ },
+ {
+  "id": "data:projects/data/telugu_names.tsv#pileru-kalur-road.1",
+  "was": "పీలేరు–కాలూరు నాలుగు వరుసల రహదారి, ఎన్‌హెచ్-71",
+  "te": "పీలేరు–కాలూరు నాలుగు వరుసల రహదారి, NH-71",
+  "why": "road number as on the signs"
+ },
+ {
+  "id": "data:projects/data/telugu_names.tsv#madanapalle-pileru-road.1",
+  "was": "మదనపల్లె–పీలేరు నాలుగు వరుసల రహదారి, ఎన్‌హెచ్-71",
+  "te": "మదనపల్లె–పీలేరు నాలుగు వరుసల రహదారి, NH-71",
+  "why": "road number as on the signs"
+ },
+ {
+  "id": "data:projects/data/telugu_names.tsv#sabbavaram-sheelanagar-road.1",
+  "was": "సబ్బవరం–షీలానగర్: ఆరు వరుసల పోర్టు రహదారి, ఎన్‌హెచ్-516సీ",
+  "te": "సబ్బవరం–షీలానగర్: ఆరు వరుసల పోర్టు రహదారి, NH-516C",
+  "why": "road number as on the signs"
+ },
+ {
+  "id": "data:projects/data/telugu_names.tsv#anantapur-muchukota-road.1",
+  "was": "అనంతపురం–ముచ్చుకోట నాలుగు వరుసల రహదారి, ఎన్‌హెచ్-544డీ",
+  "te": "అనంతపురం–ముచ్చుకోట నాలుగు వరుసల రహదారి, NH-544D",
+  "why": "road number as on the signs"
+ },
+ {
+  "id": "data:projects/data/telugu_names.tsv#muchukota-bugga-road.1",
+  "was": "ముచ్చుకోట–బుగ్గ నాలుగు వరుసల రహదారి, ఎన్‌హెచ్-544డీ",
+  "te": "ముచ్చుకోట–బుగ్గ నాలుగు వరుసల రహదారి, NH-544D",
+  "why": "road number as on the signs"
+ },
+ {
+  "id": "data:projects/data/telugu_names.tsv#puttur-border-road.1",
+  "was": "తమిళనాడు సరిహద్దు–పుత్తూరు రహదారి, ఎన్‌హెచ్-716",
+  "te": "తమిళనాడు సరిహద్దు–పుత్తూరు రహదారి, NH-716",
+  "why": "road number as on the signs"
+ },
+ {
+  "id": "data:projects/data/telugu_names.tsv#vakalapudi-annavaram-road.1",
+  "was": "వాకలపూడి–అన్నవరం నాలుగు వరుసల రహదారి, ఎన్‌హెచ్-516ఎఫ్, 40.6 కి.మీ.",
+  "te": "వాకలపూడి–అన్నవరం నాలుగు వరుసల రహదారి, NH-516F, 40.6 కి.మీ.",
+  "why": "road number as on the signs"
+ },
+ {
+  "id": "data:projects/data/telugu_names.tsv#orampadu-renigunta-road.1",
+  "was": "చిన్న ఓరంపాడు–రేణిగుంట నాలుగు వరుసల రహదారి, ఎన్‌హెచ్-716",
+  "te": "చిన్న ఓరంపాడు–రేణిగుంట నాలుగు వరుసల రహదారి, NH-716",
+  "why": "road number as on the signs"
+ },
+ {
+  "id": "data:projects/data/telugu_names.tsv#chillakuru-turpukanupur-road.1",
+  "was": "చిల్లకూరు–తూర్పు కనుపూరు నాలుగు వరుసల రహదారి, ఎన్‌హెచ్-516డబ్ల్యూ",
+  "te": "చిల్లకూరు–తూర్పు కనుపూరు నాలుగు వరుసల రహదారి, NH-516W",
+  "why": "road number as on the signs"
+ },
+ {
+  "id": "data:projects/data/telugu_names.tsv#nh-205-balance.1",
+  "was": "ఎన్‌హెచ్-205: మిగిలిన పనులు",
+  "te": "NH-205: మిగిలిన పనులు",
+  "why": "road number as on the signs"
+ },
+ {
+  "id": "data:projects/data/telugu_names.tsv#chilakaluripet-nekarikallu-road.1",
+  "was": "చిలకలూరిపేట–నకరికల్లు నాలుగు వరుసల రహదారి, ఎన్‌హెచ్-167ఏ",
+  "te": "చిలకలూరిపేట–నకరికల్లు నాలుగు వరుసల రహదారి, NH-167A",
+  "why": "road number as on the signs"
+ },
+ {
+  "id": "data:projects/data/telugu_names.tsv#blr-chennai-expressway-2-1.1",
+  "was": "బెంగళూరు–చెన్నై ఎక్స్‌ప్రెస్‌వే, రెండో దశ, ప్యాకేజీ 1 (బేతమంగళ–బైరెడ్డిపల్లె)",
+  "te": "బెంగళూరు–చెన్నై ఎక్స్‌ప్రెస్‌వే, రెండో దశ, ప్యాకేజీ 1 (బేతమంగలం–బైరెడ్డిపల్లె)",
+  "why": "town spelled as in places.json"
+ },
+ {
+  "id": "data:projects/data/telugu_names.tsv#ranipet-border-road.1",
+  "was": "వాలాజాపేట–ఆంధ్ర సరిహద్దు రహదారి, ఎన్‌హెచ్-4",
+  "te": "వాలాజాపేట–ఆంధ్ర సరిహద్దు రహదారి, NH-4",
+  "why": "road number as on the signs"
+ },
+ {
+  "id": "data:projects/data/telugu_names.tsv#chennai-tada-road.1",
+  "was": "చెన్నై–తడ ఆరు వరుసల రహదారి: మిగిలిన పనులు, ఎన్‌హెచ్-16",
+  "te": "చెన్నై–తడ ఆరు వరుసల రహదారి: మిగిలిన పనులు, NH-16",
+  "why": "road number as on the signs"
+ },
+ {
+  "id": "data:projects/data/telugu_names.tsv#nhai-2-nh-16-service-road-opposite-kaza.1",
+  "was": "ఎన్‌హెచ్-16: కాజ ఎదురుగా సర్వీస్ రోడ్డు",
+  "te": "NH-16: కాజ ఎదురుగా సర్వీస్ రోడ్డు",
+  "why": "road number as on the signs"
+ },
+ {
+  "id": "data:projects/data/telugu_names.tsv#nhai-3-nh-565-underpass-for-the-iiser-campus.1",
+  "was": "ఎన్‌హెచ్-565: ఐఐఎస్‌ఈఆర్ క్యాంపస్ కోసం అండర్‌పాస్",
+  "te": "NH-565: ఐఐఎస్‌ఈఆర్ క్యాంపస్ కోసం అండర్‌పాస్",
+  "why": "road number as on the signs"
+ },
+ {
+  "id": "data:projects/data/telugu_names.tsv#nhai-4-nh-565-new-high-level-bridge-at-km-466.1",
+  "was": "ఎన్‌హెచ్-565: 466వ కి.మీ. వద్ద కొత్త హైలెవల్ వంతెన",
+  "te": "NH-565: 466వ కి.మీ. వద్ద కొత్త హైలెవల్ వంతెన",
+  "why": "road number as on the signs"
+ },
+ {
+  "id": "data:projects/data/telugu_names.tsv#nhai-5-nh-16-interchange-for-bhogapuram-airport.1",
+  "was": "ఎన్‌హెచ్-16: భోగాపురం విమానాశ్రయం కోసం ఇంటర్‌చేంజ్",
+  "te": "NH-16: భోగాపురం విమానాశ్రయం కోసం ఇంటర్‌చేంజ్",
+  "why": "road number as on the signs"
+ },
+ {
+  "id": "data:projects/data/telugu_names.tsv#nhai-6-nh-30-railway-bridge-near-ibrahimpatnam.1",
+  "was": "ఎన్‌హెచ్-30: ఇబ్రహీంపట్నం దగ్గర రైల్వే వంతెన",
+  "te": "NH-30: ఇబ్రహీంపట్నం దగ్గర రైల్వే వంతెన",
+  "why": "road number as on the signs"
+ },
+ {
+  "id": "data:projects/data/telugu_names.tsv#nhai-7-nh-16-railway-bridge-at-km-406-chilakalu.1",
+  "was": "ఎన్‌హెచ్-16: 406వ కి.మీ. వద్ద రైల్వే వంతెన, చిలకలూరిపేట–విజయవాడ",
+  "te": "NH-16: 406వ కి.మీ. వద్ద రైల్వే వంతెన, చిలకలూరిపేట–విజయవాడ",
+  "why": "road number as on the signs"
+ },
+ {
+  "id": "data:projects/data/telugu_names.tsv#nhai-8-nh-16-railway-bridge-at-km-431-chilakalu.1",
+  "was": "ఎన్‌హెచ్-16: 431వ కి.మీ. వద్ద రైల్వే వంతెన, చిలకలూరిపేట–విజయవాడ",
+  "te": "NH-16: 431వ కి.మీ. వద్ద రైల్వే వంతెన, చిలకలూరిపేట–విజయవాడ",
+  "why": "road number as on the signs"
+ },
+ {
+  "id": "data:projects/data/telugu_names.tsv#nhai-9-nh-16-underpasses-at-nagulauppalapadu-an.1",
+  "was": "ఎన్‌హెచ్-16: నాగులుప్పలపాడు, రాజుపాలెం జంక్షన్ వద్ద అండర్‌పాస్‌లు",
+  "te": "NH-16: నాగులుప్పలపాడు, రాజుపాలెం జంక్షన్ వద్ద అండర్‌పాస్‌లు",
+  "why": "road number as on the signs"
+ },
+ {
+  "id": "data:projects/data/telugu_names.tsv#nhai-12-nh-565-road-lighting-at-venkatagiri.1",
+  "was": "ఎన్‌హెచ్-565: వెంకటగిరి వద్ద రహదారి దీపాలు",
+  "te": "NH-565: వెంకటగిరి వద్ద రహదారి దీపాలు",
+  "why": "road number as on the signs"
+ },
+ {
+  "id": "data:projects/data/telugu_names.tsv#nhai-13-nh-44-interchange-at-yerramanchi-and-gud.1",
+  "was": "ఎన్‌హెచ్-44: ఎర్రమంచి, గుడిపల్లి వద్ద ఇంటర్‌చేంజ్",
+  "te": "NH-44: ఎర్రమంచి, గుడిపల్లి వద్ద ఇంటర్‌చేంజ్",
+  "why": "road number as on the signs"
+ },
+ {
+  "id": "data:projects/data/telugu_names.tsv#nhai-14-nh-16-underpass-at-golagamudi-and-flyove.1",
+  "was": "ఎన్‌హెచ్-16: గొలగమూడి వద్ద అండర్‌పాస్, నెల్లూరు టీ జంక్షన్ వద్ద ఫ్లైఓవర్",
+  "te": "NH-16: గొలగమూడి వద్ద అండర్‌పాస్, నెల్లూరు టీ జంక్షన్ వద్ద ఫ్లైఓవర్",
+  "why": "road number as on the signs"
+ },
+ {
+  "id": "data:projects/data/telugu_names.tsv#nhai-15-nh-16-and-nh-216a-solar-lights-at-18-pla.1",
+  "was": "ఎన్‌హెచ్-16, ఎన్‌హెచ్-216ఏ: 18 చోట్ల సౌర దీపాలు",
+  "te": "NH-16, NH-216A: 18 చోట్ల సౌర దీపాలు",
+  "why": "road number as on the signs"
+ },
+ {
+  "id": "data:projects/data/telugu_names.tsv#nhai-17-nh-44-underpasses-km-376-to-438-package.1",
+  "was": "ఎన్‌హెచ్-44: అండర్‌పాస్‌లు, 376–438 కి.మీ. మధ్య (ప్యాకేజీ 3)",
+  "te": "NH-44: అండర్‌పాస్‌లు, 376–438 కి.మీ. మధ్య (ప్యాకేజీ 3)",
+  "why": "road number as on the signs"
+ },
+ {
+  "id": "data:projects/data/telugu_names.tsv#nhai-18-nh-44-underpasses-km-212-to-326-package.1",
+  "was": "ఎన్‌హెచ్-44: అండర్‌పాస్‌లు, 212–326 కి.మీ. మధ్య (ప్యాకేజీ 1)",
+  "te": "NH-44: అండర్‌పాస్‌లు, 212–326 కి.మీ. మధ్య (ప్యాకేజీ 1)",
+  "why": "road number as on the signs"
+ },
+ {
+  "id": "data:projects/data/telugu_names.tsv#nhai-19-nh-216a-safer-junctions-at-madiki-choppe.1",
+  "was": "ఎన్‌హెచ్-216ఏ: మదికి, చొప్పెల, రావులపాలెం వద్ద సురక్షితమైన జంక్షన్లు",
+  "te": "NH-216A: మదికి, చొప్పెల, రావులపాలెం వద్ద సురక్షితమైన జంక్షన్లు",
+  "why": "road number as on the signs"
+ },
+ {
+  "id": "data:projects/data/telugu_names.tsv#nhai-20-nh-4-road-safety-works-tamil-nadu-border.1",
+  "was": "ఎన్‌హెచ్-4: రహదారి భద్రతా పనులు, తమిళనాడు సరిహద్దు–నలగంపల్లె",
+  "te": "NH-4: రహదారి భద్రతా పనులు, తమిళనాడు సరిహద్దు–నలగంపల్లె",
+  "why": "road number as on the signs"
+ },
+ {
+  "id": "data:projects/data/telugu_names.tsv#nhai-21-nh-216a-service-roads-at-three-flyovers.1",
+  "was": "ఎన్‌హెచ్-216ఏ: మూడు ఫ్లైఓవర్ల వద్ద సర్వీస్ రోడ్లు",
+  "te": "NH-216A: మూడు ఫ్లైఓవర్ల వద్ద సర్వీస్ రోడ్లు",
+  "why": "road number as on the signs"
+ },
+ {
+  "id": "data:projects/data/telugu_names.tsv#nhai-22-nh-16-five-accident-spots-km-1223-to-125.1",
+  "was": "ఎన్‌హెచ్-16: ప్రమాదాలు జరిగే ఐదు చోట్ల పనులు, 1223–1255 కి.మీ. మధ్య",
+  "te": "NH-16: ప్రమాదాలు జరిగే ఐదు చోట్ల పనులు, 1223–1255 కి.మీ. మధ్య",
+  "why": "road number as on the signs"
+ },
+ {
+  "id": "data:projects/data/telugu_names.tsv#nhai-23-nh-216a-flyovers-at-jonnada-undrajavaram.1",
+  "was": "ఎన్‌హెచ్-216ఏ: జొన్నాడ, ఉండ్రాజవరం, తేతలి వద్ద ఫ్లైఓవర్లు",
+  "te": "NH-216A: జొన్నాడ, ఉండ్రాజవరం, తేతలి వద్ద ఫ్లైఓవర్లు",
+  "why": "road number as on the signs"
+ },
+ {
+  "id": "data:projects/data/telugu_names.tsv#nhai-24-nh-44-underpasses-km-339-to-370-package.1",
+  "was": "ఎన్‌హెచ్-44: అండర్‌పాస్‌లు, 339–370 కి.మీ. మధ్య (ప్యాకేజీ 2)",
+  "te": "NH-44: అండర్‌పాస్‌లు, 339–370 కి.మీ. మధ్య (ప్యాకేజీ 2)",
+  "why": "road number as on the signs"
+ },
+ {
+  "id": "data:projects/data/telugu_names.tsv#nhai-26-nh-16-eight-accident-spots-km-1272-to-13.1",
+  "was": "ఎన్‌హెచ్-16: ప్రమాదాలు జరిగే ఎనిమిది చోట్ల పనులు, 1272–1353 కి.మీ. మధ్య",
+  "te": "NH-16: ప్రమాదాలు జరిగే ఎనిమిది చోట్ల పనులు, 1272–1353 కి.మీ. మధ్య",
+  "why": "road number as on the signs"
+ },
+ {
+  "id": "data:projects/data/telugu_names.tsv#nhai-28-nh-67-road-strengthening-mydukur-to-badv.1",
+  "was": "ఎన్‌హెచ్-67: మైదుకూరు–బద్వేలు రహదారి బలోపేతం",
+  "te": "NH-67: మైదుకూరు–బద్వేలు రహదారి బలోపేతం",
+  "why": "road number as on the signs"
+ },
+ {
+  "id": "data:projects/data/telugu_names.tsv#nhai-31-nh-516f-achampeta-junction-port-road-fou.1",
+  "was": "ఎన్‌హెచ్-516ఎఫ్: అచ్చంపేట జంక్షన్ నుంచి నాలుగు వరుసల పోర్టు రహదారి",
+  "te": "NH-516F: అచ్చంపేట జంక్షన్ నుంచి నాలుగు వరుసల పోర్టు రహదారి",
+  "why": "road number as on the signs"
+ },
+ {
+  "id": "data:projects/data/telugu_names.tsv#nhai-33-nh-544d-strengthening-of-old-road-parts.1",
+  "was": "ఎన్‌హెచ్-544డీ: పాత రహదారి భాగాల బలోపేతం, అనంతపురం–బుగ్గ",
+  "te": "NH-544D: పాత రహదారి భాగాల బలోపేతం, అనంతపురం–బుగ్గ",
+  "why": "road number as on the signs"
+ },
+ {
+  "id": "data:projects/data/telugu_names.tsv#nhai-35-nh-340c-strengthening-of-old-road-parts.1",
+  "was": "ఎన్‌హెచ్-340సీ: పాత రహదారి భాగాల బలోపేతం, కర్నూలు–ఆత్మకూరు",
+  "te": "NH-340C: పాత రహదారి భాగాల బలోపేతం, కర్నూలు–ఆత్మకూరు",
+  "why": "road number as on the signs"
+ },
+ {
+  "id": "data:projects/data/telugu_names.tsv#nhai-37-nh-16-and-nh-216a-solar-lights-at-104-pl.1",
+  "was": "ఎన్‌హెచ్-16, ఎన్‌హెచ్-216ఏ: 104 చోట్ల సౌర దీపాలు",
+  "te": "NH-16, NH-216A: 104 చోట్ల సౌర దీపాలు",
+  "why": "road number as on the signs"
+ },
+ {
+  "id": "data:projects/data/telugu_names.tsv#nhai-40-nh-71-strengthening-of-old-road-parts-re.1",
+  "was": "ఎన్‌హెచ్-71: పాత రహదారి భాగాల బలోపేతం, రేణిగుంట–నాయుడుపేట",
+  "te": "NH-71: పాత రహదారి భాగాల బలోపేతం, రేణిగుంట–నాయుడుపేట",
+  "why": "road number as on the signs"
+ },
+ {
+  "id": "data:projects/data/telugu_names.tsv#nhai-51-nh-71-strengthening-of-old-road-parts-ma.1",
+  "was": "ఎన్‌హెచ్-71: పాత రహదారి భాగాల బలోపేతం, మదనపల్లె–కాలూరు",
+  "te": "NH-71: పాత రహదారి భాగాల బలోపేతం, మదనపల్లె–కాలూరు",
+  "why": "road number as on the signs"
+ },
+ {
+  "id": "data:projects/data/telugu_names.tsv#nhai-52-nh-69-lighting-and-road-safety-nalagampa.1",
+  "was": "ఎన్‌హెచ్-69: రహదారి దీపాలు, భద్రతా పనులు, నలగంపల్లె–కర్ణాటక సరిహద్దు",
+  "te": "NH-69: రహదారి దీపాలు, భద్రతా పనులు, నలగంపల్లె–కర్ణాటక సరిహద్దు",
+  "why": "road number as on the signs"
+ },
+ {
+  "id": "data:projects/data/telugu_names.tsv#nhai-55-nh-44-road-renewal-km-211-to-358.1",
+  "was": "ఎన్‌హెచ్-44: రహదారి పునరుద్ధరణ, 211–358 కి.మీ. మధ్య",
+  "te": "NH-44: రహదారి పునరుద్ధరణ, 211–358 కి.మీ. మధ్య",
+  "why": "road number as on the signs"
+ },
+ {
+  "id": "data:projects/data/telugu_names.tsv#nhai-56-nh-16-safety-works-at-accident-spots-chi.1",
+  "was": "ఎన్‌హెచ్-16: ప్రమాదాలు జరిగే చోట్ల భద్రతా పనులు, చిలకలూరిపేట–విజయవాడ",
+  "te": "NH-16: ప్రమాదాలు జరిగే చోట్ల భద్రతా పనులు, చిలకలూరిపేట–విజయవాడ",
+  "why": "road number as on the signs"
+ },
+ {
+  "id": "data:projects/data/telugu_names.tsv#nhai-57-nh-67-strengthening-chunchuluru-to-nello.1",
+  "was": "ఎన్‌హెచ్-67: రహదారి బలోపేతం, చుంచులూరు–నెల్లూరు",
+  "te": "NH-67: రహదారి బలోపేతం, చుంచులూరు–నెల్లూరు",
+  "why": "road number as on the signs"
+ },
+ {
+  "id": "data:projects/data/telugu_names.tsv#nhai-58-nh-716-strengthening-renigunta-to-kadapa.1",
+  "was": "ఎన్‌హెచ్-716: రహదారి బలోపేతం, రేణిగుంట–కడప",
+  "te": "NH-716: రహదారి బలోపేతం, రేణిగుంట–కడప",
+  "why": "road number as on the signs"
+ },
+ {
+  "id": "data:projects/data/telugu_names.tsv#nhai-60-nh-65-accident-spots-and-crossings-hyder.1",
+  "was": "ఎన్‌హెచ్-65: ప్రమాదాలు జరిగే చోట్ల, క్రాసింగ్‌ల వద్ద పనులు, హైదరాబాద్–విజయవాడ",
+  "te": "NH-65: ప్రమాదాలు జరిగే చోట్ల, క్రాసింగ్‌ల వద్ద పనులు, హైదరాబాద్–విజయవాడ",
+  "why": "road number as on the signs"
+ },
+ {
+  "id": "data:projects/opened.py#NAME.data-centre-holdings-india.1",
+  "was": "RMZ, Colt డేటా సెంటర్, జగన్నాథపురం (Data Centre Holdings India)",
+  "te": "RMZ, Colt డేటా సెంటర్, జగన్నాధపురం (Data Centre Holdings India)",
+  "why": "village spelled as in out/units"
+ },
+ {
+  "id": "data:projects/own.py#ENRICH.amaravati-railway.name_te",
+  "was": "అమరావతి రైలు మార్గం: ఎర్రుపాలెం, అమరావతి, నంబూరు",
+  "te": "అమరావతి రైలు మార్గం: ఎర్రుపాలెం, అమరావతి, నంబూరు, 57 కి.మీ.",
+  "why": "length was missing"
+ },
+ {
+  "id": "data:projects/own.py#ENRICH.vijayawada-airport-terminal.name_te",
+  "was": "విజయవాడ విమానాశ్రయం: కొత్త టెర్మినల్",
+  "te": "విజయవాడ విమానాశ్రయం: కొత్త ఇంటిగ్రేటెడ్ టెర్మినల్",
+  "why": "'integrated' was missing"
+ }
+]

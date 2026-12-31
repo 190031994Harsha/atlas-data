@@ -1,0 +1,828 @@
+[
+ {
+  "file": "pipelines/projects/own.py",
+  "path": "line 24",
+  "en": "Project first thought of",
+  "te": "ప్రాజెక్టు ఆలోచన మొదలైంది",
+  "out": "out/projects/item/polavaram.json#timeline[0].text"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[42].timeline[0].text",
+  "en": "The Chief Minister names March 2027 as the target.",
+  "te": "2027 మార్చి లక్ష్యమని ముఖ్యమంత్రి చెప్పారు.",
+  "out": "out/projects/item/polavaram.json#timeline[7].text"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[42].timeline[1].text",
+  "en": "Civil works stand at 90.2 percent; both main canals are due by March 2027.",
+  "te": "సివిల్ పనులు 90.2 శాతం పూర్తయ్యాయి; రెండు ప్రధాన కాలువల గడువు 2027 మార్చి.",
+  "out": "out/projects/item/polavaram.json#timeline[8].text"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[42].timeline[2].text",
+  "en": "The water resources minister names the end of May 2027.",
+  "te": "2027 మే చివర అని జలవనరుల శాఖ మంత్రి చెప్పారు.",
+  "out": "out/projects/item/polavaram.json#timeline[9].text"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[42].timeline[3].text",
+  "en": "The Chief Minister plans to inspect the works every month from now on.",
+  "te": "ఇక నుంచి ప్రతి నెలా పనులను పరిశీలించాలని ముఖ్యమంత్రి అనుకుంటున్నారు.",
+  "out": "out/projects/item/polavaram.json#timeline[10].text"
+ },
+ {
+  "file": "pipelines/projects/own.py",
+  "path": "line 27",
+  "en": "MoSPI: 86.4% physical progress (October 2026)",
+  "te": "కేంద్ర గణాంక శాఖ (MoSPI): కట్టడం పని 86.4% పూర్తయింది (2026 అక్టోబర్)",
+  "out": "out/projects/item/polavaram.json#disagree[0].views[0].text"
+ },
+ {
+  "file": "pipelines/projects/own.py",
+  "path": "line 28",
+  "en": "State survey: overall 53.47%, works 77%, with land and resettlement counted (December 2024)",
+  "te": "రాష్ట్ర సర్వే: భూమి, పునరావాసం కూడా కలిపి మొత్తం మీద 53.47%; పనులు 77% (2024 డిసెంబర్)",
+  "out": "out/projects/item/polavaram.json#disagree[0].views[1].text"
+ },
+ {
+  "file": "pipelines/projects/own.py",
+  "path": "line 29",
+  "en": "Same survey, annexure 7.2: 78.64% of the work done, target 2027",
+  "te": "అదే సర్వే, అనుబంధం 7.2: 78.64% పని పూర్తయింది, లక్ష్యం 2027",
+  "out": "out/projects/item/polavaram.json#disagree[0].views[2].text"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[42].disagree[0].topic",
+  "en": "Completion date",
+  "te": "పూర్తయ్యే తేదీ",
+  "out": "out/projects/item/polavaram.json#disagree[2].topic"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[42].disagree[0].views[0].text",
+  "en": "March 2027, said by the Chief Minister on 31 August 2026.",
+  "te": "2027 మార్చి అని ముఖ్యమంత్రి 2026 ఆగస్టు 31న చెప్పారు.",
+  "out": "out/projects/item/polavaram.json#disagree[2].views[0].text"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[42].disagree[0].views[1].text",
+  "en": "End of May 2027, said by the water resources minister on 18 December 2026.",
+  "te": "2027 మే చివర అని జలవనరుల శాఖ మంత్రి 2026 డిసెంబర్ 18న చెప్పారు.",
+  "out": "out/projects/item/polavaram.json#disagree[2].views[1].text"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[42].disagree[1].topic",
+  "en": "Land needed",
+  "te": "కావాల్సిన భూమి",
+  "out": "out/projects/item/polavaram.json#disagree[3].topic"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[42].disagree[1].views[0].text",
+  "en": "A total of 1.99 lakh acres is named, yet 97,120 acres bought plus 2,979 acres missing make only about 1.00 lakh acres.",
+  "te": "మొత్తం 1.99 లక్షల ఎకరాలు అని చెప్పారు. కానీ కొన్న 97,120 ఎకరాలు, ఇంకా కొనాల్సిన 2,979 ఎకరాలు కలిపితే సుమారు 1.00 లక్ష ఎకరాలే అవుతుంది.",
+  "out": "out/projects/item/polavaram.json#disagree[3].views[0].text"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[42].disagree[1].views[1].text",
+  "en": "1.99 lakh acres are needed, of which 97 percent are bought.",
+  "te": "1.99 లక్షల ఎకరాలు కావాలి; అందులో 97 శాతం కొన్నారు.",
+  "out": "out/projects/item/polavaram.json#disagree[3].views[1].text"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[42].disagree[2].topic",
+  "en": "Cost of the diaphragm wall",
+  "te": "డయాఫ్రమ్ వాల్ (భూగర్భ అడ్డుగోడ) ఖర్చు",
+  "out": "out/projects/item/polavaram.json#disagree[4].topic"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[42].disagree[2].views[0].text",
+  "en": "The new wall cost ₹990 crore.",
+  "te": "కొత్త గోడకు ₹990 కోట్లు ఖర్చయింది.",
+  "out": "out/projects/item/polavaram.json#disagree[4].views[0].text"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[42].disagree[2].views[1].text",
+  "en": "The Chief Minister speaks of an extra ₹1,000 crore because of the damaged wall.",
+  "te": "గోడ దెబ్బతినడం వల్ల అదనంగా ₹1,000 కోట్లు అని ముఖ్యమంత్రి చెబుతున్నారు.",
+  "out": "out/projects/item/polavaram.json#disagree[4].views[1].text"
+ },
+ {
+  "file": "pipelines/projects/own.py",
+  "path": "line 30",
+  "en": "The state's survey of 2024-25 reports 23% progress \"considering land acquisition and rehabilitation and resettlement\"; it does not explain the figure further.",
+  "te": "\"భూసేకరణ, పునరావాసం పరిగణనలోకి తీసుకుంటే\" 23% పురోగతి అని రాష్ట్ర 2024-25 సర్వే చెబుతోంది; ఆ అంకెకు అంతకంటే వివరణ ఇవ్వలేదు.",
+  "out": "out/projects/item/polavaram.json#problems[0].text"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[42].problems[0].text",
+  "en": "Of the first-phase families, 12,635 had not yet moved in December 2026.",
+  "te": "మొదటి దశ కుటుంబాల్లో 12,635 కుటుంబాలు 2026 డిసెంబర్ నాటికి ఇంకా తరలివెళ్లలేదు.",
+  "out": "out/projects/item/polavaram.json#problems[1].text"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[46].disagree[0].topic",
+  "en": "Value of the works under way",
+  "te": "జరుగుతున్న పనుల విలువ",
+  "out": "out/projects/item/amaravati-capital-city.json#disagree[0].topic"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[46].disagree[0].views[0].text",
+  "en": "The Week gives Rs 58,300 crore for the 104 started projects and also names about Rs 66,000 crore without explaining the difference (November 2026).",
+  "te": "మొదలైన 104 ప్రాజెక్టులకు ₹58,300 కోట్లు అని The Week చెబుతోంది; సుమారు ₹66,000 కోట్లు అని కూడా రాసింది, తేడా ఎందుకో చెప్పలేదు (2026 నవంబర్).",
+  "out": "out/projects/item/amaravati-capital-city.json#disagree[0].views[0].text"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[46].disagree[0].views[1].text",
+  "en": "The public broadcaster gives Rs 50,999 crore of awarded works (June 2026).",
+  "te": "కాంట్రాక్టులు ఇచ్చిన పనుల విలువ ₹50,999 కోట్లు అని ప్రభుత్వ ప్రసార సంస్థ చెబుతోంది (2026 జూన్).",
+  "out": "out/projects/item/amaravati-capital-city.json#disagree[0].views[1].text"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[46].problems[0].text",
+  "en": "The site lies on a river flood plain, so drainage and flood protection are a main concern of the design.",
+  "te": "ఈ స్థలం నది వరద వచ్చే మైదానంలో ఉంది. అందుకే డిజైన్‌లో నీరు బయటికి పోయే ఏర్పాట్లు, వరద రక్షణ ముఖ్యమైన అంశాలు.",
+  "out": "out/projects/item/amaravati-capital-city.json#problems[0].text"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[46].problems[1].text",
+  "en": "Contractors received notices to work faster, and more workers and machines were being brought in.",
+  "te": "పనులు వేగంగా చేయాలని కాంట్రాక్టర్లకు నోటీసులు ఇచ్చారు; మరింత మంది కార్మికులను, యంత్రాలను తెస్తున్నారు.",
+  "out": "out/projects/item/amaravati-capital-city.json#problems[1].text"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[46].problems[2].text",
+  "en": "The project depends heavily on borrowed money.",
+  "te": "ఈ ప్రాజెక్టు ఎక్కువగా అప్పు తెచ్చిన డబ్బుపై ఆధారపడి ఉంది.",
+  "out": "out/projects/item/amaravati-capital-city.json#problems[2].text"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[48].disagree[0].topic",
+  "en": "Building area",
+  "te": "భవన విస్తీర్ణం",
+  "out": "out/projects/item/amaravati-high-court.json#disagree[0].topic"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[48].disagree[0].views[0].text",
+  "en": "21 lakh sq ft (December 2025).",
+  "te": "21 లక్షల చదరపు అడుగులు (2025 డిసెంబర్).",
+  "out": "out/projects/item/amaravati-high-court.json#disagree[0].views[0].text"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[48].disagree[0].views[1].text",
+  "en": "20.3 lakh sq ft (April 2025).",
+  "te": "20.3 లక్షల చదరపు అడుగులు (2025 ఏప్రిల్).",
+  "out": "out/projects/item/amaravati-high-court.json#disagree[0].views[1].text"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[48].problems[0].text",
+  "en": "The finishing date has moved from the end of 2027 to 2028.",
+  "te": "పూర్తయ్యే గడువు 2027 చివరి నుంచి 2028కి వెనక్కి జరిగింది.",
+  "out": "out/projects/item/amaravati-high-court.json#problems[0].text"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[54].disagree[0].topic",
+  "en": "Size of the complex",
+  "te": "సముదాయం విస్తీర్ణం",
+  "out": "out/projects/item/amaravati-secretariat-towers.json#disagree[0].topic"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[54].disagree[0].views[0].text",
+  "en": "The state government gives 71.43 lakh sq ft.",
+  "te": "71.43 లక్షల చదరపు అడుగులు అని రాష్ట్ర ప్రభుత్వం చెబుతోంది.",
+  "out": "out/projects/item/amaravati-secretariat-towers.json#disagree[0].views[0].text"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[54].disagree[0].views[1].text",
+  "en": "Media reports, rejected by the state, said the area had been cut to 52.20 lakh sq ft.",
+  "te": "విస్తీర్ణాన్ని 52.20 లక్షల చదరపు అడుగులకు తగ్గించారని వార్తా కథనాలు వచ్చాయి; రాష్ట్రం వాటిని తోసిపుచ్చింది.",
+  "out": "out/projects/item/amaravati-secretariat-towers.json#disagree[0].views[1].text"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[54].disagree[1].topic",
+  "en": "Cost and height",
+  "te": "వ్యయం, ఎత్తు",
+  "out": "out/projects/item/amaravati-secretariat-towers.json#disagree[1].topic"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[54].disagree[1].views[0].text",
+  "en": "Media and social network reports said the cost was inflated and the height was being lowered.",
+  "te": "వ్యయాన్ని పెంచి చూపారని, ఎత్తు తగ్గిస్తున్నారని వార్తా కథనాల్లో, సోషల్ మీడియాలో వచ్చింది.",
+  "out": "out/projects/item/amaravati-secretariat-towers.json#disagree[1].views[0].text"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[54].disagree[1].views[1].text",
+  "en": "The state government rejected both claims and called its cost rate normal for such towers.",
+  "te": "ఆ రెండు మాటలనూ రాష్ట్ర ప్రభుత్వం తోసిపుచ్చింది; ఇలాంటి టవర్లకు తమ వ్యయం రేటు మామూలేనని చెప్పింది.",
+  "out": "out/projects/item/amaravati-secretariat-towers.json#disagree[1].views[1].text"
+ },
+ {
+  "file": "pipelines/projects/own.py",
+  "path": "line 157",
+  "en": "Business district, town centre, education and housing plots.",
+  "te": "వ్యాపార ప్రాంతం, పట్టణ కేంద్రం, విద్య, ఇళ్ల ప్లాట్లు.",
+  "out": "out/projects/item/amaravati-seed-area.json#future"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[90].disagree[0].topic",
+  "en": "Building model",
+  "te": "నిర్మాణ పద్ధతి",
+  "out": "out/projects/item/amaravati-outer-ring-road.json#disagree[0].topic"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[90].disagree[0].views[0].text",
+  "en": "Four sections with yearly payments from NHAI (hybrid annuity), as tendered in October 2026.",
+  "te": "NHAI ఏటా చెల్లించే పద్ధతిలో (హైబ్రిడ్ యాన్యుటీ) నాలుగు భాగాలు: 2026 అక్టోబర్ టెండర్ ప్రకారం.",
+  "out": "out/projects/item/amaravati-outer-ring-road.json#disagree[0].views[0].text"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[90].disagree[0].views[1].text",
+  "en": "Two sections of 86 km and 109.13 km that builders finance and run for tolls (build-operate-transfer), as revised in November 2026.",
+  "te": "86 కి.మీ., 109.13 కి.మీ. రెండు భాగాలు; నిర్మాణ సంస్థలే నిధులు పెట్టి కట్టి, టోల్ వసూలు చేస్తూ నడుపుతాయి (బీఓటీ): 2026 నవంబర్‌లో మార్చిన ప్రణాళిక ప్రకారం.",
+  "out": "out/projects/item/amaravati-outer-ring-road.json#disagree[0].views[1].text"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[90].disagree[1].topic",
+  "en": "Length",
+  "te": "పొడవు",
+  "out": "out/projects/item/amaravati-outer-ring-road.json#disagree[1].topic"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[90].disagree[1].views[0].text",
+  "en": "195.13 km including the 5.2 km link road.",
+  "te": "5.2 కి.మీ. లింకు రోడ్డుతో కలిపి 195.13 కి.మీ.",
+  "out": "out/projects/item/amaravati-outer-ring-road.json#disagree[1].views[0].text"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[90].disagree[1].views[1].text",
+  "en": "195.23 km without the link road, which is given as 5.3 km.",
+  "te": "లింకు రోడ్డు కాకుండా 195.23 కి.మీ.; లింకు రోడ్డు 5.3 కి.మీ. అని ఉంది.",
+  "out": "out/projects/item/amaravati-outer-ring-road.json#disagree[1].views[1].text"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[90].problems[0].text",
+  "en": "The contract model changed after bids had been invited, so the notice has to be amended and the deadline moved.",
+  "te": "బిడ్లు పిలిచాక కాంట్రాక్టు పద్ధతి మారింది. అందుకే నోటీసును సవరించాలి, గడువును మార్చాలి.",
+  "out": "out/projects/item/amaravati-outer-ring-road.json#problems[0].text"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[170].disagree[0].topic",
+  "en": "Has the Centre approved it?",
+  "te": "కేంద్రం ఆమోదించిందా?",
+  "out": "out/projects/item/visakhapatnam-metro.json#disagree[0].topic"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[170].disagree[0].views[0].text",
+  "en": "February 2026: the Union housing minister is reported as saying the Centre had approved the metro proposals of both cities.",
+  "te": "2026 ఫిబ్రవరి: రెండు నగరాల మెట్రో ప్రతిపాదనలను కేంద్రం ఆమోదించిందని కేంద్ర గృహ నిర్మాణ మంత్రి చెప్పినట్లు నివేదిక వచ్చింది.",
+  "out": "out/projects/item/visakhapatnam-metro.json#disagree[0].views[0].text"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[170].disagree[0].views[1].text",
+  "en": "October 2026: the project is still under central review and final clearances are awaited.",
+  "te": "2026 అక్టోబర్: ప్రాజెక్టు ఇంకా కేంద్రం పరిశీలనలోనే ఉంది; తుది అనుమతులు రావాల్సి ఉంది.",
+  "out": "out/projects/item/visakhapatnam-metro.json#disagree[0].views[1].text"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[170].disagree[1].topic",
+  "en": "Tenders",
+  "te": "టెండర్లు",
+  "out": "out/projects/item/visakhapatnam-metro.json#disagree[1].topic"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[170].disagree[1].views[0].text",
+  "en": "A civil works tender of 6,250 crore rupees was floated in July 2025.",
+  "te": "₹6,250 కోట్ల సివిల్ పనులకు 2025 జూలైలో టెండర్ పిలిచారు.",
+  "out": "out/projects/item/visakhapatnam-metro.json#disagree[1].views[0].text"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[170].disagree[1].views[1].text",
+  "en": "No tenders have been invited yet (October 2026).",
+  "te": "ఇంకా టెండర్లు ఏవీ పిలవలేదు (2026 అక్టోబర్).",
+  "out": "out/projects/item/visakhapatnam-metro.json#disagree[1].views[1].text"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[170].disagree[2].topic",
+  "en": "Number of stations",
+  "te": "స్టేషన్ల సంఖ్య",
+  "out": "out/projects/item/visakhapatnam-metro.json#disagree[2].topic"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[170].disagree[2].views[0].text",
+  "en": "About 42 stations.",
+  "te": "సుమారు 42 స్టేషన్లు.",
+  "out": "out/projects/item/visakhapatnam-metro.json#disagree[2].views[0].text"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[170].disagree[2].views[1].text",
+  "en": "43 stations.",
+  "te": "43 స్టేషన్లు.",
+  "out": "out/projects/item/visakhapatnam-metro.json#disagree[2].views[1].text"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[170].disagree[3].topic",
+  "en": "Who pays",
+  "te": "డబ్బు ఎవరిస్తారు",
+  "out": "out/projects/item/visakhapatnam-metro.json#disagree[3].topic"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[170].disagree[3].views[0].text",
+  "en": "State 20 percent, Centre 20 percent, loans 60 percent.",
+  "te": "రాష్ట్రం 20 శాతం, కేంద్రం 20 శాతం, అప్పులు 60 శాతం.",
+  "out": "out/projects/item/visakhapatnam-metro.json#disagree[3].views[0].text"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[170].disagree[3].views[1].text",
+  "en": "The Centre is expected to carry about 40 percent.",
+  "te": "కేంద్రం సుమారు 40 శాతం భరిస్తుందని భావిస్తున్నారు.",
+  "out": "out/projects/item/visakhapatnam-metro.json#disagree[3].views[1].text"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[170].problems[0].text",
+  "en": "The date named in 2020, trains by 2024, has passed and building has not begun.",
+  "te": "2024 నాటికి రైళ్లు నడుస్తాయని 2020లో చెప్పిన గడువు దాటింది; నిర్మాణం మొదలు కాలేదు.",
+  "out": "out/projects/item/visakhapatnam-metro.json#problems[0].text"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[88].disagree[0].topic",
+  "en": "Cost of the Vijayawada part",
+  "te": "విజయవాడ భాగం వ్యయం",
+  "out": "out/projects/item/vijayawada-metro.json#disagree[0].topic"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[88].disagree[0].views[0].text",
+  "en": "About 11,009 crore rupees (February 2026).",
+  "te": "సుమారు ₹11,009 కోట్లు (2026 ఫిబ్రవరి).",
+  "out": "out/projects/item/vijayawada-metro.json#disagree[0].views[0].text"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[88].disagree[0].views[1].text",
+  "en": "The two-city total of 21,616 crore rupees less 11,498 crore for Visakhapatnam leaves 10,118 crore for Vijayawada (own calculation, August 2026 total).",
+  "te": "రెండు నగరాల మొత్తం ₹21,616 కోట్లలో విశాఖపట్నం ₹11,498 కోట్లు తీసేస్తే విజయవాడకు ₹10,118 కోట్లు మిగులుతుంది (మా సొంత లెక్క; మొత్తం 2026 ఆగస్టు నాటిది).",
+  "out": "out/projects/item/vijayawada-metro.json#disagree[0].views[1].text"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[88].disagree[1].topic",
+  "en": "Has the Centre approved it?",
+  "te": "కేంద్రం ఆమోదించిందా?",
+  "out": "out/projects/item/vijayawada-metro.json#disagree[1].topic"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[88].disagree[1].views[0].text",
+  "en": "February 2026: the Union housing minister is reported as saying the Centre had approved the metro proposals of both cities.",
+  "te": "2026 ఫిబ్రవరి: రెండు నగరాల మెట్రో ప్రతిపాదనలను కేంద్రం ఆమోదించిందని కేంద్ర గృహ నిర్మాణ మంత్రి చెప్పినట్లు నివేదిక వచ్చింది.",
+  "out": "out/projects/item/vijayawada-metro.json#disagree[1].views[0].text"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[88].disagree[1].views[1].text",
+  "en": "August 2026: the reports were only being sent for financial appraisal, with final approval still to come.",
+  "te": "2026 ఆగస్టు: నివేదికలను అప్పుడే ఆర్థిక మదింపు కోసం పంపుతున్నారు; తుది ఆమోదం ఇంకా రావాలి.",
+  "out": "out/projects/item/vijayawada-metro.json#disagree[1].views[1].text"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[172].disagree[0].topic",
+  "en": "Is the plant back in profit?",
+  "te": "కర్మాగారం మళ్లీ లాభాల్లోకి వచ్చిందా?",
+  "out": "out/projects/item/visakhapatnam-steel-plant.json#disagree[0].topic"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[172].disagree[0].views[0].text",
+  "en": "It made a profit of Rs 54 crore in January 2026.",
+  "te": "2026 జనవరిలో ₹54 కోట్ల లాభం వచ్చింది.",
+  "out": "out/projects/item/visakhapatnam-steel-plant.json#disagree[0].views[0].text"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[172].disagree[0].views[1].text",
+  "en": "In September 2026 the local member of parliament said it could return to profit within about a year.",
+  "te": "సుమారు ఏడాదిలో మళ్లీ లాభాల్లోకి రావచ్చని స్థానిక ఎంపీ 2026 సెప్టెంబర్‌లో చెప్పారు.",
+  "out": "out/projects/item/visakhapatnam-steel-plant.json#disagree[0].views[1].text"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[172].disagree[1].topic",
+  "en": "Deaths in the accident of 8 June 2026",
+  "te": "2026 జూన్ 8 ప్రమాదంలో మరణాలు",
+  "out": "out/projects/item/visakhapatnam-steel-plant.json#disagree[1].topic"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[172].disagree[1].views[0].text",
+  "en": "Eight workers.",
+  "te": "ఎనిమిది మంది కార్మికులు.",
+  "out": "out/projects/item/visakhapatnam-steel-plant.json#disagree[1].views[0].text"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[172].disagree[1].views[1].text",
+  "en": "Nine workers.",
+  "te": "తొమ్మిది మంది కార్మికులు.",
+  "out": "out/projects/item/visakhapatnam-steel-plant.json#disagree[1].views[1].text"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[172].disagree[2].topic",
+  "en": "Rated capacity",
+  "te": "నిర్ణీత సామర్థ్యం",
+  "out": "out/projects/item/visakhapatnam-steel-plant.json#disagree[2].topic"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[172].disagree[2].views[0].text",
+  "en": "7.3 million tonnes a year.",
+  "te": "ఏడాదికి 73 లక్షల టన్నులు.",
+  "out": "out/projects/item/visakhapatnam-steel-plant.json#disagree[2].views[0].text"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[172].disagree[2].views[1].text",
+  "en": "7.5 million tonnes a year.",
+  "te": "ఏడాదికి 75 లక్షల టన్నులు.",
+  "out": "out/projects/item/visakhapatnam-steel-plant.json#disagree[2].views[1].text"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[172].problems[0].text",
+  "en": "After the accident of 8 June 2026 the company began its own inquiry and a three-member outside committee was formed; its findings could not be found.",
+  "te": "2026 జూన్ 8 ప్రమాదం తర్వాత కంపెనీ సొంతంగా విచారణ మొదలుపెట్టింది; బయటి నుంచి ముగ్గురు సభ్యుల కమిటీ కూడా ఏర్పడింది. ఆ కమిటీ ఏం తేల్చిందో దొరకలేదు.",
+  "out": "out/projects/item/visakhapatnam-steel-plant.json#problems[0].text"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[172].problems[1].text",
+  "en": "Some sections, above all the coke ovens, suffered from poor upkeep in recent years; repairs were under way in September 2026.",
+  "te": "ఇటీవలి ఏళ్లలో కొన్ని విభాగాల్లో, ముఖ్యంగా కోక్ ఓవెన్లలో, నిర్వహణ సరిగా లేదు; 2026 సెప్టెంబర్ నాటికి మరమ్మతులు జరుగుతున్నాయి.",
+  "out": "out/projects/item/visakhapatnam-steel-plant.json#problems[1].text"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[172].problems[2].text",
+  "en": "Dues to staff, pensioners and early retirees were not fully paid in September 2026; payments to pensioners had started.",
+  "te": "సిబ్బందికి, పెన్షనర్లకు, ముందుగా పదవీ విరమణ చేసినవారికి ఇవ్వాల్సిన బకాయిలు 2026 సెప్టెంబర్ నాటికి పూర్తిగా చెల్లించలేదు; పెన్షనర్లకు చెల్లింపులు మొదలయ్యాయి.",
+  "out": "out/projects/item/visakhapatnam-steel-plant.json#problems[2].text"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[156].disagree[0].topic",
+  "en": "Distance from the Adavivaram campus to the wildlife sanctuary",
+  "te": "అడవివరం క్యాంపస్ నుంచి వన్యప్రాణుల అభయారణ్యానికి దూరం",
+  "out": "out/projects/item/raiden-infotech-india.json#disagree[0].topic"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[156].disagree[0].views[0].text",
+  "en": "About 850 metres, in the state's statement to the High Court.",
+  "te": "సుమారు 850 మీటర్లు: హైకోర్టుకు రాష్ట్రం చెప్పినది.",
+  "out": "out/projects/item/raiden-infotech-india.json#disagree[0].views[0].text"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[156].disagree[0].views[1].text",
+  "en": "About 750 metres, and 470 metres from its protected edge zone, in the complaint to the tribunal.",
+  "te": "సుమారు 750 మీటర్లు, దాని చుట్టూ ఉన్న రక్షిత ప్రాంతం నుంచి 470 మీటర్లు: ట్రిబ్యునల్‌కు ఇచ్చిన ఫిర్యాదులో ఉన్నది.",
+  "out": "out/projects/item/raiden-infotech-india.json#disagree[0].views[1].text"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[156].disagree[0].views[2].text",
+  "en": "860 metres.",
+  "te": "860 మీటర్లు.",
+  "out": "out/projects/item/raiden-infotech-india.json#disagree[0].views[2].text"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[156].disagree[1].topic",
+  "en": "Date of the environmental clearance",
+  "te": "పర్యావరణ అనుమతి తేదీ",
+  "out": "out/projects/item/raiden-infotech-india.json#disagree[1].topic"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[156].disagree[1].views[0].text",
+  "en": "5 June 2026.",
+  "te": "2026 జూన్ 5.",
+  "out": "out/projects/item/raiden-infotech-india.json#disagree[1].views[0].text"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[156].disagree[1].views[1].text",
+  "en": "10 June 2026.",
+  "te": "2026 జూన్ 10.",
+  "out": "out/projects/item/raiden-infotech-india.json#disagree[1].views[1].text"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[156].disagree[2].topic",
+  "en": "Land covered by the disputed clearance",
+  "te": "వివాదంలో ఉన్న అనుమతి ఎంత భూమికి",
+  "out": "out/projects/item/raiden-infotech-india.json#disagree[2].topic"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[156].disagree[2].views[0].text",
+  "en": "160 acres at Adavivaram and Mudasarlova.",
+  "te": "అడవివరం, ముడసర్లోవలో 160 ఎకరాలు.",
+  "out": "out/projects/item/raiden-infotech-india.json#disagree[2].views[0].text"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[156].disagree[2].views[1].text",
+  "en": "601.4 acres, which is the sum of all three campuses in another report.",
+  "te": "601.4 ఎకరాలు; మరో నివేదికలో ఇది మూడు క్యాంపస్‌ల మొత్తం.",
+  "out": "out/projects/item/raiden-infotech-india.json#disagree[2].views[1].text"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[156].disagree[3].topic",
+  "en": "Jobs",
+  "te": "ఉద్యోగాలు",
+  "out": "out/projects/item/raiden-infotech-india.json#disagree[3].topic"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[156].disagree[3].views[0].text",
+  "en": "About 188,220 direct and indirect jobs a year in 2028 to 2032, an estimate of a study for the company.",
+  "te": "2028 నుంచి 2032 వరకు ఏడాదికి సుమారు 1,88,220 ప్రత్యక్ష, పరోక్ష ఉద్యోగాలు: కంపెనీ కోసం చేసిన ఒక అధ్యయనం అంచనా.",
+  "out": "out/projects/item/raiden-infotech-india.json#disagree[3].views[0].text"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[156].disagree[3].views[1].text",
+  "en": "5,000 to 6,000 direct jobs and 20,000 to 30,000 in total, a projection.",
+  "te": "5,000 నుంచి 6,000 ప్రత్యక్ష ఉద్యోగాలు, మొత్తం 20,000 నుంచి 30,000: ఇది ముందస్తు అంచనా.",
+  "out": "out/projects/item/raiden-infotech-india.json#disagree[3].views[1].text"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[156].disagree[4].topic",
+  "en": "Size of the investment",
+  "te": "పెట్టుబడి ఎంత",
+  "out": "out/projects/item/raiden-infotech-india.json#disagree[4].topic"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[156].disagree[4].views[0].text",
+  "en": "87,520 crore rupees, nearly 10 billion dollars, at the state approval of October 2025.",
+  "te": "₹87,520 కోట్లు, అంటే దాదాపు 10 బిలియన్ డాలర్లు: 2025 అక్టోబర్‌లో రాష్ట్రం ఆమోదించినప్పుడు.",
+  "out": "out/projects/item/raiden-infotech-india.json#disagree[4].views[0].text"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[156].disagree[4].views[1].text",
+  "en": "15 billion dollars over 2026 to 2030, according to the companies.",
+  "te": "కంపెనీల ప్రకారం 2026 నుంచి 2030 వరకు 15 బిలియన్ డాలర్లు.",
+  "out": "out/projects/item/raiden-infotech-india.json#disagree[4].views[1].text"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[156].problems[0].text",
+  "en": "Petitioners say the Adavivaram campus lies too close to a wildlife sanctuary and needed approval from the Union government, not only from the state.",
+  "te": "అడవివరం క్యాంపస్ వన్యప్రాణుల అభయారణ్యానికి మరీ దగ్గరగా ఉందని, రాష్ట్రం అనుమతి ఒక్కటే చాలదని, కేంద్ర ప్రభుత్వ అనుమతి కూడా అవసరమని పిటిషనర్లు అంటున్నారు.",
+  "out": "out/projects/item/raiden-infotech-india.json#problems[0].text"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[156].problems[1].text",
+  "en": "A complaint at the National Green Tribunal sees a danger for the Mudasarlova reservoir, a source of drinking water.",
+  "te": "తాగునీరు ఇచ్చే ముడసర్లోవ జలాశయానికి ప్రమాదం ఉందని జాతీయ హరిత ట్రిబ్యునల్‌లో వేసిన ఫిర్యాదు చెబుతోంది.",
+  "out": "out/projects/item/raiden-infotech-india.json#problems[1].text"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[156].problems[2].text",
+  "en": "The state told the court that the clearance rests on the built-up area and is not a permission to run a data centre.",
+  "te": "ఈ అనుమతి కట్టే విస్తీర్ణం ఆధారంగా ఇచ్చినదని, డేటా సెంటర్ నడపడానికి అనుమతి కాదని రాష్ట్రం కోర్టుకు చెప్పింది.",
+  "out": "out/projects/item/raiden-infotech-india.json#problems[2].text"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[156].problems[3].text",
+  "en": "Google says its own water study showed pressure on the local water basin, so it chose air cooling; residents object because the area is already short of water.",
+  "te": "స్థానిక నీటి వనరులపై ఒత్తిడి ఉందని తమ సొంత అధ్యయనంలో తేలిందని, అందుకే గాలితో చల్లబరిచే పద్ధతి ఎంచుకున్నామని Google చెబుతోంది. ఈ ప్రాంతంలో ఇప్పటికే నీటి కొరత ఉందని స్థానికులు అభ్యంతరం చెబుతున్నారు.",
+  "out": "out/projects/item/raiden-infotech-india.json#problems[3].text"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[156].problems[4].text",
+  "en": "Money spent before the final court decision gives the developer no claim if the approvals turn out to be wrong.",
+  "te": "కోర్టు తుది నిర్ణయానికి ముందు పెట్టిన ఖర్చు, అనుమతులు తప్పని తేలితే, నిర్మాణ సంస్థకు ఎలాంటి హక్కూ ఇవ్వదు.",
+  "out": "out/projects/item/raiden-infotech-india.json#problems[4].text"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[173].disagree[0].topic",
+  "en": "Cost",
+  "te": "వ్యయం",
+  "out": "out/projects/item/bhogapuram-airport.json#disagree[0].topic"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[173].disagree[0].views[0].text",
+  "en": "More than 5,640 crore rupees for the airport.",
+  "te": "విమానాశ్రయానికి ₹5,640 కోట్లకు పైగా.",
+  "out": "out/projects/item/bhogapuram-airport.json#disagree[0].views[0].text"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[173].disagree[0].views[1].text",
+  "en": "45.92 billion rupees (4,592 crore) for the first phase.",
+  "te": "మొదటి దశకు ₹4,592 కోట్లు (45.92 బిలియన్ రూపాయలు).",
+  "out": "out/projects/item/bhogapuram-airport.json#disagree[0].views[1].text"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[173].disagree[1].topic",
+  "en": "Later size",
+  "te": "తర్వాత ఎంత పెద్దదవుతుంది",
+  "out": "out/projects/item/bhogapuram-airport.json#disagree[1].topic"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[173].disagree[1].views[0].text",
+  "en": "Master plan for more than 40 million passengers a year.",
+  "te": "మాస్టర్ ప్లాన్: ఏడాదికి 4 కోట్ల మందికి పైగా ప్రయాణికులు.",
+  "out": "out/projects/item/bhogapuram-airport.json#disagree[1].views[0].text"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[173].disagree[1].views[1].text",
+  "en": "Three phases with 6.3, 12 and 18 million passengers a year.",
+  "te": "మూడు దశలు: ఏడాదికి 63 లక్షలు, 1.2 కోట్లు, 1.8 కోట్ల మంది ప్రయాణికులు.",
+  "out": "out/projects/item/bhogapuram-airport.json#disagree[1].views[1].text"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[76].disagree[0].topic",
+  "en": "Target date",
+  "te": "గడువు",
+  "out": "out/projects/item/machilipatnam-port.json#disagree[0].topic"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[76].disagree[0].views[0].text",
+  "en": "The infrastructure minister: start between December 2026 and March 2027 (said in November 2026).",
+  "te": "మౌలిక వసతుల మంత్రి: 2026 డిసెంబర్, 2027 మార్చి మధ్య మొదలవుతుంది (2026 నవంబర్‌లో చెప్పారు).",
+  "out": "out/projects/item/machilipatnam-port.json#disagree[0].views[0].text"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[76].disagree[0].views[1].text",
+  "en": "Extended deadline for the builder: December 2027 (reported in November 2026).",
+  "te": "నిర్మాణ సంస్థకు పొడిగించిన గడువు: 2027 డిసెంబర్ (2026 నవంబర్ నివేదిక).",
+  "out": "out/projects/item/machilipatnam-port.json#disagree[0].views[1].text"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[76].disagree[0].views[2].text",
+  "en": "The Chief Minister: October 2027 (said on 15 December 2026).",
+  "te": "ముఖ్యమంత్రి: 2027 అక్టోబర్ (2026 డిసెంబర్ 15న చెప్పారు).",
+  "out": "out/projects/item/machilipatnam-port.json#disagree[0].views[2].text"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[76].problems[0].text",
+  "en": "Overall progress rose only from 57.78 percent in June to about 59 percent in November 2026, and the target slipped from November 2026 into late 2027.",
+  "te": "మొత్తం పని 2026 జూన్‌లో 57.78 శాతం నుంచి నవంబర్‌లో సుమారు 59 శాతానికి మాత్రమే చేరింది; గడువు 2026 నవంబర్ నుంచి 2027 చివరి నెలలకు వెనక్కి జరిగింది.",
+  "out": "out/projects/item/machilipatnam-port.json#problems[0].text"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[105].disagree[0].topic",
+  "en": "When the port opens",
+  "te": "పోర్టు ఎప్పుడు మొదలవుతుంది",
+  "out": "out/projects/item/ramayapatnam-port.json#disagree[0].topic"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[105].disagree[0].views[0].text",
+  "en": "The infrastructure minister spoke in November 2026 of a start between December 2026 and March 2027.",
+  "te": "2026 డిసెంబర్, 2027 మార్చి మధ్య మొదలవుతుందని మౌలిక వసతుల మంత్రి 2026 నవంబర్‌లో చెప్పారు.",
+  "out": "out/projects/item/ramayapatnam-port.json#disagree[0].views[0].text"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[105].disagree[0].views[1].text",
+  "en": "The extended deadline for the construction works is April 2027.",
+  "te": "నిర్మాణ పనులకు పొడిగించిన గడువు 2027 ఏప్రిల్.",
+  "out": "out/projects/item/ramayapatnam-port.json#disagree[0].views[1].text"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[105].disagree[0].views[2].text",
+  "en": "The chosen operator expects commercial operation in the financial year 2028-29.",
+  "te": "2028-29 ఆర్థిక సంవత్సరంలో వాణిజ్య కార్యకలాపాలు మొదలవుతాయని ఎంపికైన నిర్వహణ సంస్థ భావిస్తోంది.",
+  "out": "out/projects/item/ramayapatnam-port.json#disagree[0].views[2].text"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[105].problems[0].text",
+  "en": "The works deadline moved from December 2026 to April 2027.",
+  "te": "పనుల గడువు 2026 డిసెంబర్ నుంచి 2027 ఏప్రిల్‌కు వెనక్కి జరిగింది.",
+  "out": "out/projects/item/ramayapatnam-port.json#problems[0].text"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[117].disagree[1].topic",
+  "en": "Target date",
+  "te": "గడువు",
+  "out": "out/projects/item/mulapeta-port.json#disagree[1].topic"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[117].disagree[1].views[0].text",
+  "en": "June 2027, as the extended deadline reported in November 2026.",
+  "te": "2027 జూన్: పొడిగించిన గడువుగా 2026 నవంబర్‌లో నివేదిక వచ్చింది.",
+  "out": "out/projects/item/mulapeta-port.json#disagree[1].views[0].text"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[117].disagree[1].views[1].text",
+  "en": "May 2027, as named by district officials shortly before 15 December 2026.",
+  "te": "2027 మే అని జిల్లా అధికారులు 2026 డిసెంబర్ 15కు కొద్ది రోజుల ముందు చెప్పారు.",
+  "out": "out/projects/item/mulapeta-port.json#disagree[1].views[1].text"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[117].disagree[1].views[2].text",
+  "en": "August 2027, as named by the Chief Minister on 15 December 2026.",
+  "te": "2027 ఆగస్టు అని ముఖ్యమంత్రి 2026 డిసెంబర్ 15న చెప్పారు.",
+  "out": "out/projects/item/mulapeta-port.json#disagree[1].views[2].text"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[44].problems[0].text",
+  "en": "More than a quarter of the teaching posts are still vacant.",
+  "te": "బోధనా పోస్టుల్లో పావు వంతు కంటే ఎక్కువ ఇంకా ఖాళీగా ఉన్నాయి.",
+  "out": "out/projects/item/aiims-mangalagiri.json#problems[0].text"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[86].problems[0].text",
+  "en": "In its first season the reservoir got about two thirds of the planned water because Srisailam was low.",
+  "te": "శ్రీశైలంలో నీటిమట్టం తక్కువగా ఉన్నందున మొదటి సీజన్‌లో ఈ జలాశయానికి అనుకున్న నీటిలో సుమారు మూడింట రెండు వంతులే వచ్చింది.",
+  "out": "out/projects/item/veligonda.json#problems[0].text"
+ },
+ {
+  "file": "pipelines/projects/data/opened_2026-12-23.json",
+  "path": "entries[96].problems[0].text",
+  "en": "Only a small part of the lifted water arrives at the far end; most is used on the way and some is lost.",
+  "te": "ఎత్తిపోసిన నీటిలో కొద్ది భాగమే చివరి వరకు చేరుతోంది; ఎక్కువ భాగం దారిలోనే వాడుకుంటున్నారు, కొంత వృథా అవుతోంది.",
+  "out": "out/projects/item/handri-neeva-2.json#problems[0].text"
+ }
+]

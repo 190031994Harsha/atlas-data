@@ -2,7 +2,7 @@
 author and licence of the picture on Wikimedia Commons. One request at a time."""
 import html, json, re, time, urllib.parse, urllib.request
 from pathlib import Path
-OUT = Path("work/out"); D = Path("pipelines/travel"); AGENT = "bharat-atlas-travel/0.1"
+OUT = Path("work/out"); D = Path("pipelines/travel"); AGENT = "map-data-build/1.0"
 
 
 def api(host, **q):

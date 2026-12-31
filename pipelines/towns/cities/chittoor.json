@@ -1,0 +1,816 @@
+{
+ "places": [
+  {
+   "id": "o:n985349610",
+   "en": "Chittoor railway station",
+   "k": "rail",
+   "at": [
+    79.10331,
+    13.21937
+   ],
+   "te": "చిత్తూరు రైల్వే స్టేషన్",
+   "about": {
+    "en": "On the Gudur–Katpadi line.",
+    "te": "గూడూరు–కాట్పాడి రైలు మార్గంలో ఉంది."
+   },
+   "page": 2
+  },
+  {
+   "id": "o:n10833333001",
+   "en": "RTC bus stand",
+   "k": "bus",
+   "at": [
+    79.10598,
+    13.2195
+   ],
+   "te": "ఆర్టీసీ బస్టాండ్"
+  },
+  {
+   "id": "o:n10840133322",
+   "en": "Old bus stand",
+   "k": "bus",
+   "at": [
+    79.09979,
+    13.21628
+   ],
+   "te": "పాత బస్టాండ్",
+   "about": {
+    "en": "Buses had moved from here to the RTC bus complex about two years before a report of April 2017.",
+    "te": "2017 ఏప్రిల్ నాటి వార్త ప్రకారం, అంతకు రెండేళ్ల ముందే బస్సులు ఇక్కడి నుంచి ఆర్టీసీ కాంప్లెక్స్‌కు మారాయి."
+   },
+   "page": 3
+  },
+  {
+   "id": "o:n2845485222",
+   "en": "Gandhi statue circle",
+   "k": "circle",
+   "at": [
+    79.10071,
+    13.21709
+   ],
+   "te": "గాంధీ విగ్రహం సర్కిల్"
+  },
+  {
+   "id": "o:n2845487681",
+   "en": "Rajiv Gandhi statue",
+   "k": "circle",
+   "at": [
+    79.09891,
+    13.21422
+   ],
+   "te": "రాజీవ్ గాంధీ విగ్రహం"
+  },
+  {
+   "id": "o:n2845696135",
+   "en": "Ambedkar statue",
+   "k": "circle",
+   "at": [
+    79.09424,
+    13.21184
+   ],
+   "te": "అంబేడ్కర్ విగ్రహం"
+  },
+  {
+   "id": "o:w1459863951",
+   "en": "Murakambattu Junction",
+   "k": "circle",
+   "at": [
+    79.11818,
+    13.24652
+   ],
+   "te": "మురకంబట్టు జంక్షన్"
+  },
+  {
+   "id": "o:n7113926727",
+   "en": "District Hospital",
+   "k": "health",
+   "at": [
+    79.09277,
+    13.21785
+   ],
+   "te": "జిల్లా ఆసుపత్రి"
+  },
+  {
+   "id": "o:w280433392",
+   "en": "PCR Government Junior College",
+   "k": "learn",
+   "at": [
+    79.10207,
+    13.21775
+   ],
+   "te": "పీసీఆర్ ప్రభుత్వ జూనియర్ కళాశాల",
+   "about": {
+    "en": "C. R. Reddy, later Vice-Chancellor of Andhra University, finished PCR High School in 1896.",
+    "te": "తర్వాత ఆంధ్ర విశ్వవిద్యాలయం ఉపకులపతి అయిన సి.ఆర్.రెడ్డి 1896లో పీసీఆర్ హైస్కూల్‌లో చదువు పూర్తి చేశారు."
+   },
+   "page": 4
+  },
+  {
+   "id": "o:w280454607",
+   "en": "Kannan High School and Junior College",
+   "k": "learn",
+   "at": [
+    79.09325,
+    13.20947
+   ],
+   "te": "కన్నన్ హైస్కూల్, జూనియర్ కళాశాల"
+  },
+  {
+   "id": "o:w1072601395",
+   "en": "Sreenivasa Institute of Technology and Management Studies (SITAMS)",
+   "k": "learn",
+   "at": [
+    79.09585,
+    13.24769
+   ],
+   "te": "సీతమ్స్ ఇంజినీరింగ్ కళాశాల"
+  },
+  {
+   "id": "ov:69a5ca26-3f07-4223-b1f9-de6608a5a91a",
+   "en": "Savithramma Women's College",
+   "k": "learn",
+   "at": [
+    79.095,
+    13.1952
+   ],
+   "te": "సావిత్రమ్మ మహిళా కళాశాల"
+  },
+  {
+   "id": "o:w303463043",
+   "en": "Collectorate",
+   "k": "office",
+   "at": [
+    79.0961,
+    13.18293
+   ],
+   "te": "కలెక్టరేట్"
+  },
+  {
+   "id": "o:w280454612",
+   "en": "Zilla Parishad office",
+   "k": "office",
+   "at": [
+    79.09864,
+    13.21031
+   ],
+   "te": "జిల్లా పరిషత్ కార్యాలయం"
+  },
+  {
+   "id": "o:w280454617",
+   "en": "District Revenue Office",
+   "k": "office",
+   "at": [
+    79.09861,
+    13.21083
+   ],
+   "te": "జిల్లా రెవెన్యూ కార్యాలయం"
+  },
+  {
+   "id": "o:n12386249893",
+   "en": "Mango market yard",
+   "k": "market",
+   "at": [
+    79.10416,
+    13.22578
+   ],
+   "te": "మామిడి మార్కెట్ యార్డు",
+   "about": {
+    "en": "The market committee dates from 1966.",
+    "te": "ఈ మార్కెట్ కమిటీ 1966లో ఏర్పాటైంది."
+   },
+   "page": 5
+  },
+  {
+   "id": "o:w280454635",
+   "en": "Municipal shopping centre",
+   "k": "market",
+   "at": [
+    79.09856,
+    13.21342
+   ],
+   "te": "మున్సిపల్ షాపింగ్ సెంటర్"
+  },
+  {
+   "id": "o:w280442801",
+   "en": "Kattamanchi lake",
+   "k": "water",
+   "at": [
+    79.10741,
+    13.22201
+   ],
+   "te": "కట్టమంచి చెరువు"
+  },
+  {
+   "id": "o:w280234626",
+   "en": "Gangineni lake",
+   "k": "water",
+   "at": [
+    79.10027,
+    13.20472
+   ],
+   "te": "గంగినేని చెరువు"
+  },
+  {
+   "id": "o:w280239897",
+   "en": "Municipal park",
+   "k": "park",
+   "at": [
+    79.08956,
+    13.19373
+   ],
+   "te": "మున్సిపల్ పార్కు"
+  },
+  {
+   "id": "o:w279535893",
+   "en": "Masonic Grounds",
+   "k": "stadium",
+   "at": [
+    79.10549,
+    13.21224
+   ],
+   "te": "మేసానిక్ గ్రౌండ్"
+  },
+  {
+   "id": "o:w280434886",
+   "en": "Raghava theatre",
+   "k": "hall",
+   "at": [
+    79.10223,
+    13.2153
+   ],
+   "te": "రాఘవ థియేటర్"
+  },
+  {
+   "id": "o:w280433275",
+   "en": "TTD Kalyana Mandapam",
+   "k": "hall",
+   "at": [
+    79.09846,
+    13.21241
+   ],
+   "te": "టీటీడీ కల్యాణ మండపం"
+  },
+  {
+   "id": "o:n2845696134",
+   "en": "Ambedkar Bhavan",
+   "k": "hall",
+   "at": [
+    79.1067,
+    13.2123
+   ],
+   "te": "అంబేడ్కర్ భవన్"
+  },
+  {
+   "id": "o:n2845706873",
+   "en": "Subramanya Swamy temple",
+   "k": "worship",
+   "at": [
+    79.0961,
+    13.20543
+   ],
+   "te": "సుబ్రహ్మణ్య స్వామి ఆలయం"
+  }
+ ],
+ "quarters": [
+  {
+   "en": "Kattamanchi",
+   "te": "కట్టమంచి",
+   "at": [
+    79.10882,
+    13.22681
+   ]
+  },
+  {
+   "en": "Greamspet",
+   "te": "గ్రీమ్స్‌పేట",
+   "at": [
+    79.09588,
+    13.19981
+   ]
+  },
+  {
+   "en": "Mittoor",
+   "te": "మిట్టూరు",
+   "at": [
+    79.10193,
+    13.21289
+   ]
+  },
+  {
+   "en": "Santhapet",
+   "te": "సంతపేట",
+   "at": [
+    79.09384,
+    13.22808
+   ]
+  },
+  {
+   "en": "Thotapalem",
+   "at": [
+    79.09688,
+    13.21683
+   ]
+  },
+  {
+   "en": "Kongareddypalle",
+   "te": "కొంగారెడ్డిపల్లె",
+   "at": [
+    79.11489,
+    13.21461
+   ]
+  },
+  {
+   "en": "Murakambattu",
+   "te": "మురకంబట్టు",
+   "at": [
+    79.1173,
+    13.24611
+   ]
+  },
+  {
+   "en": "Doddipalle",
+   "te": "దొడ్డిపల్లె",
+   "at": [
+    79.11698,
+    13.23676
+   ]
+  },
+  {
+   "en": "Iruvaram",
+   "te": "ఇరువారం",
+   "at": [
+    79.07571,
+    13.19466
+   ]
+  },
+  {
+   "en": "Muruganpalle",
+   "at": [
+    79.12473,
+    13.22141
+   ]
+  },
+  {
+   "en": "Industrial Estate",
+   "te": "ఇండస్ట్రియల్ ఎస్టేట్",
+   "at": [
+    79.12837,
+    13.22266
+   ]
+  },
+  {
+   "en": "Thenabanda",
+   "te": "తేనెబండ",
+   "at": [
+    79.08754,
+    13.2195
+   ]
+  },
+  {
+   "en": "Kajoor",
+   "te": "కాజూరు",
+   "at": [
+    79.08506,
+    13.20269
+   ]
+  },
+  {
+   "en": "Balaji Nagar Colony",
+   "te": "బాలాజీ నగర్ కాలనీ",
+   "at": [
+    79.09544,
+    13.20585
+   ]
+  },
+  {
+   "en": "Indira Nagar",
+   "te": "ఇందిరా నగర్",
+   "at": [
+    79.09488,
+    13.22391
+   ]
+  },
+  {
+   "en": "Lenin Nagar",
+   "te": "లెనిన్ నగర్",
+   "at": [
+    79.0881,
+    13.23982
+   ]
+  },
+  {
+   "en": "Durga Nagar Colony",
+   "te": "దుర్గా నగర్ కాలనీ",
+   "at": [
+    79.08693,
+    13.19436
+   ]
+  },
+  {
+   "en": "Bharath Nagar",
+   "te": "భరత్ నగర్",
+   "at": [
+    79.11389,
+    13.20833
+   ]
+  }
+ ],
+ "tall": [],
+ "facts": [
+  {
+   "en": "The town lies among isolated hills and masses of rock. The Neeva river passes its western part, from south-west to north-east. It became a municipality in 1917.",
+   "te": "ఊరి చుట్టూ విడివిడి కొండలు, బండరాళ్ల గుట్టలు ఉన్నాయి. నీవా నది పడమటి భాగంలో నైరుతి నుంచి ఈశాన్యానికి పారుతుంది. 1917లో మున్సిపాలిటీ అయింది.",
+   "as_of": "2024",
+   "kind": "official",
+   "page": 0
+  },
+  {
+   "en": "Chittoor district was formed on 1 April 1911 and takes its name from this town, its headquarters.",
+   "te": "చిత్తూరు జిల్లా 1911 ఏప్రిల్ 1న ఏర్పడింది. జిల్లా కేంద్రమైన ఈ ఊరి పేరే జిల్లాకు పెట్టారు.",
+   "as_of": "1911",
+   "kind": "official",
+   "page": 1
+  },
+  {
+   "en": "India has two main clusters of mango pulp making: Chittoor, and Krishnagiri in Tamil Nadu. Together they have around 65 processing units.",
+   "te": "దేశంలో మామిడి గుజ్జు తయారీకి రెండు ప్రధాన కేంద్రాలు: చిత్తూరు, తమిళనాడులోని కృష్ణగిరి. రెండింటిలో కలిపి దాదాపు 65 యూనిట్లు ఉన్నాయి.",
+   "as_of": "2026",
+   "kind": "official",
+   "page": 6
+  },
+  {
+   "en": "The market committee, established in 1966, handles jaggery and mangoes. Jaggery goes from here to Tamil Nadu, Kerala and Telangana as well.",
+   "te": "1966లో ఏర్పాటైన మార్కెట్ కమిటీలో బెల్లం, మామిడి వ్యాపారం జరుగుతుంది. ఇక్కడి బెల్లం తమిళనాడు, కేరళ, తెలంగాణకు కూడా వెళ్తుంది.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 5
+  },
+  {
+   "en": "Chittoor Cooperative Dairy began in 1969 as the state's first milk chilling unit, for 6,000 litres a day. It closed in 2002. On 4 July 2023 a foundation stone was laid for its revival with Amul.",
+   "te": "చిత్తూరు సహకార డెయిరీ 1969లో రాష్ట్రంలోనే తొలి పాల శీతలీకరణ కేంద్రంగా, రోజుకు 6,000 లీటర్ల సామర్థ్యంతో మొదలైంది. 2002లో మూతపడింది. అమూల్‌తో కలిసి పునరుద్ధరించేందుకు 2023 జూలై 4న శంకుస్థాపన జరిగింది.",
+   "as_of": "2023",
+   "kind": "reported",
+   "page": 7
+  }
+ ],
+ "projects": [
+  "p:chittoor-thatchur-1",
+  "p:chittoor-thatchur-2"
+ ],
+ "tour": [
+  {
+   "title": {
+    "en": "A small town?",
+    "te": "చిన్న ఊరేనా?"
+   },
+   "text": {
+    "en": "The name is said to come from \"chitti\" and \"ooru\": small town. Is it still small? Look at the town and the hills around it.",
+    "te": "\"చిట్టి\", \"ఊరు\" అనే మాటల నుంచి ఈ పేరు వచ్చిందని చెబుతారు. ఇప్పటికీ చిన్న ఊరేనా? ఊరిని, చుట్టూ ఉన్న కొండలను చూడండి."
+   },
+   "at": [
+    79.098,
+    13.213
+   ],
+   "zoom": 13.4,
+   "pitch": 50,
+   "bearing": 0,
+   "pages": [
+    8,
+    0
+   ]
+  },
+  {
+   "title": {
+    "en": "The triangle at Gandhi statue",
+    "te": "గాంధీ విగ్రహం దగ్గర ముక్కోణం"
+   },
+   "text": {
+    "en": "Can you find the small triangle of roads? The Gandhi statue stands there. Just south-west of it is the old bus stand; its buses have moved to the RTC complex.",
+    "te": "రోడ్ల మధ్య చిన్న ముక్కోణం కనిపిస్తోందా? గాంధీ విగ్రహం అక్కడే ఉంది. దానికి నైరుతిలో పాత బస్టాండ్. అక్కడి బస్సులు ఆర్టీసీ కాంప్లెక్స్‌కు మారాయి."
+   },
+   "at": [
+    79.1007,
+    13.2169
+   ],
+   "zoom": 16.6,
+   "pitch": 55,
+   "bearing": 0,
+   "pages": [
+    "src:osm",
+    3
+   ],
+   "spot": "o:n2845485222"
+  },
+  {
+   "title": {
+    "en": "Trains on one side, buses on the other",
+    "te": "ఒకవైపు రైళ్లు, మరోవైపు బస్సులు"
+   },
+   "text": {
+    "en": "The railway station lies on the Gudur–Katpadi line. The RTC bus stand is just east of the tracks, and the Puttur road crosses them on a bridge.",
+    "te": "రైల్వే స్టేషన్ గూడూరు–కాట్పాడి మార్గంలో ఉంది. పట్టాలకు తూర్పున ఆర్టీసీ బస్టాండ్ ఉంది. పుత్తూరు రోడ్డు వంతెన మీదుగా పట్టాలను దాటుతుంది."
+   },
+   "at": [
+    79.1042,
+    13.2185
+   ],
+   "zoom": 15.9,
+   "pitch": 52,
+   "bearing": 0,
+   "pages": [
+    2,
+    "src:osm"
+   ],
+   "spot": "o:n985349610"
+  },
+  {
+   "title": {
+    "en": "Kattamanchi",
+    "te": "కట్టమంచి"
+   },
+   "text": {
+    "en": "Beside this lake lies Kattamanchi. C. R. Reddy, writer and Vice-Chancellor of Andhra University, was born there.",
+    "te": "ఈ చెరువు పక్కనే కట్టమంచి ఉంది. రచయిత, ఆంధ్ర విశ్వవిద్యాలయం ఉపకులపతి సి.ఆర్.రెడ్డి పుట్టింది అక్కడే."
+   },
+   "at": [
+    79.1078,
+    13.2232
+   ],
+   "zoom": 15.5,
+   "pitch": 52,
+   "bearing": 20,
+   "pages": [
+    4,
+    "src:osm"
+   ],
+   "spot": "o:w280442801"
+  },
+  {
+   "title": {
+    "en": "Mangoes and jaggery",
+    "te": "మామిడి, బెల్లం"
+   },
+   "text": {
+    "en": "Two things are traded in the yards of Chittoor's market committee: mangoes and jaggery. The mango yard is here, on the Kattamanchi road, close to the railway.",
+    "te": "చిత్తూరు మార్కెట్ కమిటీ యార్డుల్లో రెండు సరుకుల వ్యాపారం జరుగుతుంది: మామిడి, బెల్లం. మామిడి యార్డు ఇక్కడే, కట్టమంచి రోడ్డులో, రైలు మార్గం దగ్గర ఉంది."
+   },
+   "at": [
+    79.1045,
+    13.2256
+   ],
+   "zoom": 16.1,
+   "pitch": 55,
+   "bearing": -10,
+   "pages": [
+    5,
+    "src:osm"
+   ],
+   "spot": "o:n12386249893"
+  },
+  {
+   "title": {
+    "en": "The Neeva river",
+    "te": "నీవా నది"
+   },
+   "text": {
+    "en": "Follow the green and blue band past the houses: the Neeva river. It flows from south-west to north-east.",
+    "te": "ఇళ్ల పక్కగా సాగే పచ్చని, నీలి గీతను చూస్తూ వెళ్లండి: అదే నీవా నది. నైరుతి నుంచి ఈశాన్యానికి పారుతుంది."
+   },
+   "at": [
+    79.097,
+    13.2235
+   ],
+   "zoom": 15.4,
+   "pitch": 55,
+   "bearing": 50,
+   "pages": [
+    0,
+    "src:osm"
+   ]
+  }
+ ],
+ "ride": {
+  "via": [
+   [
+    79.09424,
+    13.21184
+   ],
+   [
+    79.09897,
+    13.21428
+   ],
+   [
+    79.1003,
+    13.21631
+   ],
+   [
+    79.10068,
+    13.2174
+   ],
+   [
+    79.10168,
+    13.22017
+   ],
+   [
+    79.10457,
+    13.22344
+   ],
+   [
+    79.10862,
+    13.22698
+   ],
+   [
+    79.11196,
+    13.22962
+   ]
+  ],
+  "say": [
+   {
+    "at": [
+     79.0945,
+     13.2121
+    ],
+    "en": "Ambedkar statue",
+    "te": "అంబేడ్కర్ విగ్రహం"
+   },
+   {
+    "at": [
+     79.09891,
+     13.21422
+    ],
+    "en": "Rajiv Gandhi statue",
+    "te": "రాజీవ్ గాంధీ విగ్రహం"
+   },
+   {
+    "at": [
+     79.1001,
+     13.2161
+    ],
+    "en": "Old bus stand",
+    "te": "పాత బస్టాండ్"
+   },
+   {
+    "at": [
+     79.1009,
+     13.2179
+    ],
+    "en": "Gandhi statue; PCR college is to the right",
+    "te": "గాంధీ విగ్రహం; కుడి వైపు పీసీఆర్ కళాశాల"
+   },
+   {
+    "at": [
+     79.1017,
+     13.2202
+    ],
+    "en": "The railway station is to the right",
+    "te": "కుడి వైపు రైల్వే స్టేషన్"
+   },
+   {
+    "at": [
+     79.1039,
+     13.2228
+    ],
+    "en": "Under the railway",
+    "te": "రైలు వంతెన కింద"
+   },
+   {
+    "at": [
+     79.106,
+     13.2247
+    ],
+    "en": "Kattamanchi lake to the right, mango yard to the left",
+    "te": "కుడి వైపు కట్టమంచి చెరువు, ఎడమ వైపు మామిడి యార్డు"
+   },
+   {
+    "at": [
+     79.1086,
+     13.227
+    ],
+    "en": "Kattamanchi",
+    "te": "కట్టమంచి"
+   }
+  ]
+ },
+ "pages": [
+  {
+   "title": "About Chittoor Municipal Corporation",
+   "publisher": "Commissioner and Director of Municipal Administration, Government of Andhra Pradesh (archived copy)",
+   "url": "https://web.archive.org/web/2024/https://cdma.ap.gov.in/en/node/626",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "About District",
+   "publisher": "District Administration Chittoor, Government of Andhra Pradesh (archived copy)",
+   "url": "https://web.archive.org/web/2025/https://chittoor.ap.gov.in/about-district/",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Chittoor railway station",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Chittoor_railway_station",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Street vendors, fruit sellers occupy vacant bus stand",
+   "publisher": "The Hans India",
+   "url": "https://thehansindia.com/posts/index/Andhra-Pradesh/2017-04-25/Street-vendors-fruit-sellers-occupy-vacant-bus-stand/295536",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Cattamanchi Ramalinga Reddy",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Cattamanchi_Ramalinga_Reddy",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Chittoor market: Agricultural Market Committee",
+   "publisher": "Bharat Kheti",
+   "url": "https://bharatkheti.com/mandi/andhra-pradesh/chittor/chittoor",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Mango Pulp",
+   "publisher": "APEDA, Government of India",
+   "url": "https://apeda.gov.in/node/31",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Why Amul's Andhra Pradesh entry has sparked a political slugfest",
+   "publisher": "The South First",
+   "url": "https://thesouthfirst.com/news/why-amuls-andhra-pradesh-entry-has-sparked-a-political-slugfest-with-tdp-and-ysrcp-trading-charges",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Chittoor",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Chittoor",
+   "opened": "2026-12-31"
+  }
+ ],
+ "mistakes": [
+  {
+   "for": "telugu",
+   "at": [
+    79.108,
+    13.217
+   ],
+   "what": "Map point 'Pvkn Degree College Chittoor' (ov:b9557bdf...) stands beside the RTC bus stand; college directories give Vellore Road, Greamspet. Position doubtful: do not label it here."
+  },
+  {
+   "for": "telugu",
+   "at": [
+    79.1169,
+    13.2105
+   ],
+   "what": "'Apollo University' stands twice (79.1213,13.2211 and 79.1169,13.2105); at most one can be right."
+  },
+  {
+   "for": "telugu",
+   "at": [
+    79.09535,
+    13.23268
+   ],
+   "what": "A lake is labelled 'cat' (o:w680549938): test entry of a volunteer, drop the name. Same kind: 'square', 'C building', 'green grass'."
+  },
+  {
+   "for": "telugu",
+   "at": [
+    79.11388,
+    13.22414
+   ],
+   "what": "Map spelling 'Neva River'; official spelling is Neeva River (నీవా నది)."
+  },
+  {
+   "for": "telugu",
+   "at": [
+    79.09877,
+    13.21848
+   ],
+   "what": "Raw spellings shown as signs: 'miunicipal metarnity center' (Municipal Maternity Centre), 'municipal shoping center', 'rvc thearter', 'pcr govt college', 'chittor OFC station', 'hospetal'."
+  },
+  {
+   "for": "telugu",
+   "at": [
+    79.10476,
+    13.21052
+   ],
+   "what": "'free mansions hall' should be Freemasons' Hall (the grounds beside it are 'masonic grounds')."
+  },
+  {
+   "for": "telugu",
+   "at": [
+    79.10741,
+    13.22201
+   ],
+   "what": "Lakes of the base map (Kattamanchi, Gangineni, seen at zoom 14.2) carry the icon of a factory instead of water; places of the town file with k water get a tree."
+  },
+  {
+   "for": "near",
+   "at": [
+    79.1039,
+    13.2228
+   ],
+   "what": "NH40 and the railway cross here: the map has the rails on bridges (layer 1) above the road; the picture draws the road on top of the rails."
+  }
+ ]
+}

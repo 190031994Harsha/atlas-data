@@ -27,6 +27,7 @@ import rules  # noqa: E402
 from pipelines.common.no_label import NoLabel  # noqa: E402
 
 LINES = {"road", "rail", "canal", "metro"}
+MOVED = {"d:517": ["d:790"], "d:745": ["d:791"], "d:753": ["d:504", "d:752"], "d:503": ["d:753"], "d:752": ["d:515"], "d:515": ["d:517"], "d:750": ["d:517"], "d:747": ["d:505"]}  # papers of 2025 name the old district (borders of 31 December 2025)
 RESULT, HOW = {"site", "estate", "village", "town", "area", "not_found"}, {"paper_coordinates", "osm_object", "open_dataset", "named_place_only"}
 MAPS = re.compile(r"(?:^|\.)(?:google\.|goo\.gl|bing\.|apple\.|waze\.|here\.com)|maps\.app", re.I)
 PLOT = re.compile(r"\b(?:sy|survey|r\.?s|l\.?p)\.?\s*(?:no|number)s?\b", re.I)
@@ -276,12 +277,14 @@ def names_of(text):
 def first_village(r, d):
     why = ""
     town = r["result"] == "town"
+    d_all = [d, *MOVED.get(d, [])]
     for v in names_of(r.get("village") or (r.get("place") if r["result"] in ("village", "town") else "")):
         for m in names_of(r.get("mandal")) or [None]:
-            p, reason = village(v, d, m, "town" if town else "village")
-            if p:
-                return p, ""
-            why = why or reason
+            for x in d_all if m else d_all[:1]:  # in a neighbour only with the mandal
+                p, reason = village(v, x, m, "town" if town else "village")
+                if p and (x == d or p["m"] and mandals()[p["m"]]["parent"] == x and plain(m)[:5] == plain(mandals()[p["m"]]["name"]["en"])[:5]):
+                    return p, ""
+                why = why or reason
     return None, why or "village missing"
 
 
@@ -339,8 +342,11 @@ def look(r, project):
         say(why)
     if not (isinstance(at, list) and len(at) == 2 and 76.7 < at[0] < 84.9 and 12.5 < at[1] < 19.2):
         return f + ["at is missing or not [lon, lat] in the state"], None
+    now = d
     if d and not within(at, d, 3000 if project["kind"] == "port" else 700):
-        say(f"outside {districts()[d]} (lies in {districts().get(district_of(at))})")
+        now = next((x for x in MOVED.get(d, []) if within(at, x, 0)), None)
+        if not now:
+            say(f"outside {districts()[d]} (lies in {districts().get(district_of(at))})")
     if not d and not district_of(at):
         say("outside the state")
     if found and metres(at, found["at"]) > 5000 + (o["r"] if o else 0):
@@ -355,7 +361,7 @@ def look(r, project):
     if not en:
         return ["place missing"], None
     out = {"result": level, "how": how, "at": [round(at[0], 5), round(at[1], 5)], "position": "exact" if exact else "approximate", "pin": pin if pin and pin["en"] == en else {"en": en},
-           "district": d or district_of(at), "url": url or f"https://www.openstreetmap.org/{r['osm']}", "publisher": r.get("publisher") or ("OpenStreetMap" if not url else None), "page_date": r.get("page_date")}
+           "district": now or district_of(at), "url": url or f"https://www.openstreetmap.org/{r['osm']}", "publisher": r.get("publisher") or ("OpenStreetMap" if not url else None), "page_date": r.get("page_date")}
     if radius and level in ("site", "estate"):
         out["radius_m"] = round(radius)
     if kind == "press":
@@ -530,6 +536,8 @@ def apply(items, *_):
             e.pop("pin", None); e.pop("pin_source", None)
             continue
         e.update(at=s["at"], position=s["position"], pin=both(s["pin"]), pin_source="src:osm" if s["how"] != "paper_coordinates" else src)
+        if e.get("district") and s["district"] != e["district"]:  # the old border in the paper, today's in the atlas
+            e["district"] = s["district"]
         if not e.get("district") and e["sec"] != "list" and not e.get("districts"):
             e["district"] = s["district"]
         if s.get("other"):

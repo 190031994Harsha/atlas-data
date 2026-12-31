@@ -1,0 +1,877 @@
+{
+ "places": [
+  {
+   "id": "o:n1884817313",
+   "en": "Eluru railway station",
+   "te": "ఏలూరు రైల్వే స్టేషన్",
+   "k": "rail",
+   "at": [
+    81.11948,
+    16.7181
+   ]
+  },
+  {
+   "id": "o:n1884817315",
+   "en": "Powerpet railway station",
+   "te": "పవర్‌పేట రైల్వే స్టేషన్",
+   "k": "rail",
+   "at": [
+    81.10658,
+    16.71314
+   ]
+  },
+  {
+   "id": "o:n4558045727",
+   "en": "New bus stand",
+   "te": "కొత్త బస్టాండ్",
+   "k": "bus",
+   "at": [
+    81.0894,
+    16.70725
+   ],
+   "about": {
+    "en": "22 platforms.",
+    "te": "22 ప్లాట్‌ఫారాలు ఉన్నాయి."
+   },
+   "page": 6
+  },
+  {
+   "id": "o:n10834366063",
+   "en": "Old bus stand",
+   "te": "పాత బస్టాండ్",
+   "k": "bus",
+   "at": [
+    81.11162,
+    16.71137
+   ],
+   "about": {
+    "en": "5 platforms.",
+    "te": "5 ప్లాట్‌ఫారాలు ఉన్నాయి."
+   },
+   "page": 7
+  },
+  {
+   "id": "o:n5080778189",
+   "en": "Fire Station Centre",
+   "te": "ఫైర్ స్టేషన్ సెంటర్",
+   "k": "circle",
+   "at": [
+    81.09447,
+    16.71073
+   ]
+  },
+  {
+   "id": "l:eluru-buddha",
+   "en": "Buddha statue, Gajjalavari Cheruvu",
+   "te": "బుద్ధ విగ్రహం, గజ్జలవారి చెరువు",
+   "k": "sight",
+   "at": [
+    81.112744,
+    16.708446
+   ]
+  },
+  {
+   "id": "o:w680553855",
+   "en": "Collectorate",
+   "te": "కలెక్టరేట్",
+   "k": "office",
+   "at": [
+    81.09007,
+    16.71229
+   ]
+  },
+  {
+   "id": "o:w521435956",
+   "en": "Zilla Parishad",
+   "te": "జిల్లా పరిషత్",
+   "k": "office",
+   "at": [
+    81.09059,
+    16.70957
+   ]
+  },
+  {
+   "id": "o:w521439225",
+   "en": "District Court",
+   "te": "జిల్లా కోర్టు",
+   "k": "office",
+   "at": [
+    81.09297,
+    16.71225
+   ]
+  },
+  {
+   "id": "o:w677361823",
+   "en": "Government General Hospital",
+   "te": "ప్రభుత్వ సర్వజన ఆసుపత్రి",
+   "k": "health",
+   "at": [
+    81.09511,
+    16.71334
+   ],
+   "about": {
+    "en": "Began as a dispensary around 1858; a hospital since 1880.",
+    "te": "1858 ప్రాంతంలో డిస్పెన్సరీగా మొదలైంది; 1880 నుంచి ఆసుపత్రి."
+   },
+   "page": 0
+  },
+  {
+   "id": "o:w607903215",
+   "en": "Good Samaritan Cancer Hospital",
+   "te": "గుడ్ సమారిటన్ క్యాన్సర్ ఆసుపత్రి",
+   "k": "health",
+   "at": [
+    81.09471,
+    16.6966
+   ]
+  },
+  {
+   "id": "o:n11927235995",
+   "en": "Sir C. R. Reddy College",
+   "te": "సర్ సి.ఆర్. రెడ్డి కళాశాల",
+   "k": "learn",
+   "at": [
+    81.0859,
+    16.7066
+   ],
+   "about": {
+    "en": "Inaugurated on 4 July 1945.",
+    "te": "1945 జూలై 4న ప్రారంభమైంది."
+   },
+   "page": 4
+  },
+  {
+   "id": "o:w680387438",
+   "en": "Sir C. R. Reddy College of Engineering",
+   "te": "సర్ సి.ఆర్. రెడ్డి ఇంజినీరింగ్ కళాశాల",
+   "k": "learn",
+   "at": [
+    81.0509,
+    16.6952
+   ]
+  },
+  {
+   "id": "o:w680553867",
+   "en": "St. Theresa's College",
+   "te": "సెయింట్ థెరిసా కళాశాల",
+   "k": "learn",
+   "at": [
+    81.09563,
+    16.71112
+   ]
+  },
+  {
+   "id": "o:w680553865",
+   "en": "St. Ann's institutions",
+   "te": "సెయింట్ ఆన్స్ విద్యాసంస్థలు",
+   "k": "learn",
+   "at": [
+    81.08694,
+    16.71925
+   ]
+  },
+  {
+   "id": "o:w592993703",
+   "en": "ASRAM medical college",
+   "te": "ఆశ్రం వైద్య కళాశాల",
+   "k": "learn",
+   "at": [
+    81.1451,
+    16.7371
+   ]
+  },
+  {
+   "id": "o:w459402301",
+   "en": "Alluri Sitarama Raju Stadium",
+   "te": "అల్లూరి సీతారామరాజు స్టేడియం",
+   "k": "stadium",
+   "at": [
+    81.11629,
+    16.71841
+   ]
+  },
+  {
+   "id": "o:w224473792",
+   "en": "Jute Mill",
+   "te": "జూట్ మిల్లు",
+   "k": "work",
+   "at": [
+    81.1001,
+    16.7093
+   ]
+  },
+  {
+   "id": "o:w677360983",
+   "en": "Rythu Bazaar",
+   "te": "రైతు బజార్",
+   "k": "market",
+   "at": [
+    81.09655,
+    16.71504
+   ]
+  },
+  {
+   "id": "o:w1522687240",
+   "en": "G.V. Mall",
+   "te": "జి.వి. మాల్",
+   "k": "market",
+   "at": [
+    81.09742,
+    16.71194
+   ]
+  },
+  {
+   "id": "o:n11648497145",
+   "en": "CMR Shopping Mall",
+   "te": "సీఎంఆర్ షాపింగ్ మాల్",
+   "k": "market",
+   "at": [
+    81.08971,
+    16.70782
+   ]
+  },
+  {
+   "id": "o:w1522300081",
+   "en": "South India Shopping Mall",
+   "te": "సౌత్ ఇండియా షాపింగ్ మాల్",
+   "k": "market",
+   "at": [
+    81.09736,
+    16.71706
+   ]
+  },
+  {
+   "id": "o:n3589740828",
+   "en": "Chandana Brothers",
+   "te": "చందన బ్రదర్స్",
+   "k": "market",
+   "at": [
+    81.11022,
+    16.71005
+   ]
+  },
+  {
+   "id": "o:w675621766",
+   "en": "Brundavan Park",
+   "te": "బృందావన్ పార్క్",
+   "k": "park",
+   "at": [
+    81.09708,
+    16.71566
+   ]
+  },
+  {
+   "id": "o:n14389320519",
+   "en": "Avimukteswara Swamy Temple",
+   "te": "అవిముక్తేశ్వర స్వామి ఆలయం",
+   "k": "worship",
+   "at": [
+    81.10503,
+    16.7172
+   ]
+  },
+  {
+   "id": "o:w675618352",
+   "en": "Venkateswara Swamy Temple",
+   "te": "వేంకటేశ్వర స్వామి ఆలయం",
+   "k": "worship",
+   "at": [
+    81.09992,
+    16.71215
+   ]
+  },
+  {
+   "id": "o:w683494761",
+   "en": "Laymen's Evangelical Fellowship Church",
+   "k": "worship",
+   "at": [
+    81.09409,
+    16.71832
+   ]
+  },
+  {
+   "id": "o:w680556124",
+   "en": "Jesus Park",
+   "te": "జీసస్ పార్క్",
+   "k": "worship",
+   "at": [
+    81.05936,
+    16.74094
+   ]
+  },
+  {
+   "id": "o:w665131445",
+   "en": "Eluru Canal",
+   "te": "ఏలూరు కాలువ",
+   "k": "water",
+   "at": [
+    81.1055,
+    16.70926
+   ]
+  },
+  {
+   "id": "o:w328439429",
+   "en": "Tammileru",
+   "te": "తమ్మిలేరు",
+   "k": "water",
+   "at": [
+    81.11019,
+    16.72131
+   ]
+  }
+ ],
+ "quarters": [
+  {
+   "en": "Powerpet",
+   "te": "పవర్‌పేట",
+   "at": [
+    81.10616,
+    16.71095
+   ]
+  },
+  {
+   "en": "R.R. Pet",
+   "te": "ఆర్.ఆర్. పేట",
+   "at": [
+    81.1005,
+    16.7134
+   ]
+  },
+  {
+   "en": "N.R. Pet",
+   "te": "ఎన్.ఆర్. పేట",
+   "at": [
+    81.09487,
+    16.70959
+   ]
+  },
+  {
+   "en": "Main Bazaar",
+   "te": "మెయిన్ బజార్",
+   "at": [
+    81.106,
+    16.70287
+   ]
+  },
+  {
+   "en": "Eastern Street",
+   "te": "తూర్పు వీధి",
+   "at": [
+    81.11666,
+    16.70076
+   ]
+  },
+  {
+   "en": "Southern Street",
+   "te": "దక్షిణపు వీధి",
+   "at": [
+    81.10729,
+    16.69918
+   ]
+  },
+  {
+   "en": "Western Street",
+   "te": "పడమర వీధి",
+   "at": [
+    81.09943,
+    16.70154
+   ]
+  },
+  {
+   "en": "Tangellamudi",
+   "te": "తంగెళ్లమూడి",
+   "at": [
+    81.10436,
+    16.72225
+   ]
+  },
+  {
+   "en": "Adivarapupeta",
+   "te": "ఆదివారపుపేట",
+   "at": [
+    81.11038,
+    16.71929
+   ]
+  },
+  {
+   "en": "Gun Bazaar",
+   "te": "గన్ బజార్",
+   "at": [
+    81.11284,
+    16.71531
+   ]
+  },
+  {
+   "en": "Sanivarapupeta",
+   "te": "శనివారపుపేట",
+   "at": [
+    81.08082,
+    16.72962
+   ]
+  },
+  {
+   "en": "Komadavolu",
+   "te": "కొమడవోలు",
+   "at": [
+    81.12661,
+    16.71132
+   ]
+  },
+  {
+   "en": "Vangayagudem",
+   "te": "వంగాయగూడెం",
+   "at": [
+    81.0923,
+    16.69603
+   ]
+  },
+  {
+   "en": "Paidichintapadu",
+   "te": "పైడిచింతపాడు",
+   "at": [
+    81.10624,
+    16.69691
+   ]
+  },
+  {
+   "en": "Hanuman Nagar",
+   "te": "హనుమాన్ నగర్",
+   "at": [
+    81.08608,
+    16.69909
+   ]
+  },
+  {
+   "en": "Satrampadu",
+   "te": "సత్రంపాడు",
+   "at": [
+    81.06781,
+    16.70289
+   ]
+  },
+  {
+   "en": "Vatluru",
+   "te": "వట్లూరు",
+   "at": [
+    81.05097,
+    16.70061
+   ]
+  },
+  {
+   "en": "Duggirala",
+   "te": "దుగ్గిరాల",
+   "at": [
+    81.07035,
+    16.72986
+   ]
+  },
+  {
+   "en": "Venkatapuram",
+   "te": "వెంకటాపురం",
+   "at": [
+    81.12095,
+    16.69788
+   ]
+  },
+  {
+   "en": "Chataparru",
+   "te": "చాటపర్రు",
+   "at": [
+    81.13699,
+    16.70006
+   ]
+  }
+ ],
+ "tall": [],
+ "facts": [
+  {
+   "en": "The Eluru Canal runs through the middle of the town. A law of 2008 made it part of a national waterway from Kakinada to Puducherry.",
+   "te": "ఏలూరు కాలువ ఊరి మధ్య నుంచి వెళ్తుంది. కాకినాడ నుంచి పుదుచ్చేరి వరకు ఉన్న జాతీయ జలమార్గంలో దీన్ని 2008 చట్టం చేర్చింది.",
+   "as_of": "2008",
+   "kind": "official",
+   "page": 8
+  },
+  {
+   "en": "Hand-knotted wool carpets are made here. The craft came from Persia in Mughal times; the district says that today only Tangellamudi still practises it.",
+   "te": "ఇక్కడ చేత్తో ముడులు వేసి ఉన్ని తివాచీలు నేస్తారు. మొఘలుల కాలంలో పర్షియా నుంచి వచ్చిన కళ ఇది. ఇప్పుడు తంగెళ్లమూడిలోనే మిగిలిందని జిల్లా యంత్రాంగం చెబుతోంది.",
+   "as_of": "2026",
+   "kind": "official",
+   "page": 3
+  },
+  {
+   "en": "Eluru became a municipality in 1866. R.R. Pet and N.R. Pet, short for Ramachandra Rao Pet and Narasimha Rao Pet, grew from its town planning schemes.",
+   "te": "ఏలూరు 1866లో మున్సిపాలిటీ అయింది. రామచంద్రరావుపేట (ఆర్.ఆర్. పేట), నరసింహారావుపేట (ఎన్.ఆర్. పేట) మున్సిపాలిటీ పట్టణ ప్రణాళికలతో ఏర్పడ్డాయి.",
+   "as_of": "1866",
+   "kind": "reported",
+   "page": 0
+  },
+  {
+   "en": "The government hospital began as a dispensary around 1858. In 1880 it became a hospital with 24 beds.",
+   "te": "ప్రభుత్వ ఆసుపత్రి 1858 ప్రాంతంలో డిస్పెన్సరీగా మొదలైంది. 1880లో 24 పడకల ఆసుపత్రి అయింది.",
+   "as_of": "1880",
+   "kind": "reported",
+   "page": 0
+  },
+  {
+   "en": "Eluru has been the seat of the new Eluru district since 2022. The district was formed from parts of the old West Godavari and Krishna districts.",
+   "te": "2022 నుంచి కొత్త ఏలూరు జిల్లాకు ఏలూరే కేంద్రం. పాత పశ్చిమ గోదావరి, కృష్ణా జిల్లాల్లోని కొన్ని ప్రాంతాలతో ఈ జిల్లా ఏర్పడింది.",
+   "as_of": "2022",
+   "kind": "official",
+   "page": 2
+  }
+ ],
+ "projects": [
+  "p:eluru-medical-college"
+ ],
+ "tour": [
+  {
+   "title": {
+    "en": "Find the canal",
+    "te": "కాలువ ఎక్కడ?"
+   },
+   "text": {
+    "en": "Which water cuts right through the town, side by side with the railway? It is the Eluru Canal. The old town lies south of it, Powerpet and R.R. Pet north.",
+    "te": "రైలు మార్గం పక్కనే ఊరి మధ్య నుంచి వెళ్లే నీటి దారి ఏది? అదే ఏలూరు కాలువ. దానికి దక్షిణాన పాత ఊరు, ఉత్తరాన పవర్‌పేట, ఆర్.ఆర్. పేట ఉన్నాయి."
+   },
+   "at": [
+    81.104,
+    16.711
+   ],
+   "zoom": 14,
+   "pitch": 48,
+   "bearing": -20,
+   "pages": [
+    "src:osm"
+   ],
+   "spot": "o:w665131445"
+  },
+  {
+   "title": {
+    "en": "Fire Station Centre",
+    "te": "ఫైర్ స్టేషన్ సెంటర్"
+   },
+   "text": {
+    "en": "Sanivarapupeta Road meets the old Grand Trunk Road here. Look around the crossing for the District Court, the government hospital and St. Theresa's College.",
+    "te": "శనివారపుపేట రోడ్డు, పాత గ్రాండ్ ట్రంక్ రోడ్డు ఇక్కడ కలుస్తాయి. చుట్టూ చూడండి: జిల్లా కోర్టు, ప్రభుత్వ ఆసుపత్రి, సెయింట్ థెరిసా కళాశాల కనిపిస్తాయా?"
+   },
+   "at": [
+    81.09447,
+    16.71073
+   ],
+   "zoom": 16.5,
+   "pitch": 55,
+   "bearing": 20,
+   "pages": [
+    9,
+    "src:osm"
+   ],
+   "spot": "o:n5080778189"
+  },
+  {
+   "title": {
+    "en": "Sir C. R. Reddy College",
+    "te": "సర్ సి.ఆర్. రెడ్డి కళాశాల"
+   },
+   "text": {
+    "en": "The town council started this college. On 4 July 1945 Sir Cattamanchi Ramalinga Reddy, Vice-Chancellor of Andhra University, opened it; it bears his name.",
+    "te": "ఈ కళాశాలను మున్సిపల్ కౌన్సిల్ మొదలుపెట్టింది. ఆంధ్ర విశ్వవిద్యాలయం వైస్ ఛాన్సలర్ సర్ కట్టమంచి రామలింగారెడ్డి 1945 జూలై 4న ప్రారంభించారు. ఆయన పేరే పెట్టారు."
+   },
+   "at": [
+    81.0855,
+    16.7062
+   ],
+   "zoom": 15.9,
+   "pitch": 55,
+   "bearing": -15,
+   "pages": [
+    4
+   ],
+   "spot": "o:n11927235995"
+  },
+  {
+   "title": {
+    "en": "Buddha in the tank",
+    "te": "చెరువులో బుద్ధుడు"
+   },
+   "text": {
+    "en": "How do you reach a Buddha who stands in the water? By a footbridge. The statue in Gajjalavari Cheruvu is 74 feet high.",
+    "te": "నీటి మధ్య నిలబడిన బుద్ధుడి దగ్గరకు ఎలా వెళ్తారు? నడక వంతెన మీదుగా. గజ్జలవారి చెరువులోని ఈ విగ్రహం ఎత్తు 74 అడుగులు."
+   },
+   "at": [
+    81.112744,
+    16.708446
+   ],
+   "zoom": 16.8,
+   "pitch": 60,
+   "bearing": -60,
+   "pages": [
+    1
+   ],
+   "spot": "l:eluru-buddha"
+  },
+  {
+   "title": {
+    "en": "The carpet quarter",
+    "te": "తివాచీల పేట"
+   },
+   "text": {
+    "en": "Beyond the Tammileru lies Tangellamudi, where wool carpets are knotted by hand. In 2016 a newspaper counted only three workshops left in the town.",
+    "te": "తమ్మిలేరు అవతల తంగెళ్లమూడి ఉంది. ఇక్కడ ఉన్ని తివాచీలను చేత్తో నేస్తారు. ఊరిలో మూడు కార్ఖానాలే మిగిలాయని 2016లో ఒక పత్రిక రాసింది."
+   },
+   "at": [
+    81.105,
+    16.7206
+   ],
+   "zoom": 15.6,
+   "pitch": 55,
+   "bearing": -10,
+   "pages": [
+    3,
+    5
+   ],
+   "spot": "o:w328439429"
+  },
+  {
+   "title": {
+    "en": "Where the waters cross",
+    "te": "నీళ్లు కలిసే చోటు"
+   },
+   "text": {
+    "en": "Find the crossing of the waters. The Eluru Canal and the Tammileru meet here, right beside the railway.",
+    "te": "నీళ్లు కలిసే చోటు కనిపెట్టండి. ఏలూరు కాలువ, తమ్మిలేరు ఇక్కడే, రైలు మార్గం పక్కనే కలుస్తాయి."
+   },
+   "at": [
+    81.1253,
+    16.7221
+   ],
+   "zoom": 15.9,
+   "pitch": 55,
+   "bearing": 40,
+   "pages": [
+    "src:osm"
+   ]
+  }
+ ],
+ "ride": {
+  "via": [
+   [
+    81.0903,
+    16.7084
+   ],
+   [
+    81.09447,
+    16.71067
+   ],
+   [
+    81.09783,
+    16.70911
+   ],
+   [
+    81.10122,
+    16.70846
+   ],
+   [
+    81.10678,
+    16.70985
+   ],
+   [
+    81.11099,
+    16.71102
+   ],
+   [
+    81.11285,
+    16.71431
+   ],
+   [
+    81.11476,
+    16.7157
+   ],
+   [
+    81.11814,
+    16.71854
+   ],
+   [
+    81.119,
+    16.719
+   ]
+  ],
+  "say": [
+   {
+    "at": [
+     81.0903,
+     16.7084
+    ],
+    "en": "New bus stand",
+    "te": "కొత్త బస్టాండ్"
+   },
+   {
+    "at": [
+     81.09447,
+     16.71067
+    ],
+    "en": "Fire Station Centre",
+    "te": "ఫైర్ స్టేషన్ సెంటర్"
+   },
+   {
+    "at": [
+     81.09783,
+     16.70911
+    ],
+    "en": "Over the railway line",
+    "te": "రైలు పట్టాల మీదుగా"
+   },
+   {
+    "at": [
+     81.10163,
+     16.70852
+    ],
+    "en": "Beside the canal; the Jute Mill is to the left",
+    "te": "కాలువ పక్కన; ఎడమ వైపు జూట్ మిల్లు"
+   },
+   {
+    "at": [
+     81.10678,
+     16.70985
+    ],
+    "en": "Powerpet, to the left",
+    "te": "ఎడమ వైపు పవర్‌పేట"
+   },
+   {
+    "at": [
+     81.11099,
+     16.71102
+    ],
+    "en": "Old bus stand, start of the bridge",
+    "te": "పాత బస్టాండ్, వంతెన మొదలు"
+   },
+   {
+    "at": [
+     81.11476,
+     16.7157
+    ],
+    "en": "Gun Bazaar; the stadium is ahead",
+    "te": "గన్ బజార్; ముందు స్టేడియం"
+   },
+   {
+    "at": [
+     81.119,
+     16.719
+    ],
+    "en": "Eluru railway station",
+    "te": "ఏలూరు రైల్వే స్టేషన్"
+   }
+  ]
+ },
+ "pages": [
+  {
+   "title": "Eluru",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Eluru",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Eluru Buddha Park",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Eluru_Buddha_Park",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "About the district",
+   "publisher": "District Administration Eluru, Government of Andhra Pradesh (archived copy)",
+   "url": "https://web.archive.org/web/2025/https://eluru.ap.gov.in/about-district/",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "ODOP Eluru: hand-knotted carpets",
+   "publisher": "District Administration Eluru, Government of Andhra Pradesh",
+   "url": "https://eluru.ap.gov.in/?p=32415",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Sir C R Reddy College (Aided and Autonomous), Eluru",
+   "publisher": "uLektz News",
+   "url": "https://news.ulektz.com/?p=62433",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Gloom looms large (Eluru carpets)",
+   "publisher": "The Hans India",
+   "url": "https://www.thehansindia.com/posts/index/Andhra-Pradesh/2016-06-09/Gloom-looms-large/233755",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Eluru New bus station",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Eluru_New_bus_station",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Eluru Old bus station",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Eluru_Old_bus_station",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "The National Waterway (Kakinada-Puducherry stretch of canals and other stretches) Act, 2008",
+   "publisher": "Parliament of India, copy at PRS Legislative Research",
+   "url": "https://prsindia.org/files/bills_acts/acts_parliament/2008/the-national-waterway-(kakinada-puducherry-stretch-of-canals-and-the-kaluvelly-tank,-bhadrachalam-rajahmundry-stretch-of-river-godavari-and-wazirabad-vijayawada-stretch-of-river-krishna)-act,-2008.pdf",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Fire Station Junction",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Fire_Station_Junction",
+   "opened": "2026-12-31"
+  }
+ ],
+ "mistakes": [
+  {
+   "for": "telugu",
+   "at": [
+    81.11189,
+    16.70567
+   ],
+   "what": "The sign 'Telugu' (o:n4426326391, attraction) is a map error, not a place name; take it out."
+  },
+  {
+   "for": "far",
+   "at": [
+    81.10306,
+    16.71167
+   ],
+   "what": "The large sign of the Government Medical College stands in Powerpet although its position is only approximate; no opened page proves that spot. It covers other names at zoom 14."
+  },
+  {
+   "for": "telugu",
+   "at": [
+    81.08915,
+    16.71093
+   ],
+   "what": "Two map objects are called collector office (o:w680553855 and o:w521435959), 180 m apart; which one is the seat was not proven."
+  },
+  {
+   "for": "landmarks2",
+   "at": [
+    81.11258,
+    16.70843
+   ],
+   "what": "The tank is signed 'Buddha park' by the base map with a factory-like icon at zoom 14, beside the model of the statue; one sign is enough."
+  },
+  {
+   "for": "landmarks2",
+   "at": [
+    81.09002,
+    16.70752
+   ],
+   "what": "New bus stand signed twice about 70 m apart: ours (o:n4558045727) and 'APSRTC New Bus Station, Eluru' (o:n10834366056) of the base map."
+  },
+  {
+   "for": "tiles",
+   "at": [
+    81.0872,
+    16.7072
+   ],
+   "what": "The broad green watercourse west of the new bus stand is drawn only as a thin drain (o:w135417084), while four bridges cross it; it looks like a western arm of the Tammileru. Not proven, please check."
+  }
+ ]
+}

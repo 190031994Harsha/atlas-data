@@ -2,7 +2,7 @@
  "as_of": "2026-12-23",
  "note": {
   "en": "Figures from pages opened on 23 December 2026. No official page gives the share of a roof that can be used; the app names its own assumption.",
-  "te": "2026 డిసెంబర్ 23న తెరిచి చూసిన పేజీల్లోని సంఖ్యలు. పైకప్పులో ఎంత భాగం వాడవచ్చో ఏ అధికారిక పేజీలోనూ దొరకలేదు; యాప్ తన సొంత అంచనాను పేర్కొంటుంది."
+  "te": "2026 డిసెంబర్ 23న తెరిచి చూసిన పేజీల్లోని సంఖ్యలు. పైకప్పులో ఎంత భాగం వాడవచ్చో ఏ అధికారిక పేజీలోనూ లేదు; ఎంత అనుకుని లెక్కించిందో యాప్ చెబుతుంది."
  },
  "area_per_kw": {
   "low": {
@@ -51,7 +51,7 @@
    {
     "label": {
      "en": "3 kW or more",
-     "te": "3 kW లేదా ఎక్కువ"
+     "te": "3 kW లేదా అంతకంటే ఎక్కువ"
     },
     "value": 78000,
     "unit": "INR",
@@ -77,7 +77,7 @@
    {
     "text": {
      "en": "The government subsidy is for homes with a household electricity connection and stops at 3 kW; a larger plant gets no more.",
-     "te": "ప్రభుత్వ సబ్సిడీ గృహ కరెంటు కనెక్షన్ ఉన్న ఇళ్లకే, అదీ 3 kW వరకే; అంతకంటే పెద్దదానికి అదనపు సబ్సిడీ లేదు."
+     "te": "ప్రభుత్వ సబ్సిడీ ఇంటి కరెంటు కనెక్షన్ ఉన్న ఇళ్లకే, అదీ 3 kW వరకే. అంతకంటే పెద్దది పెట్టినా సబ్సిడీ పెరగదు."
     },
     "as_of": "2024-08",
     "source": "src:mnre-solar-schemes-2024",
@@ -93,7 +93,7 @@
   "kind": "official",
   "period": {
    "en": "1 April 2026 to 31 March 2027, whole state",
-   "te": "1 ఏప్రిల్ 2026 నుండి 31 మార్చి 2027 వరకు, రాష్ట్రమంతటా"
+   "te": "1 ఏప్రిల్ 2026 నుంచి 31 మార్చి 2027 వరకు, రాష్ట్రమంతటా"
   },
   "category": "I (A) Domestic, LT",
   "page": "172 and 176",

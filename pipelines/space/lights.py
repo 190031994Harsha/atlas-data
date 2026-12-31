@@ -149,12 +149,12 @@ def load(work, month):
 
 
 TEXT = {
-    "label": {"en": "Light at night, seen from orbit", "te": "రాత్రి వెలుతురు (ఉపగ్రహం నుండి)"},
-    "period": {"en": "Dry season December 2024 to April 2025", "te": "డిసెంబర్ 2024 – ఏప్రిల్ 2025"},
+    "label": {"en": "Light at night, seen from orbit", "te": "ఉపగ్రహం నుంచి కనిపించే రాత్రి వెలుతురు"},
+    "period": {"en": "Dry season December 2024 to April 2025", "te": "వానలు లేని కాలం, డిసెంబర్ 2024 నుంచి ఏప్రిల్ 2025 వరకు"},
     "note": {"en": "Average brightness of the whole area, dark fields and forest included. Lamps of streets, homes, factories and ports count, and so do gas flames. "
                    "More light does not mean more income. The sensor hardly sees the blue part of white LED light. Differences under about 15 % between two years mean little.",
              # the 15 % is measured: two halves of one season differ by 5 to 17 % in the middle district
-             "te": "పొలాలు, అడవులతో సహా మొత్తం ప్రాంతపు సగటు వెలుతురు. వీధి దీపాలు, ఇళ్లు, పరిశ్రమలు, ఓడరేవులు, గ్యాస్ మంటలు అన్నీ ఇందులో ఉంటాయి. ఎక్కువ వెలుతురు అంటే ఎక్కువ ఆదాయం అని కాదు. తెల్లని ఎల్‌ఈడీ దీపాల వెలుగులోని నీలి భాగం ఉపగ్రహానికి దాదాపు కనిపించదు. రెండేళ్ల మధ్య 15 % లోపు తేడాకు పెద్దగా అర్థం లేదు."},
+             "te": "చీకటిగా ఉండే పొలాలు, అడవులతో సహా మొత్తం ప్రాంతపు సగటు వెలుతురు. వీధి దీపాలు, ఇళ్లు, ఫ్యాక్టరీలు, పోర్టులు, గ్యాస్ మంటలు అన్నీ ఇందులో ఉంటాయి. ఎక్కువ వెలుతురు అంటే ఎక్కువ ఆదాయం అని కాదు. తెల్లని ఎల్‌ఈడీ దీపాల వెలుగులోని నీలి భాగం ఉపగ్రహానికి దాదాపు కనిపించదు. రెండు సంవత్సరాల మధ్య తేడా సుమారు 15% లోపు ఉంటే దానికి పెద్దగా అర్థం లేదు."},
 }
 METHOD = ("A satellite measures on clear, moonless nights how bright the ground is; we take the middle value of four dry-season months, take off the faint glow of the sky, and average over the whole area. "
           "One instrument for all years: VIIRS on Suomi NPP.")

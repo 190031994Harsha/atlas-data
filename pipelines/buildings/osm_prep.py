@@ -12,7 +12,7 @@ from pathlib import Path
 import osmium, osmium.filter, shapely
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
-from pipelines.common.no_label import NoLabel  # noqa: E402
+from pipelines.common.no_label import NoLabel, is_home  # noqa: E402
 from pipelines.buildings.names import MORE  # noqa: E402
 
 
@@ -103,7 +103,7 @@ def main(src: str, dst: str) -> None:
         except Exception:
             continue
         if tall: out["heights"].append((g, tall))
-        if k: out["marks"].append((g, area, own, k, public_name(t, k, rules)))
+        if k: out["marks"].append((g, area, own, k, None if is_home(t) else public_name(t, k, rules)))
     Path(dst).write_bytes(pickle.dumps(out))
     print("state outline:", out["state"] is not None, "| districts:", len(out["districts"]), "| marks:", len(out["marks"]),
           "| with name:", sum(m[4] is not None for m in out["marks"]))
