@@ -9,6 +9,7 @@ Writes out/travel/roads-core.bin and roads-shape-NN.bin, all gzip.  Format: pipe
 from __future__ import annotations
 import gzip, json, math, re, struct, sys
 from collections import defaultdict
+from types import SimpleNamespace
 from pathlib import Path
 import numpy as np
 import osmium
@@ -220,14 +221,56 @@ def hilbert(x, y, n=1 << 16):
     return d
 
 
-def main(src: Path, work: Path, out: Path) -> None:
+def flags_of(t: dict) -> int:
+    hw = t.get("highway", "")
+    return (F_TOLL if t.get("toll") == "yes" else 0) | (F_ROUND if t.get("junction") in ("roundabout", "circular") else 0) | (F_LINK if hw.endswith("_link") else 0) \
+        | (F_BRIDGE if t.get("bridge", "no") != "no" or t.get("tunnel", "no") != "no" else 0) \
+        | (F_UNPAVED if t.get("surface") in ("unpaved", "gravel", "dirt", "earth", "ground", "compacted", "sand", "mud", "fine_gravel") else 0) \
+        | (F_NOBIKE if t.get("motorcycle") == "no" or hw.startswith("motorway") else 0) | (F_NOFOOT if t.get("foot") == "no" or hw.startswith("motorway") else 0)
+
+
+def name_of(t: dict) -> tuple[str, str, str]:
+    """Number, English, Telugu."""
+    name = (ref_of(t.get("ref")), text(t.get("name:en") or t.get("name")), text(t.get("name:te")))
+    if re.search(r"[\u0c00-\u0c7f]", name[1]): name = (name[0], "", name[2] or name[1])
+    elif re.search(r"[^\x00-\u024f]", name[1]): name = (name[0], "", name[2])
+    return name
+
+
+def joined(pieces: list, must: set) -> list:
+    """Pieces of the same kind that meet at a point where nothing else happens become one."""
+    at = defaultdict(list)
+    for i, p in enumerate(pieces): at[p[0][0]].append(i); at[p[0][-1]].append(i)
+    alive = [True] * len(pieces)
+    for r in [r for r, l in at.items() if len(l) == 2 and r not in must]:
+        i, j = at[r]
+        if i == j or not (alive[i] and alive[j]): continue
+        p, q = pieces[i], pieces[j]
+        # bridges may join: the flag then only marks the part, heights are bridged before
+        if p[1] != q[1]: continue
+        one = p[1][1]
+        a, b = p[0], q[0]; wa, wb = (p[2], p[3]), (q[2], q[3])
+        if a[-1] != r: a = a[::-1]; wa = wa[::-1]; fa = True
+        else: fa = False
+        if b[0] != r: b = b[::-1]; wb = wb[::-1]; fb = True
+        else: fb = False
+        if one:
+            if fa and fb: a, b = b[::-1], a[::-1]; wa, wb = wb[::-1], wa[::-1]
+            elif fa or fb: continue
+        if a[0] == b[-1]: continue
+        alive[j] = False; pieces[i] = (a + b[1:], p[1], wa[0], wb[1])
+        for e in {a[0], b[-1]}: at[e] = [i if x == j else x for x in at[e]]
+    return [p for p, l in zip(pieces, alive) if l]
+
+
+def main(src: Path, work: Path, out: Path) -> SimpleNamespace:
     state = state_area(src / "adm.osm.pbf"); near = state.buffer(0.27)     # about 30 km
     shapely.prepare(near)
     where, blocked, gate = {}, set(), set()
     ways, restrict = [], []
     small = set()                                                           # points from which a small road can be entered
     rules, posts, lane_at, sign_at = NoLabel(), {}, {}, {}                  # posts: point -> (kind, value); the other two: directed (point, point) -> text
-    stamp = osmium.io.Reader(str(src / "roads.osm.pbf")).header().get("osmosis_replication_timestamp")
+    stamp = osmium.io.Reader(str(src / "roads.osm.pbf")).header().get("osmosis_replication_timestamp") or ((src / "time.txt").read_text().strip() if (src / "time.txt").exists() else "")
     for o in osmium.FileProcessor(str(src / "roads.osm.pbf")).with_locations():
         k = o.type_str()
         if k == "n":
@@ -254,13 +297,7 @@ def main(src: Path, work: Path, out: Path) -> None:
             for r, x, y in nodes: where[r] = (x, y)
             d = oneway(t); refs = [r for r, _, _ in nodes]
             if d < 0: refs.reverse()
-            fl = (F_TOLL if t.get("toll") == "yes" else 0) | (F_ROUND if t.get("junction") in ("roundabout", "circular") else 0) | (F_LINK if hw != c else 0) \
-                | (F_BRIDGE if t.get("bridge", "no") != "no" or t.get("tunnel", "no") != "no" else 0) \
-                | (F_UNPAVED if t.get("surface") in ("unpaved", "gravel", "dirt", "earth", "ground", "compacted", "sand", "mud", "fine_gravel") else 0) \
-                | (F_NOBIKE if t.get("motorcycle") == "no" or hw.startswith("motorway") else 0) | (F_NOFOOT if t.get("foot") == "no" or hw.startswith("motorway") else 0)
-            name = (ref_of(t.get("ref")), text(t.get("name:en") or t.get("name")), text(t.get("name:te")))
-            if re.search(r"[\u0c00-\u0c7f]", name[1]): name = (name[0], "", name[2] or name[1])
-            elif re.search(r"[^\x00-\u024f]", name[1]): name = (name[0], "", name[2])
+            fl, name = flags_of(t), name_of(t)
             limits = limits_of(t)
             speed = kmh(t.get("maxspeed") or (t.get("maxspeed:forward") if d else None))
             ways.append((o.id, refs, CLASSES.index(c), abs(d), fl, lanes_of(t), name, speed, limits))
@@ -291,29 +328,7 @@ def main(src: Path, work: Path, out: Path) -> None:
         for i in range(1, len(refs)):
             if i == len(refs) - 1 or refs[i] in must or refs[i] in refs[s:i]:
                 pieces.append((refs[s:i + 1], tuple(a), wid, wid)); s = i
-    at = defaultdict(list)
-    for i, p in enumerate(pieces): at[p[0][0]].append(i); at[p[0][-1]].append(i)
-    alive = [True] * len(pieces)
-    for r in [r for r, l in at.items() if len(l) == 2 and r not in must]:
-        i, j = at[r]
-        if i == j or not (alive[i] and alive[j]): continue
-        p, q = pieces[i], pieces[j]
-        # bridges may join: the flag then only marks the part, heights are bridged before
-        if p[1] != q[1]: continue
-        one = p[1][1]
-        a, b = p[0], q[0]; wa, wb = (p[2], p[3]), (q[2], q[3])
-        if a[-1] != r: a = a[::-1]; wa = wa[::-1]; fa = True
-        else: fa = False
-        if b[0] != r: b = b[::-1]; wb = wb[::-1]; fb = True
-        else: fb = False
-        if one:
-            if fa and fb: a, b = b[::-1], a[::-1]; wa, wb = wb[::-1], wa[::-1]
-            elif fa or fb: continue
-        if a[0] == b[-1]: continue
-        alive[j] = False; pieces[i] = (a + b[1:], p[1], wa[0], wb[1])
-        far = b[-1] if not (one and fa and fb) else None
-        for e in {a[0], b[-1]}: at[e] = [i if x == j else x for x in at[e]]
-    pieces = [p for p, l in zip(pieces, alive) if l and not ({p[0][0], p[0][-1]} & blocked)]
+    pieces = joined(pieces, must); shut = [p for p in pieces if {p[0][0], p[0][-1]} & blocked]; pieces = [p for p in pieces if not ({p[0][0], p[0][-1]} & blocked)]
     print(len(pieces), "pieces")
 
     # keep what can be reached from everywhere (largest strongly connected part)
@@ -324,7 +339,7 @@ def main(src: Path, work: Path, out: Path) -> None:
     row, col = np.r_[a, b[one == 0]], np.r_[b, a[one == 0]]
     _, lab = connected_components(coo_matrix((np.ones(len(row)), (row, col)), shape=(len(ids),) * 2), directed=True, connection="strong")
     main_ = np.bincount(lab).argmax(); keep = (lab[a] == main_) & (lab[b] == main_)
-    print("kept", int(keep.sum()), "of", len(pieces)); pieces = [p for p, k in zip(pieces, keep) if k]
+    print("kept", int(keep.sum()), "of", len(pieces)); lost = shut + [p for p, k in zip(pieces, keep) if not k]; pieces = [p for p, k in zip(pieces, keep) if k]
 
     # order along a space-filling curve, so that one file of shapes covers one region
     def key(p):
@@ -423,6 +438,8 @@ def main(src: Path, work: Path, out: Path) -> None:
     print({"dual km": round(sum(info[i][1] for i in range(E) if dual[i]) / 1000), "speed km": round(sum(info[i][1] for i in range(E) if core["speed"][i]) / 1000),
            **{str(k): v for k, v in sorted(found.items(), key=str)}, "columns": {k: len(z(b)) for k, b in cols}})
     print({"nodes": len(nid), "edges": E, "bans": len(ban), "points": points, "names": len(names), "km": head["km"], "core": (out / "roads-core.bin").stat().st_size, "all bytes": total})
+    # what the small streets (streets.py) need to know of the graph; `lost`: main roads that hang on it only over small streets, or not at all
+    return SimpleNamespace(pieces=pieces, lost=lost, where=where, nid=nid, q=q, nh=nh, smooth=smooth, restrict=restrict, blocked=blocked, near=near, dem=dem, stamp=f"{E}-{len(nid)}-{stamp}", osm=stamp)
 
 
 if __name__ == "__main__":

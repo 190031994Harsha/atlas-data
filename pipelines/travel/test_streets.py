@@ -1,0 +1,82 @@
+"""python -m pytest -q pipelines/travel/test_streets.py      small invented streets: cutting, attaching, connectivity, turns, writing and reading back"""
+import gzip, json
+from collections import defaultdict
+from types import SimpleNamespace
+import numpy as np
+from pipelines.travel import graph as g, streets as s
+
+A = (6, 0, 0, 0, ("", "Lotus Street", "లోటస్ వీధి"), 0, ())
+def attrs(**k): return tuple({**dict(cls=A[0], one=0, flags=0, lanes=0, name=A[4], speed=0, limits=()), **k}.values())
+
+
+class Flat:
+    def at(self, lon, lat): return np.asarray((lat - 16.5) * 10_000, np.float32)
+
+
+def world(ways, restrict=(), blocked=()):
+    """One main road 1 - 2 - 3 - 4 - 5 to the east (edges 1-3 and 3-5); point n lies at column n % 10, row n // 10, about 100 m apart."""
+    where = {n: (80.5 + (n % 10) * 0.001, 16.5 + (n // 10) * 0.001) for n in range(1, 100)}
+    main = attrs(cls=4, name=("SH 1", "", "")); nid = {1: 0, 3: 1, 5: 2}
+    core = SimpleNamespace(pieces=[([1, 2, 3], main, 900, 900), ([3, 4, 5], main, 901, 901)], nid=nid, where={n: where[n] for n in range(1, 6)}, nh={1: 10.0, 3: 20.0, 5: 30.0},
+                           q=np.round(np.array([where[r] for r in nid]) * 1e5).astype(int), smooth=[np.linspace(10, 20, 9), np.linspace(20, 30, 9)], restrict=list(restrict), blocked=set(blocked), dem=Flat())
+    tiles, info = s.build(core, [(r, a, i, i) for i, (r, a) in enumerate(ways)], where)
+    return [s.decode(b) for b in tiles.values()], info
+
+
+def test_attached_and_connected():
+    (t,), info = world([([3, 13, 23], attrs()), ([2, 12, 13], attrs(cls=7, name=("", "", ""))), ([50, 51], attrs()), ([4, 14], attrs(one=1))])
+    nodes, edges, bans, limits, names = t
+    assert info["edges"] == 3 and info["on core nodes"] == 1 and info["on core edges"] == 1            # the island 50-51 and the one-way dead end are gone
+    kinds = {n[2]: n for n in nodes}
+    assert kinds[1][3] == 1 and kinds[2][3] == 0 and abs(kinds[2][4] - 50_000) < 100
+    assert names[0] == ["", "", ""] and ["", "Lotus Street", "లోటస్ వీధి"] in names
+    assert sorted(e[3] & 7 for e in edges) == [6, 6, 7]
+    assert all(e[2] > 90 for e in edges) and any(e[6] for e in edges)
+
+
+def test_loop_gate_and_foot():
+    (t,), info = world([([3, 13, 23, 24, 14, 13], attrs()), ([4, 14], attrs(cls=7, limits=((s.FOOT_ONLY, 1),))), ([24, 34, 44, 54], attrs())], blocked=[44])
+    nodes, edges, _, limits, _ = t
+    assert all(a != b for a, b, *_ in edges)
+    assert [k for _, k, _ in limits] == [s.FOOT_ONLY]
+    assert len({n[:2] for n in nodes}) == len(nodes)
+    assert info["edges"] == 6 and (8050400, 1650500) not in {n[:2] for n in nodes}                      # 44-54 behind the gate cannot be reached, 34-44 before it can
+
+
+def test_turns():
+    ways = [([3, 13], attrs()), ([13, 14, 4], attrs(name=("", "B", ""))), ([13, 23, 33], attrs())]
+    (t,), info = world(ways, [("no_left_turn", 0, 13, 1), ("no_right_turn", 900, 3, 0), ("only_straight_on", 900, 3, 901)])
+    nodes, edges, bans, *_ = t
+    assert info["bans"] == 2                                                                            # the last one says the same as the one before it
+    for f, n, to in bans:
+        for k in (f, to):
+            if k % 2 == 0: assert n in edges[k // 2][:2]
+    assert any(f == 1 and nodes[n][2:4] == (1, 1) for f, n, _ in bans)
+
+
+def test_bytes():
+    nodes = [(8050000, 1650000, 0, 0, 0), (8050100, 1649000, 1, 77, 0), (8050200, 1650300, 2, 5, 99_999), (8050300, 1650300, 1, 3, 0)]
+    edges = [(0, 1, 300, 6, 0, 1, -4, [(8050010, 1650020)]), (3, 0, 12, 7 | 8 | 2 << 4, 255, 0, 0, [])]
+    b = s.encode(nodes, edges, [(2, 0, 11)], [(1, 3, 1)], [["", "", ""], ["", "A", "అ"]])
+    assert s.decode(b + b"later additions") == (nodes, edges, [(2, 0, 11)], [(1, 3, 1)], [["", "", ""], ["", "A", "అ"]])
+
+
+def test_file(tmp_path):
+    from pmtiles.reader import MmapSource, Reader
+    b = s.encode([(8050000, 1650000, 0, 0, 0)], [], [], [], [["", "", ""]]); key = s.tile_of(8050000, 1650000, 12); f = tmp_path / "x.pmtiles"
+    s.write(f, {key: b}, {s.tile_of(8050000, 1650000, 10): b'{"s":[],"d":[]}'}, {"core": "1-2-x"}, (76, 12, 85, 20))
+    with f.open("rb") as h:
+        r = Reader(MmapSource(h)); assert gzip.decompress(r.get(12, *key)) == b and r.metadata()["core"] == "1-2-x" and r.header()["min_zoom"] == 10
+        assert json.loads(gzip.decompress(r.get(10, key[0] >> 2, key[1] >> 2))) == {"s": [], "d": []}
+
+
+def test_names():
+    n = s.Names()
+    for bad in ("Ravi House Road", "way to my home", "Sri Someone garu street", "S/o Someone lane", "98480 12345 street"): assert not n.ok(bad), bad
+    for good in ("Guest House Road", "Light House Road", "Gandhi Road", "4th Cross"): assert n.ok(good), good
+
+
+def test_streets_of_one_name():
+    places = SimpleNamespace(k=np.array([106_000, 111_195]), of=lambda x, y: "Here")
+    row = lambda x, m=300: (("", "Lotus Street", ""), x, 16.5, m)
+    assert len(s.named_streets([row(80.500), row(80.505), row(80.600)], places)) == 2
