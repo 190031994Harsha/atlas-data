@@ -1,0 +1,52 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.m9.news/politics/hilton-itc-hotels-suryalanka-beach-bapatla/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 173249,
+  "text": 6065
+ },
+ {
+  "n": 1,
+  "url": "https://www.yovizag.com/maira-group-proposes-destination-wedding-resort-in-visakhapatnam",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 191608,
+  "text": 6864
+ },
+ {
+  "n": 2,
+  "url": "https://www.yovizag.com/?p=106028",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 189253,
+  "text": 6283
+ },
+ {
+  "n": 3,
+  "url": "https://thesouthfirst.com/andhrapradesh/andhra-pradesh-signs-rs-10329-crore-mous-to-boost-tourism-sector/",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 124566,
+  "text": 3745
+ },
+ {
+  "n": 4,
+  "url": "https://tourism.ap.gov.in/",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
+ },
+ {
+  "n": 5,
+  "url": "https://hospitalitybizindia.com/?p=26950",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 370152,
+  "text": 15947
+ },
+ {
+  "n": 6,
+  "url": "https://www.marriott.com/en-gb/hotels/tircy-courtyard-tirupati/overview/",
+  "error": "http 403"
+ }
+]
