@@ -157,13 +157,12 @@
    "checked_by": "a1"
   },
   {
-   "en": "From about 1265 it was the capital of the Chalukya king Mahadeva. Its name was then Niravadyapura.",
-   "te": "సుమారు 1265 నుంచి ఇది చాళుక్య రాజు మహాదేవుని రాజధాని. అప్పటి పేరు నిరవద్యపురం.",
+   "en": "According to a history of the Andhra country, the Chalukya king Mahadeva had his capital here from about 1265. The town was then called Niravadyapura.",
+   "te": "ఆంధ్రదేశ చరిత్రపై ఒక గ్రంథం ప్రకారం, సుమారు 1265 నుంచి చాళుక్య రాజు మహాదేవుని రాజధాని ఇదే. అప్పటి పేరు నిరవద్యపురం.",
    "as_of": "1265",
    "kind": "reported",
    "page": 1,
-   "by": "a8",
-   "checked_by": "a1"
+   "by": "t4"
   },
   {
    "en": "The Kakatiya queen Rudrama Devi married Virabhadra, of the Chalukya family of Nidadavole.",
@@ -182,6 +181,14 @@
    "page": 0,
    "by": "a8",
    "checked_by": "a1"
+  },
+  {
+   "en": "The Kotasattemma temple is a place of pilgrimage. The idol was found in 1934, and the temple was built after that.",
+   "te": "కోట సత్తెమ్మ దేవాలయం ఒక పుణ్యక్షేత్రం. అమ్మవారి విగ్రహం 1934లో దొరికింది. ఆ తర్వాత ఆలయాన్ని కట్టారు.",
+   "as_of": "1934",
+   "kind": "reported",
+   "page": 4,
+   "by": "t4"
   }
  ],
  "tour": [
@@ -372,6 +379,12 @@
    "title": "నిడదవోలు (Telugu Wikipedia)",
    "publisher": "Wikimedia contributors",
    "url": "https://te.wikipedia.org/wiki/%E0%B0%A8%E0%B0%BF%E0%B0%A1%E0%B0%A6%E0%B0%B5%E0%B1%8B%E0%B0%B2%E0%B1%81",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Kotasattemma Temple, Nidadavolu",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Kotasattemma_Temple,_Nidadavolu",
    "opened": "2026-12-31"
   }
  ]

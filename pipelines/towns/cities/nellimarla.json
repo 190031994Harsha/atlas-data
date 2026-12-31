@@ -59,6 +59,28 @@
    ],
    "by": "a3",
    "checked_by": "a7"
+  },
+  {
+   "id": "o:n7114008126",
+   "en": "Primary Health Centre",
+   "te": "ప్రాథమిక ఆరోగ్య కేంద్రం",
+   "k": "health",
+   "at": [
+    83.44762,
+    18.16509
+   ],
+   "by": "t2"
+  },
+  {
+   "id": "o:w1243726369",
+   "en": "Ramatheertham Temple",
+   "te": "రామతీర్థం గుడి",
+   "k": "worship",
+   "at": [
+    83.49173,
+    18.16707
+   ],
+   "by": "t2"
   }
  ],
  "quarters": [
@@ -128,6 +150,14 @@
    "page": 2,
    "by": "a3",
    "checked_by": "a7"
+  },
+  {
+   "en": "Ramatheertham, a village in this mandal, is known for its Kodanda Rama temple. The hills around it hold remains of Buddhist monasteries and stupas.",
+   "te": "ఈ మండలంలోని రామతీర్థం గ్రామం కోదండరామ ఆలయానికి పేరు పొందింది. చుట్టూ ఉన్న కొండలపై బౌద్ధ ఆరామాలు, స్తూపాల అవశేషాలు ఉన్నాయి.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 3,
+   "by": "t2"
   }
  ],
  "ride": {
@@ -199,6 +229,12 @@
    "title": "Champavathi River",
    "publisher": "Wikimedia contributors",
    "url": "https://en.wikipedia.org/wiki/Champavathi_River",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Ramateertham",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Ramateertham",
    "opened": "2026-12-31"
   }
  ]
