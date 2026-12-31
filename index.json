@@ -1,0 +1,15 @@
+[
+ {
+  "n": 0,
+  "url": "https://commons.wikimedia.org/wiki/Category:Guntur_Junction_railway_station",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 96960,
+  "text": 5479
+ },
+ {
+  "n": 1,
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=30&gsrsearch=guntur+railway+station&prop=info",
+  "error": "robots.txt says no"
+ }
+]
