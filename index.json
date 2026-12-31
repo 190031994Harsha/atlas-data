@@ -1,0 +1,90 @@
+[
+ {
+  "n": 0,
+  "url": "https://te.wikipedia.org/wiki/%E0%B0%97%E0%B1%81%E0%B0%B0%E0%B1%8D%E0%B0%B0%E0%B0%82_%E0%B0%9C%E0%B0%BE%E0%B0%B7%E0%B1%81%E0%B0%B5%E0%B0%BE",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 202736,
+  "text": 16217
+ },
+ {
+  "n": 1,
+  "url": "https://en.wikipedia.org/wiki/Gurram_Jashuva",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 166885,
+  "text": 15990
+ },
+ {
+  "n": 2,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/nsp-committee-urges-early-completion-of-chintalapudi-lift-scheme-1968418",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 370395,
+  "text": 4495
+ },
+ {
+  "n": 3,
+  "url": "https://en.wikipedia.org/wiki/Chintalapudi,_Eluru_district",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 112425,
+  "text": 8816
+ },
+ {
+  "n": 4,
+  "url": "https://www.thehansindia.com/amp/andhra-pradesh/nabard-sanctions-rs1931-crore-loan-to-apwrdc-to-complete-chintalapudi-lift-irrigation-project-606192",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 53752,
+  "text": 2305
+ },
+ {
+  "n": 5,
+  "url": "https://en.wikipedia.org/wiki/List_of_State_Protected_Monuments_in_Andhra_Pradesh",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 613517,
+  "text": 102744
+ },
+ {
+  "n": 6,
+  "url": "https://en.wikipedia.org/wiki/List_of_Monuments_of_National_Importance_in_Andhra_Pradesh",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 661350,
+  "text": 38132
+ },
+ {
+  "n": 7,
+  "url": "https://thehansindia.com/andhra-pradesh/vijayawada-mango-farmers-learn-to-use-of-drones-for-spraying-pesticide-678100",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 912878,
+  "text": 5981
+ },
+ {
+  "n": 8,
+  "url": "https://en.wikipedia.org/wiki/Tiruvuru",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 162230,
+  "text": 13770
+ },
+ {
+  "n": 9,
+  "url": "https://te.wikipedia.org/wiki/%E0%B0%A4%E0%B0%B2%E0%B1%81%E0%B0%AA%E0%B1%81%E0%B0%B2%E0%B0%AE%E0%B1%8D%E0%B0%AE_%E0%B0%B2%E0%B1%8B%E0%B0%B5",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 118744,
+  "text": 5800
+ },
+ {
+  "n": 10,
+  "url": "https://www.deccanherald.com/content/368021/pedana-kalamkari-made-natural-colours.html",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 1345686,
+  "text": 8277
+ }
+]
