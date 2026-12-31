@@ -1,0 +1,65 @@
+[
+ {
+  "n": 0,
+  "url": "https://cea.nic.in/wp-content/uploads/ptcc_route_app/2026/05/AND_804.pdf",
+  "error": "http 404"
+ },
+ {
+  "n": 1,
+  "url": "https://cea.nic.in/wp-content/uploads/ptcc_route_app/2026/05/AND_814_to_817_RAC.pdf",
+  "error": "http 404"
+ },
+ {
+  "n": 2,
+  "url": "https://cea.nic.in/wp-content/uploads/ptcc_route_app/2025/08/AND_780.pdf",
+  "error": "http 404"
+ },
+ {
+  "n": 3,
+  "url": "https://cea.nic.in/wp-content/uploads/ptcc_route_app/2025/08/AND_779.pdf",
+  "error": "http 404"
+ },
+ {
+  "n": 4,
+  "url": "https://cea.nic.in/wp-content/uploads/ptcc_route_app/2025/08/AND_767.pdf",
+  "error": "http 404"
+ },
+ {
+  "n": 5,
+  "url": "https://cea.nic.in/wp-content/uploads/ptcc_route_app/2026/01/AND_772.pdf",
+  "error": "http 404"
+ },
+ {
+  "n": 6,
+  "url": "https://cea.nic.in/wp-content/uploads/ptcc_route_app/2024/05/AND_722.pdf",
+  "error": "http 404"
+ },
+ {
+  "n": 7,
+  "url": "https://cea.nic.in/wp-content/uploads/ptcc_route_app/2024/05/AND_724.pdf",
+  "error": "http 404"
+ },
+ {
+  "n": 8,
+  "url": "https://cea.nic.in/wp-content/uploads/ptcc_route_app/2024/12/AND_695.pdf",
+  "error": "http 404"
+ },
+ {
+  "n": 9,
+  "url": "https://cea.nic.in/wp-content/uploads/ptcc_route_app/2023/06/AND_705.pdf",
+  "error": "http 404"
+ },
+ {
+  "n": 10,
+  "url": "https://cea.nic.in/wp-content/uploads/ptcc_route_app/2023/03/AND_701.pdf",
+  "error": "http 404"
+ },
+ {
+  "n": 11,
+  "url": "https://www.ngel.in/page/ap-ngel-harit-amrit-limited",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 1059088,
+  "text": 10345
+ }
+]
