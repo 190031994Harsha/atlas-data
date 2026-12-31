@@ -1,13 +1,13 @@
-# Landmarks builder: gathers sizes, outlines and reference pictures (free licences, looked at only, never published) for hand-made models.
+# Colours of the season: usual greenness of every month, from NASA's vegetation pictures (pipelines/far/season.py).
 name: spare-2
-on: { workflow_dispatch: { inputs: { only: { description: "ids with | between, empty = all", default: "" }, list: { description: "candidate file", default: "candidates.json" }, name: { description: "hand-over branch try/<name>", default: "landmarks-refs" } } } }
+on: { workflow_dispatch: { inputs: { step: { description: "probe, fetch or build", default: "build" } } } }
 permissions: { contents: write }
 jobs:
-  refs:
+  season:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
-    env: { GH_TOKEN: "${{ github.token }}", ONLY: "${{ inputs.only }}", NAME: "${{ inputs.name }}", LIST: "${{ inputs.list }}" }
+    timeout-minutes: 60
+    env: { GH_TOKEN: "${{ github.token }}" }
     steps:
       - uses: actions/checkout@v7
-      - run: pip install -q pyyaml
-      - run: python3 -m pipelines.landmarks.refs "pipelines/landmarks/$LIST" refs
+      - if: inputs.step == 'probe'
+        run: python3 -m pipelines.far.probe
