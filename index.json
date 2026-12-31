@@ -1,0 +1,71 @@
+[
+ {
+  "n": 0,
+  "url": "https://deccanchronicle.com/southern-states/andhra-pradesh/ap-govt-clears-2250-mw-adani-pumped-storage-project-in-kadapa-1957943",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 367812,
+  "text": 3400
+ },
+ {
+  "n": 1,
+  "url": "https://www.constructionworld.in/policy-updates-and-economic-news/amns-india-begins-work-on-rs-1.36-trillion-andhra-plant/88717",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 298934,
+  "text": 17217
+ },
+ {
+  "n": 2,
+  "url": "https://www.deccanchronicle.com/amp/business/in-other-news/raymond-limited-accelerates-andhra-pradesh-expansion-to-support-growth-momentum-1995246",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 77368,
+  "text": 3635
+ },
+ {
+  "n": 3,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/naidu-lays-foundation-for-raymond-group-projects-worth-rs1201-cr-1917268",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 365185,
+  "text": 2637
+ },
+ {
+  "n": 4,
+  "url": "https://powerline.net.in/2026/02/20/wesspl-to-set-up-16-gwh-integrated-bess-factory-in-andhra-pradesh/",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 248573,
+  "text": 4823
+ },
+ {
+  "n": 5,
+  "url": "https://www.thehansindia.com/amp/andhra-pradesh/royal-enfield-rides-into-tirupati-with-rs-2200-cr-investment-1073319",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 61672,
+  "text": 4867
+ },
+ {
+  "n": 6,
+  "url": "https://www.devdiscourse.com/article/technology/3915963-andhra-govt-clears-over-800-acres-for-rils-rs-1-lakh-cr-ai-data-centre-in-vizianagaram-district",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 94901,
+  "text": 7258
+ },
+ {
+  "n": 7,
+  "url": "https://analyticsindiamag.com/ai-news-updates/andhra-signs-rs15000-cr-mou-with-tillman-global-holdings-for-300-mw-data-centre-in-vizag",
+  "error": "http 403"
+ },
+ {
+  "n": 8,
+  "url": "https://www.nbmcw.com/news/building-materials/dalmia-bharat-breaks-ground-on-rs-3-100-crore-cement-plant-in-andhra-pradesh.html",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 90561,
+  "text": 8745
+ }
+]
