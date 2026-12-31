@@ -1,0 +1,86 @@
+[
+ {
+  "n": 0,
+  "url": "https://en.wikipedia.org/wiki/Rajahmundry",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 630723,
+  "text": 63384
+ },
+ {
+  "n": 1,
+  "url": "https://en.wikipedia.org/wiki/Old_Godavari_Bridge",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 183522,
+  "text": 13895
+ },
+ {
+  "n": 2,
+  "url": "https://en.wikipedia.org/wiki/Godavari_Bridge",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 185833,
+  "text": 14771
+ },
+ {
+  "n": 3,
+  "url": "https://en.wikipedia.org/wiki/Godavari_Arch_Bridge",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 228363,
+  "text": 24548
+ },
+ {
+  "n": 4,
+  "url": "https://en.wikipedia.org/wiki/Dowleswaram_Barrage",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 187584,
+  "text": 16327
+ },
+ {
+  "n": 5,
+  "url": "https://eastgodavari.ap.gov.in/about-district/",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 6,
+  "url": "https://eastgodavari.ap.gov.in/tourist-places/",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 7,
+  "url": "https://en.wikipedia.org/wiki/Government_Arts_College,_Rajahmundry",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 631180,
+  "text": 63453
+ },
+ {
+  "n": 8,
+  "url": "https://en.wikipedia.org/wiki/Rajahmundry_railway_station",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 224651,
+  "text": 15193
+ },
+ {
+  "n": 9,
+  "url": "https://nirca.icar.gov.in/",
+  "error": "URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>"
+ },
+ {
+  "n": 10,
+  "url": "https://en.wikipedia.org/wiki/Godavari_Pushkaram",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 267702,
+  "text": 23173
+ },
+ {
+  "n": 11,
+  "url": "https://en.wikipedia.org/wiki/Fourth_Godavari_Bridge",
+  "error": "http 404"
+ }
+]
