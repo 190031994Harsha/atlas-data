@@ -1171,22 +1171,32 @@
    "publish": "figures"
   },
   {
-   "id": "src:in-known-ladakh-languages",
-   "title": "Hindi, Bhoti, Urdu, Purgi among 5 languages notified as official languages of Ladakh",
-   "publisher": "Kashmir Vision",
-   "url": "https://kashmirvision.in/2025/06/03/hindi-bhoti-urdu-purgi-among-5-languages-notified-as-official-languages-of-ladakh/",
-   "licence": "link only",
-   "terms_note": "Page opened; single facts in own words, with a link",
-   "retrieved_at": "2026-12-31",
-   "publish": "figures"
-  },
-  {
    "id": "src:in-known-puan",
    "title": "5 Mizo traditional shawls get GI tag (17 August 2019)",
    "publisher": "EastMojo",
    "url": "https://eastmojo.com/mizoram/2019/08/17/breaking-5-mizo-traditional-shawls-get-gi-tag/",
    "licence": "link only",
    "terms_note": "Page opened; single facts in own words, with a link",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-kerala-people",
+   "title": "Demographics of Kerala",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Demographics_of_Kerala",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-dnhdd-languages",
+   "title": "Dadra and Nagar Haveli district; Daman and Diu",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Dadra_and_Nagar_Haveli_district",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words. Daman and Diu: https://en.wikipedia.org/wiki/Daman_and_Diu ; official languages: https://en.wikipedia.org/wiki/Dadra_and_Nagar_Haveli_and_Daman_and_Diu",
    "retrieved_at": "2026-12-31",
    "publish": "figures"
   }
@@ -1210,8 +1220,8 @@
     "source": "src:in-known-pampore"
    },
    "languages": {
-    "en": "Kashmiri (53%), Dogri (20.5%), Gujari (9.5%)",
-    "te": "కాశ్మీరీ (53%), డోగ్రీ (20.5%), గుజరీ (9.5%)"
+    "en": "Kashmiri (official; 52.9%), Dogri (official; 20.5%), Hindi (official; 2.3%), Urdu (official), English (official), Gujari 9.5%, Pahari 8%, Punjabi 1.8%",
+    "te": "కాశ్మీరీ (అధికార భాష; 52.9%), డోగ్రీ (అధికార భాష; 20.5%), హిందీ (అధికార భాష; 2.3%), ఉర్దూ (అధికార భాష), ఇంగ్లీషు (అధికార భాష), గుజరీ 9.5%, పహాడీ 8%, పంజాబీ 1.8%"
    },
    "languages_source": "src:in-known-jammu-kashmir"
   },
@@ -1232,8 +1242,8 @@
     "source": "src:in-known-kalka-shimla"
    },
    "languages": {
-    "en": "Hindi (official), Pahari languages; Sanskrit is the additional official language",
-    "te": "హిందీ (అధికార భాష), పహాడీ భాషలు; సంస్కృతం అదనపు అధికార భాష"
+    "en": "Hindi (official; 15.7%), Sanskrit (additional official), Mahasu Pahari 31.9%, Kangri 16.2%, Mandeali 9%",
+    "te": "హిందీ (అధికార భాష; 15.7%), సంస్కృతం (అదనపు అధికార భాష), మహాసు పహాడీ 31.9%, కాంగ్రీ 16.2%, మండ్యాలీ 9%"
    },
    "languages_source": "src:in-known-himachal"
   },
@@ -1254,8 +1264,8 @@
     "source": "src:in-known-langar"
    },
    "languages": {
-    "en": "Punjabi (official; first language of about 90%)",
-    "te": "పంజాబీ (అధికార భాష; దాదాపు 90% మంది మాతృభాష)"
+    "en": "Punjabi (official; 89.8%), Hindi 7.9%, Bagri 0.8%",
+    "te": "పంజాబీ (అధికార భాష; 89.8%), హిందీ 7.9%, బాగ్రీ 0.8%"
    },
    "languages_source": "src:in-known-punjab"
   },
@@ -1276,8 +1286,8 @@
     "source": "src:in-known-rock-garden"
    },
    "languages": {
-    "en": "Hindi and English (official), Punjabi",
-    "te": "హిందీ, ఇంగ్లీషు (అధికార భాషలు), పంజాబీ"
+    "en": "Hindi (official; 67.8%), English (official), Punjabi 22%, Bhojpuri 2.3%, Haryanvi 1.1%",
+    "te": "హిందీ (అధికార భాష; 67.8%), ఇంగ్లీషు (అధికార భాష), పంజాబీ 22%, భోజ్‌పురీ 2.3%, హర్యాన్వీ 1.1%"
    },
    "languages_source": "src:in-known-chandigarh"
   },
@@ -1298,8 +1308,8 @@
     "source": "src:in-known-valley-flowers"
    },
    "languages": {
-    "en": "Hindi (official), Garhwali, Kumaoni; Sanskrit is the second official language",
-    "te": "హిందీ (అధికార భాష), గఢ్వాలీ, కుమావునీ; సంస్కృతం రెండో అధికార భాష"
+    "en": "Hindi (official; 43.4%), Sanskrit (second official), Garhwali 23%, Kumaoni 19.9%, Urdu 4.2%",
+    "te": "హిందీ (అధికార భాష; 43.4%), సంస్కృతం (రెండో అధికార భాష), గఢ్వాలీ 23%, కుమావునీ 19.9%, ఉర్దూ 4.2%"
    },
    "languages_source": "src:in-known-uttarakhand"
   },
@@ -1321,8 +1331,8 @@
     "source": "src:in-known-rakhigarhi"
    },
    "languages": {
-    "en": "Hindi (official), Haryanvi, Punjabi (second official language)",
-    "te": "హిందీ (అధికార భాష), హర్యాన్వీ, పంజాబీ (రెండో అధికార భాష)"
+    "en": "Hindi (official; 48%), Punjabi (second official; 7.4%), Haryanvi 37.2%, Bagri 2.1%, Mewati 1.7%",
+    "te": "హిందీ (అధికార భాష; 48%), పంజాబీ (రెండో అధికార భాష; 7.4%), హర్యాన్వీ 37.2%, బాగ్రీ 2.1%, మేవాతీ 1.7%"
    },
    "languages_source": "src:in-known-haryana"
   },
@@ -1343,8 +1353,8 @@
     "source": "src:in-known-iron-pillar"
    },
    "languages": {
-    "en": "Hindi (81%), Punjabi (7%), Urdu (6%)",
-    "te": "హిందీ (81%), పంజాబీ (7%), ఉర్దూ (6%)"
+    "en": "Hindi (official; 81.3%), English (official), Punjabi (additional official; 5.2%), Urdu (additional official; 5.2%), Bhojpuri 1.4%, Bengali 1.3%, Maithili 0.7%",
+    "te": "హిందీ (అధికార భాష; 81.3%), ఇంగ్లీషు (అధికార భాష), పంజాబీ (అదనపు అధికార భాష; 5.2%), ఉర్దూ (అదనపు అధికార భాష; 5.2%), భోజ్‌పురీ 1.4%, బెంగాలీ 1.3%, మైథిలీ 0.7%"
    },
    "languages_source": "src:in-known-delhi"
   },
@@ -1365,8 +1375,8 @@
     "source": "src:in-known-blue-pottery"
    },
    "languages": {
-    "en": "Hindi (official), English (additional official)",
-    "te": "హిందీ (అధికార భాష), ఇంగ్లీషు (అదనపు అధికార భాష)"
+    "en": "Hindi (official; 27.3%), English (additional official), Rajasthani 36.9%, Marwari 9%, Mewari 6.1%",
+    "te": "హిందీ (అధికార భాష; 27.3%), ఇంగ్లీషు (అదనపు అధికార భాష), రాజస్థానీ 36.9%, మార్వాడీ 9%, మేవాడీ 6.1%"
    },
    "languages_source": "src:in-known-rajasthan"
   },
@@ -1388,8 +1398,8 @@
     "source": "src:in-known-kannauj"
    },
    "languages": {
-    "en": "Hindi (official), Urdu (second official language), Bhojpuri (about 11%)",
-    "te": "హిందీ (అధికార భాష), ఉర్దూ (రెండో అధికార భాష), భోజ్‌పురీ (దాదాపు 11%)"
+    "en": "Hindi (official; 80.2%), Urdu (second official; 5.4%), Bhojpuri 10.9%, Awadhi 1.9%",
+    "te": "హిందీ (అధికార భాష; 80.2%), ఉర్దూ (రెండో అధికార భాష; 5.4%), భోజ్‌పురీ 10.9%, అవధీ 1.9%"
    },
    "languages_source": "src:in-known-uttar-pradesh"
   },
@@ -1410,8 +1420,8 @@
     "source": "src:in-known-fox-nut"
    },
    "languages": {
-    "en": "Hindi (official), Urdu (second official language), Bihari languages",
-    "te": "హిందీ (అధికార భాష), ఉర్దూ (రెండో అధికార భాష), బీహారీ భాషలు"
+    "en": "Hindi (official; 26%), Urdu (second official; 8.4%), Bhojpuri 24.9%, Maithili 12.6%, Magahi 10.9%",
+    "te": "హిందీ (అధికార భాష; 26%), ఉర్దూ (రెండో అధికార భాష; 8.4%), భోజ్‌పురీ 24.9%, మైథిలీ 12.6%, మగహీ 10.9%"
    },
    "languages_source": "src:in-known-bihar"
   },
@@ -1432,8 +1442,8 @@
     "source": "src:in-known-economy-sikkim"
    },
    "languages": {
-    "en": "Nepali, Bhutia, Lepcha, Limbu and other official languages",
-    "te": "నేపాలీ, భూటియా, లెప్చా, లింబూ, ఇంకా ఇతర అధికార భాషలు"
+    "en": "Nepali 62.6%, Sikkimese (Bhutia) 6.9%, Limbu 6.3%, Lepcha 6.3%, English and eight more (all official); Hindi 5.6%",
+    "te": "నేపాలీ 62.6%, సిక్కిమీస్ (భూటియా) 6.9%, లింబూ 6.3%, లెప్చా 6.3%, ఇంగ్లీషు, ఇంకా ఎనిమిది భాషలు (అన్నీ అధికార భాషలే); హిందీ 5.6%"
    },
    "languages_source": "src:in-known-sikkim"
   },
@@ -1455,8 +1465,8 @@
     "source": "src:in-known-arunachal"
    },
    "languages": {
-    "en": "Nyishi (20.7%), Adi (17.4%), Nepali (6.9%)",
-    "te": "న్యిషి (20.7%), ఆదీ (17.4%), నేపాలీ (6.9%)"
+    "en": "English (official), Nyishi 20.7%, Adi 17.4%, Nepali 6.9%",
+    "te": "ఇంగ్లీషు (అధికార భాష), న్యిషి 20.7%, ఆదీ 17.4%, నేపాలీ 6.9%"
    },
    "languages_source": "src:in-known-arunachal"
   },
@@ -1478,8 +1488,8 @@
     "source": "src:in-known-amur-falcon"
    },
    "languages": {
-    "en": "English (official), Nagamese (widely spoken)",
-    "te": "ఇంగ్లీషు (అధికార భాష), నాగామీస్ (ఎక్కువగా మాట్లాడతారు)"
+    "en": "English (official), Konyak 12.3%, Ao 11.7%, Lotha 9%, Angami 7.7%",
+    "te": "ఇంగ్లీషు (అధికార భాష), కొన్యాక్ 12.3%, ఆవో 11.7%, లోథా 9%, అంగామీ 7.7%"
    },
    "languages_source": "src:in-known-nagaland"
   },
@@ -1500,8 +1510,8 @@
     "source": "src:in-known-keibul"
    },
    "languages": {
-    "en": "Meitei, also called Manipuri (official)",
-    "te": "మైతేయి, దీన్నే మణిపురీ అంటారు (అధికార భాష)"
+    "en": "Meitei (Manipuri) (official; 53.3%), Thadou 9.2%, Tangkhul 6.4%, Poula 4.7%",
+    "te": "మైతేయి (మణిపురీ) (అధికార భాష; 53.3%), థాడో 9.2%, తాంగ్‌ఖుల్ 6.4%, పౌలా 4.7%"
    },
    "languages_source": "src:in-known-manipur"
   },
@@ -1523,8 +1533,8 @@
     "source": "src:in-known-melocanna"
    },
    "languages": {
-    "en": "Mizo and English (official)",
-    "te": "మిజో, ఇంగ్లీషు (అధికార భాషలు)"
+    "en": "Mizo (official; 73.1%), English (official), Chakma 8.5%, Mara 3.8%, Tripuri 3%",
+    "te": "మిజో (అధికార భాష; 73.1%), ఇంగ్లీషు (అధికార భాష), చక్మా 8.5%, మారా 3.8%, త్రిపురీ 3%"
    },
    "languages_source": "src:in-known-mizoram"
   },
@@ -1546,8 +1556,8 @@
     "source": "src:in-known-unakoti"
    },
    "languages": {
-    "en": "Bengali, Kokborok and English (official)",
-    "te": "బెంగాలీ, కోక్‌బొరోక్, ఇంగ్లీషు (అధికార భాషలు)"
+    "en": "Bengali (official; 63.4%), Kokborok (official; 25.9%), English (official), Chakma 2.3%, Mogh 1%, Manipuri 0.6%",
+    "te": "బెంగాలీ (అధికార భాష; 63.4%), కోక్‌బొరోక్ (అధికార భాష; 25.9%), ఇంగ్లీషు (అధికార భాష), చక్మా 2.3%, మోగ్ 1%, మణిపురీ 0.6%"
    },
    "languages_source": "src:in-known-tripura"
   },
@@ -1568,8 +1578,8 @@
     "source": "src:in-known-kongthong"
    },
    "languages": {
-    "en": "Khasi (34%), Garo (32%), English; all three are official",
-    "te": "ఖాసీ (34%), గారో (32%), ఇంగ్లీషు; మూడూ అధికార భాషలే"
+    "en": "Khasi (official; 33.8%), Garo (official; 31.6%), English (official), Pnar 10.7%, Bengali 6.4%, Nepali 1.9%",
+    "te": "ఖాసీ (అధికార భాష; 33.8%), గారో (అధికార భాష; 31.6%), ఇంగ్లీషు (అధికార భాష), ప్నార్ 10.7%, బెంగాలీ 6.4%, నేపాలీ 1.9%"
    },
    "languages_source": "src:in-known-meghalaya"
   },
@@ -1590,8 +1600,8 @@
     "source": "src:in-known-muga"
    },
    "languages": {
-    "en": "Assamese and Bodo (official); Bengali is official in the Barak Valley",
-    "te": "అస్సామీ, బోడో (అధికార భాషలు); బరాక్ లోయలో బెంగాలీ అధికార భాష"
+    "en": "Assamese (official; 48.4%), Bodo (official; 4.5%), Bengali (official in the Barak Valley; 28.9%), Hindi 3.2%, Sadri 2.3%, Mishing 2%",
+    "te": "అస్సామీ (అధికార భాష; 48.4%), బోడో (అధికార భాష; 4.5%), బెంగాలీ (బరాక్ లోయలో అధికార భాష; 28.9%), హిందీ 3.2%, సాద్రీ 2.3%, మిసింగ్ 2%"
    },
    "languages_source": "src:in-known-assam"
   },
@@ -1613,8 +1623,8 @@
     "source": "src:in-known-darjeeling-rail"
    },
    "languages": {
-    "en": "Bengali and English (official); Nepali is also official in the Darjeeling hills",
-    "te": "బెంగాలీ, ఇంగ్లీషు (అధికార భాషలు); డార్జిలింగ్ కొండల్లో నేపాలీ కూడా అధికార భాషే"
+    "en": "Bengali (official; 86.2%), English (official), Nepali (also official in the Darjeeling hills; 1.3%), Hindi 7%, Santali 2.7%, Urdu 1.8%",
+    "te": "బెంగాలీ (అధికార భాష; 86.2%), ఇంగ్లీషు (అధికార భాష), నేపాలీ (డార్జిలింగ్ కొండల్లో అధికార భాష కూడా; 1.3%), హిందీ 7%, సంతాలీ 2.7%, ఉర్దూ 1.8%"
    },
    "languages_source": "src:in-known-west-bengal"
   },
@@ -1636,8 +1646,8 @@
     "source": "src:in-known-maluti"
    },
    "languages": {
-    "en": "Hindi (official); also Santali, Nagpuri, Khortha, Ho, Kurukh",
-    "te": "హిందీ (అధికార భాష); ఇంకా సంతాలీ, నాగ్‌పురీ, ఖోర్ఠా, హో, కురుఖ్"
+    "en": "Hindi (official; 21.4%), Khortha (additional official; 23.5%), Bengali (additional official; 9.7%), Santali (additional official; 8.8%)",
+    "te": "హిందీ (అధికార భాష; 21.4%), ఖోర్ఠా (అదనపు అధికార భాష; 23.5%), బెంగాలీ (అదనపు అధికార భాష; 9.7%), సంతాలీ (అదనపు అధికార భాష; 8.8%)"
    },
    "languages_source": "src:in-known-jharkhand"
   },
@@ -1658,8 +1668,8 @@
     "source": "src:in-known-pattachitra"
    },
    "languages": {
-    "en": "Odia (official; 82.7%)",
-    "te": "ఒడియా (అధికార భాష; 82.7%)"
+    "en": "Odia (official; 82.7%), English (official), Kui 2.2%, Santali 2.1%, Urdu 1.6%",
+    "te": "ఒడియా (అధికార భాష; 82.7%), ఇంగ్లీషు (అధికార భాష), కుయి 2.2%, సంతాలీ 2.1%, ఉర్దూ 1.6%"
    },
    "languages_source": "src:in-known-odisha"
   },
@@ -1681,8 +1691,8 @@
     "source": "src:in-known-bastar-dussehra"
    },
    "languages": {
-    "en": "Hindi and Chhattisgarhi (official)",
-    "te": "హిందీ, ఛత్తీస్‌గఢీ (అధికార భాషలు)"
+    "en": "Chhattisgarhi (official; 68.7%), Hindi (official; 10.6%), Gondi 4%, Halbi 2.8%, Odia 2.7%",
+    "te": "ఛత్తీస్‌గఢీ (అధికార భాష; 68.7%), హిందీ (అధికార భాష; 10.6%), గోండీ 4%, హల్బీ 2.8%, ఒడియా 2.7%"
    },
    "languages_source": "src:in-known-chhattisgarh"
   },
@@ -1703,8 +1713,8 @@
     "source": "src:in-known-bhimbetka"
    },
    "languages": {
-    "en": "Hindi (official), Bhil languages in the west",
-    "te": "హిందీ (అధికార భాష), పడమటి ప్రాంతంలో భిల్ భాషలు"
+    "en": "Hindi (official; 68%), Malvi 6.4%, Bundeli 5.9%, Bagheli 3.6%",
+    "te": "హిందీ (అధికార భాష; 68%), మాల్వీ 6.4%, బుందేలీ 5.9%, బఘేలీ 3.6%"
    },
    "languages_source": "src:in-known-madhya-pradesh"
   },
@@ -1726,8 +1736,8 @@
     "source": "src:in-known-asiatic-lion"
    },
    "languages": {
-    "en": "Gujarati (official; 86%), Hindi",
-    "te": "గుజరాతీ (అధికార భాష; 86%), హిందీ"
+    "en": "Gujarati (official; 86%), Hindi 7.1%, Sindhi 2%, Marathi 1.5%",
+    "te": "గుజరాతీ (అధికార భాష; 86%), హిందీ 7.1%, సింధీ 2%, మరాఠీ 1.5%"
    },
    "languages_source": "src:in-known-gujarat"
   },
@@ -1749,8 +1759,8 @@
     "source": "src:in-known-lonar"
    },
    "languages": {
-    "en": "Marathi (official; 68.9%), Hindi, Urdu",
-    "te": "మరాఠీ (అధికార భాష; 68.9%), హిందీ, ఉర్దూ"
+    "en": "Marathi (official; 68.9%), Hindi 12.9%, Urdu 6.7%, Gujarati 2.1%",
+    "te": "మరాఠీ (అధికార భాష; 68.9%), హిందీ 12.9%, ఉర్దూ 6.7%, గుజరాతీ 2.1%"
    },
    "languages_source": "src:in-known-maharashtra"
   },
@@ -1772,8 +1782,8 @@
     "source": "src:in-known-coffee"
    },
    "languages": {
-    "en": "Kannada (official; 66%), Urdu, Tulu, Konkani, Kodava",
-    "te": "కన్నడ (అధికార భాష; 66%), ఉర్దూ, తుళు, కొంకణి, కొడవ"
+    "en": "Kannada (official; 66.5%), Tulu (additional official in two coastal districts; 2.6%), Urdu 10.8%, Telugu 5.8%, Tamil 3.5%",
+    "te": "కన్నడ (అధికార భాష; 66.5%), తుళు (రెండు తీర జిల్లాల్లో అదనపు అధికార భాష; 2.6%), ఉర్దూ 10.8%, తెలుగు 5.8%, తమిళం 3.5%"
    },
    "languages_source": "src:in-known-karnataka"
   },
@@ -1795,8 +1805,8 @@
     "source": "src:in-known-coffee"
    },
    "languages": {
-    "en": "Konkani (official); Marathi may also be used for official purposes",
-    "te": "కొంకణి (అధికార భాష); అధికారిక పనులకు మరాఠీ కూడా వాడవచ్చు"
+    "en": "Konkani (official; 66.1%), Marathi (may also be used officially; 10.9%), Hindi 8.6%, Kannada 4.7%, Urdu 2.8%",
+    "te": "కొంకణి (అధికార భాష; 66.1%), మరాఠీ (అధికారిక పనులకు కూడా వాడవచ్చు; 10.9%), హిందీ 8.6%, కన్నడ 4.7%, ఉర్దూ 2.8%"
    },
    "languages_source": "src:in-known-goa"
   },
@@ -1816,8 +1826,8 @@
     "source": "src:in-known-lakshadweep"
    },
    "languages": {
-    "en": "Jeseri (a dialect of Malayalam), Mahl on Minicoy; English (official)",
-    "te": "జెసెరి (మలయాళం మాండలికం), మినికాయ్‌లో మహల్; ఇంగ్లీషు (అధికార భాష)"
+    "en": "English (official), Malayalam (additional official; 84.2%), Mahl 14.4%",
+    "te": "ఇంగ్లీషు (అధికార భాష), మలయాళం (అదనపు అధికార భాష; 84.2%), మహల్ 14.4%"
    },
    "languages_source": "src:in-known-lakshadweep"
   },
@@ -1839,10 +1849,10 @@
     "source": "src:in-known-kurinji"
    },
    "languages": {
-    "en": "Malayalam (official)",
-    "te": "మలయాళం (అధికార భాష)"
+    "en": "Malayalam (official; 97%), Tamil 1.5%",
+    "te": "మలయాళం (అధికార భాష; 97%), తమిళం 1.5%"
    },
-   "languages_source": "src:in-known-kerala"
+   "languages_source": "src:in-known-kerala-people"
   },
   "s:33": {
    "known": {
@@ -1861,8 +1871,8 @@
     "source": "src:in-known-nilgiri-rail"
    },
    "languages": {
-    "en": "Tamil (official; 88.4%), English (additional official)",
-    "te": "తమిళం (అధికార భాష; 88.4%), ఇంగ్లీషు (అదనపు అధికార భాష)"
+    "en": "Tamil (official; 88.4%), English (additional official), Telugu 5.9%, Kannada 1.8%, Urdu 1.8%",
+    "te": "తమిళం (అధికార భాష; 88.4%), ఇంగ్లీషు (అదనపు అధికార భాష), తెలుగు 5.9%, కన్నడ 1.8%, ఉర్దూ 1.8%"
    },
    "languages_source": "src:in-known-tamil-nadu"
   },
@@ -1883,10 +1893,10 @@
     "source": "src:in-known-yanam"
    },
    "languages": {
-    "en": "Tamil, English, Malayalam, Telugu, French (official)",
-    "te": "తమిళం, ఇంగ్లీషు, మలయాళం, తెలుగు, ఫ్రెంచి (అధికార భాషలు)"
+    "en": "Tamil (official; 88.2%), Telugu (official in Yanam; 6%), Malayalam (official in Mahe; 3.8%), English (additional official), French (additional official)",
+    "te": "తమిళం (అధికార భాష; 88.2%), తెలుగు (యానాంలో అధికార భాష; 6%), మలయాళం (మాహేలో అధికార భాష; 3.8%), ఇంగ్లీషు (అదనపు అధికార భాష), ఫ్రెంచి (అదనపు అధికార భాష)"
    },
-   "languages_source": "src:in-known-puducherry-languages"
+   "languages_source": "src:in-known-puducherry"
   },
   "s:35": {
    "known": {
@@ -1904,8 +1914,8 @@
     "source": "src:in-known-barren"
    },
    "languages": {
-    "en": "Bengali (28.5%), Tamil (15.2%), Telugu (13.2%), Hindi (12.9%, official)",
-    "te": "బెంగాలీ (28.5%), తమిళం (15.2%), తెలుగు (13.2%), హిందీ (12.9%, అధికార భాష)"
+    "en": "Hindi (official; 12.9%), English (additional official), Bengali 28.5%, Tamil 15.2%, Telugu 13.2%",
+    "te": "హిందీ (అధికార భాష; 12.9%), ఇంగ్లీషు (అదనపు అధికార భాష), బెంగాలీ 28.5%, తమిళం 15.2%, తెలుగు 13.2%"
    },
    "languages_source": "src:in-known-andaman"
   },
@@ -1927,8 +1937,8 @@
     "source": "src:in-known-ramappa"
    },
    "languages": {
-    "en": "Telugu (official; about 75%), Urdu (second official language; 12%)",
-    "te": "తెలుగు (అధికార భాష; దాదాపు 75%), ఉర్దూ (రెండో అధికార భాష; 12%)"
+    "en": "Telugu (official; 75.5%), Urdu (second official; 12.3%), Lambadi 5.6%, Marathi 1.8%, Hindi 1.5%",
+    "te": "తెలుగు (అధికార భాష; 75.5%), ఉర్దూ (రెండో అధికార భాష; 12.3%), లంబాడీ 5.6%, మరాఠీ 1.8%, హిందీ 1.5%"
    },
    "languages_source": "src:in-known-telangana"
   },
@@ -1950,10 +1960,10 @@
     "source": "src:in-known-ice-stupa"
    },
    "languages": {
-    "en": "Bhoti, Purgi, Urdu, Hindi, English (official); also Ladakhi, Balti, Shina, Brokskat",
-    "te": "భోటీ, పుర్గీ, ఉర్దూ, హిందీ, ఇంగ్లీషు (అధికార భాషలు); ఇంకా లడఖీ, బల్టీ, షీనా, బ్రోక్‌స్కట్"
+    "en": "Ladakhi (Bhoti) (official; 40.4%), Purgi (official; 33.6%), Hindi (official; 8.9%), Urdu (official), English (official), Shina 5.1%, Balti 3.6%, Tibetan 2.3%",
+    "te": "లడఖీ (భోటీ) (అధికార భాష; 40.4%), పుర్గీ (అధికార భాష; 33.6%), హిందీ (అధికార భాష; 8.9%), ఉర్దూ (అధికార భాష), ఇంగ్లీషు (అధికార భాష), షీనా 5.1%, బల్టీ 3.6%, టిబెటన్ 2.3%"
    },
-   "languages_source": "src:in-known-ladakh-languages"
+   "languages_source": "src:in-known-ladakh"
   },
   "s:38": {
    "known": {
@@ -1973,10 +1983,10 @@
     "source": "src:in-known-diu"
    },
    "languages": {
-    "en": "Gujarati and Hindi (official), Marathi, Konkani",
-    "te": "గుజరాతీ, హిందీ (అధికార భాషలు), మరాఠీ, కొంకణి"
+    "en": "Gujarati and Hindi (official). Dadra and Nagar Haveli: Bhili 37.3%, Hindi 26.2%, Gujarati 21.5%. Daman and Diu: Gujarati 50.8%, Hindi 36.3%, Marathi 4.5%",
+    "te": "గుజరాతీ, హిందీ (అధికార భాషలు). దాద్రా నగర్ హవేలీలో: భీలీ 37.3%, హిందీ 26.2%, గుజరాతీ 21.5%. డామన్ డయ్యూలో: గుజరాతీ 50.8%, హిందీ 36.3%, మరాఠీ 4.5%"
    },
-   "languages_source": "src:in-known-dnhdd-voyage"
+   "languages_source": "src:in-known-dnhdd-languages"
   }
  }
 }
