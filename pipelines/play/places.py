@@ -286,7 +286,7 @@ def main():
 
     data = {"as_of": AS_OF, "method": {
         "en": "Chosen by hand for what can be seen from above. The date decides by chance which places a day shows. Distances are our own measurement in a straight line.",
-        "te": "పై నుండి గుర్తించగలిగే ప్రదేశాలను ఎంపిక చేశాం. దూరాలు నేరుగా మేము కొలిచినవి."}, "lists": lists, "before": before, "places": places}
+        "te": "పై నుంచి చూస్తే ఏం కనిపిస్తుందో చూసి, ప్రదేశాలను మేమే ఒక్కొక్కటిగా ఎంచుకున్నాం. ఏ రోజు ఏ ప్రదేశాలు వస్తాయో తేదీని బట్టి యాదృచ్ఛికంగా తేలుతుంది. దూరాలు మేము నేరుగా కొలిచినవి."}, "lists": lists, "before": before, "places": places}
     out = OUT / "play/places.json"
     out.parent.mkdir(exist_ok=True)
     out.write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")), "utf-8")

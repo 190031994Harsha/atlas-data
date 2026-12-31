@@ -179,7 +179,7 @@ def storms() -> dict:
         out[f["properties"]["id"]] = sorted(rows, key=lambda r: r["date"], reverse=True)
     return {"as_of": file["as_of"], "source": file["source"], "url": file["url"], "since": min(s["year"] for s in file["storms"]), "near_km": NEAR_KM, "method": {
         "en": f"Counted by us: storms whose centre passed over the district or within {NEAR_KM} km of its border. Wind and rain reach much farther. Cyclone means that it reached that strength somewhere on its way. The wind is that at the point nearest to the district; it is missing for many early storms and for the newest ones.",
-        "te": f"మేము లెక్కించినది: తుపాను కేంద్రం జిల్లా మీదుగా లేదా సరిహద్దుకు {NEAR_KM} కి.మీ. లోపు వెళ్లినవి. గాలి, వాన ఇంకా చాలా దూరం చేరతాయి. తుపాను అంటే: దారిలో ఎక్కడో ఒకచోట ఆ తీవ్రతకు చేరినది. గాలి వేగం జిల్లాకు దగ్గరగా ఉన్న చోటిది; చాలా పాత తుపానులకు, సరికొత్త వాటికి ఇది లేదు."}, "list": out}
+        "te": f"మేము లెక్కించినది: కేంద్రం జిల్లా మీదుగా లేదా సరిహద్దుకు {NEAR_KM} కి.మీ. లోపు వెళ్లిన తుఫానులు, వాయుగుండాలు. గాలి, వాన ఇంకా చాలా దూరం చేరతాయి. తుఫాను అంటే: దారిలో ఎక్కడో ఒకచోట ఆ తీవ్రతకు చేరినది. గాలి వేగం, జిల్లాకు అన్నిటికంటే దగ్గరగా వచ్చిన చోటిది; చాలా పాతవాటికి, సరికొత్త వాటికి ఇది లేదు."}, "list": out}
 
 
 def lesson() -> None:
