@@ -6,7 +6,7 @@ jobs:
   refs:
     runs-on: ubuntu-latest
     timeout-minutes: 40
-    env: { GH_TOKEN: "${{ github.token }}", ONLY: "${{ inputs.only }}", NAME: "${{ inputs.name }}", LIST: "${{ inputs.list }}" }
+    env: { GH_TOKEN: "${{ github.token }}", ONLY: "${{ inputs.only }}", NAME: "${{ inputs.name }}", LIST: "${{ inputs.list }}", PLAIN: "1" }
     steps:
       - uses: actions/checkout@v7
       - run: pip install -q pyyaml

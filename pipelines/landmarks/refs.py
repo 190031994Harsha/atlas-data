@@ -29,7 +29,9 @@ def get(url, pause):
 def hand(): subprocess.run(["bash", "pipelines/common/handover.sh", str(out), f"try/{os.environ['NAME']}"], check=False, stdout=subprocess.DEVNULL)
 
 
+plain = bool(os.environ.get("PLAIN"))  # a public hand-over with nothing but numbered pictures and the camera's place: no texts, titles or addresses
 for n, c in enumerate(cands):
+    if plain: c = {**c, "wiki": []}
     d = out / c["id"]; d.mkdir(exist_ok=True); lines, credit = [], []
     for t in c.get("wiki", []):
         u = "https://en.wikipedia.org/wiki/" + urllib.parse.quote(t.replace(" ", "_")); b = get(u, 1)
@@ -42,7 +44,7 @@ for n, c in enumerate(cands):
             if len(x) < 12 or not rules.name_ok(x) or bad.search(x): continue
             k += 1
             if (k < 12 or SIZE.search(x)) and len(lines) < 80: lines.append(x[:400])
-    (d / "wiki.txt").write_text("\n".join(lines) + "\n", "utf-8")
+    if not plain: (d / "wiki.txt").write_text("\n".join(lines) + "\n", "utf-8")
     files = [f for f in c.get("files", [])]
     for cat in c.get("cats", []):  # a category that was not walked before
         b = (get("https://commons.wikimedia.org/wiki/Category:" + urllib.parse.quote(cat.replace(" ", "_")), 1) or b"").decode("utf-8", "replace")
@@ -65,6 +67,7 @@ for n, c in enumerate(cands):
         x = re.search(r'(?s)<td class="description">(.*?)</td>', h)
         if x: x = re.sub(r"\s+", " ", html.unescape(re.sub("<[^>]+>", " ", x[1]))).strip()[:300]
         if x and rules.name_ok(x) and not bad.search(x): row["text"] = x
+    if plain: credit = [{k: r[k] for k in ("file", "camera") if k in r} for r in credit]
     (d / "pictures.json").write_text(json.dumps(credit, ensure_ascii=False, indent=0), "utf-8"); print(c["id"], len(lines), len(credit), flush=True)
     if n % 8 == 7: hand()
 hand()
