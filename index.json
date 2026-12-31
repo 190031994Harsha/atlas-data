@@ -1,0 +1,42 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.infomerics.com/admin/uploads/pr-MaaMahamaya-Industries-22nov24.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 296395,
+  "text": 18388
+ },
+ {
+  "n": 1,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-cm-chandrababu-naidu-lays-foundation-for-rs-5194-cr-green-steel-plant-in-vizianagaram-2016722",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 374060,
+  "text": 5077
+ },
+ {
+  "n": 2,
+  "url": "https://www.amns.in/storage/statutory-documents/November2025/HY_EC_Expansion_Apl_25_Sep25.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 2463606,
+  "text": 3859
+ },
+ {
+  "n": 3,
+  "url": "https://www.projectstoday.com/News/Forty-percent-work-done-on-Kesavram-agro-chemicals-project",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 119393,
+  "text": 1034
+ },
+ {
+  "n": 4,
+  "url": "https://bioenergytimes.com/andhra-pradesh-allots-land-in-kakinada-for-rs-1835-crore-sustainable-aviation-fuel-project/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 498938,
+  "text": 9356
+ }
+]
