@@ -1,0 +1,67 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.wikidata.org/wiki/Q16801866",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 78540,
+  "text": 3070
+ },
+ {
+  "n": 1,
+  "url": "http://parivesh.nic.in/utildoc/89858497_1722601778606.pdf",
+  "error": "URLError: <urlopen error [Errno 111] Connection refused>"
+ },
+ {
+  "n": 2,
+  "url": "https://en.wikipedia.org/wiki/Sileru_River",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 149172,
+  "text": 11926
+ },
+ {
+  "n": 3,
+  "url": "https://en.wikipedia.org/wiki/Upper_Sileru_Hydro_Electric_Project",
+  "error": "http 404"
+ },
+ {
+  "n": 4,
+  "url": "https://commons.wikimedia.org/wiki/Category:Borra_Caves",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 228660,
+  "text": 14254
+ },
+ {
+  "n": 5,
+  "url": "https://www.wikidata.org/wiki/Q894506",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 61194,
+  "text": 2392
+ },
+ {
+  "n": 6,
+  "url": "https://en.wikipedia.org/wiki/Borra_Guhalu",
+  "error": "http 404"
+ },
+ {
+  "n": 7,
+  "url": "https://www.iffco.in/en/iffco-kisan-sez",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 94457,
+  "text": 7965
+ },
+ {
+  "n": 8,
+  "url": "https://www.gem.wiki/Upper_Sileru_Pumped_Storage_Project",
+  "error": "http 404"
+ },
+ {
+  "n": 9,
+  "url": "https://en.wikipedia.org/wiki/Racherlapadu",
+  "error": "http 404"
+ }
+]
