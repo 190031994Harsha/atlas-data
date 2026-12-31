@@ -4,7 +4,7 @@
 
 The extract has the no-label rules applied already; every name goes through them once more with its kind. No operator, telephone, address or person.
 Layer `c`, zoom 14 only. `k` kind, `s` shape: `b` outline of a building, `a` ground around buildings, `n` a point, `l` a line.
-Optional: `en`, `te` names, `f` faith (h c m b s j), `l` floors, `h` height in tenths of a metre, `r` form of the roof, `m` roof material, `p` sport, `n` lanes, `w` width in tenths of a metre.
+Optional: `en`, `te` names, `f` faith (h c m b s j), `l` floors, `h` height in tenths of a metre, `r` form of the roof, `m` roof material, `p` sport, `w` = 1 well known (has an entry in Wikidata or Wikipedia).
 """
 from __future__ import annotations
 import collections, json, re, subprocess, sys
@@ -103,6 +103,7 @@ def props_of(t: dict[str, str], k: str, rules, names) -> dict | None:
         if v := number(t.get(tag), factor, top): p[key] = v
     for key, tag in (("r", "roof:shape"), ("m", "roof:material")):
         if re.fullmatch(r"[a-z_\-]{3,14}", t.get(tag, "")): p[key] = t[tag]
+    if "wikidata" in t or "wikipedia" in t: p["w"] = 1    # well known
     if k == "stop" and t.get("shelter") == "yes": p["f"] = "y"
     return p
 
