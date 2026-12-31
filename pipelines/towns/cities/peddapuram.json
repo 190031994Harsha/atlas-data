@@ -9,7 +9,8 @@
     82.14251,
     17.07606
    ],
-   "by": "a6"
+   "by": "a6",
+   "checked_by": "a2"
   },
   {
    "id": "o:n7116293124",
@@ -20,7 +21,8 @@
     82.12612,
     17.08177
    ],
-   "by": "a6"
+   "by": "a6",
+   "checked_by": "a2"
   },
   {
    "id": "o:n4115259391",
@@ -31,50 +33,8 @@
     82.12221,
     17.08344
    ],
-   "by": "a6"
-  },
-  {
-   "id": "ov:9d9de5fb-f3c1-4a19-b9c8-7dad46fc662b",
-   "en": "Suryanarayana Swamy Temple",
-   "te": "సూర్యనారాయణ స్వామి దేవాలయం",
-   "k": "worship",
-   "at": [
-    82.12103,
-    17.08346
-   ],
-   "by": "a6"
-  },
-  {
-   "id": "ov:f4b62fe9-5200-4887-9bdc-fbf233f1092e",
-   "en": "Maridamma Temple",
-   "te": "మరిడమ్మ తల్లి దేవాలయం",
-   "k": "worship",
-   "at": [
-    82.13985,
-    17.07895
-   ],
-   "by": "a6"
-  },
-  {
-   "id": "ov:c49dd372-e032-4f35-89da-08362219d36e",
-   "en": "Municipal office",
-   "te": "మున్సిపల్ కార్యాలయం",
-   "k": "office",
-   "at": [
-    82.14308,
-    17.07555
-   ],
-   "by": "a6"
-  },
-  {
-   "id": "ov:236aeba0-8a53-44d1-a6a0-500c4dd0409e",
-   "en": "Lutheran High School",
-   "k": "learn",
-   "at": [
-    82.14501,
-    17.07452
-   ],
-   "by": "a6"
+   "by": "a6",
+   "checked_by": "a2"
   }
  ],
  "quarters": [
@@ -84,7 +44,8 @@
     82.13979,
     17.09233
    ],
-   "by": "a6"
+   "by": "a6",
+   "checked_by": "a2"
   },
   {
    "en": "Ramarao Peta",
@@ -92,7 +53,8 @@
     82.14056,
     17.07279
    ],
-   "by": "a6"
+   "by": "a6",
+   "checked_by": "a2"
   },
   {
    "en": "State Bank Colony",
@@ -100,7 +62,8 @@
     82.14774,
     17.07633
    ],
-   "by": "a6"
+   "by": "a6",
+   "checked_by": "a2"
   },
   {
    "en": "Sudha Colony",
@@ -108,7 +71,8 @@
     82.15222,
     17.07226
    ],
-   "by": "a6"
+   "by": "a6",
+   "checked_by": "a2"
   }
  ],
  "facts": [
@@ -118,7 +82,8 @@
    "as_of": "2026",
    "kind": "official",
    "page": 0,
-   "by": "a6"
+   "by": "a6",
+   "checked_by": "a2"
   },
   {
    "en": "A silk factory opened here in 1913. About 1,200 weavers once worked for it.",
@@ -126,7 +91,8 @@
    "as_of": "1913",
    "kind": "reported",
    "page": 1,
-   "by": "a6"
+   "by": "a6",
+   "checked_by": "a2"
   },
   {
    "en": "The municipality of Peddapuram was set up in 1915.",
@@ -134,15 +100,17 @@
    "as_of": "1915",
    "kind": "reported",
    "page": 2,
-   "by": "a6"
+   "by": "a6",
+   "checked_by": "a2"
   },
   {
-   "en": "The fair of the Maridamma temple lasts for the whole month of Ashadha each year.",
-   "te": "మరిడమ్మ తల్లి జాతర ఏటా ఆషాఢ మాసమంతా జరుగుతుంది.",
+   "en": "The Maridamma fair is held every year from the new moon of Jyeshtha to the new moon of Ashadha.",
+   "te": "మరిడమ్మ తల్లి జాతర ఏటా జ్యేష్ఠ అమావాస్య నుంచి ఆషాఢ అమావాస్య వరకు జరుగుతుంది.",
    "as_of": "2026",
-   "kind": "reported",
-   "page": 3,
-   "by": "a6"
+   "kind": "official",
+   "page": 4,
+   "by": "a2",
+   "checked_by": "a1"
   }
  ],
  "tour": [
@@ -173,8 +141,8 @@
     "te": "ఊరి మధ్యలో"
    },
    "text": {
-    "en": "The bus stand and the municipal office are close together here. In 1913 a silk factory opened in the town; about 1,200 weavers once worked for it.",
-    "te": "బస్టాండ్, మున్సిపల్ కార్యాలయం ఇక్కడ దగ్గర దగ్గరే ఉన్నాయి. 1913లో ఊళ్లో పట్టు కర్మాగారం మొదలైంది; ఒకప్పుడు దానిలో సుమారు 1,200 మంది నేత కార్మికులు పనిచేసేవారు."
+    "en": "Here is the APSRTC bus stand. In 1913 a silk factory opened in the town; about 1,200 weavers once worked for it.",
+    "te": "ఇక్కడ ఆర్టీసీ బస్టాండ్ ఉంది. 1913లో ఊళ్లో పట్టు కర్మాగారం మొదలైంది; ఒకప్పుడు దానిలో సుమారు 1,200 మంది నేత కార్మికులు పనిచేసేవారు."
    },
    "at": [
     82.1427,
@@ -191,24 +159,24 @@
   },
   {
    "title": {
-    "en": "Maridamma Temple",
-    "te": "మరిడమ్మ తల్లి దేవాలయం"
+    "en": "The fair of Maridamma",
+    "te": "మరిడమ్మ తల్లి జాతర"
    },
    "text": {
-    "en": "Each year the fair of this temple lasts for the whole month of Ashadha. On Sundays the streets of the town celebrate in turn.",
-    "te": "ఏటా ఆషాఢ మాసమంతా ఇక్కడ జాతర జరుగుతుంది. ఆదివారాల్లో ఊళ్లోని వీధులు వంతుల వారీగా సంబరాలు చేసుకుంటాయి."
+    "en": "The fair is held every year from the new moon of Jyeshtha to the new moon of Ashadha. On Sundays the streets celebrate in turn.",
+    "te": "జాతర ఏటా జ్యేష్ఠ అమావాస్య నుంచి ఆషాఢ అమావాస్య వరకు జరుగుతుంది. ఆదివారాల్లో వీధులు వంతుల వారీగా సంబరాలు చేసుకుంటాయి."
    },
    "at": [
-    82.13985,
-    17.07895
+    82.1386,
+    17.0769
    ],
-   "zoom": 16.2,
-   "pitch": 55,
+   "zoom": 14.8,
+   "pitch": 50,
    "bearing": 20,
    "pages": [
+    4,
     3
-   ],
-   "spot": "ov:f4b62fe9-5200-4887-9bdc-fbf233f1092e"
+   ]
   },
   {
    "title": {
@@ -283,7 +251,7 @@
      17.0769
     ],
     "en": "Peddapuram Main Road",
-    "te": "పెద్దాపురం మెయిన్ రోడ్"
+    "te": "పెద్దాపురం మెయిన్ రోడ్డు"
    },
    {
     "at": [
@@ -292,14 +260,6 @@
     ],
     "en": "APSRTC bus stand",
     "te": "ఆర్టీసీ బస్టాండ్"
-   },
-   {
-    "at": [
-     82.1452,
-     17.074
-    ],
-    "en": "Lutheran High School",
-    "te": "లూథరన్ హైస్కూల్"
    },
    {
     "at": [
@@ -313,10 +273,12 @@
  },
  "read": {
   "tour": {
-   "by": "a6"
+   "by": "a2",
+   "checked_by": "a1"
   },
   "ride": {
-   "by": "a6"
+   "by": "a6",
+   "checked_by": "a2"
   }
  },
  "pages": [
@@ -342,6 +304,12 @@
    "title": "పెద్దాపురం (Telugu Wikipedia)",
    "publisher": "Wikimedia contributors",
    "url": "https://te.wikipedia.org/wiki/%E0%B0%AA%E0%B1%86%E0%B0%A6%E0%B1%8D%E0%B0%A6%E0%B0%BE%E0%B0%AA%E0%B1%81%E0%B0%B0%E0%B0%82",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Maridamma Ammavari Ashadamasam Jathara Mahostavalu, Peddapuram",
+   "publisher": "Utsav portal, Government of India",
+   "url": "https://utsav.gov.in/view-event/maridamma-ammavari-ashadamasam-jathara-mahostavalu-peddapuram-kakinada-district-andhra-pradesh-pincode-533437-1",
    "opened": "2026-12-31"
   }
  ]

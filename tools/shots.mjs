@@ -32,6 +32,8 @@ const server = createServer((req, res) => {
   }
 }).listen(4173);
 
+/** SITE_BASE: a published site instead of the folder. Its address holds a name that must not stand in reports. */
+const BASE = process.env.SITE_BASE ?? 'http://localhost:4173/', bare = (t) => t.replaceAll(BASE.toLowerCase(), 'SITE/').replaceAll(BASE, 'SITE/').replaceAll(new URL(BASE).host, 'SITE').replaceAll(new URL(BASE.toLowerCase()).host, 'SITE');
 mkdirSync(out, { recursive: true });
 const browser = await chromium.launch({ args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] });
 const report = [];
@@ -46,9 +48,10 @@ async function take(view, place) {
   page.on('pageerror', (e) => errors.push(String(e).slice(0, 300)));
   page.on('console', (m) => m.type() === 'error' && errors.push(m.text().slice(0, 300)));
   page.on('requestfinished', async (r) => { const s = await r.sizes().catch(() => null); if (s) { bytes += s.responseBodySize; const h = new URL(r.url()).host; hosts[h] = (hosts[h] ?? 0) + s.responseBodySize; } });
+  if (process.env.SITE_BASE) page.on('response', (r) => { if (r.status() >= 400 && r.url().toLowerCase().startsWith(BASE.toLowerCase())) errors.push(`${r.status()} ${bare(r.url())}`); });
   const t = Date.now();
   let ready = true;
-  await page.goto(`http://localhost:4173/${view.query ?? ''}${view.hash ?? ''}`).catch((e) => errors.push(String(e)));
+  await page.goto(`${BASE}${view.query ?? ''}${view.hash ?? ''}`).catch((e) => errors.push(String(e)));
   await page.waitForFunction(() => document.documentElement.dataset.ready === 'yes', null, { timeout: 60_000 }).catch(() => { ready = false; });
   const readyMs = Date.now() - t;
   if (view.eval) await page.evaluate(view.eval).catch((e) => errors.push(`eval: ${String(e).slice(0, 200)}`));
@@ -72,6 +75,6 @@ const worker = async () => { while (next < views.length) { const place = next++;
   clearTimeout(timer);
 } };
 await Promise.all(Array.from({ length: Number(process.env.SHOTS_SIDE_BY_SIDE ?? (views.some((v) => v.alone) ? 1 : 2)) }, worker));
-writeFileSync(join(out, 'report.json'), JSON.stringify(report, null, 1));
+writeFileSync(join(out, 'report.json'), bare(JSON.stringify(report, null, 1)));
 await Promise.race([browser.close(), new Promise((r) => setTimeout(r, 5000))]);
 process.exit(0);

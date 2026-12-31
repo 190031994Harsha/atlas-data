@@ -249,7 +249,8 @@
    "as_of": "1919",
    "kind": "reported",
    "page": 3,
-   "by": "a7"
+   "by": "a7",
+   "checked_by": "a1"
   }
  ],
  "tour": [
@@ -305,7 +306,7 @@
    },
    "text": {
     "en": "Chirala station lies on the main railway line between Howrah and Chennai. The bus stand is right beside it.",
-    "te": "చీరాల స్టేషన్ హౌరా-చెన్నై ప్రధాన రైలు మార్గంలో ఉంది. బస్టాండ్ దాని పక్కనే ఉంది."
+    "te": "చీరాల స్టేషన్ హౌరా–చెన్నై ప్రధాన రైలు మార్గంలో ఉంది. బస్టాండ్ దాని పక్కనే ఉంది."
    },
    "at": [
     80.355,

@@ -14,7 +14,7 @@
   {
    "id": "o:n13944713581",
    "en": "Tadigadapa bus stop",
-   "te": "తాడిగడప బస్టాప్",
+   "te": "తాడిగడప బస్ స్టాప్",
    "k": "bus",
    "at": [
     80.69918,
@@ -26,7 +26,7 @@
   {
    "id": "o:n13944713579",
    "en": "Poranki bus stop",
-   "te": "పోరంకి బస్టాప్",
+   "te": "పోరంకి బస్ స్టాప్",
    "k": "bus",
    "at": [
     80.70683,
@@ -50,7 +50,7 @@
   {
    "id": "o:n11330388131",
    "en": "Peda Pulipaka bus stop",
-   "te": "పెద్దపులిపాక బస్టాప్",
+   "te": "పెదపులిపాక బస్ స్టాప్",
    "k": "bus",
    "at": [
     80.68252,
@@ -175,7 +175,7 @@
   },
   {
    "en": "Peda Pulipaka",
-   "te": "పెద్దపులిపాక",
+   "te": "పెదపులిపాక",
    "at": [
     80.6857,
     16.45997
@@ -232,13 +232,13 @@
    "checked_by": "a3"
   },
   {
-   "en": "The municipality was formed on 31 December 2020.",
-   "te": "ఈ మున్సిపాలిటీ 2020 డిసెంబర్ 31న ఏర్పడింది.",
-   "as_of": "2020",
+   "en": "The municipality was formed on 31 December 2020. An Act of October 2025 changed its name from YSR Tadigadapa to Tadigadapa.",
+   "te": "ఈ మున్సిపాలిటీ 2020 డిసెంబర్ 31న ఏర్పడింది. 2025 అక్టోబర్‌లో వచ్చిన చట్టం దీని పేరును వైఎస్‌ఆర్ తాడిగడప నుంచి తాడిగడపగా మార్చింది.",
+   "as_of": "2025-10",
    "kind": "reported",
-   "page": 1,
-   "by": "a7",
-   "checked_by": "a3"
+   "page": 4,
+   "by": "lead",
+   "checked_by": "a1"
   },
   {
    "en": "V.R. Siddhartha Engineering College was established in 1977. It is now a deemed university, the Siddhartha Academy of Higher Education.",
@@ -444,6 +444,12 @@
    "title": "Prasad V. Potluri Siddhartha Institute of Technology",
    "publisher": "Wikimedia contributors",
    "url": "https://en.wikipedia.org/wiki/Prasad_V._Potluri_Siddhartha_Institute_of_Technology",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "YSR Tadigadapa is only Tadigadapa now",
+   "publisher": "Deccan Chronicle",
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ysr-tadigadapa-is-only-tadigadapa-now-1910966",
    "opened": "2026-12-31"
   }
  ]
