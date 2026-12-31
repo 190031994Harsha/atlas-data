@@ -588,7 +588,7 @@
      "date": "2026-12-28",
      "text": {
       "en": "Press report: the last gap before Navsari, in Dahod district, is open to traffic unofficially; work there is not finished",
-      "te": "పత్రికా కథనం: నవ్‌సారి వరకు మిగిలిన చివరి ఖాళీ భాగంలో (దాహోద్ జిల్లా) అనధికారికంగా వాహనాలు తిరుగుతున్నాయి; అక్కడ పనులు ఇంకా పూర్తి కాలేదు"
+      "te": "పత్రికా కథనం: నవ్‌సారికి ముందున్న చివరి ఖాళీ భాగంలో (దాహోద్ జిల్లా) అనధికారికంగా వాహనాలు తిరుగుతున్నాయి; అక్కడ పనులు ఇంకా పూర్తి కాలేదు"
      },
      "source": "src:in-road-dg-dme26"
     }
@@ -946,7 +946,7 @@
     {
      "label": {
       "en": "Raised road for wildlife",
-      "te": "వన్యప్రాణుల కోసం ఎత్తైన రోడ్డు"
+      "te": "వన్యప్రాణుల కోసం ఎలివేటెడ్ రోడ్డు"
      },
      "value": 12,
      "unit": "km",
@@ -985,7 +985,7 @@
    "slug": "samruddhi-mahamarg",
    "name": {
     "en": "Samruddhi Mahamarg (Mumbai–Nagpur Expressway)",
-    "te": "సమృద్ధి మహామార్గ్ (ముంబై–నాగపూర్ ఎక్స్‌ప్రెస్‌వే)"
+    "te": "సమృద్ధి మహామార్గ్ (ముంబై–నాగ్‌పూర్ ఎక్స్‌ప్రెస్‌వే)"
    },
    "kind": "road",
    "form": null,
@@ -1076,7 +1076,7 @@
      "date": "2022-12-11",
      "text": {
       "en": "Nagpur to Shirdi opened (520 km)",
-      "te": "నాగపూర్ నుంచి షిర్డీ వరకు ప్రారంభం (520 కి.మీ.)"
+      "te": "నాగ్‌పూర్ నుంచి షిర్డీ వరకు ప్రారంభం (520 కి.మీ.)"
      },
      "source": "src:in-road-dh-samruddhi"
     },
@@ -1100,7 +1100,7 @@
    "target": null,
    "about": {
     "en": "A six-lane expressway from Nagpur to Amane near Mumbai, through ten districts of Maharashtra. The trip between the two cities is given as eight hours instead of sixteen.",
-    "te": "నాగపూర్ నుంచి ముంబై దగ్గరి ఆమనే వరకు మహారాష్ట్రలోని పది జిల్లాల మీదుగా ఆరు వరుసల ఎక్స్‌ప్రెస్‌వే. రెండు నగరాల మధ్య ప్రయాణం పదహారు గంటల నుంచి ఎనిమిది గంటలకు తగ్గుతుందని చెబుతున్నారు."
+    "te": "నాగ్‌పూర్ నుంచి ముంబై దగ్గరి ఆమనే వరకు మహారాష్ట్రలోని పది జిల్లాల మీదుగా ఆరు వరుసల ఎక్స్‌ప్రెస్‌వే. రెండు నగరాల మధ్య ప్రయాణం పదహారు గంటల నుంచి ఎనిమిది గంటలకు తగ్గుతుందని చెబుతున్నారు."
    },
    "mospi": null,
    "confidence": "high"
@@ -1179,7 +1179,7 @@
    "target": null,
    "about": {
     "en": "A six-lane bridge over the sea between Sewri in Mumbai and Nhava Sheva on the mainland. It gives Mumbai a direct road to Navi Mumbai across the bay.",
-    "te": "ముంబైలోని శివ్డీ నుంచి ప్రధాన భూభాగంలోని న్హావా షేవా వరకు సముద్రంపై ఆరు వరుసల వంతెన. ముంబై నుంచి నవీ ముంబైకి అఖాతం మీదుగా నేరుగా రోడ్డు మార్గం ఇస్తుంది."
+    "te": "ముంబైలోని శివ్డీ నుంచి ప్రధాన భూభాగంలోని న్హావా షేవా వరకు సముద్రంపై ఆరు వరుసల వంతెన. దీనితో ముంబై నుంచి నవీ ముంబైకి అఖాతం మీదుగా నేరుగా రోడ్డు ఏర్పడింది."
    },
    "mospi": null,
    "confidence": "high"
@@ -1188,7 +1188,7 @@
    "slug": "mumbai-coastal-road",
    "name": {
     "en": "Mumbai Coastal Road (South)",
-    "te": "ముంబై కోస్టల్ రోడ్ (దక్షిణ భాగం)"
+    "te": "ముంబై కోస్టల్ రోడ్డు (దక్షిణ భాగం)"
    },
    "kind": "road",
    "form": null,
@@ -1452,7 +1452,7 @@
    "target": null,
    "about": {
     "en": "A six-lane bridge over the Ganga between Patna and Bidupur in Vaishali district. It also gives the river island of Raghopur a road.",
-    "te": "పట్నా, వైశాలి జిల్లాలోని బిదుపూర్ మధ్య గంగా నదిపై ఆరు వరుసల వంతెన. నది మధ్యలోని రాఘోపూర్ దీవికి కూడా రోడ్డు మార్గం ఇస్తుంది."
+    "te": "పట్నా, వైశాలి జిల్లాలోని బిదుపూర్ మధ్య గంగా నదిపై ఆరు వరుసల వంతెన. దీనితో నది మధ్యలోని రాఘోపూర్ దీవికి కూడా రోడ్డు వచ్చింది."
    },
    "mospi": null,
    "confidence": "high"
@@ -1591,7 +1591,7 @@
      "date": "2026-04-07",
      "text": {
       "en": "First tunnelling machine started at Thane",
-      "te": "ఠాణేలో మొదటి సొరంగ యంత్రం పని మొదలు"
+      "te": "ఠాణేలో మొదటి సొరంగం తవ్వే యంత్రం పని మొదలు"
      },
      "source": "src:in-road-fpj-tbt"
     },
@@ -1616,7 +1616,7 @@
    "slug": "goregaon-mulund-link",
    "name": {
     "en": "Goregaon–Mulund Link Road",
-    "te": "గోరేగావ్–ములుంద్ లింక్ రోడ్"
+    "te": "గోరేగావ్–ములుంద్ లింక్ రోడ్డు"
    },
    "kind": "road",
    "form": "tunnel",
@@ -1678,7 +1678,7 @@
      "date": "2026-08",
      "text": {
       "en": "First tunnelling machine at work",
-      "te": "మొదటి సొరంగ యంత్రం పని మొదలు"
+      "te": "మొదటి సొరంగం తవ్వే యంత్రం పని మొదలు"
      },
      "source": "src:in-road-sw-gmlr"
     },
@@ -1807,7 +1807,7 @@
     {
      "label": {
       "en": "Length with the planned extension to Haldia",
-      "te": "హల్దియా వరకు ప్రతిపాదిత పొడిగింపుతో పొడవు"
+      "te": "హల్దియా వరకు ప్రణాళికలోని పొడిగింపుతో పొడవు"
      },
      "value": 710,
      "unit": "km",
@@ -1829,7 +1829,7 @@
      "date": "2026-05",
      "text": {
       "en": "Work under way in Uttar Pradesh and Bihar; detailed plan for West Bengal still being made",
-      "te": "ఉత్తరప్రదేశ్, బిహార్‌లలో పనులు; పశ్చిమ బెంగాల్ భాగానికి సమగ్ర నివేదిక ఇంకా తయారీలో"
+      "te": "ఉత్తరప్రదేశ్, బీహార్‌లలో పనులు; పశ్చిమ బెంగాల్ భాగానికి సమగ్ర నివేదిక ఇంకా తయారీలో"
      },
      "source": "src:in-road-bt-vrk"
     }
@@ -1841,7 +1841,7 @@
    },
    "about": {
     "en": "A six-lane expressway from Varanasi through Bihar and Jharkhand to Kolkata. Work goes on in the western states; the route in West Bengal may still change.",
-    "te": "వారణాసి నుంచి బిహార్, జార్ఖండ్ మీదుగా కోల్‌కతాకు ఆరు వరుసల ఎక్స్‌ప్రెస్‌వే. పశ్చిమాన ఉన్న రాష్ట్రాల్లో పనులు సాగుతున్నాయి; పశ్చిమ బెంగాల్‌లో మార్గం ఇంకా మారవచ్చు."
+    "te": "వారణాసి నుంచి బీహార్, జార్ఖండ్ మీదుగా కోల్‌కతాకు ఆరు వరుసల ఎక్స్‌ప్రెస్‌వే. పశ్చిమాన ఉన్న రాష్ట్రాల్లో పనులు సాగుతున్నాయి; పశ్చిమ బెంగాల్‌లో మార్గం ఇంకా మారవచ్చు."
    },
    "mospi": null,
    "confidence": "medium"
@@ -1926,7 +1926,7 @@
      "date": "2026-11",
      "text": {
       "en": "Public Works Department: the delay could raise the cost to 3,000 crore and the time from four to six years",
-      "te": "ఆలస్యం వల్ల వ్యయం 3,000 కోట్లకు, గడువు నాలుగు నుంచి ఆరేళ్లకు పెరగవచ్చని ప్రజా పనుల శాఖ అంచనా"
+      "te": "ఆలస్యం వల్ల వ్యయం 3,000 కోట్ల రూపాయలకు, గడువు నాలుగు నుంచి ఆరేళ్లకు పెరగవచ్చని ప్రజా పనుల శాఖ అంచనా"
      },
      "source": "src:in-road-mm-way11"
     },
@@ -1951,7 +1951,7 @@
    "slug": "hyderabad-regional-ring-road",
    "name": {
     "en": "Hyderabad Regional Ring Road, northern part",
-    "te": "హైదరాబాద్ రీజినల్ రింగ్ రోడ్, ఉత్తర భాగం"
+    "te": "హైదరాబాద్ రీజినల్ రింగ్ రోడ్డు, ఉత్తర భాగం"
    },
    "kind": "road",
    "form": null,
@@ -2051,7 +2051,7 @@
    },
    "about": {
     "en": "A planned six-lane ring far outside Hyderabad, from Sangareddy past Toopran, Gajwel and Bhongir to Choutuppal. Building had not begun in October 2026.",
-    "te": "హైదరాబాద్‌కు చాలా వెలుపల, సంగారెడ్డి నుంచి తూప్రాన్, గజ్వేల్, భువనగిరి మీదుగా చౌటుప్పల్ వరకు ప్రతిపాదిత ఆరు వరుసల రింగ్ రోడ్డు. 2026 అక్టోబర్ నాటికి నిర్మాణం మొదలు కాలేదు."
+    "te": "హైదరాబాద్ నగరానికి బాగా వెలుపల, సంగారెడ్డి నుంచి తూప్రాన్, గజ్వేల్, భువనగిరి మీదుగా చౌటుప్పల్ వరకు ప్రణాళికలో ఉన్న ఆరు వరుసల రింగ్ రోడ్డు. 2026 అక్టోబర్ నాటికి నిర్మాణం మొదలు కాలేదు."
    },
    "mospi": null,
    "confidence": "high"

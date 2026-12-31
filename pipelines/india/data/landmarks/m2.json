@@ -81,14 +81,14 @@
    "pitch": 64,
    "about": {
     "en": "The holiest shrine of the Sikhs, called Harmandir Sahib, stands in the middle of a sacred pool. Its gold leaf was added in 1830, a gift of Maharaja Ranjit Singh.",
-    "te": "సిక్కులకు అత్యంత పవిత్రమైన ఈ హర్మందిర్ సాహిబ్ పవిత్ర సరస్సు మధ్యలో ఉంది. మహారాజా రంజిత్ సింగ్ ఇచ్చిన బంగారంతో 1830లో దీనికి బంగారు రేకు తాపడం చేశారు."
+    "te": "సిక్కులకు అత్యంత పవిత్రమైన ఈ హర్మందిర్ సాహిబ్ పవిత్ర సరోవరం మధ్యలో ఉంది. దీని బంగారు రేకుల తాపడం 1830లో చేశారు; అది మహారాజా రంజిత్ సింగ్ కానుక."
    },
    "about_source": "src:in-wp-golden-temple",
    "sizes": [
     {
      "label": {
       "en": "Side of the shrine",
-      "te": "గుడి ఒక వైపు పొడవు"
+      "te": "మందిరం ఒక వైపు పొడవు"
      },
      "value": 12.25,
      "unit": "m",
@@ -110,7 +110,7 @@
     {
      "label": {
       "en": "Side of the pool, about",
-      "te": "సరస్సు ఒక వైపు పొడవు, సుమారు"
+      "te": "సరోవరం ఒక వైపు పొడవు, సుమారు"
      },
      "value": 150,
      "unit": "m",
@@ -121,7 +121,7 @@
    ],
    "by_eye": {
     "en": "Heights and ornaments are by eye from photos; only the inner part of the pool and of the causeway is shown.",
-    "te": "ఎత్తులు, అలంకారాలు ఫోటోలు చూసి వేసిన అంచనా; సరస్సులో, దారిలో లోపలి భాగం మాత్రమే చూపించాం."
+    "te": "ఎత్తులు, అలంకారాలు ఫోటోలు చూసి వేసిన అంచనా; సరోవరంలో, దారిలో లోపలి భాగం మాత్రమే చూపించాం."
    }
   },
   {
@@ -129,7 +129,7 @@
    "state": "s:2",
    "name": {
     "en": "Christ Church, Shimla",
-    "te": "క్రైస్ట్ చర్చ్, సిమ్లా"
+    "te": "క్రైస్ట్ చర్చి, సిమ్లా"
    },
    "kind": "church",
    "year": "1857",
@@ -233,7 +233,7 @@
    "pitch": 62,
    "about": {
     "en": "The main church of the Catholic diocese of Kohima, consecrated in 1991. Its soaring front is shaped like that of a traditional Naga house.",
-    "te": "కోహిమా కాథలిక్ డయోసెస్ ప్రధాన చర్చి ఇది; 1991లో ప్రతిష్ఠించారు. పైకి లేచినట్టున్న దీని ముందు భాగం సంప్రదాయ నాగా ఇంటి ముందు భాగంలా ఉంటుంది."
+    "te": "కోహిమా క్యాథలిక్ డయోసెస్ ప్రధాన చర్చి ఇది; 1991లో ప్రతిష్ఠించారు. పైకి లేచినట్టున్న దీని ముందు భాగం సంప్రదాయ నాగా ఇంటి ముందు భాగంలా ఉంటుంది."
    },
    "about_source": "src:in-wp-kohima-cathedral",
    "sizes": [
@@ -273,7 +273,7 @@
    "pitch": 64,
    "about": {
     "en": "A Baroque church built by the Portuguese between 1601 and 1610, still in use. Its white front is richly carved in stucco, while the side walls are plain.",
-    "te": "పోర్చుగీసు వారు 1601 నుంచి 1610 మధ్య కట్టిన బరోక్ శైలి చర్చి ఇది; నేటికీ వాడుకలో ఉంది. తెల్లటి ముందు గోడ నిండా గచ్చు శిల్పాలు ఉంటాయి, పక్క గోడలు మాత్రం సాదాగా ఉంటాయి."
+    "te": "పోర్చుగీసు వారు 1601 నుంచి 1610 మధ్య కట్టిన బరోక్ శైలి చర్చి ఇది; నేటికీ వాడుకలో ఉంది. తెల్లటి ముందు గోడ నిండా సున్నపు గచ్చు నగిషీలు ఉంటాయి, పక్క గోడలు మాత్రం సాదాగా ఉంటాయి."
    },
    "about_source": "src:in-wp-st-pauls-diu",
    "sizes": [],

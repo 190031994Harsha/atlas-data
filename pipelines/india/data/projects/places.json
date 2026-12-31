@@ -604,7 +604,7 @@
      "date": "2026-08-01",
      "text": {
       "en": "Separate cargo flights begin",
-      "te": "సరుకు రవాణా విమానాలు మొదలు"
+      "te": "ప్రత్యేక సరకు రవాణా విమానాలు మొదలు"
      },
      "source": "src:in-wp-nmia"
     }
@@ -797,7 +797,7 @@
      "date": "2022-06",
      "text": {
       "en": "First phase approved by the Union Cabinet committee",
-      "te": "కేంద్ర క్యాబినెట్ కమిటీ మొదటి దశకు ఆమోదం"
+      "te": "మొదటి దశకు కేంద్ర మంత్రివర్గ కమిటీ ఆమోదం"
      },
      "source": "src:in-wp-dholera-airport"
     },
@@ -825,7 +825,7 @@
    },
    "about": {
     "en": "A new airport for the planned industrial city of Dholera. It is also meant to ease the load on Ahmedabad airport.",
-    "te": "ధోలేరాలో ప్రణాళిక చేసిన పారిశ్రామిక నగరం కోసం కొత్త విమానాశ్రయం. అహ్మదాబాద్ విమానాశ్రయంపై రద్దీ తగ్గించడం కూడా దీని ఉద్దేశం."
+    "te": "ప్రణాళికలో ఉన్న ధోలేరా పారిశ్రామిక నగరం కోసం కొత్త విమానాశ్రయం. అహ్మదాబాద్ విమానాశ్రయంపై రద్దీ తగ్గించడం కూడా దీని ఉద్దేశం."
    },
    "mospi": "p:in-701126",
    "confidence": "high"
@@ -912,7 +912,7 @@
      "date": "2026-12-24",
      "text": {
       "en": "State Cabinet approves the scrapping of the project",
-      "te": "ప్రాజెక్టు రద్దును రాష్ట్ర క్యాబినెట్ ఆమోదించింది"
+      "te": "ప్రాజెక్టు రద్దును రాష్ట్ర మంత్రివర్గం ఆమోదించింది"
      },
      "source": "src:in-dh-parandur"
     }
@@ -920,7 +920,7 @@
    "target": null,
    "about": {
     "en": "A second airport for Chennai was planned here. The Chief Minister announced on 24 August 2026 that the project is dropped, and the Tamil Nadu Cabinet approved this on 24 December 2026; the state is looking for another site.",
-    "te": "చెన్నైకి రెండో విమానాశ్రయం ఇక్కడ కట్టాలని అనుకున్నారు. ఈ ప్రాజెక్టును వదిలేస్తున్నట్టు ముఖ్యమంత్రి 2026 ఆగస్టు 24న ప్రకటించారు; తమిళనాడు క్యాబినెట్ 2026 డిసెంబర్ 24న దీన్ని ఆమోదించింది. రాష్ట్రం వేరే స్థలం కోసం చూస్తోంది."
+    "te": "చెన్నైకి రెండో విమానాశ్రయం ఇక్కడ కట్టాలని అనుకున్నారు. ఈ ప్రాజెక్టును వదిలేస్తున్నట్టు ముఖ్యమంత్రి 2026 ఆగస్టు 24న ప్రకటించారు; తమిళనాడు మంత్రివర్గం 2026 డిసెంబర్ 24న దీన్ని ఆమోదించింది. రాష్ట్రం వేరే స్థలం కోసం చూస్తోంది."
    },
    "mospi": null,
    "confidence": "medium"
@@ -958,7 +958,7 @@
     {
      "label": {
       "en": "Containers a year when finished (20-foot units)",
-      "te": "పూర్తయ్యాక ఏడాదికి కంటైనర్లు (20 అడుగుల లెక్కలో)"
+      "te": "పూర్తయ్యాక ఏడాదికి కంటైనర్లు (20 అడుగుల కంటైనర్ల లెక్కన)"
      },
      "value": 23200000,
      "unit": "TEU/year",
@@ -969,7 +969,7 @@
     {
      "label": {
       "en": "All goods a year when finished",
-      "te": "పూర్తయ్యాక ఏడాదికి మొత్తం సరుకు"
+      "te": "పూర్తయ్యాక ఏడాదికి మొత్తం సరకు"
      },
      "value": 298000000,
      "unit": "t/year",
@@ -983,7 +983,7 @@
      "date": "2024-06-19",
      "text": {
       "en": "Approved by the Union Cabinet",
-      "te": "కేంద్ర క్యాబినెట్ ఆమోదం"
+      "te": "కేంద్ర మంత్రివర్గం ఆమోదం"
      },
      "source": "src:in-dh-vadhvan"
     },
@@ -1007,7 +1007,7 @@
      "date": "2026-06",
      "text": {
       "en": "High Court allows clearing of mangroves for the land fill",
-      "te": "భూమి పూడిక కోసం మడ చెట్ల తొలగింపుకు హైకోర్టు అనుమతి"
+      "te": "నేల పూడ్చేందుకు మడ చెట్ల తొలగింపునకు హైకోర్టు అనుమతి"
      },
      "source": "src:in-fpj-vadhvan-hc"
     },
@@ -1015,7 +1015,7 @@
      "date": "2026-09-11",
      "text": {
       "en": "Minister says the port is on track for completion by 2030",
-      "te": "ఓడరేవు 2030 నాటికి పూర్తవుతుందని మంత్రి చెప్పారు"
+      "te": "ఓడరేవు పనులు 2030 నాటికి పూర్తయ్యేలా సాగుతున్నాయని మంత్రి చెప్పారు"
      },
      "source": "src:in-aurum-vadhvan"
     }
@@ -1027,7 +1027,7 @@
    },
    "about": {
     "en": "A new deep-water port off the coast of Palghar district, for very large container ships. New road links are planned to carry the goods inland.",
-    "te": "పాల్ఘర్ జిల్లా తీరంలో చాలా పెద్ద కంటైనర్ ఓడల కోసం లోతైన కొత్త ఓడరేవు. సరుకును లోపలి ప్రాంతాలకు చేర్చేందుకు కొత్త రోడ్లు కూడా ప్రణాళికలో ఉన్నాయి."
+    "te": "పాల్ఘర్ జిల్లా తీరంలో చాలా పెద్ద కంటైనర్ ఓడల కోసం లోతైన కొత్త ఓడరేవు. సరకును లోపలి ప్రాంతాలకు చేర్చేందుకు కొత్త రోడ్లు కూడా ప్రణాళికలో ఉన్నాయి."
    },
    "mospi": null,
    "confidence": "medium"
@@ -1065,7 +1065,7 @@
     {
      "label": {
       "en": "Containers a year, first phase (20-foot units)",
-      "te": "ఏడాదికి కంటైనర్లు, మొదటి దశ (20 అడుగుల లెక్కలో)"
+      "te": "ఏడాదికి కంటైనర్లు, మొదటి దశ (20 అడుగుల కంటైనర్ల లెక్కన)"
      },
      "value": 1000000,
      "unit": "TEU/year",
@@ -1076,7 +1076,7 @@
     {
      "label": {
       "en": "Containers a year when finished (20-foot units)",
-      "te": "పూర్తయ్యాక ఏడాదికి కంటైనర్లు (20 అడుగుల లెక్కలో)"
+      "te": "పూర్తయ్యాక ఏడాదికి కంటైనర్లు (20 అడుగుల కంటైనర్ల లెక్కన)"
      },
      "value": 5700000,
      "unit": "TEU/year",
@@ -1181,7 +1181,7 @@
      "date": "2024-02-29",
      "text": {
       "en": "Approved by the Union Cabinet",
-      "te": "కేంద్ర క్యాబినెట్ ఆమోదం"
+      "te": "కేంద్ర మంత్రివర్గం ఆమోదం"
      },
      "source": "src:in-pib-chips-2024"
     },
@@ -1189,7 +1189,7 @@
      "date": "2026-07-20",
      "text": {
       "en": "Start of production reported as moved to mid-2028",
-      "te": "ఉత్పత్తి ప్రారంభం 2028 మధ్యకు మారినట్లు వార్త"
+      "te": "ఉత్పత్తి ప్రారంభం 2028 మధ్యకు మారినట్టు వార్త"
      },
      "source": "src:in-tf-dholera-fab"
     }
@@ -1253,7 +1253,7 @@
      "date": "2023-06",
      "text": {
       "en": "Approved by the Union Cabinet",
-      "te": "కేంద్ర క్యాబినెట్ ఆమోదం"
+      "te": "కేంద్ర మంత్రివర్గం ఆమోదం"
      },
      "source": "src:in-pib-chips-2024"
     },
@@ -1340,7 +1340,7 @@
      "date": "2024-02-29",
      "text": {
       "en": "Approved by the Union Cabinet",
-      "te": "కేంద్ర క్యాబినెట్ ఆమోదం"
+      "te": "కేంద్ర మంత్రివర్గం ఆమోదం"
      },
      "source": "src:in-pib-chips-2024"
     },
@@ -1348,7 +1348,7 @@
      "date": "2026-10-03",
      "text": {
       "en": "Pilot production confirmed by the state government",
-      "te": "ప్రయోగాత్మక ఉత్పత్తి మొదలైందని రాష్ట్ర ప్రభుత్వ ప్రకటన"
+      "te": "ప్రయోగాత్మక ఉత్పత్తిని రాష్ట్ర ప్రభుత్వం ధ్రువీకరించింది"
      },
      "source": "src:in-fed-jagiroad"
     }
@@ -1360,7 +1360,7 @@
    },
    "about": {
     "en": "A plant of Tata Electronics in Assam that assembles, tests and packs chips, on the site of a former paper mill. Pilot production runs in the first clean hall; the second is being built.",
-    "te": "అస్సాంలో పాత కాగితపు మిల్లు స్థలంలో టాటా ఎలక్ట్రానిక్స్ కడుతున్న ప్లాంట్; ఇక్కడ చిప్‌లను అసెంబుల్ చేసి, పరీక్షించి, ప్యాక్ చేస్తారు. మొదటి క్లీన్‌రూమ్‌లో ప్రయోగాత్మక ఉత్పత్తి జరుగుతోంది; రెండోది నిర్మాణంలో ఉంది."
+    "te": "అస్సాంలో పాత కాగితపు మిల్లు స్థలంలో టాటా ఎలక్ట్రానిక్స్ ప్లాంట్; ఇక్కడ చిప్‌లను అసెంబుల్ చేసి, పరీక్షించి, ప్యాక్ చేస్తారు. మొదటి క్లీన్‌రూమ్‌లో ప్రయోగాత్మక ఉత్పత్తి జరుగుతోంది; రెండోది నిర్మాణంలో ఉంది."
    },
    "mospi": null,
    "confidence": "high"
@@ -1410,7 +1410,7 @@
     {
      "label": {
       "en": "Floor area of the Parliament building",
-      "te": "పార్లమెంట్ భవనం అంతస్తుల విస్తీర్ణం"
+      "te": "పార్లమెంట్ భవనం అంతస్తులన్నీ కలిపి విస్తీర్ణం"
      },
      "value": 64500,
      "unit": "m2",
@@ -1469,7 +1469,7 @@
    ],
    "target": null,
    "about": {
-    "en": "The new home of both Houses of Parliament, beside the old building, and the renewed avenue in front of it. The avenue has new footpaths, lawns and benches for visitors.",
+    "en": "The new home of both Houses of Parliament, beside the old building, and the renewed avenue near it. The avenue has new footpaths, lawns and benches for visitors.",
     "te": "పాత భవనం పక్కనే పార్లమెంట్ ఉభయ సభలకు కొత్త భవనం, దాని దగ్గర పునరుద్ధరించిన విశాలమైన మార్గం. సందర్శకుల కోసం ఆ మార్గంలో కొత్త నడక దారులు, పచ్చిక మైదానాలు, బెంచీలు ఉన్నాయి."
    },
    "mospi": null,
@@ -1512,7 +1512,7 @@
     {
      "label": {
       "en": "Registered firms and funds, more than",
-      "te": "నమోదైన సంస్థలు, ఇంతకంటే ఎక్కువ"
+      "te": "నమోదైన సంస్థలు, ఫండ్లు (ఇంతకంటే ఎక్కువ)"
      },
      "value": 1430,
      "unit": "entities",
@@ -1621,7 +1621,7 @@
    },
    "about": {
     "en": "Dharavi, one of the largest informal settlements in Mumbai, is to be rebuilt. The first ten towers with new homes for eligible residents are being built on railway land at Matunga; they are to be handed over in phases until August 2030.",
-    "te": "ముంబైలోని అతిపెద్ద మురికివాడల్లో ఒకటైన ధారావిని కొత్తగా నిర్మిస్తారు. అర్హులైన నివాసితుల కోసం కొత్త ఇళ్లతో మొదటి పది టవర్లను మాటుంగాలోని రైల్వే భూమిలో కడుతున్నారు; వీటిని 2030 ఆగస్టు వరకు దశలవారీగా అప్పగిస్తారు."
+    "te": "ముంబైలోని అతిపెద్ద బస్తీల్లో ఒకటైన ధారావిని కొత్తగా నిర్మిస్తారు. అర్హులైన నివాసితుల కోసం కొత్త ఇళ్లతో మొదటి పది టవర్లను మాటుంగాలోని రైల్వే భూమిలో కడుతున్నారు; వీటిని 2030 ఆగస్టు నాటికి దశలవారీగా అప్పగిస్తారు."
    },
    "mospi": null,
    "confidence": "high"
@@ -1652,7 +1652,7 @@
     "source": "src:in-dd-lothal",
     "note": {
      "en": "Only phase 1A, not the whole complex",
-     "te": "దశ 1ఎ మాత్రమే, మొత్తం సముదాయం కాదు"
+     "te": "1ఏ దశ మాత్రమే, మొత్తం సముదాయం కాదు"
     }
    },
    "money": [],
@@ -1698,7 +1698,7 @@
      "date": "2026",
      "text": {
       "en": "Phase 1A at about 82 percent; new date 31 October 2026",
-      "te": "దశ 1ఎ సుమారు 82 శాతం పూర్తి; కొత్త గడువు 2026 అక్టోబర్ 31"
+      "te": "1ఏ దశ సుమారు 82 శాతం పూర్తి; కొత్త గడువు 2026 అక్టోబర్ 31"
      },
      "source": "src:in-dd-lothal"
     }
@@ -1710,7 +1710,7 @@
    },
    "about": {
     "en": "A large museum park on India's history at sea, near the old Indus Valley port of Lothal. Its first part (phase 1A) had 31 October 2026 as its target; the whole complex is planned to open in 2028.",
-    "te": "సింధు నాగరికత నాటి లోథల్ రేవు దగ్గర, భారత సముద్రయాన చరిత్రపై కడుతున్న పెద్ద మ్యూజియం సముదాయం. మొదటి భాగం (దశ 1ఎ) గడువు 2026 అక్టోబర్ 31; మొత్తం సముదాయాన్ని 2028లో తెరవాలని ప్రణాళిక."
+    "te": "సింధు నాగరికత నాటి లోథల్ రేవు దగ్గర, భారత సముద్రయాన చరిత్రపై కడుతున్న పెద్ద మ్యూజియం సముదాయం. మొదటి భాగానికి (1ఏ దశ) 2026 అక్టోబర్ 31 గడువుగా పెట్టారు; మొత్తం సముదాయాన్ని 2028లో తెరవాలని ప్రణాళిక."
    },
    "mospi": null,
    "confidence": "medium"
@@ -1811,7 +1811,7 @@
    "target": null,
    "about": {
     "en": "A new refinery with a petrochemical plant, owned by Hindustan Petroleum (74 percent) and Rajasthan (26 percent). It makes fuels and raw materials for plastics, partly from crude oil found in Rajasthan.",
-    "te": "పెట్రోకెమికల్ ప్లాంట్‌తో కూడిన కొత్త రిఫైనరీ; ఇందులో హిందుస్థాన్ పెట్రోలియంకు 74 శాతం, రాజస్థాన్‌కు 26 శాతం వాటా ఉంది. ఇంధనాలు, ప్లాస్టిక్ ముడిసరుకులు తయారు చేస్తుంది; ముడి చమురులో కొంత రాజస్థాన్‌లోనే దొరుకుతుంది."
+    "te": "పెట్రోకెమికల్ ప్లాంట్‌తో కూడిన కొత్త రిఫైనరీ; ఇందులో హిందుస్థాన్ పెట్రోలియంకు 74 శాతం, రాజస్థాన్‌కు 26 శాతం వాటా ఉంది. ఇంధనాలు, ప్లాస్టిక్ ముడిసరకులు తయారు చేస్తుంది; ముడి చమురులో కొంత రాజస్థాన్‌లోనే దొరుకుతుంది."
    },
    "mospi": null,
    "confidence": "high"

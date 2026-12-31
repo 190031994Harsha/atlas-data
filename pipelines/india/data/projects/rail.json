@@ -904,7 +904,7 @@
      "date": "2026-03-31",
      "text": {
       "en": "Trial run on the last stretch to the port; completion announced",
-      "te": "పోర్టు వరకు చివరి భాగంలో ట్రయల్ రన్; పని పూర్తయిందని ప్రకటన"
+      "te": "ఓడరేవు వరకు చివరి భాగంలో ట్రయల్ రన్; పని పూర్తయిందని ప్రకటన"
      },
      "source": "src:in-rail-wp-wdfc"
     },
@@ -920,7 +920,7 @@
    "target": null,
    "about": {
     "en": "A 1,506 km railway only for goods trains, from Dadri near Delhi to the Jawaharlal Nehru Port near Mumbai. It links the north of the country directly with the port.",
-    "te": "ఢిల్లీ దగ్గరి దాద్రి నుంచి ముంబై దగ్గరి జవహర్‌లాల్ నెహ్రూ పోర్టు వరకు గూడ్స్ రైళ్లకు మాత్రమే ఉన్న 1,506 కి.మీ. రైలు మార్గం. ఇది ఉత్తర భారతాన్ని నేరుగా పోర్టుతో కలుపుతుంది."
+    "te": "ఢిల్లీ దగ్గరి దాద్రి నుంచి ముంబై దగ్గరి జవహర్‌లాల్ నెహ్రూ పోర్టు వరకు గూడ్స్ రైళ్లకు మాత్రమే ఉన్న 1,506 కి.మీ. రైలు మార్గం. ఇది ఉత్తర భారతాన్ని నేరుగా ఓడరేవుతో కలుపుతుంది."
    },
    "mospi": null,
    "confidence": "high"
@@ -980,7 +980,7 @@
     {
      "label": {
       "en": "Lift height",
-      "te": "ఎత్తగల ఎత్తు"
+      "te": "పైకి లేచే ఎత్తు"
      },
      "value": 17,
      "unit": "m",
@@ -1018,7 +1018,7 @@
    "target": null,
    "about": {
     "en": "A 2.07 km railway bridge across the sea that joins Rameswaram island with the mainland. Its 72.5 m middle span can be lifted by up to 17 m so that ships pass below.",
-    "te": "రామేశ్వరం ద్వీపాన్ని ప్రధాన భూభాగంతో కలిపే 2.07 కి.మీ. సముద్రపు రైలు వంతెన. ఓడలు కింద నుంచి వెళ్లేలా దీని 72.5 మీటర్ల భాగాన్ని 17 మీటర్ల వరకు పైకి ఎత్తవచ్చు."
+    "te": "రామేశ్వరం ద్వీపాన్ని ప్రధాన భూభాగంతో కలిపే 2.07 కి.మీ. సముద్రపు రైలు వంతెన. ఓడలు కింద నుంచి వెళ్లేలా దీని మధ్యలోని 72.5 మీటర్ల భాగాన్ని 17 మీటర్ల వరకు పైకి ఎత్తవచ్చు."
    },
    "mospi": null,
    "confidence": "high"
@@ -1322,7 +1322,7 @@
      "date": "2014",
      "text": {
       "en": "Approved at 26,405 crore rupees",
-      "te": "26,405 కోట్ల రూపాయల అంచనాతో ఆమోదం"
+      "te": "26,405 కోట్ల రూపాయలతో ఆమోదం"
      },
      "source": "src:in-rail-dh-bengaluru"
     },
@@ -1829,7 +1829,7 @@
    },
    "about": {
     "en": "A 125 km new line in the Himalaya of Uttarakhand, most of it in tunnels: 16 main tunnels with 104 km. It is meant to bring the railway closer to the four Char Dham shrines.",
-    "te": "ఉత్తరాఖండ్ హిమాలయాల్లో 125 కి.మీ. కొత్త రైలు మార్గం; ఎక్కువ భాగం సొరంగాల్లోనే వెళ్తుంది: 104 కి.మీ. మేర 16 ప్రధాన సొరంగాలు. చార్‌ధామ్ క్షేత్రాలకు రైలును దగ్గర చేయడం దీని ఉద్దేశం."
+    "te": "ఉత్తరాఖండ్ హిమాలయాల్లో 125 కి.మీ. కొత్త రైలు మార్గం; ఎక్కువ భాగం సొరంగాల్లోనే వెళ్తుంది: 104 కి.మీ. మేర 16 ప్రధాన సొరంగాలు. నాలుగు చార్‌ధామ్ క్షేత్రాలకు రైలును దగ్గర చేయడం దీని ఉద్దేశం."
    },
    "mospi": "p:in-705429",
    "confidence": "high"
