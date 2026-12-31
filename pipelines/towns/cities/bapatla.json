@@ -9,7 +9,8 @@
     80.47857,
     15.90856
    ],
-   "by": "a3"
+   "by": "a3",
+   "checked_by": "a7"
   },
   {
    "id": "o:n2967361489",
@@ -20,7 +21,8 @@
     80.46872,
     15.90835
    ],
-   "by": "a3"
+   "by": "a3",
+   "checked_by": "a7"
   },
   {
    "id": "o:n11204385087",
@@ -31,7 +33,8 @@
     80.4681,
     15.90385
    ],
-   "by": "a3"
+   "by": "a3",
+   "checked_by": "a7"
   },
   {
    "id": "o:n11993388859",
@@ -42,7 +45,8 @@
     80.46778,
     15.90566
    ],
-   "by": "a3"
+   "by": "a3",
+   "checked_by": "a7"
   },
   {
    "id": "o:n11993388850",
@@ -53,7 +57,8 @@
     80.46582,
     15.90626
    ],
-   "by": "a3"
+   "by": "a3",
+   "checked_by": "a7"
   },
   {
    "id": "o:n11993388849",
@@ -64,7 +69,8 @@
     80.46529,
     15.90691
    ],
-   "by": "a3"
+   "by": "a3",
+   "checked_by": "a7"
   },
   {
    "id": "o:n13028353857",
@@ -75,7 +81,8 @@
     80.47385,
     15.90635
    ],
-   "by": "a3"
+   "by": "a3",
+   "checked_by": "a7"
   },
   {
    "id": "o:n7113913927",
@@ -86,7 +93,8 @@
     80.46964,
     15.9073
    ],
-   "by": "a3"
+   "by": "a3",
+   "checked_by": "a7"
   },
   {
    "id": "o:n11993424979",
@@ -97,7 +105,8 @@
     80.47163,
     15.9046
    ],
-   "by": "a3"
+   "by": "a3",
+   "checked_by": "a7"
   },
   {
    "id": "o:n11204385088",
@@ -108,7 +117,8 @@
     80.46799,
     15.90375
    ],
-   "by": "a3"
+   "by": "a3",
+   "checked_by": "a7"
   },
   {
    "id": "o:n12848220081",
@@ -119,7 +129,8 @@
     80.47006,
     15.90822
    ],
-   "by": "a3"
+   "by": "a3",
+   "checked_by": "a7"
   },
   {
    "id": "o:w1416319079",
@@ -130,7 +141,8 @@
     80.47277,
     15.90617
    ],
-   "by": "a3"
+   "by": "a3",
+   "checked_by": "a7"
   },
   {
    "id": "o:w1417721455",
@@ -145,7 +157,8 @@
     "te": "1945 జులై 11న ఏర్పాటైంది."
    },
    "page": 1,
-   "by": "a3"
+   "by": "a3",
+   "checked_by": "a7"
   },
   {
    "id": "o:w1119817472",
@@ -155,7 +168,8 @@
     80.48466,
     15.90913
    ],
-   "by": "a3"
+   "by": "a3",
+   "checked_by": "a7"
   },
   {
    "id": "o:w1254512337",
@@ -166,7 +180,8 @@
     80.44149,
     15.89037
    ],
-   "by": "a3"
+   "by": "a3",
+   "checked_by": "a7"
   }
  ],
  "quarters": [
@@ -176,7 +191,8 @@
     80.46823,
     15.91509
    ],
-   "by": "a3"
+   "by": "a3",
+   "checked_by": "a7"
   },
   {
    "en": "Patel Nagar",
@@ -184,7 +200,8 @@
     80.47586,
     15.90528
    ],
-   "by": "a3"
+   "by": "a3",
+   "checked_by": "a7"
   },
   {
    "en": "Vidya Nagar",
@@ -192,7 +209,8 @@
     80.48757,
     15.91194
    ],
-   "by": "a3"
+   "by": "a3",
+   "checked_by": "a7"
   },
   {
    "en": "Islampet",
@@ -200,7 +218,8 @@
     80.46707,
     15.90305
    ],
-   "by": "a3"
+   "by": "a3",
+   "checked_by": "a7"
   },
   {
    "en": "Srungarapuram",
@@ -208,7 +227,8 @@
     80.47376,
     15.90443
    ],
-   "by": "a3"
+   "by": "a3",
+   "checked_by": "a7"
   },
   {
    "en": "Viswabrahmana Colony",
@@ -216,7 +236,8 @@
     80.48551,
     15.91344
    ],
-   "by": "a3"
+   "by": "a3",
+   "checked_by": "a7"
   },
   {
    "en": "Vivekananda Colony",
@@ -224,7 +245,8 @@
     80.47463,
     15.89454
    ],
-   "by": "a3"
+   "by": "a3",
+   "checked_by": "a7"
   },
   {
    "en": "Vijayalakshmipuram",
@@ -232,7 +254,8 @@
     80.4598,
     15.90336
    ],
-   "by": "a3"
+   "by": "a3",
+   "checked_by": "a7"
   }
  ],
  "facts": [
@@ -242,15 +265,17 @@
    "as_of": "2026",
    "kind": "reported",
    "page": 0,
-   "by": "a3"
+   "by": "a3",
+   "checked_by": "a7"
   },
   {
    "en": "The Agricultural College was founded on 11 July 1945. It is the oldest college of Acharya N. G. Ranga Agricultural University.",
-   "te": "వ్యవసాయ కళాశాల 1945 జులై 11న ఏర్పాటైంది. ఆచార్య ఎన్.జి. రంగా వ్యవసాయ విశ్వవిద్యాలయంలో ఇదే అతి పాత కళాశాల.",
+   "te": "వ్యవసాయ కళాశాల 1945 జులై 11న ఏర్పాటైంది. ఆచార్య ఎన్.జి. రంగా వ్యవసాయ విశ్వవిద్యాలయంలో ఇదే అన్నిటికంటే పాత కళాశాల.",
    "as_of": "1945",
    "kind": "reported",
    "page": 1,
-   "by": "a3"
+   "by": "a3",
+   "checked_by": "a7"
   },
   {
    "en": "Paddy farming and fish farming are the main work in the coastal parts of the town.",
@@ -258,7 +283,8 @@
    "as_of": "2026",
    "kind": "reported",
    "page": 0,
-   "by": "a3"
+   "by": "a3",
+   "checked_by": "a7"
   },
   {
    "en": "The Clock Tower of 1948 was taken down to widen the road. Rebuilding began in December 2017.",
@@ -266,7 +292,8 @@
    "as_of": "2017",
    "kind": "reported",
    "page": 0,
-   "by": "a3"
+   "by": "a3",
+   "checked_by": "a7"
   }
  ],
  "tour": [
@@ -441,10 +468,12 @@
  },
  "read": {
   "tour": {
-   "by": "a3"
+   "by": "a3",
+   "checked_by": "a7"
   },
   "ride": {
-   "by": "a3"
+   "by": "a3",
+   "checked_by": "a7"
   }
  },
  "pages": [

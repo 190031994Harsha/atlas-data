@@ -8,7 +8,8 @@
     80.68597,
     16.48384
    ],
-   "by": "a7"
+   "by": "a7",
+   "checked_by": "a3"
   },
   {
    "id": "o:n13944713581",
@@ -19,7 +20,8 @@
     80.69918,
     16.47899
    ],
-   "by": "a7"
+   "by": "a7",
+   "checked_by": "a3"
   },
   {
    "id": "o:n13944713579",
@@ -30,7 +32,8 @@
     80.70683,
     16.47604
    ],
-   "by": "a7"
+   "by": "a7",
+   "checked_by": "a3"
   },
   {
    "id": "o:n13944839676",
@@ -41,7 +44,8 @@
     80.72009,
     16.47122
    ],
-   "by": "a7"
+   "by": "a7",
+   "checked_by": "a3"
   },
   {
    "id": "o:n11330388131",
@@ -52,7 +56,8 @@
     80.68252,
     16.45877
    ],
-   "by": "a7"
+   "by": "a7",
+   "checked_by": "a3"
   },
   {
    "id": "o:r21020291",
@@ -62,7 +67,9 @@
     80.69358,
     16.48571
    ],
-   "by": "a7"
+   "by": "a7",
+   "te": "వి.ఆర్. సిద్ధార్థ ఇంజినీరింగ్ కళాశాల",
+   "checked_by": "a3"
   },
   {
    "id": "o:r21020292",
@@ -72,7 +79,9 @@
     80.69404,
     16.48785
    ],
-   "by": "a7"
+   "by": "a7",
+   "te": "పి.వి.పి. సిద్ధార్థ ఇంజినీరింగ్ కళాశాల",
+   "checked_by": "a3"
   },
   {
    "id": "o:n6768523882",
@@ -82,7 +91,8 @@
     80.70048,
     16.47084
    ],
-   "by": "a7"
+   "by": "a7",
+   "checked_by": "a3"
   },
   {
    "id": "o:n13110036701",
@@ -92,7 +102,8 @@
     80.67519,
     16.48894
    ],
-   "by": "a7"
+   "by": "a7",
+   "checked_by": "a3"
   },
   {
    "id": "o:n11586192269",
@@ -103,7 +114,8 @@
     80.69007,
     16.48438
    ],
-   "by": "a7"
+   "by": "a7",
+   "checked_by": "a3"
   },
   {
    "id": "o:n12994245284",
@@ -114,18 +126,20 @@
     80.71721,
     16.46137
    ],
-   "by": "a7"
+   "by": "a7",
+   "checked_by": "a3"
   },
   {
    "id": "o:w1317880143",
-   "en": "Penamaluru tank",
-   "te": "పెనమలూరు చెరువు",
+   "en": "Cheruvu (tank)",
+   "te": "చెరువు",
    "k": "water",
    "at": [
     80.71816,
     16.45906
    ],
-   "by": "a7"
+   "by": "a7",
+   "checked_by": "a3"
   }
  ],
  "quarters": [
@@ -136,7 +150,8 @@
     80.69051,
     16.49747
    ],
-   "by": "a7"
+   "by": "a7",
+   "checked_by": "a3"
   },
   {
    "en": "Poranki",
@@ -145,7 +160,8 @@
     80.71541,
     16.47908
    ],
-   "by": "a7"
+   "by": "a7",
+   "checked_by": "a3"
   },
   {
    "en": "Penamaluru",
@@ -154,7 +170,8 @@
     80.718,
     16.46589
    ],
-   "by": "a7"
+   "by": "a7",
+   "checked_by": "a3"
   },
   {
    "en": "Peda Pulipaka",
@@ -163,7 +180,8 @@
     80.6857,
     16.45997
    ],
-   "by": "a7"
+   "by": "a7",
+   "checked_by": "a3"
   },
   {
    "en": "Ashok Nagar",
@@ -171,7 +189,8 @@
     80.68648,
     16.48285
    ],
-   "by": "a7"
+   "by": "a7",
+   "checked_by": "a3"
   },
   {
    "en": "Ayyappa Nagar",
@@ -180,7 +199,8 @@
     80.67411,
     16.4855
    ],
-   "by": "a7"
+   "by": "a7",
+   "checked_by": "a3"
   },
   {
    "en": "Srinivasanagar",
@@ -188,7 +208,8 @@
     80.69397,
     16.48033
    ],
-   "by": "a7"
+   "by": "a7",
+   "checked_by": "a3"
   },
   {
    "en": "Vasanth Nagar",
@@ -196,7 +217,8 @@
     80.70933,
     16.48306
    ],
-   "by": "a7"
+   "by": "a7",
+   "checked_by": "a3"
   }
  ],
  "facts": [
@@ -206,7 +228,8 @@
    "as_of": "2025",
    "kind": "official",
    "page": 0,
-   "by": "a7"
+   "by": "a7",
+   "checked_by": "a3"
   },
   {
    "en": "The municipality was formed on 31 December 2020.",
@@ -214,15 +237,17 @@
    "as_of": "2020",
    "kind": "reported",
    "page": 1,
-   "by": "a7"
+   "by": "a7",
+   "checked_by": "a3"
   },
   {
-   "en": "V.R. Siddhartha Engineering College was established in 1977.",
-   "te": "వి.ఆర్. సిద్ధార్థ ఇంజినీరింగ్ కళాశాలను 1977లో స్థాపించారు.",
+   "en": "V.R. Siddhartha Engineering College was established in 1977. It is now a deemed university, the Siddhartha Academy of Higher Education.",
+   "te": "వి.ఆర్. సిద్ధార్థ ఇంజినీరింగ్ కళాశాలను 1977లో స్థాపించారు. ఇప్పుడు ఇది డీమ్డ్ విశ్వవిద్యాలయం.",
    "as_of": "1977",
    "kind": "reported",
    "page": 2,
-   "by": "a7"
+   "by": "a7",
+   "checked_by": "a3"
   },
   {
    "en": "P.V.P. Siddhartha Institute of Technology was established in 1988.",
@@ -230,7 +255,8 @@
    "as_of": "1988",
    "kind": "reported",
    "page": 3,
-   "by": "a7"
+   "by": "a7",
+   "checked_by": "a3"
   }
  ],
  "tour": [
@@ -387,10 +413,12 @@
  },
  "read": {
   "tour": {
-   "by": "a7"
+   "by": "a7",
+   "checked_by": "a3"
   },
   "ride": {
-   "by": "a7"
+   "by": "a7",
+   "checked_by": "a3"
   }
  },
  "pages": [

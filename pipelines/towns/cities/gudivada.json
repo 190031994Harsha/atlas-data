@@ -9,7 +9,8 @@
     80.98843,
     16.43058
    ],
-   "by": "a7"
+   "by": "a7",
+   "checked_by": "a3"
   },
   {
    "id": "o:n10833861016",
@@ -20,7 +21,8 @@
     80.99725,
     16.43137
    ],
-   "by": "a7"
+   "by": "a7",
+   "checked_by": "a3"
   },
   {
    "id": "o:w596743613",
@@ -31,7 +33,8 @@
     80.99604,
     16.43331
    ],
-   "by": "a7"
+   "by": "a7",
+   "checked_by": "a3"
   },
   {
    "id": "o:n7244137943",
@@ -42,7 +45,8 @@
     80.99238,
     16.4332
    ],
-   "by": "a7"
+   "by": "a7",
+   "checked_by": "a3"
   },
   {
    "id": "o:n7116293210",
@@ -53,7 +57,8 @@
     80.99144,
     16.43476
    ],
-   "by": "a7"
+   "by": "a7",
+   "checked_by": "a3"
   },
   {
    "id": "o:n12550861932",
@@ -63,7 +68,9 @@
     80.99497,
     16.43235
    ],
-   "by": "a7"
+   "by": "a7",
+   "te": "ఎన్టీఆర్ స్టేడియం",
+   "checked_by": "a3"
   },
   {
    "id": "o:w184237882",
@@ -74,7 +81,8 @@
     80.96917,
     16.42911
    ],
-   "by": "a7"
+   "by": "a7",
+   "checked_by": "a3"
   },
   {
    "id": "o:n7244078693",
@@ -85,7 +93,8 @@
     80.99161,
     16.44207
    ],
-   "by": "a7"
+   "by": "a7",
+   "checked_by": "a3"
   },
   {
    "id": "o:w420494608",
@@ -95,7 +104,8 @@
     80.98958,
     16.44317
    ],
-   "by": "a7"
+   "by": "a7",
+   "checked_by": "a3"
   },
   {
    "id": "o:n8110967652",
@@ -105,7 +115,8 @@
     80.98814,
     16.42586
    ],
-   "by": "a7"
+   "by": "a7",
+   "checked_by": "a3"
   },
   {
    "id": "o:w421011982",
@@ -115,7 +126,8 @@
     80.99437,
     16.43596
    ],
-   "by": "a7"
+   "by": "a7",
+   "checked_by": "a3"
   },
   {
    "id": "o:n7244185779",
@@ -126,7 +138,8 @@
     80.98752,
     16.42777
    ],
-   "by": "a7"
+   "by": "a7",
+   "checked_by": "a3"
   },
   {
    "id": "o:n6202831297",
@@ -136,7 +149,8 @@
     80.99544,
     16.43398
    ],
-   "by": "a7"
+   "by": "a7",
+   "checked_by": "a3"
   }
  ],
  "quarters": [
@@ -147,7 +161,8 @@
     80.98166,
     16.43066
    ],
-   "by": "a7"
+   "by": "a7",
+   "checked_by": "a3"
   },
   {
    "en": "Gowri Sankarapuram",
@@ -155,7 +170,8 @@
     80.99362,
     16.43595
    ],
-   "by": "a7"
+   "by": "a7",
+   "checked_by": "a3"
   },
   {
    "en": "Rajendra Nagar",
@@ -163,7 +179,8 @@
     80.99465,
     16.44032
    ],
-   "by": "a7"
+   "by": "a7",
+   "checked_by": "a3"
   },
   {
    "en": "Nagavarappadu",
@@ -172,7 +189,8 @@
     80.99108,
     16.45044
    ],
-   "by": "a7"
+   "by": "a7",
+   "checked_by": "a3"
   },
   {
    "en": "Indira Colony",
@@ -180,7 +198,8 @@
     80.97163,
     16.42939
    ],
-   "by": "a7"
+   "by": "a7",
+   "checked_by": "a3"
   },
   {
    "en": "Pedayerukapadu",
@@ -189,7 +208,8 @@
     80.97386,
     16.42978
    ],
-   "by": "a7"
+   "by": "a7",
+   "checked_by": "a3"
   },
   {
    "en": "Mandapadu",
@@ -197,7 +217,8 @@
     80.98915,
     16.41946
    ],
-   "by": "a7"
+   "by": "a7",
+   "checked_by": "a3"
   },
   {
    "en": "Billapadu",
@@ -206,7 +227,8 @@
     80.99705,
     16.41178
    ],
-   "by": "a7"
+   "by": "a7",
+   "checked_by": "a3"
   }
  ],
  "facts": [
@@ -216,7 +238,8 @@
    "as_of": "2026",
    "kind": "reported",
    "page": 0,
-   "by": "a7"
+   "by": "a7",
+   "checked_by": "a3"
   },
   {
    "en": "The railway from Vijayawada to Machilipatnam opened in 1908. The line from Gudivada to Bhimavaram followed in 1928.",
@@ -224,15 +247,17 @@
    "as_of": "1928",
    "kind": "reported",
    "page": 1,
-   "by": "a7"
+   "by": "a7",
+   "checked_by": "a3"
   },
   {
    "en": "Excavations found remains of Buddhist stupas here. Reliquaries from the Gudivada stupa are in the British Museum.",
-   "te": "ఇక్కడి తవ్వకాల్లో బౌద్ధ స్థూపాల అవశేషాలు దొరికాయి. గుడివాడ స్థూపంలోని ధాతు పేటికలు బ్రిటిష్ మ్యూజియంలో ఉన్నాయి.",
+   "te": "ఇక్కడి తవ్వకాల్లో బౌద్ధ స్తూపాల అవశేషాలు దొరికాయి. గుడివాడ స్తూపంలోని ధాతు పేటికలు బ్రిటిష్ మ్యూజియంలో ఉన్నాయి.",
    "as_of": "2026",
    "kind": "reported",
    "page": 0,
-   "by": "a7"
+   "by": "a7",
+   "checked_by": "a3"
   },
   {
    "en": "The government homoeopathic medical college of Gudivada was founded in 1945.",
@@ -240,7 +265,8 @@
    "as_of": "1945",
    "kind": "reported",
    "page": 2,
-   "by": "a7"
+   "by": "a7",
+   "checked_by": "a3"
   }
  ],
  "tour": [
@@ -381,7 +407,8 @@
      80.9952,
      16.4323
     ],
-    "en": "NTR Stadium"
+    "en": "NTR Stadium",
+    "te": "ఎన్టీఆర్ స్టేడియం"
    },
    {
     "at": [
@@ -403,10 +430,12 @@
  },
  "read": {
   "tour": {
-   "by": "a7"
+   "by": "a7",
+   "checked_by": "a3"
   },
   "ride": {
-   "by": "a7"
+   "by": "a7",
+   "checked_by": "a3"
   }
  },
  "pages": [

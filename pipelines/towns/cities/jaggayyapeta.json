@@ -9,7 +9,8 @@
     80.09841,
     16.89154
    ],
-   "by": "a7"
+   "by": "a7",
+   "checked_by": "a3"
   },
   {
    "id": "o:n10833796081",
@@ -20,7 +21,8 @@
     80.10537,
     16.91436
    ],
-   "by": "a7"
+   "by": "a7",
+   "checked_by": "a3"
   },
   {
    "id": "o:n738225631",
@@ -31,18 +33,20 @@
     80.11393,
     16.89191
    ],
-   "by": "a7"
+   "by": "a7",
+   "checked_by": "a3"
   },
   {
    "id": "wd:Q17986832",
    "en": "Jaggayyapeta Stupa",
-   "te": "జగ్గయ్యపేట బౌద్ధ స్థూపం",
+   "te": "జగ్గయ్యపేట బౌద్ధ స్తూపం",
    "k": "sight",
    "at": [
     80.10645,
     16.88701
    ],
-   "by": "a7"
+   "by": "a7",
+   "checked_by": "a3"
   },
   {
    "id": "o:n9527173188",
@@ -53,7 +57,8 @@
     80.0993,
     16.89166
    ],
-   "by": "a7"
+   "by": "a7",
+   "checked_by": "a3"
   },
   {
    "id": "o:n9527173189",
@@ -64,7 +69,8 @@
     80.09644,
     16.8918
    ],
-   "by": "a7"
+   "by": "a7",
+   "checked_by": "a3"
   },
   {
    "id": "o:n7793151862",
@@ -74,7 +80,8 @@
     80.09546,
     16.89546
    ],
-   "by": "a7"
+   "by": "a7",
+   "checked_by": "a3"
   },
   {
    "id": "o:w1284614961",
@@ -84,7 +91,8 @@
     80.11084,
     16.88547
    ],
-   "by": "a7"
+   "by": "a7",
+   "checked_by": "a3"
   },
   {
    "id": "o:w1284558571",
@@ -94,7 +102,8 @@
     80.08008,
     16.90239
    ],
-   "by": "a7"
+   "by": "a7",
+   "checked_by": "a3"
   }
  ],
  "quarters": [
@@ -104,7 +113,8 @@
     80.09632,
     16.88983
    ],
-   "by": "a7"
+   "by": "a7",
+   "checked_by": "a3"
   },
   {
    "en": "Dange Nagar",
@@ -112,7 +122,8 @@
     80.10321,
     16.9032
    ],
-   "by": "a7"
+   "by": "a7",
+   "checked_by": "a3"
   },
   {
    "en": "Indira Nagar",
@@ -120,7 +131,8 @@
     80.10705,
     16.89774
    ],
-   "by": "a7"
+   "by": "a7",
+   "checked_by": "a3"
   },
   {
    "en": "Y.Y. Nagar",
@@ -128,7 +140,8 @@
     80.09743,
     16.8941
    ],
-   "by": "a7"
+   "by": "a7",
+   "checked_by": "a3"
   },
   {
    "en": "Padmavathi Nagar",
@@ -136,7 +149,8 @@
     80.09718,
     16.87558
    ],
-   "by": "a7"
+   "by": "a7",
+   "checked_by": "a3"
   },
   {
    "en": "Shermohammedpet",
@@ -145,7 +159,8 @@
     80.09438,
     16.92231
    ],
-   "by": "a7"
+   "by": "a7",
+   "checked_by": "a3"
   }
  ],
  "facts": [
@@ -155,15 +170,17 @@
    "as_of": "2026",
    "kind": "reported",
    "page": 0,
-   "by": "a7"
+   "by": "a7",
+   "checked_by": "a3"
   },
   {
-   "en": "The Buddhist stupa is dated to the 2nd century BCE. James Burgess was the first to excavate it, in 1882.",
-   "te": "ఇక్కడి బౌద్ధ స్థూపం క్రీస్తుపూర్వం 2వ శతాబ్దానిదని చెబుతారు. 1882లో జేమ్స్ బర్జెస్ తొలిసారి ఇక్కడ తవ్వకాలు జరిపారు.",
+   "en": "The Buddhist stupa is dated to the 2nd century BCE. James Burgess excavated it in 1882.",
+   "te": "ఇక్కడి బౌద్ధ స్తూపం క్రీస్తుపూర్వం 2వ శతాబ్దానిదని చెబుతారు. 1882లో జేమ్స్ బర్జెస్ ఇక్కడ తవ్వకాలు జరిపారు.",
    "as_of": "1882",
    "kind": "reported",
    "page": 1,
-   "by": "a7"
+   "by": "a7",
+   "checked_by": "a3"
   },
   {
    "en": "Cement plants stand in and around the town, and mangoes (Banginapalli, Totapuri) grow in the orchards.",
@@ -171,7 +188,8 @@
    "as_of": "2026",
    "kind": "reported",
    "page": 0,
-   "by": "a7"
+   "by": "a7",
+   "checked_by": "a3"
   },
   {
    "en": "The municipality was formed in 1988.",
@@ -179,7 +197,8 @@
    "as_of": "1988",
    "kind": "reported",
    "page": 0,
-   "by": "a7"
+   "by": "a7",
+   "checked_by": "a3"
   }
  ],
  "tour": [
@@ -206,11 +225,11 @@
   {
    "title": {
     "en": "The Buddhist stupa",
-    "te": "బౌద్ధ స్థూపం"
+    "te": "బౌద్ధ స్తూపం"
    },
    "text": {
     "en": "People called the mound Dhana Bodu, hill of wealth. James Burgess excavated it in 1882 and found a main stupa and a number of small ones.",
-    "te": "ఈ దిబ్బను ధనబోడు అని పిలిచేవారు. 1882లో జేమ్స్ బర్జెస్ ఇక్కడ తవ్వకాలు జరిపి ఒక ప్రధాన స్థూపాన్ని, మరికొన్ని చిన్న స్థూపాలను గుర్తించారు."
+    "te": "ఈ దిబ్బను స్థానికులు ‘సంపద దిబ్బ’ అనే అర్థం వచ్చే పేరుతో పిలిచేవారు. 1882లో జేమ్స్ బర్జెస్ ఇక్కడ తవ్వకాలు జరిపి ఒక ప్రధాన స్తూపాన్ని, మరికొన్ని చిన్న స్తూపాలను గుర్తించారు."
    },
    "at": [
     80.10645,
@@ -327,10 +346,12 @@
  },
  "read": {
   "tour": {
-   "by": "a7"
+   "by": "a7",
+   "checked_by": "a3"
   },
   "ride": {
-   "by": "a7"
+   "by": "a7",
+   "checked_by": "a3"
   }
  },
  "pages": [

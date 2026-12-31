@@ -9,7 +9,8 @@
     80.85215,
     16.36035
    ],
-   "by": "a7"
+   "by": "a7",
+   "checked_by": "a3"
   },
   {
    "id": "o:n11586139372",
@@ -20,7 +21,8 @@
     80.85176,
     16.36107
    ],
-   "by": "a7"
+   "by": "a7",
+   "checked_by": "a3"
   },
   {
    "id": "o:r20989217",
@@ -31,7 +33,8 @@
     80.85798,
     16.3608
    ],
-   "by": "a7"
+   "by": "a7",
+   "checked_by": "a3"
   },
   {
    "id": "o:n13019094833",
@@ -42,7 +45,8 @@
     80.84452,
     16.36318
    ],
-   "by": "a7"
+   "by": "a7",
+   "checked_by": "a3"
   },
   {
    "id": "o:n6770873379",
@@ -52,7 +56,9 @@
     80.85161,
     16.38066
    ],
-   "by": "a7"
+   "by": "a7",
+   "te": "రోటరీ కంటి ఆసుపత్రి",
+   "checked_by": "a3"
   },
   {
    "id": "o:n12989800376",
@@ -63,7 +69,8 @@
     80.84481,
     16.36323
    ],
-   "by": "a7"
+   "by": "a7",
+   "checked_by": "a3"
   },
   {
    "id": "o:n1914799850",
@@ -73,17 +80,8 @@
     80.86792,
     16.35761
    ],
-   "by": "a7"
-  },
-  {
-   "id": "ov:d0d6b896-1b49-4a66-889f-de96336bb8b4",
-   "en": "Sri Someswara Swamy Temple",
-   "k": "worship",
-   "at": [
-    80.84194,
-    16.36395
-   ],
-   "by": "a7"
+   "by": "a7",
+   "checked_by": "a3"
   }
  ],
  "quarters": [
@@ -94,7 +92,8 @@
     80.83422,
     16.35946
    ],
-   "by": "a7"
+   "by": "a7",
+   "checked_by": "a3"
   },
   {
    "en": "Gandigunta",
@@ -102,7 +101,8 @@
     80.83719,
     16.37476
    ],
-   "by": "a7"
+   "by": "a7",
+   "checked_by": "a3"
   },
   {
    "en": "Chinna Ogirala",
@@ -111,7 +111,8 @@
     80.82401,
     16.37512
    ],
-   "by": "a7"
+   "by": "a7",
+   "checked_by": "a3"
   }
  ],
  "facts": [
@@ -121,15 +122,17 @@
    "as_of": "2026",
    "kind": "reported",
    "page": 0,
-   "by": "a7"
+   "by": "a7",
+   "checked_by": "a3"
   },
   {
-   "en": "The KCP sugar factory in Vuyyuru dates from 1941, according to Wikipedia.",
-   "te": "వికీపీడియా ప్రకారం ఉయ్యూరులోని కేసీపీ చక్కెర కర్మాగారం 1941 నాటిది.",
-   "as_of": "1941",
+   "en": "Vuyyuru has a sugar factory of KCP Sugar and Industries Corporation.",
+   "te": "ఉయ్యూరులో కేసీపీ షుగర్ అండ్ ఇండస్ట్రీస్ కార్పొరేషన్ చక్కెర కర్మాగారం ఉంది.",
+   "as_of": "2026",
    "kind": "reported",
    "page": 0,
-   "by": "a7"
+   "by": "a7",
+   "checked_by": "a3"
   },
   {
    "en": "A research station for sugar cane was set up here in 1978, on 40 acres.",
@@ -137,7 +140,8 @@
    "as_of": "1978",
    "kind": "reported",
    "page": 0,
-   "by": "a7"
+   "by": "a7",
+   "checked_by": "a3"
   },
   {
    "en": "The yearly festival of Veeramma Thalli (Tirunalla) begins on Bhishma Ekadasi, in February.",
@@ -145,7 +149,8 @@
    "as_of": "2026",
    "kind": "reported",
    "page": 0,
-   "by": "a7"
+   "by": "a7",
+   "checked_by": "a3"
   }
  ],
  "tour": [
@@ -175,8 +180,8 @@
     "te": "చక్కెర కర్మాగారం"
    },
    "text": {
-    "en": "This is where cane becomes sugar: the KCP sugar factory, which dates from 1941 according to Wikipedia.",
-    "te": "చెరకు నుంచి చక్కెర తయారయ్యేది ఇక్కడే. వికీపీడియా ప్రకారం కేసీపీ చక్కెర కర్మాగారం 1941 నాటిది."
+    "en": "This is where cane becomes sugar: the factory of KCP Sugar and Industries Corporation.",
+    "te": "చెరకు నుంచి చక్కెర తయారయ్యేది ఇక్కడే. ఇది కేసీపీ షుగర్ అండ్ ఇండస్ట్రీస్ కార్పొరేషన్ కర్మాగారం."
    },
    "at": [
     80.85798,
@@ -310,10 +315,12 @@
  },
  "read": {
   "tour": {
-   "by": "a7"
+   "by": "a7",
+   "checked_by": "a3"
   },
   "ride": {
-   "by": "a7"
+   "by": "a7",
+   "checked_by": "a3"
   }
  },
  "pages": [
