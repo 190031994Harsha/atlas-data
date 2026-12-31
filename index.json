@@ -1,0 +1,81 @@
+[
+ {
+  "n": 0,
+  "url": "https://parivesh.nic.in/utildoc/136082698_1757588883868.pdf",
+  "error": "URLError: <urlopen error [Errno 111] Connection refused>"
+ },
+ {
+  "n": 1,
+  "url": "https://sansad.in/getFile/loksabhaquestions/annex/182/AU621_btxR0i.pdf?source=pqals",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 151876,
+  "text": 16471
+ },
+ {
+  "n": 2,
+  "url": "https://www.blackridgeresearch.com/news-releases/axis-energy-secures-epc-deal-for-552-mwp-solar-project-in-andhra-pradesh-india",
+  "status": 200,
+  "type": "text/html",
+  "bytes": 334444,
+  "text": 35387
+ },
+ {
+  "n": 3,
+  "url": "https://www.pninews.com/25th-sipb-meeting-approves-19-projects-with-an-investment-of-rs-120826-crore-to-generate-employment-opportunities-for-7926-people/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 93742,
+  "text": 7531
+ },
+ {
+  "n": 4,
+  "url": "https://newsarenaindia.com/states/nara-lokesh-lays-foundation-for-22-000-crore-renewable-energy/44461",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 151129,
+  "text": 3191
+ },
+ {
+  "n": 5,
+  "url": "https://thehansindia.com/posts/index/Andhra-Pradesh/2018-05-12/Tarakarama-Teertha-Sagar-project-remains-a-distant-dream/380682",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 919021,
+  "text": 7518
+ },
+ {
+  "n": 6,
+  "url": "https://parivesh.nic.in/utildoc/30251952_1702037144230.pdf",
+  "error": "URLError: <urlopen error [Errno 111] Connection refused>"
+ },
+ {
+  "n": 7,
+  "url": "https://www.etvbharat.com/en/business/andhra-pradesh-attracts-rs-38362-crore-investment-proposals-from-adani-kia-saint-gobain-20398-jobs-expected-enn26112102703",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 229992,
+  "text": 7268
+ },
+ {
+  "n": 8,
+  "url": "https://crda.ap.gov.in/apcrdadocs/Environment/2018/AUG/CFE-HIGH%20COURT%20BUILDING%20PROJECT.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 310998,
+  "text": 15473
+ },
+ {
+  "n": 9,
+  "url": "https://www.newsonprojects.com/news/foundation-for-secretariat-complex-laid-in-amaravati",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 59279,
+  "text": 7635
+ },
+ {
+  "n": 10,
+  "url": "https://www.pv-tech.org/news/softbank-sprng-and-ayana-lowest-bidders-in-750mw-andhra-pradesh-solar-aucti",
+  "error": "http 403"
+ }
+]
