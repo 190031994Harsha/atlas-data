@@ -1,0 +1,83 @@
+[
+ {
+  "n": 0,
+  "url": "https://en.wikipedia.org/wiki/Baratang_Island",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 238577,
+  "text": 18538
+ },
+ {
+  "n": 1,
+  "url": "https://nominatim.openstreetmap.org/search?q=Uttara+Jetty+Andaman&format=json&limit=2",
+  "error": "robots.txt says no"
+ },
+ {
+  "n": 2,
+  "url": "https://en.wikipedia.org/wiki/Rangpo",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 217385,
+  "text": 22855
+ },
+ {
+  "n": 3,
+  "url": "https://en.wikipedia.org/wiki/Chandigarh_Junction_railway_station",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 150102,
+  "text": 9592
+ },
+ {
+  "n": 4,
+  "url": "https://en.bharatpedia.org/wiki/Tetelia%E2%80%93Byrnihat_line",
+  "error": "http 403"
+ },
+ {
+  "n": 5,
+  "url": "https://www.moes.gov.in/sites/default/files/PIB1843523.pdf",
+  "error": "http 404"
+ },
+ {
+  "n": 6,
+  "url": "https://eparlib.nic.in/bitstream/123456789/665181/1/19444.pdf",
+  "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+ },
+ {
+  "n": 7,
+  "url": "https://www.tribuneindia.com/news/himachal/centre-flags-delays-in-rail-projects-over-land-fund-gaps/",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 359698,
+  "text": 9449
+ },
+ {
+  "n": 8,
+  "url": "https://eparlib.nic.in/bitstream/123456789/2972126/1/AU524.pdf",
+  "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+ },
+ {
+  "n": 9,
+  "url": "https://en.wikipedia.org/wiki/Byrnihat",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 327642,
+  "text": 42437
+ },
+ {
+  "n": 10,
+  "url": "https://rsdebate.nic.in/bitstream/123456789/758551/1/PQ_267_07022025_U601_p371_p372.pdf",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 280353,
+  "text": 455
+ },
+ {
+  "n": 11,
+  "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/sep/doc2025913635401.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 4177594,
+  "text": 7839
+ }
+]
