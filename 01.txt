@@ -1,0 +1,40 @@
+Last updated Nov 30, 2026 | Copy as Markdown | View as Markdown | Agent setup Overview init dev deploy preview delete secret versions triggers deployments rollback types Multi-environment support Options check startup
+Create a new project via the create-cloudflare-cli (C3) tool . A variety of web frameworks are available to choose from as well as templates. Dependencies are installed by default, with the option to deploy your project immediately.
+Answer yes to any prompts for new projects.
+For example, --var "git_hash:'$(git rev-parse HEAD)'" "test:123" makes the git_hash and test variables available in your Worker's env .
+For example, --define "GIT_HASH:'$(git rev-parse HEAD)'" will replace all uses of GIT_HASH with the actual value at build time.
+If you're using the Cloudflare Vite plugin , you select the environment at dev or build time via the CLOUDFLARE_ENV environment variable rather than the --env flag. Otherwise, environments are defined in your Worker config file as usual. For more detail on using environments with the Cloudflare Vite
+For example, --var git_hash:$(git rev-parse HEAD) test:123 makes the git_hash and test variables available in your Worker's env .
+For example, --define GIT_HASH:$(git rev-parse HEAD) will replace all uses of GIT_HASH with the actual value at build time.
+Secrets are never deleted by a deployment whether this flag is true or false.
+--secrets-file string optional
+Path to a file containing secrets to upload alongside the deployment. Accepts JSON or .env format — the same formats used by wrangler secret bulk . Existing secrets not included in the file are preserved from the previous version. Refer to Secrets — Upload secrets alongside code for more details.
+Create a Preview deployment of the current Worker for branch and pull request work. Use wrangler deploy for production.
+--skip-confirmation boolean alias: --y default: false Skip the confirmation prompt
+Create or update a secret variable on a Worker Preview and create a new deployment
+npx wrangler preview secret put <KEY>
+yarn wrangler preview secret put <KEY>
+pnpm wrangler preview secret put <KEY>
+<KEY> string required The secret name to be accessible in the Worker
+Delete a secret variable from a Worker Preview and create a new deployment
+npx wrangler preview secret delete <KEY>
+yarn wrangler preview secret delete <KEY>
+pnpm wrangler preview secret delete <KEY>
+<KEY> string required The secret name to delete
+--skip-confirmation boolean alias: --y default: false Skip the confirmation prompt
+List all secrets on a Worker Preview's latest deployment
+npx wrangler preview secret list
+yarn wrangler preview secret list
+pnpm wrangler preview secret list
+Upload multiple secrets to a Worker Preview and create a new deployment
+npx wrangler preview secret bulk [FILE]
+yarn wrangler preview secret bulk [FILE]
+pnpm wrangler preview secret bulk [FILE]
+Create or update a secret variable on the Preview base config
+npx wrangler preview base-config secret put <KEY>
+yarn wrangler preview base-config secret put <KEY>
+pnpm wrangler preview base-config secret put <KEY>
+<KEY> string required The secret name to be accessible in the Worker
+Delete a secret variable from the Preview base config
+npx wrangler preview base-config secret delete <KEY>
+yarn wrangler preview base-config secret delete <KEY>

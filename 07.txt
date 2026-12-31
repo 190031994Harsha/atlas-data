@@ -1,0 +1,28 @@
+Rollbacks · Cloudflare Workers docs Skip to content Documentation Index
+/ Rollbacks
+Rollbacks
+Last updated Nov 19, 2026 | Copy as Markdown | View as Markdown | Agent setup Overview Via Wrangler Via the Cloudflare Dashboard Rolling back from a split deployment Limits Rollbacks limit Bindings
+You can roll back to a previously deployed version of your Worker using Wrangler or the Cloudflare dashboard. A rollback creates a new deployment set to 100% of traffic for the selected version. It applies to your Worker's routes and domains.
+The change takes time to reach every location on Cloudflare's network. Pages loaded before rollback can still request the newer version's assets. When planning rollbacks, check whether the older version includes those files. Refer to Version skew and static assets for ways to handle these requests.
+A single-version deployment (rolling back replaces the current version with the selected version).
+Select your Worker > Deployments .
+Select the three dot icon on the right of the version you would like to roll back to and select Rollback .
+Route 100% of traffic to the version you selected for rollback.
+This sends traffic to the selected version and removes the other version from the deployment. Overrides naming the removed version are ignored .
+Use the rollback procedure or dashboard rollback to roll back to that version.
+The split deployment will be replaced with the selected version at 100% traffic.
+Resources connected to your Worker will not be changed during a rollback.
+Errors could occur if using code for a prior version if the structure of data has changed between the version in the active deployment and the version selected to rollback to.
+Rollbacks limit
+A Durable Object class lifecycle change (via exports or the legacy migrations array) has occurred between the version in the active deployment and the version selected to roll back to.
+Rollbacks limit
+Prompting
+Environment variables and secrets
+Secrets
+Secrets ↗︎
+Secrets Store ↗︎ Beta
+Rollbacks
+Migrate from createTestHarness()
+Variables and Secrets
+Secrets Store
+Secrets

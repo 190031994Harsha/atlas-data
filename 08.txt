@@ -1,0 +1,29 @@
+One-time PIN login · Cloudflare One docs Skip to content Documentation Index
+/ One-time PIN login
+One-time PIN login
+Cloudflare Access can send a one-time PIN (OTP) to approved email addresses as an alternative to integrating an identity provider. You can simultaneously configure OTP login and the identity provider of your choice to allow users to select their own authentication method.
+Access and the Cloudflare One Client will evaluate identity based on a user's last-known state. If a user authenticates via your Identity Provider, but later authenticates with a different method (such as One-Time PIN), Access will no longer evaluate the user's Identity Provider group memberships. I
+Under Your identity providers , select Add new identity provider .
+Select One-time PIN .
+Add the one-time PIN login method with cf zero-trust identity-providers create :
+cf zero-trust identity-providers create \
+--body '{"name": "One-time PIN login", "type": "onetimepin", "config": {}}'
+Add an Access identity provider bash curl "https://api.cloudflare.com/client/v4/accounts/ $ACCOUNT_ID /access/identity_providers" \
+--header "Authorization: Bearer $CLOUDFLARE_API_TOKEN " \
+"name": "One-time PIN login",
+name = "One-time PIN login"
+To log in to Access using the one-time PIN:
+On the Access login page, enter your email address and select Send login code .
+Paste the PIN into the Access login page and select Sign in .
+If you see This One-Time PIN has already been used , the code was already consumed. This typically occurs when an email security tool on your network automatically scans the email and follows the link before you enter the code. Select Request new code and try again.
+AI prompt logs ↗︎
+Connectors Connector selection
+Create a tunnel (dashboard)
+Create a tunnel (API)
+Create a locally-managed tunnel
+Configure tunnel health alerts
+How Cloudflare calculates tunnel health alerts
+Create Rate Limiting policies Beta
+Host selectors
+Scan HTTP traffic Create DLP policies
+One-time PIN login

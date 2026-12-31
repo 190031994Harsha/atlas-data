@@ -1,0 +1,95 @@
+[
+ {
+  "n": 0,
+  "url": "https://developers.cloudflare.com/workers/configuration/secrets/",
+  "status": 200,
+  "type": "text/html",
+  "bytes": 255700,
+  "text": 23881
+ },
+ {
+  "n": 1,
+  "url": "https://developers.cloudflare.com/workers/wrangler/commands/workers/",
+  "status": 200,
+  "type": "text/html",
+  "bytes": 642683,
+  "text": 80313
+ },
+ {
+  "n": 2,
+  "url": "https://www.registry.in/",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 2547,
+  "text": 83
+ },
+ {
+  "n": 3,
+  "url": "https://porkbun.com/tld/in",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 111505,
+  "text": 11439
+ },
+ {
+  "n": 4,
+  "url": "https://www.namecheap.com/domains/registration/cctld/in/",
+  "error": "http 403"
+ },
+ {
+  "n": 5,
+  "url": "https://www.hostinger.com/tld/in-domain",
+  "status": 200,
+  "type": "text/html;charset=utf-8",
+  "bytes": 507985,
+  "text": 15121
+ },
+ {
+  "n": 6,
+  "url": "https://developers.cloudflare.com/registrar/top-level-domains/",
+  "status": 200,
+  "type": "text/html",
+  "bytes": 94641,
+  "text": 3564
+ },
+ {
+  "n": 7,
+  "url": "https://developers.cloudflare.com/workers/configuration/versions-and-deployments/rollbacks/",
+  "status": 200,
+  "type": "text/html",
+  "bytes": 198757,
+  "text": 13670
+ },
+ {
+  "n": 8,
+  "url": "https://developers.cloudflare.com/cloudflare-one/integrations/identity-providers/one-time-pin/",
+  "status": 200,
+  "type": "text/html",
+  "bytes": 315412,
+  "text": 24382
+ },
+ {
+  "n": 9,
+  "url": "https://developers.cloudflare.com/billing/manage/budget-alerts/",
+  "status": 200,
+  "type": "text/html",
+  "bytes": 113468,
+  "text": 5752
+ },
+ {
+  "n": 10,
+  "url": "https://developers.cloudflare.com/turnstile/get-started/widget-management/dashboard/",
+  "status": 200,
+  "type": "text/html",
+  "bytes": 118316,
+  "text": 3961
+ },
+ {
+  "n": 11,
+  "url": "https://developers.cloudflare.com/r2/get-started/",
+  "status": 200,
+  "type": "text/html",
+  "bytes": 119058,
+  "text": 4562
+ }
+]

@@ -1,0 +1,37 @@
+Budget alerts · Cloudflare Billing docs Skip to content Documentation Index
+/ Budget alerts
+Budget alerts
+Last updated Nov 13, 2026 | Copy as Markdown | View as Markdown | Agent setup Overview Create a budget alert View and manage budget alerts How budget alerts work Stop usage at a spending threshold Budget alerts compared to usage notifications Related resources
+Budget alerts notify you by email when your account-wide usage-based spend crosses a dollar threshold you define. Use budget alerts to manage costs proactively instead of discovering unexpected charges at the end of a billing cycle.
+Budget alerts are available to Pay-as-you-go accounts only. Enterprise contract accounts are not supported.
+Create a budget alert
+Log in to the Cloudflare dashboard ↗︎ and select your account.
+Select Billable Usage .
+Select Create budget alert .
+Configure the alert:
+Alert name
+A descriptive name for the alert (for example, "R2 spend warning").
+(Optional) A note about when this alert should fire.
+Budget threshold (USD)
+The dollar amount that triggers the alert. When your cumulative usage-based spend for the current billing period crosses this value, Cloudflare sends a notification.
+One or more email addresses to notify. Select Add email to add additional recipients.
+Select Save .
+View and manage budget alerts
+To view your existing budget alerts, go to Manage Account > Billing > Billable Usage and select Budget alerts . The count next to the button shows how many alerts you have configured.
+From there you can edit or delete existing alerts.
+How budget alerts work
+Budget alerts evaluate your cumulative usage-based spend for the current billing period.
+The alert resets at the start of each new billing period.
+Budget alerts are informational only. They do not pause or limit usage. Your monthly invoice remains the authoritative source for billing.
+Budget alerts do not block usage. To stop supported Workers or Durable Objects operations at a product spending threshold, configure a spending limit .
+You can also set product-specific email alerts for Workers and Durable Objects. Refer to Choose a control to compare these options.
+Budget alerts compared to usage notifications
+Budget alerts and usage notifications measure different things:
+Budget alerts
+Create a budget alert
+View and manage budget alerts
+How budget alerts work
+Budget alerts compared to usage notifications
+Get started Create billing profile
+Budget alerts
+Spending limits and alerts Overview
