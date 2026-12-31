@@ -1,36 +1,6 @@
 {
  "sources": [
   {
-   "id": "src:in-more-pib-bhanupalli",
-   "title": "Rail projects in Himachal Pradesh: progress and cost",
-   "publisher": "Ministry of Railways (Press Information Bureau)",
-   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2239818",
-   "licence": "government release",
-   "terms_note": "Figures with a link to the release",
-   "retrieved_at": "2026-12-31",
-   "publish": "figures"
-  },
-  {
-   "id": "src:in-more-tribune-bhanupalli",
-   "title": "Bhanupalli-Bilaspur-Beri rail line: sanctioned cost and land",
-   "publisher": "The Tribune",
-   "url": "https://www.tribuneindia.com/news/himachal/delay-in-land-transfer-funding-hold-up-6783-cr-rail-project-vaishnaw",
-   "licence": "press report",
-   "terms_note": "Figures with a link to the page",
-   "retrieved_at": "2026-12-31",
-   "publish": "figures"
-  },
-  {
-   "id": "src:in-more-wp-bhanupli",
-   "title": "Wikipedia: Bhanupli–Leh line",
-   "publisher": "Wikipedia contributors",
-   "url": "https://en.wikipedia.org/wiki/Bhanupli%E2%80%93Leh_line",
-   "licence": "CC BY-SA 4.0",
-   "terms_note": "Facts and coordinates only; no text copied",
-   "retrieved_at": "2026-12-31",
-   "publish": "figures"
-  },
-  {
    "id": "src:in-more-powertech-teesta",
    "title": "Teesta-VI Hydropower Project, Sikkim",
    "publisher": "Power Technology",
@@ -379,121 +349,188 @@
    "terms_note": "Figures with a link to the release",
    "retrieved_at": "2026-12-31",
    "publish": "figures"
+  },
+  {
+   "id": "src:in-more-pib-luhri",
+   "title": "Cabinet approves Rs 1810 crore investment proposal of 210 MW Luhri Stage-I hydro power project",
+   "publisher": "Cabinet Committee on Economic Affairs (Press Information Bureau)",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1670011",
+   "licence": "government release",
+   "terms_note": "Figures with a link to the release",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-more-nse-luhri",
+   "title": "Luhri Stage-1 Hydro Electric Project, Himachal Pradesh",
+   "publisher": "NS Energy",
+   "url": "https://www.nsenergybusiness.com/projects/luhri-stage-1-hydro-electric-project-himachal-pradesh-india/",
+   "licence": "press report",
+   "terms_note": "Figures with a link to the page",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-more-fpj-luhri",
+   "title": "Luhri-1 project: river diversion inaugurated",
+   "publisher": "The Free Press Journal",
+   "url": "https://www.freepressjournal.in/corporate-gallery/luhri-1-project-enters-advanced-stage-of-construction-cmd-sjvn-inaugurates-diversion-tunnel-of-the-project",
+   "licence": "press report",
+   "terms_note": "Figures with a link to the page",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-more-gem-teesta",
+   "title": "Teesta-VI hydroelectric plant",
+   "publisher": "Global Energy Monitor",
+   "url": "https://www.gem.wiki/Teesta-VI_hydroelectric_plant",
+   "licence": "CC BY 4.0",
+   "terms_note": "Facts and coordinates only; no text copied",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-more-tribune-chandigarh",
+   "title": "Railway ministers review the station overhaul",
+   "publisher": "The Tribune",
+   "url": "https://www.tribuneindia.com/news/chandigarh/vaishnaw-bittu-review-rly-station-overhaul",
+   "licence": "press report",
+   "terms_note": "Figures with a link to the page",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-more-bt-sindhu",
+   "title": "Cabinet approves central university in Ladakh; total project cost Rs 750 crore",
+   "publisher": "Business Today",
+   "url": "https://www.businesstoday.in/latest/economy/story/cabinet-approves-central-university-in-ladakh-total-project-cost-rs-750-cr-302070-2021-07-22",
+   "licence": "press report",
+   "terms_note": "Figures with a link to the page",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
   }
  ],
  "items": [
   {
-   "slug": "bhanupalli-bilaspur-beri-railway",
+   "slug": "luhri-1-hydro",
    "name": {
-    "en": "Bhanupalli–Bilaspur–Beri railway",
-    "te": "భానుపల్లి–బిలాస్‌పూర్–బేరి రైలు మార్గం"
+    "en": "Luhri Stage-I hydroelectric project",
+    "te": "లుహ్రీ మొదటి దశ జలవిద్యుత్ ప్రాజెక్టు"
    },
-   "kind": "rail",
+   "kind": "energy",
    "form": null,
    "states": [
-    "s:2",
-    "s:3"
+    "s:2"
    ],
    "at": [
-    76.76,
-    31.33
+    77.63306,
+    31.45
    ],
    "position": "approximate",
-   "line": [
-    [
-     76.55,
-     31.26
-    ],
-    [
-     76.76,
-     31.33
-    ],
-    [
-     76.83,
-     31.41
-    ]
-   ],
+   "line": null,
    "status": "construction",
    "status_as_of": "2026-10-31",
    "status_source": "src:mospi-2026-10",
    "percent": {
-    "value": 65.0,
+    "value": 52.13,
     "as_of": "2026-10-31",
     "source": "src:mospi-2026-10"
    },
    "money": [
     {
-     "crore": 13770.29,
+     "crore": 4345.31,
      "what": "revised",
      "as_of": "2026-10-31",
      "source": "src:mospi-2026-10"
     },
     {
-     "crore": 6753,
+     "crore": 1810.56,
      "what": "approved",
-     "as_of": "2025-12",
-     "source": "src:in-more-tribune-bhanupalli"
-    },
-    {
-     "crore": 7729,
-     "what": "spent",
-     "as_of": "2026-03",
-     "source": "src:in-more-pib-bhanupalli"
+     "as_of": "2020-11-04",
+     "source": "src:in-more-pib-luhri"
     }
    ],
    "size": [
     {
      "label": {
-      "en": "Length",
-      "te": "పొడవు"
+      "en": "Capacity",
+      "te": "సామర్థ్యం"
      },
-     "value": 63.1,
-     "unit": "km",
+     "value": 210,
+     "unit": "MW",
+     "as_of": "2020-11-04",
+     "source": "src:in-more-pib-luhri",
+     "kind": "official"
+    },
+    {
+     "label": {
+      "en": "Height of the dam",
+      "te": "ఆనకట్ట ఎత్తు"
+     },
+     "value": 80,
+     "unit": "m",
      "as_of": "2026-12-31",
-     "source": "src:in-more-wp-bhanupli",
+     "source": "src:in-more-nse-luhri",
      "kind": "reported"
     },
     {
      "label": {
-      "en": "Tunnels finished, of 16",
-      "te": "పూర్తయిన సొరంగాలు (మొత్తం 16)"
+      "en": "Length of the reservoir",
+      "te": "జలాశయం పొడవు"
      },
-     "value": 15,
-     "unit": "tunnels",
-     "as_of": "2026-03",
-     "source": "src:in-more-pib-bhanupalli",
-     "kind": "official"
+     "value": 6,
+     "unit": "km",
+     "as_of": "2026-12-31",
+     "source": "src:in-more-nse-luhri",
+     "kind": "reported"
     }
    ],
    "timeline": [
     {
-     "date": "2025-12",
+     "date": "2020-11-04",
      "text": {
-      "en": "The railway minister tells Parliament that land and the state's share of the money are holding up the work",
-      "te": "భూమి, రాష్ట్ర వాటా నిధులు అందక పనులు ఆలస్యమవుతున్నాయని రైల్వే మంత్రి పార్లమెంటుకు తెలిపారు"
+      "en": "The Union Cabinet committee approves 1,810.56 crore rupees; the station was to work within 62 months",
+      "te": "కేంద్ర మంత్రివర్గ సంఘం రూ.1,810.56 కోట్లకు ఆమోదం తెలిపింది; 62 నెలల్లో విద్యుత్ కేంద్రం పనిచేయాలన్నది అప్పటి ప్రణాళిక"
      },
-     "source": "src:in-more-tribune-bhanupalli"
+     "source": "src:in-more-pib-luhri"
     },
     {
-     "date": "2026-03",
+     "date": "2021-12",
      "text": {
-      "en": "15 of 16 tunnels and 10 of 24 major bridges finished",
-      "te": "16 సొరంగాల్లో 15, 24 పెద్ద వంతెనల్లో 10 పూర్తి"
+      "en": "Foundation stone laid",
+      "te": "శంకుస్థాపన"
      },
-     "source": "src:in-more-pib-bhanupalli"
+     "source": "src:in-more-nse-luhri"
+    },
+    {
+     "date": "2022-06",
+     "text": {
+      "en": "The river is led through the diversion tunnel of 617 m",
+      "te": "నదిని 617 మీ. మళ్లింపు సొరంగం గుండా మళ్లించారు"
+     },
+     "source": "src:in-more-fpj-luhri"
+    },
+    {
+     "date": "2026-10",
+     "text": {
+      "en": "Government report: 52 percent built, new target May 2030",
+      "te": "ప్రభుత్వ నివేదిక: 52 శాతం పూర్తి, కొత్త గడువు 2030 మే"
+     },
+     "source": "src:mospi-2026-10"
     }
    ],
    "target": {
-    "date": "2027-12",
-    "first_target": null,
+    "date": "2030-05",
+    "first_target": "2026-01",
     "source": "src:mospi-2026-10"
    },
    "about": {
-    "en": "A new 63 km railway from Bhanupalli in Punjab to Bilaspur and Beri in Himachal Pradesh. The Union government pays 75 percent and the state 25 percent, and the state also bears the land cost above 70 crore rupees.",
-    "te": "పంజాబ్‌లోని భానుపల్లి నుంచి హిమాచల్ ప్రదేశ్‌లోని బిలాస్‌పూర్, బేరి వరకు 63 కి.మీ. కొత్త రైలు మార్గం. ఖర్చులో కేంద్రం 75 శాతం, రాష్ట్రం 25 శాతం భరిస్తాయి; రూ.70 కోట్లు దాటిన భూమి ఖర్చు కూడా రాష్ట్రానిదే."
+    "en": "A 210 MW hydroelectric station on the Satluj river near Nirath village, downstream of Rampur, in the districts of Shimla and Kullu; the public company SJVN builds it. An 80 m high dam holds the water, and the Union government says the state will get free power worth about 1,140 crore rupees.",
+    "te": "హిమాచల్ ప్రదేశ్‌లోని శిమ్లా, కులు జిల్లాల్లో, రాంపూర్‌కు దిగువన నిరథ్ గ్రామం దగ్గర సత్లజ్ నదిపై 210 మెగావాట్ల జలవిద్యుత్ కేంద్రం; ప్రభుత్వ రంగ సంస్థ ఎస్‌జేవీఎన్ కడుతోంది. 80 మీ. ఎత్తైన ఆనకట్ట నీటిని నిలుపుతుంది; రాష్ట్రానికి సుమారు రూ.1,140 కోట్ల విలువైన ఉచిత విద్యుత్ అందుతుందని కేంద్రం చెబుతోంది."
    },
-   "mospi": "p:in-705428",
-   "confidence": "high"
+   "mospi": "p:in-602593",
+   "confidence": "medium"
   },
   {
    "slug": "teesta-6-hydro",
@@ -507,8 +544,8 @@
     "s:11"
    ],
    "at": [
-    88.47,
-    27.24
+    88.4878,
+    27.126
    ],
    "position": "approximate",
    "line": null,
@@ -537,7 +574,7 @@
      "value": 500,
      "unit": "MW",
      "as_of": "2026-12-31",
-     "source": "src:in-more-powertech-teesta",
+     "source": "src:in-more-gem-teesta",
      "kind": "reported"
     },
     {
@@ -740,7 +777,11 @@
    "percent": {
     "value": 87.0,
     "as_of": "2026-10-31",
-    "source": "src:mospi-2026-10"
+    "source": "src:mospi-2026-10",
+    "note": {
+     "en": "Whole line, government report of October 2026. The newest report found on the stopped part is of December 2019.",
+     "te": "మొత్తం మార్గం; 2026 అక్టోబర్ ప్రభుత్వ నివేదిక. ఆగిన భాగం గురించి దొరికిన తాజా కథనం 2019 డిసెంబర్ నాటిది."
+    }
    },
    "money": [
     {
@@ -805,8 +846,8 @@
     {
      "date": "2019-12",
      "text": {
-      "en": "A newspaper reports that work had stopped two years earlier after protests by local groups, who feared an influx of migrants",
-      "te": "స్థానిక సంఘాల నిరసనలతో రెండేళ్ల క్రితమే పనులు ఆగాయని పత్రిక తెలిపింది; వలసలు పెరుగుతాయని ఆ సంఘాల ఆందోళన"
+      "en": "A newspaper reports that work had stopped about two years earlier, after protests by local groups against the line",
+      "te": "ఈ మార్గాన్ని వ్యతిరేకిస్తూ స్థానిక సంఘాలు చేసిన నిరసనల తర్వాత, సుమారు రెండేళ్ల క్రితమే పనులు ఆగాయని ఒక పత్రిక రాసింది"
      },
      "source": "src:in-more-shillongtimes-byrnihat"
     }
@@ -848,8 +889,8 @@
     "as_of": "2025-02-28",
     "source": "src:in-more-psuwatch-talcher",
     "note": {
-     "en": "Whole project, as told to Parliament; no newer official figure found",
-     "te": "మొత్తం ప్రాజెక్టు; పార్లమెంటుకు చెప్పిన వివరం. ఇంతకంటే కొత్త అధికారిక అంకె దొరకలేదు"
+     "en": "Whole project on 28 February 2025, as told to Parliament; older than a year, no newer official figure found",
+     "te": "మొత్తం ప్రాజెక్టు, 2025 ఫిబ్రవరి 28 నాటికి; పార్లమెంటుకు చెప్పిన వివరం. ఏడాదికి పైగా పాతది; కొత్త అధికారిక అంకె దొరకలేదు"
     }
    },
    "money": [
@@ -950,7 +991,7 @@
     ]
    ],
    "status": "partly_operating",
-   "status_as_of": "2026-10-31",
+   "status_as_of": "2025-06-20",
    "status_source": "src:in-more-wp-khurda",
    "percent": {
     "value": 94.0,
@@ -1403,8 +1444,8 @@
     {
      "date": "2026-05",
      "text": {
-      "en": "Passenger trains start",
-      "te": "ప్రయాణికుల రైళ్లు మొదలు"
+      "en": "Regular passenger trains start",
+      "te": "రెగ్యులర్ ప్రయాణికుల రైళ్లు మొదలు"
      },
      "source": "src:in-more-wp-karaikal"
     },
@@ -1419,11 +1460,11 @@
    ],
    "target": null,
    "about": {
-    "en": "A 23 km railway between Karaikal in Puducherry and Peralam in Tamil Nadu, rebuilt in broad gauge. The old line was closed in 1987; passenger trains came back in May 2026.",
-    "te": "పుదుచ్చేరిలోని కారైకాల్, తమిళనాడులోని పేరళం మధ్య బ్రాడ్ గేజ్‌గా మళ్లీ నిర్మించిన 23 కి.మీ. రైలు మార్గం. పాత మార్గం 1987లో మూతపడింది; 2026 మేలో ప్రయాణికుల రైళ్లు మళ్లీ మొదలయ్యాయి."
+    "en": "A 23 km railway between Karaikal in Puducherry and Peralam in Tamil Nadu, rebuilt in broad gauge. The old line was closed in 1987; regular passenger trains came back in May 2026.",
+    "te": "పుదుచ్చేరిలోని కారైకాల్, తమిళనాడులోని పేరళం మధ్య బ్రాడ్ గేజ్‌గా మళ్లీ నిర్మించిన 23 కి.మీ. రైలు మార్గం. పాత మార్గం 1987లో మూతపడింది; 2026 మేలో రెగ్యులర్ ప్రయాణికుల రైళ్లు మళ్లీ మొదలయ్యాయి."
    },
    "mospi": null,
-   "confidence": "high"
+   "confidence": "medium"
   },
   {
    "slug": "chandigarh-station",
@@ -1444,15 +1485,15 @@
    "position": "exact",
    "line": null,
    "status": "construction",
-   "status_as_of": "2026-09",
+   "status_as_of": "2026-09-06",
    "status_source": "src:in-more-swarajya-chandigarh",
    "percent": {
     "value": 90,
     "as_of": "2026-08-14",
     "source": "src:in-more-asianet-chandigarh",
     "note": {
-     "en": "Around 90 percent, as reported by the press; another paper wrote 91 percent in November 2025",
-     "te": "సుమారు 90 శాతం, పత్రికా కథనం ప్రకారం; 2025 నవంబర్‌లో మరో పత్రిక 91 శాతం అని రాసింది"
+     "en": "Around 90 percent, statement of the railway authority in the press; in November 2025 a minister had said 91 percent",
+     "te": "సుమారు 90 శాతం; రైల్వే సంస్థ ప్రకటన, పత్రికల ద్వారా. 2025 నవంబర్‌లో ఒక మంత్రి 91 శాతం అన్నారు"
     }
    },
    "money": [
@@ -1463,7 +1504,19 @@
      "source": "src:in-more-swarajya-chandigarh"
     }
    ],
-   "size": [],
+   "size": [
+    {
+     "label": {
+      "en": "Width of the hall above the tracks",
+      "te": "పట్టాల పైన హాలు వెడల్పు"
+     },
+     "value": 72,
+     "unit": "m",
+     "as_of": "2026-08-14",
+     "source": "src:in-more-asianet-chandigarh",
+     "kind": "reported"
+    }
+   ],
    "timeline": [
     {
      "date": "2023-01",
@@ -1474,7 +1527,15 @@
      "source": "src:in-more-wp-chandigarh"
     },
     {
-     "date": "2026-09",
+     "date": "2025-11-28",
+     "text": {
+      "en": "Two railway ministers review the work; one of them says 91 percent is done",
+      "te": "ఇద్దరు రైల్వే మంత్రులు పనులను సమీక్షించారు; 91 శాతం పూర్తయిందని వారిలో ఒకరు చెప్పారు"
+     },
+     "source": "src:in-more-tribune-chandigarh"
+    },
+    {
+     "date": "2026-09-06",
      "text": {
       "en": "Deadline moved to 31 December 2026, after eight missed dates",
       "te": "ఎనిమిది గడువులు దాటాక, కొత్త గడువు 2026 డిసెంబర్ 31"
@@ -1488,8 +1549,8 @@
     "source": "src:in-more-swarajya-chandigarh"
    },
    "about": {
-    "en": "The railway station of Chandigarh is being rebuilt with new buildings on both sides and a wide hall above the tracks. Trains keep running during the work.",
-    "te": "చండీగఢ్ రైల్వే స్టేషన్‌ను రెండు వైపులా కొత్త భవనాలు, పట్టాలపై విశాలమైన హాలుతో మళ్లీ కడుతున్నారు. పనులు జరుగుతుండగానే రైళ్లు నడుస్తున్నాయి."
+    "en": "The railway station of Chandigarh is being rebuilt with a new building on each side, towards Chandigarh and towards Panchkula. A 72 m wide hall above the tracks is to join the two.",
+    "te": "చండీగఢ్ రైల్వే స్టేషన్‌ను చండీగఢ్ వైపు ఒకటి, పంచకుల వైపు ఒకటి చొప్పున కొత్త భవనాలతో మళ్లీ కడుతున్నారు. పట్టాల పైన 72 మీ. వెడల్పు హాలు ఈ రెండింటినీ కలుపుతుంది."
    },
    "mospi": null,
    "confidence": "high"
@@ -1531,7 +1592,7 @@
      },
      "value": 1.45,
      "unit": "km",
-     "as_of": "2026-12-31",
+     "as_of": "2021-02-03",
      "source": "src:in-more-sheekha-humphrey",
      "kind": "reported"
     },
@@ -1542,7 +1603,7 @@
      },
      "value": 60,
      "unit": "m",
-     "as_of": "2026-12-31",
+     "as_of": "2021-02-03",
      "source": "src:in-more-sheekha-humphrey",
      "kind": "reported"
     }
@@ -1582,16 +1643,16 @@
    ],
    "position": "approximate",
    "line": null,
-   "status": "construction",
-   "status_as_of": "2025-07",
+   "status": "preparation",
+   "status_as_of": "2025-07-20",
    "status_source": "src:in-more-tribune-sindhu",
    "percent": null,
    "money": [
     {
      "crore": 750,
      "what": "approved",
-     "as_of": "2021-07",
-     "source": "src:in-more-wp-sindhu"
+     "as_of": "2021-07-22",
+     "source": "src:in-more-bt-sindhu"
     }
    ],
    "size": [
@@ -1609,12 +1670,12 @@
    ],
    "timeline": [
     {
-     "date": "2021-07",
+     "date": "2021-07-22",
      "text": {
       "en": "The Union Cabinet approves the university",
       "te": "విశ్వవిద్యాలయానికి కేంద్ర మంత్రివర్గం ఆమోదం"
      },
-     "source": "src:in-more-wp-sindhu"
+     "source": "src:in-more-bt-sindhu"
     },
     {
      "date": "2021-08",
@@ -1635,11 +1696,11 @@
    ],
    "target": null,
    "about": {
-    "en": "The first central university of Ladakh gets its campus at Khaltsi, between Leh and Kargil, about 3,500 m above the sea. Until it is ready, classes are held in a temporary campus.",
-    "te": "లద్దాఖ్‌లో మొదటి కేంద్రీయ విశ్వవిద్యాలయానికి లేహ్, కార్గిల్ మధ్య ఖల్త్సీలో సముద్ర మట్టానికి సుమారు 3,500 మీ. ఎత్తున ప్రాంగణం కడుతున్నారు. అది పూర్తయ్యే వరకు తాత్కాలిక ప్రాంగణంలో తరగతులు జరుగుతాయి."
+    "en": "The first central university of Ladakh is to get a campus of 110 acres at Khaltsi, between Leh and Kargil, about 3,500 m above the sea. Since July 2025 it works from a temporary campus.",
+    "te": "లద్దాఖ్‌లో మొదటి కేంద్రీయ విశ్వవిద్యాలయానికి లేహ్, కార్గిల్ మధ్య ఖల్త్సీలో, సముద్ర మట్టానికి సుమారు 3,500 మీ. ఎత్తున 110 ఎకరాల ప్రాంగణం కట్టనున్నారు. 2025 జూలై నుంచి ఇది తాత్కాలిక ప్రాంగణంలో పనిచేస్తోంది."
    },
    "mospi": null,
-   "confidence": "medium"
+   "confidence": "low"
   },
   {
    "slug": "lakshadweep-desalination",

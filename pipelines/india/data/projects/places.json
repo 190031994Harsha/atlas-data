@@ -822,7 +822,7 @@
      "date": "2024-09-30",
      "text": {
       "en": "Flights were to begin by this date under the first agreement",
-      "te": "మొదటి ఒప్పందం ప్రకారం ఈ తేదీకి విమానాలు మొదలవ్వాలి"
+      "te": "మొదటి ఒప్పందం ప్రకారం ఈ తేదీ నాటికి విమానాలు మొదలు కావాల్సింది"
      },
      "source": "src:in-a2z-noida"
     },
@@ -1164,7 +1164,7 @@
      "date": "2026-12-22",
      "text": {
       "en": "Ports ministry: work has begun on land fill near the shore, the breakwater and the road link; first berth planned for March 2029",
-      "te": "ఓడరేవుల శాఖ: తీరం దగ్గర భూమి నింపే పని, అలల అడ్డుగోడ, రోడ్డు పనులు మొదలయ్యాయి; మొదటి బెర్త్ లక్ష్యం 2029 మార్చి"
+      "te": "ఓడరేవుల మంత్రిత్వ శాఖ: తీరం దగ్గర భూమి నింపే పని, అలల అడ్డుగోడ, అనుసంధాన రోడ్డు పనులు మొదలయ్యాయి; మొదటి బెర్త్ 2029 మార్చికి ప్రణాళిక"
      },
      "source": "src:in-dd-ports-2026"
     }
@@ -1662,7 +1662,7 @@
      "date": "2026-02-12",
      "text": {
       "en": "Of ten new office buildings beside the avenue three are finished; the last are due by April 2028",
-      "te": "ఈ మార్గం పక్కన పది కొత్త కార్యాలయ భవనాల్లో మూడు పూర్తి; చివరివి 2028 ఏప్రిల్ నాటికి"
+      "te": "ఈ మార్గం పక్కన పది కొత్త కార్యాలయ భవనాల్లో మూడు పూర్తి; చివరివి 2028 ఏప్రిల్ నాటికి పూర్తి కావాలి"
      },
      "source": "src:in-mp-central-vista"
     }
@@ -1712,7 +1712,7 @@
     {
      "label": {
       "en": "Registrations and permits of firms and funds",
-      "te": "సంస్థలు, నిధుల నమోదులు, అనుమతులు"
+      "te": "సంస్థల, ఫండ్ల నమోదులు, అనుమతులు"
      },
      "value": 1436,
      "unit": "entities",
