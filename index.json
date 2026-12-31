@@ -1,0 +1,89 @@
+[
+ {
+  "n": 0,
+  "url": "https://newsonair.gov.in/completion-of-excavation-work-in-tunnel-10-brings-sikkim-closer-to-first-rail-connectivity/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 79242,
+  "text": 4109
+ },
+ {
+  "n": 1,
+  "url": "https://swarajyamag.com/amp/story/news-headlines/indias-second-largest-cable-stayed-bridge-opens-on-zuari-river-in-goa",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 64058,
+  "text": 4707
+ },
+ {
+  "n": 2,
+  "url": "https://udayavani.com/english-news/gadkari-inaugurates-new-bridge-on-zuari-river-in-goa",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 389065,
+  "text": 3286
+ },
+ {
+  "n": 3,
+  "url": "https://theprint.in/india/longest-bridge-in-andaman-and-nicobar-likely-to-be-completed-by-march-23-official/895368",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 1853,
+  "text": 84
+ },
+ {
+  "n": 4,
+  "url": "https://psuwatch.com/latestnews/nhidcl-built-longest-bridge-in-andamans-to-be-inaugurated-amit-shah",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 418171,
+  "text": 3012
+ },
+ {
+  "n": 5,
+  "url": "https://morth.nic.in/construction-major-bridge",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 42539,
+  "text": 65
+ },
+ {
+  "n": 6,
+  "url": "https://news.careers360.com/sindhu-central-university-gets-transit-campus-in-ladakh-permanent-campus-to-come-up-in-36-months",
+  "error": "http 403"
+ },
+ {
+  "n": 7,
+  "url": "https://www.tribuneindia.com/news/j-k/ladakhs-sindhu-central-university-gets-transit-campus",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 365529,
+  "text": 10216
+ },
+ {
+  "n": 8,
+  "url": "https://rcfltd.com/newpages/coal-gasification-based-fertilizer-plant-at-talcher-1",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 62399,
+  "text": 5523
+ },
+ {
+  "n": 9,
+  "url": "https://ibef.org/news/south-eastern-coalfield-limited-s-gevra-mine-is-set-to-become-the-largest-coal-mine-in-asia",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 55618,
+  "text": 5710
+ },
+ {
+  "n": 10,
+  "url": "https://moes.gov.in/sites/default/files/LS_US_2417_30112016.pdf",
+  "error": "http 404"
+ },
+ {
+  "n": 11,
+  "url": "https://themeghalayan.com/khadc-noc-for-tetelia-byrnihat-railway-line/",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
+ }
+]
