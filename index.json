@@ -1,0 +1,92 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.latlong.net/poi/sree-venkateswara-nursing-home-388094",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 34764,
+  "text": 2202
+ },
+ {
+  "n": 1,
+  "url": "https://www.latlong.net/poi/gayatri-hospital-352342",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 34522,
+  "text": 2048
+ },
+ {
+  "n": 2,
+  "url": "https://www.latlong.net/poi/vijaya-nursing-home-388101",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 33010,
+  "text": 1757
+ },
+ {
+  "n": 3,
+  "url": "https://www.latlong.net/poi/sri-srinivasa-nursing-home-352372",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 34064,
+  "text": 2064
+ },
+ {
+  "n": 4,
+  "url": "https://indiamapia.com/Guntur/Morrispeta.html",
+  "error": "http 522"
+ },
+ {
+  "n": 5,
+  "url": "https://azgaralimd.blogspot.com/2012/12/the-history-of-tenali-andhra-paris-and.html",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 183227,
+  "text": 26131
+ },
+ {
+  "n": 6,
+  "url": "https://azgaralimd.blogspot.com/2014/09/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 209020,
+  "text": 32081
+ },
+ {
+  "n": 7,
+  "url": "https://branches.tatacapital.com/tata-capital-housing-finance-limited-nandyal-sanjeev-nagar-financial-institutions-sanjeev-nagar-nandyal-370836/Map",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 47720,
+  "text": 1491
+ },
+ {
+  "n": 8,
+  "url": "https://www.cholamandalam.com/branch/gold-loan/srinivas-nagar",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 468251,
+  "text": 19953
+ },
+ {
+  "n": 9,
+  "url": "https://mapcarta.com/Nandyal",
+  "error": "http 403"
+ },
+ {
+  "n": 10,
+  "url": "https://en.wikipedia.org/wiki/Puttaparthi_Narayanacharyulu",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 114602,
+  "text": 9932
+ },
+ {
+  "n": 11,
+  "url": "https://yappe.in/andhra-pradesh/proddatur/sivalayam-temple/106184",
+  "status": 200,
+  "type": "text/html;charset=UTF-8",
+  "bytes": 53524,
+  "text": 8521
+ }
+]
