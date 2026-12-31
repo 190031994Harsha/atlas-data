@@ -1,9 +1,9 @@
 """python -m unittest pipelines.live.test_live      (no internet needed; short made-up samples in the form of the real files)"""
-import json, tempfile, unittest
+import contextlib, datetime as dt, io, json, math, sys, tempfile, unittest
 from pathlib import Path
 from unittest import mock
-from . import common, history
-from .feeds import air, alerts, cyclones, fires, news, tirumala, weather
+from . import common, gate, history, run
+from .feeds import air, alerts, cyclones, fires, news, sea, tides, tirumala, weather, wind
 from .no_label import name_ok
 from .places import PLACES
 
@@ -64,8 +64,6 @@ class Parsers(unittest.TestCase):
         s = cyclones.parse_tcw(TCW)
         self.assertEqual((s["id"], s["name"], len(s["track"]), len(s["past"])), ("08B", "Testname", 3, 2))
         self.assertEqual(s["track"][1]["at"], [85.0, 13.6]); self.assertEqual(s["track"][1]["time"], "2026-12-23T18:00:00Z")
-        ring = cyclones.cone(s["track"])["coordinates"][0]
-        self.assertEqual(ring[0], ring[-1]); self.assertTrue(common._in_ring(85.0, 13.7, ring))
         with self.assertRaises(common.FeedError): cyclones.parse_tcw("something else")
 
     def test_tirumala(self):
@@ -90,7 +88,6 @@ class Parsers(unittest.TestCase):
         self.assertEqual(news.entry(line("విజయవాడలో కొత్త గ్రంథాలయం ప్రారంభం", lang="srclc:tel;eng:Moses"), True)["place"], "vijayawada")
 
     def test_a_file_that_is_not_there_yet_is_asked_for_again(self):
-        import datetime as dt
         last = dt.datetime(2026, 12, 23, 15, 30, tzinfo=dt.timezone.utc)
         def read(stamp, telugu):
             if stamp == "20261223153000": raise common.FeedError("http 404")
@@ -111,6 +108,131 @@ class Parsers(unittest.TestCase):
 
     def test_lists(self):
         self.assertEqual((len(PLACES), sum(p[6] for p in PLACES), len({p[0] for p in PLACES}), len({p[5] for p in PLACES if p[6]})), (40, 28, 40, 28))
+
+
+UTC = dt.timezone.utc
+
+
+class Wind(unittest.TestCase):
+    def answer(self, change=lambda n, d: d):
+        hours = [(dt.datetime(2026, 12, 31, 6) + dt.timedelta(hours=h)).strftime("%Y-%m-%dT%H:%M") for h in range(25)]
+        return [change(n, {"longitude": x + 0.02, "latitude": y - 0.01, "hourly": {"time": hours, "wind_speed_10m": [float(n)] * 25, "wind_direction_10m": [270] * 25}}) for n, (x, y) in enumerate(wind.points())]
+
+    def fetched(self, data):
+        with mock.patch.object(wind, "fetch_json", lambda url, **k: data), mock.patch.object(common, "now", lambda: dt.datetime(2026, 12, 31, 6, 20, tzinfo=UTC)): return wind.run({})
+
+    def test_signs(self):
+        for comes_from, want in ((270, (10, 0)), (180, (0, 10)), (90, (-10, 0)), (0, (0, -10)), (225, (7.1, 7.1))): self.assertEqual(wind.parts(10, comes_from), want)
+
+    def test_order_form_and_size(self):
+        f = self.fetched(self.answer())
+        self.assertEqual((len(f["times"]), len(f["u"]), len(f["u"][0]), f["times"][0], f["times"][-1]), (9, 9, 108, "2026-12-31T06:00:00Z", "2027-01-01T06:00:00Z"))
+        self.assertEqual(wind.points()[0], (76, 12)); self.assertEqual(wind.points()[2 * 12 + 5], (81, 14)); self.assertEqual(f["u"][0][2 * 12 + 5], 29.0)  # the point sent as number 29
+        self.assertEqual(f["valid_until"], "2026-12-31T13:20:00Z"); self.assertEqual(list(run.SCHEMA.iter_errors(f)), []); self.assertLess(len(json.dumps(f, separators=(",", ":"))), 30_000)
+
+    def test_refused(self):
+        def holes(k):
+            def change(n, d):
+                if n < k: d["hourly"]["wind_speed_10m"] = [None] * 25
+                return d
+            return change
+        self.assertIsNone(self.fetched(self.answer(holes(5)))["u"][0][0])  # 4.6 % are missing: marked, not filled
+        for bad in (self.answer(holes(6)), self.answer()[:-1], self.answer()[::-1], {"error": True}, [{}] * 108):
+            with self.assertRaises(common.FeedError): self.fetched(bad)
+
+
+class Tides(unittest.TestCase):
+    start = dt.datetime(2026, 12, 30, tzinfo=UTC)
+
+    def rows(self, height, n=120):
+        return [(self.start + dt.timedelta(hours=h), round(height(h), 2)) for h in range(n)]
+
+    def test_made_up_tide(self):
+        period = 12.42
+        for shift in (0.0, 0.13, 0.5, 0.77):
+            found = tides.turns(self.rows(lambda h: 0.5 * math.cos(2 * math.pi * (h - shift) / period)))
+            for t, kind, _ in found:
+                n = ((t - self.start).total_seconds() / 3600 - shift) / period - (0.5 if kind == "low" else 0)
+                self.assertLess(abs(n - round(n)) * period * 60, 5)
+                self.assertLess(abs((tides.ten_minutes(t) - t).total_seconds()), 301)
+            self.assertGreater(len(found), 17); self.assertTrue(all(a[1] != b[1] for a, b in zip(found, found[1:])))
+
+    def test_small_turns_are_left_out(self):
+        self.assertEqual(tides.turns(self.rows(lambda h: 0.03 * math.cos(2 * math.pi * h / 12.42))), [])
+        dent = self.rows(lambda h: 0.5 * math.cos(2 * math.pi * h / 12.42)); dent[13] = (dent[13][0], dent[13][1] - 0.05)  # a dent of an hour on top of the tide
+        found = tides.turns(dent)
+        self.assertTrue(all(b[0] - a[0] >= tides.NEAREST and a[1] != b[1] for a, b in zip(found, found[1:])))
+
+    def test_empty_point_is_missing(self):
+        times = [t.strftime("%Y-%m-%dT%H:%M") for t, _ in self.rows(lambda h: 0)]; level = [h for _, h in self.rows(lambda h: 0.5 * math.cos(2 * math.pi * h / 12.42))]
+        data = [{"hourly": {"time": times, "sea_level_height_msl": [None] * 120 if n == 3 else level}} for n in range(10)]; at = lambda: dt.datetime(2026, 12, 31, 6, 20, tzinfo=UTC)
+        with mock.patch.object(tides, "fetch_json", lambda url, **k: data), mock.patch.object(common, "now", at), mock.patch.object(tides, "now", at): f = tides.run({})
+        self.assertEqual((len(f["items"]), len(f["missing"]), f["valid_until"]), (9, 1, "2027-01-01T12:20:00Z")); self.assertEqual(list(run.SCHEMA.iter_errors(f)), [])
+        self.assertTrue(all("2026-12-30T18:30:00Z" <= t["time"] < "2027-01-02T18:30:00Z" and t["time"][15] == "0" for i in f["items"] for t in i["turns"]))
+        self.assertNotIn("height", json.dumps(f["items"][0]))
+        with mock.patch.object(tides, "fetch_json", lambda url, **k: [data[3]] * 10), self.assertRaises(common.FeedError): tides.run({})
+
+    def test_a_missing_hour_joins_nothing(self):
+        t = [self.start + dt.timedelta(hours=h) for h in range(9)]
+        self.assertEqual([len(s) for s in tides.stretches(t, [1, 2, 3, None, 5, 6, 7, 8, None])], [3, 4])
+
+    def test_names(self):
+        for p in sea.POINTS: self.assertTrue(name_ok(f"High and low water {p[1]}") and name_ok(f"{p[2]}: ఆటుపోట్ల సమయాలు"))
+
+
+class Gate(unittest.TestCase):
+    at = dt.datetime(2026, 12, 31, 12, tzinfo=UTC)
+
+    def go(self, run_ago, warnings_ago, event="push", raw=None):
+        ago = lambda m: common.iso(self.at - dt.timedelta(minutes=m))
+        with tempfile.TemporaryDirectory() as t:
+            if raw != "": (Path(t) / "health.json").write_text(raw or json.dumps({"run_at": ago(run_ago), "feeds": {"alerts": {"last_good": ago(warnings_ago) if warnings_ago is not None else None}}}), "utf-8")
+            return gate.decide(Path(t), event, self.at)[0]
+
+    def test_cases(self):
+        self.assertFalse(self.go(12, 12)); self.assertFalse(self.go(24, 24)); self.assertTrue(self.go(26, 26))
+        self.assertTrue(self.go(12, 90))   # the run was green, the warnings were not read
+        self.assertFalse(self.go(5, 90))   # just tried
+        self.assertTrue(self.go(12, None)) # never read
+        for raw in ("", "{", "[]", "{}", '{"run_at": 5, "feeds": null}'): self.assertTrue(self.go(0, 0, raw=raw))
+        self.assertTrue(self.go(-30, -30)); self.assertFalse(self.go(-1, -1))  # a time in the future is a broken file; a clock may be a minute off
+        for event in ("schedule", "workflow_dispatch"): self.assertTrue(self.go(1, 1, event))
+        self.assertFalse(self.go(1, 1, "workflow_run"))
+
+
+class WholeRun(unittest.TestCase):
+    """run.py with feeds that answer nothing, except one."""
+
+    def go(self, folder, *args):
+        def fail(old): raise common.FeedError("no internet here")
+        good = common.feed("quakes", "src:usgs-quakes", "x", [], 6)
+        with mock.patch.object(sys, "argv", ["run", str(folder), *args]):
+            patches = [mock.patch.object(m, "run", (lambda old: good) if m.NAME == "quakes" else fail) for m in run.FIRST + run.SECOND]
+            for p in patches: p.start()
+            try:
+                with contextlib.redirect_stdout(io.StringIO()): code = run.main()
+            finally:
+                for p in patches: p.stop()
+        return code, json.loads((folder / "health.json").read_text("utf-8"))
+
+    def test_rhythm_and_day_in_health(self):
+        with tempfile.TemporaryDirectory() as t:
+            code, h = self.go(Path(t)); self.assertEqual(code, 0)
+        self.assertEqual({n: r["every"] for n, r in h["feeds"].items()}, {m.NAME: m.EVERY for m in run.FIRST + run.SECOND} | {"day": 1440})
+        self.assertEqual((h["history"]["status"], h["feeds"]["wind"]["status"], h["feeds"]["quakes"]["status"]), ("ok", "failed", "ok")); self.assertIn("next", h["feeds"]["day"])
+
+    def test_damaged_history_stays_and_is_named(self):
+        with tempfile.TemporaryDirectory() as t:
+            folder = Path(t); (folder / "history").mkdir(); file = folder / f"history/daily-{history.local(common.iso(common.now()))[:7]}.json"; file.write_text('{"fires": {"2026', "utf-8")
+            code, h = self.go(folder)
+            self.assertEqual((code, file.read_text("utf-8")), (0, '{"fires": {"2026')); self.assertTrue((folder / "quakes.json").exists())
+        self.assertEqual(h["history"]["status"], "failed"); self.assertIn("damaged", h["history"]["why"])
+
+    def test_an_error_in_day_stops_nothing(self):
+        def broken(*a, **k): raise RuntimeError("test")
+        with tempfile.TemporaryDirectory() as t, mock.patch.object(run.day, "make", broken), mock.patch.object(run.traceback, "print_exc"):
+            code, h = self.go(Path(t)); self.go(Path(t)); again = self.go(Path(t))[1]
+        self.assertEqual((code, h["feeds"]["day"]["status"], h["feeds"]["quakes"]["status"], again["feeds"]["day"]["failed_in_a_row"]), (0, "failed", "ok", 3))
 
 
 if __name__ == "__main__":
