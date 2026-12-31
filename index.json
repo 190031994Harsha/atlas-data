@@ -1,0 +1,80 @@
+[
+ {
+  "n": 0,
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&list=geosearch&gscoord=16.0727%7C80.5497&gsradius=1500&gslimit=60&gsnamespace=6&format=jsonfm",
+  "error": "robots.txt says no"
+ },
+ {
+  "n": 1,
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&list=geosearch&gscoord=18.5782%7C83.3698&gsradius=1500&gslimit=60&gsnamespace=6&format=jsonfm",
+  "error": "robots.txt says no"
+ },
+ {
+  "n": 2,
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&list=geosearch&gscoord=18.1597%7C83.4476&gsradius=1500&gslimit=60&gsnamespace=6&format=jsonfm",
+  "error": "robots.txt says no"
+ },
+ {
+  "n": 3,
+  "url": "https://te.wikipedia.org/w/api.php?action=query&list=geosearch&gscoord=16.0727%7C80.5497&gsradius=1500&gslimit=60&gsnamespace=0&format=jsonfm",
+  "error": "robots.txt says no"
+ },
+ {
+  "n": 4,
+  "url": "https://thehansindia.com/life-style/chirala-perala-movement-was-led-by-the-pride-of-andhra-duggirala-gopalakrishnayya-815807",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 916815,
+  "text": 6999
+ },
+ {
+  "n": 5,
+  "url": "https://yesveesbi.blogspot.com/2024/09/temple-info-2364-anjaneyaswamy-temple.html",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 270969,
+  "text": 26649
+ },
+ {
+  "n": 6,
+  "url": "https://gotirupati.com/?p=15225",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 81131,
+  "text": 4028
+ },
+ {
+  "n": 7,
+  "url": "https://www.pujasthan.com/ponnur-anjaneya-swamy-temple-andhra-pradesh/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 165332,
+  "text": 6043
+ },
+ {
+  "n": 8,
+  "url": "https://isireddy.blogspot.com/2013/07/bhavannarayana-swamy-temples-in-andhra.html",
+  "error": "http 429"
+ },
+ {
+  "n": 9,
+  "url": "https://hindubooks.org/templesofindia/vishnu_mayam_jagat/krishnavatar_kshetras/andhra_pradesh/page10.htm",
+  "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+ },
+ {
+  "n": 10,
+  "url": "https://templesinindiainfo.com/?p=16561",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 79794,
+  "text": 6640
+ },
+ {
+  "n": 11,
+  "url": "https://commons.wikimedia.org/wiki/Category:Ponnur",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 62268,
+  "text": 3128
+ }
+]
