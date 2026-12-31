@@ -44,7 +44,7 @@ class Day(unittest.TestCase):
     def test_quiet_day(self):
         self.read(range(0, 20, 2)); f = self.make(at(19.2))
         self.assertEqual(self.kinds(f), ["warnings"]); i = f["items"][0]
-        self.assertNotIn("gap", i); self.assertEqual(i["text"]["en"], "No official warning was issued by the state disaster authority on 10 December, up to 18:00.")
+        self.assertNotIn("gap", i); self.assertEqual(i["text"]["en"], "The official warning service SACHET showed no warning for Andhra Pradesh on 10 December, up to 18:00.")
         self.assertEqual((f["date"], f["valid_until"], f["made_at"]), ("2026-12-10", iso(at(12, 11)), iso(at(19.2))))
 
     def test_gap_in_the_middle(self):
@@ -124,7 +124,7 @@ class Day(unittest.TestCase):
         self.assertIn("until 23:30 on 11 December (INCOIS)", day.sea(x, d)["text"]["en"]); self.assertIn("నెల్లూరు తీరంలో అలల ఉధృతి, డిసెంబర్ 11, 23:30 వరకు", day.sea(x, d)["text"]["te"])
         self.assertIn("2.7 m off Mypadu", day.sea({k: v for k, v in x.items() if k != "notices"}, d)["text"]["en"])
         self.assertRegex(day.cyclone(x, d)["text"]["en"], r"Centre about \d+ km from \w+ at 11:30 \(JTWC\)")
-        h = day.heat_points(x, r["fires"][d], d)["text"]; self.assertTrue(h["en"].startswith("3 heat points seen by satellite on 10 December in 2 districts")); self.assertIn("Not every one is a fire.", h["en"]); self.assertIn("మంటలు కావు", h["te"])
+        h = day.heat_points(x, r["fires"][d], d)["text"]; self.assertTrue(h["en"].startswith("3 heat points seen by satellite on 10 December in 2 districts")); self.assertIn("Not every one is a fire.", h["en"]); self.assertIn("మంటలు కాకపోవచ్చు", h["te"])
         dry = x | {"rain": {"time": iso(at(18.5)), "places": {"w:nellore": 1.0}}}; self.assertIn("33.1 °C in Kurnool; lowest: 12.4 °C in Paderu", day.weather(dry, d)["text"]["en"]); self.assertIn("కర్నూలులో 33.1 °C; అత్యల్పం పాడేరులో 12.4 °C", day.weather(dry, d)["text"]["te"])
         self.assertIsNone(day.weather(x | {k: x[k] | {"time": iso(at(9))} for k in ("rain", "high", "low")}, d))  # read in the morning: still a forecast
 

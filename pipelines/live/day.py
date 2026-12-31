@@ -92,7 +92,7 @@ def hours(parts: list[tuple[str, str]], date: str) -> tuple[str, str]:
 # ---------- the lines ----------
 def kind(w: dict) -> tuple[str, str]:
     event = w.get("event") or w["title"]["en"].split(":")[0]
-    return event if name_ok(event) else "Other", EVENTS.get(event.lower(), "ఇతర")
+    return event if name_ok(event) else "Other", EVENTS.get(event.lower(), event if name_ok(event) else "ఇతర హెచ్చరిక")
 
 
 def in_force(r: dict, date: str, t: dt.datetime) -> dict | None:
@@ -124,8 +124,8 @@ def warnings(r: dict, date: str, parts: list | None, t: dt.datetime) -> dict:
             return entry("warnings", f"We saw no official warning on {en}, but we could read the warnings {only[0]}.",
                          f"{te}న అధికారిక హెచ్చరికలేవీ కనిపించలేదు; అయితే వాటిని {only[1]} చూడగలిగాం.", "src:sachet", last, gap=True)
         until = clock(last, date)[0]
-        return entry("warnings", f"No official warning was issued by the state disaster authority on {en}, up to {until}.",
-                     f"{te}న {until} వరకు రాష్ట్ర విపత్తుల నిర్వహణ సంస్థ అధికారిక హెచ్చరికలేవీ ఇవ్వలేదు.", "src:sachet", last)
+        return entry("warnings", f"The official warning service SACHET showed no warning for Andhra Pradesh on {en}, up to {until}.",
+                     f"{te}న {until} వరకు అధికారిక హెచ్చరికల సేవ SACHETలో ఆంధ్రప్రదేశ్‌కు హెచ్చరికలేవీ లేవు.", "src:sachet", last)
     count: dict[tuple, int] = {}
     for w in rows: count[kind(w)] = count.get(kind(w), 0) + 1
     order = sorted(count.items(), key=lambda c: (-c[1], c[0])); n = len(rows); where = districts(u for w in rows for u in w.get("units", [])); names = few(where) if where else None
@@ -145,7 +145,7 @@ def cyclone(r: dict, date: str) -> dict | None:
         return None
     c = min(rows, key=lambda c: (-c["level"], c["km"])); far = f"{round(c['km'], -1):,}"; at = clock(c["time"], date); by = "GDACS" if c["by"] == "src:gdacs" else "JTWC"
     return entry("cyclone", f"{c['title']['en']}. Centre about {far} km from {c['near']['en']} at {at[0]} ({by}). Official warnings: IMD.",
-                 f"{c['title'].get('te', c['title']['en'])}. {at[1]}కి కేంద్రం {c['near']['te']} నుంచి సుమారు {far} కి.మీ. దూరంలో ఉంది ({by}). అధికారిక హెచ్చరికలు: IMD.", c["by"], c["time"], c["level"])
+                 f"{c['title'].get('te', c['title']['en'])}. {at[1]}కి తుఫాను కేంద్రం {c['near']['te']} నుంచి సుమారు {far} కి.మీ. దూరంలో ఉంది ({by}). అధికారిక హెచ్చరికలు: IMD.", c["by"], c["time"], c["level"])
 
 
 def sea(r: dict, date: str) -> dict | None:
@@ -158,7 +158,7 @@ def sea(r: dict, date: str) -> dict | None:
             ends = [n["until"] for n in ns if n.get("until")]; stop = clock(max(ends), date) if ends else None; what = ns[0]["title"]["te"].split(" తీరం: ")[-1]
             en.append(f"{word if not en else word.lower()} for the coast of {names[0]}" + (f", until {stop[0]}" if stop else ""))
             te.append(f"{names[1]} {'తీరంలో' if len(coast) == 1 else 'తీరాల్లో'} {what}" + (f", {stop[1]} వరకు" if stop else ""))
-        return entry("sea", f"{'; '.join(en)} (INCOIS).", f"{'; '.join(te)} (ఇన్‌కాయిస్ సూచన).", "src:incois", max(n.get("seen") or n["time"] for n in rows), max(n["level"] for n in rows))
+        return entry("sea", f"{'; '.join(en)} (INCOIS).", f"{'; '.join(te)} (INCOIS).", "src:incois", max(n.get("seen") or n["time"] for n in rows), max(n["level"] for n in rows))
     w = r.get("waves")
     if not w or w["height"] < WAVES:
         return None
@@ -194,7 +194,7 @@ def quake(r: dict, date: str) -> dict | None:
         return None
     q = max(rows, key=lambda q: q["mag"]); at = clock(q["time"], date)[0]; n = len(rows) - 1; en, te = on(date)
     return entry("quake", f"Earthquake of magnitude {q['mag']} on {en} at {at}, {q['text']['en']} (USGS)." + (f" {n} more on that day." if n else ""),
-                 f"{te}న {at}కి {q['text']['te']} {q['mag']} తీవ్రతతో భూకంపం (USGS)." + (f" ఆ రోజు మరో {n}." if n else ""), "src:usgs-quakes", q["time"], q["level"])
+                 f"{te}న {at}కి {q['text']['te']} {q['mag']} తీవ్రతతో భూకంపం (USGS)." + (f" ఆ రోజు మరో {n} {'భూకంపం' if n == 1 else 'భూకంపాలు'}." if n else ""), "src:usgs-quakes", q["time"], q["level"])
 
 
 def tirumala(r: dict, date: str) -> dict | None:
@@ -213,7 +213,7 @@ def heat_points(r: dict, counts: dict, date: str) -> dict | None:
     top = max(counts, key=lambda u: counts[u]); name = districts([top]); read = r["heat"]["time"]; at = clock(read, date); en, te = on(date); k = len(counts)
     most = (f", most in {name[0]['en']} ({counts[top]})", f"; ఎక్కువగా {name[0]['te']} జిల్లాలో ({counts[top]})") if name and k > 1 else ("", "")
     return entry("heat_points", f"{n} heat point{'s' * (n != 1)} seen by satellite on {en} in {k} district{'s' * (k != 1)}{most[0]} (read at {at[0]}). Not every one is a fire.",
-                 f"{te}న {k} {'జిల్లాల్లో' if k != 1 else 'జిల్లాలో'} ఉపగ్రహాలకు వేడి కనిపించిన చోట్లు: {n}{most[1]} ({at[1]} వరకు అందిన సమాచారం). ఇవన్నీ మంటలు కావు.", "src:firms", read)
+                 f"{te}న {k} {'జిల్లాల్లో' if k != 1 else 'జిల్లాలో'} ఉపగ్రహాలకు వేడి కనిపించిన చోట్లు: {n}{most[1]} ({at[1]} వరకు అందిన సమాచారం). వీటిలో అన్నీ మంటలు కాకపోవచ్చు.", "src:firms", read)
 
 
 def lines(folder: Path, date: str, t: dt.datetime) -> tuple[list[dict], dict]:
