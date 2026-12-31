@@ -1,0 +1,46 @@
+[
+ {
+  "n": 0,
+  "url": "https://cea.nic.in/wp-content/uploads/hpi/2026/06/Status_of_PSP_Development_in_India.pdf",
+  "error": "http 404"
+ },
+ {
+  "n": 1,
+  "url": "https://cea.nic.in/wp-content/uploads/pumpedstorage/2025/06/PSP_ToR_granted_to_PSPs_since_2019-3.pdf",
+  "error": "http 404"
+ },
+ {
+  "n": 2,
+  "url": "https://cea.nic.in/wp-content/uploads/hpi/2026/08/PSP_Status_of_development.pdf",
+  "error": "http 404"
+ },
+ {
+  "n": 3,
+  "url": "https://www.energetica-india.net/news/andhra-pradesh-govt-clears-renewable-energy-projects-worth-inr-43358-crore",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 54486,
+  "text": 5503
+ },
+ {
+  "n": 4,
+  "url": "https://telanganatoday.com/andhra-pradesh-govt-clears-15-projects-worth-rs-44776-crore",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 120983,
+  "text": 4060
+ },
+ {
+  "n": 5,
+  "url": "https://www.gem.wiki/Rajupalem_hydroelectric_plant",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 45119,
+  "text": 2759
+ },
+ {
+  "n": 6,
+  "url": "https://cea.nic.in/api/dashboardReports/view-pdf/hi/b2c3ca63-68d7-4aac-8abb-f7e3b1ce79a0",
+  "error": "http 404"
+ }
+]
