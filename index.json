@@ -1,0 +1,77 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.apeasternpower.com/districtQuickFacts?factId=5",
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "n": 1,
+  "url": "https://www.apeasternpower.com/",
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "n": 2,
+  "url": "https://apcpdcl.in/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 104353,
+  "text": 12233
+ },
+ {
+  "n": 3,
+  "url": "https://www.apcpdcl.in/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 104353,
+  "text": 12233
+ },
+ {
+  "n": 4,
+  "url": "https://aperc.gov.in/",
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "n": 5,
+  "url": "https://guntur.ap.gov.in/public-utility-category/electricity/",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 6,
+  "url": "https://krishna.ap.gov.in/public-utility-category/electricity/",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 7,
+  "url": "https://prakasam.ap.gov.in/public-utility-category/electricity/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 158962,
+  "text": 2771
+ },
+ {
+  "n": 8,
+  "url": "https://ntr.ap.gov.in/public-utility-category/electricity/",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 9,
+  "url": "https://bapatla.ap.gov.in/public-utility-category/electricity/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 159287,
+  "text": 3227
+ },
+ {
+  "n": 10,
+  "url": "https://palnadu.ap.gov.in/public-utility-category/electricity/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 153137,
+  "text": 2938
+ },
+ {
+  "n": 11,
+  "url": "https://markapuram.ap.gov.in/public-utility-category/electricity/",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ }
+]
