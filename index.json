@@ -1,0 +1,87 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.energetica-india.net/news/agastya-green-energy-to-invest-inr-7800-crore-in-12-gw-ingot-and-wafer-manufacturing",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 55059,
+  "text": 6318
+ },
+ {
+  "n": 1,
+  "url": "https://www.pv-magazine-india.com/2026/08/17/agastya-energy-plans-12-gw-ingot-and-wafer-manufacturing-facility-in-andhra-pradesh/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 209202,
+  "text": 8768
+ },
+ {
+  "n": 2,
+  "url": "https://www.energetica-india.net/news/agastya-energy-to-invest-inr-7000-crore-in-10-gw-solar-facility-in-andhra-pradesh",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 55322,
+  "text": 5659
+ },
+ {
+  "n": 3,
+  "url": "https://www.saurenergy.com/solar-energy-news/edible-oil-group-bn-groups-big-bet-on-solar-manufacturing-with-agastya-energy-12266545",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 160146,
+  "text": 6021
+ },
+ {
+  "n": 4,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-sipb-clears-19-projects-worth-120826-crore-2015304",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 371695,
+  "text": 5155
+ },
+ {
+  "n": 5,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/kurnool-district-all-set-to-emerge-as-a-major-industrial-hub-1981622",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 371158,
+  "text": 4559
+ },
+ {
+  "n": 6,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-inks-rs-11-lakh-crore-pact-for-mega-green-energy-push-1916859",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 365671,
+  "text": 3131
+ },
+ {
+  "n": 7,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/andhra-pradesh-carbonatik-ink-rs-31500-cr-pact-across-aviation-maritime-and-waterways-1916844",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 367649,
+  "text": 3536
+ },
+ {
+  "n": 8,
+  "url": "https://www.business-standard.com/industry/news/andhra-electronics-investments-cii-summit-125111401953_1.html",
+  "error": "http 403"
+ },
+ {
+  "n": 9,
+  "url": "https://www.energetica-india.net/news/zelestra-india-signs-inr-6400-crore-mou-with-ap-govt-for-1-gw-renewable-energy-projects",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 54497,
+  "text": 5661
+ },
+ {
+  "n": 10,
+  "url": "https://www.republicworld.com/business/worlds-largest-green-ammonia-plant-planned-near-kakinada-port",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 461557,
+  "text": 4142
+ }
+]
