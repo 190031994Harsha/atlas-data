@@ -1,0 +1,9 @@
+{
+  "compilerOptions": {
+    "target": "ES2022", "module": "ESNext", "moduleResolution": "bundler", "lib": ["ES2023", "DOM", "DOM.Iterable"],
+    "strict": true, "noUncheckedIndexedAccess": true, "noImplicitOverride": true, "noEmit": true,
+    "skipLibCheck": true, "isolatedModules": true, "types": ["geojson"], "typeRoots": ["../../app/node_modules/@types"],
+    "paths": { "*": ["../../app/node_modules/@types/*", "../../app/node_modules/*"] }
+  },
+  "include": ["*.ts"], "exclude": ["*.test.ts"]
+}
