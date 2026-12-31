@@ -1,0 +1,89 @@
+[
+ {
+  "n": 0,
+  "url": "https://en.wikipedia.org/wiki/Kadapa",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 349359,
+  "text": 35315
+ },
+ {
+  "n": 1,
+  "url": "https://en.wikipedia.org/wiki/Devuni_Kadapa",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 90955,
+  "text": 6601
+ },
+ {
+  "n": 2,
+  "url": "https://kadapa.ap.gov.in/tourist-place/tourist-places/",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 3,
+  "url": "https://en.wikipedia.org/wiki/Ameen_Peer_Dargah",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 94745,
+  "text": 5023
+ },
+ {
+  "n": 4,
+  "url": "https://en.wikipedia.org/wiki/Kadapa_Airport",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 266349,
+  "text": 23584
+ },
+ {
+  "n": 5,
+  "url": "https://en.wikipedia.org/wiki/Rajiv_Gandhi_Institute_of_Medical_Sciences,_Kadapa",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 176312,
+  "text": 16846
+ },
+ {
+  "n": 6,
+  "url": "https://en.wikipedia.org/wiki/Kadapa_railway_station",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 179618,
+  "text": 12094
+ },
+ {
+  "n": 7,
+  "url": "https://en.wikipedia.org/wiki/C._P._Brown_Library",
+  "error": "http 404"
+ },
+ {
+  "n": 8,
+  "url": "https://kadapa.ap.gov.in/about-district/",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 9,
+  "url": "https://en.wikipedia.org/wiki/YS_Raja_Reddy_Stadium",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 114518,
+  "text": 6138
+ },
+ {
+  "n": 10,
+  "url": "https://en.wikipedia.org/wiki/Kadapa_Municipal_Corporation",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 177310,
+  "text": 13211
+ },
+ {
+  "n": 11,
+  "url": "https://web.archive.org/web/2025/https://kadapa.ap.gov.in/history/",
+  "status": 200,
+  "type": "text/html",
+  "bytes": 151522,
+  "text": 4765
+ }
+]
