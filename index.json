@@ -1,0 +1,83 @@
+[
+ {
+  "n": 0,
+  "url": "https://nominatim.openstreetmap.org/search?q=Nirath%2C+Himachal+Pradesh&format=json&limit=3",
+  "error": "robots.txt says no"
+ },
+ {
+  "n": 1,
+  "url": "https://en.wikipedia.org/wiki/Nirath",
+  "error": "http 404"
+ },
+ {
+  "n": 2,
+  "url": "https://en.wikipedia.org/wiki/Rampur,_Himachal_Pradesh",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 149551,
+  "text": 14854
+ },
+ {
+  "n": 3,
+  "url": "https://www.nsenergybusiness.com/projects/luhri-stage-1-hydro-electric-project-himachal-pradesh-india/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 189053,
+  "text": 8996
+ },
+ {
+  "n": 4,
+  "url": "https://www.businesstoday.in/latest/economy/story/cabinet-approves-central-university-in-ladakh-total-project-cost-rs-750-cr-302070-2021-07-22",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 758336,
+  "text": 5776
+ },
+ {
+  "n": 5,
+  "url": "https://www.tribuneindia.com/news/j-k/union-cabinet-gives-nod-to-set-up-central-university-in-ladakh-286745",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 347713,
+  "text": 7397
+ },
+ {
+  "n": 6,
+  "url": "https://themeghalayan.com/khadc-noc-for-tetelia-byrnihat-railway-line/",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
+ },
+ {
+  "n": 7,
+  "url": "https://news.careers360.com/sindhu-central-university-gets-transit-campus-in-ladakh-permanent-campus-to-come-up-in-36-months",
+  "error": "http 403"
+ },
+ {
+  "n": 8,
+  "url": "https://www.tribuneindia.com/news/chandigarh/vaishnaw-bittu-review-rly-station-overhaul",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 369484,
+  "text": 11900
+ },
+ {
+  "n": 9,
+  "url": "https://www.freepressjournal.in/corporate-gallery/nand-lal-sharma-cmd-sjvn-triggers-ceremonial-blast-of-1st-bench-of-dam-and-power-house-of-luhri-project",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 94000,
+  "text": 2480
+ },
+ {
+  "n": 10,
+  "url": "https://sjvn.nic.in/en/node/10382",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 87169,
+  "text": 7606
+ },
+ {
+  "n": 11,
+  "url": "https://en.wikipedia.org/wiki/Luhri",
+  "error": "http 404"
+ }
+]
