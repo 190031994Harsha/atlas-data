@@ -6,7 +6,8 @@ from pathlib import Path
 DATA = Path(__file__).parent / "data"
 TODAY = "2026-12-23"
 FALL, JUMP, STILL, YEAR = 1, 15, 5, 12  # a percent that falls by more than FALL or rises by more than JUMP points between neighbouring reports is a restated figure
-ST, MO, POP = "src:ap-projects-2026-11", "src:mospi-2026-10", "src:des-ddp-2025"
+LAST = max(s[0] for r in json.loads((DATA / "mospi_ap.json").read_text("utf-8")) for s in r["series"])  # newest report of the ministry that has been read
+ST, MO, POP = "src:ap-projects-2026-11", f"src:mospi-{LAST}", "src:des-ddp-2025"
 SHOWN = {"en": "687 of the 714 rows of the state's list are shown; 27 were left out by the rules of this atlas or as a double.", "te": "ప్రభుత్వ జాబితాలోని 714 వరుసల్లో 687 ఇక్కడ ఉన్నాయి; 27 ఈ అట్లాస్ నియమాల వల్ల లేదా రెండుసార్లు రావడం వల్ల చూపలేదు."}
 EN = "January February March April May June July August September October November December".split()
 TE = "జనవరి ఫిబ్రవరి మార్చి ఏప్రిల్ మే జూన్ జూలై ఆగస్టు సెప్టెంబర్ అక్టోబర్ నవంబర్ డిసెంబర్".split()
@@ -165,10 +166,62 @@ def newest(e, what):
     return max(rows, key=lambda m: number(m["as_of"])) if rows else None
 
 
-def run(items):
+ORIGINAL = ("Original completion date", "Original cost")  # should never change: two statements of one ministry stand side by side, whatever lies between them
+SAME_TIME = 100  # days: one quarter and a few days between two reports
+
+
+def day_number(d):
+    y, m, dd = ([int(x) for x in d.split("-")] + [None, None])[:3]
+    return y * 365.25 + ((m or 6.5) - 1) * 30.4 + (dd or 15)
+
+
+def disagreements(e, who):
+    """A disagreement needs two publishers who speak of about the same time. Everything else is history: it moves into the timeline with the date of its source."""
+    keep = []
+    for d in e.get("disagree") or []:
+        if d["topic"]["en"] in ORIGINAL:
+            keep.append(d)
+            continue
+        dated = [(day_number(day), v) for v in d["views"] if (day := who(v["source"])[1])]
+        newest_ = max((n for n, _ in dated), default=0)
+        now = [v for n, v in dated if newest_ - n <= SAME_TIME]
+        if len({who(v["source"])[0] for v in now}) > 1:
+            keep.append({**d, "views": now})
+        else:
+            now = []
+        shown = {(f["value"], f["source"]) for f in e.get("facts") or []}
+        for v in d["views"]:
+            source, topic, day = v["source"], d["topic"], who(v["source"])[1]
+            if v in now or not day or source == ST or any(s == source and isinstance(x, (int, float)) and v["text"]["en"].startswith(f"{x:,.0f}:") for x, s in shown):
+                continue  # still a view, undated, or already a figure of the entry
+            text = {k: f"{topic[k]}{'' if topic[k].endswith('?') else ':'} {v['text'][k]}" for k in ("en", "te") if topic.get(k) and v["text"].get(k)}
+            e["timeline"].append({"date": day, "type": "other", "text": text, "source": source})
+    e["disagree"] = keep
+    return keep
+
+
+
+def tell_apart(items):
+    """Several rows of the state's list with one name in one district are several projects of the paper (it numbers and counts each): the name gets what differs, the amount, else the number of the row."""
+    same = defaultdict(list)
+    for e in items:
+        if e["sec"] == "list":
+            same[e["district"], re.sub(r"\bplant\b|[^a-z0-9]", "", e["name"]["en"].lower())].append(e)
+    for rows in same.values():
+        if len(rows) < 2:
+            continue
+        sums = [amount(e)[0] for e in rows]
+        for i, e in enumerate(sorted(rows, key=lambda e: e["id"])):
+            c = amount(e)[0]
+            en, te = (f"₹{grouped(c)} crore", f"₹{grouped(c)} కోట్లు") if c and sums.count(c) == 1 else (f"entry {i + 1} of {len(rows)}", f"{len(rows)}లో {i + 1}వ నమోదు")
+            e["name"] = {k: f"{v} ({en if k == 'en' else te})" for k, v in e["name"].items()}
+
+
+def run(items, who):
     also = json.loads((DATA / "also.json").read_text("utf-8"))
     groups = json.loads((DATA / "groups.json").read_text("utf-8"))
     for e in items:
+        disagreements(e, who)
         for k in ("forecast", "late_months", "passed", "breaks", "still_since", "pace"):
             e.pop(k, None)
         open_, t = unfinished(e), e.get("target") or {}
@@ -211,8 +264,8 @@ def index_row(e):
     pr, t, c = e.get("progress") or [], e.get("target") or {}, cost_of(e)
     first_of = lambda k: next((x["date"] for x in e["timeline"] if x["type"] == k), None)  # noqa: E731
     row = {"id": e["id"], "name": e["name"], "kind": e["kind"], "status": e["status"], "at": e["at"], "position": e["position"], "district": e["district"], "percent": pr[-1]["percent"] if pr else None, "crore": c and c["crore"],
-           "target": t.get("date"), "late_months": e.get("late_months"), "confidence": e["confidence"], "sec": e["sec"], "as_of": e["status_as_of"], "start": first_of("started"), "done": e.get("completed_on") if e.get("completed") else first_of("completed"), "completed": e.get("completed"), "first": t.get("first_target"),
-           "word": e.get("word"), "flag": e.get("flag"), "passed": e.get("passed"), "checked": e.get("checked"), "group": e.get("group"), "districts": e.get("districts"), "also": e.get("also") or None}
+           "target": t.get("date"), "late_months": e.get("late_months") if e["status"] not in ("operating", "cancelled") else None, "confidence": e["confidence"], "sec": e["sec"], "as_of": e["status_as_of"], "start": first_of("started"), "done": e.get("completed_on") if e.get("completed") else first_of("completed"), "completed": e.get("completed"), "first": t.get("first_target"),
+           "steps": sorted({int(s["by"][:4]) for s in e.get("steps") or []}) or None, "word": e.get("word"), "flag": e.get("flag"), "passed": e.get("passed"), "checked": e.get("checked"), "group": e.get("group"), "districts": e.get("districts"), "also": e.get("also") or None}
     return {k: v for k, v in row.items() if v is not None or k in ("at", "district")}
 
 
@@ -260,10 +313,19 @@ def by_district(items, districts):
         c, finished = [e for e in c if not e.get("completed")], [e for e in c if e.get("completed")]
         both = [e for e in c if newest(e, "spent") and amount(e)[0]]  # the money spent always beside the cost of the same projects
         words = Counter(e["word"] for e in l if e.get("word"))
-        out[d or "none"] = {"list": {"n": len(l), "crore": tidy(sum(amount(e)[0] or 0 for e in l)), "jobs": sum(amount(e)[1] or 0 for e in l), "words": {w: words.get(w, 0) for w in ("grounded", "converted", "open")}},
+        out[d or "none"] = {"list": {"n": len(l), "crore": tidy(sum(amount(e)[0] or 0 for e in l)), "jobs": sum(amount(e)[1] or 0 for e in l), "words": {w: words.get(w, 0) for w in ("grounded", "converted", "open")} | {"converted_all": words["grounded"] + words["converted"]}},
                             "central": {"n": len(c), "cost": tidy(sum(amount(e)[0] or 0 for e in c)), "spent": tidy(sum(newest(e, "spent")["crore"] for e in c if newest(e, "spent"))), "n_spent": len(both), "completed": len(finished)},
                             "others": len(mine) - len(l) - len(c) - len(finished)}
     return out
+
+
+def report(items):
+    """The three numbers of the state's report beside what is shown of them. In the report "converted" contains "grounded"; in `words` "converted" means converted, but not grounded."""
+    n = Counter(e["word"] for e in items if e.get("word"))
+    shown = {"projects": sum(n.values()), "converted": n["converted"] + n["grounded"], "grounded": n["grounded"], "open": n["open"]}
+    return {"as_of": "2026-11", "source": ST, "projects": 714, "converted": 526, "grounded": 303, "open": 188, "shown": shown, "text": {
+        "en": f"The state's report counts 526 projects as \"converted\", 303 of them \"grounded\", and 188 \"to be converted\". Shown here: {shown['converted']} converted, of them {shown['grounded']} grounded, and {shown['open']} to be converted.",
+        "te": f"ప్రభుత్వ నివేదిక 526 ప్రాజెక్టులను \"కన్వర్టెడ్\"గా (వాటిలో 303 \"గ్రౌండెడ్\"), 188ని \"కన్వర్ట్ కావాల్సినవి\"గా లెక్కించింది. ఇక్కడ ఉన్నవి: కన్వర్టెడ్ {shown['converted']} (వాటిలో గ్రౌండెడ్ {shown['grounded']}), కన్వర్ట్ కావాల్సినవి {shown['open']}."}}
 
 
 def T(en, te):
@@ -271,7 +333,7 @@ def T(en, te):
 
 
 def extra(by, people):
-    list_p, mo_p = T("State's list, November 2026", "ప్రభుత్వ జాబితా, నవంబర్ 2026"), T("Central report, October 2026", "కేంద్ర నివేదిక, అక్టోబర్ 2026")
+    list_p, mo_p = T("State's list, November 2026", "ప్రభుత్వ జాబితా, నవంబర్ 2026"), T(f"Central report, {said(LAST)[0]}", f"కేంద్ర నివేదిక, {TE[int(LAST[5:]) - 1]} {LAST[:4]}")
     whole = T("Announced; stage not checked. Projects of several districts are not counted here. " + SHOWN["en"], "ప్రకటించినవి; ఏ దశలో ఉన్నాయో పరిశీలించలేదు. పలు జిల్లాల ప్రాజెక్టులు ఇందులో లేవు. " + SHOWN["te"])
     line = T("A line through several districts is counted in the district where its pin stands or that the report names first; projects without a district are left out.", "పలు జిల్లాల మీదుగా వెళ్లే మార్గం ఒక్క జిల్లాలోనే లెక్కించాం; జిల్లా తెలియనివి ఇందులో లేవు.")
     base = {"group": "money", "levels": ["district"], "better": "none", "format": "0"}
@@ -282,9 +344,9 @@ def extra(by, people):
          "method": "Promised jobs of the entries shown here from the state's list in the district added up."},
         {"key": "p_announced_per_person", "label": T("Investment announced per person", "ఒక్కొక్కరికి ప్రకటించిన పెట్టుబడి"), "unit": "INR", **base, "format": "inr", "as_of": "2026-11", "source": ST, "kind": "estimated", "period": list_p, "note": whole,
          "method": "Announced amounts of the state's list in the district divided by the state's population projection of 1 October 2025."},
-        {"key": "p_central_cost", "label": T("Cost of ongoing central projects", "కొనసాగుతున్న కేంద్ర ప్రాజెక్టుల వ్యయం"), "unit": "crore INR", **base, "as_of": "2026-10", "source": MO, "kind": "estimated", "period": mo_p, "note": line,
+        {"key": "p_central_cost", "label": T("Cost of ongoing central projects", "కొనసాగుతున్న కేంద్ర ప్రాజెక్టుల వ్యయం"), "unit": "crore INR", **base, "as_of": LAST, "source": MO, "kind": "estimated", "period": mo_p, "note": line,
          "method": "Present cost of the ongoing projects of the central report in the district added up."},
-        {"key": "p_central_spent", "label": T("Spent on these central projects so far", "ఈ కేంద్ర ప్రాజెక్టులపై ఇప్పటివరకు ఖర్చు"), "unit": "crore INR", **base, "as_of": "2026-10", "source": MO, "kind": "estimated", "period": mo_p,
+        {"key": "p_central_spent", "label": T("Spent on these central projects so far", "ఈ కేంద్ర ప్రాజెక్టులపై ఇప్పటివరకు ఖర్చు"), "unit": "crore INR", **base, "as_of": LAST, "source": MO, "kind": "estimated", "period": mo_p,
          "note": T("Belongs to the cost of the ongoing central projects of the same district. " + line["en"], "అదే జిల్లాలోని కేంద్ర ప్రాజెక్టుల వ్యయంతో కలిపి చదవాలి. " + line["te"]),
          "method": "Money spent on the ongoing projects of the central report in the district added up."}]
     units, values = [], []
@@ -329,13 +391,13 @@ def write(items, india, root, code):
     dump(out / "index.json", index)
     dump(out / "india.json", india)
     rows = [r for r in map(check_row, items) if r]
-    dump(out / "check.json", {"as_of": "2026-10", "columns": COLUMNS, "rows": rows})
+    dump(out / "check.json", {"as_of": LAST, "columns": COLUMNS, "rows": rows})
     groups = read(DATA / "groups.json")
     dump(out / "groups.json", {g: {"name": x["name"], "members": sorted((e["id"] for e in items if e.get("group") == g), key=lambda i: [int(t) if t.isdigit() else t for t in re.split(r"(\d+)", i)])} for g, x in groups.items()})
     cells = invest(items)
-    dump(out / "invest.json", {"as_of": "2026-11", "note": SHOWN, "parts": {"list": {"as_of": "2026-11", "source": ST}, "central": {"as_of": "2026-10", "source": MO}}, "cells": cells})
+    dump(out / "invest.json", {"as_of": "2026-11", "note": SHOWN, "report": report(items), "parts": {"list": {"as_of": "2026-11", "source": ST}, "central": {"as_of": LAST, "source": MO}}, "cells": cells})
     by = by_district(items, code.values())
-    dump(out / "by_district.json", {"as_of": "2026-11", "source": ST, "note": SHOWN, "parts": {"list": {"as_of": "2026-11", "source": ST}, "central": {"as_of": "2026-10", "source": MO}}, "districts": {k: v for k, v in by.items() if k != "none"}, "no_district": by["none"]})
+    dump(out / "by_district.json", {"as_of": "2026-11", "source": ST, "note": SHOWN, "report": report(items), "parts": {"list": {"as_of": "2026-11", "source": ST}, "central": {"as_of": LAST, "source": MO}}, "districts": {k: v for k, v in by.items() if k != "none"}, "no_district": by["none"]})
 
     district = read(root / "out/units/districts.json")["units"]
     names = {u["id"]: u["name"]["en"] for u in district}
@@ -367,6 +429,8 @@ def write(items, india, root, code):
     for k, (p, src) in new.items():
         entries.setdefault(k, {"id": k, "type": "json", "path": "data/" + p, "bytes": 0, "attribution": "Government of Andhra Pradesh; MoSPI", "sources": src, "built_at": TODAY + "T18:00:00Z"})
     for x in entries.values():
+        if x["id"].startswith("projects"):  # the tours in this file cite the month they were written for
+            x["sources"] = list(dict.fromkeys(MO if s.startswith("src:mospi-") else s for s in x.get("sources") or []))
         f = root / "out" / x["path"].removeprefix("data/")
         if f.exists():
             x["bytes"] = f.stat().st_size

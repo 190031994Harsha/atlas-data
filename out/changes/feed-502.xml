@@ -2,12 +2,62 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
  <id>urn:bharat-atlas:changes:502</id>
  <title>Bharat Atlas: what changed, Ananthapuramu | భారత్ అట్లాస్: ఏం మారింది, అనంతపురం</title>
- <updated>2026-12-23T00:00:00+05:30</updated>
+ <updated>2026-12-31T00:00:00+05:30</updated>
  <author>
   <name>Bharat Atlas</name>
  </author>
  <link rel="self" type="application/atom+xml" href="feed-502.xml" />
  <link rel="alternate" type="text/html" href="../../#s=d:502" />
+ <entry>
+  <id>urn:bharat-atlas:change:muchukota-bugga-road:date_later:2026-11</id>
+  <title>Muchukota to Bugga, NH-544D: four lanes: date still ahead moved later still, December 2026 → April 2027 | ముచ్చుకోట–బుగ్గ నాలుగు వరుసల రహదారి, ఎన్‌హెచ్-544డీ: ఇంకా గడువు మిగిలి ఉండగానే మరింత పొడిగించారు, 2026 డిసెంబర్ → 2027 ఏప్రిల్</title>
+  <updated>2026-12-31T00:00:00+05:30</updated>
+  <category term="date_later" />
+  <link rel="alternate" type="text/html" href="../../#s=p:muchukota-bugga-road" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1798453252625_e4d97d93-5696-4bfc-8955-3a3ba97a9304_FlashReport_November_2026.pdf" title="Flash report on central sector projects, November 2026" />
+  <content type="text">November 2026: date still ahead moved later still, December 2026 → April 2027. Compared with October 2026. Source: Flash report on central sector projects, November 2026, Ministry of Statistics and Programme Implementation.
+2026 నవంబర్: ఇంకా గడువు మిగిలి ఉండగానే మరింత పొడిగించారు, 2026 డిసెంబర్ → 2027 ఏప్రిల్. పోల్చినది: 2026 అక్టోబర్. మూలం: Flash report on central sector projects, November 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:anantapur-2-grid:moved_on:2026-11</id>
+  <title>Ananthapur-II renewable zone: grid link for 4.5 GW: work 70% → 79% | అనంతపురం-2 పునరుత్పాదక విద్యుత్ జోన్: 4.5 గిగావాట్ల గ్రిడ్ అనుసంధానం: పని 70% → 79%</title>
+  <updated>2026-12-31T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:anantapur-2-grid" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1798453252625_e4d97d93-5696-4bfc-8955-3a3ba97a9304_FlashReport_November_2026.pdf" title="Flash report on central sector projects, November 2026" />
+  <content type="text">November 2026: work 70% → 79%. Compared with October 2026. Source: Flash report on central sector projects, November 2026, Ministry of Statistics and Programme Implementation.
+2026 నవంబర్: పని 70% → 79%. పోల్చినది: 2026 అక్టోబర్. మూలం: Flash report on central sector projects, November 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:gooty-tumkur-line:moved_on:2026-11</id>
+  <title>Gooty to Tumkur power line: new conductors: work 1% → 1.5% | గుత్తి–తుమకూరు విద్యుత్ లైన్: కొత్త తీగలు: పని 1% → 1.5%</title>
+  <updated>2026-12-31T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:gooty-tumkur-line" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1798453252625_e4d97d93-5696-4bfc-8955-3a3ba97a9304_FlashReport_November_2026.pdf" title="Flash report on central sector projects, November 2026" />
+  <content type="text">November 2026: work 1% → 1.5%. Compared with October 2026. Source: Flash report on central sector projects, November 2026, Ministry of Statistics and Programme Implementation.
+2026 నవంబర్: పని 1% → 1.5%. పోల్చినది: 2026 అక్టోబర్. మూలం: Flash report on central sector projects, November 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:guntakal-rail-over-rail:moved_on:2026-11</id>
+  <title>Guntakal West to Mallapa Gate: rail over rail, 9.6 km: work 39% → 40% | గుంతకల్లు వెస్ట్–మల్లప్ప గేట్: రైలు మార్గంపై రైలు వంతెన, 9.6 కి.మీ.: పని 39% → 40%</title>
+  <updated>2026-12-31T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:guntakal-rail-over-rail" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1798453252625_e4d97d93-5696-4bfc-8955-3a3ba97a9304_FlashReport_November_2026.pdf" title="Flash report on central sector projects, November 2026" />
+  <content type="text">November 2026: work 39% → 40%. Compared with October 2026. Source: Flash report on central sector projects, November 2026, Ministry of Statistics and Programme Implementation.
+2026 నవంబర్: పని 39% → 40%. పోల్చినది: 2026 అక్టోబర్. మూలం: Flash report on central sector projects, November 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:muchukota-bugga-road:moved_on:2026-11</id>
+  <title>Muchukota to Bugga, NH-544D: four lanes: work 84.92% → 93.25% | ముచ్చుకోట–బుగ్గ నాలుగు వరుసల రహదారి, ఎన్‌హెచ్-544డీ: పని 84.92% → 93.25%</title>
+  <updated>2026-12-31T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:muchukota-bugga-road" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1798453252625_e4d97d93-5696-4bfc-8955-3a3ba97a9304_FlashReport_November_2026.pdf" title="Flash report on central sector projects, November 2026" />
+  <content type="text">November 2026: work 84.92% → 93.25%. Compared with October 2026. Source: Flash report on central sector projects, November 2026, Ministry of Statistics and Programme Implementation.
+2026 నవంబర్: పని 84.92% → 93.25%. పోల్చినది: 2026 అక్టోబర్. మూలం: Flash report on central sector projects, November 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
  <entry>
   <id>urn:bharat-atlas:change:anantapur-muchukota-road:date_renewed:2026-10</id>
   <title>Anantapur to Muchukota, NH-544D: four lanes: date due by the month of the report moved to a later month, October 2026 → December 2026 | అనంతపురం–ముచ్చుకోట నాలుగు వరుసల రహదారి, ఎన్‌హెచ్-544డీ: నివేదిక నెలలోపు ఉన్న గడువును తర్వాతి నెలకు మార్చారు, 2026 అక్టోబర్ → 2026 డిసెంబర్</title>

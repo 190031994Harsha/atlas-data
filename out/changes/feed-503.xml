@@ -2,12 +2,52 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
  <id>urn:bharat-atlas:changes:503</id>
  <title>Bharat Atlas: what changed, Chittoor | భారత్ అట్లాస్: ఏం మారింది, చిత్తూరు</title>
- <updated>2026-12-23T00:00:00+05:30</updated>
+ <updated>2026-12-31T00:00:00+05:30</updated>
  <author>
   <name>Bharat Atlas</name>
  </author>
  <link rel="self" type="application/atom+xml" href="feed-503.xml" />
  <link rel="alternate" type="text/html" href="../../#s=d:503" />
+ <entry>
+  <id>urn:bharat-atlas:change:blr-chennai-expressway-2-1:date_renewed:2026-11</id>
+  <title>Bengaluru–Chennai Expressway, phase 2, package 1 (Bethamangala to Baireddipalle): date due by the month of the report moved to a later month, November 2026 → December 2026 | బెంగళూరు–చెన్నై ఎక్స్‌ప్రెస్‌వే, రెండో దశ, ప్యాకేజీ 1 (బేతమంగళ–బైరెడ్డిపల్లె): నివేదిక నెలలోపు ఉన్న గడువును తర్వాతి నెలకు మార్చారు, 2026 నవంబర్ → 2026 డిసెంబర్</title>
+  <updated>2026-12-31T00:00:00+05:30</updated>
+  <category term="date_renewed" />
+  <link rel="alternate" type="text/html" href="../../#s=p:blr-chennai-expressway-2-1" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1798453252625_e4d97d93-5696-4bfc-8955-3a3ba97a9304_FlashReport_November_2026.pdf" title="Flash report on central sector projects, November 2026" />
+  <content type="text">November 2026: date due by the month of the report moved to a later month, November 2026 → December 2026. Compared with October 2026. Source: Flash report on central sector projects, November 2026, Ministry of Statistics and Programme Implementation.
+2026 నవంబర్: నివేదిక నెలలోపు ఉన్న గడువును తర్వాతి నెలకు మార్చారు, 2026 నవంబర్ → 2026 డిసెంబర్. పోల్చినది: 2026 అక్టోబర్. మూలం: Flash report on central sector projects, November 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:blr-chennai-expressway-2-3:date_renewed:2026-11</id>
+  <title>Bengaluru–Chennai Expressway, phase 2, package 3 (Bangarupalem to Gudipala): date due by the month of the report moved to a later month, November 2026 → December 2026 | బెంగళూరు–చెన్నై ఎక్స్‌ప్రెస్‌వే, రెండో దశ, ప్యాకేజీ 3 (బంగారుపాళ్యం–గుడిపాల): నివేదిక నెలలోపు ఉన్న గడువును తర్వాతి నెలకు మార్చారు, 2026 నవంబర్ → 2026 డిసెంబర్</title>
+  <updated>2026-12-31T00:00:00+05:30</updated>
+  <category term="date_renewed" />
+  <link rel="alternate" type="text/html" href="../../#s=p:blr-chennai-expressway-2-3" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1798453252625_e4d97d93-5696-4bfc-8955-3a3ba97a9304_FlashReport_November_2026.pdf" title="Flash report on central sector projects, November 2026" />
+  <content type="text">November 2026: date due by the month of the report moved to a later month, November 2026 → December 2026. Compared with October 2026. Source: Flash report on central sector projects, November 2026, Ministry of Statistics and Programme Implementation.
+2026 నవంబర్: నివేదిక నెలలోపు ఉన్న గడువును తర్వాతి నెలకు మార్చారు, 2026 నవంబర్ → 2026 డిసెంబర్. పోల్చినది: 2026 అక్టోబర్. మూలం: Flash report on central sector projects, November 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:blr-chennai-expressway-3-1:date_renewed:2026-11</id>
+  <title>Bengaluru–Chennai Expressway, phase 3, package 1 (Gudipala to Walajahpet): date due by the month of the report moved to a later month, November 2026 → January 2027 | బెంగళూరు–చెన్నై ఎక్స్‌ప్రెస్‌వే, మూడో దశ, ప్యాకేజీ 1 (గుడిపాల–వాలాజాపేట): నివేదిక నెలలోపు ఉన్న గడువును తర్వాతి నెలకు మార్చారు, 2026 నవంబర్ → 2027 జనవరి</title>
+  <updated>2026-12-31T00:00:00+05:30</updated>
+  <category term="date_renewed" />
+  <link rel="alternate" type="text/html" href="../../#s=p:blr-chennai-expressway-3-1" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1798453252625_e4d97d93-5696-4bfc-8955-3a3ba97a9304_FlashReport_November_2026.pdf" title="Flash report on central sector projects, November 2026" />
+  <content type="text">November 2026: date due by the month of the report moved to a later month, November 2026 → January 2027. Compared with October 2026. Source: Flash report on central sector projects, November 2026, Ministry of Statistics and Programme Implementation.
+2026 నవంబర్: నివేదిక నెలలోపు ఉన్న గడువును తర్వాతి నెలకు మార్చారు, 2026 నవంబర్ → 2027 జనవరి. పోల్చినది: 2026 అక్టోబర్. మూలం: Flash report on central sector projects, November 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:tindivanam-nagari-line:moved_on:2026-11</id>
+  <title>Tindivanam to Nagari railway, 179 km: work 16% → 20% | తిండివనం–నగరి రైలు మార్గం, 179 కి.మీ.: పని 16% → 20%</title>
+  <updated>2026-12-31T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:tindivanam-nagari-line" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1798453252625_e4d97d93-5696-4bfc-8955-3a3ba97a9304_FlashReport_November_2026.pdf" title="Flash report on central sector projects, November 2026" />
+  <content type="text">November 2026: work 16% → 20%. Compared with October 2026. Source: Flash report on central sector projects, November 2026, Ministry of Statistics and Programme Implementation.
+2026 నవంబర్: పని 16% → 20%. పోల్చినది: 2026 అక్టోబర్. మూలం: Flash report on central sector projects, November 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
  <entry>
   <id>urn:bharat-atlas:change:blr-chennai-expressway-2-1:date_renewed:2026-10</id>
   <title>Bengaluru–Chennai Expressway, phase 2, package 1 (Bethamangala to Baireddipalle): date due by the month of the report moved to a later month, October 2026 → November 2026 | బెంగళూరు–చెన్నై ఎక్స్‌ప్రెస్‌వే, రెండో దశ, ప్యాకేజీ 1 (బేతమంగళ–బైరెడ్డిపల్లె): నివేదిక నెలలోపు ఉన్న గడువును తర్వాతి నెలకు మార్చారు, 2026 అక్టోబర్ → 2026 నవంబర్</title>
@@ -467,15 +507,5 @@
   <link rel="via" href="https://paimana-proj.mospi.gov.in/ReportPage/ViewPdf?id=1314&amp;path=Content%5CArchiveReport%5Cflash%5C2025-26%5CFlashReport_December_2025.pdf" title="Flash report on central sector projects, December 2025" />
   <content type="text">December 2025: work 18% → 19%. Compared with November 2025. Source: Flash report on central sector projects, December 2025, Ministry of Statistics and Programme Implementation.
 2025 డిసెంబర్: పని 18% → 19%. పోల్చినది: 2025 నవంబర్. మూలం: Flash report on central sector projects, December 2025, Ministry of Statistics and Programme Implementation.</content>
- </entry>
- <entry>
-  <id>urn:bharat-atlas:change:marikuppam-kuppam-line:moved_on:2025-11</id>
-  <title>Marikuppam to Kuppam railway, 23.7 km: work 15% → 20% | మారికుప్పం–కుప్పం రైలు మార్గం, 23.7 కి.మీ.: పని 15% → 20%</title>
-  <updated>2026-12-23T00:00:00+05:30</updated>
-  <category term="moved_on" />
-  <link rel="alternate" type="text/html" href="../../#s=p:marikuppam-kuppam-line" />
-  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1766750411889_7ee823bf-ce0a-428c-9c38-4f12ee328f76_FlashReport_November_2025.pdf" title="Flash report on central sector projects, November 2025" />
-  <content type="text">November 2025: work 15% → 20%. Compared with October 2025. Source: Flash report on central sector projects, November 2025, Ministry of Statistics and Programme Implementation.
-2025 నవంబర్: పని 15% → 20%. పోల్చినది: 2025 అక్టోబర్. మూలం: Flash report on central sector projects, November 2025, Ministry of Statistics and Programme Implementation.</content>
  </entry>
 </feed>

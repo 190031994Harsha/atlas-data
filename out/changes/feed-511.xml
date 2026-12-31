@@ -2,12 +2,62 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
  <id>urn:bharat-atlas:changes:511</id>
  <title>Bharat Atlas: what changed, Kurnool | భారత్ అట్లాస్: ఏం మారింది, కర్నూలు</title>
- <updated>2026-12-23T00:00:00+05:30</updated>
+ <updated>2026-12-31T00:00:00+05:30</updated>
  <author>
   <name>Bharat Atlas</name>
  </author>
  <link rel="self" type="application/atom+xml" href="feed-511.xml" />
  <link rel="alternate" type="text/html" href="../../#s=d:511" />
+ <entry>
+  <id>urn:bharat-atlas:change:gooty-pendakallu-doubling:moved_on:2026-11</id>
+  <title>Gooty to Pendekallu: second track, 29 km: work 64% → 66% | గుత్తి–పెండేకల్లు రెండో రైలు మార్గం, 29 కి.మీ.: పని 64% → 66%</title>
+  <updated>2026-12-31T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:gooty-pendakallu-doubling" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1798453252625_e4d97d93-5696-4bfc-8955-3a3ba97a9304_FlashReport_November_2026.pdf" title="Flash report on central sector projects, November 2026" />
+  <content type="text">November 2026: work 64% → 66%. Compared with October 2026. Source: Flash report on central sector projects, November 2026, Ministry of Statistics and Programme Implementation.
+2026 నవంబర్: పని 64% → 66%. పోల్చినది: 2026 అక్టోబర్. మూలం: Flash report on central sector projects, November 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:krishnagiri-grid:moved_on:2026-11</id>
+  <title>Grid lines for the Krishnagiri renewable zone, phase 1: work 1% → 1.5% | కృష్ణగిరి పునరుత్పాదక విద్యుత్ జోన్‌కు గ్రిడ్ లైన్లు, మొదటి దశ: పని 1% → 1.5%</title>
+  <updated>2026-12-31T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:krishnagiri-grid" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1798453252625_e4d97d93-5696-4bfc-8955-3a3ba97a9304_FlashReport_November_2026.pdf" title="Flash report on central sector projects, November 2026" />
+  <content type="text">November 2026: work 1% → 1.5%. Compared with October 2026. Source: Flash report on central sector projects, November 2026, Ministry of Statistics and Programme Implementation.
+2026 నవంబర్: పని 1% → 1.5%. పోల్చినది: 2026 అక్టోబర్. మూలం: Flash report on central sector projects, November 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:kurnool-3-grid:moved_on:2026-11</id>
+  <title>Kurnool-III: more grid capacity for solar and wind: work 51.01% → 54.84% | కర్నూలు-3: సౌర, పవన విద్యుత్ కోసం గ్రిడ్ సామర్థ్యం పెంపు: పని 51.01% → 54.84%</title>
+  <updated>2026-12-31T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:kurnool-3-grid" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1798453252625_e4d97d93-5696-4bfc-8955-3a3ba97a9304_FlashReport_November_2026.pdf" title="Flash report on central sector projects, November 2026" />
+  <content type="text">November 2026: work 51.01% → 54.84%. Compared with October 2026. Source: Flash report on central sector projects, November 2026, Ministry of Statistics and Programme Implementation.
+2026 నవంబర్: పని 51.01% → 54.84%. పోల్చినది: 2026 అక్టోబర్. మూలం: Flash report on central sector projects, November 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:kurnool-4-grid:moved_on:2026-11</id>
+  <title>Kurnool-IV renewable zone: grid link for 4.5 GW: work 41.54% → 45.73% | కర్నూలు-4 పునరుత్పాదక విద్యుత్ జోన్: 4.5 గిగావాట్ల గ్రిడ్ అనుసంధానం: పని 41.54% → 45.73%</title>
+  <updated>2026-12-31T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:kurnool-4-grid" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1798453252625_e4d97d93-5696-4bfc-8955-3a3ba97a9304_FlashReport_November_2026.pdf" title="Flash report on central sector projects, November 2026" />
+  <content type="text">November 2026: work 41.54% → 45.73%. Compared with October 2026. Source: Flash report on central sector projects, November 2026, Ministry of Statistics and Programme Implementation.
+2026 నవంబర్: పని 41.54% → 45.73%. పోల్చినది: 2026 అక్టోబర్. మూలం: Flash report on central sector projects, November 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:orvakal-node:moved_on:2026-11</id>
+  <title>Orvakal industrial area: work 25% → 29.14% | ఓర్వకల్లు పారిశ్రామిక ప్రాంతం: పని 25% → 29.14%</title>
+  <updated>2026-12-31T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:orvakal-node" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1798453252625_e4d97d93-5696-4bfc-8955-3a3ba97a9304_FlashReport_November_2026.pdf" title="Flash report on central sector projects, November 2026" />
+  <content type="text">November 2026: work 25% → 29.14%. Compared with October 2026. Source: Flash report on central sector projects, November 2026, Ministry of Statistics and Programme Implementation.
+2026 నవంబర్: పని 25% → 29.14%. పోల్చినది: 2026 అక్టోబర్. మూలం: Flash report on central sector projects, November 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
  <entry>
   <id>urn:bharat-atlas:change:gooty-pendakallu-doubling:moved_on:2026-10</id>
   <title>Gooty to Pendekallu: second track, 29 km: work 61% → 64% | గుత్తి–పెండేకల్లు రెండో రైలు మార్గం, 29 కి.మీ.: పని 61% → 64%</title>
@@ -457,55 +507,5 @@
   <link rel="via" href="https://www.mospi.gov.in/uploads/release_calendar/1774601220124_FlashReport_February_2026.pdf" title="Flash report on central sector projects, February 2026" />
   <content type="text">February 2026: work 9% → 12%. Compared with January 2026. Source: Flash report on central sector projects, February 2026, Ministry of Statistics and Programme Implementation.
 2026 ఫిబ్రవరి: పని 9% → 12%. పోల్చినది: 2026 జనవరి. మూలం: Flash report on central sector projects, February 2026, Ministry of Statistics and Programme Implementation.</content>
- </entry>
- <entry>
-  <id>urn:bharat-atlas:change:chintakunta-adoni-road:restated:2026-01</id>
-  <title>Chintakunta to Adoni, NH-167: wider road: figure restated in the report, 0% → 92% | చింతకుంట–ఆదోని రహదారి విస్తరణ, ఎన్‌హెచ్-167: నివేదికలో పని శాతాన్ని సవరించారు, 0% → 92%</title>
-  <updated>2026-12-23T00:00:00+05:30</updated>
-  <category term="restated" />
-  <link rel="alternate" type="text/html" href="../../#s=p:chintakunta-adoni-road" />
-  <link rel="via" href="https://www.mospi.gov.in/uploads/release_calendar/1772018007609_FlashReport_January_2026.pdf" title="Flash report on central sector projects, January 2026" />
-  <content type="text">January 2026: figure restated in the report, 0% → 92%. Compared with December 2025. Source: Flash report on central sector projects, January 2026, Ministry of Statistics and Programme Implementation.
-2026 జనవరి: నివేదికలో పని శాతాన్ని సవరించారు, 0% → 92%. పోల్చినది: 2025 డిసెంబర్. మూలం: Flash report on central sector projects, January 2026, Ministry of Statistics and Programme Implementation.</content>
- </entry>
- <entry>
-  <id>urn:bharat-atlas:change:gooty-pendakallu-doubling:restated:2026-01</id>
-  <title>Gooty to Pendekallu: second track, 29 km: figure restated in the report, 25% → 3% | గుత్తి–పెండేకల్లు రెండో రైలు మార్గం, 29 కి.మీ.: నివేదికలో పని శాతాన్ని సవరించారు, 25% → 3%</title>
-  <updated>2026-12-23T00:00:00+05:30</updated>
-  <category term="restated" />
-  <link rel="alternate" type="text/html" href="../../#s=p:gooty-pendakallu-doubling" />
-  <link rel="via" href="https://www.mospi.gov.in/uploads/release_calendar/1772018007609_FlashReport_January_2026.pdf" title="Flash report on central sector projects, January 2026" />
-  <content type="text">January 2026: figure restated in the report, 25% → 3%. Compared with December 2025. Source: Flash report on central sector projects, January 2026, Ministry of Statistics and Programme Implementation.
-2026 జనవరి: నివేదికలో పని శాతాన్ని సవరించారు, 25% → 3%. పోల్చినది: 2025 డిసెంబర్. మూలం: Flash report on central sector projects, January 2026, Ministry of Statistics and Programme Implementation.</content>
- </entry>
- <entry>
-  <id>urn:bharat-atlas:change:kurnool-3-grid:moved_on:2026-01</id>
-  <title>Kurnool-III: more grid capacity for solar and wind: work 4% → 12% | కర్నూలు-3: సౌర, పవన విద్యుత్ కోసం గ్రిడ్ సామర్థ్యం పెంపు: పని 4% → 12%</title>
-  <updated>2026-12-23T00:00:00+05:30</updated>
-  <category term="moved_on" />
-  <link rel="alternate" type="text/html" href="../../#s=p:kurnool-3-grid" />
-  <link rel="via" href="https://www.mospi.gov.in/uploads/release_calendar/1772018007609_FlashReport_January_2026.pdf" title="Flash report on central sector projects, January 2026" />
-  <content type="text">January 2026: work 4% → 12%. Compared with December 2025. Source: Flash report on central sector projects, January 2026, Ministry of Statistics and Programme Implementation.
-2026 జనవరి: పని 4% → 12%. పోల్చినది: 2025 డిసెంబర్. మూలం: Flash report on central sector projects, January 2026, Ministry of Statistics and Programme Implementation.</content>
- </entry>
- <entry>
-  <id>urn:bharat-atlas:change:kurnool-4-grid:moved_on:2026-01</id>
-  <title>Kurnool-IV renewable zone: grid link for 4.5 GW: work 4% → 9% | కర్నూలు-4 పునరుత్పాదక విద్యుత్ జోన్: 4.5 గిగావాట్ల గ్రిడ్ అనుసంధానం: పని 4% → 9%</title>
-  <updated>2026-12-23T00:00:00+05:30</updated>
-  <category term="moved_on" />
-  <link rel="alternate" type="text/html" href="../../#s=p:kurnool-4-grid" />
-  <link rel="via" href="https://www.mospi.gov.in/uploads/release_calendar/1772018007609_FlashReport_January_2026.pdf" title="Flash report on central sector projects, January 2026" />
-  <content type="text">January 2026: work 4% → 9%. Compared with December 2025. Source: Flash report on central sector projects, January 2026, Ministry of Statistics and Programme Implementation.
-2026 జనవరి: పని 4% → 9%. పోల్చినది: 2025 డిసెంబర్. మూలం: Flash report on central sector projects, January 2026, Ministry of Statistics and Programme Implementation.</content>
- </entry>
- <entry>
-  <id>urn:bharat-atlas:change:kurnool-3-grid:restated:2025-12</id>
-  <title>Kurnool-III: more grid capacity for solar and wind: figure restated in the report, 7% → 4% | కర్నూలు-3: సౌర, పవన విద్యుత్ కోసం గ్రిడ్ సామర్థ్యం పెంపు: నివేదికలో పని శాతాన్ని సవరించారు, 7% → 4%</title>
-  <updated>2026-12-23T00:00:00+05:30</updated>
-  <category term="restated" />
-  <link rel="alternate" type="text/html" href="../../#s=p:kurnool-3-grid" />
-  <link rel="via" href="https://paimana-proj.mospi.gov.in/ReportPage/ViewPdf?id=1314&amp;path=Content%5CArchiveReport%5Cflash%5C2025-26%5CFlashReport_December_2025.pdf" title="Flash report on central sector projects, December 2025" />
-  <content type="text">December 2025: figure restated in the report, 7% → 4%. Compared with November 2025. Source: Flash report on central sector projects, December 2025, Ministry of Statistics and Programme Implementation.
-2025 డిసెంబర్: నివేదికలో పని శాతాన్ని సవరించారు, 7% → 4%. పోల్చినది: 2025 నవంబర్. మూలం: Flash report on central sector projects, December 2025, Ministry of Statistics and Programme Implementation.</content>
  </entry>
 </feed>

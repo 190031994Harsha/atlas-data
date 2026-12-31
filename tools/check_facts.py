@@ -93,6 +93,10 @@ def strings(node, box=None, key="", place=""):
 PROSE = {"text", "today", "future", "note", "method", "rule", "description", "attribution", "hint", "summary", "quote", "licence", "terms_note", "legend"}
 
 
+# "Satellite radar" as the instrument of a measurement, only in the fields that say how or when was measured, only at the end of a phrase: "satellite radar station" is still found, and so is any name.
+MEASURED = re.compile(r"\bsatellite radar(?=\s*(?:[,.;)]|$))|ఉపగ్రహ రాడార్(?=\s*(?:[,.;)]|$))", re.I)
+
+
 def forbidden(root: Path, out: Path, r: cc.Report) -> None:
     """Names of places that no Indian map may show, in ANY field. The validator looks only at fields called `name`."""
     labels, n = cc.Labels(root if (root / "rules/no_label.yaml").is_file() else cc.ROOT), 0
@@ -101,6 +105,7 @@ def forbidden(root: Path, out: Path, r: cc.Report) -> None:
         whole = {"kind": data["kind"]} if isinstance(data, dict) and isinstance(data.get("kind"), str) else {}      # a list of one kind, its rows do not say it again
         for key, t, box, ident in strings(data):
             n += 1
+            t = MEASURED.sub(" ", t) if key in {"period", "method"} else t
             if not (g := labels.hit(t, whole | {k: v for k, v in box.items() if isinstance(v, str)})):
                 continue
             unit = ident[:2] in {"s:", "d:", "m:", "v:", "t:"} or "/units/" in rel or rel.endswith("travel/places.json")       # lists of settlements
@@ -436,6 +441,12 @@ def position(p: dict, f: str, r: cc.Report, shapes: dict, centre: dict, known: s
             r.add("soon", f, "point lies more than 2 km outside its district")
 
 
+# Findings looked up in the paper itself and kept, with the reason. The figures are part of the entry: if one of them changes, the finding comes back.
+KEPT = {
+    ("p:thimmapuram-gurajanapalli-road", "more spent than the highest cost given", 481.36, 432.91): "MoSPI flash report October 2026, page 37, row 3 prints original cost 350.61, revised cost 432.91 and spent 481.36 crore: the paper itself says so.",
+}
+
+
 def full(q: dict, f: str, r: cc.Report, src: dict) -> None:
     if later(q.get("status_as_of")):
         r.add("soon", f, "status is dated in the future")
@@ -453,7 +464,7 @@ def full(q: dict, f: str, r: cc.Report, src: dict) -> None:
     if money and max(m["crore"] for m in money) >= 9.5 * min(m["crore"] for m in money):
         r.add("soon", f, "cost differs by a factor of ten between sources (crore, lakh crore or million?)")
     spent = max((m["crore"] for m in q.get("money") or [] if m.get("what") == "spent"), default=0)
-    if money and spent > 1.05 * max(m["crore"] for m in money):
+    if money and spent > 1.05 * (top := max(m["crore"] for m in money)) and (q.get("id"), "more spent than the highest cost given", spent, top) not in KEPT:
         r.add("soon", f, "more spent than the highest cost given")
     if any(later(m.get("as_of")) for m in q.get("money") or []):
         r.add("soon", f, "amount is dated in the future")

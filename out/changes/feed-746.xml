@@ -2,12 +2,22 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
  <id>urn:bharat-atlas:changes:746</id>
  <title>Bharat Atlas: what changed, Kakinada | భారత్ అట్లాస్: ఏం మారింది, కాకినాడ</title>
- <updated>2026-12-23T00:00:00+05:30</updated>
+ <updated>2026-12-31T00:00:00+05:30</updated>
  <author>
   <name>Bharat Atlas</name>
  </author>
  <link rel="self" type="application/atom+xml" href="feed-746.xml" />
  <link rel="alternate" type="text/html" href="../../#s=d:746" />
+ <entry>
+  <id>urn:bharat-atlas:change:kakinada-hydrogen-grid:moved_on:2026-11</id>
+  <title>Grid lines for hydrogen and ammonia projects, Kakinada area: work 1% → 2% | కాకినాడ ప్రాంత హైడ్రోజన్, అమ్మోనియా ప్రాజెక్టులకు గ్రిడ్ లైన్లు: పని 1% → 2%</title>
+  <updated>2026-12-31T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:kakinada-hydrogen-grid" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1798453252625_e4d97d93-5696-4bfc-8955-3a3ba97a9304_FlashReport_November_2026.pdf" title="Flash report on central sector projects, November 2026" />
+  <content type="text">November 2026: work 1% → 2%. Compared with October 2026. Source: Flash report on central sector projects, November 2026, Ministry of Statistics and Programme Implementation.
+2026 నవంబర్: పని 1% → 2%. పోల్చినది: 2026 అక్టోబర్. మూలం: Flash report on central sector projects, November 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
  <entry>
   <id>urn:bharat-atlas:change:thimmapuram-gurajanapalli-road:finished:2026-10</id>
   <title>Thimmapuram to Gurajanapalli, NH-216: wider road: listed as completed, completion date September 2026 | తిమ్మాపురం–గురజనాపల్లి, ఎన్‌హెచ్-216: రహదారి విస్తరణ: పూర్తయినట్లు నివేదికలో నమోదైంది, పూర్తి తేదీ 2026 సెప్టెంబర్</title>

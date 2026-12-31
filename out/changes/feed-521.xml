@@ -2,12 +2,52 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
  <id>urn:bharat-atlas:changes:521</id>
  <title>Bharat Atlas: what changed, Vizianagaram | భారత్ అట్లాస్: ఏం మారింది, విజయనగరం</title>
- <updated>2026-12-23T00:00:00+05:30</updated>
+ <updated>2026-12-31T00:00:00+05:30</updated>
  <author>
   <name>Bharat Atlas</name>
  </author>
  <link rel="self" type="application/atom+xml" href="feed-521.xml" />
  <link rel="alternate" type="text/html" href="../../#s=d:521" />
+ <entry>
+  <id>urn:bharat-atlas:change:raipur-vizag-2:finished:2026-11</id>
+  <title>Raipur–Visakhapatnam highway, package 2 (Jakkuva to Korlam): listed as completed, completion date October 2026 | రాయ్‌పూర్–విశాఖపట్నం రహదారి, ప్యాకేజీ 2: పూర్తయినట్లు నివేదికలో నమోదైంది, పూర్తి తేదీ 2026 అక్టోబర్</title>
+  <updated>2026-12-31T00:00:00+05:30</updated>
+  <category term="finished" />
+  <link rel="alternate" type="text/html" href="../../#s=p:raipur-vizag-2" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1798453252625_e4d97d93-5696-4bfc-8955-3a3ba97a9304_FlashReport_November_2026.pdf" title="Flash report on central sector projects, November 2026" />
+  <content type="text">November 2026: listed as completed, completion date October 2026. Source: Flash report on central sector projects, November 2026, Ministry of Statistics and Programme Implementation.
+2026 నవంబర్: పూర్తయినట్లు నివేదికలో నమోదైంది, పూర్తి తేదీ 2026 అక్టోబర్. మూలం: Flash report on central sector projects, November 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:raipur-vizag-3:date_renewed:2026-11</id>
+  <title>Raipur–Visakhapatnam highway, package 3 (Korlam to Kantakapalle): date due by the month of the report moved to a later month, November 2026 → December 2026 | రాయ్‌పూర్–విశాఖపట్నం రహదారి, ప్యాకేజీ 3: నివేదిక నెలలోపు ఉన్న గడువును తర్వాతి నెలకు మార్చారు, 2026 నవంబర్ → 2026 డిసెంబర్</title>
+  <updated>2026-12-31T00:00:00+05:30</updated>
+  <category term="date_renewed" />
+  <link rel="alternate" type="text/html" href="../../#s=p:raipur-vizag-3" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1798453252625_e4d97d93-5696-4bfc-8955-3a3ba97a9304_FlashReport_November_2026.pdf" title="Flash report on central sector projects, November 2026" />
+  <content type="text">November 2026: date due by the month of the report moved to a later month, November 2026 → December 2026. Compared with October 2026. Source: Flash report on central sector projects, November 2026, Ministry of Statistics and Programme Implementation.
+2026 నవంబర్: నివేదిక నెలలోపు ఉన్న గడువును తర్వాతి నెలకు మార్చారు, 2026 నవంబర్ → 2026 డిసెంబర్. పోల్చినది: 2026 అక్టోబర్. మూలం: Flash report on central sector projects, November 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:tribal-university:moved_on:2026-11</id>
+  <title>Central Tribal University campus, phase 1: work 53.37% → 54.45% | కేంద్రీయ గిరిజన విశ్వవిద్యాలయ క్యాంపస్, మొదటి దశ: పని 53.37% → 54.45%</title>
+  <updated>2026-12-31T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:tribal-university" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1798453252625_e4d97d93-5696-4bfc-8955-3a3ba97a9304_FlashReport_November_2026.pdf" title="Flash report on central sector projects, November 2026" />
+  <content type="text">November 2026: work 53.37% → 54.45%. Compared with October 2026. Source: Flash report on central sector projects, November 2026, Ministry of Statistics and Programme Implementation.
+2026 నవంబర్: పని 53.37% → 54.45%. పోల్చినది: 2026 అక్టోబర్. మూలం: Flash report on central sector projects, November 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:vizianagaram-titlagarh-third-line:moved_on:2026-11</id>
+  <title>Vizianagaram to Titlagarh: third track, 265 km: work 93% → 98% | విజయనగరం–టిట్లాగఢ్ మూడో రైలు మార్గం, 265 కి.మీ.: పని 93% → 98%</title>
+  <updated>2026-12-31T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:vizianagaram-titlagarh-third-line" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1798453252625_e4d97d93-5696-4bfc-8955-3a3ba97a9304_FlashReport_November_2026.pdf" title="Flash report on central sector projects, November 2026" />
+  <content type="text">November 2026: work 93% → 98%. Compared with October 2026. Source: Flash report on central sector projects, November 2026, Ministry of Statistics and Programme Implementation.
+2026 నవంబర్: పని 93% → 98%. పోల్చినది: 2026 అక్టోబర్. మూలం: Flash report on central sector projects, November 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
  <entry>
   <id>urn:bharat-atlas:change:raipur-vizag-2:date_renewed:2026-10</id>
   <title>Raipur–Visakhapatnam highway, package 2 (Jakkuva to Korlam): date due by the month of the report moved to a later month, October 2026 → November 2026 | రాయ్‌పూర్–విశాఖపట్నం రహదారి, ప్యాకేజీ 2: నివేదిక నెలలోపు ఉన్న గడువును తర్వాతి నెలకు మార్చారు, 2026 అక్టోబర్ → 2026 నవంబర్</title>
@@ -467,45 +507,5 @@
   <link rel="via" href="https://paimana-proj.mospi.gov.in/ReportPage/ViewPdf?id=1314&amp;path=Content%5CArchiveReport%5Cflash%5C2025-26%5CFlashReport_December_2025.pdf" title="Flash report on central sector projects, December 2025" />
   <content type="text">December 2025: work 89% → 94%. Compared with November 2025. Source: Flash report on central sector projects, December 2025, Ministry of Statistics and Programme Implementation.
 2025 డిసెంబర్: పని 89% → 94%. పోల్చినది: 2025 నవంబర్. మూలం: Flash report on central sector projects, December 2025, Ministry of Statistics and Programme Implementation.</content>
- </entry>
- <entry>
-  <id>urn:bharat-atlas:change:vizianagaram-titlagarh-third-line:date_earlier:2025-11</id>
-  <title>Vizianagaram to Titlagarh: third track, 265 km: date set earlier, December 2026 → December 2025 | విజయనగరం–టిట్లాగఢ్ మూడో రైలు మార్గం, 265 కి.మీ.: గడువు తగ్గించారు, 2026 డిసెంబర్ → 2025 డిసెంబర్</title>
-  <updated>2026-12-23T00:00:00+05:30</updated>
-  <category term="date_earlier" />
-  <link rel="alternate" type="text/html" href="../../#s=p:vizianagaram-titlagarh-third-line" />
-  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1766750411889_7ee823bf-ce0a-428c-9c38-4f12ee328f76_FlashReport_November_2025.pdf" title="Flash report on central sector projects, November 2025" />
-  <content type="text">November 2025: date set earlier, December 2026 → December 2025. Compared with October 2025. Source: Flash report on central sector projects, November 2025, Ministry of Statistics and Programme Implementation.
-2025 నవంబర్: గడువు తగ్గించారు, 2026 డిసెంబర్ → 2025 డిసెంబర్. పోల్చినది: 2025 అక్టోబర్. మూలం: Flash report on central sector projects, November 2025, Ministry of Statistics and Programme Implementation.</content>
- </entry>
- <entry>
-  <id>urn:bharat-atlas:change:kottavalasa-koraput-doubling:moved_on:2025-10</id>
-  <title>Kottavalasa to Koraput: second track, 189 km: work 70% → 71% | కొత్తవలస–కోరాపుట్ రెండో రైలు మార్గం, 189 కి.మీ.: పని 70% → 71%</title>
-  <updated>2026-12-23T00:00:00+05:30</updated>
-  <category term="moved_on" />
-  <link rel="alternate" type="text/html" href="../../#s=p:kottavalasa-koraput-doubling" />
-  <link rel="via" href="https://paimana-proj.mospi.gov.in/ReportPage/ViewPdf?id=1311&amp;path=Content%5CArchiveReport%5Cflash%5C2025-26%5CFlashReport_October_2025.pdf" title="Flash report on central sector projects, October 2025" />
-  <content type="text">October 2025: work 70% → 71%. Compared with September 2025. Source: Flash report on central sector projects, October 2025, Ministry of Statistics and Programme Implementation.
-2025 అక్టోబర్: పని 70% → 71%. పోల్చినది: 2025 సెప్టెంబర్. మూలం: Flash report on central sector projects, October 2025, Ministry of Statistics and Programme Implementation.</content>
- </entry>
- <entry>
-  <id>urn:bharat-atlas:change:tribal-university:moved_on:2025-10</id>
-  <title>Central Tribal University campus, phase 1: work 25% → 32% | కేంద్రీయ గిరిజన విశ్వవిద్యాలయ క్యాంపస్, మొదటి దశ: పని 25% → 32%</title>
-  <updated>2026-12-23T00:00:00+05:30</updated>
-  <category term="moved_on" />
-  <link rel="alternate" type="text/html" href="../../#s=p:tribal-university" />
-  <link rel="via" href="https://paimana-proj.mospi.gov.in/ReportPage/ViewPdf?id=1311&amp;path=Content%5CArchiveReport%5Cflash%5C2025-26%5CFlashReport_October_2025.pdf" title="Flash report on central sector projects, October 2025" />
-  <content type="text">October 2025: work 25% → 32%. Compared with September 2025. Source: Flash report on central sector projects, October 2025, Ministry of Statistics and Programme Implementation.
-2025 అక్టోబర్: పని 25% → 32%. పోల్చినది: 2025 సెప్టెంబర్. మూలం: Flash report on central sector projects, October 2025, Ministry of Statistics and Programme Implementation.</content>
- </entry>
- <entry>
-  <id>urn:bharat-atlas:change:tribal-university:moved_on:2025-09</id>
-  <title>Central Tribal University campus, phase 1: work 24% → 25% | కేంద్రీయ గిరిజన విశ్వవిద్యాలయ క్యాంపస్, మొదటి దశ: పని 24% → 25%</title>
-  <updated>2026-12-23T00:00:00+05:30</updated>
-  <category term="moved_on" />
-  <link rel="alternate" type="text/html" href="../../#s=p:tribal-university" />
-  <link rel="via" href="https://paimana-proj.mospi.gov.in/ReportPage/ViewPdf?id=1159&amp;path=Content%5CArchiveReport%5Cflash%5C2025-26%5CFlashReport_September_2025.pdf" title="Flash report on central sector projects, September 2025" />
-  <content type="text">September 2025: work 24% → 25%. Compared with August 2025. Source: Flash report on central sector projects, September 2025, Ministry of Statistics and Programme Implementation.
-2025 సెప్టెంబర్: పని 24% → 25%. పోల్చినది: 2025 ఆగస్టు. మూలం: Flash report on central sector projects, September 2025, Ministry of Statistics and Programme Implementation.</content>
  </entry>
 </feed>

@@ -1177,5 +1177,77 @@
 "place": "Jonnada",
 "position": "approximate",
 "district": "Dr. B.R. Ambedkar Konaseema"
+},
+"kottavalasa-vizianagaram-fourth-line": {
+"at": [
+83.18636,
+17.89095
+],
+"place": "Kottavalasa Junction",
+"position": "approximate",
+"district": "Vizianagaram"
+},
+"gopalapatnam-duvvada-thadi-lines": {
+"at": [
+83.15138,
+17.7036
+],
+"place": "Duvvada station",
+"position": "approximate",
+"district": "Visakhapatnam"
+},
+"malugur-palasamudram-doubling": {
+"at": [
+77.54166,
+13.89179
+],
+"place": "Malugur station",
+"position": "approximate",
+"district": "Sri Sathya Sai"
+},
+"duvvada-simhachalam-third-fourth-line": {
+"at": [
+83.2097,
+17.75185
+],
+"place": "Simhachalam North station",
+"position": "approximate",
+"district": "Visakhapatnam"
+},
+"gooty-rail-flyover": {
+"at": [
+77.62524,
+15.14955
+],
+"place": "Gooty Junction",
+"position": "approximate",
+"district": "Anantapuramu"
+},
+"yerpedu-pudi-bypass-line": {
+"at": [
+79.57506,
+13.6874
+],
+"place": "Yerpedu station",
+"position": "approximate",
+"district": "Tirupati"
+},
+"visakhapatnam-gopalapatnam-third-fourth-line": {
+"at": [
+83.2906,
+17.7214
+],
+"place": "Visakhapatnam station",
+"position": "approximate",
+"district": "Visakhapatnam"
+},
+"bhadrak-vizianagaram-third-line": {
+"at": [
+83.39633,
+18.11146
+],
+"place": "Vizianagaram Junction",
+"position": "approximate",
+"district": "Vizianagaram"
 }
 }

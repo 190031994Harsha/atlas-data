@@ -1,0 +1,1086 @@
+{
+ "collected": "2026-12-31",
+ "how": "Pages and papers opened again on 31 December 2026: central and state papers first, then company notices and newspapers. Fields are given only where an opened page or paper states them. 'checked' marks every item that was opened again; items without other fields are unchanged.",
+ "entries": [
+  {
+   "id": "p:aero-grid-airtrunk-anakapalli",
+   "type": "project",
+   "checked": "2026-12-31",
+   "status": "approved",
+   "status_as_of": "2026-12-24",
+   "status_reason": "The state cabinet approved the proposal on 24 December 2026, six days after the investment board. No start of building is reported.",
+   "place": "Rambilli and Tutipala, Anakapalli district",
+   "promoter": "Aerogrid Data Network and Aerogrid Data Dynamics (AirTrunk India One)",
+   "money": [
+    {
+     "crore": 103018,
+     "what": "announced",
+     "as_of": "2026-12-18",
+     "source_url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-sipb-clears-19-projects-worth-120826-crore-2015304",
+     "text": "Investment proposed for both campuses."
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-24",
+     "type": "approved",
+     "text_en": "The state cabinet approves two campuses with 1,800 MW together.",
+     "text_te": "మొత్తం 1,800 మెగావాట్ల రెండు క్యాంపస్‌లకు రాష్ట్ర మంత్రివర్గం ఆమోదం.",
+     "source_url": "https://thesouthfirst.com/andhrapradesh/andhra-cabinet-approves-amendments-to-capital-land-pooling-rules-leases-50-cents-to-tdp/"
+    }
+   ],
+   "today_en": "The state cabinet approved two large data centre campuses of AirTrunk subsidiaries on 24 December 2026. The state is to allot 550 acres: 50 in Rambilli mandal and 500 at Tutipala. No start of building is reported.",
+   "today_te": "AirTrunk అనుబంధ సంస్థల రెండు భారీ డేటా సెంటర్ క్యాంపస్‌లకు రాష్ట్ర మంత్రివర్గం 2026 డిసెంబర్ 24న ఆమోదం తెలిపింది. రాంబిల్లి మండలంలో 50 ఎకరాలు, మరో చోట 500 ఎకరాలు కేటాయిస్తారు. నిర్మాణం మొదలైనట్లు సమాచారం లేదు.",
+   "facts": [
+    {
+     "key": "capacity",
+     "value": 1800,
+     "unit": "MW",
+     "as_of": "2026-12-24",
+     "text": "Power capacity of both campuses together.",
+     "source_url": "https://thesouthfirst.com/andhrapradesh/andhra-cabinet-approves-amendments-to-capital-land-pooling-rules-leases-50-cents-to-tdp/"
+    },
+    {
+     "key": "area",
+     "value": 550,
+     "unit": "acres",
+     "as_of": "2026-12-24",
+     "text": "Land to be allotted: 50 acres in Rambilli mandal, 500 acres at Tutipala.",
+     "source_url": "https://thesouthfirst.com/andhrapradesh/andhra-cabinet-approves-amendments-to-capital-land-pooling-rules-leases-50-cents-to-tdp/"
+    },
+    {
+     "key": "jobs",
+     "value": 3120,
+     "unit": "people",
+     "as_of": "2026-12-18",
+     "text": "Jobs named in the approval by the investment board.",
+     "source_url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-sipb-clears-19-projects-worth-120826-crore-2015304"
+    }
+   ],
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://thesouthfirst.com/andhrapradesh/andhra-cabinet-approves-amendments-to-capital-land-pooling-rules-leases-50-cents-to-tdp/",
+     "publisher": "The South First",
+     "date": "2026-12-24",
+     "type": "press"
+    },
+    {
+     "url": "https://www.thehansindia.com/amp/news/cities/amaravati/cabinet-nod-for-rs-103l-cr-data-centre-investments-1155471",
+     "publisher": "The Hans India",
+     "date": "2026-12-25",
+     "type": "press"
+    },
+    {
+     "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-sipb-clears-19-projects-worth-120826-crore-2015304",
+     "publisher": "Deccan Chronicle",
+     "date": "2026-12-18",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "id": "p:bpcl-refinery-and-petrochemicals",
+   "type": "project",
+   "checked": "2026-12-31",
+   "status": "approved",
+   "status_as_of": "2026-11-28",
+   "status_reason": "Environmental clearance dated 27 October 2026 and board approval on 28 November 2026. The company says government approvals are still needed, among them the Cabinet Committee on Economic Affairs; so it is not under construction, although the state report counts it as grounded.",
+   "promoter": "Bharat Petroleum Corporation Limited (through a wholly owned subsidiary)",
+   "money": [
+    {
+     "crore": 126656,
+     "what": "approved",
+     "as_of": "2026-11-28",
+     "source_url": "https://www.indianchemicalnews.com/petro-chemical/bpcl-board-clears-rs-126656-crore-ramayapatnam-refinery-and-petrochemical-complex-32834",
+     "text": "Capital cost approved by the company board, plus or minus 20 percent."
+    },
+    {
+     "crore": 103408,
+     "what": "estimate",
+     "as_of": "2026-10-27",
+     "source_url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/bpcls-rs-103-lakh-crore-refinery-gets-environmental-clearance-2000028",
+     "text": "Cost in the report on the environmental clearance."
+    },
+    {
+     "crore": 96862,
+     "what": "announced",
+     "as_of": "2026-11",
+     "source_url": "https://apiic.in/wp-content/uploads/2026/11/Andhra-Pradesh-Investment-Progress-Report-2026.pdf",
+     "text": "Investment in the list of the state."
+    }
+   ],
+   "target": {
+    "date": "2032-07",
+    "source_url": "https://www.businessworld.in/article/bpcl-clears-rs-1-27-lakh-cr-refinery-petrochemical-project-in-andhra-pradesh-635698"
+   },
+   "timeline": [
+    {
+     "date": "2026-10-27",
+     "type": "approved",
+     "text_en": "The Union environment ministry grants environmental and coastal clearance.",
+     "text_te": "కేంద్ర పర్యావరణ శాఖ పర్యావరణ, తీరప్రాంత అనుమతులు ఇచ్చింది.",
+     "source_url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/bpcls-rs-103-lakh-crore-refinery-gets-environmental-clearance-2000028"
+    },
+    {
+     "date": "2026-11-28",
+     "type": "approved",
+     "text_en": "The company board approves the investment, subject to government approvals.",
+     "text_te": "ప్రభుత్వ అనుమతులకు లోబడి పెట్టుబడికి కంపెనీ బోర్డు ఆమోదం.",
+     "source_url": "https://www.indianchemicalnews.com/petro-chemical/bpcl-board-clears-rs-126656-crore-ramayapatnam-refinery-and-petrochemical-complex-32834"
+    },
+    {
+     "date": "2032-07",
+     "type": "target",
+     "text_en": "Start of commercial operation planned.",
+     "text_te": "వాణిజ్య ఉత్పత్తి ప్రారంభ లక్ష్యం.",
+     "source_url": "https://www.businessworld.in/article/bpcl-clears-rs-1-27-lakh-cr-refinery-petrochemical-project-in-andhra-pradesh-635698"
+    }
+   ],
+   "today_en": "The company board approved the project on 28 November 2026, a month after the environmental clearance. Approval by the Union government was still needed, and the finance was still being arranged.",
+   "today_te": "పర్యావరణ అనుమతి వచ్చిన నెల తర్వాత, 2026 నవంబర్ 28న కంపెనీ బోర్డు ప్రాజెక్టును ఆమోదించింది. కేంద్ర ప్రభుత్వ ఆమోదం ఇంకా కావాలి; నిధుల ఏర్పాటు కొనసాగుతోంది.",
+   "future_en": "The plan is to process 9 million tonnes of crude oil a year and to make plastics raw materials. Operation is planned from July 2032.",
+   "future_te": "ఏడాదికి 90 లక్షల టన్నుల ముడి చమురు శుద్ధి, ప్లాస్టిక్ ముడి పదార్థాల తయారీ ప్రణాళిక. 2032 జూలైలో మొదలుపెట్టాలని లక్ష్యం.",
+   "steps": [
+    {
+     "by": "2035",
+     "text_en": "Commercial operation is planned from July 2032.",
+     "text_te": "2032 జూలై నుంచి వాణిజ్య ఉత్పత్తి ప్రణాళిక.",
+     "source_url": "https://www.businessworld.in/article/bpcl-clears-rs-1-27-lakh-cr-refinery-petrochemical-project-in-andhra-pradesh-635698"
+    }
+   ],
+   "facts": [
+    {
+     "key": "capacity",
+     "value": 9,
+     "unit": "million tonnes a year",
+     "as_of": "2026-11-28",
+     "text": "Planned crude oil processing.",
+     "source_url": "https://www.indianchemicalnews.com/petro-chemical/bpcl-board-clears-rs-126656-crore-ramayapatnam-refinery-and-petrochemical-complex-32834"
+    },
+    {
+     "key": "capacity",
+     "value": 1.5,
+     "unit": "million tonnes a year",
+     "as_of": "2026-11-28",
+     "text": "Planned size of the unit that makes raw materials for plastics.",
+     "source_url": "https://www.indianchemicalnews.com/petro-chemical/bpcl-board-clears-rs-126656-crore-ramayapatnam-refinery-and-petrochemical-complex-32834"
+    },
+    {
+     "key": "area",
+     "value": 5213,
+     "unit": "acres",
+     "as_of": "2026-10-27",
+     "text": "Project area in the environmental clearance.",
+     "source_url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/bpcls-rs-103-lakh-crore-refinery-gets-environmental-clearance-2000028"
+    },
+    {
+     "key": "jobs",
+     "value": 1250,
+     "unit": "people",
+     "as_of": "2026-10-27",
+     "text": "Direct jobs expected in operation.",
+     "source_url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/bpcls-rs-103-lakh-crore-refinery-gets-environmental-clearance-2000028"
+    }
+   ],
+   "disagree": [
+    {
+     "topic_en": "Cost of the project",
+     "views": [
+      {
+       "text_en": "₹1,26,656 crore, approved by the company board in November 2026.",
+       "source_url": "https://www.indianchemicalnews.com/petro-chemical/bpcl-board-clears-rs-126656-crore-ramayapatnam-refinery-and-petrochemical-complex-32834"
+      },
+      {
+       "text_en": "₹1,03,408 crore in the report on the environmental clearance of October 2026.",
+       "source_url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/bpcls-rs-103-lakh-crore-refinery-gets-environmental-clearance-2000028"
+      },
+      {
+       "text_en": "₹96,862 crore in the list of the state of November 2026.",
+       "source_url": "https://apiic.in/wp-content/uploads/2026/11/Andhra-Pradesh-Investment-Progress-Report-2026.pdf"
+      }
+     ]
+    }
+   ],
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://www.businessworld.in/article/bpcl-clears-rs-1-27-lakh-cr-refinery-petrochemical-project-in-andhra-pradesh-635698",
+     "publisher": "BW Businessworld",
+     "date": "2026-11-28",
+     "type": "press"
+    },
+    {
+     "url": "https://swarajyamag.com/infrastructure/bpcl-clears-rs-127-lakh-crore-greenfield-refinery-and-petrochemical-complex-in-andhra-pradesh-targets-july-2032-operations",
+     "publisher": "Swarajya",
+     "date": "2026-11-28",
+     "type": "press"
+    },
+    {
+     "url": "https://www.indianchemicalnews.com/petro-chemical/bpcl-board-clears-rs-126656-crore-ramayapatnam-refinery-and-petrochemical-complex-32834",
+     "publisher": "Indian Chemical News",
+     "date": "2026-11-28",
+     "type": "press"
+    },
+    {
+     "url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/bpcls-rs-103-lakh-crore-refinery-gets-environmental-clearance-2000028",
+     "publisher": "Deccan Chronicle",
+     "date": "2026-10-29",
+     "type": "press"
+    },
+    {
+     "url": "https://apiic.in/wp-content/uploads/2026/11/Andhra-Pradesh-Investment-Progress-Report-2026.pdf",
+     "publisher": "Andhra Pradesh Industrial Infrastructure Corporation",
+     "date": "2026-11",
+     "type": "official",
+     "page": 8
+    }
+   ]
+  },
+  {
+   "id": "p:ramayapatnam-port",
+   "type": "project",
+   "checked": "2026-12-31",
+   "status": "construction",
+   "status_as_of": "2026-12-09",
+   "status_reason": "On 9 December 2026 the chosen operator told the stock exchange that the breakwater and all four berths were nearing completion; the concession agreement was still to be signed.",
+   "money": [
+    {
+     "crore": 851,
+     "what": "approved",
+     "as_of": "2026-07-14",
+     "source_url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/1638-crore-cleared-for-expansion-of-three-ports-1970917",
+     "text": "State sanction for buying 2,924.45 acres for the second phase."
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-07-14",
+     "type": "approved",
+     "text_en": "The state sanctions ₹851 crore for land for the second phase.",
+     "text_te": "రెండో దశ భూమికి రాష్ట్రం ₹851 కోట్లు మంజూరు.",
+     "source_url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/1638-crore-cleared-for-expansion-of-three-ports-1970917"
+    }
+   ],
+   "steps": [
+    {
+     "by": "2030",
+     "text_en": "JSW Infrastructure expects commercial operation in the financial year 2028-29.",
+     "text_te": "2028-29 ఆర్థిక సంవత్సరంలో వాణిజ్య కార్యకలాపాలు మొదలవుతాయని JSW Infrastructure అంచనా.",
+     "source_url": "https://freepressjournal.in/business/jsw-infrastructure-wins-ramayapatnam-port-concession-1500-crore-premium-marks-andhra-pradesh-entry"
+    },
+    {
+     "by": "2030",
+     "text_en": "The state expects the four new ports together to add room for 145 million tonnes of cargo a year by 2030.",
+     "text_te": "నాలుగు కొత్త పోర్టులు కలిసి 2030 నాటికి ఏడాదికి 14.5 కోట్ల టన్నుల సామర్థ్యం అదనంగా ఇస్తాయని రాష్ట్ర అంచనా.",
+     "source_url": "https://d1iqs11s118g8j.cloudfront.net/uploads/index-docs/AP_Socio_Economic_Survey_2024_25.pdf"
+    },
+    {
+     "by": "2047",
+     "text_en": "Second phases of the four new ports are to add another 300 million tonnes a year by 2047, for about ₹18,000 crore together.",
+     "text_te": "నాలుగు పోర్టుల రెండో దశలతో 2047 నాటికి ఏడాదికి మరో 30 కోట్ల టన్నుల సామర్థ్యం; మొత్తం వ్యయం సుమారు ₹18,000 కోట్లు.",
+     "source_url": "https://d1iqs11s118g8j.cloudfront.net/uploads/index-docs/AP_Socio_Economic_Survey_2024_25.pdf"
+    }
+   ],
+   "facts": [
+    {
+     "key": "share",
+     "value": 10.08,
+     "unit": "percent",
+     "as_of": "2026-12-09",
+     "text": "Share of yearly income that the operator is to pay to the maritime board.",
+     "source_url": "https://freepressjournal.in/business/jsw-infrastructure-wins-ramayapatnam-port-concession-1500-crore-premium-marks-andhra-pradesh-entry"
+    },
+    {
+     "key": "area",
+     "value": 2924.45,
+     "unit": "acres",
+     "as_of": "2026-07-14",
+     "text": "Land to be bought for the second phase.",
+     "source_url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/1638-crore-cleared-for-expansion-of-three-ports-1970917"
+    }
+   ],
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://freepressjournal.in/business/jsw-infrastructure-wins-ramayapatnam-port-concession-1500-crore-premium-marks-andhra-pradesh-entry",
+     "publisher": "The Free Press Journal",
+     "date": "2026-12-09",
+     "type": "press"
+    },
+    {
+     "url": "https://swarajyamag.com/news-brief/jsw-infrastructure-wins-ramayapatnam-port-concession-in-andhra-pradesh-with-rs-1500-crore-upfront-premium",
+     "publisher": "Swarajya",
+     "date": "2026-12-09",
+     "type": "press"
+    },
+    {
+     "url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/1638-crore-cleared-for-expansion-of-three-ports-1970917",
+     "publisher": "Deccan Chronicle",
+     "date": "2026-07-14",
+     "type": "press"
+    },
+    {
+     "url": "https://d1iqs11s118g8j.cloudfront.net/uploads/index-docs/AP_Socio_Economic_Survey_2024_25.pdf",
+     "publisher": "Government of Andhra Pradesh, Planning Department",
+     "date": "2025-03",
+     "type": "official",
+     "page": "160, 161"
+    }
+   ]
+  },
+  {
+   "id": "p:mulapeta-port",
+   "type": "project",
+   "checked": "2026-12-31",
+   "status": "construction",
+   "status_as_of": "2026-12-11",
+   "status_reason": "District sources in December 2026 move the opening to May 2027; building goes on.",
+   "money": [
+    {
+     "crore": 440.52,
+     "what": "approved",
+     "as_of": "2026-07-14",
+     "source_url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/1638-crore-cleared-for-expansion-of-three-ports-1970917",
+     "text": "State sanction for buying 1,903.39 acres for the second phase."
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-07-14",
+     "type": "approved",
+     "text_en": "The state sanctions ₹440.52 crore for land for the second phase.",
+     "text_te": "రెండో దశ భూమికి రాష్ట్రం ₹440.52 కోట్లు మంజూరు.",
+     "source_url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/1638-crore-cleared-for-expansion-of-three-ports-1970917"
+    },
+    {
+     "date": "2026-12-11",
+     "type": "delayed",
+     "text_en": "District sources give May 2027 for the opening.",
+     "text_te": "ప్రారంభం 2027 మేకు వాయిదా పడిందని జిల్లా వర్గాల సమాచారం.",
+     "source_url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/commissioning-of-mulapeta-port-deferred-to-may-2027-2013071"
+    }
+   ],
+   "steps": [
+    {
+     "by": "2030",
+     "text_en": "The state expects the four new ports together to add room for 145 million tonnes of cargo a year by 2030.",
+     "text_te": "నాలుగు కొత్త పోర్టులు కలిసి 2030 నాటికి ఏడాదికి 14.5 కోట్ల టన్నుల సామర్థ్యం అదనంగా ఇస్తాయని రాష్ట్ర అంచనా.",
+     "source_url": "https://d1iqs11s118g8j.cloudfront.net/uploads/index-docs/AP_Socio_Economic_Survey_2024_25.pdf"
+    },
+    {
+     "by": "2047",
+     "text_en": "Second phases of the four new ports are to add another 300 million tonnes a year by 2047, for about ₹18,000 crore together.",
+     "text_te": "నాలుగు పోర్టుల రెండో దశలతో 2047 నాటికి ఏడాదికి మరో 30 కోట్ల టన్నుల సామర్థ్యం; మొత్తం వ్యయం సుమారు ₹18,000 కోట్లు.",
+     "source_url": "https://d1iqs11s118g8j.cloudfront.net/uploads/index-docs/AP_Socio_Economic_Survey_2024_25.pdf"
+    }
+   ],
+   "facts": [
+    {
+     "key": "other",
+     "value": 49,
+     "unit": "percent",
+     "as_of": "2026-12-11",
+     "text": "Share in the port that the port authority of Visakhapatnam has offered to take; no decision is reported.",
+     "source_url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/commissioning-of-mulapeta-port-deferred-to-may-2027-2013071"
+    },
+    {
+     "key": "area",
+     "value": 1903.39,
+     "unit": "acres",
+     "as_of": "2026-07-14",
+     "text": "Land to be bought for the second phase.",
+     "source_url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/1638-crore-cleared-for-expansion-of-three-ports-1970917"
+    }
+   ],
+   "disagree": [
+    {
+     "topic_en": "Date of opening",
+     "views": [
+      {
+       "text_en": "May 2027, from sources in the district administration, 11 December 2026.",
+       "source_url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/commissioning-of-mulapeta-port-deferred-to-may-2027-2013071"
+      }
+     ]
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/commissioning-of-mulapeta-port-deferred-to-may-2027-2013071",
+     "publisher": "Deccan Chronicle",
+     "date": "2026-12-11",
+     "type": "press"
+    },
+    {
+     "url": "https://swarajyamag.com/news-brief/mulapeta-port-expansion-state-government-sanctions-land-acquisition-for-1903-acres-in-srikakulam",
+     "publisher": "Swarajya",
+     "date": "2026-07-20",
+     "type": "press"
+    },
+    {
+     "url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/1638-crore-cleared-for-expansion-of-three-ports-1970917",
+     "publisher": "Deccan Chronicle",
+     "date": "2026-07-14",
+     "type": "press"
+    },
+    {
+     "url": "https://d1iqs11s118g8j.cloudfront.net/uploads/index-docs/AP_Socio_Economic_Survey_2024_25.pdf",
+     "publisher": "Government of Andhra Pradesh, Planning Department",
+     "date": "2025-03",
+     "type": "official",
+     "page": 161
+    }
+   ]
+  },
+  {
+   "id": "p:machilipatnam-port",
+   "type": "project",
+   "checked": "2026-12-31",
+   "money": [
+    {
+     "crore": 347,
+     "what": "approved",
+     "as_of": "2026-07-14",
+     "source_url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/1638-crore-cleared-for-expansion-of-three-ports-1970917",
+     "text": "State sanction for buying 1,420.70 acres for the second phase."
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-07-14",
+     "type": "approved",
+     "text_en": "The state sanctions ₹347 crore for land for the second phase.",
+     "text_te": "రెండో దశ భూమికి రాష్ట్రం ₹347 కోట్లు మంజూరు.",
+     "source_url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/1638-crore-cleared-for-expansion-of-three-ports-1970917"
+    }
+   ],
+   "steps": [
+    {
+     "by": "2030",
+     "text_en": "The state expects the four new ports together to add room for 145 million tonnes of cargo a year by 2030.",
+     "text_te": "నాలుగు కొత్త పోర్టులు కలిసి 2030 నాటికి ఏడాదికి 14.5 కోట్ల టన్నుల సామర్థ్యం అదనంగా ఇస్తాయని రాష్ట్ర అంచనా.",
+     "source_url": "https://d1iqs11s118g8j.cloudfront.net/uploads/index-docs/AP_Socio_Economic_Survey_2024_25.pdf"
+    },
+    {
+     "by": "2047",
+     "text_en": "Second phases of the four new ports are to add another 300 million tonnes a year by 2047, for about ₹18,000 crore together.",
+     "text_te": "నాలుగు పోర్టుల రెండో దశలతో 2047 నాటికి ఏడాదికి మరో 30 కోట్ల టన్నుల సామర్థ్యం; మొత్తం వ్యయం సుమారు ₹18,000 కోట్లు.",
+     "source_url": "https://d1iqs11s118g8j.cloudfront.net/uploads/index-docs/AP_Socio_Economic_Survey_2024_25.pdf"
+    }
+   ],
+   "facts": [
+    {
+     "key": "area",
+     "value": 1420.7,
+     "unit": "acres",
+     "as_of": "2026-07-14",
+     "text": "Land to be bought for the second phase.",
+     "source_url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/1638-crore-cleared-for-expansion-of-three-ports-1970917"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/1638-crore-cleared-for-expansion-of-three-ports-1970917",
+     "publisher": "Deccan Chronicle",
+     "date": "2026-07-14",
+     "type": "press"
+    },
+    {
+     "url": "https://d1iqs11s118g8j.cloudfront.net/uploads/index-docs/AP_Socio_Economic_Survey_2024_25.pdf",
+     "publisher": "Government of Andhra Pradesh, Planning Department",
+     "date": "2025-03",
+     "type": "official",
+     "page": "159, 161"
+    }
+   ]
+  },
+  {
+   "id": "p:kakinada-gateway-port",
+   "type": "project",
+   "checked": "2026-12-31",
+   "status": "construction",
+   "status_as_of": "2026-12-09",
+   "status_reason": "Dredging of the access channel has begun; the 3.3 km breakwater is complete.",
+   "money": [
+    {
+     "crore": 4000,
+     "what": "estimate",
+     "as_of": "2026-07-17",
+     "source_url": "https://www.constructionworld.in/transport-infrastructure/ports-and-shipping/kakinada-gateway-port-first-phase-on-track-for-december-2026/94622",
+     "text": "First phase, given as Rs 40 billion."
+    },
+    {
+     "crore": 11000,
+     "what": "estimate",
+     "as_of": "2026-07-17",
+     "source_url": "https://www.constructionworld.in/transport-infrastructure/ports-and-shipping/kakinada-gateway-port-first-phase-on-track-for-december-2026/94622",
+     "text": "All three phases, given as Rs 110 billion."
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2027-05",
+     "type": "target",
+     "text_en": "Dredging of channel and basin planned to end.",
+     "text_te": "కాలువ, బేసిన్ తవ్వకం పూర్తి లక్ష్యం.",
+     "source_url": "https://www.maritimegateway.com/boskalis-starts-12-million-cubic-metre-channel-dredging-at-kakinada-gateway-port/"
+    },
+    {
+     "date": "2028-09",
+     "type": "target",
+     "text_en": "The developer plans to open the port for business.",
+     "text_te": "పోర్టును ప్రారంభించాలని నిర్మాణ సంస్థ లక్ష్యం.",
+     "source_url": "https://www.maritimegateway.com/boskalis-starts-12-million-cubic-metre-channel-dredging-at-kakinada-gateway-port/"
+    }
+   ],
+   "steps": [
+    {
+     "by": "2027",
+     "text_en": "Dredging of the channel and the basin is to end in May 2027.",
+     "text_te": "కాలువ, బేసిన్ తవ్వకం 2027 మే నాటికి పూర్తి కావాలి.",
+     "source_url": "https://www.maritimegateway.com/boskalis-starts-12-million-cubic-metre-channel-dredging-at-kakinada-gateway-port/"
+    },
+    {
+     "by": "2030",
+     "text_en": "The developer plans commercial operation from September 2028.",
+     "text_te": "2028 సెప్టెంబర్ నుంచి వాణిజ్య కార్యకలాపాలు నిర్మాణ సంస్థ ప్రణాళిక.",
+     "source_url": "https://www.maritimegateway.com/boskalis-starts-12-million-cubic-metre-channel-dredging-at-kakinada-gateway-port/"
+    },
+    {
+     "by": "2030",
+     "text_en": "The state expects the four new ports together to add room for 145 million tonnes of cargo a year by 2030.",
+     "text_te": "నాలుగు కొత్త పోర్టులు కలిసి 2030 నాటికి ఏడాదికి 14.5 కోట్ల టన్నుల సామర్థ్యం అదనంగా ఇస్తాయని రాష్ట్ర అంచనా.",
+     "source_url": "https://d1iqs11s118g8j.cloudfront.net/uploads/index-docs/AP_Socio_Economic_Survey_2024_25.pdf"
+    },
+    {
+     "by": "2047",
+     "text_en": "Second phases of the four new ports are to add another 300 million tonnes a year by 2047, for about ₹18,000 crore together.",
+     "text_te": "నాలుగు పోర్టుల రెండో దశలతో 2047 నాటికి ఏడాదికి మరో 30 కోట్ల టన్నుల సామర్థ్యం; మొత్తం వ్యయం సుమారు ₹18,000 కోట్లు.",
+     "source_url": "https://d1iqs11s118g8j.cloudfront.net/uploads/index-docs/AP_Socio_Economic_Survey_2024_25.pdf"
+    }
+   ],
+   "facts": [
+    {
+     "key": "other",
+     "value": 3166,
+     "unit": "crore rupees",
+     "as_of": "2026-12-09",
+     "text": "Construction loan from which the developer has begun to draw.",
+     "source_url": "https://www.maritimegateway.com/boskalis-starts-12-million-cubic-metre-channel-dredging-at-kakinada-gateway-port/"
+    }
+   ],
+   "disagree": [
+    {
+     "topic_en": "End of the first phase",
+     "views": [
+      {
+       "text_en": "December 2026 for the first phase, reported in July 2026.",
+       "source_url": "https://www.constructionworld.in/transport-infrastructure/ports-and-shipping/kakinada-gateway-port-first-phase-on-track-for-december-2026/94622"
+      },
+      {
+       "text_en": "September 2028 for commercial operation, the developer in December 2026.",
+       "source_url": "https://www.maritimegateway.com/boskalis-starts-12-million-cubic-metre-channel-dredging-at-kakinada-gateway-port/"
+      }
+     ]
+    }
+   ],
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://www.maritimegateway.com/boskalis-starts-12-million-cubic-metre-channel-dredging-at-kakinada-gateway-port/",
+     "publisher": "Maritime Gateway",
+     "date": "2026-12-09",
+     "type": "press"
+    },
+    {
+     "url": "https://www.constructionworld.in/transport-infrastructure/ports-and-shipping/kakinada-gateway-port-first-phase-on-track-for-december-2026/94622",
+     "publisher": "Construction World",
+     "date": "2026-07-17",
+     "type": "press"
+    },
+    {
+     "url": "https://d1iqs11s118g8j.cloudfront.net/uploads/index-docs/AP_Socio_Economic_Survey_2024_25.pdf",
+     "publisher": "Government of Andhra Pradesh, Planning Department",
+     "date": "2025-03",
+     "type": "official",
+     "page": 161
+    }
+   ]
+  },
+  {
+   "id": "p:kothapatnam-fishing-harbour",
+   "type": "project",
+   "checked": "2026-12-31",
+   "status": "preparation",
+   "status_as_of": "2026-02-11",
+   "status_reason": "The Union fisheries minister told the Rajya Sabha that the building contract was cancelled in April 2025 and that the higher cost was still waiting for approval. No new contract was found.",
+   "money": [
+    {
+     "crore": 364,
+     "what": "approved",
+     "as_of": "2022",
+     "source_url": "https://newsmeter.in/nation/kothapatnam-fishing-harbour-in-ap-to-be-ready-by-dec-2027-cost-revised-to-rs-442-crore-762920",
+     "text": "First cost."
+    },
+    {
+     "crore": 441.88,
+     "what": "estimate",
+     "as_of": "2026-02-11",
+     "source_url": "https://newsmeter.in/nation/kothapatnam-fishing-harbour-in-ap-to-be-ready-by-dec-2027-cost-revised-to-rs-442-crore-762920",
+     "text": "Higher cost proposed by the state; approval was pending."
+    }
+   ],
+   "target": {
+    "date": "2027-12",
+    "source_url": "https://newsmeter.in/nation/kothapatnam-fishing-harbour-in-ap-to-be-ready-by-dec-2027-cost-revised-to-rs-442-crore-762920",
+    "first_target": "2024-04"
+   },
+   "timeline": [
+    {
+     "date": "2025-04",
+     "type": "milestone",
+     "text_en": "The state cancels the building contract; less than a quarter of the work was done.",
+     "text_te": "పని నాలుగో వంతు కూడా కాకపోవడంతో రాష్ట్రం కాంట్రాక్టును రద్దు చేసింది.",
+     "source_url": "https://newsmeter.in/nation/kothapatnam-fishing-harbour-in-ap-to-be-ready-by-dec-2027-cost-revised-to-rs-442-crore-762920"
+    },
+    {
+     "date": "2026-02-11",
+     "type": "delayed",
+     "text_en": "The Union minister names 31 December 2027 as the new date.",
+     "text_te": "కొత్త గడువు 2027 డిసెంబర్ 31 అని కేంద్ర మంత్రి వెల్లడి.",
+     "source_url": "https://newsmeter.in/nation/kothapatnam-fishing-harbour-in-ap-to-be-ready-by-dec-2027-cost-revised-to-rs-442-crore-762920"
+    },
+    {
+     "date": "2027-12-31",
+     "type": "target",
+     "text_en": "Completion date given by the state.",
+     "text_te": "రాష్ట్రం ఇచ్చిన పూర్తి గడువు.",
+     "source_url": "https://newsmeter.in/nation/kothapatnam-fishing-harbour-in-ap-to-be-ready-by-dec-2027-cost-revised-to-rs-442-crore-762920"
+    }
+   ],
+   "today_en": "The state cancelled the building contract in April 2025 because less than a quarter of the work was done. In February 2026 a higher cost of ₹441.88 crore was waiting for approval. No new contract was found.",
+   "today_te": "పని నాలుగో వంతు కూడా కాకపోవడంతో 2025 ఏప్రిల్‌లో రాష్ట్రం కాంట్రాక్టును రద్దు చేసింది. పెరిగిన ₹441.88 కోట్ల వ్యయానికి 2026 ఫిబ్రవరిలో అనుమతి రావాల్సి ఉంది. కొత్త కాంట్రాక్టు సమాచారం దొరకలేదు.",
+   "future_en": "The state gave 31 December 2027 as the completion date.",
+   "future_te": "2027 డిసెంబర్ 31 నాటికి పూర్తి చేస్తామని రాష్ట్రం తెలిపింది.",
+   "steps": [
+    {
+     "by": "2027",
+     "text_en": "The harbour is to be finished by 31 December 2027.",
+     "text_te": "2027 డిసెంబర్ 31 నాటికి హార్బర్ పూర్తి కావాలి.",
+     "source_url": "https://newsmeter.in/nation/kothapatnam-fishing-harbour-in-ap-to-be-ready-by-dec-2027-cost-revised-to-rs-442-crore-762920"
+    }
+   ],
+   "facts": [
+    {
+     "key": "central_share",
+     "value": 80,
+     "unit": "crore rupees",
+     "as_of": "2026-02-11",
+     "text": "Share of the Union government in the first cost; 40 crore was released.",
+     "source_url": "https://newsmeter.in/nation/kothapatnam-fishing-harbour-in-ap-to-be-ready-by-dec-2027-cost-revised-to-rs-442-crore-762920"
+    }
+   ],
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://newsmeter.in/nation/kothapatnam-fishing-harbour-in-ap-to-be-ready-by-dec-2027-cost-revised-to-rs-442-crore-762920",
+     "publisher": "NewsMeter",
+     "date": "2026-02-12",
+     "type": "press"
+    },
+    {
+     "url": "https://www.projectstoday.com/News/Kothapatnam-fishing-harbour-project-to-be-completed-by-2027",
+     "publisher": "Projects Today",
+     "date": "2026-02-12",
+     "type": "press"
+    },
+    {
+     "url": "https://d1iqs11s118g8j.cloudfront.net/uploads/index-docs/AP_Socio_Economic_Survey_2024_25.pdf",
+     "publisher": "Government of Andhra Pradesh, Planning Department",
+     "date": "2025-03",
+     "type": "official",
+     "page": 160
+    }
+   ]
+  },
+  {
+   "id": "p:kurnool-4-grid",
+   "type": "project",
+   "checked": "2026-12-31",
+   "status": "construction",
+   "status_as_of": "2026-10",
+   "target": {
+    "date": "2027-09",
+    "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+    "first_target": "2027-03"
+   },
+   "money": [
+    {
+     "crore": 5550,
+     "what": "sanctioned",
+     "as_of": "2026-10",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "text": "Approved cost, unchanged."
+    },
+    {
+     "crore": 2275.5,
+     "what": "spent",
+     "as_of": "2026-10",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "text": "Spent up to October 2026."
+    }
+   ],
+   "today_en": "Power Grid is building a substation and high-voltage lines that will carry solar and wind power from the Kurnool area. The Union report puts the work at 41.54 percent in October 2026.",
+   "today_te": "కర్నూలు ప్రాంత సౌర, పవన విద్యుత్‌ను తరలించే సబ్‌స్టేషన్, హై వోల్టేజ్ లైన్లను పవర్ గ్రిడ్ నిర్మిస్తోంది. 2026 అక్టోబర్ నాటికి 41.54 శాతం పని పూర్తయిందని కేంద్ర నివేదిక.",
+   "future_en": "The lines are now expected in September 2027, six months after the first date.",
+   "future_te": "లైన్లు 2027 సెప్టెంబర్‌లో సిద్ధమవుతాయని అంచనా; మొదటి గడువు కంటే ఆరు నెలలు ఆలస్యం.",
+   "steps": [
+    {
+     "by": "2027",
+     "text_en": "The grid link is to be ready in September 2027.",
+     "text_te": "2027 సెప్టెంబర్‌లో గ్రిడ్ లైన్లు సిద్ధం కావాలి.",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf"
+    }
+   ],
+   "facts": [
+    {
+     "key": "progress",
+     "value": 41.54,
+     "unit": "percent",
+     "as_of": "2026-10",
+     "text": "Physical progress in the Union report.",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "page": 66
+    }
+   ],
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "publisher": "Ministry of Statistics and Programme Implementation",
+     "date": "2026-10",
+     "type": "official",
+     "page": 66
+    },
+    {
+     "url": "https://www.ctuil.in/uploads/assets/178642512119Status-of%20ISTS-TBCB_SR_%20projects-Jul26.pdf",
+     "publisher": "Central Transmission Utility of India",
+     "date": "2026-07",
+     "type": "official"
+    }
+   ]
+  },
+  {
+   "id": "p:anantapur-2-grid",
+   "type": "project",
+   "checked": "2026-12-31",
+   "status": "construction",
+   "status_as_of": "2026-10",
+   "target": {
+    "date": "2027-03",
+    "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+    "first_target": "2027-03"
+   },
+   "money": [
+    {
+     "crore": 4535.99,
+     "what": "sanctioned",
+     "as_of": "2026-10",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "text": "Approved cost, unchanged."
+    },
+    {
+     "crore": 1785.57,
+     "what": "spent",
+     "as_of": "2026-10",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "text": "Spent up to October 2026."
+    }
+   ],
+   "today_en": "A substation and high-voltage lines for solar and wind power are being built in the Anantapur area. The Union report puts the work at 70 percent in October 2026.",
+   "today_te": "అనంతపురం ప్రాంతంలో సౌర, పవన విద్యుత్ కోసం సబ్‌స్టేషన్, హై వోల్టేజ్ లైన్లు నిర్మిస్తున్నారు. 2026 అక్టోబర్ నాటికి 70 శాతం పని పూర్తయిందని కేంద్ర నివేదిక.",
+   "future_en": "The report still names the first date, March 2027.",
+   "future_te": "మొదటి గడువైన 2027 మార్చినే నివేదిక ఇప్పటికీ చూపుతోంది.",
+   "steps": [
+    {
+     "by": "2027",
+     "text_en": "The grid link is to be ready in March 2027.",
+     "text_te": "2027 మార్చిలో గ్రిడ్ లైన్లు సిద్ధం కావాలి.",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf"
+    }
+   ],
+   "facts": [
+    {
+     "key": "progress",
+     "value": 70,
+     "unit": "percent",
+     "as_of": "2026-10",
+     "text": "Physical progress in the Union report.",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "page": 66
+    }
+   ],
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "publisher": "Ministry of Statistics and Programme Implementation",
+     "date": "2026-10",
+     "type": "official",
+     "page": 66
+    }
+   ]
+  },
+  {
+   "id": "p:kg-basin-98-2",
+   "type": "project",
+   "checked": "2026-12-31",
+   "status_as_of": "2026-10",
+   "target": {
+    "date": "2026-12",
+    "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+    "first_target": "2020-06"
+   },
+   "money": [
+    {
+     "crore": 34012,
+     "what": "sanctioned",
+     "as_of": "2026-10",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "text": "Approved cost, unchanged."
+    },
+    {
+     "crore": 33430.9,
+     "what": "spent",
+     "as_of": "2026-10",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "text": "Spent up to October 2026."
+    }
+   ],
+   "today_en": "The Union report puts the works for this field off the coast at 97.2 percent in October 2026. No paper that we opened says that the works are complete.",
+   "today_te": "తీరానికి దూరంగా సముద్రంలో ఉన్న ఈ క్షేత్రం పనులు 2026 అక్టోబర్ నాటికి 97.2 శాతం పూర్తయ్యాయని కేంద్ర నివేదిక. పనులు పూర్తిగా ముగిసినట్లు చూసిన ఏ పత్రంలోనూ లేదు.",
+   "future_en": "The date in the report is December 2026; the first date was June 2020.",
+   "future_te": "నివేదికలో గడువు 2026 డిసెంబర్; మొదటి గడువు 2020 జూన్.",
+   "facts": [
+    {
+     "key": "progress",
+     "value": 97.2,
+     "unit": "percent",
+     "as_of": "2026-10",
+     "text": "Physical progress in the Union report.",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "page": 73
+    }
+   ],
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "publisher": "Ministry of Statistics and Programme Implementation",
+     "date": "2026-10",
+     "type": "official",
+     "page": 73
+    }
+   ]
+  },
+  {
+   "id": "p:orvakal-node",
+   "type": "project",
+   "checked": "2026-12-31",
+   "status": "construction",
+   "status_as_of": "2026-10",
+   "target": {
+    "date": "2028-10",
+    "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+    "first_target": "2028-10"
+   },
+   "money": [
+    {
+     "crore": 2786,
+     "what": "sanctioned",
+     "as_of": "2026-10",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "text": "Approved cost."
+    },
+    {
+     "crore": 620.17,
+     "what": "spent",
+     "as_of": "2026-10",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "text": "Spent up to October 2026."
+    }
+   ],
+   "today_en": "Roads, water, power and drains for the industrial area at Orvakal are being built. The Union report puts the work at 25 percent in October 2026.",
+   "today_te": "ఓర్వకల్లు పారిశ్రామిక ప్రాంతంలో మౌలిక వసతులు నిర్మిస్తున్నారు. 2026 అక్టోబర్ నాటికి 25 శాతం పని పూర్తయిందని కేంద్ర నివేదిక.",
+   "steps": [
+    {
+     "by": "2030",
+     "text_en": "The works are to end in October 2028.",
+     "text_te": "పనులు 2028 అక్టోబర్‌లో ముగియాలి.",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf"
+    }
+   ],
+   "facts": [
+    {
+     "key": "progress",
+     "value": 25,
+     "unit": "percent",
+     "as_of": "2026-10",
+     "text": "Physical progress in the Union report.",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "page": 80
+    }
+   ],
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "publisher": "Ministry of Statistics and Programme Implementation",
+     "date": "2026-10",
+     "type": "official",
+     "page": 80
+    },
+    {
+     "url": "https://d1iqs11s118g8j.cloudfront.net/uploads/index-docs/AP_Socio_Economic_Survey_2024_25.pdf",
+     "publisher": "Government of Andhra Pradesh, Planning Department",
+     "date": "2025-03",
+     "type": "official",
+     "page": 117
+    }
+   ]
+  },
+  {
+   "id": "p:kopparthi-node",
+   "type": "project",
+   "checked": "2026-12-31",
+   "status": "construction",
+   "status_as_of": "2026-10",
+   "target": {
+    "date": "2028-10",
+    "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+    "first_target": "2028-10"
+   },
+   "money": [
+    {
+     "crore": 2136,
+     "what": "sanctioned",
+     "as_of": "2026-10",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "text": "Approved cost."
+    },
+    {
+     "crore": 39.75,
+     "what": "spent",
+     "as_of": "2026-10",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "text": "Spent up to October 2026."
+    }
+   ],
+   "today_en": "Roads, water, power and drains for the industrial area at Kopparthy are being built. The Union report puts the work at 6.25 percent in October 2026.",
+   "today_te": "కొప్పర్తి పారిశ్రామిక ప్రాంతంలో మౌలిక వసతులు నిర్మిస్తున్నారు. 2026 అక్టోబర్ నాటికి 6.25 శాతం పని పూర్తయిందని కేంద్ర నివేదిక.",
+   "steps": [
+    {
+     "by": "2030",
+     "text_en": "The works are to end in October 2028.",
+     "text_te": "పనులు 2028 అక్టోబర్‌లో ముగియాలి.",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf"
+    }
+   ],
+   "facts": [
+    {
+     "key": "progress",
+     "value": 6.25,
+     "unit": "percent",
+     "as_of": "2026-10",
+     "text": "Physical progress in the Union report.",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "page": 80
+    }
+   ],
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "publisher": "Ministry of Statistics and Programme Implementation",
+     "date": "2026-10",
+     "type": "official",
+     "page": 80
+    },
+    {
+     "url": "https://d1iqs11s118g8j.cloudfront.net/uploads/index-docs/AP_Socio_Economic_Survey_2024_25.pdf",
+     "publisher": "Government of Andhra Pradesh, Planning Department",
+     "date": "2025-03",
+     "type": "official",
+     "page": 117
+    }
+   ]
+  },
+  {
+   "id": "p:krishnapatnam-node",
+   "type": "project",
+   "checked": "2026-12-31",
+   "status": "construction",
+   "status_as_of": "2026-10",
+   "target": {
+    "date": "2027-02",
+    "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+    "first_target": "2027-02"
+   },
+   "money": [
+    {
+     "crore": 2139.44,
+     "what": "sanctioned",
+     "as_of": "2026-10",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "text": "Approved cost."
+    },
+    {
+     "crore": 1128.54,
+     "what": "spent",
+     "as_of": "2026-10",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "text": "Spent up to October 2026."
+    }
+   ],
+   "today_en": "Roads and services for the industrial area at Krishnapatnam are being built. The Union report puts the work at 54 percent in October 2026.",
+   "today_te": "కృష్ణపట్నం పారిశ్రామిక ప్రాంతంలో మౌలిక వసతులు నిర్మిస్తున్నారు. 2026 అక్టోబర్ నాటికి 54 శాతం పని పూర్తయిందని కేంద్ర నివేదిక.",
+   "steps": [
+    {
+     "by": "2027",
+     "text_en": "The works are to end in February 2027.",
+     "text_te": "పనులు 2027 ఫిబ్రవరిలో ముగియాలి.",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf"
+    }
+   ],
+   "facts": [
+    {
+     "key": "progress",
+     "value": 54,
+     "unit": "percent",
+     "as_of": "2026-10",
+     "text": "Physical progress in the Union report.",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "page": 80
+    }
+   ],
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "publisher": "Ministry of Statistics and Programme Implementation",
+     "date": "2026-10",
+     "type": "official",
+     "page": 80
+    },
+    {
+     "url": "https://d1iqs11s118g8j.cloudfront.net/uploads/index-docs/AP_Socio_Economic_Survey_2024_25.pdf",
+     "publisher": "Government of Andhra Pradesh, Planning Department",
+     "date": "2025-03",
+     "type": "official",
+     "page": 117
+    }
+   ]
+  }
+ ]
+}

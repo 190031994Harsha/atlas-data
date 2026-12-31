@@ -2,12 +2,22 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
  <id>urn:bharat-atlas:changes:751</id>
  <title>Bharat Atlas: what changed, Palnadu | భారత్ అట్లాస్: ఏం మారింది, పల్నాడు</title>
- <updated>2026-12-23T00:00:00+05:30</updated>
+ <updated>2026-12-31T00:00:00+05:30</updated>
  <author>
   <name>Bharat Atlas</name>
  </author>
  <link rel="self" type="application/atom+xml" href="feed-751.xml" />
  <link rel="alternate" type="text/html" href="../../#s=d:751" />
+ <entry>
+  <id>urn:bharat-atlas:change:kondamodu-perecherla-road:moved_on:2026-11</id>
+  <title>Kondamodu to Perecherla, NH-167AG: four lanes: work 67.25% → 72.63% | కొండమోడు–పేరేచర్ల నాలుగు వరుసల రహదారి, ఎన్‌హెచ్-167ఏజీ: పని 67.25% → 72.63%</title>
+  <updated>2026-12-31T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:kondamodu-perecherla-road" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1798453252625_e4d97d93-5696-4bfc-8955-3a3ba97a9304_FlashReport_November_2026.pdf" title="Flash report on central sector projects, November 2026" />
+  <content type="text">November 2026: work 67.25% → 72.63%. Compared with October 2026. Source: Flash report on central sector projects, November 2026, Ministry of Statistics and Programme Implementation.
+2026 నవంబర్: పని 67.25% → 72.63%. పోల్చినది: 2026 అక్టోబర్. మూలం: Flash report on central sector projects, November 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
  <entry>
   <id>urn:bharat-atlas:change:kondamodu-perecherla-road:moved_on:2026-10</id>
   <title>Kondamodu to Perecherla, NH-167AG: four lanes: work 63.7% → 67.25% | కొండమోడు–పేరేచర్ల నాలుగు వరుసల రహదారి, ఎన్‌హెచ్-167ఏజీ: పని 63.7% → 67.25%</title>

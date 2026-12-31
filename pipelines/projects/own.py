@@ -2,7 +2,9 @@
 
 SES = Socio Economic Survey 2024-25 of the state, state of November/December 2024. The card shows the date of each figure.
 """
-SES, MO, ST, GIS, NH = "src:ap-ses-2024-25", "src:mospi-2026-10", "src:ap-projects-2026-11", "src:apcrda-gis", "src:nhai-2026-12"
+from derive import MO  # the newest report of the ministry
+
+SES, ST, GIS, NH = "src:ap-ses-2024-25", "src:ap-projects-2026-11", "src:apcrda-gis", "src:nhai-2026-12"
 
 
 def L(en, te=None):
@@ -13,26 +15,27 @@ def line(date, type_, en, te=None, src=SES):
     return {"date": date, "type": type_, "text": L(en, te), "source": src}
 
 
-# Additions to entries that come from the MoSPI list. Keys: slug.
+# Additions to entries that come from the MoSPI list. Keys: slug. {percent}, {spent}, {month}, {first} are filled by build.py from the newest report; `idle` replaces `today` while the report says 0%.
 ENRICH = {
     "polavaram": dict(
         name_te="పోలవరం సాగునీటి ప్రాజెక్టు", promoter="Water Resources Department, Andhra Pradesh; national project",
-        today=L("Main dam on the Godavari under construction. MoSPI reports 86.4% physical progress and ₹28,560 crore spent (October 2026).",
-                "గోదావరిపై ప్రధాన డ్యామ్ నిర్మాణంలో ఉంది. 2026 అక్టోబర్ నాటికి 86.4% పని పూర్తయిందని కేంద్ర నివేదిక చెబుతోంది."),
+        today=L("Main dam on the Godavari under construction. MoSPI reports {percent}% physical progress and ₹{spent} crore spent ({month}).",
+                "గోదావరిపై ప్రధాన డ్యామ్ నిర్మాణంలో ఉంది. {month} నాటికి {percent}% పని పూర్తయిందని కేంద్ర నివేదిక చెబుతోంది."),
         future={**L("Irrigation for 7.20 lakh acres, 960 MW of hydropower, 80 TMC a year moved to the Krishna, and drinking water for 28.5 lakh people in 540 villages, says the state's survey.",
                     "7.20 లక్షల ఎకరాలకు సాగునీరు, 960 మెగావాట్ల జలవిద్యుత్, 540 గ్రామాలకు తాగునీరు లక్ష్యం."), "source": SES},
         timeline=[line("1941", "other", "Project first thought of"), line("2005", "started", "Work began under the Jalayagnam programme", "జలయజ్ఞం కింద పనులు ప్రారంభం"),
                   line("2014", "milestone", "Made a national project by the AP Reorganisation Act", "జాతీయ ప్రాజెక్టుగా గుర్తింపు")],
         disagree=[{"topic": L("How much is done", "ఎంత పూర్తయింది"), "views": [
-            {"text": L("MoSPI: 86.4% physical progress (October 2026)"), "source": MO},
+            {"text": L("MoSPI: {percent}% physical progress ({month})"), "source": MO},
             {"text": L("State survey: overall 53.47%, works 77%, with land and resettlement counted (December 2024)"), "source": SES},
             {"text": L("Same survey, annexure 7.2: 78.64% of the work done, target 2027"), "source": SES}]}],
         problems=[{"text": L("The state's survey of 2024-25 reports 23% progress \"considering land acquisition and rehabilitation and resettlement\"; it does not explain the figure further."), "source": SES}]),
-    "thotapalli-barrage": dict(name_te="తోటపల్లి బ్యారేజీ", today=L("95.88% complete by the MoSPI report of October 2026; the earliest date in the reports is December 2019.", "2026 అక్టోబర్ నివేదిక ప్రకారం 95.88% పూర్తి; నివేదికల్లో కనిపించిన తొలి గడువు 2019 డిసెంబర్."),
-        disagree=[{"topic": L("How much is done", "ఎంత పూర్తయింది"), "views": [{"text": L("MoSPI: 95.88% (October 2026)"), "source": MO},
+    "thotapalli-barrage": dict(name_te="తోటపల్లి బ్యారేజీ", today=L("{percent}% complete by the MoSPI report of {month}; the earliest date in the reports is {first}.", "{month} నివేదిక ప్రకారం {percent}% పూర్తి; నివేదికల్లో కనిపించిన తొలి గడువు {first}."),
+        disagree=[{"topic": L("How much is done", "ఎంత పూర్తయింది"), "views": [{"text": L("MoSPI: {percent}% ({month})"), "source": MO},
                   {"text": L("State survey: main project 84.77%, Gajapathinagaram branch canal 43.90% (December 2024)"), "source": SES}]}]),
     "amaravati-railway": dict(name_te="అమరావతి రైలు మార్గం: ఎర్రుపాలెం, అమరావతి, నంబూరు",
-        today=L("Approved, no physical work reported: 0% in October 2026, ₹155 crore spent.", "ఆమోదం లభించింది; 2026 అక్టోబర్ నాటికి భౌతిక పని 0%."),
+        today=L("Physical progress {percent}% and ₹{spent} crore spent by the MoSPI report of {month}.", "{month} నివేదిక ప్రకారం భౌతిక పని {percent}%."),
+        idle=L("Approved, no physical work reported: 0% in {month}, ₹{spent} crore spent.", "ఆమోదం లభించింది; {month} నాటికి భౌతిక పని 0%."),
         future={**L("A new 57 km line from Errupalem through Amaravati to Namburu.", "ఎర్రుపాలెం నుంచి అమరావతి మీదుగా నంబూరుకు 57 కి.మీ. కొత్త రైలు మార్గం."), "source": MO}),
     "krishnapatnam-node": dict(name_te="కృష్ణపట్నం పారిశ్రామిక నోడ్, మొదటి దశ", future={**L("Start-up area of 2,500 acres in an industrial node of 10,834.5 acres on the Chennai–Bengaluru corridor."), "source": SES}),
     "orvakal-node": dict(name_te="ఓర్వకల్లు పారిశ్రామిక ప్రాంతం", future={**L("Phase 1 covers 2,621 acres on the Hyderabad–Bengaluru corridor."), "source": SES},

@@ -50,34 +50,45 @@ assert "అక్టోబర్\u200cలోపు ఉన్న 15 గడువ�
 assert c.sentence("2026-10", {"moved_on": 1})["te"].startswith("2026 అక్టోబర్\u200cలో: ఒక ప్రాజెక్టులో")
 assert c.te_in("2026-08") == "2026 ఆగస్టులో" and c.money(1234567.5) == "12,34,567.5" and c.money(300) == "300"
 
-# October 2026 a second way: straight from the rows, in the words of the rules, without from_reports
-oct_, D = {k: 0 for k in c.KEYS}, json.loads((ROOT / "pipelines/projects/data/mospi_ap.json").read_text("utf-8"))
-for p in D:
-    before = {s[0]: s for s in p["series"] if s[0] < "2026-10"}
-    now = next(s for s in p["series"] if s[0] == "2026-10")
-    if not before:
-        oct_["first_seen"] += 1
-        continue
-    prev = before[max(before)]
-    step = round(now[1] - prev[1], 6)
-    oct_["restated"] += step > 15 or step < -1
-    oct_["moved_on"] += 0 < step <= 15
-    if prev[3] and now[3]:
-        x, y = (int(d[:4]) * 12 + int(d[5:]) for d in (prev[3], now[3]))
-        oct_["date_renewed"] += y > x and x <= 2026 * 12 + 10
-        oct_["date_later"] += y > x and x > 2026 * 12 + 10
-        oct_["date_earlier"] += y < x
-    oct_["cost_changed"] += abs(now[4] - prev[4]) >= 1
+# Every month since October 2026 a second way: straight from the rows, in the words of the rules, without from_reports
+read = lambda n: json.loads((ROOT / f"pipelines/projects/data/{n}.json").read_text("utf-8"))  # noqa: E731
+D = read("mospi_ap") + [r for r in read("mospi_done") if "series" in r]
+
+
+def again(month):
+    got, edge = {k: 0 for k in c.KEYS}, int(month[:4]) * 12 + int(month[5:])
+    for p in D:
+        before = {s[0]: s for s in p["series"] if s[0] < month}
+        now = next((s for s in p["series"] if s[0] == month), None)
+        if not now:
+            continue
+        if not before:
+            got["first_seen"] += 1
+            continue
+        prev = before[max(before)]
+        step = round(now[1] - prev[1], 6)
+        got["restated"] += step > 15 or step < -1
+        got["moved_on"] += 0 < step <= 15
+        if prev[3] and now[3]:
+            x, y = (int(d[:4]) * 12 + int(d[5:]) for d in (prev[3], now[3]))
+            got["date_renewed"] += y > x and x <= edge
+            got["date_later"] += y > x and x > edge
+            got["date_earlier"] += y < x
+        got["cost_changed"] += abs(now[4] - prev[4]) >= 1
+    return got
+
+
 # completed projects: distinct codes in the raw text of the file, by report month
 raw = (ROOT / "pipelines/projects/data/mospi_done.json").read_text("utf-8")
 listed = {}
 for code, month in sorted(re.findall(r'"code": ?"(\d+)".*?"report": ?"([\d-]+)"', raw), key=lambda x: x[1]):
     listed.setdefault(code, month)
-oct_["finished"] = list(listed.values()).count("2026-10")
 index = json.loads((ROOT / "out/changes/index.json").read_text("utf-8"))
 by = {m["month"]: m for m in index["months"]}
-assert by["2026-10"]["counts"] == oct_, (by["2026-10"]["counts"], oct_)
-print("October 2026, counted twice:", oct_)
+for month in sorted({s[0] for p in D for s in p["series"] if s[0] >= "2026-10"}):
+    mine = again(month) | {"finished": list(listed.values()).count(month)}
+    assert by[month]["counts"] == mine, (month, by[month]["counts"], mine)
+    print(month, "counted twice:", mine)
 assert all(m["counts"]["finished"] == list(listed.values()).count(m["month"]) for m in index["months"]) and sum(m["counts"]["finished"] for m in index["months"]) == len(listed)
 keys = [i["key"] for m in index["months"] for i in json.loads((ROOT / "out/changes" / m["file"]).read_text("utf-8"))["items"]]
 assert len(keys) == len(set(keys))

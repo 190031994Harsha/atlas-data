@@ -1,0 +1,2060 @@
+{
+ "collected": "2026-12-31",
+ "how": "Pages opened on 31 December 2026 on a GitHub machine (only matching lines handed back) and official papers read locally (page numbers given), by one reader (Opus 5.6). Not yet read by a second reader. Own words. An entry with only \"checked\" was opened and nothing new was found.",
+ "entries": [
+  {
+   "id": "p:kadapa-airport-terminal",
+   "type": "project",
+   "status": "construction",
+   "status_as_of": "2026-10",
+   "status_reason": "Central monitoring report of October 2026, page 56: 95 percent physical progress, 208.8 crore rupees spent.",
+   "money": [
+    {
+     "crore": 265.91,
+     "what": "sanctioned",
+     "as_of": "2026-10",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "text": "Original approved cost."
+    },
+    {
+     "crore": 208.8,
+     "what": "spent",
+     "as_of": "2026-10",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "text": "Spent so far (cumulative)."
+    }
+   ],
+   "target": {
+    "date": "2026-10",
+    "first_target": "2026-01",
+    "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf"
+   },
+   "sources": [
+    {
+     "url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "publisher": "Ministry of Statistics and Programme Implementation",
+     "date": "2026-10",
+     "type": "official",
+     "page": 56
+    }
+   ],
+   "confidence": "high",
+   "today_en": "The central report of October 2026 puts the work at 95 percent. ₹208.8 crore had been spent.",
+   "today_te": "2026 అక్టోబర్ కేంద్ర నివేదిక ప్రకారం 95% పని పూర్తయింది. ₹208.8 కోట్లు ఖర్చయ్యాయి.",
+   "future_en": "The finishing date in that report, October 2026, has passed; no paper that confirms completion was found by 31 December 2026. The first date in the reports was January 2026.",
+   "future_te": "నివేదికలోని గడువు 2026 అక్టోబర్ దాటిపోయింది; పని పూర్తయినట్లు తెలిపే పత్రం 2026 డిసెంబర్ 31 నాటికి దొరకలేదు. నివేదికల్లోని తొలి గడువు 2026 జనవరి."
+  },
+  {
+   "id": "p:vijayawada-airport-terminal",
+   "type": "project",
+   "status": "construction",
+   "status_as_of": "2026-10",
+   "status_reason": "Central monitoring report of October 2026, page 56: 93.9 percent physical progress, 640.01 crore rupees spent.",
+   "money": [
+    {
+     "crore": 611.8,
+     "what": "sanctioned",
+     "as_of": "2026-10",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "text": "Original approved cost."
+    },
+    {
+     "crore": 824.28,
+     "what": "revised",
+     "as_of": "2026-10",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "text": "Revised cost in the report."
+    },
+    {
+     "crore": 640.01,
+     "what": "spent",
+     "as_of": "2026-10",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "text": "Spent so far (cumulative)."
+    }
+   ],
+   "target": {
+    "date": "2026-11",
+    "first_target": "2022-09",
+    "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf"
+   },
+   "sources": [
+    {
+     "url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "publisher": "Ministry of Statistics and Programme Implementation",
+     "date": "2026-10",
+     "type": "official",
+     "page": 56
+    }
+   ],
+   "confidence": "high",
+   "today_en": "The central report of October 2026 puts the work at 93.9 percent. ₹640.01 crore had been spent.",
+   "today_te": "2026 అక్టోబర్ కేంద్ర నివేదిక ప్రకారం 93.9% పని పూర్తయింది. ₹640.01 కోట్లు ఖర్చయ్యాయి.",
+   "future_en": "The finishing date in that report, November 2026, has passed; no paper that confirms completion was found by 31 December 2026. The first date in the reports was September 2022.",
+   "future_te": "నివేదికలోని గడువు 2026 నవంబర్ దాటిపోయింది; పని పూర్తయినట్లు తెలిపే పత్రం 2026 డిసెంబర్ 31 నాటికి దొరకలేదు. నివేదికల్లోని తొలి గడువు 2022 సెప్టెంబర్."
+  },
+  {
+   "id": "p:rajahmundry-airport-terminal",
+   "type": "project",
+   "status": "construction",
+   "status_as_of": "2026-10",
+   "status_reason": "Central monitoring report of October 2026, page 56: 98 percent physical progress, 197.63 crore rupees spent.",
+   "money": [
+    {
+     "crore": 347.15,
+     "what": "sanctioned",
+     "as_of": "2026-10",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "text": "Original approved cost."
+    },
+    {
+     "crore": 197.63,
+     "what": "spent",
+     "as_of": "2026-10",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "text": "Spent so far (cumulative)."
+    }
+   ],
+   "target": {
+    "date": "2026-10",
+    "first_target": "2025-08",
+    "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf"
+   },
+   "sources": [
+    {
+     "url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "publisher": "Ministry of Statistics and Programme Implementation",
+     "date": "2026-10",
+     "type": "official",
+     "page": 56
+    }
+   ],
+   "confidence": "high",
+   "today_en": "The central report of October 2026 puts the work at 98 percent. ₹197.63 crore had been spent.",
+   "today_te": "2026 అక్టోబర్ కేంద్ర నివేదిక ప్రకారం 98% పని పూర్తయింది. ₹197.63 కోట్లు ఖర్చయ్యాయి.",
+   "future_en": "The finishing date in that report, October 2026, has passed; no paper that confirms completion was found by 31 December 2026. The first date in the reports was August 2025.",
+   "future_te": "నివేదికలోని గడువు 2026 అక్టోబర్ దాటిపోయింది; పని పూర్తయినట్లు తెలిపే పత్రం 2026 డిసెంబర్ 31 నాటికి దొరకలేదు. నివేదికల్లోని తొలి గడువు 2025 ఆగస్టు."
+  },
+  {
+   "id": "p:nadikude-srikalahasti-line",
+   "type": "project",
+   "status": "construction",
+   "status_as_of": "2026-10",
+   "status_reason": "Central monitoring report of October 2026, page 82: 42 percent physical progress, 2577.79 crore rupees spent.",
+   "money": [
+    {
+     "crore": 2312.0,
+     "what": "sanctioned",
+     "as_of": "2026-10",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "text": "Original approved cost."
+    },
+    {
+     "crore": 5906.03,
+     "what": "revised",
+     "as_of": "2026-10",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "text": "Revised cost in the report."
+    },
+    {
+     "crore": 2577.79,
+     "what": "spent",
+     "as_of": "2026-10",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "text": "Spent so far (cumulative)."
+    }
+   ],
+   "target": {
+    "date": "2028-03",
+    "first_target": "2021-03",
+    "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf"
+   },
+   "sources": [
+    {
+     "url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "publisher": "Ministry of Statistics and Programme Implementation",
+     "date": "2026-10",
+     "type": "official",
+     "page": 82
+    }
+   ],
+   "confidence": "high",
+   "today_en": "The central report of October 2026 puts the work at 42 percent; that figure has not changed since September 2026. ₹2577.79 crore had been spent.",
+   "today_te": "2026 అక్టోబర్ కేంద్ర నివేదిక ప్రకారం 42% పని పూర్తయింది; 2026 సెప్టెంబర్ నుంచి ఈ సంఖ్య మారలేదు. ₹2577.79 కోట్లు ఖర్చయ్యాయి.",
+   "future_en": "The report names March 2028 as the finishing date. The first date in the reports was March 2021.",
+   "future_te": "నివేదిక ప్రకారం పూర్తి చేయాల్సిన గడువు 2028 మార్చి. నివేదికల్లోని తొలి గడువు 2021 మార్చి.",
+   "steps": [
+    {
+     "by": "2030",
+     "date": "2028-03",
+     "text_en": "To be finished by March 2028, according to the central report of October 2026.",
+     "text_te": "2028 మార్చి నాటికి పూర్తి చేయాలి (2026 అక్టోబర్ కేంద్ర నివేదిక).",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf"
+    }
+   ]
+  },
+  {
+   "id": "p:gudur-renigunta-third-line",
+   "type": "project",
+   "status": "construction",
+   "status_as_of": "2026-10",
+   "status_reason": "Central monitoring report of October 2026, page 82: 10 percent physical progress, 60.93 crore rupees spent.",
+   "money": [
+    {
+     "crore": 877.34,
+     "what": "sanctioned",
+     "as_of": "2026-10",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "text": "Original approved cost."
+    },
+    {
+     "crore": 60.93,
+     "what": "spent",
+     "as_of": "2026-10",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "text": "Spent so far (cumulative)."
+    }
+   ],
+   "target": {
+    "date": "2027-03",
+    "first_target": "2027-03",
+    "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf"
+   },
+   "sources": [
+    {
+     "url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "publisher": "Ministry of Statistics and Programme Implementation",
+     "date": "2026-10",
+     "type": "official",
+     "page": 82
+    }
+   ],
+   "confidence": "high",
+   "today_en": "The central report of October 2026 puts the work at 10 percent. ₹60.93 crore had been spent.",
+   "today_te": "2026 అక్టోబర్ కేంద్ర నివేదిక ప్రకారం 10% పని పూర్తయింది. ₹60.93 కోట్లు ఖర్చయ్యాయి.",
+   "future_en": "The report names March 2027 as the finishing date.",
+   "future_te": "నివేదిక ప్రకారం పూర్తి చేయాల్సిన గడువు 2027 మార్చి.",
+   "steps": [
+    {
+     "by": "2027",
+     "date": "2027-03",
+     "text_en": "To be finished by March 2027, according to the central report of October 2026.",
+     "text_te": "2027 మార్చి నాటికి పూర్తి చేయాలి (2026 అక్టోబర్ కేంద్ర నివేదిక).",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf"
+    }
+   ]
+  },
+  {
+   "id": "p:kotipalli-narsapur-line",
+   "type": "project",
+   "status": "construction",
+   "status_as_of": "2026-10",
+   "status_reason": "Central monitoring report of October 2026, page 82: 19 percent physical progress, 1284.4 crore rupees spent.",
+   "money": [
+    {
+     "crore": 2501.0,
+     "what": "sanctioned",
+     "as_of": "2026-10",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "text": "Original approved cost."
+    },
+    {
+     "crore": 2120.36,
+     "what": "revised",
+     "as_of": "2026-10",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "text": "Revised cost in the report."
+    },
+    {
+     "crore": 1284.4,
+     "what": "spent",
+     "as_of": "2026-10",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "text": "Spent so far (cumulative)."
+    }
+   ],
+   "target": {
+    "date": "2028-03",
+    "first_target": "2009-03",
+    "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf"
+   },
+   "sources": [
+    {
+     "url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "publisher": "Ministry of Statistics and Programme Implementation",
+     "date": "2026-10",
+     "type": "official",
+     "page": 82
+    }
+   ],
+   "confidence": "high",
+   "today_en": "The central report of October 2026 puts the work at 19 percent; that figure has not changed since September 2026. ₹1284.4 crore had been spent.",
+   "today_te": "2026 అక్టోబర్ కేంద్ర నివేదిక ప్రకారం 19% పని పూర్తయింది; 2026 సెప్టెంబర్ నుంచి ఈ సంఖ్య మారలేదు. ₹1284.4 కోట్లు ఖర్చయ్యాయి.",
+   "future_en": "The report names March 2028 as the finishing date. The first date in the reports was March 2009.",
+   "future_te": "నివేదిక ప్రకారం పూర్తి చేయాల్సిన గడువు 2028 మార్చి. నివేదికల్లోని తొలి గడువు 2009 మార్చి.",
+   "steps": [
+    {
+     "by": "2030",
+     "date": "2028-03",
+     "text_en": "To be finished by March 2028, according to the central report of October 2026.",
+     "text_te": "2028 మార్చి నాటికి పూర్తి చేయాలి (2026 అక్టోబర్ కేంద్ర నివేదిక).",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf"
+    }
+   ]
+  },
+  {
+   "id": "p:guntakal-guntur-doubling",
+   "type": "project",
+   "status": "construction",
+   "status_as_of": "2026-10",
+   "status_reason": "Central monitoring report of October 2026, page 82: 94 percent physical progress, 4456.14 crore rupees spent.",
+   "money": [
+    {
+     "crore": 3733.0,
+     "what": "sanctioned",
+     "as_of": "2026-10",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "text": "Original approved cost."
+    },
+    {
+     "crore": 4770.67,
+     "what": "revised",
+     "as_of": "2026-10",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "text": "Revised cost in the report."
+    },
+    {
+     "crore": 4456.14,
+     "what": "spent",
+     "as_of": "2026-10",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "text": "Spent so far (cumulative)."
+    }
+   ],
+   "target": {
+    "date": "2026-12",
+    "first_target": "2022-03",
+    "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf"
+   },
+   "sources": [
+    {
+     "url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "publisher": "Ministry of Statistics and Programme Implementation",
+     "date": "2026-10",
+     "type": "official",
+     "page": 82
+    }
+   ],
+   "confidence": "high",
+   "today_en": "The central report of October 2026 puts the work at 94 percent; that figure has not changed since September 2026. ₹4456.14 crore had been spent.",
+   "today_te": "2026 అక్టోబర్ కేంద్ర నివేదిక ప్రకారం 94% పని పూర్తయింది; 2026 సెప్టెంబర్ నుంచి ఈ సంఖ్య మారలేదు. ₹4456.14 కోట్లు ఖర్చయ్యాయి.",
+   "future_en": "The report names December 2026 as the finishing date. The first date in the reports was March 2022.",
+   "future_te": "నివేదిక ప్రకారం పూర్తి చేయాల్సిన గడువు 2026 డిసెంబర్. నివేదికల్లోని తొలి గడువు 2022 మార్చి."
+  },
+  {
+   "id": "p:vijayawada-gudur-third-line",
+   "type": "project",
+   "status": "construction",
+   "status_as_of": "2026-10",
+   "status_reason": "Central monitoring report of October 2026, page 82: 97 percent physical progress, 6514.77 crore rupees spent.",
+   "money": [
+    {
+     "crore": 6654.0,
+     "what": "sanctioned",
+     "as_of": "2026-10",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "text": "Original approved cost."
+    },
+    {
+     "crore": 7082.81,
+     "what": "revised",
+     "as_of": "2026-10",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "text": "Revised cost in the report."
+    },
+    {
+     "crore": 6514.77,
+     "what": "spent",
+     "as_of": "2026-10",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "text": "Spent so far (cumulative)."
+    }
+   ],
+   "target": {
+    "date": "2026-03",
+    "first_target": "2023-12",
+    "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf"
+   },
+   "sources": [
+    {
+     "url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "publisher": "Ministry of Statistics and Programme Implementation",
+     "date": "2026-10",
+     "type": "official",
+     "page": 82
+    }
+   ],
+   "confidence": "high",
+   "today_en": "The central report of October 2026 puts the work at 97 percent; that figure has not changed since September 2026. ₹6514.77 crore had been spent.",
+   "today_te": "2026 అక్టోబర్ కేంద్ర నివేదిక ప్రకారం 97% పని పూర్తయింది; 2026 సెప్టెంబర్ నుంచి ఈ సంఖ్య మారలేదు. ₹6514.77 కోట్లు ఖర్చయ్యాయి.",
+   "future_en": "The finishing date in that report, March 2026, has passed; no paper that confirms completion was found by 31 December 2026. The first date in the reports was December 2023.",
+   "future_te": "నివేదికలోని గడువు 2026 మార్చి దాటిపోయింది; పని పూర్తయినట్లు తెలిపే పత్రం 2026 డిసెంబర్ 31 నాటికి దొరకలేదు. నివేదికల్లోని తొలి గడువు 2023 డిసెంబర్."
+  },
+  {
+   "id": "p:amaravati-railway",
+   "type": "project",
+   "status": "preparation",
+   "status_as_of": "2026-10",
+   "status_reason": "Central monitoring report of October 2026, page 88: 0 percent physical progress, 155 crore rupees spent.",
+   "money": [
+    {
+     "crore": 2047.4,
+     "what": "sanctioned",
+     "as_of": "2026-10",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "text": "Original approved cost."
+    },
+    {
+     "crore": 155.0,
+     "what": "spent",
+     "as_of": "2026-10",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "text": "Spent so far (cumulative)."
+    }
+   ],
+   "target": {
+    "date": "2027-03",
+    "first_target": "2027-03",
+    "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf"
+   },
+   "sources": [
+    {
+     "url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "publisher": "Ministry of Statistics and Programme Implementation",
+     "date": "2026-10",
+     "type": "official",
+     "page": 88
+    }
+   ],
+   "confidence": "high",
+   "today_en": "The central report of October 2026 shows no physical work yet; ₹155 crore had been spent.",
+   "today_te": "2026 అక్టోబర్ కేంద్ర నివేదిక ప్రకారం పనులు ఇంకా మొదలుకాలేదు (0%); ₹155 కోట్లు ఖర్చయ్యాయి.",
+   "future_en": "The report names March 2027 as the finishing date.",
+   "future_te": "నివేదిక ప్రకారం పూర్తి చేయాల్సిన గడువు 2027 మార్చి.",
+   "steps": [
+    {
+     "by": "2027",
+     "date": "2027-03",
+     "text_en": "To be finished by March 2027, according to the central report of October 2026.",
+     "text_te": "2027 మార్చి నాటికి పూర్తి చేయాలి (2026 అక్టోబర్ కేంద్ర నివేదిక).",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf"
+    }
+   ]
+  },
+  {
+   "id": "p:kadapa-orampadu-road",
+   "type": "project",
+   "status": "construction",
+   "status_as_of": "2026-12-01",
+   "status_reason": "Central monitoring report of October 2026, page 97: 18.42 percent physical progress, 246.1 crore rupees spent.",
+   "money": [
+    {
+     "crore": 1732.66,
+     "what": "sanctioned",
+     "as_of": "2026-10",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "text": "Original approved cost."
+    },
+    {
+     "crore": 246.1,
+     "what": "spent",
+     "as_of": "2026-10",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "text": "Spent so far (cumulative)."
+    }
+   ],
+   "target": {
+    "date": "2028-03",
+    "first_target": "2028-03",
+    "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf"
+   },
+   "sources": [
+    {
+     "url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "publisher": "Ministry of Statistics and Programme Implementation",
+     "date": "2026-10",
+     "type": "official",
+     "page": 97
+    },
+    {
+     "url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf",
+     "publisher": "National Highways Authority of India",
+     "date": "2026-12-01",
+     "type": "official",
+     "page": 4
+    }
+   ],
+   "confidence": "high",
+   "today_en": "The central report of October 2026 puts the work at 18.42 percent. ₹246.1 crore had been spent.",
+   "today_te": "2026 అక్టోబర్ కేంద్ర నివేదిక ప్రకారం 18.42% పని పూర్తయింది. ₹246.1 కోట్లు ఖర్చయ్యాయి.",
+   "future_en": "The report names March 2028 as the finishing date.",
+   "future_te": "నివేదిక ప్రకారం పూర్తి చేయాల్సిన గడువు 2028 మార్చి.",
+   "steps": [
+    {
+     "by": "2030",
+     "date": "2028-03",
+     "text_en": "To be finished by March 2028, according to the central report of October 2026.",
+     "text_te": "2028 మార్చి నాటికి పూర్తి చేయాలి (2026 అక్టోబర్ కేంద్ర నివేదిక).",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf"
+    }
+   ],
+   "facts": [
+    {
+     "key": "contract_value",
+     "value": 1222.11,
+     "unit": "crore rupees",
+     "as_of": "2026-12-01",
+     "text": "Contract value in the NHAI list of works under way.",
+     "source_url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf"
+    },
+    {
+     "key": "length",
+     "value": 64.2,
+     "unit": "km",
+     "as_of": "2026-12-01",
+     "text": "Length in the NHAI list.",
+     "source_url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2023-03-24",
+     "type": "approved",
+     "text_en": "Contract awarded by NHAI.",
+     "text_te": "NHAI కాంట్రాక్టు ఇచ్చింది.",
+     "source_url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf"
+    },
+    {
+     "date": "2026-03-16",
+     "type": "started",
+     "text_en": "Start date in the NHAI list.",
+     "text_te": "NHAI జాబితాలోని ప్రారంభ తేదీ.",
+     "source_url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf"
+    }
+   ]
+  },
+  {
+   "id": "p:raipur-vizag-3",
+   "type": "project",
+   "status": "construction",
+   "status_as_of": "2026-10",
+   "status_reason": "Central monitoring report of October 2026, page 97: 99.5 percent physical progress, 850.13 crore rupees spent.",
+   "money": [
+    {
+     "crore": 1112.7,
+     "what": "sanctioned",
+     "as_of": "2026-10",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "text": "Original approved cost."
+    },
+    {
+     "crore": 1127.63,
+     "what": "revised",
+     "as_of": "2026-10",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "text": "Revised cost in the report."
+    },
+    {
+     "crore": 850.13,
+     "what": "spent",
+     "as_of": "2026-10",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "text": "Spent so far (cumulative)."
+    }
+   ],
+   "target": {
+    "date": "2026-11",
+    "first_target": "2024-02",
+    "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf"
+   },
+   "sources": [
+    {
+     "url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "publisher": "Ministry of Statistics and Programme Implementation",
+     "date": "2026-10",
+     "type": "official",
+     "page": 97
+    }
+   ],
+   "confidence": "high",
+   "today_en": "The central report of October 2026 puts the work at 99.5 percent; that figure has not changed since June 2026. ₹850.13 crore had been spent.",
+   "today_te": "2026 అక్టోబర్ కేంద్ర నివేదిక ప్రకారం 99.5% పని పూర్తయింది; 2026 జూన్ నుంచి ఈ సంఖ్య మారలేదు. ₹850.13 కోట్లు ఖర్చయ్యాయి.",
+   "future_en": "The finishing date in that report, November 2026, has passed; no paper that confirms completion was found by 31 December 2026. The first date in the reports was February 2024.",
+   "future_te": "నివేదికలోని గడువు 2026 నవంబర్ దాటిపోయింది; పని పూర్తయినట్లు తెలిపే పత్రం 2026 డిసెంబర్ 31 నాటికి దొరకలేదు. నివేదికల్లోని తొలి గడువు 2024 ఫిబ్రవరి."
+  },
+  {
+   "id": "p:blr-vijayawada-1",
+   "type": "project",
+   "status": "construction",
+   "status_as_of": "2026-10",
+   "status_reason": "Central monitoring report of October 2026, page 97: 87.65 percent physical progress, 372.38 crore rupees spent.",
+   "money": [
+    {
+     "crore": 912.94,
+     "what": "sanctioned",
+     "as_of": "2026-10",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "text": "Original approved cost."
+    },
+    {
+     "crore": 798.25,
+     "what": "revised",
+     "as_of": "2026-10",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "text": "Revised cost in the report."
+    },
+    {
+     "crore": 372.38,
+     "what": "spent",
+     "as_of": "2026-10",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "text": "Spent so far (cumulative)."
+    }
+   ],
+   "target": {
+    "date": "2027-03",
+    "first_target": "2025-09",
+    "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf"
+   },
+   "sources": [
+    {
+     "url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "publisher": "Ministry of Statistics and Programme Implementation",
+     "date": "2026-10",
+     "type": "official",
+     "page": 97
+    }
+   ],
+   "confidence": "high",
+   "today_en": "The central report of October 2026 puts the work at 87.65 percent; that figure has not changed since July 2026. ₹372.38 crore had been spent.",
+   "today_te": "2026 అక్టోబర్ కేంద్ర నివేదిక ప్రకారం 87.65% పని పూర్తయింది; 2026 జూలై నుంచి ఈ సంఖ్య మారలేదు. ₹372.38 కోట్లు ఖర్చయ్యాయి.",
+   "future_en": "The report names March 2027 as the finishing date. The first date in the reports was September 2025.",
+   "future_te": "నివేదిక ప్రకారం పూర్తి చేయాల్సిన గడువు 2027 మార్చి. నివేదికల్లోని తొలి గడువు 2025 సెప్టెంబర్.",
+   "steps": [
+    {
+     "by": "2027",
+     "date": "2027-03",
+     "text_en": "To be finished by March 2027, according to the central report of October 2026.",
+     "text_te": "2027 మార్చి నాటికి పూర్తి చేయాలి (2026 అక్టోబర్ కేంద్ర నివేదిక).",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf"
+    }
+   ]
+  },
+  {
+   "id": "p:blr-vijayawada-6",
+   "type": "project",
+   "status": "construction",
+   "status_as_of": "2026-12-01",
+   "status_reason": "Central monitoring report of October 2026, page 97: 47.2 percent physical progress, 328.5 crore rupees spent.",
+   "money": [
+    {
+     "crore": 1200.42,
+     "what": "sanctioned",
+     "as_of": "2026-10",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "text": "Original approved cost."
+    },
+    {
+     "crore": 1019.69,
+     "what": "revised",
+     "as_of": "2026-10",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "text": "Revised cost in the report."
+    },
+    {
+     "crore": 328.5,
+     "what": "spent",
+     "as_of": "2026-10",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "text": "Spent so far (cumulative)."
+    }
+   ],
+   "target": {
+    "date": "2027-11",
+    "first_target": "2025-10",
+    "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf"
+   },
+   "sources": [
+    {
+     "url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "publisher": "Ministry of Statistics and Programme Implementation",
+     "date": "2026-10",
+     "type": "official",
+     "page": 97
+    },
+    {
+     "url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf",
+     "publisher": "National Highways Authority of India",
+     "date": "2026-12-01",
+     "type": "official",
+     "page": 4
+    }
+   ],
+   "confidence": "high",
+   "today_en": "The central report of October 2026 puts the work at 47.2 percent; that figure has not changed since July 2026. ₹328.5 crore had been spent.",
+   "today_te": "2026 అక్టోబర్ కేంద్ర నివేదిక ప్రకారం 47.2% పని పూర్తయింది; 2026 జూలై నుంచి ఈ సంఖ్య మారలేదు. ₹328.5 కోట్లు ఖర్చయ్యాయి.",
+   "future_en": "The report names November 2027 as the finishing date. The first date in the reports was October 2025.",
+   "future_te": "నివేదిక ప్రకారం పూర్తి చేయాల్సిన గడువు 2027 నవంబర్. నివేదికల్లోని తొలి గడువు 2025 అక్టోబర్.",
+   "steps": [
+    {
+     "by": "2027",
+     "date": "2027-11",
+     "text_en": "To be finished by November 2027, according to the central report of October 2026.",
+     "text_te": "2027 నవంబర్ నాటికి పూర్తి చేయాలి (2026 అక్టోబర్ కేంద్ర నివేదిక).",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf"
+    }
+   ],
+   "facts": [
+    {
+     "key": "contract_value",
+     "value": 802.22,
+     "unit": "crore rupees",
+     "as_of": "2026-12-01",
+     "text": "Contract value in the NHAI list of works under way.",
+     "source_url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf"
+    },
+    {
+     "key": "length",
+     "value": 31.0,
+     "unit": "km",
+     "as_of": "2026-12-01",
+     "text": "Length in the NHAI list.",
+     "source_url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2023-02-28",
+     "type": "approved",
+     "text_en": "Contract awarded by NHAI.",
+     "text_te": "NHAI కాంట్రాక్టు ఇచ్చింది.",
+     "source_url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf"
+    },
+    {
+     "date": "2024-02-12",
+     "type": "started",
+     "text_en": "Start date in the NHAI list.",
+     "text_te": "NHAI జాబితాలోని ప్రారంభ తేదీ.",
+     "source_url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf"
+    }
+   ]
+  },
+  {
+   "id": "p:blr-vijayawada-5",
+   "type": "project",
+   "status": "construction",
+   "status_as_of": "2026-12-01",
+   "status_reason": "Central monitoring report of October 2026, page 97: 67.05 percent physical progress, 413.19 crore rupees spent.",
+   "money": [
+    {
+     "crore": 1253.26,
+     "what": "sanctioned",
+     "as_of": "2026-10",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "text": "Original approved cost."
+    },
+    {
+     "crore": 1095.78,
+     "what": "revised",
+     "as_of": "2026-10",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "text": "Revised cost in the report."
+    },
+    {
+     "crore": 413.19,
+     "what": "spent",
+     "as_of": "2026-10",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "text": "Spent so far (cumulative)."
+    }
+   ],
+   "target": {
+    "date": "2027-06",
+    "first_target": "2025-10",
+    "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf"
+   },
+   "sources": [
+    {
+     "url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "publisher": "Ministry of Statistics and Programme Implementation",
+     "date": "2026-10",
+     "type": "official",
+     "page": 97
+    },
+    {
+     "url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf",
+     "publisher": "National Highways Authority of India",
+     "date": "2026-12-01",
+     "type": "official",
+     "page": 4
+    }
+   ],
+   "confidence": "high",
+   "today_en": "The central report of October 2026 puts the work at 67.05 percent; that figure has not changed since July 2026. ₹413.19 crore had been spent.",
+   "today_te": "2026 అక్టోబర్ కేంద్ర నివేదిక ప్రకారం 67.05% పని పూర్తయింది; 2026 జూలై నుంచి ఈ సంఖ్య మారలేదు. ₹413.19 కోట్లు ఖర్చయ్యాయి.",
+   "future_en": "The report names June 2027 as the finishing date. The first date in the reports was October 2025.",
+   "future_te": "నివేదిక ప్రకారం పూర్తి చేయాల్సిన గడువు 2027 జూన్. నివేదికల్లోని తొలి గడువు 2025 అక్టోబర్.",
+   "steps": [
+    {
+     "by": "2027",
+     "date": "2027-06",
+     "text_en": "To be finished by June 2027, according to the central report of October 2026.",
+     "text_te": "2027 జూన్ నాటికి పూర్తి చేయాలి (2026 అక్టోబర్ కేంద్ర నివేదిక).",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf"
+    }
+   ],
+   "facts": [
+    {
+     "key": "contract_value",
+     "value": 819.21,
+     "unit": "crore rupees",
+     "as_of": "2026-12-01",
+     "text": "Contract value in the NHAI list of works under way.",
+     "source_url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf"
+    },
+    {
+     "key": "length",
+     "value": 32.7,
+     "unit": "km",
+     "as_of": "2026-12-01",
+     "text": "Length in the NHAI list.",
+     "source_url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2023-02-28",
+     "type": "approved",
+     "text_en": "Contract awarded by NHAI.",
+     "text_te": "NHAI కాంట్రాక్టు ఇచ్చింది.",
+     "source_url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf"
+    },
+    {
+     "date": "2024-02-12",
+     "type": "started",
+     "text_en": "Start date in the NHAI list.",
+     "text_te": "NHAI జాబితాలోని ప్రారంభ తేదీ.",
+     "source_url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf"
+    }
+   ]
+  },
+  {
+   "id": "p:blr-vijayawada-4",
+   "type": "project",
+   "status": "construction",
+   "status_as_of": "2026-10",
+   "status_reason": "Central monitoring report of October 2026, page 97: 76.97 percent physical progress, 425.77 crore rupees spent.",
+   "money": [
+    {
+     "crore": 1058.9,
+     "what": "sanctioned",
+     "as_of": "2026-10",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "text": "Original approved cost."
+    },
+    {
+     "crore": 946.1,
+     "what": "revised",
+     "as_of": "2026-10",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "text": "Revised cost in the report."
+    },
+    {
+     "crore": 425.77,
+     "what": "spent",
+     "as_of": "2026-10",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "text": "Spent so far (cumulative)."
+    }
+   ],
+   "target": {
+    "date": "2027-04",
+    "first_target": "2025-10",
+    "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf"
+   },
+   "sources": [
+    {
+     "url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "publisher": "Ministry of Statistics and Programme Implementation",
+     "date": "2026-10",
+     "type": "official",
+     "page": 97
+    }
+   ],
+   "confidence": "high",
+   "today_en": "The central report of October 2026 puts the work at 76.97 percent; that figure has not changed since July 2026. ₹425.77 crore had been spent.",
+   "today_te": "2026 అక్టోబర్ కేంద్ర నివేదిక ప్రకారం 76.97% పని పూర్తయింది; 2026 జూలై నుంచి ఈ సంఖ్య మారలేదు. ₹425.77 కోట్లు ఖర్చయ్యాయి.",
+   "future_en": "The report names April 2027 as the finishing date. The first date in the reports was October 2025.",
+   "future_te": "నివేదిక ప్రకారం పూర్తి చేయాల్సిన గడువు 2027 ఏప్రిల్. నివేదికల్లోని తొలి గడువు 2025 అక్టోబర్.",
+   "steps": [
+    {
+     "by": "2027",
+     "date": "2027-04",
+     "text_en": "To be finished by April 2027, according to the central report of October 2026.",
+     "text_te": "2027 ఏప్రిల్ నాటికి పూర్తి చేయాలి (2026 అక్టోబర్ కేంద్ర నివేదిక).",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf"
+    }
+   ]
+  },
+  {
+   "id": "p:blr-vijayawada-3",
+   "type": "project",
+   "status": "construction",
+   "status_as_of": "2026-10",
+   "status_reason": "Central monitoring report of October 2026, page 98: 77.21 percent physical progress, 386.37 crore rupees spent.",
+   "money": [
+    {
+     "crore": 992.91,
+     "what": "sanctioned",
+     "as_of": "2026-10",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "text": "Original approved cost."
+    },
+    {
+     "crore": 888.07,
+     "what": "revised",
+     "as_of": "2026-10",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "text": "Revised cost in the report."
+    },
+    {
+     "crore": 386.37,
+     "what": "spent",
+     "as_of": "2026-10",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "text": "Spent so far (cumulative)."
+    }
+   ],
+   "target": {
+    "date": "2027-03",
+    "first_target": "2025-11",
+    "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf"
+   },
+   "sources": [
+    {
+     "url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "publisher": "Ministry of Statistics and Programme Implementation",
+     "date": "2026-10",
+     "type": "official",
+     "page": 98
+    }
+   ],
+   "confidence": "high",
+   "today_en": "The central report of October 2026 puts the work at 77.21 percent; that figure has not changed since June 2026. ₹386.37 crore had been spent.",
+   "today_te": "2026 అక్టోబర్ కేంద్ర నివేదిక ప్రకారం 77.21% పని పూర్తయింది; 2026 జూన్ నుంచి ఈ సంఖ్య మారలేదు. ₹386.37 కోట్లు ఖర్చయ్యాయి.",
+   "future_en": "The report names March 2027 as the finishing date. The first date in the reports was November 2025.",
+   "future_te": "నివేదిక ప్రకారం పూర్తి చేయాల్సిన గడువు 2027 మార్చి. నివేదికల్లోని తొలి గడువు 2025 నవంబర్.",
+   "steps": [
+    {
+     "by": "2027",
+     "date": "2027-03",
+     "text_en": "To be finished by March 2027, according to the central report of October 2026.",
+     "text_te": "2027 మార్చి నాటికి పూర్తి చేయాలి (2026 అక్టోబర్ కేంద్ర నివేదిక).",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf"
+    }
+   ]
+  },
+  {
+   "id": "p:blr-vijayawada-2",
+   "type": "project",
+   "status": "construction",
+   "status_as_of": "2026-10",
+   "status_reason": "Central monitoring report of October 2026, page 98: 87.24 percent physical progress, 274.75 crore rupees spent.",
+   "money": [
+    {
+     "crore": 750.81,
+     "what": "sanctioned",
+     "as_of": "2026-10",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "text": "Original approved cost."
+    },
+    {
+     "crore": 626.91,
+     "what": "revised",
+     "as_of": "2026-10",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "text": "Revised cost in the report."
+    },
+    {
+     "crore": 274.75,
+     "what": "spent",
+     "as_of": "2026-10",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "text": "Spent so far (cumulative)."
+    }
+   ],
+   "target": {
+    "date": "2027-02",
+    "first_target": "2025-11",
+    "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf"
+   },
+   "sources": [
+    {
+     "url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "publisher": "Ministry of Statistics and Programme Implementation",
+     "date": "2026-10",
+     "type": "official",
+     "page": 98
+    }
+   ],
+   "confidence": "high",
+   "today_en": "The central report of October 2026 puts the work at 87.24 percent; that figure has not changed since July 2026. ₹274.75 crore had been spent.",
+   "today_te": "2026 అక్టోబర్ కేంద్ర నివేదిక ప్రకారం 87.24% పని పూర్తయింది; 2026 జూలై నుంచి ఈ సంఖ్య మారలేదు. ₹274.75 కోట్లు ఖర్చయ్యాయి.",
+   "future_en": "The report names February 2027 as the finishing date. The first date in the reports was November 2025.",
+   "future_te": "నివేదిక ప్రకారం పూర్తి చేయాల్సిన గడువు 2027 ఫిబ్రవరి. నివేదికల్లోని తొలి గడువు 2025 నవంబర్.",
+   "steps": [
+    {
+     "by": "2027",
+     "date": "2027-02",
+     "text_en": "To be finished by February 2027, according to the central report of October 2026.",
+     "text_te": "2027 ఫిబ్రవరి నాటికి పూర్తి చేయాలి (2026 అక్టోబర్ కేంద్ర నివేదిక).",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf"
+    }
+   ]
+  },
+  {
+   "id": "p:blr-vijayawada-9",
+   "type": "project",
+   "status": "construction",
+   "status_as_of": "2026-12-01",
+   "status_reason": "Central monitoring report of October 2026, page 98: 54.56 percent physical progress, 284.89 crore rupees spent.",
+   "money": [
+    {
+     "crore": 1092.18,
+     "what": "sanctioned",
+     "as_of": "2026-10",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "text": "Original approved cost."
+    },
+    {
+     "crore": 956.4,
+     "what": "revised",
+     "as_of": "2026-10",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "text": "Revised cost in the report."
+    },
+    {
+     "crore": 284.89,
+     "what": "spent",
+     "as_of": "2026-10",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "text": "Spent so far (cumulative)."
+    }
+   ],
+   "target": {
+    "date": "2027-12",
+    "first_target": "2027-02",
+    "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf"
+   },
+   "sources": [
+    {
+     "url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "publisher": "Ministry of Statistics and Programme Implementation",
+     "date": "2026-10",
+     "type": "official",
+     "page": 98
+    },
+    {
+     "url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf",
+     "publisher": "National Highways Authority of India",
+     "date": "2026-12-01",
+     "type": "official",
+     "page": 2
+    }
+   ],
+   "confidence": "high",
+   "today_en": "The central report of October 2026 puts the work at 54.56 percent; that figure has not changed since July 2026. ₹284.89 crore had been spent.",
+   "today_te": "2026 అక్టోబర్ కేంద్ర నివేదిక ప్రకారం 54.56% పని పూర్తయింది; 2026 జూలై నుంచి ఈ సంఖ్య మారలేదు. ₹284.89 కోట్లు ఖర్చయ్యాయి.",
+   "future_en": "The report names December 2027 as the finishing date. The first date in the reports was February 2027.",
+   "future_te": "నివేదిక ప్రకారం పూర్తి చేయాల్సిన గడువు 2027 డిసెంబర్. నివేదికల్లోని తొలి గడువు 2027 ఫిబ్రవరి.",
+   "steps": [
+    {
+     "by": "2027",
+     "date": "2027-12",
+     "text_en": "To be finished by December 2027, according to the central report of October 2026.",
+     "text_te": "2027 డిసెంబర్ నాటికి పూర్తి చేయాలి (2026 అక్టోబర్ కేంద్ర నివేదిక).",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf"
+    }
+   ],
+   "facts": [
+    {
+     "key": "contract_value",
+     "value": 801.65,
+     "unit": "crore rupees",
+     "as_of": "2026-12-01",
+     "text": "Contract value in the NHAI list of works under way.",
+     "source_url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf"
+    },
+    {
+     "key": "length",
+     "value": 7.5,
+     "unit": "km",
+     "as_of": "2026-12-01",
+     "text": "Length in the NHAI list.",
+     "source_url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2023-03-31",
+     "type": "approved",
+     "text_en": "Contract awarded by NHAI.",
+     "text_te": "NHAI కాంట్రాక్టు ఇచ్చింది.",
+     "source_url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf"
+    },
+    {
+     "date": "2025-02-07",
+     "type": "started",
+     "text_en": "Start date in the NHAI list.",
+     "text_te": "NHAI జాబితాలోని ప్రారంభ తేదీ.",
+     "source_url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf"
+    }
+   ]
+  },
+  {
+   "id": "p:blr-vijayawada-8",
+   "type": "project",
+   "status": "construction",
+   "status_as_of": "2026-12-01",
+   "status_reason": "Central monitoring report of October 2026, page 98: 65.92 percent physical progress, 324.75 crore rupees spent.",
+   "money": [
+    {
+     "crore": 909.02,
+     "what": "sanctioned",
+     "as_of": "2026-10",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "text": "Original approved cost."
+    },
+    {
+     "crore": 751.81,
+     "what": "revised",
+     "as_of": "2026-10",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "text": "Revised cost in the report."
+    },
+    {
+     "crore": 324.75,
+     "what": "spent",
+     "as_of": "2026-10",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "text": "Spent so far (cumulative)."
+    }
+   ],
+   "target": {
+    "date": "2027-07",
+    "first_target": "2025-10",
+    "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf"
+   },
+   "sources": [
+    {
+     "url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "publisher": "Ministry of Statistics and Programme Implementation",
+     "date": "2026-10",
+     "type": "official",
+     "page": 98
+    },
+    {
+     "url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf",
+     "publisher": "National Highways Authority of India",
+     "date": "2026-12-01",
+     "type": "official",
+     "page": 3
+    }
+   ],
+   "confidence": "high",
+   "today_en": "The central report of October 2026 puts the work at 65.92 percent; that figure has not changed since July 2026. ₹324.75 crore had been spent.",
+   "today_te": "2026 అక్టోబర్ కేంద్ర నివేదిక ప్రకారం 65.92% పని పూర్తయింది; 2026 జూలై నుంచి ఈ సంఖ్య మారలేదు. ₹324.75 కోట్లు ఖర్చయ్యాయి.",
+   "future_en": "The report names July 2027 as the finishing date. The first date in the reports was October 2025.",
+   "future_te": "నివేదిక ప్రకారం పూర్తి చేయాల్సిన గడువు 2027 జూలై. నివేదికల్లోని తొలి గడువు 2025 అక్టోబర్.",
+   "steps": [
+    {
+     "by": "2027",
+     "date": "2027-07",
+     "text_en": "To be finished by July 2027, according to the central report of October 2026.",
+     "text_te": "2027 జూలై నాటికి పూర్తి చేయాలి (2026 అక్టోబర్ కేంద్ర నివేదిక).",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf"
+    }
+   ],
+   "facts": [
+    {
+     "key": "contract_value",
+     "value": 622.93,
+     "unit": "crore rupees",
+     "as_of": "2026-12-01",
+     "text": "Contract value in the NHAI list of works under way.",
+     "source_url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf"
+    },
+    {
+     "key": "length",
+     "value": 20.0,
+     "unit": "km",
+     "as_of": "2026-12-01",
+     "text": "Length in the NHAI list.",
+     "source_url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2023-03-29",
+     "type": "approved",
+     "text_en": "Contract awarded by NHAI.",
+     "text_te": "NHAI కాంట్రాక్టు ఇచ్చింది.",
+     "source_url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf"
+    },
+    {
+     "date": "2024-02-12",
+     "type": "started",
+     "text_en": "Start date in the NHAI list.",
+     "text_te": "NHAI జాబితాలోని ప్రారంభ తేదీ.",
+     "source_url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf"
+    }
+   ]
+  },
+  {
+   "id": "p:blr-vijayawada-7",
+   "type": "project",
+   "status": "construction",
+   "status_as_of": "2026-10",
+   "status_reason": "Central monitoring report of October 2026, page 98: 73.78 percent physical progress, 379.8 crore rupees spent.",
+   "money": [
+    {
+     "crore": 987.1,
+     "what": "sanctioned",
+     "as_of": "2026-10",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "text": "Original approved cost."
+    },
+    {
+     "crore": 848.06,
+     "what": "revised",
+     "as_of": "2026-10",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "text": "Revised cost in the report."
+    },
+    {
+     "crore": 379.8,
+     "what": "spent",
+     "as_of": "2026-10",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "text": "Spent so far (cumulative)."
+    }
+   ],
+   "target": {
+    "date": "2027-04",
+    "first_target": "2025-11",
+    "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf"
+   },
+   "sources": [
+    {
+     "url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "publisher": "Ministry of Statistics and Programme Implementation",
+     "date": "2026-10",
+     "type": "official",
+     "page": 98
+    }
+   ],
+   "confidence": "high",
+   "today_en": "The central report of October 2026 puts the work at 73.78 percent; that figure has not changed since July 2026. ₹379.8 crore had been spent.",
+   "today_te": "2026 అక్టోబర్ కేంద్ర నివేదిక ప్రకారం 73.78% పని పూర్తయింది; 2026 జూలై నుంచి ఈ సంఖ్య మారలేదు. ₹379.8 కోట్లు ఖర్చయ్యాయి.",
+   "future_en": "The report names April 2027 as the finishing date. The first date in the reports was November 2025.",
+   "future_te": "నివేదిక ప్రకారం పూర్తి చేయాల్సిన గడువు 2027 ఏప్రిల్. నివేదికల్లోని తొలి గడువు 2025 నవంబర్.",
+   "steps": [
+    {
+     "by": "2027",
+     "date": "2027-04",
+     "text_en": "To be finished by April 2027, according to the central report of October 2026.",
+     "text_te": "2027 ఏప్రిల్ నాటికి పూర్తి చేయాలి (2026 అక్టోబర్ కేంద్ర నివేదిక).",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf"
+    }
+   ]
+  },
+  {
+   "id": "p:blr-vijayawada-11",
+   "type": "project",
+   "status": "construction",
+   "status_as_of": "2026-12-01",
+   "status_reason": "Central monitoring report of October 2026, page 98: 64.2 percent physical progress, 395.04 crore rupees spent.",
+   "money": [
+    {
+     "crore": 1292.65,
+     "what": "sanctioned",
+     "as_of": "2026-10",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "text": "Original approved cost."
+    },
+    {
+     "crore": 1110.33,
+     "what": "revised",
+     "as_of": "2026-10",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "text": "Revised cost in the report."
+    },
+    {
+     "crore": 395.04,
+     "what": "spent",
+     "as_of": "2026-10",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "text": "Spent so far (cumulative)."
+    }
+   ],
+   "target": {
+    "date": "2027-08",
+    "first_target": "2026-02",
+    "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf"
+   },
+   "sources": [
+    {
+     "url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "publisher": "Ministry of Statistics and Programme Implementation",
+     "date": "2026-10",
+     "type": "official",
+     "page": 98
+    },
+    {
+     "url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf",
+     "publisher": "National Highways Authority of India",
+     "date": "2026-12-01",
+     "type": "official",
+     "page": 4
+    }
+   ],
+   "confidence": "high",
+   "today_en": "The central report of October 2026 puts the work at 64.2 percent; that figure has not changed since July 2026. ₹395.04 crore had been spent.",
+   "today_te": "2026 అక్టోబర్ కేంద్ర నివేదిక ప్రకారం 64.2% పని పూర్తయింది; 2026 జూలై నుంచి ఈ సంఖ్య మారలేదు. ₹395.04 కోట్లు ఖర్చయ్యాయి.",
+   "future_en": "The report names August 2027 as the finishing date. The first date in the reports was February 2026.",
+   "future_te": "నివేదిక ప్రకారం పూర్తి చేయాల్సిన గడువు 2027 ఆగస్టు. నివేదికల్లోని తొలి గడువు 2026 ఫిబ్రవరి.",
+   "steps": [
+    {
+     "by": "2027",
+     "date": "2027-08",
+     "text_en": "To be finished by August 2027, according to the central report of October 2026.",
+     "text_te": "2027 ఆగస్టు నాటికి పూర్తి చేయాలి (2026 అక్టోబర్ కేంద్ర నివేదిక).",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf"
+    }
+   ],
+   "facts": [
+    {
+     "key": "contract_value",
+     "value": 854.71,
+     "unit": "crore rupees",
+     "as_of": "2026-12-01",
+     "text": "Contract value in the NHAI list of works under way.",
+     "source_url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf"
+    },
+    {
+     "key": "length",
+     "value": 32.0,
+     "unit": "km",
+     "as_of": "2026-12-01",
+     "text": "Length in the NHAI list.",
+     "source_url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2023-02-28",
+     "type": "approved",
+     "text_en": "Contract awarded by NHAI.",
+     "text_te": "NHAI కాంట్రాక్టు ఇచ్చింది.",
+     "source_url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf"
+    },
+    {
+     "date": "2024-02-12",
+     "type": "started",
+     "text_en": "Start date in the NHAI list.",
+     "text_te": "NHAI జాబితాలోని ప్రారంభ తేదీ.",
+     "source_url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf"
+    }
+   ]
+  },
+  {
+   "id": "p:vakalapudi-annavaram-road",
+   "type": "project",
+   "status": "preparation",
+   "status_as_of": "2026-10",
+   "status_reason": "Central monitoring report of October 2026, page 98: 0 percent physical progress, 59.61 crore rupees spent.",
+   "money": [
+    {
+     "crore": 1439.0,
+     "what": "sanctioned",
+     "as_of": "2026-10",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "text": "Original approved cost."
+    },
+    {
+     "crore": 59.61,
+     "what": "spent",
+     "as_of": "2026-10",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "text": "Spent so far (cumulative)."
+    }
+   ],
+   "target": {
+    "date": "2028-08",
+    "first_target": "2028-08",
+    "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf"
+   },
+   "sources": [
+    {
+     "url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "publisher": "Ministry of Statistics and Programme Implementation",
+     "date": "2026-10",
+     "type": "official",
+     "page": 98
+    },
+    {
+     "url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf",
+     "publisher": "National Highways Authority of India",
+     "date": "2026-12-01",
+     "type": "official",
+     "page": 4
+    }
+   ],
+   "confidence": "high",
+   "today_en": "The central report of October 2026 shows no physical work yet; ₹59.61 crore had been spent.",
+   "today_te": "2026 అక్టోబర్ కేంద్ర నివేదిక ప్రకారం పనులు ఇంకా మొదలుకాలేదు (0%); ₹59.61 కోట్లు ఖర్చయ్యాయి.",
+   "future_en": "The report names August 2028 as the finishing date.",
+   "future_te": "నివేదిక ప్రకారం పూర్తి చేయాల్సిన గడువు 2028 ఆగస్టు.",
+   "steps": [
+    {
+     "by": "2030",
+     "date": "2028-08",
+     "text_en": "To be finished by August 2028, according to the central report of October 2026.",
+     "text_te": "2028 ఆగస్టు నాటికి పూర్తి చేయాలి (2026 అక్టోబర్ కేంద్ర నివేదిక).",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf"
+    }
+   ],
+   "facts": [
+    {
+     "key": "contract_value",
+     "value": 988.0,
+     "unit": "crore rupees",
+     "as_of": "2026-12-01",
+     "text": "Contract value in the NHAI list of works under way.",
+     "source_url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf"
+    },
+    {
+     "key": "length",
+     "value": 40.621,
+     "unit": "km",
+     "as_of": "2026-12-01",
+     "text": "Length in the NHAI list.",
+     "source_url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-01-20",
+     "type": "approved",
+     "text_en": "Contract awarded by NHAI.",
+     "text_te": "NHAI కాంట్రాక్టు ఇచ్చింది.",
+     "source_url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf"
+    },
+    {
+     "date": "2026-08-14",
+     "type": "started",
+     "text_en": "Start date in the NHAI list.",
+     "text_te": "NHAI జాబితాలోని ప్రారంభ తేదీ.",
+     "source_url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf"
+    }
+   ]
+  },
+  {
+   "id": "p:vijayawada-bypass-3",
+   "type": "project",
+   "status": "construction",
+   "status_as_of": "2026-10",
+   "status_reason": "Central monitoring report of October 2026, page 98: 98.2 percent physical progress, 1090.25 crore rupees spent.",
+   "money": [
+    {
+     "crore": 1581.24,
+     "what": "sanctioned",
+     "as_of": "2026-10",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "text": "Original approved cost."
+    },
+    {
+     "crore": 1883.71,
+     "what": "revised",
+     "as_of": "2026-10",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "text": "Revised cost in the report."
+    },
+    {
+     "crore": 1090.25,
+     "what": "spent",
+     "as_of": "2026-10",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "text": "Spent so far (cumulative)."
+    }
+   ],
+   "target": {
+    "date": "2026-11",
+    "first_target": "2023-02",
+    "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf"
+   },
+   "sources": [
+    {
+     "url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "publisher": "Ministry of Statistics and Programme Implementation",
+     "date": "2026-10",
+     "type": "official",
+     "page": 98
+    }
+   ],
+   "confidence": "high",
+   "today_en": "The central report of October 2026 puts the work at 98.2 percent; that figure has not changed since March 2026. ₹1090.25 crore had been spent.",
+   "today_te": "2026 అక్టోబర్ కేంద్ర నివేదిక ప్రకారం 98.2% పని పూర్తయింది; 2026 మార్చి నుంచి ఈ సంఖ్య మారలేదు. ₹1090.25 కోట్లు ఖర్చయ్యాయి.",
+   "future_en": "The finishing date in that report, November 2026, has passed; no paper that confirms completion was found by 31 December 2026. The first date in the reports was February 2023.",
+   "future_te": "నివేదికలోని గడువు 2026 నవంబర్ దాటిపోయింది; పని పూర్తయినట్లు తెలిపే పత్రం 2026 డిసెంబర్ 31 నాటికి దొరకలేదు. నివేదికల్లోని తొలి గడువు 2023 ఫిబ్రవరి."
+  },
+  {
+   "id": "p:raipur-vizag-2",
+   "type": "project",
+   "status": "construction",
+   "status_as_of": "2026-10",
+   "status_reason": "Central monitoring report of October 2026, page 99: 99.83 percent physical progress, 612.29 crore rupees spent.",
+   "money": [
+    {
+     "crore": 840.51,
+     "what": "sanctioned",
+     "as_of": "2026-10",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "text": "Original approved cost."
+    },
+    {
+     "crore": 612.29,
+     "what": "spent",
+     "as_of": "2026-10",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "text": "Spent so far (cumulative)."
+    }
+   ],
+   "target": {
+    "date": "2026-11",
+    "first_target": "2024-03",
+    "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf"
+   },
+   "sources": [
+    {
+     "url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "publisher": "Ministry of Statistics and Programme Implementation",
+     "date": "2026-10",
+     "type": "official",
+     "page": 99
+    }
+   ],
+   "confidence": "high",
+   "today_en": "The central report of October 2026 puts the work at 99.83 percent; that figure has not changed since July 2026. ₹612.29 crore had been spent.",
+   "today_te": "2026 అక్టోబర్ కేంద్ర నివేదిక ప్రకారం 99.83% పని పూర్తయింది; 2026 జూలై నుంచి ఈ సంఖ్య మారలేదు. ₹612.29 కోట్లు ఖర్చయ్యాయి.",
+   "future_en": "The finishing date in that report, November 2026, has passed; no paper that confirms completion was found by 31 December 2026. The first date in the reports was March 2024.",
+   "future_te": "నివేదికలోని గడువు 2026 నవంబర్ దాటిపోయింది; పని పూర్తయినట్లు తెలిపే పత్రం 2026 డిసెంబర్ 31 నాటికి దొరకలేదు. నివేదికల్లోని తొలి గడువు 2024 మార్చి."
+  },
+  {
+   "id": "p:raipur-vizag-4",
+   "type": "project",
+   "status": "construction",
+   "status_as_of": "2026-10",
+   "status_reason": "Central monitoring report of October 2026, page 99: 84.6 percent physical progress, 719.35 crore rupees spent.",
+   "money": [
+    {
+     "crore": 1012.57,
+     "what": "sanctioned",
+     "as_of": "2026-10",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "text": "Original approved cost."
+    },
+    {
+     "crore": 719.35,
+     "what": "spent",
+     "as_of": "2026-10",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "text": "Spent so far (cumulative)."
+    }
+   ],
+   "target": {
+    "date": "2027-03",
+    "first_target": "2024-10",
+    "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf"
+   },
+   "sources": [
+    {
+     "url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "publisher": "Ministry of Statistics and Programme Implementation",
+     "date": "2026-10",
+     "type": "official",
+     "page": 99
+    }
+   ],
+   "confidence": "high",
+   "today_en": "The central report of October 2026 puts the work at 84.6 percent; that figure has not changed since July 2026. ₹719.35 crore had been spent.",
+   "today_te": "2026 అక్టోబర్ కేంద్ర నివేదిక ప్రకారం 84.6% పని పూర్తయింది; 2026 జూలై నుంచి ఈ సంఖ్య మారలేదు. ₹719.35 కోట్లు ఖర్చయ్యాయి.",
+   "future_en": "The report names March 2027 as the finishing date. The first date in the reports was October 2024.",
+   "future_te": "నివేదిక ప్రకారం పూర్తి చేయాల్సిన గడువు 2027 మార్చి. నివేదికల్లోని తొలి గడువు 2024 అక్టోబర్.",
+   "steps": [
+    {
+     "by": "2027",
+     "date": "2027-03",
+     "text_en": "To be finished by March 2027, according to the central report of October 2026.",
+     "text_te": "2027 మార్చి నాటికి పూర్తి చేయాలి (2026 అక్టోబర్ కేంద్ర నివేదిక).",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf"
+    }
+   ]
+  },
+  {
+   "id": "p:blr-vijayawada-10",
+   "type": "project",
+   "status": "construction",
+   "status_as_of": "2026-12-01",
+   "status_reason": "Central monitoring report of October 2026, page 99: 66.12 percent physical progress, 238.92 crore rupees spent.",
+   "money": [
+    {
+     "crore": 813.66,
+     "what": "sanctioned",
+     "as_of": "2026-10",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "text": "Original approved cost."
+    },
+    {
+     "crore": 678.21,
+     "what": "revised",
+     "as_of": "2026-10",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "text": "Revised cost in the report."
+    },
+    {
+     "crore": 238.92,
+     "what": "spent",
+     "as_of": "2026-10",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "text": "Spent so far (cumulative)."
+    }
+   ],
+   "target": {
+    "date": "2027-07",
+    "first_target": "2026-02",
+    "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf"
+   },
+   "sources": [
+    {
+     "url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "publisher": "Ministry of Statistics and Programme Implementation",
+     "date": "2026-10",
+     "type": "official",
+     "page": 99
+    },
+    {
+     "url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf",
+     "publisher": "National Highways Authority of India",
+     "date": "2026-12-01",
+     "type": "official",
+     "page": 3
+    }
+   ],
+   "confidence": "high",
+   "today_en": "The central report of October 2026 puts the work at 66.12 percent; that figure has not changed since June 2026. ₹238.92 crore had been spent.",
+   "today_te": "2026 అక్టోబర్ కేంద్ర నివేదిక ప్రకారం 66.12% పని పూర్తయింది; 2026 జూన్ నుంచి ఈ సంఖ్య మారలేదు. ₹238.92 కోట్లు ఖర్చయ్యాయి.",
+   "future_en": "The report names July 2027 as the finishing date. The first date in the reports was February 2026.",
+   "future_te": "నివేదిక ప్రకారం పూర్తి చేయాల్సిన గడువు 2027 జూలై. నివేదికల్లోని తొలి గడువు 2026 ఫిబ్రవరి.",
+   "steps": [
+    {
+     "by": "2027",
+     "date": "2027-07",
+     "text_en": "To be finished by July 2027, according to the central report of October 2026.",
+     "text_te": "2027 జూలై నాటికి పూర్తి చేయాలి (2026 అక్టోబర్ కేంద్ర నివేదిక).",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf"
+    }
+   ],
+   "facts": [
+    {
+     "key": "contract_value",
+     "value": 564.07,
+     "unit": "crore rupees",
+     "as_of": "2026-12-01",
+     "text": "Contract value in the NHAI list of works under way.",
+     "source_url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf"
+    },
+    {
+     "key": "length",
+     "value": 24.5,
+     "unit": "km",
+     "as_of": "2026-12-01",
+     "text": "Length in the NHAI list.",
+     "source_url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2023-03-29",
+     "type": "approved",
+     "text_en": "Contract awarded by NHAI.",
+     "text_te": "NHAI కాంట్రాక్టు ఇచ్చింది.",
+     "source_url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf"
+    },
+    {
+     "date": "2024-02-12",
+     "type": "started",
+     "text_en": "Start date in the NHAI list.",
+     "text_te": "NHAI జాబితాలోని ప్రారంభ తేదీ.",
+     "source_url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf"
+    }
+   ]
+  },
+  {
+   "id": "p:blr-vijayawada-12",
+   "type": "project",
+   "status": "construction",
+   "status_as_of": "2026-12-01",
+   "status_reason": "Central monitoring report of October 2026, page 99: 70.2 percent physical progress, 283.05 crore rupees spent.",
+   "money": [
+    {
+     "crore": 747.29,
+     "what": "sanctioned",
+     "as_of": "2026-10",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "text": "Original approved cost."
+    },
+    {
+     "crore": 626.83,
+     "what": "revised",
+     "as_of": "2026-10",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "text": "Revised cost in the report."
+    },
+    {
+     "crore": 283.05,
+     "what": "spent",
+     "as_of": "2026-10",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "text": "Spent so far (cumulative)."
+    }
+   ],
+   "target": {
+    "date": "2027-05",
+    "first_target": "2026-02",
+    "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf"
+   },
+   "sources": [
+    {
+     "url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "publisher": "Ministry of Statistics and Programme Implementation",
+     "date": "2026-10",
+     "type": "official",
+     "page": 99
+    },
+    {
+     "url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf",
+     "publisher": "National Highways Authority of India",
+     "date": "2026-12-01",
+     "type": "official",
+     "page": 3
+    }
+   ],
+   "confidence": "high",
+   "today_en": "The central report of October 2026 puts the work at 70.2 percent; that figure has not changed since May 2026. ₹283.05 crore had been spent.",
+   "today_te": "2026 అక్టోబర్ కేంద్ర నివేదిక ప్రకారం 70.2% పని పూర్తయింది; 2026 మే నుంచి ఈ సంఖ్య మారలేదు. ₹283.05 కోట్లు ఖర్చయ్యాయి.",
+   "future_en": "The report names May 2027 as the finishing date. The first date in the reports was February 2026.",
+   "future_te": "నివేదిక ప్రకారం పూర్తి చేయాల్సిన గడువు 2027 మే. నివేదికల్లోని తొలి గడువు 2026 ఫిబ్రవరి.",
+   "steps": [
+    {
+     "by": "2027",
+     "date": "2027-05",
+     "text_en": "To be finished by May 2027, according to the central report of October 2026.",
+     "text_te": "2027 మే నాటికి పూర్తి చేయాలి (2026 అక్టోబర్ కేంద్ర నివేదిక).",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf"
+    }
+   ],
+   "facts": [
+    {
+     "key": "contract_value",
+     "value": 510.39,
+     "unit": "crore rupees",
+     "as_of": "2026-12-01",
+     "text": "Contract value in the NHAI list of works under way.",
+     "source_url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf"
+    },
+    {
+     "key": "length",
+     "value": 25.5,
+     "unit": "km",
+     "as_of": "2026-12-01",
+     "text": "Length in the NHAI list.",
+     "source_url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2023-02-28",
+     "type": "approved",
+     "text_en": "Contract awarded by NHAI.",
+     "text_te": "NHAI కాంట్రాక్టు ఇచ్చింది.",
+     "source_url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf"
+    },
+    {
+     "date": "2024-02-12",
+     "type": "started",
+     "text_en": "Start date in the NHAI list.",
+     "text_te": "NHAI జాబితాలోని ప్రారంభ తేదీ.",
+     "source_url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf"
+    }
+   ]
+  },
+  {
+   "id": "p:blr-vijayawada-14",
+   "type": "project",
+   "status": "construction",
+   "status_as_of": "2026-12-01",
+   "status_reason": "Central monitoring report of October 2026, page 99: 44.56 percent physical progress, 300.05 crore rupees spent.",
+   "money": [
+    {
+     "crore": 1103.9,
+     "what": "sanctioned",
+     "as_of": "2026-10",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "text": "Original approved cost."
+    },
+    {
+     "crore": 943.66,
+     "what": "revised",
+     "as_of": "2026-10",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "text": "Revised cost in the report."
+    },
+    {
+     "crore": 300.05,
+     "what": "spent",
+     "as_of": "2026-10",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "text": "Spent so far (cumulative)."
+    }
+   ],
+   "target": {
+    "date": "2027-10",
+    "first_target": "2026-02",
+    "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf"
+   },
+   "sources": [
+    {
+     "url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "publisher": "Ministry of Statistics and Programme Implementation",
+     "date": "2026-10",
+     "type": "official",
+     "page": 99
+    },
+    {
+     "url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf",
+     "publisher": "National Highways Authority of India",
+     "date": "2026-12-01",
+     "type": "official",
+     "page": 3
+    }
+   ],
+   "confidence": "high",
+   "today_en": "The central report of October 2026 puts the work at 44.56 percent; that figure has not changed since June 2026. ₹300.05 crore had been spent.",
+   "today_te": "2026 అక్టోబర్ కేంద్ర నివేదిక ప్రకారం 44.56% పని పూర్తయింది; 2026 జూన్ నుంచి ఈ సంఖ్య మారలేదు. ₹300.05 కోట్లు ఖర్చయ్యాయి.",
+   "future_en": "The report names October 2027 as the finishing date. The first date in the reports was February 2026.",
+   "future_te": "నివేదిక ప్రకారం పూర్తి చేయాల్సిన గడువు 2027 అక్టోబర్. నివేదికల్లోని తొలి గడువు 2026 ఫిబ్రవరి.",
+   "steps": [
+    {
+     "by": "2027",
+     "date": "2027-10",
+     "text_en": "To be finished by October 2027, according to the central report of October 2026.",
+     "text_te": "2027 అక్టోబర్ నాటికి పూర్తి చేయాలి (2026 అక్టోబర్ కేంద్ర నివేదిక).",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf"
+    }
+   ],
+   "facts": [
+    {
+     "key": "contract_value",
+     "value": 704.71,
+     "unit": "crore rupees",
+     "as_of": "2026-12-01",
+     "text": "Contract value in the NHAI list of works under way.",
+     "source_url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf"
+    },
+    {
+     "key": "length",
+     "value": 28.64,
+     "unit": "km",
+     "as_of": "2026-12-01",
+     "text": "Length in the NHAI list.",
+     "source_url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2023-02-28",
+     "type": "approved",
+     "text_en": "Contract awarded by NHAI.",
+     "text_te": "NHAI కాంట్రాక్టు ఇచ్చింది.",
+     "source_url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf"
+    },
+    {
+     "date": "2024-02-12",
+     "type": "started",
+     "text_en": "Start date in the NHAI list.",
+     "text_te": "NHAI జాబితాలోని ప్రారంభ తేదీ.",
+     "source_url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf"
+    }
+   ]
+  },
+  {
+   "id": "p:blr-vijayawada-13",
+   "type": "project",
+   "status": "construction",
+   "status_as_of": "2026-12-01",
+   "status_reason": "Central monitoring report of October 2026, page 99: 73 percent physical progress, 370.86 crore rupees spent.",
+   "money": [
+    {
+     "crore": 976.41,
+     "what": "sanctioned",
+     "as_of": "2026-10",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "text": "Original approved cost."
+    },
+    {
+     "crore": 798.71,
+     "what": "revised",
+     "as_of": "2026-10",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "text": "Revised cost in the report."
+    },
+    {
+     "crore": 370.86,
+     "what": "spent",
+     "as_of": "2026-10",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "text": "Spent so far (cumulative)."
+    }
+   ],
+   "target": {
+    "date": "2027-04",
+    "first_target": "2026-02",
+    "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf"
+   },
+   "sources": [
+    {
+     "url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "publisher": "Ministry of Statistics and Programme Implementation",
+     "date": "2026-10",
+     "type": "official",
+     "page": 99
+    },
+    {
+     "url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf",
+     "publisher": "National Highways Authority of India",
+     "date": "2026-12-01",
+     "type": "official",
+     "page": 3
+    }
+   ],
+   "confidence": "high",
+   "today_en": "The central report of October 2026 puts the work at 73 percent; that figure has not changed since February 2026. ₹370.86 crore had been spent.",
+   "today_te": "2026 అక్టోబర్ కేంద్ర నివేదిక ప్రకారం 73% పని పూర్తయింది; 2026 ఫిబ్రవరి నుంచి ఈ సంఖ్య మారలేదు. ₹370.86 కోట్లు ఖర్చయ్యాయి.",
+   "future_en": "The report names April 2027 as the finishing date. The first date in the reports was February 2026.",
+   "future_te": "నివేదిక ప్రకారం పూర్తి చేయాల్సిన గడువు 2027 ఏప్రిల్. నివేదికల్లోని తొలి గడువు 2026 ఫిబ్రవరి.",
+   "steps": [
+    {
+     "by": "2027",
+     "date": "2027-04",
+     "text_en": "To be finished by April 2027, according to the central report of October 2026.",
+     "text_te": "2027 ఏప్రిల్ నాటికి పూర్తి చేయాలి (2026 అక్టోబర్ కేంద్ర నివేదిక).",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf"
+    }
+   ],
+   "facts": [
+    {
+     "key": "contract_value",
+     "value": 665.0,
+     "unit": "crore rupees",
+     "as_of": "2026-12-01",
+     "text": "Contract value in the NHAI list of works under way.",
+     "source_url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf"
+    },
+    {
+     "key": "length",
+     "value": 29.1,
+     "unit": "km",
+     "as_of": "2026-12-01",
+     "text": "Length in the NHAI list.",
+     "source_url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2023-02-28",
+     "type": "approved",
+     "text_en": "Contract awarded by NHAI.",
+     "text_te": "NHAI కాంట్రాక్టు ఇచ్చింది.",
+     "source_url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf"
+    },
+    {
+     "date": "2024-02-10",
+     "type": "started",
+     "text_en": "Start date in the NHAI list.",
+     "text_te": "NHAI జాబితాలోని ప్రారంభ తేదీ.",
+     "source_url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf"
+    }
+   ]
+  },
+  {
+   "id": "p:raipur-vizag-1",
+   "type": "project",
+   "status": "construction",
+   "status_as_of": "2026-10",
+   "status_reason": "Central monitoring report of October 2026, page 131: 99.63 percent physical progress, 731.49 crore rupees spent.",
+   "money": [
+    {
+     "crore": 1216.12,
+     "what": "sanctioned",
+     "as_of": "2026-10",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "text": "Original approved cost."
+    },
+    {
+     "crore": 1241.66,
+     "what": "revised",
+     "as_of": "2026-10",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "text": "Revised cost in the report."
+    },
+    {
+     "crore": 731.49,
+     "what": "spent",
+     "as_of": "2026-10",
+     "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "text": "Spent so far (cumulative)."
+    }
+   ],
+   "target": {
+    "date": "2026-11",
+    "first_target": "2024-03",
+    "source_url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf"
+   },
+   "sources": [
+    {
+     "url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "publisher": "Ministry of Statistics and Programme Implementation",
+     "date": "2026-10",
+     "type": "official",
+     "page": 131
+    }
+   ],
+   "confidence": "high",
+   "today_en": "The central report of October 2026 puts the work at 99.63 percent; that figure has not changed since May 2026. ₹731.49 crore had been spent.",
+   "today_te": "2026 అక్టోబర్ కేంద్ర నివేదిక ప్రకారం 99.63% పని పూర్తయింది; 2026 మే నుంచి ఈ సంఖ్య మారలేదు. ₹731.49 కోట్లు ఖర్చయ్యాయి.",
+   "future_en": "The finishing date in that report, November 2026, has passed; no paper that confirms completion was found by 31 December 2026. The first date in the reports was March 2024.",
+   "future_te": "నివేదికలోని గడువు 2026 నవంబర్ దాటిపోయింది; పని పూర్తయినట్లు తెలిపే పత్రం 2026 డిసెంబర్ 31 నాటికి దొరకలేదు. నివేదికల్లోని తొలి గడువు 2024 మార్చి."
+  }
+ ]
+}

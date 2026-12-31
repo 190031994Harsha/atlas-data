@@ -132,7 +132,7 @@ def from_builds(old, new, full, today, against):
             continue
         mospi = lambda k: str(src[k]).startswith("src:mospi-")  # noqa: E731
         steps = [(percent_kind(o[1], n[1]), "percent", o[1], n[1]), (date_kind(o[2], n[2], today[:7]), "target", o[2], n[2]), (cost_kind(o[3], n[3]), "crore", o[3], n[3])]
-        if o[0] != n[0] and not (mospi("percent") and {o[0], n[0]} == {"preparation", "construction"}):
+        if o[0] != n[0] and not mospi("status") and not (mospi("percent") and {o[0], n[0]} == {"preparation", "construction"}):  # a stage from the ministry is told by its report
             items.append({"id": pid, "what": "status", "before": o[0], "after": n[0], "source": src["status"]})
         items += [{"id": pid, "what": k, "before": a, "after": b, "source": src[f]} for k, f, a, b in steps if k and not mospi(f)]
     items = [{**i, "against": against, "seen": today} for i in items if i["source"]]
@@ -294,6 +294,7 @@ def main(argv):
     slugs = {c[0]: "p:" + c[1] for c in (ln.split("\t") for ln in (ROOT / "pipelines/projects/data/central_ap.tsv").read_text("utf-8").splitlines())}
     index = load(PROJECTS / "index.json")
     done = load(ROOT / "pipelines/projects/data/mospi_done.json", [])
+    projects += [r for r in done if r.get("series")]  # finished works keep their past
     p = ROOT / "pipelines/projects/data/done_ap.tsv"
     lines = [ln.split("\t") for ln in p.read_text("utf-8").splitlines()] if p.exists() else []
     extra = [{"id": "p:" + c[1], "name": {"en": c[2], "te": c[3]}, "district": f"d:{c[5]}" if len(c) > 5 and c[5] else None} for c in lines]
