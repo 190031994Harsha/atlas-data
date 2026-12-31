@@ -1,0 +1,1 @@
+var e=`#e9e3d6.#e2d6bd.#ecebe6.#dfcda6.#d6d0c4.#e6d8b8.#d0c1a6.#dcc5ae.#e8e2cc.#c9d0ce.#ddb79f.#d0d6c9.#e3c885.#c2cdd7.#d9b1a8.#b9cbbd.#cda17f.#a9c0cb.#dfb268.#c4b2c7.#93b7ae.#c98a77.#9fb2cb.#c3cc8c.#f5efe0.#f0d9a0.#c3c9cc.#8fb0c4.#b9bfae.#d8d2c4.#ffffff.#ffffff`.split(`.`),t=e=>Math.min(23,Math.floor(e**1.9*24));export{t as n,e as t};
