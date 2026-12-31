@@ -1,0 +1,40 @@
+Limits · Cloudflare Workers docs Skip to content Documentation Index
+Fetch the complete documentation index at: https://developers.cloudflare.com/workers/llms.txt
+Use this file to discover all available pages before exploring further.
+Docs Directory API SDKs Changelog
+Search Ctrl K
+Log in Dashboard
+Home
+/ Workers
+/ Platform
+/ Limits
+Limits
+Last updated Dec 22, 2026 | Copy as Markdown | View as Markdown | Agent setup Overview Spending limits Account plan limits Request and response limits CPU time Memory Duration Runtime updates Daily requests Subrequests Worker-to-Worker subrequests Simultaneous open connections Environment variables 
+Spending limits
+To limit usage charges across your account, configure a Workers spending limit . A limit can reject new invocations once its threshold is reached. It is separate from the request, CPU time, and resource limits on this page.
+Account plan limits
+Feature
+Workers Free
+Workers Paid
+Requests
+100,000/day
+No limit
+CPU time
+10 ms
+5 min
+Memory
+128 MB
+128 MB
+Subrequests
+50/request
+10,000/request
+Simultaneous outgoing
+connections/request
+6
+6
+Environment variables
+64/Worker
+128/Worker
+Environment variable
+size
+5 KB

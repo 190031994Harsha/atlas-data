@@ -1,0 +1,60 @@
+[
+ {
+  "n": 0,
+  "url": "https://developers.cloudflare.com/waf/rate-limiting-rules/",
+  "status": 200,
+  "type": "text/html",
+  "bytes": 160115,
+  "text": 13918
+ },
+ {
+  "n": 1,
+  "url": "https://developers.cloudflare.com/workers/platform/limits/",
+  "status": 200,
+  "type": "text/html",
+  "bytes": 266093,
+  "text": 31823
+ },
+ {
+  "n": 2,
+  "url": "https://developers.cloudflare.com/d1/platform/pricing/",
+  "status": 200,
+  "type": "text/html",
+  "bytes": 133691,
+  "text": 11299
+ },
+ {
+  "n": 3,
+  "url": "https://developers.cloudflare.com/r2/pricing/",
+  "status": 200,
+  "type": "text/html",
+  "bytes": 147227,
+  "text": 14678
+ },
+ {
+  "n": 4,
+  "url": "https://developers.cloudflare.com/workers/platform/spending-limits/",
+  "error": "http 404"
+ },
+ {
+  "n": 5,
+  "url": "https://developers.cloudflare.com/workers/configuration/spending-limits/",
+  "error": "http 404"
+ },
+ {
+  "n": 6,
+  "url": "https://developers.cloudflare.com/workers/platform/pricing/",
+  "status": 200,
+  "type": "text/html",
+  "bytes": 294280,
+  "text": 38110
+ },
+ {
+  "n": 7,
+  "url": "https://claude.com/pricing",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 1490893,
+  "text": 27320
+ }
+]

@@ -1,0 +1,40 @@
+Pricing · Cloudflare D1 docs Skip to content Documentation Index
+Fetch the complete documentation index at: https://developers.cloudflare.com/d1/llms.txt
+Use this file to discover all available pages before exploring further.
+Docs Directory API SDKs Changelog
+Search Ctrl K
+Log in Dashboard
+Home
+/ D1
+/ Platform
+/ Pricing
+Pricing
+Last updated Oct 30, 2026 | Copy as Markdown | View as Markdown | Agent setup Overview Billing metrics Definitions Frequently Asked Questions Will D1 always have a Free plan? What happens if I exceed the daily limits on reads and writes, or the total storage limit, on the Free plan? What happens if 
+D1 bills based on:
+Usage : Queries you run against D1 will count as rows read, rows written, or both (for transactions or batches).
+Scale-to-zero : You are not billed for hours or capacity units. If you are not running queries against your database, you are not billed for compute.
+Storage : You are only billed for storage above the included limits of your plan.
+Databases : The Workers Paid plan includes 100,000 databases per account. Each additional database costs $0.10 per month.
+Billing metrics
+Workers Free
+Workers Paid
+Rows read
+5 million / day
+First 25 billion / month included + $0.001 / million rows
+Rows written
+100,000 / day
+First 50 million / month included + $1.00 / million rows
+Storage (per GB stored)
+5 GB (total)
+First 5 GB included + $0.75 / GB-mo
+Databases
+10
+First 100,000 included + $0.10 per additional database per month.
+You pay $0.10 per month for each D1 database above the included amount, even when it is empty or receives no traffic. Usage and storage are billed separately.
+Refer to D1 limits for database creation and storage limits.
+Track your D1 usage
+To accurately track your usage, use the meta object , GraphQL Analytics API , or the Cloudflare dashboard ↗︎ . Select your D1 database, then view: Metrics > Row Metrics.
+Definitions
+Rows read measure how many rows a query reads (scans), regardless of the size of each row. For example, if you have a table with 5000 rows and run a SELECT * FROM table as a full table scan, this would count as 5,000 rows read. A query that filters on an unindexed column may return fewer rows to you
+Rows written measure how many rows were written to D1 database. Write operations include INSERT , UPDATE , and DELETE . Each of these operations contribute towards rows written. A query that INSERT 10 rows into a users table would count as 10 rows written.
+DDL operations (for example, CREATE , ALTER , and DROP ) are used to define or modify the structure of a database. They may contribute to a mix of read rows and write rows. Ensure you are accurately tracking your usage through the available tools ( meta object , GraphQL Analytics API , or the Cloudf

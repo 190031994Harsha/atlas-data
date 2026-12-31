@@ -1,0 +1,40 @@
+Pricing · Cloudflare Workers docs Skip to content Documentation Index
+Fetch the complete documentation index at: https://developers.cloudflare.com/workers/llms.txt
+Use this file to discover all available pages before exploring further.
+Docs Directory API SDKs Changelog
+Search Ctrl K
+Log in Dashboard
+Home
+/ Workers
+/ Platform
+/ Pricing
+Pricing
+Last updated Dec 21, 2026 | Copy as Markdown | View as Markdown | Agent setup Overview Control usage costs Workers Example pricing How to switch usage models Workers Logs Workers Trace Events Logpush Workers KV Hyperdrive Queues Workflows D1 Definitions Durable Objects Compute billing Storage billin
+By default, users have access to the Workers Free plan. The Workers Free plan includes limited usage of Workers, Pages Functions, Workers KV and Hyperdrive. Read more about the Free plan limits .
+The Workers Paid plan includes Workers, Pages Functions, Workers KV, Hyperdrive, and Durable Objects usage for a minimum charge of $5 USD per month for an account. The plan includes increased initial usage allotments, with clear charges for usage that exceeds the base plan. There are no additional c
+All included usage is on a monthly basis.
+Pages Functions billing
+All Pages Functions are billed as Workers. All pricing and inclusions in this document apply to Pages Functions. Refer to Functions Pricing for more information on Pages Functions pricing.
+Control usage costs
+Set a Workers spending limit to block new invocations at a spending threshold. The limit counts request and CPU charges after included usage, excludes the subscription fee, and can interrupt every Worker on your account.
+For email without blocking usage, configure an email alert . Durable Objects and other products have separate charges.
+Workers
+Users on the Workers Paid plan have access to the Standard usage model. Workers Enterprise accounts are billed based on the usage model specified in their contract. To switch to the Standard usage model, contact your Account Manager.
+Requests 1, 2, 3, 4
+Duration
+CPU time
+Free
+100,000 per day
+No charge for duration
+10 milliseconds of CPU time per invocation
+Standard
+10 million included per month
++$0.30 per additional million
+No charge or limit for duration
+30 million CPU milliseconds included per month
++$0.02 per additional million CPU milliseconds
+Max of 5 minutes of CPU time per invocation (default: 30 seconds)
+Max of 15 minutes of CPU time per Cron Trigger invocation for intervals of 1 hour or more
+1 Inbound requests to your Worker. Cloudflare does not bill for
+subrequests you make from your Worker.
+2 WebSocket connections made to a Worker are charged as a request,

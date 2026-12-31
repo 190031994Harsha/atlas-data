@@ -1,0 +1,40 @@
+Pricing · Cloudflare R2 docs Skip to content Documentation Index
+Fetch the complete documentation index at: https://developers.cloudflare.com/r2/llms.txt
+Use this file to discover all available pages before exploring further.
+Docs Directory API SDKs Changelog
+Search Ctrl K
+Log in Dashboard
+Home
+/ R2
+/ Pricing
+Pricing
+Last updated Dec 30, 2026 | Copy as Markdown | View as Markdown | Agent setup Overview R2 pricing Free tier Storage usage Class A operations Class B operations Free operations Bandwidth Data retrieval Minimum storage duration Basin Catalog pricing Data migration pricing Super Slurper Sippy Pricing c
+R2 charges based on the total volume of data stored, along with two classes of operations on that data:
+Class A operations which are more expensive and tend to mutate state.
+Class B operations which tend to read existing state.
+For the Infrequent Access storage class, data retrieval fees apply. There are no charges for egress for any storage class.
+All included usage is on a monthly basis.
+Note
+To learn about potential cost savings from using R2, refer to the R2 pricing calculator ↗︎ .
+R2 pricing
+Standard storage pricing change
+R2 Standard storage pricing is changing from $0.015 / GB-month to $0.0185 / GB-month:
+New pay-as-you-go subscriptions: If you subscribe or re-subscribe on or after January 1, 2027, you pay $0.0185 / GB-month from the start.
+Existing pay-as-you-go subscriptions: If your subscription started before January 1, 2027, you keep the $0.015 / GB-month rate until March 15, 2027, then pay $0.0185 / GB-month.
+Contract customers: Your current contract rates stay the same until your contract renews.
+All other R2 rates stay the same, and egress remains free.
+Standard storage
+Infrequent Access storage
+Storage
+$0.0185 / GB-month
+$0.01 / GB-month
+Class A Operations
+$4.50 / million requests
+$9.00 / million requests
+Class B Operations
+$0.36 / million requests
+$0.90 / million requests
+Data Retrieval (processing)
+None
+$0.01 / GB
+Egress (data transfer to Internet)
