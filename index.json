@@ -1,0 +1,49 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/msme-parks-global-fragrance-firms-give-nellore-new-industrial-identity-1959041",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 369471,
+  "text": 4031
+ },
+ {
+  "n": 1,
+  "url": "https://mepz.gov.in/wp-content/uploads/2026/06/1-UAC-Agenda-06.04.2026_removed.pdf",
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "n": 2,
+  "url": "https://news.metal.com/es/newscontent/103985139-proterial-invertir%C3%A1-225-millones-de-d%C3%B3lares-en-una-planta-de-imanes-de-tierras-raras-en-andhra-pradesh-india",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 55337,
+  "text": 24855
+ },
+ {
+  "n": 3,
+  "url": "https://biginfo.in/news/proterial-to-set-up-new-manufacturing-facility-in-anakapalli",
+  "error": "http 404"
+ },
+ {
+  "n": 4,
+  "url": "https://www.autocarpro.in/news/nan-magnetech-to-build-rs-1250-crore-magnet-facility-in-andhra-pradesh-133706",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 86273,
+  "text": 4996
+ },
+ {
+  "n": 5,
+  "url": "https://www.pulse.bot/supply-chain/news/japan-company-to-set-up-rare-earths-magnet-unit-in-andhra-pradesh-4b9801fd-63d8-447c-903f-6d07bead0f70/",
+  "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+ },
+ {
+  "n": 6,
+  "url": "https://psuwatch.com/newsupdates/andhra-cabinet-clears-investments-worth-over-rs-14-lakh-crore-across-sectors",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 447600,
+  "text": 7258
+ }
+]
