@@ -1,0 +1,77 @@
+[
+ {
+  "n": 0,
+  "url": "https://annamayya.ap.gov.in/madanapalle-silk-sarees/",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 1,
+  "url": "https://web.archive.org/web/2025/https://annamayya.ap.gov.in/madanapalle-silk-sarees/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 159659,
+  "text": 19799
+ },
+ {
+  "n": 2,
+  "url": "https://cdma.ap.gov.in/en/node/1626",
+  "error": "http 404"
+ },
+ {
+  "n": 3,
+  "url": "https://annamayya.ap.gov.in/about-district/",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 4,
+  "url": "https://annamayya.ap.gov.in/collectorate/",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 5,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/madanapalle-racing-to-function-as-new-district-headquarters-from-jan-1-1922973",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 371623,
+  "text": 4944
+ },
+ {
+  "n": 6,
+  "url": "https://www.btcollege.ac.in/",
+  "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+ },
+ {
+  "n": 7,
+  "url": "https://en.wikipedia.org/wiki/Madanapalle_Institute_of_Technology_and_Science",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 122743,
+  "text": 10315
+ },
+ {
+  "n": 8,
+  "url": "https://en.wikipedia.org/wiki/Madanapalle_Road_railway_station",
+  "error": "http 404"
+ },
+ {
+  "n": 9,
+  "url": "https://en.wikipedia.org/wiki/List_of_districts_of_Andhra_Pradesh",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 280705,
+  "text": 18233
+ },
+ {
+  "n": 10,
+  "url": "https://annamayya.ap.gov.in/tourist-places/",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 11,
+  "url": "https://theosophy.wiki/en/Rabindranath_Tagore",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 60442,
+  "text": 17842
+ }
+]
