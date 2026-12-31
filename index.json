@@ -1,0 +1,92 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.dgll.nic.in/sites/default/files/2022-11/Bheemlipatnam%20Lighthouse.pdf",
+  "error": "TimeoutError: The read operation timed out"
+ },
+ {
+  "n": 1,
+  "url": "https://lighthouse.nic.in/lighthouses/vishakhapatnam/bheemlipatnam-lighthouse",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 42984,
+  "text": 3409
+ },
+ {
+  "n": 2,
+  "url": "https://dgll.nic.in/DGLL-light-house-location/about-vishakhapatnam/santapalli-lighthouse",
+  "error": "TimeoutError: The read operation timed out"
+ },
+ {
+  "n": 3,
+  "url": "https://www.yovizag.com/down-memory-lane-6-heritage-monuments-of-bheemili/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 194707,
+  "text": 6460
+ },
+ {
+  "n": 4,
+  "url": "https://www.yovizag.com/the-legend-of-the-historical-ross-hill-in-vizag/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 204665,
+  "text": 11052
+ },
+ {
+  "n": 5,
+  "url": "https://www.yovizag.com/visakhapatnam-mystery-a-place-that-opens-only-once-a-year",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 193306,
+  "text": 6782
+ },
+ {
+  "n": 6,
+  "url": "https://www.deccanchronicle.com/nation/current-affairs/220616/mystery-as-freemasons-temple-opens-on-june-24.html",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 367463,
+  "text": 4085
+ },
+ {
+  "n": 7,
+  "url": "https://en.wikipedia.org/wiki/Visakha_Museum",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 159780,
+  "text": 18571
+ },
+ {
+  "n": 8,
+  "url": "https://en.wikipedia.org/wiki/Visakhapatnam_Public_Library",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 96511,
+  "text": 6638
+ },
+ {
+  "n": 9,
+  "url": "https://en.wikipedia.org/wiki/Bheemunipatnam",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 249914,
+  "text": 24448
+ },
+ {
+  "n": 10,
+  "url": "https://ibiblio.org/lighthouse/inap.htm",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 59898,
+  "text": 32522
+ },
+ {
+  "n": 11,
+  "url": "https://www.thenewsminute.com/andhra-pradesh/historical-gems-1699-1914-heritage-walk-around-vizags-old-town-area-56462",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 643435,
+  "text": 10874
+ }
+]
