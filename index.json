@@ -1,0 +1,26 @@
+[
+ {
+  "n": 0,
+  "url": "https://en.wikipedia.org/wiki/Raipur%E2%80%93Visakhapatnam_Expressway",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 200481,
+  "text": 20617
+ },
+ {
+  "n": 1,
+  "url": "https://en.wikipedia.org/wiki/Satellite_Town_Ring_Road",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 215526,
+  "text": 12176
+ },
+ {
+  "n": 2,
+  "url": "https://en.wikipedia.org/wiki/Hyderabad_Metro",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 997280,
+  "text": 84738
+ }
+]
