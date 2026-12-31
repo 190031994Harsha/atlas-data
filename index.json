@@ -1,0 +1,95 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/kuppam-airport-gets-centres-site-clearance-2002425",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 73071,
+  "text": 2950
+ },
+ {
+  "n": 1,
+  "url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/sc-clears-kuppam-airport-land-acquisition-dismisses-petitions-1953824",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 73788,
+  "text": 2951
+ },
+ {
+  "n": 2,
+  "url": "https://tradebrains.in/money/andhra-pradesh-gets-centres-site-clearance-for-kuppam-and-srikakulam-airports-check-project-cost-connectivity-and-areas-to-benefit-12789370",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 239166,
+  "text": 10999
+ },
+ {
+  "n": 3,
+  "url": "https://newsonair.gov.in/govt-approves-%E2%82%B9694-crore-for-upgradation-of-47-km-nuzvid-laxmipuram-highway-in-andhra-pradesh/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 79165,
+  "text": 3549
+ },
+ {
+  "n": 4,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/kadapa-airport-to-handle-larger-aircraft-after-june-with-new-terminal-1936287",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 369233,
+  "text": 3990
+ },
+ {
+  "n": 5,
+  "url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/vijayawada-west-bypass-opens-partially-provides-major-relief-1930824",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 74272,
+  "text": 3497
+ },
+ {
+  "n": 6,
+  "url": "https://www.deccanherald.com/india/andhra-pradesh/andhra-cm-chadrababu-naidu-thanks-pm-modi-gadkari-for-approving-six-laning-of-hyderabad-vijayawada-highway-4267213",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 1342634,
+  "text": 4650
+ },
+ {
+  "n": 7,
+  "url": "https://www.deccanchronicle.com/amp/southern-states/telangana/centre-approves-rs10287-cr-six-laning-of-hyderabadvijayawada-highway-2017066",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 78379,
+  "text": 3850
+ },
+ {
+  "n": 8,
+  "url": "https://newsmeter.in/regional/andhra-pradesh/centre-forwards-21616-cr-vizag-vijayawada-metro-rail-dprs-for-financial-appraisal-773330",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 199734,
+  "text": 4837
+ },
+ {
+  "n": 9,
+  "url": "https://metrorailnews.in/vizag-metro-rail-phase-1-central-clearance/",
+  "error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+ },
+ {
+  "n": 10,
+  "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2172916",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 86061,
+  "text": 7831
+ },
+ {
+  "n": 11,
+  "url": "https://www.constructionworld.in/transport-infrastructure/highways-and-roads-infrastructure/naidu-inaugurates-seed-access-road-linking-amaravati-region/96097",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 299226,
+  "text": 17066
+ }
+]
