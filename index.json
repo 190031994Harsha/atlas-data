@@ -1,0 +1,86 @@
+[
+ {
+  "n": 0,
+  "url": "https://commons.wikimedia.org/wiki/Category:Venugopala_Swamy_Temple,_Bobbili",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 50504,
+  "text": 2299
+ },
+ {
+  "n": 1,
+  "url": "https://commons.wikimedia.org/wiki/Category:Bobbili",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 97608,
+  "text": 5278
+ },
+ {
+  "n": 2,
+  "url": "https://utkrshtabharat.blogspot.com/2024/11/venugopala-swamy-temple-bobbili.html",
+  "error": "http 429"
+ },
+ {
+  "n": 3,
+  "url": "https://en.bharatpedia.org/wiki/Bobbili_Fort",
+  "error": "http 403"
+ },
+ {
+  "n": 4,
+  "url": "https://www.holidify.com/places/vizianagaram/bobbili-sightseeing-6152.html",
+  "status": 200,
+  "type": "text/html;charset=UTF-8",
+  "bytes": 261715,
+  "text": 6840
+ },
+ {
+  "n": 5,
+  "url": "https://www.indianetzone.com/bobbili_fort",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 38904,
+  "text": 6613
+ },
+ {
+  "n": 6,
+  "url": "https://navrangindia.blogspot.com/2017/10/the-historical-bobbili-fort-vizianagaram.html",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 359269,
+  "text": 5231
+ },
+ {
+  "n": 7,
+  "url": "https://gotirupati.com/?p=14950",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 72052,
+  "text": 2754
+ },
+ {
+  "n": 8,
+  "url": "https://commons.wikimedia.org/wiki/File:Narsapurlutheranchurchfullview.jpg",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 100473,
+  "text": 5833
+ },
+ {
+  "n": 9,
+  "url": "https://commons.wikimedia.org/wiki/File:Narsapurlutheran.jpg",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 89888,
+  "text": 5797
+ },
+ {
+  "n": 10,
+  "url": "https://en.wikipedia.org/wiki/Christ_Lutheran_Church%2C_Narsapur",
+  "error": "http 404"
+ },
+ {
+  "n": 11,
+  "url": "https://hindubooks.org/templesofindia/vishnu_mayam_jagat/krishnavatar_kshetras/andhra_pradesh/page73.htm",
+  "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+ }
+]
