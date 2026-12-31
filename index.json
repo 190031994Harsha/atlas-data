@@ -1,0 +1,98 @@
+[
+ {
+  "n": 0,
+  "url": "https://en.wikipedia.org/wiki/Gollaprolu",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 130052,
+  "text": 10223
+ },
+ {
+  "n": 1,
+  "url": "https://kakinada.ap.gov.in/departments/public-health-engineering-department/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 142543,
+  "text": 9319
+ },
+ {
+  "n": 2,
+  "url": "https://kakinada.ap.gov.in/one-district-one-product1/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 197310,
+  "text": 25077
+ },
+ {
+  "n": 3,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/peddapuram-silk-products-shine-with-their-brand-image-1893720",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 370664,
+  "text": 4867
+ },
+ {
+  "n": 4,
+  "url": "https://en.wikipedia.org/wiki/Peddapuram",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 183540,
+  "text": 17463
+ },
+ {
+  "n": 5,
+  "url": "https://te.wikipedia.org/wiki/%E0%B0%AA%E0%B1%86%E0%B0%A6%E0%B1%8D%E0%B0%A6%E0%B0%BE%E0%B0%AA%E0%B1%81%E0%B0%B0%E0%B0%82",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 180276,
+  "text": 10694
+ },
+ {
+  "n": 6,
+  "url": "https://en.wikipedia.org/wiki/Kukkuteswara_Temple",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 127571,
+  "text": 8480
+ },
+ {
+  "n": 7,
+  "url": "https://en.wikipedia.org/wiki/Pithapuram",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 319718,
+  "text": 29676
+ },
+ {
+  "n": 8,
+  "url": "https://en.wikipedia.org/wiki/Pithapuram_railway_station",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 186625,
+  "text": 12498
+ },
+ {
+  "n": 9,
+  "url": "https://en.wikipedia.org/wiki/Kumararama",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 198333,
+  "text": 17104
+ },
+ {
+  "n": 10,
+  "url": "https://kakinada.ap.gov.in/tourist-places/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 146665,
+  "text": 10855
+ },
+ {
+  "n": 11,
+  "url": "https://en.wikipedia.org/wiki/Samalkot_Junction_railway_station",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 289874,
+  "text": 19573
+ }
+]
