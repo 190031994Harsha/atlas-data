@@ -1,0 +1,95 @@
+[
+ {
+  "n": 0,
+  "url": "https://en.wikipedia.org/wiki/Lakshmi_Narasimha_Temple,_Mangalagiri",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 174793,
+  "text": 12182
+ },
+ {
+  "n": 1,
+  "url": "https://en.wikipedia.org/wiki/Mangalagiri",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 260581,
+  "text": 23403
+ },
+ {
+  "n": 2,
+  "url": "https://web.archive.org/web/2025/https://guntur.ap.gov.in/?p=33196",
+  "status": 200,
+  "type": "text/html",
+  "bytes": 151516,
+  "text": 4761
+ },
+ {
+  "n": 3,
+  "url": "https://web.archive.org/web/2025/https://guntur.ap.gov.in/tourist-place/undavalli-caves/",
+  "error": "http 404"
+ },
+ {
+  "n": 4,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/upgraded-mangalagiri-railway-station-will-spur-growth-says-lokesh-1971848",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 383821,
+  "text": 4435
+ },
+ {
+  "n": 5,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/vijayawada-west-bypass-opens-partially-provides-major-relief-1930824",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 367187,
+  "text": 3804
+ },
+ {
+  "n": 6,
+  "url": "https://enviscpreecrp.blogspot.com/2023/07/restoring-glory.html",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 103964,
+  "text": 5489
+ },
+ {
+  "n": 7,
+  "url": "https://medicaldialogues.in/news/health/hospital-diagnostics/aiims-mangalagiri-has-commissioned-all-960-sanctioned-beds-jp-nadda-185364",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 470354,
+  "text": 12277
+ },
+ {
+  "n": 8,
+  "url": "https://www.deccanherald.com/features/behind-colourful-stripes-2036015",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 1356905,
+  "text": 9304
+ },
+ {
+  "n": 9,
+  "url": "https://en.wikipedia.org/wiki/Mangalagiri_sarees_and_fabrics",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 114640,
+  "text": 7315
+ },
+ {
+  "n": 10,
+  "url": "https://en.wikipedia.org/wiki/Mangalagiri_Tadepalli_Municipal_Corporation",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 183033,
+  "text": 15919
+ },
+ {
+  "n": 11,
+  "url": "https://www.origin-gi.com/wp-content/uploads/2017/01/156-mangalagiri-sarees-and-fabrics.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 1927969,
+  "text": 25785
+ }
+]
