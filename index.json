@@ -1,0 +1,95 @@
+[
+ {
+  "n": 0,
+  "url": "https://rbidocs.rbi.org.in/rdocs/Publications/PDFs/4T_HSI30112026F0BCEB4E566B4896AF35CA626413553C.PDF",
+  "status": 200,
+  "type": "text/html",
+  "bytes": 50718,
+  "text": 232
+ },
+ {
+  "n": 1,
+  "url": "https://rbidocs.rbi.org.in/rdocs/Publications/PDFs/10T_HSI30112026C29CCD9EA638451A9DC6BCF376C16687.PDF",
+  "status": 200,
+  "type": "text/html",
+  "bytes": 44946,
+  "text": 232
+ },
+ {
+  "n": 2,
+  "url": "https://rbidocs.rbi.org.in/rdocs/Publications/PDFs/140T_HSI301120268E08BE9DB821474B941EE0DFC7634C60.PDF",
+  "status": 200,
+  "type": "text/html",
+  "bytes": 45142,
+  "text": 232
+ },
+ {
+  "n": 3,
+  "url": "https://mnre.gov.in/static/uploads/2026/12/a14a25f72e6d51fe68085315906be090.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 167410,
+  "text": 3990
+ },
+ {
+  "n": 4,
+  "url": "https://mnre.gov.in/static/uploads/2026/12/40931abbd774c862ae2425bdede352fc.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 173115,
+  "text": 2698
+ },
+ {
+  "n": 5,
+  "url": "https://mnre.gov.in/static/uploads/2026/12/06c017ce83d81ddc72fcfd3dec90f0d3.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 152631,
+  "text": 10731
+ },
+ {
+  "n": 6,
+  "url": "https://mnre.gov.in/static/uploads/2026/12/fb2c462f590fbcb94606aefe9708ca5d.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 152617,
+  "text": 10877
+ },
+ {
+  "n": 7,
+  "url": "https://mnre.gov.in/static/uploads/2026/12/b57d05bc4e1468340a5effb3850c9f1d.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 140956,
+  "text": 3715
+ },
+ {
+  "n": 8,
+  "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/dec/doc2025125718601.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 293443,
+  "text": 5097
+ },
+ {
+  "n": 9,
+  "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2246883",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 97913,
+  "text": 13684
+ },
+ {
+  "n": 10,
+  "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2316357",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 243287,
+  "text": 58525
+ },
+ {
+  "n": 11,
+  "url": "https://censusindia.gov.in/nada/index.php/catalog/47148",
+  "error": "URLError: <urlopen error [Errno 111] Connection refused>"
+ }
+]
