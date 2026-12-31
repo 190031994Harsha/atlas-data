@@ -1,0 +1,156 @@
+[
+ {
+  "name": "gudivada-te",
+  "ready": true,
+  "readyMs": 6971,
+  "megabytes": 6.67,
+  "kilobytes": {
+   "SITE": 6556,
+   "tiles.mapterhorn.com": 71,
+   "gibs.earthdata.nasa.gov": 11,
+   "tiles.maps.eox.at": 27
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "srikalahasti-te",
+  "ready": true,
+  "readyMs": 7789,
+  "megabytes": 7,
+  "kilobytes": {
+   "SITE": 6589,
+   "tiles.mapterhorn.com": 342,
+   "gibs.earthdata.nasa.gov": 14,
+   "tiles.maps.eox.at": 38,
+   "thumb.wikimedia.org": 20
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "guntur-14-te",
+  "ready": true,
+  "readyMs": 5197,
+  "megabytes": 6.58,
+  "kilobytes": {
+   "SITE": 6186,
+   "tiles.mapterhorn.com": 327,
+   "gibs.earthdata.nasa.gov": 11,
+   "tiles.maps.eox.at": 58
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "gudivada-en",
+  "ready": true,
+  "readyMs": 7557,
+  "megabytes": 6.27,
+  "kilobytes": {
+   "SITE": 6160,
+   "tiles.mapterhorn.com": 71,
+   "gibs.earthdata.nasa.gov": 11,
+   "tiles.maps.eox.at": 27
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "srikalahasti-en",
+  "ready": true,
+  "readyMs": 6104,
+  "megabytes": 6.49,
+  "kilobytes": {
+   "SITE": 6079,
+   "tiles.mapterhorn.com": 342,
+   "gibs.earthdata.nasa.gov": 14,
+   "tiles.maps.eox.at": 38,
+   "thumb.wikimedia.org": 19
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "guntur-14-en",
+  "ready": true,
+  "readyMs": 4956,
+  "megabytes": 6.5,
+  "kilobytes": {
+   "SITE": 6101,
+   "tiles.mapterhorn.com": 327,
+   "gibs.earthdata.nasa.gov": 11,
+   "tiles.maps.eox.at": 58
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "tuni-te",
+  "ready": true,
+  "readyMs": 6441,
+  "megabytes": 6.29,
+  "kilobytes": {
+   "SITE": 5993,
+   "gibs.earthdata.nasa.gov": 14,
+   "tiles.mapterhorn.com": 254,
+   "tiles.maps.eox.at": 24
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "tadipatri-te",
+  "ready": true,
+  "readyMs": 9744,
+  "megabytes": 6.33,
+  "kilobytes": {
+   "SITE": 6128,
+   "tiles.mapterhorn.com": 97,
+   "gibs.earthdata.nasa.gov": 14,
+   "tiles.maps.eox.at": 45,
+   "thumb.wikimedia.org": 41
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "tuni-en",
+  "ready": true,
+  "readyMs": 5935,
+  "megabytes": 6.2,
+  "kilobytes": {
+   "SITE": 5908,
+   "tiles.mapterhorn.com": 254,
+   "gibs.earthdata.nasa.gov": 14,
+   "tiles.maps.eox.at": 24
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "tadipatri-en",
+  "ready": true,
+  "readyMs": 7464,
+  "megabytes": 6.24,
+  "kilobytes": {
+   "SITE": 6042,
+   "tiles.mapterhorn.com": 97,
+   "gibs.earthdata.nasa.gov": 14,
+   "tiles.maps.eox.at": 45,
+   "thumb.wikimedia.org": 41
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ }
+]
