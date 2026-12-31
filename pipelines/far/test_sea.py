@@ -1,5 +1,5 @@
 import numpy as np
-from pipelines.far.sea import colour, fade, open_sea, relief, tile_of
+from pipelines.far.sea import colour, fade, mouths, open_sea, relief, tile_of
 
 
 def test_deeper_is_darker():
@@ -21,6 +21,15 @@ def test_only_open_sea():
     m[20:60, 10:50] = True  # a lagoon
     s = open_sea(m, 5)
     assert s[96, 150] and s[3, 105] and not s[96, 60] and not s[40, 30]
+
+
+def test_wide_mouths_of_the_delta_fade():
+    m = np.zeros((300, 300), bool); m[150:] = True
+    m[20:150, 140:150] = True  # a channel of 10 km
+    lon, lat = np.linspace(87.5, 90, 300)[None, :], np.linspace(22.4, 21.3, 300)[:, None]
+    p = mouths(m, 1000, lon, lat)
+    assert p[60, 145] == 0 and p[250, 145] == 1 and p[151, 40] > 0.95 and (np.diff(p[120:200, 145]) > -1e-6).all() and np.abs(np.diff(p[:, 145])).max() < 0.25
+    assert (mouths(m, 1000, lon - 7, lat - 5) == 1).all()  # our own coast is not touched
 
 
 def test_tile():

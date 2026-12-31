@@ -6,6 +6,7 @@
 
 Depth: ETOPO1 (NOAA, public domain) as it stands in the open terrain tiles on Amazon's store. Only colour comes out: no numbers, no names, no lines.
 Only the open sea is painted: inlets narrower than about 1.5 km, river mouths, lagoons and lakes stay as the satellite picture shows them.
+The channels of the great delta in the north-east are up to 20 km wide and belong to the sea in OpenStreetMap: there the paint fades out in the mouths (`mouths`).
 """
 import io, json, math, sys, time, urllib.request, zipfile
 from pathlib import Path
@@ -149,6 +150,17 @@ def open_sea(mask, radius):
     return label == 1 + np.argmax(np.bincount(label.ravel())[1:]) if n else wide
 
 
+def mouths(sea, pixel, lon, lat, radius=12_000, reach=9_000):
+    """Share of the paint, 0 to 1. In the great delta of the north-east only water where a circle of `radius` metres fits is open sea; from there
+    the paint fades out within `reach` metres, so that the mouths keep the brown water of the picture without a step. Elsewhere 1."""
+    from scipy import ndimage as nd
+    soft = lambda t: (lambda c: c * c * (3 - 2 * c))(np.clip(t, 0, 1))
+    core = nd.distance_transform_edt(sea) * pixel > radius
+    far = np.maximum(nd.distance_transform_edt(~core) * pixel - radius, 0) if core.any() else np.full(sea.shape, np.inf)
+    here = soft((lon - 86.9) / 0.5) * soft((lat - 20.9) / 0.3)
+    return (1 - here * (1 - soft(1.15 - far / reach))).astype(np.float32)
+
+
 def build(work, out):
     from PIL import Image, ImageDraw
     from scipy import ndimage as nd
@@ -171,6 +183,9 @@ def build(work, out):
     half = open_sea(sea[::4, ::4], 750 / metres / 4)
     sea &= nd.binary_dilation(half, iterations=1).repeat(4, 0).repeat(4, 1)
 
+    q = (np.arange(half.shape[0]) + 0.5) * 4 * metres, (np.arange(half.shape[1]) + 0.5) * 4 * metres
+    paint = mouths(half, 4 * metres, ((left + q[1]) / HALF * 180)[None, :], np.degrees(2 * np.arctan(np.exp((top - q[0]) / HALF * math.pi)) - math.pi / 2)[:, None])
+
     # Heights of the land would pull the colour of the shore up or down: depth is carried from the sea to the shore.
     coarse = nd.zoom(half.astype(np.float32), (d.shape[0] / half.shape[0], d.shape[1] / half.shape[1]), order=1)[:d.shape[0], :d.shape[1]] > 0.6
     good = coarse & (d > 0)
@@ -191,7 +206,7 @@ def build(work, out):
     rough = np.random.default_rng(7).random((SIDE, SIDE, 1), dtype=np.float32) - 0.5  # against steps in the slow change of colour
     for z in range(HIGH, LOW - 1, -1):
         # `sea` halves with every level; softened by about one pixel
-        px = 2 ** (HIGH - z); a = sea.astype(np.float32) if z == HIGH else a.reshape(a.shape[0] // 2, 2, a.shape[1] // 2, 2).mean((1, 3))
+        px = 2 ** (HIGH - z); a = sea * nd.zoom(paint, 4, order=1, grid_mode=True, mode="nearest") if z == HIGH else a.reshape(a.shape[0] // 2, 2, a.shape[1] // 2, 2).mean((1, 3))
         soft = nd.gaussian_filter(a, 1.6 if z == HIGH else 0.8)
         gx, gy = (left + HALF) / (2 * HALF) * 2 ** z, (HALF - top) / (2 * HALF) * 2 ** z
         scale = 2 ** (z - DEPTH_ZOOM) * SIDE / 256  # pixels here for one pixel of depth
