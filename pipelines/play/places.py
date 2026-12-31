@@ -3,7 +3,7 @@
 The choice is made by hand (places_pool.py). Names, positions, texts and figures come from out/; positions of mandal towns and nearby rivers from
 places_osm.json (made by places_osm.py from our own OpenStreetMap tiles). Distances are our own measurement in a straight line. Needs: shapely, pyyaml.
 The app draws the places of a day from the lists by chance from the date (app/src/modules/play/plan.ts). `before` = the days up to 1 January 2027, which were played by the
-older rule; places_before.json keeps them, so that nobody's finished game changes. After a change of the pool run cleared.py as well."""
+older rule; places_before.json keeps them, so that nobody's finished game changes."""
 from __future__ import annotations
 import csv, json, math, random, sys
 from functools import lru_cache
