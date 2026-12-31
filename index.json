@@ -1,0 +1,50 @@
+[
+ {
+  "n": 0,
+  "url": "https://en.wikipedia.org/wiki/Alluri_Sitarama_Raju",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 358263,
+  "text": 39120
+ },
+ {
+  "n": 1,
+  "url": "https://www.lokmattimes.com/national/andhra-cotton-farmers-protest-at-nandigama-market-yard/amp",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 75606,
+  "text": 3708
+ },
+ {
+  "n": 2,
+  "url": "https://te.wikipedia.org/wiki/%E0%B0%A8%E0%B0%B0%E0%B1%8D%E0%B0%B8%E0%B1%80%E0%B0%AA%E0%B0%9F%E0%B1%8D%E0%B0%A8%E0%B0%82",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 143090,
+  "text": 6401
+ },
+ {
+  "n": 3,
+  "url": "https://te.wikipedia.org/wiki/%E0%B0%A8%E0%B0%BF%E0%B0%A1%E0%B0%A6%E0%B0%B5%E0%B1%8B%E0%B0%B2%E0%B1%81",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 181385,
+  "text": 12048
+ },
+ {
+  "n": 4,
+  "url": "https://te.wikipedia.org/wiki/%E0%B0%95%E0%B1%8A%E0%B0%B5%E0%B1%8D%E0%B0%B5%E0%B1%82%E0%B0%B0%E0%B1%81",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 171417,
+  "text": 10067
+ },
+ {
+  "n": 5,
+  "url": "https://en.wikipedia.org/wiki/Nidadavolu",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 150782,
+  "text": 14158
+ }
+]
