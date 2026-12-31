@@ -34,19 +34,24 @@ def get(url, limit=120):
         log.append(f'FAIL {type(e).__name__} {str(e)[:120]} {url}'); return b''
 
 
-PAIMANA = 'https://paimana-proj.mospi.gov.in'
-pages = ['https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355904&reg=3&lang=1', PAIMANA + '/', PAIMANA + '/ReportPage/Index', PAIMANA + '/ReportPage', 'https://ipm.mospi.gov.in/',
-         'https://www.mospi.gov.in/', 'https://www.mospi.gov.in/publications-reports', 'https://api.mospi.gov.in/api/publications-reports/get-web-publications-report-list?page_no=1&page_size=40&lang=en']
-direct = [given] if given else [f'{h}/Content/PDF/FlashReport_{name}.pdf' for h in (PAIMANA, 'https://ipm.mospi.gov.in')]
-links = []
-if not given:
-    for p in pages:
-        t = get(p, 60).decode('utf-8', 'replace')
-        for m in re.findall(r'(?:href|src|action)\s*=\s*["\']([^"\']+)["\']|((?:https?:)?//[^\s"\'<>]+\.pdf)|(/?uploads/[^\s"\'<>]+)', t):
-            u = next(x for x in m if x).replace('&amp;', '&')
-            u = urllib.parse.urljoin(p, u); links.append(u)
-            if re.search(r'flash', u, re.I) and re.search(name[:3] + r'\w*[ _%20-]*(20)?' + month[2:4], u, re.I): direct.append(u)
-(hand / 'links.txt').write_text('\n'.join(dict.fromkeys(links)))
+def listed(month_name):
+    """The public list behind https://www.mospi.gov.in/publications-reports, asked as the page itself asks it."""
+    api, found = 'https://www.mospi.gov.in/api/', []
+    for path, term in (('publications-reports/get-web-publications-report-list', 'Flash Report'), ('publications-reports/get-web-publications-report-list', month_name.replace('_', ' ')), ('latest-release/get-web-latest-release-list', 'Flash Report')):
+        if not allowed(api + path): log.append('robots.txt says no ' + path); continue
+        time.sleep(1.5); body = json.dumps({'page_no': 1, 'page_size': 25, 'search_term': term, 'lang': 'en', 'data_source': 'web'}).encode()
+        try:
+            r = urllib.request.urlopen(urllib.request.Request(api + path, data=body, headers={'User-Agent': AGENT, 'Content-Type': 'application/json'}), timeout=60)
+            t = r.read().decode('utf-8', 'replace').replace('\\/', '/'); log.append(f'{r.status} {len(t)} {path} "{term}" {t[:500]}')
+        except Exception as e:
+            log.append(f'FAIL {str(e)[:150]} {path}'); continue
+        found += re.findall(r'"([^"]+\.pdf)"', t)
+    return [urllib.parse.urljoin('https://www.mospi.gov.in/', x if '/' in x else 'uploads/publications_reports/' + x) for x in dict.fromkeys(found)]
+
+
+links = [given] if given else listed(name)
+(hand / 'links.txt').write_text('\n'.join(links))
+direct = links if given else [u for u in links if re.search('flash', u, re.I) and re.search(name.split('_')[0][:3] + r'\w*[ _%20-]*(20)?' + month[2:4], u, re.I)]
 for u in dict.fromkeys(direct):
     b = get(u, 300)
     if b[:4] == b'%PDF' and len(b) > 1_000_000:
