@@ -1,0 +1,52 @@
+[
+ {
+  "n": 0,
+  "url": "https://aperc.gov.in/admin/upload/OrderinOPNo.18of2026(BESS)30.06.2026.pdf",
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "n": 1,
+  "url": "https://jmkresearch.com/wp-content/uploads/2026/03/OrderinOPNo.65of2025BESSDate16032026.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 1417378,
+  "text": 59431
+ },
+ {
+  "n": 2,
+  "url": "https://mercomindia.com/andhra-regulator-approves-2000-mwh-battery-storage-procurement",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 62543,
+  "text": 2225
+ },
+ {
+  "n": 3,
+  "url": "https://solarquarter.com/2025/12/01/aptransco-completes-auction-for-1000-mw-2000-mwh-battery-storage-project-marking-major-boost-for-grid-stability/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 661446,
+  "text": 11131
+ },
+ {
+  "n": 4,
+  "url": "https://solarquarter.com/2025/08/28/aptransco-floats-tender-for-1000-mw-2000-mwh-battery-energy-storage-project-in-andhra-pradesh/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 642125,
+  "text": 11398
+ },
+ {
+  "n": 5,
+  "url": "https://environmentclearance.nic.in/writereaddata/Online/TOR/26_Oct_2021_16460360076861116ToR.pdf",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
+ },
+ {
+  "n": 6,
+  "url": "https://renewablewatch.in/news/aptransco-tenders-4000-mwh-bess-12833450",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 227743,
+  "text": 4666
+ }
+]
