@@ -61,7 +61,7 @@ def shape(group, facts, ids, en, te, kind):
 
 LINES = [
     line("money", "state-budget-2026-27", (0, 2), "Budget of the state for 2026-27: **₹ {0} crore**, repayment of debt included. Planned for lasting assets: ₹ {1} crore.",
-         "2026-27 రాష్ట్ర బడ్జెట్: **₹ {0} కోట్లు** (అప్పుల తిరిగి చెల్లింపుతో కలిపి). ఇందులో శాశ్వత ఆస్తుల కోసం ₹ {1} కోట్లు ప్రణాళిక.", "planned"),
+         "2026-27 రాష్ట్ర బడ్జెట్: **₹{0} కోట్లు** (అప్పుల తిరిగి చెల్లింపుతో కలిపి). ఇందులో శాశ్వత ఆస్తుల కోసం ₹{1} కోట్లు ఖర్చు చేయాలని ప్రణాళిక.", "planned"),
     line("money", "state-budget-2026-27", (5,), "Planned gap between spending and income without loans: **₹ {0} crore**.", "అప్పులు కాకుండా వచ్చే ఆదాయానికీ ఖర్చుకూ మధ్య అంచనా తేడా: **₹ {0} కోట్లు**.", "planned"),
     line("money", "state-debt", (1, 0), "Debt of the state in 2025-26: **₹ {0} crore** in the state budget, **₹ {1} crore** in the handbook of the Reserve Bank.",
          "2025-26లో రాష్ట్ర అప్పు: రాష్ట్ర బడ్జెట్ ప్రకారం **₹ {0} కోట్లు**, రిజర్వ్ బ్యాంక్ హ్యాండ్‌బుక్ ప్రకారం **₹ {1} కోట్లు**."),

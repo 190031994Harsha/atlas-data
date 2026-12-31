@@ -12,7 +12,8 @@ import numpy as np
 import osmium, shapely
 from pipelines.common.no_label import NoLabel
 from pipelines.travel.clean import fine
-from graph import state_area
+sys.path.append(str(Path(__file__).resolve().parent))      # also when a test imports this file from the root
+from graph import state_area  # noqa: E402
 
 RULES = NoLabel()
 BIG = {"motorway", "trunk", "primary"}

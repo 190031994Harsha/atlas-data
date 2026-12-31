@@ -38,9 +38,9 @@ def run(old: dict) -> dict:
         raise FeedError("tirumala: newest daily figure is older than 40 hours")
     hours = d["wait_h"]; span = "–".join(map(str, hours)) if hours else None
     en = f"{d['pilgrims']:,} pilgrims on {int(d['day'][8:])}.{int(d['day'][5:7])}.{d['day'][:4]}" + (f"; waiting time without a time slot about {span} hours" if span else "")
-    te = f"{int(d['day'][8:])}.{int(d['day'][5:7])}.{d['day'][:4]}న {d['pilgrims']:,} మంది భక్తులు" + (f"; టోకెన్ లేని సర్వదర్శనానికి సుమారు {span} గంటలు" if span else "")
+    te = f"{int(d['day'][8:])}.{int(d['day'][5:7])}.{d['day'][:4]}న {d['pilgrims']:,} మంది భక్తులు" + (f"; టోకెన్ లేని సర్వదర్శనానికి వేచి ఉండే సమయం సుమారు {span} గంటలు" if span else "")
     unit = unit_named("Tirupati")
-    item = {"id": f"ttd:{d['day']}", "title": {"en": "Tirumala: pilgrims and waiting time", "te": "తిరుమల: భక్తులు, నిరీక్షణ సమయం"}, "text": {"en": en, "te": te},
+    item = {"id": f"ttd:{d['day']}", "title": {"en": "Tirumala: pilgrims and waiting time", "te": "తిరుమల: భక్తులు, వేచి ఉండే సమయం"}, "text": {"en": en, "te": te},
             "time": iso(d["posted"]), "level": 2 if hours and max(hours) >= 24 else 1, "at": [79.347, 13.683], "units": [unit] if unit else [],
             "day": d["day"], "pilgrims": d["pilgrims"], "wait_h": hours, "url": d["url"]}
     if d["tonsures"]: item["tonsures"] = int(d["tonsures"])

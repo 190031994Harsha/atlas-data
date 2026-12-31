@@ -1,0 +1,500 @@
+# Generic words of map names in Telugu, written by hand for osm_telugu.py. One line: English names (;) | Telugu | use | kinds
+# use: a = the name consists of nothing else, p = beside a settlement whose Telugu name is known ("Tenali Bus Station"), ap = both
+# kinds: empty = everywhere, else some of road stop rail place poi health water (kinds that the first lines name win over a line without kinds)
+# English is compared after tidy(): small letters, Rd = road, Govt = government, center = centre, theater = theatre, zphs = zp high school ...
+# Rule: only words that are surely right and spoken. No persons, no brands. What was left out on purpose stands at the end.
+# --- roads
+road|రోడ్|p|rail
+road|రోడ్డు|ap|
+main road|మెయిన్ రోడ్డు|ap|
+village road|గ్రామ రోడ్డు|ap|
+village main road|గ్రామ మెయిన్ రోడ్డు|ap|
+service road|సర్వీస్ రోడ్డు|ap|
+service lane|సర్వీస్ లేన్|ap|
+inner road|లోపలి రోడ్డు|ap|
+bypass|బైపాస్|ap|
+bypass road|బైపాస్ రోడ్డు|ap|
+east bypass|తూర్పు బైపాస్|ap|
+west bypass|పశ్చిమ బైపాస్|ap|
+north bypass|ఉత్తర బైపాస్|ap|
+south bypass|దక్షిణ బైపాస్|ap|
+ring road|రింగ్ రోడ్డు|ap|
+outer ring road;orr|ఔటర్ రింగ్ రోడ్డు|ap|road
+inner ring road;irr|ఇన్నర్ రింగ్ రోడ్డు|ap|road
+orr service road;outer ring road service road|ఔటర్ రింగ్ రోడ్డు సర్వీస్ రోడ్డు|a|road
+highway|హైవే|ap|
+highway road|హైవే రోడ్డు|ap|
+expressway|ఎక్స్‌ప్రెస్‌వే|p|
+grand trunk road;gt road|గ్రాండ్ ట్రంక్ రోడ్డు|a|
+grand northern trunk road;gnt road|గ్రాండ్ నార్తర్న్ ట్రంక్ రోడ్డు|a|
+beach road|బీచ్ రోడ్డు|ap|
+station road|స్టేషన్ రోడ్డు|ap|
+railway station road|రైల్వే స్టేషన్ రోడ్డు|ap|
+railway gate road|రైల్వే గేటు రోడ్డు|ap|
+bus stand road|బస్టాండ్ రోడ్డు|ap|
+bus station road|బస్ స్టేషన్ రోడ్డు|ap|
+old bus stand road|పాత బస్టాండ్ రోడ్డు|ap|
+new bus stand road|కొత్త బస్టాండ్ రోడ్డు|ap|
+bus stand inner road|బస్టాండ్ లోపలి రోడ్డు|ap|
+bus station inner road|బస్ స్టేషన్ లోపలి రోడ్డు|ap|
+rtc bus station inner road|ఆర్టీసీ బస్ స్టేషన్ లోపలి రోడ్డు|ap|
+bus depot inner road|బస్ డిపో లోపలి రోడ్డు|ap|
+rtc bus depot inner road|ఆర్టీసీ బస్ డిపో లోపలి రోడ్డు|ap|
+bus depot road|బస్ డిపో రోడ్డు|ap|
+airport road|ఎయిర్‌పోర్ట్ రోడ్డు|ap|
+port road|పోర్టు రోడ్డు|ap|
+harbour road|హార్బర్ రోడ్డు|ap|
+temple road|టెంపుల్ రోడ్డు|ap|
+church road|చర్చి రోడ్డు|ap|
+masjid road;mosque road|మసీదు రోడ్డు|ap|
+school road|స్కూల్ రోడ్డు|ap|
+high school road|హైస్కూల్ రోడ్డు|ap|
+model school road|మోడల్ స్కూల్ రోడ్డు|ap|
+ap model school road|ఏపీ మోడల్ స్కూల్ రోడ్డు|ap|
+college road|కాలేజీ రోడ్డు|ap|
+junior college road|జూనియర్ కాలేజీ రోడ్డు|ap|
+degree college road|డిగ్రీ కాలేజీ రోడ్డు|ap|
+engineering college road|ఇంజినీరింగ్ కాలేజీ రోడ్డు|ap|
+university road|యూనివర్సిటీ రోడ్డు|ap|
+hospital road|ఆసుపత్రి రోడ్డు|ap|
+government hospital road|ప్రభుత్వ ఆసుపత్రి రోడ్డు|ap|
+market road|మార్కెట్ రోడ్డు|ap|
+market yard road|మార్కెట్ యార్డ్ రోడ్డు|ap|
+post office road|పోస్టాఫీసు రోడ్డు|ap|
+police station road|పోలీస్ స్టేషన్ రోడ్డు|ap|
+court road|కోర్టు రోడ్డు|ap|
+collectorate road|కలెక్టరేట్ రోడ్డు|ap|
+panchayat office road|పంచాయతీ కార్యాలయం రోడ్డు|ap|
+mro office road|ఎమ్మార్వో కార్యాలయం రోడ్డు|ap|
+theatre road|థియేటర్ రోడ్డు|ap|
+park road|పార్క్ రోడ్డు|ap|
+stadium road|స్టేడియం రోడ్డు|ap|
+canal road|కాలువ రోడ్డు|ap|
+canal bund road;canal bank road|కాలువ గట్టు రోడ్డు|ap|
+tank bund road|ట్యాంక్ బండ్ రోడ్డు|ap|
+cheruvu road|చెరువు రోడ్డు|ap|
+dam road|డ్యామ్ రోడ్డు|ap|
+ghat road|ఘాట్ రోడ్డు|ap|
+fort road|కోట రోడ్డు|ap|
+hill road|కొండ రోడ్డు|ap|
+industrial area road|పారిశ్రామిక ప్రాంతం రోడ్డు|ap|
+link road|లింక్ రోడ్డు|ap|
+approach road|అప్రోచ్ రోడ్డు|ap|
+cross road|క్రాస్ రోడ్డు|ap|
+cross roads;x road;x roads|క్రాస్ రోడ్స్|ap|
+four road junction|నాలుగు రోడ్ల కూడలి|ap|
+colony road|కాలనీ రోడ్డు|ap|
+colony main road|కాలనీ మెయిన్ రోడ్డు|ap|
+housing board colony road|హౌసింగ్ బోర్డు కాలనీ రోడ్డు|ap|
+high road|హై రోడ్డు|ap|
+old road|పాత రోడ్డు|ap|
+new road|కొత్త రోడ్డు|ap|
+mud road|మట్టి రోడ్డు|a|
+cc road;cement road|సిమెంట్ రోడ్డు|a|
+double road|డబుల్ రోడ్డు|ap|
+flyover|ఫ్లైఓవర్|ap|
+railway flyover|రైల్వే ఫ్లైఓవర్|ap|
+underpass|అండర్‌పాస్|ap|
+railway underpass|రైల్వే అండర్‌పాస్|ap|
+bridge|వంతెన|ap|
+old bridge|పాత వంతెన|ap|
+new bridge|కొత్త వంతెన|ap|
+river bridge|నది వంతెన|ap|
+railway bridge|రైల్వే వంతెన|ap|
+footpath|ఫుట్‌పాత్|a|
+foot over bridge;foot overbridge|ఫుట్ ఓవర్ బ్రిడ్జి|ap|
+railway over bridge;rob|రైల్వే ఓవర్ బ్రిడ్జి|ap|road
+walking track|వాకింగ్ ట్రాక్|ap|
+brts road|బీఆర్టీఎస్ రోడ్డు|ap|
+brts bus lane|బీఆర్టీఎస్ బస్ లేన్|a|
+main street|మెయిన్ వీధి|ap|
+temple street|గుడి వీధి|ap|
+church street|చర్చి వీధి|ap|
+bazar street|బజారు వీధి|ap|
+market street|మార్కెట్ వీధి|ap|
+main bazar|మెయిన్ బజార్|ap|
+bazar|బజార్|p|
+east street|తూర్పు వీధి|ap|
+west street|పడమర వీధి|ap|
+north street|ఉత్తర వీధి|ap|
+south street|దక్షిణ వీధి|ap|
+toll plaza|టోల్ ప్లాజా|ap|
+toll gate|టోల్ గేటు|ap|
+railway gate|రైల్వే గేటు|ap|
+check post|చెక్ పోస్ట్|ap|
+rto check post|ఆర్టీవో చెక్ పోస్ట్|ap|
+# --- crossings, stops, stations
+junction|జంక్షన్|ap|
+bypass junction|బైపాస్ జంక్షన్|ap|
+highway junction|హైవే జంక్షన్|ap|
+centre|సెంటర్|p|road stop place
+main centre|మెయిన్ సెంటర్|ap|road stop place
+circle|సర్కిల్|p|road stop place
+clock tower|క్లాక్ టవర్|ap|
+clock tower centre|క్లాక్ టవర్ సెంటర్|ap|
+gate|గేటు|p|stop place
+bus stop|బస్ స్టాప్|ap|
+village bus stop|గ్రామ బస్ స్టాప్|ap|
+city bus stop|సిటీ బస్ స్టాప్|ap|
+rtc bus stop|ఆర్టీసీ బస్ స్టాప్|ap|
+bypass bus stop|బైపాస్ బస్ స్టాప్|ap|
+junction bus stop|జంక్షన్ బస్ స్టాప్|ap|
+centre bus stop|సెంటర్ బస్ స్టాప్|ap|
+highway bus stop|హైవే బస్ స్టాప్|ap|
+cross bus stop|క్రాస్ బస్ స్టాప్|p|
+cross roads bus stop;x road bus stop;x roads bus stop|క్రాస్ రోడ్స్ బస్ స్టాప్|ap|
+flyover bus stop|ఫ్లైఓవర్ బస్ స్టాప్|ap|
+bridge bus stop|వంతెన బస్ స్టాప్|ap|
+circle bus stop|సర్కిల్ బస్ స్టాప్|p|
+toll plaza bus stop|టోల్ ప్లాజా బస్ స్టాప్|ap|
+toll gate bus stop|టోల్ గేటు బస్ స్టాప్|ap|
+railway gate bus stop|రైల్వే గేటు బస్ స్టాప్|ap|
+railway station bus stop|రైల్వే స్టేషన్ బస్ స్టాప్|ap|
+railway station city bus stop|రైల్వే స్టేషన్ సిటీ బస్ స్టాప్|ap|
+market bus stop|మార్కెట్ బస్ స్టాప్|ap|
+hospital bus stop|ఆసుపత్రి బస్ స్టాప్|ap|
+government hospital bus stop|ప్రభుత్వ ఆసుపత్రి బస్ స్టాప్|ap|
+court centre bus stop|కోర్టు సెంటర్ బస్ స్టాప్|ap|
+old bus stand|పాత బస్టాండ్|ap|
+new bus stand|కొత్త బస్టాండ్|ap|
+old bus station|పాత బస్ స్టేషన్|ap|
+new bus station|కొత్త బస్ స్టేషన్|ap|
+bus stand|బస్టాండ్|ap|
+rtc bus stand|ఆర్టీసీ బస్టాండ్|ap|
+private bus stand|ప్రైవేటు బస్టాండ్|ap|
+bus station|బస్ స్టేషన్|ap|
+rtc bus station|ఆర్టీసీ బస్ స్టేషన్|ap|
+city bus stand|సిటీ బస్టాండ్|ap|
+bus terminal|బస్ టెర్మినల్|ap|
+bus depot|బస్ డిపో|ap|
+rtc bus depot;rtc depot|ఆర్టీసీ బస్ డిపో|ap|
+bus shelter|బస్ షెల్టర్|ap|
+rtc complex|ఆర్టీసీ కాంప్లెక్స్|ap|
+auto stand|ఆటో స్టాండ్|ap|
+taxi stand|టాక్సీ స్టాండ్|ap|
+railway station|రైల్వే స్టేషన్|ap|
+station|స్టేషన్|p|rail
+railway junction|రైల్వే జంక్షన్|p|
+halt|హాల్ట్|p|rail
+town|టౌన్|p|rail stop
+railway quarters|రైల్వే క్వార్టర్స్|ap|
+main line|మెయిన్ లైన్|p|rail
+new line|కొత్త లైన్|p|rail
+line;railway line|రైల్వే లైన్|p|rail
+3rd line|3వ లైన్|p|rail
+airport|విమానాశ్రయం|p|
+port|పోర్టు|p|
+fishing harbour|చేపల రేవు|ap|
+lighthouse|లైట్ హౌస్|ap|
+# --- parts of settlements
+village|గ్రామం|p|place
+urban|అర్బన్|p|
+rural|రూరల్|p|
+colony|కాలనీ|p|place road stop poi
+new colony|కొత్త కాలనీ|ap|place road stop poi
+old colony|పాత కాలనీ|ap|place road stop poi
+sc colony|ఎస్సీ కాలనీ|ap|
+st colony|ఎస్టీ కాలనీ|ap|
+bc colony|బీసీ కాలనీ|ap|
+housing board colony|హౌసింగ్ బోర్డు కాలనీ|ap|
+housing board|హౌసింగ్ బోర్డు|ap|
+teachers colony|టీచర్స్ కాలనీ|ap|
+railway colony|రైల్వే కాలనీ|ap|
+rtc colony|ఆర్టీసీ కాలనీ|ap|
+weavers colony|చేనేత కాలనీ|ap|
+fishermen colony|మత్స్యకార కాలనీ|ap|
+bank colony|బ్యాంక్ కాలనీ|ap|
+employees colony|ఉద్యోగుల కాలనీ|ap|
+doctors colony|డాక్టర్స్ కాలనీ|ap|
+police colony|పోలీస్ కాలనీ|ap|
+auto nagar|ఆటోనగర్|ap|
+thanda|తండా|p|
+bus stand area|బస్టాండ్ ప్రాంతం|ap|
+railway station area|రైల్వే స్టేషన్ ప్రాంతం|ap|
+industrial area|పారిశ్రామిక ప్రాంతం|ap|
+industrial estate|పారిశ్రామిక వాడ|ap|
+industrial park|పారిశ్రామిక పార్కు|ap|
+# --- schools
+school|పాఠశాల|a|
+government school|ప్రభుత్వ పాఠశాల|ap|
+primary school;elementary school|ప్రాథమిక పాఠశాల|ap|
+government primary school;government elementary school|ప్రభుత్వ ప్రాథమిక పాఠశాల|ap|
+upper primary school;up school|ప్రాథమికోన్నత పాఠశాల|ap|
+high school|ఉన్నత పాఠశాల|ap|
+government high school|ప్రభుత్వ ఉన్నత పాఠశాల|ap|
+government girls high school|ప్రభుత్వ బాలికల ఉన్నత పాఠశాల|ap|
+government boys high school|ప్రభుత్వ బాలుర ఉన్నత పాఠశాల|ap|
+girls high school|బాలికల ఉన్నత పాఠశాల|ap|
+boys high school|బాలుర ఉన్నత పాఠశాల|ap|
+zp school|జడ్పీ పాఠశాల|ap|
+zp high school|జడ్పీ ఉన్నత పాఠశాల|ap|
+zp girls high school|జడ్పీ బాలికల ఉన్నత పాఠశాల|ap|
+zp boys high school|జడ్పీ బాలుర ఉన్నత పాఠశాల|ap|
+zp primary school|జడ్పీ ప్రాథమిక పాఠశాల|ap|
+zp high school ground|జడ్పీ ఉన్నత పాఠశాల మైదానం|ap|
+mandal parishad primary school;mpp school;mandal parishad elementary school|మండల పరిషత్ ప్రాథమిక పాఠశాల|ap|
+mandal parishad upper primary school;mpup school|మండల పరిషత్ ప్రాథమికోన్నత పాఠశాల|ap|
+municipal school|మున్సిపల్ పాఠశాల|ap|
+municipal high school|మున్సిపల్ ఉన్నత పాఠశాల|ap|
+municipal primary school;municipal elementary school|మున్సిపల్ ప్రాథమిక పాఠశాల|ap|
+urdu school|ఉర్దూ పాఠశాల|ap|
+model school|మోడల్ స్కూల్|ap|
+ap model school|ఏపీ మోడల్ స్కూల్|ap|
+ap model school and junior college|ఏపీ మోడల్ స్కూల్, జూనియర్ కళాశాల|ap|
+residential school|గురుకుల పాఠశాల|ap|
+gurukulam;gurukula school;gurukula patasala|గురుకుల పాఠశాల|ap|
+railway high school|రైల్వే ఉన్నత పాఠశాల|ap|
+school ground|పాఠశాల మైదానం|ap|
+high school ground|ఉన్నత పాఠశాల మైదానం|ap|
+anganwadi|అంగన్‌వాడీ|ap|
+anganwadi centre;anganwadi kendram|అంగన్‌వాడీ కేంద్రం|ap|
+college|కళాశాల|a|
+junior college|జూనియర్ కళాశాల|ap|
+government junior college|ప్రభుత్వ జూనియర్ కళాశాల|ap|
+government girls junior college|ప్రభుత్వ బాలికల జూనియర్ కళాశాల|ap|
+degree college|డిగ్రీ కళాశాల|ap|
+government degree college|ప్రభుత్వ డిగ్రీ కళాశాల|ap|
+government college|ప్రభుత్వ కళాశాల|ap|
+women's college;womens college|మహిళా కళాశాల|ap|
+polytechnic college;polytechnic|పాలిటెక్నిక్ కళాశాల|ap|
+government polytechnic;government polytechnic college|ప్రభుత్వ పాలిటెక్నిక్ కళాశాల|ap|
+engineering college|ఇంజినీరింగ్ కళాశాల|ap|
+medical college;government medical college|వైద్య కళాశాల|ap|
+iti;iti college|ఐటీఐ|ap|
+government iti;government iti college|ప్రభుత్వ ఐటీఐ|ap|
+hostel|హాస్టల్|a|
+boys hostel|బాలుర హాస్టల్|ap|
+girls hostel|బాలికల హాస్టల్|ap|
+government boys hostel|ప్రభుత్వ బాలుర హాస్టల్|ap|
+government girls hostel|ప్రభుత్వ బాలికల హాస్టల్|ap|
+ladies hostel;women's hostel;womens hostel|మహిళల హాస్టల్|ap|
+library;public library|గ్రంథాలయం|ap|
+government library|ప్రభుత్వ గ్రంథాలయం|ap|
+branch library|శాఖా గ్రంథాలయం|ap|
+# --- health
+hospital|ఆసుపత్రి|a|
+government hospital|ప్రభుత్వ ఆసుపత్రి|ap|
+government general hospital;ggh|ప్రభుత్వ జనరల్ ఆసుపత్రి|ap|
+general hospital|జనరల్ ఆసుపత్రి|ap|
+area hospital|ఏరియా ఆసుపత్రి|ap|
+government area hospital|ప్రభుత్వ ఏరియా ఆసుపత్రి|ap|
+district hospital;government district hospital|జిల్లా ఆసుపత్రి|ap|
+primary health centre;phc;government primary health centre|ప్రాథమిక ఆరోగ్య కేంద్రం|ap|
+urban primary health centre;uphc|పట్టణ ప్రాథమిక ఆరోగ్య కేంద్రం|ap|
+urban health centre;uhc|పట్టణ ఆరోగ్య కేంద్రం|ap|
+community health centre;chc|సామాజిక ఆరోగ్య కేంద్రం|ap|
+health centre;public health centre|ఆరోగ్య కేంద్రం|ap|
+health sub centre;health subcentre|ఆరోగ్య ఉపకేంద్రం|ap|
+sub centre;subcentre|ఆరోగ్య ఉపకేంద్రం|ap|health
+railway hospital|రైల్వే ఆసుపత్రి|ap|
+esi hospital|ఈఎస్‌ఐ ఆసుపత్రి|ap|
+esi dispensary|ఈఎస్‌ఐ డిస్పెన్సరీ|ap|
+veterinary hospital;government veterinary hospital;animal hospital|పశువుల ఆసుపత్రి|ap|
+eye hospital|కంటి ఆసుపత్రి|ap|
+dental hospital|దంత వైద్యశాల|ap|
+dental clinic|డెంటల్ క్లినిక్|ap|
+children's hospital;children hospital;childrens hospital|పిల్లల ఆసుపత్రి|ap|
+maternity hospital|ప్రసూతి ఆసుపత్రి|ap|
+clinic|క్లినిక్|a|
+blood bank|బ్లడ్ బ్యాంక్|ap|
+first aid centre|ప్రథమ చికిత్స కేంద్రం|ap|
+medical store;medical shop;medicals;pharmacy;medical and general store|మందుల షాపు|ap|
+nursing home|నర్సింగ్ హోమ్|a|
+# --- worship: the usual words for the temple of a well-known deity
+temple|గుడి|a|
+old temple|పాత గుడి|ap|
+shiva temple;siva temple;shivalayam;sivalayam;shivalayam temple;sivalayam temple;lord shiva temple;sri shivalayam|శివాలయం|ap|
+ramalayam;ramalayam temple;rama temple;sri rama temple;sri ramalayam;ram temple;ram mandir;lord rama temple|రామాలయం|ap|
+hanuman temple;anjaneya swamy temple;sri anjaneya swamy temple;anjaneya temple;lord hanuman temple;hanuman mandir|ఆంజనేయస్వామి గుడి|ap|
+sai baba temple;saibaba temple;shirdi sai baba temple;sai temple;baba temple;sai baba mandir;sai mandir;sri sai baba temple|సాయిబాబా గుడి|ap|
+vinayaka temple;ganesh temple;ganesha temple;lord ganesh temple;vinayaka swamy temple;sri vinayaka temple|వినాయకుడి గుడి|ap|
+venkateswara swamy temple;sri venkateswara swamy temple;venkateswara temple;sri venkateswara temple;balaji temple;lord venkateswara temple|వేంకటేశ్వరస్వామి గుడి|ap|
+ayyappa temple;ayyappa swamy temple;sri ayyappa swamy temple|అయ్యప్పస్వామి గుడి|ap|
+narasimha swamy temple|నరసింహస్వామి గుడి|ap|
+lakshmi narasimha swamy temple;sri lakshmi narasimha swamy temple|లక్ష్మీనరసింహస్వామి గుడి|ap|
+krishna temple;sri krishna temple|కృష్ణుడి గుడి|ap|
+durga temple;durga devi temple|దుర్గాదేవి గుడి|ap|
+durgamma temple|దుర్గమ్మ గుడి|ap|
+kanaka durga temple|కనకదుర్గ గుడి|ap|
+ammavari temple;ammavaru temple|అమ్మవారి గుడి|ap|
+gangamma temple|గంగమ్మ గుడి|ap|
+ganganamma temple|గంగానమ్మ గుడి|ap|
+poleramma temple|పోలేరమ్మ గుడి|ap|
+subramanya swamy temple;subrahmanya swamy temple|సుబ్రహ్మణ్యస్వామి గుడి|ap|
+kalyana mandapam;kalyanamandapam|కళ్యాణ మండపం|ap|
+ttd kalyana mandapam|టీటీడీ కళ్యాణ మండపం|ap|
+church|చర్చి|ap|
+masjid;mosque|మసీదు|ap|
+jamia masjid;jama masjid|జామా మసీదు|ap|
+dargah;darga|దర్గా|ap|
+eidgah;idgah|ఈద్గా|ap|
+burial ground;graveyard|శ్మశానవాటిక|ap|
+# --- offices and services
+post office|పోస్టాఫీసు|ap|
+head post office|హెడ్ పోస్టాఫీసు|ap|
+sub post office|సబ్ పోస్టాఫీసు|ap|
+branch post office|బ్రాంచ్ పోస్టాఫీసు|ap|
+police station|పోలీస్ స్టేషన్|ap|
+rural police station|రూరల్ పోలీస్ స్టేషన్|ap|
+town police station|టౌన్ పోలీస్ స్టేషన్|ap|
+traffic police station|ట్రాఫిక్ పోలీస్ స్టేషన్|ap|
+railway police station|రైల్వే పోలీస్ స్టేషన్|ap|
+fire station;fire office|అగ్నిమాపక కేంద్రం|ap|
+panchayat office;gram panchayat office;grama panchayat office;panchayati office;village panchayat office|పంచాయతీ కార్యాలయం|ap|
+gram panchayat;grama panchayat|గ్రామ పంచాయతీ|ap|
+grama sachivalayam;village secretariat;gram sachivalayam|గ్రామ సచివాలయం|ap|
+ward sachivalayam|వార్డు సచివాలయం|ap|
+mro office;mandal revenue office|ఎమ్మార్వో కార్యాలయం|ap|
+tahsildar office;tahasildar office;tehsildar office;tahsildar|తహసీల్దార్ కార్యాలయం|ap|
+mpdo office|ఎంపీడీవో కార్యాలయం|ap|
+mandal parishad office|మండల పరిషత్ కార్యాలయం|ap|
+rdo office|ఆర్డీవో కార్యాలయం|ap|
+rto office|ఆర్టీవో కార్యాలయం|ap|
+sub registrar office;sub-registrar office|సబ్ రిజిస్ట్రార్ కార్యాలయం|ap|
+revenue office|రెవెన్యూ కార్యాలయం|ap|
+municipal office;municipality office|మున్సిపల్ కార్యాలయం|ap|
+municipal corporation office|నగర పాలక సంస్థ కార్యాలయం|ap|
+collectorate|కలెక్టరేట్|ap|
+collector office|కలెక్టర్ కార్యాలయం|ap|
+court;court complex|కోర్టు|ap|
+district court|జిల్లా కోర్టు|ap|
+income tax office|ఆదాయపు పన్ను కార్యాలయం|ap|
+passport office|పాస్‌పోర్ట్ కార్యాలయం|ap|
+forest office|అటవీ కార్యాలయం|ap|
+agriculture office|వ్యవసాయ కార్యాలయం|ap|
+current office;electricity office|కరెంటు ఆఫీసు|ap|
+mee seva;meeseva|మీసేవ|ap|
+mee seva centre;meeseva centre|మీసేవ కేంద్రం|ap|
+rythu bharosa kendram;rythu barosa kendram;rythu bharosa kendra|రైతు భరోసా కేంద్రం|ap|
+telephone exchange|టెలిఫోన్ ఎక్స్ఛేంజ్|ap|
+sub station;substation;electrical sub station;electric sub station;electrical substation|విద్యుత్ సబ్‌స్టేషన్|ap|poi
+water tank;overhead water tank;over head water tank;overhead tank|నీళ్ల ట్యాంకు|ap|poi
+community hall|కమ్యూనిటీ హాల్|ap|
+function hall|ఫంక్షన్ హాల్|ap|
+cooperative bank|సహకార బ్యాంకు|p|
+bank|బ్యాంక్|a|
+atm|ఏటీఎం|a|
+# --- shops, food, leisure
+ration shop;ration store|రేషన్ షాపు|ap|
+shop|షాపు|a|
+general store;general shop|జనరల్ స్టోర్|ap|
+kirana shop;kirana store;grocery shop;grocery store;kirana;kirana and general store;kirana general store|కిరాణా షాపు|ap|
+kirana merchant|కిరాణా వ్యాపారం|a|
+fancy store;fancy shop|ఫ్యాన్సీ స్టోర్|ap|
+fancy and general store;general and fancy store;fancy general store|ఫ్యాన్సీ, జనరల్ స్టోర్|ap|
+super market|సూపర్ మార్కెట్|ap|
+shopping mall|షాపింగ్ మాల్|ap|
+shopping complex|షాపింగ్ కాంప్లెక్స్|ap|
+chicken shop;chicken centre|చికెన్ షాపు|ap|
+mutton shop|మటన్ షాపు|ap|
+fish market|చేపల మార్కెట్|ap|
+vegetable market;vegetables market|కూరగాయల మార్కెట్|ap|
+vegetable shop|కూరగాయల షాపు|ap|
+fruit market|పండ్ల మార్కెట్|ap|
+fruit shop|పండ్ల షాపు|ap|
+flower market|పూల మార్కెట్|ap|
+flower shop|పూల షాపు|ap|
+market|మార్కెట్|ap|
+weekly market|వారపు సంత|ap|
+market yard;agricultural market yard|మార్కెట్ యార్డ్|ap|
+rythu bazar|రైతు బజార్|ap|
+bakery|బేకరీ|ap|
+sweet shop|స్వీట్ షాపు|ap|
+sweets and bakery|స్వీట్స్, బేకరీ|a|
+tea shop|టీ షాపు|ap|
+tea stall|టీ స్టాల్|ap|
+tea point|టీ పాయింట్|a|
+pan shop|పాన్ షాపు|ap|
+juice shop|జ్యూస్ షాపు|a|
+cool drink shop;cool drinks shop;cool drinks|కూల్ డ్రింక్స్ షాపు|a|
+wine shop;wines|వైన్ షాపు|ap|poi
+tailor shop|టైలర్ షాపు|a|
+cloth shop;clothes shop;cloth store|బట్టల షాపు|a|
+shoe shop|చెప్పుల షాపు|a|
+book shop;book store|పుస్తకాల షాపు|a|
+mobile shop;cell shop|మొబైల్ షాపు|a|
+cell point|సెల్ పాయింట్|a|
+hair saloon;saloon;salon;hair salon;mens saloon|సెలూన్|a|
+beauty parlour|బ్యూటీ పార్లర్|a|
+photo studio|ఫోటో స్టూడియో|a|
+hardware shop;hardware store|హార్డ్‌వేర్ షాపు|a|
+xerox shop;xerox|జిరాక్స్ షాపు|a|
+puncture shop|పంక్చర్ షాపు|a|
+cycle shop|సైకిల్ షాపు|a|
+mechanic shop|మెకానిక్ షాపు|a|
+furniture shop|ఫర్నిచర్ షాపు|a|
+electrical shop|ఎలక్ట్రికల్ షాపు|a|
+fertilizer shop|ఎరువుల షాపు|a|
+rice store;rice shop|బియ్యం షాపు|a|
+petrol bunk;petrol pump;petrol station|పెట్రోల్ బంకు|ap|
+rice mill|రైస్ మిల్లు|ap|
+flour mill|పిండి మర|a|
+godown;warehouse|గోడౌన్|a|
+cold storage|కోల్డ్ స్టోరేజీ|ap|
+water plant;mineral water plant|వాటర్ ప్లాంట్|ap|
+hotel|హోటల్|a|poi
+lodge|లాడ్జి|a|
+restaurant|రెస్టారెంట్|a|
+family restaurant|ఫ్యామిలీ రెస్టారెంట్|a|
+canteen|క్యాంటీన్|a|
+anna canteen|అన్న క్యాంటీన్|ap|
+mess|మెస్|a|
+tiffin centre;tiffins|టిఫిన్ సెంటర్|a|
+fast food;fast food centre|ఫాస్ట్ ఫుడ్ సెంటర్|a|
+guest house|గెస్ట్ హౌస్|ap|
+r and b guest house|ఆర్ అండ్ బీ గెస్ట్ హౌస్|ap|
+cinema hall;cinema theatre;theatre|సినిమా హాల్|a|poi
+park|పార్కు|ap|poi
+public park|పార్కు|a|
+municipal park|మున్సిపల్ పార్కు|ap|
+children's park;children park;childrens park|పిల్లల పార్కు|ap|
+garden|తోట|a|poi
+play ground;playground;ground|ఆట స్థలం|a|
+cricket ground|క్రికెట్ మైదానం|ap|
+stadium|స్టేడియం|ap|
+indoor stadium|ఇండోర్ స్టేడియం|ap|
+municipal stadium|మున్సిపల్ స్టేడియం|ap|
+tennis court|టెన్నిస్ కోర్ట్|a|
+basket ball court;basketball court|బాస్కెట్‌బాల్ కోర్ట్|a|
+volley ball court;volleyball court;volleyball ground|వాలీబాల్ కోర్ట్|a|
+badminton court;shuttle court|బ్యాడ్మింటన్ కోర్ట్|a|
+swimming pool|ఈత కొలను|ap|
+gym|జిమ్|a|
+zoo park;zoo|జూ పార్కు|ap|
+beach|బీచ్|p|
+parking|పార్కింగ్|a|
+public toilet;public toilets;toilet;toilets|మరుగుదొడ్లు|a|
+well|బావి|a|poi water
+# --- water
+pond;tank|చెరువు|a|water
+cheruvu|చెరువు|ap|
+reservoir|రిజర్వాయర్|ap|
+dam|డ్యామ్|ap|
+barrage|బ్యారేజీ|p|
+canal|కాలువ|ap|
+small canal|చిన్న కాలువ|a|
+main canal|ప్రధాన కాలువ|ap|
+right main canal|కుడి ప్రధాన కాలువ|p|
+left main canal|ఎడమ ప్రధాన కాలువ|p|
+right canal|కుడి కాలువ|p|
+left canal|ఎడమ కాలువ|p|
+branch canal|బ్రాంచ్ కాలువ|p|
+waterfalls;waterfall;falls;water falls|జలపాతం|ap|
+reserve forest;reserved forest|రిజర్వ్ ఫారెస్ట్|ap|
+mini bypass road;mini bypass|మినీ బైపాస్ రోడ్డు|ap|
+old bypass|పాత బైపాస్|ap|
+donka road|డొంక రోడ్డు|ap|
+jail road|జైలు రోడ్డు|ap|
+law college road|లా కాలేజీ రోడ్డు|ap|
+railway track|రైలు పట్టాలు|a|rail
+old post office|పాత పోస్టాఫీసు|ap|
+rcm church|ఆర్‌సీఎం చర్చి|ap|
+mother and child hospital|మాతా శిశు ఆసుపత్రి|ap|
+ayurvedic hospital;government ayurvedic hospital|ఆయుర్వేద ఆసుపత్రి|ap|
+generic medical store|జనరిక్ మందుల షాపు|ap|
+mukhyamantri arogya kendram;mukhyamantri aarogya kendram|ముఖ్యమంత్రి ఆరోగ్య కేంద్రం|ap|
+fish pond|చేపల చెరువు|a|
+koneru|కోనేరు|a|water
+# --- left out on purpose, because the word is doubtful, not neutral, or a name: Harijanawada, Malapalle (names of castes), HW/H Wada, statues (persons),
+# --- Old Town, Koot Road, Village Area, Enclave, Residency, Vihar, Feeder, Distributory, Minor, Drain, Ammavari Jatara, Sub Centre outside health,
+# --- all banks, fuel and shop brands, "Dental Care", "Speciality Hospital", "Homeo Clinic", "Poly Clinic", "House", "Home" (private).

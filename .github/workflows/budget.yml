@@ -1,0 +1,44 @@
+# The frame budget of a built app: triangles, draw calls, memory and painted ground of one picture in 12 views. Red when somebody makes it worse.
+# 1. In the app: npm run build, then  sh tests/real/trial.sh try/<your name>   (puts the built app and the test itself, `_budget/`, on that branch)
+# 2. gh workflow run budget.yml --ref main -f branch=try/<your name> [-f data=<branch with your out/ folder>]
+# 3. The table stands in the log and in the summary of the run; every pass of every view in the artifact `budget`. Nothing is published.
+# Only counted, nothing is drawn: a machine without a graphics chip is enough.
+name: budget
+run-name: budget ${{ inputs.branch || 'try/fast-budget' }}
+on:
+  workflow_dispatch:
+    inputs:
+      branch: { description: "branch with the built app and _budget/", default: try/fast }
+      data: { description: "branch whose out/ folder is used", default: main }
+  push: { branches: [d/fast], paths: [.github/workflows/budget.yml] }
+permissions: { contents: read }
+concurrency: { group: "budget-${{ inputs.branch || github.ref_name }}", cancel-in-progress: true }
+jobs:
+  budget:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+        with: { ref: "${{ inputs.branch || 'try/fast-budget' }}", path: trial, persist-credentials: false }
+      - uses: actions/checkout@v7
+        with: { ref: "${{ inputs.data || 'main' }}", path: data, persist-credentials: false }
+      - uses: actions/setup-node@v7
+        with: { node-version: 24 }
+      - run: test -f trial/_budget/budget.mjs || { echo "::error::no _budget/ on this branch, use tests/real/trial.sh"; exit 2; }
+      - name: Browser
+        timeout-minutes: 5
+        run: npm install --no-save --no-audit --no-fund playwright@1.66.1 && for i in 1 2 3; do timeout 90 npx playwright install --only-shell chromium && break; done
+      - name: Tile files
+        env: { GH_TOKEN: "${{ github.token }}" }
+        timeout-minutes: 6
+        run: |
+          set -euo pipefail
+          gh release download tiles --repo "$GITHUB_REPOSITORY" --dir tiles --pattern '*.pmtiles'
+          rm -f tiles/imagery-2018.pmtiles tiles/imagery-2021.pmtiles   # the app does not use them
+      - name: Measure and compare
+        timeout-minutes: 8
+        env: { DIST: "${{ github.workspace }}/trial", DATA: "${{ github.workspace }}/data/out", TILES: "${{ github.workspace }}/tiles" }
+        run: timeout 420 node trial/_budget/budget.mjs --out=report
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with: { name: budget, path: report, retention-days: 5, if-no-files-found: ignore }

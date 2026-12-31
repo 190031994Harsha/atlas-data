@@ -3,24 +3,24 @@
     python tools/strip_tiles.py IN.pmtiles OUT.pmtiles LAYER [LAYER ...]        prints only counts, never a name
 
 A stopgap for the publication (pages.yml) until the tile files are built again with the repaired filter. The words come from rules/no_label.yaml,
-group fuel_storage (read by check_common.Labels), the same that the filter and the checks use. Every other feature keeps its bytes. Needs: pmtiles, mapbox-vector-tile, pyyaml.
+all groups (read by check_common.Labels; settlements, roads and stations keep their names as the rules say), the same that the filter and the checks use. Every other feature keeps its bytes. Needs: pmtiles, mapbox-vector-tile, pyyaml.
 """
 import gzip, sys
 from functools import lru_cache
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from check_common import Labels
+from check_common import Labels, forgiven
 from mapbox_vector_tile.Mapbox import vector_tile_pb2 as pb
 from pmtiles.reader import MmapSource, Reader, all_tiles
 from pmtiles.tile import Compression, zxy_to_tileid
 from pmtiles.writer import Writer
 
-LABELS, GROUP = Labels(), "fuel_storage"
+LABELS = Labels()
 
 
 @lru_cache(1 << 20)
 def suspect(name: str) -> bool:
-    return LABELS.hit(name) == GROUP or LABELS.depends(name)
+    return bool(LABELS.hit(name)) or LABELS.depends(name)
 
 
 def strip(raw: bytes, layers: set[str]) -> tuple[bytes, int]:
@@ -37,7 +37,7 @@ def strip(raw: bytes, layers: set[str]) -> tuple[bytes, int]:
         for i, f in enumerate(l.features):
             if mine := words & set(f.tags[1::2]):
                 tags = {l.keys[k]: text[v] for k, v in zip(f.tags[::2], f.tags[1::2])}
-                if any(LABELS.hit(text[v], tags) == GROUP for v in mine):
+                if any((g := LABELS.hit(text[v], tags)) and not forgiven(g, l.name, tags) for v in mine):
                     out.append(i)
         if not out:
             continue

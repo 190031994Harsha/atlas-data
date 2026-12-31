@@ -1,0 +1,98 @@
+[
+ {
+  "en": "August 2026: the reports were only being sent for financial appraisal, with final approval still to come.",
+  "was": "2026 ఆగస్టు: నివేదికలను అప్పుడే ఆర్థిక మదింపు కోసం పంపుతున్నారు; తుది ఆమోదం ఇంకా రావాలి.",
+  "te": "2026 ఆగస్టు: నివేదికలను ఆర్థిక మదింపు కోసం పంపే దశలోనే ఉన్నారు; తుది ఆమోదం ఇంకా రావాలి.",
+  "why": "'only being sent' is the stage reached; అప్పుడే reads as 'already/just then'"
+ },
+ {
+  "en": "Yerragudipadu",
+  "was": "యెర్రగుడిపాడు",
+  "te": "ఎర్రగుడిపాడు",
+  "why": "the village and its station are written ఎర్రగుడిపాడు in Telugu, not with యె"
+ },
+ {
+  "en": "The maritime board issues the letter of award to JSW Infrastructure for 30 years, extendable by 20.",
+  "was": "JSW Infrastructureకు 30 ఏళ్ల కోసం మారిటైమ్ బోర్డు ఎంపిక పత్రం ఇచ్చింది; దీన్ని మరో 20 ఏళ్లు పొడిగించవచ్చు.",
+  "te": "మారిటైమ్ బోర్డు JSW Infrastructureకు 30 ఏళ్లకు కేటాయింపు పత్రం (లెటర్ ఆఫ్ అవార్డ్) ఇచ్చింది; దీన్ని మరో 20 ఏళ్లు పొడిగించవచ్చు.",
+  "why": "ఎంపిక పత్రం is not understood as a letter of award; '30 ఏళ్ల కోసం' is an English calque; doer first"
+ },
+ {
+  "en": "The state approves the call for a private operator.",
+  "was": "ప్రైవేటు నిర్వాహకుడిని పిలవడాన్ని రాష్ట్రం ఆమోదించింది.",
+  "te": "ప్రైవేటు నిర్వహణ సంస్థను ఆహ్వానించడాన్ని రాష్ట్రం ఆమోదించింది.",
+  "why": "operator is నిర్వహణ సంస్థ in the other port lines; నిర్వాహకుడిని పిలవడం reads as summoning a person"
+ },
+ {
+  "en": "Length of the planned jetty and retaining walls into the sea; about 70 metres of the jetty were still missing.",
+  "was": "సముద్రంలోకి కట్టాల్సిన జెట్టీ, రక్షణ గోడల పొడవు; జెట్టీలో ఇంకా సుమారు 70 మీటర్లు మిగిలింది.",
+  "te": "సముద్రంలోకి కట్టాల్సిన జెట్టీ, రక్షణ గోడల పొడవు; జెట్టీలో ఇంకా సుమారు 70 మీటర్లు కట్టాల్సి ఉంది.",
+  "why": "'మిగిలింది' can be read as 'left standing'; the 70 m are not built yet"
+ },
+ {
+  "en": "The new cost is approved and the call for bids issued.",
+  "was": "కొత్త అంచనా వ్యయాన్ని ఆమోదించి, బిడ్లు పిలిచారు.",
+  "te": "కొత్త వ్యయాన్ని ఆమోదించి, బిడ్లు పిలిచారు.",
+  "why": "English says cost, not estimate (అంచనా added)"
+ },
+ {
+  "en": "Spent so far, which leaves about ₹2,217 crore (own subtraction).",
+  "was": "ఇప్పటివరకు ఖర్చు చేసినది; ఇంకా సుమారు ₹2,217 కోట్లు మిగిలింది (మేము తీసివేసి లెక్కించినది).",
+  "te": "ఇప్పటివరకు ఖర్చు చేసినది; అంచనా వ్యయంలో ఇంకా సుమారు ₹2,217 కోట్లు మిగిలి ఉంది (మేము తీసివేసి లెక్కించినది).",
+  "why": "'ఇంకా ... మిగిలింది' alone reads as money left in hand; it is the part of the estimate not yet spent"
+ },
+ {
+  "en": "Water that reached Cherlopalli, far down the canal, after reservoirs on the way had taken their part.",
+  "was": "దారిలోని జలాశయాలు తమ వాటా తీసుకున్నాక, కాలువ చివరి భాగంలోని చెర్లోపల్లికి చేరిన నీరు.",
+  "te": "దారిలోని జలాశయాలు తమ వాటా తీసుకున్నాక, కాలువలో చాలా దిగువన ఉన్న చెర్లోపల్లికి చేరిన నీరు.",
+  "why": "'far down the canal' is not 'the end part of the canal'"
+ },
+ {
+  "en": "Yearly steel capacity of the plant as covered by the environmental clearance, according to the company.",
+  "was": "కంపెనీ ప్రకారం, పర్యావరణ అనుమతి వర్తించే కర్మాగారం ఏటా ఉక్కు తయారీ సామర్థ్యం.",
+  "te": "కర్మాగారం ఏటా తయారు చేయగల ఉక్కు; పర్యావరణ అనుమతి ఇంత సామర్థ్యానికి వర్తిస్తుందని కంపెనీ చెబుతోంది.",
+  "why": "the old word order said the clearance covers the plant, not this capacity; noun chain hard to read"
+ },
+ {
+  "en": "Residents of six villages moved for the project said in March 2026 that resettlement was incomplete and asked for more support to build their houses.",
+  "was": "ప్రాజెక్టు కోసం ఊరు మారిన ఆరు గ్రామాల ప్రజలు పునరావాసం పూర్తి కాలేదని 2026 మార్చిలో చెప్పారు; ఇళ్లు కట్టుకోవడానికి మరింత సాయం కోరారు.",
+  "te": "ప్రాజెక్టు కోసం తరలించిన ఆరు గ్రామాల ప్రజలు పునరావాసం పూర్తి కాలేదని 2026 మార్చిలో చెప్పారు; ఇళ్లు కట్టుకోవడానికి మరింత సాయం కోరారు.",
+  "why": "they were moved for the project; 'ఊరు మారిన' sounds as if they moved by their own choice"
+ },
+ {
+  "en": "Ground-breaking at Sri City; start of operations promised by the end of 2026.",
+  "was": "శ్రీసిటీలో భూమిపూజ జరిగింది; 2026 చివరి నాటికి పని మొదలుపెడతామని చెప్పారు.",
+  "te": "శ్రీసిటీలో భూమిపూజ జరిగింది; 2026 చివరి నాటికి కార్యకలాపాలు మొదలుపెడతామని మాట ఇచ్చారు.",
+  "why": "'పని మొదలుపెడతాం' reads as start of building work; English: start of operations, promised"
+ },
+ {
+  "en": "Planned investment over four years, about 600 million US dollars, as stated by the company.",
+  "was": "కంపెనీ చెప్పిన ప్రకారం నాలుగేళ్లలో పెట్టాల్సిన పెట్టుబడి, సుమారు 600 మిలియన్ అమెరికన్ డాలర్లు.",
+  "te": "కంపెనీ చెప్పిన ప్రకారం నాలుగేళ్లలో పెట్టాల్సిన పెట్టుబడి, సుమారు 60 కోట్ల అమెరికన్ డాలర్లు (600 మిలియన్).",
+  "why": "the only million left unconverted; 600 million = 60 crore, as in the other lines"
+ },
+ {
+  "en": "The cabinet allots nearly 25 more acres.",
+  "was": "క్యాబినెట్ మరో 25 ఎకరాల దాకా కేటాయించింది.",
+  "te": "క్యాబినెట్ దాదాపు మరో 25 ఎకరాలు కేటాయించింది.",
+  "why": "'nearly' is దాదాపు; 'దాకా' means 'up to'"
+ },
+ {
+  "en": "The state asked Reliance to speed up; the first units were to start by March 2026.",
+  "was": "పని వేగం పెంచాలని రాష్ట్రం Relianceను కోరింది; తొలి యూనిట్లు 2026 మార్చి నాటికి మొదలవ్వాలి.",
+  "te": "పని వేగం పెంచాలని రాష్ట్రం Relianceను కోరింది; తొలి యూనిట్లు 2026 మార్చి నాటికి మొదలవ్వాలన్నది అప్పటి గడువు.",
+  "why": "'were to start' is a past deadline; మొదలవ్వాలి reads as still to come"
+ },
+ {
+  "en": "Nearly 100 more plants for 15,000 crore rupees, as the November 2026 article reports from The Economic Times.",
+  "was": "₹15,000 కోట్లతో మరో 100 ప్లాంట్ల దాకా అని The Economic Times చెప్పినట్లు 2026 నవంబర్ కథనంలో ఉంది.",
+  "te": "₹15,000 కోట్లతో దాదాపు మరో 100 ప్లాంట్లు అని The Economic Times చెప్పినట్లు 2026 నవంబర్ కథనంలో ఉంది.",
+  "why": "'nearly' is దాదాపు; 'దాకా' means 'up to'"
+ },
+ {
+  "en": "NTPC's chairman confirmed talks with possible buyers in Japan, South Korea and Germany.",
+  "was": "జపాన్, దక్షిణ కొరియా, జర్మనీలో కొనే అవకాశం ఉన్నవారితో చర్చలు జరుగుతున్నాయని NTPC చైర్మన్ చెప్పారు.",
+  "te": "జపాన్, దక్షిణ కొరియా, జర్మనీలో కొనే అవకాశం ఉన్నవారితో చర్చలు జరుగుతున్నాయని NTPC చైర్మన్ ధ్రువీకరించారు.",
+  "why": "'confirmed' was weakened to 'said'"
+ }
+]

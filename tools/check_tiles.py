@@ -20,7 +20,7 @@ BUDGET = 850_000_000
 PLACE_K = set("food shop health school college worship sight museum park beach viewpoint hotel fuel charger bank police post office factory power water rail bus "
               "airport port toll sport market other".split())
 SPEC = {  # layers with their attributes, lowest and highest zoom (CONTRACT.md, section 5)
-    "base.pmtiles": (None, 0, 15), "india.pmtiles": (None, 0, 9),
+    "base.pmtiles": (None, 0, 14), "india.pmtiles": (None, 0, 9),
     "units.pmtiles": ({x: {"id", "en"} for x in ("district", "mandal", "village", "town")}, 4, 13),
     "buildings.pmtiles": ({"b": {"h", "a", "t"}}, 13, 14), "places.pmtiles": ({"p": {"id", "k", "en", "r"}}, 5, 14),
     "people.pmtiles": ({"d": {"n"}}, 3, 12), "trees.pmtiles": ({"t": {"h"}}, 13, 14),

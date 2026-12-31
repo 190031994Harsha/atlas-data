@@ -1,0 +1,949 @@
+{
+ "places": [
+  {
+   "id": "o:n1156371188",
+   "en": "Anantapur railway station",
+   "te": "అనంతపురం రైల్వే స్టేషన్",
+   "k": "rail",
+   "at": [
+    77.59525,
+    14.68629
+   ],
+   "about": {
+    "en": "Opened in 1892 on the line from Guntakal to Bengaluru.",
+    "te": "గుంతకల్లు–బెంగళూరు మార్గంలో 1892లో ప్రారంభమైంది."
+   },
+   "page": 4
+  },
+  {
+   "id": "o:n10833345566",
+   "en": "RTC bus stand",
+   "te": "ఆర్టీసీ బస్టాండ్",
+   "k": "bus",
+   "at": [
+    77.59996,
+    14.6853
+   ]
+  },
+  {
+   "id": "o:n10833473242",
+   "en": "Old bus stand",
+   "te": "పాత బస్టాండ్",
+   "k": "bus",
+   "at": [
+    77.6092,
+    14.68078
+   ]
+  },
+  {
+   "id": "l:anantapur-clock-tower",
+   "en": "Clock Tower",
+   "te": "టవర్ క్లాక్",
+   "k": "sight",
+   "at": [
+    77.596214,
+    14.681121
+   ],
+   "about": {
+    "en": "Inaugurated on 15 August 1947.",
+    "te": "1947 ఆగస్టు 15న ప్రారంభమైంది."
+   },
+   "page": 2
+  },
+  {
+   "id": "o:n7801082520",
+   "en": "Saptagiri Circle",
+   "te": "సప్తగిరి సర్కిల్",
+   "k": "circle",
+   "at": [
+    77.60267,
+    14.67765
+   ]
+  },
+  {
+   "id": "o:n10833473243",
+   "en": "Gandhi Circle",
+   "te": "గాంధీ సర్కిల్",
+   "k": "circle",
+   "at": [
+    77.60873,
+    14.68088
+   ]
+  },
+  {
+   "id": "o:w370872635",
+   "en": "Clock Tower bridge",
+   "te": "టవర్ క్లాక్ బ్రిడ్జి",
+   "k": "road",
+   "at": [
+    77.59297,
+    14.68221
+   ],
+   "about": {
+    "en": "Four lanes, inaugurated on 29 May 2023.",
+    "te": "నాలుగు వరుసల బ్రిడ్జి, 2023 మే 29న ప్రారంభమైంది."
+   },
+   "page": 2
+  },
+  {
+   "id": "o:n10806644674",
+   "en": "Government Arts College",
+   "te": "ప్రభుత్వ ఆర్ట్స్ కళాశాల",
+   "k": "learn",
+   "at": [
+    77.59591,
+    14.68333
+   ],
+   "about": {
+    "en": "Started on 8 July 1916.",
+    "te": "1916 జూలై 8న మొదలైంది."
+   },
+   "page": 12
+  },
+  {
+   "id": "o:n10818884031",
+   "en": "Government Junior College",
+   "te": "ప్రభుత్వ జూనియర్ కళాశాల",
+   "k": "learn",
+   "at": [
+    77.59736,
+    14.68474
+   ]
+  },
+  {
+   "id": "o:w645229485",
+   "en": "PTC Ground",
+   "te": "పీటీసీ గ్రౌండ్",
+   "k": "stadium",
+   "at": [
+    77.5914,
+    14.68146
+   ]
+  },
+  {
+   "id": "ov:aa7d0a94-cdf3-4838-a762-d83ae71e4b2a",
+   "en": "Neelam Sanjeeva Reddy Stadium",
+   "te": "నీలం సంజీవరెడ్డి స్టేడియం",
+   "k": "stadium",
+   "at": [
+    77.59031,
+    14.67828
+   ]
+  },
+  {
+   "id": "ov:60847938-73d2-403d-96ad-b4a55df323d7",
+   "en": "Indoor stadium",
+   "te": "ఇండోర్ స్టేడియం",
+   "k": "stadium",
+   "at": [
+    77.60376,
+    14.66719
+   ]
+  },
+  {
+   "id": "o:n7113926692",
+   "en": "Government General Hospital",
+   "te": "ప్రభుత్వ సర్వజన ఆసుపత్రి",
+   "k": "health",
+   "at": [
+    77.59469,
+    14.67081
+   ]
+  },
+  {
+   "id": "o:n9417990257",
+   "en": "Government Medical College",
+   "te": "ప్రభుత్వ వైద్య కళాశాల",
+   "k": "learn",
+   "at": [
+    77.59798,
+    14.67196
+   ],
+   "about": {
+    "en": "Established in 2000.",
+    "te": "2000లో ఏర్పాటైంది."
+   },
+   "page": 6
+  },
+  {
+   "id": "o:n8767018169",
+   "en": "KIMS Saveera Hospital",
+   "te": "కిమ్స్ సవీరా ఆసుపత్రి",
+   "k": "health",
+   "at": [
+    77.58429,
+    14.6555
+   ]
+  },
+  {
+   "id": "o:w1297337652",
+   "en": "JNTU Anantapur",
+   "te": "జేఎన్‌టీయూ అనంతపురం",
+   "k": "learn",
+   "at": [
+    77.60682,
+    14.65009
+   ],
+   "about": {
+    "en": "A college since 1946, a university of its own since 2008.",
+    "te": "1946 నుంచి కళాశాల, 2008 నుంచి ప్రత్యేక విశ్వవిద్యాలయం."
+   },
+   "page": 5
+  },
+  {
+   "id": "o:w1486453684",
+   "en": "Government Polytechnic College",
+   "te": "ప్రభుత్వ పాలిటెక్నిక్ కళాశాల",
+   "k": "learn",
+   "at": [
+    77.60658,
+    14.64586
+   ]
+  },
+  {
+   "id": "o:w1297337655",
+   "en": "Sri Sathya Sai Institute, Anantapur Campus",
+   "te": "శ్రీ సత్యసాయి విద్యాసంస్థ, అనంతపురం క్యాంపస్",
+   "k": "learn",
+   "at": [
+    77.61605,
+    14.65959
+   ]
+  },
+  {
+   "id": "o:n6576960277",
+   "en": "Sri Krishnadevaraya University",
+   "te": "శ్రీ కృష్ణదేవరాయ విశ్వవిద్యాలయం",
+   "k": "learn",
+   "at": [
+    77.64728,
+    14.61031
+   ]
+  },
+  {
+   "id": "o:w371295106",
+   "en": "RDT Stadium",
+   "te": "ఆర్డీటీ స్టేడియం",
+   "k": "stadium",
+   "at": [
+    77.61981,
+    14.63876
+   ]
+  },
+  {
+   "id": "ov:8e1d292f-26e8-4976-87fd-53eb84d115d7",
+   "en": "ISKCON temple",
+   "te": "ఇస్కాన్ ఆలయం",
+   "k": "worship",
+   "at": [
+    77.60391,
+    14.71908
+   ],
+   "about": {
+    "en": "Built in the shape of a chariot and inaugurated in 2008.",
+    "te": "రథం ఆకారంలో కట్టిన ఆలయం, 2008లో ప్రారంభమైంది."
+   },
+   "page": 9
+  },
+  {
+   "id": "o:w176519615",
+   "en": "Anantasagaram tank",
+   "te": "అనంతసాగరం చెరువు",
+   "k": "water",
+   "at": [
+    77.6185,
+    14.6728
+   ],
+   "about": {
+    "en": "The town takes its name from this tank.",
+    "te": "ఊరికి ఈ చెరువు పేరే వచ్చింది."
+   },
+   "page": 0
+  },
+  {
+   "id": "o:n4488089786",
+   "en": "Municipal vegetable market",
+   "te": "మున్సిపల్ కూరగాయల మార్కెట్",
+   "k": "market",
+   "at": [
+    77.60937,
+    14.68118
+   ]
+  },
+  {
+   "id": "o:w1552207155",
+   "en": "Livestock market",
+   "te": "పశువుల సంత",
+   "k": "market",
+   "at": [
+    77.60612,
+    14.69574
+   ]
+  },
+  {
+   "id": "o:n4283665794",
+   "en": "Neelima Talkies",
+   "te": "నీలిమ టాకీస్",
+   "k": "hall",
+   "at": [
+    77.59591,
+    14.69091
+   ]
+  },
+  {
+   "id": "o:n4282029890",
+   "en": "Shanthi and Sudha theatres",
+   "te": "శాంతి, సుధ థియేటర్లు",
+   "k": "hall",
+   "at": [
+    77.59557,
+    14.6803
+   ]
+  },
+  {
+   "id": "ov:98bcee03-20d7-49c9-b3d8-d71413e2fde0",
+   "en": "CSI Holy Trinity Church",
+   "te": "సీఎస్ఐ హోలీ ట్రినిటీ చర్చి",
+   "k": "worship",
+   "at": [
+    77.59493,
+    14.6675
+   ]
+  },
+  {
+   "id": "ov:47688df0-1bed-417b-9e6c-001becb812c8",
+   "en": "Gulzarpet Dargah",
+   "te": "గుల్జార్‌పేట దర్గా",
+   "k": "worship",
+   "at": [
+    77.59571,
+    14.67745
+   ]
+  },
+  {
+   "id": "ov:1b6cc1e1-eabc-4525-83dc-bb815be7d552",
+   "en": "Kasi Visweswara Kodandarama temple",
+   "te": "కాశీ విశ్వేశ్వర కోదండరామాలయం",
+   "k": "worship",
+   "at": [
+    77.59421,
+    14.68693
+   ]
+  },
+  {
+   "id": "c:anantapur-srikantam-circle",
+   "en": "Srikantam Circle",
+   "te": "శ్రీకంఠం సర్కిల్",
+   "k": "circle",
+   "at": [
+    77.60155,
+    14.68255
+   ],
+   "page": 3
+  }
+ ],
+ "quarters": [
+  {
+   "en": "Old Town",
+   "te": "పాత ఊరు",
+   "at": [
+    77.60297,
+    14.6841
+   ]
+  },
+  {
+   "en": "Kamalanagar",
+   "te": "కమలానగర్",
+   "at": [
+    77.60093,
+    14.67982
+   ]
+  },
+  {
+   "en": "Sai Nagar",
+   "te": "సాయినగర్",
+   "at": [
+    77.60337,
+    14.67601
+   ]
+  },
+  {
+   "en": "Gulzarpet",
+   "te": "గుల్జార్‌పేట",
+   "at": [
+    77.59658,
+    14.67657
+   ]
+  },
+  {
+   "en": "Khaja Nagar",
+   "te": "ఖాజానగర్",
+   "at": [
+    77.60114,
+    14.68316
+   ]
+  },
+  {
+   "en": "Ashok Nagar",
+   "te": "అశోక్ నగర్",
+   "at": [
+    77.60342,
+    14.6693
+   ]
+  },
+  {
+   "en": "Aravinda Nagar",
+   "te": "అరవింద నగర్",
+   "at": [
+    77.59319,
+    14.66878
+   ]
+  },
+  {
+   "en": "Housing Board Colony",
+   "te": "హౌసింగ్ బోర్డు కాలనీ",
+   "at": [
+    77.60388,
+    14.66189
+   ]
+  },
+  {
+   "en": "Srinagar Colony",
+   "te": "శ్రీనగర్ కాలనీ",
+   "at": [
+    77.5837,
+    14.66297
+   ]
+  },
+  {
+   "en": "Rudrampeta",
+   "te": "రుద్రంపేట",
+   "at": [
+    77.57578,
+    14.6681
+   ]
+  },
+  {
+   "en": "Lakshmi Nagar",
+   "te": "లక్ష్మీ నగర్",
+   "at": [
+    77.58914,
+    14.68114
+   ]
+  },
+  {
+   "en": "Rani Nagar",
+   "te": "రాణి నగర్",
+   "at": [
+    77.61189,
+    14.68865
+   ]
+  },
+  {
+   "en": "Bhavani Nagar",
+   "te": "భవాని నగర్",
+   "at": [
+    77.61409,
+    14.68394
+   ]
+  },
+  {
+   "en": "Buddappa Nagar",
+   "te": "బుద్దప్ప నగర్",
+   "at": [
+    77.60699,
+    14.66649
+   ]
+  },
+  {
+   "en": "Ferrer Nagar",
+   "te": "ఫెర్రర్ నగర్",
+   "at": [
+    77.61409,
+    14.65333
+   ]
+  },
+  {
+   "en": "Tapovanam",
+   "te": "తపోవనం",
+   "at": [
+    77.58116,
+    14.69909
+   ]
+  },
+  {
+   "en": "A. Narayanapuram",
+   "te": "ఎ. నారాయణపురం",
+   "at": [
+    77.58385,
+    14.70353
+   ]
+  },
+  {
+   "en": "Bukkarayasamudram",
+   "te": "బుక్కరాయసముద్రం",
+   "at": [
+    77.63322,
+    14.69373
+   ]
+  },
+  {
+   "en": "Prasannayapalli",
+   "te": "ప్రసన్నాయపల్లి",
+   "at": [
+    77.61532,
+    14.63921
+   ]
+  }
+ ],
+ "tall": [],
+ "facts": [
+  {
+   "en": "The town takes its name from Anantasagaram, the big tank on its east side; the word means endless ocean. A minister of the Vijayanagara ruler Bukka I founded the villages Anantasagaram and Bukkarayasamudram.",
+   "te": "ఊరికి తూర్పున ఉన్న పెద్ద చెరువు అనంతసాగరం పేరే ఊరికి వచ్చింది; ఆ మాటకు అంతులేని సముద్రం అని అర్థం. విజయనగర పాలకుడు మొదటి బుక్కరాయల మంత్రి అనంతసాగరం, బుక్కరాయసముద్రం ఊళ్లను కట్టించారు.",
+   "as_of": "2026",
+   "kind": "official",
+   "page": 0
+  },
+  {
+   "en": "Anantapur has had trains since 1892: the station opened with the line from Guntakal to Bengaluru.",
+   "te": "అనంతపురానికి 1892 నుంచి రైళ్లు వస్తున్నాయి: గుంతకల్లు–బెంగళూరు మార్గంతో పాటే స్టేషన్ ప్రారంభమైంది.",
+   "as_of": "1892",
+   "kind": "reported",
+   "page": 4
+  },
+  {
+   "en": "The Clock Tower remembers those who died in the freedom movement. It was begun in 1945 under District Judge M. Ramachandra Naidu and inaugurated on 15 August 1947.",
+   "te": "స్వాతంత్ర్య ఉద్యమంలో అమరులైన వారి జ్ఞాపకం టవర్ క్లాక్. జిల్లా జడ్జి ఎం. రామచంద్ర నాయుడు ఆధ్వర్యంలో 1945లో మొదలై, 1947 ఆగస్టు 15న ప్రారంభమైంది.",
+   "as_of": "1947",
+   "kind": "reported",
+   "page": 2
+  },
+  {
+   "en": "The Government College near the Clock Tower started on 8 July 1916, as the college of the Ceded Districts. It became a first-grade college in 1918.",
+   "te": "టవర్ క్లాక్ దగ్గరి ప్రభుత్వ కళాశాల 1916 జూలై 8న దత్త మండలాల కళాశాలగా మొదలైంది. 1918లో ఫస్ట్ గ్రేడ్ కళాశాల అయింది.",
+   "as_of": "1918",
+   "kind": "official",
+   "page": 12
+  },
+  {
+   "en": "The main road through the town, 9.2 km by way of the Collectorate, Suryanagar Road, Subhash Road and the Clock Tower, was widened from two to four lanes. ₹310 crore was sanctioned in December 2021. In May 2023 the work at Saptagiri Circle was still open.",
+   "te": "కలెక్టరేట్, సూర్యనగర్ రోడ్డు, సుభాష్ రోడ్డు, టవర్ క్లాక్ మీదుగా వెళ్లే 9.2 కి.మీ. ప్రధాన రహదారిని రెండు వరుసల నుంచి నాలుగు వరుసలకు పెంచారు. దీనికి 2021 డిసెంబర్‌లో ₹310 కోట్లు మంజూరయ్యాయి. 2023 మే నాటికి సప్తగిరి సర్కిల్ దగ్గర పని ఇంకా మిగిలి ఉంది.",
+   "as_of": "2023",
+   "kind": "reported",
+   "page": 8
+  }
+ ],
+ "projects": [
+  "p:hyderabad-bengaluru-high-speed-rail",
+  "p:anantapur-muchukota-road"
+ ],
+ "tour": [
+  {
+   "title": {
+    "en": "A town named after a tank",
+    "te": "చెరువు పేరే ఊరి పేరు"
+   },
+   "text": {
+    "en": "Where does the name Anantapur come from? Look east of the houses: the big tank Anantasagaram, the endless ocean, gave the town its name.",
+    "te": "అనంతపురం అనే పేరు ఎక్కడిది? ఇళ్లకు తూర్పున చూడండి: అంతులేని సముద్రం అనే అర్థం ఉన్న పెద్ద చెరువు అనంతసాగరం పేరే ఊరికి వచ్చింది."
+   },
+   "at": [
+    77.614,
+    14.677
+   ],
+   "zoom": 13.7,
+   "pitch": 50,
+   "bearing": 20,
+   "pages": [
+    0,
+    10
+   ],
+   "spot": "o:w176519615"
+  },
+  {
+   "title": {
+    "en": "Clock Tower",
+    "te": "టవర్ క్లాక్"
+   },
+   "text": {
+    "en": "Find the blue tower at the crossing, where the bridge comes down. Its sizes hide a date: radius 15 feet, 8 faces, height 47 feet. That is 15 August 1947, the day it was inaugurated.",
+    "te": "బ్రిడ్జి దిగే కూడలిలో నీలం టవర్ కనిపిస్తోందా? కొలతల్లో ఒక తేదీ ఉంది: వ్యాసార్థం 15 అడుగులు, 8 ముఖాలు, ఎత్తు 47 అడుగులు. అంటే 1947 ఆగస్టు 15: ప్రారంభమైన రోజు."
+   },
+   "at": [
+    77.59622,
+    14.68112
+   ],
+   "zoom": 18.8,
+   "pitch": 66,
+   "bearing": 66,
+   "pages": [
+    11,
+    2
+   ],
+   "spot": "l:anantapur-clock-tower"
+  },
+  {
+   "title": {
+    "en": "Over the railway",
+    "te": "రైలు పట్టాల మీదుగా"
+   },
+   "text": {
+    "en": "West of the Clock Tower a bridge crosses the railway. The old one made way for this one with four lanes, inaugurated on 29 May 2023.",
+    "te": "టవర్ క్లాక్‌కు పడమరన బ్రిడ్జి రైలు పట్టాలను దాటుతుంది. పాత దాని స్థానంలో నాలుగు వరుసలతో కట్టిన దీన్ని 2023 మే 29న ప్రారంభించారు."
+   },
+   "at": [
+    77.5932,
+    14.6821
+   ],
+   "zoom": 16.0,
+   "pitch": 58,
+   "bearing": 20,
+   "pages": [
+    2,
+    7
+   ],
+   "spot": "o:w370872635"
+  },
+  {
+   "title": {
+    "en": "Where engineers study",
+    "te": "ఇంజినీర్లు చదివే చోటు"
+   },
+   "text": {
+    "en": "South of the town lies the long campus of JNTU. It began as a college in 1946 and has been a university of its own since 2008.",
+    "te": "ఊరికి దక్షిణాన జేఎన్‌టీయూ పొడవైన క్యాంపస్ ఉంది. 1946లో కళాశాలగా మొదలై, 2008 నుంచి ప్రత్యేక విశ్వవిద్యాలయంగా ఉంది."
+   },
+   "at": [
+    77.6075,
+    14.6505
+   ],
+   "zoom": 15.2,
+   "pitch": 55,
+   "bearing": 0,
+   "pages": [
+    5
+   ],
+   "spot": "o:w1297337652"
+  },
+  {
+   "title": {
+    "en": "Cricket and tennis",
+    "te": "క్రికెట్, టెన్నిస్"
+   },
+   "text": {
+    "en": "Look for the round field. The Rural Development Trust runs the 40-acre sports village here. Rafael Nadal opened its tennis school in October 2010.",
+    "te": "గుండ్రని మైదానం కనిపిస్తోందా? ఇక్కడి 40 ఎకరాల క్రీడా గ్రామాన్ని ఆర్డీటీ నడుపుతోంది. 2010 అక్టోబర్‌లో రఫెల్ నాదల్ ఇక్కడ టెన్నిస్ పాఠశాలను ప్రారంభించారు."
+   },
+   "at": [
+    77.6198,
+    14.6388
+   ],
+   "zoom": 16.0,
+   "pitch": 55,
+   "bearing": 0,
+   "pages": [
+    7
+   ],
+   "spot": "o:w371295106"
+  },
+  {
+   "title": {
+    "en": "A temple like a chariot",
+    "te": "రథంలాంటి ఆలయం"
+   },
+   "text": {
+    "en": "North of the town, by the highway at Somuladoddi, is the ISKCON temple, inaugurated in 2008. The map draws only a plain building; the real one is pink and has the shape of a chariot.",
+    "te": "ఊరికి ఉత్తరాన, సోములదొడ్డి దగ్గర హైవే పక్కన ఇస్కాన్ ఆలయం ఉంది. 2008లో ప్రారంభమైంది. మ్యాప్‌లో మామూలు భవనంలా ఉన్నా, అసలు ఆలయం గులాబీ రంగులో, రథం ఆకారంలో ఉంటుంది."
+   },
+   "at": [
+    77.6043,
+    14.719
+   ],
+   "zoom": 16.4,
+   "pitch": 58,
+   "bearing": 0,
+   "pages": [
+    9,
+    3
+   ],
+   "spot": "ov:8e1d292f-26e8-4976-87fd-53eb84d115d7"
+  }
+ ],
+ "ride": {
+  "via": [
+   [
+    77.5929,
+    14.6822
+   ],
+   [
+    77.5962,
+    14.6812
+   ],
+   [
+    77.60267,
+    14.67765
+   ],
+   [
+    77.6112,
+    14.6694
+   ],
+   [
+    77.61415,
+    14.6608
+   ]
+  ],
+  "say": [
+   {
+    "at": [
+     77.5929,
+     14.6822
+    ],
+    "en": "Clock Tower bridge, over the railway",
+    "te": "టవర్ క్లాక్ బ్రిడ్జి, కింద రైలు పట్టాలు"
+   },
+   {
+    "at": [
+     77.5962,
+     14.6812
+    ],
+    "en": "Clock Tower",
+    "te": "టవర్ క్లాక్"
+   },
+   {
+    "at": [
+     77.5995,
+     14.6793
+    ],
+    "en": "Subhash Road",
+    "te": "సుభాష్ రోడ్డు"
+   },
+   {
+    "at": [
+     77.60267,
+     14.67765
+    ],
+    "en": "Saptagiri Circle",
+    "te": "సప్తగిరి సర్కిల్"
+   },
+   {
+    "at": [
+     77.6072,
+     14.6731
+    ],
+    "en": "Suryanagar Road",
+    "te": "సూర్యనగర్ రోడ్డు"
+   },
+   {
+    "at": [
+     77.6111,
+     14.6694
+    ],
+    "en": "The big tank is to the left",
+    "te": "ఎడమ వైపు పెద్ద చెరువు"
+   },
+   {
+    "at": [
+     77.6119,
+     14.6641
+    ],
+    "en": "80 Feet Road goes to the right",
+    "te": "కుడి వైపు 80 అడుగుల రోడ్డు"
+   },
+   {
+    "at": [
+     77.61415,
+     14.6608
+    ],
+    "en": "Sathya Sai campus",
+    "te": "సత్యసాయి క్యాంపస్"
+   }
+  ]
+ },
+ "pages": [
+  {
+   "title": "History",
+   "publisher": "District Administration Ananthapuramu, Government of Andhra Pradesh",
+   "url": "https://ananthapuramu.ap.gov.in/history/",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Heritage tourism",
+   "publisher": "District Administration Ananthapuramu, Government of Andhra Pradesh",
+   "url": "https://ananthapuramu.ap.gov.in/heritage-tourism/",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Clock Tower, Anantapur",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Clock_Tower,_Anantapur",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Anantapur travel guide",
+   "publisher": "Wikivoyage contributors",
+   "url": "https://en.wikivoyage.org/wiki/Anantapur",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Anantapur railway station",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Anantapur_railway_station",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Jawaharlal Nehru Technological University, Anantapur",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Jawaharlal_Nehru_Technological_University,_Anantapur",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Government Medical College, Anantapur",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Government_Medical_College,_Anantapur",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Anantapur",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Anantapur",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Clock Tower Bridge in Anantapur to open today",
+   "publisher": "Deccan Chronicle",
+   "url": "https://www.deccanchronicle.com/nation/in-other-news/280523/clock-tower-bridge-in-anantapur-to-open-today.html",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Celebrating Janmastami in ISKCON Anantapur",
+   "publisher": "ISKCON Padayatra",
+   "url": "https://www.padayatra.com/padayatra-new/?p=2038",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Officials weigh ways to develop 'Anantasagaram'",
+   "publisher": "The Hans India",
+   "url": "https://thehansindia.com/amp/andhra-pradesh/officials-weigh-ways-to-develop-anantasagaram-910139",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Ananthapuramu Cluster",
+   "publisher": "District Administration Ananthapuramu, Government of Andhra Pradesh",
+   "url": "https://ananthapuramu.ap.gov.in/?p=36476",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "College history",
+   "publisher": "Government College (Autonomous), Ananthapuramu",
+   "url": "https://gdcatp.ac.in/home/collegehistory",
+   "opened": "2026-12-31"
+  }
+ ],
+ "mistakes": [
+  {
+   "for": "near",
+   "at": [
+    77.619,
+    14.657
+   ],
+   "what": "South end of the big tank: a flat light-blue water sheet with straight edges lies east of the Sathya Sai campus, almost to the main road, where the satellite picture shows green land (seen at zoom 15.2)."
+  },
+  {
+   "for": "telugu",
+   "at": [
+    77.6065,
+    14.6783
+   ],
+   "what": "The town card says 2,67,161 people in 2011, out/towns/248112.json says 261,004 (municipal body without outgrowths): two numbers without a word on the difference."
+  },
+  {
+   "for": "landmarks2",
+   "at": [
+    77.59622,
+    14.68112
+   ],
+   "what": "At zoom 16.8 and 17.2 the Clock Tower is tiny, half under the road number NH544D at its crossing and has no sign (place l:anantapur-clock-tower), while the theatres beside it have one."
+  },
+  {
+   "for": "tiles",
+   "at": [
+    77.6043,
+    14.719
+   ],
+   "what": "Around the ISKCON temple and the RDT stadium the ground is dark blue like water between the houses, label 'Picture: 2016' (seen on a machine without internet; please check online)."
+  },
+  {
+   "for": "near",
+   "at": [
+    77.59494,
+    14.68653
+   ],
+   "what": "The signs 'Platform 1' and 'Platform 2 & 3' stand beside the sign of the station; the station alone is enough."
+  },
+  {
+   "for": "telugu",
+   "at": [
+    77.6042,
+    14.7255
+   ],
+   "what": "Three spellings of one village: 'Somanadoddi' and 'Samaladoddi' on the map, Somuladoddi in Wikivoyage."
+  },
+  {
+   "for": "telugu",
+   "at": [
+    77.59525,
+    14.68629
+   ],
+   "what": "Station o:n1156371188 has the Telugu name 'అనంతపూర్' on the map; right is అనంతపురం."
+  },
+  {
+   "for": "telugu",
+   "at": [
+    77.6107,
+    14.6536
+   ],
+   "what": "Road names 'JNTUK University Road', 'JNTUK Road', 'Jntuk Road': JNTUK is the university in Kakinada; here it is JNTUA (Anantapur)."
+  },
+  {
+   "for": "telugu",
+   "at": [
+    77.59609,
+    14.68104
+   ],
+   "what": "The short road 'Court Rd' (77.596, 14.681) carries an Urdu text as its Telugu name (name:te); leave it out."
+  },
+  {
+   "for": "telugu",
+   "at": [
+    77.59736,
+    14.68474
+   ],
+   "what": "Map spelling 'Government Juniour College'; right is Junior."
+  },
+  {
+   "for": "landmarks2",
+   "at": [
+    77.59623,
+    14.6811
+   ],
+   "what": "The Clock Tower stands twice on the open map (o:n3222893128 and o:n12020079261, 55 m apart) besides the model l:anantapur-clock-tower: one name is enough."
+  },
+  {
+   "for": "near",
+   "at": [
+    77.6,
+    14.6833
+   ],
+   "what": "ov:dfa5c399-da35-4bee-8125-7b50de204b88 'Iskon Temple, Anantapur' stands in the middle of the town; the temple is at Somuladoddi, 77.6045, 14.7190 (Wikivoyage)."
+  },
+  {
+   "for": "near",
+   "at": [
+    77.56821,
+    14.69268
+   ],
+   "what": "ov:39d3d7d7-d51d-478f-bbce-8c64a5e61fd3 puts the JNTUA college in the north-west of the town; the campus is at 77.6068, 14.6501."
+  }
+ ]
+}

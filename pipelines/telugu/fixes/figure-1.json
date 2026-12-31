@@ -1,0 +1,296 @@
+[
+ {
+  "id": "data:open/downloads.py#FILES.9.population_by_year_districts.csv.3.1",
+  "was": "ఐదేళ్లకు ఒక అంకె.",
+  "te": "ఐదేళ్లకు ఒక లెక్క.",
+  "why": "a figure is లెక్క or సంఖ్య, a digit is అంకె"
+ },
+ {
+  "id": "data:open/downloads.py#NO_TERMS.1",
+  "was": "మొత్తం పట్టికను కాపీ చేయడానికి ప్రచురించినవారు అనుమతి ఇవ్వలేదు. అట్లాస్‌లో ఒక్కో అంకెను లింక్‌తో చూపిస్తాం.",
+  "te": "మొత్తం పట్టికను కాపీ చేయడానికి ప్రచురించినవారు అనుమతి ఇవ్వలేదు. అట్లాస్‌లో ఒక్కో లెక్కను లింక్‌తో చూపిస్తాం.",
+  "why": "a figure is లెక్క or సంఖ్య, a digit is అంకె"
+ },
+ {
+  "id": "data:open/sets.json#[1].gaps[3].te",
+  "was": "విస్తీర్ణాన్ని మా సరిహద్దుల నుంచి కొలిచాం; అధికారిక అంకెతో తేడా ఉండవచ్చు.",
+  "te": "విస్తీర్ణాన్ని మా సరిహద్దుల నుంచి కొలిచాం; అధికారిక లెక్కతో తేడా ఉండవచ్చు.",
+  "why": "a figure is లెక్క or సంఖ్య, a digit is అంకె"
+ },
+ {
+  "id": "data:open/sets.json#[6].gaps[3].te",
+  "was": "పట్టణం అంకెలు భవనాలు ఉన్న ప్రాంతంగా మేము గీసిన చోటివి, మున్సిపల్ హద్దువి కావు.",
+  "te": "పట్టణం లెక్కలు భవనాలు ఉన్న ప్రాంతంగా మేము గీసిన చోటివి, మున్సిపల్ హద్దువి కావు.",
+  "why": "a figure is లెక్క or సంఖ్య, a digit is అంకె"
+ },
+ {
+  "id": "data:open/sets.json#[9].checked.te",
+  "was": "మా సొంత ప్రోగ్రామ్‌తో చూశాం: 2011 నాటి 664 మండలాల అంకెల మొత్తం జనాభా లెక్కల్లో ముద్రించిన మొత్తంతో సరిపోయింది.",
+  "te": "మా సొంత ప్రోగ్రామ్‌తో చూశాం: 2011 నాటి 664 మండలాల సంఖ్యల మొత్తం జనాభా లెక్కల్లో ముద్రించిన మొత్తంతో సరిపోయింది.",
+  "why": "a figure is లెక్క or సంఖ్య, a digit is అంకె"
+ },
+ {
+  "id": "data:open/sets.json#[9].gaps[2].te",
+  "was": "అప్పటి నుంచి జిల్లాలు, మండలాలు మారాయి. వాటి అంకెలు గ్రామాల అంకెలను మేము కలిపి లెక్కించినవి; జనాభా లెక్కల కార్యాలయం ప్రచురించినవి కావు.",
+  "te": "అప్పటి నుంచి జిల్లాలు, మండలాలు మారాయి. వాటి సంఖ్యలు గ్రామాల సంఖ్యలను మేము కలిపి లెక్కించినవి; జనాభా లెక్కల కార్యాలయం ప్రచురించినవి కావు.",
+  "why": "a figure is లెక్క or సంఖ్య, a digit is అంకె"
+ },
+ {
+  "id": "data:open/sets.json#[9].gaps[3].te",
+  "was": "{mandals_no_population} మండలాలకు ఒక్క అంకె కూడా లేదు.",
+  "te": "{mandals_no_population} మండలాలకు ఒక్క లెక్క కూడా లేదు.",
+  "why": "a figure is లెక్క or సంఖ్య, a digit is అంకె"
+ },
+ {
+  "id": "data:open/sets.json#[10].what.te",
+  "was": "రాష్ట్ర గణాంక కార్యాలయం ఏటా వేసే పుస్తకాల నుంచి, ఇతర కార్యాలయాల నుంచి తీసుకున్న అంకెలు.",
+  "te": "రాష్ట్ర గణాంక కార్యాలయం ఏటా వేసే పుస్తకాల నుంచి, ఇతర కార్యాలయాల నుంచి తీసుకున్న లెక్కలు.",
+  "why": "a figure is లెక్క or సంఖ్య, a digit is అంకె"
+ },
+ {
+  "id": "data:open/sets.json#[10].checked.te",
+  "was": "లాటరీ పద్ధతిలో ఎంచుకున్న 44 అంకెలను తయారుచేసినవారే ఆధారంలో మళ్లీ చూశారు; ప్రోగ్రామ్ మార్చాక మరో 20 చూశారు: అన్నీ సరిపోయాయి. వేరేవారు ఎవరూ ఇంకా ఆధారాలను మళ్లీ తెరిచి చూడలేదు.",
+  "te": "లాటరీ పద్ధతిలో ఎంచుకున్న 44 లెక్కలను తయారుచేసినవారే ఆధారంలో మళ్లీ చూశారు; ప్రోగ్రామ్ మార్చాక మరో 20 చూశారు: అన్నీ సరిపోయాయి. వేరేవారు ఎవరూ ఇంకా ఆధారాలను మళ్లీ తెరిచి చూడలేదు.",
+  "why": "a figure is లెక్క or సంఖ్య, a digit is అంకె"
+ },
+ {
+  "id": "data:open/sets.json#[10].gaps[1].te",
+  "was": "జిల్లాలు, మండలాలు, పట్టణాల {values_worked_out_by_us} విలువలు, జనాభా లెక్కలవి కూడా కలిపి, ప్రచురించిన అంకెల నుంచి మేము లెక్కించిన మొత్తాలు, శాతాలు లేదా రేట్లు. కార్డులో అవి మా అంచనా అని ఉంటుంది.",
+  "te": "జిల్లాలు, మండలాలు, పట్టణాల {values_worked_out_by_us} విలువలు, జనాభా లెక్కలవి కూడా కలిపి, ప్రచురించిన సంఖ్యల నుంచి మేము లెక్కించిన మొత్తాలు, శాతాలు లేదా రేట్లు. కార్డులో అవి మా అంచనా అని ఉంటుంది.",
+  "why": "a figure is లెక్క or సంఖ్య, a digit is అంకె"
+ },
+ {
+  "id": "data:open/sets.json#[10].gaps[3].te",
+  "was": "కొన్నిచోట్ల మండలాల మొత్తం జిల్లా అంకెతో సరిపోదు; ఎందుకంటే రాష్ట్రం ఇచ్చిన రెండు పట్టికలు ఒకదానితో ఒకటి కలవడం లేదు.",
+  "te": "కొన్నిచోట్ల మండలాల మొత్తం జిల్లా లెక్కతో సరిపోదు; ఎందుకంటే రాష్ట్రం ఇచ్చిన రెండు పట్టికలు ఒకదానితో ఒకటి కలవడం లేదు.",
+  "why": "a figure is లెక్క or సంఖ్య, a digit is అంకె"
+ },
+ {
+  "id": "data:open/sets.json#[10].gaps[4].te",
+  "was": "భూగర్భ జలాలు, పోలీస్ స్టేషన్లు, వరి విస్తీర్ణం అంకెలను ఒక్కసారే పరీక్షించాం; ఇక్కడి అంకెల్లో అన్నిటికంటే తక్కువ నమ్మదగినవి ఇవే.",
+  "te": "భూగర్భ జలాలు, పోలీస్ స్టేషన్లు, వరి విస్తీర్ణం లెక్కలను ఒక్కసారే పరీక్షించాం; ఇక్కడి లెక్కల్లో అన్నిటికంటే తక్కువ నమ్మదగినవి ఇవే.",
+  "why": "a figure is లెక్క or సంఖ్య, a digit is అంకె"
+ },
+ {
+  "id": "data:open/sets.json#[12].gaps[2].te",
+  "was": "{mandals_no_estimate} మండలాల్లో కంప్యూటర్ మోడల్ అంచనా జనాభా లెక్కలతో సరిపోలేదు లేదా పరీక్షించడం కుదరలేదు; అందుకే అంకె ఇవ్వలేదు.",
+  "te": "{mandals_no_estimate} మండలాల్లో కంప్యూటర్ మోడల్ అంచనా జనాభా లెక్కలతో సరిపోలేదు లేదా పరీక్షించడం కుదరలేదు; అందుకే సంఖ్య ఇవ్వలేదు.",
+  "why": "a figure is లెక్క or సంఖ్య, a digit is అంకె"
+ },
+ {
+  "id": "data:open/sets.json#[14].gaps[0].te",
+  "was": "ఒక్కో అంకెకు ఒక్కో తేదీ; ప్రతి కార్డులో దాని తేదీ ఉంటుంది.",
+  "te": "ఒక్కో లెక్కకు ఒక్కో తేదీ; ప్రతి కార్డులో దాని తేదీ ఉంటుంది.",
+  "why": "a figure is లెక్క or సంఖ్య, a digit is అంకె"
+ },
+ {
+  "id": "data:pages/make_pages.py#Atlas.source_page.out",
+  "was": "<p><a href=../>ఆంధ్రప్రదేశ్</a><h1>ఆధారాలు {0}</h1><p>అంచనా: ఆధారంలోని అంకెల నుంచి మేము లెక్కించినది. అధికారికం: ప్రభుత్వం ప్రచురించినది.<p lang=en>Estimated: worked out by us from the figures of the source. Official: published by a government body.<p>అక్షరాస్యత: 7 ఏళ్లు నిండినవారిలో. వ్యవసాయంలో పని చేసేవారు: మొత్తం పనిచేసేవారిలో రైతులు, వ్యవసాయ కూలీలు. మొదట ఏ ఏడాది కనిపించాయో స్పష్టంగా లేని భవనాలను అన్ని సంవత్సరాల్లో లెక్కించాం. కుళాయి: నీరు ఎన్నిసార్లు వస్తుందో ఈ అంకెతో తెలియదు.<p lang=en>Literacy: of people aged 7 and older. Workers in farming: farmers and farm labourers, of all workers. Buildings whose first year is not clear count in every year. Tap: the figure does not say how often water comes.<ul lang=en>",
+  "te": "<p><a href=../>ఆంధ్రప్రదేశ్</a><h1>ఆధారాలు {0}</h1><p>అంచనా: ఆధారంలోని సంఖ్యల నుంచి మేము లెక్కించినది. అధికారికం: ప్రభుత్వం ప్రచురించినది.<p lang=en>Estimated: worked out by us from the figures of the source. Official: published by a government body.<p>అక్షరాస్యత: 7 ఏళ్లు నిండినవారిలో. వ్యవసాయంలో పని చేసేవారు: మొత్తం పనిచేసేవారిలో రైతులు, వ్యవసాయ కూలీలు. మొదట ఏ ఏడాది కనిపించాయో స్పష్టంగా లేని భవనాలను అన్ని సంవత్సరాల్లో లెక్కించాం. కుళాయి: నీరు ఎన్నిసార్లు వస్తుందో ఈ లెక్కతో తెలియదు.<p lang=en>Literacy: of people aged 7 and older. Workers in farming: farmers and farm labourers, of all workers. Buildings whose first year is not clear count in every year. Tap: the figure does not say how often water comes.<ul lang=en>",
+  "why": "a figure is లెక్క or సంఖ్య, a digit is అంకె"
+ },
+ {
+  "id": "data:pages/make_pages.py#Atlas.table.in.0",
+  "was": "అంకెలు",
+  "te": "లెక్కలు",
+  "why": "a figure is లెక్క or సంఖ్య, a digit is అంకె"
+ },
+ {
+  "id": "data:pages/make_pages.py#Atlas.village.te~5",
+  "was": "ఈ గ్రామం గురించి ఇంకా అంకెలు లేవు",
+  "te": "ఈ గ్రామం గురించి ఇంకా లెక్కలు లేవు",
+  "why": "a figure is లెక్క or సంఖ్య, a digit is అంకె"
+ },
+ {
+  "id": "data:pages/make_pages.py#Atlas.district.link.in.0",
+  "was": "జిల్లా అంకెలన్నీ ఒకే పట్టికలో",
+  "te": "జిల్లా లెక్కలన్నీ ఒకే పట్టికలో",
+  "why": "a figure is లెక్క or సంఖ్య, a digit is అంకె"
+ },
+ {
+  "id": "data:pages/make_pages.py#Atlas.district.self.2",
+  "was": "అంకెలు {0}",
+  "te": "లెక్కలు {0}",
+  "why": "a figure is లెక్క or సంఖ్య, a digit is అంకె"
+ },
+ {
+  "id": "data:pages/make_pages.py#Atlas.town.te~3",
+  "was": "ఈ పట్టణం గురించి ఇంకా అంకెలు లేవు",
+  "te": "ఈ పట్టణం గురించి ఇంకా లెక్కలు లేవు",
+  "why": "a figure is లెక్క or సంఖ్య, a digit is అంకె"
+ },
+ {
+  "id": "data:pages/make_pages.py#Atlas.places.self.3",
+  "was": "ఈ పేజీల్లోని అంకెల ఆధారాలు.",
+  "te": "ఈ పేజీల్లోని లెక్కల ఆధారాలు.",
+  "why": "a figure is లెక్క or సంఖ్య, a digit is అంకె"
+ },
+ {
+  "id": "data:projects/data/opened_te.json#uddanam-water-phase-1.today",
+  "was": "కిడ్నీ వ్యాధి ఎక్కువగా ఉన్న ఉద్దానం ప్రాంత గ్రామాలకు ఈ పథకం శుద్ధి చేసిన వంశధార నీటిని తెస్తోంది. 2023 డిసెంబర్‌లో ప్రారంభమైంది. రోజువారీ సరఫరాపై కొత్త అంకెలు దొరకలేదు.",
+  "te": "కిడ్నీ వ్యాధి ఎక్కువగా ఉన్న ఉద్దానం ప్రాంత గ్రామాలకు ఈ పథకం శుద్ధి చేసిన వంశధార నీటిని తెస్తోంది. 2023 డిసెంబర్‌లో ప్రారంభమైంది. రోజువారీ సరఫరాపై కొత్త లెక్కలు దొరకలేదు.",
+  "why": "a figure is లెక్క or సంఖ్య, a digit is అంకె"
+ },
+ {
+  "id": "data:projects/data/opened_te.json#south-coast-railway-headquarters.today",
+  "was": "ముడసర్లోవలో భవనం నిర్మాణంలో ఉంది. రైల్వే బోర్డు సభ్యుడు 2026 డిసెంబర్ 4న స్థలాన్ని పరిశీలించారు. ఆ పర్యటనపై రెండు వార్తా కథనాల్లోనూ పురోగతి అంకె లేదు.",
+  "te": "ముడసర్లోవలో భవనం నిర్మాణంలో ఉంది. రైల్వే బోర్డు సభ్యుడు 2026 డిసెంబర్ 4న స్థలాన్ని పరిశీలించారు. ఆ పర్యటనపై రెండు వార్తా కథనాల్లోనూ పని ఎంత శాతం అయిందో చెప్పలేదు.",
+  "why": "a figure is లెక్క or సంఖ్య, a digit is అంకె"
+ },
+ {
+  "id": "data:projects/data/te_lines.json#The state's survey of 2024-25 reports 23% progress \"considering land acquisition and rehabilitation and resettlement\"; it does not explain the figure further.",
+  "was": "\"భూసేకరణ, పునరావాసం పరిగణనలోకి తీసుకుంటే\" 23% పురోగతి అని రాష్ట్ర 2024-25 సర్వే చెబుతోంది; ఆ అంకెకు అంతకంటే వివరణ ఇవ్వలేదు.",
+  "te": "\"భూసేకరణ, పునరావాసం పరిగణనలోకి తీసుకుంటే\" 23% పురోగతి అని రాష్ట్ర 2024-25 సర్వే చెబుతోంది; ఆ లెక్కకు అంతకంటే వివరణ ఇవ్వలేదు.",
+  "why": "a figure is లెక్క or సంఖ్య, a digit is అంకె"
+ },
+ {
+  "id": "data:projects/data/te_lines.json#The work had passed the halfway mark; no exact figure is given.",
+  "was": "పని సగం దాటింది; కచ్చితమైన అంకె ఇవ్వలేదు.",
+  "te": "పని సగం దాటింది; కచ్చితమైన లెక్క ఇవ్వలేదు.",
+  "why": "a figure is లెక్క or సంఖ్య, a digit is అంకె"
+ },
+ {
+  "id": "data:projects/data/te_lines.json#Progress figures shown at an investment summit.",
+  "was": "పెట్టుబడుల సదస్సులో పురోగతి అంకెలు చూపారు.",
+  "te": "పెట్టుబడుల సదస్సులో పురోగతి లెక్కలు చూపారు.",
+  "why": "a figure is లెక్క or సంఖ్య, a digit is అంకె"
+ },
+ {
+  "id": "data:projects/data/te_lines.json#Land NHAI proposes to buy, slightly rounded up in the report.",
+  "was": "NHAI కొనాలని ప్రతిపాదించిన భూమి; వార్తా కథనంలో కొంచెం పెంచి గుండ్రని అంకెగా రాశారు.",
+  "te": "NHAI కొనాలని ప్రతిపాదించిన భూమి; వార్తా కథనంలో కొంచెం పెంచి గుండ్రని సంఖ్యగా రాశారు.",
+  "why": "a figure is లెక్క or సంఖ్య, a digit is అంకె"
+ },
+ {
+  "id": "data:projects/data/te_lines.json#Yearly capacity after two phases (7.3 plus 10.5) in the state government's figures.",
+  "was": "రాష్ట్ర ప్రభుత్వ అంకెల్లో రెండు దశల తర్వాత ఏటా సామర్థ్యం (7.3 + 10.5).",
+  "te": "రాష్ట్ర ప్రభుత్వ లెక్కల్లో రెండు దశల తర్వాత ఏటా సామర్థ్యం (7.3 + 10.5).",
+  "why": "a figure is లెక్క or సంఖ్య, a digit is అంకె"
+ },
+ {
+  "id": "data:projects/data/te_lines.json#The state government answers media reports about the cost and height of the towers with its own figures.",
+  "was": "టవర్ల వ్యయం, ఎత్తుపై వచ్చిన వార్తా కథనాలకు రాష్ట్ర ప్రభుత్వం తన అంకెలతో సమాధానం ఇచ్చింది.",
+  "te": "టవర్ల వ్యయం, ఎత్తుపై వచ్చిన వార్తా కథనాలకు రాష్ట్ర ప్రభుత్వం తన లెక్కలతో సమాధానం ఇచ్చింది.",
+  "why": "a figure is లెక్క or సంఖ్య, a digit is అంకె"
+ },
+ {
+  "id": "data:projects/data/te_lines.json#Investment in the logistics park of HIQ Ports (one number is ten times the other, so one report probably has a slip)",
+  "was": "HIQ Ports లాజిస్టిక్స్ పార్కులో పెట్టుబడి (ఒక అంకె మరోదానికి పది రెట్లు; కాబట్టి ఒక వార్తా కథనంలో బహుశా పొరపాటు ఉంది)",
+  "te": "HIQ Ports లాజిస్టిక్స్ పార్కులో పెట్టుబడి (ఒక సంఖ్య మరోదానికి పది రెట్లు; కాబట్టి ఒక వార్తా కథనంలో బహుశా పొరపాటు ఉంది)",
+  "why": "a figure is లెక్క or సంఖ్య, a digit is అంకె"
+ },
+ {
+  "id": "data:projects/data/te_lines.json#Gap funding named for this college, rounded in the source.",
+  "was": "ఈ కాలేజీకి చెప్పిన లోటు భర్తీ నిధులు; ఆధారంలోనే రౌండ్ చేసిన అంకెగా ఉంది.",
+  "te": "ఈ కాలేజీకి చెప్పిన లోటు భర్తీ నిధులు; ఆధారంలోనే రౌండ్ చేసిన సంఖ్యగా ఉంది.",
+  "why": "a figure is లెక్క or సంఖ్య, a digit is అంకె"
+ },
+ {
+  "id": "data:projects/data/te_lines.json#Upper end of the planned investment in the further factory; the president expects 800 to 1,000 crore over five years.",
+  "was": "మరో ఫ్యాక్టరీలో పెట్టాలనుకుంటున్న పెట్టుబడిలో గరిష్ఠ అంకె; ఐదేళ్లలో ₹800 నుంచి ₹1,000 కోట్లు అని కంపెనీ ప్రెసిడెంట్ భావిస్తున్నారు.",
+  "te": "మరో ఫ్యాక్టరీలో పెట్టాలనుకుంటున్న పెట్టుబడిలో గరిష్ఠ మొత్తం; ఐదేళ్లలో ₹800 నుంచి ₹1,000 కోట్లు అని కంపెనీ ప్రెసిడెంట్ భావిస్తున్నారు.",
+  "why": "a figure is లెక్క or సంఖ్య, a digit is అంకె"
+ },
+ {
+  "id": "data:projects/data/te_lines.json#Upper end of the 200 to 300 direct jobs expected by 2028, besides 800 to 1,000 indirect ones.",
+  "was": "2028 నాటికి వస్తాయని భావిస్తున్న 200 నుంచి 300 ప్రత్యక్ష ఉద్యోగాల్లో గరిష్ఠ అంకె; వీటితో పాటు 800 నుంచి 1,000 పరోక్ష ఉద్యోగాలు.",
+  "te": "2028 నాటికి వస్తాయని భావిస్తున్న 200 నుంచి 300 ప్రత్యక్ష ఉద్యోగాల్లో గరిష్ఠ సంఖ్య; వీటితో పాటు 800 నుంచి 1,000 పరోక్ష ఉద్యోగాలు.",
+  "why": "a figure is లెక్క or సంఖ్య, a digit is అంకె"
+ },
+ {
+  "id": "data:projects/data/te_lines.json#Reported growth of the company's staff in the city so far, about 1,650.",
+  "was": "నగరంలో కంపెనీ సిబ్బంది ఇప్పటివరకు ఎంత పెరిగారో వార్తా కథనంలో ఉన్న అంకె, సుమారు 1,650.",
+  "te": "నగరంలో కంపెనీ సిబ్బంది ఇప్పటివరకు ఎంత పెరిగారో వార్తా కథనంలో ఉన్న సంఖ్య, సుమారు 1,650.",
+  "why": "a figure is లెక్క or సంఖ్య, a digit is అంకె"
+ },
+ {
+  "id": "data:projects/data/te_lines.json#Lower end of the factory's planned yearly capacity; the upper end is 1.5 million.",
+  "was": "ఫ్యాక్టరీ చేరాలనుకుంటున్న వార్షిక సామర్థ్యంలో కనీస అంకె; గరిష్ఠ అంకె 15 లక్షలు.",
+  "te": "ఫ్యాక్టరీ చేరాలనుకుంటున్న వార్షిక సామర్థ్యంలో కనీస సంఖ్య; గరిష్ఠ సంఖ్య 15 లక్షలు.",
+  "why": "a figure is లెక్క or సంఖ్య, a digit is అంకె"
+ },
+ {
+  "id": "data:projects/data/te_lines.json#Meaning of the figure Rs 3,700 crore",
+  "was": "₹3,700 కోట్లు అనే అంకెకు అర్థం",
+  "te": "₹3,700 కోట్లు అనే మొత్తానికి అర్థం",
+  "why": "a figure is లెక్క or సంఖ్య, a digit is అంకె"
+ },
+ {
+  "id": "data:projects/data/te_lines.json#Share finished, worked out from the two figures above.",
+  "was": "పూర్తయిన శాతం; పై రెండు అంకెల నుంచి లెక్కించినది.",
+  "te": "పూర్తయిన శాతం; పై రెండు సంఖ్యల నుంచి లెక్కించినది.",
+  "why": "a figure is లెక్క or సంఖ్య, a digit is అంకె"
+ },
+ {
+  "id": "data:stats/farm.py#OLD.1",
+  "was": " నివేదికలో పాత 26 జిల్లాలే ఉన్నాయి: సరిహద్దులు మారిన 12 జిల్లాలకు అంకెలు లేవు.",
+  "te": " నివేదికలో పాత 26 జిల్లాలే ఉన్నాయి: సరిహద్దులు మారిన 12 జిల్లాలకు లెక్కలు లేవు.",
+  "why": "a figure is లెక్క or సంఖ్య, a digit is అంకె"
+ },
+ {
+  "id": "data:stats/methods.py#TE.Sum of the village figures of Census 2011, grouped by today's borders.",
+  "was": "2011 జనాభా లెక్కల్లోని గ్రామాల అంకెలను నేటి సరిహద్దుల ప్రకారం కూడాం.",
+  "te": "2011 జనాభా లెక్కల్లోని గ్రామాల సంఖ్యలను నేటి సరిహద్దుల ప్రకారం కూడాం.",
+  "why": "a figure is లెక్క or సంఖ్య, a digit is అంకె"
+ },
+ {
+  "id": "data:stats/methods.py#TE.The figures of all mandals of today's district, printed in the District Handbooks 2024, added together.",
+  "was": "జిల్లా హ్యాండ్‌బుక్‌లు 2024లో ఉన్న, నేటి జిల్లాలోని అన్ని మండలాల అంకెలను కూడాం.",
+  "te": "జిల్లా హ్యాండ్‌బుక్‌లు 2024లో ఉన్న, నేటి జిల్లాలోని అన్ని మండలాల సంఖ్యలను కూడాం.",
+  "why": "a figure is లెక్క or సంఖ్య, a digit is అంకె"
+ },
+ {
+  "id": "data:stats/methods.py#TE.Mandals: as printed in the District Handbooks 2024; districts: our sum of the mandals.",
+  "was": "మండలాలు: జిల్లా హ్యాండ్‌బుక్‌లు 2024లో ఉన్నట్లే; జిల్లాలు: మండలాల అంకెలను మేము కూడిన మొత్తం.",
+  "te": "మండలాలు: జిల్లా హ్యాండ్‌బుక్‌లు 2024లో ఉన్నట్లే; జిల్లాలు: మండలాల సంఖ్యలను మేము కూడిన మొత్తం.",
+  "why": "a figure is లెక్క or సంఖ్య, a digit is అంకె"
+ },
+ {
+  "id": "data:stats/metrics.py#METRICS.3.note.1",
+  "was": "జిల్లా నికర ఉత్పత్తిని అంచనా జనాభాతో భాగించిన విలువ. 2011-12 ఆధార సంవత్సరాన్ని మారుస్తున్నారు; కొత్త అంకెలు వేరుగా ఉంటాయి.",
+  "te": "జిల్లా నికర ఉత్పత్తిని అంచనా జనాభాతో భాగించిన విలువ. 2011-12 ఆధార సంవత్సరాన్ని మారుస్తున్నారు; కొత్త లెక్కలు వేరుగా ఉంటాయి.",
+  "why": "a figure is లెక్క or సంఖ్య, a digit is అంకె"
+ },
+ {
+  "id": "data:stats/state_facts.py#LINES.3.state-income-2025-26.3",
+  "was": "కొత్త లెక్క (ఆధార సంవత్సరం 2022-23) ప్రకారం 2025-26లో ఆర్థిక వ్యవస్థ పరిమాణం: **₹{0} కోట్లు**; తలసరి ఆదాయం ₹{1}. పై అంకెల ఆధార సంవత్సరం 2011-12; వాటితో పోల్చవద్దు.",
+  "te": "కొత్త లెక్క (ఆధార సంవత్సరం 2022-23) ప్రకారం 2025-26లో ఆర్థిక వ్యవస్థ పరిమాణం: **₹{0} కోట్లు**; తలసరి ఆదాయం ₹{1}. పై లెక్కల ఆధార సంవత్సరం 2011-12; వాటితో పోల్చవద్దు.",
+  "why": "a figure is లెక్క or సంఖ్య, a digit is అంకె"
+ },
+ {
+  "id": "data:out/stats/extra/farm.json#metrics[6].note.te",
+  "was": "నివేదికలో పాత 26 జిల్లాలే ఉన్నాయి: సరిహద్దులు మారిన 12 జిల్లాలకు అంకెలు లేవు.",
+  "te": "నివేదికలో పాత 26 జిల్లాలే ఉన్నాయి: సరిహద్దులు మారిన 12 జిల్లాలకు లెక్కలు లేవు.",
+  "why": "a figure is లెక్క or సంఖ్య, a digit is అంకె"
+ },
+ {
+  "id": "data:projects/build.py#head_te",
+  "was": "ఇప్పటి గడువు నివేదికల్లోని తొలి గడువు కంటే {0} నెలలు ఆలస్యం",
+  "te": "తాజా నివేదికలోని గడువు, నివేదికల్లోని తొలి గడువు కంటే {0} నెలలు ఆలస్యం",
+  "why": "one name for the date"
+ },
+ {
+  "id": "data:projects/build.py#head_te~2",
+  "was": "ఇప్పటి గడువు నివేదికల్లోని తొలి గడువు కంటే ఆలస్యం కాలేదు",
+  "te": "తాజా నివేదికలోని గడువు, నివేదికల్లోని తొలి గడువు కంటే ఆలస్యం కాలేదు",
+  "why": "one name for the date"
+ },
+ {
+  "id": "data:reach/words.py#METRICS.0.reach_care.4",
+  "was": "పెద్ద ప్రభుత్వ ఆసుపత్రికి పట్టే నిమిషాలు",
+  "te": "సామాజిక ఆరోగ్య కేంద్రానికి లేదా పెద్ద ప్రభుత్వ ఆసుపత్రికి పట్టే నిమిషాలు",
+  "why": "names the smallest kind that is counted"
+ },
+ {
+  "id": "data:reach/words.py#METRICS.1.reach_care_over30.4",
+  "was": "పెద్ద ప్రభుత్వ ఆసుపత్రికి 30 నిమిషాలకు పైగా పట్టే గ్రామాల ప్రజలు",
+  "te": "సామాజిక ఆరోగ్య కేంద్రానికి లేదా పెద్ద ప్రభుత్వ ఆసుపత్రికి 30 నిమిషాలకు పైగా పట్టే గ్రామాల ప్రజలు",
+  "why": "names the smallest kind that is counted"
+ },
+ {
+  "id": "data:reach/words.py#METRICS.2.reach_care_over60.4",
+  "was": "పెద్ద ప్రభుత్వ ఆసుపత్రికి 60 నిమిషాలకు పైగా పట్టే గ్రామాల ప్రజలు",
+  "te": "సామాజిక ఆరోగ్య కేంద్రానికి లేదా పెద్ద ప్రభుత్వ ఆసుపత్రికి 60 నిమిషాలకు పైగా పట్టే గ్రామాల ప్రజలు",
+  "why": "names the smallest kind that is counted"
+ }
+]

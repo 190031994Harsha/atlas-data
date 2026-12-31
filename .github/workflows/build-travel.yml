@@ -23,6 +23,14 @@ jobs:
           mkdir -p work/out
           case "$TASK" in *.sh) bash "pipelines/travel/jobs/$TASK" $ARG ;; *.py) python3 "pipelines/travel/jobs/$TASK" $ARG ;; esac
           ls -la work/out
+      - name: Release
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          set -euo pipefail
+          if [ -f work/streets.pmtiles ]; then
+            [ "$(stat -c %s work/streets.pmtiles)" -le 20000000 ] || echo "::warning::streets.pmtiles is larger than 20 MB"
+            gh release upload tiles work/streets.pmtiles --clobber --repo "$GITHUB_REPOSITORY"
+          fi
       - name: Hand over
         if: always()
         env: { TASK: "${{ inputs.task }}", GH_TOKEN: "${{ github.token }}" }

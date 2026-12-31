@@ -1,0 +1,1085 @@
+{
+ "places": [
+  {
+   "id": "o:n600807132",
+   "en": "Visakhapatnam railway station",
+   "te": "విశాఖపట్నం రైల్వే స్టేషన్",
+   "k": "rail",
+   "at": [
+    83.29062,
+    17.72143
+   ],
+   "about": {
+    "en": "The station, then called Waltair, opened in 1893.",
+    "te": "అప్పట్లో వాల్తేరు అని పిలిచిన ఈ స్టేషన్ 1893లో మొదలైంది."
+   },
+   "page": 4
+  },
+  {
+   "id": "o:w1389843166",
+   "en": "RTC Complex (Dwaraka Bus Station)",
+   "te": "ఆర్టీసీ కాంప్లెక్స్ (ద్వారకా బస్ స్టేషన్)",
+   "k": "bus",
+   "at": [
+    83.30697,
+    17.72385
+   ]
+  },
+  {
+   "id": "o:n10831955029",
+   "en": "Maddilapalem bus stand",
+   "te": "మద్దిలపాలెం బస్ స్టాండ్",
+   "k": "bus",
+   "at": [
+    83.32032,
+    17.73623
+   ]
+  },
+  {
+   "id": "o:w402901432",
+   "en": "Telugu Thalli Flyover",
+   "te": "తెలుగు తల్లి ఫ్లైఓవర్",
+   "k": "road",
+   "at": [
+    83.30329,
+    17.7249
+   ],
+   "about": {
+    "en": "It is 1.5 km long and opened in 2013.",
+    "te": "దీని పొడవు 1.5 కి.మీ.; 2013లో ప్రారంభమైంది."
+   },
+   "page": 5
+  },
+  {
+   "id": "o:n12397509910",
+   "en": "Jagadamba Junction",
+   "te": "జగదాంబ జంక్షన్",
+   "k": "circle",
+   "at": [
+    83.303,
+    17.71238
+   ],
+   "about": {
+    "en": "Jagadamba Theatre opened here in 1970.",
+    "te": "జగదాంబ థియేటర్ ఇక్కడ 1970లో ప్రారంభమైంది."
+   },
+   "page": 4
+  },
+  {
+   "id": "o:n12397509921",
+   "en": "Siripuram Junction",
+   "te": "సిరిపురం జంక్షన్",
+   "k": "circle",
+   "at": [
+    83.31795,
+    17.72314
+   ]
+  },
+  {
+   "id": "o:n12460666486",
+   "en": "Gurudwara Junction",
+   "te": "గురుద్వారా జంక్షన్",
+   "k": "circle",
+   "at": [
+    83.30747,
+    17.73708
+   ]
+  },
+  {
+   "id": "o:n3390737246",
+   "en": "NAD Junction",
+   "te": "ఎన్ఏడీ జంక్షన్",
+   "k": "circle",
+   "at": [
+    83.23548,
+    17.74275
+   ],
+   "about": {
+    "en": "A flyover on two levels links the roads that meet here.",
+    "te": "ఇక్కడ కలిసే రోడ్లను రెండు అంతస్తుల ఫ్లైఓవర్ కలుపుతుంది."
+   },
+   "page": 5
+  },
+  {
+   "id": "o:n12397492489",
+   "en": "Hanumanthuwaka Junction",
+   "te": "హనుమంతువాక జంక్షన్",
+   "k": "circle",
+   "at": [
+    83.33231,
+    17.75496
+   ]
+  },
+  {
+   "id": "o:w633166552",
+   "en": "Collectorate",
+   "te": "కలెక్టరేట్",
+   "k": "office",
+   "at": [
+    83.30849,
+    17.70941
+   ]
+  },
+  {
+   "id": "o:w402899192",
+   "en": "GVMC office (city corporation)",
+   "te": "జీవీఎంసీ కార్యాలయం",
+   "k": "office",
+   "at": [
+    83.30841,
+    17.72271
+   ]
+  },
+  {
+   "id": "o:w224474117",
+   "en": "King George Hospital (KGH)",
+   "te": "కింగ్ జార్జ్ ఆసుపత్రి (కేజీహెచ్)",
+   "k": "health",
+   "at": [
+    83.30519,
+    17.70826
+   ]
+  },
+  {
+   "id": "o:w1338621571",
+   "en": "VIMS hospital",
+   "te": "విమ్స్ ఆసుపత్రి",
+   "k": "health",
+   "at": [
+    83.32745,
+    17.76005
+   ]
+  },
+  {
+   "id": "o:w630158587",
+   "en": "Andhra University",
+   "te": "ఆంధ్ర విశ్వవిద్యాలయం",
+   "k": "learn",
+   "at": [
+    83.32284,
+    17.7305
+   ]
+  },
+  {
+   "id": "o:w365146357",
+   "en": "GITAM University",
+   "te": "గీతం విశ్వవిద్యాలయం",
+   "k": "learn",
+   "at": [
+    83.37729,
+    17.78155
+   ]
+  },
+  {
+   "id": "l:simhachalam",
+   "en": "Simhachalam Temple",
+   "te": "సింహాచలం ఆలయం",
+   "k": "worship",
+   "at": [
+    83.25052,
+    17.76633
+   ]
+  },
+  {
+   "id": "o:n6834035273",
+   "en": "Kanaka Mahalakshmi Temple",
+   "te": "కనకమహాలక్ష్మి అమ్మవారి ఆలయం",
+   "k": "worship",
+   "at": [
+    83.29694,
+    17.69969
+   ]
+  },
+  {
+   "id": "o:n4050074369",
+   "en": "Sampath Vinayaka Temple",
+   "te": "సంపత్ వినాయక ఆలయం",
+   "k": "worship",
+   "at": [
+    83.31244,
+    17.72458
+   ]
+  },
+  {
+   "id": "l:ross-hill-church",
+   "en": "Ross Hill Church",
+   "te": "రాస్ హిల్ చర్చి",
+   "k": "worship",
+   "at": [
+    83.287112,
+    17.690415
+   ]
+  },
+  {
+   "id": "o:n12959486047",
+   "en": "Kurupam Market",
+   "te": "కురుపాం మార్కెట్",
+   "k": "market",
+   "at": [
+    83.29438,
+    17.69869
+   ]
+  },
+  {
+   "id": "o:w134047786",
+   "en": "MVP Rythu Bazaar",
+   "te": "ఎంవీపీ రైతు బజార్",
+   "k": "market",
+   "at": [
+    83.33535,
+    17.74159
+   ]
+  },
+  {
+   "id": "o:w1263821792",
+   "en": "CMR Central mall",
+   "te": "సీఎంఆర్ సెంట్రల్ మాల్",
+   "k": "market",
+   "at": [
+    83.31816,
+    17.73413
+   ]
+  },
+  {
+   "id": "o:w1493960437",
+   "en": "Inorbit Mall",
+   "te": "ఇనార్బిట్ మాల్",
+   "k": "market",
+   "at": [
+    83.29309,
+    17.74203
+   ],
+   "about": {
+    "en": "It opened to the public in March 2026.",
+    "te": "2026 మార్చిలో ప్రజల కోసం తెరిచారు."
+   },
+   "page": 7
+  },
+  {
+   "id": "o:w63133082",
+   "en": "RK Beach",
+   "te": "ఆర్కే బీచ్",
+   "k": "water",
+   "at": [
+    83.3222,
+    17.7121
+   ]
+  },
+  {
+   "id": "o:w1452266075",
+   "en": "Visakha Museum",
+   "te": "విశాఖ మ్యూజియం",
+   "k": "sight",
+   "at": [
+    83.33377,
+    17.72098
+   ],
+   "about": {
+    "en": "It was opened on 8 October 1991.",
+    "te": "1991 అక్టోబరు 8న ప్రారంభమైంది."
+   },
+   "page": 8
+  },
+  {
+   "id": "o:w1261303120",
+   "en": "Kailasagiri",
+   "te": "కైలాసగిరి",
+   "k": "sight",
+   "at": [
+    83.34176,
+    17.74925
+   ]
+  },
+  {
+   "id": "o:w134033292",
+   "en": "Zoo (Indira Gandhi Zoological Park)",
+   "te": "జూ పార్క్ (ఇందిరా గాంధీ జూలాజికల్ పార్క్)",
+   "k": "park",
+   "at": [
+    83.34962,
+    17.76613
+   ]
+  },
+  {
+   "id": "o:w562030077",
+   "en": "Rushikonda Beach",
+   "te": "రుషికొండ బీచ్",
+   "k": "water",
+   "at": [
+    83.38566,
+    17.78177
+   ]
+  },
+  {
+   "id": "o:r6719981",
+   "en": "ACA-VDCA Cricket Stadium",
+   "te": "ఏసీఏ-వీడీసీఏ క్రికెట్ స్టేడియం",
+   "k": "stadium",
+   "at": [
+    83.35222,
+    17.79744
+   ]
+  },
+  {
+   "id": "o:w395219953",
+   "en": "Visakhapatnam Steel Plant",
+   "te": "విశాఖ స్టీల్ ప్లాంట్",
+   "k": "work",
+   "at": [
+    83.19388,
+    17.61883
+   ]
+  }
+ ],
+ "quarters": [
+  {
+   "en": "Dwaraka Nagar",
+   "te": "ద్వారకా నగర్",
+   "at": [
+    83.3093,
+    17.72859
+   ]
+  },
+  {
+   "en": "One Town",
+   "te": "వన్ టౌన్",
+   "at": [
+    83.29402,
+    17.69738
+   ]
+  },
+  {
+   "en": "Daba Gardens",
+   "te": "డాబా గార్డెన్స్",
+   "at": [
+    83.29865,
+    17.71723
+   ]
+  },
+  {
+   "en": "Akkayyapalem",
+   "te": "అక్కయ్యపాలెం",
+   "at": [
+    83.29916,
+    17.73819
+   ]
+  },
+  {
+   "en": "Seethammadhara",
+   "te": "సీతమ్మధార",
+   "at": [
+    83.30632,
+    17.74332
+   ]
+  },
+  {
+   "en": "MVP Colony",
+   "te": "ఎంవీపీ కాలనీ",
+   "at": [
+    83.33569,
+    17.74226
+   ]
+  },
+  {
+   "en": "Pedda Waltair",
+   "te": "పెద్ద వాల్తేరు",
+   "at": [
+    83.33304,
+    17.73139
+   ]
+  },
+  {
+   "en": "Waltair Uplands",
+   "te": "వాల్తేరు అప్‌లాండ్స్",
+   "at": [
+    83.31317,
+    17.72351
+   ]
+  },
+  {
+   "en": "Gnanapuram",
+   "te": "జ్ఞానాపురం",
+   "at": [
+    83.2855,
+    17.7204
+   ]
+  },
+  {
+   "en": "Kancharapalem",
+   "te": "కంచరపాలెం",
+   "at": [
+    83.27028,
+    17.73684
+   ]
+  },
+  {
+   "en": "Marripalem",
+   "te": "మర్రిపాలెం",
+   "at": [
+    83.24828,
+    17.74091
+   ]
+  },
+  {
+   "en": "Murali Nagar",
+   "te": "మురళీ నగర్",
+   "at": [
+    83.26492,
+    17.74727
+   ]
+  },
+  {
+   "en": "Gopalapatnam",
+   "te": "గోపాలపట్నం",
+   "at": [
+    83.22306,
+    17.74581
+   ]
+  },
+  {
+   "en": "Arilova",
+   "te": "ఆరిలోవ",
+   "at": [
+    83.31541,
+    17.76512
+   ]
+  },
+  {
+   "en": "Madhurawada",
+   "te": "మధురవాడ",
+   "at": [
+    83.34733,
+    17.81776
+   ]
+  },
+  {
+   "en": "Rushikonda",
+   "te": "రుషికొండ",
+   "at": [
+    83.38487,
+    17.79307
+   ]
+  },
+  {
+   "en": "Endada",
+   "te": "ఎండాడ",
+   "at": [
+    83.35922,
+    17.77963
+   ]
+  },
+  {
+   "en": "Gajuwaka",
+   "te": "గాజువాక",
+   "at": [
+    83.21301,
+    17.6814
+   ]
+  },
+  {
+   "en": "Pendurthi",
+   "te": "పెందుర్తి",
+   "at": [
+    83.20706,
+    17.81094
+   ]
+  },
+  {
+   "en": "Ukkunagaram",
+   "te": "ఉక్కునగరం",
+   "at": [
+    83.14865,
+    17.65511
+   ]
+  }
+ ],
+ "tall": [
+  {
+   "en": "LIC Building",
+   "at": [
+    [
+     83.30365,
+     17.72267
+    ]
+   ],
+   "floors": 11,
+   "as_of": "2026",
+   "page": 2
+  },
+  {
+   "en": "VMRDA The Deck",
+   "at": [
+    [
+     83.31892,
+     17.72139
+    ]
+   ],
+   "floors": 8,
+   "as_of": "2025-09",
+   "page": 6
+  },
+  {
+   "en": "SRK Destiny (Shoppers Stop)",
+   "at": [
+    [
+     83.31457,
+     17.72913
+    ]
+   ],
+   "floors": 12,
+   "as_of": "2026",
+   "page": "src:osm"
+  },
+  {
+   "en": "Four Points by Sheraton",
+   "at": [
+    [
+     83.31249,
+     17.72089
+    ]
+   ],
+   "floors": 8,
+   "as_of": "2026",
+   "page": "src:osm"
+  },
+  {
+   "en": "Velampeta Telephone Exchange",
+   "at": [
+    [
+     83.29698,
+     17.70438
+    ]
+   ],
+   "floors": 8,
+   "as_of": "2026",
+   "page": "src:osm"
+  },
+  {
+   "en": "CMR Central mall",
+   "at": [
+    [
+     83.31816,
+     17.73413
+    ]
+   ],
+   "floors": 6,
+   "as_of": "2026",
+   "page": "src:osm"
+  },
+  {
+   "en": "Alluri Sitaramaraju Vignana Kendram",
+   "at": [
+    [
+     83.30425,
+     17.71773
+    ]
+   ],
+   "floors": 6,
+   "as_of": "2026",
+   "page": "src:osm"
+  },
+  {
+   "en": "Inorbit Mall",
+   "at": [
+    [
+     83.29309,
+     17.74203
+    ]
+   ],
+   "floors": 4,
+   "as_of": "2026",
+   "page": "src:osm"
+  },
+  {
+   "en": "GITAM Hospital",
+   "at": [
+    [
+     83.374727,
+     17.784719
+    ]
+   ],
+   "height": 45,
+   "measured": true
+  },
+  {
+   "en": "Novotel Varun Beach",
+   "at": [
+    [
+     83.315808,
+     17.710831
+    ]
+   ],
+   "height": 34,
+   "measured": true
+  },
+  {
+   "en": "Hotel Grand Bay",
+   "at": [
+    [
+     83.315423,
+     17.711941
+    ]
+   ],
+   "height": 25.8,
+   "measured": true
+  },
+  {
+   "en": "Apollo Hospital, Arilova",
+   "at": [
+    [
+     83.317141,
+     17.76129
+    ]
+   ],
+   "height": 25.6,
+   "measured": true
+  },
+  {
+   "en": "Fairfield by Marriott",
+   "at": [
+    [
+     83.246033,
+     17.747977
+    ]
+   ],
+   "height": 25,
+   "measured": true
+  },
+  {
+   "en": "Pinnacle hospital",
+   "at": [
+    [
+     83.307973,
+     17.76329
+    ]
+   ],
+   "height": 19.1,
+   "measured": true
+  },
+  {
+   "en": "Vizag Central",
+   "at": [
+    [
+     83.300241,
+     17.709046
+    ]
+   ],
+   "height": 18.4,
+   "measured": true
+  }
+ ],
+ "facts": [
+  {
+   "en": "The Bengal Nagpur Railway built the harbour between 1927 and 1933. It opened to sea traffic on 7 October 1933.",
+   "te": "బెంగాల్ నాగ్‌పూర్ రైల్వే 1927 నుంచి 1933 వరకు ఓడరేవును నిర్మించింది. 1933 అక్టోబరు 7న ఇక్కడికి ఓడల రాకపోకలు మొదలయ్యాయి.",
+   "as_of": "1933-10-07",
+   "kind": "official",
+   "page": 0
+  },
+  {
+   "en": "King George Hospital began as a civil dispensary in 1845. Its new building was opened in 1923.",
+   "te": "కింగ్ జార్జ్ ఆసుపత్రి 1845లో సివిల్ డిస్పెన్సరీగా మొదలైంది. దాని కొత్త భవనం 1923లో ప్రారంభమైంది.",
+   "as_of": "1923",
+   "kind": "reported",
+   "page": 1
+  },
+  {
+   "en": "The Beach Road was first built in 1847, so that bullock carts could carry rock from Ross Hill to protect the shore.",
+   "te": "తీరం కోతను ఆపడానికి రాస్ హిల్ నుంచి ఎడ్లబండ్లపై రాళ్లు తీసుకెళ్లేందుకు 1847లో బీచ్ రోడ్డును మొదట వేశారు.",
+   "as_of": "1847",
+   "kind": "reported",
+   "page": 4
+  },
+  {
+   "en": "Andhra University was founded on 26 April 1926 at Vijayawada. Settling where its headquarters should be took almost three years.",
+   "te": "ఆంధ్ర విశ్వవిద్యాలయం 1926 ఏప్రిల్ 26న విజయవాడలో ఏర్పడింది. ప్రధాన కేంద్రం ఎక్కడ ఉండాలో తేలడానికి దాదాపు మూడేళ్లు పట్టింది.",
+   "as_of": "1926-04-26",
+   "kind": "reported",
+   "page": 4
+  },
+  {
+   "en": "Kailasagiri hill is 173 m high. A 350 m ropeway leads up, and a glass walkway 55 m long stands on top.",
+   "te": "కైలాసగిరి కొండ ఎత్తు 173 మీటర్లు. పైకి 350 మీటర్ల రోప్‌వే ఉంది; కొండపైన 55 మీటర్ల పొడవైన గాజు వంతెన ఉంది.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 3
+  },
+  {
+   "en": "The city makes steel beside the sea. The company of the steel plant, RINL, was formed on 18 February 1982.",
+   "te": "సముద్రం పక్కనే ఈ నగరంలో ఉక్కు తయారవుతుంది. స్టీల్ ప్లాంట్ సంస్థ ఆర్‌ఐఎన్‌ఎల్ 1982 ఫిబ్రవరి 18న ఏర్పడింది.",
+   "as_of": "1982-02-18",
+   "kind": "reported",
+   "page": 10
+  }
+ ],
+ "projects": [
+  "p:visakhapatnam-metro",
+  "p:visakhapatnam-railway-station",
+  "p:south-coast-railway-zone",
+  "p:south-coast-railway-headquarters",
+  "p:simhachalam-pilgrim-works",
+  "p:convent-sheelanagar-road",
+  "p:esic-hospital-sheelanagar",
+  "p:raiden-infotech-india"
+ ],
+ "tour": [
+  {
+   "title": {
+    "en": "Where the city meets the sea",
+    "te": "నగరం సముద్రాన్ని కలిసే చోటు"
+   },
+   "text": {
+    "en": "Can you follow one road along the whole shore? The Beach Road runs from RK Beach north-east to the green hill of Kailasagiri.",
+    "te": "తీరం వెంట సాగే ఒకే రోడ్డును చివరి వరకు చూడగలరా? బీచ్ రోడ్డు ఆర్కే బీచ్ నుంచి ఈశాన్యంగా పచ్చని కైలాసగిరి కొండ వరకు వెళ్తుంది."
+   },
+   "at": [
+    83.3267,
+    17.7282
+   ],
+   "zoom": 13.6,
+   "pitch": 50,
+   "bearing": -20,
+   "pages": [
+    "src:osm"
+   ]
+  },
+  {
+   "title": {
+    "en": "The old town",
+    "te": "పాత పట్నం"
+   },
+   "text": {
+    "en": "Can you find two names in these narrow streets? Kurupam Market and the Kanaka Mahalakshmi Temple are only about 300 m apart in One Town.",
+    "te": "ఈ ఇరుకు వీధుల్లో రెండు పేర్లు కనిపెట్టగలరా? వన్ టౌన్‌లో కురుపాం మార్కెట్, కనకమహాలక్ష్మి అమ్మవారి ఆలయం సుమారు 300 మీటర్ల దూరంలోనే ఉన్నాయి."
+   },
+   "at": [
+    83.2957,
+    17.6992
+   ],
+   "zoom": 16.6,
+   "pitch": 56,
+   "bearing": 50,
+   "spot": "o:n6834035273",
+   "pages": [
+    "src:osm"
+   ]
+  },
+  {
+   "title": {
+    "en": "Buses below, cars above",
+    "te": "కింద బస్సులు, పైన కార్లు"
+   },
+   "text": {
+    "en": "This is the RTC Complex, the main bus station. Find the flyover beside it: the Telugu Thalli Flyover, 1.5 km long, open since 2013.",
+    "te": "ఇది ఆర్టీసీ కాంప్లెక్స్, నగరంలోని ప్రధాన బస్ స్టేషన్. పక్కనే ఉన్న వంతెన చూడండి: 1.5 కి.మీ. పొడవైన తెలుగు తల్లి ఫ్లైఓవర్, 2013లో ప్రారంభమైంది."
+   },
+   "at": [
+    83.305,
+    17.7238
+   ],
+   "zoom": 16,
+   "pitch": 58,
+   "bearing": -30,
+   "spot": "o:w1389843166",
+   "pages": [
+    5,
+    9,
+    "src:osm"
+   ]
+  },
+  {
+   "title": {
+    "en": "RK Beach",
+    "te": "ఆర్కే బీచ్"
+   },
+   "text": {
+    "en": "Sand on one side of the Beach Road, the city on the other. Can you find the Kali Temple, just across the road from the beach?",
+    "te": "బీచ్ రోడ్డుకు ఒక వైపు ఇసుక తీరం, మరో వైపు నగరం. తీరానికి ఎదురుగా, రోడ్డు పక్కనే ఉన్న కాళీ ఆలయాన్ని కనిపెట్టగలరా?"
+   },
+   "at": [
+    83.319,
+    17.7125
+   ],
+   "zoom": 16.2,
+   "pitch": 60,
+   "bearing": -40,
+   "hour": 9,
+   "spot": "o:w63133082",
+   "pages": [
+    "src:osm"
+   ]
+  },
+  {
+   "title": {
+    "en": "Kailasagiri",
+    "te": "కైలాసగిరి"
+   },
+   "text": {
+    "en": "The Beach Road bends around this hill. From the park on top, 173 m high, people look down on the city and the sea.",
+    "te": "బీచ్ రోడ్డు ఈ కొండ చుట్టూ మలుపు తిరుగుతుంది. 173 మీటర్ల ఎత్తులో ఉన్న పార్కు నుంచి నగరం, సముద్రం కనిపిస్తాయి."
+   },
+   "at": [
+    83.3425,
+    17.7485
+   ],
+   "zoom": 14.9,
+   "pitch": 60,
+   "bearing": -30,
+   "hour": 16,
+   "spot": "o:w1261303120",
+   "pages": [
+    3,
+    "src:osm"
+   ]
+  },
+  {
+   "title": {
+    "en": "Simhachalam",
+    "te": "సింహాచలం"
+   },
+   "text": {
+    "en": "Away from the sea, a road with bends climbs to the temple of Varaha Lakshmi Narasimha, set among green hills.",
+    "te": "సముద్రానికి దూరంగా, మలుపుల ఘాట్ రోడ్డు పచ్చని కొండల మధ్య ఉన్న వరాహ లక్ష్మీ నరసింహ స్వామి ఆలయానికి చేరుతుంది."
+   },
+   "at": [
+    83.2505,
+    17.7663
+   ],
+   "zoom": 16.2,
+   "pitch": 58,
+   "bearing": 20,
+   "spot": "o:w397989468",
+   "pages": [
+    "src:wikipedia"
+   ]
+  }
+ ],
+ "ride": {
+  "via": [
+   [
+    83.318118,
+    17.711575
+   ],
+   [
+    83.326489,
+    17.715867
+   ],
+   [
+    83.334557,
+    17.720121
+   ],
+   [
+    83.33656,
+    17.722876
+   ],
+   [
+    83.339114,
+    17.726702
+   ],
+   [
+    83.340474,
+    17.731458
+   ],
+   [
+    83.342001,
+    17.737592
+   ],
+   [
+    83.3426,
+    17.739387
+   ]
+  ],
+  "say": [
+   {
+    "at": [
+     83.31884,
+     17.71239
+    ],
+    "en": "RK Beach on the right, the Kali Temple on the left",
+    "te": "కుడి వైపు ఆర్కే బీచ్, ఎడమ వైపు కాళీ ఆలయం"
+   },
+   {
+    "at": [
+     83.3225,
+     17.7147
+    ],
+    "en": "Pandurangapuram on the left",
+    "te": "ఎడమ వైపు పాండురంగాపురం"
+   },
+   {
+    "at": [
+     83.32864,
+     17.7178
+    ],
+    "en": "AU Convention Centre",
+    "te": "ఏయూ కన్వెన్షన్ సెంటర్"
+   },
+   {
+    "at": [
+     83.33377,
+     17.72098
+    ],
+    "en": "Visakha Museum",
+    "te": "విశాఖ మ్యూజియం"
+   },
+   {
+    "at": [
+     83.33862,
+     17.72184
+    ],
+    "en": "MGM Park",
+    "te": "ఎంజీఎం పార్క్"
+   },
+   {
+    "at": [
+     83.33744,
+     17.72591
+    ],
+    "en": "Chinna Waltair",
+    "te": "చిన్న వాల్తేరు"
+   },
+   {
+    "at": [
+     83.3405,
+     17.7302
+    ],
+    "en": "Towards Lawson's Bay",
+    "te": "లాసన్స్ బే వైపు"
+   },
+   {
+    "at": [
+     83.342,
+     17.7376
+    ],
+    "en": "MVP Colony on the left",
+    "te": "ఎడమ వైపు ఎంవీపీ కాలనీ"
+   }
+  ]
+ },
+ "pages": [
+  {
+   "title": "Our history",
+   "publisher": "Visakhapatnam Port Authority",
+   "url": "https://vizagport.com/Template/navigateTemplate/gnt/T3VyIEhpc3Rvcnk=",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "King George Hospital, Visakhapatnam",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/King_George_Hospital,_Visakhapatnam",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "LIC Building, Visakhapatnam",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/LIC_Building,_Visakhapatnam",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Kailasagiri",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Kailasagiri",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Do you know how old these 10 iconic places in Visakhapatnam are?",
+   "publisher": "Yo! Vizag",
+   "url": "https://yovizag.com/do-you-know-how-old-these-10-iconic-places-in-visakhapatnam-are",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Flyovers in Visakhapatnam that were built to ease the traffic",
+   "publisher": "Yo! Vizag",
+   "url": "https://yovizag.com/list-of-flyovers-in-visakhapatnam-that-were-built-to-ease-the-traffic",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "VMRDA's The Deck sparks fierce bidding war for prime office space",
+   "publisher": "Deccan Chronicle",
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/vmrdas-the-deck-sparks-fierce-bidding-war-for-prime-office-space-1906188",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Inorbit Mall",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Inorbit_Mall",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Visakha Museum",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Visakha_Museum",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Telugu Thalli Flyover",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Telugu_Thalli_Flyover",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Rashtriya Ispat Nigam (Visakhapatnam Steel Plant)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Visakhapatnam_Steel_Plant",
+   "opened": "2026-12-31"
+  }
+ ],
+ "mistakes": [
+  {
+   "for": "near",
+   "at": [
+    83.31892,
+    17.72139
+   ],
+   "what": "VMRDA The Deck: our data has 1.5 m height for this 3,400 m2 outline; published are ground floor, 7 upper floors, terrace and 3 basements. The outline carries the name of one tenant, right is VMRDA The Deck."
+  },
+  {
+   "for": "near",
+   "at": [
+    83.29309,
+    17.74203
+   ],
+   "what": "Inorbit Mall (open since March 2026, about 315 m across on the open map) has no building in our tiles; nothing stands there."
+  },
+  {
+   "for": "near",
+   "at": [
+    83.30365,
+    17.72267
+   ],
+   "what": "LIC Building: our height is 20.4 m, published are 11 floors, so it stands too low."
+  },
+  {
+   "for": "tiles",
+   "at": [
+    83.29438,
+    17.69869
+   ],
+   "what": "Label 'King Edward VII Market (Presented by the Rajah of Kurupam)': people say Kurupam Market."
+  },
+  {
+   "for": "tiles",
+   "at": [
+    83.29311,
+    17.73974
+   ],
+   "what": "Label 'Homi Baba Cancer Hospital': right is Homi Bhabha."
+  },
+  {
+   "for": "tiles",
+   "at": [
+    83.2442,
+    17.6927
+   ],
+   "what": "Search rows of the mandals Seethammadhara, Maharanipeta and Gopalapatnam (and villages Resapuvanipalem, Gopalapathnam) all stand at this one point; the real quarters are at 83.306,17.743 and 83.223,17.746 (Seethammadhara, Gopalapatnam)."
+  },
+  {
+   "for": "tiles",
+   "at": [
+    83.3214,
+    17.7255
+   ],
+   "what": "Label 'Collectors Bunglow' south of Siripuram: a residence, not a public place, and misspelt; leave the label out. Position read from a picture, about 200 m."
+  }
+ ]
+}

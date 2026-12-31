@@ -1,0 +1,932 @@
+{
+ "places": [
+  {
+   "id": "o:n706944559",
+   "en": "Nellore railway station",
+   "te": "నెల్లూరు రైల్వే స్టేషన్",
+   "k": "rail",
+   "at": [
+    79.99023,
+    14.46197
+   ]
+  },
+  {
+   "id": "o:n1070246982",
+   "en": "Nellore South station",
+   "te": "నెల్లూరు సౌత్ స్టేషన్",
+   "k": "rail",
+   "at": [
+    79.9837,
+    14.44435
+   ]
+  },
+  {
+   "id": "o:n1070247123",
+   "en": "Vedayapalem station",
+   "te": "వేదాయపాళెం స్టేషన్",
+   "k": "rail",
+   "at": [
+    79.95749,
+    14.40531
+   ]
+  },
+  {
+   "id": "o:n1474297090",
+   "en": "RTC Bus Stand",
+   "te": "ఆర్టీసీ బస్టాండ్",
+   "k": "bus",
+   "at": [
+    79.97736,
+    14.44202
+   ]
+  },
+  {
+   "id": "o:n10833512332",
+   "en": "Atmakur Bus Stand (PSR)",
+   "te": "ఆత్మకూరు బస్టాండ్ (పీఎస్సార్)",
+   "k": "bus",
+   "at": [
+    79.9896,
+    14.45706
+   ]
+  },
+  {
+   "id": "o:n1474283571",
+   "en": "VRC Centre",
+   "te": "వీఆర్సీ సెంటర్",
+   "k": "circle",
+   "at": [
+    79.98211,
+    14.44763
+   ]
+  },
+  {
+   "id": "o:n1722820226",
+   "en": "KVR Petrol Bunk Centre",
+   "te": "కేవీఆర్ పెట్రోల్ బంక్ సెంటర్",
+   "k": "circle",
+   "at": [
+    79.97103,
+    14.4382
+   ]
+  },
+  {
+   "id": "o:n13190418113",
+   "en": "Annamayya Circle",
+   "te": "అన్నమయ్య సర్కిల్",
+   "k": "circle",
+   "at": [
+    79.97624,
+    14.42952
+   ]
+  },
+  {
+   "id": "o:n13059003740",
+   "en": "Nippo Centre",
+   "te": "నిప్పో సెంటర్",
+   "k": "circle",
+   "at": [
+    79.95746,
+    14.42266
+   ]
+  },
+  {
+   "id": "o:n1475049319",
+   "en": "A.C. Subba Reddy statue",
+   "te": "ఏసీ సుబ్బారెడ్డి విగ్రహం",
+   "k": "circle",
+   "at": [
+    79.98319,
+    14.4558
+   ]
+  },
+  {
+   "id": "o:n1475031234",
+   "en": "Narthaki Theatre",
+   "te": "నర్తకి థియేటర్",
+   "k": "hall",
+   "at": [
+    79.98446,
+    14.45599
+   ]
+  },
+  {
+   "id": "o:n2352147788",
+   "en": "Leela Mahal",
+   "te": "లీలామహల్",
+   "k": "hall",
+   "at": [
+    79.98159,
+    14.44766
+   ]
+  },
+  {
+   "id": "o:n2352149082",
+   "en": "S2 Cinemas",
+   "te": "ఎస్2 సినిమాస్",
+   "k": "hall",
+   "at": [
+    79.98504,
+    14.44835
+   ]
+  },
+  {
+   "id": "o:n1475026454",
+   "en": "Town Hall",
+   "te": "టౌన్ హాల్",
+   "k": "hall",
+   "at": [
+    79.98313,
+    14.44849
+   ]
+  },
+  {
+   "id": "l:nellore-ranganatha",
+   "en": "Sri Ranganatha Temple",
+   "te": "శ్రీ రంగనాథస్వామి ఆలయం",
+   "k": "worship",
+   "at": [
+    79.985333,
+    14.465867
+   ],
+   "about": {
+    "en": "On the bank of the Penna; the god faces west, towards the river.",
+    "te": "పెన్నా ఒడ్డున ఉంది; స్వామివారు పడమర ముఖంగా, నది వైపు ఉంటారు."
+   },
+   "page": 3
+  },
+  {
+   "id": "l:barah-shaheed",
+   "en": "Bara Shaheed Dargah",
+   "te": "బారాషహీద్ దర్గా",
+   "k": "worship",
+   "at": [
+    79.964322,
+    14.437221
+   ],
+   "about": {
+    "en": "Shrine of twelve martyrs; the Rottela Panduga is held here every year.",
+    "te": "పన్నెండు మంది అమరుల దర్గా; ఏటా రొట్టెల పండుగ ఇక్కడే."
+   },
+   "page": 0
+  },
+  {
+   "id": "o:n2839387266",
+   "en": "Raja Rajeswari Temple",
+   "te": "రాజరాజేశ్వరి ఆలయం",
+   "k": "worship",
+   "at": [
+    79.96179,
+    14.42128
+   ]
+  },
+  {
+   "id": "o:n13204701250",
+   "en": "Swarnala Cheruvu, Necklace Road",
+   "te": "స్వర్ణాల చెరువు, నెక్లెస్ రోడ్డు",
+   "k": "water",
+   "at": [
+    79.96639,
+    14.44668
+   ]
+  },
+  {
+   "id": "c:nellore-barrage",
+   "en": "Nellore Barrage",
+   "te": "నెల్లూరు బ్యారేజీ",
+   "k": "water",
+   "at": [
+    79.9843,
+    14.4696
+   ],
+   "page": 4,
+   "about": {
+    "en": "Opened on 6 September 2022.",
+    "te": "2022 సెప్టెంబర్ 6న ప్రారంభమైంది."
+   }
+  },
+  {
+   "id": "o:n1474287036",
+   "en": "Vegetable Market",
+   "te": "కూరగాయల మార్కెట్",
+   "k": "market",
+   "at": [
+    79.98029,
+    14.44541
+   ]
+  },
+  {
+   "id": "o:n4278011092",
+   "en": "MGB Felicity Mall",
+   "te": "ఎంజీబీ ఫెలిసిటీ మాల్",
+   "k": "market",
+   "at": [
+    79.96724,
+    14.43213
+   ]
+  },
+  {
+   "id": "o:n2352175003",
+   "en": "Collectorate",
+   "te": "కలెక్టరేట్",
+   "k": "office",
+   "at": [
+    79.98085,
+    14.45128
+   ]
+  },
+  {
+   "id": "o:n3330110669",
+   "en": "Head Post Office",
+   "te": "హెడ్ పోస్టాఫీసు",
+   "k": "office",
+   "at": [
+    79.9808,
+    14.45187
+   ]
+  },
+  {
+   "id": "o:w201485971",
+   "en": "Government General Hospital",
+   "te": "ప్రభుత్వ సర్వజన ఆసుపత్రి",
+   "k": "health",
+   "at": [
+    79.96234,
+    14.42525
+   ]
+  },
+  {
+   "id": "o:w1469401818",
+   "en": "ACSR Government Medical College",
+   "te": "ఏసీఎస్సార్ ప్రభుత్వ వైద్య కళాశాల",
+   "k": "learn",
+   "at": [
+    79.96313,
+    14.42669
+   ]
+  },
+  {
+   "id": "o:w703219143",
+   "en": "Narayana Medical College and Hospital",
+   "te": "నారాయణ వైద్య కళాశాల, ఆసుపత్రి",
+   "k": "health",
+   "at": [
+    80.01271,
+    14.42717
+   ]
+  },
+  {
+   "id": "o:n1475133310",
+   "en": "VR High School",
+   "te": "వీఆర్ హైస్కూల్",
+   "k": "learn",
+   "at": [
+    79.98387,
+    14.44804
+   ],
+   "about": {
+    "en": "Opened on 3 May 1875; later named after the Raja of Venkatagiri.",
+    "te": "1875 మే 3న మొదలైంది; తర్వాత వెంకటగిరి రాజా పేరు పెట్టారు."
+   },
+   "page": 1
+  },
+  {
+   "id": "ov:25be7562-4842-48e8-b404-fc983c29dd61",
+   "en": "DKW College",
+   "te": "డీకేడబ్ల్యూ కళాశాల",
+   "k": "learn",
+   "at": [
+    79.9679,
+    14.4392
+   ]
+  },
+  {
+   "id": "o:n13204726070",
+   "en": "A.C. Subba Reddy Stadium",
+   "te": "ఏసీ సుబ్బారెడ్డి స్టేడియం",
+   "k": "stadium",
+   "at": [
+    79.96614,
+    14.42539
+   ]
+  },
+  {
+   "id": "o:w226379551",
+   "en": "Children's Park",
+   "te": "చిల్డ్రన్స్ పార్క్",
+   "k": "park",
+   "at": [
+    79.99009,
+    14.44093
+   ]
+  }
+ ],
+ "quarters": [
+  {
+   "en": "Stonehousepet",
+   "te": "స్టోన్‌హౌస్‌పేట",
+   "at": [
+    79.99276,
+    14.45529
+   ]
+  },
+  {
+   "en": "Santhapet",
+   "te": "సంతపేట",
+   "at": [
+    79.98359,
+    14.459
+   ]
+  },
+  {
+   "en": "Ranganayakulapet",
+   "te": "రంగనాయకులపేట",
+   "at": [
+    79.98663,
+    14.46117
+   ]
+  },
+  {
+   "en": "Nawabpet",
+   "te": "నవాబుపేట",
+   "at": [
+    80.00018,
+    14.45757
+   ]
+  },
+  {
+   "en": "Balaji Nagar",
+   "te": "బాలాజీ నగర్",
+   "at": [
+    79.9995,
+    14.44889
+   ]
+  },
+  {
+   "en": "Haranathapuram",
+   "te": "హరనాథపురం",
+   "at": [
+    79.98793,
+    14.44005
+   ]
+  },
+  {
+   "en": "Ramalingapuram",
+   "te": "రామలింగాపురం",
+   "at": [
+    79.98362,
+    14.44176
+   ]
+  },
+  {
+   "en": "Fathekhanpet",
+   "te": "ఫతేఖాన్‌పేట",
+   "at": [
+    79.98111,
+    14.44486
+   ]
+  },
+  {
+   "en": "Dargamitta",
+   "te": "దర్గామిట్ట",
+   "at": [
+    79.96673,
+    14.43909
+   ]
+  },
+  {
+   "en": "Magunta Layout",
+   "te": "మాగుంట లేఅవుట్",
+   "at": [
+    79.97474,
+    14.43325
+   ]
+  },
+  {
+   "en": "Kotamitta",
+   "te": "కోటమిట్ట",
+   "at": [
+    79.97419,
+    14.45504
+   ]
+  },
+  {
+   "en": "Chinna Bazaar",
+   "te": "చిన్నబజారు",
+   "at": [
+    79.97946,
+    14.45531
+   ]
+  },
+  {
+   "en": "Vedayapalem",
+   "te": "వేదాయపాళెం",
+   "at": [
+    79.95665,
+    14.4164
+   ]
+  },
+  {
+   "en": "B.V. Nagar",
+   "te": "బీవీ నగర్",
+   "at": [
+    79.9689,
+    14.42206
+   ]
+  },
+  {
+   "en": "NGO Colony",
+   "te": "ఎన్జీవో కాలనీ",
+   "at": [
+    79.96947,
+    14.42471
+   ]
+  },
+  {
+   "en": "Buja Buja Nellore",
+   "te": "బుజబుజ నెల్లూరు",
+   "at": [
+    79.94171,
+    14.39453
+   ]
+  },
+  {
+   "en": "Padugupadu",
+   "te": "పడుగుపాడు",
+   "at": [
+    79.99138,
+    14.48068
+   ]
+  },
+  {
+   "en": "Venkateswarapuram",
+   "te": "వెంకటేశ్వరపురం",
+   "at": [
+    79.98191,
+    14.47835
+   ]
+  },
+  {
+   "en": "Auto Nagar",
+   "te": "ఆటోనగర్",
+   "at": [
+    79.94776,
+    14.40573
+   ]
+  },
+  {
+   "en": "Chinthareddypalem",
+   "te": "చింతారెడ్డిపాళెం",
+   "at": [
+    79.99983,
+    14.43153
+   ]
+  }
+ ],
+ "tall": [
+  {
+   "en": "MGB Felicity Mall",
+   "at": [
+    [
+     79.966885,
+     14.432154
+    ]
+   ],
+   "height": 34.2,
+   "measured": true
+  },
+  {
+   "en": "Hotel Saradha Serenity",
+   "at": [
+    [
+     79.994854,
+     14.429195
+    ]
+   ],
+   "floors": 8,
+   "as_of": "2026",
+   "page": "src:osm"
+  },
+  {
+   "en": "Narayana General Hospital",
+   "at": [
+    [
+     80.013861,
+     14.425035
+    ]
+   ],
+   "height": 28.4,
+   "measured": true
+  },
+  {
+   "en": "Apollo Hospitals",
+   "at": [
+    [
+     79.992777,
+     14.43826
+    ]
+   ],
+   "height": 23.4,
+   "measured": true
+  }
+ ],
+ "facts": [
+  {
+   "en": "In the medieval era the place was called Vikrama Simhapuri. Its paddy fields are one explanation for the name Nellore.",
+   "te": "మధ్యయుగంలో ఈ ఊరి పేరు విక్రమ సింహపురి. వరి పొలాల వల్ల నెల్లూరు అనే పేరు వచ్చిందని ఒక వివరణ.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 0
+  },
+  {
+   "en": "Nellore became a municipality on 1 November 1866 and a municipal corporation on 18 October 2004.",
+   "te": "నెల్లూరు 1866 నవంబర్ 1న మున్సిపాలిటీ అయింది, 2004 అక్టోబర్ 18న నగరపాలక సంస్థ అయింది.",
+   "as_of": "2004",
+   "kind": "reported",
+   "page": 0
+  },
+  {
+   "en": "The railway between Vijayawada and Chennai, which runs through the middle of the town, was completed in 1899.",
+   "te": "ఊరి మధ్య నుంచి వెళ్లే విజయవాడ–చెన్నై రైలు మార్గం 1899లో పూర్తయింది.",
+   "as_of": "1899",
+   "kind": "reported",
+   "page": 2
+  },
+  {
+   "en": "VR High School opened on 3 May 1875 with 152 pupils in its first year. It was later named after the Raja of Venkatagiri, who gave it money.",
+   "te": "వీఆర్ హైస్కూల్ 1875 మే 3న మొదలైంది; తొలి ఏడాది 152 మంది విద్యార్థులు. దీనికి డబ్బు ఇచ్చిన వెంకటగిరి రాజా పేరు తర్వాత పెట్టారు.",
+   "as_of": "1875",
+   "kind": "reported",
+   "page": 1
+  },
+  {
+   "en": "The Nellore barrage across the Penna is 640 metres long and has 51 gates. It feeds canals that water 99,525 acres.",
+   "te": "పెన్నాపై నెల్లూరు బ్యారేజీ పొడవు 640 మీటర్లు, 51 గేట్లు. దీని కాలువల కింద 99,525 ఎకరాలు సాగవుతాయి.",
+   "as_of": "2022-09",
+   "kind": "reported",
+   "page": 5
+  },
+  {
+   "en": "At the Rottela Panduga, held each year at the Bara Shaheed Dargah on the bank of Swarnala Cheruvu, visitors exchange flat breads.",
+   "te": "స్వర్ణాల చెరువు ఒడ్డున బారాషహీద్ దర్గాలో ఏటా జరిగే రొట్టెల పండుగలో భక్తులు రొట్టెలు మార్చుకుంటారు.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 0
+  }
+ ],
+ "projects": [
+  "p:nellore-barrage",
+  "p:nhai-14-nh-16-underpass-at-golagamudi-and-flyove",
+  "p:nhai-57-nh-67-strengthening-chunchuluru-to-nello",
+  "p:vijayawada-gudur-third-line",
+  "p:pennar-delta",
+  "p:dagadarthi-airport"
+ ],
+ "tour": [
+  {
+   "title": {
+    "en": "Between river and tank",
+    "te": "నదికి, చెరువుకు మధ్య"
+   },
+   "text": {
+    "en": "Which two waters lie beside Nellore? The river Penna runs in the north, the tank Swarnala Cheruvu lies in the west.",
+    "te": "నెల్లూరు పక్కన నది ఏది, చెరువు ఏది? ఉత్తరాన పెన్నా నది పారుతుంది, పడమరన స్వర్ణాల చెరువు ఉంది."
+   },
+   "at": [
+    79.979,
+    14.45
+   ],
+   "zoom": 13.7,
+   "pitch": 48,
+   "bearing": 0,
+   "pages": [
+    "src:osm"
+   ]
+  },
+  {
+   "title": {
+    "en": "Across the Penna",
+    "te": "పెన్నా మీదుగా"
+   },
+   "text": {
+    "en": "Count the crossings: the barrage, the railway and the old highway stand side by side; the bypass crosses farther east.",
+    "te": "ఎన్ని దారులు నదిని దాటుతున్నాయో చూడండి: బ్యారేజీ, రైలు వంతెన, పాత హైవే పక్కపక్కనే; బైపాస్ ఇంకా తూర్పున."
+   },
+   "at": [
+    79.9875,
+    14.4695
+   ],
+   "zoom": 15.2,
+   "pitch": 55,
+   "bearing": -20,
+   "pages": [
+    "src:osm"
+   ],
+   "spot": "c:nellore-barrage"
+  },
+  {
+   "title": {
+    "en": "Ranganatha temple",
+    "te": "రంగనాథస్వామి ఆలయం"
+   },
+   "text": {
+    "en": "Find the gateway tower at the river. The town enters from the east, but the god faces west, towards the Penna.",
+    "te": "నది పక్కన గోపురం కనిపిస్తోందా? ఊరి వాళ్లు తూర్పు నుంచి లోపలికి వస్తారు; స్వామివారు మాత్రం పడమర ముఖంగా, పెన్నా వైపు ఉంటారు."
+   },
+   "at": [
+    79.98533,
+    14.46587
+   ],
+   "zoom": 16.7,
+   "pitch": 60,
+   "bearing": 30,
+   "pages": [
+    3
+   ],
+   "spot": "l:nellore-ranganatha"
+  },
+  {
+   "title": {
+    "en": "Trunk Road",
+    "te": "ట్రంకు రోడ్డు"
+   },
+   "text": {
+    "en": "Trunk Road runs south from the statue of A.C. Subba Reddy to VRC Centre. Can you find the roundabout there?",
+    "te": "ఏసీ సుబ్బారెడ్డి విగ్రహం నుంచి ట్రంకు రోడ్డు దక్షిణంగా వీఆర్సీ సెంటర్ దాకా వెళ్తుంది. అక్కడి రౌండ్‌అబౌట్ కనిపించిందా?"
+   },
+   "at": [
+    79.983,
+    14.453
+   ],
+   "zoom": 15.8,
+   "pitch": 58,
+   "bearing": 190,
+   "pages": [
+    "src:osm"
+   ],
+   "spot": "o:n1475049319"
+  },
+  {
+   "title": {
+    "en": "VRC Centre",
+    "te": "వీఆర్సీ సెంటర్"
+   },
+   "text": {
+    "en": "Look for the open ground beside VRC Centre. The Town Hall and VR High School, opened in 1875, stand along its north side.",
+    "te": "వీఆర్సీ సెంటర్ పక్కన ఉన్న మైదానం చూడండి. దాని ఉత్తరం వైపు టౌన్ హాల్, 1875లో మొదలైన వీఆర్ హైస్కూల్ ఉన్నాయి."
+   },
+   "at": [
+    79.9828,
+    14.4477
+   ],
+   "zoom": 16.6,
+   "pitch": 58,
+   "bearing": 20,
+   "pages": [
+    "src:osm",
+    1
+   ],
+   "spot": "o:n1474283571"
+  },
+  {
+   "title": {
+    "en": "Dargah by the tank",
+    "te": "చెరువు గట్టున దర్గా"
+   },
+   "text": {
+    "en": "Why do people come here with flat breads? At the Rottela Panduga they exchange them at this dargah, on the bank of Swarnala Cheruvu.",
+    "te": "ఇక్కడికి రొట్టెలతో ఎందుకు వస్తారు? రొట్టెల పండుగకు స్వర్ణాల చెరువు ఒడ్డున ఉన్న ఈ దర్గాలో భక్తులు వాటిని మార్చుకుంటారు."
+   },
+   "at": [
+    79.9643,
+    14.4372
+   ],
+   "zoom": 16.8,
+   "pitch": 58,
+   "bearing": -40,
+   "pages": [
+    0,
+    "src:osm"
+   ],
+   "spot": "l:barah-shaheed"
+  }
+ ],
+ "ride": {
+  "via": [
+   [
+    79.97103,
+    14.4379
+   ],
+   [
+    79.97713,
+    14.44282
+   ],
+   [
+    79.97987,
+    14.44535
+   ],
+   [
+    79.98213,
+    14.4474
+   ],
+   [
+    79.98328,
+    14.45081
+   ],
+   [
+    79.98319,
+    14.4558
+   ],
+   [
+    79.98557,
+    14.45543
+   ],
+   [
+    79.98898,
+    14.4573
+   ],
+   [
+    79.98936,
+    14.460675
+   ]
+  ],
+  "say": [
+   {
+    "at": [
+     79.97103,
+     14.4382
+    ],
+    "en": "KVR Petrol Bunk",
+    "te": "కేవీఆర్ పెట్రోల్ బంక్"
+   },
+   {
+    "at": [
+     79.97736,
+     14.44202
+    ],
+    "en": "RTC Bus Stand",
+    "te": "ఆర్టీసీ బస్టాండ్"
+   },
+   {
+    "at": [
+     79.98029,
+     14.44541
+    ],
+    "en": "Vegetable Market",
+    "te": "కూరగాయల మార్కెట్"
+   },
+   {
+    "at": [
+     79.98211,
+     14.4475
+    ],
+    "en": "VRC Centre",
+    "te": "వీఆర్సీ సెంటర్"
+   },
+   {
+    "at": [
+     79.98328,
+     14.45081
+    ],
+    "en": "Trunk Road",
+    "te": "ట్రంకు రోడ్డు"
+   },
+   {
+    "at": [
+     79.98319,
+     14.4558
+    ],
+    "en": "A.C. Subba Reddy statue",
+    "te": "ఏసీ సుబ్బారెడ్డి విగ్రహం"
+   },
+   {
+    "at": [
+     79.98557,
+     14.45543
+    ],
+    "en": "Sundarayya statue",
+    "te": "సుందరయ్య విగ్రహం"
+   },
+   {
+    "at": [
+     79.98936,
+     14.457
+    ],
+    "en": "Atmakur Bus Stand, across the line",
+    "te": "రైలు కట్టకు అవతల ఆత్మకూరు బస్టాండ్"
+   },
+   {
+    "at": [
+     79.98936,
+     14.460675
+    ],
+    "en": "The railway station",
+    "te": "రైల్వే స్టేషన్"
+   }
+  ]
+ },
+ "pages": [
+  {
+   "title": "Nellore",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Nellore",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Venkatagiri Raja High School",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Venkatagiri_Raja_High_School",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Nellore railway station",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Nellore_railway_station",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Sri Talpagiri Ranganathaswamy Temple",
+   "publisher": "Incredible India, Ministry of Tourism",
+   "url": "https://www.incredibleindia.gov.in/en/andhra-pradesh/nellore/sri-talpagiri-ranganathaswamy-temple",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "CM Jagan inaugurates two new barrages across Penna river",
+   "publisher": "The News Minute",
+   "url": "https://www.thenewsminute.com/andhra-pradesh/cm-jagan-inaugurates-two-new-barrages-across-penna-river-167603",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Nellore: Know About Mekapati Goutham Reddy Sangam, Penna Barrages",
+   "publisher": "Sakshi Post",
+   "url": "https://www.sakshipost.com/news/andhrapradesh/nellore-know-about-mekapati-goutham-reddy-sangam-penna-barrages-160586",
+   "opened": "2026-12-31"
+  }
+ ],
+ "mistakes": [
+  {
+   "at": [
+    79.9902,
+    14.4584
+   ],
+   "what": "Flyover of the Mini Bypass beside Atmakur Bus Stand (o:w201485975, 565 m, layer 1): in the near view the carriageways lie almost on the ground with a dark gap between them. The map has a bridge there; check level and gap.",
+   "for": "near"
+  },
+  {
+   "at": [
+    79.9896,
+    14.4569
+   ],
+   "what": "Atmakur (PSR) bus stand: bare ground in the near view, no platforms or hall. The open map has no outline of the building.",
+   "for": "near"
+  },
+  {
+   "at": [
+    79.9843,
+    14.4696
+   ],
+   "what": "Nellore barrage over the Penna (o:w647137654, waterway=dam, about 650 m) has no name on the map; its project p:nellore-barrage has no position. Right position: this one.",
+   "for": "tiles"
+  },
+  {
+   "at": [
+    79.9418,
+    14.4408
+   ],
+   "what": "Swarnala Cheruvu (o:r1619511, natural=water, about 5.7 km wide with its arms) has no name on the map.",
+   "for": "tiles"
+  },
+  {
+   "at": [
+    79.98663,
+    14.46117
+   ],
+   "what": "Ranganayakulapet stands twice with two spellings (Ranganayakulapet here, Ranganaykulapet at 79.98969, 14.46753). One name is enough.",
+   "for": "tiles"
+  },
+  {
+   "at": [
+    79.98319,
+    14.4558
+   ],
+   "what": "The map writes 'Ac Subba Reddy Stature'; right: A.C. Subba Reddy statue.",
+   "for": "tiles"
+  },
+  {
+   "at": [
+    79.963,
+    14.4363
+   ],
+   "what": "Bara Shaheed Dargah stands twice: map point here, our model 150 m away at 79.96432, 14.43722. Keep the model.",
+   "for": "landmarks2"
+  },
+  {
+   "at": [
+    79.97,
+    14.43
+   ],
+   "what": "Vikrama Simhapuri University (ov:7d8cf02c...) is a rounded position in a residential quarter; not used here.",
+   "for": "tiles"
+  }
+ ]
+}

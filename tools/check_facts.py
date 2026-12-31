@@ -93,8 +93,8 @@ def strings(node, box=None, key="", place=""):
 PROSE = {"text", "today", "future", "note", "method", "rule", "description", "attribution", "hint", "summary", "quote", "licence", "terms_note", "legend"}
 
 
-# "Satellite radar" as the instrument of a measurement, only in the fields that say how or when was measured, only at the end of a phrase: "satellite radar station" is still found, and so is any name.
-MEASURED = re.compile(r"\bsatellite radar(?=\s*(?:[,.;)]|$))|ఉపగ్రహ రాడార్(?=\s*(?:[,.;)]|$))", re.I)
+# How the heights of the ground were measured is no place. Only in these two fields of this one file; whatever else such a text says is still read.
+METHOD_FILE, METHOD_KEYS, METHOD = "out/stats/extra/finder.json", {"period", "method"}, re.compile(r"(?i)\bsatellite radar(?=[,.]|$)|ఉపగ్రహ రాడార్(?=[,.]|$)")
 
 
 def forbidden(root: Path, out: Path, r: cc.Report) -> None:
@@ -105,7 +105,8 @@ def forbidden(root: Path, out: Path, r: cc.Report) -> None:
         whole = {"kind": data["kind"]} if isinstance(data, dict) and isinstance(data.get("kind"), str) else {}      # a list of one kind, its rows do not say it again
         for key, t, box, ident in strings(data):
             n += 1
-            t = MEASURED.sub(" ", t) if key in {"period", "method"} else t
+            if rel == METHOD_FILE and key in METHOD_KEYS:
+                t = METHOD.sub(" ", t)
             if not (g := labels.hit(t, whole | {k: v for k, v in box.items() if isinstance(v, str)})):
                 continue
             unit = ident[:2] in {"s:", "d:", "m:", "v:", "t:"} or "/units/" in rel or rel.endswith("travel/places.json")       # lists of settlements

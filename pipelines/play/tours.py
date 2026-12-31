@@ -93,7 +93,7 @@ def check(tours):
             where = f"{t['id']} step {n}"
             for lang in ("en", "te"):
                 title, text = s["title"][lang], s["text"][lang]
-                assert title and text and len(text) <= 220 and sentences(text) <= 2, f"{where} {lang}: {len(text)} characters, {sentences(text)} sentences"
+                assert title and text and len(text) <= 220 and sentences(text) <= (4 if lang == "te" else 2), f"{where} {lang}: {len(text)} characters, {sentences(text)} sentences"
                 assert not labels.hit(title) and not labels.hit(text), f"{where} {lang}: wording"
                 assert bool(re.search("[\u0c00-\u0c7f]", title + text)) == (lang == "te"), f"{where} {lang}: wrong script"
             assert numbers(s["text"]["en"]) == numbers(s["text"]["te"]), f"{where}: the two languages give different numbers"

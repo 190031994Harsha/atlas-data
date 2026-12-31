@@ -3,6 +3,7 @@
 | File in `out/travel` | Content | Made by |
 |---|---|---|
 | `roads-core.bin`, `roads-shape-00..15.bin` | main-road graph (below) | `graph.py` |
+| release `tiles`: `streets.pmtiles` | all small streets that hang on the main-road graph, street names and doors for the search ([STREETS.md](STREETS.md)) | `streets.py` |
 | `along/<kind>.json` | tolls, fuel, chargers, hospitals, police, food, rest, stations, bus stations: `items: [lon, lat, English, Telugu, detail]` | `along.py` |
 | `places.json` | towns and villages for the planner: `[lon, lat, English, Telugu, rank]` | `places.py` |
 | `sights.json`, `trips.json` | sights with own texts, pictures by name of the file on Wikimedia Commons with author and licence; day trips | `sights.py`, `sights.psv`, `trips.json` |
@@ -11,12 +12,12 @@
 Toll plazas have no prices: the only open list ends in 2020.
 
 ## Build
-The road graph alone, all in one job (8 minutes): `gh workflow run build-travel.yml --ref BRANCH -f task=graph.sh`. Only `roads-*.bin` come back, on the branch `try/travel-graph`:
-`git fetch origin try/travel-graph && git archive FETCH_HEAD | tar x -C out/travel`, then `python tools/validate.py`. Step by step, also for the places:
+The road graph and the small streets, all in one job: `gh workflow run build-travel.yml --ref BRANCH -f task=graph.sh`. `roads-*.bin` come back (`streets-report.json` holds only numbers, do not copy it), `streets.pmtiles` goes into the release `tiles`. The two fit together only when they come from the same run. The branch is `try/travel-graph`:
+`git fetch origin try/travel-graph && git archive FETCH_HEAD | tar x -C out/travel --exclude=streets-report.json`, then `python tools/validate.py`. Step by step, also for the places:
 1. `gh workflow run build-travel.yml --ref b/travel -f task=osm.sh` (3 minutes for the download, about 7 in all). It runs the no-label filter before anything is kept. The
    result is the only commit of the branch `try/travel-osm`: `git fetch origin try/travel-osm && git archive FETCH_HEAD | tar x -C work/osm`.
 2. Heights: Copernicus GLO-30 tiles N12 to N19, E076 to E085 from the bucket `copernicus-dem-30m` into `work/dem`. Built-up land: ESA WorldCover 2021 v200 from `esa-worldcover` into `work/wc`.
-3. `pip install osmium shapely rasterio scipy numpy pyyaml`, then with `PYTHONPATH=.`: `graph.py work/osm work out/travel` (100 s), `along.py work/osm out/travel`, `places.py work/osm out/travel`,
+3. `pip install osmium shapely rasterio scipy numpy pyyaml`, then with `PYTHONPATH=.`: `graph.py work/osm work out/travel` (100 s; `python -m pipelines.travel.streets work/osm work out/travel work/streets.pmtiles` instead makes the small streets as well, if `osm.sh` ran with `STREETS=1`), `along.py work/osm out/travel`, `places.py work/osm out/travel`,
    `sights.py <facts of the task sights.py> work/osm/places.osm.pbf out/travel`, `catalog.py`.
 
 ## Road graph
