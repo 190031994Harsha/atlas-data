@@ -44,7 +44,8 @@ CASTE = ("sc_2011", "st_2011")
 LEAN = {*CASTE, "sex_ratio_2011", "literacy_women_2011", "workers_2011", "farm_workers_2011", "households_2011"}  # left out of village pages with --lean
 # Figures that can be compared between a small and a large place.
 RATES = {"%", "women", "girls", "per 10,000", "people/km2", "kWh", "km/100 km2", "mm", "m", "INR", "min"}
-UNIT = {"%": "%", "km": " కి.మీ. km", "mm": " మి.మీ. mm", "m": " మీ. m", "ha": " హెక్టార్లు ha", "kWh": " kWh", "km2": " చ.కి.మీ. km²", "min": " నిమిషాలు min"}
+UNIT = {"%": "%", "km": " కి.మీ. km", "mm": " మి.మీ. mm", "m": " మీ. m", "ha": " హెక్టార్లు ha", "kWh": " kWh", "km2": " చ.కి.మీ. km²", "min": " నిమిషాలు min",
+        "°C": " °C", "nW/cm2/sr": " nW/cm²/sr", "MW": " MW", "million kWh": " మిలియన్ kWh million kWh"}      # every other unit stands in the label: "Schools", "per 10,000 people"
 MONTHS = [("జనవరి", "January"), ("ఫిబ్రవరి", "February"), ("మార్చి", "March"), ("ఏప్రిల్", "April"), ("మే", "May"), ("జూన్", "June"), ("జూలై", "July"),
           ("ఆగస్టు", "August"), ("సెప్టెంబర్", "September"), ("అక్టోబర్", "October"), ("నవంబర్", "November"), ("డిసెంబర్", "December")]
 
@@ -68,6 +69,9 @@ def group(n: float) -> str:
 
 
 def number(v: float, form: str = "0") -> str:
+    if form == "0.00":
+        whole = f"{abs(v):.2f}"
+        return ("-" if v < 0 and float(whole) else "") + group(int(whole[:-3])) + whole[-3:]
     if form == "0.0":
         whole = round(abs(v), 1)
         return ("-" if v < 0 and whole else "") + group(math.floor(whole)) + ("" if whole == int(whole) else f"{whole:.1f}"[-2:])
@@ -421,7 +425,7 @@ class Atlas:
         if not out:
             return ""
         used.append(head.get("source", "src:osm")); te, e = date(head["as_of"])
-        return (f"<tr><td class=g colspan=3>కారులో, రద్దీ లేకుండా · {te} · {KIND['estimated'][0]}<br>{en(f'By car, no traffic; nearest known to our map · {e} · ' + KIND['estimated'][1])}<br>"
+        return (f"<tr><td class=g colspan=3>కారులో, రద్దీ లేకుండా; మా మ్యాప్‌కు తెలిసిన వాటిలో దగ్గరిది · {te} · {KIND['estimated'][0]}<br>{en(f'By car, no traffic; nearest known to our map · {e} · ' + KIND['estimated'][1])}<br>"
                 f"అత్యవసరంలో 108 లేదా 112 {en('In an emergency call 108 or 112')}") + out
 
     def big_link(self, uid: str, up: str) -> str:

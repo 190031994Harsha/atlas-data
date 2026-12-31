@@ -192,3 +192,13 @@ def test_the_table_of_reach_is_read():
     x = mp.Atlas.reach_table({"kinds": ["care", "town"], "places": [], "rows": {"v:1": [40, 0, 34, 21.5, 0, None, None, None], "v:2": [1500, 1, 9, 4, 0, 5, 3, 0], "t:1": [0, 0, 1, 1, 0, 1, 1, 0]}}, index)
     assert x["villages"] == {"v:1": {"care": [34, 21.5, None]}} and x["kinds"]["care"]["en"] == "Hospital"
     assert mp.Atlas.reach_table({"villages": {}}, index) == {"villages": {}}
+
+
+def test_units_are_shown():
+    """A unit is either written behind the number or stands in the label; a new one has to be decided here."""
+    in_label = {"people", "people/km2", "branches", "per 10,000", "per 1,000", "households", "women", "girls", "km/100 km2", "vehicles", "cards", "schools", "colleges", "centres", "hospitals", "beds",
+                "stations", "per 1,000 live births", "animals", "birds", "buildings", "jobs"}
+    out = mp.ROOT / "out/stats"; extra = [mp.load(out / "extra" / n, {}) for n in mp.load(out / "extra/index.json", [])]
+    metrics = mp.load(out / "metrics.json") + [m for x in extra for m in x.get("metrics", [])]
+    assert {m["unit"] for m in metrics} <= in_label | mp.UNIT.keys() | {"INR", "crore INR"}
+    assert mp.value(37.94, "°C", "0.0", "heat_max") == "37.9 °C" and mp.value(0.456, "nW/cm2/sr", "0.00", "night_lights") == "0.46 nW/cm²/sr" and mp.number(1234.5, "0.00") == "1,234.50" and mp.number(-0.001, "0.00") == "0.00"
