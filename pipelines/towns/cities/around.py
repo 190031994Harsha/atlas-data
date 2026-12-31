@@ -1,7 +1,7 @@
 """Outline of each town and of its mandal, so that the card can say by itself what lies in the town, in its mandal and near it: out/cities/around/<code>.json
 
     python pipelines/towns/cities/around.py FOLDER_WITH_TILES      (units.pmtiles of the release `tiles`; for all towns of out/units/towns.json; run it after a new build of the units or of out/towns)
-{"id", "name", "mandal": {"id", "en", "te"}, "town": [rings], "land": [rings of the mandal]}; a ring is a flat list of whole numbers, 1/10000 degree: first point, then steps. Holes are left out.
+{"id", "name", "district", "mandal"?: {"id", "en", "te"}, "town": [rings], "land": [rings of the mandal]}; a ring is a flat list of whole numbers, 1/10000 degree: first point, then steps. Holes are left out.
 `town` = municipal limit and connected built-up area together.
 """
 import gzip, json, math, sys
@@ -61,13 +61,14 @@ built = {f["properties"]["id"]: shapely.make_valid(shape(f["geometry"])) for f i
 mandals = {m["id"]: m for m in read("units/mandals.json")["units"]}
 OUT.mkdir(parents=True, exist_ok=True)
 missing, total = [], 0
-for t in read("units/towns.json")["units"]:
-    limit, area, land = whole("town", t["id"]), built.get(t["id"]), whole("mandal", t["mandal"])
+extra = [{"id": t["id"], "name": t["name"], "parent": t["district"], "mandal": None, "centre": t["at"]} for t in read("towns/index.json") if t["id"].startswith("t:x-")]   # no municipal body: only the built-up area counts
+for t in read("units/towns.json")["units"] + extra:
+    limit, area, land = whole("town", t["id"]), built.get(t["id"]), t["mandal"] and whole("mandal", t["mandal"])
     town = shapely.union_all([g for g in (limit, area) if g is not None])
-    if limit is None or area is None or land is None: missing.append((t["name"]["en"], "limit" * (limit is None), "area" * (area is None), "mandal" * (land is None)))
+    if t["mandal"] and (limit is None or area is None or land is None): missing.append((t["name"]["en"], "limit" * (limit is None), "area" * (area is None), "mandal" * (land is None)))
     if town.is_empty: continue
-    m = mandals[t["mandal"]]
-    s = json.dumps({"id": t["id"], "name": t["name"], "mandal": {"id": m["id"], **m["name"]}, "town": rings(town, .0004), "land": rings(land, .0012) if land is not None else []}, ensure_ascii=False, separators=(",", ":"))
+    m = mandals.get(t["mandal"])
+    s = json.dumps({"id": t["id"], "name": t["name"], "district": t["parent"], **({"mandal": {"id": m["id"], **m["name"]}} if m else {}), "town": rings(town, .0004), "land": rings(land, .0012) if land is not None else []}, ensure_ascii=False, separators=(",", ":"))
     (OUT / f"{t['id'][2:]}.json").write_text(s + "\n", "utf-8"); total += len(s)
     if land is not None and not land.buffer(.003).contains(shapely.Point(t["centre"])): print("centre outside its mandal:", t["name"]["en"])
 print(len(list(OUT.glob("*.json"))), "towns,", total // 1024, "KB; not found:", missing)
