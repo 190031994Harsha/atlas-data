@@ -58,7 +58,7 @@ for u in dict.fromkeys(direct):
         f = work / f'MoSPI_Flash_Report_{month}_{name}.pdf'; f.write_bytes(b)
         (hand / 'pdf.txt').write_text(json.dumps({'url': u, 'bytes': len(b), 'sha256': hashlib.sha256(b).hexdigest(), 'retrieved_at': dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds')}))
         r = subprocess.run([sys.executable, 'pipelines/projects/mospi.py', str(work), str(work / 'all.json')], capture_output=True, text=True, timeout=400)
-        log.append(f'mospi.py: exit {r.returncode} {r.stdout[-600:]} {r.stderr[-600:]}')
+        log.append(f'mospi.py: exit {r.returncode} {r.stdout[-600:]} {r.stderr[-600:]}'); (hand / 'found.txt').write_text('\n'.join(log))
         # nothing leaves this machine before the no-label rules have seen it
         import mospi_done, rules
         rows = json.loads((work / 'all.json').read_text('utf-8'))[month]

@@ -4,7 +4,7 @@ python pipelines/projects/mospi.py FOLDER_WITH_PDFS OUT.json
 OUT: {"2026-10": [{code, legacy, name, agency, ministry, sector, state, approved, start, doc, doc_revised, cost, cost_revised, spent, percent, page}, ...]}
 Every report is checked: serial numbers without gaps, as many project codes as serial numbers.
 """
-import json, re, sys
+import json, multiprocessing, re, sys
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 import pymupdf
@@ -96,7 +96,7 @@ def names(path):
 
 out = {}
 files = [f for f in sorted(Path(sys.argv[1]).glob("MoSPI*.pdf")) if re.search(r"_(\d{4}-\d{2})_", f.name)[1] >= "2025-07"]
-with ProcessPoolExecutor() as pool:
+with ProcessPoolExecutor(mp_context=multiprocessing.get_context("fork")) as pool:  # Python 3.14 would start this file anew in each process
     about = pool.submit(names, files[-1])
     tables = list(pool.map(read, files))
     about = about.result()
