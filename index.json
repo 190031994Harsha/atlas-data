@@ -1,0 +1,92 @@
+[
+ {
+  "n": 0,
+  "url": "https://kadapa.ap.gov.in/?p=33317",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 1,
+  "url": "https://www.nbmcw.com/news/ap-invites-bids-for-1-769-cr-water-infra-project.html",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 87470,
+  "text": 6736
+ },
+ {
+  "n": 2,
+  "url": "https://vizianagaram.ap.gov.in/?p=1532",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 3,
+  "url": "https://cag.gov.in/uploads/download_audit_report/2012/Andhra_Pradesh_jalayagnam_report_2_2012_chapter_10_appendices.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 221952,
+  "text": 96044
+ },
+ {
+  "n": 4,
+  "url": "https://cag.gov.in/uploads/download_audit_report/2012/Andhra_Pradesh_jalayagnam_report_2_2012_chapter_8.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 4366176,
+  "text": 172738
+ },
+ {
+  "n": 5,
+  "url": "https://www.wikipedia.org/wiki/Jalayagnam",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 87688,
+  "text": 10365
+ },
+ {
+  "n": 6,
+  "url": "https://amrut.mohua.gov.in/assets/Outcome-Achieved-Under-AMRUT.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 851311,
+  "text": 74578
+ },
+ {
+  "n": 7,
+  "url": "https://www.energyglobal.com/wind/31072026/tata-power-renewables-breaks-ground-on-800-mw-renewables-project-in-india/",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 173366,
+  "text": 8491
+ },
+ {
+  "n": 8,
+  "url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/ap-sipb-clears-19-projects-worth-120826-crore-2015304",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 78517,
+  "text": 4838
+ },
+ {
+  "n": 9,
+  "url": "https://www.tndindia.com/second-phase-of-ananthapuram-rez-integration-planned-under-tbcb-mode/amp/",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 42525,
+  "text": 3157
+ },
+ {
+  "n": 10,
+  "url": "https://www.gem.wiki/Yaganti_hydroelectric_plant",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 47850,
+  "text": 2904
+ },
+ {
+  "n": 11,
+  "url": "https://prakasam.ap.gov.in/?p=23233",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 125226,
+  "text": 3747
+ }
+]
