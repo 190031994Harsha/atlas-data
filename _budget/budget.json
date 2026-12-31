@@ -1,0 +1,631 @@
+{
+ "views": {
+  "state-1": {
+   "limits": {
+    "triangles": 43096,
+    "calls": 83,
+    "textureMB": 115,
+    "bufferMB": 14,
+    "groundPictures": 0.32,
+    "restTriangles": 19434
+   },
+   "measured": {
+    "triangles": 38478,
+    "calls": 74,
+    "textureMB": 102,
+    "bufferMB": 11,
+    "groundPictures": 0.12,
+    "restTriangles": 16434
+   },
+   "passes": {
+    "other": [11757, 9.6],
+    "solid-minis": [7129, 27.9],
+    "ground picture: india-highway": [6906, 0.3],
+    "ground picture: units-district-line": [4057, 0.2],
+    "india-names": [2567, 10.1],
+    "ground picture: shading": [1235, 0.6],
+    "ground picture: state-line": [1164, 0.2],
+    "units-district-name": [940, 5.3],
+    "ground picture: units-state-line": [830, 0.3],
+    "base-label-city": [355, 6.3],
+    "base-label-first": [239, 5.3],
+    "projects-far": [116, 2.5],
+    "frame": [18, 2.5],
+    "solid-room": [16, 2.2]
+   },
+   "restPasses": {
+    "other": [6914, 4],
+    "solid-minis": [5382, 24],
+    "india-names": [2352, 12],
+    "units-district-name": [988, 6],
+    "base-label-city": [424, 8],
+    "base-label-first": [248, 6],
+    "projects-far": [92, 2],
+    "frame": [18, 3],
+    "solid-room": [16, 3]
+   }
+  },
+  "state-2": {
+   "limits": {
+    "triangles": 67302,
+    "calls": 158,
+    "textureMB": 155,
+    "bufferMB": 20,
+    "groundPictures": 0.35,
+    "restTriangles": 42091
+   },
+   "measured": {
+    "triangles": 60091,
+    "calls": 141,
+    "textureMB": 138,
+    "bufferMB": 17,
+    "groundPictures": 0.15,
+    "restTriangles": 37581
+   },
+   "passes": {
+    "other": [27638, 14.7],
+    "solid-minis": [16904, 79.6],
+    "india-names": [4521, 17.6],
+    "ground picture: india-highway": [4114, 0.2],
+    "ground picture: india-river": [2631, 0.1],
+    "units-district-name": [964, 5.7],
+    "ground picture: shading": [581, 0.3],
+    "base-label-city": [424, 8],
+    "base-label-first": [248, 6],
+    "projects-far": [85, 1.7],
+    "solid-room": [39, 3],
+    "frame": [16, 3.9]
+   },
+   "restPasses": {
+    "solid-minis": [17729, 82],
+    "other": [13826, 7],
+    "india-names": [4244, 16],
+    "units-district-name": [988, 6],
+    "base-label-city": [424, 8],
+    "base-label-first": [248, 6],
+    "projects-far": [70, 1],
+    "solid-room": [36, 3],
+    "frame": [16, 5]
+   }
+  },
+  "district-2": {
+   "limits": {
+    "triangles": 109177,
+    "calls": 287,
+    "textureMB": 266,
+    "bufferMB": 23,
+    "groundPictures": 0.5,
+    "restTriangles": 56976
+   },
+   "measured": {
+    "triangles": 97479,
+    "calls": 256,
+    "textureMB": 237,
+    "bufferMB": 20,
+    "groundPictures": 0.3,
+    "restTriangles": 50871
+   },
+   "passes": {
+    "other": [25659, 19.9],
+    "solid-minis": [13462, 53.1],
+    "units-mandal-name": [11276, 19.4],
+    "ground picture: india-river": [8538, 0.6],
+    "ground picture: units-mandal-line": [7526, 0.4],
+    "solid-skyline": [5816, 9.9],
+    "ground picture: own-pictures": [4651, 2.1],
+    "ground picture: base-major": [2810, 0.4],
+    "ground picture: shading": [2471, 1.1],
+    "ground picture: india-highway": [2401, 0.6],
+    "ground picture: units-district-line": [2268, 0.4],
+    "ground picture: india-primary": [2183, 0.5],
+    "ground picture: base-major-edge": [1788, 0.1],
+    "projects-alone": [1106, 28.1],
+    "solid-names": [963, 9.3],
+    "projects-district": [957, 27.2],
+    "ground picture: india-rail": [659, 0.6],
+    "base-label-city": [621, 13.7],
+    "ground picture: state-line": [567, 0.5],
+    "ground picture: space": [546, 0.3],
+    "india-names": [436, 6.3],
+    "projects-pin": [350, 34],
+    "travel-sights": [120, 8.3],
+    "base-label-shield": [77, 1.7],
+    "projects-cluster": [59, 12.9],
+    "frame": [16, 3.2]
+   },
+   "restPasses": {
+    "solid-minis": [15047, 60],
+    "other": [13826, 7],
+    "units-mandal-name": [11360, 18],
+    "solid-skyline": [6250, 10],
+    "solid-names": [1124, 8],
+    "projects-alone": [850, 27],
+    "projects-district": [844, 24],
+    "base-label-city": [680, 16],
+    "projects-pin": [340, 29],
+    "base-label-shield": [232, 4],
+    "travel-sights": [146, 9],
+    "india-names": [92, 2],
+    "projects-cluster": [64, 12],
+    "frame": [16, 5]
+   }
+  },
+  "hills-2": {
+   "limits": {
+    "triangles": 85244,
+    "calls": 203,
+    "textureMB": 390,
+    "bufferMB": 27,
+    "groundPictures": 0.43,
+    "restTriangles": 47762
+   },
+   "measured": {
+    "triangles": 76110,
+    "calls": 181,
+    "textureMB": 348,
+    "bufferMB": 24,
+    "groundPictures": 0.23,
+    "restTriangles": 42644
+   },
+   "passes": {
+    "other": [35281, 19.1],
+    "solid-skyline": [9059, 15],
+    "ground picture: base-major-edge": [6877, 0.5],
+    "ground picture: base-major": [5914, 0.5],
+    "solid-minis": [5060, 19.2],
+    "projects-pin": [2698, 53.9],
+    "units-mandal-name": [2283, 24.7],
+    "ground picture: units-mandal-line": [2093, 0.5],
+    "ground picture: own-pictures": [1962, 0.9],
+    "ground picture: shading": [1235, 0.6],
+    "ground picture: units-district-line": [765, 0.5],
+    "ground picture: base-rivers": [686, 0.5],
+    "travel-sights": [628, 17.9],
+    "base-label-shield": [522, 15.2],
+    "places": [347, 4],
+    "towns-marks": [29, 1.1],
+    "base-label-city": [27, 1.1],
+    "frame": [16, 3.8],
+    "projects-alone": [2, 1.1]
+   },
+   "restPasses": {
+    "other": [18434, 9],
+    "solid-skyline": [9880, 16],
+    "solid-minis": [6162, 21],
+    "units-mandal-name": [3452, 26],
+    "projects-pin": [2990, 61],
+    "travel-sights": [804, 21],
+    "base-label-shield": [512, 14],
+    "places": [260, 3],
+    "towns-marks": [52, 2],
+    "base-label-city": [48, 2],
+    "base-label-river": [32, 2],
+    "frame": [16, 4],
+    "projects-alone": [2, 1]
+   }
+  },
+  "city-2": {
+   "limits": {
+    "triangles": 437526,
+    "calls": 173,
+    "textureMB": 400,
+    "bufferMB": 39,
+    "groundPictures": 0.33,
+    "restTriangles": 380375
+   },
+   "measured": {
+    "triangles": 390648,
+    "calls": 154,
+    "textureMB": 357,
+    "bufferMB": 34,
+    "groundPictures": 0.13,
+    "restTriangles": 339620
+   },
+   "passes": {
+    "towns-blocks": [275434, 13.6],
+    "other": [45623, 21.5],
+    "solid-skyline": [36085, 17.1],
+    "places": [13077, 23.5],
+    "base-label-village": [6619, 8.6],
+    "town: houses": [4963, 2.3],
+    "base-label-small": [3159, 7.2],
+    "base-label-road": [1315, 3.8],
+    "ground picture: base-minor": [1083, 0.1],
+    "projects-pin": [626, 21],
+    "solid-minis": [512, 3],
+    "travel-sights": [456, 11.9],
+    "base-label-town": [189, 6],
+    "units-village-name": [57, 2.4],
+    "projects-alone": [56, 2],
+    "base-label-city": [52, 2],
+    "base-label-shield": [47, 2.3],
+    "frame": [16, 4.2]
+   },
+   "restPasses": {
+    "towns-blocks": [253930, 14],
+    "solid-skyline": [32220, 18],
+    "other": [23042, 11],
+    "places": [10536, 18],
+    "town: houses": [6874, 3],
+    "base-label-village": [6788, 10],
+    "base-label-small": [2948, 8],
+    "base-label-road": [1052, 2],
+    "projects-pin": [588, 18],
+    "solid-minis": [512, 3],
+    "travel-sights": [504, 12],
+    "base-label-town": [224, 8],
+    "base-label-river": [112, 2],
+    "projects-alone": [110, 3],
+    "base-label-shield": [76, 4],
+    "base-label-city": [52, 2],
+    "units-village-name": [36, 2],
+    "frame": [16, 3]
+   }
+  },
+  "town-1": {
+   "limits": {
+    "triangles": 250396,
+    "calls": 129,
+    "textureMB": 249,
+    "bufferMB": 74,
+    "groundPictures": 0.33,
+    "restTriangles": 197906
+   },
+   "measured": {
+    "triangles": 223567,
+    "calls": 115,
+    "textureMB": 222,
+    "bufferMB": 66,
+    "groundPictures": 0.13,
+    "restTriangles": 176701
+   },
+   "passes": {
+    "town: houses": [99037, 29.5],
+    "towns-blocks": [79371, 5],
+    "other": [22352, 11.4],
+    "towns-deep": [11465, 5.1],
+    "places": [3798, 13],
+    "base-label-road": [2646, 12.3],
+    "ground picture: towns-street": [1923, 1.1],
+    "base-label-small": [1651, 9.3],
+    "base-label-river": [164, 6],
+    "base-label-shield": [141, 8.3],
+    "travel-sights": [94, 3],
+    "projects-alone": [35, 1.7],
+    "frame": [20, 3.1],
+    "projects-pin": [8, 4]
+   },
+   "restPasses": {
+    "town: houses": [103125, 32],
+    "towns-blocks": [41556, 4],
+    "towns-deep": [13342, 6],
+    "other": [9218, 5],
+    "places": [3558, 12],
+    "base-label-road": [2620, 14],
+    "base-label-small": [1712, 10],
+    "town: trees and things": [1064, 2],
+    "base-label-river": [176, 6],
+    "base-label-shield": [160, 10],
+    "projects-alone": [102, 3],
+    "base-label-city": [40, 2],
+    "frame": [20, 2],
+    "projects-pin": [8, 4]
+   }
+  },
+  "town-2": {
+   "limits": {
+    "triangles": 1089420,
+    "calls": 242,
+    "textureMB": 521,
+    "bufferMB": 188,
+    "groundPictures": 0.33,
+    "restTriangles": 1690320
+   },
+   "measured": {
+    "triangles": 972696,
+    "calls": 216,
+    "textureMB": 465,
+    "bufferMB": 167,
+    "groundPictures": 0.13,
+    "restTriangles": 1509214
+   },
+   "passes": {
+    "town: houses": [509975, 55.3],
+    "towns-blocks": [252590, 9.6],
+    "towns-deep": [95705, 10.4],
+    "other": [52534, 24.4],
+    "town: trees and things": [46072, 6.7],
+    "base-label-road": [5725, 28.1],
+    "places": [4665, 23.7],
+    "base-label-small": [1997, 14],
+    "ground picture: towns-street": [1972, 1.3],
+    "base-label-river": [290, 11],
+    "base-label-shield": [240, 13.3],
+    "projects-alone": [102, 3],
+    "travel-sights": [94, 3],
+    "base-label-city": [40, 2],
+    "frame": [18, 4],
+    "projects-pin": [8, 4]
+   },
+   "restPasses": {
+    "town: houses": [549157, 54],
+    "towns-blocks": [395714, 14],
+    "town: shadow: houses": [359731, 87],
+    "towns-deep": [90682, 10],
+    "town: trees and things": [45896, 7],
+    "other": [27650, 13],
+    "town: shadow": [23272, 1],
+    "places": [7306, 27],
+    "base-label-road": [6212, 28],
+    "base-label-small": [2596, 18],
+    "base-label-river": [416, 14],
+    "base-label-shield": [276, 16],
+    "projects-alone": [102, 3],
+    "travel-sights": [94, 3],
+    "units-village-name": [44, 2],
+    "base-label-city": [40, 2],
+    "frame": [18, 4],
+    "projects-pin": [8, 4]
+   }
+  },
+  "vizag-2": {
+   "limits": {
+    "triangles": 965133,
+    "calls": 181,
+    "textureMB": 524,
+    "bufferMB": 135,
+    "groundPictures": 0.3,
+    "restTriangles": 1155508
+   },
+   "measured": {
+    "triangles": 861725,
+    "calls": 161,
+    "textureMB": 467,
+    "bufferMB": 120,
+    "groundPictures": 0.1,
+    "restTriangles": 1031703
+   },
+   "passes": {
+    "town: houses": [430150, 38.5],
+    "towns-blocks": [223423, 7.9],
+    "towns-deep": [81963, 9.2],
+    "other": [48079, 22.1],
+    "town: trees and things": [47961, 6.7],
+    "places": [20061, 27.3],
+    "base-label-road": [5288, 22.1],
+    "base-label-small": [2735, 13.7],
+    "ground picture: towns-street": [1354, 0.9],
+    "travel-sights": [94, 1.9],
+    "base-label-town": [52, 2],
+    "towns-marks": [41, 1.3],
+    "units-village-name": [23, 1.3],
+    "frame": [18, 4.2],
+    "projects-pin": [2, 1]
+   },
+   "restPasses": {
+    "town: houses": [442816, 39],
+    "town: shadow: houses": [216493, 68],
+    "towns-blocks": [168296, 6],
+    "towns-deep": [87402, 10],
+    "town: trees and things": [47864, 6],
+    "other": [23042, 11],
+    "town: shadow": [20372, 1],
+    "places": [18138, 30],
+    "base-label-road": [4400, 20],
+    "base-label-small": [2560, 16],
+    "travel-sights": [148, 3],
+    "towns-marks": [64, 2],
+    "base-label-town": [52, 2],
+    "units-village-name": [36, 2],
+    "frame": [18, 3],
+    "projects-pin": [2, 1]
+   }
+  },
+  "street-2": {
+   "limits": {
+    "triangles": 1083738,
+    "calls": 158,
+    "textureMB": 453,
+    "bufferMB": 144,
+    "groundPictures": 0.37,
+    "restTriangles": 1861805
+   },
+   "measured": {
+    "triangles": 967623,
+    "calls": 141,
+    "textureMB": 404,
+    "bufferMB": 128,
+    "groundPictures": 0.17,
+    "restTriangles": 1662325
+   },
+   "passes": {
+    "town: houses": [700625, 45.3],
+    "towns-deep": [92037, 11.7],
+    "town: trees and things": [90227, 13],
+    "other": [55531, 26.2],
+    "places": [12430, 9.4],
+    "town: shadow: houses": [12294, 0.8],
+    "base-label-road": [2072, 12.5],
+    "ground picture: towns-street": [1192, 0.8],
+    "base-label-small": [498, 5.3],
+    "travel-sights": [82, 3],
+    "base-label-river": [44, 2],
+    "base-label-shield": [24, 2],
+    "frame": [18, 3.6],
+    "projects-pin": [4, 2.1]
+   },
+   "restPasses": {
+    "town: shadow: houses": [737651, 48],
+    "town: houses": [670352, 42],
+    "town: trees and things": [96658, 12],
+    "towns-deep": [86488, 11],
+    "other": [41474, 19],
+    "town: shadow: trees and things": [15574, 2],
+    "town: shadow": [11480, 2],
+    "base-label-road": [1664, 16],
+    "places": [712, 6],
+    "base-label-small": [104, 2],
+    "travel-sights": [82, 3],
+    "base-label-river": [44, 2],
+    "base-label-shield": [24, 2],
+    "frame": [18, 4]
+   }
+  },
+  "night-2": {
+   "limits": {
+    "triangles": 1089405,
+    "calls": 242,
+    "textureMB": 521,
+    "bufferMB": 188,
+    "groundPictures": 0.33,
+    "restTriangles": 1686986
+   },
+   "measured": {
+    "triangles": 972683,
+    "calls": 216,
+    "textureMB": 465,
+    "bufferMB": 167,
+    "groundPictures": 0.13,
+    "restTriangles": 1506237
+   },
+   "passes": {
+    "town: houses": [509975, 55.3],
+    "towns-blocks": [252590, 9.6],
+    "towns-deep": [95705, 11.4],
+    "other": [52534, 24.4],
+    "town: trees and things": [46072, 6.7],
+    "base-label-road": [5725, 28.1],
+    "places": [4665, 23.7],
+    "base-label-small": [1984, 13.7],
+    "ground picture: towns-street": [1972, 1.3],
+    "base-label-river": [290, 11],
+    "base-label-shield": [240, 13.3],
+    "projects-alone": [102, 3],
+    "travel-sights": [94, 3],
+    "base-label-city": [40, 2],
+    "frame": [18, 4],
+    "projects-pin": [8, 4]
+   },
+   "restPasses": {
+    "town: houses": [549157, 54],
+    "towns-blocks": [395714, 14],
+    "town: shadow: houses": [356754, 87],
+    "towns-deep": [90682, 11],
+    "town: trees and things": [45896, 7],
+    "other": [27650, 13],
+    "town: shadow": [23272, 1],
+    "places": [7306, 27],
+    "base-label-road": [6212, 28],
+    "base-label-small": [2596, 18],
+    "base-label-river": [416, 14],
+    "base-label-shield": [276, 16],
+    "projects-alone": [102, 3],
+    "travel-sights": [94, 3],
+    "units-village-name": [44, 2],
+    "base-label-city": [40, 2],
+    "frame": [18, 4],
+    "projects-pin": [8, 4]
+   }
+  },
+  "village-1": {
+   "limits": {
+    "triangles": 41843,
+    "calls": 46,
+    "textureMB": 185,
+    "bufferMB": 8,
+    "groundPictures": 0.25,
+    "restTriangles": 34642
+   },
+   "measured": {
+    "triangles": 37359,
+    "calls": 41,
+    "textureMB": 165,
+    "bufferMB": 5,
+    "groundPictures": 0.05,
+    "restTriangles": 30930
+   },
+   "passes": {
+    "other": [18435, 9.4],
+    "towns-deep": [13860, 7.4],
+    "town: houses": [4223, 7.8],
+    "base-label-road": [398, 5.4],
+    "base-label-shield": [92, 4.3],
+    "towns-blocks": [62, 1],
+    "units-village-name": [26, 1.1],
+    "frame": [20, 2.8]
+   },
+   "restPasses": {
+    "towns-deep": [17202, 9],
+    "other": [9218, 5],
+    "town: houses": [3960, 7],
+    "base-label-road": [264, 4],
+    "base-label-village": [108, 2],
+    "base-label-shield": [96, 4],
+    "towns-blocks": [62, 1],
+    "frame": [20, 3]
+   }
+  },
+  "far-3": {
+   "limits": {
+    "triangles": 2436907,
+    "calls": 329,
+    "textureMB": 895,
+    "bufferMB": 230,
+    "groundPictures": 0.38,
+    "restTriangles": 2580355
+   },
+   "measured": {
+    "triangles": 2175809,
+    "calls": 293,
+    "textureMB": 799,
+    "bufferMB": 205,
+    "groundPictures": 0.18,
+    "restTriangles": 2303888
+   },
+   "passes": {
+    "other": [981662, 31.1],
+    "town: houses": [724006, 101.1],
+    "towns-deep": [199073, 21.5],
+    "towns-blocks": [150679, 4.9],
+    "town: trees and things": [98773, 6],
+    "places": [7063, 27.5],
+    "base-label-road": [4250, 16.3],
+    "ground picture: towns-street": [3247, 2.8],
+    "base-label-small": [2599, 19.7],
+    "ground picture: base-minor": [1065, 0.3],
+    "base-label-village": [824, 4],
+    "ground picture: base-minor-edge": [777, 0.3],
+    "base-label-river": [430, 9],
+    "base-label-shield": [409, 19],
+    "travel-sights": [291, 8],
+    "projects-alone": [104, 4],
+    "units-village-name": [57, 1.7],
+    "base-label-city": [40, 2],
+    "frame": [18, 4.4],
+    "projects-pin": [12, 6]
+   },
+   "restPasses": {
+    "town: houses": [733890, 102],
+    "other": [608258, 19],
+    "town: shadow: houses": [458871, 110],
+    "towns-deep": [204586, 22],
+    "towns-blocks": [162027, 5],
+    "town: trees and things": [97392, 6],
+    "town: shadow": [21516, 1],
+    "places": [7378, 27],
+    "base-label-road": [4852, 18],
+    "base-label-small": [2928, 20],
+    "base-label-village": [824, 4],
+    "base-label-river": [596, 12],
+    "base-label-shield": [368, 18],
+    "travel-sights": [184, 6],
+    "projects-alone": [104, 4],
+    "units-village-name": [44, 2],
+    "base-label-city": [40, 2],
+    "frame": [18, 4],
+    "projects-pin": [12, 6]
+   }
+  }
+ },
+ "about": "Limits of one picture in each view: tests/real/budget.mjs --write. passes: [triangles, calls] for each picture."
+}

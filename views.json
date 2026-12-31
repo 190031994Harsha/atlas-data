@@ -1,0 +1,110 @@
+[
+{
+"name": "state-1",
+"query": "?q=1",
+"hash": "#v=6.4/15.9/80.6/0/45&h=11",
+"width": 390,
+"height": 844,
+"wait": 25000,
+"alone": false
+},
+{
+"name": "state-2",
+"query": "?q=2",
+"hash": "#v=6.4/15.9/80.6/0/45&h=11",
+"width": 1280,
+"height": 800,
+"wait": 25000,
+"alone": false
+},
+{
+"name": "district-2",
+"query": "?q=2",
+"hash": "#v=9/16.5/80.6/0/50&h=11",
+"width": 1280,
+"height": 800,
+"wait": 25000,
+"alone": false
+},
+{
+"name": "hills-2",
+"query": "?q=2",
+"hash": "#v=11/17.9/83.1/-30/60&h=11",
+"width": 1280,
+"height": 800,
+"wait": 25000,
+"alone": false
+},
+{
+"name": "city-2",
+"query": "?q=2",
+"hash": "#v=13.4/17.715/83.3/-40/60&h=11",
+"width": 1280,
+"height": 800,
+"wait": 25000,
+"alone": false
+},
+{
+"name": "town-1",
+"query": "?q=1",
+"hash": "#v=16/16.515/80.62/-20/60&h=11",
+"width": 390,
+"height": 844,
+"wait": 25000,
+"alone": false
+},
+{
+"name": "town-2",
+"query": "?q=2",
+"hash": "#v=16/16.515/80.62/-20/60&h=11",
+"width": 1280,
+"height": 800,
+"wait": 25000,
+"alone": false
+},
+{
+"name": "vizag-2",
+"query": "?q=2",
+"hash": "#v=16/17.7146/83.3010/30/60&h=11",
+"width": 1280,
+"height": 800,
+"wait": 25000,
+"alone": false
+},
+{
+"name": "street-2",
+"query": "?q=2",
+"hash": "#v=17.6/16.5062/80.648/-20/62&h=11",
+"width": 1280,
+"height": 800,
+"wait": 25000,
+"alone": false
+},
+{
+"name": "night-2",
+"query": "?q=2",
+"hash": "#v=16/16.515/80.62/-20/60&h=20",
+"width": 1280,
+"height": 800,
+"wait": 25000,
+"alone": false
+},
+{
+"name": "village-1",
+"query": "?q=1",
+"hash": "#v=15.5/16.62/80.35/0/60&h=11",
+"width": 390,
+"height": 844,
+"wait": 25000,
+"alone": false
+},
+{
+"name": "far-3",
+"query": "?q=3",
+"hash": "#v=15.4/16.515/80.62/-20/65&h=11",
+"width": 1280,
+"height": 800,
+"wait": 25000,
+"alone": false
+}
+]
