@@ -1,0 +1,98 @@
+[
+ {
+  "n": 0,
+  "url": "https://en.wikipedia.org/wiki/Dadra_and_Nagar_Haveli_and_Daman_and_Diu",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 239246,
+  "text": 18576
+ },
+ {
+  "n": 1,
+  "url": "https://en.wikipedia.org/wiki/Maharashtra",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 1809163,
+  "text": 201333
+ },
+ {
+  "n": 2,
+  "url": "https://en.wikipedia.org/wiki/Karnataka",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 1106411,
+  "text": 125035
+ },
+ {
+  "n": 3,
+  "url": "https://en.wikipedia.org/wiki/Goa",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 1182921,
+  "text": 129967
+ },
+ {
+  "n": 4,
+  "url": "https://en.wikipedia.org/wiki/Lakshadweep",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 743582,
+  "text": 68779
+ },
+ {
+  "n": 5,
+  "url": "https://en.wikipedia.org/wiki/Kerala",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 2447372,
+  "text": 239807
+ },
+ {
+  "n": 6,
+  "url": "https://en.wikipedia.org/wiki/Tamil_Nadu",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 2386908,
+  "text": 208091
+ },
+ {
+  "n": 7,
+  "url": "https://en.wikipedia.org/wiki/Puducherry_(union_territory)",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 453981,
+  "text": 45444
+ },
+ {
+  "n": 8,
+  "url": "https://en.wikipedia.org/wiki/Andaman_and_Nicobar_Islands",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 818571,
+  "text": 74678
+ },
+ {
+  "n": 9,
+  "url": "https://en.wikipedia.org/wiki/Telangana",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 922880,
+  "text": 97170
+ },
+ {
+  "n": 10,
+  "url": "https://en.wikipedia.org/wiki/Ladakh",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 1092569,
+  "text": 126607
+ },
+ {
+  "n": 11,
+  "url": "https://en.wikipedia.org/wiki/Languages_with_official_recognition_in_India",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 591097,
+  "text": 55303
+ }
+]
