@@ -1,0 +1,28 @@
+[
+ {
+  "n": 0,
+  "url": "https://egazette.gov.in/WriteReadData/2026/273316.pdf",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
+ },
+ {
+  "n": 1,
+  "url": "https://egazette.gov.in/WriteReadData/2026/273613.pdf",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
+ },
+ {
+  "n": 2,
+  "url": "https://nhai.gov.in/nhai/Doc/29sep17/4.%20Tech%20Schedules%20A%20to%20D%2C%20H%20%26%20J_Nadigama%20Kanchikacherla.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 1461901,
+  "text": 169967
+ },
+ {
+  "n": 3,
+  "url": "https://morth.gov.in/sites/default/files/NH-516E%20Paderu-Araku%20SIA.pdf",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 42539,
+  "text": 65
+ }
+]
