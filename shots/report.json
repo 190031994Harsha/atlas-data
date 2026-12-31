@@ -1,0 +1,127 @@
+[
+ {
+  "name": "bojjannakonda",
+  "ready": true,
+  "readyMs": 20488,
+  "megabytes": 7.1,
+  "kilobytes": {
+   "localhost:4173": 6915,
+   "gibs.earthdata.nasa.gov": 6,
+   "tiles.maps.eox.at": 6,
+   "tiles.mapterhorn.com": 156,
+   "thumb.wikimedia.org": 20
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "anantapur-clock-tower",
+  "ready": true,
+  "readyMs": 10334,
+  "megabytes": 8.97,
+  "kilobytes": {
+   "localhost:4173": 8692,
+   "tiles.mapterhorn.com": 229,
+   "gibs.earthdata.nasa.gov": 14,
+   "tiles.maps.eox.at": 34
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "thotlakonda",
+  "ready": true,
+  "readyMs": 17799,
+  "megabytes": 7.09,
+  "kilobytes": {
+   "localhost:4173": 6885,
+   "tiles.mapterhorn.com": 170,
+   "gibs.earthdata.nasa.gov": 6,
+   "tiles.maps.eox.at": 12,
+   "thumb.wikimedia.org": 14
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "vakalapudi-lighthouse",
+  "ready": true,
+  "readyMs": 11958,
+  "megabytes": 6.93,
+  "kilobytes": {
+   "localhost:4173": 6863,
+   "gibs.earthdata.nasa.gov": 14,
+   "tiles.mapterhorn.com": 40,
+   "tiles.maps.eox.at": 17
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "araku-museum",
+  "ready": true,
+  "readyMs": 11330,
+  "megabytes": 7.53,
+  "kilobytes": {
+   "localhost:4173": 7128,
+   "tiles.mapterhorn.com": 319,
+   "gibs.earthdata.nasa.gov": 15,
+   "tiles.maps.eox.at": 39,
+   "thumb.wikimedia.org": 30
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "dowleswaram-barrage",
+  "ready": true,
+  "readyMs": 8211,
+  "megabytes": 7.08,
+  "kilobytes": {
+   "localhost:4173": 6836,
+   "gibs.earthdata.nasa.gov": 14,
+   "tiles.mapterhorn.com": 183,
+   "tiles.maps.eox.at": 35,
+   "thumb.wikimedia.org": 13
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "puttaparthi",
+  "ready": true,
+  "readyMs": 9832,
+  "megabytes": 7.35,
+  "kilobytes": {
+   "localhost:4173": 6968,
+   "gibs.earthdata.nasa.gov": 14,
+   "tiles.maps.eox.at": 22,
+   "tiles.mapterhorn.com": 351
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "samalkot",
+  "ready": true,
+  "readyMs": 6789,
+  "megabytes": 7,
+  "kilobytes": {
+   "localhost:4173": 6863,
+   "gibs.earthdata.nasa.gov": 14,
+   "tiles.maps.eox.at": 8,
+   "tiles.mapterhorn.com": 95,
+   "thumb.wikimedia.org": 17
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ }
+]
