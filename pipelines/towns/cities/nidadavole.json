@@ -174,17 +174,8 @@
    "checked_by": "a1"
   },
   {
-   "en": "Paddy and sugarcane grow around the town, with water from the Godavari canals.",
-   "te": "ఊరి చుట్టూ గోదావరి కాలువల నీటితో వరి, చెరకు పండిస్తారు.",
-   "as_of": "2026",
-   "kind": "reported",
-   "page": 0,
-   "by": "a8",
-   "checked_by": "a1"
-  },
-  {
-   "en": "The Kotasattemma temple is a place of pilgrimage. The idol was found in 1934, and the temple was built after that.",
-   "te": "కోట సత్తెమ్మ దేవాలయం ఒక పుణ్యక్షేత్రం. అమ్మవారి విగ్రహం 1934లో దొరికింది. ఆ తర్వాత ఆలయాన్ని కట్టారు.",
+   "en": "The Kotasattemma temple is a place of pilgrimage. The idol was found in 1934, and the present temple was built after that.",
+   "te": "కోట సత్తెమ్మ దేవాలయం ఒక పుణ్యక్షేత్రం. అమ్మవారి విగ్రహం 1934లో దొరికింది. ఆ తర్వాత ఇప్పటి ఆలయాన్ని కట్టారు.",
    "as_of": "1934",
    "kind": "reported",
    "page": 4,
@@ -198,8 +189,8 @@
     "te": "నీటి మధ్య కోట"
    },
    "text": {
-    "en": "This town was once a fort with water all around, built by the Eastern Chalukya kings. King Mahadeva had his capital here from about 1265.",
-    "te": "ఈ ఊరు ఒకప్పుడు చుట్టూ నీరున్న కోట. తూర్పు చాళుక్య రాజులు కట్టారు. సుమారు 1265 నుంచి మహాదేవుని రాజధాని ఇదే."
+    "en": "This town was once a fort with water all around, built by the Eastern Chalukya kings. According to a history of the Andhra country, King Mahadeva had his capital here from about 1265.",
+    "te": "ఈ ఊరు ఒకప్పుడు చుట్టూ నీరున్న కోట. తూర్పు చాళుక్య రాజులు కట్టారు. ఆంధ్ర దేశ చరిత్ర పుస్తకం ప్రకారం సుమారు 1265 నుంచి మహాదేవుని రాజధాని ఇదే."
    },
    "at": [
     81.6725,
@@ -348,8 +339,7 @@
  },
  "read": {
   "tour": {
-   "by": "a8",
-   "checked_by": "a1"
+   "by": "a8"
   },
   "ride": {
    "by": "a8",
