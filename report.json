@@ -1,0 +1,286 @@
+[
+ {
+  "api": 33,
+  "tests": [
+   {
+    "name": "installs and starts",
+    "ok": true,
+    "seconds": 41,
+    "proof": {
+     "install": "Success",
+     "questions_left": 53,
+     "ready_ms": 25183,
+     "listening": true,
+     "info": {
+      "version": "trial 1",
+      "sdk": 33,
+      "telugu": false,
+      "ear": true,
+      "probe": true,
+      "trip": false,
+      "asked": 225,
+      "outside": 88
+     },
+     "tier": 1
+    }
+   }
+  ],
+  "facts": {
+   "webview": "109.<number>.123",
+   "android": "13"
+  },
+  "minutes": 0.7
+ },
+ {
+  "api": 33,
+  "tests": [
+   {
+    "name": "installs and starts",
+    "ok": true,
+    "seconds": 34,
+    "proof": {
+     "install": "Success",
+     "questions_left": 57,
+     "ready_ms": 18847,
+     "listening": true,
+     "info": {
+      "version": "trial 1",
+      "sdk": 33,
+      "telugu": false,
+      "ear": true,
+      "probe": true,
+      "trip": false,
+      "asked": 219,
+      "outside": 84
+     },
+     "tier": 1
+    }
+   }
+  ],
+  "facts": {
+   "webview": "109.<number>.123",
+   "android": "13"
+  },
+  "minutes": 0.6
+ },
+ {
+  "api": 33,
+  "tests": [
+   {
+    "name": "installs and starts",
+    "ok": true,
+    "seconds": 49,
+    "proof": {
+     "install": "Success",
+     "questions_left": 60,
+     "ready_ms": 28714,
+     "listening": true,
+     "info": {
+      "version": "trial 1",
+      "sdk": 33,
+      "telugu": false,
+      "ear": true,
+      "probe": true,
+      "trip": false,
+      "asked": 213,
+      "outside": 80
+     },
+     "tier": 1
+    }
+   }
+  ],
+  "facts": {
+   "webview": "109.<number>.123",
+   "android": "13"
+  },
+  "minutes": 1
+ },
+ {
+  "api": 33,
+  "tests": [
+   {
+    "name": "installs and starts",
+    "ok": false,
+    "seconds": 130,
+    "proof": {
+     "install": "Success",
+     "questions_left": 59,
+     "words_of_the_app": [
+      "The first start needs the internet. As soon as there is a connection, the map opens by itself.&#10;&#10;మొదటిసారి తెరవడానికి ఇంటర్నెట్ కావాలి. కనెక్షన్ రాగానే మ",
+      "Try again  ·  మళ్లీ ప్రయత్నించండి"
+     ],
+     "asked_for_the_address": [
+      "ConnectException",
+      "ConnectException",
+      "ConnectException",
+      "ConnectException",
+      "ConnectException"
+     ],
+     "clock_wrong_by_s": -1,
+     "line": {
+      "api_github_com": false,
+      "www_google_com": true,
+      "1_1_1_1": true
+     },
+     "networks": [
+      "WIFI validated 2026-12-31T13:00:37.815Z",
+      "MOBILE validated 2026-12-31T13:00:40.949Z",
+      "not validated"
+     ]
+    },
+    "note": "not within 120 s: data-ready=yes",
+    "machine": {
+     "host_load": [
+      2.2,
+      1.8,
+      0.8
+     ],
+     "phone_load": "3.45 3.84 1.67 1/2931 7757",
+     "memory": "MemTotal: 4007920 kB MemAvailable: 1684228 kB",
+     "busiest": [
+      "0.0 144M zygote64",
+      "0.0 8.1M wpa_supplicant",
+      "0.0 6.7M wificond",
+      "0.0  80M webview_zygote",
+      "0.0 6.5M vold",
+      "0.0 5.3M ueventd"
+     ]
+    }
+   }
+  ],
+  "facts": {
+   "webview": "109.<number>.123",
+   "android": "13"
+  },
+  "minutes": 2.2
+ },
+ {
+  "api": 33,
+  "tests": [
+   {
+    "name": "installs and starts",
+    "ok": true,
+    "seconds": 58,
+    "proof": {
+     "install": "Success",
+     "questions_left": 59,
+     "ready_ms": 38934,
+     "listening": true,
+     "info": {
+      "version": "trial 1",
+      "sdk": 33,
+      "telugu": false,
+      "ear": true,
+      "probe": true,
+      "trip": false,
+      "asked": 221,
+      "outside": 84
+     },
+     "tier": 1
+    }
+   }
+  ],
+  "facts": {
+   "webview": "109.<number>.123",
+   "android": "13"
+  },
+  "minutes": 1
+ },
+ {
+  "api": 33,
+  "tests": [
+   {
+    "name": "installs and starts",
+    "ok": true,
+    "seconds": 44,
+    "proof": {
+     "install": "Success",
+     "questions_left": 60,
+     "ready_ms": 24494,
+     "listening": true,
+     "info": {
+      "version": "trial 1",
+      "sdk": 33,
+      "telugu": false,
+      "ear": true,
+      "probe": true,
+      "trip": false,
+      "asked": 225,
+      "outside": 88
+     },
+     "tier": 1
+    }
+   }
+  ],
+  "facts": {
+   "webview": "109.<number>.123",
+   "android": "13"
+  },
+  "minutes": 0.8
+ },
+ {
+  "api": 33,
+  "tests": [
+   {
+    "name": "installs and starts",
+    "ok": true,
+    "seconds": 46,
+    "proof": {
+     "install": "Success",
+     "questions_left": 58,
+     "ready_ms": 21936,
+     "listening": true,
+     "info": {
+      "version": "trial 1",
+      "sdk": 33,
+      "telugu": false,
+      "ear": true,
+      "probe": true,
+      "trip": false,
+      "asked": 220,
+      "outside": 84
+     },
+     "tier": 1
+    }
+   }
+  ],
+  "facts": {
+   "webview": "109.<number>.123",
+   "android": "13"
+  },
+  "minutes": 0.8
+ },
+ {
+  "api": 33,
+  "tests": [
+   {
+    "name": "installs and starts",
+    "ok": true,
+    "seconds": 62,
+    "proof": {
+     "install": "Success",
+     "questions_left": 59,
+     "ready_ms": 24714,
+     "listening": true,
+     "info": {
+      "version": "trial 1",
+      "sdk": 33,
+      "telugu": false,
+      "ear": true,
+      "probe": true,
+      "trip": false,
+      "asked": 247,
+      "outside": 109
+     },
+     "tier": 1
+    }
+   }
+  ],
+  "facts": {
+   "webview": "109.<number>.123",
+   "android": "13",
+   "pictures_held_back": 1
+  },
+  "minutes": 1.1
+ }
+]
