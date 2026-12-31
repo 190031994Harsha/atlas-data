@@ -13,13 +13,14 @@ on:
     inputs:
       what: { description: "all, base, units, places, buildings or check", type: string, default: all }
       promote: { description: "yes = files that pass go into the release tiles", type: string, default: "no" }
-  workflow_call: { inputs: { what: { type: string, default: all }, promote: { type: string, default: "no" } } }
+      fresh: { description: "no = take the cleaned extract that is there, only with new Telugu names", type: string, default: "yes" }
+  workflow_call: { inputs: { fresh: { type: string, default: "yes" }, what: { type: string, default: all }, promote: { type: string, default: "no" } } }
 permissions: { contents: write }
 jobs:
   base:
     if: (inputs.what == 'all' || contains(inputs.what, 'base'))
     uses: ./.github/workflows/build-base.yml
-    with: { fresh: "yes", to: tiles-next }
+    with: { fresh: "${{ inputs.fresh || 'yes' }}", to: tiles-next }
   units:
     needs: base
     if: ${{ !cancelled() && needs.base.result != 'failure' && (inputs.what == 'all' || contains(inputs.what, 'units')) }}

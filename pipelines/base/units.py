@@ -89,18 +89,21 @@ def text(en: str, te: str | None, own: bool = False) -> dict:
 
 # ---- OpenStreetMap: outlines and settlement names -------------------------------------------------------------------------------------
 make = osmium.geom.WKBFactory()
+def own_names(t: dict) -> dict:
+    """Without the names that osm_telugu.py put together from these very lists."""
+    return {k: v for k, v in t.items() if k != "name:te"} if t.get("name:te:by") == "rule" else t
 osm_d, osm_m, places = {}, {}, []
 admin = osmium.filter.TagFilter(("boundary", "administrative"))
 for a in osmium.FileProcessor(str(W / "ap.osm.pbf")).with_areas(admin).with_filter(admin):
     if not a.is_area(): continue
-    t = {x.k: x.v for x in a.tags}
+    t = own_names({x.k: x.v for x in a.tags})
     key, box_ = {"5": ("ref:LGD:district", osm_d), "6": ("ref:LGD:subdistrict", osm_m)}.get(t.get("admin_level"), (None, None))
     if key is None: continue
     ident = t.get(key) or {"Kurnool Mandal": "5259", "Nellore Mandal": "5177", "Eluru Mandal": "4966", "Guntur Mandal": "5074", "Machilipatnam Mandal": "5034",
                            "Visakhapatnam Urban Mandal": "6836", "Vijayawada Urban Mandal": "5010"}.get(t.get("name", ""))
     if ident: box_[ident] = (poly(shapely.from_wkb(make.create_multipolygon(a))), t.get("name:te"))
 for n in osmium.FileProcessor(str(W / "ap.osm.pbf"), osmium.osm.NODE).with_filter(osmium.filter.KeyFilter("place")):
-    t = {x.k: x.v for x in n.tags}
+    t = own_names({x.k: x.v for x in n.tags})
     if t["place"] in ("city", "town", "village", "hamlet", "suburb", "neighbourhood", "locality", "quarter"):
         names = [t[k] for k in ("name", "name:en", "alt_name", "old_name") if k in t]
         te = t.get("name:te") or next((x for x in names if re.search(r"[\u0c00-\u0c7f]", x)), None)

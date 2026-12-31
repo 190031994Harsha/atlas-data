@@ -336,6 +336,8 @@ def run(source: str, target: str, sample: str | None = None) -> Counter:
         # what has no name goes straight to the file, without Python
         for o in osmium.FileProcessor(source).with_filter(osmium.filter.KeyFilter("name", "name:en")).handler_for_filtered(out):
             tags = {t.k: t.v for t in o.tags}
+            if "name:te:by" in tags:      # made by an earlier run: made again, so that a better glossary shows
+                tags = {k: v for k, v in tags.items() if k not in ("name:te", "name:te:by")}
             at = where.get((o.type_str(), o.id))
             group = shown[kind_of(tags)]
             had = bool(TELUGU.search(tags.get("name:te", "")))
@@ -343,7 +345,7 @@ def run(source: str, target: str, sample: str | None = None) -> Counter:
             areas = ["all"] + (["state"] if at and telugu.state.contains(shapely.Point(at)) else []) + (["Vijayawada"] if at and BOX[0] <= at[0] <= BOX[2] and BOX[1] <= at[1] <= BOX[3] else [])
             for a in areas:
                 count[a, group, "named"] += 1; count[a, group, "before"] += had; count[a, group, "after"] += had or got is not None
-            if got is None: out.add(o); continue
+            if got is None: out.add(o if len(tags) == len(o.tags) else o.replace(tags=tags)); continue
             te, how = got
             count["how", how.split(":")[0], ""] += 1
             tags = {k: v for k, v in tags.items() if k != "name:te:by"} | {"name:te": te} | ({"name:te:by": "rule"} if how == "rule" else {})

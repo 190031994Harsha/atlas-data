@@ -2,9 +2,9 @@
 name: spare-2
 on:
   workflow_dispatch:
-    inputs: { what: { type: string, default: all }, promote: { type: string, default: "no" } }
+    inputs: { what: { type: string, default: all }, promote: { type: string, default: "no" }, fresh: { type: string, default: "yes" } }
 permissions: { contents: write }
 jobs:
   rebuild:
     uses: ./.github/workflows/rebuild.yml
-    with: { what: "${{ inputs.what || 'all' }}", promote: "${{ inputs.promote || 'no' }}" }
+    with: { what: "${{ inputs.what || 'all' }}", promote: "${{ inputs.promote || 'no' }}", fresh: "${{ inputs.fresh || 'yes' }}" }

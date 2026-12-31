@@ -37,6 +37,13 @@ jobs:
       - uses: actions/setup-java@v5
         with: { distribution: temurin, java-version: "21" }
       - run: pip install -q pmtiles pyyaml mapbox-vector-tile deflate && mkdir -p work && for f in ap.osm.pbf area.geojson; do gh release download "$TO" -p $f -D work || gh release download tiles -p $f -D work; done
+      - name: Newest Telugu names for an extract that was cleaned before
+        if: inputs.fresh == 'no'
+        run: |
+          pip install -q -r pipelines/base/requirements.txt && mv work/ap.osm.pbf work/plain.osm.pbf
+          python -m pipelines.base.osm_telugu work/plain.osm.pbf work/ap.osm.pbf && rm work/plain.osm.pbf
+          python -c 'import sys; from pipelines.common.osm_filter import leaks; n = sum(leaks("work/ap.osm.pbf").values()); print("left over with Telugu names:", n); sys.exit(n > 0)'
+          gh release upload "$TO" work/ap.osm.pbf --clobber
       - name: Tiles
         run: |
           set -euo pipefail

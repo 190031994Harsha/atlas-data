@@ -74,4 +74,4 @@ def test_file(tmp_path):
     assert got["n", 5][0]["name:te"] == "తెనాలి బస్టాండ్" and "name:te:by" not in got["n", 5][0]
     assert got["w", 1] == ({"highway": "primary", "name": "Eluru Road", "oneway": "yes", "name:te": "ఏలూరు రోడ్డు", "name:te:by": "rule"}, [1, 2])
     c = str(tmp_path / "c.osm.pbf"); again = o.run(b, c)
-    assert not [k for k in again if k[0] == "how"]              # a second run changes nothing
+    assert {k[1] for k in again if k[0] == "how"} <= {"rule"}     # a second run makes only its own names again
