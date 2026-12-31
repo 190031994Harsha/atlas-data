@@ -1,0 +1,23 @@
+[
+ {
+  "n": 0,
+  "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/dec/doc20251211728501.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 168184,
+  "text": 10147
+ },
+ {
+  "n": 1,
+  "url": "https://eparlib.sansad.in/bitstream/123456789/2988785/1/AU1531_pgw0IW.pdf",
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "n": 2,
+  "url": "https://www.scribd.com/document/588392736/MFP-brochu",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 3038,
+  "text": 237
+ }
+]
