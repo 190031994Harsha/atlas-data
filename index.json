@@ -1,0 +1,92 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.maritimegateway.com/andhra-pradesh-clears-%E2%82%B91800-crore-saint-gobain-glass-plant-as-yokohama-plans-tyre-expansion/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 205405,
+  "text": 7258
+ },
+ {
+  "n": 1,
+  "url": "https://www.business-standard.com/india-news/andhra-pradesh-cabinet-yokohama-saint-gobain-projects-atchutapuram-126112600714_1.html",
+  "error": "http 403"
+ },
+ {
+  "n": 2,
+  "url": "https://www.autocarpro.in/news/hero-motocorp-to-invest-over-rs-3200-crore-in-andhra-pradesh-breaks-ground-for-new-parts-centre-133351",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 87924,
+  "text": 5826
+ },
+ {
+  "n": 3,
+  "url": "https://nsearchives.nseindia.com/corporate/HEROMOTO_01072026184634_STX_GPCPR.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 765769,
+  "text": 9506
+ },
+ {
+  "n": 4,
+  "url": "https://www.deccanherald.com/business/andhra-sipb-clears-tata-powers-solar-project-3854320",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 1341758,
+  "text": 5723
+ },
+ {
+  "n": 5,
+  "url": "https://www.outlookbusiness.com/amp/story/corporate/tata-power-to-set-up-6675-cr-10-gw-ingot-wafer-manufacturing-facility-in-ap",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 91074,
+  "text": 4118
+ },
+ {
+  "n": 6,
+  "url": "https://projectxindia.com/2025/02/27/greenfield-steel-plant-proposal-for-silico-manganese-in-a-p",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 128524,
+  "text": 5871
+ },
+ {
+  "n": 7,
+  "url": "https://www.tndindia.com/new-ists-scheme-for-additional-connectivity-at-krishnagiri-ps-approved/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 90758,
+  "text": 5790
+ },
+ {
+  "n": 8,
+  "url": "https://en.channeliam.com/2026/10/21/adani-group-titanium-park-andhra-pradesh/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 180391,
+  "text": 7939
+ },
+ {
+  "n": 9,
+  "url": "https://tradebrains.in/money/tcs-secured-288-acres-of-land-across-andhra-pradesh-and-maharashtra-for-ai-data-centre-expansion-areas-set-to-benefit/",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 228484,
+  "text": 5822
+ },
+ {
+  "n": 10,
+  "url": "https://cea.nic.in/wp-content/uploads/comm_transmission/2024/09/Agenda_23_NCT.pdf",
+  "error": "http 404"
+ },
+ {
+  "n": 11,
+  "url": "https://ctuil.in/uploads/assets/178092910257Status_TBCB-SR_May'26.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 140725,
+  "text": 51654
+ }
+]
