@@ -1,0 +1,87 @@
+[
+ {
+  "n": 0,
+  "url": "https://en.wikipedia.org/wiki/Konetirayala_Temple,_Keelapatla",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 150898,
+  "text": 11774
+ },
+ {
+  "n": 1,
+  "url": "https://en.wikipedia.org/wiki/Nellore_railway_station",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 288483,
+  "text": 15462
+ },
+ {
+  "n": 2,
+  "url": "https://en.wikipedia.org/wiki/Gudur_Junction_railway_station",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 316797,
+  "text": 14944
+ },
+ {
+  "n": 3,
+  "url": "https://archive.org/stream/familyhistoryofv00sastrich/familyhistoryofv00sastrich_djvu.txt",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 352249,
+  "text": 177406
+ },
+ {
+  "n": 4,
+  "url": "https://en.wikipedia.org/wiki/Venkatagiri",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 170208,
+  "text": 13003
+ },
+ {
+  "n": 5,
+  "url": "https://en.wikipedia.org/wiki/Kalyana_Venkateswara_Temple,_Narayanavanam",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 127011,
+  "text": 7561
+ },
+ {
+  "n": 6,
+  "url": "https://en.wikipedia.org/wiki/Kavali",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 216022,
+  "text": 17407
+ },
+ {
+  "n": 7,
+  "url": "https://en.wikipedia.org/wiki/Kavali_railway_station",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 113683,
+  "text": 7115
+ },
+ {
+  "n": 8,
+  "url": "https://templesinindiainfo.com/?p=1722",
+  "error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+ },
+ {
+  "n": 9,
+  "url": "https://en.wikipedia.org/wiki/Telugu_Christian",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 377883,
+  "text": 57047
+ },
+ {
+  "n": 10,
+  "url": "https://everything.explained.today/ongole/",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 40388,
+  "text": 16545
+ }
+]
