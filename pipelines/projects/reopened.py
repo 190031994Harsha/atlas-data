@@ -72,6 +72,27 @@ ROWS = [
     ("5.47", "bulk-drug-park", "views", "Progress of the works", {}),
 ]
 
+# The paper that tells the stage of an entry of the state's list that was checked in the first round (31 December 2026: 26 had none). Every page was opened again; only a page
+# that already stands in the timeline of the entry and says the stage itself is named, and the day of the stage is the day of that page.
+# Without one, on purpose (the page could not be opened, or it does not say the stage): see `NO_PAPER`.
+STAGE_PAPER = {
+    "chettinad-cement-corporation-expansion": ("src:o-psuwatch-com-956175", "2026-05-14"),       # the cabinet approves the enlargement
+    "infinx-technology-solutions": ("src:o-deccanchronicle-com-231e8f", "2026-06-29"),            # the state gives its nod and the land
+    "eclat-health-solutions": ("src:o-deccanchronicle-com-231e8f", "2026-06-29"),
+    "ctrls-datacenters": ("src:o-deccanchronicle-com-231e8f", "2026-06-29"),
+    "sify-data-centre": ("src:o-deccanchronicle-com-231e8f", "2026-06-29"),                       # land for the second phase allotted in two parts: preparation
+    "adani-hydro-energy-eleven": ("src:o-deccanchronicle-com-ddfc6e", "2026-05-20"),              # the investment board clears the allotment
+    "arcelormittal-nippon-steel-plant": ("src:o-constructionworld-in-f09c20", "2026-03-26"),      # building began on 25 March
+    "raymond-jk-maini-precision-technology-ltd": ("src:o-deccanchronicle-com-2110ec", "2026-10-12"),  # still planned, on schedule
+    "silverspark-apparel-raymond-group": ("src:o-deccanchronicle-com-e02ae8", "2025-11-15"),      # foundation stone
+    "shree-cement": ("src:o-thehansindia-com-e13781", "2026-12-02"),                              # the state approves the plant in Kadapa district
+    "waaree-energy-storage-systems-wesspl": ("src:o-powerline-net-in-226115", "2026-02-20"),      # approved in principle by the investment board
+    "royal-enfield": ("src:o-thehansindia-com-5836f1", "2026-05-08"),                             # cleared by the investment board; the page of 18 May speaks of a plan only
+    "am-ai-factory": ("src:o-deccanchronicle-com-b1c9bd", "2026-11-10"),                          # cleared by the cabinet
+    "dalmia-cement-bharat-expansion-2": ("src:o-nbmcw-com-3c5de2", "2026-07-15"),                 # foundation stone laid, no building reported: preparation, as in all entries of this kind
+}
+STAGE = {"dalmia-cement-bharat-expansion-2": "preparation"}  # was "approved"; no page speaks of an approval
+
 
 def found(e, what, key):
     """The place in the entry that a row speaks of."""
@@ -114,6 +135,14 @@ def apply(items):
             place.pop("method")
         show = lambda v: json.dumps(v, ensure_ascii=False)[:110]  # noqa: E731
         print("   ", no, id_, what, key or "", show(before), "->", show({k: v for k, v in new.items() if k != "te"}))
+
+
+def stage_papers(items):
+    have = {e["id"][2:]: e for e in items}
+    for id_, (paper, day) in STAGE_PAPER.items():
+        e = have[id_]
+        assert paper in {t.get("source") for t in e["timeline"]}, id_
+        e.update(status=STAGE.get(id_, e["status"]), status_source=paper, status_as_of=day, checked=day)
 
 
 def holds(e, what, key, new):
