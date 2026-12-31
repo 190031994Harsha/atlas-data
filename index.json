@@ -1,0 +1,28 @@
+[
+ {
+  "n": 0,
+  "url": "https://nwda.gov.in/upload/Six%20Monthly%20Environmental%20Clearance%20of%20KBLP.pdf",
+  "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
+ },
+ {
+  "n": 1,
+  "url": "https://nwda.gov.in/upload/Minutes%20of%208th%20KBLPA.pdf",
+  "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
+ },
+ {
+  "n": 2,
+  "url": "https://sansad.in/getFile/loksabhaquestions/annex/186/AU2192_9KSUrv.pdf?source=pqals",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 113196,
+  "text": 4247
+ },
+ {
+  "n": 3,
+  "url": "https://www.careratings.com/upload/CompanyFiles/PR/202601130137_THDC_India_Limited.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 264221,
+  "text": 56159
+ }
+]
