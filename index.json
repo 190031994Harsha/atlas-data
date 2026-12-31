@@ -1,0 +1,82 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.freepressjournal.in/mumbai/mumbais-gmlr-project-advances-as-2nd-tbm-joins-excavation-of-twin-tunnels",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 105791,
+  "text": 5121
+ },
+ {
+  "n": 1,
+  "url": "https://swarajyamag.com/news-brief/mumbais-rs-14000-crore-tunnel-project-crosses-major-milestone-as-tbm-tulsi-digs-under-sanjay-gandhi-national-park",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 275405,
+  "text": 3744
+ },
+ {
+  "n": 2,
+  "url": "https://www.timeout.com/mumbai/news/mumbais-sion-vidyavihar-and-goregaon-flyovers-finally-opens-for-commuters-102226",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 127167,
+  "text": 6969
+ },
+ {
+  "n": 3,
+  "url": "https://www.businesstoday.in/india/story/kashi-bengal-expressway-put-on-fast-track-centre-may-tweak-bengal-stretch-over-wildlife-concerns-530742-2026-05-11",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 775641,
+  "text": 9427
+ },
+ {
+  "n": 4,
+  "url": "https://www.onmanorama.com/news/kerala/2025/08/31/anakkampoyil-kalladi-tunnel-project-chief-minister-pinarayi-vijayan.amp.html",
+  "status": 200,
+  "type": "text/html;charset=utf-8",
+  "bytes": 129815,
+  "text": 4440
+ },
+ {
+  "n": 5,
+  "url": "https://www.onmanorama.com/news/kerala/2026/11/21/delay-after-landslide-may-push-wayanad-tunnel-cost-up-by-865-crore.html",
+  "status": 200,
+  "type": "text/html;charset=utf-8",
+  "bytes": 333614,
+  "text": 7324
+ },
+ {
+  "n": 6,
+  "url": "https://www.onmanorama.com/news/kerala/2026/12/08/stalled-twin-tunnel-road-project-to-wayanad-cpm-to-agitate-for-resumption.html",
+  "status": 200,
+  "type": "text/html;charset=utf-8",
+  "bytes": 338431,
+  "text": 9601
+ },
+ {
+  "n": 7,
+  "url": "https://deccanchronicle.com/southern-states/telangana/centre-sets-2029-deadline-for-rrr-north-stretch-as-cost-escalates-by-rs9000-cr-due-to-delays-1954950",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 372493,
+  "text": 5260
+ },
+ {
+  "n": 8,
+  "url": "https://www.deccanchronicle.com/amp/southern-states/telangana/land-acquisition-for-rrr-north-completed-says-komatireddy-1994524",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 74177,
+  "text": 3276
+ },
+ {
+  "n": 9,
+  "url": "https://telanganatoday.com/nhai-extends-northern-rrr-tender-deadline-to-september-23",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 120146,
+  "text": 3608
+ }
+]
