@@ -191,16 +191,6 @@
    "publish": "figures"
   },
   {
-   "id": "src:in-fpj-vadhvan-hc",
-   "title": "Bombay High Court allows mangrove removal for Vadhvan reclamation",
-   "publisher": "The Free Press Journal",
-   "url": "https://www.freepressjournal.in/mumbai/vadhvan-port-project-gets-major-boost-as-bombay-hc-clears-mangrove-removal-for-reclamation-works",
-   "licence": "press report, all rights reserved",
-   "terms_note": "Single figures and facts with a link",
-   "retrieved_at": "2026-12-31",
-   "publish": "figures"
-  },
-  {
    "id": "src:in-aurum-vadhvan",
    "title": "Vadhvan Port on track for 2030 completion, says minister",
    "publisher": "Aurum PropTech Pulse",
@@ -519,6 +509,126 @@
    "terms_note": "Single figures and facts with a link",
    "retrieved_at": "2026-12-31",
    "publish": "figures"
+  },
+  {
+   "id": "src:in-fpj-nmia-year",
+   "title": "Navi Mumbai airport turns one: 4.75 million passengers, 70 million capacity planned by 2031",
+   "publisher": "Free Press Journal",
+   "url": "https://freepressjournal.in/mumbai/nmia-turns-one-maharashtras-youngest-airport-logs-over-475mn-passengers-eyes-70mn-capacity-by-2031",
+   "licence": "copyright of the publisher",
+   "terms_note": "Single figures and facts with a link",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-mill-noida",
+   "title": "Noida International Airport: international flights expected in early 2027",
+   "publisher": "The News Mill (with ANI)",
+   "url": "https://thenewsmill.com/2026/12/noida-international-airport-to-launch-international-flights-early-2026/",
+   "licence": "copyright of the publisher",
+   "terms_note": "Single figures and facts with a link",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-a2z-noida",
+   "title": "Noida airport in Jewar: penalty for delay",
+   "publisher": "Aviation A2Z",
+   "url": "https://aviationa2z.com/index.php/2024/09/07/noida-airport-in-jewar-fined-21-crore-amid-delays/",
+   "licence": "copyright of the publisher",
+   "terms_note": "Single figures and facts with a link",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-dn-dholera",
+   "title": "Agreement on operation and maintenance of Dholera International Airport",
+   "publisher": "Dholera News",
+   "url": "https://dholera.news/news/aai-diacl-om-agreement-dholera-international-airport",
+   "licence": "copyright of the publisher",
+   "terms_note": "Single figures and facts with a link",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-dd-ports-2026",
+   "title": "Ports ministry: year-end review 2026",
+   "publisher": "DD News",
+   "url": "https://ddnews.gov.in/en/mopsw-year-end-review-2026-major-ports-handle-record-915-17-mt-cargo-inland-waterways-movement-rises-to-218-mt/",
+   "licence": "government release",
+   "terms_note": "Single figures and facts with a link",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-dhanam-vizhinjam",
+   "title": "Vizhinjam port and its transshipment trade",
+   "publisher": "Dhanam",
+   "url": "https://english.dhanamonline.com/business-kerala/vizhinjam-ports-global-ambition-hinges-on-transshipment-push-9003911",
+   "licence": "copyright of the publisher",
+   "terms_note": "Single figures and facts with a link",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-ani-dholera-fab",
+   "title": "Tata Electronics on the progress of the Dholera chip plant",
+   "publisher": "ANI via Asianet Newsable",
+   "url": "https://newsable.asianetnews.com/india/tata-electronics-accelerates-dholera-semiconductor-fab-development-articleshow-tbem83i",
+   "licence": "copyright of the publisher",
+   "terms_note": "Single figures and facts with a link",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-ent-micron",
+   "title": "Micron to raise output of its Sanand plant",
+   "publisher": "Entrepreneur India",
+   "url": "https://india.entrepreneur.com/business-news/micron-to-scale-sanand-chip-output-to-hundreds-of-millions",
+   "licence": "copyright of the publisher",
+   "terms_note": "Single figures and facts with a link",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-pti-jagiroad",
+   "title": "Tata Electronics plant in Assam: production expected within the financial year",
+   "publisher": "Angel One, citing PTI",
+   "url": "https://www.angelone.in/news/market-updates/tata-electronics-assam-semiconductor-plant-targets-production-start-within-current-financial-year",
+   "licence": "copyright of the publisher",
+   "terms_note": "Single figures and facts with a link",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-mp-central-vista",
+   "title": "Central Vista: progress and cost, reply to Parliament",
+   "publisher": "Millennium Post",
+   "url": "https://www.millenniumpost.in/nation/central-vista-redevelopment-advances-cost-rises-to-rs-13169-crore-government-tells-parliament-648148",
+   "licence": "copyright of the publisher",
+   "terms_note": "Single figures and facts with a link",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-im-gift",
+   "title": "GIFT City: ranking, registrations and banking assets",
+   "publisher": "Indian Masterminds",
+   "url": "https://indianmasterminds.com/news/gift-city-global-financial-centre-ranking-banking-assets-2026-257585/",
+   "licence": "copyright of the publisher",
+   "terms_note": "Single figures and facts with a link",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-ls-aiims-2025",
+   "title": "Lok Sabha unstarred question 2192, 12 December 2025",
+   "publisher": "Ministry of Health and Family Welfare",
+   "url": "https://sansad.in/getFile/loksabhaquestions/annex/186/AU2192_9KSUrv.pdf?source=pqals",
+   "licence": "government release",
+   "terms_note": "Single figures and facts with a link",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
   }
  ],
  "items": [
@@ -540,8 +650,8 @@
    "position": "exact",
    "line": null,
    "status": "partly_operating",
-   "status_as_of": "2026-12-20",
-   "status_source": "src:in-hans-nmia",
+   "status_as_of": "2026-12-24",
+   "status_source": "src:in-fpj-nmia-year",
    "percent": null,
    "money": [
     {
@@ -557,10 +667,10 @@
       "en": "Passengers from the opening to 20 December 2026",
       "te": "ప్రారంభం నుంచి 2026 డిసెంబర్ 20 వరకు ప్రయాణికులు"
      },
-     "value": 4700000,
+     "value": 4750000,
      "unit": "passengers",
      "as_of": "2026-12-20",
-     "source": "src:in-hans-nmia",
+     "source": "src:in-fpj-nmia-year",
      "kind": "reported"
     },
     {
@@ -601,6 +711,14 @@
      "source": "src:in-hans-nmia"
     },
     {
+     "date": "2026-07-15",
+     "text": {
+      "en": "International flights begin",
+      "te": "అంతర్జాతీయ విమానాలు మొదలు"
+     },
+     "source": "src:in-fpj-nmia-year"
+    },
+    {
      "date": "2026-08-01",
      "text": {
       "en": "Separate cargo flights begin",
@@ -609,10 +727,14 @@
      "source": "src:in-wp-nmia"
     }
    ],
-   "target": null,
+   "target": {
+    "date": "2031",
+    "first_target": null,
+    "source": "src:in-fpj-nmia-year"
+   },
    "about": {
-    "en": "The second airport of the Mumbai region; its first phase is open. A second terminal for 50 million passengers a year is planned.",
-    "te": "ముంబై ప్రాంతానికి ఇది రెండో విమానాశ్రయం; మొదటి దశ పనిచేస్తోంది. ఏడాదికి 5 కోట్ల ప్రయాణికుల కోసం రెండో టెర్మినల్ ప్రణాళికలో ఉంది."
+    "en": "The second airport of the Mumbai region; its first phase is open. A second terminal for 50 million passengers a year is planned by 2031; the date shown is for this terminal.",
+    "te": "ముంబై ప్రాంతానికి ఇది రెండో విమానాశ్రయం; మొదటి దశ పనిచేస్తోంది. ఏడాదికి 5 కోట్ల ప్రయాణికుల కోసం రెండో టెర్మినల్‌ను 2031 నాటికి కట్టాలని ప్రణాళిక; ఇక్కడి తేదీ ఈ టెర్మినల్‌ది."
    },
    "mospi": null,
    "confidence": "high"
@@ -635,8 +757,8 @@
    "position": "exact",
    "line": null,
    "status": "partly_operating",
-   "status_as_of": "2026-06-15",
-   "status_source": "src:in-air-noida",
+   "status_as_of": "2026-12-06",
+   "status_source": "src:in-mill-noida",
    "percent": null,
    "money": [
     {
@@ -674,6 +796,17 @@
      "as_of": "2026-03-28",
      "source": "src:in-bt-noida",
      "kind": "reported"
+    },
+    {
+     "label": {
+      "en": "Places served by flights",
+      "te": "విమానాలు వెళ్తున్న ప్రాంతాలు"
+     },
+     "value": 16,
+     "unit": "places",
+     "as_of": "2026-12-06",
+     "source": "src:in-mill-noida",
+     "kind": "reported"
     }
    ],
    "timeline": [
@@ -684,6 +817,14 @@
       "te": "శంకుస్థాపన"
      },
      "source": "src:in-wp-noida-airport"
+    },
+    {
+     "date": "2024-09-30",
+     "text": {
+      "en": "Flights were to begin by this date under the first agreement",
+      "te": "మొదటి ఒప్పందం ప్రకారం ఈ తేదీకి విమానాలు మొదలవ్వాలి"
+     },
+     "source": "src:in-a2z-noida"
     },
     {
      "date": "2026-03-06",
@@ -712,8 +853,8 @@
    ],
    "target": null,
    "about": {
-    "en": "A new airport for the Delhi region and western Uttar Pradesh, built in four phases. The first phase is open and is meant to ease the load on Delhi's airport.",
-    "te": "ఢిల్లీ ప్రాంతం, పశ్చిమ ఉత్తరప్రదేశ్ కోసం నాలుగు దశల్లో కడుతున్న కొత్త విమానాశ్రయం. మొదటి దశ పనిచేస్తోంది; ఢిల్లీ విమానాశ్రయంపై రద్దీ తగ్గించడం దీని ఉద్దేశం."
+    "en": "A new airport for the Delhi region and western Uttar Pradesh, built in four phases. The first phase is open and is meant to ease the load on Delhi's airport. International flights are expected in early 2027.",
+    "te": "ఢిల్లీ ప్రాంతం, పశ్చిమ ఉత్తరప్రదేశ్ కోసం నాలుగు దశల్లో కడుతున్న కొత్త విమానాశ్రయం. మొదటి దశ పనిచేస్తోంది; ఢిల్లీ విమానాశ్రయంపై రద్దీ తగ్గించడం దీని ఉద్దేశం. 2027 ప్రారంభంలో అంతర్జాతీయ విమానాలు మొదలవుతాయని అంచనా."
    },
    "mospi": null,
    "confidence": "high"
@@ -816,6 +957,14 @@
       "te": "2026 సెప్టెంబర్ లేదా అక్టోబర్‌లో ప్రారంభిస్తామని మంత్రి ప్రకటన"
      },
      "source": "src:in-dg-dholera"
+    },
+    {
+     "date": "2026-11-12",
+     "text": {
+      "en": "No operating licence and no flights reported; the opening date has passed and no new one is named",
+      "te": "నిర్వహణ లైసెన్సు, విమానాలు ఇంకా లేవని వార్త; ప్రారంభ గడువు దాటింది, కొత్త తేదీ చెప్పలేదు"
+     },
+     "source": "src:in-dn-dholera"
     }
    ],
    "target": {
@@ -824,8 +973,8 @@
     "source": "src:mospi-2026-10"
    },
    "about": {
-    "en": "A new airport for the planned industrial city of Dholera. It is also meant to ease the load on Ahmedabad airport.",
-    "te": "ప్రణాళికలో ఉన్న ధోలేరా పారిశ్రామిక నగరం కోసం కొత్త విమానాశ్రయం. అహ్మదాబాద్ విమానాశ్రయంపై రద్దీ తగ్గించడం కూడా దీని ఉద్దేశం."
+    "en": "A new airport for the planned industrial city of Dholera. It is also meant to ease the load on Ahmedabad airport. The date shown is the end of building work in the central report, not a date for flights.",
+    "te": "ప్రణాళికలో ఉన్న ధోలేరా పారిశ్రామిక నగరం కోసం కొత్త విమానాశ్రయం. అహ్మదాబాద్ విమానాశ్రయంపై రద్దీ తగ్గించడం కూడా దీని ఉద్దేశం. ఇక్కడి తేదీ కేంద్ర నివేదికలో నిర్మాణం పూర్తికి ఉన్న గడువు; విమానాలు మొదలయ్యే తేదీ కాదు."
    },
    "mospi": "p:in-701126",
    "confidence": "high"
@@ -942,9 +1091,9 @@
    ],
    "position": "approximate",
    "line": null,
-   "status": "preparation",
-   "status_as_of": "2026-06-25",
-   "status_source": "src:in-fpj-vadhvan-hc",
+   "status": "construction",
+   "status_as_of": "2026-12-22",
+   "status_source": "src:in-dd-ports-2026",
    "percent": null,
    "money": [
     {
@@ -1004,20 +1153,20 @@
      "source": "src:in-mg-vadhvan-review"
     },
     {
-     "date": "2026-06",
-     "text": {
-      "en": "High Court allows clearing of mangroves for the land fill",
-      "te": "నేల పూడ్చేందుకు మడ చెట్ల తొలగింపునకు హైకోర్టు అనుమతి"
-     },
-     "source": "src:in-fpj-vadhvan-hc"
-    },
-    {
      "date": "2026-09-11",
      "text": {
       "en": "Minister says the port is on track for completion by 2030",
       "te": "ఓడరేవు పనులు 2030 నాటికి పూర్తయ్యేలా సాగుతున్నాయని మంత్రి చెప్పారు"
      },
      "source": "src:in-aurum-vadhvan"
+    },
+    {
+     "date": "2026-12-22",
+     "text": {
+      "en": "Ports ministry: work has begun on land fill near the shore, the breakwater and the road link; first berth planned for March 2029",
+      "te": "ఓడరేవుల శాఖ: తీరం దగ్గర భూమి నింపే పని, అలల అడ్డుగోడ, రోడ్డు పనులు మొదలయ్యాయి; మొదటి బెర్త్ లక్ష్యం 2029 మార్చి"
+     },
+     "source": "src:in-dd-ports-2026"
     }
    ],
    "target": {
@@ -1026,11 +1175,11 @@
     "source": "src:in-mg-vadhvan-review"
    },
    "about": {
-    "en": "A new deep-water port off the coast of Palghar district, for very large container ships. New road links are planned to carry the goods inland.",
-    "te": "పాల్ఘర్ జిల్లా తీరంలో చాలా పెద్ద కంటైనర్ ఓడల కోసం లోతైన కొత్త ఓడరేవు. సరకును లోపలి ప్రాంతాలకు చేర్చేందుకు కొత్త రోడ్లు కూడా ప్రణాళికలో ఉన్నాయి."
+    "en": "A new deep-water port off the coast of Palghar district, for very large container ships. New road links are planned to carry the goods inland. The date shown is for the whole first phase; the first berth is planned earlier, for March 2029.",
+    "te": "పాల్ఘర్ జిల్లా తీరంలో చాలా పెద్ద కంటైనర్ ఓడల కోసం లోతైన కొత్త ఓడరేవు. సరకును లోపలి ప్రాంతాలకు చేర్చేందుకు కొత్త రోడ్లు కూడా ప్రణాళికలో ఉన్నాయి. ఇక్కడి తేదీ మొత్తం మొదటి దశది; మొదటి బెర్త్ అంతకంటే ముందే, 2029 మార్చికి ప్రణాళికలో ఉంది."
    },
    "mospi": null,
-   "confidence": "medium"
+   "confidence": "high"
   },
   {
    "slug": "vizhinjam-port",
@@ -1050,8 +1199,8 @@
    "position": "exact",
    "line": null,
    "status": "partly_operating",
-   "status_as_of": "2026-01-24",
-   "status_source": "src:in-pib-vizhinjam",
+   "status_as_of": "2026-09-26",
+   "status_source": "src:in-dhanam-vizhinjam",
    "percent": null,
    "money": [
     {
@@ -1120,6 +1269,14 @@
       "te": "విస్తరణ పనులు మొదలు"
      },
      "source": "src:in-pib-vizhinjam"
+    },
+    {
+     "date": "2026-07",
+     "text": {
+      "en": "2.24 million containers (20-foot units) from 1,057 ships handled since the start",
+      "te": "ప్రారంభం నుంచి 1,057 ఓడల ద్వారా 22.4 లక్షల కంటైనర్ల (20 అడుగుల యూనిట్లు) రవాణా"
+     },
+     "source": "src:in-dhanam-vizhinjam"
     }
    ],
    "target": {
@@ -1128,8 +1285,8 @@
     "source": "src:in-pib-vizhinjam"
    },
    "about": {
-    "en": "A deep-water port near Thiruvananthapuram where containers change from large to smaller ships. The first phase works; the enlargement began in January 2026.",
-    "te": "తిరువనంతపురం దగ్గర ఉన్న లోతైన ఓడరేవు; ఇక్కడ కంటైనర్లను పెద్ద ఓడల నుంచి చిన్న ఓడలకు మారుస్తారు. మొదటి దశ పనిచేస్తోంది; విస్తరణ పనులు 2026 జనవరిలో మొదలయ్యాయి."
+    "en": "A deep-water port near Thiruvananthapuram where containers change from large to smaller ships. The first phase works; the enlargement began in January 2026. In September 2026 it still had no direct road and rail link.",
+    "te": "తిరువనంతపురం దగ్గర ఉన్న లోతైన ఓడరేవు; ఇక్కడ కంటైనర్లను పెద్ద ఓడల నుంచి చిన్న ఓడలకు మారుస్తారు. మొదటి దశ పనిచేస్తోంది; విస్తరణ పనులు 2026 జనవరిలో మొదలయ్యాయి. 2026 సెప్టెంబర్ నాటికి దీనికి నేరుగా రోడ్డు, రైలు అనుసంధానం లేదు."
    },
    "mospi": null,
    "confidence": "high"
@@ -1152,8 +1309,8 @@
    "position": "approximate",
    "line": null,
    "status": "construction",
-   "status_as_of": "2026-07-20",
-   "status_source": "src:in-tf-dholera-fab",
+   "status_as_of": "2026-12-03",
+   "status_source": "src:in-ani-dholera-fab",
    "percent": null,
    "money": [
     {
@@ -1192,11 +1349,19 @@
       "te": "ఉత్పత్తి ప్రారంభం 2028 మధ్యకు మారినట్టు వార్త"
      },
      "source": "src:in-tf-dholera-fab"
+    },
+    {
+     "date": "2026-12-03",
+     "text": {
+      "en": "The company calls the building work advanced; it gives no percentage",
+      "te": "నిర్మాణం చాలా వరకు ముందుకు సాగిందని కంపెనీ చెప్పింది; శాతం చెప్పలేదు"
+     },
+     "source": "src:in-ani-dholera-fab"
     }
    ],
    "target": {
     "date": "2028",
-    "first_target": "2026",
+    "first_target": "2026-12",
     "source": "src:in-tf-dholera-fab"
    },
    "about": {
@@ -1224,8 +1389,8 @@
    "position": "approximate",
    "line": null,
    "status": "operating",
-   "status_as_of": "2026-02-28",
-   "status_source": "src:in-pmi-micron",
+   "status_as_of": "2026-09-18",
+   "status_source": "src:in-ent-micron",
    "percent": null,
    "money": [
     {
@@ -1272,6 +1437,14 @@
       "te": "ప్రారంభోత్సవం; వాణిజ్య ఉత్పత్తి మొదలు"
      },
      "source": "src:in-pmi-micron"
+    },
+    {
+     "date": "2026-09-18",
+     "text": {
+      "en": "The company plans to go from tens of millions of chips in 2026 to hundreds of millions in 2027",
+      "te": "2026లో కోట్లలో ఉన్న చిప్‌ల ఉత్పత్తిని 2027లో పదుల కోట్లకు పెంచాలని కంపెనీ ప్రణాళిక"
+     },
+     "source": "src:in-ent-micron"
     }
    ],
    "target": null,
@@ -1333,6 +1506,17 @@
      "as_of": "2026-10",
      "source": "src:in-fed-jagiroad",
      "kind": "reported"
+    },
+    {
+     "label": {
+      "en": "Direct jobs expected",
+      "te": "అంచనా వేసిన ప్రత్యక్ష ఉద్యోగాలు"
+     },
+     "value": 15000,
+     "unit": "people",
+     "as_of": "2026-06-01",
+     "source": "src:in-pti-jagiroad",
+     "kind": "reported"
     }
    ],
    "timeline": [
@@ -1343,6 +1527,14 @@
       "te": "కేంద్ర మంత్రివర్గం ఆమోదం"
      },
      "source": "src:in-pib-chips-2024"
+    },
+    {
+     "date": "2026-06-01",
+     "text": {
+      "en": "Electronics minister expects production by March 2027",
+      "te": "2027 మార్చి లోగా ఉత్పత్తి మొదలవుతుందని ఎలక్ట్రానిక్స్ మంత్రి అంచనా"
+     },
+     "source": "src:in-pti-jagiroad"
     },
     {
      "date": "2026-10-03",
@@ -1465,6 +1657,14 @@
       "te": "పార్లమెంట్ భవనం ప్రారంభం"
      },
      "source": "src:in-wp-parliament"
+    },
+    {
+     "date": "2026-02-12",
+     "text": {
+      "en": "Of ten new office buildings beside the avenue three are finished; the last are due by April 2028",
+      "te": "ఈ మార్గం పక్కన పది కొత్త కార్యాలయ భవనాల్లో మూడు పూర్తి; చివరివి 2028 ఏప్రిల్ నాటికి"
+     },
+     "source": "src:in-mp-central-vista"
     }
    ],
    "target": null,
@@ -1493,8 +1693,8 @@
    "position": "approximate",
    "line": null,
    "status": "partly_operating",
-   "status_as_of": "2026-09",
-   "status_source": "src:in-fbn-gift",
+   "status_as_of": "2026-12-12",
+   "status_source": "src:in-im-gift",
    "percent": null,
    "money": [],
    "size": [
@@ -1511,13 +1711,13 @@
     },
     {
      "label": {
-      "en": "Registered firms and funds, more than",
-      "te": "నమోదైన సంస్థలు, ఫండ్లు (ఇంతకంటే ఎక్కువ)"
+      "en": "Registrations and permits of firms and funds",
+      "te": "సంస్థలు, నిధుల నమోదులు, అనుమతులు"
      },
-     "value": 1430,
+     "value": 1436,
      "unit": "entities",
-     "as_of": "2026-09",
-     "source": "src:in-fbn-gift",
+     "as_of": "2026-09-30",
+     "source": "src:in-im-gift",
      "kind": "reported"
     }
    ],
@@ -1537,6 +1737,14 @@
       "te": "ఆర్థిక కేంద్రం నియంత్రణ సంస్థ పని మొదలు"
      },
      "source": "src:in-pib-gift"
+    },
+    {
+     "date": "2026-09",
+     "text": {
+      "en": "37th place in a world index of financial centres, up from 46th",
+      "te": "ప్రపంచ ఆర్థిక కేంద్రాల సూచీలో 46 నుంచి 37వ స్థానానికి"
+     },
+     "source": "src:in-im-gift"
     }
    ],
    "target": null,
@@ -1644,18 +1852,25 @@
    "position": "exact",
    "line": null,
    "status": "construction",
-   "status_as_of": "2026",
+   "status_as_of": "2026-09-11",
    "status_source": "src:in-dd-lothal",
    "percent": {
     "value": 82,
-    "as_of": "2026",
+    "as_of": "2026-09-11",
     "source": "src:in-dd-lothal",
     "note": {
      "en": "Only phase 1A, not the whole complex",
      "te": "1ఏ దశ మాత్రమే, మొత్తం సముదాయం కాదు"
     }
    },
-   "money": [],
+   "money": [
+    {
+     "crore": 1238.05,
+     "what": "estimate",
+     "as_of": "2024-10-10",
+     "source": "src:in-pib-lothal"
+    }
+   ],
    "size": [
     {
      "label": {
@@ -1687,6 +1902,14 @@
      "source": "src:in-dg-lothal-2022"
     },
     {
+     "date": "2024-10-09",
+     "text": {
+      "en": "Union Cabinet approves the project; phase 1A due in 2025",
+      "te": "ప్రాజెక్టుకు కేంద్ర మంత్రివర్గం ఆమోదం; 1ఏ దశ 2025లో పూర్తికావాలి"
+     },
+     "source": "src:in-pib-lothal"
+    },
+    {
      "date": "2026-05-06",
      "text": {
       "en": "Minister sets July 2026 as the target for the first phase",
@@ -1695,7 +1918,7 @@
      "source": "src:in-asianet-lothal"
     },
     {
-     "date": "2026",
+     "date": "2026-09-11",
      "text": {
       "en": "Phase 1A at about 82 percent; new date 31 October 2026",
       "te": "1ఏ దశ సుమారు 82 శాతం పూర్తి; కొత్త గడువు 2026 అక్టోబర్ 31"
@@ -1709,8 +1932,8 @@
     "source": "src:in-mg-lothal"
    },
    "about": {
-    "en": "A large museum park on India's history at sea, near the old Indus Valley port of Lothal. Its first part (phase 1A) had 31 October 2026 as its target; the whole complex is planned to open in 2028.",
-    "te": "సింధు నాగరికత నాటి లోథల్ రేవు దగ్గర, భారత సముద్రయాన చరిత్రపై కడుతున్న పెద్ద మ్యూజియం సముదాయం. మొదటి భాగానికి (1ఏ దశ) 2026 అక్టోబర్ 31 గడువుగా పెట్టారు; మొత్తం సముదాయాన్ని 2028లో తెరవాలని ప్రణాళిక."
+    "en": "A large museum park on India's history at sea, near the old Indus Valley port of Lothal. Its first part (phase 1A) had 31 October 2026 as its target; the whole complex is planned to open in 2028. The cost shown is for phase 1A only.",
+    "te": "సింధు నాగరికత నాటి లోథల్ రేవు దగ్గర, భారత సముద్రయాన చరిత్రపై కడుతున్న పెద్ద మ్యూజియం సముదాయం. మొదటి భాగానికి (1ఏ దశ) 2026 అక్టోబర్ 31 గడువుగా పెట్టారు; మొత్తం సముదాయాన్ని 2028లో తెరవాలని ప్రణాళిక. ఇక్కడి వ్యయం 1ఏ దశది మాత్రమే."
    },
    "mospi": null,
    "confidence": "medium"
@@ -1848,9 +2071,9 @@
    "money": [
     {
      "crore": 2021.51,
-     "what": "estimate",
-     "as_of": "2026-10-31",
-     "source": "src:mospi-2026-10"
+     "what": "approved",
+     "as_of": "2025-12-12",
+     "source": "src:in-ls-aiims-2025"
     }
    ],
    "size": [
@@ -1893,6 +2116,14 @@
       "te": "నిర్మాణం మొదలు"
      },
      "source": "src:in-md-aiims"
+    },
+    {
+     "date": "2025-12-12",
+     "text": {
+      "en": "Ministry: 42 percent built by 30 November 2025; completion planned for October 2026",
+      "te": "ఆరోగ్య శాఖ: 2025 నవంబర్ 30 నాటికి 42 శాతం పూర్తి; 2026 అక్టోబర్‌కు పూర్తి చేయాలని ప్రణాళిక"
+     },
+     "source": "src:in-ls-aiims-2025"
     },
     {
      "date": "2026-12",

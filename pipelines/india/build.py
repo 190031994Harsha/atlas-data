@@ -36,6 +36,9 @@ land = [c for c in shapely.get_coordinates(edge) if not any(w <= c[0] <= e and s
 tree = shapely.STRtree([Point(c) for c in land])
 
 
+UNITS = {"acre": "acres", "ha": "hectares", "TMC": "TMC ft", "t/year": "tonnes a year", "TEU/year": "containers (TEU) a year", "passengers/year": "passengers a year", "wafers/month": "wafers a month", "chips/day": "chips a day", "ft2": "square feet", "m2": "square metres"}
+
+
 def border_km(at):
     near = land[tree.nearest(Point(at))]
     return math.hypot((near[0] - at[0]) * 111.32 * math.cos(math.radians(at[1])), (near[1] - at[1]) * 110.6)
@@ -121,6 +124,7 @@ for p in sorted((DATA / "projects").glob("*.json")):
     for r in d["items"]:
         r = {"id": f"ip:{r.pop('slug')}", **{k: v for k, v in r.items() if v not in (None, [], "")}}
         projects.append(r); look(r["id"], r)
+        for z in r.get("size", []): z["unit"] = UNITS.get(z["unit"], z["unit"])
         if r["status"] not in ("announced", "approved", "preparation", "construction", "partly_operating", "operating", "stalled", "cancelled"): bad.append(f"{r['id']}: status {r['status']}")
         for at in [r["at"], *(r.get("line") or [])]:
             if far(at, r["states"]) > 0.35: bad.append(f"{r['id']}: a point lies outside its states: {at}")
