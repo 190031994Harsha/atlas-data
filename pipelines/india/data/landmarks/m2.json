@@ -228,7 +228,7 @@
     25.65247
    ],
    "bearing": 344,
-   "look": 190,
+   "look": 172,
    "zoom": 17.4,
    "pitch": 62,
    "about": {
@@ -250,8 +250,8 @@
     }
    ],
    "by_eye": {
-    "en": "All sizes are by eye from two photos and a rough mapped outline; the slope of the hill is simplified.",
-    "te": "కొలతలన్నీ రెండు ఫోటోలు, మ్యాప్‌లోని స్థూల ఆకారం చూసి వేసిన అంచనా; కొండ వాలును సరళంగా చూపించాం."
+    "en": "All sizes are by eye from two photos and a rough mapped outline; the slope of the hill is simplified, the crosses are drawn larger and the overhang of the great roof shorter than they are.",
+    "te": "కొలతలన్నీ రెండు ఫోటోలు, మ్యాప్‌లోని స్థూల ఆకారం చూసి వేసిన అంచనా; కొండ వాలును సరళంగా చూపించాం; శిలువలను అసలు కంటే పెద్దగా, పెద్ద పైకప్పు ముందుకు వచ్చే భాగాన్ని అసలు కంటే చిన్నగా గీశాం."
    }
   },
   {
@@ -264,11 +264,11 @@
    "kind": "church",
    "year": "1610",
    "at": [
-    70.990681,
-    20.714666
+    70.990797,
+    20.714708
    ],
    "bearing": 69,
-   "look": 275,
+   "look": 262,
    "zoom": 18,
    "pitch": 64,
    "about": {
@@ -278,8 +278,8 @@
    "about_source": "src:in-wp-st-pauls-diu",
    "sizes": [],
    "by_eye": {
-    "en": "Length and width follow the mapped outline; heights, the roof and the back are by eye. The college building beside the church is left out.",
-    "te": "పొడవు, వెడల్పు మ్యాప్‌లోని ఆకారం ప్రకారం ఉన్నాయి; ఎత్తులు, పైకప్పు, వెనుక భాగం అంచనా. పక్కనే ఉన్న కాలేజీ భవనాన్ని చూపించలేదు."
+    "en": "The width follows the mapped outline; only the front part of the long nave is drawn. Heights, the roof and the back are by eye. The college building beside the church is left out.",
+    "te": "వెడల్పు మ్యాప్‌లోని ఆకారం ప్రకారం ఉంది; పొడవైన చర్చి హాలులో ముందు భాగం మాత్రమే గీశాం. ఎత్తులు, పైకప్పు, వెనుక భాగం అంచనా. పక్కనే ఉన్న కాలేజీ భవనాన్ని చూపించలేదు."
    }
   }
  ]

@@ -62,11 +62,11 @@
    "kind": "temple",
    "year": "1010",
    "at": [
-    79.13141,
-    10.78259
+    79.131256,
+    10.782532
    ],
    "bearing": 70,
-   "look": 300,
+   "look": 288,
    "zoom": 16.7,
    "pitch": 64,
    "about": {
@@ -110,8 +110,8 @@
     }
    ],
    "by_eye": {
-    "en": "The ground plan follows the map; storeys, niches and the heights of the halls are estimated from photos, and the carvings are left out.",
-    "te": "నేల కొలతలు మ్యాప్ ప్రకారం ఉన్నాయి; అంతస్తులు, గోడ గూళ్లు, మండపాల ఎత్తులు ఫోటోలు చూసి అంచనా వేసినవి; చెక్కడాలు చూపించలేదు."
+    "en": "The ground plan of the tower follows the map; most of the long hall in front of it is left out. Storeys, niches and the heights of the halls are estimated from photos, and the carvings are left out.",
+    "te": "గోపురం నేల కొలతలు మ్యాప్ ప్రకారం ఉన్నాయి; దాని ముందున్న పొడవైన మండపంలో చాలా భాగం చూపించలేదు. అంతస్తులు, గోడ గూళ్లు, మండపాల ఎత్తులు ఫోటోలు చూసి అంచనా వేసినవి; చెక్కడాలు చూపించలేదు."
    }
   },
   {
