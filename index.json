@@ -1,0 +1,55 @@
+[
+ {
+  "n": 0,
+  "url": "https://web.archive.org/web/2026id_/https://cea.nic.in/wp-content/uploads/ptcc_route_app/2026/02/AND_788_RAC.pdf",
+  "error": "http 404"
+ },
+ {
+  "n": 1,
+  "url": "https://web.archive.org/web/2026id_/https://cea.nic.in/wp-content/uploads/ptcc_route_app/2026/05/AND_804.pdf",
+  "error": "http 404"
+ },
+ {
+  "n": 2,
+  "url": "https://web.archive.org/web/2026id_/https://cea.nic.in/wp-content/uploads/ptcc_route_app/2026/05/AND_814_to_817_RAC.pdf",
+  "error": "http 404"
+ },
+ {
+  "n": 3,
+  "url": "https://web.archive.org/web/2026id_/https://cea.nic.in/wp-content/uploads/ptcc_route_app/2026/05/AND_795_to_801_RAC.pdf",
+  "error": "http 404"
+ },
+ {
+  "n": 4,
+  "url": "https://web.archive.org/web/2026id_/https://cea.nic.in/wp-content/uploads/ptcc_route_app/2026/04/AND_793_and_794.pdf",
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "n": 5,
+  "url": "https://web.archive.org/web/2026id_/https://cea.nic.in/wp-content/uploads/ptcc_route_app/2026/01/AND_772.pdf",
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "n": 6,
+  "url": "https://web.archive.org/web/2026id_/https://cea.nic.in/wp-content/uploads/ptcc_route_app/2026/02/AND_787_RAC.pdf",
+  "error": "http 404"
+ },
+ {
+  "n": 7,
+  "url": "https://web.archive.org/web/2026id_/https://cea.nic.in/wp-content/uploads/ptcc_route_app/2025/08/AND_767.pdf",
+  "error": "http 404"
+ },
+ {
+  "n": 8,
+  "url": "https://cea.nic.in/",
+  "status": 200,
+  "type": "text/html;charset=UTF-8",
+  "bytes": 253703,
+  "text": 10618
+ },
+ {
+  "n": 9,
+  "url": "https://cea.nic.in/ptcc-route-approval-applications/?lang=en",
+  "error": "http 404"
+ }
+]
