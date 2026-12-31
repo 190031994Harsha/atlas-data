@@ -107,6 +107,10 @@ def facts_test(tmp: Path) -> None:
       "progress": [{"date": "2026-10", "percent": 86, "source": "src:press"}], "money": [{"crore": 550, "what": "announced", "as_of": "2020", "source": "src:press"}, {"crore": 55000, "what": "revised", "as_of": "2026", "source": "src:press"}]})
     (out / "search").mkdir(); w("out/search/l.json", [["o:n1", "Lemon Naval Dockyard"], ["v:12", "Lemon Cantonment"], ["o:n5", "Lemon Cantonment"], {"id": "o:n2", "en": "Lemon Army Camp"}, {"id": "o:n3", "en": "Lemon Shop", "k": "shop"}])
     (out / "travel").mkdir(); w("out/travel/fuel.json", {"kind": "fuel", "items": [[80.1, 15.1, "Lemon Terminal"], [80.2, 15.1, "Lemon Oil Petrol Pump"], [80.3, 15.1, "Melon Oil Company Railfed Depot"]]})
+    w("out/stats/radar.json", {"metrics": [{"key": "height", "period": {"en": "Satellite radar, 2011 to 2015", "te": "ఉపగ్రహ రాడార్, 2011-2015"}, "method": "Height of the ground from satellite radar."}]})
+    w("out/stats/radar2.json", {"items": [{"name": "Lemon Satellite Radar"}, {"name": {"en": "Lemon Radar Station"}}, {"period": {"en": "Satellite radar station Lemon"}}, {"period": {"en": "Satellite radar, beside Lemon Radar"}}]})
+    dear = lambda i, spent: w(f"out/projects/item/{i[2:]}.json", {"id": i, "status": "construction", "money": [{"crore": 432.91, "what": "revised", "as_of": "2026", "source": "src:office"}, {"crore": spent, "what": "spent", "as_of": "2026", "source": "src:office"}]})
+    dear("p:thimmapuram-gurajanapalli-road", 481.36); dear("p:lemon-road", 481.36)
     r = cc.Report("f"); check_facts.run(root, r); lines = [f"{a} {b} {c}" for a, b, c in r.rows]
     has = lambda *x: any(all(s in l for s in x) for l in lines)
     for what, parts in {"area of districts and state": ("district areas add up",), "districts do not add up to the state": ("population: districts add up to 280",), "share over 100 in the matrix": ("matrix/district", "outside 0 to 100"),
@@ -116,6 +120,9 @@ def facts_test(tmp: Path) -> None:
         "status in the future": ("status is dated",), "party name": ("political party",), "praise": ("word of praise",), "high confidence from the press": ("confidence is high",), "India cut short": ("stop", "parts of India")}.items():
         expect(what, has(*parts))
     expect("forbidden names in short fields and rows, but not the village", r.rows[("stop", "out/search/l.json", "name of the forbidden group military")] == 2)
+    expect("satellite radar as a way of measuring is no finding", not has("stats/radar.json"))
+    expect("a name with the word, a station, and a second mention are still found", r.rows[("stop", "out/stats/radar2.json", "name of the forbidden group radar")] == 4)
+    expect("more spent than the cost: found, except where the paper was looked up", has("item/lemon-road.json", "more spent") and not has("thimmapuram", "more spent"))
     expect("stores of fuel in a list of one kind, but not the pump", r.rows[("stop", "out/travel/fuel.json", "name of the forbidden group fuel_storage")] == 2)
     expect("a marked projection is no error", r.rows[("soon", "out/stats/unit/state/28.json", "date in the future, but neither planned nor marked as a projection")] == 1)
     expect("package 3 and 4 are not called the same", sum("project twice" in l for l in lines) == 1)

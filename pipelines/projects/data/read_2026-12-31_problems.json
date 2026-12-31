@@ -1,0 +1,1230 @@
+{
+ "collected": "2026-12-31",
+ "how": "Pages opened on a GitHub machine (workflow facts.yml, runs facts3-r3-1 to -15) and local papers under raw/. Only what was read there is written here. Dates of press and ministry pages are the dates printed on them.",
+ "entries": [
+  {
+   "id": "x:road-deaths",
+   "type": "problem",
+   "sources": [
+    {
+     "url": "https://www.thehansindia.com/news/cities/amaravati/ap-crime-rate-falls-118-dgp-gupta-1152422",
+     "publisher": "The Hans India",
+     "date": "2026-12-17",
+     "type": "press"
+    },
+    {
+     "url": "https://des.ap.gov.in/jsp/social/StatisticalAbstrct-2024.pdf",
+     "publisher": "Directorate of Economics and Statistics, Government of Andhra Pradesh",
+     "date": "2025-08-21",
+     "type": "official",
+     "page": 335
+    },
+    {
+     "url": "https://thesouthfirst.com/andhrapradesh/cm-naidu-orders-urgent-road-safety-measures-as-andhra-pradesh-reports-7529-crash-fatalities-in-2026/",
+     "publisher": "The South First",
+     "date": "2026-12-16",
+     "type": "press"
+    }
+   ],
+   "facts": [
+    {
+     "key": "accidents_vijayawada",
+     "value": 2007,
+     "unit": "accidents",
+     "as_of": "2026-12-16",
+     "text": "Road accidents of 2026 in Vijayawada city and on the stretch to Tadepalli, by the police count.",
+     "text_te": "2026లో విజయవాడ నగరం, తాడేపల్లి వరకు ఉన్న భాగంలో జరిగిన రోడ్డు ప్రమాదాలు (పోలీసు లెక్క).",
+     "source_url": "https://thesouthfirst.com/andhrapradesh/cm-naidu-orders-urgent-road-safety-measures-as-andhra-pradesh-reports-7529-crash-fatalities-in-2026/"
+    }
+   ]
+  },
+  {
+   "id": "x:groundwater",
+   "type": "problem",
+   "facts": [
+    {
+     "key": "depth_rayalaseema",
+     "value": 14.14,
+     "unit": "metres below ground",
+     "as_of": "2026-10-04",
+     "text": "Mean depth of the groundwater in Rayalaseema at the end of the monsoon; 8.55 metres in the coastal districts.",
+     "text_te": "వర్షాకాలం చివర రాయలసీమలో భూగర్భ జలాల సగటు లోతు; కోస్తాలో 8.55 మీటర్లు.",
+     "source_url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/groundwater-levels-in-ap-fall-further-at-the-end-of-sw-monsoon-1993073"
+    },
+    {
+     "key": "depth_eluru",
+     "value": 22.35,
+     "unit": "metres below ground",
+     "as_of": "2026-10-04",
+     "text": "Eluru district, the deepest mean level of all districts.",
+     "text_te": "ఏలూరు జిల్లా; అన్ని జిల్లాల్లో అత్యంత లోతు.",
+     "source_url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/groundwater-levels-in-ap-fall-further-at-the-end-of-sw-monsoon-1993073"
+    },
+    {
+     "key": "depth_sri_sathya_sai",
+     "value": 21.18,
+     "unit": "metres below ground",
+     "as_of": "2026-10-04",
+     "text": "Sri Sathya Sai district, the deepest in Rayalaseema.",
+     "text_te": "శ్రీ సత్యసాయి జిల్లా; రాయలసీమలో అత్యంత లోతు.",
+     "source_url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/groundwater-levels-in-ap-fall-further-at-the-end-of-sw-monsoon-1993073"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://d1iqs11s118g8j.cloudfront.net/uploads/index-docs/AP_Socio_Economic_Survey_2024_25.pdf",
+     "publisher": "Planning Department, Government of Andhra Pradesh",
+     "type": "official",
+     "page": 133
+    },
+    {
+     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2206073",
+     "publisher": "Press Information Bureau, Ministry of Jal Shakti",
+     "date": "2025-12-18",
+     "type": "official"
+    },
+    {
+     "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/groundwater-levels-in-ap-fall-further-at-the-end-of-sw-monsoon-1993073",
+     "publisher": "Deccan Chronicle",
+     "date": "2026-10-04",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "id": "x:drought-2026",
+   "type": "problem",
+   "districts": [
+    "Srikakulam",
+    "Vizianagaram",
+    "Visakhapatnam",
+    "Anakapalli",
+    "Kakinada",
+    "East Godavari",
+    "Eluru",
+    "Krishna",
+    "NTR",
+    "Guntur",
+    "Bapatla",
+    "Palnadu",
+    "Prakasam",
+    "Markapuram",
+    "Kurnool",
+    "Nandyal",
+    "Anantapur",
+    "Sri Satya Sai",
+    "YSR Kadapa",
+    "Annamayya",
+    "Chittoor"
+   ],
+   "mandals_note": "Only the 24 mandals of the second order (GO Ms No. 5) are named by the page; the 388 of the first order are not.",
+   "mandals": [
+    {
+     "level": "severe",
+     "district": "Markapuram",
+     "names": [
+      "Racherla"
+     ]
+    },
+    {
+     "level": "severe",
+     "district": "Kurnool",
+     "names": [
+      "Aspari",
+      "Nandavaram",
+      "Adoni-2",
+      "Kosigi",
+      "Mantralayam",
+      "Kollur"
+     ]
+    },
+    {
+     "level": "severe",
+     "district": "Anantapur",
+     "names": [
+      "Rayadurg",
+      "Peddapappur"
+     ]
+    },
+    {
+     "level": "severe",
+     "district": "Sri Sathya Sai",
+     "names": [
+      "Rolla",
+      "Agali",
+      "Penukonda"
+     ]
+    },
+    {
+     "level": "moderate",
+     "district": "Kakinada",
+     "names": [
+      "Jaggampeta"
+     ]
+    },
+    {
+     "level": "moderate",
+     "district": "Eluru",
+     "names": [
+      "Dwarakatirumala",
+      "Pedapadu",
+      "Chatrai",
+      "Nuzvid",
+      "Musunuru",
+      "Eluru Rural",
+      "Agiripalli"
+     ]
+    },
+    {
+     "level": "moderate",
+     "district": "Krishna",
+     "names": [
+      "Machilipatnam South"
+     ]
+    },
+    {
+     "level": "moderate",
+     "district": "YSR Kadapa",
+     "names": [
+      "Vontimitta",
+      "Sidhout",
+      "Nandalur"
+     ]
+    }
+   ],
+   "facts": [
+    {
+     "key": "farmers_hit",
+     "value": 1529000,
+     "unit": "farmers",
+     "as_of": "2026-12-28",
+     "text": "Farmers whose crops were hit by the lack of rain and by the cyclones of 2026; the state promised them payments and crop insurance.",
+     "text_te": "వర్షాభావం, 2026 తుపాన్ల వల్ల పంట నష్టపోయిన రైతులు; పెట్టుబడి రాయితీ, పంట బీమా ఇస్తామని ప్రభుత్వం తెలిపింది.",
+     "source_url": "https://www.thehansindia.com/top-stories/andhra-input-subsidy-crop-insurance-for-farmers-affected-by-natural-disasters-1156897"
+    },
+    {
+     "key": "crops_damaged",
+     "value": 1182499,
+     "unit": "hectares",
+     "as_of": "2026-12-28",
+     "text": "Crop area damaged by drought and cyclones together.",
+     "text_te": "కరువు, తుపాన్ల వల్ల మొత్తం దెబ్బతిన్న పంట విస్తీర్ణం.",
+     "source_url": "https://www.thehansindia.com/top-stories/andhra-input-subsidy-crop-insurance-for-farmers-affected-by-natural-disasters-1156897"
+    },
+    {
+     "key": "drought_mandals_rayalaseema",
+     "value": 186,
+     "unit": "mandals",
+     "as_of": "2026-10-01",
+     "text": "Mandals of the first drought order that lie in Rayalaseema, of 388; 159 of them are in the severe class.",
+     "text_te": "తొలి ఉత్తర్వులోని 388 కరువు మండలాల్లో రాయలసీమలోనివి; వీటిలో 159 తీవ్ర కరువు వర్గంలో ఉన్నాయి.",
+     "source_url": "https://www.thenewsminute.com/andhra-pradesh/el-ni%C3%B1o-effect-andhra-declares-388-mandals-drought-hit-283-face-severe-conditions"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-declares-388-mandals-in-21-districts-as-drought-hit-1992660",
+     "publisher": "Deccan Chronicle",
+     "date": "2026-10-02",
+     "type": "press"
+    },
+    {
+     "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-declares-24-mandals-drought-affected-during-kharif-2026-2000725",
+     "publisher": "Deccan Chronicle",
+     "date": "2026-11-01",
+     "type": "press"
+    },
+    {
+     "url": "https://www.thehansindia.com/top-stories/andhra-input-subsidy-crop-insurance-for-farmers-affected-by-natural-disasters-1156897",
+     "publisher": "The Hans India",
+     "date": "2026-12-28",
+     "type": "press"
+    },
+    {
+     "url": "https://www.thehansindia.com/andhra-pradesh/imct-audits-kharif-2026-drought-in-nandyal-1139036",
+     "publisher": "The Hans India",
+     "date": "2026-11-04",
+     "type": "press"
+    },
+    {
+     "url": "https://d1iqs11s118g8j.cloudfront.net/uploads/index-docs/AP_Socio_Economic_Survey_2024_25.pdf",
+     "publisher": "Planning Department, Government of Andhra Pradesh",
+     "type": "official",
+     "page": 177
+    },
+    {
+     "url": "https://www.thenewsminute.com/andhra-pradesh/el-ni%C3%B1o-effect-andhra-declares-388-mandals-drought-hit-283-face-severe-conditions",
+     "publisher": "The News Minute",
+     "date": "2026-10-09",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "slug": "heat-2026",
+   "type": "problem",
+   "disagree": [
+    {
+     "topic": "Deaths from the heat",
+     "topic_te": "వడదెబ్బ మరణాలు",
+     "views": [
+      {
+       "text": "None from 1 March to 19 May 2026, by the count of the health department.",
+       "text_te": "2026 మార్చి 1 నుంచి మే 19 వరకు ఒక్కటీ లేదు (ఆరోగ్య శాఖ లెక్క).",
+       "source_url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-records-325-suspected-heatstroke-cases-amid-severe-heatwave-1958037"
+      },
+      {
+       "text": "21 on one day, 22 May 2026, as reported by one news site.",
+       "text_te": "2026 మే 22న ఒక్క రోజులో 21 (ఒక వార్తా సంస్థ కథనం).",
+       "source_url": "https://www.etvbharat.com/en/state/andhra-pradesh-records-21-deaths-due-to-heatstroke-in-a-single-day-enn26052301981"
+      }
+     ]
+    }
+   ],
+   "name_en": "Heat of summer 2026",
+   "name_te": "2026 వేసవి ఎండలు",
+   "kind": "heat",
+   "district": null,
+   "place": "Andhra Pradesh",
+   "status": "easing",
+   "status_as_of": "2026-05-23",
+   "today_en": "In May 2026 the heat reached 48.1 °C at Piduguralla. More than 200 mandals were above 44 °C within two days. We found no official count of deaths for the whole summer.",
+   "today_te": "2026 మేలో పిడుగురాళ్లలో 48.1 డిగ్రీల ఉష్ణోగ్రత నమోదైంది. రెండు రోజుల్లో 200కు పైగా మండలాల్లో 44 డిగ్రీలు దాటింది. వేసవి మొత్తానికి అధికారిక మరణాల లెక్క దొరకలేదు.",
+   "confidence": "medium",
+   "facts": [
+    {
+     "key": "highest_temperature",
+     "value": 48.1,
+     "unit": "°C",
+     "as_of": "2026-05-21",
+     "text": "Highest reading of the day in the state, at Piduguralla in Palnadu district.",
+     "text_te": "ఆ రోజు రాష్ట్రంలో అత్యధిక ఉష్ణోగ్రత, పల్నాడు జిల్లా పిడుగురాళ్లలో.",
+     "source_url": "https://thesouthfirst.com/andhrapradesh/heatwave-tightens-grip-on-andhra-pradesh-as-temperatures-climb-beyond-48c/"
+    },
+    {
+     "key": "suspected_heatstroke_cases",
+     "value": 325,
+     "unit": "cases",
+     "as_of": "2026-05-19",
+     "text": "Suspected cases of heatstroke from 1 March to 19 May 2026; the health department had counted no deaths by then.",
+     "text_te": "2026 మార్చి 1 నుంచి మే 19 వరకు వడదెబ్బ అనుమానిత కేసులు; అప్పటి వరకు మరణాలు లేవని ఆరోగ్య శాఖ తెలిపింది.",
+     "source_url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-records-325-suspected-heatstroke-cases-amid-severe-heatwave-1958037"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://thesouthfirst.com/andhrapradesh/heatwave-tightens-grip-on-andhra-pradesh-as-temperatures-climb-beyond-48c/",
+     "publisher": "The South First",
+     "date": "2026-05-22",
+     "type": "press"
+    },
+    {
+     "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-records-325-suspected-heatstroke-cases-amid-severe-heatwave-1958037",
+     "publisher": "Deccan Chronicle",
+     "date": "2026-05-20",
+     "type": "press"
+    },
+    {
+     "url": "https://www.etvbharat.com/en/state/andhra-pradesh-records-21-deaths-due-to-heatstroke-in-a-single-day-enn26052301981",
+     "publisher": "ETV Bharat",
+     "date": "2026-05-23",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "slug": "srikakulam-diarrhoea-2026",
+   "type": "problem",
+   "disagree": [
+    {
+     "topic": "Deaths",
+     "topic_te": "మరణాలు",
+     "views": [
+      {
+       "text": "Two, confirmed by the health department on 24 February 2026.",
+       "text_te": "ఇద్దరు (వైద్య శాఖ, 2026 ఫిబ్రవరి 24).",
+       "source_url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/19-fall-ill-in-suspected-diarrhoea-outbreak-in-srikakulam-1939457"
+      },
+      {
+       "text": "One, of a patient with other illnesses, said by the District Collector on 25 February 2026.",
+       "text_te": "ఒకరు; ఇతర జబ్బులున్న రోగి (జిల్లా కలెక్టర్, 2026 ఫిబ్రవరి 25).",
+       "source_url": "https://www.thenewsminute.com/andhra-pradesh/andhra-srikakulam-municipal-commissioner-suspended-over-diarrhoea-outbreak"
+      }
+     ]
+    }
+   ],
+   "name_en": "Diarrhoea in Srikakulam town, February 2026",
+   "name_te": "శ్రీకాకుళం పట్టణంలో అతిసారం, 2026 ఫిబ్రవరి",
+   "kind": "health",
+   "district": "Srikakulam",
+   "place": "Srikakulam town",
+   "status": "easing",
+   "status_as_of": "2026-02-24",
+   "today_en": "In February 2026 158 people in several parts of the town fell ill. The health department spoke of two deaths, the District Collector of one. E. coli germs were found in the drinking water at 11 places.",
+   "today_te": "2026 ఫిబ్రవరిలో పట్టణంలోని పలు ప్రాంతాల్లో 158 మంది అస్వస్థతకు గురయ్యారు. వైద్య శాఖ రెండు మరణాలు, జిల్లా కలెక్టర్ ఒక మరణం అని చెప్పారు. 11 చోట్ల తాగునీటిలో ఇ-కోలి క్రిములు కనిపించాయి.",
+   "confidence": "medium",
+   "facts": [
+    {
+     "key": "cases",
+     "value": 158,
+     "unit": "people",
+     "as_of": "2026-02-27",
+     "text": "People ill with diarrhoea by 27 February 2026, by the count of the health commissioner; 47 of them were home again.",
+     "text_te": "2026 ఫిబ్రవరి 27 వరకు అతిసారం బారిన పడినవారు (ఆరోగ్య శాఖ కమిషనర్ లెక్క); వీరిలో 47 మంది ఇంటికి వెళ్లారు.",
+     "source_url": "https://deccanchronicle.com/southern-states/andhra-pradesh/e-coli-found-in-drinking-water-158-diarrhoea-cases-reported-in-srikakulam-1940415"
+    },
+    {
+     "key": "deaths",
+     "value": 2,
+     "unit": "people",
+     "as_of": "2026-02-24",
+     "text": "Deaths confirmed by the health department in connection with the outbreak.",
+     "text_te": "ఈ వ్యాప్తికి సంబంధించి వైద్య శాఖ ధ్రువీకరించిన మరణాలు.",
+     "source_url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/19-fall-ill-in-suspected-diarrhoea-outbreak-in-srikakulam-1939457"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/19-fall-ill-in-suspected-diarrhoea-outbreak-in-srikakulam-1939457",
+     "publisher": "Deccan Chronicle",
+     "date": "2026-02-24",
+     "type": "press"
+    },
+    {
+     "url": "https://www.thenewsminute.com/andhra-pradesh/andhra-srikakulam-municipal-commissioner-suspended-over-diarrhoea-outbreak",
+     "publisher": "The News Minute",
+     "date": "2026-02-26",
+     "type": "press"
+    },
+    {
+     "url": "https://telanganatoday.com/one-dead-over-70-hospitalised-due-to-water-contamination-in-srikakulam",
+     "publisher": "Telangana Today (PTI)",
+     "date": "2026-02-25",
+     "type": "press"
+    },
+    {
+     "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ram-mohan-promises-aid-to-families-hit-by-diarrhoea-1940145",
+     "publisher": "Deccan Chronicle",
+     "date": "2026-02-26",
+     "type": "press"
+    },
+    {
+     "url": "https://deccanchronicle.com/southern-states/andhra-pradesh/e-coli-found-in-drinking-water-158-diarrhoea-cases-reported-in-srikakulam-1940415",
+     "publisher": "Deccan Chronicle",
+     "date": "2026-02-28",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "id": "x:uddanam-kidney-disease",
+   "type": "problem",
+   "facts": [
+    {
+     "key": "kidney_unknown_cause",
+     "value": 399,
+     "unit": "people",
+     "as_of": "2026-09-12",
+     "text": "People with kidney disease of unknown cause, of 3,897 tested.",
+     "text_te": "పరీక్షించిన 3,897 మందిలో కారణం తెలియని కిడ్నీ వ్యాధి ఉన్నవారు.",
+     "source_url": "https://www.thenewsminute.com/andhra-pradesh/nearly-25-in-srikakulams-uddanam-screened-so-far-have-kidney-disease-study"
+    },
+    {
+     "key": "study_size",
+     "value": 5851,
+     "unit": "people",
+     "as_of": "2026-09-12",
+     "text": "People the running study wants to test in all.",
+     "text_te": "అధ్యయనంలో మొత్తం పరీక్షించాలనుకున్నవారు.",
+     "source_url": "https://www.thenewsminute.com/andhra-pradesh/nearly-25-in-srikakulams-uddanam-screened-so-far-have-kidney-disease-study"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.thenewsminute.com/andhra-pradesh/nearly-25-in-srikakulams-uddanam-screened-so-far-have-kidney-disease-study",
+     "publisher": "The News Minute",
+     "date": "2026-09-13",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "id": "x:air-visakhapatnam",
+   "type": "problem",
+   "facts": [
+    {
+     "key": "pm25_mean",
+     "value": 47.66,
+     "unit": "µg/m³",
+     "as_of": "2026-04",
+     "text": "Mean of fine dust (PM2.5) at the station of the city corporation in 2026; the yearly limit is 40. It was 45.14 in 2024.",
+     "text_te": "2026లో నగర పాలక సంస్థ కేంద్రం వద్ద సూక్ష్మ ధూళి (PM2.5) సగటు; వార్షిక పరిమితి 40. 2024లో 45.14.",
+     "source_url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/2026-data-shows-vizag-residents-exposed-to-unsafe-air-most-days-1959962"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/2026-data-shows-vizag-residents-exposed-to-unsafe-air-most-days-1959962",
+     "publisher": "Deccan Chronicle",
+     "date": "2026-05-29",
+     "type": "press"
+    },
+    {
+     "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-air-quality-worsens-pm10-exceeds-national-standards-for-third-year-1959797",
+     "publisher": "Deccan Chronicle",
+     "date": "2026-05-29",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "slug": "rayalaseema-fruit-prices-2026",
+   "type": "problem",
+   "name_en": "Low prices for bananas and sweet lime, spring 2026",
+   "name_te": "అరటి, బత్తాయికి తక్కువ ధరలు, 2026 వేసవి",
+   "kind": "prices",
+   "district": null,
+   "place": "Rayalaseema",
+   "status": "open",
+   "status_as_of": "2026-04-12",
+   "today_en": "In spring 2026 bananas fell to ₹3,000 per tonne and sweet lime to ₹15,000 in Rayalaseema. Onions were cheap as well, but by October 2026 they were scarce at Kurnool and cost about ₹70 per kg. No newer price for bananas was opened.",
+   "today_te": "2026 వేసవి ఆరంభంలో రాయలసీమలో అరటి ధర టన్నుకు రూ.3,000కు, బత్తాయి ధర రూ.15,000కు పడిపోయింది. అప్పుడు ఉల్లి ధర కూడా తక్కువే; 2026 అక్టోబర్‌లో కర్నూలులో ఉల్లి కొరతతో కిలో సుమారు రూ.70కి చేరింది.",
+   "confidence": "medium",
+   "facts": [
+    {
+     "key": "banana_price",
+     "value": 3000,
+     "unit": "rupees per tonne",
+     "as_of": "2026-04-12",
+     "text": "Lowest price for bananas in spring 2026; earlier it was close to ₹20,000.",
+     "text_te": "2026 ఏప్రిల్‌లో అరటి కనిష్ఠ ధర; అంతకుముందు దాదాపు రూ.20,000.",
+     "source_url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/crop-prices-crash-rayalaseema-farmers-hit-hard-1950059"
+    },
+    {
+     "key": "sweet_lime_price",
+     "value": 15000,
+     "unit": "rupees per tonne",
+     "as_of": "2026-04-12",
+     "text": "Price for sweet lime in spring 2026; in earlier years up to ₹30,000 in April and May.",
+     "text_te": "2026 ఏప్రిల్‌లో బత్తాయి ధర; గతంలో ఏప్రిల్, మేలో రూ.30,000 వరకు.",
+     "source_url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/crop-prices-crash-rayalaseema-farmers-hit-hard-1950059"
+    },
+    {
+     "key": "onion_price",
+     "value": 500,
+     "unit": "rupees per quintal",
+     "as_of": "2026-04-12",
+     "text": "Price for onions in the same report, after ₹1,200.",
+     "text_te": "అదే కథనంలో ఉల్లి ధర; అంతకుముందు రూ.1,200.",
+     "source_url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/crop-prices-crash-rayalaseema-farmers-hit-hard-1950059"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/crop-prices-crash-rayalaseema-farmers-hit-hard-1950059",
+     "publisher": "Deccan Chronicle",
+     "date": "2026-04-12",
+     "type": "press"
+    },
+    {
+     "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/banana-prices-crash-again-rayalaseema-farmers-sink-into-distress-1940528",
+     "publisher": "Deccan Chronicle",
+     "date": "2026-02-28",
+     "type": "press"
+    },
+    {
+     "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/onion-arrivals-at-kurnool-market-fall-sharply-as-prices-surge-1994936",
+     "publisher": "Deccan Chronicle",
+     "date": "2026-10-11",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "id": "x:town-waste",
+   "type": "problem",
+   "facts": [
+    {
+     "key": "waste_processed",
+     "value": 114,
+     "unit": "lakh tonnes",
+     "as_of": "2026-04-17",
+     "text": "Waste processed, of 153 lakh tonnes named at a review of the Chief Minister. The report calls it waste since June 2024; the minister later called it old waste from before.",
+     "text_te": "ముఖ్యమంత్రి సమీక్షలో చెప్పిన 153 లక్షల టన్నుల పట్టణ చెత్తలో శుద్ధి చేసినది. 2024 జూన్ తర్వాత వచ్చిన చెత్త అని కథనం; అంతకు ముందు నాటి పాత చెత్త అని తర్వాత మంత్రి చెప్పారు.",
+     "source_url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-cm-sets-ambitious-swachh-targets-visakhapatnam-leads-state-rankings-1951057"
+    },
+    {
+     "key": "old_waste_cleared",
+     "value": 83.91,
+     "unit": "lakh tonnes",
+     "as_of": "2025-09-19",
+     "text": "Old waste cleared, of 85.90 lakh tonnes, as the state told the National Green Tribunal.",
+     "text_te": "85.90 లక్షల టన్నుల పాత చెత్తలో తొలగించినది (హరిత ట్రిబ్యునల్‌కు రాష్ట్రం ఇచ్చిన అఫిడవిట్).",
+     "source_url": "https://www.greentribunal.gov.in/sites/default/files/news_updates/AFFIDAVIT%20BY%20GOVT.%20OF%20ANDHRA%20PRADESH%20IN%20OA%20NO.%20606%20of%202018%20(COMPLIANCE%20OF%20MSW%20MGT%20RULES,%202016%20AND%20OTHER%20ENVIRONMENTAL%20ISSUES).pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-cm-sets-ambitious-swachh-targets-visakhapatnam-leads-state-rankings-1951057",
+     "publisher": "Deccan Chronicle",
+     "date": "2026-04-17",
+     "type": "press"
+    },
+    {
+     "url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/ap-wins-six-swachh-survekshan-awards-claims-25-of-national-honours-2003596",
+     "publisher": "Deccan Chronicle",
+     "date": "2026-11-11",
+     "type": "press"
+    },
+    {
+     "url": "https://www.greentribunal.gov.in/sites/default/files/news_updates/AFFIDAVIT%20BY%20GOVT.%20OF%20ANDHRA%20PRADESH%20IN%20OA%20NO.%20606%20of%202018%20(COMPLIANCE%20OF%20MSW%20MGT%20RULES,%202016%20AND%20OTHER%20ENVIRONMENTAL%20ISSUES).pdf",
+     "publisher": "Government of Andhra Pradesh, affidavit to the National Green Tribunal",
+     "type": "official"
+    }
+   ],
+   "disagree": [
+    {
+     "topic": "Old waste",
+     "topic_te": "పాత చెత్త",
+     "views": [
+      {
+       "text": "85.90 lakh tonnes in all, 1.99 lakh tonnes left (affidavit of the state, September 2025).",
+       "text_te": "మొత్తం 85.90 లక్షల టన్నులు, మిగిలింది 1.99 లక్షల టన్నులు (రాష్ట్ర అఫిడవిట్, 2025 సెప్టెంబర్).",
+       "source_url": "https://www.greentribunal.gov.in/sites/default/files/news_updates/AFFIDAVIT%20BY%20GOVT.%20OF%20ANDHRA%20PRADESH%20IN%20OA%20NO.%20606%20of%202018%20(COMPLIANCE%20OF%20MSW%20MGT%20RULES,%202016%20AND%20OTHER%20ENVIRONMENTAL%20ISSUES).pdf"
+      },
+      {
+       "text": "114 of 153 lakh tonnes processed (April 2026).",
+       "text_te": "153 లక్షల టన్నుల్లో 114 లక్షల టన్నులు శుద్ధి చేశారు (2026 ఏప్రిల్).",
+       "source_url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-cm-sets-ambitious-swachh-targets-visakhapatnam-leads-state-rankings-1951057"
+      },
+      {
+       "text": "About 153 lakh tonnes in 2024, now almost all cleared, said by the minister (November 2026).",
+       "text_te": "2024లో సుమారు 153 లక్షల టన్నులు; ఇప్పుడు దాదాపు మొత్తం తొలగించామని మంత్రి చెప్పారు (2026 నవంబర్).",
+       "source_url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/ap-wins-six-swachh-survekshan-awards-claims-25-of-national-honours-2003596"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "x:floods-2024",
+   "type": "problem",
+   "checked": "2026-12-31",
+   "sources": [
+    {
+     "url": "https://d1iqs11s118g8j.cloudfront.net/uploads/index-docs/AP_Socio_Economic_Survey_2024_25.pdf",
+     "publisher": "Planning Department, Government of Andhra Pradesh",
+     "type": "official",
+     "page": 144
+    }
+   ]
+  },
+  {
+   "id": "x:cyclone-michaung",
+   "type": "problem",
+   "checked": "2026-12-31",
+   "sources": [
+    {
+     "url": "https://d1iqs11s118g8j.cloudfront.net/uploads/index-docs/AP_Socio_Economic_Survey_2024_25.pdf",
+     "publisher": "Planning Department, Government of Andhra Pradesh",
+     "type": "official",
+     "page": 144
+    }
+   ]
+  },
+  {
+   "id": "x:anaemia",
+   "type": "problem",
+   "checked": "2026-12-31",
+   "sources": [
+    {
+     "url": "https://d1iqs11s118g8j.cloudfront.net/uploads/index-docs/AP_Socio_Economic_Survey_2024_25.pdf",
+     "publisher": "Planning Department, Government of Andhra Pradesh",
+     "type": "official",
+     "page": 218
+    }
+   ]
+  },
+  {
+   "id": "x:accident-spots-nellore",
+   "type": "problem",
+   "checked": "2026-12-31",
+   "sources": [
+    {
+     "url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf",
+     "publisher": "National Highways Authority of India",
+     "date": "2026-12-01",
+     "type": "official"
+    }
+   ]
+  },
+  {
+   "id": "x:accident-spots-nagulauppalapadu",
+   "type": "problem",
+   "checked": "2026-12-31",
+   "sources": [
+    {
+     "url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf",
+     "publisher": "National Highways Authority of India",
+     "date": "2026-12-01",
+     "type": "official"
+    }
+   ]
+  },
+  {
+   "id": "x:accident-spots-jonnada",
+   "type": "problem",
+   "checked": "2026-12-31",
+   "sources": [
+    {
+     "url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf",
+     "publisher": "National Highways Authority of India",
+     "date": "2026-12-01",
+     "type": "official"
+    }
+   ]
+  },
+  {
+   "id": "x:accident-spots-madiki",
+   "type": "problem",
+   "checked": "2026-12-31",
+   "sources": [
+    {
+     "url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf",
+     "publisher": "National Highways Authority of India",
+     "date": "2026-12-01",
+     "type": "official"
+    }
+   ]
+  },
+  {
+   "id": "x:accident-spots-gammon-junction",
+   "type": "problem",
+   "checked": "2026-12-31",
+   "sources": [
+    {
+     "url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf",
+     "publisher": "National Highways Authority of India",
+     "date": "2026-12-01",
+     "type": "official"
+    }
+   ]
+  },
+  {
+   "id": "x:accident-stretches",
+   "type": "problem",
+   "checked": "2026-12-31",
+   "sources": [
+    {
+     "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/centre-flags-384-accident-prone-black-corridors-in-ap-eg-leads-with-46-1979251",
+     "publisher": "Deccan Chronicle",
+     "date": "2026-08-14",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "id": "x:coast-erosion",
+   "type": "problem",
+   "checked": "2026-12-31",
+   "sources": [
+    {
+     "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/massive-coastline-erosion-in-ap-says-study-from-1990-to-2022-1942681",
+     "publisher": "Deccan Chronicle",
+     "date": "2026-03-09",
+     "type": "press"
+    },
+    {
+     "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/central-plan-to-protect-altering-shoreline-across-ap-seacoast-1973457",
+     "publisher": "Deccan Chronicle",
+     "date": "2026-07-24",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "id": "x:uppada-erosion",
+   "type": "problem",
+   "facts": [
+    {
+     "key": "sea_wall_months",
+     "value": 18,
+     "unit": "months",
+     "as_of": "2026-12-18",
+     "text": "Time planned for building the sea wall; the start is planned for the end of January 2027.",
+     "text_te": "రక్షణ గోడ నిర్మాణానికి అనుకున్న కాలం; పనులు 2027 జనవరి చివరికి మొదలుపెట్టాలని ప్రణాళిక.",
+     "source_url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/pawan-sets-january-end-deadline-for-uppada-sea-wall-2015392"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/pawan-sets-january-end-deadline-for-uppada-sea-wall-2015392",
+     "publisher": "Deccan Chronicle",
+     "date": "2026-12-19",
+     "type": "press"
+    },
+    {
+     "url": "https://www.thehansindia.com/andhra-pradesh/uppada-seawall-work-to-begin-by-jan-end-1153200",
+     "publisher": "The Hans India",
+     "date": "2026-12-19",
+     "type": "press"
+    },
+    {
+     "url": "https://etvbharat.com/en/!bharat/a-sea-of-no-hope-dwellers-of-littoral-east-godavari-await-govt-help-to-stay-afloat-enn24122101838",
+     "publisher": "ETV Bharat",
+     "date": "2024-12-21",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "id": "x:cyclone-arnab",
+   "type": "problem",
+   "disagree": [
+    {
+     "topic": "Districts hit",
+     "topic_te": "దెబ్బతిన్న జిల్లాలు",
+     "views": [
+      {
+       "text": "Crop damage in 14 districts (28 October 2026).",
+       "text_te": "14 జిల్లాల్లో పంట నష్టం (2026 అక్టోబర్ 28).",
+       "source_url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/cyclone-arnab-claims-9-lives-devastates-crops-in-14-ap-dists-1999772"
+      },
+      {
+       "text": "Losses in 12 districts (31 October 2026).",
+       "text_te": "12 జిల్లాల్లో నష్టం (2026 అక్టోబర్ 31).",
+       "source_url": "https://newsonair.gov.in/central-team-arrives-in-andhra-pradesh-to-assess-cyclone-arnab-damage/"
+      }
+     ]
+    }
+   ],
+   "checked": "2026-12-31",
+   "sources": [
+    {
+     "url": "https://newsonair.gov.in/central-team-arrives-in-andhra-pradesh-to-assess-cyclone-arnab-damage/",
+     "publisher": "All India Radio News",
+     "date": "2026-10-31",
+     "type": "press"
+    },
+    {
+     "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/cyclone-arnab-claims-9-lives-devastates-crops-in-14-ap-dists-1999772",
+     "publisher": "Deccan Chronicle",
+     "date": "2026-10-28",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "id": "x:cyclone-murasu",
+   "type": "problem",
+   "facts": [
+    {
+     "key": "farmers_hit",
+     "value": 186063,
+     "unit": "farmers",
+     "as_of": "2026-11-06",
+     "text": "Farmers whose field crops were damaged.",
+     "text_te": "పొలం పంటలు దెబ్బతిన్న రైతులు.",
+     "source_url": "https://telanganatoday.com/andhra-cyclone-murasu-claimed-eight-lives-caused-rs-1918-crore-loss"
+    },
+    {
+     "key": "relief_released",
+     "value": 37,
+     "unit": "crore rupees",
+     "as_of": "2026-11-06",
+     "text": "Released by the state for immediate relief.",
+     "text_te": "తక్షణ సహాయానికి రాష్ట్రం విడుదల చేసిన నిధులు.",
+     "source_url": "https://telanganatoday.com/andhra-cyclone-murasu-claimed-eight-lives-caused-rs-1918-crore-loss"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://telanganatoday.com/andhra-cyclone-murasu-claimed-eight-lives-caused-rs-1918-crore-loss",
+     "publisher": "Telangana Today (IANS)",
+     "date": "2026-11-06",
+     "type": "press"
+    },
+    {
+     "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/union-minister-assures-maximum-aid-for-aps-farmers-hit-by-cyclones-2001848",
+     "publisher": "Deccan Chronicle",
+     "date": "2026-11-05",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "id": "x:cyclone-montha",
+   "type": "problem",
+   "checked": "2026-12-31",
+   "sources": [
+    {
+     "url": "https://www.outlookindia.com/national/andhra-pradesh-revises-cyclone-montha-loss-to-6384-crore-seeks-900-crore-relief",
+     "publisher": "Outlook India",
+     "date": "2025-11-10",
+     "type": "press"
+    },
+    {
+     "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/andhra-pradesh-gets-rs-341-crore-central-aid-for-flood-cyclone-damage-1943523",
+     "publisher": "Deccan Chronicle",
+     "date": "2026-03-13",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "id": "x:vijayawada-floods-2024",
+   "type": "problem",
+   "facts": [
+    {
+     "key": "deaths_state",
+     "value": 45,
+     "unit": "people",
+     "as_of": "2024-09-09",
+     "text": "Deaths in the whole state in the same floods; 35 of them in NTR district.",
+     "text_te": "అదే వరదల్లో రాష్ట్రం మొత్తం మరణాలు; వీటిలో 35 ఎన్టీఆర్ జిల్లాలో.",
+     "source_url": "https://www.siasat.com/andhra-floods-affect-10-lakh-people-damaged-crops-over-5-lakh-acres-3092807/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.siasat.com/andhra-floods-affect-10-lakh-people-damaged-crops-over-5-lakh-acres-3092807/",
+     "publisher": "The Siasat Daily (IANS)",
+     "date": "2024-09-09",
+     "type": "press"
+    },
+    {
+     "url": "https://assets.thehansindia.com/andhra-pradesh/flood-prevention-works-done-in-record-time-minister-984013",
+     "publisher": "The Hans India",
+     "date": "2025-07-01",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "id": "x:mango-prices-2026",
+   "type": "problem",
+   "checked": "2026-12-31",
+   "sources": [
+    {
+     "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-government-announces-4-kg-subsidy-to-support-totapuri-farmers-1964795",
+     "publisher": "Deccan Chronicle",
+     "date": "2026-06-19",
+     "type": "press"
+    },
+    {
+     "url": "https://eng.ruralvoice.in/state/what-is-andhra-pradesh-mango-crisis-centre-approves-price-deficiency-payment-for-2.16-lakh-tonnes-sets-up-expert-panel.html",
+     "publisher": "Rural Voice",
+     "date": "2026-07-04",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "id": "x:chilli-prices-2026",
+   "type": "problem",
+   "checked": "2026-12-31",
+   "sources": [
+    {
+     "url": "https://assets.thehansindia.com/andhra-pradesh/red-chilli-prices-touch-new-highs-at-guntur-mirchi-yard-1042508",
+     "publisher": "The Hans India",
+     "date": "2026-01-26",
+     "type": "press"
+    },
+    {
+     "url": "https://assets.thehansindia.com/andhra-pradesh/chilli-prices-stable-as-acreage-falls-atchanna-reviews-market-trends-1037513",
+     "publisher": "The Hans India",
+     "date": "2026-01-08",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "slug": "drinking-water-shortage-2026",
+   "type": "problem",
+   "name_en": "Drinking water shortage, 2026-27",
+   "name_te": "తాగునీటి కొరత, 2026-27",
+   "kind": "drought",
+   "district": null,
+   "place": "Andhra Pradesh",
+   "status": "open",
+   "status_as_of": "2026-12-23",
+   "districts": [
+    "Annamayya",
+    "Sri Sathya Sai",
+    "Anantapur",
+    "Kurnool",
+    "Markapuram",
+    "Prakasam"
+   ],
+   "today_en": "In December 2026 the state counted 5,402 habitations at high risk of running short of drinking water. Annamayya and Sri Sathya Sai districts have 2,387 of them.",
+   "today_te": "తాగునీటి కొరత ముప్పు ఎక్కువగా ఉన్న 5,402 ఊళ్లు, పల్లెలను 2026 డిసెంబర్‌లో ప్రభుత్వం గుర్తించింది. వీటిలో 2,387 అన్నమయ్య, శ్రీ సత్యసాయి జిల్లాల్లో ఉన్నాయి.",
+   "future_en": "The state plans to flush and deepen borewells and to bring water from other sources where the local ones are not enough.",
+   "future_te": "బోర్లను శుభ్రం చేసి, లోతు పెంచాలని, స్థానిక నీరు చాలని చోట వేరే వనరుల నుంచి నీరు అందించాలని ప్రభుత్వ ప్రణాళిక.",
+   "confidence": "medium",
+   "facts": [
+    {
+     "key": "places_at_risk",
+     "value": 5402,
+     "unit": "habitations",
+     "as_of": "2026-12-23",
+     "text": "Villages and hamlets that the state counts as highly at risk of a drinking water shortage.",
+     "text_te": "తాగునీటి కొరత ముప్పు ఎక్కువగా ఉందని ప్రభుత్వం గుర్తించిన ఊళ్లు, పల్లెలు.",
+     "source_url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/ap-draws-up-plan-to-avert-drinking-water-crisis-in-5402-habitations-2016888"
+    },
+    {
+     "key": "plan_cost",
+     "value": 270,
+     "unit": "crore rupees",
+     "as_of": "2026-12-23",
+     "text": "Estimated cost of the action plan, about.",
+     "text_te": "కార్యాచరణ ప్రణాళిక అంచనా వ్యయం (సుమారు).",
+     "source_url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/ap-draws-up-plan-to-avert-drinking-water-crisis-in-5402-habitations-2016888"
+    },
+    {
+     "key": "places_annamayya",
+     "value": 1195,
+     "unit": "habitations",
+     "as_of": "2026-12-23",
+     "text": "Annamayya district, the most of all; ₹38.32 crore is proposed.",
+     "text_te": "అన్నమయ్య జిల్లా, అన్నిటికంటే ఎక్కువ; రూ.38.32 కోట్లు ప్రతిపాదించారు.",
+     "source_url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/ap-draws-up-plan-to-avert-drinking-water-crisis-in-5402-habitations-2016888"
+    },
+    {
+     "key": "places_sri_sathya_sai",
+     "value": 1192,
+     "unit": "habitations",
+     "as_of": "2026-12-23",
+     "text": "Sri Sathya Sai district; ₹46.73 crore is proposed.",
+     "text_te": "శ్రీ సత్యసాయి జిల్లా; రూ.46.73 కోట్లు ప్రతిపాదించారు.",
+     "source_url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/ap-draws-up-plan-to-avert-drinking-water-crisis-in-5402-habitations-2016888"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/ap-draws-up-plan-to-avert-drinking-water-crisis-in-5402-habitations-2016888",
+     "publisher": "Deccan Chronicle",
+     "date": "2026-12-23",
+     "type": "press"
+    },
+    {
+     "url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/el-nio-poor-rainfall-affect-lakhs-of-borewells-in-rayalaseema-1976664",
+     "publisher": "Deccan Chronicle",
+     "date": "2026-08-04",
+     "type": "press"
+    },
+    {
+     "url": "https://www.thehansindia.com/news/cities/anantapur/ensure-fodder-water-for-summer-1155580",
+     "publisher": "The Hans India",
+     "date": "2026-12-25",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "slug": "fodder-shortage-2026",
+   "type": "problem",
+   "name_en": "Fodder shortage in Anantapur and Sri Sathya Sai",
+   "name_te": "అనంతపురం, శ్రీ సత్యసాయి జిల్లాల్లో పశుగ్రాసం కొరత",
+   "kind": "drought",
+   "district": null,
+   "place": "Anantapur and Sri Sathya Sai districts",
+   "status": "open",
+   "status_as_of": "2026-11-13",
+   "districts": [
+    "Anantapur",
+    "Sri Sathya Sai"
+   ],
+   "today_en": "An official review of November 2026 found 11.04 lakh tonnes of fodder missing for 90 days. The Chief Minister ordered fodder worth ₹1 crore to be sent.",
+   "today_te": "90 రోజులకు 11.04 లక్షల టన్నుల పశుగ్రాసం తక్కువగా ఉందని 2026 నవంబర్ అధికారిక సమీక్ష తేల్చింది. రూ.1 కోటి విలువైన గ్రాసం పంపాలని ముఖ్యమంత్రి ఆదేశించారు.",
+   "confidence": "medium",
+   "facts": [
+    {
+     "key": "fodder_shortfall",
+     "value": 11.04,
+     "unit": "lakh tonnes",
+     "as_of": "2026-11-13",
+     "text": "Fodder missing for 90 days in Anantapur and Sri Sathya Sai districts together.",
+     "text_te": "అనంతపురం, శ్రీ సత్యసాయి జిల్లాల్లో కలిపి 90 రోజులకు తగ్గిన పశుగ్రాసం.",
+     "source_url": "https://www.thehansindia.com/news/cities/amaravati/cm-naidu-orders-immediate-fodder-supply-to-anantapur-sri-sathya-sai-districts-1141609"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.thehansindia.com/news/cities/amaravati/cm-naidu-orders-immediate-fodder-supply-to-anantapur-sri-sathya-sai-districts-1141609",
+     "publisher": "The Hans India",
+     "date": "2026-11-13",
+     "type": "press"
+    },
+    {
+     "url": "https://www.thehansindia.com/news/cities/anantapur/ensure-fodder-water-for-summer-1155580",
+     "publisher": "The Hans India",
+     "date": "2026-12-25",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "slug": "malaria-dengue-2026",
+   "type": "problem",
+   "name_en": "Malaria and dengue, 2026",
+   "name_te": "మలేరియా, డెంగీ, 2026",
+   "kind": "health",
+   "district": null,
+   "place": "Andhra Pradesh",
+   "status": "open",
+   "status_as_of": "2026-08-30",
+   "today_en": "Up to 30 August 2026 the health department counted 7,895 malaria cases, 27.9 percent more than a year before. They rose in Alluri Sitharama Raju, Polavaram and Vizianagaram among others.",
+   "today_te": "2026 ఆగస్టు 30 వరకు 7,895 మలేరియా కేసులు నమోదయ్యాయని ఆరోగ్య శాఖ తెలిపింది; గత ఏడాది కంటే ఇది 27.9 శాతం ఎక్కువ. అల్లూరి సీతారామరాజు, పోలవరం, విజయనగరం తదితర ప్రాంతాల్లో కేసులు పెరిగాయి.",
+   "confidence": "medium",
+   "facts": [
+    {
+     "key": "malaria_cases",
+     "value": 7895,
+     "unit": "cases",
+     "as_of": "2026-08-30",
+     "text": "Malaria cases of 2026 up to 30 August, by the health department; 6,172 in the same months of 2025.",
+     "text_te": "2026లో ఆగస్టు 30 వరకు మలేరియా కేసులు (ఆరోగ్య శాఖ); 2025లో ఇదే కాలంలో 6,172.",
+     "source_url": "https://thesouthfirst.com/andhrapradesh/andhra-pradesh-malaria-cases-rise-27-9-as-rains-fuel-disease-concerns/"
+    },
+    {
+     "key": "dengue_cases",
+     "value": 1475,
+     "unit": "cases",
+     "as_of": "2026-08-30",
+     "text": "Dengue cases of 2026 up to 30 August; 1,410 in the same months of 2025.",
+     "text_te": "2026లో ఆగస్టు 30 వరకు డెంగీ కేసులు; 2025లో ఇదే కాలంలో 1,410.",
+     "source_url": "https://thesouthfirst.com/andhrapradesh/andhra-pradesh-malaria-cases-rise-27-9-as-rains-fuel-disease-concerns/"
+    },
+    {
+     "key": "scrub_typhus_cases",
+     "value": 941,
+     "unit": "cases",
+     "as_of": "2026-09-13",
+     "text": "Scrub typhus cases of 2026 so far, as reported on 13 September.",
+     "text_te": "2026లో ఇప్పటివరకు స్క్రబ్ టైఫస్ కేసులు (సెప్టెంబర్ 13 నాటి కథనం).",
+     "source_url": "https://thesouthfirst.com/andhrapradesh/andhra-pradesh-malaria-cases-rise-27-9-as-rains-fuel-disease-concerns/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://thesouthfirst.com/andhrapradesh/andhra-pradesh-malaria-cases-rise-27-9-as-rains-fuel-disease-concerns/",
+     "publisher": "The South First",
+     "date": "2026-09-13",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "id": "x:groundwater-over-used",
+   "type": "problem",
+   "note": "Read from India on 31 December 2026 by the planner, both papers as text; cleared for publication. 2024: names in Annexure IV(A), printed pages 83-84, percentages in Annexure VI, printed pages 92-115. 2025: list GWRA-2025, 679 units of the state. The papers print the districts of before 31 December 2025; the districts here are those of today.",
+   "mandals": [
+    {
+     "district": "Palnadu",
+     "names": [
+      "Bollapalle",
+      "Durgi",
+      "Veldurthi"
+     ]
+    },
+    {
+     "district": "Markapuram",
+     "names": [
+      "Pedaaraveedu",
+      "Pullalacheruvu",
+      "Racherla"
+     ]
+    },
+    {
+     "district": "Sri Sathya Sai",
+     "names": [
+      "Gandlapenta",
+      "Hindupur",
+      "Rolla",
+      "Tanakal"
+     ]
+    },
+    {
+     "district": "Srikakulam",
+     "names": [
+      "Laveru",
+      "Ranastalam"
+     ]
+    }
+   ],
+   "use_2024": {
+    "Veldurthi": 134,
+    "Pullalacheruvu": 192,
+    "Pedaaraveedu": 188,
+    "Racherla": 102,
+    "Gandlapenta": 167,
+    "Hindupur": 141,
+    "Tanakal": 134,
+    "Rolla": 120,
+    "Ranastalam": 151
+   },
+   "facts": [
+    {
+     "key": "mandals_over_exploited",
+     "value": 12,
+     "unit": "mandals",
+     "as_of": "2025",
+     "text": "List of 2025, of 679 units",
+     "text_te": "2025 జాబితా; 679 యూనిట్లలో",
+     "source_url": "https://cgwb.gov.in/cgwbpnm/public/uploads/documents/1767356717630008751file.pdf"
+    },
+    {
+     "key": "mandals_critical",
+     "value": 3,
+     "unit": "mandals",
+     "as_of": "2025",
+     "text": "List of 2025: Nindra, Agali and Visakhapatnam Rural",
+     "text_te": "2025 జాబితా: నిండ్ర, అగలి, విశాఖపట్నం రూరల్",
+     "source_url": "https://cgwb.gov.in/cgwbpnm/public/uploads/documents/1767356717630008751file.pdf"
+    },
+    {
+     "key": "mandals_semi_critical",
+     "value": 24,
+     "unit": "mandals",
+     "as_of": "2025",
+     "text": "List of 2025",
+     "text_te": "2025 జాబితా",
+     "source_url": "https://cgwb.gov.in/cgwbpnm/public/uploads/documents/1767356717630008751file.pdf"
+    },
+    {
+     "key": "mandals_over_exploited_2024",
+     "value": 9,
+     "unit": "mandals",
+     "as_of": "2024",
+     "text": "Report of 2024, of 679 units",
+     "text_te": "2024 నివేదిక; 679 యూనిట్లలో",
+     "source_url": "https://cgwb.gov.in/cgwbpnm/public/uploads/documents/1748236616187388804file.pdf"
+    },
+    {
+     "key": "groundwater_intensity_highest",
+     "value": 192,
+     "unit": "% of yearly supply",
+     "as_of": "2024",
+     "text": "Pullalacheruvu mandal",
+     "text_te": "పుల్లలచెరువు మండలం",
+     "source_url": "https://cgwb.gov.in/cgwbpnm/public/uploads/documents/1748236616187388804file.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://cgwb.gov.in/cgwbpnm/public/uploads/documents/1748236616187388804file.pdf",
+     "publisher": "Central Ground Water Board",
+     "title": "Dynamic ground water resources of India, 2024",
+     "date": "2025-03",
+     "type": "official"
+    },
+    {
+     "url": "https://cgwb.gov.in/cgwbpnm/public/uploads/documents/1767356717630008751file.pdf",
+     "publisher": "Central Ground Water Board",
+     "title": "GWRA 2025, list of units with category",
+     "type": "official"
+    }
+   ]
+  }
+ ]
+}

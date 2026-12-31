@@ -2,12 +2,42 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
  <id>urn:bharat-atlas:changes:519</id>
  <title>Bharat Atlas: what changed, Srikakulam | భారత్ అట్లాస్: ఏం మారింది, శ్రీకాకుళం</title>
- <updated>2026-12-23T00:00:00+05:30</updated>
+ <updated>2026-12-31T00:00:00+05:30</updated>
  <author>
   <name>Bharat Atlas</name>
  </author>
  <link rel="self" type="application/atom+xml" href="feed-519.xml" />
  <link rel="alternate" type="text/html" href="../../#s=d:519" />
+ <entry>
+  <id>urn:bharat-atlas:change:adani-titanium-srikakulam:added:2026-12-31</id>
+  <title>Adani titanium complex, Srikakulam district: added to the atlas | అదానీ టైటానియం సముదాయం, శ్రీకాకుళం జిల్లా: అట్లాస్‌లో చేర్చాం</title>
+  <updated>2026-12-31T00:00:00+05:30</updated>
+  <category term="added" />
+  <link rel="alternate" type="text/html" href="../../#s=p:adani-titanium-srikakulam" />
+  <link rel="via" href="https://www.thehansindia.com/andhra-pradesh/ap-cabinet-approves-major-investment-and-capital-projects-1146329" title="The Hans India, 27 November 2026" />
+  <content type="text">November 2026: added to the atlas. Compared with December 2026. Source: The Hans India, 27 November 2026, The Hans India.
+2026 నవంబర్: అట్లాస్‌లో చేర్చాం. పోల్చినది: 2026 డిసెంబర్. మూలం: The Hans India, 27 November 2026, The Hans India.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:mulapeta-chemical-park:added:2026-12-31</id>
+  <title>Planned chemical park, Mulapeta: added to the atlas | ప్రతిపాదిత రసాయన పార్కు, మూలపేట: అట్లాస్‌లో చేర్చాం</title>
+  <updated>2026-12-31T00:00:00+05:30</updated>
+  <category term="added" />
+  <link rel="alternate" type="text/html" href="../../#s=p:mulapeta-chemical-park" />
+  <link rel="via" href="https://www.thehansindia.com/news/cities/amaravati/ap-cabinet-clears-rs-36000-crore-investments-plans-1146435" title="The Hans India, 28 November 2026" />
+  <content type="text">November 2026: added to the atlas. Compared with December 2026. Source: The Hans India, 28 November 2026, The Hans India.
+2026 నవంబర్: అట్లాస్‌లో చేర్చాం. పోల్చినది: 2026 డిసెంబర్. మూలం: The Hans India, 28 November 2026, The Hans India.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:topstone-metals-srikakulam:added:2026-12-31</id>
+  <title>Topstone Metals and Alloys plant, Srikakulam district: added to the atlas | Topstone Metals and Alloys ప్లాంటు, శ్రీకాకుళం జిల్లా: అట్లాస్‌లో చేర్చాం</title>
+  <updated>2026-12-31T00:00:00+05:30</updated>
+  <category term="added" />
+  <link rel="alternate" type="text/html" href="../../#s=p:topstone-metals-srikakulam" />
+  <link rel="via" href="https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-sipb-clears-19-projects-worth-120826-crore-2015304" title="Deccan Chronicle, 18 December 2026" />
+  <content type="text">December 2026: added to the atlas. Compared with December 2026. Source: Deccan Chronicle, 18 December 2026, Deccan Chronicle.
+2026 డిసెంబర్: అట్లాస్‌లో చేర్చాం. పోల్చినది: 2026 డిసెంబర్. మూలం: Deccan Chronicle, 18 December 2026, Deccan Chronicle.</content>
+ </entry>
  <entry>
   <id>urn:bharat-atlas:change:ranasthalam-elevated-road:moved_on:2026-10</id>
   <title>Ranasthalam: elevated road, NH-16: work 39.1% → 44.25% | రణస్థలం: ఎలివేటెడ్ రహదారి, ఎన్‌హెచ్-16: పని 39.1% → 44.25%</title>

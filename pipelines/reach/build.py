@@ -9,7 +9,7 @@ from collections import defaultdict
 from pathlib import Path
 import numpy as np
 from pipelines.reach.graph import SPEED
-from pipelines.reach.words import KINDS, finding, METRICS, METHOD, SMALL
+from pipelines.reach.words import FOR_ALL, KINDS, finding, METRICS, METHOD, SMALL, small
 
 ROOT = Path(__file__).resolve().parents[2]; OUT = ROOT / "out/reach"; W = ROOT / "work/reach"
 read = lambda p: json.loads(Path(p).read_text("utf-8"))
@@ -55,7 +55,7 @@ states = [(shape(f["geometry"]), f["properties"]["id"]) for f in read(ROOT / "ou
 state_name = {x["id"]: x["name"] for x in read(ROOT / "out/units/states.json")["units"]}
 telugu = {fold(u["name"]["en"].split("(")[0]): u["name"]["te"] for f in sorted((ROOT / "out/units/villages").glob("*.json")) for u in read(f)["units"] if u["name"].get("te")}
 telugu |= {fold(u["name"]["en"]): u["name"]["te"] for u in [*mandals.values(), *towns.values()] if u["name"].get("te")}
-FORMS = [(r"(?:community health cent(?:re|er)|chc)", "సామాజిక ఆరోగ్య కేంద్రం"), (r"(?:primary health cent(?:re|er)|phc)", "ప్రాథమిక ఆరోగ్య కేంద్రం"), (r"area hospital", "ఏరియా ఆసుపత్రి"), (r"district hospital", "జిల్లా ఆసుపత్రి"), (r"government hospital", "ప్రభుత్వ ఆసుపత్రి")]
+FORMS = [(r"mother and child hospital", "మాతా శిశు ఆసుపత్రి"), (r"(?:community health cent(?:re|er)|chc)", "సామాజిక ఆరోగ్య కేంద్రం"), (r"(?:primary health cent(?:re|er)|phc)", "ప్రాథమిక ఆరోగ్య కేంద్రం"), (r"area hospital", "ఏరియా ఆసుపత్రి"), (r"district hospital", "జిల్లా ఆసుపత్రి"), (r"government hospital", "ప్రభుత్వ ఆసుపత్రి")]
 crossed = 0
 for k, l in places.items():
     for q in l:
@@ -81,7 +81,7 @@ for i, r in enumerate(rows):
 index = {"seats": {m: [round(c, 4) for c in at] for m, at in raw["seat"].items()}, "as_of": day, "sources": sources, "method": METHOD, "spread": [0.88, 1.6], "kinds": [], "districts": {}}
 for k in kinds:
     v, s = verdict(k); c = (cover.get(k) or {}).get("state", {})
-    index["kinds"].append({"id": k, "label": KINDS[k], "mapped": c.get("mapped", len(places.get(k, []))) if k not in ("highway", "seat") else None, "official": c.get("official"), "share": s, "verdict": v})
+    index["kinds"].append({"id": k, "label": KINDS[k], "mapped": c.get("mapped", len(places.get(k, []))) if k not in ("highway", "seat") else None, "official": c.get("official"), "share": s, "verdict": v, **({"note": {t: FOR_ALL[t].strip() for t in FOR_ALL}} if k == "care" else {})})
 
 size = 0; far, farthest = [], {}
 for d in districts:
@@ -159,9 +159,9 @@ used = [m for m in METRICS if m["of"] in kinds]; METRICS[:] = used
 matrix = {"mandal": table(list(mandals)), "district": table(list(districts))}
 metrics = []
 for m in used:
-    v, s = verdict(m["of"]); note = dict(SMALL)
-    if v == "partly" and s: note = {"en": SMALL["en"] + f" Our map knows {round(s * 100)} % of the official number, so the true time can be shorter.", "te": SMALL["te"] + f" అధికారిక సంఖ్యలో {round(s * 100)} % మాత్రమే మా పటంలో ఉన్నాయి; అసలు సమయం ఇంకా తక్కువ కావచ్చు."}
-    if v == "unknown": note = {"en": SMALL["en"] + " No official number to compare our map with, so some may be missing.", "te": SMALL["te"] + " మా పటాన్ని పోల్చడానికి అధికారిక సంఖ్య లేదు; కొన్ని లేకపోవచ్చు."}
+    v, s = verdict(m["of"]); note = small(m)
+    if v == "partly" and s: note = {"en": small(m)["en"] + f" Our map knows {round(s * 100)} % of the official number, so the true time can be shorter.", "te": small(m)["te"] + f" అధికారిక సంఖ్యలో {round(s * 100)} % మాత్రమే మా పటంలో ఉన్నాయి; అసలు సమయం ఇంకా తక్కువ కావచ్చు."}
+    if v == "unknown": note = {"en": small(m)["en"] + " No official number to compare our map with, so some may be missing.", "te": small(m)["te"] + " మా పటాన్ని పోల్చడానికి అధికారిక సంఖ్య లేదు; కొన్ని లేకపోవచ్చు."}
     metrics.append({"key": m["key"], "label": m["label"], "unit": "min" if m["what"] == "median" else "%", "group": m["group"], "levels": ["district", "mandal"], "as_of": day, "source": "src:osm",
                     "better": "low", "format": "0" if m["what"] == "median" else "0.0", "kind": "estimated", "method": METHOD["en"], "note": note})
 print("extra", write(ROOT / "out/stats/extra/reach.json", {"metrics": metrics, "matrix": matrix, "note": SMALL}), {l: len(t["units"]) for l, t in matrix.items()})

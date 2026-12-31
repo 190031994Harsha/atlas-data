@@ -2,12 +2,62 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
  <id>urn:bharat-atlas:changes:754</id>
  <title>Bharat Atlas: what changed, Sri Sathya Sai | భారత్ అట్లాస్: ఏం మారింది, శ్రీ సత్యసాయి</title>
- <updated>2026-12-23T00:00:00+05:30</updated>
+ <updated>2026-12-31T00:00:00+05:30</updated>
  <author>
   <name>Bharat Atlas</name>
  </author>
  <link rel="self" type="application/atom+xml" href="feed-754.xml" />
  <link rel="alternate" type="text/html" href="../../#s=d:754" />
+ <entry>
+  <id>urn:bharat-atlas:change:kia-second-plant:status:2026-12-31</id>
+  <title>Kia second car factory: announced → approved | Kia రెండో కార్ల ఫ్యాక్టరీ: ప్రకటించారు → ఆమోదించారు</title>
+  <updated>2026-12-31T00:00:00+05:30</updated>
+  <category term="status" />
+  <link rel="alternate" type="text/html" href="../../#s=p:kia-second-plant" />
+  <link rel="via" href="https://www.etvbharat.com/en/business/andhra-cabinet-clears-jsw-infra-to-operate-ramayapatnam-port-approves-kia-adani-investments-enn26112802079" title="ETV Bharat, 28 November 2026" />
+  <content type="text">November 2026: announced → approved. Compared with December 2026. Source: ETV Bharat, 28 November 2026, ETV Bharat.
+2026 నవంబర్: ప్రకటించారు → ఆమోదించారు. పోల్చినది: 2026 డిసెంబర్. మూలం: ETV Bharat, 28 November 2026, ETV Bharat.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:blr-vijayawada-1:date_later:2026-11</id>
+  <title>Bengaluru–Vijayawada expressway, package 1 (Kodur to Vanavolu): date still ahead moved later still, March 2027 → June 2027 | బెంగళూరు–విజయవాడ ఎక్స్‌ప్రెస్‌వే, ప్యాకేజీ 1 (కోడూరు–వనవోలు): ఇంకా గడువు మిగిలి ఉండగానే మరింత పొడిగించారు, 2027 మార్చి → 2027 జూన్</title>
+  <updated>2026-12-31T00:00:00+05:30</updated>
+  <category term="date_later" />
+  <link rel="alternate" type="text/html" href="../../#s=p:blr-vijayawada-1" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1798453252625_e4d97d93-5696-4bfc-8955-3a3ba97a9304_FlashReport_November_2026.pdf" title="Flash report on central sector projects, November 2026" />
+  <content type="text">November 2026: date still ahead moved later still, March 2027 → June 2027. Compared with October 2026. Source: Flash report on central sector projects, November 2026, Ministry of Statistics and Programme Implementation.
+2026 నవంబర్: ఇంకా గడువు మిగిలి ఉండగానే మరింత పొడిగించారు, 2027 మార్చి → 2027 జూన్. పోల్చినది: 2026 అక్టోబర్. మూలం: Flash report on central sector projects, November 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:blr-vijayawada-3:date_later:2026-11</id>
+  <title>Bengaluru–Vijayawada expressway, package 3 (Vankarakunta to Odulapalle): date still ahead moved later still, March 2027 → May 2027 | బెంగళూరు–విజయవాడ ఎక్స్‌ప్రెస్‌వే, ప్యాకేజీ 3 (వంకరకుంట–ఒద్దులపల్లె): ఇంకా గడువు మిగిలి ఉండగానే మరింత పొడిగించారు, 2027 మార్చి → 2027 మే</title>
+  <updated>2026-12-31T00:00:00+05:30</updated>
+  <category term="date_later" />
+  <link rel="alternate" type="text/html" href="../../#s=p:blr-vijayawada-3" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1798453252625_e4d97d93-5696-4bfc-8955-3a3ba97a9304_FlashReport_November_2026.pdf" title="Flash report on central sector projects, November 2026" />
+  <content type="text">November 2026: date still ahead moved later still, March 2027 → May 2027. Compared with October 2026. Source: Flash report on central sector projects, November 2026, Ministry of Statistics and Programme Implementation.
+2026 నవంబర్: ఇంకా గడువు మిగిలి ఉండగానే మరింత పొడిగించారు, 2027 మార్చి → 2027 మే. పోల్చినది: 2026 అక్టోబర్. మూలం: Flash report on central sector projects, November 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:blr-vijayawada-4:date_later:2026-11</id>
+  <title>Bengaluru–Vijayawada expressway, package 4 (Odulapalle to Nallacheruvupalli): date still ahead moved later still, April 2027 → June 2027 | బెంగళూరు–విజయవాడ ఎక్స్‌ప్రెస్‌వే, ప్యాకేజీ 4 (ఒద్దులపల్లె–నల్లచెరువుపల్లె): ఇంకా గడువు మిగిలి ఉండగానే మరింత పొడిగించారు, 2027 ఏప్రిల్ → 2027 జూన్</title>
+  <updated>2026-12-31T00:00:00+05:30</updated>
+  <category term="date_later" />
+  <link rel="alternate" type="text/html" href="../../#s=p:blr-vijayawada-4" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1798453252625_e4d97d93-5696-4bfc-8955-3a3ba97a9304_FlashReport_November_2026.pdf" title="Flash report on central sector projects, November 2026" />
+  <content type="text">November 2026: date still ahead moved later still, April 2027 → June 2027. Compared with October 2026. Source: Flash report on central sector projects, November 2026, Ministry of Statistics and Programme Implementation.
+2026 నవంబర్: ఇంకా గడువు మిగిలి ఉండగానే మరింత పొడిగించారు, 2027 ఏప్రిల్ → 2027 జూన్. పోల్చినది: 2026 అక్టోబర్. మూలం: Flash report on central sector projects, November 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:gorantla-hindupur-road:moved_on:2026-11</id>
+  <title>Gorantla to Hindupur, NH-716G: work 53.82% → 58.9% | గోరంట్ల–హిందూపురం రహదారి, ఎన్‌హెచ్-716జీ: పని 53.82% → 58.9%</title>
+  <updated>2026-12-31T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:gorantla-hindupur-road" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1798453252625_e4d97d93-5696-4bfc-8955-3a3ba97a9304_FlashReport_November_2026.pdf" title="Flash report on central sector projects, November 2026" />
+  <content type="text">November 2026: work 53.82% → 58.9%. Compared with October 2026. Source: Flash report on central sector projects, November 2026, Ministry of Statistics and Programme Implementation.
+2026 నవంబర్: పని 53.82% → 58.9%. పోల్చినది: 2026 అక్టోబర్. మూలం: Flash report on central sector projects, November 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
  <entry>
   <id>urn:bharat-atlas:change:gorantla-hindupur-road:moved_on:2026-10</id>
   <title>Gorantla to Hindupur, NH-716G: work 49.56% → 53.82% | గోరంట్ల–హిందూపురం రహదారి, ఎన్‌హెచ్-716జీ: పని 49.56% → 53.82%</title>
@@ -457,55 +507,5 @@
   <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1777023713556_6e42b5c9-26c0-4301-8b74-7a12428cc83d_FlashReport_March_2026.pdf" title="Flash report on central sector projects, March 2026" />
   <content type="text">March 2026: work 5% → 9.41%. Compared with February 2026. Source: Flash report on central sector projects, March 2026, Ministry of Statistics and Programme Implementation.
 2026 మార్చి: పని 5% → 9.41%. పోల్చినది: 2026 ఫిబ్రవరి. మూలం: Flash report on central sector projects, March 2026, Ministry of Statistics and Programme Implementation.</content>
- </entry>
- <entry>
-  <id>urn:bharat-atlas:change:puttaparthi-kodur-road:moved_on:2026-03</id>
-  <title>Puttaparthi to Kodur, NH-342: four lanes: work 79% → 79.5% | పుట్టపర్తి–కోడూరు నాలుగు వరుసల రహదారి, ఎన్‌హెచ్-342: పని 79% → 79.5%</title>
-  <updated>2026-12-23T00:00:00+05:30</updated>
-  <category term="moved_on" />
-  <link rel="alternate" type="text/html" href="../../#s=p:puttaparthi-kodur-road" />
-  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1777023713556_6e42b5c9-26c0-4301-8b74-7a12428cc83d_FlashReport_March_2026.pdf" title="Flash report on central sector projects, March 2026" />
-  <content type="text">March 2026: work 79% → 79.5%. Compared with February 2026. Source: Flash report on central sector projects, March 2026, Ministry of Statistics and Programme Implementation.
-2026 మార్చి: పని 79% → 79.5%. పోల్చినది: 2026 ఫిబ్రవరి. మూలం: Flash report on central sector projects, March 2026, Ministry of Statistics and Programme Implementation.</content>
- </entry>
- <entry>
-  <id>urn:bharat-atlas:change:penukonda-dharmavaram-doubling:finished:2026-02</id>
-  <title>Penukonda to Dharmavaram: second track, 41.5 km: listed as completed, completion date February 2026 | పెనుకొండ–ధర్మవరం రెండో రైలు మార్గం, 41.5 కి.మీ.: పూర్తయినట్లు నివేదికలో నమోదైంది, పూర్తి తేదీ 2026 ఫిబ్రవరి</title>
-  <updated>2026-12-23T00:00:00+05:30</updated>
-  <category term="finished" />
-  <link rel="alternate" type="text/html" href="../../#s=p:penukonda-dharmavaram-doubling" />
-  <link rel="via" href="https://www.mospi.gov.in/uploads/release_calendar/1774601220124_FlashReport_February_2026.pdf" title="Flash report on central sector projects, February 2026" />
-  <content type="text">February 2026: listed as completed, completion date February 2026. Source: Flash report on central sector projects, February 2026, Ministry of Statistics and Programme Implementation.
-2026 ఫిబ్రవరి: పూర్తయినట్లు నివేదికలో నమోదైంది, పూర్తి తేదీ 2026 ఫిబ్రవరి. మూలం: Flash report on central sector projects, February 2026, Ministry of Statistics and Programme Implementation.</content>
- </entry>
- <entry>
-  <id>urn:bharat-atlas:change:blr-vijayawada-1:moved_on:2026-02</id>
-  <title>Bengaluru–Vijayawada expressway, package 1 (Kodur to Vanavolu): work 81% → 82% | బెంగళూరు–విజయవాడ ఎక్స్‌ప్రెస్‌వే, ప్యాకేజీ 1 (కోడూరు–వనవోలు): పని 81% → 82%</title>
-  <updated>2026-12-23T00:00:00+05:30</updated>
-  <category term="moved_on" />
-  <link rel="alternate" type="text/html" href="../../#s=p:blr-vijayawada-1" />
-  <link rel="via" href="https://www.mospi.gov.in/uploads/release_calendar/1774601220124_FlashReport_February_2026.pdf" title="Flash report on central sector projects, February 2026" />
-  <content type="text">February 2026: work 81% → 82%. Compared with January 2026. Source: Flash report on central sector projects, February 2026, Ministry of Statistics and Programme Implementation.
-2026 ఫిబ్రవరి: పని 81% → 82%. పోల్చినది: 2026 జనవరి. మూలం: Flash report on central sector projects, February 2026, Ministry of Statistics and Programme Implementation.</content>
- </entry>
- <entry>
-  <id>urn:bharat-atlas:change:blr-vijayawada-2:moved_on:2026-02</id>
-  <title>Bengaluru–Vijayawada expressway, package 2 (Vanavolu to Vankarakunta): work 76% → 78% | బెంగళూరు–విజయవాడ ఎక్స్‌ప్రెస్‌వే, ప్యాకేజీ 2 (వనవోలు–వంకరకుంట): పని 76% → 78%</title>
-  <updated>2026-12-23T00:00:00+05:30</updated>
-  <category term="moved_on" />
-  <link rel="alternate" type="text/html" href="../../#s=p:blr-vijayawada-2" />
-  <link rel="via" href="https://www.mospi.gov.in/uploads/release_calendar/1774601220124_FlashReport_February_2026.pdf" title="Flash report on central sector projects, February 2026" />
-  <content type="text">February 2026: work 76% → 78%. Compared with January 2026. Source: Flash report on central sector projects, February 2026, Ministry of Statistics and Programme Implementation.
-2026 ఫిబ్రవరి: పని 76% → 78%. పోల్చినది: 2026 జనవరి. మూలం: Flash report on central sector projects, February 2026, Ministry of Statistics and Programme Implementation.</content>
- </entry>
- <entry>
-  <id>urn:bharat-atlas:change:blr-vijayawada-3:moved_on:2026-02</id>
-  <title>Bengaluru–Vijayawada expressway, package 3 (Vankarakunta to Odulapalle): work 67% → 69% | బెంగళూరు–విజయవాడ ఎక్స్‌ప్రెస్‌వే, ప్యాకేజీ 3 (వంకరకుంట–ఒద్దులపల్లె): పని 67% → 69%</title>
-  <updated>2026-12-23T00:00:00+05:30</updated>
-  <category term="moved_on" />
-  <link rel="alternate" type="text/html" href="../../#s=p:blr-vijayawada-3" />
-  <link rel="via" href="https://www.mospi.gov.in/uploads/release_calendar/1774601220124_FlashReport_February_2026.pdf" title="Flash report on central sector projects, February 2026" />
-  <content type="text">February 2026: work 67% → 69%. Compared with January 2026. Source: Flash report on central sector projects, February 2026, Ministry of Statistics and Programme Implementation.
-2026 ఫిబ్రవరి: పని 67% → 69%. పోల్చినది: 2026 జనవరి. మూలం: Flash report on central sector projects, February 2026, Ministry of Statistics and Programme Implementation.</content>
  </entry>
 </feed>

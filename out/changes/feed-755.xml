@@ -2,12 +2,52 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
  <id>urn:bharat-atlas:changes:755</id>
  <title>Bharat Atlas: what changed, Nandyal | భారత్ అట్లాస్: ఏం మారింది, నంద్యాల</title>
- <updated>2026-12-23T00:00:00+05:30</updated>
+ <updated>2026-12-31T00:00:00+05:30</updated>
  <author>
   <name>Bharat Atlas</name>
  </author>
  <link rel="self" type="application/atom+xml" href="feed-755.xml" />
  <link rel="alternate" type="text/html" href="../../#s=d:755" />
+ <entry>
+  <id>urn:bharat-atlas:change:renew-vyoman-power:status:2026-12-31</id>
+  <title>ReNew Vyoman power project with batteries: announced → approved | ReNew Vyoman బ్యాటరీలతో కూడిన విద్యుత్ ప్రాజెక్టు: ప్రకటించారు → ఆమోదించారు</title>
+  <updated>2026-12-31T00:00:00+05:30</updated>
+  <category term="status" />
+  <link rel="alternate" type="text/html" href="../../#s=p:renew-vyoman-power" />
+  <link rel="via" href="https://www.thehansindia.com/amp/news/cities/amaravati/cabinet-nod-for-rs-103l-cr-data-centre-investments-1155471" title="The Hans India, 25 December 2026" />
+  <content type="text">December 2026: announced → approved. Compared with December 2026. Source: The Hans India, 25 December 2026, The Hans India.
+2026 డిసెంబర్: ప్రకటించారు → ఆమోదించారు. పోల్చినది: 2026 డిసెంబర్. మూలం: The Hans India, 25 December 2026, The Hans India.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:akola-dhone-doubling:moved_on:2026-11</id>
+  <title>Akola to Dhone: more tracks, 626 km: work 23% → 25% | అకోలా–డోన్: అదనపు రైలు మార్గాలు, 626 కి.మీ.: పని 23% → 25%</title>
+  <updated>2026-12-31T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:akola-dhone-doubling" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1798453252625_e4d97d93-5696-4bfc-8955-3a3ba97a9304_FlashReport_November_2026.pdf" title="Flash report on central sector projects, November 2026" />
+  <content type="text">November 2026: work 23% → 25%. Compared with October 2026. Source: Flash report on central sector projects, November 2026, Ministry of Statistics and Programme Implementation.
+2026 నవంబర్: పని 23% → 25%. పోల్చినది: 2026 అక్టోబర్. మూలం: Flash report on central sector projects, November 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:atmakur-nandyal-road:moved_on:2026-11</id>
+  <title>Sangameswaram to Atmakur, and Velugodu to Nandyal with bypass, NH-167K: work 62.19% → 65.1% | సంగమేశ్వరం–ఆత్మకూరు, వెలుగోడు–నంద్యాల రహదారులు, బైపాస్‌తో, ఎన్‌హెచ్-167కే: పని 62.19% → 65.1%</title>
+  <updated>2026-12-31T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:atmakur-nandyal-road" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1798453252625_e4d97d93-5696-4bfc-8955-3a3ba97a9304_FlashReport_November_2026.pdf" title="Flash report on central sector projects, November 2026" />
+  <content type="text">November 2026: work 62.19% → 65.1%. Compared with October 2026. Source: Flash report on central sector projects, November 2026, Ministry of Statistics and Programme Implementation.
+2026 నవంబర్: పని 62.19% → 65.1%. పోల్చినది: 2026 అక్టోబర్. మూలం: Flash report on central sector projects, November 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:nandyal-road-167k:moved_on:2026-11</id>
+  <title>Nandyal to Kurnool/Kadapa border, NH-167K: work 53.4% → 57.5% | నంద్యాల–కర్నూలు/కడప సరిహద్దు రహదారి, ఎన్‌హెచ్-167కే: పని 53.4% → 57.5%</title>
+  <updated>2026-12-31T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:nandyal-road-167k" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1798453252625_e4d97d93-5696-4bfc-8955-3a3ba97a9304_FlashReport_November_2026.pdf" title="Flash report on central sector projects, November 2026" />
+  <content type="text">November 2026: work 53.4% → 57.5%. Compared with October 2026. Source: Flash report on central sector projects, November 2026, Ministry of Statistics and Programme Implementation.
+2026 నవంబర్: పని 53.4% → 57.5%. పోల్చినది: 2026 అక్టోబర్. మూలం: Flash report on central sector projects, November 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
  <entry>
   <id>urn:bharat-atlas:change:akola-dhone-doubling:moved_on:2026-10</id>
   <title>Akola to Dhone: more tracks, 626 km: work 8% → 23% | అకోలా–డోన్: అదనపు రైలు మార్గాలు, 626 కి.మీ.: పని 8% → 23%</title>

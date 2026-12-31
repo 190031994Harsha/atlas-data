@@ -2,12 +2,42 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
  <id>urn:bharat-atlas:changes:510</id>
  <title>Bharat Atlas: what changed, Krishna | భారత్ అట్లాస్: ఏం మారింది, కృష్ణా</title>
- <updated>2026-12-23T00:00:00+05:30</updated>
+ <updated>2026-12-31T00:00:00+05:30</updated>
  <author>
   <name>Bharat Atlas</name>
  </author>
  <link rel="self" type="application/atom+xml" href="feed-510.xml" />
  <link rel="alternate" type="text/html" href="../../#s=d:510" />
+ <entry>
+  <id>urn:bharat-atlas:change:vijayawada-machilipatnam-six-lanes:added:2026-12-31</id>
+  <title>Vijayawada-Machilipatnam highway 65, widening to six lanes: added to the atlas | విజయవాడ-మచిలీపట్నం జాతీయ రహదారి 65: ఆరు వరుసల విస్తరణ: అట్లాస్‌లో చేర్చాం</title>
+  <updated>2026-12-31T00:00:00+05:30</updated>
+  <category term="added" />
+  <link rel="alternate" type="text/html" href="../../#s=p:vijayawada-machilipatnam-six-lanes" />
+  <link rel="via" href="https://nhai.gov.in/nhai/sites/default/files/mix_file/Balance_For_Award_01-Dec-2026.pdf" title="National Highways Authority of India, 1 December 2026" />
+  <content type="text">December 2026: added to the atlas. Compared with December 2026. Source: National Highways Authority of India, 1 December 2026, National Highways Authority of India.
+2026 డిసెంబర్: అట్లాస్‌లో చేర్చాం. పోల్చినది: 2026 డిసెంబర్. మూలం: National Highways Authority of India, 1 December 2026, National Highways Authority of India.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:pamarru-akividu-road:moved_on:2026-11</id>
+  <title>Pamarru to Akividu, NH-165: wider road: work 74.41% → 75% | పామర్రు–ఆకివీడు రహదారి విస్తరణ, ఎన్‌హెచ్-165: పని 74.41% → 75%</title>
+  <updated>2026-12-31T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:pamarru-akividu-road" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1798453252625_e4d97d93-5696-4bfc-8955-3a3ba97a9304_FlashReport_November_2026.pdf" title="Flash report on central sector projects, November 2026" />
+  <content type="text">November 2026: work 74.41% → 75%. Compared with October 2026. Source: Flash report on central sector projects, November 2026, Ministry of Statistics and Programme Implementation.
+2026 నవంబర్: పని 74.41% → 75%. పోల్చినది: 2026 అక్టోబర్. మూలం: Flash report on central sector projects, November 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:vijayawada-airport-terminal:moved_on:2026-11</id>
+  <title>Vijayawada airport: new integrated terminal: work 93.9% → 95.45% | విజయవాడ విమానాశ్రయం: కొత్త టెర్మినల్: పని 93.9% → 95.45%</title>
+  <updated>2026-12-31T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:vijayawada-airport-terminal" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1798453252625_e4d97d93-5696-4bfc-8955-3a3ba97a9304_FlashReport_November_2026.pdf" title="Flash report on central sector projects, November 2026" />
+  <content type="text">November 2026: work 93.9% → 95.45%. Compared with October 2026. Source: Flash report on central sector projects, November 2026, Ministry of Statistics and Programme Implementation.
+2026 నవంబర్: పని 93.9% → 95.45%. పోల్చినది: 2026 అక్టోబర్. మూలం: Flash report on central sector projects, November 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
  <entry>
   <id>urn:bharat-atlas:change:gudivada-rail-bridges:moved_on:2026-10</id>
   <title>Gudivada: two bridges over the railway, NH-165: work 75.2% → 76.3% | గుడివాడ: రైలు మార్గంపై రెండు వంతెనలు, ఎన్‌హెచ్-165: పని 75.2% → 76.3%</title>

@@ -71,6 +71,9 @@
        "planned"
       ]
      },
+     "basis": {
+      "enum": ["today", "old", "mandals"]
+     },
      "source": {
       "type": "string",
       "pattern": "^src:[a-z0-9-]+$"

@@ -1,0 +1,2940 @@
+{
+ "collected": "2026-12-31",
+ "how": "Pages opened on 31 December 2026 on a GitHub machine (only matching lines handed back) and official papers read locally (page numbers given), by one reader (Opus 5.6). Not yet read by a second reader. Own words. An entry with only \"checked\" and sources was opened and nothing new was found.",
+ "entries": [
+  {
+   "id": "p:kadapa-airport-terminal",
+   "type": "project",
+   "checked": "2026-12-31",
+   "status": "construction",
+   "sources": [
+    {
+     "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/kadapa-airport-set-for-infrastructure-upgrade-to-receive-bigger-aircraft-1964279",
+     "publisher": "Deccan Chronicle",
+     "date": "2026-06-17",
+     "type": "press"
+    },
+    {
+     "url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "publisher": "Ministry of Statistics and Programme Implementation",
+     "date": "2026-10",
+     "type": "official"
+    }
+   ],
+   "status_as_of": "2026-06-17",
+   "today_en": "The runway is being extended and a larger terminal built, so that aircraft like the Airbus A320 can land. Test flights with larger aircraft have been made; approvals were awaited in June 2026.",
+   "today_te": "ఎయిర్‌బస్ A320 వంటి పెద్ద విమానాలు దిగేలా రన్‌వే పొడిగింపు, కొత్త టెర్మినల్ పనులు జరుగుతున్నాయి. పెద్ద విమానాలతో పరీక్షలు పూర్తయ్యాయి; 2026 జూన్ నాటికి అనుమతులు రావాల్సి ఉంది.",
+   "facts": [
+    {
+     "key": "capacity",
+     "value": 500000,
+     "unit": "passengers a year",
+     "as_of": "2026-06-17",
+     "text": "Yearly capacity of the new terminal (more than 5 lakh).",
+     "source_url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/kadapa-airport-set-for-infrastructure-upgrade-to-receive-bigger-aircraft-1964279"
+    },
+    {
+     "key": "area",
+     "value": 16550,
+     "unit": "square metres",
+     "as_of": "2026-06-17",
+     "text": "Floor area of the new terminal.",
+     "source_url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/kadapa-airport-set-for-infrastructure-upgrade-to-receive-bigger-aircraft-1964279"
+    }
+   ]
+  },
+  {
+   "id": "p:vijayawada-airport-terminal",
+   "type": "project",
+   "checked": "2026-12-31",
+   "status": "construction",
+   "sources": [
+    {
+     "url": "https://www.uniindia.com/south-india/aviation-ap-airport/290533",
+     "publisher": "UNI",
+     "date": "2026-12-26",
+     "type": "press"
+    },
+    {
+     "url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/vijayawada-airports-new-terminal-95-per-cent-complete-ram-mohan-naidu-2017482",
+     "publisher": "Deccan Chronicle",
+     "date": "2026-12-25",
+     "type": "press"
+    },
+    {
+     "url": "https://telanganatoday.com/vijayawada-airport-to-adopt-hub-and-spoke-model-with-new-terminal",
+     "publisher": "Telangana Today (agency)",
+     "date": "2026-09-04",
+     "type": "press"
+    }
+   ],
+   "status_as_of": "2026-12-26",
+   "status_reason": "The Union aviation minister inspected the unfinished building on 26 December 2026.",
+   "target": {
+    "date": "2027-01",
+    "first_target": null,
+    "source_url": "https://www.uniindia.com/south-india/aviation-ap-airport/290533"
+   },
+   "today_en": "A new contractor hired in 2026 is finishing the terminal, which has six passenger bridges and separate floors for arrivals and departures. It is not open yet.",
+   "today_te": "2026లో నియమించిన కొత్త కాంట్రాక్టర్ టెర్మినల్ పనులు పూర్తి చేస్తున్నారు. ఆరు ఏరోబ్రిడ్జిలు, రాకపోకలకు వేర్వేరు అంతస్తులు ఉంటాయి. ఇంకా ప్రారంభం కాలేదు.",
+   "future_en": "The Union aviation minister said on 26 December 2026 that it will open in January 2027. In September 2026 completion had been expected for October.",
+   "future_te": "2027 జనవరిలో ప్రారంభిస్తామని కేంద్ర విమానయాన మంత్రి 2026 డిసెంబర్ 26న చెప్పారు. అంతకుముందు అక్టోబర్‌లో పూర్తవుతుందని అంచనా వేశారు.",
+   "steps": [
+    {
+     "by": "2027",
+     "text_en": "The new terminal is to open in January 2027, according to the Union aviation minister.",
+     "text_te": "కొత్త టెర్మినల్ 2027 జనవరిలో ప్రారంభం కావాలి (కేంద్ర విమానయాన మంత్రి).",
+     "source_url": "https://www.uniindia.com/south-india/aviation-ap-airport/290533",
+     "date": "2027-01"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-06",
+     "type": "milestone",
+     "text_en": "The airports authority hires a new contractor to finish the terminal.",
+     "text_te": "టెర్మినల్ పూర్తి చేయడానికి కొత్త కాంట్రాక్టర్‌ను నియమించారు.",
+     "source_url": "https://telanganatoday.com/vijayawada-airport-to-adopt-hub-and-spoke-model-with-new-terminal"
+    },
+    {
+     "date": "2026-12-26",
+     "type": "milestone",
+     "text_en": "The opening is announced for January 2027.",
+     "text_te": "2027 జనవరిలో ప్రారంభిస్తామని ప్రకటించారు.",
+     "source_url": "https://www.uniindia.com/south-india/aviation-ap-airport/290533"
+    }
+   ],
+   "facts": [
+    {
+     "key": "capacity",
+     "value": 3500000,
+     "unit": "passengers a year",
+     "as_of": "2026-12-25",
+     "text": "Capacity with the new terminal, up from 2 million, according to the local Member of Parliament.",
+     "source_url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/vijayawada-airports-new-terminal-95-per-cent-complete-ram-mohan-naidu-2017482"
+    }
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "p:rajahmundry-airport-terminal",
+   "type": "project",
+   "checked": "2026-12-31",
+   "status": "construction",
+   "sources": [
+    {
+     "url": "https://telanganatoday.com/new-terminal-at-rajahmundry-airport-to-be-inaugurated-soon",
+     "publisher": "Telangana Today (agency)",
+     "date": "2026-02-08",
+     "type": "press"
+    },
+    {
+     "url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "publisher": "Ministry of Statistics and Programme Implementation",
+     "date": "2026-10",
+     "type": "official"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-02-08",
+     "type": "milestone",
+     "text_en": "The Union aviation minister asks for completion by 31 March 2026.",
+     "text_te": "2026 మార్చి 31 నాటికి పనులు పూర్తి చేయాలని కేంద్ర విమానయాన మంత్రి ఆదేశించారు.",
+     "source_url": "https://telanganatoday.com/new-terminal-at-rajahmundry-airport-to-be-inaugurated-soon"
+    }
+   ]
+  },
+  {
+   "id": "p:nadikude-srikalahasti-line",
+   "type": "project",
+   "checked": "2026-12-31",
+   "status": "construction",
+   "sources": [
+    {
+     "url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/new-rail-lines-proposed-to-boost-ongole-guntur-connectivity-1978981",
+     "publisher": "Deccan Chronicle",
+     "date": "2026-08-14",
+     "type": "press"
+    },
+    {
+     "url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "publisher": "Ministry of Statistics and Programme Implementation",
+     "date": "2026-10",
+     "type": "official"
+    }
+   ],
+   "facts": [
+    {
+     "key": "cost",
+     "value": 3407,
+     "unit": "crore rupees",
+     "as_of": "2026-08-14",
+     "text": "Estimated cost named by the railway minister in Parliament; the central monthly report has a higher revised cost.",
+     "source_url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/new-rail-lines-proposed-to-boost-ongole-guntur-connectivity-1978981"
+    },
+    {
+     "key": "spent",
+     "value": 2384,
+     "unit": "crore rupees",
+     "as_of": "2026-08-14",
+     "text": "Spent, according to the railway minister (more than).",
+     "source_url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/new-rail-lines-proposed-to-boost-ongole-guntur-connectivity-1978981"
+    }
+   ],
+   "status_as_of": "2026-08-14"
+  },
+  {
+   "id": "p:gudur-renigunta-third-line",
+   "type": "project",
+   "checked": "2026-12-31",
+   "status": "construction",
+   "sources": [
+    {
+     "url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "publisher": "Ministry of Statistics and Programme Implementation",
+     "date": "2026-10",
+     "type": "official"
+    }
+   ]
+  },
+  {
+   "id": "p:kotipalli-narsapur-line",
+   "type": "project",
+   "checked": "2026-12-31",
+   "status": "construction",
+   "sources": [
+    {
+     "url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "publisher": "Ministry of Statistics and Programme Implementation",
+     "date": "2026-10",
+     "type": "official"
+    }
+   ]
+  },
+  {
+   "id": "p:guntakal-guntur-doubling",
+   "type": "project",
+   "checked": "2026-12-31",
+   "status": "construction",
+   "sources": [
+    {
+     "url": "https://www.thehansindia.com/news/cities/visakhapatnam/nandyalgazulapalli-double-line-section-commissioned-1140620",
+     "publisher": "The Hans India",
+     "date": "2026-11-10",
+     "type": "press"
+    },
+    {
+     "url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "publisher": "Ministry of Statistics and Programme Implementation",
+     "date": "2026-10",
+     "type": "official"
+    }
+   ],
+   "status_as_of": "2026-11-06",
+   "today_en": "The second track is opened piece by piece. The latest piece, 15.121 km between Nandyal and Gazulapalli, has carried trains since 6 November 2026.",
+   "today_te": "రెండో ట్రాక్‌ను భాగాలుగా ప్రారంభిస్తున్నారు. నంద్యాల–గాజులపల్లి మధ్య 15.121 కి.మీ. 2026 నవంబర్ 6న ప్రారంభమైంది.",
+   "timeline": [
+    {
+     "date": "2026-11-06",
+     "type": "milestone",
+     "text_en": "The second track between Nandyal and Gazulapalli, 15.121 km, opens.",
+     "text_te": "నంద్యాల–గాజులపల్లి మధ్య 15.121 కి.మీ. రెండో ట్రాక్ ప్రారంభమైంది.",
+     "source_url": "https://www.thehansindia.com/news/cities/visakhapatnam/nandyalgazulapalli-double-line-section-commissioned-1140620"
+    }
+   ]
+  },
+  {
+   "id": "p:vijayawada-gudur-third-line",
+   "type": "project",
+   "checked": "2026-12-31",
+   "status": "construction",
+   "sources": [
+    {
+     "url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/new-rail-lines-proposed-to-boost-ongole-guntur-connectivity-1978981",
+     "publisher": "Deccan Chronicle",
+     "date": "2026-08-14",
+     "type": "press"
+    },
+    {
+     "url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "publisher": "Ministry of Statistics and Programme Implementation",
+     "date": "2026-10",
+     "type": "official"
+    }
+   ],
+   "status_as_of": "2026-08-14",
+   "status_reason": "The railway minister called the third line under construction (August 2026)."
+  },
+  {
+   "id": "p:amaravati-railway",
+   "type": "project",
+   "checked": "2026-12-31",
+   "status": "preparation",
+   "sources": [
+    {
+     "url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/338-km-railway-bridge-proposed-across-krishna-river-in-andhra-2002272",
+     "publisher": "Deccan Chronicle (agency)",
+     "date": "2026-11-06",
+     "type": "press"
+    },
+    {
+     "url": "https://www.constructionworld.in/transport-infrastructure/metro-rail-and-railways-infrastructure/pm-asks-andhra-pradesh-to-expedite-railway-land-acquisition/99716",
+     "publisher": "Construction World",
+     "date": "2026-11-02",
+     "type": "press"
+    }
+   ],
+   "status_as_of": "2026-11-06",
+   "status_reason": "The bridge is called \"proposed\" by the railway spokesperson, and the state aimed to hand over the land in November and December 2026.",
+   "money": [
+    {
+     "crore": 565.83,
+     "what": "estimate",
+     "as_of": "2026-11-06",
+     "source_url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/338-km-railway-bridge-proposed-across-krishna-river-in-andhra-2002272",
+     "text": "Part of the total: the bridge over the Krishna with its approaches."
+    }
+   ],
+   "today_en": "Land is still being taken over; the state promised to hand it over in November and December 2026. Bids for the 3.38 km bridge over the Krishna were opened in May 2026. No report of building work was found.",
+   "today_te": "భూసేకరణ ఇంకా సాగుతోంది; 2026 నవంబర్, డిసెంబర్‌లలో భూమి అప్పగిస్తామని రాష్ట్రం చెప్పింది. 3.38 కి.మీ. కృష్ణా వంతెన బిడ్లను 2026 మేలో తెరిచారు. నిర్మాణం మొదలైనట్లు వార్త దొరకలేదు.",
+   "future_en": "The new line of 56.53 km runs from Errupalem through Amaravati to Namburu and crosses the Krishna on a bridge with 53 spans.",
+   "future_te": "ఎర్రుపాలెం నుంచి అమరావతి మీదుగా నంబూరు వరకు 56.53 కి.మీ. కొత్త మార్గం; కృష్ణా నదిపై 53 స్పాన్ల వంతెన ఉంటుంది.",
+   "timeline": [
+    {
+     "date": "2024-11-08",
+     "type": "approved",
+     "text_en": "The line is sanctioned with 33 months to finish it.",
+     "text_te": "33 నెలల గడువుతో రైలు మార్గం మంజూరైంది.",
+     "source_url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/338-km-railway-bridge-proposed-across-krishna-river-in-andhra-2002272"
+    },
+    {
+     "date": "2026-03-10",
+     "type": "milestone",
+     "text_en": "Tender for the bridge over the Krishna; bids opened on 23 May 2026.",
+     "text_te": "కృష్ణా వంతెనకు టెండర్; 2026 మే 23న బిడ్లు తెరిచారు.",
+     "source_url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/338-km-railway-bridge-proposed-across-krishna-river-in-andhra-2002272"
+    }
+   ],
+   "facts": [
+    {
+     "key": "length",
+     "value": 3.38,
+     "unit": "km",
+     "as_of": "2026-11-06",
+     "text": "Planned railway bridge over the Krishna with 53 spans.",
+     "source_url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/338-km-railway-bridge-proposed-across-krishna-river-in-andhra-2002272"
+    }
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "p:kadapa-orampadu-road",
+   "type": "project",
+   "checked": "2026-12-31",
+   "status": "construction",
+   "sources": [
+    {
+     "url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf",
+     "publisher": "National Highways Authority of India",
+     "date": "2026-12-01",
+     "type": "official",
+     "page": 4
+    },
+    {
+     "url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "publisher": "Ministry of Statistics and Programme Implementation",
+     "date": "2026-10",
+     "type": "official"
+    }
+   ],
+   "facts": [
+    {
+     "key": "contract_value",
+     "value": 1222.11,
+     "unit": "crore rupees",
+     "as_of": "2026-12-01",
+     "text": "Contract value in the NHAI list of works under way.",
+     "source_url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf",
+     "page": 4
+    },
+    {
+     "key": "length",
+     "value": 64.2,
+     "unit": "km",
+     "as_of": "2026-12-01",
+     "text": "Length in the NHAI list.",
+     "source_url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf",
+     "page": 4
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2023-03-24",
+     "type": "approved",
+     "text_en": "Contract awarded by NHAI.",
+     "text_te": "ఎన్‌హెచ్‌ఏఐ కాంట్రాక్టు ఇచ్చింది.",
+     "source_url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf"
+    },
+    {
+     "date": "2026-03-16",
+     "type": "started",
+     "text_en": "Start date in the NHAI list.",
+     "text_te": "ఎన్‌హెచ్‌ఏఐ జాబితాలోని ప్రారంభ తేదీ.",
+     "source_url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf"
+    }
+   ],
+   "status_as_of": "2026-12-01",
+   "status_reason": "NHAI lists it among its works under implementation on 1 December 2026."
+  },
+  {
+   "id": "p:raipur-vizag-3",
+   "type": "project",
+   "checked": "2026-12-31",
+   "status": "construction",
+   "sources": [
+    {
+     "url": "https://www.blackridgeresearch.com/project-profiles/raipur-vizag-visakhapatnam-expressway-distance-route-map-cost-opening-completion-latest-update",
+     "publisher": "Blackridge Research",
+     "date": null,
+     "type": "company"
+    },
+    {
+     "url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "publisher": "Ministry of Statistics and Programme Implementation",
+     "date": "2026-10",
+     "type": "official"
+    }
+   ],
+   "future_en": "The section belongs to the six-lane road of about 465 km from Raipur to Visakhapatnam, which is to cut the journey from about 12 to about 5 hours.",
+   "future_te": "ఇది రాయ్‌పూర్–విశాఖపట్నం మధ్య సుమారు 465 కి.మీ. ఆరు వరుసల రహదారిలో భాగం. ప్రయాణం సుమారు 12 గంటల నుంచి 5 గంటలకు తగ్గాలి."
+  },
+  {
+   "id": "p:blr-vijayawada-1",
+   "type": "project",
+   "checked": "2026-12-31",
+   "status": "construction",
+   "sources": [
+    {
+     "url": "https://www.oneindia.com/bengaluru/bengaluru-vijayawada-expressway-342-km-highway-targets-2027-completion-to-cut-travel-time-8240089.html",
+     "publisher": "Oneindia",
+     "date": "2026-10-19",
+     "type": "press"
+    },
+    {
+     "url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "publisher": "Ministry of Statistics and Programme Implementation",
+     "date": "2026-10",
+     "type": "official"
+    }
+   ],
+   "future_en": "The new road of about 342 km is to cut the journey from Bengaluru to Vijayawada from 11 to 12 hours to 6 to 7 hours. The Chief Minister asked in January 2026 for the whole corridor to be finished by 2027.",
+   "future_te": "సుమారు 342 కి.మీ. కొత్త రహదారితో బెంగళూరు–విజయవాడ ప్రయాణం 11–12 గంటల నుంచి 6–7 గంటలకు తగ్గాలి. మొత్తం మార్గాన్ని 2027 నాటికి పూర్తి చేయాలని ముఖ్యమంత్రి 2026 జనవరిలో ఆదేశించారు.",
+   "steps": [
+    {
+     "by": "2027",
+     "text_en": "The state wants the whole Bengaluru–Vijayawada corridor finished by 2027.",
+     "text_te": "బెంగళూరు–విజయవాడ మార్గం మొత్తం 2027 నాటికి పూర్తి కావాలని రాష్ట్ర లక్ష్యం.",
+     "source_url": "https://www.oneindia.com/bengaluru/bengaluru-vijayawada-expressway-342-km-highway-targets-2027-completion-to-cut-travel-time-8240089.html",
+     "date": "2027"
+    }
+   ]
+  },
+  {
+   "id": "p:blr-vijayawada-6",
+   "type": "project",
+   "checked": "2026-12-31",
+   "status": "construction",
+   "sources": [
+    {
+     "url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf",
+     "publisher": "National Highways Authority of India",
+     "date": "2026-12-01",
+     "type": "official",
+     "page": 4
+    },
+    {
+     "url": "https://www.oneindia.com/bengaluru/bengaluru-vijayawada-expressway-342-km-highway-targets-2027-completion-to-cut-travel-time-8240089.html",
+     "publisher": "Oneindia",
+     "date": "2026-10-19",
+     "type": "press"
+    },
+    {
+     "url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "publisher": "Ministry of Statistics and Programme Implementation",
+     "date": "2026-10",
+     "type": "official"
+    }
+   ],
+   "facts": [
+    {
+     "key": "contract_value",
+     "value": 802.22,
+     "unit": "crore rupees",
+     "as_of": "2026-12-01",
+     "text": "Contract value in the NHAI list of works under way.",
+     "source_url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf",
+     "page": 4
+    },
+    {
+     "key": "length",
+     "value": 31.0,
+     "unit": "km",
+     "as_of": "2026-12-01",
+     "text": "Length in the NHAI list.",
+     "source_url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf",
+     "page": 4
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2023-02-28",
+     "type": "approved",
+     "text_en": "Contract awarded by NHAI.",
+     "text_te": "ఎన్‌హెచ్‌ఏఐ కాంట్రాక్టు ఇచ్చింది.",
+     "source_url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf"
+    },
+    {
+     "date": "2024-02-12",
+     "type": "started",
+     "text_en": "Start date in the NHAI list.",
+     "text_te": "ఎన్‌హెచ్‌ఏఐ జాబితాలోని ప్రారంభ తేదీ.",
+     "source_url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf"
+    }
+   ],
+   "status_as_of": "2026-12-01",
+   "status_reason": "NHAI lists it among its works under implementation on 1 December 2026.",
+   "today_en": "The section is 31 km of new six-lane road; NHAI counts it among its works under way (December 2026).",
+   "today_te": "ఇది 31 కి.మీ. కొత్త ఆరు వరుసల రహదారి; పనులు జరుగుతున్నట్లు ఎన్‌హెచ్‌ఏఐ జాబితా (2026 డిసెంబర్) చెబుతోంది.",
+   "future_en": "The new road of about 342 km is to cut the journey from Bengaluru to Vijayawada from 11 to 12 hours to 6 to 7 hours. The Chief Minister asked in January 2026 for the whole corridor to be finished by 2027.",
+   "future_te": "సుమారు 342 కి.మీ. కొత్త రహదారితో బెంగళూరు–విజయవాడ ప్రయాణం 11–12 గంటల నుంచి 6–7 గంటలకు తగ్గాలి. మొత్తం మార్గాన్ని 2027 నాటికి పూర్తి చేయాలని ముఖ్యమంత్రి 2026 జనవరిలో ఆదేశించారు.",
+   "steps": [
+    {
+     "by": "2027",
+     "text_en": "The state wants the whole Bengaluru–Vijayawada corridor finished by 2027.",
+     "text_te": "బెంగళూరు–విజయవాడ మార్గం మొత్తం 2027 నాటికి పూర్తి కావాలని రాష్ట్ర లక్ష్యం.",
+     "source_url": "https://www.oneindia.com/bengaluru/bengaluru-vijayawada-expressway-342-km-highway-targets-2027-completion-to-cut-travel-time-8240089.html",
+     "date": "2027"
+    }
+   ]
+  },
+  {
+   "id": "p:blr-vijayawada-5",
+   "type": "project",
+   "checked": "2026-12-31",
+   "status": "construction",
+   "sources": [
+    {
+     "url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf",
+     "publisher": "National Highways Authority of India",
+     "date": "2026-12-01",
+     "type": "official",
+     "page": 4
+    },
+    {
+     "url": "https://www.oneindia.com/bengaluru/bengaluru-vijayawada-expressway-342-km-highway-targets-2027-completion-to-cut-travel-time-8240089.html",
+     "publisher": "Oneindia",
+     "date": "2026-10-19",
+     "type": "press"
+    },
+    {
+     "url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "publisher": "Ministry of Statistics and Programme Implementation",
+     "date": "2026-10",
+     "type": "official"
+    }
+   ],
+   "facts": [
+    {
+     "key": "contract_value",
+     "value": 819.21,
+     "unit": "crore rupees",
+     "as_of": "2026-12-01",
+     "text": "Contract value in the NHAI list of works under way.",
+     "source_url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf",
+     "page": 4
+    },
+    {
+     "key": "length",
+     "value": 32.7,
+     "unit": "km",
+     "as_of": "2026-12-01",
+     "text": "Length in the NHAI list.",
+     "source_url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf",
+     "page": 4
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2023-02-28",
+     "type": "approved",
+     "text_en": "Contract awarded by NHAI.",
+     "text_te": "ఎన్‌హెచ్‌ఏఐ కాంట్రాక్టు ఇచ్చింది.",
+     "source_url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf"
+    },
+    {
+     "date": "2024-02-12",
+     "type": "started",
+     "text_en": "Start date in the NHAI list.",
+     "text_te": "ఎన్‌హెచ్‌ఏఐ జాబితాలోని ప్రారంభ తేదీ.",
+     "source_url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf"
+    }
+   ],
+   "status_as_of": "2026-12-01",
+   "status_reason": "NHAI lists it among its works under implementation on 1 December 2026.",
+   "today_en": "The section is 32.7 km of new six-lane road; NHAI counts it among its works under way (December 2026).",
+   "today_te": "ఇది 32.7 కి.మీ. కొత్త ఆరు వరుసల రహదారి; పనులు జరుగుతున్నట్లు ఎన్‌హెచ్‌ఏఐ జాబితా (2026 డిసెంబర్) చెబుతోంది.",
+   "future_en": "The new road of about 342 km is to cut the journey from Bengaluru to Vijayawada from 11 to 12 hours to 6 to 7 hours. The Chief Minister asked in January 2026 for the whole corridor to be finished by 2027.",
+   "future_te": "సుమారు 342 కి.మీ. కొత్త రహదారితో బెంగళూరు–విజయవాడ ప్రయాణం 11–12 గంటల నుంచి 6–7 గంటలకు తగ్గాలి. మొత్తం మార్గాన్ని 2027 నాటికి పూర్తి చేయాలని ముఖ్యమంత్రి 2026 జనవరిలో ఆదేశించారు.",
+   "steps": [
+    {
+     "by": "2027",
+     "text_en": "The state wants the whole Bengaluru–Vijayawada corridor finished by 2027.",
+     "text_te": "బెంగళూరు–విజయవాడ మార్గం మొత్తం 2027 నాటికి పూర్తి కావాలని రాష్ట్ర లక్ష్యం.",
+     "source_url": "https://www.oneindia.com/bengaluru/bengaluru-vijayawada-expressway-342-km-highway-targets-2027-completion-to-cut-travel-time-8240089.html",
+     "date": "2027"
+    }
+   ]
+  },
+  {
+   "id": "p:blr-vijayawada-4",
+   "type": "project",
+   "checked": "2026-12-31",
+   "status": "construction",
+   "sources": [
+    {
+     "url": "https://www.oneindia.com/bengaluru/bengaluru-vijayawada-expressway-342-km-highway-targets-2027-completion-to-cut-travel-time-8240089.html",
+     "publisher": "Oneindia",
+     "date": "2026-10-19",
+     "type": "press"
+    },
+    {
+     "url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "publisher": "Ministry of Statistics and Programme Implementation",
+     "date": "2026-10",
+     "type": "official"
+    }
+   ],
+   "future_en": "The new road of about 342 km is to cut the journey from Bengaluru to Vijayawada from 11 to 12 hours to 6 to 7 hours. The Chief Minister asked in January 2026 for the whole corridor to be finished by 2027.",
+   "future_te": "సుమారు 342 కి.మీ. కొత్త రహదారితో బెంగళూరు–విజయవాడ ప్రయాణం 11–12 గంటల నుంచి 6–7 గంటలకు తగ్గాలి. మొత్తం మార్గాన్ని 2027 నాటికి పూర్తి చేయాలని ముఖ్యమంత్రి 2026 జనవరిలో ఆదేశించారు.",
+   "steps": [
+    {
+     "by": "2027",
+     "text_en": "The state wants the whole Bengaluru–Vijayawada corridor finished by 2027.",
+     "text_te": "బెంగళూరు–విజయవాడ మార్గం మొత్తం 2027 నాటికి పూర్తి కావాలని రాష్ట్ర లక్ష్యం.",
+     "source_url": "https://www.oneindia.com/bengaluru/bengaluru-vijayawada-expressway-342-km-highway-targets-2027-completion-to-cut-travel-time-8240089.html",
+     "date": "2027"
+    }
+   ]
+  },
+  {
+   "id": "p:blr-vijayawada-3",
+   "type": "project",
+   "checked": "2026-12-31",
+   "status": "construction",
+   "sources": [
+    {
+     "url": "https://www.oneindia.com/bengaluru/bengaluru-vijayawada-expressway-342-km-highway-targets-2027-completion-to-cut-travel-time-8240089.html",
+     "publisher": "Oneindia",
+     "date": "2026-10-19",
+     "type": "press"
+    },
+    {
+     "url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "publisher": "Ministry of Statistics and Programme Implementation",
+     "date": "2026-10",
+     "type": "official"
+    }
+   ],
+   "future_en": "The new road of about 342 km is to cut the journey from Bengaluru to Vijayawada from 11 to 12 hours to 6 to 7 hours. The Chief Minister asked in January 2026 for the whole corridor to be finished by 2027.",
+   "future_te": "సుమారు 342 కి.మీ. కొత్త రహదారితో బెంగళూరు–విజయవాడ ప్రయాణం 11–12 గంటల నుంచి 6–7 గంటలకు తగ్గాలి. మొత్తం మార్గాన్ని 2027 నాటికి పూర్తి చేయాలని ముఖ్యమంత్రి 2026 జనవరిలో ఆదేశించారు.",
+   "steps": [
+    {
+     "by": "2027",
+     "text_en": "The state wants the whole Bengaluru–Vijayawada corridor finished by 2027.",
+     "text_te": "బెంగళూరు–విజయవాడ మార్గం మొత్తం 2027 నాటికి పూర్తి కావాలని రాష్ట్ర లక్ష్యం.",
+     "source_url": "https://www.oneindia.com/bengaluru/bengaluru-vijayawada-expressway-342-km-highway-targets-2027-completion-to-cut-travel-time-8240089.html",
+     "date": "2027"
+    }
+   ]
+  },
+  {
+   "id": "p:blr-vijayawada-2",
+   "type": "project",
+   "checked": "2026-12-31",
+   "status": "construction",
+   "sources": [
+    {
+     "url": "https://www.oneindia.com/bengaluru/bengaluru-vijayawada-expressway-342-km-highway-targets-2027-completion-to-cut-travel-time-8240089.html",
+     "publisher": "Oneindia",
+     "date": "2026-10-19",
+     "type": "press"
+    },
+    {
+     "url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "publisher": "Ministry of Statistics and Programme Implementation",
+     "date": "2026-10",
+     "type": "official"
+    }
+   ],
+   "future_en": "The new road of about 342 km is to cut the journey from Bengaluru to Vijayawada from 11 to 12 hours to 6 to 7 hours. The Chief Minister asked in January 2026 for the whole corridor to be finished by 2027.",
+   "future_te": "సుమారు 342 కి.మీ. కొత్త రహదారితో బెంగళూరు–విజయవాడ ప్రయాణం 11–12 గంటల నుంచి 6–7 గంటలకు తగ్గాలి. మొత్తం మార్గాన్ని 2027 నాటికి పూర్తి చేయాలని ముఖ్యమంత్రి 2026 జనవరిలో ఆదేశించారు.",
+   "steps": [
+    {
+     "by": "2027",
+     "text_en": "The state wants the whole Bengaluru–Vijayawada corridor finished by 2027.",
+     "text_te": "బెంగళూరు–విజయవాడ మార్గం మొత్తం 2027 నాటికి పూర్తి కావాలని రాష్ట్ర లక్ష్యం.",
+     "source_url": "https://www.oneindia.com/bengaluru/bengaluru-vijayawada-expressway-342-km-highway-targets-2027-completion-to-cut-travel-time-8240089.html",
+     "date": "2027"
+    }
+   ]
+  },
+  {
+   "id": "p:blr-vijayawada-9",
+   "type": "project",
+   "checked": "2026-12-31",
+   "status": "construction",
+   "sources": [
+    {
+     "url": "https://www.constructionworld.in/amp/transport-infrastructure/highways-and-roads-infrastructure/nhai-completes-excavation-of-3.68-km-twin-tunnel/100486",
+     "publisher": "Construction World",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf",
+     "publisher": "National Highways Authority of India",
+     "date": "2026-12-01",
+     "type": "official",
+     "page": 2
+    },
+    {
+     "url": "https://www.oneindia.com/bengaluru/bengaluru-vijayawada-expressway-342-km-highway-targets-2027-completion-to-cut-travel-time-8240089.html",
+     "publisher": "Oneindia",
+     "date": "2026-10-19",
+     "type": "press"
+    },
+    {
+     "url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "publisher": "Ministry of Statistics and Programme Implementation",
+     "date": "2026-10",
+     "type": "official"
+    }
+   ],
+   "facts": [
+    {
+     "key": "contract_value",
+     "value": 801.65,
+     "unit": "crore rupees",
+     "as_of": "2026-12-01",
+     "text": "Contract value in the NHAI list of works under way.",
+     "source_url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf",
+     "page": 2
+    },
+    {
+     "key": "length",
+     "value": 7.5,
+     "unit": "km",
+     "as_of": "2026-12-01",
+     "text": "Length in the NHAI list.",
+     "source_url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf",
+     "page": 2
+    },
+    {
+     "key": "length",
+     "value": 3.68,
+     "unit": "km",
+     "as_of": "2026-09-04",
+     "text": "Twin tunnel between Porumamilla and Sitaramapuram.",
+     "source_url": "https://www.constructionworld.in/amp/transport-infrastructure/highways-and-roads-infrastructure/nhai-completes-excavation-of-3.68-km-twin-tunnel/100486"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2023-03-31",
+     "type": "approved",
+     "text_en": "Contract awarded by NHAI.",
+     "text_te": "ఎన్‌హెచ్‌ఏఐ కాంట్రాక్టు ఇచ్చింది.",
+     "source_url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf"
+    },
+    {
+     "date": "2025-02-07",
+     "type": "started",
+     "text_en": "Start date in the NHAI list.",
+     "text_te": "ఎన్‌హెచ్‌ఏఐ జాబితాలోని ప్రారంభ తేదీ.",
+     "source_url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf"
+    },
+    {
+     "date": "2026-09-04",
+     "type": "milestone",
+     "text_en": "The digging of the 3.68 km twin tunnel is reported complete.",
+     "text_te": "3.68 కి.మీ. జంట సొరంగం తవ్వకం పూర్తయినట్లు ప్రకటించారు.",
+     "source_url": "https://www.constructionworld.in/amp/transport-infrastructure/highways-and-roads-infrastructure/nhai-completes-excavation-of-3.68-km-twin-tunnel/100486"
+    }
+   ],
+   "status_as_of": "2026-12-01",
+   "status_reason": "NHAI lists it among its works under implementation on 1 December 2026.",
+   "today_en": "The digging of a twin tunnel of 3.68 km between Porumamilla and Sitaramapuram was completed in September 2026. Lining and equipment of the tunnel follow.",
+   "today_te": "పోరుమామిళ్ల–సీతారామపురం మధ్య 3.68 కి.మీ. జంట సొరంగం తవ్వకం 2026 సెప్టెంబర్‌లో పూర్తయింది. లైనింగ్, పరికరాల పనులు మిగిలాయి.",
+   "future_en": "The new road of about 342 km is to cut the journey from Bengaluru to Vijayawada from 11 to 12 hours to 6 to 7 hours. The Chief Minister asked in January 2026 for the whole corridor to be finished by 2027.",
+   "future_te": "సుమారు 342 కి.మీ. కొత్త రహదారితో బెంగళూరు–విజయవాడ ప్రయాణం 11–12 గంటల నుంచి 6–7 గంటలకు తగ్గాలి. మొత్తం మార్గాన్ని 2027 నాటికి పూర్తి చేయాలని ముఖ్యమంత్రి 2026 జనవరిలో ఆదేశించారు.",
+   "steps": [
+    {
+     "by": "2027",
+     "text_en": "The section with the tunnel is to be finished by the middle of 2027 (report of September 2026).",
+     "text_te": "సొరంగం ఉన్న ఈ భాగం 2027 మధ్య నాటికి పూర్తి కావాలి (2026 సెప్టెంబర్ వార్త).",
+     "source_url": "https://www.constructionworld.in/amp/transport-infrastructure/highways-and-roads-infrastructure/nhai-completes-excavation-of-3.68-km-twin-tunnel/100486",
+     "date": "2027"
+    },
+    {
+     "by": "2027",
+     "text_en": "The state wants the whole Bengaluru–Vijayawada corridor finished by 2027.",
+     "text_te": "బెంగళూరు–విజయవాడ మార్గం మొత్తం 2027 నాటికి పూర్తి కావాలని రాష్ట్ర లక్ష్యం.",
+     "source_url": "https://www.oneindia.com/bengaluru/bengaluru-vijayawada-expressway-342-km-highway-targets-2027-completion-to-cut-travel-time-8240089.html",
+     "date": "2027"
+    }
+   ]
+  },
+  {
+   "id": "p:blr-vijayawada-8",
+   "type": "project",
+   "checked": "2026-12-31",
+   "status": "construction",
+   "sources": [
+    {
+     "url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf",
+     "publisher": "National Highways Authority of India",
+     "date": "2026-12-01",
+     "type": "official",
+     "page": 3
+    },
+    {
+     "url": "https://www.oneindia.com/bengaluru/bengaluru-vijayawada-expressway-342-km-highway-targets-2027-completion-to-cut-travel-time-8240089.html",
+     "publisher": "Oneindia",
+     "date": "2026-10-19",
+     "type": "press"
+    },
+    {
+     "url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "publisher": "Ministry of Statistics and Programme Implementation",
+     "date": "2026-10",
+     "type": "official"
+    }
+   ],
+   "facts": [
+    {
+     "key": "contract_value",
+     "value": 622.93,
+     "unit": "crore rupees",
+     "as_of": "2026-12-01",
+     "text": "Contract value in the NHAI list of works under way.",
+     "source_url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf",
+     "page": 3
+    },
+    {
+     "key": "length",
+     "value": 20.0,
+     "unit": "km",
+     "as_of": "2026-12-01",
+     "text": "Length in the NHAI list.",
+     "source_url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf",
+     "page": 3
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2023-03-29",
+     "type": "approved",
+     "text_en": "Contract awarded by NHAI.",
+     "text_te": "ఎన్‌హెచ్‌ఏఐ కాంట్రాక్టు ఇచ్చింది.",
+     "source_url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf"
+    },
+    {
+     "date": "2024-02-12",
+     "type": "started",
+     "text_en": "Start date in the NHAI list.",
+     "text_te": "ఎన్‌హెచ్‌ఏఐ జాబితాలోని ప్రారంభ తేదీ.",
+     "source_url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf"
+    }
+   ],
+   "status_as_of": "2026-12-01",
+   "status_reason": "NHAI lists it among its works under implementation on 1 December 2026.",
+   "today_en": "The section is 20 km of new six-lane road; NHAI counts it among its works under way (December 2026).",
+   "today_te": "ఇది 20 కి.మీ. కొత్త ఆరు వరుసల రహదారి; పనులు జరుగుతున్నట్లు ఎన్‌హెచ్‌ఏఐ జాబితా (2026 డిసెంబర్) చెబుతోంది.",
+   "future_en": "The new road of about 342 km is to cut the journey from Bengaluru to Vijayawada from 11 to 12 hours to 6 to 7 hours. The Chief Minister asked in January 2026 for the whole corridor to be finished by 2027.",
+   "future_te": "సుమారు 342 కి.మీ. కొత్త రహదారితో బెంగళూరు–విజయవాడ ప్రయాణం 11–12 గంటల నుంచి 6–7 గంటలకు తగ్గాలి. మొత్తం మార్గాన్ని 2027 నాటికి పూర్తి చేయాలని ముఖ్యమంత్రి 2026 జనవరిలో ఆదేశించారు.",
+   "steps": [
+    {
+     "by": "2027",
+     "text_en": "The state wants the whole Bengaluru–Vijayawada corridor finished by 2027.",
+     "text_te": "బెంగళూరు–విజయవాడ మార్గం మొత్తం 2027 నాటికి పూర్తి కావాలని రాష్ట్ర లక్ష్యం.",
+     "source_url": "https://www.oneindia.com/bengaluru/bengaluru-vijayawada-expressway-342-km-highway-targets-2027-completion-to-cut-travel-time-8240089.html",
+     "date": "2027"
+    }
+   ]
+  },
+  {
+   "id": "p:blr-vijayawada-7",
+   "type": "project",
+   "checked": "2026-12-31",
+   "status": "construction",
+   "sources": [
+    {
+     "url": "https://www.oneindia.com/bengaluru/bengaluru-vijayawada-expressway-342-km-highway-targets-2027-completion-to-cut-travel-time-8240089.html",
+     "publisher": "Oneindia",
+     "date": "2026-10-19",
+     "type": "press"
+    },
+    {
+     "url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "publisher": "Ministry of Statistics and Programme Implementation",
+     "date": "2026-10",
+     "type": "official"
+    }
+   ],
+   "future_en": "The new road of about 342 km is to cut the journey from Bengaluru to Vijayawada from 11 to 12 hours to 6 to 7 hours. The Chief Minister asked in January 2026 for the whole corridor to be finished by 2027.",
+   "future_te": "సుమారు 342 కి.మీ. కొత్త రహదారితో బెంగళూరు–విజయవాడ ప్రయాణం 11–12 గంటల నుంచి 6–7 గంటలకు తగ్గాలి. మొత్తం మార్గాన్ని 2027 నాటికి పూర్తి చేయాలని ముఖ్యమంత్రి 2026 జనవరిలో ఆదేశించారు.",
+   "steps": [
+    {
+     "by": "2027",
+     "text_en": "The state wants the whole Bengaluru–Vijayawada corridor finished by 2027.",
+     "text_te": "బెంగళూరు–విజయవాడ మార్గం మొత్తం 2027 నాటికి పూర్తి కావాలని రాష్ట్ర లక్ష్యం.",
+     "source_url": "https://www.oneindia.com/bengaluru/bengaluru-vijayawada-expressway-342-km-highway-targets-2027-completion-to-cut-travel-time-8240089.html",
+     "date": "2027"
+    }
+   ]
+  },
+  {
+   "id": "p:blr-vijayawada-11",
+   "type": "project",
+   "checked": "2026-12-31",
+   "status": "construction",
+   "sources": [
+    {
+     "url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf",
+     "publisher": "National Highways Authority of India",
+     "date": "2026-12-01",
+     "type": "official",
+     "page": 4
+    },
+    {
+     "url": "https://www.oneindia.com/bengaluru/bengaluru-vijayawada-expressway-342-km-highway-targets-2027-completion-to-cut-travel-time-8240089.html",
+     "publisher": "Oneindia",
+     "date": "2026-10-19",
+     "type": "press"
+    },
+    {
+     "url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "publisher": "Ministry of Statistics and Programme Implementation",
+     "date": "2026-10",
+     "type": "official"
+    }
+   ],
+   "facts": [
+    {
+     "key": "contract_value",
+     "value": 854.71,
+     "unit": "crore rupees",
+     "as_of": "2026-12-01",
+     "text": "Contract value in the NHAI list of works under way.",
+     "source_url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf",
+     "page": 4
+    },
+    {
+     "key": "length",
+     "value": 32.0,
+     "unit": "km",
+     "as_of": "2026-12-01",
+     "text": "Length in the NHAI list.",
+     "source_url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf",
+     "page": 4
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2023-02-28",
+     "type": "approved",
+     "text_en": "Contract awarded by NHAI.",
+     "text_te": "ఎన్‌హెచ్‌ఏఐ కాంట్రాక్టు ఇచ్చింది.",
+     "source_url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf"
+    },
+    {
+     "date": "2024-02-12",
+     "type": "started",
+     "text_en": "Start date in the NHAI list.",
+     "text_te": "ఎన్‌హెచ్‌ఏఐ జాబితాలోని ప్రారంభ తేదీ.",
+     "source_url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf"
+    }
+   ],
+   "status_as_of": "2026-12-01",
+   "status_reason": "NHAI lists it among its works under implementation on 1 December 2026.",
+   "today_en": "The section is 32 km of new six-lane road; NHAI counts it among its works under way (December 2026).",
+   "today_te": "ఇది 32 కి.మీ. కొత్త ఆరు వరుసల రహదారి; పనులు జరుగుతున్నట్లు ఎన్‌హెచ్‌ఏఐ జాబితా (2026 డిసెంబర్) చెబుతోంది.",
+   "future_en": "The new road of about 342 km is to cut the journey from Bengaluru to Vijayawada from 11 to 12 hours to 6 to 7 hours. The Chief Minister asked in January 2026 for the whole corridor to be finished by 2027.",
+   "future_te": "సుమారు 342 కి.మీ. కొత్త రహదారితో బెంగళూరు–విజయవాడ ప్రయాణం 11–12 గంటల నుంచి 6–7 గంటలకు తగ్గాలి. మొత్తం మార్గాన్ని 2027 నాటికి పూర్తి చేయాలని ముఖ్యమంత్రి 2026 జనవరిలో ఆదేశించారు.",
+   "steps": [
+    {
+     "by": "2027",
+     "text_en": "The state wants the whole Bengaluru–Vijayawada corridor finished by 2027.",
+     "text_te": "బెంగళూరు–విజయవాడ మార్గం మొత్తం 2027 నాటికి పూర్తి కావాలని రాష్ట్ర లక్ష్యం.",
+     "source_url": "https://www.oneindia.com/bengaluru/bengaluru-vijayawada-expressway-342-km-highway-targets-2027-completion-to-cut-travel-time-8240089.html",
+     "date": "2027"
+    }
+   ]
+  },
+  {
+   "id": "p:vakalapudi-annavaram-road",
+   "type": "project",
+   "checked": "2026-12-31",
+   "status": "preparation",
+   "sources": [
+    {
+     "url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf",
+     "publisher": "National Highways Authority of India",
+     "date": "2026-12-01",
+     "type": "official",
+     "page": 4
+    },
+    {
+     "url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "publisher": "Ministry of Statistics and Programme Implementation",
+     "date": "2026-10",
+     "type": "official"
+    }
+   ],
+   "facts": [
+    {
+     "key": "contract_value",
+     "value": 988.0,
+     "unit": "crore rupees",
+     "as_of": "2026-12-01",
+     "text": "Contract value in the NHAI list of works under way.",
+     "source_url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf",
+     "page": 4
+    },
+    {
+     "key": "length",
+     "value": 40.621,
+     "unit": "km",
+     "as_of": "2026-12-01",
+     "text": "Length in the NHAI list.",
+     "source_url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf",
+     "page": 4
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-01-20",
+     "type": "approved",
+     "text_en": "Contract awarded by NHAI.",
+     "text_te": "ఎన్‌హెచ్‌ఏఐ కాంట్రాక్టు ఇచ్చింది.",
+     "source_url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf"
+    },
+    {
+     "date": "2026-08-14",
+     "type": "started",
+     "text_en": "Start date in the NHAI list.",
+     "text_te": "ఎన్‌హెచ్‌ఏఐ జాబితాలోని ప్రారంభ తేదీ.",
+     "source_url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf"
+    }
+   ],
+   "status_as_of": "2026-12-01",
+   "status_reason": "In the NHAI list of 1 December 2026; no building work reported in the central reports read so far."
+  },
+  {
+   "id": "p:vijayawada-bypass-3",
+   "type": "project",
+   "checked": "2026-12-31",
+   "status": "construction",
+   "sources": [
+    {
+     "url": "https://www.oneindia.com/hyderabad/vijayawada-west-bypass-nears-full-completion-no-toll-fee-until-both-sides-are-fully-operational-7969743.html",
+     "publisher": "Oneindia",
+     "date": "2026-01-16",
+     "type": "press"
+    },
+    {
+     "url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "publisher": "Ministry of Statistics and Programme Implementation",
+     "date": "2026-10",
+     "type": "official"
+    }
+   ],
+   "status_as_of": "2026-01-16",
+   "status_reason": "One side of the bypass was in use and work on the other side had begun (Oneindia, 16 January 2026); no paper that confirms the full opening was found.",
+   "today_en": "In January 2026 one side of the bypass was open from Kaza towards Eluru, and work on the other side had begun. No later report of the full opening was found.",
+   "today_te": "2026 జనవరిలో కాజ నుంచి ఏలూరు వైపు బైపాస్ ఒక వైపు తెరిచారు; రెండో వైపు పనులు మొదలయ్యాయి. పూర్తిగా తెరిచినట్లు తర్వాతి వార్త దొరకలేదు.",
+   "future_en": "When it is finished, through traffic between Guntur and Eluru will not have to cross Vijayawada; the bypass links NH-16 with NH-65. No toll is to be taken before both sides are open.",
+   "future_te": "పూర్తయ్యాక గుంటూరు–ఏలూరు వాహనాలు విజయవాడలోకి రానక్కర్లేదు; ఈ బైపాస్ NH-16ను NH-65తో కలుపుతుంది. రెండు వైపులా తెరిచే వరకు టోల్ ఉండదు."
+  },
+  {
+   "id": "p:raipur-vizag-2",
+   "type": "project",
+   "checked": "2026-12-31",
+   "status": "operating",
+   "sources": [
+    {
+     "url": "https://www.blackridgeresearch.com/project-profiles/raipur-vizag-visakhapatnam-expressway-distance-route-map-cost-opening-completion-latest-update",
+     "publisher": "Blackridge Research",
+     "date": null,
+     "type": "company"
+    },
+    {
+     "url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "publisher": "Ministry of Statistics and Programme Implementation",
+     "date": "2026-10",
+     "type": "official"
+    }
+   ],
+   "future_en": "The section belongs to the six-lane road of about 465 km from Raipur to Visakhapatnam, which is to cut the journey from about 12 to about 5 hours.",
+   "future_te": "ఇది రాయ్‌పూర్–విశాఖపట్నం మధ్య సుమారు 465 కి.మీ. ఆరు వరుసల రహదారిలో భాగం. ప్రయాణం సుమారు 12 గంటల నుంచి 5 గంటలకు తగ్గాలి."
+  },
+  {
+   "id": "p:raipur-vizag-4",
+   "type": "project",
+   "checked": "2026-12-31",
+   "status": "construction",
+   "sources": [
+    {
+     "url": "https://www.blackridgeresearch.com/project-profiles/raipur-vizag-visakhapatnam-expressway-distance-route-map-cost-opening-completion-latest-update",
+     "publisher": "Blackridge Research",
+     "date": null,
+     "type": "company"
+    },
+    {
+     "url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "publisher": "Ministry of Statistics and Programme Implementation",
+     "date": "2026-10",
+     "type": "official"
+    }
+   ],
+   "future_en": "The section belongs to the six-lane road of about 465 km from Raipur to Visakhapatnam, which is to cut the journey from about 12 to about 5 hours.",
+   "future_te": "ఇది రాయ్‌పూర్–విశాఖపట్నం మధ్య సుమారు 465 కి.మీ. ఆరు వరుసల రహదారిలో భాగం. ప్రయాణం సుమారు 12 గంటల నుంచి 5 గంటలకు తగ్గాలి."
+  },
+  {
+   "id": "p:blr-vijayawada-10",
+   "type": "project",
+   "checked": "2026-12-31",
+   "status": "construction",
+   "sources": [
+    {
+     "url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf",
+     "publisher": "National Highways Authority of India",
+     "date": "2026-12-01",
+     "type": "official",
+     "page": 3
+    },
+    {
+     "url": "https://www.oneindia.com/bengaluru/bengaluru-vijayawada-expressway-342-km-highway-targets-2027-completion-to-cut-travel-time-8240089.html",
+     "publisher": "Oneindia",
+     "date": "2026-10-19",
+     "type": "press"
+    },
+    {
+     "url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "publisher": "Ministry of Statistics and Programme Implementation",
+     "date": "2026-10",
+     "type": "official"
+    }
+   ],
+   "facts": [
+    {
+     "key": "contract_value",
+     "value": 564.07,
+     "unit": "crore rupees",
+     "as_of": "2026-12-01",
+     "text": "Contract value in the NHAI list of works under way.",
+     "source_url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf",
+     "page": 3
+    },
+    {
+     "key": "length",
+     "value": 24.5,
+     "unit": "km",
+     "as_of": "2026-12-01",
+     "text": "Length in the NHAI list.",
+     "source_url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf",
+     "page": 3
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2023-03-29",
+     "type": "approved",
+     "text_en": "Contract awarded by NHAI.",
+     "text_te": "ఎన్‌హెచ్‌ఏఐ కాంట్రాక్టు ఇచ్చింది.",
+     "source_url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf"
+    },
+    {
+     "date": "2024-02-12",
+     "type": "started",
+     "text_en": "Start date in the NHAI list.",
+     "text_te": "ఎన్‌హెచ్‌ఏఐ జాబితాలోని ప్రారంభ తేదీ.",
+     "source_url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf"
+    }
+   ],
+   "status_as_of": "2026-12-01",
+   "status_reason": "NHAI lists it among its works under implementation on 1 December 2026.",
+   "today_en": "The section is 24.5 km of new six-lane road; NHAI counts it among its works under way (December 2026).",
+   "today_te": "ఇది 24.5 కి.మీ. కొత్త ఆరు వరుసల రహదారి; పనులు జరుగుతున్నట్లు ఎన్‌హెచ్‌ఏఐ జాబితా (2026 డిసెంబర్) చెబుతోంది.",
+   "future_en": "The new road of about 342 km is to cut the journey from Bengaluru to Vijayawada from 11 to 12 hours to 6 to 7 hours. The Chief Minister asked in January 2026 for the whole corridor to be finished by 2027.",
+   "future_te": "సుమారు 342 కి.మీ. కొత్త రహదారితో బెంగళూరు–విజయవాడ ప్రయాణం 11–12 గంటల నుంచి 6–7 గంటలకు తగ్గాలి. మొత్తం మార్గాన్ని 2027 నాటికి పూర్తి చేయాలని ముఖ్యమంత్రి 2026 జనవరిలో ఆదేశించారు.",
+   "steps": [
+    {
+     "by": "2027",
+     "text_en": "The state wants the whole Bengaluru–Vijayawada corridor finished by 2027.",
+     "text_te": "బెంగళూరు–విజయవాడ మార్గం మొత్తం 2027 నాటికి పూర్తి కావాలని రాష్ట్ర లక్ష్యం.",
+     "source_url": "https://www.oneindia.com/bengaluru/bengaluru-vijayawada-expressway-342-km-highway-targets-2027-completion-to-cut-travel-time-8240089.html",
+     "date": "2027"
+    }
+   ]
+  },
+  {
+   "id": "p:blr-vijayawada-12",
+   "type": "project",
+   "checked": "2026-12-31",
+   "status": "construction",
+   "sources": [
+    {
+     "url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf",
+     "publisher": "National Highways Authority of India",
+     "date": "2026-12-01",
+     "type": "official",
+     "page": 3
+    },
+    {
+     "url": "https://www.oneindia.com/bengaluru/bengaluru-vijayawada-expressway-342-km-highway-targets-2027-completion-to-cut-travel-time-8240089.html",
+     "publisher": "Oneindia",
+     "date": "2026-10-19",
+     "type": "press"
+    },
+    {
+     "url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "publisher": "Ministry of Statistics and Programme Implementation",
+     "date": "2026-10",
+     "type": "official"
+    }
+   ],
+   "facts": [
+    {
+     "key": "contract_value",
+     "value": 510.39,
+     "unit": "crore rupees",
+     "as_of": "2026-12-01",
+     "text": "Contract value in the NHAI list of works under way.",
+     "source_url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf",
+     "page": 3
+    },
+    {
+     "key": "length",
+     "value": 25.5,
+     "unit": "km",
+     "as_of": "2026-12-01",
+     "text": "Length in the NHAI list.",
+     "source_url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf",
+     "page": 3
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2023-02-28",
+     "type": "approved",
+     "text_en": "Contract awarded by NHAI.",
+     "text_te": "ఎన్‌హెచ్‌ఏఐ కాంట్రాక్టు ఇచ్చింది.",
+     "source_url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf"
+    },
+    {
+     "date": "2024-02-12",
+     "type": "started",
+     "text_en": "Start date in the NHAI list.",
+     "text_te": "ఎన్‌హెచ్‌ఏఐ జాబితాలోని ప్రారంభ తేదీ.",
+     "source_url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf"
+    }
+   ],
+   "status_as_of": "2026-12-01",
+   "status_reason": "NHAI lists it among its works under implementation on 1 December 2026.",
+   "today_en": "The section is 25.5 km of new six-lane road; NHAI counts it among its works under way (December 2026).",
+   "today_te": "ఇది 25.5 కి.మీ. కొత్త ఆరు వరుసల రహదారి; పనులు జరుగుతున్నట్లు ఎన్‌హెచ్‌ఏఐ జాబితా (2026 డిసెంబర్) చెబుతోంది.",
+   "future_en": "The new road of about 342 km is to cut the journey from Bengaluru to Vijayawada from 11 to 12 hours to 6 to 7 hours. The Chief Minister asked in January 2026 for the whole corridor to be finished by 2027.",
+   "future_te": "సుమారు 342 కి.మీ. కొత్త రహదారితో బెంగళూరు–విజయవాడ ప్రయాణం 11–12 గంటల నుంచి 6–7 గంటలకు తగ్గాలి. మొత్తం మార్గాన్ని 2027 నాటికి పూర్తి చేయాలని ముఖ్యమంత్రి 2026 జనవరిలో ఆదేశించారు.",
+   "steps": [
+    {
+     "by": "2027",
+     "text_en": "The state wants the whole Bengaluru–Vijayawada corridor finished by 2027.",
+     "text_te": "బెంగళూరు–విజయవాడ మార్గం మొత్తం 2027 నాటికి పూర్తి కావాలని రాష్ట్ర లక్ష్యం.",
+     "source_url": "https://www.oneindia.com/bengaluru/bengaluru-vijayawada-expressway-342-km-highway-targets-2027-completion-to-cut-travel-time-8240089.html",
+     "date": "2027"
+    }
+   ]
+  },
+  {
+   "id": "p:blr-vijayawada-14",
+   "type": "project",
+   "checked": "2026-12-31",
+   "status": "construction",
+   "sources": [
+    {
+     "url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf",
+     "publisher": "National Highways Authority of India",
+     "date": "2026-12-01",
+     "type": "official",
+     "page": 3
+    },
+    {
+     "url": "https://www.oneindia.com/bengaluru/bengaluru-vijayawada-expressway-342-km-highway-targets-2027-completion-to-cut-travel-time-8240089.html",
+     "publisher": "Oneindia",
+     "date": "2026-10-19",
+     "type": "press"
+    },
+    {
+     "url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "publisher": "Ministry of Statistics and Programme Implementation",
+     "date": "2026-10",
+     "type": "official"
+    }
+   ],
+   "facts": [
+    {
+     "key": "contract_value",
+     "value": 704.71,
+     "unit": "crore rupees",
+     "as_of": "2026-12-01",
+     "text": "Contract value in the NHAI list of works under way.",
+     "source_url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf",
+     "page": 3
+    },
+    {
+     "key": "length",
+     "value": 28.64,
+     "unit": "km",
+     "as_of": "2026-12-01",
+     "text": "Length in the NHAI list.",
+     "source_url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf",
+     "page": 3
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2023-02-28",
+     "type": "approved",
+     "text_en": "Contract awarded by NHAI.",
+     "text_te": "ఎన్‌హెచ్‌ఏఐ కాంట్రాక్టు ఇచ్చింది.",
+     "source_url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf"
+    },
+    {
+     "date": "2024-02-12",
+     "type": "started",
+     "text_en": "Start date in the NHAI list.",
+     "text_te": "ఎన్‌హెచ్‌ఏఐ జాబితాలోని ప్రారంభ తేదీ.",
+     "source_url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf"
+    }
+   ],
+   "status_as_of": "2026-12-01",
+   "status_reason": "NHAI lists it among its works under implementation on 1 December 2026.",
+   "today_en": "The section is 28.64 km of new six-lane road; NHAI counts it among its works under way (December 2026).",
+   "today_te": "ఇది 28.64 కి.మీ. కొత్త ఆరు వరుసల రహదారి; పనులు జరుగుతున్నట్లు ఎన్‌హెచ్‌ఏఐ జాబితా (2026 డిసెంబర్) చెబుతోంది.",
+   "future_en": "The new road of about 342 km is to cut the journey from Bengaluru to Vijayawada from 11 to 12 hours to 6 to 7 hours. The Chief Minister asked in January 2026 for the whole corridor to be finished by 2027.",
+   "future_te": "సుమారు 342 కి.మీ. కొత్త రహదారితో బెంగళూరు–విజయవాడ ప్రయాణం 11–12 గంటల నుంచి 6–7 గంటలకు తగ్గాలి. మొత్తం మార్గాన్ని 2027 నాటికి పూర్తి చేయాలని ముఖ్యమంత్రి 2026 జనవరిలో ఆదేశించారు.",
+   "steps": [
+    {
+     "by": "2027",
+     "text_en": "The state wants the whole Bengaluru–Vijayawada corridor finished by 2027.",
+     "text_te": "బెంగళూరు–విజయవాడ మార్గం మొత్తం 2027 నాటికి పూర్తి కావాలని రాష్ట్ర లక్ష్యం.",
+     "source_url": "https://www.oneindia.com/bengaluru/bengaluru-vijayawada-expressway-342-km-highway-targets-2027-completion-to-cut-travel-time-8240089.html",
+     "date": "2027"
+    }
+   ]
+  },
+  {
+   "id": "p:blr-vijayawada-13",
+   "type": "project",
+   "checked": "2026-12-31",
+   "status": "construction",
+   "sources": [
+    {
+     "url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf",
+     "publisher": "National Highways Authority of India",
+     "date": "2026-12-01",
+     "type": "official",
+     "page": 3
+    },
+    {
+     "url": "https://www.oneindia.com/bengaluru/bengaluru-vijayawada-expressway-342-km-highway-targets-2027-completion-to-cut-travel-time-8240089.html",
+     "publisher": "Oneindia",
+     "date": "2026-10-19",
+     "type": "press"
+    },
+    {
+     "url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "publisher": "Ministry of Statistics and Programme Implementation",
+     "date": "2026-10",
+     "type": "official"
+    }
+   ],
+   "facts": [
+    {
+     "key": "contract_value",
+     "value": 665.0,
+     "unit": "crore rupees",
+     "as_of": "2026-12-01",
+     "text": "Contract value in the NHAI list of works under way.",
+     "source_url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf",
+     "page": 3
+    },
+    {
+     "key": "length",
+     "value": 29.1,
+     "unit": "km",
+     "as_of": "2026-12-01",
+     "text": "Length in the NHAI list.",
+     "source_url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf",
+     "page": 3
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2023-02-28",
+     "type": "approved",
+     "text_en": "Contract awarded by NHAI.",
+     "text_te": "ఎన్‌హెచ్‌ఏఐ కాంట్రాక్టు ఇచ్చింది.",
+     "source_url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf"
+    },
+    {
+     "date": "2024-02-10",
+     "type": "started",
+     "text_en": "Start date in the NHAI list.",
+     "text_te": "ఎన్‌హెచ్‌ఏఐ జాబితాలోని ప్రారంభ తేదీ.",
+     "source_url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf"
+    }
+   ],
+   "status_as_of": "2026-12-01",
+   "status_reason": "NHAI lists it among its works under implementation on 1 December 2026.",
+   "today_en": "The section is 29.1 km of new six-lane road; NHAI counts it among its works under way (December 2026).",
+   "today_te": "ఇది 29.1 కి.మీ. కొత్త ఆరు వరుసల రహదారి; పనులు జరుగుతున్నట్లు ఎన్‌హెచ్‌ఏఐ జాబితా (2026 డిసెంబర్) చెబుతోంది.",
+   "future_en": "The new road of about 342 km is to cut the journey from Bengaluru to Vijayawada from 11 to 12 hours to 6 to 7 hours. The Chief Minister asked in January 2026 for the whole corridor to be finished by 2027.",
+   "future_te": "సుమారు 342 కి.మీ. కొత్త రహదారితో బెంగళూరు–విజయవాడ ప్రయాణం 11–12 గంటల నుంచి 6–7 గంటలకు తగ్గాలి. మొత్తం మార్గాన్ని 2027 నాటికి పూర్తి చేయాలని ముఖ్యమంత్రి 2026 జనవరిలో ఆదేశించారు.",
+   "steps": [
+    {
+     "by": "2027",
+     "text_en": "The state wants the whole Bengaluru–Vijayawada corridor finished by 2027.",
+     "text_te": "బెంగళూరు–విజయవాడ మార్గం మొత్తం 2027 నాటికి పూర్తి కావాలని రాష్ట్ర లక్ష్యం.",
+     "source_url": "https://www.oneindia.com/bengaluru/bengaluru-vijayawada-expressway-342-km-highway-targets-2027-completion-to-cut-travel-time-8240089.html",
+     "date": "2027"
+    }
+   ]
+  },
+  {
+   "id": "p:raipur-vizag-1",
+   "type": "project",
+   "checked": "2026-12-31",
+   "status": "construction",
+   "sources": [
+    {
+     "url": "https://www.blackridgeresearch.com/project-profiles/raipur-vizag-visakhapatnam-expressway-distance-route-map-cost-opening-completion-latest-update",
+     "publisher": "Blackridge Research",
+     "date": null,
+     "type": "company"
+    },
+    {
+     "url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
+     "publisher": "Ministry of Statistics and Programme Implementation",
+     "date": "2026-10",
+     "type": "official"
+    }
+   ],
+   "future_en": "The section belongs to the six-lane road of about 465 km from Raipur to Visakhapatnam, which is to cut the journey from about 12 to about 5 hours.",
+   "future_te": "ఇది రాయ్‌పూర్–విశాఖపట్నం మధ్య సుమారు 465 కి.మీ. ఆరు వరుసల రహదారిలో భాగం. ప్రయాణం సుమారు 12 గంటల నుంచి 5 గంటలకు తగ్గాలి."
+  },
+  {
+   "id": "p:amaravati-capital-city",
+   "type": "project",
+   "status": "construction",
+   "status_as_of": "2026-12-21",
+   "status_reason": "Deccan Chronicle (22 December 2026) gives progress figures of the main buildings from the Chief Minister's review; the big ones are unfinished.",
+   "money": [
+    {
+     "crore": 66802,
+     "what": "estimate",
+     "as_of": "2026-09-13",
+     "source_url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/cm-pushes-for-speedy-amaravati-capital-works-1987300",
+     "text": "Total cost expected for all 119 main projects."
+    },
+    {
+     "crore": 12731.13,
+     "what": "spent",
+     "as_of": "2026-09-13",
+     "source_url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/cm-pushes-for-speedy-amaravati-capital-works-1987300",
+     "text": "Spent on capital works since 2024."
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2024-12-19",
+     "type": "approved",
+     "text_en": "The World Bank approves a loan of 800 million dollars.",
+     "text_te": "ప్రపంచ బ్యాంకు 80 కోట్ల డాలర్ల రుణాన్ని ఆమోదించింది.",
+     "source_url": "https://www.worldbank.org/en/news/press-release/2024/12/20/world-bank-supports-inclusive-and-sustainable-development-of-amaravati-city"
+    },
+    {
+     "date": "2026-09-23",
+     "type": "approved",
+     "text_en": "The state cabinet approves ₹1,548.98 crore for water, sewers, drains, roads and street lights.",
+     "text_te": "నీరు, మురుగునీటి వ్యవస్థ, రోడ్లు, వీధి దీపాలకు రాష్ట్ర క్యాబినెట్ ₹1,548.98 కోట్లు ఆమోదించింది.",
+     "source_url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-cabinet-clears-154898-crore-for-amaravati-capital-infrastructure-development-1989883"
+    }
+   ],
+   "today_en": "By mid-September 2026 work had begun on 97 of 119 main projects. The Assembly, the High Court and the secretariat towers were between 22 and 34 percent complete at the review of 21 December 2026.",
+   "today_te": "2026 సెప్టెంబర్ మధ్య నాటికి 119 ప్రధాన ప్రాజెక్టుల్లో 97 మొదలయ్యాయి. 2026 డిసెంబర్ 21 సమీక్ష నాటికి అసెంబ్లీ, హైకోర్టు, సచివాలయ టవర్ల పనులు 22 నుంచి 34 శాతం మధ్య పూర్తయ్యాయి.",
+   "future_en": "The state wants the main roads ready by March 2027, the plot layouts by the end of 2027 and the first phase of the city's infrastructure by August 2028.",
+   "future_te": "ప్రధాన రోడ్లు 2027 మార్చికి, ప్లాట్ల లేఅవుట్లు 2027 చివరికి, మొదటి దశ మౌలిక వసతులు 2028 ఆగస్టుకి పూర్తి చేయాలని రాష్ట్ర లక్ష్యం.",
+   "steps": [
+    {
+     "by": "2027",
+     "text_en": "350 km of main roads are to be finished by March 2027.",
+     "text_te": "350 కి.మీ. ప్రధాన రోడ్లు 2027 మార్చికి పూర్తి కావాలి.",
+     "source_url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/amaravati-trunk-road-layouts-to-be-completed-by-2027-says-narayana-1973011",
+     "date": "2027-03"
+    },
+    {
+     "by": "2027",
+     "text_en": "The layouts with the plots for land owners are to be finished by the end of 2027.",
+     "text_te": "భూ యజమానుల ప్లాట్ల లేఅవుట్లు 2027 చివరికి పూర్తి కావాలి.",
+     "source_url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/amaravati-trunk-road-layouts-to-be-completed-by-2027-says-narayana-1973011",
+     "date": "2027-12"
+    },
+    {
+     "by": "2030",
+     "text_en": "The first phase of the infrastructure is to be finished by August 2028.",
+     "text_te": "మొదటి దశ మౌలిక వసతులు 2028 ఆగస్టుకి పూర్తి కావాలి.",
+     "source_url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/first-phase-of-amaravatis-infra-works-to-be-completed-by-august-2028-1961151",
+     "date": "2028-08"
+    },
+    {
+     "by": "2030",
+     "text_en": "The secretariat towers, the High Court and the Assembly are to be finished in 2028.",
+     "text_te": "సచివాలయ టవర్లు, హైకోర్టు, అసెంబ్లీ 2028లో పూర్తి కావాలి.",
+     "source_url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/naidu-reviews-amaravati-works-centre-sanctions-rs-2534-crore-2016576",
+     "date": "2028"
+    }
+   ],
+   "facts": [
+    {
+     "key": "loans",
+     "value": 41187.7,
+     "unit": "crore rupees",
+     "as_of": "2026-09-13",
+     "text": "Loans arranged from the World Bank and Indian lenders, as stated by the Chief Minister.",
+     "source_url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/cm-pushes-for-speedy-amaravati-capital-works-1987300"
+    },
+    {
+     "key": "loan",
+     "value": 800,
+     "unit": "million US dollars",
+     "as_of": "2024-12-19",
+     "text": "World Bank loan approved for the first phase.",
+     "source_url": "https://www.worldbank.org/en/news/press-release/2024/12/20/world-bank-supports-inclusive-and-sustainable-development-of-amaravati-city"
+    },
+    {
+     "key": "loan_released",
+     "value": 340,
+     "unit": "million US dollars",
+     "as_of": "2026-04",
+     "text": "Paid out by the World Bank so far; payments depend on results reached.",
+     "source_url": "https://www.outlookbusiness.com/economy-and-policy/world-bank-releases-340-mn-for-amaravati-development-additional-150-mn-likely-in-apr"
+    },
+    {
+     "key": "count",
+     "value": 119,
+     "unit": "projects",
+     "as_of": "2026-09-13",
+     "text": "Main projects planned; 113 were approved and work had begun on 97.",
+     "source_url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/cm-pushes-for-speedy-amaravati-capital-works-1987300"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/naidu-reviews-amaravati-works-centre-sanctions-rs-2534-crore-2016576",
+     "publisher": "Deccan Chronicle",
+     "date": "2026-12-22",
+     "type": "press"
+    },
+    {
+     "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/cm-pushes-for-speedy-amaravati-capital-works-1987300",
+     "publisher": "Deccan Chronicle",
+     "date": "2026-09-13",
+     "type": "press"
+    },
+    {
+     "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-cabinet-clears-154898-crore-for-amaravati-capital-infrastructure-development-1989883",
+     "publisher": "Deccan Chronicle",
+     "date": "2026-09-23",
+     "type": "press"
+    },
+    {
+     "url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/amaravati-trunk-road-layouts-to-be-completed-by-2027-says-narayana-1973011",
+     "publisher": "Deccan Chronicle",
+     "date": "2026-07-22",
+     "type": "press"
+    },
+    {
+     "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/first-phase-of-amaravatis-infra-works-to-be-completed-by-august-2028-1961151",
+     "publisher": "Deccan Chronicle",
+     "date": "2026-06-03",
+     "type": "press"
+    },
+    {
+     "url": "https://www.worldbank.org/en/news/press-release/2024/12/20/world-bank-supports-inclusive-and-sustainable-development-of-amaravati-city",
+     "publisher": "World Bank",
+     "date": "2024-12-20",
+     "type": "official"
+    },
+    {
+     "url": "https://www.outlookbusiness.com/economy-and-policy/world-bank-releases-340-mn-for-amaravati-development-additional-150-mn-likely-in-apr",
+     "publisher": "Outlook Business",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/-2017563",
+     "publisher": "Deccan Chronicle (state press release)",
+     "date": "2026-12-26",
+     "type": "press"
+    }
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "p:amaravati-assembly",
+   "type": "project",
+   "status": "construction",
+   "status_as_of": "2026-12-21",
+   "status_reason": "22.43 percent complete at the review of 21 December 2026.",
+   "money": [
+    {
+     "crore": 661,
+     "what": "sanctioned",
+     "as_of": "2026-09-23",
+     "source_url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-cabinet-clears-154898-crore-for-amaravati-capital-infrastructure-development-1989883",
+     "text": "Cabinet approval for the Assembly building (roof, spire, frame, lifts); it is to replace an earlier approval of ₹798 crore."
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-09-23",
+     "type": "approved",
+     "text_en": "The state cabinet approves ₹661 crore for the Assembly building in place of ₹798 crore.",
+     "text_te": "అసెంబ్లీ భవనానికి రాష్ట్ర క్యాబినెట్ పాత ₹798 కోట్ల స్థానంలో ₹661 కోట్లు ఆమోదించింది.",
+     "source_url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-cabinet-clears-154898-crore-for-amaravati-capital-infrastructure-development-1989883"
+    }
+   ],
+   "steps": [
+    {
+     "by": "2030",
+     "text_en": "The Assembly building is to be finished in 2028.",
+     "text_te": "అసెంబ్లీ భవనం 2028లో పూర్తి కావాలి.",
+     "source_url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/naidu-reviews-amaravati-works-centre-sanctions-rs-2534-crore-2016576",
+     "date": "2028"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/naidu-reviews-amaravati-works-centre-sanctions-rs-2534-crore-2016576",
+     "publisher": "Deccan Chronicle",
+     "date": "2026-12-22",
+     "type": "press"
+    },
+    {
+     "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-cabinet-clears-154898-crore-for-amaravati-capital-infrastructure-development-1989883",
+     "publisher": "Deccan Chronicle",
+     "date": "2026-09-23",
+     "type": "press"
+    }
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "p:amaravati-high-court",
+   "checked": "2026-12-31",
+   "sources": [
+    {
+     "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/naidu-reviews-amaravati-works-centre-sanctions-rs-2534-crore-2016576",
+     "publisher": "Deccan Chronicle",
+     "date": "2026-12-22",
+     "type": "press"
+    }
+   ],
+   "steps": [
+    {
+     "by": "2030",
+     "text_en": "The High Court building is to be finished in 2028.",
+     "text_te": "హైకోర్టు భవనం 2028లో పూర్తి కావాలి.",
+     "source_url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/naidu-reviews-amaravati-works-centre-sanctions-rs-2534-crore-2016576",
+     "date": "2028"
+    }
+   ]
+  },
+  {
+   "id": "p:amaravati-secretariat-towers",
+   "checked": "2026-12-31",
+   "sources": [
+    {
+     "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/naidu-reviews-amaravati-works-centre-sanctions-rs-2534-crore-2016576",
+     "publisher": "Deccan Chronicle",
+     "date": "2026-12-22",
+     "type": "press"
+    }
+   ],
+   "steps": [
+    {
+     "by": "2030",
+     "text_en": "The secretariat towers are to be finished in 2028.",
+     "text_te": "సచివాలయ టవర్లు 2028లో పూర్తి కావాలి.",
+     "source_url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/naidu-reviews-amaravati-works-centre-sanctions-rs-2534-crore-2016576",
+     "date": "2028"
+    }
+   ]
+  },
+  {
+   "id": "p:amaravati-ministers-judges-bungalows",
+   "checked": "2026-12-31",
+   "sources": [
+    {
+     "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/naidu-reviews-amaravati-works-centre-sanctions-rs-2534-crore-2016576",
+     "publisher": "Deccan Chronicle",
+     "date": "2026-12-22",
+     "type": "press"
+    }
+   ],
+   "steps": [
+    {
+     "by": "2027",
+     "text_en": "The ministers' and judges' bungalows are to be finished by March 2027.",
+     "text_te": "మంత్రులు, న్యాయమూర్తుల బంగ్లాలు 2027 మార్చికి పూర్తి కావాలి.",
+     "source_url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/naidu-reviews-amaravati-works-centre-sanctions-rs-2534-crore-2016576",
+     "date": "2027-03"
+    }
+   ]
+  },
+  {
+   "id": "p:amaravati-ngo-towers",
+   "checked": "2026-12-31",
+   "sources": [
+    {
+     "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/naidu-reviews-amaravati-works-centre-sanctions-rs-2534-crore-2016576",
+     "publisher": "Deccan Chronicle",
+     "date": "2026-12-22",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "id": "p:amaravati-legislators-officers-towers",
+   "checked": "2026-12-31",
+   "sources": [
+    {
+     "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/naidu-reviews-amaravati-works-centre-sanctions-rs-2534-crore-2016576",
+     "publisher": "Deccan Chronicle",
+     "date": "2026-12-22",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "id": "p:amaravati-central-government-campus",
+   "checked": "2026-12-31",
+   "sources": [
+    {
+     "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/naidu-reviews-amaravati-works-centre-sanctions-rs-2534-crore-2016576",
+     "publisher": "Deccan Chronicle",
+     "date": "2026-12-22",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "id": "p:amaravati-sangamam-sakhamuru",
+   "checked": "2026-12-31",
+   "sources": [
+    {
+     "url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/cabinet-approves-rs-75979-crore-for-amaravati-sangamam-at-sakhamuru-1984671",
+     "publisher": "Deccan Chronicle",
+     "date": "2026-09-04",
+     "type": "press"
+    },
+    {
+     "url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/cm-naidu-clears-1437-crore-infrastructure-push-for-amaravati-villages-1982803",
+     "publisher": "Deccan Chronicle",
+     "date": "2026-08-27",
+     "type": "press"
+    }
+   ],
+   "disagree": [
+    {
+     "topic": "Cost",
+     "views": [
+      {
+       "text": "₹759.79 crore in the cabinet approval of 3 September 2026.",
+       "source_url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/cabinet-approves-rs-75979-crore-for-amaravati-sangamam-at-sakhamuru-1984671"
+      },
+      {
+       "text": "₹596 crore for the library, auditorium and human-resources buildings at the capital authority meeting of 27 August 2026.",
+       "source_url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/cm-naidu-clears-1437-crore-infrastructure-push-for-amaravati-villages-1982803"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p:amaravati-seed-access-road",
+   "checked": "2026-12-31",
+   "sources": [
+    {
+     "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/adc-chief-directs-timely-completion-of-amaravati-seed-access-road-1973340",
+     "publisher": "Deccan Chronicle",
+     "date": "2026-07-23",
+     "type": "press"
+    },
+    {
+     "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/-2017563",
+     "publisher": "Deccan Chronicle (state press release)",
+     "date": "2026-12-26",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "id": "p:amaravati-government-complex",
+   "checked": "2026-12-31",
+   "sources": [
+    {
+     "url": "https://gis.apcrda.org/server/rest/services/AmaravatiCapitalCityLayers/MapServer/26",
+     "publisher": "Capital authority APCRDA, public map service",
+     "date": "2026-12-23",
+     "type": "official"
+    }
+   ]
+  },
+  {
+   "id": "p:amaravati-seed-area",
+   "checked": "2026-12-31",
+   "sources": [
+    {
+     "url": "https://gis.apcrda.org/server/rest/services/AmaravatiCapitalCityLayers/MapServer/27",
+     "publisher": "Capital authority APCRDA, public map service",
+     "date": "2026-12-23",
+     "type": "official"
+    }
+   ]
+  },
+  {
+   "id": "p:amaravati-educational-cultural-academy-dav-schoo",
+   "checked": "2026-12-31",
+   "sources": [
+    {
+     "url": "https://apiic.in/wp-content/uploads/2026/11/Andhra-Pradesh-Investment-Progress-Report-2026.pdf",
+     "publisher": "Government of Andhra Pradesh, investment progress report",
+     "date": "2026-11",
+     "type": "official",
+     "page": 18
+    }
+   ]
+  },
+  {
+   "id": "p:gmr-aviation-hub",
+   "checked": "2026-12-31",
+   "sources": [
+    {
+     "url": "https://apiic.in/wp-content/uploads/2026/11/Andhra-Pradesh-Investment-Progress-Report-2026.pdf",
+     "publisher": "Government of Andhra Pradesh, investment progress report",
+     "date": "2026-11",
+     "type": "official",
+     "page": 18
+    }
+   ]
+  },
+  {
+   "id": "p:xemx-amaravati",
+   "checked": "2026-12-31",
+   "sources": [
+    {
+     "url": "https://apiic.in/wp-content/uploads/2026/11/Andhra-Pradesh-Investment-Progress-Report-2026.pdf",
+     "publisher": "Government of Andhra Pradesh, investment progress report",
+     "date": "2026-11",
+     "type": "official",
+     "page": 21
+    }
+   ]
+  },
+  {
+   "id": "p:dasapalla-amaravati-hotels",
+   "checked": "2026-12-31",
+   "sources": [
+    {
+     "url": "https://apiic.in/wp-content/uploads/2026/11/Andhra-Pradesh-Investment-Progress-Report-2026.pdf",
+     "publisher": "Government of Andhra Pradesh, investment progress report",
+     "date": "2026-11",
+     "type": "official",
+     "page": 24
+    }
+   ]
+  },
+  {
+   "id": "p:amaravati-international-tourism-hospitality-scho",
+   "checked": "2026-12-31",
+   "sources": [
+    {
+     "url": "https://apiic.in/wp-content/uploads/2026/11/Andhra-Pradesh-Investment-Progress-Report-2026.pdf",
+     "publisher": "Government of Andhra Pradesh, investment progress report",
+     "date": "2026-11",
+     "type": "official",
+     "page": 44
+    }
+   ]
+  },
+  {
+   "id": "p:the-amaravati-boating-club",
+   "checked": "2026-12-31",
+   "sources": [
+    {
+     "url": "https://apiic.in/wp-content/uploads/2026/11/Andhra-Pradesh-Investment-Progress-Report-2026.pdf",
+     "publisher": "Government of Andhra Pradesh, investment progress report",
+     "date": "2026-11",
+     "type": "official",
+     "page": 47
+    }
+   ]
+  },
+  {
+   "id": "p:bhogapuram-airport",
+   "type": "project",
+   "status": "operating",
+   "status_as_of": "2026-08-17",
+   "status_reason": "Two reports of August 2026 describe the first scheduled flights on 17 August.",
+   "money": [
+    {
+     "crore": 2302.51,
+     "what": "estimate",
+     "as_of": "2024-25",
+     "source_url": "https://d1iqs11s118g8j.cloudfront.net/uploads/index-docs/AP_Socio_Economic_Survey_2024_25.pdf",
+     "text": "First-phase cost named in the Socio Economic Survey 2024-25."
+    },
+    {
+     "crore": 5700,
+     "what": "estimate",
+     "as_of": "2026-08-17",
+     "source_url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/commercial-flight-operations-begin-at-bhogapuram-airport-naidu-congratulates-people-1979815",
+     "text": "Cost of the airport named when flights began."
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-08-01",
+     "type": "milestone",
+     "text_en": "Inaugurated by the Prime Minister.",
+     "text_te": "ప్రధానమంత్రి ప్రారంభించారు.",
+     "source_url": "https://www.itln.in/aviation/alluri-sitarama-raju-international-airport-begins-commercial-operations-1360358"
+    },
+    {
+     "date": "2026-08-17",
+     "type": "opened",
+     "text_en": "First scheduled flights; flights from Abu Dhabi and Singapore on the same day.",
+     "text_te": "మొదటి షెడ్యూల్డ్ విమానాలు; అదే రోజు అబుదాబి, సింగపూర్ నుంచి విమానాలు వచ్చాయి.",
+     "source_url": "https://www.itln.in/aviation/alluri-sitarama-raju-international-airport-begins-commercial-operations-1360358"
+    }
+   ],
+   "today_en": "Scheduled flights have run since 17 August 2026. The first stage can handle 6 million passengers a year.",
+   "today_te": "2026 ఆగస్టు 17 నుంచి విమానాలు నడుస్తున్నాయి. మొదటి దశలో ఏడాదికి 60 లక్షల మంది ప్రయాణించవచ్చు.",
+   "future_en": "The master plan foresees more than 40 million passengers a year in later stages. The aviation minister said in August 2026 that a coast road to the airport has been sanctioned. No dates were found.",
+   "future_te": "తర్వాతి దశల్లో ఏడాదికి 4 కోట్లకు పైగా ప్రయాణికులు మాస్టర్ ప్లాన్ లక్ష్యం. విమానాశ్రయానికి తీర రహదారి మంజూరైందని 2026 ఆగస్టులో విమానయాన మంత్రి చెప్పారు. తేదీలు దొరకలేదు.",
+   "facts": [
+    {
+     "key": "land_acquired",
+     "value": 2703.26,
+     "unit": "acres",
+     "as_of": "2024-25",
+     "text": "Land acquired by the state airport company; 2,203.26 acres were handed to the operator.",
+     "source_url": "https://d1iqs11s118g8j.cloudfront.net/uploads/index-docs/AP_Socio_Economic_Survey_2024_25.pdf",
+     "page": 155
+    },
+    {
+     "key": "contract_value",
+     "value": 31.59,
+     "unit": "crore rupees",
+     "as_of": "2026-12-01",
+     "text": "NHAI contract for the junction that links the airport with NH-16; start date 15 January 2026.",
+     "source_url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf",
+     "page": 1
+    }
+   ],
+   "disagree": [
+    {
+     "topic": "Cost",
+     "views": [
+      {
+       "text": "₹2,302.51 crore for the first phase (state survey 2024-25).",
+       "source_url": "https://d1iqs11s118g8j.cloudfront.net/uploads/index-docs/AP_Socio_Economic_Survey_2024_25.pdf"
+      },
+      {
+       "text": "₹5,700 crore (August 2026).",
+       "source_url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/commercial-flight-operations-begin-at-bhogapuram-airport-naidu-congratulates-people-1979815"
+      }
+     ]
+    },
+    {
+     "topic": "Final size",
+     "views": [
+      {
+       "text": "18 million passengers a year in the third phase (state survey 2024-25).",
+       "source_url": "https://d1iqs11s118g8j.cloudfront.net/uploads/index-docs/AP_Socio_Economic_Survey_2024_25.pdf"
+      },
+      {
+       "text": "More than 40 million a year (operator, August 2026).",
+       "source_url": "https://www.itln.in/aviation/alluri-sitarama-raju-international-airport-begins-commercial-operations-1360358"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://d1iqs11s118g8j.cloudfront.net/uploads/index-docs/AP_Socio_Economic_Survey_2024_25.pdf",
+     "publisher": "Government of Andhra Pradesh, Socio Economic Survey 2024-25",
+     "date": "2024-25",
+     "type": "official",
+     "page": 155
+    },
+    {
+     "url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf",
+     "publisher": "National Highways Authority of India",
+     "date": "2026-12-01",
+     "type": "official",
+     "page": 1
+    },
+    {
+     "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/commercial-flight-operations-begin-at-bhogapuram-airport-naidu-congratulates-people-1979815",
+     "publisher": "Deccan Chronicle (agency)",
+     "date": "2026-08-17",
+     "type": "press"
+    },
+    {
+     "url": "https://www.itln.in/aviation/alluri-sitarama-raju-international-airport-begins-commercial-operations-1360358",
+     "publisher": "Indian Transport & Logistics News",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/-2017563",
+     "publisher": "Deccan Chronicle (state press release)",
+     "date": "2026-12-26",
+     "type": "press"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "p:south-coast-railway-zone",
+   "type": "project",
+   "status": "operating",
+   "status_as_of": "2026-12-04",
+   "status_reason": "The gazette set the start for 1 June 2026; in December 2026 a Railway Board member met the department heads at the zone's offices. The permanent headquarters building is still under construction.",
+   "timeline": [
+    {
+     "date": "2019-02",
+     "type": "announced",
+     "text_en": "The Centre announces the zone.",
+     "text_te": "కేంద్రం జోన్‌ను ప్రకటించింది.",
+     "source_url": "https://www.etvbharat.com/en/bharat/south-coast-railway-zone-a-reality-centre-issues-gazette-operations-from-june-1-enn26050503800"
+    },
+    {
+     "date": "2025-01",
+     "type": "approved",
+     "text_en": "The detailed project report is approved and the foundation stone of the zonal office is laid.",
+     "text_te": "సమగ్ర ప్రాజెక్టు నివేదిక ఆమోదం; జోనల్ కార్యాలయానికి శంకుస్థాపన.",
+     "source_url": "https://www.etvbharat.com/en/bharat/south-coast-railway-zone-a-reality-centre-issues-gazette-operations-from-june-1-enn26050503800"
+    },
+    {
+     "date": "2026-06-01",
+     "type": "opened",
+     "text_en": "Date set in the gazette for the zone to start work.",
+     "text_te": "గెజిట్ ప్రకారం జోన్ పని మొదలైన తేదీ.",
+     "source_url": "https://www.etvbharat.com/en/bharat/south-coast-railway-zone-a-reality-centre-issues-gazette-operations-from-june-1-enn26050503800"
+    },
+    {
+     "date": "2026-12-04",
+     "type": "milestone",
+     "text_en": "A Railway Board member inspects the building site of the headquarters at Mudasarlova.",
+     "text_te": "ముడసర్లోవలో ప్రధాన కార్యాలయ నిర్మాణాన్ని రైల్వే బోర్డు సభ్యురాలు పరిశీలించారు.",
+     "source_url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/rly-board-member-visits-vizag-2010873"
+    }
+   ],
+   "today_en": "The zone is at work. Its permanent headquarters at Mudasarlova in Visakhapatnam was still under construction in December 2026; the offices are in the Deck building for now.",
+   "today_te": "జోన్ పనిచేస్తోంది. విశాఖపట్నం ముడసర్లోవలో శాశ్వత ప్రధాన కార్యాలయం 2026 డిసెంబర్ నాటికి నిర్మాణంలో ఉంది; ప్రస్తుతం కార్యాలయాలు డెక్ భవనంలో ఉన్నాయి.",
+   "future_en": "A permanent headquarters is being built at Mudasarlova. The reports give no date for the move.",
+   "future_te": "ముడసర్లోవలో శాశ్వత ప్రధాన కార్యాలయం కడుతున్నారు. ఎప్పుడు మారతారో నివేదికలు చెప్పలేదు.",
+   "disagree": [
+    {
+     "topic": "Place of the permanent headquarters",
+     "views": [
+      {
+       "text": "Mudasarlova (December 2026).",
+       "source_url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/rly-board-member-visits-vizag-2010873"
+      },
+      {
+       "text": "Arilova (May 2026).",
+       "source_url": "https://www.etvbharat.com/en/bharat/south-coast-railway-zone-a-reality-centre-issues-gazette-operations-from-june-1-enn26050503800"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.etvbharat.com/en/bharat/south-coast-railway-zone-a-reality-centre-issues-gazette-operations-from-june-1-enn26050503800",
+     "publisher": "ETV Bharat",
+     "date": "2026-05-05",
+     "type": "press"
+    },
+    {
+     "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/rly-board-member-visits-vizag-2010873",
+     "publisher": "Deccan Chronicle",
+     "date": "2026-12-04",
+     "type": "press"
+    },
+    {
+     "url": "https://www.thehansindia.com/news/cities/visakhapatnam/railway-board-member-inspects-scor-headquarters-works-1148519",
+     "publisher": "The Hans India",
+     "date": "2026-12-05",
+     "type": "press"
+    }
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "p:visakhapatnam-metro",
+   "type": "project",
+   "status": "preparation",
+   "status_as_of": "2026-08-11",
+   "status_reason": "No report of a final central sanction, a contract or a start of building was found up to 31 December 2026.",
+   "facts": [
+    {
+     "key": "cost",
+     "value": 21616,
+     "unit": "crore rupees",
+     "as_of": "2026-08-11",
+     "text": "Cost of the first phase in both cities together.",
+     "source_url": "https://telanganatoday.com/hyderabad-metro-expansion-stalled-while-centre-clears-vizag-vijayawada-dprs"
+    },
+    {
+     "key": "share",
+     "value": 20,
+     "unit": "percent",
+     "as_of": "2026-08-11",
+     "text": "Share of the Centre; the state pays another 20 percent, the other 60 percent is planned from other sources.",
+     "source_url": "https://telanganatoday.com/hyderabad-metro-expansion-stalled-while-centre-clears-vizag-vijayawada-dprs"
+    },
+    {
+     "key": "length",
+     "value": 76.7,
+     "unit": "km",
+     "as_of": "2026-07-06",
+     "text": "Length of the whole double-deck plan (road below, metro above); the first phase is shorter.",
+     "source_url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/metro-flyovers-remain-distant-dream-for-vizag-residents-1968835"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-07-06",
+     "type": "milestone",
+     "text_en": "The metro company says a study of the double-deck version is being written and work can start only after it.",
+     "text_te": "డబుల్ డెక్కర్ విధానంపై నివేదిక తయారవుతోందని, అది వచ్చాకే పనులు మొదలవుతాయని మెట్రో సంస్థ చెప్పింది.",
+     "source_url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/metro-flyovers-remain-distant-dream-for-vizag-residents-1968835"
+    },
+    {
+     "date": "2026-08-11",
+     "type": "milestone",
+     "text_en": "The urban affairs ministry is reported to have cleared the project reports and passed them to the finance ministry.",
+     "text_te": "ప్రాజెక్టు నివేదికలను కేంద్ర పట్టణ వ్యవహారాల శాఖ ఆమోదించి ఆర్థిక శాఖకు పంపినట్లు వార్త.",
+     "source_url": "https://telanganatoday.com/hyderabad-metro-expansion-stalled-while-centre-clears-vizag-vijayawada-dprs"
+    }
+   ],
+   "future_en": "The metro company expects at least four to five years of building after the foundation stone. No date for the start is given.",
+   "future_te": "శంకుస్థాపన తర్వాత కనీసం నాలుగైదేళ్లు పడుతుందని మెట్రో సంస్థ అంచనా. ప్రారంభ తేదీ చెప్పలేదు.",
+   "sources": [
+    {
+     "url": "https://telanganatoday.com/hyderabad-metro-expansion-stalled-while-centre-clears-vizag-vijayawada-dprs",
+     "publisher": "Telangana Today",
+     "date": "2026-08-11",
+     "type": "press"
+    },
+    {
+     "url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/metro-flyovers-remain-distant-dream-for-vizag-residents-1968835",
+     "publisher": "Deccan Chronicle",
+     "date": "2026-07-06",
+     "type": "press"
+    }
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "p:vijayawada-metro",
+   "type": "project",
+   "status": "preparation",
+   "status_as_of": "2026-08-11",
+   "status_reason": "No report of a final central sanction, a contract or a start of building was found up to 31 December 2026.",
+   "facts": [
+    {
+     "key": "cost",
+     "value": 21616,
+     "unit": "crore rupees",
+     "as_of": "2026-08-11",
+     "text": "Cost of the first phase in both cities together.",
+     "source_url": "https://telanganatoday.com/hyderabad-metro-expansion-stalled-while-centre-clears-vizag-vijayawada-dprs"
+    },
+    {
+     "key": "share",
+     "value": 20,
+     "unit": "percent",
+     "as_of": "2026-08-11",
+     "text": "Share of the Centre; the state pays another 20 percent, the other 60 percent is planned from other sources.",
+     "source_url": "https://telanganatoday.com/hyderabad-metro-expansion-stalled-while-centre-clears-vizag-vijayawada-dprs"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://telanganatoday.com/hyderabad-metro-expansion-stalled-while-centre-clears-vizag-vijayawada-dprs",
+     "publisher": "Telangana Today",
+     "date": "2026-08-11",
+     "type": "press"
+    }
+   ],
+   "confidence": "medium"
+  },
+  {
+   "slug": "hyderabad-vijayawada-nh-65-six-lanes",
+   "type": "project",
+   "name_en": "Hyderabad–Vijayawada highway NH-65: six lanes",
+   "name_te": "హైదరాబాద్–విజయవాడ రహదారి ఎన్‌హెచ్-65: ఆరు వరుసలు",
+   "kind": "road",
+   "district": "NTR",
+   "place": "Nandigama, where the two sections meet (centre of the town in out/units/towns.json, approximate)",
+   "at": [
+    80.28553,
+    16.77347
+   ],
+   "status": "approved",
+   "status_as_of": "2026-12-24",
+   "status_reason": "The Cabinet Committee on Economic Affairs approved it on 24 December 2026. No contract and no start of work reported.",
+   "money": [
+    {
+     "crore": 10287.08,
+     "what": "sanctioned",
+     "as_of": "2026-12-24",
+     "source_url": "https://ddindia.co.in/2026/12/cabinet-approves-six-laning-of-hyderabad-vijayawada-highway-at-rs-10287-crore/",
+     "text": "Capital cost of the whole road in both states."
+    },
+    {
+     "crore": 2965,
+     "what": "sanctioned",
+     "as_of": "2026-12-24",
+     "source_url": "https://www.siasat.com/ap-cm-thanks-pm-modi-for-six-lane-hyderabad-vijayawada-highway-3607652/",
+     "text": "Part of the total: the 45 km section Nandigama to Vijayawada."
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-24",
+     "type": "approved",
+     "text_en": "The Union cabinet committee approves the project.",
+     "text_te": "కేంద్ర క్యాబినెట్ కమిటీ ఆమోదించింది.",
+     "source_url": "https://ddindia.co.in/2026/12/cabinet-approves-six-laning-of-hyderabad-vijayawada-highway-at-rs-10287-crore/"
+    }
+   ],
+   "today_en": "The Union cabinet committee approved six lanes on 226.30 km between Hyderabad and Vijayawada on 24 December 2026. No start of work is reported.",
+   "today_te": "హైదరాబాద్–విజయవాడ మధ్య 226.30 కి.మీ. రహదారిని ఆరు వరుసలుగా మార్చడానికి 2026 డిసెంబర్ 24న కేంద్ర క్యాబినెట్ కమిటీ ఆమోదం తెలిపింది. పనులు మొదలైనట్లు వార్త లేదు.",
+   "future_en": "A private partner is to build and run the road and take tolls for 20 years. Building is planned to take two and a half years; no start date is given. Two new bypasses near Nandigama and Ibrahimpatnam are part of it.",
+   "future_te": "ప్రైవేటు భాగస్వామి రహదారి నిర్మించి 20 ఏళ్లు టోల్ వసూలు చేస్తారు. నిర్మాణానికి రెండున్నరేళ్లు పడుతుందని అంచనా; ప్రారంభ తేదీ చెప్పలేదు. నందిగామ, ఇబ్రహీంపట్నం దగ్గర రెండు కొత్త బైపాస్‌లు ఉంటాయి.",
+   "facts": [
+    {
+     "key": "length",
+     "value": 226.3,
+     "unit": "km",
+     "as_of": "2026-12-24",
+     "text": "Whole road from Hyderabad to Vijayawada.",
+     "source_url": "https://ddindia.co.in/2026/12/cabinet-approves-six-laning-of-hyderabad-vijayawada-highway-at-rs-10287-crore/"
+    },
+    {
+     "key": "length",
+     "value": 45,
+     "unit": "km",
+     "as_of": "2026-12-24",
+     "text": "Second section, Nandigama to Vijayawada.",
+     "source_url": "https://www.thehansindia.com/news/cities/amaravati/hyd-vja-highway-to-become-rs-10287-cr-economic-lifeline-1155475"
+    },
+    {
+     "key": "length",
+     "value": 15.55,
+     "unit": "km",
+     "as_of": "2026-12-24",
+     "text": "New bypass from Kachavaram by Mulapadu to Paschima Ibrahimpatnam.",
+     "source_url": "https://www.thehansindia.com/news/cities/amaravati/hyd-vja-highway-to-become-rs-10287-cr-economic-lifeline-1155475"
+    },
+    {
+     "key": "length",
+     "value": 6.7,
+     "unit": "km",
+     "as_of": "2026-12-24",
+     "text": "New bypass from Ambupeta to Ithavaram.",
+     "source_url": "https://www.thehansindia.com/news/cities/amaravati/hyd-vja-highway-to-become-rs-10287-cr-economic-lifeline-1155475"
+    },
+    {
+     "key": "other",
+     "value": 2.5,
+     "unit": "years",
+     "as_of": "2026-12-24",
+     "text": "Planned building time.",
+     "source_url": "https://ddindia.co.in/2026/12/cabinet-approves-six-laning-of-hyderabad-vijayawada-highway-at-rs-10287-crore/"
+    },
+    {
+     "key": "other",
+     "value": 20,
+     "unit": "years",
+     "as_of": "2026-12-24",
+     "text": "Concession period.",
+     "source_url": "https://ddindia.co.in/2026/12/cabinet-approves-six-laning-of-hyderabad-vijayawada-highway-at-rs-10287-crore/"
+    }
+   ],
+   "disagree": [
+    {
+     "topic": "Which road is it?",
+     "views": [
+      {
+       "text": "Widening of the existing NH-65 (public broadcaster and other reports).",
+       "source_url": "https://ddindia.co.in/2026/12/cabinet-approves-six-laning-of-hyderabad-vijayawada-highway-at-rs-10287-crore/"
+      },
+      {
+       "text": "A new greenfield road between Hyderabad and Amaravati (one newspaper; that is a separate plan).",
+       "source_url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/vijayawada-airports-new-terminal-95-per-cent-complete-ram-mohan-naidu-2017482"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://ddindia.co.in/2026/12/cabinet-approves-six-laning-of-hyderabad-vijayawada-highway-at-rs-10287-crore/",
+     "publisher": "DD India (public broadcaster)",
+     "date": "2026-12-24",
+     "type": "press"
+    },
+    {
+     "url": "https://www.siasat.com/ap-cm-thanks-pm-modi-for-six-lane-hyderabad-vijayawada-highway-3607652/",
+     "publisher": "The Siasat Daily (agency)",
+     "date": "2026-12-25",
+     "type": "press"
+    },
+    {
+     "url": "https://www.thehansindia.com/news/cities/amaravati/hyd-vja-highway-to-become-rs-10287-cr-economic-lifeline-1155475",
+     "publisher": "The Hans India",
+     "date": "2026-12-25",
+     "type": "press"
+    }
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "p:dagadarthi-airport",
+   "checked": "2026-12-31",
+   "sources": [
+    {
+     "url": "https://d1iqs11s118g8j.cloudfront.net/uploads/index-docs/AP_Socio_Economic_Survey_2024_25.pdf",
+     "publisher": "Government of Andhra Pradesh, Socio Economic Survey 2024-25",
+     "date": "2024-25",
+     "type": "official",
+     "page": 155
+    },
+    {
+     "url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/dagadarthi-airport-still-awaits-approved-bids-centre-1975270",
+     "publisher": "Deccan Chronicle",
+     "date": "2026-07-30",
+     "type": "press"
+    }
+   ],
+   "facts": [
+    {
+     "key": "land_acquired",
+     "value": 635,
+     "unit": "acres",
+     "as_of": "2024-25",
+     "text": "Land acquired out of 1,380 acres needed; 481.142 acres were still to come from the forest department.",
+     "source_url": "https://d1iqs11s118g8j.cloudfront.net/uploads/index-docs/AP_Socio_Economic_Survey_2024_25.pdf",
+     "page": 155
+    }
+   ],
+   "disagree": [
+    {
+     "topic": "Cost",
+     "views": [
+      {
+       "text": "₹1,499.17 crore (state survey 2024-25).",
+       "source_url": "https://d1iqs11s118g8j.cloudfront.net/uploads/index-docs/AP_Socio_Economic_Survey_2024_25.pdf"
+      },
+      {
+       "text": "₹916 crore named with the third tender (June 2026).",
+       "source_url": "https://swarajyamag.com/amp/story/news-brief/andhra-pradesh-floats-third-tender-for-916-crore-dagadarthi-airport-after-previous-bids-fail"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p:kurnool-airport-city",
+   "checked": "2026-12-31",
+   "sources": [
+    {
+     "url": "https://d1iqs11s118g8j.cloudfront.net/uploads/index-docs/AP_Socio_Economic_Survey_2024_25.pdf",
+     "publisher": "Government of Andhra Pradesh, Socio Economic Survey 2024-25",
+     "date": "2024-25",
+     "type": "official",
+     "page": 155
+    }
+   ],
+   "facts": [
+    {
+     "key": "area",
+     "value": 1008,
+     "unit": "acres",
+     "as_of": "2024-25",
+     "text": "Land beside the airport that the state is developing; the airport city itself has 541.22 acres.",
+     "source_url": "https://d1iqs11s118g8j.cloudfront.net/uploads/index-docs/AP_Socio_Economic_Survey_2024_25.pdf",
+     "page": 155
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2021-03-25",
+     "type": "opened",
+     "text_en": "The airport starts work.",
+     "text_te": "విమానాశ్రయం పనిచేయడం మొదలైంది.",
+     "source_url": "https://d1iqs11s118g8j.cloudfront.net/uploads/index-docs/AP_Socio_Economic_Survey_2024_25.pdf"
+    }
+   ]
+  },
+  {
+   "id": "p:prakasam-barrage-seaplane",
+   "type": "project",
+   "status": "preparation",
+   "status_as_of": "2026-05-20",
+   "status_reason": "The Federal (20 May 2026): no major works in the past year; tendering is to begin. A draft environmental report was published in April 2026.",
+   "money": [
+    {
+     "crore": 20,
+     "what": "sanctioned",
+     "as_of": "2026-05-20",
+     "source_url": "https://federaldbsite.hocalwire.in/category/states/south/andhra-pradesh/andhra-pradesh-seaplane-operations-tourism-udan-scheme-243844",
+     "text": "Central aid under the UDAN air travel scheme (approximate)."
+    }
+   ],
+   "target": {
+    "date": "2027-01",
+    "first_target": null,
+    "source_url": "https://federaldbsite.hocalwire.in/category/states/south/andhra-pradesh/andhra-pradesh-seaplane-operations-tourism-udan-scheme-243844"
+   },
+   "timeline": [
+    {
+     "date": "2026-04",
+     "type": "milestone",
+     "text_en": "The draft environmental report is published; a public hearing is set for 21 May 2026.",
+     "text_te": "పర్యావరణ ముసాయిదా నివేదిక విడుదలైంది; 2026 మే 21న ప్రజాభిప్రాయ సేకరణ నిర్ణయించారు.",
+     "source_url": "https://humanrightsforum.org/?p=13820"
+    }
+   ],
+   "today_en": "In May 2026 no major work had been done. The Centre gives part of the money and the state was about to invite bids. No later report was found.",
+   "today_te": "2026 మే నాటికి పెద్ద పనులేవీ జరగలేదు. కేంద్రం కొంత నిధులు ఇస్తుంది; రాష్ట్రం టెండర్లు పిలవాల్సి ఉంది. తర్వాతి సమాచారం దొరకలేదు.",
+   "future_en": "The state named January 2027 for the first flights to Srisailam. A civil rights group asks for the draft environmental report to be withdrawn.",
+   "future_te": "శ్రీశైలానికి తొలి విమానాలు 2027 జనవరిలో అని రాష్ట్రం చెప్పింది. పర్యావరణ ముసాయిదా నివేదికను వెనక్కి తీసుకోవాలని ఒక హక్కుల సంస్థ కోరుతోంది.",
+   "steps": [
+    {
+     "by": "2027",
+     "text_en": "First seaplane flights between Vijayawada and Srisailam in January 2027 (plan of May 2026).",
+     "text_te": "విజయవాడ–శ్రీశైలం తొలి సీప్లేన్ 2027 జనవరిలో (2026 మే ప్రణాళిక).",
+     "source_url": "https://federaldbsite.hocalwire.in/category/states/south/andhra-pradesh/andhra-pradesh-seaplane-operations-tourism-udan-scheme-243844",
+     "date": "2027-01"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://federaldbsite.hocalwire.in/category/states/south/andhra-pradesh/andhra-pradesh-seaplane-operations-tourism-udan-scheme-243844",
+     "publisher": "The Federal",
+     "date": "2026-05-20",
+     "type": "press"
+    },
+    {
+     "url": "https://humanrightsforum.org/?p=13820",
+     "publisher": "Human Rights Forum",
+     "date": "2026-04-24",
+     "type": "press"
+    },
+    {
+     "url": "https://d1iqs11s118g8j.cloudfront.net/uploads/index-docs/AP_Socio_Economic_Survey_2024_25.pdf",
+     "publisher": "Government of Andhra Pradesh, Socio Economic Survey 2024-25",
+     "date": "2024-25",
+     "type": "official",
+     "page": 155
+    }
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "p:ongole-airport",
+   "checked": "2026-12-31",
+   "sources": [
+    {
+     "url": "https://d1iqs11s118g8j.cloudfront.net/uploads/index-docs/AP_Socio_Economic_Survey_2024_25.pdf",
+     "publisher": "Government of Andhra Pradesh, Socio Economic Survey 2024-25",
+     "date": "2024-25",
+     "type": "official",
+     "page": 154
+    },
+    {
+     "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/aai-conducts-pre-feasibility-study-for-proposed-airport-sites-at-kuppam-srikakulam-ongole-1935949",
+     "publisher": "Deccan Chronicle",
+     "date": "2026-02-09",
+     "type": "press"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-02-09",
+     "type": "milestone",
+     "text_en": "The Union government says the airports authority has made a first study of the site.",
+     "text_te": "ఈ స్థలంపై తొలి అధ్యయనం చేసినట్లు కేంద్రం తెలిపింది.",
+     "source_url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/aai-conducts-pre-feasibility-study-for-proposed-airport-sites-at-kuppam-srikakulam-ongole-1935949"
+    }
+   ],
+   "status": "announced",
+   "status_as_of": "2026-02-09"
+  },
+  {
+   "id": "p:tadepalligudem-airport",
+   "checked": "2026-12-31",
+   "sources": [
+    {
+     "url": "https://d1iqs11s118g8j.cloudfront.net/uploads/index-docs/AP_Socio_Economic_Survey_2024_25.pdf",
+     "publisher": "Government of Andhra Pradesh, Socio Economic Survey 2024-25",
+     "date": "2024-25",
+     "type": "official",
+     "page": 154
+    },
+    {
+     "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/aai-conducts-pre-feasibility-study-for-proposed-airport-sites-at-kuppam-srikakulam-ongole-1935949",
+     "publisher": "Deccan Chronicle",
+     "date": "2026-02-09",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "id": "p:nagarjunasagar-airport",
+   "checked": "2026-12-31",
+   "sources": [
+    {
+     "url": "https://d1iqs11s118g8j.cloudfront.net/uploads/index-docs/AP_Socio_Economic_Survey_2024_25.pdf",
+     "publisher": "Government of Andhra Pradesh, Socio Economic Survey 2024-25",
+     "date": "2024-25",
+     "type": "official",
+     "page": 154
+    }
+   ]
+  },
+  {
+   "id": "p:tuni-annavaram-airport",
+   "checked": "2026-12-31",
+   "sources": [
+    {
+     "url": "https://d1iqs11s118g8j.cloudfront.net/uploads/index-docs/AP_Socio_Economic_Survey_2024_25.pdf",
+     "publisher": "Government of Andhra Pradesh, Socio Economic Survey 2024-25",
+     "date": "2024-25",
+     "type": "official",
+     "page": 154
+    }
+   ]
+  },
+  {
+   "id": "p:amaravati-outer-ring-road",
+   "checked": "2026-12-31",
+   "sources": [
+    {
+     "url": "https://www.thehansindia.com/news/cities/amaravati/rs-30491-cr-amaravati-orr-takes-shape-1126336",
+     "publisher": "The Hans India",
+     "date": "2026-09-28",
+     "type": "press"
+    },
+    {
+     "url": "https://www.thenewsminute.com/andhra-pradesh/nhai-floats-rs-11538-crore-tenders-for-amaravati-outer-ring-road",
+     "publisher": "The News Minute",
+     "date": "2026-10-07",
+     "type": "press"
+    },
+    {
+     "url": "https://swarajyamag.com/news-brief/nhai-floats-tenders-for-rs-13092-crore-six-lane-amaravati-outer-ring-road-in-andhra-pradesh",
+     "publisher": "Swarajya",
+     "date": "2026-10-03",
+     "type": "press"
+    },
+    {
+     "url": "https://hyderabadmail.com/amaravati-outer-ring-road-two-packages-bot-model/",
+     "publisher": "Hyderabad Mail",
+     "date": "2026-11-13",
+     "type": "press"
+    }
+   ],
+   "facts": [
+    {
+     "key": "cost",
+     "value": 13091.75,
+     "unit": "crore rupees",
+     "as_of": "2026-10-02",
+     "text": "Sum of the bid project costs of the four sections in the October tender (the plain estimates add up to ₹11,537.70 crore).",
+     "source_url": "https://swarajyamag.com/news-brief/nhai-floats-tenders-for-rs-13092-crore-six-lane-amaravati-outer-ring-road-in-andhra-pradesh"
+    }
+   ]
+  },
+  {
+   "id": "p:ibm-quantum-computer-amaravati",
+   "checked": "2026-12-31",
+   "sources": [
+    {
+     "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-govt-to-launch-amaravati-quantum-valley-with-120-qubit-ibm-computer-on-feb-3-2011986",
+     "publisher": "Deccan Chronicle",
+     "date": "2026-12-08",
+     "type": "press"
+    },
+    {
+     "url": "https://crda.ap.gov.in/APCRDADOCS/GOSACTSRULES/Capital%20City/01~17232026MAUD_RT21_E.pdf",
+     "publisher": "Government of Andhra Pradesh, order G.O.Rt.No. 21",
+     "date": "2026-01-09",
+     "type": "official"
+    }
+   ],
+   "steps": [
+    {
+     "by": "2027",
+     "text_en": "The quantum computer is to be opened on 3 February 2027.",
+     "text_te": "క్వాంటం కంప్యూటర్‌ను 2027 ఫిబ్రవరి 3న ప్రారంభించాలి.",
+     "source_url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-govt-to-launch-amaravati-quantum-valley-with-120-qubit-ibm-computer-on-feb-3-2011986",
+     "date": "2027-02-03"
+    },
+    {
+     "by": "2030",
+     "text_en": "The state wants Amaravati to be among the five leading quantum computing centres of the world by 2030.",
+     "text_te": "2030 నాటికి ప్రపంచంలోని ఐదు ప్రముఖ క్వాంటం కేంద్రాల్లో అమరావతి ఒకటి కావాలని రాష్ట్ర లక్ష్యం.",
+     "source_url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-govt-to-launch-amaravati-quantum-valley-with-120-qubit-ibm-computer-on-feb-3-2011986",
+     "date": "2030"
+    }
+   ],
+   "money": [
+    {
+     "crore": 137,
+     "what": "sanctioned",
+     "as_of": "2026-01-09",
+     "source_url": "https://crda.ap.gov.in/APCRDADOCS/GOSACTSRULES/Capital%20City/01~17232026MAUD_RT21_E.pdf",
+     "text": "Government sanction for the building of the computing centre; contract of ₹103.96 crore without taxes to Larsen & Toubro."
+    }
+   ]
+  },
+  {
+   "id": "p:quantum-valley-towers-amaravati",
+   "checked": "2026-12-31",
+   "sources": [
+    {
+     "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/quantum-valley-project-targets-25000-jobs-1995552",
+     "publisher": "Deccan Chronicle",
+     "date": "2026-10-13",
+     "type": "press"
+    },
+    {
+     "url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/apcrda-clears-rs-1205-cr-quantum-valley-towers-ropeway-projects-for-amaravati-1976667",
+     "publisher": "Deccan Chronicle",
+     "date": "2026-08-05",
+     "type": "press"
+    },
+    {
+     "url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/apcrda-clears-key-amaravati-projects-lt-bags-quantum-facility-contract-1976758",
+     "publisher": "Deccan Chronicle",
+     "date": "2026-08-05",
+     "type": "press"
+    }
+   ],
+   "facts": [
+    {
+     "key": "contract_value",
+     "value": 1280,
+     "unit": "crore rupees",
+     "as_of": "2026-08-05",
+     "text": "Contract of Larsen & Toubro for the quantum facility.",
+     "source_url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/apcrda-clears-key-amaravati-projects-lt-bags-quantum-facility-contract-1976758"
+    }
+   ],
+   "disagree": [
+    {
+     "topic": "Cost of the first two towers",
+     "views": [
+      {
+       "text": "₹1,205 crore (report of 5 August 2026).",
+       "source_url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/apcrda-clears-rs-1205-cr-quantum-valley-towers-ropeway-projects-for-amaravati-1976667"
+      },
+      {
+       "text": "₹1,280 crore contract of Larsen & Toubro (second report of the same day).",
+       "source_url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/apcrda-clears-key-amaravati-projects-lt-bags-quantum-facility-contract-1976758"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p:amaravati-krishna-iconic-bridge",
+   "checked": "2026-12-31",
+   "sources": [
+    {
+     "url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/apcrda-clears-key-amaravati-projects-lt-bags-quantum-facility-contract-1976758",
+     "publisher": "Deccan Chronicle",
+     "date": "2026-08-05",
+     "type": "press"
+    },
+    {
+     "url": "https://swarajyamag.com/amp/story/news-brief/andhra-pradesh-seeks-central-support-for-six-lane-iconic-bridge-on-krishna-river-to-link-amaravati-with-nh-65-and-nh-16",
+     "publisher": "Swarajya",
+     "date": "2025-12-21",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "id": "p:hyderabad-amaravati-chennai-high-speed-rail",
+   "checked": "2026-12-31",
+   "sources": [
+    {
+     "url": "https://www.businesstoday.in/india/story/hyderabad-chennai-bullet-train-via-amaravati-check-full-760-km-route-18-stations-proposed-here-548932-2026-08-13",
+     "publisher": "Business Today",
+     "date": "2026-08-13",
+     "type": "press"
+    },
+    {
+     "url": "https://swarajyamag.com/amp/story/news-brief%2Frailways-targets-dpr-completion-for-three-new-bullet-train-corridors-by-march-2027-report",
+     "publisher": "Swarajya",
+     "date": "2026-04-05",
+     "type": "press"
+    }
+   ],
+   "facts": [
+    {
+     "key": "length",
+     "value": 760,
+     "unit": "km",
+     "as_of": "2026-08-13",
+     "text": "Approximate length of the planned route.",
+     "source_url": "https://www.businesstoday.in/india/story/hyderabad-chennai-bullet-train-via-amaravati-check-full-760-km-route-18-stations-proposed-here-548932-2026-08-13"
+    },
+    {
+     "key": "count",
+     "value": 18,
+     "unit": "stations",
+     "as_of": "2026-08-13",
+     "text": "Stations proposed.",
+     "source_url": "https://www.businesstoday.in/india/story/hyderabad-chennai-bullet-train-via-amaravati-check-full-760-km-route-18-stations-proposed-here-548932-2026-08-13"
+    }
+   ],
+   "steps": [
+    {
+     "by": "2027",
+     "text_en": "The detailed project report for Hyderabad to Chennai is due by March 2027; it is a study, not an approval.",
+     "text_te": "హైదరాబాద్–చెన్నై మార్గం సమగ్ర నివేదిక 2027 మార్చిలోపు పూర్తి కావాలి; ఇది అధ్యయనమే, ఆమోదం కాదు.",
+     "source_url": "https://swarajyamag.com/amp/story/news-brief%2Frailways-targets-dpr-completion-for-three-new-bullet-train-corridors-by-march-2027-report",
+     "date": "2027-03"
+    }
+   ]
+  },
+  {
+   "id": "p:kuppam-airport",
+   "checked": "2026-12-31",
+   "sources": [
+    {
+     "url": "https://vimanan.com/2026/10/09/kuppam-and-srikakulam-airports-get-site-clearance-andhra-pradesh-opens-two-new-aviation-corridors/",
+     "publisher": "Vimanan",
+     "date": null,
+     "type": "press"
+    },
+    {
+     "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/sc-clears-kuppam-airport-land-acquisition-dismisses-petitions-1953824",
+     "publisher": "Deccan Chronicle",
+     "date": "2026-04-30",
+     "type": "press"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-04-30",
+     "type": "milestone",
+     "text_en": "The Supreme Court rejects petitions against the land acquisition.",
+     "text_te": "భూసేకరణపై దాఖలైన పిటిషన్లను సుప్రీంకోర్టు కొట్టివేసింది.",
+     "source_url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/sc-clears-kuppam-airport-land-acquisition-dismisses-petitions-1953824"
+    }
+   ]
+  },
+  {
+   "id": "p:srikakulam-airport",
+   "checked": "2026-12-31",
+   "sources": [
+    {
+     "url": "https://vimanan.com/2026/10/09/kuppam-and-srikakulam-airports-get-site-clearance-andhra-pradesh-opens-two-new-aviation-corridors/",
+     "publisher": "Vimanan",
+     "date": null,
+     "type": "press"
+    }
+   ],
+   "facts": [
+    {
+     "key": "area",
+     "value": 1200,
+     "unit": "acres",
+     "as_of": "2026-10-07",
+     "text": "Approximate area of the proposed site in the Palasa region.",
+     "source_url": "https://vimanan.com/2026/10/09/kuppam-and-srikakulam-airports-get-site-clearance-andhra-pradesh-opens-two-new-aviation-corridors/"
+    }
+   ]
+  },
+  {
+   "id": "p:basavatarakam-cancer-hospital-amaravati",
+   "checked": "2026-12-31",
+   "sources": [
+    {
+     "url": "https://www.thehansindia.com/andhra-pradesh/balakrishna-launches-construction-of-basavatarakam-hospital-in-amaravati-1070966",
+     "publisher": "The Hans India",
+     "date": "2026-05-01",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "id": "p:bits-pilani-amaravati",
+   "checked": "2026-12-31",
+   "sources": [
+    {
+     "url": "https://www.ap7am.com/en/123501/amaravati-emerges-as-indias-next-premier-educational-hub",
+     "publisher": "AP7AM",
+     "date": null,
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "id": "p:xlri-amaravati",
+   "checked": "2026-12-31",
+   "sources": [
+    {
+     "url": "https://www.devdiscourse.com/article/education/3841529-xlri-expands-horizons-with-new-amaravati-campus",
+     "publisher": "Devdiscourse",
+     "date": "2026-03-17",
+     "type": "press"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-03-13",
+     "type": "milestone",
+     "text_en": "Agreement signed with the capital authority.",
+     "text_te": "రాజధాని ప్రాధికార సంస్థతో ఒప్పందం కుదిరింది.",
+     "source_url": "https://www.devdiscourse.com/article/education/3841529-xlri-expands-horizons-with-new-amaravati-campus"
+    }
+   ]
+  },
+  {
+   "id": "p:amaravati-second-land-pooling",
+   "checked": "2026-12-31",
+   "sources": [
+    {
+     "url": "https://www.siasat.com/ap-cabinet-approves-pooling-16666-acres-for-amaravati-under-second-phase-3306061/",
+     "publisher": "The Siasat Daily (agency)",
+     "date": "2025-11-28",
+     "type": "press"
+    },
+    {
+     "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/cabinet-approves-rs-75979-crore-for-amaravati-sangamam-at-sakhamuru-1984671",
+     "publisher": "Deccan Chronicle",
+     "date": "2026-09-04",
+     "type": "press"
+    },
+    {
+     "url": "https://propnewstime.com/latestnewsstories/NDI4MTM=/12-farmers-pool-18-141-acres-of-land-for-amaravati-development-and-railway-line-project",
+     "publisher": "Prop News Time",
+     "date": null,
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "id": "p:amaravati-sports-city",
+   "checked": "2026-12-31",
+   "sources": [
+    {
+     "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/sports-city-in-2500-acres-to-come-up-in-amaravati-narayana-1921585",
+     "publisher": "Deccan Chronicle",
+     "date": "2025-12-04",
+     "type": "press"
+    },
+    {
+     "url": "https://d1iqs11s118g8j.cloudfront.net/uploads/index-docs/AP_Socio_Economic_Survey_2024_25.pdf",
+     "publisher": "Government of Andhra Pradesh, Socio Economic Survey 2024-25",
+     "date": "2024-25",
+     "type": "official",
+     "page": 343
+    }
+   ]
+  },
+  {
+   "id": "p:amaravati-dhyana-buddha",
+   "checked": "2026-12-31",
+   "sources": [
+    {
+     "url": "https://www.etvbharat.com/en/state/andhra-pradesh-moves-to-revive-buddhist-circuit-amaravati-meditation-park-to-get-a-makeover-enn26120903264",
+     "publisher": "ETV Bharat",
+     "date": "2026-12-09",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "id": "p:hyderabad-amaravati-expressway",
+   "checked": "2026-12-31",
+   "sources": [
+    {
+     "url": "https://newsmeter.in/nation/gadkari-assures-help-for-telanganas-infrastructure-push-but-offers-no-project-specific-approvals-779623",
+     "publisher": "NewsMeter",
+     "date": "2026-11-19",
+     "type": "press"
+    },
+    {
+     "url": "https://hyderabadmail.com/hyderabad-amaravati-greenfield-expressway-alignment-finalised/",
+     "publisher": "Hyderabad Mail",
+     "date": "2025-09-11",
+     "type": "press"
+    }
+   ],
+   "facts": [
+    {
+     "key": "length",
+     "value": 297.82,
+     "unit": "km",
+     "as_of": "2025-09-11",
+     "text": "Whole road: about 118 km in Telangana and 180 km in Andhra Pradesh (preliminary plan).",
+     "source_url": "https://hyderabadmail.com/hyderabad-amaravati-greenfield-expressway-alignment-finalised/"
+    },
+    {
+     "key": "cost",
+     "value": 10000,
+     "unit": "crore rupees",
+     "as_of": "2025-09-11",
+     "text": "Early estimate with land (more than); not an approved cost.",
+     "source_url": "https://hyderabadmail.com/hyderabad-amaravati-greenfield-expressway-alignment-finalised/"
+    }
+   ]
+  }
+ ]
+}
