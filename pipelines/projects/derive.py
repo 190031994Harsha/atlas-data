@@ -12,7 +12,7 @@ ST, MO, POP = "src:ap-projects-2026-11", f"src:mospi-{LAST}", "src:des-ddp-2025"
 SHOWN = {"en": "687 of the 714 rows of the state's list are shown; 27 were left out by the rules of this atlas or as a double.", "te": "ప్రభుత్వ జాబితాలోని 714 వరుసల్లో 687 ఇక్కడ ఉన్నాయి; 27 ఈ అట్లాస్ నియమాల వల్ల లేదా రెండుసార్లు రావడం వల్ల చూపలేదు."}
 EN = "January February March April May June July August September October November December".split()
 TE = "జనవరి ఫిబ్రవరి మార్చి ఏప్రిల్ మే జూన్ జూలై ఆగస్టు సెప్టెంబర్ అక్టోబర్ నవంబర్ డిసెంబర్".split()
-STAGE = {"announced": "announced", "approved": "approved", "preparation": "approved", "construction": "building", "stalled": "approved", "partly_operating": "working", "operating": "working", "cancelled": None}
+STAGE = {"announced": "announced", "approved": "approved", "preparation": "preparation", "construction": "building", "stalled": "approved", "partly_operating": "working", "operating": "working", "cancelled": None}
 
 
 def number(day):
@@ -349,7 +349,19 @@ def run(items, who):
 
 
 # --- files ------------------------------------------------------------------------------------------------------------------------
-COLUMNS = ["id", "first", "target", "late", "approved", "cost", "spent", "percent", "still_since", "pace", "pace_months", "as_of", "page", "changes", "at_least", "source", "completed"]
+COLUMNS = ["id", "first", "target", "late", "approved", "cost", "spent", "percent", "still_since", "pace", "pace_months", "as_of", "page", "changes", "at_least", "source", "completed", "first_other"]
+
+
+def other_first(e):
+    """The other original date where the ministry's reports give more than one (topic "Original completion date"): the latest of them."""
+    months_ = "January February March April May June July August September October November December".split()
+    first, found = (e.get("target") or {}).get("first_target"), set()
+    for d in e.get("disagree") or []:
+        if d["topic"]["en"] == "Original completion date":
+            for v in d["views"]:
+                if m := re.search(r"(" + "|".join(months_) + r") (\d{4})$", v["text"]["en"]):
+                    found.add(f"{m[2]}-{months_.index(m[1]) + 1:02d}")
+    return max(found - {first}, default=None)
 
 
 def check_row(e):
@@ -361,7 +373,7 @@ def check_row(e):
     src = pr[-1]["source"] if pr else spent["source"] if spent else t["source"]
     v = {"id": e["id"], "first": t.get("first_target"), "target": t.get("date"), "late": e.get("late_months"), "approved": approved and approved["crore"], "cost": cost and cost["crore"], "spent": spent and spent["crore"],
          "percent": pr[-1]["percent"] if pr else None, "still_since": e.get("still_since"), "pace": pace.get("points"), "pace_months": pace.get("months"), "as_of": e["status_as_of"], "page": page[0] if page and e["sec"] == "central" else None,
-         "changes": len(e["date_changes"]) if "date_changes" in e else None, "at_least": 1 if e.get("passed") else 0, "source": src, "completed": e.get("completed")}
+         "changes": len(e["date_changes"]) if "date_changes" in e else None, "at_least": 1 if e.get("passed") else 0, "source": src, "completed": e.get("completed"), "first_other": other_first(e)}
     return [v[c] for c in COLUMNS]
 
 
@@ -381,8 +393,6 @@ def index_row(e):
 
 def stage(e):
     s = STAGE[e["status"]]
-    if e["status"] == "preparation" and not any(x["type"] == "approved" for x in e["timeline"]) and not cost_of(e, ("sanctioned",)):
-        return "announced"  # no sanction on record
     return s
 
 

@@ -278,3 +278,4 @@ other than the Survey of India outline; text or pictures copied from newspapers 
 - 2026-12-31, facts3, `projects/capital/allotments.geojson` properties: optional `stage`, `stage_as_of`, `village`, `paper_acres`, `paper` (newer paper on the same plot).
 - 2026-12-31, facts3, `changes/`: what only makes the atlas more exact (a stage set back, a year that gets its month, the sum of another newspaper) is no item.
 - 2026-12-31, facts3, `out/problems/index.json`: optional `until` = last day that the main figure counts (a year that is not over).
+- 2026-12-31, facts3, `projects/invest.json`: `stage` may also be `preparation` (land, clearance, tender: approved, not yet being built). `projects/check.json`: last column `first_other` = the other original date where the reports print more than one, the latest of them ("YYYY-MM"), otherwise `null`; `first` stays the date of the newest report.
