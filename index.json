@@ -1,0 +1,26 @@
+[
+ {
+  "n": 0,
+  "url": "https://mercomindia.com/andhra-pradesh-investments-in-renewable-energy-infrastructure-jobs",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 64926,
+  "text": 3644
+ },
+ {
+  "n": 1,
+  "url": "https://www.tatapower.com/news-and-media/media-releases/800mw-renewable-energy-project-in-andhra-pradesh",
+  "status": 200,
+  "type": "text/html;charset=utf-8",
+  "bytes": 257261,
+  "text": 24084
+ },
+ {
+  "n": 2,
+  "url": "https://www.cmch-vellore.edu/cmc-vellore-to-set-up-a-new-medical-college-at-chittoor",
+  "status": 200,
+  "type": "text/html",
+  "bytes": 51881,
+  "text": 6080
+ }
+]
