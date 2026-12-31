@@ -1,0 +1,80 @@
+[
+ {
+  "n": 0,
+  "url": "https://en.wikipedia.org/wiki/Kotasattemma_Temple,_Nidadavolu",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 127518,
+  "text": 7591
+ },
+ {
+  "n": 1,
+  "url": "https://cdma.ap.gov.in/en/node/1844",
+  "error": "http 404"
+ },
+ {
+  "n": 2,
+  "url": "https://cdma.ap.gov.in/en/node/686",
+  "error": "http 404"
+ },
+ {
+  "n": 3,
+  "url": "https://en.wikipedia.org/wiki/Krishnadevipeta",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 118808,
+  "text": 7410
+ },
+ {
+  "n": 4,
+  "url": "https://cdma.ap.gov.in/en/node/711",
+  "error": "http 404"
+ },
+ {
+  "n": 5,
+  "url": "https://te.wikipedia.org/wiki/%E0%B0%AA%E0%B0%BE%E0%B0%B2%E0%B0%95%E0%B1%8A%E0%B0%82%E0%B0%A1",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 147499,
+  "text": 7473
+ },
+ {
+  "n": 6,
+  "url": "https://en.wikipedia.org/wiki/Kondapalli_Toys",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 108672,
+  "text": 6592
+ },
+ {
+  "n": 7,
+  "url": "https://ntr.ap.gov.in/one-district-one-product/",
+  "error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
+ },
+ {
+  "n": 8,
+  "url": "https://vuyyuru.splenden.in/?p=1239",
+  "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+ },
+ {
+  "n": 9,
+  "url": "https://en.wikipedia.org/wiki/Nandigama",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 178140,
+  "text": 14929
+ },
+ {
+  "n": 10,
+  "url": "https://en.wikipedia.org/wiki/Chalukyas_of_Nidadavolu",
+  "error": "http 404"
+ },
+ {
+  "n": 11,
+  "url": "https://en.wikipedia.org/wiki/Eastern_Chalukyas",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 307926,
+  "text": 29526
+ }
+]
