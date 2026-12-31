@@ -26,7 +26,7 @@ UTF-8 JSON: `{"s": [[x, y, "English", "Telugu", "locality"], ...], "d": [[x, y, 
 UTF-8 JSON: `{"l": [[x, y, "kind", "English", "Telugu"], ...], "h": [[x, y], ...]}`; x, y in degrees x 1e5, absolute. At most about 1.5 MB in all.
 `l`: only what lies within 60 m of a road of the core or the streets. Kinds: `temple`, `mosque`, `church`, `worship` (other or unknown religion), `fuel`, `bus` (bus stations; bus stops only with a name and in towns),
 `rail` (station), `gate` (level crossing), `canal`, `river` (middle of a road bridge over it), `statue` (also clock towers), `tank` (water tower), `school`, `hospital`, `market`, `cinema`.
-Both names may be empty: the kind is enough. A hospital named after a doctor and anything that looks like a person's home has no name here. The same kind twice within 60 m is there once, unless both have different names.
+Both names may be empty: the kind is enough. `fuel` carries only the brand. A place of worship without a religion on the map takes its kind from its name if that says it. A hospital named after a doctor and anything that looks like a person's home has no name here. The same kind twice within 60 m is there once, unless both have different names.
 `h`: `traffic_calming` = bump, hump, table, cushion, mini_bumps, rumble_strip or yes, at a point of our roads. Only what is mapped: no entry does not mean that there is no speed breaker.
 
 ## Additions (31 December 2026, by the pipeline; nothing above changes its meaning)
@@ -38,8 +38,10 @@ Both names may be empty: the kind is enough. A hospital named after a doctor and
 - A bollard, a block or a locked gate ends the street on both sides. The two ends are different free points, 1 to 2 m apart.
 - A forbidden turn between two streets of different tiles cannot be written; the build reports how many there are (`bans lost between two tiles`).
 - `locality` in the search is "Quarter, Town" when a quarter or village lies in or near a town, else one name; empty if no place is near. Names of main roads are in `s` as well,
-  except those longer than 60 km in all.
-- Left out: names that fall under `rules/no_label.yaml` and names that look like the home of a person ("... house", "way to my home").
+  those longer than 60 km in all only in and near towns.
+- Left out: names that fall under `rules/no_label.yaml` and names that look like the home of a person ("... house", "way to my home"). A name also needs a word for a street or a quarter in English or Telugu
+  (road, street, lane, veedhi, nagar, colony, వీధి, రోడ్డు ...; the list is `STREET` in `streets.py`): what stands alone is too often a person or a house. The same holds for the street of a door.
+- `s` also has the other names of a street (`alt_name`, `old_name`, `loc_name`, `official_name`) as entries of their own at the same place.
 
 ## Build and numbers
 `gh workflow run build-travel.yml --ref BRANCH -f task=graph.sh` builds the core and the streets in one job, puts `streets.pmtiles` into the release `tiles`

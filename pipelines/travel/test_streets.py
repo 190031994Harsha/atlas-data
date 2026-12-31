@@ -99,3 +99,16 @@ def test_landmarks(tmp_path):
     assert sorted(r[2:] for r in t["l"]) == [["canal", "Main Canal", ""], ["hospital", "", ""], ["temple", "Lotus Temple", ""]]
     assert t["h"] == [[8050250, 1650000]] and count["speed breakers"] == 1
     assert [r[0] for r in t["l"] if r[2] == "canal"] == [8050300]
+
+
+def test_names_of_landmarks():
+    assert s.mark_name("fuel", {"name": "Somebody Fuels", "brand": "HP"}) == ("fuel", "HP", "") and s.mark_name("fuel", {"name": "Somebody Fuels"}) == ("fuel", "", "")
+    assert s.mark_name("worship", {"name": "Ramalayam"})[0] == "temple" and s.mark_name("worship", {"name": "Jamia Masjid"})[0] == "mosque" and s.mark_name("worship", {"name": "Hall"})[0] == "worship"
+    assert s.mark_name("market", {"name": "Somebody General Store"})[0] == "" and s.mark_name("market", {"name": "Rythu Bazar"}) == ("market", "Rythu Bazar", "")
+
+
+def test_only_names_of_streets():
+    n = s.Names()
+    for bad in ("Somebody Rao", "Dr Somebody", "Lotus Residence Road", "Lotus Villa", "Somebody"): assert n.clean(("", bad, "")) == ("", "", ""), bad
+    for good in ("4th line", "Eluru Road", "Gandhinagar", "Pedda veedhi", "NH 16", "2nd Cross"): assert n.clean(("SH 1", good, "")) == ("SH 1", good, ""), good
+    assert n.clean(("", "Lotus Street", "లోటస్")) == ("", "Lotus Street", "") and n.clean(("", "", "లోటస్ వీధి"))[2]

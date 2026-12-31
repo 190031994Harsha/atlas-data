@@ -26,7 +26,13 @@ CITIES = {"Vijayawada": (80.55, 16.45, 80.75, 16.58), "Visakhapatnam": (83.08, 1
 
 # A street name that is really the house of somebody, or the way to it. Public houses (guest house, light house) are no homes.
 PUBLIC_HOUSE = re.compile(r"\b(?:guest|light|power|rest|ware|round|custom|customs|court|club|pump|opera|slaughter|state|town|traveller'?s|inspection|clearing|old age|green|boat)[\s-]*(?:house|home)\b", re.I)
-HOME = re.compile(r"\b(?:house|houses|home|homes|residence|residency|niwas|nivas|nivasam|nilayam|nilayamu|illu|gruham|gruha|kutir|kuteer|farm\s?house|villa|private|family|farm|own)\b|\b[sdwc]/o\b|\b(?:my|our|mr|mrs|shri\.? ?mr)\b|\bgaru\b|'s (?:place|house|home|street to)|ఇల్లు|ఇంటి|నిలయం|నివాస|గృహ|గారి", re.I)
+HOME = re.compile(r"\b(?:house|houses|home|homes|residence|residency|niwas|nivas|nivasam|nilayam|nilayamu|illu|gruham|gruha|kutir|kuteer|farm\s?house|villa|villas|private|family|farm|own)\b|\b[sdwc]/o\b|\b(?:my|our|mr(?! ?(?:palli|nagar))|mrs|shri\.? ?mr)\b|\bgaru\b|'s (?:place|house|home|street to)|ఇల్లు|ఇంటి|నిలయం|నివాస|గృహ|గారి", re.I)
+# On maps a short street often carries the name of the person or the house at its end. So a name counts only if it says that it is a street or a quarter.
+STREET = re.compile(r"\b(?:roads?|raod|raods|roafd|rode|rd|rds|streets?|sreet|steet|streat|stret|st|lanes?|ln|lines?|marga?|margam?|ve+dh?i|ve+th?i|ve+dhu?lu|bee?dh?i|sandu|sandhu|galli|gali|rasta|raasta|dari|daari|baata|bata|theru|salai|sale|oni|"
+                    r"\w*nagar|nagara|nagaram|colony|colon[iy]e?s?|\w*ba[jz]+a+r|by[\s-]?pass|high\s?way|expressway|main|cross|crossroads?|x roads?|bund|katta|karakatta|ghat|layout|lay out|avenue|ave|boulevard|way|walkway|drive|path|circle|chowk|centre|center|junction|jn|flyover|"
+                    r"fly over|over ?bridge|under ?bridge|underpass|bridge|causeway|ring|link|approach|service|loop|ramp|agraharam|village|town|township|thanda|area|sector|block|phase|ward|extension|enclave|gardens?|peta|pet|palem|pathway|corridor|brts|parking)\b"
+                    r"|^\d+ ?(?:st|nd|rd|th)$|^(?:NH|SH|MDR|AH)[\s-]?\d+\w?$"
+                    r"|రోడ్|వీధి|వీధు|నగర్|నగరం|కాలనీ|కాలని|బజార్|బజారు|మార్గ|దారి|రహదారి|సందు|లైన్|లేన్|బైపాస్|వంతెన|ఫ్లై\s?ఓవర్|హైవే|ఎక్స్\s?ప్రెస్|క్రాస్|మెయిన్|స్ట్రీట్|గ్రామం|అగ్రహారం|సర్కిల్|సెంటర్|కూడలి|కట్ట|బాట", re.I)
 NUMBER = re.compile(r"(?=.*\d)[0-9A-Za-z/\\\-.,# &]{1,20}")
 
 
@@ -36,13 +42,17 @@ def private(name: str) -> bool:
 
 class Names:
     """Which names may be shown: no-label rules as for any plain name, no contacts, no homes of persons."""
-    def __init__(self): self.rules, self.seen, self.dropped = NoLabel(), {}, 0
+    def __init__(self): self.rules, self.seen, self.dropped, self.kept, self.plain = NoLabel(), {}, 0, set(), set()
     def ok(self, n: str) -> bool:
         if n not in self.seen:
             self.seen[n] = not n or (self.rules.name_ok(n) and not private(n)); self.dropped += not self.seen[n]
         return self.seen[n]
     def clean(self, name: tuple[str, str, str]) -> tuple[str, str, str]:
-        return name if all(self.ok(n) for n in name) else (name[0] if self.ok(name[0]) else "", "", "")
+        ref = name[0] if self.ok(name[0]) else ""
+        if not all(self.ok(n) for n in name): return ref, "", ""
+        for n in name[1:]:
+            if n: (self.kept if STREET.search(n) else self.plain).add(n)
+        return ref, *(n if STREET.search(n) else "" for n in name[1:])
 
 
 def tile_of(x: int, y: int, z: int) -> tuple[int, int]:
@@ -339,7 +349,7 @@ def named_streets(rows: list, places) -> list:
     total, by = defaultdict(float), defaultdict(list)
     for (_, en, te), x, y, m in rows: total[en, te] += m
     for (_, en, te), x, y, m in rows:
-        if total[en, te] < 60_000: by[en, te, places.of(x, y)].append((x, y, m))     # a road through half the state is no address
+        if total[en, te] < 60_000 or places.in_town(x, y): by[en, te, places.of(x, y)].append((x, y, m))     # a road through half the state is an address only in towns
     out = []
     for (en, te, where), l in by.items():
         p = np.array(l); lab = near_each_other(p[:, :2] * places.k)
@@ -355,7 +365,7 @@ def doors(path: Path, near, names: Names) -> list:
         k = o.type_str()
         if k == "r": continue
         t = without_contacts({x.k: x.v for x in o.tags}); no, street = g.text(t.get("addr:housenumber")), g.text(t.get("addr:street"))
-        if not NUMBER.fullmatch(no) or re.search(r"[A-Za-z]{4}", no) or not re.search(r"[^\W\d_]{3}", street) or not names.ok(street) or not names.ok(no): continue
+        if not NUMBER.fullmatch(no) or re.search(r"[A-Za-z]{4}", no) or not re.search(r"[^\W\d_]{3}", street) or not STREET.search(street) or not names.ok(street) or not names.ok(no): continue
         if k == "n": x, y = o.lon, o.lat
         else:
             p = [(n.lon, n.lat) for n in o.nodes if n.location.valid()]
@@ -371,6 +381,20 @@ RAISED = {"bump", "hump", "table", "cushion", "mini_bumps", "rumble_strip", "yes
 WORSHIP = {"hindu": "temple", "muslim": "mosque", "christian": "church"}
 MARKS_MAX = 1_500_000
 DOCTOR = re.compile(r"\b(?:dr|doctor)\b|డాక్టర్|డా\.", re.I)
+BY_NAME = [("mosque", re.compile(r"\bma[sz]+[ij]+[dt]e?h?\b|\bmosque\b|\bdargah?\b|మసీదు|దర్గా", re.I)), ("church", re.compile(r"\bchurch\b|చర్చి", re.I)), ("temple", re.compile(r"\b(?:temple|mandir|\w*alayam|gudi|devasthanam)\b|ఆలయం|గుడి|దేవాలయం", re.I))]
+MARKET = re.compile(r"\b(?:market|ba[jz]+a+r|ryth?u ?ba[jz]+a+r|santha)\b|మార్కెట్|బజార్|సంత", re.I)
+BRAND = [("Indian Oil", r"indian ?oil|\bioc"), ("Bharat Petroleum", r"bharat|\bbp(?:cl)?\b"), ("HP", r"hindustan|\bhp(?:cl)?\b"), ("Reliance", r"reliance|jio"), ("Nayara", r"nayara"), ("Essar", r"essar"), ("Shell", r"\bshell\b")]
+def mark_name(kind: str, t: dict) -> tuple[str, str, str]:
+    """Kind and names. A pump carries its brand, not its owner; a market only a name that says market (else it is somebody's shop); a doctor's or a home's name is left empty."""
+    en, te = g.name_of(t)[1:]
+    if kind == "fuel":
+        words = " ".join(t.get(k, "") for k in ("brand", "operator", "name")).lower(); return kind, next((b for b, w in BRAND if re.search(w, words)), ""), ""
+    if kind == "worship": kind = next((k for k, w in BY_NAME if w.search(f"{en} {te}")), kind)
+    if kind == "market" and (en or te) and (not MARKET.search(f"{en} {te}") or re.search(r"\bsuper\s?market|\bstore", en, re.I)): return "", "", ""
+    if private(en) or private(te) or (kind == "hospital" and DOCTOR.search(f"{en} {te}")): en = te = ""
+    return kind, en, te
+
+
 def mark_kind(t: dict) -> str:
     a, h, r, m = t.get("amenity"), t.get("historic"), t.get("railway"), t.get("man_made")
     if a == "place_of_worship": return WORSHIP.get(t.get("religion", ""), "worship")
@@ -409,8 +433,8 @@ def landmarks(path: Path, core, streets: list, where: dict, places, names: Names
         name = g.name_of(t)[1:]
         if not all(names.rules.name_ok(n) and names.rules.name_ok(n, k=kind) for n in name): continue
         if kind == "bus" and t.get("highway") == "bus_stop" and not (any(name) and places.in_town(x, y)): continue
-        if any(private(n) or (kind == "hospital" and DOCTOR.search(n)) for n in name): name = ("", "")
-        rows.append((x, y, kind, *name))
+        kind, *name = mark_name(kind, t)
+        if kind: rows.append((x, y, kind, *name))
     if rows:
         near = np.unique(tree.query(shapely.points(np.array([r[:2] for r in rows]) * k), predicate="dwithin", distance=60)[0]); rows = [rows[i] for i in near]
     # bridges of roads over water: the middle of the bridge
@@ -480,17 +504,23 @@ def main(src: Path, work: Path, out: Path, target: Path) -> None:
     print("main roads that hang on the core only over streets, or not at all:", len(lost))
     tiles, info, kept = build(core, ways + lost, where)
     places = Localities(src / "search.osm.pbf", names); rows = []
-    for refs, at, *_ in ways + [(p[0], p[1][:4] + (names.clean(p[1][4]),) + p[1][5:]) for p in core.pieces]:
-        if not (at[4][1] or at[4][2]): continue
-        xy = np.array([where[r] for r in refs]); m = xy[len(xy) // 2]
-        if shapely.contains_xy(core.near, *m): rows.append((at[4], *m, float(g.metres(xy[:-1, 0], xy[:-1, 1], xy[1:, 0], xy[1:, 1]).sum())))
+    ours = {r for p in core.pieces + kept for r in p[0]}
+    for o in osmium.FileProcessor(str(src / "roads.osm.pbf"), osmium.osm.NODE | osmium.osm.WAY).with_locations().with_filter(osmium.filter.KeyFilter("highway")):
+        if not o.is_way(): continue
+        t = {x.k: x.v for x in o.tags}; hw = t.get("highway", "").removesuffix("_link")
+        if hw not in SMALL and hw not in g.CLASSES: continue
+        said = {names.clean(g.name_of(t))[1:]} | {names.clean(g.name_of({"name": n}))[1:] for k in ("alt_name", "old_name", "loc_name", "official_name") for n in t.get(k, "").split(";")}      # people say Eluru Road, the map says Karl Marx Road
+        said = {n for n in said if any(n)}; mid = o.nodes[len(o.nodes) // 2]
+        if not said or not all(n.location.valid() for n in o.nodes) or not shapely.contains_xy(core.near, mid.lon, mid.lat) or sum(n.ref in ours for n in o.nodes) * 2 < len(o.nodes): continue
+        xy = np.array([(n.lon, n.lat) for n in o.nodes]); long = float(g.metres(xy[:-1, 0], xy[:-1, 1], xy[1:, 0], xy[1:, 1]).sum())
+        rows += [(("", *n), mid.lon, mid.lat, long) for n in sorted(said)]
     s, d = named_streets(rows, places), doors(src / "search.osm.pbf", core.near, names); search = defaultdict(lambda: {"s": [], "d": []})
     for r in sorted(s, key=lambda r: r[2:]): search[tile_of(r[0], r[1], Z_SEARCH)]["s"].append(r)
     for r in d: search[tile_of(r[0], r[1], Z_SEARCH)]["d"].append(r)
     search = {k: json.dumps(v, ensure_ascii=False, separators=(",", ":")).encode() for k, v in search.items()}
     marks, count = landmarks(src / "marks.osm.pbf", core, kept, where, places, names)
     size = write(target, tiles, marks, search, {"name": "streets", "core": core.stamp, "osm": core.osm, "license": "ODbL", "attribution": "OpenStreetMap contributors (ODbL 1.0)"}, g.BOX)
-    info = {"core": core.stamp, **info, "named streets": len(s), "doors": len(d), "landmarks": count, "names left out": names.dropped, **size}
+    info = {"core": core.stamp, **info, "named streets": len(s), "doors": len(d), "landmarks": count, "different names": {"rules or home": names.dropped, "no street word": len(names.plain), "kept": len(names.kept)}, **size}
     print(json.dumps(info, indent=1)); target.with_suffix(".json").write_text(json.dumps(info, indent=1))
 
 
