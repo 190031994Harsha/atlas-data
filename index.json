@@ -1,0 +1,92 @@
+[
+ {
+  "n": 0,
+  "url": "https://kawardha.gov.in/en/tourist-place/bhoramdev-templekawardha/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 123554,
+  "text": 3442
+ },
+ {
+  "n": 1,
+  "url": "https://whc.unesco.org/en/list/246",
+  "status": 200,
+  "type": "text/html;charset=UTF-8",
+  "bytes": 143507,
+  "text": 19538
+ },
+ {
+  "n": 2,
+  "url": "https://whc.unesco.org/en/list/1056",
+  "status": 200,
+  "type": "text/html;charset=UTF-8",
+  "bytes": 149741,
+  "text": 24786
+ },
+ {
+  "n": 3,
+  "url": "https://whc.unesco.org/document/1323",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 60462,
+  "text": 38529
+ },
+ {
+  "n": 4,
+  "url": "https://en.wikipedia.org/wiki/Baidyanath_Temple",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 341306,
+  "text": 28859
+ },
+ {
+  "n": 5,
+  "url": "https://en.wikipedia.org/wiki/Kedarnath_Temple",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 421675,
+  "text": 39501
+ },
+ {
+  "n": 6,
+  "url": "https://en.wikipedia.org/wiki/Konark_Sun_Temple",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 805798,
+  "text": 79521
+ },
+ {
+  "n": 7,
+  "url": "https://en.wikipedia.org/wiki/Mahabodhi_Temple",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 589545,
+  "text": 56949
+ },
+ {
+  "n": 8,
+  "url": "https://en.wikipedia.org/wiki/Bhoramdeo_Temple",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 186103,
+  "text": 19076
+ },
+ {
+  "n": 9,
+  "url": "https://badrinath-kedarnath.gov.in/",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 90526,
+  "text": 5632
+ },
+ {
+  "n": 10,
+  "url": "https://deoghar.nic.in/tourist-place/baba-baidyanath-temple/",
+  "error": "http 404"
+ },
+ {
+  "n": 11,
+  "url": "https://rudraprayag.gov.in/tourist-place/kedarnath/",
+  "error": "http 404"
+ }
+]
