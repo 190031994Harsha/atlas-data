@@ -1,0 +1,72 @@
+[
+ {
+  "n": 0,
+  "url": "https://web.archive.org/web/2023/https://cdma.ap.gov.in/en/node/686",
+  "error": "http 404"
+ },
+ {
+  "n": 1,
+  "url": "https://web.archive.org/web/2022/https://cdma.ap.gov.in/en/node/1844",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 78285,
+  "text": 5805
+ },
+ {
+  "n": 2,
+  "url": "https://web.archive.org/web/2018/http://srikotasattemmaammavaridevasthanam.com/",
+  "status": 200,
+  "type": "text/html",
+  "bytes": 10745,
+  "text": 283
+ },
+ {
+  "n": 3,
+  "url": "https://whatisindia.com/inscriptions/epigraphica_indica/vol29_1951-52/krishnarao9.html",
+  "status": 200,
+  "type": "text/html",
+  "bytes": 60759,
+  "text": 7310
+ },
+ {
+  "n": 4,
+  "url": "https://te.wikipedia.org/wiki/\u0c28\u0c3f\u0c21\u0c26\u0c35\u0c4b\u0c32\u0c41",
+  "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 10-17: ordinal not in range(128)"
+ },
+ {
+  "n": 5,
+  "url": "https://parvathipurammanyam.ap.gov.in/te/festival/",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 6,
+  "url": "https://en.wikipedia.org/wiki/List_of_urban_local_bodies_in_Andhra_Pradesh",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 205800,
+  "text": 20114
+ },
+ {
+  "n": 7,
+  "url": "https://te.wikipedia.org/wiki/\u0c28\u0c02\u0c26\u0c3f\u0c17\u0c3e\u0c2e",
+  "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 10-16: ordinal not in range(128)"
+ },
+ {
+  "n": 8,
+  "url": "https://web.archive.org/web/2024/https://nandigama.cdma.ap.gov.in/",
+  "error": "URLError: <urlopen error [Errno 111] Connection refused>"
+ },
+ {
+  "n": 9,
+  "url": "https://te.wikipedia.org/wiki/\u0c15\u0c4b\u0c1f\u0c38\u0c24\u0c4d\u0c24\u0c46\u0c2e\u0c4d\u0c2e_\u0c26\u0c47\u0c35\u0c3e\u0c32\u0c2f\u0c02",
+  "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 10-20: ordinal not in range(128)"
+ },
+ {
+  "n": 10,
+  "url": "https://www.wisdomlib.org/hinduism/book/the-history-of-andhra-country/d/doc219875.html",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 26642,
+  "text": 5101
+ }
+]
