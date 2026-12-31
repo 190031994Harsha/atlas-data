@@ -23,10 +23,12 @@ UA = {"User-Agent": "atlas-data build (open data)"}
 X0, X1, Y0, Y1 = 182, 189, 113, 120
 
 
-def get(url: str) -> bytes:
+def get(url: str, start: bytes = b"") -> bytes:
     for wait in (5, 20, 60, 0):
         try:
-            return urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=120).read()
+            body = urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=120).read()
+            if not body.startswith(start): raise ValueError(f"no picture but {body[:300]!r}")   # the server reports its troubles with status 200
+            return body
         except Exception as e:
             print("again:", e, flush=True)
             if not wait: raise
@@ -55,7 +57,7 @@ def picture(day: date, back: np.ndarray) -> np.ndarray:
     box = (X0 * step - WORLD, WORLD - Y1 * step, X1 * step - WORLD, WORLD - Y0 * step)
     q = dict(SERVICE="WMS", REQUEST="GetMap", VERSION="1.1.1", LAYERS=LAYER, STYLES="", SRS="EPSG:3857", BBOX=",".join(map(str, box)),
              WIDTH=(X1 - X0) * 256, HEIGHT=(Y1 - Y0) * 256, FORMAT="image/png", TRANSPARENT="TRUE", TIME=day.isoformat())
-    im = np.asarray(Image.open(io.BytesIO(get("https://gibs.earthdata.nasa.gov/wms/epsg3857/best/wms.cgi?" + urllib.parse.urlencode(q)))).convert("RGBA")).astype(np.uint32)
+    im = np.asarray(Image.open(io.BytesIO(get("https://gibs.earthdata.nasa.gov/wms/epsg3857/best/wms.cgi?" + urllib.parse.urlencode(q), b"\x89PNG"))).convert("RGBA")).astype(np.uint32)
     out = back[im[..., 0] << 16 | im[..., 1] << 8 | im[..., 2]]
     seen = im[..., 3] > 0
     print(day, f"seen {seen.mean():.3f}, of it without a number {((out == 255) & seen).sum() / max(1, seen.sum()):.4f}", flush=True)
@@ -69,7 +71,10 @@ def fetch(to: Path) -> None:
     for k in range(23):
         years = []
         for y in YEARS:
-            years.append(picture(date(y, 1, 1) + timedelta(16 * k), back)); time.sleep(1)
+            try: years.append(picture(date(y, 1, 1) + timedelta(16 * k), back))
+            except Exception as e: print("left out:", y, k, e, flush=True)
+            time.sleep(0.7)
+        if len(years) < 3: raise SystemExit("fewer than three years: no usual value")
         a = np.stack(years).astype(np.float32); a[a == 255] = np.nan
         with np.errstate(all="ignore"): mid = np.nanmedian(a, axis=0)
         if total is None: total, weight = np.zeros((12, *mid.shape), np.float32), np.zeros((12, *mid.shape), np.float32)
