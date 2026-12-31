@@ -1,0 +1,76 @@
+[
+ {
+  "n": 0,
+  "url": "https://te.wikipedia.org/wiki/%E0%B0%97%E0%B1%81%E0%B0%B0%E0%B1%8D%E0%B0%B0%E0%B0%82_%E0%B0%9C%E0%B0%BE%E0%B0%B7%E0%B1%81%E0%B0%B5%E0%B0%BE",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 202737,
+  "text": 16217
+ },
+ {
+  "n": 1,
+  "url": "https://commons.wikimedia.org/wiki/Category:Nuzvid",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 82611,
+  "text": 4306
+ },
+ {
+  "n": 2,
+  "url": "https://commons.wikimedia.org/wiki/Category:Vinukonda",
+  "error": "http 404"
+ },
+ {
+  "n": 3,
+  "url": "https://www.nature.com/articles/s41598-025-33793-y",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 508341,
+  "text": 89736
+ },
+ {
+  "n": 4,
+  "url": "https://en.wikipedia.org/wiki/Nuzvid",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 211163,
+  "text": 15997
+ },
+ {
+  "n": 5,
+  "url": "https://te.wikipedia.org/wiki/%E0%B0%B5%E0%B0%BF%E0%B0%A8%E0%B1%81%E0%B0%95%E0%B1%8A%E0%B0%82%E0%B0%A1",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 183929,
+  "text": 13892
+ },
+ {
+  "n": 6,
+  "url": "https://en.wikipedia.org/wiki/Kalamkari",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 243141,
+  "text": 22542
+ },
+ {
+  "n": 7,
+  "url": "https://te.wikipedia.org/wiki/%E0%B0%A4%E0%B0%B2%E0%B1%81%E0%B0%AA%E0%B1%81%E0%B0%B2%E0%B0%AE%E0%B1%8D%E0%B0%AE_%E0%B0%B2%E0%B1%8B%E0%B0%B5",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 118744,
+  "text": 5800
+ },
+ {
+  "n": 8,
+  "url": "https://ntr.ap.gov.in/district-profile",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 9,
+  "url": "https://en.wikipedia.org/wiki/Tiruvuru_mandal",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 146006,
+  "text": 11104
+ }
+]
