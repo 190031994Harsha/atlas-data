@@ -22,6 +22,7 @@ import shapely
 from shapely.geometry import mapping
 from pipelines.base.fold import fold
 from pipelines.base.telugu_names import names as more_telugu
+from pipelines.names.apply import names as joined_telugu
 
 W, OUT = Path(sys.argv[1]), Path(__file__).resolve().parents[2] / "out/units"
 AS_OF = "2026-12-08"
@@ -33,6 +34,7 @@ SHARED = {"5010": ["6863", "6864", "6865"], "6836": ["6837", "6838", "6839"], "5
 SHARED_NAME = {"5010": ("Vijayawada city mandals", "విజయవాడ నగర మండలాలు"), "6836": ("Visakhapatnam city mandals", "విశాఖపట్నం నగర మండలాలు"), "5074": ("Guntur East and West", "గుంటూరు తూర్పు, పశ్చిమ"),
                "5034": ("Machilipatnam North and South", "మచిలీపట్నం ఉత్తర, దక్షిణ"), "4886": ("Y. Ramavaram and Gurthedu", None)}
 PLACE = {"749": "NTR", "504": "YSR Kadapa"}      # spelling of capitals only
+PLACE_TE = {"504": "వైఎస్సార్ కడప", "747": "డా. బి.ఆర్. అంబేద్కర్ కోనసీమ"}               # one spelling in the whole atlas; the open map writes వైయస్ఆర్
 
 
 TOWN = {"Cuddapah": "Kadapa", "Rajahmundry": "Rajamahendravaram", "Palacole": "Palakollu", "Jaggiahpet": "Jaggayyapeta", "Ysr Tadigadapa": "YSR Tadigadapa", "Madanapalli": "Madanapalle"}   # today's spelling
@@ -172,18 +174,19 @@ per_d, per_v = Counter(district_of.values()), Counter(r["Sub-District Code"] for
 note_shared = lambda n: {"en": f"The map shows one outline for {n} mandals; the line between them is not in any open source.", "te": f"పటంలో {n} మండలాలకు ఒకే సరిహద్దు చూపించాం."}
 units_d, units_m, feats = [], [], defaultdict(list)
 for d in sorted(D, key=int):
-    name = text(PLACE.get(d) or tidy(D[d]["District Name(In English)"]), osm_d[d][1])
+    name = text(PLACE.get(d) or tidy(D[d]["District Name(In English)"]), PLACE_TE.get(d) or osm_d[d][1])
     units_d.append({"id": f"d:{d}", "name": name, "parent": "s:28", "centre": inner(dist[d]), "bbox": box(dist[d]), "area_km2": area_d[d], "headquarters": HQ[d], "mandals": per_d[d],
                     "villages": sum(per_v[m] for m in M if district_of[m] == d)})
     feats["district"].append(({"id": f"d:{d}", **name, "p": "s:28", "a": area_d[d]}, dist[d]))
 for m in sorted(M, key=int):
     lead = group.get(m, m); g = fine[lead]
     te = osm_m.get(m, (0, None))[1] if m not in group and m not in SHARED else None
+    if m == "5304": te = "డి. హీరేహాళ్"          # the open map has only the first letter
     u = {"id": f"m:{m}", "name": text(tidy(M[m]["Sub-district Name"]), te, own=True), "parent": f"d:{district_of[m]}", "centre": inner(g), "bbox": box(g), "villages": per_v[m]}
     if lead in SHARED: u |= {"outline": f"m:{lead}", "note": note_shared(1 + len(SHARED[lead]))}
     else:
         u["area_km2"] = area_m[m]
-        if how.get(m) == "cut": u["note"] = {"en": "Outline cut from village outlines; the older map shows the undivided mandal."}
+        if how.get(m) == "cut": u["note"] = {"en": "Outline cut from village outlines; the older map shows the undivided mandal.", "te": "గ్రామాల సరిహద్దుల నుంచి గీసిన మండల సరిహద్దు; పాత మ్యాప్‌లో విడిపోకముందున్న మండలమే ఉంది."}
     units_m.append(u)
     if lead == m:
         both = {"with": ",".join(f"m:{x}" for x in SHARED[m])} if m in SHARED else {}
@@ -196,6 +199,7 @@ area_v = dict(zip(drawn, km2(drawn.values())))
 # numbers, second names and the words for a bird sanctuary or a dig that stand in the name of the place on the map
 NOT_THE_VILLAGE = re.compile(r"\s*(?:@.*|[-–]?\s*\d+|పక్షుల సంరక్షణ కేంద్రం|పురాతత్వ స్థలం)\s*$")
 VOTED = json.loads((Path(__file__).parent / "positions.json").read_text(encoding="utf-8"))
+read_names, wrong_names = joined_telugu()      # joined and read on 2026-12-31: they win
 villages, stat, more = [], Counter(), more_telugu()      # more: names from Wikidata, only where the two sources here have none
 for c, r in V.items():
     m = r["Sub-District Code"]; g = drawn.get(c); wide = fine[group.get(m, m)]
@@ -207,6 +211,8 @@ for c, r in V.items():
     te = NOT_THE_VILLAGE.sub("", te or "").strip() or None
     name = text(tidy(r["Village Name (In English)"]), re.sub(r"\s+", " ", te) if te else None)
     if "te" not in name and f"v:{c}" in more: name["te"] = more[f"v:{c}"]; stat["of these from Wikidata"] += 1
+    if f"v:{c}" in read_names: name["te"] = read_names[f"v:{c}"]; stat["of these from pipelines/names"] += 1
+    elif f"v:{c}" in wrong_names: name.pop("te", None)
     u = {"id": f"v:{c}", "name": name, "parent": f"m:{m}"}
     if c in VOTED["wrong_outline"] and g is not None:      # the name stays as it was, the place is looked for again
         g, s = None, settlement(r["Village Name (In English)"], wide); stat["outline of another place left out"] += 1

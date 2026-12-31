@@ -15,7 +15,7 @@ cc = dl.cc
 HERE = Path(__file__).resolve().parent
 T = dl.T
 UNIT = {"districts": T("districts", "జిల్లాలు"), "mandals": T("mandals", "మండలాలు"), "villages": T("villages", "గ్రామాలు"), "towns": T("towns", "పట్టణాలు"), "states": T("states and territories", "రాష్ట్రాలు, కేంద్రపాలిత ప్రాంతాలు"),
-        "projects": T("projects", "ప్రాజెక్టులు"), "pictures": T("sights with a picture", "చిత్రం ఉన్న ప్రదేశాలు"), "te": T("villages with a Telugu name", "తెలుగు పేరు ఉన్న గ్రామాలు"), "pins": T("projects with a place on the map", "పటంలో స్థానం ఉన్న ప్రాజెక్టులు")}
+        "projects": T("projects", "ప్రాజెక్టులు"), "pictures": T("sights with a picture", "చిత్రం ఉన్న చూడదగ్గ ప్రదేశాలు"), "te": T("villages with a Telugu name", "తెలుగు పేరు ఉన్న గ్రామాలు"), "pins": T("projects with a place on the map", "మ్యాప్‌లో స్థానం ఉన్న ప్రాజెక్టులు")}
 
 
 def rows(x) -> list:
@@ -125,7 +125,7 @@ def make(out: Path, to: Path, now: str) -> dict:
         if c["id"] in seen: continue
         warn(f"catalogue entry {c['id']} belongs to no set in sets.json: shown as a plain row")
         title = c.get("title") if isinstance(c.get("title"), dict) else T(c["id"].replace("-", " ").capitalize(), "")
-        sets.append({"id": c["id"], "group": "map", "title": {k: v for k, v in title.items() if v}, "what": T("New data, not described yet.", "కొత్త సమాచారం; వివరణ ఇంకా లేదు."), "date": str(c.get("as_of") or c.get("date") or ""), **({"built": str(c["built_at"])[:10]} if c.get("built_at") else {}),
+        sets.append({"id": c["id"], "group": "map", "title": {k: v for k, v in title.items() if v}, "what": T("New data, not described yet.", "కొత్త సమాచారం; దీని గురించి ఇంకా రాయలేదు."), "date": str(c.get("as_of") or c.get("date") or ""), **({"built": str(c["built_at"])[:10]} if c.get("built_at") else {}),
                      "sources": [source_row(D.src[s]) for s in c.get("sources", []) if s in D.src], "coverage": [], "checked": None, "gaps": [], "files": []})
     trust = {"made_at": now, "sets": sets, "numbers": C.n}
     to.mkdir(parents=True, exist_ok=True); (to / "trust.json").write_text(json.dumps(trust, ensure_ascii=False, separators=(",", ":")), "utf-8")

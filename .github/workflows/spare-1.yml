@@ -1,16 +1,26 @@
-# Telugu names of villages: raw rows from Wikidata, handed back on the public branch try/telugu-out.
-# gh workflow run spare-1.yml --ref <branch>; then see pipelines/base/telugu_names.py
+# Telugu names: raw rows from the cleaned OpenStreetMap extract, Wikidata and the public dump of Telugu Wikipedia,
+# handed back on the public branch try/telugu-names (or try/telugu-out for the first pass over villages).
+# gh workflow run spare-1.yml --ref <branch>; then see pipelines/names/README.md
 name: spare-1
 on: { workflow_dispatch: {} }
 permissions: { contents: write }
 jobs:
   telugu:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 60
     env: { GH_TOKEN: "${{ github.token }}" }
     steps:
       - uses: actions/checkout@v7
-      - run: pip install -q pyyaml
-      - run: mkdir -p hand && set -o pipefail && timeout 25m python3 -u -m pipelines.base.telugu_names fetch hand 2>&1 | tee hand/report.txt
+      - run: pip install -q pyyaml osmium shapely && mkdir -p hand work && gh release download tiles -p ap.osm.pbf -D work
+      - run: set -o pipefail; timeout 15m python3 -u -m pipelines.names.fetch osm work/ap.osm.pbf hand 2>&1 | tee -a hand/report.txt
+      - name: Telugu Wikipedia and Wikidata side by side (two hosts, one request at a time each)
+        run: |
+          set -o pipefail
+          A="bharat-atlas/0.1 (open map project)"; D=https://dumps.wikimedia.org/tewiki/latest
+          (curl -sSfL -A "$A" --max-time 1500 -o work/te.xml.bz2 $D/tewiki-latest-pages-articles.xml.bz2 && sleep 2 && curl -sSfL -A "$A" --max-time 300 -o work/props.sql.gz $D/tewiki-latest-page_props.sql.gz \
+            && ls -la work && timeout 25m python3 -u -m pipelines.names.fetch tewiki work/te.xml.bz2 work/props.sql.gz hand > hand/report_te.txt 2>&1 || echo "tewiki failed" >> hand/report_te.txt) &
+          timeout 40m python3 -u -m pipelines.names.fetch wikidata hand > hand/report_wd.txt 2>&1 || echo "wikidata failed" >> hand/report_wd.txt
+          wait; tail -50 hand/report_*.txt
+      - run: python3 -m pipelines.base.telugu_names fetch hand 2>&1 | tail -3
       - if: always()
-        run: bash pipelines/common/handover.sh hand try/telugu-out
+        run: gzip -9 hand/*.tsv; bash pipelines/common/handover.sh hand try/telugu-names

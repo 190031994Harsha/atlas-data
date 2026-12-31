@@ -26,7 +26,7 @@ PITCH = {"hill": 58, "fort": 56, "cave": 56, "waterfall": 58, "forest": 57}
 
 # English name -> Telugu name. "branch" = an arm of the Godavari in its delta.
 RIVERS = {"Krishna": "కృష్ణా", "Penna": "పెన్నా", "Godavari": "గోదావరి", "Gundlakamma": "గుండ్లకమ్మ", "Tungabhadra": "తుంగభద్ర", "Handri": "హంద్రి", "Papagni": "పాపాగ్ని",
-          "Munneru": "మున్నేరు", "Vedavati": "వేదావతి", "Chitravati": "చిత్రావతి", "Vamsadhara": "వంశధార", "Paleru": "పాలేరు", "Sagileru": "సగిలేరు", "Vegavati": "వేగావతి",
+          "Munneru": "మున్నేరు", "Vedavati": "వేదవతి", "Chitravati": "చిత్రావతి", "Vamsadhara": "వంశధార", "Paleru": "పాలేరు", "Sagileru": "సగిలేరు", "Vegavati": "వేగావతి",
           "Sabari": "శబరి", "Nagavali": "నాగావళి", "Swarnamukhi": "స్వర్ణముఖి", "Gosthani": "గోస్తనీ", "Kundu": "కుందూ", "Cheyyeru": "చెయ్యేరు", "Kattaleru": "కట్టలేరు", "branch": ""}
 # Large towns for "about 40 km north of ...", with the Telugu dative.
 CITIES = {"t:251719": "విశాఖపట్నానికి", "t:251746": "విజయవాడకు", "t:251757": "గుంటూరుకు", "t:251772": "నెల్లూరుకు", "t:251725": "రాజమహేంద్రవరానికి", "t:251789": "కర్నూలుకు",
@@ -134,20 +134,20 @@ def counted():
 # metric: (side that says something, least or most value worth telling, sentence). {m} = "this mandal" or "its mandal".
 HIGH, LOW, RAIN = 1, -1, ("June 2023 to May 2024", "2023 జూన్ - 2024 మే:")
 TELL = [
-    ("forest_share", HIGH, 30, "Forest covered {v} % of {m} in 2023-24.", "2023-24లో {t} {v} % అడవి."),
-    ("sown_share", HIGH, 55, "Crops were sown on {v} % of {m} in 2023-24.", "2023-24లో {t} {v} % భూమిలో పంటలు వేశారు."),
-    ("irrigated_share", HIGH, 90, "In {m}, {v} % of the sown land was irrigated in 2023-24.", "2023-24లో {t} సాగు భూమిలో {v} % కు సాగునీరు అందింది."),
-    ("irrigated_share", LOW, 25, "In {m}, only {v} % of the sown land was irrigated in 2023-24.", "2023-24లో {t} సాగు భూమిలో {v} % కు మాత్రమే సాగునీరు అందింది."),
+    ("forest_share", HIGH, 30, "Forest covered {v} % of {m} in 2023-24.", "2023-24లో {t} {v}% అడవి."),
+    ("sown_share", HIGH, 55, "Crops were sown on {v} % of {m} in 2023-24.", "2023-24లో {t} {v}% భూమిలో పంటలు వేశారు."),
+    ("irrigated_share", HIGH, 90, "In {m}, {v} % of the sown land was irrigated in 2023-24.", "2023-24లో {t} సాగు భూమిలో {v}%కు సాగునీరు అందింది."),
+    ("irrigated_share", LOW, 25, "In {m}, only {v} % of the sown land was irrigated in 2023-24.", "2023-24లో {t} సాగు భూమిలో {v}%కు మాత్రమే సాగునీరు అందింది."),
     ("paddy_area", HIGH, 6000, "Paddy grew on {v} hectares of {m} in 2023-24, all seasons.", "2023-24లో అన్ని సీజన్లు కలిపి {t} {v} హెక్టార్లలో వరి పండించారు."),
     ("rainfall", HIGH, 1100, "{V} mm of rain fell in {m} from " + RAIN[0] + ".", RAIN[1] + " {t} {v} మి.మీ. వర్షం కురిసింది."),
     ("rainfall", LOW, 500, "Only {v} mm of rain fell in {m} from " + RAIN[0] + ".", RAIN[1] + " {t} {v} మి.మీ. వర్షమే కురిసింది."),
-    ("rainfall_change", LOW, -35, "Rain in {m} was {v} % below normal from " + RAIN[0] + ".", RAIN[1] + " {t} సాధారణం కంటే {v} % తక్కువ వర్షం కురిసింది."),
-    ("rainfall_change", HIGH, 20, "Rain in {m} was {v} % above normal from " + RAIN[0] + ".", RAIN[1] + " {t} సాధారణం కంటే {v} % ఎక్కువ వర్షం కురిసింది."),
+    ("rainfall_change", LOW, -35, "Rain in {m} was {v} % below normal from " + RAIN[0] + ".", RAIN[1] + " {t} సాధారణం కంటే {v}% తక్కువ వర్షం కురిసింది."),
+    ("rainfall_change", HIGH, 20, "Rain in {m} was {v} % above normal from " + RAIN[0] + ".", RAIN[1] + " {t} సాధారణం కంటే {v}% ఎక్కువ వర్షం కురిసింది."),
     ("groundwater_depth", HIGH, 15, "Ground water lay {v} m deep in {m} in November 2023.", "2023 నవంబర్‌లో {t} భూగర్భ జలం {v} మీ. లోతున ఉంది."),
 ]
-RANKED = {("rainfall", HIGH): ("Among the ten mandals with the most rain (of {n} with figures): {v} mm, " + RAIN[0] + ".", "అత్యధిక వర్షం కురిసిన పది మండలాల్లో ఒకటి ({n} మండలాల లెక్క): 2023 జూన్ - 2024 మే, {v} మి.మీ."),
-          ("rainfall", LOW): ("Among the ten mandals with the least rain (of {n} with figures): {v} mm, " + RAIN[0] + ".", "అతి తక్కువ వర్షం కురిసిన పది మండలాల్లో ఒకటి ({n} మండలాల లెక్క): 2023 జూన్ - 2024 మే, {v} మి.మీ."),
-          ("paddy_area", HIGH): ("Among the ten mandals with the most paddy (of {n} with figures): {v} hectares in 2023-24.", "వరి అత్యధికంగా పండే పది మండలాల్లో ఒకటి ({n} మండలాల లెక్క): 2023-24లో {v} హెక్టార్లు.")}
+RANKED = {("rainfall", HIGH): ("Among the ten mandals with the most rain (of {n} with figures): {v} mm, " + RAIN[0] + ".", "లెక్కలు ఉన్న {n} మండలాల్లో, అత్యధిక వర్షం కురిసిన పది మండలాల్లో ఒకటి: 2023 జూన్ - 2024 మే, {v} మి.మీ."),
+          ("rainfall", LOW): ("Among the ten mandals with the least rain (of {n} with figures): {v} mm, " + RAIN[0] + ".", "లెక్కలు ఉన్న {n} మండలాల్లో, అతి తక్కువ వర్షం కురిసిన పది మండలాల్లో ఒకటి: 2023 జూన్ - 2024 మే, {v} మి.మీ."),
+          ("paddy_area", HIGH): ("Among the ten mandals with the most paddy (of {n} with figures): {v} hectares in 2023-24.", "లెక్కలు ఉన్న {n} మండలాల్లో, వరి అత్యధికంగా పండే పది మండలాల్లో ఒకటి: 2023-24లో {v} హెక్టార్లు.")}
 
 
 def f_numbers(i, mandal):
@@ -177,7 +177,7 @@ def f_sight(i, at):
     near = [(km(s["at"], at), s["name"]) for s in load("travel/sights.json")["items"] if s["id"] in use and s["id"] != i and 2 <= km(s["at"], at) <= 8]
     if near:
         d, n = min(near, key=lambda x: x[0])
-        return fact(f"{n['en']}: about {round(d)} km away.", f"{n['te']}: సుమారు {round(d)} కి.మీ.", "src:osm")
+        return fact(f"{n['en']}: about {round(d)} km away.", f"{n['te']}: సుమారు {round(d)} కి.మీ. దూరం.", "src:osm")
 
 
 def f_coast(i, district):
@@ -185,14 +185,14 @@ def f_coast(i, district):
     p = next((p for p in load("problems/index.json") if p["kind"] == "erosion" and p["area"] == [district]), None)
     f = p and figure(p["facts"], "coast_eroded")
     if f and p["since"] == "1990" and f["as_of"] == "2021":
-        return fact(f"{f['value']} km of this district's coast lost land from 1990 to 2021.", f"1990 నుండి 2021 వరకు ఈ జిల్లాలో {f['value']} కి.మీ. తీరం కోతకు గురైంది.", f["source"])
+        return fact(f"{f['value']} km of this district's coast lost land from 1990 to 2021.", f"1990 నుంచి 2021 వరకు ఈ జిల్లాలో {f['value']} కి.మీ. తీరం కోతకు గురైంది.", f["source"])
 
 
 def f_work(i):
     if i == "p:krishnapatnam-port-phase-2":
         text = load("projects/item/krishnapatnam-port-phase-2.json")["today"]["en"]
         assert "11 berths working, 37.8 million tonnes handled from April to November 2024" in text
-        return fact("11 berths handled 37.8 million tonnes from April to November 2024.", "2024 ఏప్రిల్ నుండి నవంబర్ వరకు 11 బెర్తుల్లో 3.78 కోట్ల టన్నుల సరుకు రవాణా జరిగింది.",
+        return fact("11 berths handled 37.8 million tonnes from April to November 2024.", "2024 ఏప్రిల్ నుంచి నవంబర్ వరకు 11 బెర్తుల్లో 3.78 కోట్ల టన్నుల సరుకు రవాణా జరిగింది.",
                     "src:ap-ses-2024-25")
     if i in WORKS:
         slug, en, te = WORKS[i]
@@ -200,7 +200,7 @@ def f_work(i):
         p, status = item["progress"][-1], STATUS[item["status"]]
         y, m = p["date"].split("-")
         assert p["percent"] < 100 and (item["status"] != "preparation" or p["percent"] == 0), slug
-        return fact(f"{en}: {status[0]} in {MONTHS[m][0]} {y}, {p['percent']:g} % done.", f"{te}: {y} {MONTHS[m][1]} నాటికి {status[1]}, {p['percent']:g} % పూర్తి.", p["source"])
+        return fact(f"{en}: {status[0]} in {MONTHS[m][0]} {y}, {p['percent']:g} % done.", f"{te}: {y} {MONTHS[m][1]} నాటికి {status[1]}, {p['percent']:g}% పూర్తి.", p["source"])
 
 
 def f_what(kind, district, en):
@@ -322,7 +322,7 @@ def main():
 
     data = {"as_of": AS_OF, "method": {
         "en": "Chosen by hand for what can be seen from above. Day number = days since 1 January 1970 in India; list i shows place number (day mod length). Distances are our own measurement in a straight line.",
-        "te": "పై నుండి గుర్తించగలిగే ప్రదేశాలను ఎంపిక చేశాం. దూరాలు నేరుగా మేము కొలిచినవి."}, "lists": lists, "places": places}
+        "te": "పై నుంచి చూస్తే ఏం కనిపిస్తుందో చూసి, ప్రదేశాలను మేమే ఒక్కొక్కటిగా ఎంచుకున్నాం. రోజు సంఖ్య అంటే భారత కాలమానం ప్రకారం 1 జనవరి 1970 నుంచి గడిచిన రోజులు. ఆ సంఖ్యను జాబితా పొడవుతో భాగిస్తే వచ్చే శేషమే, జాబితా i లో ఆ రోజు చూపే ప్రదేశం సంఖ్య. దూరాలు మేము సరళ రేఖలో కొలిచినవి."}, "lists": lists, "places": places}
     out = OUT / "play/places.json"
     out.parent.mkdir(exist_ok=True)
     out.write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")), "utf-8")

@@ -23,6 +23,7 @@ jobs:
         with: { python-version: "3.13" }
       - run: pip install -q -r pipelines/base/requirements.txt && sudo apt-get install -y -qq osmium-tool >/dev/null && python -m pytest -q pipelines/common
       - run: bash pipelines/base/osm.sh
+      - run: python -m pipelines.names.apply osm work/ap.osm.pbf work/named.osm.pbf && mv work/named.osm.pbf work/ap.osm.pbf
       - run: gh release view "$TO" >/dev/null 2>&1 || gh release create "$TO" --prerelease --title "Next tile files" --notes "Files of the running rebuild, not checked yet. The site takes the release tiles." --target main
       - run: gh release upload "$TO" work/ap.osm.pbf work/area.geojson --clobber
   tiles:

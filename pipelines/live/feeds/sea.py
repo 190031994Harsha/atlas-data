@@ -22,7 +22,7 @@ COAST = {
     "GUNTUR": ("Guntur", "గుంటూరు", 80.75, 15.72, ["Bapatla"]), "PRAKASAM": ("Prakasam", "ప్రకాశం", 80.28, 15.42, ["Prakasam", "Bapatla"]),
     "NELLORE": ("Nellore", "నెల్లూరు", 80.30, 14.50, ["Sri Potti Sriramulu Nellore", "Tirupati"]),
 }
-KINDS = {"SWELL SURGE": ("Swell surge", "అలల ఉధృతి"), "HIGH WAVE": ("High waves", "ఎత్తైన అలలు")}
+KINDS = {"SWELL SURGE": ("Swell surge", "ఉప్పొంగే అలలు (స్వెల్ సర్జ్)"), "HIGH WAVE": ("High waves", "ఎత్తైన అలలు")}
 
 
 def waves() -> list:
@@ -65,7 +65,7 @@ def alerts() -> list:
         if dt.datetime.now(IST) - time > dt.timedelta(days=3):
             continue
         en, te, x, y, districts = coast; watch = "WATCH" in r["Alert"].upper()
-        out.append({"id": f"incois:{en.lower().replace(' ', '-')}:{'swell' if kind is KINDS['SWELL SURGE'] else 'high'}:{time.date()}", "title": {"en": f"{kind[0]} {'watch' if watch else 'alert'}: coast of {en}", "te": f"{te} తీరం: {kind[1]}"},
+        out.append({"id": f"incois:{en.lower().replace(' ', '-')}:{'swell' if kind is KINDS['SWELL SURGE'] else 'high'}:{time.date()}", "title": {"en": f"{kind[0]} {'watch' if watch else 'alert'}: coast of {en}", "te": f"{te} తీరం: {kind[1]}, {'గమనిక' if watch else 'హెచ్చరిక'}"},
                     "text": {"en": r["Message"].strip()}, "time": time.date().isoformat(), "level": {"red": 3, "orange": 2}.get(color, 1), "at": [x, y],
                     "units": [u for u in map(unit_named, districts) if u], "kind": "alert", "color": color, "by": "src:incois",
                     "url": "https://incois.gov.in/site/services/hwassa.jsp"})

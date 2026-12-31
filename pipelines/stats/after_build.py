@@ -32,7 +32,7 @@ TABLE = {"bank_branches": "14.3", "schools": "17.2, 17.3 and 17.4", "schools_hig
          "pensions": "20.14", "paddy_area": "5.4", "hospital_beds": "2.1", "roads_length": "13", "livestock_2012": "7.2", "poultry_2012": "7.2"}
 SCHOOLS = "Primary, upper primary and high schools, printed in three tables of the District Handbook 2024, added together."
 EN = "Two tables of the state differ: the mandals in the District Handbook add up to {}."
-TE = "ప్రభుత్వ పట్టికలు రెండింటిలో తేడా ఉంది: జిల్లా హ్యాండ్‌బుక్‌లో మండలాల మొత్తం {}."
+TE = "రెండు ప్రభుత్వ పట్టికల్లో తేడా ఉంది: జిల్లా హ్యాండ్‌బుక్‌లోని మండలాలన్నీ కూడితే {}."
 
 
 def indian(n):

@@ -36,7 +36,7 @@ NAMES = {"paddy": ("Paddy", "వరి"), "groundnut": ("Groundnut", "వేర�
 Y25 = ("June 2024 to May 2025", "జూన్ 2024 నుంచి మే 2025 వరకు")
 Y24 = ("2023-24", "2023-24")
 TWICE = ("Out of every 100 hectares sown in the year. A field sown twice counts twice.", "ఏడాదిలో సాగైన ప్రతి 100 హెక్టార్లలో. రెండు పంటలు వేసిన పొలం రెండుసార్లు లెక్కలోకి వస్తుంది.")
-OLD = (" The report uses the 26 old districts: 12 districts whose borders changed have no figure.", " నివేదికలో పాత 26 జిల్లాలే ఉన్నాయి: సరిహద్దులు మారిన 12 జిల్లాలకు అంకెలు లేవు.")
+OLD = (" The report uses the 26 old districts: 12 districts whose borders changed have no figure.", " నివేదికలో పాత 26 జిల్లాలే ఉన్నాయి: సరిహద్దులు మారిన 12 జిల్లాలకు లెక్కలు లేవు.")
 
 
 def districts(rep, ab):
@@ -86,7 +86,7 @@ def districts(rep, ab):
         add(m(f"rain_{key}_normal", f"{en}: normal rain", f"{te} సాధారణ వర్షం", "mm", CROP, day, per, ("The usual rain of these months, as the state prints it.", "ఈ నెలల్లో సాధారణంగా కురిసే వర్షం (ప్రభుత్వ లెక్క).")),
             lambda c, i=i: round(rain[c][i + 1], 1))
         add(m(f"rain_{key}_change", f"{en}: more or less rain than normal", f"{te} వర్షం: సాధారణం కంటే ఎక్కువ లేదా తక్కువ", "%", CROP, day, per,
-              ("Minus means less rain than normal.", "మైనస్ అంటే సాధారణం కంటే తక్కువ.")), lambda c, i=i: round(rain[c][i + 2], 1))
+              ("Minus means less rain than normal.", "మైనస్ అంటే సాధారణం కంటే తక్కువ వర్షం.")), lambda c, i=i: round(rain[c][i + 2], 1))
     add(m("livestock_2019", "Farm animals", "పశువులు, గొర్రెలు, మేకలు", "animals", ABS, "2019", ("Livestock census 2019", "పశుగణన 2019"),
           ("Cattle, buffaloes, sheep, goats and other farm animals; no dogs, rabbits or poultry.", "ఆవులు, గేదెలు, గొర్రెలు, మేకలు మొదలైనవి; కుక్కలు, కుందేళ్లు, కోళ్లు లెక్కలో లేవు.")),
         lambda c: round(animals[c]))

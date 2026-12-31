@@ -245,12 +245,12 @@ save("allotments", allotted, "2025-02")
 
 lines = []
 for prefix, kind, en, te in (
-    ("AmaravatiCapitalCityLayers_12", "ring", "Outer ring road, draft line", "బాహ్య వలయ రహదారి, ముసాయిదా"),
-    ("AmaravatiCapitalCityLayers_09", "road", "Highway towards Rayalaseema, draft line", "రాయలసీమ వైపు రహదారి, ముసాయిదా"),
+    ("AmaravatiCapitalCityLayers_12", "ring", "Outer ring road, draft line", "ఔటర్ రింగ్ రోడ్డు, ముసాయిదా మార్గం"),
+    ("AmaravatiCapitalCityLayers_09", "road", "Highway towards Rayalaseema, draft line", "రాయలసీమ వైపు రహదారి, ముసాయిదా మార్గం"),
     ("AmaravatiCapitalCityLayers_10", "road", "Vijayawada western bypass", "విజయవాడ పశ్చిమ బైపాస్"),
-    ("AmaravatiCapitalCityLayers_15", "rail", "Railway line to Amaravati, planned line", "అమరావతి రైలు మార్గం, ప్రణాళిక"),
-    ("DMPRoads_05", "rail", "Freight rail corridor, draft line", "సరుకు రవాణా రైలు కారిడార్, ముసాయిదా"),
-    ("DMPRoads_06", "rail", "High-speed rail, draft line", "హైస్పీడ్ రైలు, ముసాయిదా")):
+    ("AmaravatiCapitalCityLayers_15", "rail", "Railway line to Amaravati, planned line", "అమరావతికి రైలు మార్గం, ప్రణాళికలో ఉంది"),
+    ("DMPRoads_05", "rail", "Freight rail corridor, draft line", "సరుకు రవాణా రైలు కారిడార్, ముసాయిదా మార్గం"),
+    ("DMPRoads_06", "rail", "High-speed rail, draft line", "హైస్పీడ్ రైలు, ముసాయిదా మార్గం")):
     g = unary_union([shape(f["geometry"]) for f in load(prefix)])
     lines.append(feat(geom(g, 0.00004, 5), k=kind, en=en, te=te))
 save("lines", lines)
