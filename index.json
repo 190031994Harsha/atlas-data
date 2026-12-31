@@ -1,0 +1,92 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1637549",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 87904,
+  "text": 9553
+ },
+ {
+  "n": 1,
+  "url": "https://www.mercomindia.com/world-largest-solar-park-bhadla",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 62190,
+  "text": 2222
+ },
+ {
+  "n": 2,
+  "url": "https://www.pv-magazine.com/2018/10/08/620-mw-commissioned-at-indias-bhadla-solar-park/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 254539,
+  "text": 12093
+ },
+ {
+  "n": 3,
+  "url": "https://asiacleanenergyforum.adb.org/wp-content/uploads/2018/06/Basant-Dosi-Rajasthan-The-Solar-Destination-and-Development-of-Bhadla-Solar-Park.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 1537320,
+  "text": 6676
+ },
+ {
+  "n": 4,
+  "url": "https://en.wikipedia.org/wiki/Ken%E2%80%93Betwa_link_project",
+  "error": "http 404"
+ },
+ {
+  "n": 5,
+  "url": "https://www.cavalier.in/cds-ota-current-affairs/2026-12-21/ken-betwa-link-project-progress-2026",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 138186,
+  "text": 16858
+ },
+ {
+  "n": 6,
+  "url": "https://www.psuconnect.in/psu-news/pvunl-reaches-1600-mw-capacity-ntpc-group-surpasses-90-gw-milestone/59711",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 110811,
+  "text": 5894
+ },
+ {
+  "n": 7,
+  "url": "https://cwc.gov.in/en/mco/goshikhurd-national-ip",
+  "error": "http 401"
+ },
+ {
+  "n": 8,
+  "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2003034",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 90569,
+  "text": 4282
+ },
+ {
+  "n": 9,
+  "url": "https://www.constructionworld.in/urban-infrastructure/wastewater-and-sewage-treatment/gosikhurd-project-cost-rises-to-rs-259.73-billion-after-new-approval/72674",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 298291,
+  "text": 15745
+ },
+ {
+  "n": 10,
+  "url": "https://nri.gujarat.gov.in/Home/ContemporaryGujarat",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 62787,
+  "text": 12598
+ },
+ {
+  "n": 11,
+  "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1503197",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 102233,
+  "text": 8797
+ }
+]
