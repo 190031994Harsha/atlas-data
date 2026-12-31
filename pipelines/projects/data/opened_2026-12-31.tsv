@@ -1,0 +1,248 @@
+type	slug	id	news	name	kind	district	pin	status	as_of	facts	confirmed	doubts	confidence
+project	amaravati-international-airport		new	Amaravati international airport (proposal)	airport	Guntur	yes	announced	2026-08-12	2	1	0	low
+project	amaravati-railway-line		gap_filled	Errupalem-Amaravati-Namburu railway line	rail	Guntur	yes	preparation	2026-11-10	13	6	0	medium
+project	bhogapuram-airport		changed	Alluri Sitarama Raju International Airport, Bhogapuram	airport	Vizianagaram	yes	operating	2026-12-17	8	4	0	medium
+project	gudur-renigunta-third-line		new	Gudur-Renigunta third railway line	rail	Tirupati	yes	preparation	2026-09-09	1	1	0	low
+project	hyderabad-amaravati-chennai-high-speed-rail		same_but_newer	Hyderabad-Amaravati-Chennai high-speed rail	rail	Guntur		announced	2026-12-30	2	2	1	medium
+project	hyderabad-bengaluru-high-speed-rail		same_but_newer	Hyderabad-Bengaluru high-speed rail	rail	Kurnool	yes	announced	2026-12-30	1	1	0	medium
+project	kadapa-airport-terminal		new	Kadapa airport: new terminal and longer runway	airport	YSR Kadapa	yes	construction	2026-06-17	5	2	1	low
+project	kotipalli-narsapur-railway-line	p:kotipalli-narsapur-line	new	Kotipalli-Narsapur railway line	rail	Dr. B. R. Ambedkar Konaseema	yes	construction	2026-10-03	7	1	1	low
+project	kuppam-airport		gap_filled	Kuppam airport	airport	Chittoor		preparation	2026-11-24	3	3	0	medium
+project	nandyal-gazulapalli-double-line		new	Nandyal-Gazulapalli second railway track (Guntur-Guntakal route)	rail	Nandyal		operating	2026-11-06	3	1	0	medium
+project	nidadavolu-duvvada-third-fourth-line		new	Nidadavolu-Duvvada third and fourth railway lines	rail	Visakhapatnam	yes	preparation	2026-11-28	6	2	0	medium
+project	rajahmundry-airport-terminal		new	Rajahmundry (Rajamahendravaram) airport: new terminal	airport	East Godavari	yes	construction	2026-12	6	3	1	low
+project	south-coast-railway-zone		gap_filled	South Coast Railway zone	rail	Visakhapatnam		operating	2026-12-09	4	2	0	low
+project	srikakulam-airport-palasa		gap_filled	Srikakulam airport, Palasa area	airport	Srikakulam	yes	preparation	2026-11-10	3	3	0	low
+project	tirupati-airport		new	Tirupati airport and the plan to lease it	airport	Tirupati	yes	operating	2026-09-29	6	4	0	medium
+project	vijayawada-airport-terminal		new	Vijayawada airport: new integrated terminal	airport	Krishna	yes	construction	2026-12-26	7	6	1	low
+project	vijayawada-gudur-third-line		new	Vijayawada-Gudur third railway line	rail	Guntur		construction	2026-04-03	2	1	0	low
+project	amaravati-assembly		changed	Legislative Assembly building, Amaravati	city	Guntur		construction	2026-12-25	3	2	0	medium
+project	amaravati-capital-city		changed	Amaravati capital city (all works together)	city	Guntur		construction	2026-12-30	2	4	0	medium
+project	amaravati-data-centre-20mw		new	Data centre of 20 MW, Amaravati	datacentre	Guntur		preparation	2026-08-04	1	1	0	low
+project	amaravati-flood-reservoirs		new	Flood reservoirs Neerukonda, Krishnayapalem and Sakhamuru, Amaravati	water	Guntur	yes	construction	2026-11-20	6	3	0	medium
+project	amaravati-high-court		changed	High Court building, Amaravati	city	Guntur		construction	2026-12-30	0	1	0	medium
+project	amaravati-inner-ring-road		new	Amaravati Inner Ring Road	road	NTR, Krishna, Guntur and Palnadu	yes	preparation	2026-12-18	5	2	0	medium
+project	amaravati-krishna-iconic-bridge		gap_filled	Landmark bridge over the Krishna at Amaravati	bridge	Guntur and NTR	yes	announced	2026-12-23	1	1	0	low
+project	amaravati-legislators-officers-towers		gap_filled	Apartment towers for legislators and All India Services officers, Amaravati	housing	Guntur	yes	construction	2026-12-22	3	1	1	low
+project	amaravati-ngo-towers		gap_filled	Apartment towers for non-gazetted government staff (NGO towers), Amaravati	housing	Guntur		construction	2026-12-22	1	2	0	medium
+project	amaravati-outer-ring-road		changed	Amaravati Outer Ring Road	road	NTR, Eluru, Krishna, Guntur and Palnadu	yes	preparation	2026-11-24	7	4	0	medium
+project	amaravati-quantum-valley	p:quantum-valley-towers-amaravati	new	Amaravati Quantum Valley	it	Guntur	yes	construction	2026-12-21	6	4	1	low
+project	amaravati-sangamam-sakhamuru		changed	Amaravati Sangamam (state library, auditorium and institute), Sakhamuru	culture	Guntur		preparation	2026-12-07	5	3	0	low
+project	amaravati-second-land-pooling		changed	Second round of land pooling for Amaravati	city	Guntur and Palnadu	yes	preparation	2026-12-28	6	3	0	medium
+project	amaravati-secretariat-towers		changed	Secretariat towers, Amaravati	city	Guntur		construction	2026-12-30	0	1	0	medium
+project	amaravati-trunk-roads-layouts		new	Trunk roads and plot layouts of Amaravati	road	Guntur		construction	2026-12-17	5	2	0	medium
+project	kondaveeti-vagu-flood-works		gap_filled	Kondaveeti Vagu flood works, Amaravati	water	Guntur	yes	construction	2026-11-20	2	1	0	medium
+project	ntr-statue-neerukonda		changed	NTR statue and memorial (NTR Smritivan), Neerukonda	culture	Guntur		announced	2026-01-11	3	1	2	low
+project	vijayawada-krishna-ropeway		new	Ropeway between the sights of Vijayawada and Bhavani Island	tourism	NTR	yes	approved	2026-08-04	1	1	0	low
+project	aero-grid-airtrunk-anakapalli		changed	Aero Grid / AirTrunk data centre plans, Anakapalli district	datacentre	Anakapalli		approved	2026-12-24	1	2	0	medium
+project	am-green-ammonia-kakinada		gap_filled	AM Green ammonia complex, Kakinada	energy	Kakinada	yes	construction	2026-03-16	3	2	0	medium
+project	aptransco-battery-storage-phase-1		new	Battery storage at seven places in the state, first round	energy			approved	2026-07-01	4	1	0	medium
+project	aptransco-battery-storage-phase-2		new	Battery storage in the state, second round	energy			preparation	2026-11-23	2	1	0	low
+project	chitravathi-pumped-storage-adani		gap_filled	Chitravathi pumped storage plant	energy	Sri Sathya Sai		construction	2026-10-28	0	1	0	high
+project	farm-solar-plants-markapuram-kusum		new	Solar plants for farm pumps around Tripurantakam	energy	Markapuram		partly_operating	2026-12-28	6	2	0	low
+project	gandikota-pumped-storage-adani-1000mw		new	Gandikota pumped storage plant (first project, 1,000 MW)	energy	YSR Kadapa	yes	construction	2026-07-30	1	1	0	high
+project	gentari-wind-610mw-kurnool		new	Gentari wind project, Kurnool district	energy	Kurnool		approved	2026-12-24	3	1	0	medium
+project	google-ai-hub-visakhapatnam		changed	Google AI hub, Visakhapatnam	datacentre	Visakhapatnam	yes	construction	2026-10-09	3	4	0	medium
+project	green-energy-corridor-3-andhra-pradesh		new	Green Energy Corridor III: new power lines for solar and wind	energy			approved	2026-11-04	3	2	0	medium
+project	green-hydrogen-live-laboratory-amaravati		new	Green hydrogen laboratory, Amaravati	education	Guntur		approved	2026-12-17	0	0	0	medium
+project	greengen-wind-800mw-anantapur		new	GreenGen wind projects, Anantapur district	energy	Anantapur		approved	2026-12-24	3	1	1	medium
+project	hif-e-methanol-plant-pudimadaka		new	HIF Global e-methanol plant, Pudimadaka	energy	Anakapalli	yes	announced	2026-12-17	0	1	0	medium
+project	ibm-quantum-computer-amaravati		gap_filled	IBM quantum computer and Quantum Computing Centre, Amaravati	it	Guntur	yes	construction	2026-12-21	0	2	0	medium
+project	kakinada-green-hydrogen-hub-seci		new	Green hydrogen hub, Kakinada (SECI and the state)	energy	Kakinada	yes	announced	2026-12-17	0	1	0	low
+project	nielit-quantum-ai-campus-nidamarru		new	NIELIT quantum and AI campus, Amaravati	education	Guntur	yes	approved	2026-12-21	5	4	0	medium
+project	ntpc-green-hydrogen-hub-pudimadaka		changed	NTPC green hydrogen hub, Pudimadaka	energy	Anakapalli	yes	preparation	2026-12-17	3	1	0	medium
+project	pm-kusum-farm-solar-andhra-pradesh		new	Solar plants for farm power in the whole state (PM-KUSUM)	energy			construction	2026-11-18	3	1	0	low
+project	renew-ingot-wafer-factory-anakapalli		new	ReNew solar ingot and wafer factory, Anakapalli	industry	Anakapalli		preparation	2026-04-24	2	1	0	low
+project	renew-vyomam-hybrid-nandyal-anantapur	p:renew-vyoman-power	new	ReNew Vyomam power project with batteries	energy	Nandyal and Anantapur		approved	2026-12-24	2	1	0	medium
+project	sael-biomass-power-200mw		new	SAEL biomass power for the state's grid	energy			approved	2026-12-24	1	1	0	medium
+project	simhadri-floating-solar-ntpc		new	Floating solar plant at the Simhadri power station	energy	Anakapalli		operating	2026-03-31	3	1	0	low
+project	srishti-10-qubit-processor-amaravati		new	10-qubit quantum processor by Srishti Quantum and SRM	it			announced	2026-12-21	1	1	0	low
+project	tata-power-hybrid-kanekallu-pattikonda		new	Tata Power wind and solar project, Kanekallu and Pattikonda	energy	Anantapur and Kurnool		construction	2026-07-31	3	1	0	low
+project	upper-sileru-pumped-storage-apgenco		changed	Upper Sileru pumped storage project	energy	Alluri Sitharama Raju		construction	2026-07-30	0	1	0	high
+project	wind-119mw-tadipatri		new	Wind project of 119 MW near Tadipatri	energy	Anantapur		approved	2026-12-05	3	1	0	low
+project	action-tesa-rambilli	p:balaji-action-buildwell-action-tesa	new	Action TESA fibre board factory, Rambilli	industry	Anakapalli	yes	partly_operating	2026-12-23	4	2	0	medium
+project	adani-titanium-srikakulam		new	Adani titanium complex, Srikakulam district	industry	Srikakulam		approved	2026-11-27	2	1	0	medium
+project	amns-steel-rajayyapeta		changed	ArcelorMittal Nippon Steel India integrated steel plant, Rajayyapeta	industry	Anakapalli	yes	preparation	2026-03-23	5	2	0	medium
+project	asip-chip-packaging-visakhapatnam		gap_filled	ASIP chip packaging plant, Tarluvada	industry	Visakhapatnam	yes	keep		0	1	1	low
+project	atc-tires-atchutapuram		new	Yokohama (ATC Tires) factory enlargement, Atchutapuram	industry	Anakapalli		approved	2026-11-24	4	1	1	medium
+project	berry-alloys-bobbili	p:berry-alloys	new	Berry Alloys manganese and steel material works, Bobbili	industry	Vizianagaram	yes	preparation	2026-12-28	5	1	0	medium
+project	carbon-cosmo-naidupeta	p:carbon-cosmo-advanced	new	Carbon Cosmo battery material factory, Naidupeta	industry	Tirupati	yes	approved	2026-11-10	3	1	0	medium
+project	carrier-sri-city		gap_filled	Carrier factory, Sri City	industry	Tirupati		construction	2026-05-06	3	1	0	low
+project	dixon-tirupati-further-factory		gap_filled	Dixon further factory, Tirupati	industry	Tirupati	yes	approved	2026-11-10	1	1	0	low
+project	eastman-exports-tenebanda		new	Eastman Exports clothing factory, Tenebanda	industry	Chittoor		approved	2026-11-27	2	1	0	medium
+project	epack-rambilli	p:epack-data-center-solutions	new	Epack factory for data centre equipment, Rambilli	industry	Anakapalli	yes	approved	2026-11-10	2	1	0	low
+project	ferno-glass-tirupati		gap_filled	Ferno Industries technical glass factory, Tirupati district	industry	Tirupati		approved	2026-12-24	2	1	0	medium
+project	hira-electro-smelter-bobbili		new	Hira Electro Smelter sinter plant, Bobbili	industry	Vizianagaram	yes	announced	2026-11-20	2	1	0	low
+project	jai-raj-ispat-orvakal	p:jai-raj-ispat	new	Jai Raj Ispat steel plant and enlargement, Orvakal	industry	Kurnool	yes	operating	2026-11-30	5	1	1	low
+project	jakson-solar-orvakal	p:jakson-integrated-solar	new	Jakson solar cell factory, Orvakal	industry	Kurnool	yes	approved	2026-10-29	3	1	0	low
+project	jsw-steel-sunnapurallapalle		same_but_newer	JSW Rayalaseema steel plant, Sunnapurallapalle	industry	YSR Kadapa	yes	construction	2026-12-21	0	1	0	low
+project	kia-second-plant		changed	Kia second car factory	industry	Sri Sathya Sai	yes	approved	2026-11-27	3	1	0	medium
+project	krishnapatnam-industrial-node		changed	Krishnapatnam industrial area (Chennai-Bengaluru corridor)	industry	Tirupati		construction	2026-12-17	1	1	0	low
+project	lg-electronics-sri-city		same_but_newer	LG Electronics factory, Sri City	industry	Tirupati		construction	2026-11-19	0	1	0	low
+project	mdk-sustech-naidupeta		new	MDK Sustech battery recycling plant, Naidupeta	industry	Tirupati	yes	approved	2026-12-24	2	2	0	medium
+project	mulapeta-chemical-park		new	Planned chemical park, Mulapeta	industry	Srikakulam		approved	2026-11-27	0	1	0	low
+project	naidupeta-circular-economy-park		new	Planned recycling park, Naidupeta	industry	Tirupati	yes	approved	2026-12-26	1	0	0	low
+project	nan-magnetech-naidupeta	p:nan-magnetech	new	NAN MagneTech magnet factory, Naidupeta	industry	Tirupati	yes	preparation	2026-12-28	4	1	0	low
+project	nan-silox-naidupeta	p:nan-silox-greenmet	new	NAN Silox GreenMet battery recycling plant, Naidupeta	industry	Tirupati	yes	preparation	2026-10-19	5	4	0	medium
+project	nutri-creams-bangarupalyam		new	Nutri Creams ice cream factory, Bangarupalyam	industry	Chittoor		approved	2026-11-24	2	1	0	medium
+project	orvakal-industrial-node		same_but_newer	Orvakal industrial area (Hyderabad-Bengaluru corridor)	industry	Kurnool	yes	construction	2026-12-17	3	1	0	medium
+project	ravali-spinners-west-godavari	p:ravali-spinners	new	Ravali Spinners mill enlargement, West Godavari	industry	West Godavari		approved	2026-11-10	2	1	0	low
+project	reliance-beverage-orvakal		new	Reliance beverage factory (Campa), Orvakal	industry	Kurnool	yes	operating	2026-11-22	3	1	0	medium
+project	reliance-consumer-orvakal		changed	Reliance Consumer Products food park, Orvakal	industry	Kurnool	yes	approved	2026-12-30	5	2	0	medium
+project	renaissance-solar-kurnool	p:renaissance-solar-and-electronic-material	new	Renaissance solar and electronic material factory, Kurnool district	industry	Kurnool		approved	2026-10-29	2	1	0	low
+project	saint-gobain-glass-atchutapuram		new	Saint-Gobain window glass factory, Atchutapuram	industry	Anakapalli		approved	2026-11-27	3	1	0	medium
+project	shree-cement-anakapalli		changed	Shree Cement grinding unit, Kasimkota	industry	Anakapalli	yes	approved	2026-12-24	4	1	0	medium
+project	shyam-metalics-nellore		new	Shyam Metalics steel projects, Nellore district	industry	Sri Potti Sriramulu Nellore		announced	2026-12-21	6	2	0	medium
+project	skicorp-footwear-annamayya		new	SKICORP shoe industry park, Annamayya district	industry	Annamayya		approved	2026-11-10	1	1	0	low
+project	steel-exchange-sreerampuram		changed	Steel Exchange India specialty steel plant, Sreerampuram	industry	Vizianagaram	yes	preparation	2026-12-23	4	2	0	medium
+project	topstone-metals-srikakulam		new	Topstone Metals and Alloys plant, Srikakulam district	industry	Srikakulam		approved	2026-12-18	2	1	0	medium
+project	visakhapatnam-steel-plant		changed	Visakhapatnam Steel Plant (Rashtriya Ispat Nigam Limited, RINL)	industry	Visakhapatnam	yes	operating	2026-12-03	5	3	0	medium
+project	websol-naidupeta	p:websol-naidupeta-solar-factory	new	Websol Renewables site, Naidupeta	industry	Tirupati	yes	cancelled	2026-11-10	0	1	0	low
+project	amaravati-central-government-buildings	p:amaravati-central-government-campus	new	Central government offices and staff housing in Amaravati	housing	Guntur		approved	2026-12-22	3	1	0	low
+project	arakkonam-renigunta-third-fourth-line		new	Arakkonam-Renigunta third and fourth railway line	rail	Tirupati	yes	approved	2026-12-30	3	3	0	high
+project	ballari-guntakal-third-fourth-line		new	Ballari-Guntakal third and fourth railway line	rail	Anantapur	yes	approved	2026-12-30	3	2	0	high
+project	bay-tech-city-visakhapatnam		new	Bay Tech City, Visakhapatnam	city	Visakhapatnam		preparation	2026-12-30	2	1	0	high
+project	central-tribal-university-ap		new	Central Tribal University of Andhra Pradesh, permanent campus	education	Vizianagaram		construction	2026-05-01	6	3	0	low
+project	gummidipundi-gudur-third-fourth-line		new	Gummidipundi-Gudur third and fourth railway line	rail	SPSR Nellore	yes	approved	2026-12-30	3	3	0	high
+project	high-speed-rail-hyderabad-chennai-bengaluru		new	High-speed rail corridors Hyderabad-Chennai, Hyderabad-Bengaluru and Chennai-Bengaluru	rail			announced	2026-12-30	1	1	0	high
+project	kazipet-vijayawada-third-line		new	Kazipet-Vijayawada third railway line	rail	NTR	yes	operating	2026-12-30	2	1	0	high
+project	nadikude-srikalahasti-railway	p:nadikude-srikalahasti-line	new	Nadikude-Srikalahasti new railway line	rail	Palnadu, Prakasam, SPSR Nellore, Tirupati		partly_operating	2026-07-22	5	1	0	high
+project	nellore-railway-station		new	Nellore railway station redevelopment	rail	SPSR Nellore	yes	construction	2026-12-23	0	1	0	high
+project	tirupati-railway-station		new	Tirupati railway station redevelopment	rail	Tirupati	yes	construction	2026-12-30	2	3	0	high
+project	vijayawada-eastern-bypass		new	Vijayawada eastern bypass with a bridge over the Krishna	road	NTR, Krishna	yes	preparation	2026-12-01	1	1	0	high
+project	vijayawada-machilipatnam-six-lanes		new	Vijayawada-Machilipatnam highway 65, widening to six lanes	road	Krishna	yes	preparation	2026-12-01	1	1	0	high
+project	vijayawada-nidamanuru-mahanadu-flyover		new	Vijayawada flyover from Nidamanuru to Mahanadu Junction	road	NTR	yes	preparation	2026-12-01	1	1	0	high
+project	vijayawada-railway-station		new	Vijayawada railway station redevelopment	rail	NTR	yes	preparation	2026-12-23	1	3	0	high
+project	visakhapatnam-bhogapuram-coastal-highway		new	Coastal highway from Visakhapatnam to Bhogapuram airport	road	Visakhapatnam, Vizianagaram		preparation	2026-12-01	1	1	0	high
+project	visakhapatnam-railway-station		new	Visakhapatnam railway station redevelopment	rail	Visakhapatnam	yes	construction	2026-12-30	0	1	0	high
+project	chintalapudi-lift		changed	Chintalapudi Lift Irrigation Scheme	canal	Eluru and NTR		stalled	2026-12-24	4	2	1	low
+project	dugarajapatnam-shipbuilding-cluster		new	Dugarajapatnam shipbuilding cluster	industry			announced	2026-11-12	2	1	0	low
+project	galeru-nagari-gnss		same_but_newer	Galeru-Nagari Sujala Sravanthi (GNSS)	canal	Nandyal, YSR Kadapa, Tirupati		keep		1	1	1	low
+project	godavari-cauvery-link		new	Godavari-Cauvery link	canal			announced	2026-12-15	5	3	0	low
+project	handri-neeva-hnss		changed	Handri-Neeva Sujala Sravanthi (HNSS)	canal	Nandyal, Kurnool, Anantapur, Sri Sathya Sai, Annamayya, Chittoor	yes	keep		1	1	1	low
+project	jal-jeevan-mission-2-ap		same_but_newer	Jal Jeevan Mission 2.0 in Andhra Pradesh (Amarajeevi Jaladhara)	water			construction	2026-12-18	10	2	0	low
+project	juvvaladinne-fishing-harbour		changed	Juvvaladinne Fishing Harbour	port	SPSR Nellore	yes	keep		1	0	1	low
+project	kakinada-gateway-port		gap_filled	Kakinada Gateway Port	port	Kakinada		construction	2026-11-12	4	1	0	low
+project	machilipatnam-port		gap_filled	Machilipatnam Port	port	Krishna	yes	construction	2026-11-12	0	1	0	low
+project	mulapeta-port		gap_filled	Mulapeta Port (formerly Bhavanapadu Port)	port	Srikakulam		construction	2026-12-12	6	3	0	medium
+project	neradi-barrage		same_but_newer	Neradi Barrage on the Vamsadhara	dam	Srikakulam	yes	approved	2026-10-06	1	1	0	low
+project	polavaram-nallamala-sagar-link		same_but_newer	Polavaram-Nallamala Sagar link (successor of the Polavaram-Banakacherla plan)	canal			announced	2026-12-15	1	3	0	medium
+project	polavaram-power-house	p:polavaram-hydro	new	Polavaram Hydel Power Station	energy	Eluru	yes	construction	2026-10-06	3	3	0	medium
+project	polavaram-project		changed	Polavaram Project	dam	Eluru	yes	construction	2026-12-24	15	18	0	medium
+project	ramayapatnam-port		gap_filled	Ramayapatnam Port	port	Prakasam	yes	construction	2026-11-12	3	2	0	low
+project	veligonda-project		gap_filled	Poola Subbaiah Veligonda Project (Nallamala Sagar)	dam	Markapuram		partly_operating	2026-12-08	0	1	0	low
+project	visakhapatnam-port		new	Visakhapatnam Port	port	Visakhapatnam	yes	operating	2026-11-12	2	1	0	low
+project	aig-hospitals-visakhapatnam	p:aig-hospitals	new	AIG Hospitals campus, Visakhapatnam	health	Visakhapatnam	yes	preparation	2026-08-31	4	2	0	low
+project	aiims-mangalagiri		new	All India Institute of Medical Sciences, Mangalagiri	health	Guntur		operating	2026-12-16	8	2	0	medium
+project	akhanda-godavari		gap_filled	Akhanda Godavari riverfront, Rajamahendravaram	tourism	East Godavari	yes	construction	2026-09-28	3	2	0	low
+project	amc-biomedical-research-centre		new	Dr Yellapragada Subbarow research centre, Andhra Medical College	health	Visakhapatnam		operating	2026-12-23	2	2	0	medium
+project	ap-100-bed-hospitals		new	100-bed hospitals in every assembly constituency	health			announced	2026-12-24	2	2	0	medium
+project	ap-critical-care-blocks		new	Critical care blocks and public health laboratories	health			partly_operating	2026-09-14	7	3	0	medium
+project	araku-utsav-2027		new	Araku Utsav 2027	culture	Alluri Sitharama Raju		announced	2026-12-22	2	1	0	medium
+project	atreyapuram-boat-festival-2027		new	Godavari boating festival and Sankranti fair, Atreyapuram 2027	culture	Dr. B. R. Ambedkar Konaseema		preparation	2026-12-14	1	2	1	low
+project	bits-pilani-amaravati		new	BITS Pilani campus, Amaravati	education	Guntur	yes	preparation	2026-12-29	4	4	0	low
+project	flamingo-festival-2027		new	Flamingo Festival 2027	tourism	Tirupati		preparation	2026-12-11	2	2	0	medium
+project	gandikota-utsav-2027		new	Gandikota Utsav 2027	culture	YSR Kadapa	yes	announced	2026-12-22	1	1	0	medium
+project	godavari-pushkaralu-2027		new	Godavari Pushkaralu 2027, river festival works	culture	East Godavari	yes	construction	2026-11-21	31	8	0	medium
+project	guntur-regional-library		new	Government Regional Library, Guntur, new building	culture	Guntur	yes	preparation	2026-08-16	1	1	0	low
+project	kims-saveera-anantapur		new	KIMS Saveera Hospital, Anantapur, extension	health	Anantapur	yes	operating	2026-11-02	1	1	0	low
+project	lambasingi-cottages		changed	Lambasingi tourist cottages	tourism	Alluri Sitharama Raju		operating	2026-12-28	3	2	0	medium
+project	lv-prasad-eye-institute-amaravati		new	LV Prasad Eye Institute, Amaravati	health	Guntur	yes	preparation	2026-09-23	2	3	0	low
+project	pmay-gramin-2-ap		same_but_newer	PMAY-Gramin 2.0 in Andhra Pradesh, village houses	housing			approved	2026-12-30	5	2	0	low
+project	rajamahendravaram-pushkaralu-city-works		new	Rajamahendravaram city works for the 2027 river festival	city	East Godavari	yes	approved	2026-12-19	8	4	0	low
+project	rs-museum-rajamahendravaram		new	Rallabandi Subba Rao Museum, Rajamahendravaram, renewal	culture	East Godavari	yes	construction	2026-12-02	2	2	0	low
+project	rushikonda-palace		new	Rushikonda Palace, Visakhapatnam	tourism	Visakhapatnam	yes	partly_operating	2026-12-27	8	3	0	medium
+project	visakha-utsav-2027		new	Visakha Utsav 2027	culture	Visakhapatnam	yes	preparation	2026-12-23	1	1	0	medium
+project	vizag-tidco-atchannaidu-lova		new	TIDCO flats at Atchannaidu Lova, Visakhapatnam	housing	Visakhapatnam		partly_operating	2026-12-27	5	2	0	low
+problem	amaravati-village-land-claims		new	Disputed claims over village land in the capital area	land	Guntur		open	2026-12-28	4	1	0	low
+problem	data-centre-water-visakhapatnam		gap_filled	Water for the data centres around Visakhapatnam	other	Visakhapatnam	yes	open	2026-12-28	3	1	0	low
+problem	power-company-losses-andhra-pradesh		new	Losses of the state's power distribution companies	power			open	2026-12-24	4	2	0	medium
+problem	ap-industrial-land-shortfall		new	Land for industry: most of it is still missing	land			open	2026-12-28	8	1	0	low
+problem	apiic-unpaid-land-dues		new	Companies that have not paid for industrial land	land			open	2026-12-28	4	1	0	low
+problem	muddanuru-chemical-factory-fire-december-2026		new	Fire at a chemical factory near Muddanuru	other	YSR Kadapa		open	2026-12-30	0	1	0	medium
+problem	sri-city-boiler-blast-october-2026		new	Boiler explosion at a medicine factory, Sri City	other	Tirupati		open	2026-10-04	3	1	0	medium
+problem	visakhapatnam-steel-plant-accident-june-2026		new	Accident at the Visakhapatnam Steel Plant, June 2026	other	Visakhapatnam	yes	open	2026-12-15	3	2	0	medium
+problem	ap-low-reservoirs-2026		new	Low reservoirs in Andhra Pradesh at the end of 2026	drought			open	2026-12-24	15	7	0	medium
+problem	idle-lift-irrigation-schemes		changed	State lift irrigation schemes out of use	other			open	2026-12-24	2	1	0	medium
+problem	krishna-water-tribunal		new	Krishna water dispute between Andhra Pradesh and Telangana (second Krishna tribunal)	other			open	2026-12-18	4	2	0	medium
+problem	polavaram-resettlement		changed	Resettlement of families for the Polavaram Project	land	Eluru and neighbouring districts		open	2026-12-29	3	6	0	medium
+problem	air-visakhapatnam	x:air-visakhapatnam	same_but_newer	Dust in the air of Visakhapatnam	air	Visakhapatnam	yes	open	2026-12-15	3	1	0	low
+problem	bhogapuram-data-centre-land		changed	Bhogapuram: farmland for a data centre	land	Vizianagaram		open	2026-12-17	3	4	0	low
+problem	chilli-prices-2026	x:chilli-prices-2026	changed	Red chilli: prices slip again before the new harvest	prices	Guntur	yes	open	2026-12-26	7	3	0	medium
+problem	cotton-prices-2026		new	Cotton: distress sales last season, uncertain crop in 2026	prices			easing	2026-10-23	4	2	0	low
+problem	cyber-fraud-andhra-pradesh		new	Money lost to online fraud in Andhra Pradesh	other			open	2026-12-29	4	1	0	low
+problem	cyclone-arnab-2026	x:cyclone-arnab	gap_filled	Cyclone Arnab (October 2026)	cyclone			open	2026-12-28	4	1	1	low
+problem	cyclone-murasu-2026	x:cyclone-murasu	same_but_newer	Cyclone Murasu (November 2026)	cyclone			open	2026-12-28	1	1	1	low
+problem	dog-bites-andhra-pradesh		new	Dog bites in Andhra Pradesh	health			open	2026-04-14	4	1	0	low
+problem	drinking-water-rayalaseema-2026	x:drinking-water-shortage-2026	new	Drinking water shortage in the towns of Rayalaseema, winter 2026-27	drought	Kurnool, YSR Kadapa, Annamayya, Nandyal and Anantapur	yes	open	2026-12-13	5	2	0	low
+problem	drought-kharif-2026	x:drought-2026	changed	Drought in the 2026 kharif season	drought			open	2026-12-29	39	18	0	medium
+problem	drought-migration-kurnool-2026		new	Families leaving the drought area of Kurnool district for work, 2026	drought	Kurnool	yes	open	2026-12-18	5	2	0	low
+problem	fodder-shortage-2026	x:fodder-shortage-2026	new	Fodder shortage for cattle in the drought districts, 2026	drought	Anantapur, Sri Sathya Sai and Kurnool	yes	open	2026-12-28	6	3	0	medium
+problem	groundwater-fall-2026	x:groundwater	new	Falling groundwater and failed borewells in Rayalaseema, 2026	groundwater	Kurnool, Nandyal, YSR Kadapa and Annamayya	yes	open	2026-12-17	8	3	0	low
+problem	kolleru-lake-boundary		new	Kolleru lake: fish ponds, farmland and the sanctuary boundary	land	Eluru		open	2026-10-15	3	2	0	low
+problem	kuppam-elephants-2026		new	Elephants and people in the Kuppam area	other	Chittoor	yes	open	2026-12-15	6	2	0	low
+problem	land-conflicts-overview		changed	Land conflicts around projects: overview	land			open	2026-12-17	0	1	0	low
+problem	maize-prices-2026		new	Maize sold far below the support price, spring 2026	prices			open	2026-04-27	3	1	0	low
+problem	malaria-dengue-2026	x:malaria-dengue-2026	new	Malaria, dengue and scrub typhus in 2026	health			open	2026-08-30	6	2	0	low
+problem	onion-kurnool-2026		changed	Low onion prices in Kurnool, December 2026	prices	Kurnool	yes	open	2026-12-16	2	1	0	low
+problem	paddy-harvest-2026		new	Paddy harvest 2026: smaller crop and state purchase	prices			open	2026-12-11	4	3	0	medium
+problem	power-cuts-2026		new	Power cuts in the dry year 2026	power	Kurnool, Nandyal and YSR Kadapa; also Guntur, SPSR Nellore and Prakasam		open	2026-09-10	4	1	0	low
+problem	road-deaths-andhra-pradesh	x:road-deaths	changed	Road deaths in Andhra Pradesh	roads			open	2026-12-30	7	3	1	medium
+problem	single-teacher-schools		new	Schools with only one teacher	other			open	2026-12-30	3	1	0	low
+problem	tobacco-prices-2026		changed	Lower prices and unsold leaf: Virginia tobacco, 2026	prices			open	2026-12-28	2	3	0	medium
+problem	tomato-prices-madanapalle-2026		new	Tomato prices fall at Madanapalle, December 2026	prices	Annamayya	yes	open	2026-12-28	2	1	0	low
+problem	tribal-hamlets-roads		new	Tribal hamlets without a road	roads	Polavaram and other tribal areas	yes	open	2026-10-12	5	1	0	low
+problem	uppada-sea-erosion	x:uppada-erosion	gap_filled	Uppada coast: sea erosion	erosion	Kakinada	yes	open	2026-12-18	1	2	0	low
+problem	visakhapatnam-beach-erosion	x:coast-erosion	new	Visakhapatnam coast: erosion from RK Beach to Bheemunipatnam	erosion	Visakhapatnam		open	2026-05-20	3	2	0	low
+state_fact	ap-amrit-bharat-stations		changed	Amrit Bharat station programme in Andhra Pradesh	rail			none	2026-12-24	6	4	0	medium
+state_fact	ap-nine-airports-proposal		gap_filled	Proposal for nine airports in Andhra Pradesh	airport			none	2026-11-10	3	1	0	low
+state_fact	ap-railway-works		same_but_newer	Railway money and works in Andhra Pradesh	rail			none	2026-07-24	7	1	0	low
+state_fact	amaravati-loans		changed	Loans for building Amaravati	other	Guntur		none	2026-12-29	3	2	0	high
+state_fact	amaravati-statutory-capital		new	Amaravati as the only capital of Andhra Pradesh by law	other	Guntur		none	2026-04-02	0	1	0	high
+state_fact	data-centre-plan-visakhapatnam-region		gap_filled	Data centre plan for the Visakhapatnam region	datacentre	Visakhapatnam		none	2026-12-28	1	1	0	low
+state_fact	electricity-prices-2027-28-andhra-pradesh		new	Electricity prices proposed for 2027-28	prices			none	2026-12-17	10	3	0	medium
+state_fact	energy-projects-approved-andhra-pradesh		new	Energy projects approved since June 2024	energy			none	2026-11-18	4	1	0	low
+state_fact	green-hydrogen-targets-andhra-pradesh		new	Green hydrogen goals of the state	energy			none	2026-12-18	3	1	0	medium
+state_fact	power-demand-outlook-andhra-pradesh-2027		new	Expected electricity demand until March 2027	energy			none	2026-12-15	5	2	0	medium
+state_fact	rooftop-solar-andhra-pradesh		same_but_newer	Rooftop solar on homes under PM Surya Ghar	energy			none	2026-11-18	3	1	0	low
+state_fact	state-run-coal-plants-andhra-pradesh		new	The state's own coal power plants and their future	energy			none	2026-12-05	4	1	0	medium
+state_fact	ap-cabinet-december-2026		new	Cabinet meeting of 24 December 2026: decisions on factories	industry			none	2026-12-24	3	2	0	medium
+state_fact	ap-corridor-nodes-total		changed	Three corridor industrial areas together	industry			none	2026-12-17	1	1	0	low
+state_fact	ap-investment-board-december-2026		gap_filled	Investment board meeting of December 2026	industry			none	2026-12-18	3	1	0	medium
+state_fact	ap-rare-earth-magnets-target		new	Plan for rare earth magnets	industry			none	2026-12-25	1	1	0	medium
+state_fact	ap-steel-capacity-target		new	Steel output the state aims for	industry			none	2026-12-23	4	1	0	medium
+state_fact	state-investment-board-approvals-2026		gap_filled	Investment proposals cleared by the state board in 2026	industry			none	2026-11-24	6	1	0	low
+state_fact	ap-rabi-crop-area-by-district		new	Normal rabi (winter) crop area, the 12 largest districts	farm			none	2026-10-31	12	2	0	high
+state_fact	ap-rain-june-october-2026-by-district		new	Rain by district, 1 June to 31 October 2026	drought			none	2026-10-31	28	1	0	high
+state_fact	amaravati-hudco-aiib-loan-2026-12		new	Loan for Amaravati from the Asian Infrastructure Investment Bank through HUDCO	city	Guntur		none	2026-12-28	1	1	0	low
+state_fact	nhai-works-awaiting-award-andhra-2026-12		new	Highways authority: works in Andhra Pradesh not yet awarded (1 December 2026)	road			none	2026-12-01	9	2	0	high
+state_fact	ap-dsc-2026-teachers		new	Teacher recruitment round of 2026	education			none	2026-12-09	5	1	0	low
+state_fact	ap-festival-calendar-2027		new	State tourism festivals, January and February 2027	tourism			none	2026-12-23	1	1	0	medium
+state_fact	ap-schools-leap-upgrade		changed	Schools to be upgraded under the LEAP programme	education			none	2026-12-16	1	0	0	low
+state_fact	ap-schools-learning-programme-2026		new	Reading and arithmetic programme and school computers, 2026-27	education			none	2026-12-16	6	1	0	low
+state_fact	tirumala-vaikunta-dwara-darshan-2026		new	Tirumala, ten-day Vaikunta Dwara Darshan, December 2026	culture	Tirupati	yes	none	2026-12-30	7	1	0	high
+state_fact	visakhapatnam-tourists-2026		new	Tourists in Visakhapatnam district, 2026	tourism	Visakhapatnam	yes	none	2026-12-26	5	1	0	low
+state_fact	ap-bank-deposits-credit		new	Bank deposits and credit in Andhra Pradesh	other			none	2026-06	7	4	0	medium
+state_fact	ap-births-registered-2024		new	Births and deaths registered, 2024	health			none	2024	6	2	0	low
+state_fact	ap-consumer-prices-2026-11		new	Consumer prices in Andhra Pradesh, November 2026	prices			none	2026-11	7	5	0	high
+state_fact	ap-crime-rate-2024		new	Recorded crime in Andhra Pradesh, 2024	other			none	2024	3	1	0	medium
+state_fact	ap-electricity-use		new	Electricity needed and used in Andhra Pradesh	energy			none	2026-11	5	2	0	medium
+state_fact	ap-exports-2024-25		new	Goods exports of Andhra Pradesh	other			none	2025-03	5	2	0	high
+state_fact	ap-government-hospital-beds		new	Beds in government hospitals, Andhra Pradesh	health			none	2025-12	4	1	0	high
+state_fact	ap-gst-2026-11		new	Goods and services tax collected in Andhra Pradesh, November 2026	other			none	2026-11	7	5	0	high
+state_fact	ap-infant-deaths-2024		new	Infant deaths in Andhra Pradesh, sample survey 2024	health			none	2024	3	1	1	low
+state_fact	ap-labour-survey-2026-q3		new	Labour survey, Andhra Pradesh, July to September 2026	jobs			none	2026-09	9	6	0	high
+state_fact	ap-life-expectancy-2019-23		new	Life expectancy in Andhra Pradesh, 2019 to 2023	health			none	2023	4	1	0	high
+state_fact	ap-literacy-2025		new	Literacy in Andhra Pradesh	education			none	2025-12	3	1	0	low
+state_fact	ap-schools-2025-26		new	Pupils staying in school, 2025-26	education			none	2026-03	7	2	0	medium
+state_fact	ap-state-income-2025-26		new	State income of Andhra Pradesh, 2025-26	other			none	2026-12	6	3	0	low
+state_fact	ap-tourists-2025		new	Tourist visits, 2025	tourism			none	2025-12	4	1	0	low
+state_fact	ap-vehicles-registered-2025-26		new	Vehicles registered in Andhra Pradesh, April 2025 to February 2026	other			none	2026-02	5	2	0	low
+state_fact	census-2027-andhra-pradesh		new	Census 2027 in Andhra Pradesh	other			none	2026-10	3	4	0	medium
+answer	answer-amaravati-2026-12		new	Answer in Parliament: building of the capital Amaravati (reported 22 December 2026)	other	Guntur		none	2026-12-22	3	1	0	low
+answer	answer-amrit-bharat-stations-andhra-2026-12		new	Answer in Parliament: rebuilding of railway stations in Andhra Pradesh (23 December 2026)	other			none	2026-12-23	5	2	0	high
+answer	answer-national-highways-andhra-2026-12		new	Answers in Parliament: national highways in Andhra Pradesh (24 December 2026)	other			none	2026-12-24	8	2	0	high
+answer	answer-ports-andhra-2026-12		new	Answers in Parliament: ports in Andhra Pradesh (22 and 29 December 2026)	other			none	2026-12-29	4	2	0	low
+answer	answer-railways-andhra-2026-12		new	Answer in Parliament: railways in Andhra Pradesh (30 December 2026)	other			none	2026-12-30	35	6	0	high
+answer	answer-urban-houses-andhra-2026-08		new	Answer in Parliament: urban houses in Andhra Pradesh (6 August 2026)	other			none	2026-08-06	7	2	0	high
+answer	answer-visakhapatnam-economic-region-2026-12		new	Answer in Parliament: Visakhapatnam Economic Region plan (30 December 2026)	other	Visakhapatnam	yes	none	2026-12-30	4	1	0	high
