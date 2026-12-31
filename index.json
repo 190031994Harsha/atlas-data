@@ -1,0 +1,86 @@
+[
+ {
+  "n": 0,
+  "url": "https://traveltriangle.com/blog/?p=743249",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 509126,
+  "text": 40817
+ },
+ {
+  "n": 1,
+  "url": "https://traveltriangle.com/blog/wp-json/wp/v2/posts/743249",
+  "status": 200,
+  "type": "application/json; charset=UTF-8",
+  "bytes": 32340,
+  "text": 0
+ },
+ {
+  "n": 2,
+  "url": "https://www.asianews.it/en/south-asia/india/nirmala-giri-mary-matha-the-holy-door-in-eluru",
+  "error": "http 403"
+ },
+ {
+  "n": 3,
+  "url": "https://calm.cag.gov.in//storage/media/J91OacXp5OrJ1ECi1sJLrm5xh2dythXR18SmmPXk.pdf",
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "n": 4,
+  "url": "https://theprint.in/india/ins-kursura-submarine-museum-key-tourist-spot-in-visakhapatnam/1270756",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 1853,
+  "text": 84
+ },
+ {
+  "n": 5,
+  "url": "https://museumships.us/india/kursura",
+  "error": "http 403"
+ },
+ {
+  "n": 6,
+  "url": "https://thehansindia.com/telangana/train-operations-begin-on-double-line-of-guntakal-khadarpet-section-528014",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 910053,
+  "text": 5616
+ },
+ {
+  "n": 7,
+  "url": "https://www.nativeplanet.com/rajahmundry/attractions/iskcon-temple",
+  "error": "http 410"
+ },
+ {
+  "n": 8,
+  "url": "https://templesinindiainfo.com/?p=32974",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 76691,
+  "text": 4539
+ },
+ {
+  "n": 9,
+  "url": "https://www.holidify.com/places/rajahamundry/iskcon-temple-rajahmundry--sightseeing-1257435.html",
+  "status": 200,
+  "type": "text/html;charset=UTF-8",
+  "bytes": 253667,
+  "text": 7267
+ },
+ {
+  "n": 10,
+  "url": "https://en.wikipedia.org/wiki/K._C._Canal",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 87903,
+  "text": 6242
+ },
+ {
+  "n": 11,
+  "url": "https://trawell.in/andhra/maredumilli/bhupathipalem-reservoir",
+  "status": 200,
+  "type": "text/html;charset=ISO-8859-1",
+  "bytes": 90306,
+  "text": 7947
+ }
+]
