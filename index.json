@@ -1,0 +1,71 @@
+[
+ {
+  "n": 0,
+  "url": "https://gem.wiki/Veeraballi_Off-Stream_hydroelectric_plant",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 48462,
+  "text": 2977
+ },
+ {
+  "n": 1,
+  "url": "https://www.thenewsminute.com/andhra-pradesh/human-rights-body-demands-scrapping-of-adanis-hydro-project-in-ap-tribal-villages",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 588838,
+  "text": 4764
+ },
+ {
+  "n": 2,
+  "url": "https://thesouthfirst.com/andhrapradesh/trouble-brews-against-pumped-storage-projects-in-schedule-5-region-as-tribals-are-up-in-arms",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 144950,
+  "text": 12326
+ },
+ {
+  "n": 3,
+  "url": "https://humanrightsforum.org/hrf-demands-immediate-scrapping-of-adanis900-mw-raiwada-psp-proposal-calls-for-rescinding-g-o-51/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 243533,
+  "text": 10939
+ },
+ {
+  "n": 4,
+  "url": "https://peoplesdemocracy.in/node/12325",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 31601,
+  "text": 6339
+ },
+ {
+  "n": 5,
+  "url": "https://thewire.in/environment/andhra-pradesh-pumped-storage-projects-spark-concerns-over-tribal-displacement-and-environmental-harm/",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 29238,
+  "text": 249
+ },
+ {
+  "n": 6,
+  "url": "https://www.primepost.in/?p=12327",
+  "error": "http 522"
+ },
+ {
+  "n": 7,
+  "url": "https://www.gem.wiki/Pedakota_hydroelectric_plant",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 62312,
+  "text": 4339
+ },
+ {
+  "n": 8,
+  "url": "https://www.thehindu.com/news/national/andhra-pradesh/ap-investment-board-gives-nod-for-projects-worth-81000-crore/article66282000.ece",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 233027,
+  "text": 8866
+ }
+]
