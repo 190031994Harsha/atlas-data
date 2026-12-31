@@ -1,0 +1,89 @@
+[
+ {
+  "n": 0,
+  "url": "https://inkl.com/news/sipb-clears-proposals-worth-22-302-cr-for-setting-up-of-energy-units-in-a-p",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 66614,
+  "text": 7189
+ },
+ {
+  "n": 1,
+  "url": "https://thesouthfirst.com/pti/andhra-pradesh-state-investment-promotion-board-clears-proposals-worth-%E2%82%B922302-crore/",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 127695,
+  "text": 4370
+ },
+ {
+  "n": 2,
+  "url": "https://powerline.net.in/2025/01/06/andhra-pradesh-government-approves-major-energy-projects-worth-rs-27-23-billion/",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 250225,
+  "text": 5392
+ },
+ {
+  "n": 3,
+  "url": "https://powerpeakdigest.com/?p=25469",
+  "error": "http 403"
+ },
+ {
+  "n": 4,
+  "url": "https://powerpeakdigest.com/andhra-pradesh-approves-rs-183-58-billion-investment-for-re-projects/",
+  "error": "http 403"
+ },
+ {
+  "n": 5,
+  "url": "https://mercomindia.com/andhra-pradesh-investments-in-renewable-energy-infrastructure-jobs",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 64926,
+  "text": 3644
+ },
+ {
+  "n": 6,
+  "url": "https://mercomindia.com/andhra-pradesh-greenlights-%E2%82%B9158-billion-clean-energy-project-proposals",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 66823,
+  "text": 3800
+ },
+ {
+  "n": 7,
+  "url": "https://taiyangnews.info/business/andhra-pradesh-clears-large-solar-generation-manufacturing-projects",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 418074,
+  "text": 4027
+ },
+ {
+  "n": 8,
+  "url": "https://www.energetica-india.net/news/andhra-pradesh-govt-clears-renewable-energy-projects-worth-inr-43358-crore",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 12064,
+  "text": 82
+ },
+ {
+  "n": 9,
+  "url": "https://www.energetica-india.net/news/ap-cabinet-clears-renewable-energy-projects-cancels-delayed-pumped-storage-project",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 12269,
+  "text": 82
+ },
+ {
+  "n": 10,
+  "url": "https://powerpeakdigest.com/essar-group-600-mw-renewable-andhra-pradesh/",
+  "error": "http 403"
+ },
+ {
+  "n": 11,
+  "url": "https://www.thehansindia.com/news/cities/amaravati/essar-group-plans-600-mw-renewable-energy-projects-in-ap-1152863",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 905916,
+  "text": 4189
+ }
+]
