@@ -34,7 +34,7 @@ d:790|Markapuram|Markapur district;Markapuram district;మార్కాపు�
 # --- towns
 t:251719|Visakhapatnam|Vishakapatnam;Vishakhapatnam;Visakhapatanam;Visakapatanam;Visakha;Vishakha;Vizag city;Vizagpatnam;Vizagapatnam;City of Destiny;వైజాగ్;విశాఖ;విశాఖ నగరం;వాల్తేరు;విశాఖపట్టణం
 t:251746|Vijayawada|Bejawada;Bezwada;Vijaywada;Vijayawada city;విజయవాడ నగరం
-t:251725|Rajamahendravaram|Rajamahendri;Rajahmundhry;Rajamandry;Rajamandri;Rajmundry;Rajahmahendravaram;రాజమహేంద్రి;రాజమహేంద్రవరము
+t:251725|Rajamahendravaram|Rajamahendri;Rajahmundhry;Rajamandry;RJY;Raja mandri;Rajamandri;Rajmundry;Rajahmahendravaram;రాజమహేంద్రి;రాజమహేంద్రవరము
 t:251750|Machilipatnam|Machlipatnam;Machilipatanam;Masula;Bunder;మచిలీపట్టణం
 t:251731|Kakinada|Coconada;Kakinada city
 t:251772|Nellore|Nelluru;Vikrama Simhapuri;Vikramasimhapuri;Simhapuri;విక్రమ సింహపురి;విక్రమసింహపురి;సింహపురి
@@ -231,3 +231,6 @@ p:uttarandhra-sujala-sravanthi|Uttarandhra|Babu Jagjivan Ram Uttarandhra Sujala 
 p:sangam-barrage|Sangam|Mekapati Goutham Reddy Sangam barrage;సంగం బ్యారేజ్
 p:dagadarthi-airport|Dagadarthi|Nellore airport;నెల్లూరు విమానాశ్రయం
 p:upper-sileru-psp|Sileru|Upper Sileru project
+l:arasavalli|Arasavalli|Arasavalli temple;Arasavalli gudi;అరసవల్లి గుడి;అరసవల్లి ఆలయం
+l:alipiri|Alipiri|Alipiri;అలిపిరి;Alipiri garuda
+p:amaravati-high-court|High Court|High court;AP high court;Andhra high court;హైకోర్టు;ఏపీ హైకోర్టు
