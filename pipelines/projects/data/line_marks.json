@@ -36,6 +36,22 @@
 "how": "course",
 "km": 56.4
 },
+"p:amaravati-seed-access-road": {
+"at": [
+80.52294,
+16.53195
+],
+"how": "course",
+"km": 19.2
+},
+"p:amaravati-trunk-roads-layouts": {
+"at": [
+80.46746,
+16.50692
+],
+"how": "course",
+"km": 181.1
+},
 "p:anandapuram-anakapalli-road": {
 "at": [
 83.16433,

@@ -344,10 +344,38 @@
   "checked_by": ""
  },
  "amaravati-seed-access-road": {
-  "result": "out",
-  "reason": "shown in the plan of the capital",
-  "by": "works",
-  "checked_by": ""
+  "result": "course",
+  "net": "road",
+  "names": [
+   "Seed Access Road"
+  ],
+  "legs": [
+   [
+    {
+     "at": [
+      80.436326,
+      16.544968
+     ],
+     "en": "west end of road E3 near Dondapadu"
+    },
+    {
+     "at": [
+      80.601817,
+      16.497749
+     ],
+     "en": "east end of the Seed Access Road",
+     "osm": "way/1551240836"
+    }
+   ]
+  ],
+  "length_km": 21.77,
+  "length_from": "item",
+  "by": "lines",
+  "checked_by": "",
+  "note": "The way carries the name of the project (Seed Access Road, E3) in the map; the last elevated part to highway 16 is not built.",
+  "refs": [
+   "E3"
+  ]
  },
  "amaravati-krishna-iconic-bridge": {
   "result": "straight",
@@ -391,10 +419,58 @@
   "checked_by": ""
  },
  "amaravati-trunk-roads-layouts": {
-  "result": "out",
-  "reason": "shown in the plan of the capital",
-  "by": "works",
-  "checked_by": ""
+  "result": "course",
+  "net": "road",
+  "all": true,
+  "refs": [
+   "E1",
+   "E2",
+   "E4",
+   "E5",
+   "E6",
+   "E7",
+   "E8",
+   "E9",
+   "E10",
+   "E11",
+   "E12",
+   "E13",
+   "E14",
+   "E15",
+   "E16",
+   "E17",
+   "E18",
+   "N1",
+   "N2",
+   "N3",
+   "N4",
+   "N5",
+   "N6",
+   "N7",
+   "N8",
+   "N9",
+   "N10",
+   "N11",
+   "N12",
+   "N13",
+   "N14",
+   "N15",
+   "N16",
+   "N17",
+   "N18"
+  ],
+  "box": [
+   80.38,
+   16.42,
+   80.62,
+   16.6
+  ],
+  "length_km": 350,
+  "length_from": "item",
+  "why_length": "Only the trunk roads that carry their number in the open map; the roads inside the plot layouts are not drawn.",
+  "by": "lines",
+  "checked_by": "",
+  "note": "Numbers E1 to E16 and N1 to N18 of the capital plan."
  },
  "vijayawada-eastern-bypass": {
   "result": "out",
