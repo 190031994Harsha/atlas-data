@@ -1,0 +1,92 @@
+[
+ {
+  "n": 0,
+  "url": "https://web.archive.org/web/2025/https://srikakulam.ap.gov.in/about-district/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 125896,
+  "text": 9930
+ },
+ {
+  "n": 1,
+  "url": "https://web.archive.org/web/2025/https://srikakulam.ap.gov.in/cultural-tourism/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 128454,
+  "text": 5222
+ },
+ {
+  "n": 2,
+  "url": "https://web.archive.org/web/2025/https://srikakulam.ap.gov.in/public-utility/rajiv-gandhi-institute-of-medical-sciences-rims-srikakulam/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 128975,
+  "text": 3448
+ },
+ {
+  "n": 3,
+  "url": "https://gmcsrikakulam.org/about.php",
+  "error": "http 404"
+ },
+ {
+  "n": 4,
+  "url": "https://www.incredibleindia.gov.in/en/andhra-pradesh/srikakulam",
+  "status": 200,
+  "type": "text/html;charset=utf-8",
+  "bytes": 563806,
+  "text": 26274
+ },
+ {
+  "n": 5,
+  "url": "https://intachsikkim.blogspot.com/2012/04/dutch-building-to-be-made-tourist-spot.html",
+  "error": "http 429"
+ },
+ {
+  "n": 6,
+  "url": "https://webjosh.com/article/dutch-building-in-srikakulam-drawing-tourists-in-droves-premium-1719025810-18984",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 716,
+  "text": 97
+ },
+ {
+  "n": 7,
+  "url": "https://thehansindia.com/andhra-pradesh/develop-roads-in-srikakulam-city-peoples-representatives-urged-928135",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 906848,
+  "text": 4693
+ },
+ {
+  "n": 8,
+  "url": "https://andhraportal.org/?p=5144",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 142787,
+  "text": 27294
+ },
+ {
+  "n": 9,
+  "url": "https://thehansindia.com/andhra-pradesh/rims-facing-acute-medical-paramedical-staff-crunch--545298",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 909765,
+  "text": 5379
+ },
+ {
+  "n": 10,
+  "url": "https://jagjagadish.blogspot.com/2010/02/history-of-srikakulam.html",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 40483,
+  "text": 6860
+ },
+ {
+  "n": 11,
+  "url": "https://en.wikipedia.org/wiki/Srikakulam_district",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 390636,
+  "text": 44264
+ }
+]
