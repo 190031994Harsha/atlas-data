@@ -1,0 +1,189 @@
+{
+ "how": "Offices of the departments for health, school, ration, land. Everything with state 'open' is NOT published: build.py takes an entry only with state 'confirmed', an opened official page, the day, and the words of the page that prove number and duty ('quote'). `ask`: numbers of the questions in the list of open questions. `for`: kind, parts, where (village or town), step 1 = in charge first, 2 = next. Optional with proof: needs, time, takes (en, te).",
+ "channels": [
+  {
+   "id": "health-line",
+   "name": {
+    "en": "Health helpline of the state",
+    "te": "రాష్ట్ర ఆరోగ్య హెల్ప్‌లైన్"
+   },
+   "state": "open",
+   "ask": [
+    "H1",
+    "H2"
+   ],
+   "for": [
+    {
+     "kind": "health",
+     "step": 1
+    }
+   ],
+   "ways": [],
+   "pages": []
+  },
+  {
+   "id": "health-district",
+   "name": {
+    "en": "District health office",
+    "te": "జిల్లా వైద్య ఆరోగ్య శాఖ ఆఫీసు"
+   },
+   "state": "open",
+   "ask": [
+    "H3",
+    "H4"
+   ],
+   "for": [
+    {
+     "kind": "health",
+     "step": 2
+    }
+   ],
+   "ways": [],
+   "pages": []
+  },
+  {
+   "id": "school-line",
+   "name": {
+    "en": "School helpline of the state",
+    "te": "పాఠశాల విద్యా శాఖ హెల్ప్‌లైన్"
+   },
+   "state": "open",
+   "ask": [
+    "S1",
+    "S2"
+   ],
+   "for": [
+    {
+     "kind": "school",
+     "step": 1
+    }
+   ],
+   "ways": [],
+   "pages": []
+  },
+  {
+   "id": "school-mandal",
+   "name": {
+    "en": "Mandal education office",
+    "te": "మండల విద్యాశాఖ ఆఫీసు"
+   },
+   "state": "open",
+   "ask": [
+    "S3"
+   ],
+   "for": [
+    {
+     "kind": "school",
+     "step": 2
+    }
+   ],
+   "ways": [],
+   "pages": []
+  },
+  {
+   "id": "ration-line",
+   "name": {
+    "en": "Ration helpline (Civil Supplies)",
+    "te": "రేషన్ హెల్ప్‌లైన్ (పౌర సరఫరాల శాఖ)"
+   },
+   "state": "open",
+   "ask": [
+    "R1",
+    "R2"
+   ],
+   "for": [
+    {
+     "kind": "ration",
+     "parts": [
+      "closed",
+      "weight",
+      "card"
+     ],
+     "step": 1
+    }
+   ],
+   "ways": [],
+   "pages": []
+  },
+  {
+   "id": "ration-district",
+   "name": {
+    "en": "District civil supplies office",
+    "te": "జిల్లా పౌర సరఫరాల ఆఫీసు"
+   },
+   "state": "open",
+   "ask": [
+    "R3"
+   ],
+   "for": [
+    {
+     "kind": "ration",
+     "parts": [
+      "closed",
+      "weight",
+      "card"
+     ],
+     "step": 2
+    }
+   ],
+   "ways": [],
+   "pages": []
+  },
+  {
+   "id": "land-survey",
+   "name": {
+    "en": "Mandal surveyor",
+    "te": "మండల సర్వేయర్"
+   },
+   "state": "open",
+   "ask": [
+    "L1",
+    "L2"
+   ],
+   "for": [
+    {
+     "kind": "land",
+     "parts": [
+      "survey"
+     ],
+     "step": 1
+    }
+   ],
+   "ways": [],
+   "pages": []
+  },
+  {
+   "id": "land-tahsildar",
+   "name": {
+    "en": "Tahsildar's office",
+    "te": "తహసీల్దార్ ఆఫీసు"
+   },
+   "state": "open",
+   "ask": [
+    "L3",
+    "L4",
+    "L5"
+   ],
+   "for": [
+    {
+     "kind": "land",
+     "parts": [
+      "records",
+      "passbook",
+      "public"
+     ],
+     "step": 1
+    },
+    {
+     "kind": "land",
+     "parts": [
+      "survey"
+     ],
+     "step": 2
+    }
+   ],
+   "ways": [],
+   "pages": []
+  }
+ ]
+}
