@@ -1,0 +1,143 @@
+[
+ {
+  "name": "07-state-phone-te",
+  "ready": true,
+  "readyMs": 6034,
+  "megabytes": 4.92,
+  "kilobytes": {
+   "localhost:4173": 4638,
+   "gibs.earthdata.nasa.gov": 283
+  },
+  "errors": [
+   "CHK0|\"no order\"",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "16-godavari-8-night",
+  "ready": true,
+  "readyMs": 5359,
+  "megabytes": 8.84,
+  "kilobytes": {
+   "localhost:4173": 5911,
+   "gibs.earthdata.nasa.gov": 1570,
+   "tiles.maps.eox.at": 407,
+   "tiles.mapterhorn.com": 955
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "CHK0|{\"zoom\":8,\"marks\":16,\"real\":16,\"all\":159,\"groups\":{\"landmarks\":6,\"projects\":6,\"districts\":2,\"sights\":2},\"nameOverBody\":2,\"pairs\":[[\"base-label-city\",\"l:machilipatnam-lighthouse\",[321,481,374,503],[334,491,372,559]],[\"base-label-city\",\"l:simhachalam\",[953,163,1013,181],[",
+   "CHK1|1005,176,1066,241]]],\"bodyOverBody\":0,\"names\":24,\"by\":{\"base-label-city\":12,\"units-district-name\":8,\"india-names\":3,\"projects-alone\":1},\"flat\":[[\"projects-pin\",5],[\"projects-alone\",1],[\"projects-district\",2],[\"travel-sights\",2]],\"solid\":7,\"missing\":[],\"extra\":[],\"chip\":",
+   "CHK2|\"16 of 159 shown \u00b7 list\",\"hid\":false}"
+  ]
+ },
+ {
+  "name": "11-krishna-7",
+  "ready": true,
+  "readyMs": 8850,
+  "megabytes": 7.79,
+  "kilobytes": {
+   "localhost:4173": 6616,
+   "gibs.earthdata.nasa.gov": 399,
+   "tiles.maps.eox.at": 525,
+   "tiles.mapterhorn.com": 254
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "CHK0|{\"zoom\":7.2,\"marks\":16,\"real\":16,\"all\":66,\"groups\":{\"landmarks\":10,\"projects\":6},\"nameOverBody\":2,\"pairs\":[[\"base-label-city\",\"l:araku-museum\",[1009,205,1069,223],[983,143,1046,207]],[\"solid-names\",\"l:arasavalli\",[1215,183,1308,198],[1147,157,1216,220]]],\"bodyOverBody\":",
+   "CHK1|0,\"names\":64,\"by\":{\"base-label-city\":16,\"base-label-first\":2,\"solid-names\":5,\"units-district-name\":15,\"india-names\":26},\"flat\":[[\"projects-far\",6]],\"solid\":11,\"missing\":[],\"extra\":[],\"chip\":\"16 of 66 shown \u00b7 list\",\"hid\":false}"
+  ]
+ },
+ {
+  "name": "20-tirupati-9-phone",
+  "ready": true,
+  "readyMs": 6288,
+  "megabytes": 7.13,
+  "kilobytes": {
+   "localhost:4173": 5501,
+   "gibs.earthdata.nasa.gov": 55,
+   "tiles.maps.eox.at": 346,
+   "tiles.mapterhorn.com": 1229
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "module did not start space Error: no answer within 10 s\n    at http://localhost:4173/assets/index-CTMIdyP9.js:976:28184",
+   "CHK0|{\"zoom\":9,\"marks\":7,\"real\":7,\"all\":29,\"groups\":{\"landmarks\":1,\"projects\":5,\"sights\":1},\"nameOverBody\":0,\"pairs\":[],\"bodyOverBody\":0,\"names\":26,\"by\":{\"base-label-city\":1,\"solid-names\":1,\"units-mandal-name\":20,\"india-names\":4},\"flat\":[[\"projects-pin\",5],[\"travel-sights\",1",
+   "CHK1|]],\"solid\":1,\"missing\":[],\"extra\":[],\"chip\":\"7 of 29 shown \u00b7 list\",\"hid\":false}"
+  ]
+ },
+ {
+  "name": "13-north-coast-8",
+  "ready": true,
+  "readyMs": 7813,
+  "megabytes": 8.31,
+  "kilobytes": {
+   "localhost:4173": 6164,
+   "gibs.earthdata.nasa.gov": 286,
+   "tiles.maps.eox.at": 482,
+   "tiles.mapterhorn.com": 1376
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "CHK0|{\"zoom\":8,\"marks\":16,\"real\":14,\"all\":90,\"groups\":{\"landmarks\":6,\"projects\":7,\"districts\":1,\"sights\":2},\"nameOverBody\":6,\"pairs\":[[\"projects-district\",\"l:bojjannakonda\",[401,421,490,453],[460,399,534,467]],[\"projects-district\",\"l:bojjannakonda\",[398,418,494,455],[460,399",
+   "CHK1|,534,467]],[\"projects-alone\",\"l:simhachalam\",[574,453,614,493],[551,404,628,475]],[\"projects-alone\",\"l:vizianagaram-fort\",[689,402,728,441],[655,337,729,407]],[\"projects-pin\",\"l:vizianagaram-fort\",[631,348,669,385],[655,337,729,407]],[\"projects-pin\",\"wd:Q7688149\",[631,3",
+   "CHK2|48,669,385],[621,350,633,361]]],\"bodyOverBody\":0,\"names\":17,\"by\":{\"base-label-city\":4,\"units-district-name\":3,\"india-names\":5,\"projects-district\":2,\"projects-alone\":2,\"projects-pin\":1},\"flat\":[[\"projects-pin\",8],[\"projects-alone\",2],[\"projects-district\",2],[\"travel-sigh",
+   "CHK3|ts\",2]],\"solid\":0,\"missing\":[\"l:simhachalam\",\"l:arasavalli\",\"l:vizianagaram-fort\",\"l:araku-museum\",\"l:bojjannakonda\",\"l:thotapalli-barrage\",\"p:balewadi-data-centre-makavarapalem\",\"o:w1088318134\",\"wd:Q7688149\"],\"extra\":[\"p:thotapalli-barrage\",\"p:raipur-vizag-3\",\"p:bhogap",
+   "CHK4|uram-airport\",\"p:visakhapatnam-metro\",\"d:744\",\"wd:Q3536505\",\"wd:Q24283708\"],\"chip\":\"16 of 90 shown \u00b7 list\",\"hid\":false}"
+  ]
+ },
+ {
+  "name": "25-vijayawada-10.5-phone-te",
+  "ready": true,
+  "readyMs": 7733,
+  "megabytes": 5.92,
+  "kilobytes": {
+   "localhost:4173": 5152,
+   "gibs.earthdata.nasa.gov": 26,
+   "tiles.maps.eox.at": 226,
+   "tiles.mapterhorn.com": 519
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "CHK0|{\"zoom\":10.5,\"marks\":8,\"real\":8,\"all\":37,\"groups\":{\"landmarks\":1,\"projects\":6,\"sights\":1},\"nameOverBody\":0,\"pairs\":[],\"bodyOverBody\":0,\"names\":14,\"by\":{\"base-label-city\":2,\"solid-names\":1,\"units-mandal-name\":5,\"base-label-shield\":3,\"projects-alone\":1,\"projects-pin\":2},\"",
+   "CHK1|flat\":[[\"projects-pin\",4],[\"projects-alone\",2],[\"travel-sights\",1]],\"solid\":3,\"missing\":[],\"extra\":[],\"chip\":\"37\u0c32\u0c4b 8 \u0c1a\u0c42\u0c2a\u0c3e\u0c02 \u00b7 \u0c1c\u0c3e\u0c2c\u0c3f\u0c24\u0c3e\",\"hid\":false}"
+  ]
+ },
+ {
+  "name": "15-rayalaseema-8",
+  "ready": true,
+  "readyMs": 7240,
+  "megabytes": 8.63,
+  "kilobytes": {
+   "localhost:4173": 6597,
+   "gibs.earthdata.nasa.gov": 322,
+   "tiles.maps.eox.at": 597,
+   "tiles.mapterhorn.com": 1110
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "CHK0|{\"zoom\":8,\"marks\":16,\"real\":13,\"all\":212,\"groups\":{\"landmarks\":6,\"projects\":6,\"districts\":2,\"sights\":2},\"nameOverBody\":9,\"pairs\":[[\"base-label-city\",\"l:kanaka-durga\",[1141,81,1174,99],[1145,76,1210,134]],[\"base-label-city\",\"l:konda-reddy-fort\",[518,173,564,195],[515,144",
+   "CHK1|,569,200]],[\"base-label-city\",\"l:tirumala\",[1099,686,1159,714],[1049,633,1132,701]],[\"units-district-name\",\"d:754\",[374,478,473,500],[362,470,485,509]],[\"india-names\",\"l:nagarjuna-sagar-dam\",[880,65,931,88],[823,52,900,126]],[\"india-names\",\"l:nagarjuna-sagar-dam\",[812,4",
+   "CHK2|8,854,70],[823,52,900,126]]],\"bodyOverBody\":0,\"names\":67,\"by\":{\"base-label-city\":24,\"units-district-name\":10,\"india-names\":18,\"base-label-shield\":8,\"projects-district\":2,\"projects-alone\":3,\"projects-pin\":2},\"flat\":[[\"projects-pin\",6],[\"projects-alone\",3],[\"projects-dist",
+   "CHK3|rict\",2],[\"travel-sights\",2]],\"solid\":0,\"missing\":[\"l:tirumala\",\"l:kanaka-durga\",\"l:srisailam-dam\",\"l:konda-reddy-fort\",\"l:gandikota\",\"l:nagarjuna-sagar-dam\",\"o:n4523782074\",\"o:n732234962\",\"d:754\"],\"extra\":[\"p:blr-vijayawada-14\",\"p:blr-vijayawada-9\",\"p:amaravati-capital",
+   "CHK4|-city\",\"d:517\",\"wd:Q2767976\",\"o:r21203626\"],\"chip\":\"16 of 212 shown \u00b7 list\",\"hid\":false}"
+  ]
+ },
+ {
+  "name": "28-vijayawada-12",
+  "ready": true,
+  "readyMs": 5263,
+  "megabytes": 7.21,
+  "kilobytes": {
+   "localhost:4173": 5772,
+   "gibs.earthdata.nasa.gov": 26,
+   "tiles.maps.eox.at": 452,
+   "tiles.mapterhorn.com": 955
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "CHK0|{\"zoom\":12,\"marks\":11,\"real\":11,\"all\":26,\"groups\":{\"landmarks\":1,\"projects\":5,\"sights\":5},\"nameOverBody\":0,\"pairs\":[],\"bodyOverBody\":0,\"names\":42,\"by\":{\"base-label-city\":1,\"base-label-town\":2,\"travel-sights\":3,\"base-label-village\":29,\"base-label-shield\":6,\"projects-pin\"",
+   "CHK1|:1},\"flat\":[[\"projects-pin\",3],[\"projects-alone\",2],[\"travel-sights\",5]],\"solid\":3,\"missing\":[],\"extra\":[],\"chip\":\"11 of 26 shown \u00b7 list\",\"hid\":false}"
+  ]
+ }
+]
