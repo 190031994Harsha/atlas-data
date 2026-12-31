@@ -12,5 +12,5 @@ jobs:
       - run: pip install -q pyyaml
       - run: |
           case "$NAME" in landmarks2-*) ;; *) exit 1;; esac
-          if [ "$WHAT" = survey ]; then python3 -m pipelines.landmarks.survey "pipelines/landmarks/$LIST" out-l; bash pipelines/common/handover.sh out-l "try/$NAME"
+          if [ "$WHAT" = survey ]; then python3 -m pipelines.landmarks.survey "pipelines/landmarks/$LIST" out-l
           else python3 -m pipelines.landmarks.refs "pipelines/landmarks/$LIST" out-l; fi
