@@ -1,0 +1,65 @@
+[
+ {
+  "n": 0,
+  "url": "https://telanganatoday.com/rs-700-cr-sujaladhara-project-rs-85-cr-kidney-hospital-inaugurated-in-palasa",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 122053,
+  "text": 4610
+ },
+ {
+  "n": 1,
+  "url": "https://www.hospitalmanagement.net/news/dr-ysr-kidney-research-centre/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 290782,
+  "text": 11802
+ },
+ {
+  "n": 2,
+  "url": "https://cdma.ap.gov.in/en/about-mummidivaram-municipality",
+  "error": "http 404"
+ },
+ {
+  "n": 3,
+  "url": "https://te.wikipedia.org/wiki/%E0%B0%AE%E0%B1%81%E0%B0%AE%E0%B1%8D%E0%B0%AE%E0%B0%BF%E0%B0%A1%E0%B0%BF%E0%B0%B5%E0%B0%B0%E0%B0%82",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 145582,
+  "text": 7911
+ },
+ {
+  "n": 4,
+  "url": "https://te.wikipedia.org/wiki/%E0%B0%A4%E0%B0%A3%E0%B1%81%E0%B0%95%E0%B1%81",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 185214,
+  "text": 13523
+ },
+ {
+  "n": 5,
+  "url": "https://te.wikipedia.org/wiki/%E0%B0%A8%E0%B0%A8%E0%B1%8D%E0%B0%A8%E0%B0%AF%E0%B1%8D%E0%B0%AF",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 172579,
+  "text": 13823
+ },
+ {
+  "n": 6,
+  "url": "https://en.wikipedia.org/wiki/Narasapuram",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 292948,
+  "text": 25703
+ },
+ {
+  "n": 7,
+  "url": "https://www.hindu-blog.com/2015/07/sri-adikesava-embermanar-swamy-temple.html",
+  "error": "http 429"
+ },
+ {
+  "n": 8,
+  "url": "https://www.pilgrimaide.com/temples/sri-adikesava-embermannar-swamy-temple-sri-adikesava-swamy-temple-embermannar-temple",
+  "error": "http 403"
+ }
+]
