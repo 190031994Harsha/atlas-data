@@ -1,0 +1,47 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.thehansindia.com/news/cities/vijayawada/nda-sweeps-gudivada-tadigadapa-municipalities-1147360",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 912471,
+  "text": 6304
+ },
+ {
+  "n": 1,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ysr-tadigadapa-is-only-tadigadapa-now-1910966",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 363466,
+  "text": 2437
+ },
+ {
+  "n": 2,
+  "url": "https://www.kcpsugar.com/sugar-unit-1/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 180975,
+  "text": 5962
+ },
+ {
+  "n": 3,
+  "url": "https://www.indiainfoline.com/company/kcp-sugar-industries-corporation-ltd/summary",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 270379,
+  "text": 11227
+ },
+ {
+  "n": 4,
+  "url": "https://krishna.ap.gov.in/",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 5,
+  "url": "https://cdma.ap.gov.in/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 89657,
+  "text": 2999
+ }
+]
