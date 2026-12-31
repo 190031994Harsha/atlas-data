@@ -1,0 +1,46 @@
+[
+ {
+  "n": 0,
+  "url": "https://parivesh.nic.in/utildoc/1220246007_1772012452899.pdf",
+  "error": "URLError: <urlopen error [Errno 111] Connection refused>"
+ },
+ {
+  "n": 1,
+  "url": "https://parivesh.nic.in/utildoc/1211662928_1767099389921.pdf",
+  "error": "URLError: <urlopen error [Errno 111] Connection refused>"
+ },
+ {
+  "n": 2,
+  "url": "https://parivesh.nic.in/utildoc/1217261029_1768992021436.pdf",
+  "error": "URLError: <urlopen error [Errno 111] Connection refused>"
+ },
+ {
+  "n": 3,
+  "url": "https://parivesh.nic.in/utildoc/1222673788_1774507955334.pdf",
+  "error": "URLError: <urlopen error [Errno 111] Connection refused>"
+ },
+ {
+  "n": 4,
+  "url": "https://powerpeakdigest.com/?p=49924",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 207473,
+  "text": 12363
+ },
+ {
+  "n": 5,
+  "url": "https://www.mercomindia.com/andhra-bids-invited-for-detailed-report",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 62749,
+  "text": 2251
+ },
+ {
+  "n": 6,
+  "url": "https://mercomindia.com/andhra-pradesh-floats-tender-for-pumped-storage-projects",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 62523,
+  "text": 2176
+ }
+]
