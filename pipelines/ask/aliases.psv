@@ -34,7 +34,7 @@ d:790|Markapuram|Markapur district;Markapuram district;మార్కాపు�
 # --- towns
 t:251719|Visakhapatnam|Vishakapatnam;Vishakhapatnam;Visakhapatanam;Visakapatanam;Visakha;Vishakha;Vizag city;Vizagpatnam;Vizagapatnam;City of Destiny;వైజాగ్;విశాఖ;విశాఖ నగరం;వాల్తేరు;విశాఖపట్టణం
 t:251746|Vijayawada|Bejawada;Bezwada;Vijaywada;Vijayawada city;విజయవాడ నగరం
-t:251725|Rajamahendravaram|Rajamahendri;Rajahmundhry;Rajamandry;Rajamandri;Rajmundry;Rajahmahendravaram;రాజమహేంద్రి;రాజమహేంద్రవరము
+t:251725|Rajamahendravaram|Rajamahendri;Rajahmundhry;Rajamandry;RJY;Raja mandri;Rajamandri;Rajmundry;Rajahmahendravaram;రాజమహేంద్రి;రాజమహేంద్రవరము
 t:251750|Machilipatnam|Machlipatnam;Machilipatanam;Masula;Bunder;మచిలీపట్టణం
 t:251731|Kakinada|Coconada;Kakinada city
 t:251772|Nellore|Nelluru;Vikrama Simhapuri;Vikramasimhapuri;Simhapuri;విక్రమ సింహపురి;విక్రమసింహపురి;సింహపురి
@@ -107,7 +107,7 @@ m:5424|Venkatagirikota|V Kota;V.Kota;వి.కోట
 # --- temples and holy places
 o:r21203626|Tirumala|!Tirumala;Thirumala;Tirumala temple;Tirumala Tirupati;Tirupati Balaji;Tirupati temple;Tirumala Balaji temple;Srivari temple;Seven Hills;Yedukondalu;Tirumala hills;!తిరుమల;తిరుమల ఆలయం;తిరుమల కొండ;తిరుపతి బాలాజీ;శ్రీవారి ఆలయం;ఏడుకొండలు
 wd:Q2767976|Srisailam|Srisailam;Srisailam temple;Sreesailam;Mallikarjuna Swamy temple Srisailam;శ్రీశైలం;శ్రీశైలం ఆలయం;శ్రీశైలం గుడి;మల్లన్న ఆలయం శ్రీశైలం
-o:w397989468|Simhachalam|Simhachalam;Simhadri Appanna;Simhachalam Narasimha temple;Appanna temple;సింహాచలం;సింహాద్రి అప్పన్న;అప్పన్న ఆలయం
+l:simhachalam|Simhachalam|Simhachalam;Simhadri Appanna;Simhachalam Narasimha temple;Appanna temple;సింహాచలం;సింహాద్రి అప్పన్న;అప్పన్న ఆలయం
 o:w1413444562|Kanaka Durga|Durga temple Vijayawada;Kanaka Durga;Kanakadurga temple;Indrakeeladri;Durgamma temple;Bezawada Kanaka Durga;కనకదుర్గ;కనక దుర్గ ఆలయం;దుర్గ గుడి;ఇంద్రకీలాద్రి;బెజవాడ కనకదుర్గ
 o:w170707989|Srikalahasti|Kalahasti temple;Srikalahasteeswara temple;Kalahasteeswara temple;శ్రీకాళహస్తి ఆలయం;కాళహస్తి గుడి
 o:w168016998|Lepakshi|Lepakshi temple;Veerabhadra Swamy temple Lepakshi;లేపాక్షి ఆలయం;లేపాక్షి గుడి
@@ -231,3 +231,7 @@ p:uttarandhra-sujala-sravanthi|Uttarandhra|Babu Jagjivan Ram Uttarandhra Sujala 
 p:sangam-barrage|Sangam|Mekapati Goutham Reddy Sangam barrage;సంగం బ్యారేజ్
 p:dagadarthi-airport|Dagadarthi|Nellore airport;నెల్లూరు విమానాశ్రయం
 p:upper-sileru-psp|Sileru|Upper Sileru project
+l:arasavalli|Arasavalli|Arasavalli temple;Arasavalli gudi;అరసవల్లి గుడి;అరసవల్లి సూర్యనారాయణ గుడి;అరసవల్లి సూర్య దేవాలయం;Arasavalli suryanarayana temple;Arasavalli Suryanarayana swamy temple;Arasavalli suryanarayana swamy gudi;అరసవల్లి సూర్యనారాయణ స్వామి గుడి;అరసవల్లి ఆలయం
+l:alipiri|Alipiri|Alipiri;అలిపిరి;Alipiri garuda
+p:amaravati-high-court|High Court|High court;AP high court;Andhra high court;హైకోర్టు;ఏపీ హైకోర్టు
+p:ap-tidco-houses|TIDCO|TIDCO;TIDCO houses;TIDCO illu;టిడ్కో;టిడ్కో ఇళ్లు
