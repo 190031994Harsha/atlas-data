@@ -189,6 +189,16 @@ def leaks(path: str | Path) -> Counter:
     return bad
 
 
+def again(src: str | Path, dst: str | Path) -> int:
+    """Quick pass over a file that was cleaned with older rules: an object that the rules of today refuse loses all its tags (one to two minutes)."""
+    rules, n = NoLabel(), 0
+    with osmium.SimpleWriter(str(dst), overwrite=True) as w:
+        for o in osmium.FileProcessor(str(src)).with_filter(osmium.filter.EmptyTagFilter()).handler_for_filtered(w):
+            if ((v := rules.verdict({t.k: t.v for t in o.tags})).drop or v.strip): o, n = o.replace(tags={}), n + 1
+            w.add(o)
+    return n
+
+
 if __name__ == "__main__":
     totals = run(sys.argv[1], sys.argv[2])
     for k, n in sorted(totals.items()):
