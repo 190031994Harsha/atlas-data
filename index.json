@@ -1,0 +1,86 @@
+[
+ {
+  "n": 0,
+  "url": "https://en.wikipedia.org/wiki/Srikakulam",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 266665,
+  "text": 25106
+ },
+ {
+  "n": 1,
+  "url": "https://en.wikipedia.org/wiki/Arasavalli_Sun_Temple",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 169256,
+  "text": 10207
+ },
+ {
+  "n": 2,
+  "url": "https://en.wikipedia.org/wiki/Srikakulam_Road_railway_station",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 190981,
+  "text": 13394
+ },
+ {
+  "n": 3,
+  "url": "https://en.wikipedia.org/wiki/Government_Medical_College,_Srikakulam",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 106515,
+  "text": 8547
+ },
+ {
+  "n": 4,
+  "url": "https://en.wikipedia.org/wiki/Nagavali_River",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 209940,
+  "text": 18003
+ },
+ {
+  "n": 5,
+  "url": "https://en.wikipedia.org/wiki/Kathanilayam",
+  "error": "http 404"
+ },
+ {
+  "n": 6,
+  "url": "https://srikakulam.ap.gov.in/history/",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 7,
+  "url": "https://web.archive.org/web/2025/https://srikakulam.ap.gov.in/history/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 121924,
+  "text": 4351
+ },
+ {
+  "n": 8,
+  "url": "https://www.thehansindia.com/news/national/335-year-old-inscription-unveils-srikakulams-earliest-name-997701",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 911476,
+  "text": 5839
+ },
+ {
+  "n": 9,
+  "url": "https://chapter.intach.org/pdf/srikakulam-district-chapter-part-II-andhrapradesh-2012.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 68531,
+  "text": 4002
+ },
+ {
+  "n": 10,
+  "url": "https://cdma.ap.gov.in/en/node/1292",
+  "error": "http 404"
+ },
+ {
+  "n": 11,
+  "url": "https://indiaenvironmentportal.org.in/news-clippings/sand-mining-endangers-new-bridge-in-srikakulam",
+  "error": "robots.txt says no"
+ }
+]
