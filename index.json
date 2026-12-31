@@ -1,0 +1,33 @@
+[
+ {
+  "n": 0,
+  "url": "https://commons.wikimedia.org/wiki/Category:Guntur_Junction_railway_station",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 96960,
+  "text": 5479
+ },
+ {
+  "n": 1,
+  "url": "https://commons.wikimedia.org/wiki/Category:Guntur_railway_station",
+  "error": "http 404"
+ },
+ {
+  "n": 2,
+  "url": "https://commons.wikimedia.org/w/index.php?search=Guntur+railway+station&ns6=1&limit=60",
+  "error": "robots.txt says no"
+ },
+ {
+  "n": 3,
+  "url": "https://commons.wikimedia.org/w/index.php?search=Guntur+station+building+plaque&ns6=1&limit=60",
+  "error": "robots.txt says no"
+ },
+ {
+  "n": 4,
+  "url": "https://commons.wikimedia.org/wiki/File:Guntur_railway_station_02.jpg",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 110808,
+  "text": 5975
+ }
+]
