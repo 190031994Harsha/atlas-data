@@ -38,6 +38,9 @@ def check_folder(out: Path) -> dict:
                 continue
             links += 1
             path, _, mark = href.partition("#")
+            if not path and not mark.startswith("s="):       # to a place on the same page
+                if f"id={mark}>" not in text: bad.append((rel, href))
+                continue
             target = list(Path(rel).parts)
             for part in path.strip("/").split("/"):
                 target = target[:-1] if part == ".." else target + [part]
@@ -70,6 +73,14 @@ def test_every_village_is_reached_from_its_mandal(world):
     for mid in list(atlas.M)[::40]:
         text = "".join(p.read_text(encoding="utf-8") for p in (out / "m" / mid[2:]).rglob("index.html"))
         assert all(f"v/{v['id'][2:]}/>" in text for v in atlas.children[mid])
+
+
+def test_mandal_leads_to_its_villages_at_the_top(world):
+    atlas, out = world
+    for uid in atlas.M:
+        text = text_of(out, uid); at = text.find("Villages of this mandal")
+        assert 0 < at < text.index("<h2>"), uid
+        assert mp.LIST_AT not in text, uid
 
 
 def test_approximate_village_has_no_distances(world):

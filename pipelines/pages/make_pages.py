@@ -41,6 +41,7 @@ SOURCE = {   # short names; every other source shows its publisher
     "src:ap-projects-2026-11": "State project report, 11/2026", "src:mospi-2026-10": "MoSPI, 10/2026", "src:nhai-2026-12": "NHAI, 12/2026", "src:ap-ses-2024-25": "Socio Economic Survey 2024-25"}
 PROJECT_SOURCE = {"central": "src:mospi-2026-10", "road": "src:nhai-2026-12", "list": "src:ap-projects-2026-11"}
 CASTE = ("sc_2011", "st_2011")
+LIST_AT = "@list@"              # in the text above: the link to the list, on the same page or on page 2
 LEAN = {*CASTE, "sex_ratio_2011", "literacy_women_2011", "workers_2011", "farm_workers_2011", "households_2011"}  # left out of village pages with --lean
 # Figures that can be compared between a small and a large place.
 RATES = {"%", "women", "girls", "per 10,000", "people/km2", "kWh", "km/100 km2", "mm", "m", "INR", "min"}
@@ -522,7 +523,7 @@ class Atlas:
         items = self.link_list(units, "../../")
         room = LIMIT - 200 - len((body + tail + head + CSS + line + " ".join(titles) * 2).encode()) - 1100
         if sum(len(i.encode()) for i in items) <= room:
-            self.write(out, rel, titles, line, pic, body + head + "<ul>" + "".join(items) + "</ul>" + tail); return
+            self.write(out, rel, titles, line, pic, body.replace(LIST_AT, "#list") + head.replace("<h2>", "<h2 id=list>", 1) + "<ul>" + "".join(items) + "</ul>" + tail); return
         parts: list[list] = [[]]; size = 0
         for x, i in zip(units, self.link_list(units, "../../../")):
             n = len(i.encode())
@@ -530,7 +531,7 @@ class Atlas:
                 parts.append([]); size = 0
             parts[-1].append((x, i)); size += n
         span = lambda p: f"{self.name(p[0][0])[1]} – {self.name(p[-1][0])[1]}"
-        body += head + "<ul>" + "".join(f"<li><a lang=en href={k}/>{span(p)}</a>" for k, p in enumerate(parts, 2)) + "</ul>"
+        body = body.replace(LIST_AT, "2/" if len(parts) == 1 else "#list") + head.replace("<h2>", "<h2 id=list>", 1) + "<ul>" + "".join(f"<li><a href={k}/>{two('జాబితా', 'List')}: <span lang=en>{span(p)}</span></a>" for k, p in enumerate(parts, 2)) + "</ul>"
         self.write(out, rel, titles, line, pic, body + tail)
         for k, p in enumerate(parts, 2):
             more = " · ".join(f"<a lang=en href=../{j}/>{span(q)}</a>" for j, q in enumerate(parts, 2) if j != k)
@@ -552,7 +553,7 @@ class Atlas:
         if h and h[3]:
             te.append(f"2023 ఉపగ్రహ చిత్రాల్లో {group(h[3])} భవనాలు (షెడ్లతో సహా)"); e.append(f"{group(h[3])} buildings, sheds too, in satellite pictures of 2023")
         line_te, line_en = "; ".join(te) + ".", "; ".join(e) + "."
-        body = self.crumbs(uid, [d], up) + self.headline(u) + f"<p>{line_te}<p lang=en>{line_en[0].upper() + line_en[1:]}" + self.big_link(uid, up)
+        body = self.crumbs(uid, [d], up) + self.headline(u) + f"<p>{line_te}<p lang=en>{line_en[0].upper() + line_en[1:]}" + self.big_link(uid, up) + f"<p><a href={LIST_AT}>{two('ఈ మండలంలోని గ్రామాలు', 'Villages of this mandal')}: {len(kids)}</a>"
         numbers, notes = self.rows(uid, d["id"], used)
         rows = self.house_row(uid, True, used) + numbers
         body += self.table(rows, ("జిల్లా", "district")) + self.note_part(notes)

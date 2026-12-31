@@ -13,6 +13,7 @@ on:
       site: { description: "branch with the built app", default: site }
       data: { description: "branch whose out/ folder is used", default: main }
       address: { description: "trial only: address to try, for example https://atlas.example", default: "https://example.org/atlas" }
+      lean: { description: "smaller village pages (happens by itself when the site is nearly full)", type: boolean, default: false }
       trial: { description: "only build and check, do not publish", type: boolean, default: false }
 permissions: { contents: read }
 # Only a real publication from main is in the group `pages`; everything else has a group of its own.
@@ -79,14 +80,17 @@ jobs:
         if: ${{ !inputs.trial && github.ref == 'refs/heads/main' }}
         uses: actions/configure-pages@v6
       - name: Plain pages for every place
-        env: { GH_TOKEN: "${{ github.token }}", BASE_URL: "${{ steps.pages.outputs.base_url || inputs.address || 'https://example.org/atlas' }}" }
+        env: { GH_TOKEN: "${{ github.token }}", LEAN: "${{ inputs.lean }}", BASE_URL: "${{ steps.pages.outputs.base_url || inputs.address || 'https://example.org/atlas' }}" }
         run: |
           set -euo pipefail
           if [ ! -f code/pipelines/pages/make_pages.py ]; then echo "no pages of places yet"; exit 0; fi
           mkdir -p previews
           gh release download tiles --repo "$GITHUB_REPOSITORY" --pattern previews.zip --dir . && unzip -q -o previews.zip -d previews || echo "no previews yet"
           public=(); if [ "$SITE_PUBLIC" = yes ]; then public=(--public); fi
-          python3 code/pipelines/pages/make_pages.py _site --base-url "$BASE_URL" --data data/out --previews previews "${public[@]}"
+          # Without the plain pages (about 130 MB) the site may have 845 MB; above that village pages lose the smaller census rows (about 11 MB) before nothing can be published.
+          lean=(); before=$(du -sb _site | cut -f1)
+          if [ "$LEAN" = true ] || [ "$before" -gt 845000000 ]; then lean=(--lean); echo "::warning::Village pages without the smaller census rows: the site is nearly full ($((before / 1000000)) MB before the plain pages)"; fi
+          python3 code/pipelines/pages/make_pages.py _site "${lean[@]}" --base-url "$BASE_URL" --data data/out --previews previews "${public[@]}"
       - name: Make the downloads and the page of sources
         run: |
           set -euo pipefail
