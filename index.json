@@ -1,0 +1,77 @@
+[
+ {
+  "n": 0,
+  "url": "https://propnewstime.com/latestnewsstories/MzU0NzQ=/radisson-to-develop-inr-100-crore-five-star-hotel-near-ongole",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 194596,
+  "text": 18528
+ },
+ {
+  "n": 1,
+  "url": "https://www.outlookbusiness.com/corporate/andhra-clears-tata-power-renewables-10-gw-ingot-and-wafer-project",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 145452,
+  "text": 7951
+ },
+ {
+  "n": 2,
+  "url": "https://www.wikidata.org/wiki/Special:EntityData/Q16801866.json",
+  "error": "robots.txt says no"
+ },
+ {
+  "n": 3,
+  "url": "https://nsearchives.nseindia.com/corporate/EPACKNSE_01072026102044_Intimation_Press_release.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 410479,
+  "text": 6271
+ },
+ {
+  "n": 4,
+  "url": "https://thesouthfirst.com/andhrapradesh/after-tcs-cognizant-gets-land-in-visakhapatnam-at-99-paisa-acre-as-andhra-pursues-investments/",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 135150,
+  "text": 7971
+ },
+ {
+  "n": 5,
+  "url": "https://crda.ap.gov.in/apcrdadocs/Environment/2018/AUG/CFE-HIGH%20COURT%20BUILDING%20PROJECT.pdf",
+  "error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
+ },
+ {
+  "n": 6,
+  "url": "https://parivesh.nic.in/utildoc/89858497_1722601778606.pdf",
+  "error": "URLError: <urlopen error [Errno 111] Connection refused>"
+ },
+ {
+  "n": 7,
+  "url": "https://www.openstreetmap.org/api/0.6/node/11392493324",
+  "error": "robots.txt says no"
+ },
+ {
+  "n": 8,
+  "url": "https://www.openstreetmap.org/api/0.6/way/147141700",
+  "error": "robots.txt says no"
+ },
+ {
+  "n": 9,
+  "url": "https://www.openstreetmap.org/api/0.6/node/5484247307",
+  "error": "robots.txt says no"
+ },
+ {
+  "n": 10,
+  "url": "https://en.wikipedia.org/wiki/Borra_Caves",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 160716,
+  "text": 12574
+ },
+ {
+  "n": 11,
+  "url": "https://www.openstreetmap.org/api/0.6/node/14182496086",
+  "error": "robots.txt says no"
+ }
+]
