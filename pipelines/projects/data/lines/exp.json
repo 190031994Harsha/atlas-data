@@ -713,7 +713,7 @@
   "length_km": 24,
   "length_from": "official_name",
   "by": "exp",
-  "checked_by": ""
+  "checked_by": "check-20"
  },
  "chittoor-thatchur-1": {
   "result": "course",
@@ -983,7 +983,7 @@
   "length_km": 19.562,
   "length_from": "official_name",
   "by": "exp",
-  "checked_by": ""
+  "checked_by": "check-20"
  },
  "khammam-devarapalle-3": {
   "result": "course",
@@ -1100,7 +1100,7 @@
   "length_km": 29.462,
   "length_from": "official_name",
   "by": "exp",
-  "checked_by": ""
+  "checked_by": "check-20"
  },
  "khammam-vijayawada-2": {
   "result": "course",
@@ -1178,7 +1178,7 @@
   "length_km": 29.709,
   "length_from": "official_name",
   "by": "exp",
-  "checked_by": ""
+  "checked_by": "check-20"
  },
  "julekal-dinnedevarapadu-road": {
   "result": "course",
@@ -1329,7 +1329,7 @@
   "length_km": 50.78,
   "length_from": "official_name",
   "by": "exp",
-  "checked_by": ""
+  "checked_by": "check-20"
  },
  "sabbavaram-sheelanagar-road": {
   "result": "course",

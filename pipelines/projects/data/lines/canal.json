@@ -63,7 +63,7 @@
   ],
   "all": true,
   "by": "canal",
-  "checked_by": "",
+  "checked_by": "check-20",
   "note": "Named in the map with the short name of the Chintalapudi lift irrigation scheme. The map shows it with small gaps, which are left open. Its first piece from the Godavari has no name in the map and is not drawn."
  },
  "somasila-high-canal-1": {
@@ -276,16 +276,16 @@
     },
     {
      "at": [
-      79.870245,
-      13.209384
+      79.919,
+      13.359
      ],
-     "en": "Poondi reservoir",
+     "en": "state line of Tamil Nadu",
      "osm": "way/28050360"
     }
    ]
   ],
   "by": "canal",
-  "checked_by": "",
+  "checked_by": "check-20",
   "note": "First and last part named in the map (TGP Link canal, Telugu Ganga Main Canal, Telugu Ganga). The canal from Somasila to Kandaleru joins the two reservoirs. Between Brahmamgari Matam and Somasila the water runs in the river: no line."
  },
  "galeru-nagari-1": {
@@ -418,39 +418,16 @@
   "checked_by": ""
  },
  "cbr-right-canal": {
-  "result": "course",
-  "net": "water",
-  "legs": [
-   [
-    {
-     "at": [
-      77.963399,
-      14.552647
-     ],
-     "en": "Chitravathi balancing reservoir",
-     "osm": "way/498289263"
-    },
-    {
-     "at": [
-      78.010282,
-      14.58139
-     ],
-     "en": "canal near Goddumarri",
-     "osm": "way/498289263"
-    },
-    {
-     "at": [
-      78.269439,
-      14.362931
-     ],
-     "en": "end of the canal near Velpula",
-     "osm": "way/1443660192"
-    }
-   ]
+  "result": "point",
+  "at": [
+   77.963399,
+   14.552647
   ],
+  "osm": "way/498289263",
+  "place": "Chitravathi balancing reservoir",
+  "reason": "The canal carries no name in the map and has two beginnings there; the mark stands where it leaves the reservoir.",
   "by": "canal",
-  "checked_by": "",
-  "note": "Without a name in the map. The audit office calls this canal also the Lingala canal; the mapped canal starts at the reservoir and passes Lingala."
+  "checked_by": "check-20"
  },
  "pbc-modernisation": {
   "result": "course",
@@ -572,7 +549,7 @@
    ]
   ],
   "by": "canal",
-  "checked_by": "",
+  "checked_by": "check-20",
   "note": "Without a name in the map. It is the canal that leaves the right bank at Sangam, where the Kanpur (Kanupur) canal is fed, and it ends near the village Kanupuru."
  },
  "pennar-delta": {
@@ -623,7 +600,7 @@
   "length_km": 84.2,
   "length_from": "https://ananthapuramu.ap.gov.in/?p=25350",
   "by": "canal",
-  "checked_by": "",
+  "checked_by": "check-20",
   "note": "High Level Main Canal in Andhra Pradesh, km 105.437 near Bommanahal to km 189.680, as the district page gives for the modernisation; joins the way named High Level canal (HLC)."
  },
  "tungabhadra-low-canal": {

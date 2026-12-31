@@ -5,10 +5,10 @@ alavalapadu-lift	Alavalapadu lift irrigation	point			The scheme lifts water from
 amaravati-inner-ring-road	Amaravati Inner Ring Road	out			A planned ring; the papers we read name only the ends of its first part, not its course.	works	
 amaravati-krishna-iconic-bridge	Landmark bridge over the Krishna at Amaravati	straight	7.2	5	The line joins the centres of the two villages; the bridge itself is to be about 5 km long.	works	
 amaravati-outer-ring-road	Amaravati outer ring road	course	188.7	189.93		lines	
-amaravati-railway	Railway to Amaravati: Errupalem, Amaravati, Namburu, 57 km	course	56.4	57		lines	
+amaravati-railway	Railway to Amaravati: Errupalem, Amaravati, Namburu, 57 km	course	56.4	57		lines	check-20
 amaravati-seed-access-road	Seed Access Road (E-3) with the Undavalli steel bridges	out			shown in the plan of the capital	works	
 amaravati-trunk-roads-layouts	Trunk roads and plot layouts of Amaravati	out			shown in the plan of the capital	works	
-anandapuram-anakapalli-road	Anandapuram to Pendurthi to Anakapalli, NH-16: six lanes	course	50.8	50.78		exp	
+anandapuram-anakapalli-road	Anandapuram to Pendurthi to Anakapalli, NH-16: six lanes	course	50.8	50.78		exp	check-20
 anantapur-muchukota-road	Anantapur to Muchukota, NH-544D: four lanes	course	37.2	37.0		road1	
 arakkonam-renigunta-third-fourth-line	Arakkonam-Renigunta third and fourth railway line	course	68.3	77		rail	
 atmakur-nandyal-road	Sangameswaram to Atmakur, and Velugodu to Nandyal with bypass, NH-167K	course	30.6	70.3	Only the part from Velugodu to Nandyal is drawn. The map shows neither the new Nandyal bypass nor which road from Sangameswaram to Atmakur has the 28 km of the paper.	road1	
@@ -20,7 +20,7 @@ bhadrak-vizianagaram-third-line	Bhadrak to Vizianagaram: third track, remaining 
 blr-chennai-expressway-2-1	Bengaluru–Chennai Expressway, phase 2, package 1 (Bethamangala to Baireddipalle)	course	25.0	25		exp	
 blr-chennai-expressway-2-2	Bengaluru–Chennai Expressway, phase 2, package 2 (Baireddipalle to Bangarupalem)	course	31.0	31		exp	
 blr-chennai-expressway-2-3	Bengaluru–Chennai Expressway, phase 2, package 3 (Bangarupalem to Gudipala)	course	29.0	29		exp	
-blr-chennai-expressway-3-1	Bengaluru–Chennai Expressway, phase 3, package 1 (Gudipala to Walajahpet)	course	24.0	24		exp	
+blr-chennai-expressway-3-1	Bengaluru–Chennai Expressway, phase 3, package 1 (Gudipala to Walajahpet)	course	24.0	24		exp	check-20
 blr-vijayawada-1	Bengaluru–Vijayawada expressway, package 1 (Kodur to Vanavolu)	course	24.3	24.3		exp	
 blr-vijayawada-10	Bengaluru–Vijayawada expressway, package 10 (Narayanampet to Chandrasekharapuram)	course	24.5	24.5		exp	
 blr-vijayawada-11	Bengaluru–Vijayawada expressway, package 11 (Chandrasekharapuram to Polavaram)	course	31.9	32		exp	
@@ -35,14 +35,14 @@ blr-vijayawada-6	Bengaluru–Vijayawada expressway, package 6 (Yerragudipadu to 
 blr-vijayawada-7	Bengaluru–Vijayawada expressway, package 7 (Audireddipalle to Mallapalle)	course	16.0	16		exp	
 blr-vijayawada-8	Bengaluru–Vijayawada expressway, package 8 (Mallapalle to Kavulakuntla)	course	20.0	20		exp	
 blr-vijayawada-9	Bengaluru–Vijayawada expressway, package 9 (Kavulakuntla to Narayanampet)	course	7.5	7.5		exp	
-cbr-right-canal	CBR right canal	course	56.6			canal	
+cbr-right-canal	CBR right canal	point			The canal carries no name in the map and has two beginnings there; the mark stands where it leaves the reservoir.	canal	check-20
 chakrayapeta-lift	GNSS to HNSS lift (Chakrayapeta)	out			The canals of this lift scheme are not in the map.	canal	check-doubts
-chaparathipalem-lambasingi-road	Chaparathipalem to Lambasingi, NH-516E	course	40.4	39.5		road1	
+chaparathipalem-lambasingi-road	Chaparathipalem to Lambasingi, NH-516E	course	40.4	39.5		road1	check-20
 chennai-tada-road	Chennai to Tada, NH-16: six lanes, remaining work	course	33.0	33.0		road1	
-chilakaluripet-nekarikallu-road	Chilakaluripet to Nekarikallu, NH-167A: four lanes	course	40.4	38.08		road1	
+chilakaluripet-nekarikallu-road	Chilakaluripet to Nekarikallu, NH-167A: four lanes	course	40.4	38.08		road1	check-20
 chillakuru-turpukanupur-road	Chillakuru to Turpu Kanupur: four lanes, NH-516W	course	31.6	36.065		exp	
 chintakunta-adoni-road	Chintakunta to Adoni, NH-167: wider road	course	48.4	54.8		road1	
-chintalapudi-lift	Chintalapudi lift irrigation	course	67.0			canal	
+chintalapudi-lift	Chintalapudi lift irrigation	course	67.0			canal	check-20
 chittoor-thatchur-1	Chittoor–Thatchur road, NH-716B, package 1 (Varadharajula to Kumarajapet)	course	43.8	43.8		exp	
 chittoor-thatchur-2	Chittoor–Thatchur road, NH-716B, package 2 (Kumarajapet to Veera Kaveri Raja Puram)	course	17.6	17.58		exp	
 convent-sheelanagar-road	Convent Junction to Sheelanagar: port road, Visakhapatnam	course	10.6	9.58		exp	
@@ -60,7 +60,7 @@ gondiguda-araku-road	Gondiguda to Araku (Bhallaguda), NH-516E	course	24.7			road
 gooty-pendakallu-doubling	Gooty to Pendekallu: second track, 29 km	course	29.4	29.225		rail	
 gooty-rail-flyover	Gooty: railway flyover with two tracks, 12 km	point			The flyover is planned at Gooty; its course is not published in a paper we read.	rail	
 gopalapatnam-duvvada-thadi-lines	Gopalapatnam to Duvvada and Thadi: more tracks, 19.08 km	course	19.2	19.08		rail	
-gorantla-hindupur-road	Gorantla to Hindupur, NH-716G	course	38.0	44.7	Drawn along the present road between the two towns the paper names; its kilometres run on to a point it does not name.	road1	
+gorantla-hindupur-road	Gorantla to Hindupur, NH-716G	course	38.0	44.7	Drawn along the present road between the two towns the paper names; its kilometres run on to a point it does not name.	road1	check-20
 gudivada-rail-bridges	Gudivada: two bridges over the railway, NH-165	course	1.3			road1	
 gudur-renigunta-third-line	Gudur to Renigunta: third track, 83 km	course	83.0	83.17		rail	
 gummidipundi-gudur-third-fourth-line	Gummidipundi-Gudur third and fourth railway line	course	90.1	90		rail	
@@ -80,15 +80,15 @@ julekal-dinnedevarapadu-road	Julekal to Dinnedevarapadu, NH-150C: six lanes	cour
 kadapa-bangalore-line	Kadapa to Bengaluru railway, 255 km	course	21.3	255.4	Only the finished part from Kadapa to Pendlimarri is drawn; no paper we read gives the course of the rest.	rail	
 kadapa-orampadu-road	Kadapa to China Orampadu, NH-716: four lanes	out		64.2	A new road; its course and its exact ends are not in the map.	road1	check-doubts
 kalyandurg-molakalmuru-road	Kalyandurg to Molakalmuru, NH-544DD	course	46.2	46.2		road1	
-kanpur-canal	Modernisation of the Kanpur canal	course	45.4			canal	
+kanpur-canal	Modernisation of the Kanpur canal	course	45.4			canal	check-20
 kazipet-railway-factory	Kazipet railway manufacturing unit	out			The factory stands at Kazipet in Telangana, outside the map of the state.	rail	
 kazipet-vijayawada-third-line	Kazipet to Vijayawada: third track, 220 km	course	110.5	219.64	The other part lies outside the map of the state and is not drawn: only the part inside is shown.	rail	
 khammam-devarapalle-3	Khammam–Devarapalle highway, package 3 (Chintagudem to Recherla)	course	42.1	42.119		exp	
 khammam-devarapalle-4	Khammam–Devarapalle highway, package 4 (Recherla to Gurvaygudem)	course	27.4	27.428		exp	
-khammam-devarapalle-5	Khammam–Devarapalle highway, package 5 (Gurvaygudem to Devarapalle)	course	29.5	29.462		exp	
+khammam-devarapalle-5	Khammam–Devarapalle highway, package 5 (Gurvaygudem to Devarapalle)	course	29.5	29.462		exp	check-20
 khammam-vijayawada-2	Khammam–Vijayawada highway, package 2 (Brahmanapalli to Remidicherla)	course	29.8	29.8		exp	
-khammam-vijayawada-3	Khammam–Vijayawada highway, package 3 (Remidicherla to Jakkampudi)	course	29.7	29.709		exp	
-kondamodu-perecherla-road	Kondamodu to Perecherla, NH-167AG: four lanes	course	49.5	49.917		road1	
+khammam-vijayawada-3	Khammam–Vijayawada highway, package 3 (Remidicherla to Jakkampudi)	course	29.7	29.709		exp	check-20
+kondamodu-perecherla-road	Kondamodu to Perecherla, NH-167AG: four lanes	course	49.5	49.917		road1	check-20
 korisapadu-lift	Korisapadu lift irrigation	out			The canals of this lift scheme are not in the map.	canal	
 kothapalli-gorantla-road	B. Kothapalli to Gorantla, NH-716G: four lanes	course	59.6	56.995		road1	
 kotipalli-narsapur-line	Kotipalli to Narsapur railway, 57 km	straight	51.8	57.21	Only the river bridges are on the open map; the course between them is not published, so straight lines join them.	rail	
@@ -102,11 +102,11 @@ kuppam-branch-canal	Kuppam Branch Canal (Handri-Neeva)	point			Only short pieces
 lambasingi-paderu-road	Lambasingi to Paderu, NH-516E	course	47.2			road1	
 losari-machavaram-road	Losari to Machavaram, NH-216	course	50.3	50.32		road1	
 macherla-dachepalli-road	Macherla to Dachepalli, NH-167AD: wider road	course	44.0	43.659		road1	
-madanapalle-pileru-road	Madanapalle to Pileru, NH-71: four lanes	course	51.2	55.9		road1	
+madanapalle-pileru-road	Madanapalle to Pileru, NH-71: four lanes	course	51.2	55.9		road1	check-20
 malkangiri-pandurangapuram-line	Malkangiri to Pandurangapuram railway, 174 km	straight	141.6	173.61	No paper we read shows the course; straight lines join Malkangiri, Bhadrachalam and Pandurangapuram.	rail	
 malugur-palasamudram-doubling	Malugur to Palasamudram: railway doubling, 17.98 km	point		17.98	The course from Malugur to Palasamudram is not in the map, so only the station is marked.	rail	check-doubts
 mandlem-atmakur-road	Mandlem to Atmakur, NH-340C: four lanes	course	34.5	35.5		road2	
-marikuppam-kuppam-line	Marikuppam to Kuppam railway, 23.7 km	course	10.5	23.7	Only the northern part from Marikuppam is on the open map as a line being built; the rest to Kuppam is not drawn.	rail	
+marikuppam-kuppam-line	Marikuppam to Kuppam railway, 23.7 km	course	10.5	23.7	Only the northern part from Marikuppam is on the open map as a line being built; the rest to Kuppam is not drawn.	rail	check-20
 motumari-vishnupuram-doubling	Motumari to Vishnupuram: second track, 89 km	course	88.6	88.81		rail	
 muchukota-bugga-road	Muchukota to Bugga, NH-544D: four lanes	course	31.7	32.0		road2	
 muddanur-kothapalli-road	Muddanur to B. Kothapalli, NH-716G, 56.5 km	course	57.7	56.5		road2	
@@ -135,7 +135,7 @@ nhai-22-nh-16-five-accident-spots-km-1223-to-125	NH-16: five accident spots, km 
 nhai-23-nh-216a-flyovers-at-jonnada-undrajavaram	NH-216A: flyovers at Jonnada, Undrajavaram and Tetali	out			Five separate junctions along 96 km of road.	works	
 nhai-24-nh-44-underpasses-km-339-to-370-package	NH-44: underpasses, km 339 to 370 (package 2)	out			Separate underpasses along 31 km of road; the contract names only kilometre marks.	works	
 nhai-26-nh-16-eight-accident-spots-km-1272-to-13	NH-16: eight accident spots, km 1272 to 1353	out			Eight separate places along 80 km of road, named only by kilometre marks.	works	
-nhai-28-nh-67-road-strengthening-mydukur-to-badv	NH-67: road strengthening, Mydukur to Badvel	course	43.1	42.625		works	
+nhai-28-nh-67-road-strengthening-mydukur-to-badv	NH-67: road strengthening, Mydukur to Badvel	out			Only 11.96 km of this section are renewed; the contract does not say where.	works	check-20
 nhai-3-nh-565-underpass-for-the-iiser-campus	NH-565: underpass for the IISER campus	out			The underpass is named only by a kilometre mark, and the campus is not in the map.	works	
 nhai-31-nh-516f-achampeta-junction-port-road-fou	NH-516F: Achampeta junction port road, four lanes	course	14.7	13.198		works	
 nhai-33-nh-544d-strengthening-of-old-road-parts	NH-544D: strengthening of old road parts, Anantapur to Bugga	out			Several parts of the old road that the new highway passes by; the contract does not say which.	works	
@@ -178,7 +178,7 @@ puttur-border-road	Tamil Nadu border to Puttur, NH-716	course	40.3	37.43		exp
 raipur-vizag-1	Raipur–Visakhapatnam highway, package 1 (Aluru to Jakkuva)	course	31.8	31.767		exp	
 raipur-vizag-2	Raipur–Visakhapatnam highway, package 2 (Jakkuva to Korlam)	course	24.3	24.3		exp	
 raipur-vizag-3	Raipur–Visakhapatnam highway, package 3 (Korlam to Kantakapalle)	course	24.0	24.0		exp	
-raipur-vizag-4	Raipur–Visakhapatnam highway, package 4 (Kantakapalle to Sabbavaram)	course	19.6	19.562		exp	
+raipur-vizag-4	Raipur–Visakhapatnam highway, package 4 (Kantakapalle to Sabbavaram)	course	19.6	19.562		exp	check-20
 rajahmundry-railway-station	Rajahmundry (Rajamahendravaram) railway station upgrade	point			One station, not a line.	rail	
 rampachodavaram-koyyuru-road	Rampachodavaram to Koyyuru, NH-516E: wider road	course	70.9	70.12		road2	
 ranasthalam-elevated-road	Ranasthalam: elevated road, NH-16	point			The paper names the town and kilometres of NH-16, but no places at the two ends of the elevated road.	road2	
@@ -204,16 +204,16 @@ srbc-lining-1	SRBC and GNSS canal lining up to Gorukallu	course	58.6			canal
 srbc-lining-2	SRBC and GNSS canal lining, Gorukallu to Owk	course	134.2			canal	
 tadipatri-bypass	Tadipatri bypass, NH-67, 6.3 km	course	6.1	6.285		road2	
 tadipudi-lift	Tadipudi lift irrigation	point			The canal carries no name in the map, so only the place of the intake is shown.	canal	
-telugu-ganga	Telugu Ganga project	course	414.1			canal	
+telugu-ganga	Telugu Ganga project	course	388.0			canal	check-20
 thamminapatnam-mollur-road	Thamminapatnam to Mollur: industrial road at Khandaleru creek	course	17.5	17.346		exp	
 thimmapuram-gurajanapalli-road	Thimmapuram to Gurajanapalli, NH-216: wider road	out			The paper gives 15.0 km, but NH-216 between the two places is 18.2 km long in the map, and we have not yet found an official paper that explains the difference.	road2	
 thotapalli-barrage	Thotapalli barrage	course	135.7			canal	
 thotapalli-old-canal	Modernisation of the old Thotapalli canals	point			The old canals carry no name in the map; the mark stands at the barrage where they begin.	canal	check-doubts
-tindivanam-nagari-line	Tindivanam to Nagari railway, 179 km	course	31.5	179.2	Only two pieces near Nagari and Walajah Road are on the open map as a line being built; the rest is not drawn, and Tindivanam lies outside the map of the state.	rail	
+tindivanam-nagari-line	Tindivanam to Nagari railway, 179 km	course	31.5	179.2	Only two pieces near Nagari and Walajah Road are on the open map as a line being built; the rest is not drawn, and Tindivanam lies outside the map of the state.	rail	check-20
 tirupati-katpadi-doubling	Tirupati to Katpadi: second track, 104 km	course	104.9	104.39		rail	
 tirupati-railway-station	Tirupati railway station rebuilding	point			One station, not a line.	rail	
 train-protection-scr	Train collision avoidance system on low density routes	out			A safety system on many railway lines, not one line on the ground.	rail	
-tungabhadra-high-canal	Modernisation of the Tungabhadra high level canal	course	90.9	84.2		canal	
+tungabhadra-high-canal	Modernisation of the Tungabhadra high level canal	course	90.9	84.2		canal	check-20
 tungabhadra-low-canal	Modernisation of the Tungabhadra low level canal	out			The paper does not say which part of the canal is modernised.	canal	check-doubts
 uttarandhra-sujala-sravanthi	Uttarandhra Sujala Sravanthi	out			Digging has only begun and the course of the canal is not in the map.	canal	
 vadlapudi-gate-line	Vadlapudi to Gate Junction: third and fourth track, 12 km	point			The other end of this line, Gate Junction, is not on the open map, so only Vadlapudi is marked.	rail	

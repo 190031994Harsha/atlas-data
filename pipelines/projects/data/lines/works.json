@@ -187,36 +187,10 @@
   "checked_by": ""
  },
  "nhai-28-nh-67-road-strengthening-mydukur-to-badv": {
-  "result": "course",
-  "net": "road",
-  "refs": [
-   "NH67"
-  ],
-  "legs": [
-   [
-    {
-     "at": [
-      78.73152,
-      14.72578
-     ],
-     "en": "Mydukur",
-     "osm": "node/2476343456"
-    },
-    {
-     "at": [
-      79.06104,
-      14.74336
-     ],
-     "en": "Badvel",
-     "osm": "node/245628716"
-    }
-   ]
-  ],
-  "length_km": 42.625,
-  "length_from": "official_name",
-  "note": "The kilometres of the name (585.930 to 628.555); the contract itself renews 11.96 km inside this section.",
+  "result": "out",
+  "reason": "Only 11.96 km of this section are renewed; the contract does not say where.",
   "by": "works",
-  "checked_by": ""
+  "checked_by": "check-20"
  },
  "nhai-31-nh-516f-achampeta-junction-port-road-fou": {
   "result": "course",

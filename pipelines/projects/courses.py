@@ -269,6 +269,7 @@ def build(net: Net, loose: bool = False) -> None:
                 if result == "straight": props["dash"] = 1
                 if e.get("plan"): props["plan"] = 1
                 if e.get("cut"): props["cut"] = 1
+                if result == "course" and e.get("length_km") and km < 0.85 * e["length_km"]: props["of"] = e["length_km"]
                 if shape: to.append({"type": "Feature", "properties": props, "geometry": {"type": "MultiLineString", "coordinates": shape} if len(shape) > 1 else {"type": "LineString", "coordinates": shape[0]}})
             if result == "course":
                 m = middle(c["lines"]); marks["p:" + slug] = {"at": [round(m[0] / 1e6, 5), round(m[1] / 1e6, 5)], "how": "course", "km": km}

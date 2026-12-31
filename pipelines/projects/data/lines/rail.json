@@ -496,7 +496,7 @@
   "length_from": "official_name",
   "why_length": "Only the northern part from Marikuppam is on the open map as a line being built; the rest to Kuppam is not drawn.",
   "by": "rail",
-  "checked_by": ""
+  "checked_by": "check-20"
  },
  "rayadurg-tumakuru-line": {
   "result": "course",
@@ -727,7 +727,7 @@
   "length_from": "official_name",
   "why_length": "Only two pieces near Nagari and Walajah Road are on the open map as a line being built; the rest is not drawn, and Tindivanam lies outside the map of the state.",
   "by": "rail",
-  "checked_by": ""
+  "checked_by": "check-20"
  },
  "tirupati-katpadi-doubling": {
   "result": "course",
@@ -878,7 +878,7 @@
   "length_from": "official_name",
   "note": "Planned line in the plan of the capital authority.",
   "by": "lines",
-  "checked_by": ""
+  "checked_by": "check-20"
  },
  "kazipet-railway-factory": {
   "result": "out",

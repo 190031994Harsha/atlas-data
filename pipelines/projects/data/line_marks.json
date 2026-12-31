@@ -254,11 +254,16 @@
 },
 "p:cbr-right-canal": {
 "at": [
-78.09983,
-14.52215
+77.9634,
+14.55265
 ],
-"how": "course",
-"km": 56.6
+"how": "point",
+"osm": "way/498289263",
+"exact": false,
+"pin": {
+"en": "Chitravathi balancing reservoir"
+},
+"pin_source": "src:osm"
 },
 "p:chaparathipalem-lambasingi-road": {
 "at": [
@@ -883,14 +888,6 @@
 },
 "pin_source": "src:osm"
 },
-"p:nhai-28-nh-67-road-strengthening-mydukur-to-badv": {
-"at": [
-78.89993,
-14.70977
-],
-"how": "course",
-"km": 43.1
-},
 "p:nhai-31-nh-516f-achampeta-junction-port-road-fou": {
 "at": [
 82.27596,
@@ -1277,11 +1274,11 @@
 },
 "p:telugu-ganga": {
 "at": [
-79.73292,
-13.68888
+79.73174,
+13.7944
 ],
 "how": "course",
-"km": 414.1
+"km": 388.0
 },
 "p:thamminapatnam-mollur-road": {
 "at": [
