@@ -1,0 +1,58 @@
+[
+ {
+  "name": "07-state-phone-te",
+  "ready": true,
+  "readyMs": 3297,
+  "megabytes": 5.41,
+  "kilobytes": {
+   "localhost:4173": 5131,
+   "gibs.earthdata.nasa.gov": 283
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "CHK0|{\"zoom\":5.6,\"marks\":8,\"real\":8,\"all\":76,\"groups\":{\"landmarks\":5,\"projects\":3},\"nameOverBody\":0,\"pairs\":[],\"bodyOverBody\":0,\"names\":24,\"by\":{\"state-names\":8,\"base-label-city\":2,\"india-names\":14},\"flat\":[[\"projects-far\",3]],\"solid\":6,\"off\":[1,0,0,0,0,0,0,0],\"missing\":[],\"",
+   "CHK1|extra\":[],\"chip\":\"76\u0c32\u0c4b 8 \u0c1a\u0c42\u0c2a\u0c3e\u0c02 \u00b7 \u0c1c\u0c3e\u0c2c\u0c3f\u0c24\u0c3e\",\"hid\":false,\"waited\":24891}"
+  ]
+ },
+ {
+  "name": "20-tirupati-9-phone",
+  "ready": true,
+  "readyMs": 3428,
+  "megabytes": 7.15,
+  "kilobytes": {
+   "localhost:4173": 5501,
+   "gibs.earthdata.nasa.gov": 55,
+   "tiles.maps.eox.at": 367,
+   "tiles.mapterhorn.com": 1229
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "CHK0|{\"zoom\":9,\"marks\":7,\"real\":7,\"all\":29,\"groups\":{\"landmarks\":1,\"projects\":5,\"sights\":1},\"nameOverBody\":0,\"pairs\":[],\"bodyOverBody\":0,\"names\":29,\"by\":{\"base-label-city\":1,\"solid-names\":1,\"units-mandal-name\":23,\"india-names\":4},\"flat\":[[\"projects-pin\",5],[\"travel-sights\",1",
+   "CHK1|]],\"solid\":1,\"off\":[0,0,0,0,0,0,0],\"missing\":[],\"extra\":[],\"chip\":\"7 of 29 shown \u00b7 list\",\"hid\":false,\"waited\":24977}"
+  ]
+ },
+ {
+  "name": "21-nellore-9",
+  "ready": false,
+  "errors": [
+   "gave up after 109 s"
+  ]
+ },
+ {
+  "name": "26-kurnool-11",
+  "ready": true,
+  "readyMs": 6943,
+  "megabytes": 7.1,
+  "kilobytes": {
+   "localhost:4173": 5244,
+   "gibs.earthdata.nasa.gov": 13,
+   "tiles.maps.eox.at": 663,
+   "tiles.mapterhorn.com": 1176
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "CHK0|{\"zoom\":11,\"marks\":3,\"real\":3,\"all\":7,\"groups\":{\"landmarks\":1,\"projects\":1,\"sights\":1},\"nameOverBody\":0,\"pairs\":[],\"bodyOverBody\":0,\"names\":15,\"by\":{\"base-label-city\":1,\"solid-names\":1,\"travel-sights\":1,\"units-mandal-name\":2,\"base-label-shield\":9,\"projects-pin\":1},\"flat",
+   "CHK1|\":[[\"projects-pin\",1],[\"travel-sights\",1]],\"solid\":1,\"off\":[0,0,0],\"missing\":[],\"extra\":[],\"chip\":\"3 of 7 shown \u00b7 list\",\"hid\":false,\"waited\":54804}"
+  ]
+ }
+]
