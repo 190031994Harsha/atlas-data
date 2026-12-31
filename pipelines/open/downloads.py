@@ -293,7 +293,7 @@ FILES = [  # file, group, title, what, sources, licence, credit, maker
 ]
 NO_TERMS = T("The publisher has not said that the whole table may be passed on, so we offer no table. Your browser loads the figures that the atlas shows; the rights stay with the publisher.", "మొత్తం పట్టికను ఇతరులకు ఇవ్వవచ్చని ప్రచురణకర్త చెప్పలేదు, అందుకే పట్టిక ఇవ్వడం లేదు. అట్లాస్ చూపించే సంఖ్యలను మీ బ్రౌజర్ లోడ్ చేసుకుంటుంది; హక్కులు ప్రచురణకర్తవే.")
 REFUSED = [
-    (T("Outline of India and of the states", "భారతదేశం, రాష్ట్రాల సరిహద్దులు"), T("The Survey of India gives it out itself, with terms of its own. Please take it there.", "సర్వే ఆఫ్ ఇండియా తన సొంత నిబంధనలతో ఇస్తోంది. దయచేసి అక్కడి నుంచి తీసుకోండి."), ["src:soi-outline", "src:soi-states"]),
+    (T("Outline of India and of the states", "భారతదేశం, రాష్ట్రాల సరిహద్దులు"), T("The Survey of India gives it out itself, with terms of its own. Please take it there.", "సర్వే ఆఫ్ ఇండియా దీన్ని సొంత నిబంధనలతో తానే ఇస్తోంది. అక్కడి నుంచే తీసుకోండి."), ["src:soi-outline", "src:soi-states"]),
     (T("Outlines, centres and areas of mandals and villages", "మండలాలు, గ్రామాల సరిహద్దులు, కేంద్రాలు, విస్తీర్ణం"), T("The government office has not said that others may pass them on. We offer no file; your browser loads them to draw the map.", "వీటిని ఇతరులు పంచవచ్చని ప్రభుత్వ కార్యాలయం చెప్పలేదు. ఫైలుగా ఇవ్వడం లేదు; మ్యాప్ గీయడానికి మీ బ్రౌజర్ లోడ్ చేసుకుంటుంది."), [OUTLINES]),
     (T("Income and output of the districts", "జిల్లాల ఆదాయం, ఉత్పత్తి"), NO_TERMS, ["src:des-ddp-2025"]),
     (T("Banks, schools, health centres, pensions, rain, farming, vehicles, power", "బ్యాంకులు, బడులు, ఆరోగ్య కేంద్రాలు, పింఛన్లు, వాన, వ్యవసాయం, వాహనాలు, కరెంటు"), NO_TERMS, ["src:des-handbooks-2024", "src:des-abstract-2024"]),

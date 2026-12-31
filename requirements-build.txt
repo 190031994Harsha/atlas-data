@@ -2,8 +2,12 @@
 openpyxl
 rapidfuzz
 affine
+deflate
+pyshp
+zopfli
 # heavy
 geopandas
 pandas
 pymupdf
 rapidocr-onnxruntime
+opencv-python-headless

@@ -10,7 +10,7 @@ from collections import defaultdict
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-CALLED = {"pillow": "PIL", "pyyaml": "yaml"}       # the package has another name than the module
+CALLED = {"pillow": "PIL", "pyyaml": "yaml", "pyshp": "shapefile", "opencv-python-headless": "cv2"}       # the package has another name than the module
 TEST = re.compile(r"^test_.*\.py$|_test\.py$")
 
 

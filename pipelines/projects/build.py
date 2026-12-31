@@ -138,7 +138,7 @@ for r in data("mospi_ap.json"):
             head_te = (f"{said(last)[1]} నివేదికలోని గడువు, నివేదికల్లోని అసలు గడువు కంటే {n} నెలలు ఆలస్యం" if n > 0 else "నివేదికల్లోని అసలు గడువు కంటే ఆలస్యం లేదు") if first else "చెప్పిన గడువు"
             k = len(changes)
             e["timeline"].append({"date": changes[-1]["date"] if k else last, "type": "delayed" if n > 0 else "other", "source": changes[-1]["source"] if k else mo,
-                                  "text": {"en": head + (f"; changed {'once' if k == 1 else f'{k} times'} in the reports since July 2025" if k else ""), "te": head_te + (f"; 2025 జూలై నుంచి {'ఒకసారి' if k == 1 else f'{k} సార్లు'} మారింది" if k else "")}})
+                                  "text": {"en": head + (f"; changed {'once' if k == 1 else f'{k} times'} in the reports since July 2025" if k else ""), "te": head_te + (f"; 2025 జూలై నుంచి నివేదికల్లో {'ఒకసారి' if k == 1 else f'{k} సార్లు'} మారింది" if k else "")}})
     views = {x["first"]: x for x in reversed(dates)}  # the oldest report of each date
     if len(views) > 1:
         e["disagree"] = [{"topic": {"en": "Original completion date", "te": "మొదట చెప్పిన గడువు"}, "views": [

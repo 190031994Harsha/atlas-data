@@ -268,7 +268,7 @@ def feed(code, name, items, sources, built):
         tag(e, "link", rel="via", href=s["url"], title=s["title"])
         since = f" Compared with {en_date(i['against'])}." if i["against"] else ""
         since_te = f" {te_date(i['against'])} నాటి వివరాలతో పోల్చాం." if i["against"] else ""
-        tag(e, "content", f"{en_date((i.get('dated') or i['month'])[:7])}: {en}.{since} Source: {s['title']}, {s['publisher']}.\n{te_date((i.get('dated') or i['month'])[:7])}: {te}.{since_te} మూలం: {s['title']}, {s['publisher']}.", type="text")
+        tag(e, "content", f"{en_date((i.get('dated') or i['month'])[:7])}: {en}.{since} Source: {s['title']}, {s['publisher']}.\n{te_date((i.get('dated') or i['month'])[:7])}: {te}.{since_te} ఆధారం: {s['title']}, {s['publisher']}.", type="text")
     ET.indent(root, " ")
     return '<?xml version="1.0" encoding="utf-8"?>\n' + ET.tostring(root, encoding="unicode") + "\n"
 
