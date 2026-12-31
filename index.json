@@ -1,0 +1,72 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.mercomindia.com/andhra-pradesh-approves-%E2%82%B91-72-trillion-investments-in-renewables-and-data-centers",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 68327,
+  "text": 3987
+ },
+ {
+  "n": 1,
+  "url": "https://cea.nic.in/api/dashboardReports/view-pdf/hi/a8b3f0e0-68e6-436f-b6f3-9e4647ed75ce",
+  "error": "http 404"
+ },
+ {
+  "n": 2,
+  "url": "https://cea.nic.in/api/dashboardReports/view-pdf/en/f4be0ec6-70f7-4e8c-b2b8-13bb58b65c0a",
+  "error": "http 404"
+ },
+ {
+  "n": 3,
+  "url": "https://cea.nic.in/api/dashboardReports/view-pdf/hi/e4d863c4-aff7-4507-b57d-e46c04b96ed6",
+  "error": "http 404"
+ },
+ {
+  "n": 4,
+  "url": "https://cea.nic.in/api/dashboardReports/view-pdf/hi/f17d5ca5-a236-4db7-8227-691d2068b443",
+  "error": "http 404"
+ },
+ {
+  "n": 5,
+  "url": "https://cea.nic.in/api/dashboardReports/view-pdf/en/b5e4fc99-d2cb-4526-ad36-100754681d57",
+  "error": "http 404"
+ },
+ {
+  "n": 6,
+  "url": "https://projectstoday.com/News/5000-MW-solar-power-project-to-be-set-up-in-Rayalaseema-first-phase-in-Amadagur",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 127235,
+  "text": 2739
+ },
+ {
+  "n": 7,
+  "url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/essar-to-invest-rs-4500-cr-in-300-mw-renewable-energy-project-in-ap-2001619",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 79543,
+  "text": 4737
+ },
+ {
+  "n": 8,
+  "url": "https://powerpeakdigest.com/essar-group-600-mw-renewable-andhra-pradesh/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 202419,
+  "text": 6835
+ },
+ {
+  "n": 9,
+  "url": "https://cea.nic.in/api/dashboardReports/download-pdf/en/ec6647aa-642c-4322-adaa-572dd4ee35de",
+  "error": "http 404"
+ },
+ {
+  "n": 10,
+  "url": "https://www.freepressjournal.in/business/clean-max-scores-1200-crore-200-mw-solar-park-approval-in-andhra-pradesh",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 103419,
+  "text": 4369
+ }
+]
