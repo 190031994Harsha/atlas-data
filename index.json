@@ -1,0 +1,83 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.hpcwire.com/off-the-wire/micron-celebrates-opening-of-indias-1st-semiconductor-assembly-and-test-facility/",
+  "error": "http 403"
+ },
+ {
+  "n": 1,
+  "url": "https://www.business-standard.com/companies/news/india-set-to-enter-global-chipmakers-club-with-micron-s-sanand-debut-today-126022701278_1.html",
+  "error": "http 403"
+ },
+ {
+  "n": 2,
+  "url": "https://www.newsonair.gov.in/pm-modi-to-inaugurate-micron-technologys-state-of-the-art-semiconductor-atmp-facility-in-gujarat/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 81437,
+  "text": 5957
+ },
+ {
+  "n": 3,
+  "url": "https://trendforce.com/news/2026/03/04/news-inside-look-at-microns-newly-opened-sanand-plant-10-of-global-output-key-products-and-clients/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 82431,
+  "text": 8467
+ },
+ {
+  "n": 4,
+  "url": "https://en.wikipedia.org/wiki/GIFT_One",
+  "error": "http 404"
+ },
+ {
+  "n": 5,
+  "url": "https://en.wikipedia.org/wiki/International_Financial_Services_Centres_Authority",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 407997,
+  "text": 38344
+ },
+ {
+  "n": 6,
+  "url": "https://en.wikipedia.org/wiki/Sriperumbudur",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 203345,
+  "text": 18253
+ },
+ {
+  "n": 7,
+  "url": "https://en.wikipedia.org/wiki/Ekanapuram",
+  "error": "http 404"
+ },
+ {
+  "n": 8,
+  "url": "https://en.wikipedia.org/wiki/Proposed_airports_in_India",
+  "error": "http 404"
+ },
+ {
+  "n": 9,
+  "url": "https://www.thenewsminute.com/tamil-nadu/tvk-govt-drops-parandur-airport-project-says-alternative-site-to-be-identified",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 575797,
+  "text": 3897
+ },
+ {
+  "n": 10,
+  "url": "https://www.deccanherald.com/india/cabinet-approves-development-of-rs-76200-crore-greenfield-major-port-at-maharashtras-vadhavan-3072997",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 1342235,
+  "text": 5893
+ },
+ {
+  "n": 11,
+  "url": "https://en.wikipedia.org/wiki/Gujarat_International_Finance_Tec-City",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 411073,
+  "text": 40434
+ }
+]
