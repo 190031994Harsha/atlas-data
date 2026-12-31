@@ -1,0 +1,127 @@
+[
+ {
+  "name": "thotapalli-barrage",
+  "ready": true,
+  "readyMs": 6404,
+  "megabytes": 7.05,
+  "kilobytes": {
+   "SITE": 6765,
+   "gibs.earthdata.nasa.gov": 14,
+   "tiles.mapterhorn.com": 257,
+   "tiles.maps.eox.at": 17
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "undavalli-caves",
+  "ready": true,
+  "readyMs": 6473,
+  "megabytes": 7.27,
+  "kilobytes": {
+   "SITE": 7124,
+   "tiles.mapterhorn.com": 105,
+   "gibs.earthdata.nasa.gov": 11,
+   "tiles.maps.eox.at": 6,
+   "thumb.wikimedia.org": 24
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "bhupathipalem",
+  "ready": true,
+  "readyMs": 10497,
+  "megabytes": 6.93,
+  "kilobytes": {
+   "SITE": 6695,
+   "gibs.earthdata.nasa.gov": 14,
+   "tiles.mapterhorn.com": 201,
+   "tiles.maps.eox.at": 21
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "mangalagiri",
+  "ready": true,
+  "readyMs": 10428,
+  "megabytes": 7.72,
+  "kilobytes": {
+   "SITE": 7590,
+   "tiles.mapterhorn.com": 87,
+   "gibs.earthdata.nasa.gov": 11,
+   "tiles.maps.eox.at": 9,
+   "thumb.wikimedia.org": 20
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "eluru-buddha",
+  "ready": true,
+  "readyMs": 5440,
+  "megabytes": 7.5,
+  "kilobytes": {
+   "SITE": 7385,
+   "gibs.earthdata.nasa.gov": 16,
+   "tiles.mapterhorn.com": 86,
+   "tiles.maps.eox.at": 9
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "amaravathi-stupa",
+  "ready": true,
+  "readyMs": 5528,
+  "megabytes": 6.93,
+  "kilobytes": {
+   "SITE": 6777,
+   "tiles.mapterhorn.com": 89,
+   "gibs.earthdata.nasa.gov": 11,
+   "tiles.maps.eox.at": 17,
+   "thumb.wikimedia.org": 36
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "dwaraka-tirumala",
+  "ready": true,
+  "readyMs": 5999,
+  "megabytes": 6.98,
+  "kilobytes": {
+   "SITE": 6770,
+   "tiles.mapterhorn.com": 139,
+   "gibs.earthdata.nasa.gov": 16,
+   "tiles.maps.eox.at": 15,
+   "thumb.wikimedia.org": 40
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "nagarjuna-sagar-dam",
+  "ready": true,
+  "readyMs": 5952,
+  "megabytes": 6.9,
+  "kilobytes": {
+   "SITE": 6215,
+   "tiles.mapterhorn.com": 579,
+   "gibs.earthdata.nasa.gov": 14,
+   "tiles.maps.eox.at": 87,
+   "thumb.wikimedia.org": 7
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ }
+]
