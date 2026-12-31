@@ -1,0 +1,39 @@
+[
+ {
+  "n": 0,
+  "url": "https://en.wikipedia.org/wiki/Palakonda",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 138459,
+  "text": 11122
+ },
+ {
+  "n": 1,
+  "url": "https://en.wikipedia.org/wiki/Palakonda_revenue_division",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 103463,
+  "text": 4758
+ },
+ {
+  "n": 2,
+  "url": "https://web.archive.org/web/20220630063428/https://parvathipurammanyam.ap.gov.in/festival/sri-sri-sri-kota-durgamma-ammavaru/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 93701,
+  "text": 3131
+ },
+ {
+  "n": 3,
+  "url": "https://parvathipurammanyam.ap.gov.in/festival/sri-sri-sri-kota-durgamma-ammavaru/",
+  "error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
+ },
+ {
+  "n": 4,
+  "url": "https://en.wikipedia.org/wiki/Parvathipuram_Manyam_district",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 214411,
+  "text": 16068
+ }
+]
