@@ -59,6 +59,16 @@
    "terms_note": "Facts only; no text copied",
    "retrieved_at": "2026-12-31",
    "publish": "figures"
+  },
+  {
+   "id": "src:in-wd-india-gate",
+   "title": "India Gate (Q245347): date 1931-02-12",
+   "publisher": "Wikidata contributors",
+   "url": "https://www.wikidata.org/wiki/Q245347",
+   "licence": "CC0 1.0",
+   "terms_note": "Facts only; source of the year",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
   }
  ],
  "items": [
@@ -273,10 +283,9 @@
     }
    ],
    "by_eye": {
-    "en": "Drawn without a photo: the plan is from the map; the side wings, turrets and colours are by eye.",
-    "te": "ఫోటో లేకుండా గీసినది: ఆకారం మ్యాప్ నుంచి తీసుకున్నది; పక్క భాగాలు, చిన్న బురుజులు, రంగులు అంచనాతో గీసినవి."
-   },
-   "unseen": true
+    "en": "The plan is from the map, the heights are by eye from a photo; the four turrets are drawn rising above the 26 m given for the arch.",
+    "te": "ఆకారం మ్యాప్ నుంచి, ఎత్తులు ఫోటో చూసి అంచనాతో గీసినవి; నాలుగు బురుజులు తోరణానికి చెప్పిన 26 మీటర్ల కంటే ఎత్తుగా గీశాం."
+   }
   },
   {
    "id": "india-gate",

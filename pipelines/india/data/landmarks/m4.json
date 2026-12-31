@@ -110,10 +110,9 @@
     }
    ],
    "by_eye": {
-    "en": "Drawn without a photo: the ground plan follows the map, the storeys, niches and halls are by eye.",
-    "te": "ఫోటో లేకుండా గీసినది: నేల కొలతలు మ్యాప్ ప్రకారం ఉన్నాయి; అంతస్తులు, గూళ్లు, మండపాలు అంచనాతో గీసినవి."
-   },
-   "unseen": true
+    "en": "The ground plan follows the map; storeys, niches and the heights of the halls are estimated from photos, and the carvings are left out.",
+    "te": "నేల కొలతలు మ్యాప్ ప్రకారం ఉన్నాయి; అంతస్తులు, గూళ్లు, మండపాల ఎత్తులు ఫోటోలు చూసి అంచనా వేసినవి; చెక్కడాలు చూపించలేదు."
+   }
   },
   {
    "id": "padmanabhaswamy",
@@ -123,14 +122,13 @@
     "te": "పద్మనాభస్వామి దేవాలయం"
    },
    "kind": "temple",
-   "year": "1566",
    "at": [
-    76.94426,
+    76.94419,
     8.48276
    ],
    "bearing": 0,
-   "look": 250,
-   "zoom": 17.4,
+   "look": 255,
+   "zoom": 17.7,
    "pitch": 64,
    "about": {
     "en": "Vishnu temple in Thiruvananthapuram; the model shows its entrance tower, whose foundation was built in 1566. The tower has seven tiers in the Pandyan style, and the temple stands beside a tank called Padma Theertham, the lotus spring.",
@@ -151,10 +149,9 @@
     }
    ],
    "by_eye": {
-    "en": "Drawn without a photo: windows, steps, the low side wings, colours and the depth of the tower are by eye.",
-    "te": "ఫోటో లేకుండా గీసినది: కిటికీలు, మెట్లు, పక్కనున్న చిన్న భవనాలు, రంగులు, గోపురం మందం అంచనాతో గీసినవి."
-   },
-   "unseen": true
+    "en": "Width and storeys are estimated from photos of the front; the depth and the back are by eye, and the carvings are left out.",
+    "te": "వెడల్పు, అంతస్తులు ముందు వైపు ఫోటోలు చూసి అంచనా వేసినవి; మందం, వెనక వైపు అంచనాతో గీసినవి; చెక్కడాలు చూపించలేదు."
+   }
   },
   {
    "id": "sanchi",
@@ -225,8 +222,8 @@
    "zoom": 17.5,
    "pitch": 62,
    "about": {
-    "en": "Temple of the goddess Kamakhya on the Nilachal hills in Guwahati, rebuilt in 1565 under the Koch king Nara Narayan. Its beehive dome of brick on a base of older stone gave the local Nilachal style its name; the long hall with the rounded end was added under the Ahom kings.",
-    "te": "గువాహటిలోని నీలాచల్ కొండపై ఉన్న కామాఖ్య అమ్మవారి ఆలయం ఇది; కోచ్ రాజు నర నారాయణ్ కాలంలో 1565లో దీన్ని మళ్లీ కట్టారు. పాత రాతి పునాది మీద తేనెతుట్టె ఆకారంలో ఉన్న ఇటుక గుమ్మటం వల్ల ఈ శైలికి నీలాచల్ శైలి అనే పేరు వచ్చింది; చివర గుండ్రంగా ఉన్న పొడవైన మండపాన్ని అహోం రాజుల కాలంలో కట్టారు."
+    "en": "Temple of the goddess Kamakhya on the Nilachal hills in Guwahati, rebuilt in 1565 under the Koch king Nara Narayan. A beehive dome on a cross-shaped base, as here, is called the Nilachal style; the long hall with the rounded end was added under the Ahom kings.",
+    "te": "గువాహటిలోని నీలాచల్ కొండపై ఉన్న కామాఖ్య అమ్మవారి ఆలయం ఇది; కోచ్ రాజు నర నారాయణ్ కాలంలో 1565లో దీన్ని మళ్లీ కట్టారు. ఇక్కడిలా శిలువ ఆకారపు పునాది మీద తేనెతుట్టె లాంటి గుమ్మటం ఉంటే దాన్ని నీలాచల్ శైలి అంటారు; చివర గుండ్రంగా ఉన్న పొడవైన మండపాన్ని అహోం రాజుల కాలంలో కట్టారు."
    },
    "about_source": "src:in-wp-kamakhya",
    "sizes": [],

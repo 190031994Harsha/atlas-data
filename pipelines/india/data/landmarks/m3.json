@@ -49,6 +49,36 @@
    "terms_note": "Facts only; no text copied",
    "retrieved_at": "2026-12-31",
    "publish": "figures"
+  },
+  {
+   "id": "src:in-unesco-1056",
+   "title": "Mahabodhi Temple Complex at Bodh Gaya",
+   "publisher": "UNESCO World Heritage Centre",
+   "url": "https://whc.unesco.org/en/list/1056",
+   "licence": "Not stated",
+   "terms_note": "Facts only; no text copied",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-unesco-246",
+   "title": "Sun Temple, Konârak",
+   "publisher": "UNESCO World Heritage Centre",
+   "url": "https://whc.unesco.org/en/list/246",
+   "licence": "Not stated",
+   "terms_note": "Facts only; no text copied",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-kawardha-bhoramdeo",
+   "title": "Bhoramdev Temple, Kawardha",
+   "publisher": "District Kabirdham, Government of Chhattisgarh",
+   "url": "https://kawardha.gov.in/en/tourist-place/bhoramdev-templekawardha/",
+   "licence": "Not stated",
+   "terms_note": "Facts only; no text copied",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
   }
  ],
  "items": [
@@ -116,19 +146,41 @@
    "sizes": [
     {
      "label": {
-      "en": "Height of the central tower",
-      "te": "మధ్య గోపురం ఎత్తు"
+      "en": "Height of the temple (UNESCO)",
+      "te": "ఆలయం ఎత్తు (యునెస్కో)"
+     },
+     "value": 50,
+     "unit": "m",
+     "as_of": "2026-12-31",
+     "kind": "official",
+     "source": "src:in-unesco-1056"
+    },
+    {
+     "label": {
+      "en": "Height of the central tower (another figure, Wikipedia)",
+      "te": "మధ్య గోపురం ఎత్తు (మరో లెక్క, వికీపీడియా)"
      },
      "value": 55,
      "unit": "m",
      "as_of": "2026-12-31",
      "kind": "reported",
      "source": "src:in-wp-mahabodhi"
+    },
+    {
+     "label": {
+      "en": "Average height of the temple wall (UNESCO)",
+      "te": "ఆలయ గోడ సగటు ఎత్తు (యునెస్కో)"
+     },
+     "value": 11,
+     "unit": "m",
+     "as_of": "2026-12-31",
+     "kind": "official",
+     "source": "src:in-unesco-1056"
     }
    ],
    "by_eye": {
-    "en": "The entrance side, the niches and the small towers are by eye.",
-    "te": "ప్రవేశ ద్వారం వైపు, గూళ్లు, చిన్న గోపురాలు అంచనాతో గీసినవి."
+    "en": "Drawn 55 m high; the entrance side, the niches and the small towers are by eye.",
+    "te": "55 మీటర్ల ఎత్తుతో గీశాం; ప్రవేశ ద్వారం వైపు, గూళ్లు, చిన్న గోపురాలు అంచనాతో గీసినవి."
    }
   },
   {
@@ -149,8 +201,8 @@
    "zoom": 17,
    "pitch": 62,
    "about": {
-    "en": "Temple of the Sun god Surya, built about 1250 as a huge stone chariot with 24 wheels and a set of horses. The great tower fell long ago; the hall in front of it still stands.",
-    "te": "సుమారు 1250లో సూర్యుడి కోసం 24 చక్రాలు, గుర్రాలతో పెద్ద రాతి రథంలా కట్టిన ఆలయం ఇది. ప్రధాన గోపురం చాలా కాలం క్రితమే కూలిపోయింది; దాని ముందున్న మండపం ఇప్పటికీ నిలిచి ఉంది."
+    "en": "Temple of the Sun god Surya, built about 1250 as a huge stone chariot with 24 wheels, led by six horses according to UNESCO (others count seven). The great tower fell long ago; the hall in front of it still stands.",
+    "te": "సుమారు 1250లో సూర్యుడి కోసం పెద్ద రాతి రథంలా కట్టిన ఆలయం ఇది; దీనికి 24 చక్రాలు, యునెస్కో ప్రకారం ఆరు గుర్రాలు (కొందరి లెక్కలో ఏడు) ఉన్నాయి. ప్రధాన గోపురం చాలా కాలం క్రితమే కూలిపోయింది; దాని ముందున్న మండపం ఇప్పటికీ నిలిచి ఉంది."
    },
    "about_source": "src:in-wp-konark",
    "sizes": [
@@ -167,8 +219,8 @@
     },
     {
      "label": {
-      "en": "Diameter of a wheel (nearly)",
-      "te": "ఒక్కో చక్రం వ్యాసం (దాదాపు)"
+      "en": "Diameter of a wheel (nearly; the same page also says 2.97 m)",
+      "te": "ఒక్కో చక్రం వ్యాసం (దాదాపు; అదే పేజీలో 2.97 మీ. అని కూడా ఉంది)"
      },
      "value": 3.7,
      "unit": "m",
@@ -199,14 +251,14 @@
    "zoom": 17.6,
    "pitch": 62,
    "about": {
-    "en": "Shiva temple in Deoghar, one of the twelve Jyotirlingas, with 21 more temples around the main shrine. Red threads hang between the tops of two towers, the main shrine and the temple opposite.",
-    "te": "దేవఘర్‌లో ఉన్న శివాలయం ఇది; పన్నెండు జ్యోతిర్లింగాల్లో ఒకటి, ప్రధాన ఆలయం చుట్టూ మరో 21 ఆలయాలు ఉన్నాయి. ప్రధాన ఆలయ శిఖరం నుంచి ఎదురుగా ఉన్న ఆలయ శిఖరం వరకు ఎర్ర దారాలు వేలాడుతూ ఉంటాయి."
+    "en": "Shiva temple in Deoghar, one of the twelve Jyotirlingas, with 21 more temples around the main shrine. The nearest main railway junction, Jasidih, is about 7 km away.",
+    "te": "దేవఘర్‌లో ఉన్న శివాలయం ఇది; పన్నెండు జ్యోతిర్లింగాల్లో ఒకటి, ప్రధాన ఆలయం చుట్టూ మరో 21 ఆలయాలు ఉన్నాయి. దగ్గరి ప్రధాన రైల్వే జంక్షన్ జసీడీ సుమారు 7 కి.మీ. దూరంలో ఉంది."
    },
    "about_source": "src:in-wp-baidyanath",
    "sizes": [],
    "by_eye": {
-    "en": "Only these two of the 22 temples are drawn; heights, bands and front halls are by eye, from photos.",
-    "te": "22 ఆలయాల్లో ఈ రెండే గీశాం; ఎత్తులు, అడ్డ గీతలు, ముందు మండపాలు ఫోటోలు చూసి అంచనాతో గీసినవి."
+    "en": "Only two of the 22 temples are drawn, with the red threads hanging between their tops; heights, bands and front halls are by eye, from photos.",
+    "te": "22 ఆలయాల్లో రెండే గీశాం, వాటి శిఖరాల మధ్య వేలాడే ఎర్ర దారాలతో సహా; ఎత్తులు, అడ్డ గీతలు, ముందు మండపాలు ఫోటోలు చూసి అంచనాతో గీసినవి."
    }
   },
   {
@@ -217,7 +269,7 @@
     "te": "భోరమ్‌దేవ్ ఆలయం"
    },
    "kind": "temple",
-   "year": "11th century",
+   "year": "7th–11th century",
    "at": [
     81.148,
     22.116
@@ -227,11 +279,22 @@
    "zoom": 18,
    "pitch": 63,
    "about": {
-    "en": "Stone temple of Shiva at the foot of the Maikal hills, 18 km from Kawardha, dated to the 11th century. Doors open to the east, south and north; for its sculptures the group is also called the Khajuraho of Chhattisgarh.",
-    "te": "కవర్ధాకు 18 కి.మీ. దూరంలో మైకల్ కొండల పాదాల దగ్గర ఉన్న 11వ శతాబ్దపు రాతి శివాలయం ఇది. తూర్పు, దక్షిణం, ఉత్తరం వైపు ద్వారాలు ఉన్నాయి; శిల్పాల వల్ల ఈ ఆలయ సముదాయాన్ని ఛత్తీస్‌గఢ్ ఖజురహో అని కూడా పిలుస్తారు."
+    "en": "Stone temple of Shiva at the foot of the Maikal hills, 18 km from Kawardha; the district says it was built between the 7th and 11th centuries, Wikipedia gives the 11th. Doors open to the east, south and north; for its sculptures the group is also called the Khajuraho of Chhattisgarh.",
+    "te": "కవర్ధాకు 18 కి.మీ. దూరంలో మైకల్ కొండల పాదాల దగ్గర ఉన్న రాతి శివాలయం ఇది; 7 నుంచి 11వ శతాబ్దాల మధ్య కట్టారని జిల్లా వెబ్‌సైట్, 11వ శతాబ్దానిదని వికీపీడియా చెబుతున్నాయి. తూర్పు, దక్షిణం, ఉత్తరం వైపు ద్వారాలు ఉన్నాయి; శిల్పాల వల్ల ఈ ఆలయ సముదాయాన్ని ఛత్తీస్‌గఢ్ ఖజురహో అని కూడా పిలుస్తారు."
    },
    "about_source": "src:in-wp-bhoramdeo",
    "sizes": [
+    {
+     "label": {
+      "en": "Height of the platform (5 feet)",
+      "te": "వేదిక ఎత్తు (5 అడుగులు)"
+     },
+     "value": 1.5,
+     "unit": "m",
+     "as_of": "2026-12-31",
+     "kind": "official",
+     "source": "src:in-kawardha-bhoramdeo"
+    },
     {
      "label": {
       "en": "Length",

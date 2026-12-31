@@ -1,0 +1,286 @@
+{
+ "sources": [
+  {
+   "id": "src:in-wp-hawa-mahal",
+   "title": "Hawa Mahal",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Hawa_Mahal",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only; no text copied",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-wp-mysore-palace",
+   "title": "Mysore Palace",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Mysore_Palace",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only; no text copied",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-wp-ujjayanta-palace",
+   "title": "Ujjayanta Palace",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Ujjayanta_Palace",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only; no text copied",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-wp-cellular-jail",
+   "title": "Cellular Jail",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Cellular_Jail",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only; no text copied",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-wp-aayi-mandapam",
+   "title": "Aayi Mandapam",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Aayi_Mandapam",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only; no text copied",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-kt-mysuru-palace",
+   "title": "Mysuru Palace",
+   "publisher": "Karnataka Tourism",
+   "url": "https://karnatakatourism.org/tour-item/mysuru-palace/",
+   "licence": "Not stated",
+   "terms_note": "Facts only; no text copied",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  }
+ ],
+ "items": [
+  {
+   "id": "hawa-mahal",
+   "state": "s:8",
+   "name": {
+    "en": "Hawa Mahal, Jaipur",
+    "te": "హవా మహల్, జైపూర్"
+   },
+   "kind": "palace",
+   "year": "1799",
+   "at": [
+    75.826832,
+    26.923869
+   ],
+   "bearing": 14.4,
+   "look": 300,
+   "zoom": 17.8,
+   "pitch": 64,
+   "about": {
+    "en": "A five-storey palace front of red and pink sandstone, built in 1799 by Maharaja Sawai Pratap Singh. It is named after its 953 small windows, which let the wind through.",
+    "te": "ఎరుపు, గులాబీ రంగు ఇసుకరాయితో కట్టిన ఐదు అంతస్తుల మహల్ ఇది; 1799లో మహారాజా సవాయి ప్రతాప్ సింగ్ కట్టించారు. గాలి ఆడే 953 చిన్న కిటికీల వల్లే దీనికి ఈ పేరు వచ్చింది."
+   },
+   "about_source": "src:in-wp-hawa-mahal",
+   "sizes": [
+    {
+     "label": {
+      "en": "Height, as Wikipedia gives it",
+      "te": "ఎత్తు (వికీపీడియా ప్రకారం)"
+     },
+     "value": 15,
+     "unit": "m",
+     "as_of": "2026-12-31",
+     "kind": "reported",
+     "source": "src:in-wp-hawa-mahal"
+    }
+   ],
+   "by_eye": {
+    "en": "Shape and number of bays follow photos; the model stands higher than the figure, judged by the people in the photos.",
+    "te": "ఆకారం, కిటికీల వరుసలు ఫోటోలు చూసి చేసినవి; ఫోటోల్లోని మనుషులతో పోల్చి, ఈ నమూనాను పై అంకె కంటే ఎత్తుగా చేశాం."
+   }
+  },
+  {
+   "id": "mysore-palace",
+   "state": "s:29",
+   "name": {
+    "en": "Mysore Palace",
+    "te": "మైసూర్ ప్యాలెస్"
+   },
+   "kind": "palace",
+   "year": "1912",
+   "at": [
+    76.65474,
+    12.30527
+   ],
+   "bearing": 4.5,
+   "look": 295,
+   "zoom": 16.6,
+   "pitch": 64,
+   "about": {
+    "en": "The palace of the Wadiyar rulers of Mysore. The present building was begun in 1897, after a fire destroyed the older one, and completed in 1912.",
+    "te": "మైసూరును పాలించిన వడయార్ రాజుల ప్యాలెస్ ఇది. పాత భవనం అగ్నిప్రమాదంలో కాలిపోయాక, 1897లో ఇప్పటి భవనం పనులు మొదలై 1912లో పూర్తయ్యాయి."
+   },
+   "about_source": "src:in-wp-mysore-palace",
+   "sizes": [
+    {
+     "label": {
+      "en": "Length",
+      "te": "పొడవు"
+     },
+     "value": 75,
+     "unit": "m",
+     "as_of": "2026-12-31",
+     "kind": "reported",
+     "source": "src:in-wp-mysore-palace"
+    },
+    {
+     "label": {
+      "en": "Width",
+      "te": "వెడల్పు"
+     },
+     "value": 48,
+     "unit": "m",
+     "as_of": "2026-12-31",
+     "kind": "reported",
+     "source": "src:in-wp-mysore-palace"
+    },
+    {
+     "label": {
+      "en": "Height of the middle tower (145 feet)",
+      "te": "మధ్య బురుజు ఎత్తు (145 అడుగులు)"
+     },
+     "value": 44.2,
+     "unit": "m",
+     "as_of": "2026-12-31",
+     "kind": "official",
+     "source": "src:in-kt-mysuru-palace"
+    }
+   ],
+   "by_eye": {
+    "en": "The front follows a photo, its length with the corner towers the map outline; sides, back and court are by eye.",
+    "te": "ముందు భాగం ఫోటో చూసి చేసినది; మూల బురుజులతో కలిపి పొడవు మ్యాపు ప్రకారం; పక్కలు, వెనుక భాగం, లోపలి ఆవరణ కంటి అంచనా."
+   }
+  },
+  {
+   "id": "ujjayanta-palace",
+   "state": "s:16",
+   "name": {
+    "en": "Ujjayanta Palace, Agartala",
+    "te": "ఉజ్జయంత ప్యాలెస్, అగర్తల"
+   },
+   "kind": "palace",
+   "year": "1901",
+   "at": [
+    91.282732,
+    23.83741
+   ],
+   "bearing": 92.1,
+   "look": 20,
+   "zoom": 17,
+   "pitch": 64,
+   "about": {
+    "en": "The former royal palace of Tripura, built between 1899 and 1901 under Maharaja Radha Kishore Manikya. The Tripura Legislative Assembly met here until 2011; now it is the state museum.",
+    "te": "ఇది త్రిపుర రాజుల పాత ప్యాలెస్; మహారాజా రాధా కిశోర్ మాణిక్య కాలంలో 1899-1901 మధ్య కట్టారు. 2011 వరకు త్రిపుర శాసనసభ ఇక్కడే జరిగేది; ఇప్పుడు ఇది రాష్ట్ర మ్యూజియం."
+   },
+   "about_source": "src:in-wp-ujjayanta-palace",
+   "sizes": [
+    {
+     "label": {
+      "en": "Height of the largest dome",
+      "te": "పెద్ద గోపురం ఎత్తు"
+     },
+     "value": 26,
+     "unit": "m",
+     "as_of": "2026-12-31",
+     "kind": "reported",
+     "source": "src:in-wp-ujjayanta-palace"
+    }
+   ],
+   "by_eye": {
+    "en": "Windows, stairs and the back are by eye; the long low east wing is left out.",
+    "te": "కిటికీలు, మెట్లు, వెనుక భాగం కంటి అంచనా; తూర్పు వైపున్న పొడవైన చిన్న భాగాన్ని చూపలేదు."
+   }
+  },
+  {
+   "id": "cellular-jail",
+   "state": "s:35",
+   "name": {
+    "en": "Cellular Jail, Port Blair",
+    "te": "సెల్యులార్ జైల్, పోర్ట్ బ్లెయిర్"
+   },
+   "kind": "monument",
+   "year": "1906",
+   "at": [
+    92.748055,
+    11.67455
+   ],
+   "bearing": 90,
+   "look": 320,
+   "zoom": 16.6,
+   "pitch": 60,
+   "about": {
+    "en": "A prison of the colonial government, built between 1896 and 1906, where many people of the freedom movement were held. Of its seven wings around a tower three still stand; the place is now a national memorial.",
+    "te": "వలస ప్రభుత్వం 1896-1906 మధ్య కట్టిన జైలు ఇది; స్వాతంత్ర్య ఉద్యమంలో పాల్గొన్న ఎంతోమందిని ఇక్కడ ఉంచారు. మధ్య బురుజు చుట్టూ ఉన్న ఏడు భాగాల్లో మూడు ఇంకా నిలిచి ఉన్నాయి; ఇప్పుడు ఇది జాతీయ స్మారకం."
+   },
+   "about_source": "src:in-wp-cellular-jail",
+   "sizes": [
+    {
+     "label": {
+      "en": "Length of a cell",
+      "te": "ఒక గది పొడవు"
+     },
+     "value": 4.5,
+     "unit": "m",
+     "as_of": "2026-12-31",
+     "kind": "reported",
+     "source": "src:in-wp-cellular-jail"
+    },
+    {
+     "label": {
+      "en": "Width of a cell",
+      "te": "ఒక గది వెడల్పు"
+     },
+     "value": 2.7,
+     "unit": "m",
+     "as_of": "2026-12-31",
+     "kind": "reported",
+     "source": "src:in-wp-cellular-jail"
+    }
+   ],
+   "by_eye": {
+    "en": "Position and length of the wings follow the map, the arches a photo; heights and the tower are by eye. The entrance building is left out.",
+    "te": "భాగాల స్థానం, పొడవు మ్యాపు ప్రకారం; కమానులు ఫోటో చూసి చేసినవి; ఎత్తులు, బురుజు కంటి అంచనా. ప్రవేశ భవనాన్ని చూపలేదు."
+   }
+  },
+  {
+   "id": "aayi-mandapam",
+   "state": "s:34",
+   "name": {
+    "en": "Aayi Mandapam, Puducherry",
+    "te": "ఆయి మండపం, పుదుచ్చేరి"
+   },
+   "kind": "monument",
+   "at": [
+    79.8342,
+    11.9331
+   ],
+   "bearing": 103.5,
+   "look": 30,
+   "zoom": 18.5,
+   "pitch": 62,
+   "about": {
+    "en": "A white monument in the middle of Bharathi Park, built in the time of Napoleon III, Emperor of France. It recalls how the town got its water, and bears the name of Aayi, who gave up her house for a reservoir.",
+    "te": "భారతి పార్కు మధ్యలో ఉన్న తెల్లని కట్టడం ఇది; ఫ్రాన్స్ చక్రవర్తి మూడో నెపోలియన్ కాలంలో కట్టారు. ఊరికి నీళ్లు వచ్చిన సందర్భానికి గుర్తు ఇది; నీటి కుంట కోసం తన ఇంటిని వదులుకున్న ఆయి పేరు పెట్టారు."
+   },
+   "about_source": "src:in-wp-aayi-mandapam",
+   "sizes": [],
+   "by_eye": {
+    "en": "The shape follows photos; size and direction are by eye, no measured figure was found.",
+    "te": "ఆకారం ఫోటోలు చూసి చేసినది; పరిమాణం, దిశ కంటి అంచనా, కొలిచిన అంకెలు దొరకలేదు."
+   }
+  }
+ ]
+}

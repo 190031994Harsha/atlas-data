@@ -1,0 +1,44 @@
+{
+ "sources": [
+  {"id": "src:in-wp-statue-of-unity", "title": "Statue of Unity", "publisher": "Wikipedia contributors", "url": "https://en.wikipedia.org/wiki/Statue_of_Unity", "licence": "CC BY-SA 4.0", "terms_note": "Facts only; no text copied", "retrieved_at": "2026-12-31", "publish": "figures"},
+  {"id": "src:in-wp-brahma-sarovar", "title": "Brahma Sarovar", "publisher": "Wikipedia contributors", "url": "https://en.wikipedia.org/wiki/Brahma_Sarovar", "licence": "CC BY-SA 4.0", "terms_note": "Facts only; no text copied", "retrieved_at": "2026-12-31", "publish": "figures"},
+  {"id": "src:in-wp-ram-v-sutar", "title": "Ram V. Sutar", "publisher": "Wikipedia contributors", "url": "https://en.wikipedia.org/wiki/Ram_V._Sutar", "licence": "CC BY-SA 4.0", "terms_note": "Facts only; no text copied", "retrieved_at": "2026-12-31", "publish": "figures"},
+  {"id": "src:in-wp-buddha-park-of-ravangla", "title": "Buddha Park of Ravangla", "publisher": "Wikipedia contributors", "url": "https://en.wikipedia.org/wiki/Buddha_Park_of_Ravangla", "licence": "CC BY-SA 4.0", "terms_note": "Facts only; no text copied", "retrieved_at": "2026-12-31", "publish": "figures"},
+  {"id": "src:in-wp-shanti-stupa-ladakh", "title": "Shanti Stupa, Ladakh", "publisher": "Wikipedia contributors", "url": "https://en.wikipedia.org/wiki/Shanti_Stupa,_Ladakh", "licence": "CC BY-SA 4.0", "terms_note": "Facts only; no text copied", "retrieved_at": "2026-12-31", "publish": "figures"},
+  {"id": "src:in-wp-golden-pagoda-namsai", "title": "Golden Pagoda, Namsai", "publisher": "Wikipedia contributors", "url": "https://en.wikipedia.org/wiki/Golden_Pagoda,_Namsai", "licence": "CC BY-SA 4.0", "terms_note": "Facts only; no text copied", "retrieved_at": "2026-12-31", "publish": "figures"}
+ ],
+ "items": [
+  {"id": "statue-of-unity", "state": "s:24", "name": {"en": "Statue of Unity", "te": "ఐక్యతా ప్రతిమ"}, "kind": "statue", "year": "2018",
+   "at": [73.71916, 21.83797], "bearing": 49, "look": 319, "zoom": 16, "pitch": 62,
+   "about": {"en": "A bronze statue of Sardar Vallabhbhai Patel, India's first home minister, on an island in the Narmada river. It is the tallest statue in the world; visitors go up to a gallery 153 metres high.", "te": "భారత తొలి హోం మంత్రి సర్దార్ వల్లభాయ్ పటేల్ కాంస్య విగ్రహం. ఇది నర్మదా నదిలోని ఒక దీవిపై ఉంది. ప్రపంచంలో అన్నిటికన్నా ఎత్తైన విగ్రహం ఇదే; సందర్శకులు 153 మీటర్ల ఎత్తులోని గ్యాలరీ వరకు వెళ్ళవచ్చు."},
+   "about_source": "src:in-wp-statue-of-unity",
+   "sizes": [
+    {"label": {"en": "Height of the statue", "te": "విగ్రహం ఎత్తు"}, "value": 182, "unit": "m", "as_of": "2026-12-31", "kind": "reported", "source": "src:in-wp-statue-of-unity"},
+    {"label": {"en": "Height with the base", "te": "పీఠంతో కలిపి ఎత్తు"}, "value": 240, "unit": "m", "as_of": "2026-12-31", "kind": "reported", "source": "src:in-wp-statue-of-unity"}],
+   "by_eye": {"en": "The widths of the figure, the folds, the bands on the base and the colours are by eye.", "te": "విగ్రహం వెడల్పులు, వస్త్రం మడతలు, పీఠంపై గీతలు, రంగులు ఫొటోలు చూసి అంచనాగా వేసినవి."}},
+  {"id": "brahma-sarovar", "state": "s:6", "name": {"en": "Krishna and Arjuna chariot, Brahma Sarovar", "te": "కృష్ణార్జున రథం, బ్రహ్మ సరోవర్"}, "kind": "statue", "year": "2008",
+   "at": [76.82683, 29.96153], "bearing": 99, "look": 9, "zoom": 18, "pitch": 64,
+   "about": {"en": "A bronze chariot with Krishna and Arjuna at the Brahma Sarovar, the great bathing tank of Kurukshetra. It recalls the teaching of the Bhagavad Gita, which tradition places in Kurukshetra.", "te": "కురుక్షేత్రంలోని పెద్ద స్నాన సరస్సు బ్రహ్మ సరోవర్ దగ్గర ఉన్న కృష్ణార్జునుల కాంస్య రథం. భగవద్గీత ఉపదేశాన్ని ఇది గుర్తు చేస్తుంది; ఆ ఉపదేశం కురుక్షేత్రంలోనే జరిగిందని సంప్రదాయం చెబుతుంది."},
+   "about_source": "src:in-wp-brahma-sarovar",
+   "sizes": [],
+   "by_eye": {"en": "No measured size and no exact position were found: size, shape, base, spot and direction are by eye.", "te": "కొలతలు, కచ్చితమైన స్థానం దొరకలేదు: పరిమాణం, ఆకారం, పీఠం, చోటు, దిశ అన్నీ అంచనాగా వేసినవి."}, "unseen": true},
+  {"id": "buddha-park-ravangla", "state": "s:11", "name": {"en": "Buddha of Ravangla", "te": "రావంగ్లా బుద్ధ విగ్రహం"}, "kind": "statue", "year": "2013",
+   "at": [88.36325, 27.3144], "bearing": 75, "look": 345, "zoom": 18, "pitch": 64,
+   "about": {"en": "A seated Buddha of 60 tonnes of copper above the hill town of Ravangla. It marks 2,550 years since the birth of Gautama Buddha and was consecrated by the 14th Dalai Lama on 25 March 2013.", "te": "రావంగ్లా కొండ పట్టణం దగ్గర 60 టన్నుల రాగితో చేసిన, కూర్చున్న బుద్ధ విగ్రహం. గౌతమ బుద్ధుడు పుట్టి 2,550 ఏళ్ళు అయిన సందర్భంగా దీన్ని కట్టారు; 2013 మార్చి 25న 14వ దలైలామా దీన్ని ప్రతిష్ఠించారు."},
+   "about_source": "src:in-wp-buddha-park-of-ravangla",
+   "sizes": [{"label": {"en": "Height", "te": "ఎత్తు"}, "value": 40, "unit": "m", "as_of": "2026-12-31", "kind": "reported", "source": "src:in-wp-buddha-park-of-ravangla"}],
+   "by_eye": {"en": "The height is taken with the temple under the statue; the widths, the painted panels and the colours are by eye.", "te": "కింద ఉన్న ఆలయంతో కలిపి ఈ ఎత్తు తీసుకున్నాం; వెడల్పులు, రంగుల పలకలు, రంగులు ఫొటోలు చూసి అంచనాగా వేసినవి."}},
+  {"id": "shanti-stupa-leh", "state": "s:37", "name": {"en": "Shanti Stupa, Leh", "te": "శాంతి స్తూపం, లేహ్"}, "kind": "stupa", "year": "1991",
+   "at": [77.574937, 34.173754], "bearing": 47, "look": 317, "zoom": 18, "pitch": 64,
+   "about": {"en": "A white domed stupa on a hilltop above Leh, built by Japanese and Ladakhi Buddhists as a sign of world peace. It holds relics of the Buddha at its base.", "te": "లేహ్ పట్టణం పైన కొండ మీద ఉన్న తెల్లని గోపురపు స్తూపం. ప్రపంచ శాంతికి గుర్తుగా జపాన్, లద్దాఖ్ బౌద్ధులు కలిసి దీన్ని కట్టారు. దీని అడుగున బుద్ధుని అవశేషాలు ఉన్నాయి."},
+   "about_source": "src:in-wp-shanti-stupa-ladakh",
+   "sizes": [{"label": {"en": "Height of the place above the sea", "te": "సముద్ర మట్టం నుంచి ఈ చోటి ఎత్తు"}, "value": 3609, "unit": "m", "as_of": "2026-12-31", "kind": "reported", "source": "src:in-wp-shanti-stupa-ladakh"}],
+   "by_eye": {"en": "Only the round outline and the side of the stairs come from the map; the height and all details are by eye.", "te": "గుండ్రటి ఆకారం, మెట్లు ఉన్న వైపు మాత్రమే మ్యాప్ నుంచి తీసుకున్నాం; ఎత్తు, మిగతా వివరాలన్నీ అంచనాగా వేసినవి."}, "unseen": true},
+  {"id": "golden-pagoda-namsai", "state": "s:12", "name": {"en": "Golden Pagoda, Namsai", "te": "బంగారు పగోడా, నామ్‌సాయ్"}, "kind": "temple", "year": "2010",
+   "at": [95.97491, 27.77249], "bearing": 13.5, "look": 283.5, "zoom": 18, "pitch": 62,
+   "about": {"en": "A golden Buddhist temple in the Burmese style, called Kongmu Kham in the Tai-Khamti language. It opened in 2010 in grounds of 20 hectares.", "te": "బర్మా శైలిలో కట్టిన బంగారు రంగు బౌద్ధ ఆలయం. తై-ఖామ్తి భాషలో దీన్ని కోంగ్ము ఖామ్ అంటారు. 20 హెక్టార్ల ప్రాంగణంలో ఇది 2010లో ప్రారంభమైంది."},
+   "about_source": "src:in-wp-golden-pagoda-namsai",
+   "sizes": [],
+   "by_eye": {"en": "The width follows the outline on the map; the height, the spires and the side of the front are by eye.", "te": "వెడల్పు మ్యాప్‌లోని ఆకారం ప్రకారం ఉంది; ఎత్తు, శిఖరాలు, ముందు వైపు దిశ అంచనాగా వేసినవి."}}
+ ]
+}
