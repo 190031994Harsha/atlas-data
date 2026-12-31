@@ -1,0 +1,58 @@
+[
+ {
+  "n": 0,
+  "url": "https://en.wikipedia.org/wiki/Narasaraopet",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 208049,
+  "text": 18617
+ },
+ {
+  "n": 1,
+  "url": "https://te.wikipedia.org/wiki/%E0%B0%A8%E0%B0%B0%E0%B0%B8%E0%B0%B0%E0%B0%BE%E0%B0%B5%E0%B1%81%E0%B0%AA%E0%B1%87%E0%B0%9F",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 331735,
+  "text": 33344
+ },
+ {
+  "n": 2,
+  "url": "https://en.wikipedia.org/wiki/Piduguralla",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 156516,
+  "text": 13038
+ },
+ {
+  "n": 3,
+  "url": "https://palnadu.ap.gov.in/about-district/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 140908,
+  "text": 4215
+ },
+ {
+  "n": 4,
+  "url": "https://te.wikipedia.org/wiki/%E0%B0%AE%E0%B0%BE%E0%B0%9A%E0%B1%86%E0%B0%B0%E0%B1%8D%E0%B0%B2",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 186185,
+  "text": 11924
+ },
+ {
+  "n": 5,
+  "url": "https://te.wikipedia.org/wiki/%E0%B0%9A%E0%B0%BF%E0%B0%B2%E0%B0%95%E0%B0%B2%E0%B1%82%E0%B0%B0%E0%B0%BF%E0%B0%AA%E0%B1%87%E0%B0%9F",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 167254,
+  "text": 9503
+ },
+ {
+  "n": 6,
+  "url": "https://palnadu.ap.gov.in/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 189151,
+  "text": 5007
+ }
+]
