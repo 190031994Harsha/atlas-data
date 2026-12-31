@@ -1,0 +1,86 @@
+[
+ {
+  "n": 0,
+  "url": "https://cea.nic.in/wp-content/uploads/hpi/2026/06/Status_of_PSP_Development_in_India.pdf",
+  "error": "http 404"
+ },
+ {
+  "n": 1,
+  "url": "https://cea.nic.in/wp-content/uploads/pumpedstorage/2025/06/PSP_ToR_granted_to_PSPs_since_2019-3.pdf",
+  "error": "http 404"
+ },
+ {
+  "n": 2,
+  "url": "https://cea.nic.in/wp-content/uploads/hpi/2026/04/PSP_Development-1.pdf",
+  "error": "http 404"
+ },
+ {
+  "n": 3,
+  "url": "https://www.energetica-india.net/news/andhra-pradesh-govt-clears-renewable-energy-projects-worth-inr-43358-crore",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 54491,
+  "text": 5503
+ },
+ {
+  "n": 4,
+  "url": "https://telanganatoday.com/andhra-pradesh-govt-clears-15-projects-worth-rs-44776-crore",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 120983,
+  "text": 4060
+ },
+ {
+  "n": 5,
+  "url": "https://www.energetica-india.net/news/ap-cabinet-clears-renewable-energy-projects-cancels-delayed-pumped-storage-project",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 55671,
+  "text": 6045
+ },
+ {
+  "n": 6,
+  "url": "https://www.gem.wiki/Rajupalem_hydroelectric_plant",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 45120,
+  "text": 2759
+ },
+ {
+  "n": 7,
+  "url": "https://energetica-india.net/news/nhpc-apgenco-jv-to-undertake-psp-and-re-projects-in-andhra-pradesh",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 53227,
+  "text": 4961
+ },
+ {
+  "n": 8,
+  "url": "https://renewablewatch.in/2025/12/02/aptransco-announces-results-of-its-1-gw-2-gwh-standalone-bess-auction/",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 228000,
+  "text": 3604
+ },
+ {
+  "n": 9,
+  "url": "https://solarquarter.com/2026/11/23/aptransco-invites-bids-for-1000-mw-4000-mwh-standalone-battery-storage-projects-in-andhra-pradesh/",
+  "error": "http 429"
+ },
+ {
+  "n": 10,
+  "url": "https://mercomindia.com/andhra-pradesh-invites-bids-for-1000-mw-2000-mwh-bess-projects",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 60960,
+  "text": 2080
+ },
+ {
+  "n": 11,
+  "url": "https://powerpeakdigest.com/aptransco-bid-1000-mw-4000-mwh-standalone-bess/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 205128,
+  "text": 6777
+ }
+]
