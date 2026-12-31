@@ -1,0 +1,77 @@
+[
+ {
+  "n": 0,
+  "url": "https://cdma.ap.gov.in/en/node/1194",
+  "error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
+ },
+ {
+  "n": 1,
+  "url": "https://cdma.ap.gov.in/en/node/709",
+  "error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
+ },
+ {
+  "n": 2,
+  "url": "https://cdma.ap.gov.in/en/salur",
+  "error": "http 404"
+ },
+ {
+  "n": 3,
+  "url": "https://parvathipurammanyam.ap.gov.in/?p=28026",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 4,
+  "url": "https://parvathipurammanyam.ap.gov.in/festival/sri-sri-sri-kota-durgamma-ammavaru/",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 5,
+  "url": "https://en.wikipedia.org/wiki/Saluru",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 166052,
+  "text": 12932
+ },
+ {
+  "n": 6,
+  "url": "https://en.wikipedia.org/wiki/Bobbili_Junction_railway_station",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 167339,
+  "text": 10615
+ },
+ {
+  "n": 7,
+  "url": "https://en.wikipedia.org/wiki/Parvathipuram_Municipality",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 100745,
+  "text": 5681
+ },
+ {
+  "n": 8,
+  "url": "https://anakapalli.ap.gov.in/history/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 128274,
+  "text": 4040
+ },
+ {
+  "n": 9,
+  "url": "https://en.wikipedia.org/wiki/Parvathipuram,_Andhra_Pradesh",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 229975,
+  "text": 21103
+ },
+ {
+  "n": 10,
+  "url": "https://cdma.ap.gov.in/en/parvathipuram",
+  "error": "http 404"
+ },
+ {
+  "n": 11,
+  "url": "https://parvathipurammanyam.ap.gov.in/about-district/",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ }
+]
