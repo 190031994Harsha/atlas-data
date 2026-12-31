@@ -1,0 +1,31 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.dtnext.in/amp/story/news/business/andhra-sanctions-over-rs-500-cr-to-acquire-2000-acres-of-land-for-port-ship-building-cluster",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 45313,
+  "text": 2997
+ },
+ {
+  "n": 1,
+  "url": "https://propnewstime.com/latestnewsstories/Mjc0NDg=/bhumi-pooja-marks-start-of-doubletree-by-hilton-hotel-and-convention-center-in-amaravati",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 205189,
+  "text": 17216
+ },
+ {
+  "n": 2,
+  "url": "https://www.devdiscourse.com/article/business/3794415-andhra-pradeshs-bold-move-new-green-field-port-and-shipbuilding-cluster",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 91182,
+  "text": 4420
+ },
+ {
+  "n": 3,
+  "url": "https://www.thehansindia.com/andhra-pradesh/malaxmi-doubletree-hilton-amaravati",
+  "error": "http 404"
+ }
+]
