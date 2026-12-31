@@ -25,7 +25,7 @@ COUNTS = ["bank_branches", "pensions", "schools", "colleges_junior", "health_cen
 SUM = "The figures of all mandals of today's district, printed in the District Handbooks 2024, added together."
 SCHOOLS = "Primary, upper primary and high schools, printed in three tables of the District Handbook 2024, added together."
 EN = "Two tables of the state differ: the mandals in the District Handbook add up to {}."
-TE = "ప్రభుత్వ పట్టికలు రెండింటిలో తేడా ఉంది: జిల్లా హ్యాండ్‌బుక్‌లో మండలాల మొత్తం {}."
+TE = "రెండు ప్రభుత్వ పట్టికల్లో తేడా ఉంది: జిల్లా హ్యాండ్‌బుక్‌లోని మండలాలన్నీ కూడితే {}."
 
 
 def indian(n):

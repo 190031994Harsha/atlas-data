@@ -88,9 +88,9 @@ METRICS = [
     ({"key": "s_death_rate", "group": "health", "unit": "per 1,000", "as_of": "2020", "better": "none", "format": "0.0", "label": {"en": "Deaths per 1,000 people", "te": "1,000 మందికి మరణాలు"},
       "period": {"en": "2020, sample registration", "te": "2020, నమూనా నమోదు"},
       "note": {"en": "States with many old people have more deaths at the same health.", "te": "వృద్ధులు ఎక్కువగా ఉన్న రాష్ట్రాల్లో, ఆరోగ్య పరిస్థితి అదే అయినా, మరణాలు ఎక్కువగా ఉంటాయి."}}, {c: r[3] for c, r in born.items()}),
-    ({"key": "s_school_9_10", "group": "learning", "unit": "%", "as_of": "2024-03-31", "better": "high", "format": "0.0", "label": {"en": "Enrolled in classes 9 and 10", "te": "9, 10 తరగతుల్లో నమోదు"},
+    ({"key": "s_school_9_10", "group": "learning", "unit": "%", "as_of": "2024-03-31", "better": "high", "format": "0.0", "label": {"en": "Enrolled in classes 9 and 10", "te": "9, 10 తరగతుల్లో చేరినవారు"},
       "period": {"en": "2023-24, gross enrolment ratio", "te": "2023-24, స్థూల నమోదు నిష్పత్తి"}}, {c: r[2] for c, r in school.items()}),
-    ({"key": "s_school_11_12", "group": "learning", "unit": "%", "as_of": "2024-03-31", "better": "high", "format": "0.0", "label": {"en": "Enrolled in classes 11 and 12", "te": "11, 12 తరగతుల్లో నమోదు"},
+    ({"key": "s_school_11_12", "group": "learning", "unit": "%", "as_of": "2024-03-31", "better": "high", "format": "0.0", "label": {"en": "Enrolled in classes 11 and 12", "te": "11, 12 తరగతుల్లో చేరినవారు"},
       "period": {"en": "2023-24, gross enrolment ratio", "te": "2023-24, స్థూల నమోదు నిష్పత్తి"}}, {c: r[5] for c, r in school.items()}),
     ({"key": "s_roads", "group": "services", "unit": "km/100 km2", "as_of": "2019-03-31", "better": "none", "format": "0", "label": {"en": "All roads, length per 100 square kilometres", "te": "100 చ.కి.మీ.కు అన్ని రోడ్ల పొడవు"},
       "period": {"en": "31 March 2019, count of the Government of India", "te": "31 మార్చి 2019, కేంద్ర ప్రభుత్వ లెక్క"},
@@ -102,9 +102,9 @@ METRICS = [
 ]
 # Only Andhra Pradesh: Socio Economic Survey 2024-25, annexure 3.4, printed page 352 (PDF page 357): 224,343 + 24,072 + 1,003 = 249,418 crore.
 METRICS.append(({"key": "state_spending", "group": "money", "unit": "crore INR", "as_of": "2025-03-31", "better": "none", "format": "0", "source": "src:ap-ses-2024-25", "scope": None,
-                 "label": {"en": "Spending of the state government in one year", "te": "రాష్ట్ర ప్రభుత్వ వార్షిక వ్యయం"},
-                 "period": {"en": "2024-25, revised estimate, without repayment of debt", "te": "2024-25, సవరించిన అంచనా, రుణాల తిరిగి చెల్లింపు కాకుండా"}}, {28: 224343 + 24072 + 1003}))
-GER = {"en": "Pupils of any age compared with all children of that age. Older and younger pupils count too, so it can be above 100 %.", "te": "ఆ వయసు పిల్లలందరితో పోలిస్తే, ఏ వయసు వారైనా ఆ తరగతుల్లో ఉన్న విద్యార్థులు. అందుకే ఇది 100 % దాటవచ్చు."}
+                 "label": {"en": "Spending of the state government in one year", "te": "రాష్ట్ర ప్రభుత్వం ఒక ఏడాదిలో చేసే ఖర్చు"},
+                 "period": {"en": "2024-25, revised estimate, without repayment of debt", "te": "2024-25, సవరించిన అంచనా, అప్పుల తిరిగి చెల్లింపు కాకుండా"}}, {28: 224343 + 24072 + 1003}))
+GER = {"en": "Pupils of any age compared with all children of that age. Older and younger pupils count too, so it can be above 100 %.", "te": "ఆ తరగతుల్లో ఉన్న అన్ని వయసుల విద్యార్థుల సంఖ్యను, ఆ వయసు పిల్లలందరి సంఖ్యతో పోల్చినది. వయసు ఎక్కువ లేదా తక్కువ ఉన్న విద్యార్థులు కూడా లెక్కలోకి వస్తారు, అందుకే ఇది 100% దాటవచ్చు."}
 ids = [u["id"] for u in units]
 for m, v in METRICS:
     if m["key"].startswith("s_school"):

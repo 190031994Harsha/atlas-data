@@ -1,0 +1,13 @@
+[
+ {
+  "id": "names-own",
+  "type": "json",
+  "path": "data/names/own.json",
+  "bytes": 46675,
+  "attribution": "Written by Bharat Atlas from names of the Local Government Directory",
+  "sources": [
+   "src:lgd"
+  ],
+  "built_at": "2026-12-31"
+ }
+]

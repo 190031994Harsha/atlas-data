@@ -6,7 +6,7 @@ KINDS = {      # order = order in the files and in the card
     "college_degree": {"en": "Degree college", "te": "డిగ్రీ కళాశాల"},
     "school_high": {"en": "High school", "te": "ఉన్నత పాఠశాల"},
     "station": {"en": "Railway station", "te": "రైల్వే స్టేషన్"},
-    "bus_station": {"en": "Bus station or stand", "te": "బస్ స్టేషన్ లేదా బస్ స్టాండ్"},
+    "bus_station": {"en": "Bus station or stand", "te": "బస్ స్టేషన్ లేదా బస్టాండ్"},
     "town": {"en": "Town", "te": "పట్టణం"},
     "seat": {"en": "Own mandal seat", "te": "సొంత మండల కేంద్రం"},
     "highway": {"en": "National highway", "te": "జాతీయ రహదారి"},
@@ -16,35 +16,35 @@ KINDS = {      # order = order in the files and in the card
 }
 METHOD = {
     "en": "We looked for the quickest way by car over all roads in our map, village lanes included, from the middle of the village to the nearest place of each kind. Speeds are average ones for each kind of road (lane 14 to 25 km/h, main road 40 to 60 km/h), slower in built-up places and on hills. Dry road, no traffic jam, no waiting. Check: for 40 villages drawn by chance the length of the way differs from a public route planner by 1.6 % in the middle; the times lie between those of two public planners, and on five long routes they equal the quickest bus.",
-    "te": "గ్రామం మధ్య నుండి దగ్గరి చోటికి, మా పటంలోని అన్ని రోడ్ల మీద (గ్రామ దారులతో సహా) కారులో త్వరగా చేరే దారిని లెక్కించాం. ఒక్కో రకం రోడ్డుకు సగటు వేగం తీసుకున్నాం (చిన్న దారి గంటకు 14 నుండి 25 కి.మీ., ప్రధాన రహదారి 40 నుండి 60 కి.మీ.); ఊళ్లలో, కొండల మీద వేగం తక్కువ. రోడ్డు పొడిగా ఉందని, ట్రాఫిక్, ఎదురుచూపు లేవని అనుకున్నాం. సరిచూసినది: యాదృచ్ఛికంగా ఎంచుకున్న 40 గ్రామాల నుండి దారి పొడవుకు, మరో ఉచిత రూట్ ప్లానర్ చూపే పొడవుకు మధ్యస్థ తేడా 1.6 %. సమయాలు రెండు రూట్ ప్లానర్లు చూపే సమయాల మధ్య ఉన్నాయి; ఐదు దూర మార్గాల్లో అతి త్వరగా వెళ్లే బస్సు సమయంతో దాదాపు సమానం."}
+    "te": "గ్రామం మధ్య నుంచి ఒక్కో రకం చోటులో అన్నిటికంటే దగ్గరిదానికి కారులో త్వరగా చేరే దారిని, మా మ్యాప్‌లోని అన్ని రోడ్ల మీద (గ్రామాల చిన్న దారులతో సహా) వెతికాం. ఒక్కో రకం రోడ్డుకు సగటు వేగం తీసుకున్నాం (చిన్న దారి గంటకు 14 నుంచి 25 కి.మీ., ప్రధాన రోడ్డు 40 నుంచి 60 కి.మీ.); ఊళ్లలో, కొండల మీద వేగం ఇంకా తక్కువ. రోడ్డు పొడిగా ఉందని, ట్రాఫిక్ జామ్ లేదని, ఎక్కడా ఆగి వేచి ఉండాల్సిన పని లేదని అనుకున్నాం. సరిచూసినది: చీటీ తీసినట్లు ఎంచుకున్న 40 గ్రామాల్లో, మా దారి పొడవుకు, అందరూ వాడగల మరో దారి చూపే సర్వీసు ఇచ్చిన పొడవుకు మధ్యస్థ తేడా 1.6%. మా సమయాలు అలాంటి రెండు సర్వీసులు చూపే సమయాల మధ్య ఉన్నాయి; ఐదు దూర ప్రయాణాల్లో అన్నిటికంటే త్వరగా వెళ్లే బస్సు సమయంతో సమానంగా ఉన్నాయి."}
 SMALL = {"en": "By car, one way, dry road, to the nearest one known to our map. In an emergency call 108 or 112.",
-         "te": "కారులో, ఒక వైపు, పొడి రోడ్డు మీద, మా పటానికి తెలిసిన దగ్గరి చోటికి. అత్యవసరమైతే 108 లేదా 112కు ఫోన్ చేయండి."}
+         "te": "కారులో, ఒక వైపు, పొడి రోడ్డు మీద, మా మ్యాప్‌కు తెలిసిన వాటిలో అన్నిటికంటే దగ్గరి చోటికి. అత్యవసరమైతే 108కి లేదా 112కి ఫోన్ చేయండి."}
 
 
 def _m(key, of, what, en, te, group): return {"key": key, "of": of, "what": what, "label": {"en": en, "te": te}, "group": group}
 METRICS = [
-    _m("reach_care", "care", "median", "Minutes to a larger government hospital", "పెద్ద ప్రభుత్వ ఆసుపత్రికి నిమిషాలు", "health"),
-    _m("reach_care_over30", "care", 30, "Village people over 30 minutes from a larger government hospital", "పెద్ద ప్రభుత్వ ఆసుపత్రికి 30 నిమిషాలకు మించిన దూరంలోని గ్రామ ప్రజలు", "health"),
-    _m("reach_care_over60", "care", 60, "Village people over 60 minutes from a larger government hospital", "పెద్ద ప్రభుత్వ ఆసుపత్రికి 60 నిమిషాలకు మించిన దూరంలోని గ్రామ ప్రజలు", "health"),
-    _m("reach_health_centre", "health_centre", "median", "Minutes to a health centre", "ఆరోగ్య కేంద్రానికి నిమిషాలు", "health"),
-    _m("reach_college", "college_degree", "median", "Minutes to a degree college", "డిగ్రీ కళాశాలకు నిమిషాలు", "learning"),
-    _m("reach_school_high", "school_high", "median", "Minutes to a high school", "ఉన్నత పాఠశాలకు నిమిషాలు", "learning"),
-    _m("reach_station", "station", "median", "Minutes to a railway station", "రైల్వే స్టేషన్‌కు నిమిషాలు", "services"),
-    _m("reach_town", "town", "median", "Minutes to a town", "పట్టణానికి నిమిషాలు", "services"),
-    _m("reach_seat", "seat", "median", "Minutes to the own mandal seat", "సొంత మండల కేంద్రానికి నిమిషాలు", "services"),
-    _m("reach_highway", "highway", "median", "Minutes to a national highway", "జాతీయ రహదారికి నిమిషాలు", "services"),
-    _m("reach_bank", "bank", "median", "Minutes to a bank or cash machine", "బ్యాంకు లేదా ఏటీఎంకు నిమిషాలు", "money"),
-    _m("reach_police", "police", "median", "Minutes to a police station", "పోలీస్ స్టేషన్‌కు నిమిషాలు", "safety"),
+    _m("reach_care", "care", "median", "Minutes to a larger government hospital", "పెద్ద ప్రభుత్వ ఆసుపత్రికి పట్టే నిమిషాలు", "health"),
+    _m("reach_care_over30", "care", 30, "Village people over 30 minutes from a larger government hospital", "పెద్ద ప్రభుత్వ ఆసుపత్రికి 30 నిమిషాలకు పైగా పట్టే గ్రామాల ప్రజలు", "health"),
+    _m("reach_care_over60", "care", 60, "Village people over 60 minutes from a larger government hospital", "పెద్ద ప్రభుత్వ ఆసుపత్రికి 60 నిమిషాలకు పైగా పట్టే గ్రామాల ప్రజలు", "health"),
+    _m("reach_health_centre", "health_centre", "median", "Minutes to a health centre", "ఆరోగ్య కేంద్రానికి పట్టే నిమిషాలు", "health"),
+    _m("reach_college", "college_degree", "median", "Minutes to a degree college", "డిగ్రీ కళాశాలకు పట్టే నిమిషాలు", "learning"),
+    _m("reach_school_high", "school_high", "median", "Minutes to a high school", "ఉన్నత పాఠశాలకు పట్టే నిమిషాలు", "learning"),
+    _m("reach_station", "station", "median", "Minutes to a railway station", "రైల్వే స్టేషన్‌కు పట్టే నిమిషాలు", "services"),
+    _m("reach_town", "town", "median", "Minutes to a town", "పట్టణానికి పట్టే నిమిషాలు", "services"),
+    _m("reach_seat", "seat", "median", "Minutes to the own mandal seat", "సొంత మండల కేంద్రానికి పట్టే నిమిషాలు", "services"),
+    _m("reach_highway", "highway", "median", "Minutes to a national highway", "జాతీయ రహదారికి పట్టే నిమిషాలు", "services"),
+    _m("reach_bank", "bank", "median", "Minutes to a bank or cash machine", "బ్యాంకు లేదా ఏటీఎంకు పట్టే నిమిషాలు", "money"),
+    _m("reach_police", "police", "median", "Minutes to a police station", "పోలీస్ స్టేషన్‌కు పట్టే నిమిషాలు", "safety"),
 ]
 
 
 def finding(name, n, i, top, mandals):
     """One plain sentence for a district. "By the roads in our map" stays in: a missing road is no missing care."""
     en = f"By the roads in our map, half of the {n:,} villages of {name['en']} reach a government hospital (community health centre or larger) by car within {i['median']} minutes"
-    te = f"మా పటంలోని రోడ్ల ప్రకారం, {name.get('te') or name['en']} జిల్లాలోని {n:,} గ్రామాల్లో సగం గ్రామాల నుండి కారులో {i['median']} నిమిషాల్లోపు ప్రభుత్వ ఆసుపత్రికి (సామాజిక ఆరోగ్య కేంద్రం లేదా అంతకంటే పెద్దది) చేరుకోవచ్చు"
+    te = f"మా మ్యాప్‌లోని రోడ్ల ప్రకారం, {name.get('te') or name['en']} జిల్లాలోని {n:,} గ్రామాల్లో సగం గ్రామాల నుంచి ప్రభుత్వ ఆసుపత్రికి (సామాజిక ఆరోగ్య కేంద్రం లేదా అంతకంటే పెద్దది) కారులో {i['median']} నిమిషాల్లోపు చేరుకోవచ్చు"
     n30, n60 = i["over30"], i["over60"]
-    many = lambda n: "ఒక గ్రామం నుండి" if n == 1 else f"{n:,} గ్రామాల నుండి"
+    many = lambda n: "ఒక గ్రామం నుంచి" if n == 1 else f"{n:,} గ్రామాల నుంచి"
     if n30: en += f"; from {n30:,} it takes more than 30 minutes" + (f", from {n60:,} of them more than an hour" if n60 else ", from none more than an hour"); te += f"; {many(n30)} 30 నిమిషాలకు పైగా పడుతుంది, " + (f"వాటిలో {many(n60)} గంటకు పైగా పడుతుంది" if n60 else "గంటకు మించి పట్టే గ్రామం లేదు")
     else: en += "; from none it takes more than 30 minutes"; te += "; 30 నిమిషాలకు మించి పట్టే గ్రామం లేదు"
-    if i["no_position"] > 1: en += f". Not counted: {i['no_position']:,} villages whose position our map does not know"; te += f". మా పటానికి స్థానం తెలియని {i['no_position']:,} గ్రామాలను ఇందులో లెక్కించలేదు"
+    if i["no_position"] > 1: en += f". Not counted: {i['no_position']:,} villages whose position our map does not know"; te += f". మా మ్యాప్‌కు స్థానం తెలియని {i['no_position']:,} గ్రామాలను ఇందులో లెక్కించలేదు"
     return {"en": en + ".", "te": te + "."}

@@ -1,0 +1,30 @@
+{
+ "model": {
+  "names": 16368,
+  "exact": 0.581,
+  "exact_palle_either": 0.614,
+  "exact_but_length_and_retroflex": 0.883,
+  "edits_per_name": 0.662,
+  "edits_per_sound": 0.062
+ },
+ "rules": {
+  "names": 16368,
+  "exact": 0.27,
+  "exact_palle_either": 0.288,
+  "exact_but_length_and_retroflex": 0.817,
+  "edits_per_name": 1.33,
+  "edits_per_sound": 0.124
+ },
+ "model, parts 1 to 9 (part 0 was used to choose the settings)": {
+  "names": 14759,
+  "exact": 0.58,
+  "exact_palle_either": 0.613,
+  "exact_but_length_and_retroflex": 0.884,
+  "edits_per_name": 0.661,
+  "edits_per_sound": 0.062
+ },
+ "sources_agree_with_themselves": {
+  "names": 4775,
+  "share": 0.767
+ }
+}

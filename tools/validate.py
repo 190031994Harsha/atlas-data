@@ -17,6 +17,7 @@ RULES = [  # (glob, schema)
     ("stats/extra/*.json", "extra-stats"),
     ("projects/index.json", "project-index"), ("projects/india.json", "project-index"),
     ("projects/item/*.json", "project"), ("problems/index.json", "problem-index"), ("catalog.json", "catalog"),
+    ("names/own.json", "own-names"),
 ]
 PERSONAL = re.compile(r"(?<!\d)(?:\+91[- ]?)?[6-9]\d{9}(?!\d)")  # Indian mobile numbers
 
