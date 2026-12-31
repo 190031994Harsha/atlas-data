@@ -1,0 +1,92 @@
+[
+ {
+  "n": 0,
+  "url": "https://indianrailways.gov.in/railwayboard/uploads/directorate/eff_res/work_Study/2019-20/266_SCR_2019-20.pdf",
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "n": 1,
+  "url": "https://scr.indianrailways.gov.in/cris//uploads/files/1724051338793-GY%20SCR%20INFORMATION%20for%20SCR%20Website%2003.08.2024.pdf",
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "n": 2,
+  "url": "https://en.wikipedia.org/wiki/Diesel_Loco_Shed,_Guntakal",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 172937,
+  "text": 12449
+ },
+ {
+  "n": 3,
+  "url": "https://en.wikipedia.org/wiki/Besant_Theosophical_College",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 89546,
+  "text": 7671
+ },
+ {
+  "n": 4,
+  "url": "https://thefederal.com/category/features/jana-gana-mana-national-anthem-madanapalle-besant-theosophical-college-rabindhranath-tagore-224599",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 729748,
+  "text": 11828
+ },
+ {
+  "n": 5,
+  "url": "https://en.wikipedia.org/wiki/Annamayya_district",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 261459,
+  "text": 27252
+ },
+ {
+  "n": 6,
+  "url": "https://en.wikipedia.org/wiki/Jana_Gana_Mana",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 536442,
+  "text": 55904
+ },
+ {
+  "n": 7,
+  "url": "https://www.trawell.in/andhra/horsley-hills",
+  "status": 200,
+  "type": "text/html;charset=ISO-8859-1",
+  "bytes": 158161,
+  "text": 21255
+ },
+ {
+  "n": 8,
+  "url": "https://en.wikipedia.org/wiki/South_Coast_Railway_zone",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 276803,
+  "text": 24528
+ },
+ {
+  "n": 9,
+  "url": "https://web.archive.org/web/2025/https://srisathyasai.ap.gov.in/about-district/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 120113,
+  "text": 5225
+ },
+ {
+  "n": 10,
+  "url": "https://en.wikipedia.org/wiki/Prasanthi_Nilayam",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 190439,
+  "text": 15390
+ },
+ {
+  "n": 11,
+  "url": "https://en.wikipedia.org/wiki/Guntakal",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 203614,
+  "text": 16504
+ }
+]
