@@ -1,0 +1,193 @@
+{
+ "places": [
+  {
+   "id": "o:n10833934153",
+   "en": "APSRTC bus stand",
+   "te": "ఆర్టీసీ బస్టాండ్",
+   "k": "bus",
+   "at": [
+    82.10703,
+    17.28695
+   ],
+   "by": "a6"
+  },
+  {
+   "id": "o:n6829296739",
+   "en": "Balaji Chowk",
+   "k": "circle",
+   "at": [
+    82.1064,
+    17.28815
+   ],
+   "by": "a6"
+  },
+  {
+   "id": "o:n10614341831",
+   "en": "VSR Degree College",
+   "k": "learn",
+   "at": [
+    82.10608,
+    17.28445
+   ],
+   "by": "a6"
+  },
+  {
+   "id": "o:n6829278652",
+   "en": "Ramalayam",
+   "te": "రామాలయం",
+   "k": "worship",
+   "at": [
+    82.10867,
+    17.30715
+   ],
+   "by": "a6"
+  },
+  {
+   "id": "o:n6829278651",
+   "en": "Government School",
+   "te": "ప్రభుత్వ పాఠశాల",
+   "k": "learn",
+   "at": [
+    82.10686,
+    17.30805
+   ],
+   "by": "a6"
+  }
+ ],
+ "quarters": [
+  {
+   "en": "Appannapalem",
+   "at": [
+    82.09685,
+    17.28267
+   ],
+   "by": "a6"
+  },
+  {
+   "en": "C. Rayavaram",
+   "at": [
+    82.10743,
+    17.30828
+   ],
+   "by": "a6"
+  },
+  {
+   "en": "Lingamparti",
+   "te": "లింగంపర్తి",
+   "at": [
+    82.12325,
+    17.28265
+   ],
+   "by": "a6"
+  }
+ ],
+ "facts": [
+  {
+   "en": "The Yeleru reservoir near the town can hold 24 tmc ft of water.",
+   "te": "ఊరి దగ్గరి ఏలేరు జలాశయం సామర్థ్యం 24 టీఎంసీలు.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 0,
+   "by": "a6"
+  },
+  {
+   "en": "The Yeleru system has long supplied nearly 60 percent of the water of Visakhapatnam.",
+   "te": "విశాఖపట్నం నీటి సరఫరాలో దాదాపు 60 శాతం చాలాకాలంగా ఏలేరు వ్యవస్థ నుంచే వస్తోంది.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 1,
+   "by": "a6"
+  },
+  {
+   "en": "A drinking water scheme of Rs 56.78 crore is sanctioned for Yeleswaram, with an intake well in the Yeleru reservoir and a treatment plant for 18 million litres a day.",
+   "te": "ఏలేశ్వరానికి రూ.56.78 కోట్ల తాగునీటి పథకం మంజూరైంది. ఏలేరు జలాశయంలో ఇన్‌టేక్ బావి, రోజుకు 18 మిలియన్ లీటర్ల నీటి శుద్ధి కేంద్రం ఇందులో ఉన్నాయి.",
+   "as_of": "2026",
+   "kind": "official",
+   "page": 2,
+   "by": "a6"
+  }
+ ],
+ "ride": {
+  "via": [
+   [
+    82.1063,
+    17.2815
+   ],
+   [
+    82.1064,
+    17.2882
+   ],
+   [
+    82.1079,
+    17.2944
+   ],
+   [
+    82.1083,
+    17.2996
+   ],
+   [
+    82.1126,
+    17.3043
+   ]
+  ],
+  "say": [
+   {
+    "at": [
+     82.1063,
+     17.2845
+    ],
+    "en": "VSR Degree College",
+    "te": "వీఎస్ఆర్ డిగ్రీ కళాశాల"
+   },
+   {
+    "at": [
+     82.1065,
+     17.2872
+    ],
+    "en": "APSRTC bus stand",
+    "te": "ఆర్టీసీ బస్టాండ్"
+   },
+   {
+    "at": [
+     82.1079,
+     17.2944
+    ],
+    "en": "Narsipatnam Road",
+    "te": "నర్సీపట్నం రోడ్"
+   },
+   {
+    "at": [
+     82.1122,
+     17.304
+    ],
+    "en": "Near C. Rayavaram",
+    "te": "సి. రాయవరం దగ్గర"
+   }
+  ]
+ },
+ "read": {
+  "ride": {
+   "by": "a6"
+  }
+ },
+ "pages": [
+  {
+   "title": "Yeleru Reservoir Modernisation Cost Soars 3.5-fold to Rs.840 Crore from Rs. 240 Crore",
+   "publisher": "Deccan Chronicle",
+   "url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/yeleru-reservoir-modernisation-cost-soars-35-fold-to-rs840-crore-from-rs-240-crore-1983393",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "MP Sribharat Reviews Vizag Water Supply, Emphasises Desilting of Yeleru Canal",
+   "publisher": "Deccan Chronicle",
+   "url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/mp-sribharat-reviews-vizag-water-supply-emphasises-desilting-of-yeleru-canal-1986805",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Public Health Engineering Department",
+   "publisher": "District Administration, Kakinada",
+   "url": "https://kakinada.ap.gov.in/departments/public-health-engineering-department/",
+   "opened": "2026-12-31"
+  }
+ ]
+}

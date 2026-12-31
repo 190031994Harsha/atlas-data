@@ -1,20 +1,24 @@
 """Builds out/projects/ (index, items, India list, promise check, investments), out/search/projects.json, out/stats/extra/projects.json and the catalogue entries.
 
 python pipelines/projects/build.py          then: python pipelines/projects/test_build.py
-Order: entries from the sources, opened.apply, telugu.apply, then everything derived (derive.py) from what is in the entries, then writing.
+Order: entries from the sources, opened.apply, telugu.apply, lines.fill, then everything derived (derive.py) from what is in the entries, then writing.
 """
-import importlib, json, re, sys
+import csv, importlib, json, re, sys
 from pathlib import Path
 
 HERE = Path(__file__).parent
 ROOT = HERE.parents[1]
 sys.path.insert(0, str(HERE))
-import derive, own, rules  # noqa: E402
+import derive, lines, own, rules, telugu  # noqa: E402
 from derive import late, months, said  # noqa: E402,F401
 
 OUT, TODAY = ROOT / "out/projects", "2026-12-23"
 MO, ST, NH, SES = own.MO, own.ST, own.NH, own.SES
-LAST = "2026-10"  # newest MoSPI report
+LAST = derive.LAST  # newest MoSPI report, from data/mospi_ap.json
+with (ROOT / "sources.csv").open(encoding="utf-8", newline="") as f:
+    READ = {r["id"]: r["retrieved_at"] for r in csv.DictReader(f)}
+if MO not in READ:
+    sys.exit(f"sources.csv has no row {MO}")
 
 DISTRICT = {  # names in the sources -> code of the Local Government Directory (copy of 8 December 2026)
     745: "Alluri Sitharama Raju", 744: "Anakapalli", 502: "Anantapuramu|Anantapuram", 753: "Annamayya", 750: "Bapatla", 503: "Chittoor", 747: "Dr. B.R. Ambedkar Konaseema|Konaseema|Dr",
@@ -52,6 +56,13 @@ def clean(t):
     return re.sub(r"\s+", " ", t).strip()
 
 
+def filled(node, words):
+    """Puts the figures of the newest report into the texts of own.ENRICH."""
+    if isinstance(node, dict):
+        return {k: re.sub(r"\{(\w+)\}", lambda m: words[k][m[1]], v) if k in words and isinstance(v, str) else filled(v, words) for k, v in node.items()}
+    return [filled(v, words) for v in node] if isinstance(node, list) else node
+
+
 items, ids = [], derive.Ids(HERE / "data/ids.json")
 
 
@@ -84,29 +95,35 @@ for ln in (HERE / "data/central_ap.tsv").read_text("utf-8").splitlines():
     code, slug, title, kind, _ = ln.split("\t")
     about[code] = (slug, title, kind)
 for r in data("mospi_ap.json"):
+    last = r["series"][-1][0]  # a project that left the list without being completed keeps the month of its last report
+    mo = source(last)
+    if r["code"] not in about:
+        sys.exit(f"MoSPI code {r['code']} has no line in data/central_ap.tsv (slug, title, kind, place)")
     slug, title, kind = about[r["code"]]
+    if last != LAST:
+        print("not in the newest report:", slug, last)
     if not rules.ok(title):
         continue
-    dates = sorted(FIRST.get(r["code"], []) + ([{"first": r["doc"], "report": LAST, "page": r["page"]}] if r["doc"] and r["doc"] not in {x["first"] for x in FIRST.get(r["code"], [])} else []), key=lambda x: (x["first"], x["report"]))
+    dates = sorted(FIRST.get(r["code"], []) + ([{"first": r["doc"], "report": last, "page": r["page"]}] if r["doc"] and r["doc"] not in {x["first"] for x in FIRST.get(r["code"], [])} else []), key=lambda x: (x["first"], x["report"]))
     use = [x for x in dates if not x.get("odd")] or dates  # a date a few months after the approval looks like a slip: shown, not used
     first, first_src = (use[0]["first"], source(use[0]["report"])) if use else (None, None)
     target = r["doc_revised"] or r["doc"]
     pct, open_ = r["percent"], r["percent"] < 100
-    e = {"id": f"p:{slug}", "name": {"en": title}, "official_name": clean(r["name"]), "kind": kind, "status": "construction" if pct > 0 else "preparation", "status_as_of": LAST,
-         "progress": [{"date": m, "percent": p, "source": source(m)} for m, p, *_ in r["series"]], "money": [], "timeline": [], "promoter": clean(r["agency"]), "confidence": "high", "updated": TODAY, "sec": "central", "page": [r["page"]]}
+    e = {"id": f"p:{slug}", "name": {"en": title}, "official_name": clean(r["name"]), "kind": kind, "status": "construction" if pct > 0 else "preparation", "status_as_of": last,
+         "progress": [{"date": m, "percent": p, "source": source(m)} for m, p, *_ in r["series"]], "money": [], "timeline": [], "promoter": clean(r["agency"]), "confidence": "high", "updated": READ[mo], "sec": "central", "page": [r["page"]]}
     place(e, slug)
     if r["cost"]:
-        e["money"].append({"crore": r["cost"], "what": "sanctioned", "as_of": LAST, "source": MO})
+        e["money"].append({"crore": r["cost"], "what": "sanctioned", "as_of": last, "source": mo})
     if r["cost_revised"] and r["cost_revised"] != r["cost"]:
-        e["money"].append({"crore": r["cost_revised"], "what": "revised", "as_of": LAST, "source": MO})
+        e["money"].append({"crore": r["cost_revised"], "what": "revised", "as_of": last, "source": mo})
     if r["spent"]:
-        e["money"].append({"crore": r["spent"], "what": "spent", "as_of": LAST, "source": MO})
+        e["money"].append({"crore": r["spent"], "what": "spent", "as_of": last, "source": mo})
     if r["approved"]:
-        e["timeline"].append({"date": r["approved"], "type": "approved", "text": {"en": "Approved", "te": "ఆమోదం"}, "source": MO})
+        e["timeline"].append({"date": r["approved"], "type": "approved", "text": {"en": "Approved", "te": "ఆమోదం"}, "source": mo})
     if r["start"]:
-        e["timeline"].append({"date": r["start"], "type": "started", "text": {"en": "Start date in the report", "te": "ప్రారంభ తేదీ"}, "source": MO})
+        e["timeline"].append({"date": r["start"], "type": "started", "text": {"en": "Start date in the report", "te": "నివేదికలో ఉన్న పని మొదలు తేదీ"}, "source": mo})
     if first:
-        e["timeline"].append({"date": first, "type": "target", "text": {"en": "Earliest completion date given in the reports", "te": "నివేదికల్లో కనిపించిన తొలి గడువు"}, "source": first_src})
+        e["timeline"].append({"date": first, "type": "target", "text": {"en": "Original completion date in the reports", "te": "నివేదికల్లో ఉన్న అసలు గడువు"}, "source": first_src})
     before, changes = None, []
     for m, _, _, t, _ in r["series"]:
         if t and before and t != before:
@@ -114,29 +131,32 @@ for r in data("mospi_ap.json"):
         before = t or before
     e["date_changes"] = changes
     if target:
-        e["target"] = {"date": target, "first_target": first, "source": MO, **({"first_source": first_src} if first and first_src != MO else {})}
+        e["target"] = {"date": target, "first_target": first, "source": mo, **({"first_source": first_src} if first and first_src != mo else {})}
         n = months(first, target) if first else 0
         if n > 0 or changes:
-            head = (f"The date in the {said(LAST)[0]} report is {n} months later than the earliest date in the reports" if n > 0 else "The date is not later than the earliest date in the reports") if first else "Promised date"
-            head_te = (f"నివేదికల్లోని తొలి గడువు కంటే {n} నెలలు ఆలస్యం" if n > 0 else "నివేదికల్లోని తొలి గడువు కంటే ఆలస్యం లేదు") if first else "గడువు"
+            head = (f"The date in the {said(last)[0]} report is {n} months later than the original date in the reports" if n > 0 else "The date is not later than the original date in the reports") if first else "Promised date"
+            head_te = (f"{said(last)[1]} నివేదికలోని గడువు, నివేదికల్లోని అసలు గడువు కంటే {n} నెలలు ఆలస్యం" if n > 0 else "నివేదికల్లోని అసలు గడువు కంటే ఆలస్యం లేదు") if first else "చెప్పిన గడువు"
             k = len(changes)
-            e["timeline"].append({"date": changes[-1]["date"] if k else LAST, "type": "delayed" if n > 0 else "other", "source": changes[-1]["source"] if k else MO,
-                                  "text": {"en": head + (f"; changed {'once' if k == 1 else f'{k} times'} in the reports since July 2025" if k else ""), "te": head_te + (f"; 2025 జూలై నుంచి {'ఒకసారి' if k == 1 else f'{k} సార్లు'} మారింది" if k else "")}})
+            e["timeline"].append({"date": changes[-1]["date"] if k else last, "type": "delayed" if n > 0 else "other", "source": changes[-1]["source"] if k else mo,
+                                  "text": {"en": head + (f"; changed {'once' if k == 1 else f'{k} times'} in the reports since July 2025" if k else ""), "te": head_te + (f"; 2025 జూలై నుంచి నివేదికల్లో {'ఒకసారి' if k == 1 else f'{k} సార్లు'} మారింది" if k else "")}})
     views = {x["first"]: x for x in reversed(dates)}  # the oldest report of each date
     if len(views) > 1:
-        e["disagree"] = [{"topic": {"en": "Original completion date", "te": "అసలు గడువు"}, "views": [
-            {"text": {"en": f"MoSPI report of {said(v['report'])[0]}, page {v['page']}: {said(d)[0]}", "te": f"{said(v['report'])[1]} నివేదిక, పేజీ {v['page']}: {said(d)[1]}"}, "source": source(v["report"])} for d, v in sorted(views.items())]}]
+        e["disagree"] = [{"topic": {"en": "Original completion date", "te": "మొదట చెప్పిన గడువు"}, "views": [
+            {"text": {"en": f"MoSPI report of {said(v['report'])[0]}, page {v['page']}: {said(d)[0]}", "te": f"కేంద్ర గణాంక శాఖ (MoSPI) {said(v['report'])[1]} నివేదిక, పేజీ {v['page']}: {said(d)[1]}"}, "source": source(v["report"])} for d, v in sorted(views.items())]}]
     old = COSTS.get(r["code"])
     if old and r["cost"] and abs(old["crore"] - r["cost"]) > 0.05 * min(old["crore"], r["cost"]):
-        e["disagree"] = e.get("disagree", []) + [{"topic": {"en": "Original cost", "te": "అసలు వ్యయం"}, "views": [
-            {"text": {"en": f"MoSPI report of {said(m)[0]}, page {pg}: ₹{derive.grouped(v)} crore", "te": f"{said(m)[1]} నివేదిక, పేజీ {pg}: ₹{derive.grouped(v)} కోట్లు"}, "source": source(m)} for m, pg, v in ((old["report"], old["page"], old["crore"]), (LAST, r["page"], r["cost"]))]}]
+        e["disagree"] = e.get("disagree", []) + [{"topic": {"en": "Original cost", "te": "మొదట చెప్పిన అంచనా వ్యయం"}, "views": [
+            {"text": {"en": f"MoSPI report of {said(m)[0]}, page {pg}: ₹{derive.grouped(v)} crore", "te": f"కేంద్ర గణాంక శాఖ (MoSPI) {said(m)[1]} నివేదిక, పేజీ {pg}: ₹{derive.grouped(v)} కోట్లు"}, "source": source(m)} for m, pg, v in ((old["report"], old["page"], old["crore"]), (last, r["page"], r["cost"]))]}]
     c = CONTRACT.get(r["code"])
     if c:
         e["facts"] = contract_facts(c)
         e["timeline"].append({"date": iso(c["awarded"]), "type": "milestone", "text": {"en": f"Contract awarded to {c['contractor']}"}, "source": NH})
     if not open_:
-        e["today"] = {"en": "The report gives 100% physical progress and still lists the project as ongoing.", "te": "పని 100% పూర్తయినట్లు నివేదికలో ఉంది; జాబితాలో ఇంకా కొనసాగుతోంది."}
-    x = own.ENRICH.get(slug, {})
+        e["today"] = {"en": "The report gives 100% physical progress and still lists the project as ongoing.", "te": "కట్టడం పని 100% పూర్తయినట్లు నివేదికలో ఉంది; అయినా అదే నివేదిక దీన్ని ఇంకా కొనసాగుతున్న ప్రాజెక్టుగానే చూపుతోంది."}
+    here = {"percent": f"{pct:g}", "spent": derive.grouped(round(r["spent"] or 0))}
+    x = filled(own.ENRICH.get(slug, {}), {k: here | {"month": said(last)[i], "first": said(first)[i] if first else ""} for i, k in enumerate(("en", "te"))})
+    if not pct and "idle" in x:
+        x["today"] = x["idle"]
     if x.get("name_te"):
         e["name"]["te"] = x["name_te"]
     for k in ("promoter", "today", "future", "problems"):
@@ -158,10 +178,14 @@ for r in data("mospi_done.json"):
     target = r["doc_revised"] or r["doc"]
     e = {"id": r["id"], "name": {"en": en, "te": te}, "official_name": clean(r["name"]), "kind": kind, "status": "operating", "status_as_of": r["report"], "completed": r["report"], "completed_on": r["completed_on"], "district": f"d:{d}" if d.strip() else None, "at": None, "position": "district",
          "money": [{"crore": r[k], "what": w, "as_of": r["report"], "source": src} for k, w in (("cost", "sanctioned"), ("cost_revised", "revised"), ("spent", "spent")) if r[k] and not (k == "cost_revised" and r[k] == r["cost"])],
-         "timeline": [{"date": r[k], "type": t, "text": {"en": x, "te": y}, "source": src} for k, t, x, y in (("approved", "approved", "Approved", "ఆమోదం"), ("start", "started", "Start date in the report", "ప్రారంభ తేదీ"), ("doc", "target", "Original completion date in the report", "నివేదికలోని అసలు గడువు")) if r[k]],
+         "timeline": [{"date": r[k], "type": t, "text": {"en": x, "te": y}, "source": src} for k, t, x, y in (("approved", "approved", "Approved", "ఆమోదం"), ("start", "started", "Start date in the report", "నివేదికలో ఉన్న పని మొదలు తేదీ"), ("doc", "target", "Original completion date in the report", "నివేదికలో మొదట చెప్పిన గడువు")) if r[k]],
          "target": {"date": target, "first_target": r["doc"], "source": src} if target else None, "promoter": clean(r["agency"]), "confidence": "high", "updated": TODAY, "sec": "central", "page": [r["page"]],
          "today": {"en": f"The ministry's report of {men} lists it as completed.", "te": f"{mte} నాటి కేంద్ర మంత్రిత్వ శాఖ నివేదికలో ఇది పూర్తయినట్లు ఉంది."}}
     e["timeline"].append({"date": r["completed_on"] or r["report"], "type": "completed", "source": src, "text": {"en": "Completed" if r["completed_on"] else f"Listed as completed in the report of {men}", "te": "పూర్తయింది" if r["completed_on"] else f"{mte} నివేదికలో పూర్తయినట్లు ఉంది"}})
+    if r["id"][2:] in POS:  # a work we knew before it was finished keeps its pin
+        place(e, r["id"][2:])
+    if r["id"][2:] in own.FLAG:
+        e["flag"] = True
     add(e)
 
 # 2. Entries from the state's survey and the capital plan -------------------------------------------------------------------------
@@ -177,7 +201,7 @@ for o in own.OWN:
 
 REMARK = {"closed": ("stalled", "Contract ended before the work was complete"), "land": ("stalled", "Contract ended before the work was complete, because of a land acquisition problem"), "done": ("operating", "The survey marks it as completed"),
           "rest": ("construction", "The contract was closed; the remaining work goes on under another programme"), "going": ("construction", "The survey says: work in progress"), "estimate": ("announced", "An estimate was submitted; no work yet")}
-TE_REMARK = {"closed": "పనులు పూర్తికాకముందే కాంట్రాక్టు ముగిసింది", "land": "భూసేకరణ సమస్య వల్ల పనులు పూర్తికాకముందే కాంట్రాక్టు ముగిసింది", "done": "పూర్తయినట్లు సర్వేలో ఉంది", "going": "పనులు జరుగుతున్నాయి", "rest": "కాంట్రాక్టు ముగించారు; మిగిలిన పని మరో పథకం కింద కొనసాగుతోంది", "estimate": "అంచనా సమర్పించారు; ఇంకా పనులు లేవు"}
+TE_REMARK = {"closed": "పనులు పూర్తికాకముందే కాంట్రాక్టు ముగిసింది", "land": "భూసేకరణ సమస్య వల్ల పనులు పూర్తికాకముందే కాంట్రాక్టు ముగిసింది", "done": "పూర్తయినట్లు సర్వేలో ఉంది", "going": "పనులు జరుగుతున్నట్లు సర్వేలో ఉంది", "rest": "కాంట్రాక్టు ముగించారు; మిగిలిన పని మరో పథకం కింద కొనసాగుతోంది", "estimate": "అంచనా సమర్పించారు; ఇంకా పనులు లేవు"}
 for slug, en, te, kind, dist, pct, mark, acres in own.IRRIGATION:
     year = mark if mark and mark.isdigit() else None
     status, text = REMARK.get(mark, ("construction" if pct else "preparation", None))
@@ -187,12 +211,13 @@ for slug, en, te, kind, dist, pct, mark, acres in own.IRRIGATION:
         e["flag"] = True
     if year:
         e["target"] = {"date": year, "first_target": None, "source": SES}
-        e["timeline"].append({"date": year, "type": "target", "text": {"en": "Completion year in the state's survey of 2024-25", "te": "2024-25 సర్వేలో చెప్పిన పూర్తి సంవత్సరం"}, "source": SES})
+        e["timeline"].append({"date": year, "type": "target", "text": {"en": "Completion year in the state's survey of 2024-25", "te": "రాష్ట్ర 2024-25 సర్వేలో చెప్పిన పూర్తయ్యే సంవత్సరం"}, "source": SES})
     if text:
         early = status == "stalled"  # the survey says only that the contract was closed: the words shown to people say no more
         e["today"] = {"en": text + (" (survey, December 2024)" if early else " (December 2024)"), **({"te": TE_REMARK[mark] + (" (సర్వే, డిసెంబర్ 2024)" if early else " (డిసెంబర్ 2024)")} if mark in TE_REMARK else {})}
+    both = (" (phases I and II together)", " (రెండు దశలు కలిపి)") if e["id"] in ("p:handri-neeva-1", "p:galeru-nagari-1") else ("", "")  # one cell of annexure 7.2 for both phases
     if acres:
-        e["future"] = {"en": f"Water for {derive.grouped(acres)} acres: new or stabilised irrigation.", "te": f"{derive.grouped(acres)} ఎకరాలకు సాగునీరు (కొత్తది లేదా స్థిరీకరణ).", "source": SES}
+        e["future"] = {"en": f"Planned: {derive.grouped(acres)} acres of new irrigation{both[0]}. Land whose water is to be made secure stands apart in the survey.", "te": f"ప్రణాళిక: {derive.grouped(acres)} ఎకరాలకు కొత్తగా సాగునీరు{both[1]}. ఇప్పటికే సాగునీరున్న భూముల స్థిరీకరణ లెక్క సర్వేలో వేరుగా ఉంది.", "source": SES}
     add(e)
 
 # 3. Highway contracts that MoSPI does not list ------------------------------------------------------------------------------------
@@ -210,7 +235,7 @@ for n, r in NHAI.items():
         continue
     e = {"id": f"p:nhai-{n}-{re.sub('[^a-z0-9]+', '-', TITLE[n].lower()).strip('-')[:40].strip('-')}", "name": {"en": TITLE[n]}, "official_name": clean(r["name"]), "kind": "road", "status": "construction", "status_as_of": "2026-12-01",
          "money": [{"crore": r["crore"], "what": "sanctioned", "as_of": "2026-12-01", "source": NH}] if r["crore"] else [], "facts": contract_facts(r)[:1], "promoter": "National Highways Authority of India (NHAI)", "confidence": "high", "updated": TODAY, "sec": "road",
-         "timeline": [{"date": iso(r["awarded"]), "type": "approved", "text": {"en": f"Contract awarded to {r['contractor']}", "te": "కాంట్రాక్టు ఇచ్చారు"}, "source": NH}, {"date": iso(r["start"]), "type": "started", "text": {"en": "Start date", "te": "ప్రారంభ తేదీ"}, "source": NH}]}
+         "timeline": [{"date": iso(r["awarded"]), "type": "approved", "text": {"en": f"Contract awarded to {r['contractor']}", "te": "కాంట్రాక్టు ఇచ్చారు"}, "source": NH}, {"date": iso(r["start"]), "type": "started", "text": {"en": "Start date", "te": "పని మొదలు తేదీ"}, "source": NH}]}
     place(e, f"nhai:{n}")
     add(e)
 
@@ -218,8 +243,8 @@ for n, r in NHAI.items():
 DEPT = {"Industries": "industry", "NREDCAP": "energy", "Tourism": "tourism", "IT & Electronics": "it", "Food Processing": "industry", "APCRDA": "city", "MAUD": "city", "Health, Medical & Family Welfare": "health", "Handlooms And Textiles": "industry",
         "EDB": "other", "Higher Education": "education", "Mines And Geology": "industry", "I&I - APMB": "port", "I&I - APADCL": "airport"}
 WORD = {"grounded": ("The state's report counts this project as \"grounded\". In that report the word also covers projects that are only ready for works, so it does not say what has been built.",
-                     "ప్రభుత్వ నివేదిక దీన్ని \"గ్రౌండెడ్\"గా లెక్కించింది. పనులకు సిద్ధంగా ఉన్నవి కూడా ఇందులో ఉంటాయి; ఎంత నిర్మించారో ఇది చెప్పదు."),
-        "converted": ("The state's report counts this project as \"converted\", but not as \"grounded\". It does not explain the word further.", "ప్రభుత్వ నివేదిక దీన్ని \"కన్వర్టెడ్\"గా లెక్కించింది, \"గ్రౌండెడ్\"గా కాదు."),
+                     "ప్రభుత్వ నివేదిక దీన్ని \"గ్రౌండెడ్\"గా లెక్కించింది. ఆ నివేదికలో పనులకు సిద్ధంగా మాత్రమే ఉన్న ప్రాజెక్టులను కూడా అలాగే అంటారు; అందుకే ఎంత నిర్మించారో ఈ మాట చెప్పదు."),
+        "converted": ("The state's report counts this project as \"converted\", but not as \"grounded\". It does not explain the word further.", "ప్రభుత్వ నివేదిక దీన్ని \"కన్వర్టెడ్\"గా లెక్కించింది, కానీ \"గ్రౌండెడ్\"గా కాదు. ఆ మాటకు అంతకంటే వివరణ ఇవ్వలేదు."),
         "open": ("The state's report lists this as an investment intent that is still \"to be converted\".", 'ప్రభుత్వ నివేదిక దీన్ని ఇంకా "కన్వర్ట్ కావాల్సిన" పెట్టుబడి ఉద్దేశంగా చూపుతోంది.')}
 STATE_FLAG = {"Arcelor Mittal Nippon Steel India Ltd.": "ArcelorMittal Nippon Steel plant", "Bharat Petroleum Corporation Ltd. (BPCL)": "BPCL refinery and petrochemicals", "JSW AP Steel Ltd.": "JSW steel plant", "Raiden Infotech India Pvt. Ltd.": None, "LG Electronics Pvt. Ltd": "LG Electronics plant",
               "Reliance Industries Ltd.": None, "Renew AP Green Data Center Pvt. Ltd.": "ReNew green data centre", "Data Centre Holdings India LLP": None, "Sify Infinit Spaces Ltd.": "Sify data centre", "Satyavedu Reserve Infracity Pvt. Ltd. (Sricity) Phase-2": "Sri City, phase 2", "Indosol Solar Pvt. Ltd. (ISPL)": "Indosol solar plant",
@@ -266,9 +291,15 @@ def plug(name, *args):
 
 if __name__ == "__main__":
     plug("opened", sys.modules[__name__])
+    own.rename(items)
     plug("telugu")
+    print("Telugu lines", lines.fill(items))
     ids.settle(items)
-    derive.run(items)
+    derive.tell_apart(items)
+    telugu.words(items)
+    derive.run(items, importlib.import_module("opened").who)
+    own.clearer(items)
+    telugu.finish(items)
     # Write ----------------------------------------------------------------------------------------------------------------------------
     bad = [1 for e in items if not rules.ok(" ".join([*e["name"].values(), e.get("official_name", ""), *e.get("also", [])]))]
     if bad:

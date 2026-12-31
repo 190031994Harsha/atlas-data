@@ -23,8 +23,8 @@ KEYS = ["moved_on", "restated", "date_renewed", "date_later", "date_earlier", "c
 IMPORTANT = ["finished", "status", "date_later", "date_renewed", "date_earlier", "cost_changed", "gone", "restated", "moved_on", "added"]  # order in the feeds; first_seen is no news
 EN = "January February March April May June July August September October November December".split()
 TE = "జనవరి ఫిబ్రవరి మార్చి ఏప్రిల్ మే జూన్ జూలై ఆగస్టు సెప్టెంబర్ అక్టోబర్ నవంబర్ డిసెంబర్".split()
-STATUS = {"announced": ("announced", "ప్రకటించారు"), "approved": ("approved", "ఆమోదించారు"), "preparation": ("preparation", "సన్నాహాలు"), "construction": ("under construction", "నిర్మాణంలో"),
-          "partly_operating": ("partly working", "పాక్షికంగా పనిచేస్తోంది"), "operating": ("working", "పనిచేస్తోంది"), "stalled": ("stopped", "ఆగిపోయింది"), "cancelled": ("cancelled", "రద్దయింది")}
+STATUS = {"announced": ("announced", "ప్రకటించారు"), "approved": ("approved", "ఆమోదించారు"), "preparation": ("preparation", "సన్నాహాల్లో"), "construction": ("under construction", "నిర్మాణంలో"),
+          "partly_operating": ("partly working", "కొంత భాగం పనిచేస్తోంది"), "operating": ("working", "పనిచేస్తోంది"), "stalled": ("stopped", "ఆగిపోయింది"), "cancelled": ("cancelled", "రద్దయింది")}
 
 
 def load(p, default=None):
@@ -114,6 +114,14 @@ def sources_of(item):
     return {"percent": last("progress"), "target": (item.get("target") or {}).get("source"), "crore": money, "status": item.get("status_source") or last("timeline") or last("progress") or money or last("facts")}
 
 
+ORDER_OF_STAGES = ["announced", "approved", "preparation", "construction", "partly_operating", "operating"]
+
+
+def finer(a, b):
+    """2028 -> 2028-08: the same promise told more exactly, not a new date."""
+    return bool(a and b) and (a.startswith(b) or b.startswith(a))
+
+
 def from_builds(old, new, full, today, against):
     """Items between two builds. An entry whose own date (as_of) did not advance was corrected by us: no item. MoSPI figures are left to the reports."""
     items, corrected = [], 0
@@ -130,12 +138,17 @@ def from_builds(old, new, full, today, against):
         if not n[4] or not o[4] or n[4] <= o[4]:
             corrected += 1
             continue
+        # What only makes the atlas more exact is no news of the project: a stage set back, a year that gets its month, the sum of another newspaper (two papers count different parts).
+        back = o[0] in ORDER_OF_STAGES and n[0] in ORDER_OF_STAGES and ORDER_OF_STAGES.index(n[0]) < ORDER_OF_STAGES.index(o[0])
+        press = lambda k: str(src[k]).startswith("src:o-")  # noqa: E731
+        if back or finer(o[2], n[2]) and o[2] != n[2] or press("crore") and o[3] != n[3]:
+            corrected += 1
         mospi = lambda k: str(src[k]).startswith("src:mospi-")  # noqa: E731
-        steps = [(percent_kind(o[1], n[1]), "percent", o[1], n[1]), (date_kind(o[2], n[2], today[:7]), "target", o[2], n[2]), (cost_kind(o[3], n[3]), "crore", o[3], n[3])]
-        if o[0] != n[0] and not (mospi("percent") and {o[0], n[0]} == {"preparation", "construction"}):
+        steps = [(percent_kind(o[1], n[1]), "percent", o[1], n[1]), (None if finer(o[2], n[2]) else date_kind(o[2], n[2], today[:7]), "target", o[2], n[2]), (None if press("crore") else cost_kind(o[3], n[3]), "crore", o[3], n[3])]
+        if o[0] != n[0] and not back and not mospi("status") and not (mospi("percent") and {o[0], n[0]} == {"preparation", "construction"}):  # a stage from the ministry is told by its report
             items.append({"id": pid, "what": "status", "before": o[0], "after": n[0], "source": src["status"]})
         items += [{"id": pid, "what": k, "before": a, "after": b, "source": src[f]} for k, f, a, b in steps if k and not mospi(f)]
-    items = [{**i, "against": against, "seen": today} for i in items if i["source"]]
+    items = [{**i, "against": against, "seen": today, "dated": new[i["id"]][4]} for i in items if i["source"]]  # `dated`: the day the paper speaks of
     return items, corrected, len(old.keys() - new.keys())
 
 
@@ -163,7 +176,7 @@ def merge(log, fresh):
 
 
 # --- sentences ---------------------------------------------------------------------------------------------------------------------
-def sentence(month, c):
+def sentence(month, c, older=0):
     n = lambda k: c.get(k, 0)  # noqa: E731
     en, te = [], []
 
@@ -172,18 +185,21 @@ def sentence(month, c):
             en.append((one_en if n(k) == 1 else many_en).format(n(k)))
             te.append((one_te if n(k) == 1 else many_te).format(n(k)))
     say("moved_on", "1 project moved on.", "{} projects moved on.", "ఒక ప్రాజెక్టులో పని ముందుకు సాగింది.", "{} ప్రాజెక్టుల్లో పని ముందుకు సాగింది.")
-    say("finished", "1 project was listed as completed.", "{} projects were listed as completed.", "ఒక ప్రాజెక్టు పూర్తయినట్లు నివేదికలో నమోదైంది.", "{} ప్రాజెక్టులు పూర్తయినట్లు నివేదికలో నమోదైంది.")
+    say("finished", "1 project was listed as completed.", "{} projects were listed as completed.", "ఒక ప్రాజెక్టు పూర్తయిందని నివేదికలో ఉంది.", "{} ప్రాజెక్టులు పూర్తయ్యాయని నివేదికలో ఉంది.")
     name, by = EN[int(month[5:]) - 1], te_in(month)[5:] + "పు"  # అక్టోబర్‌లోపు
     say("date_renewed", f"1 date due by {name} was moved to a later month.", f"{{}} dates due by {name} were moved to a later month.",
-        f"{by} ఉన్న ఒక గడువును తర్వాతి నెలకు మార్చారు.", f"{by} ఉన్న {{}} గడువులను తర్వాతి నెలలకు మార్చారు.")
+        f"{by} ఉన్న ఒక గడువును ఆ తర్వాత మరో నెలకు మార్చారు.", f"{by} ఉన్న {{}} గడువులను తర్వాతి నెలలకు మార్చారు.")
     say("date_later", "1 date still ahead was moved later still.", "{} dates still ahead were moved later still.",
-        "ఇంకా గడువు మిగిలి ఉండగానే ఒక ప్రాజెక్టు తేదీని మరింత పొడిగించారు.", "ఇంకా గడువు మిగిలి ఉండగానే {} ప్రాజెక్టుల తేదీని మరింత పొడిగించారు.")
+        "గడువు ఇంకా మిగిలి ఉండగానే ఒక ప్రాజెక్టు గడువును మరింత పొడిగించారు.", "గడువు ఇంకా మిగిలి ఉండగానే {} ప్రాజెక్టుల గడువును మరింత పొడిగించారు.")
     say("date_earlier", "1 date was set earlier.", "{} dates were set earlier.", "ఒక ప్రాజెక్టు గడువును తగ్గించారు.", "{} ప్రాజెక్టుల గడువును తగ్గించారు.")
-    say("cost_changed", "The cost of 1 project changed in the report.", "The cost of {} projects changed in the report.", "నివేదికలో ఒక ప్రాజెక్టు వ్యయం మారింది.", "నివేదికలో {} ప్రాజెక్టుల వ్యయం మారింది.")
+    say("cost_changed", "The cost of 1 project changed in the report.", "The cost of {} projects changed in the report.", "నివేదికలో ఒక ప్రాజెక్టు అంచనా వ్యయం మారింది.", "నివేదికలో {} ప్రాజెక్టుల అంచనా వ్యయం మారింది.")
     say("restated", "1 progress figure was restated and is not counted as progress.", "{} progress figures were restated and are not counted as progress.", "ఒక ప్రాజెక్టు పని శాతాన్ని నివేదికలో సవరించారు; దాన్ని పురోగతిగా లెక్కించలేదు.", "{} ప్రాజెక్టుల పని శాతాన్ని నివేదికలో సవరించారు; వాటిని పురోగతిగా లెక్కించలేదు.")
     say("status", "1 project has a new status.", "{} projects have a new status.", "ఒక ప్రాజెక్టు స్థితి మారింది.", "{} ప్రాజెక్టుల స్థితి మారింది.")
     say("added", "1 project was added to the atlas.", "{} projects were added to the atlas.", "ఒక ప్రాజెక్టును అట్లాస్‌లో చేర్చాం.", "{} ప్రాజెక్టులను అట్లాస్‌లో చేర్చాం.")
-    return {"en": f"In {en_date(month)}: " + (" ".join(en) or "no change in progress, dates or cost."), "te": f"{te_in(month)}: " + (" ".join(te) or "పని, గడువు, వ్యయాల్లో మార్పు లేదు.")}
+    if older:
+        en.append("1 older change was learned only now." if older == 1 else f"{older} older changes were learned only now.")
+        te.append("అంతకుముందు జరిగిన ఒక మార్పు ఇప్పుడే తెలిసింది." if older == 1 else f"అంతకుముందు జరిగిన {older} మార్పులు ఇప్పుడే తెలిశాయి.")
+    return {"en": f"In {en_date(month)}: " + (" ".join(en) or "no change in progress, dates or cost."), "te": f"{te_in(month)}: " + (" ".join(te) or "పనిలో, గడువుల్లో, అంచనా వ్యయాల్లో మార్పు లేదు.")}
 
 
 def money(x):
@@ -199,19 +215,19 @@ def money(x):
 def words(i):
     a, b, k = i["before"], i["after"], i["what"]
     if k == "finished":
-        return "listed as completed" + (f", completion date {en_date(b)}" if b else ""), "పూర్తయినట్లు నివేదికలో నమోదైంది" + (f", పూర్తి తేదీ {te_date(b)}" if b else "")
+        return "listed as completed" + (f", completion date {en_date(b)}" if b else ""), "పూర్తయిందని నివేదికలో ఉంది" + (f", పూర్తయిన తేదీ {te_date(b)}" if b else "")
     if k == "moved_on":
         return f"work {a:g}% → {b:g}%", f"పని {a:g}% → {b:g}%"
     if k == "restated":
         return f"figure restated in the report, {a:g}% → {b:g}%", f"నివేదికలో పని శాతాన్ని సవరించారు, {a:g}% → {b:g}%"
     if k == "date_renewed":
-        return f"date due by the month of the report moved to a later month, {en_date(a)} → {en_date(b)}", f"నివేదిక నెలలోపు ఉన్న గడువును తర్వాతి నెలకు మార్చారు, {te_date(a)} → {te_date(b)}"
+        return f"date due by the month of the report moved to a later month, {en_date(a)} → {en_date(b)}", f"నివేదిక నెలలోపు ఉన్న గడువును ఆ తర్వాత మరో నెలకు మార్చారు, {te_date(a)} → {te_date(b)}"
     if k == "date_later":
-        return f"date still ahead moved later still, {en_date(a)} → {en_date(b)}", f"ఇంకా గడువు మిగిలి ఉండగానే మరింత పొడిగించారు, {te_date(a)} → {te_date(b)}"
+        return f"date still ahead moved later still, {en_date(a)} → {en_date(b)}", f"గడువు ఇంకా మిగిలి ఉండగానే మరింత పొడిగించారు, {te_date(a)} → {te_date(b)}"
     if k == "date_earlier":
         return f"date set earlier, {en_date(a)} → {en_date(b)}", f"గడువు తగ్గించారు, {te_date(a)} → {te_date(b)}"
     if k == "cost_changed":
-        return f"cost in the report changed from ₹{money(a)} crore to ₹{money(b)} crore", f"నివేదికలో వ్యయం ₹{money(a)} కోట్ల నుంచి ₹{money(b)} కోట్లకు మారింది"
+        return f"cost in the report changed from ₹{money(a)} crore to ₹{money(b)} crore", f"నివేదికలో అంచనా వ్యయం ₹{money(a)} కోట్ల నుంచి ₹{money(b)} కోట్లకు మారింది"
     if k == "status":
         return f"{STATUS[a][0]} → {STATUS[b][0]}", f"{STATUS[a][1]} → {STATUS[b][1]}"
     if k == "gone":
@@ -251,8 +267,8 @@ def feed(code, name, items, sources, built):
         tag(e, "link", rel="alternate", type="text/html", href=f"../../#s={i['id']}")
         tag(e, "link", rel="via", href=s["url"], title=s["title"])
         since = f" Compared with {en_date(i['against'])}." if i["against"] else ""
-        since_te = f" పోల్చినది: {te_date(i['against'])}." if i["against"] else ""
-        tag(e, "content", f"{en_date(i['month'])}: {en}.{since} Source: {s['title']}, {s['publisher']}.\n{te_date(i['month'])}: {te}.{since_te} మూలం: {s['title']}, {s['publisher']}.", type="text")
+        since_te = f" {te_date(i['against'])} నాటి వివరాలతో పోల్చాం." if i["against"] else ""
+        tag(e, "content", f"{en_date((i.get('dated') or i['month'])[:7])}: {en}.{since} Source: {s['title']}, {s['publisher']}.\n{te_date((i.get('dated') or i['month'])[:7])}: {te}.{since_te} ఆధారం: {s['title']}, {s['publisher']}.", type="text")
     ET.indent(root, " ")
     return '<?xml version="1.0" encoding="utf-8"?>\n' + ET.tostring(root, encoding="unicode") + "\n"
 
@@ -273,16 +289,18 @@ def assemble(projects, slugs, index, log, seen, today, done=(), extra=()):
             if not r or not rules.ok(r["name"]["en"]):
                 continue  # not in the atlas; a name that matches the rules is never printed
             items.append({"key": f"{i['id'][2:]}:{i['what']}:{i['seen'] if i.get('build') else m}", "id": i["id"], "name": r["name"], "district": r.get("district"), "at": r.get("at"), "what": i["what"], "before": i["before"], "after": i["after"], "against": i["against"],
-                          "source": i["source"], "seen": i.get("seen") or seen.get(m, today), **({"build": True} if i.get("build") else {})})
+                          "source": i["source"], "seen": i.get("seen") or seen.get(m, today), **({"dated": i["dated"]} if i.get("dated") else {}), **({"build": True} if i.get("build") else {})})
         items.sort(key=lambda i: ((IMPORTANT + ["first_seen"]).index(i["what"]), i["id"]))
         counts = {k: sum(i["what"] == k for i in items) for k in KEYS}
         gone = sum(i["what"] == "gone" for i in items)
         if gone:
             counts["gone"] = gone
+        late = [i for i in items if (i.get("dated") or m)[:7] < m]  # happened before this month, learned only now
+        own = {k: sum(i["what"] == k for i in items if i not in late) for k in counts}
         against = order[order.index(m) - 1] if m in order else min(i["against"] for i in items) if items else None
         source = f"src:mospi-{m}" if m in reports else None
         files[m] = {"month": m, "against": against, "source": source, "items": items}
-        months.append({"month": m, "against": against, "file": f"{m}.json", "seen": max([i["seen"] for i in items] or [seen.get(m, today)]), "counts": counts, "text": sentence(m, counts)})
+        months.append({"month": m, "against": against, "file": f"{m}.json", "seen": max([i["seen"] for i in items] or [seen.get(m, today)]), "counts": counts, **({"older": len(late)} if late else {}), "text": sentence(m, own, len(late))})
         every += [{**i, "month": m} for i in items]
     return files, {"built": today, "months": months[::-1]}, every
 
@@ -294,6 +312,7 @@ def main(argv):
     slugs = {c[0]: "p:" + c[1] for c in (ln.split("\t") for ln in (ROOT / "pipelines/projects/data/central_ap.tsv").read_text("utf-8").splitlines())}
     index = load(PROJECTS / "index.json")
     done = load(ROOT / "pipelines/projects/data/mospi_done.json", [])
+    projects += [r for r in done if r.get("series")]  # finished works keep their past
     p = ROOT / "pipelines/projects/data/done_ap.tsv"
     lines = [ln.split("\t") for ln in p.read_text("utf-8").splitlines()] if p.exists() else []
     extra = [{"id": "p:" + c[1], "name": {"en": c[2], "te": c[3]}, "district": f"d:{c[5]}" if len(c) > 5 and c[5] else None} for c in lines]

@@ -1,0 +1,50 @@
+[
+ {
+  "id": "data:projects/data/opened_te.json#atchutapuram-special-economic-zone.name",
+  "was": "ఆంధ్రప్రదేశ్ ప్రత్యేక ఆర్థిక మండలి, అచ్యుతాపురం",
+  "te": "అచ్యుతాపురం సెజ్ (ఆంధ్రప్రదేశ్ ప్రత్యేక ఆర్థిక మండలి)",
+  "why": "name people use first"
+ },
+ {
+  "id": "data:projects/data/opened_te.json#ahobilam-pilgrim-works.name",
+  "was": "అహోబిలం, మ్యూజియం, యాత్రికుల సదుపాయాలు",
+  "te": "అహోబిలం: మ్యూజియం, యాత్రికుల సదుపాయాలు",
+  "why": "place, then its works"
+ },
+ {
+  "id": "data:projects/data/opened_te.json#srisailam-temple-works.name",
+  "was": "శ్రీశైలం ఆలయం, యాత్రికుల పనులు, మాస్టర్ ప్లాన్",
+  "te": "శ్రీశైలం ఆలయం: యాత్రికుల కోసం పనులు, మాస్టర్ ప్లాన్",
+  "why": "works for pilgrims, not theirs"
+ },
+ {
+  "id": "data:projects/data/telugu_names.tsv#nhai-19-nh-216a-safer-junctions-at-madiki-choppe.1",
+  "was": "NH-216A: మదికి, చొప్పెల, రావులపాలెం వద్ద సురక్షితమైన జంక్షన్లు",
+  "te": "NH-216A: మడికి, చొప్పెల్ల, రావులపాలెం వద్ద సురక్షితమైన జంక్షన్లు",
+  "why": "village names misspelt"
+ },
+ {
+  "id": "data:projects/data/telugu_names.tsv#owk-gandikota-canal.1",
+  "was": "జీఎన్‌ఎస్‌ఎస్ వరద కాలువ విస్తరణ, ఔకు–గండికోట",
+  "te": "గాలేరు-నగరి వరద కాలువ విస్తరణ, ఔకు–గండికోట",
+  "why": "name farmers use"
+ },
+ {
+  "id": "data:projects/data/telugu_names.tsv#gnss-canal-56.1",
+  "was": "జీఎన్‌ఎస్‌ఎస్ కాలువ అభివృద్ధి, 0–56 కి.మీ.",
+  "te": "గాలేరు-నగరి కాలువ అభివృద్ధి, 0–56 కి.మీ.",
+  "why": "name farmers use"
+ },
+ {
+  "id": "data:projects/data/telugu_names.tsv#srbc-lining-1.1",
+  "was": "ఎస్‌ఆర్‌బీసీ, జీఎన్‌ఎస్‌ఎస్ కాలువ లైనింగ్, గోరుకల్లు వరకు",
+  "te": "ఎస్‌ఆర్‌బీసీ, గాలేరు-నగరి కాలువ లైనింగ్, గోరుకల్లు వరకు",
+  "why": "name farmers use"
+ },
+ {
+  "id": "data:projects/data/telugu_names.tsv#srbc-lining-2.1",
+  "was": "ఎస్‌ఆర్‌బీసీ, జీఎన్‌ఎస్‌ఎస్ కాలువ లైనింగ్, గోరుకల్లు–ఔకు",
+  "te": "ఎస్‌ఆర్‌బీసీ, గాలేరు-నగరి కాలువ లైనింగ్, గోరుకల్లు–ఔకు",
+  "why": "name farmers use"
+ }
+]

@@ -33,6 +33,7 @@
      "jobs",
      "prices",
      "waste",
+     "heat",
      "other"
     ]
    },
@@ -97,7 +98,8 @@
     "enum": [
      "open",
      "easing",
-     "solved"
+     "solved",
+     "unclear"
     ]
    },
    "facts": {

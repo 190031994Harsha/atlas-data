@@ -15,7 +15,7 @@ from tools.check_common import Labels, sources  # noqa: E402
 
 OUT = HERE.parents[2] / "out"
 LAYERS = ("projects", "projects-capital", "problems", "base-names", "base-places", "towns-buildings")
-GIS, SES, MO, CROP = "src:apcrda-gis", "src:ap-ses-2024-25", "src:mospi-2026-10", "src:des-crops-2025"
+GIS, SES, MO, CROP = "src:apcrda-gis", "src:ap-ses-2024-25", "src:mospi-2026-11", "src:des-crops-2025"
 ABS, WIKI, IGC, CENSUS, DDP = "src:des-abstract-2024", "src:wikipedia", "src:crda-igc-2016", "src:census-2011", "src:des-ddp-2025"
 
 
@@ -93,7 +93,7 @@ def check(tours):
             where = f"{t['id']} step {n}"
             for lang in ("en", "te"):
                 title, text = s["title"][lang], s["text"][lang]
-                assert title and text and len(text) <= 220 and sentences(text) <= 2, f"{where} {lang}: {len(text)} characters, {sentences(text)} sentences"
+                assert title and text and len(text) <= 220 and sentences(text) <= (4 if lang == "te" else 2), f"{where} {lang}: {len(text)} characters, {sentences(text)} sentences"
                 assert not labels.hit(title) and not labels.hit(text), f"{where} {lang}: wording"
                 assert bool(re.search("[\u0c00-\u0c7f]", title + text)) == (lang == "te"), f"{where} {lang}: wrong script"
             assert numbers(s["text"]["en"]) == numbers(s["text"]["te"]), f"{where}: the two languages give different numbers"

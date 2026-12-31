@@ -2,6 +2,7 @@
 import numpy as np
 from pipelines.reach.graph import KINDS
 from pipelines.reach.minutes import Roads
+from pipelines.reach.places import care, entry, of_osm
 
 
 def roads(tmp_path, one):
@@ -33,3 +34,15 @@ def test_both_on_the_same_piece(tmp_path):
 
 def test_no_road_no_figure(tmp_path):
     assert np.isnan(ask(roads(tmp_path, False), [[80.0, 15.9]], [[80.05, 16.0]])[0][0])
+
+
+def test_a_hospital_for_one_kind_of_patient_is_not_the_nearest_for_everybody():
+    for n in ("Government Maternity Hospital, Tirupathi", "Government Fever Hospital", "MCH Adoni Community health centre", "Government ENT Hospital", "Govt. Women and Children Hospital", "Government TB and Chest Hospital"):
+        assert care(n) <= {"hospital"}, n
+        assert of_osm({"amenity": "hospital", "name": n}) <= {"hospital"}, n
+    for n in ("Area hospital, Ramchandrapuram", "Government General Hospital", "Government Medical College and Hospital", "Community health centre, Mangalagiri", "King George Hospital"):
+        assert "care" in care(n) or n.startswith("Government Medical"), n
+
+
+def test_mother_and_child_hospital_says_what_it_is():
+    assert entry("chc", "MCH Adoni", 77.2, 15.6)[2] == "Mother and child hospital, Adoni" and entry("s_t_h", "AH Adoni", 77.2, 15.6)[2] == "Area hospital, Adoni"

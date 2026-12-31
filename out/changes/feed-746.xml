@@ -2,21 +2,41 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
  <id>urn:bharat-atlas:changes:746</id>
  <title>Bharat Atlas: what changed, Kakinada | భారత్ అట్లాస్: ఏం మారింది, కాకినాడ</title>
- <updated>2026-12-23T00:00:00+05:30</updated>
+ <updated>2026-12-31T00:00:00+05:30</updated>
  <author>
   <name>Bharat Atlas</name>
  </author>
  <link rel="self" type="application/atom+xml" href="feed-746.xml" />
  <link rel="alternate" type="text/html" href="../../#s=d:746" />
  <entry>
+  <id>urn:bharat-atlas:change:kakinada-green-hydrogen-hub-seci:added:2026-12-31</id>
+  <title>Green hydrogen hub, Kakinada (SECI and the state): added to the atlas | గ్రీన్ హైడ్రోజన్ హబ్, కాకినాడ (SECI, రాష్ట్రం): అట్లాస్‌లో చేర్చాం</title>
+  <updated>2026-12-31T00:00:00+05:30</updated>
+  <category term="added" />
+  <link rel="alternate" type="text/html" href="../../#s=p:kakinada-green-hydrogen-hub-seci" />
+  <link rel="via" href="https://kashmirdespatch.com/andhra-pradesh-poised-to-emerge-as-a-major-green-hydrogen-hub-union-minister-pralhad-joshi/" title="Kashmir Despatch, 17 December 2026" />
+  <content type="text">December 2026: added to the atlas. Compared with December 2026. Source: Kashmir Despatch, 17 December 2026, Kashmir Despatch.
+2026 డిసెంబర్: అట్లాస్‌లో చేర్చాం. పోల్చినది: 2026 డిసెంబర్. ఆధారం: Kashmir Despatch, 17 December 2026, Kashmir Despatch.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:kakinada-hydrogen-grid:moved_on:2026-11</id>
+  <title>Grid lines for hydrogen and ammonia projects, Kakinada area: work 1% → 2% | కాకినాడ ప్రాంత హైడ్రోజన్, అమ్మోనియా ప్రాజెక్టులకు గ్రిడ్ లైన్లు: పని 1% → 2%</title>
+  <updated>2026-12-31T00:00:00+05:30</updated>
+  <category term="moved_on" />
+  <link rel="alternate" type="text/html" href="../../#s=p:kakinada-hydrogen-grid" />
+  <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1798453252625_e4d97d93-5696-4bfc-8955-3a3ba97a9304_FlashReport_November_2026.pdf" title="Flash report on central sector projects, November 2026" />
+  <content type="text">November 2026: work 1% → 2%. Compared with October 2026. Source: Flash report on central sector projects, November 2026, Ministry of Statistics and Programme Implementation.
+2026 నవంబర్: పని 1% → 2%. పోల్చినది: అక్టోబర్ 2026. ఆధారం: Flash report on central sector projects, November 2026, Ministry of Statistics and Programme Implementation.</content>
+ </entry>
+ <entry>
   <id>urn:bharat-atlas:change:thimmapuram-gurajanapalli-road:finished:2026-10</id>
-  <title>Thimmapuram to Gurajanapalli, NH-216: wider road: listed as completed, completion date September 2026 | తిమ్మాపురం–గురజనాపల్లి, ఎన్‌హెచ్-216: రహదారి విస్తరణ: పూర్తయినట్లు నివేదికలో నమోదైంది, పూర్తి తేదీ 2026 సెప్టెంబర్</title>
+  <title>Thimmapuram to Gurajanapalli, NH-216: wider road: listed as completed, completion date September 2026 | తిమ్మాపురం–గురజనాపల్లి, NH-216: రహదారి విస్తరణ: పూర్తయిందని నివేదికలో ఉంది, పూర్తయిన తేదీ 2026 సెప్టెంబర్</title>
   <updated>2026-12-23T00:00:00+05:30</updated>
   <category term="finished" />
   <link rel="alternate" type="text/html" href="../../#s=p:thimmapuram-gurajanapalli-road" />
   <link rel="via" href="https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf" title="Flash report on central sector projects, October 2026" />
   <content type="text">October 2026: listed as completed, completion date September 2026. Source: Flash report on central sector projects, October 2026, Ministry of Statistics and Programme Implementation.
-2026 అక్టోబర్: పూర్తయినట్లు నివేదికలో నమోదైంది, పూర్తి తేదీ 2026 సెప్టెంబర్. మూలం: Flash report on central sector projects, October 2026, Ministry of Statistics and Programme Implementation.</content>
+అక్టోబర్ 2026: పూర్తయిందని నివేదికలో ఉంది, పూర్తయిన తేదీ 2026 సెప్టెంబర్. ఆధారం: Flash report on central sector projects, October 2026, Ministry of Statistics and Programme Implementation.</content>
  </entry>
  <entry>
   <id>urn:bharat-atlas:change:kakinada-hydrogen-grid:moved_on:2026-10</id>
@@ -26,7 +46,7 @@
   <link rel="alternate" type="text/html" href="../../#s=p:kakinada-hydrogen-grid" />
   <link rel="via" href="https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf" title="Flash report on central sector projects, October 2026" />
   <content type="text">October 2026: work 0.5% → 1%. Compared with September 2026. Source: Flash report on central sector projects, October 2026, Ministry of Statistics and Programme Implementation.
-2026 అక్టోబర్: పని 0.5% → 1%. పోల్చినది: 2026 సెప్టెంబర్. మూలం: Flash report on central sector projects, October 2026, Ministry of Statistics and Programme Implementation.</content>
+అక్టోబర్ 2026: పని 0.5% → 1%. 2026 సెప్టెంబర్ నాటి వివరాలతో పోల్చాం. ఆధారం: Flash report on central sector projects, October 2026, Ministry of Statistics and Programme Implementation.</content>
  </entry>
  <entry>
   <id>urn:bharat-atlas:change:samarlakota-achampeta-road:moved_on:2026-10</id>
@@ -36,7 +56,7 @@
   <link rel="alternate" type="text/html" href="../../#s=p:samarlakota-achampeta-road" />
   <link rel="via" href="https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf" title="Flash report on central sector projects, October 2026" />
   <content type="text">October 2026: work 93% → 96.8%. Compared with September 2026. Source: Flash report on central sector projects, October 2026, Ministry of Statistics and Programme Implementation.
-2026 అక్టోబర్: పని 93% → 96.8%. పోల్చినది: 2026 సెప్టెంబర్. మూలం: Flash report on central sector projects, October 2026, Ministry of Statistics and Programme Implementation.</content>
+అక్టోబర్ 2026: పని 93% → 96.8%. 2026 సెప్టెంబర్ నాటి వివరాలతో పోల్చాం. ఆధారం: Flash report on central sector projects, October 2026, Ministry of Statistics and Programme Implementation.</content>
  </entry>
  <entry>
   <id>urn:bharat-atlas:change:samarlakota-achampeta-road:moved_on:2026-07</id>
@@ -46,17 +66,17 @@
   <link rel="alternate" type="text/html" href="../../#s=p:samarlakota-achampeta-road" />
   <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1787656864174_db1695c9-b038-4c20-964f-8cf5f2cdda5f_FlashReport_July_2026_.pdf" title="Flash report on central sector projects, July 2026" />
   <content type="text">July 2026: work 92.1% → 93%. Compared with June 2026. Source: Flash report on central sector projects, July 2026, Ministry of Statistics and Programme Implementation.
-2026 జూలై: పని 92.1% → 93%. పోల్చినది: 2026 జూన్. మూలం: Flash report on central sector projects, July 2026, Ministry of Statistics and Programme Implementation.</content>
+2026 జూలై: పని 92.1% → 93%. 2026 జూన్ నాటి వివరాలతో పోల్చాం. ఆధారం: Flash report on central sector projects, July 2026, Ministry of Statistics and Programme Implementation.</content>
  </entry>
  <entry>
   <id>urn:bharat-atlas:change:samarlakota-achampeta-road:date_later:2026-06</id>
-  <title>Samarlakota to Achampeta: road to Kakinada port: date still ahead moved later still, November 2026 → December 2026 | సామర్లకోట–అచ్చంపేట: కాకినాడ పోర్టు రహదారి: ఇంకా గడువు మిగిలి ఉండగానే మరింత పొడిగించారు, 2026 నవంబర్ → 2026 డిసెంబర్</title>
+  <title>Samarlakota to Achampeta: road to Kakinada port: date still ahead moved later still, November 2026 → December 2026 | సామర్లకోట–అచ్చంపేట: కాకినాడ పోర్టు రహదారి: గడువు ఇంకా మిగిలి ఉండగానే మరింత పొడిగించారు, 2026 నవంబర్ → 2026 డిసెంబర్</title>
   <updated>2026-12-23T00:00:00+05:30</updated>
   <category term="date_later" />
   <link rel="alternate" type="text/html" href="../../#s=p:samarlakota-achampeta-road" />
   <link rel="via" href="https://paimana-proj.mospi.gov.in/ReportPage/ViewPdf?id=1321&amp;path=Content%5CArchiveReport%5Cflash%5C2026-27/FlashReport_June_2026.pdf" title="Flash report on central sector projects, June 2026" />
   <content type="text">June 2026: date still ahead moved later still, November 2026 → December 2026. Compared with May 2026. Source: Flash report on central sector projects, June 2026, Ministry of Statistics and Programme Implementation.
-2026 జూన్: ఇంకా గడువు మిగిలి ఉండగానే మరింత పొడిగించారు, 2026 నవంబర్ → 2026 డిసెంబర్. పోల్చినది: 2026 మే. మూలం: Flash report on central sector projects, June 2026, Ministry of Statistics and Programme Implementation.</content>
+2026 జూన్: గడువు ఇంకా మిగిలి ఉండగానే మరింత పొడిగించారు, 2026 నవంబర్ → 2026 డిసెంబర్. 2026 మే నాటి వివరాలతో పోల్చాం. ఆధారం: Flash report on central sector projects, June 2026, Ministry of Statistics and Programme Implementation.</content>
  </entry>
  <entry>
   <id>urn:bharat-atlas:change:samarlakota-achampeta-road:moved_on:2026-06</id>
@@ -66,17 +86,17 @@
   <link rel="alternate" type="text/html" href="../../#s=p:samarlakota-achampeta-road" />
   <link rel="via" href="https://paimana-proj.mospi.gov.in/ReportPage/ViewPdf?id=1321&amp;path=Content%5CArchiveReport%5Cflash%5C2026-27/FlashReport_June_2026.pdf" title="Flash report on central sector projects, June 2026" />
   <content type="text">June 2026: work 90.98% → 92.1%. Compared with May 2026. Source: Flash report on central sector projects, June 2026, Ministry of Statistics and Programme Implementation.
-2026 జూన్: పని 90.98% → 92.1%. పోల్చినది: 2026 మే. మూలం: Flash report on central sector projects, June 2026, Ministry of Statistics and Programme Implementation.</content>
+2026 జూన్: పని 90.98% → 92.1%. 2026 మే నాటి వివరాలతో పోల్చాం. ఆధారం: Flash report on central sector projects, June 2026, Ministry of Statistics and Programme Implementation.</content>
  </entry>
  <entry>
   <id>urn:bharat-atlas:change:samarlakota-achampeta-road:date_renewed:2026-05</id>
-  <title>Samarlakota to Achampeta: road to Kakinada port: date due by the month of the report moved to a later month, May 2026 → November 2026 | సామర్లకోట–అచ్చంపేట: కాకినాడ పోర్టు రహదారి: నివేదిక నెలలోపు ఉన్న గడువును తర్వాతి నెలకు మార్చారు, 2026 మే → 2026 నవంబర్</title>
+  <title>Samarlakota to Achampeta: road to Kakinada port: date due by the month of the report moved to a later month, May 2026 → November 2026 | సామర్లకోట–అచ్చంపేట: కాకినాడ పోర్టు రహదారి: నివేదిక నెలలోపు ఉన్న గడువును ఆ తర్వాత మరో నెలకు మార్చారు, 2026 మే → 2026 నవంబర్</title>
   <updated>2026-12-23T00:00:00+05:30</updated>
   <category term="date_renewed" />
   <link rel="alternate" type="text/html" href="../../#s=p:samarlakota-achampeta-road" />
   <link rel="via" href="https://paimana-proj.mospi.gov.in/ReportPage/ViewPdf?id=1320&amp;path=Content%5CArchiveReport%5Cflash%5C2026-27/FlashReport_May2026.pdf" title="Flash report on central sector projects, May 2026" />
   <content type="text">May 2026: date due by the month of the report moved to a later month, May 2026 → November 2026. Compared with April 2026. Source: Flash report on central sector projects, May 2026, Ministry of Statistics and Programme Implementation.
-2026 మే: నివేదిక నెలలోపు ఉన్న గడువును తర్వాతి నెలకు మార్చారు, 2026 మే → 2026 నవంబర్. పోల్చినది: 2026 ఏప్రిల్. మూలం: Flash report on central sector projects, May 2026, Ministry of Statistics and Programme Implementation.</content>
+2026 మే: నివేదిక నెలలోపు ఉన్న గడువును ఆ తర్వాత మరో నెలకు మార్చారు, 2026 మే → 2026 నవంబర్. 2026 ఏప్రిల్ నాటి వివరాలతో పోల్చాం. ఆధారం: Flash report on central sector projects, May 2026, Ministry of Statistics and Programme Implementation.</content>
  </entry>
  <entry>
   <id>urn:bharat-atlas:change:samarlakota-achampeta-road:moved_on:2026-05</id>
@@ -86,7 +106,7 @@
   <link rel="alternate" type="text/html" href="../../#s=p:samarlakota-achampeta-road" />
   <link rel="via" href="https://paimana-proj.mospi.gov.in/ReportPage/ViewPdf?id=1320&amp;path=Content%5CArchiveReport%5Cflash%5C2026-27/FlashReport_May2026.pdf" title="Flash report on central sector projects, May 2026" />
   <content type="text">May 2026: work 90.5% → 90.98%. Compared with April 2026. Source: Flash report on central sector projects, May 2026, Ministry of Statistics and Programme Implementation.
-2026 మే: పని 90.5% → 90.98%. పోల్చినది: 2026 ఏప్రిల్. మూలం: Flash report on central sector projects, May 2026, Ministry of Statistics and Programme Implementation.</content>
+2026 మే: పని 90.5% → 90.98%. 2026 ఏప్రిల్ నాటి వివరాలతో పోల్చాం. ఆధారం: Flash report on central sector projects, May 2026, Ministry of Statistics and Programme Implementation.</content>
  </entry>
  <entry>
   <id>urn:bharat-atlas:change:samarlakota-achampeta-road:moved_on:2026-04</id>
@@ -96,17 +116,17 @@
   <link rel="alternate" type="text/html" href="../../#s=p:samarlakota-achampeta-road" />
   <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1779688125413_332125c5-1fb9-4d23-87ca-dd89fc14cd15_Flash_Report_April_2026.pdf" title="Flash report on central sector projects, April 2026" />
   <content type="text">April 2026: work 89.02% → 90.5%. Compared with March 2026. Source: Flash report on central sector projects, April 2026, Ministry of Statistics and Programme Implementation.
-2026 ఏప్రిల్: పని 89.02% → 90.5%. పోల్చినది: 2026 మార్చి. మూలం: Flash report on central sector projects, April 2026, Ministry of Statistics and Programme Implementation.</content>
+2026 ఏప్రిల్: పని 89.02% → 90.5%. 2026 మార్చి నాటి వివరాలతో పోల్చాం. ఆధారం: Flash report on central sector projects, April 2026, Ministry of Statistics and Programme Implementation.</content>
  </entry>
  <entry>
   <id>urn:bharat-atlas:change:samarlakota-achampeta-road:date_renewed:2026-03</id>
-  <title>Samarlakota to Achampeta: road to Kakinada port: date due by the month of the report moved to a later month, August 2025 → May 2026 | సామర్లకోట–అచ్చంపేట: కాకినాడ పోర్టు రహదారి: నివేదిక నెలలోపు ఉన్న గడువును తర్వాతి నెలకు మార్చారు, 2025 ఆగస్టు → 2026 మే</title>
+  <title>Samarlakota to Achampeta: road to Kakinada port: date due by the month of the report moved to a later month, August 2025 → May 2026 | సామర్లకోట–అచ్చంపేట: కాకినాడ పోర్టు రహదారి: నివేదిక నెలలోపు ఉన్న గడువును ఆ తర్వాత మరో నెలకు మార్చారు, 2025 ఆగస్టు → 2026 మే</title>
   <updated>2026-12-23T00:00:00+05:30</updated>
   <category term="date_renewed" />
   <link rel="alternate" type="text/html" href="../../#s=p:samarlakota-achampeta-road" />
   <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1777023713556_6e42b5c9-26c0-4301-8b74-7a12428cc83d_FlashReport_March_2026.pdf" title="Flash report on central sector projects, March 2026" />
   <content type="text">March 2026: date due by the month of the report moved to a later month, August 2025 → May 2026. Compared with February 2026. Source: Flash report on central sector projects, March 2026, Ministry of Statistics and Programme Implementation.
-2026 మార్చి: నివేదిక నెలలోపు ఉన్న గడువును తర్వాతి నెలకు మార్చారు, 2025 ఆగస్టు → 2026 మే. పోల్చినది: 2026 ఫిబ్రవరి. మూలం: Flash report on central sector projects, March 2026, Ministry of Statistics and Programme Implementation.</content>
+2026 మార్చి: నివేదిక నెలలోపు ఉన్న గడువును ఆ తర్వాత మరో నెలకు మార్చారు, 2025 ఆగస్టు → 2026 మే. 2026 ఫిబ్రవరి నాటి వివరాలతో పోల్చాం. ఆధారం: Flash report on central sector projects, March 2026, Ministry of Statistics and Programme Implementation.</content>
  </entry>
  <entry>
   <id>urn:bharat-atlas:change:samarlakota-achampeta-road:moved_on:2026-03</id>
@@ -116,7 +136,7 @@
   <link rel="alternate" type="text/html" href="../../#s=p:samarlakota-achampeta-road" />
   <link rel="via" href="https://www.mospi.gov.in/uploads/publications_reports/publications_reports1777023713556_6e42b5c9-26c0-4301-8b74-7a12428cc83d_FlashReport_March_2026.pdf" title="Flash report on central sector projects, March 2026" />
   <content type="text">March 2026: work 84% → 89.02%. Compared with February 2026. Source: Flash report on central sector projects, March 2026, Ministry of Statistics and Programme Implementation.
-2026 మార్చి: పని 84% → 89.02%. పోల్చినది: 2026 ఫిబ్రవరి. మూలం: Flash report on central sector projects, March 2026, Ministry of Statistics and Programme Implementation.</content>
+2026 మార్చి: పని 84% → 89.02%. 2026 ఫిబ్రవరి నాటి వివరాలతో పోల్చాం. ఆధారం: Flash report on central sector projects, March 2026, Ministry of Statistics and Programme Implementation.</content>
  </entry>
  <entry>
   <id>urn:bharat-atlas:change:samarlakota-achampeta-road:moved_on:2026-01</id>
@@ -126,6 +146,6 @@
   <link rel="alternate" type="text/html" href="../../#s=p:samarlakota-achampeta-road" />
   <link rel="via" href="https://www.mospi.gov.in/uploads/release_calendar/1772018007609_FlashReport_January_2026.pdf" title="Flash report on central sector projects, January 2026" />
   <content type="text">January 2026: work 74% → 84%. Compared with December 2025. Source: Flash report on central sector projects, January 2026, Ministry of Statistics and Programme Implementation.
-2026 జనవరి: పని 74% → 84%. పోల్చినది: 2025 డిసెంబర్. మూలం: Flash report on central sector projects, January 2026, Ministry of Statistics and Programme Implementation.</content>
+2026 జనవరి: పని 74% → 84%. 2025 డిసెంబర్ నాటి వివరాలతో పోల్చాం. ఆధారం: Flash report on central sector projects, January 2026, Ministry of Statistics and Programme Implementation.</content>
  </entry>
 </feed>

@@ -1,0 +1,1024 @@
+{
+ "how": "Offices of the departments for health, school, ration, land. Everything with state 'open' is NOT published: build.py takes an entry only with state 'confirmed', an opened official page, the day, and the words of the page that prove number and duty ('quote'). `ask`: numbers of the questions in the list of open questions. `for`: kind, parts, where (village or town), step 1 = in charge first, 2 = next, 3 = under other ways. Optional with proof: needs, time, takes (en, te). Optional in `for`: district (only there), why (key of the words of the app). `ways[].label` = words of a visit. `parts`: 'none' = no part chosen. `pages[].label`: what the link says. Kind of page 'court' = a judgment.",
+ "channels": [
+  {
+   "id": "health-line",
+   "name": {
+    "en": "Health helpline of the state",
+    "te": "రాష్ట్ర ఆరోగ్య హెల్ప్‌లైన్"
+   },
+   "state": "open",
+   "ask": [
+    "H1",
+    "H2"
+   ],
+   "for": [
+    {
+     "kind": "health",
+     "step": 1
+    }
+   ],
+   "ways": [],
+   "pages": []
+  },
+  {
+   "id": "school-line",
+   "name": {
+    "en": "School helpline of the state",
+    "te": "పాఠశాల విద్యా శాఖ హెల్ప్‌లైన్"
+   },
+   "state": "open",
+   "ask": [
+    "S1",
+    "S2"
+   ],
+   "for": [
+    {
+     "kind": "school",
+     "step": 1
+    }
+   ],
+   "ways": [],
+   "pages": []
+  },
+  {
+   "id": "health-primary",
+   "name": {
+    "en": "District Medical and Health Officer",
+    "te": "జిల్లా వైద్య ఆరోగ్య అధికారి (DM&HO)"
+   },
+   "state": "confirmed",
+   "checked_on": "2026-12-31",
+   "pages": [
+    {
+     "url": "https://konaseema.ap.gov.in/dm-ho/",
+     "kind": "official",
+     "page_date": "2024-03-20",
+     "label": {
+      "en": "Page of Konaseema district, 2024",
+      "te": "కోనసీమ జిల్లా పేజీ, 2024"
+     }
+    },
+    {
+     "url": "https://eluru.ap.gov.in/district-officers/",
+     "kind": "official",
+     "page_date": "2026-09-18",
+     "label": {
+      "en": "List of officers of Eluru district, September 2026",
+      "te": "ఏలూరు జిల్లా అధికారుల జాబితా, సెప్టెంబర్ 2026"
+     }
+    }
+   ],
+   "quote": "own words of the reader, atlas docs/council/_ask-laptop.md, H3",
+   "for": [
+    {
+     "kind": "health",
+     "step": 2,
+     "why": "healthPrimary",
+     "parts": [
+      "none",
+      "closed",
+      "doctor",
+      "medicine"
+     ]
+    }
+   ],
+   "ways": [
+    {
+     "way": "visit",
+     "value": "district medical and health office",
+     "label": {
+      "en": "At the district medical and health office",
+      "te": "జిల్లా వైద్య ఆరోగ్య శాఖ ఆఫీసులో"
+     }
+    }
+   ],
+   "takes": {
+    "en": "Primary health centres and sub centres. The page of Konaseema district calls this officer the head of the department; we read no page for the whole state.",
+    "te": "ప్రాథమిక ఆరోగ్య కేంద్రాలు, ఉప కేంద్రాలు. ఈ అధికారి శాఖాధిపతి అని కోనసీమ జిల్లా పేజీ చెబుతోంది; రాష్ట్రం మొత్తానికి చెప్పే పేజీ మేము చూడలేదు."
+   }
+  },
+  {
+   "id": "health-hospitals",
+   "name": {
+    "en": "District Coordinator of Hospital Services",
+    "te": "జిల్లా ఆసుపత్రి సేవల సమన్వయాధికారి (DCHS)"
+   },
+   "state": "confirmed",
+   "checked_on": "2026-12-31",
+   "pages": [
+    {
+     "url": "https://anakapalli.ap.gov.in/health/",
+     "kind": "official",
+     "page_date": "2025-10-29",
+     "label": {
+      "en": "Page of Anakapalli district, October 2025",
+      "te": "అనకాపల్లి జిల్లా పేజీ, అక్టోబర్ 2025"
+     }
+    },
+    {
+     "url": "https://konaseema.ap.gov.in/dchs/",
+     "kind": "official",
+     "page_date": "2024-01-27",
+     "label": {
+      "en": "Page of Konaseema district, 2024",
+      "te": "కోనసీమ జిల్లా పేజీ, 2024"
+     }
+    }
+   ],
+   "quote": "own words of the reader, atlas docs/council/_ask-laptop.md, H3",
+   "for": [
+    {
+     "kind": "health",
+     "step": 2,
+     "why": "healthHospitals",
+     "parts": [
+      "none",
+      "closed",
+      "doctor",
+      "medicine"
+     ]
+    }
+   ],
+   "ways": [
+    {
+     "way": "visit",
+     "value": "office of the District Coordinator of Hospital Services",
+     "label": {
+      "en": "At the office of the coordinator in the district",
+      "te": "జిల్లాలోని సమన్వయాధికారి ఆఫీసులో"
+     }
+    }
+   ],
+   "takes": {
+    "en": "Community health centres, area hospitals and the district hospital. So say the pages of Anakapalli and Konaseema districts.",
+    "te": "సామాజిక ఆరోగ్య కేంద్రాలు (CHC), ఏరియా ఆసుపత్రులు, జిల్లా ఆసుపత్రి. అనకాపల్లి, కోనసీమ జిల్లాల పేజీలు ఇలా చెబుతున్నాయి."
+   }
+  },
+  {
+   "id": "school-head",
+   "name": {
+    "en": "Head of the school",
+    "te": "ప్రధానోపాధ్యాయులు (హెడ్‌మాస్టర్)"
+   },
+   "state": "confirmed",
+   "checked_on": "2026-12-31",
+   "pages": [
+    {
+     "url": "https://cse.ap.gov.in/DSE/pdf/RTI_ACT_UPDATAED.pdf",
+     "kind": "official",
+     "page_date": "2022-05",
+     "label": {
+      "en": "Manual of the school department, May 2022",
+      "te": "పాఠశాల విద్యా శాఖ మాన్యువల్, మే 2022"
+     }
+    }
+   ],
+   "quote": "own words of the reader, atlas docs/council/_ask-laptop.md, S3 and the note of the planner: parents in the school management committee can bring grievances through the head of the school",
+   "for": [
+    {
+     "kind": "school",
+     "step": 1,
+     "why": "schoolHead"
+    }
+   ],
+   "ways": [
+    {
+     "way": "visit",
+     "value": "at the school",
+     "label": {
+      "en": "At the school",
+      "te": "బడిలో"
+     }
+    }
+   ],
+   "takes": {
+    "en": "Parents in the school management committee can bring their grievances through the head of the school.",
+    "te": "బడి యాజమాన్య కమిటీలోని తల్లిదండ్రులు తమ సమస్యలను ప్రధానోపాధ్యాయుల ద్వారా చెప్పవచ్చు."
+   }
+  },
+  {
+   "id": "school-mandal",
+   "name": {
+    "en": "Mandal Educational Officer",
+    "te": "మండల విద్యాశాఖ అధికారి (MEO)"
+   },
+   "state": "confirmed",
+   "checked_on": "2026-12-31",
+   "pages": [
+    {
+     "url": "https://cse.ap.gov.in/DSE/pdf/RTI_ACT_UPDATAED.pdf",
+     "kind": "official",
+     "page_date": "2022-05",
+     "label": {
+      "en": "Manual of the school department, May 2022",
+      "te": "పాఠశాల విద్యా శాఖ మాన్యువల్, మే 2022"
+     }
+    }
+   ],
+   "quote": "own words of the reader, atlas docs/council/_ask-laptop.md, S3: line of command, printed page 7",
+   "for": [
+    {
+     "kind": "school",
+     "step": 2,
+     "why": "schoolMandal"
+    }
+   ],
+   "ways": [
+    {
+     "way": "visit",
+     "value": "mandal education office",
+     "label": {
+      "en": "At the mandal education office",
+      "te": "మండల విద్యాశాఖ ఆఫీసులో"
+     }
+    }
+   ]
+  },
+  {
+   "id": "school-district",
+   "name": {
+    "en": "District Educational Officer",
+    "te": "జిల్లా విద్యాశాఖ అధికారి (DEO)"
+   },
+   "state": "confirmed",
+   "checked_on": "2026-12-31",
+   "pages": [
+    {
+     "url": "https://cse.ap.gov.in/DSE/pdf/RTI_ACT_UPDATAED.pdf",
+     "kind": "official",
+     "page_date": "2022-05",
+     "label": {
+      "en": "Manual of the school department, May 2022",
+      "te": "పాఠశాల విద్యా శాఖ మాన్యువల్, మే 2022"
+     }
+    }
+   ],
+   "quote": "own words of the reader, atlas docs/council/_ask-laptop.md, S3: line of command, printed page 7",
+   "for": [
+    {
+     "kind": "school",
+     "step": 2,
+     "why": "schoolDistrict"
+    }
+   ],
+   "ways": [
+    {
+     "way": "visit",
+     "value": "district education office",
+     "label": {
+      "en": "At the district education office",
+      "te": "జిల్లా విద్యాశాఖ ఆఫీసులో"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ration-line",
+   "name": {
+    "en": "Ration helpline for Andhra Pradesh",
+    "te": "ఆంధ్రప్రదేశ్ రేషన్ హెల్ప్‌లైన్"
+   },
+   "state": "confirmed",
+   "checked_on": "2026-12-31",
+   "pages": [
+    {
+     "url": "https://nfsa.gov.in/State/AP",
+     "kind": "official",
+     "page_date": "2026-12-30",
+     "label": {
+      "en": "National food security portal, 30 December 2026",
+      "te": "జాతీయ ఆహార భద్రత పోర్టల్, 30 డిసెంబర్ 2026"
+     }
+    },
+    {
+     "url": "https://nfsa.gov.in/portal/State_UT_Toll_Free_AA",
+     "kind": "official",
+     "page_date": "2026-12-30",
+     "label": {
+      "en": "List of the state helplines there",
+      "te": "రాష్ట్రాల హెల్ప్‌లైన్ల జాబితా"
+     }
+    }
+   ],
+   "quote": "Ration Card Management System https://epds2.ap.gov.in/ / Helpdesk No. : 1967 / 18004252977",
+   "for": [
+    {
+     "kind": "ration",
+     "step": 1,
+     "why": "helpdesk",
+     "parts": [
+      "closed",
+      "weight",
+      "card"
+     ]
+    }
+   ],
+   "ways": [
+    {
+     "way": "call",
+     "value": "1967"
+    },
+    {
+     "way": "call",
+     "value": "1800-425-2977"
+    }
+   ],
+   "takes": {
+    "en": "Questions and complaints about the ration system, says the list of the state helplines. Hours are not given.",
+    "te": "రేషన్ వ్యవస్థపై ప్రశ్నలు, ఫిర్యాదులు అని హెల్ప్‌లైన్ల జాబితా చెబుతోంది. పని వేళలు చెప్పలేదు."
+   }
+  },
+  {
+   "id": "ration-tahsildar",
+   "name": {
+    "en": "Tahsildar's office",
+    "te": "తహసీల్దార్ ఆఫీసు"
+   },
+   "state": "confirmed",
+   "checked_on": "2026-12-31",
+   "pages": [
+    {
+     "url": "https://www.livelaw.in/pdf_upload/2026/07/22/wp114152025-1-688542.pdf",
+     "kind": "court",
+     "page_date": "2026-03-02",
+     "label": {
+      "en": "High Court judgment of 2 March 2026, copy",
+      "te": "హైకోర్టు తీర్పు, 2 మార్చి 2026 (నకలు)"
+     }
+    }
+   ],
+   "quote": "own words of the reader, atlas docs/council/_ask-laptop.md, R3",
+   "for": [
+    {
+     "kind": "ration",
+     "step": 2,
+     "why": "rationInspect",
+     "parts": [
+      "closed",
+      "weight"
+     ]
+    }
+   ],
+   "ways": [
+    {
+     "way": "visit",
+     "value": "Tahsildar's office of the mandal",
+     "label": {
+      "en": "At the Tahsildar's office of the mandal",
+      "te": "మండల తహసీల్దార్ ఆఫీసులో"
+     }
+    }
+   ],
+   "takes": {
+    "en": "Inspects ration shops and reports.",
+    "te": "రేషన్ షాపులను తనిఖీ చేసి నివేదిక ఇస్తారు."
+   }
+  },
+  {
+   "id": "ration-rdo",
+   "name": {
+    "en": "Revenue Divisional Officer",
+    "te": "రెవెన్యూ డివిజనల్ అధికారి (RDO)"
+   },
+   "state": "confirmed",
+   "checked_on": "2026-12-31",
+   "pages": [
+    {
+     "url": "https://www.livelaw.in/pdf_upload/2026/07/22/wp114152025-1-688542.pdf",
+     "kind": "court",
+     "page_date": "2026-03-02",
+     "label": {
+      "en": "High Court judgment of 2 March 2026, copy",
+      "te": "హైకోర్టు తీర్పు, 2 మార్చి 2026 (నకలు)"
+     }
+    }
+   ],
+   "quote": "own words of the reader, atlas docs/council/_ask-laptop.md, R3",
+   "for": [
+    {
+     "kind": "ration",
+     "step": 2,
+     "why": "rationDecide",
+     "parts": [
+      "closed",
+      "weight"
+     ]
+    }
+   ],
+   "ways": [
+    {
+     "way": "visit",
+     "value": "Revenue Divisional Office",
+     "label": {
+      "en": "At the Revenue Divisional Office",
+      "te": "రెవెన్యూ డివిజన్ ఆఫీసులో"
+     }
+    }
+   ],
+   "takes": {
+    "en": "Appoints the dealer of a ration shop and can suspend or cancel the permit.",
+    "te": "రేషన్ డీలర్‌ను నియమిస్తారు; అనుమతిని నిలిపివేయవచ్చు లేదా రద్దు చేయవచ్చు."
+   }
+  },
+  {
+   "id": "land-secretariat",
+   "name": {
+    "en": "Village or ward secretariat: application",
+    "te": "గ్రామ, వార్డు సచివాలయం: దరఖాస్తు"
+   },
+   "state": "confirmed",
+   "checked_on": "2026-12-31",
+   "pages": [
+    {
+     "url": "https://apseva.ap.gov.in/assets/User-Manuals/CSP-User-Manual.pdf",
+     "kind": "official",
+     "label": {
+      "en": "Manual of the secretariat portal, 2021",
+      "te": "సచివాలయ పోర్టల్ మాన్యువల్, 2021"
+     }
+    },
+    {
+     "url": "https://anakapalli.ap.gov.in/gsws/",
+     "kind": "official",
+     "page_date": "2024-07-25",
+     "label": {
+      "en": "Page of Anakapalli district, July 2024 (survey)",
+      "te": "అనకాపల్లి జిల్లా పేజీ, జూలై 2024 (సర్వే)"
+     }
+    },
+    {
+     "url": "https://meebhoomi.ap.gov.in/",
+     "kind": "official",
+     "label": {
+      "en": "Land records page Meebhoomi (corrections)",
+      "te": "మీభూమి పేజీ (సవరణలు)"
+     }
+    }
+   ],
+   "quote": "own words of the reader, atlas docs/council/_ask-laptop.md, L2, L3, L4",
+   "for": [
+    {
+     "kind": "land",
+     "step": 1,
+     "why": "landApply",
+     "parts": [
+      "survey",
+      "records",
+      "passbook"
+     ]
+    }
+   ],
+   "ways": [
+    {
+     "way": "visit",
+     "value": "village or ward secretariat",
+     "label": {
+      "en": "At the secretariat of your village or ward",
+      "te": "మీ గ్రామ లేదా వార్డు సచివాలయంలో"
+     }
+    }
+   ],
+   "time": {
+    "en": "According to the manual of 2021: correction of a mistake in the records 30 days, change of owner with passbook 30 days, duplicate passbook 7 days. We do not know whether this still holds. For a survey we have no present figure.",
+    "te": "2021 మాన్యువల్ ప్రకారం: రికార్డుల్లో తప్పు సవరణ 30 రోజులు, పాస్‌బుక్‌తో యజమాని మార్పు 30 రోజులు, డూప్లికేట్ పాస్‌బుక్ 7 రోజులు. ఇప్పుడూ ఇదే గడువా, మాకు తెలియదు. సర్వేకు ఇప్పటి గడువు మా దగ్గర లేదు."
+   }
+  },
+  {
+   "id": "land-tahsildar",
+   "name": {
+    "en": "Tahsildar's office",
+    "te": "తహసీల్దార్ ఆఫీసు"
+   },
+   "state": "confirmed",
+   "checked_on": "2026-12-31",
+   "pages": [
+    {
+     "url": "https://apseva.ap.gov.in/assets/User-Manuals/CSP-User-Manual.pdf",
+     "kind": "official",
+     "label": {
+      "en": "Manual of the secretariat portal, 2021",
+      "te": "సచివాలయ పోర్టల్ మాన్యువల్, 2021"
+     }
+    }
+   ],
+   "quote": "own words of the reader, atlas docs/council/_ask-laptop.md, L2, L3, L4",
+   "for": [
+    {
+     "kind": "land",
+     "step": 2,
+     "why": "landDecide",
+     "parts": [
+      "survey",
+      "records",
+      "passbook"
+     ]
+    }
+   ],
+   "ways": [
+    {
+     "way": "visit",
+     "value": "Tahsildar's office of the mandal",
+     "label": {
+      "en": "At the Tahsildar's office of the mandal",
+      "te": "మండల తహసీల్దార్ ఆఫీసులో"
+     }
+    }
+   ]
+  },
+  {
+   "id": "land-panchayat",
+   "name": {
+    "en": "Panchayat Secretary",
+    "te": "పంచాయతీ కార్యదర్శి"
+   },
+   "state": "confirmed",
+   "checked_on": "2026-12-31",
+   "pages": [
+    {
+     "url": "https://etcsrikalahasti.ap.gov.in/assets/PDF/2011PR_MS188.pdf",
+     "kind": "official",
+     "page_date": "2011-07-21",
+     "label": {
+      "en": "Rules of the state of 21 July 2011 (G.O.Ms.No.188)",
+      "te": "రాష్ట్ర నిబంధనలు, 21 జూలై 2011 (G.O.Ms.No.188)"
+     }
+    }
+   ],
+   "quote": "the responsibility of protection of such lands lies solely with the Gram Panchayat",
+   "for": [
+    {
+     "kind": "land",
+     "step": 1,
+     "why": "landPanchayat",
+     "parts": [
+      "public"
+     ],
+     "where": "village"
+    }
+   ],
+   "ways": [
+    {
+     "way": "visit",
+     "value": "office of the village council",
+     "label": {
+      "en": "At the office of the village council",
+      "te": "గ్రామ పంచాయతీ ఆఫీసులో"
+     }
+    }
+   ],
+   "takes": {
+    "en": "Roads, drains, parks, open plots and donated land of the village council. Tanks, grazing land and burial grounds are a shared duty with the Revenue Department. The rules are of 2011; we did not check later changes.",
+    "te": "పంచాయతీ రోడ్లు, కాలువలు, పార్కులు, ఖాళీ స్థలాలు, దానంగా ఇచ్చిన భూమి. చెరువులు, మేత భూములు, శ్మశానాలు రెవెన్యూ శాఖతో కలిసి చూస్తారు. ఇవి 2011 నిబంధనలు; తర్వాతి మార్పులు మేము చూడలేదు."
+   }
+  },
+  {
+   "id": "land-survey",
+   "name": {
+    "en": "Mandal surveyor, at the Tahsildar's office",
+    "te": "మండల సర్వేయర్, తహసీల్దార్ ఆఫీసు"
+   },
+   "state": "confirmed",
+   "for": [
+    {
+     "kind": "land",
+     "step": 2,
+     "why": "surveyor",
+     "parts": [
+      "public"
+     ]
+    }
+   ],
+   "ways": [
+    {
+     "way": "visit",
+     "value": "Tahsildar's office of the mandal",
+     "label": {
+      "en": "At the Tahsildar's office of the mandal",
+      "te": "మండల తహసీల్దార్ ఆఫీసులో"
+     }
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://konaseema.ap.gov.in/survey-land-records/",
+     "kind": "official"
+    }
+   ],
+   "checked_on": "2026-12-31",
+   "quote": "Regular administration in Tahsildars offices in the Mandals the Mndal Surveyors will attend the Land related works i e., House sites Survey, Demarcation of “F” -line boundaries, Patta sub-divisions, Land Acquisition, Alienation, Assignment, LCC, Encroachment survey in Govt. lands.",
+   "why_all_districts": "The sentence speaks of 'the Mandals' and of a duty, not of a special rule of Konaseema; the page then speaks of a survey of the whole state. It is still the page of one district, so the app names it (`takes`).",
+   "takes": {
+    "en": "House sites, boundaries (\"F\" line), sub-divisions, survey of encroachments on government land. So says the page of Konaseema district; we found no page for the whole state.",
+    "te": "ఇళ్ల స్థలాల సర్వే, హద్దులు (\"F\" లైన్), సబ్ డివిజన్లు, ప్రభుత్వ భూమి ఆక్రమణల సర్వే. ఇది కోనసీమ జిల్లా పేజీలో ఉంది; రాష్ట్రం మొత్తానికి చెప్పే పేజీ మాకు దొరకలేదు."
+   }
+  },
+  {
+   "id": "land-survey-district",
+   "name": {
+    "en": "Assistant Director of Survey, district",
+    "te": "జిల్లా సర్వే శాఖ అసిస్టెంట్ డైరెక్టర్"
+   },
+   "state": "confirmed",
+   "checked_on": "2026-12-31",
+   "pages": [
+    {
+     "url": "https://konaseema.ap.gov.in/survey-land-records/",
+     "kind": "official"
+    }
+   ],
+   "quote": "In District level the Assistant Director will monitor the above Survey works among the district with the help of two Inspectors of Survey",
+   "for": [
+    {
+     "kind": "land",
+     "step": 2,
+     "why": "surveyNext",
+     "parts": [
+      "public"
+     ]
+    },
+    {
+     "kind": "land",
+     "step": 2,
+     "why": "surveyDistrict",
+     "parts": [
+      "survey"
+     ]
+    }
+   ],
+   "takes": {
+    "en": "Watches over the survey work in the district. So says the page of Konaseema district.",
+    "te": "జిల్లాలో సర్వే పనులను పర్యవేక్షిస్తారు. ఇది కోనసీమ జిల్లా పేజీలో ఉంది."
+   },
+   "ways": [
+    {
+     "way": "visit",
+     "value": "survey and land records office of the district",
+     "label": {
+      "en": "At the survey and land records office of the district",
+      "te": "జిల్లా సర్వే, భూమి రికార్డుల ఆఫీసులో"
+     }
+    }
+   ]
+  },
+  {
+   "id": "meeseva",
+   "name": {
+    "en": "MeeSeva centre",
+    "te": "మీసేవ కేంద్రం"
+   },
+   "state": "confirmed",
+   "checked_on": "2026-12-31",
+   "pages": [
+    {
+     "url": "https://ananthapuramu.ap.gov.in/service/revenue-services/",
+     "kind": "official",
+     "label": {
+      "en": "Page of Ananthapuramu district",
+      "te": "అనంతపురం జిల్లా పేజీ"
+     }
+    },
+    {
+     "url": "http://apasp.meeseva.gov.in/manuals/Revenue/F-Line%20Application(New)%20-User%20Manual%20For%20Kiosk%20Ver%201.0.pdf",
+     "kind": "official",
+     "label": {
+      "en": "MeeSeva manual for a survey (F-Line), 2016",
+      "te": "సర్వే (F-లైన్) మీసేవ మాన్యువల్, 2016"
+     }
+    }
+   ],
+   "quote": "A number of services are provided to the citizens through Meeseva. ... Pattadar Pass Book Replacement Service (EPASSBOOK- Replacement) / New Pattadhar Passbook(EPASSBOOK-New) / MUTATION / MUTATION AND E-PASSBOOK",
+   "for": [
+    {
+     "kind": "land",
+     "step": 3,
+     "why": "apply",
+     "parts": [
+      "passbook",
+      "records"
+     ]
+    },
+    {
+     "kind": "land",
+     "step": 3,
+     "why": "applySurvey",
+     "parts": [
+      "survey"
+     ]
+    }
+   ],
+   "takes": {
+    "en": "New passbook, replacement of a passbook, change of the owner in the records (mutation). So says the page of Ananthapuramu district. It does not name the correction of mistakes.",
+    "te": "కొత్త పాస్‌బుక్, పాస్‌బుక్ మార్పిడి, రికార్డుల్లో యజమాని మార్పు (మ్యుటేషన్). ఇది అనంతపురం జిల్లా పేజీలో ఉంది. తప్పుల సవరణ గురించి ఆ పేజీలో లేదు."
+   },
+   "ways": [
+    {
+     "way": "visit",
+     "value": "nearest MeeSeva centre",
+     "label": {
+      "en": "At the nearest MeeSeva centre",
+      "te": "దగ్గరలోని మీసేవ కేంద్రంలో"
+     }
+    }
+   ]
+  },
+  {
+   "id": "power-prakasam",
+   "name": {
+    "en": "Electricity complaints, Prakasam district",
+    "te": "కరెంటు ఫిర్యాదులు, ప్రకాశం జిల్లా"
+   },
+   "state": "confirmed",
+   "checked_on": "2026-12-31",
+   "pages": [
+    {
+     "url": "https://prakasam.ap.gov.in/helpline/",
+     "kind": "official"
+    }
+   ],
+   "quote": "Electricity Complaints : 155333",
+   "for": [
+    {
+     "kind": "electricity",
+     "step": 2,
+     "why": "districtPage",
+     "district": "d:517"
+    }
+   ],
+   "ways": [
+    {
+     "way": "call",
+     "value": "155333"
+    }
+   ]
+  },
+  {
+   "id": "line-cyber",
+   "name": {
+    "en": "Online fraud: 1930",
+    "te": "ఆన్‌లైన్ మోసం: 1930"
+   },
+   "state": "confirmed",
+   "checked_on": "2026-12-31",
+   "pages": [
+    {
+     "url": "https://i4c.mha.gov.in/ncrp.aspx",
+     "kind": "official",
+     "page_date": "2026-12-29",
+     "label": {
+      "en": "Page of the Indian Cybercrime Coordination Centre, 29 December 2026",
+      "te": "భారత సైబర్ నేరాల సమన్వయ కేంద్రం పేజీ, 29 డిసెంబర్ 2026"
+     }
+    }
+   ],
+   "quote": "opened_2026-12-31.json, cyber-fraud-helpline-1930",
+   "for": [
+    {
+     "kind": "other",
+     "step": 1,
+     "why": "line",
+     "parts": [
+      "cyber"
+     ]
+    }
+   ],
+   "ways": [
+    {
+     "way": "call",
+     "value": "1930"
+    },
+    {
+     "way": "portal",
+     "value": "https://cybercrime.gov.in"
+    }
+   ],
+   "takes": {
+    "en": "Money lost through online banking, cards, UPI or payment apps, in all states. Every cybercrime on the page.",
+    "te": "ఆన్‌లైన్ బ్యాంకింగ్, కార్డు, UPI, చెల్లింపు యాప్‌ల ద్వారా పోయిన డబ్బు; అన్ని రాష్ట్రాలకు. వెబ్ పేజీలో అన్ని సైబర్ నేరాలు."
+   }
+  },
+  {
+   "id": "line-women",
+   "name": {
+    "en": "Woman in trouble: 112, 1091",
+    "te": "మహిళలకు వేధింపులు: 112, 1091"
+   },
+   "state": "confirmed",
+   "checked_on": "2026-12-31",
+   "pages": [
+    {
+     "url": "https://prakasam.ap.gov.in/helpline/",
+     "kind": "official",
+     "page_date": "2024-11-02",
+     "label": {
+      "en": "Page of Prakasam district, November 2024",
+      "te": "ప్రకాశం జిల్లా పేజీ, నవంబర్ 2024"
+     }
+    }
+   ],
+   "quote": "opened_2026-12-31.json, women-helpline-181 (181 itself: no page of Andhra Pradesh, not shown)",
+   "for": [
+    {
+     "kind": "other",
+     "step": 1,
+     "why": "line",
+     "parts": [
+      "woman"
+     ]
+    }
+   ],
+   "ways": [
+    {
+     "way": "call",
+     "value": "112"
+    },
+    {
+     "way": "call",
+     "value": "1091"
+    }
+   ],
+   "takes": {
+    "en": "Crimes against women and children. So says the page of Prakasam district; 112 works everywhere.",
+    "te": "మహిళలు, పిల్లలపై నేరాలు. ఇది ప్రకాశం జిల్లా పేజీలో ఉంది; 112 అన్నిచోట్లా పనిచేస్తుంది."
+   }
+  },
+  {
+   "id": "line-child",
+   "name": {
+    "en": "Child in need: 1098",
+    "te": "పిల్లలకు సహాయం: 1098"
+   },
+   "state": "confirmed",
+   "checked_on": "2026-12-31",
+   "pages": [
+    {
+     "url": "https://prakasam.ap.gov.in/helpline/",
+     "kind": "official",
+     "page_date": "2024-11-02",
+     "label": {
+      "en": "Page of Prakasam district, November 2024",
+      "te": "ప్రకాశం జిల్లా పేజీ, నవంబర్ 2024"
+     }
+    }
+   ],
+   "quote": "Child Helpline : 1098",
+   "for": [
+    {
+     "kind": "other",
+     "step": 1,
+     "why": "line",
+     "parts": [
+      "child"
+     ]
+    }
+   ],
+   "ways": [
+    {
+     "way": "call",
+     "value": "1098"
+    }
+   ],
+   "takes": {
+    "en": "Helpline for children, on the page of Prakasam district.",
+    "te": "పిల్లల హెల్ప్‌లైన్; ప్రకాశం జిల్లా పేజీలో ఉంది."
+   }
+  },
+  {
+   "id": "line-elder",
+   "name": {
+    "en": "Old people: 14567",
+    "te": "వృద్ధులకు: 14567"
+   },
+   "state": "confirmed",
+   "checked_on": "2026-12-31",
+   "pages": [
+    {
+     "url": "https://www.dosje.gov.in/schemes-and-services/elderline/",
+     "kind": "official",
+     "page_date": "2026-10-24",
+     "label": {
+      "en": "Page of the ministry, 24 October 2026",
+      "te": "కేంద్ర మంత్రిత్వ శాఖ పేజీ, 24 అక్టోబర్ 2026"
+     }
+    }
+   ],
+   "quote": "opened_2026-12-31.json, elderline-14567",
+   "for": [
+    {
+     "kind": "other",
+     "step": 1,
+     "why": "line",
+     "parts": [
+      "elder"
+     ]
+    }
+   ],
+   "ways": [
+    {
+     "way": "call",
+     "value": "14567"
+    }
+   ],
+   "takes": {
+    "en": "Care homes, health, pensions, legal questions, help for old people who are abused or homeless.",
+    "te": "వృద్ధాశ్రమాలు, ఆరోగ్యం, పింఛను, న్యాయ ప్రశ్నలు; వేధింపులకు గురైన లేదా ఇల్లు లేని వృద్ధులకు సహాయం."
+   },
+   "time": {
+    "en": "Every day from 8 am to 8 pm",
+    "te": "ప్రతిరోజూ ఉదయం 8 నుంచి రాత్రి 8 వరకు"
+   }
+  },
+  {
+   "id": "line-crop",
+   "name": {
+    "en": "Insured crop damaged: within 72 hours",
+    "te": "బీమా పంట నష్టం: 72 గంటల్లోపు"
+   },
+   "state": "confirmed",
+   "checked_on": "2026-12-31",
+   "pages": [
+    {
+     "url": "https://sansad.in/getFile/loksabhaquestions/annex/182/AU1270_jPqolN.pdf?source=pqals",
+     "kind": "official",
+     "page_date": "2024-07-30",
+     "label": {
+      "en": "Answer of the ministry in the Lok Sabha, 30 July 2024",
+      "te": "లోక్‌సభలో మంత్రిత్వ శాఖ జవాబు, 30 జూలై 2024"
+     }
+    }
+   ],
+   "quote": "opened_2026-12-31.json, crop-loss-reports",
+   "for": [
+    {
+     "kind": "other",
+     "step": 1,
+     "why": "crop",
+     "parts": [
+      "crop"
+     ]
+    }
+   ],
+   "ways": [
+    {
+     "way": "portal",
+     "value": "https://pmfby.gov.in"
+    }
+   ],
+   "takes": {
+    "en": "Hail, flooding of the field, cloudburst; harvested crops after a cyclone or rain out of season. For drought or flood over a wide area no single report is needed.",
+    "te": "వడగళ్లు, పొలం మునక, కుండపోత వాన; తుఫాను లేదా అకాల వర్షంతో కోసిన పంట నష్టం. పెద్ద ప్రాంతంలో కరువు లేదా వరదకు విడిగా చెప్పనవసరం లేదు."
+   }
+  }
+ ],
+ "replace_how": "Entries of channels_2026-12-23.json that newer opened pages correct: pages, day and ways of the call are replaced, other ways stay. 1902 stands on the start page of the state system, 1100 only in its FAQ for emergency issues (opened from India on 31 December 2026).",
+ "replace": {
+  "pgrs": {
+   "checked_on": "2026-12-31",
+   "pages": [
+    {
+     "url": "https://pgrs.ap.gov.in/",
+     "kind": "official"
+    },
+    {
+     "url": "https://pgrs.ap.gov.in/Home/Faqs",
+     "kind": "official"
+    }
+   ],
+   "call": [
+    {
+     "way": "call",
+     "value": "1902"
+    },
+    {
+     "way": "call",
+     "value": "1100",
+     "page": "https://pgrs.ap.gov.in/Home/Faqs",
+     "checked_on": "2026-12-31",
+     "said": {
+      "en": "For emergency issues the questions-and-answers page of the same system names",
+      "te": "అత్యవసర విషయాలకు అదే వ్యవస్థ ప్రశ్నలు-జవాబుల పేజీలో ఉన్న నంబర్"
+     }
+    }
+   ]
+  },
+  "power-central": {
+   "checked_on": "2026-12-31",
+   "pages": [
+    {
+     "url": "https://apcpdcl.in/phone-numbers.php",
+     "kind": "official"
+    }
+   ],
+   "call": [
+    {
+     "way": "call",
+     "value": "1912"
+    },
+    {
+     "way": "call",
+     "value": "1800-425-5058"
+    }
+   ]
+  }
+ }
+}

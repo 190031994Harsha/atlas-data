@@ -30,6 +30,7 @@
     "additionalProperties": false,
     "minProperties": 1
    },
+   "paper": {"type": "string", "pattern": "^src:"},
    "kind": {
     "enum": [
      "dam",

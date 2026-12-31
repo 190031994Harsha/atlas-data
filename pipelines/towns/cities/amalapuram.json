@@ -1,0 +1,453 @@
+{
+ "places": [
+  {
+   "id": "o:n10833897313",
+   "en": "APSRTC bus stand",
+   "te": "ఆర్టీసీ బస్టాండ్",
+   "k": "bus",
+   "at": [
+    81.99779,
+    16.57983
+   ],
+   "by": "a2"
+  },
+  {
+   "id": "ov:0473d4f8-a93d-4056-8583-885fbc4515cb",
+   "en": "Clock Tower Centre",
+   "te": "గడియార స్తంభం సెంటర్",
+   "k": "circle",
+   "at": [
+    82.00329,
+    16.57751
+   ],
+   "by": "a2"
+  },
+  {
+   "id": "o:n10833897324",
+   "en": "Yerra Kaluva bus stop",
+   "k": "bus",
+   "at": [
+    82.01844,
+    16.58551
+   ],
+   "by": "a2"
+  },
+  {
+   "id": "o:n2790256731",
+   "en": "Area Hospital",
+   "te": "ఏరియా ఆసుపత్రి",
+   "k": "health",
+   "at": [
+    82.00859,
+    16.58758
+   ],
+   "by": "a2"
+  },
+  {
+   "id": "o:n6768492124",
+   "en": "Konaseema Institute of Medical Sciences (KIMS)",
+   "k": "health",
+   "at": [
+    82.02242,
+    16.59112
+   ],
+   "by": "a2"
+  },
+  {
+   "id": "o:w274261321",
+   "en": "Court",
+   "te": "కోర్టు",
+   "k": "office",
+   "at": [
+    82.00763,
+    16.5875
+   ],
+   "by": "a2"
+  },
+  {
+   "id": "o:w269252848",
+   "en": "SKBR College",
+   "te": "ఎస్‌కేబీఆర్ కళాశాల",
+   "k": "learn",
+   "at": [
+    81.99712,
+    16.56768
+   ],
+   "by": "a2"
+  },
+  {
+   "id": "o:w942546129",
+   "en": "ITI College",
+   "te": "ఐటీఐ",
+   "k": "learn",
+   "at": [
+    82.01247,
+    16.5745
+   ],
+   "by": "a2"
+  },
+  {
+   "id": "o:w274252088",
+   "en": "GMC Balayogi Stadium",
+   "k": "stadium",
+   "at": [
+    82.01187,
+    16.59826
+   ],
+   "by": "a2"
+  },
+  {
+   "id": "o:w274252745",
+   "en": "GMC Balayogi Park",
+   "k": "park",
+   "at": [
+    82.01248,
+    16.59766
+   ],
+   "by": "a2"
+  },
+  {
+   "id": "o:n14049203938",
+   "en": "Amalapuram Park",
+   "te": "అమలాపురం పార్కు",
+   "k": "park",
+   "at": [
+    82.0018,
+    16.57054
+   ],
+   "by": "a2"
+  },
+  {
+   "id": "o:w1324891498",
+   "en": "ZP Boys High School ground",
+   "te": "జడ్పీ బాలుర ఉన్నత పాఠశాల మైదానం",
+   "k": "stadium",
+   "at": [
+    82.00505,
+    16.57431
+   ],
+   "by": "a2"
+  },
+  {
+   "id": "o:n2784797875",
+   "en": "Sri Venkateswara Swamy temple",
+   "te": "వేంకటేశ్వరస్వామి గుడి",
+   "k": "worship",
+   "at": [
+    82.01283,
+    16.58054
+   ],
+   "by": "a2"
+  },
+  {
+   "id": "o:n3407003837",
+   "en": "Subrahmanyeswara Swamy temple",
+   "te": "సుబ్రహ్మణ్యేశ్వర స్వామి దేవాలయం",
+   "k": "worship",
+   "at": [
+    82.00246,
+    16.57282
+   ],
+   "by": "a2"
+  },
+  {
+   "id": "o:n3406971303",
+   "en": "Sai Baba temple",
+   "te": "సాయిబాబా మందిరం",
+   "k": "worship",
+   "at": [
+    82.00203,
+    16.56978
+   ],
+   "by": "a2"
+  }
+ ],
+ "quarters": [
+  {
+   "en": "Peruru",
+   "te": "పేరూరు",
+   "at": [
+    81.97926,
+    16.54828
+   ],
+   "by": "a2"
+  },
+  {
+   "en": "Indupalle",
+   "te": "ఇందుపల్లి",
+   "at": [
+    81.97802,
+    16.57185
+   ],
+   "by": "a2"
+  },
+  {
+   "en": "Nadipudi",
+   "te": "నడిపూడి",
+   "at": [
+    81.98139,
+    16.60486
+   ],
+   "by": "a2"
+  },
+  {
+   "en": "Sakuru",
+   "te": "సాకూరు",
+   "at": [
+    81.97199,
+    16.57139
+   ],
+   "by": "a2"
+  },
+  {
+   "en": "A. Vemavaram",
+   "te": "ఎ.వేమవరం",
+   "at": [
+    82.01839,
+    16.61044
+   ],
+   "by": "a2"
+  },
+  {
+   "en": "Vanne Chintalapudi",
+   "te": "వన్నె చింతలపూడి",
+   "at": [
+    82.03837,
+    16.55797
+   ],
+   "by": "a2"
+  },
+  {
+   "en": "Kamanagaruvu",
+   "at": [
+    82.03478,
+    16.57619
+   ],
+   "by": "a2"
+  },
+  {
+   "en": "Perurupeta",
+   "at": [
+    81.9904,
+    16.54757
+   ],
+   "by": "a2"
+  }
+ ],
+ "facts": [
+  {
+   "en": "Amalapuram is the headquarters and the largest town of Dr. B.R. Ambedkar Konaseema district.",
+   "te": "డాక్టర్ బి.ఆర్. అంబేడ్కర్ కోనసీమ జిల్లాకు అమలాపురం ప్రధాన కేంద్రం. ఆ జిల్లాలో ఇదే అతి పెద్ద పట్టణం.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 0,
+   "by": "a2"
+  },
+  {
+   "en": "In Konaseema district coconut is grown in 316 villages, on 96,336 acres.",
+   "te": "కోనసీమ జిల్లాలో 316 గ్రామాల్లో, 96,336 ఎకరాల్లో కొబ్బరి సాగవుతోంది.",
+   "as_of": "2026",
+   "kind": "official",
+   "page": 1,
+   "by": "a2"
+  },
+  {
+   "en": "SKBR College was founded in 1951. It is the oldest college in Konaseema.",
+   "te": "ఎస్‌కేబీఆర్ కళాశాలను 1951లో స్థాపించారు. కోనసీమలో ఇదే అతి పాత కళాశాల.",
+   "as_of": "1951",
+   "kind": "reported",
+   "page": 0,
+   "by": "a2"
+  }
+ ],
+ "projects": [
+  "p:amalapuram-medical-college"
+ ],
+ "tour": [
+  {
+   "title": {
+    "en": "The chief town of Konaseema",
+    "te": "కోనసీమ ప్రధాన పట్టణం"
+   },
+   "text": {
+    "en": "Amalapuram is the headquarters of Konaseema district. In this district coconut is grown in 316 villages, on 96,336 acres.",
+    "te": "అమలాపురం కోనసీమ జిల్లా ప్రధాన కేంద్రం. ఈ జిల్లాలో 316 గ్రామాల్లో, 96,336 ఎకరాల్లో కొబ్బరి సాగవుతోంది."
+   },
+   "at": [
+    82.004,
+    16.578
+   ],
+   "zoom": 13.4,
+   "pitch": 45,
+   "bearing": 0,
+   "pages": [
+    0,
+    1
+   ]
+  },
+  {
+   "title": {
+    "en": "Clock Tower Centre",
+    "te": "గడియార స్తంభం సెంటర్"
+   },
+   "text": {
+    "en": "Several streets of the town meet at this crossing. It is called the Clock Tower Centre.",
+    "te": "ఊళ్లోని పలు వీధులు ఈ కూడలిలో కలుస్తాయి. దీన్ని గడియార స్తంభం సెంటర్ అంటారు."
+   },
+   "at": [
+    82.0033,
+    16.5775
+   ],
+   "zoom": 16.6,
+   "pitch": 55,
+   "bearing": 0,
+   "pages": [
+    "src:osm",
+    "src:overture-places"
+   ],
+   "spot": "ov:0473d4f8-a93d-4056-8583-885fbc4515cb"
+  },
+  {
+   "title": {
+    "en": "SKBR College",
+    "te": "ఎస్‌కేబీఆర్ కళాశాల"
+   },
+   "text": {
+    "en": "This college was founded in 1951. It is the oldest one in Konaseema.",
+    "te": "ఈ కళాశాలను 1951లో స్థాపించారు. కోనసీమలో ఇదే అతి పాతది."
+   },
+   "at": [
+    81.99712,
+    16.56768
+   ],
+   "zoom": 16.4,
+   "pitch": 55,
+   "bearing": 20,
+   "pages": [
+    0,
+    "src:osm"
+   ],
+   "spot": "o:w269252848"
+  },
+  {
+   "title": {
+    "en": "Stadium and park",
+    "te": "స్టేడియం, పార్కు"
+   },
+   "text": {
+    "en": "North of the town lie a stadium and a park. Both carry the name of G.M.C. Balayogi, a former Speaker of the Lok Sabha.",
+    "te": "ఊరికి ఉత్తరాన ఒక స్టేడియం, ఒక పార్కు ఉన్నాయి. రెండింటికీ లోక్‌సభ మాజీ స్పీకర్ జి.ఎం.సి. బాలయోగి పేరు పెట్టారు."
+   },
+   "at": [
+    82.0121,
+    16.598
+   ],
+   "zoom": 15.8,
+   "pitch": 55,
+   "bearing": -20,
+   "pages": [
+    2,
+    "src:osm"
+   ],
+   "spot": "o:w274252088"
+  }
+ ],
+ "ride": {
+  "via": [
+   [
+    82.018502,
+    16.58556
+   ],
+   [
+    82.014423,
+    16.581115
+   ],
+   [
+    82.008703,
+    16.579571
+   ],
+   [
+    82.006106,
+    16.577628
+   ],
+   [
+    82.003211,
+    16.577473
+   ],
+   [
+    81.998511,
+    16.5676
+   ]
+  ],
+  "say": [
+   {
+    "at": [
+     82.0181,
+     16.5851
+    ],
+    "en": "Yerra Kaluva",
+    "te": "ఎర్ర కాలువ"
+   },
+   {
+    "at": [
+     82.0128,
+     16.5806
+    ],
+    "en": "Sri Venkateswara Swamy temple",
+    "te": "వేంకటేశ్వరస్వామి గుడి"
+   },
+   {
+    "at": [
+     82.0033,
+     16.5775
+    ],
+    "en": "Clock Tower Centre",
+    "te": "గడియార స్తంభం సెంటర్"
+   },
+   {
+    "at": [
+     82.0015,
+     16.5725
+    ],
+    "en": "Main Road",
+    "te": "మెయిన్ రోడ్డు"
+   },
+   {
+    "at": [
+     81.9985,
+     16.5676
+    ],
+    "en": "SKBR College near by",
+    "te": "దగ్గరలో ఎస్‌కేబీఆర్ కళాశాల"
+   }
+  ]
+ },
+ "read": {
+  "tour": {
+   "by": "a2"
+  },
+  "ride": {
+   "by": "a2"
+  }
+ },
+ "pages": [
+  {
+   "title": "Amalapuram",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Amalapuram",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "One District One Product Initiative",
+   "publisher": "Dr. B.R. Ambedkar Konaseema district administration",
+   "url": "https://konaseema.ap.gov.in/?p=30963",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Mummidivaram",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Mummidivaram",
+   "opened": "2026-12-31"
+  }
+ ]
+}

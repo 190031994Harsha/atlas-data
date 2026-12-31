@@ -1,0 +1,141 @@
+{
+ "read": "2026-12-31",
+ "rows": [
+  {
+   "id": "p:ramayapatnam-port",
+   "field": "step",
+   "claim": "Second phases of the four new ports are to add another 300 million tonnes a year by 2047, for about ₹18,000 crore together.",
+   "verdict": "less",
+   "page_says": "The state survey 2024-25 says the Maritime Board has proposed to take up the second phases of the four ports by 2047, for roughly Rs 18,000 crore and 300 million tonnes a year more. It is a proposal of the board, not a decided programme. (The address answers a GitHub machine with http 403; the copy of the same address in release raw was read.)",
+   "source_url": "https://d1iqs11s118g8j.cloudfront.net/uploads/index-docs/AP_Socio_Economic_Survey_2024_25.pdf",
+   "do": "keep, word it as proposed by the Andhra Pradesh Maritime Board (state survey 2024-25)"
+  },
+  {
+   "id": "p:mulapeta-port",
+   "field": "step",
+   "claim": "Second phases of the four new ports are to add another 300 million tonnes a year by 2047, for about ₹18,000 crore together.",
+   "verdict": "less",
+   "page_says": "The state survey 2024-25 says the Maritime Board has proposed to take up the second phases of the four ports by 2047, for roughly Rs 18,000 crore and 300 million tonnes a year more. It is a proposal of the board, not a decided programme. (The address answers a GitHub machine with http 403; the copy of the same address in release raw was read.)",
+   "source_url": "https://d1iqs11s118g8j.cloudfront.net/uploads/index-docs/AP_Socio_Economic_Survey_2024_25.pdf",
+   "do": "keep, word it as proposed by the Andhra Pradesh Maritime Board (state survey 2024-25)"
+  },
+  {
+   "id": "p:machilipatnam-port",
+   "field": "step",
+   "claim": "Second phases of the four new ports are to add another 300 million tonnes a year by 2047, for about ₹18,000 crore together.",
+   "verdict": "less",
+   "page_says": "The state survey 2024-25 says the Maritime Board has proposed to take up the second phases of the four ports by 2047, for roughly Rs 18,000 crore and 300 million tonnes a year more. It is a proposal of the board, not a decided programme. (The address answers a GitHub machine with http 403; the copy of the same address in release raw was read.)",
+   "source_url": "https://d1iqs11s118g8j.cloudfront.net/uploads/index-docs/AP_Socio_Economic_Survey_2024_25.pdf",
+   "do": "keep, word it as proposed by the Andhra Pradesh Maritime Board (state survey 2024-25)"
+  },
+  {
+   "id": "p:kakinada-gateway-port",
+   "field": "step",
+   "claim": "Second phases of the four new ports are to add another 300 million tonnes a year by 2047, for about ₹18,000 crore together.",
+   "verdict": "less",
+   "page_says": "The state survey 2024-25 says the Maritime Board has proposed to take up the second phases of the four ports by 2047, for roughly Rs 18,000 crore and 300 million tonnes a year more. It is a proposal of the board, not a decided programme. (The address answers a GitHub machine with http 403; the copy of the same address in release raw was read.)",
+   "source_url": "https://d1iqs11s118g8j.cloudfront.net/uploads/index-docs/AP_Socio_Economic_Survey_2024_25.pdf",
+   "do": "keep, word it as proposed by the Andhra Pradesh Maritime Board (state survey 2024-25)"
+  },
+  {
+   "id": "p:mulapeta-port",
+   "field": "step",
+   "claim": "The first phase is to be complete by August 2027.",
+   "verdict": "less",
+   "page_says": "Page of 15 December 2026: the Chief Minister told the collectors that Mulapeta is aimed at August 2027. Other pages give other dates: district sources spoke of commissioning in May 2027 (Deccan Chronicle, 11 December 2026), and a summary of 8 November 2026 gives June 2027 as the contractor's extended deadline.",
+   "source_url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/cm-naidu-announces-state-level-jaldhara-awards-from-next-year-2014313",
+   "do": "keep, word it as said by the Chief Minister on 15 December 2026; do not state it as a fixed date"
+  },
+  {
+   "id": "p:machilipatnam-port",
+   "field": "step",
+   "claim": "The port is to be complete by October 2027.",
+   "verdict": "less",
+   "page_says": "Page of 15 December 2026: the Chief Minister named October 2027 for Machilipatnam at the collectors' conference. A minister spoke of March 2027 on 13 August 2026, and a summary of 8 November 2026 gives December 2027 as the contractor's extended deadline.",
+   "source_url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/cm-naidu-announces-state-level-jaldhara-awards-from-next-year-2014313",
+   "do": "keep, word it as said by the Chief Minister on 15 December 2026; sources differ (March, October, December 2027)"
+  },
+  {
+   "id": "p:polavaram-hydro",
+   "field": "step",
+   "claim": "All twelve machines are to run by December 2028.",
+   "verdict": "less",
+   "page_says": "Page of 10 February 2026: six or seven of the twelve machines by June or July 2027 is readable. The sentence on the whole station ends at 'by December' in the lines handed over (cut at 300 characters, also on the AMP address); the year was not seen by the second reader.",
+   "source_url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/960-mw-polavaram-hydel-power-generation-targeted-by-july-2027-1936305",
+   "do": "keep only if the year 2028 is read in full on the page; otherwise drop this step"
+  },
+  {
+   "id": "p:polavaram-hydro",
+   "field": "target",
+   "claim": "target 2028-12",
+   "verdict": "less",
+   "page_says": "Same sentence: the month December is readable, the year is cut off in the lines handed over. The headline of the page names only July 2027 for the first power.",
+   "source_url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/960-mw-polavaram-hydel-power-generation-targeted-by-july-2027-1936305",
+   "do": "keep only if the year is read in full; otherwise drop the target 2028-12"
+  },
+  {
+   "id": "p:raiden-infotech-india",
+   "field": "step",
+   "claim": "Operation is planned from July 2028.",
+   "verdict": "less",
+   "page_says": "Page of 6 December 2026: July 2028 is the aim of Google's three-campus cluster (Adivivaram, Tarluvada, Rambilli) and holds only if approvals and clearances arrive. The page speaks of the 1,000 MW proposal of Raiden Infotech as handed in separately and gives no start date for it.",
+   "source_url": "https://www.outlookbusiness.com/deeptech/tech/google-to-invest-10-bn-in-building-1-gw-data-centre-cluster-at-visakhapatnam",
+   "do": "keep, word it as: Google's cluster aims at July 2028 if approvals come (reported); or drop for this item"
+  },
+  {
+   "id": "p:syrma-sgs-technology",
+   "field": "stage",
+   "claim": "stage construction (2026-12-20)",
+   "verdict": "less",
+   "page_says": "Page of 20 December 2026: the factory is 'taking shape', was unveiled on 1 December 2025, is called the first project 'grounded' under the state's components policy, and commercial production is expected in April 2027. No building work, no progress figure and no foundation date are described. In the state's lists 'grounded' includes projects only ready for works.",
+   "source_url": "https://yourstory.com/2026/12/andhra-pradesh-to-build-indias-largest-electronics-components-plant",
+   "do": "change to preparation, or keep construction only with a second page that reports works on site"
+  },
+  {
+   "id": "p:balaji-action-buildwell-action-tesa",
+   "field": "money",
+   "claim": "money 700 (announced): First phase.",
+   "verdict": "less",
+   "page_says": "The Hans India (24 December 2026) says the first phase is ready at a cost of Rs 700 crore. Deccan Chronicle (23 December 2026) uses Rs 700 crore for the expected yearly turnover of the first phase at full capacity, not for its cost. Both give Rs 1,234 crore for the two phases.",
+   "source_url": "https://www.thehansindia.com/amp/news/cities/visakhapatnam/cm-naidu-inaugurates-action-tesas-integrated-manufacturing-facility-in-rambilli-1155033",
+   "do": "keep, word it as reported by The Hans India; note that Deccan Chronicle gives the same figure as yearly turnover"
+  },
+  {
+   "id": "heat-2026",
+   "field": "stage",
+   "claim": "stage easing (2026-05-23)",
+   "verdict": "less",
+   "page_says": "None of the three pages speaks of easing. 20 May 2026: 325 suspected heatstroke cases since 1 March. 22 May: third day of severe heat, above 48 degrees, more severe heat forecast. 23 May: 21 heatstroke deaths reported for one day (22 May).",
+   "source_url": "https://www.etvbharat.com/en/state/andhra-pradesh-records-21-deaths-due-to-heatstroke-in-a-single-day-enn26052301981",
+   "do": "change to open, as of 2026-05-23; easing needs a later page that says so"
+  },
+  {
+   "id": "srikakulam-diarrhoea-2026",
+   "field": "stage",
+   "claim": "stage easing (2026-02-24)",
+   "verdict": "less",
+   "page_says": "24 February 2026: cases rose from 54 to 76 during the day, patients called stable, 5 discharged, the department still working to bring it under control; this page counts two deaths. 25 February: the municipal commissioner was suspended, door-to-door screening going on; these two pages count one death. No page says the outbreak is easing.",
+   "source_url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/19-fall-ill-in-suspected-diarrhoea-outbreak-in-srikakulam-1939457",
+   "do": "change to open, as of 2026-02-25; show the death count as one or two by source; easing needs a later page"
+  },
+  {
+   "id": "p:bpcl-refinery-and-petrochemicals",
+   "field": "step",
+   "claim": "Commercial operation is planned from July 2032.",
+   "verdict": "refused",
+   "page_says": "The address answers http 403 to the reading machine. The headline of the Swarajya page of 28 November 2026 on the same board decision names July 2032 as the aim for operation.",
+   "source_url": "https://www.businessworld.in/article/bpcl-clears-rs-1-27-lakh-cr-refinery-petrochemical-project-in-andhra-pradesh-635698",
+   "do": "keep, change the source to the Swarajya page: https://swarajyamag.com/infrastructure/bpcl-clears-rs-127-lakh-crore-greenfield-refinery-and-petrochemical-complex-in-andhra-pradesh-targets-july-2032-operations"
+  },
+  {
+   "id": "p:bpcl-refinery-and-petrochemicals",
+   "field": "target",
+   "claim": "target 2032-07",
+   "verdict": "refused",
+   "page_says": "The address answers http 403 to the reading machine. July 2032 stands in the headline of the Swarajya page of 28 November 2026.",
+   "source_url": "https://www.businessworld.in/article/bpcl-clears-rs-1-27-lakh-cr-refinery-petrochemical-project-in-andhra-pradesh-635698",
+   "do": "keep, change the source to the Swarajya page: https://swarajyamag.com/infrastructure/bpcl-clears-rs-127-lakh-crore-greenfield-refinery-and-petrochemical-complex-in-andhra-pradesh-targets-july-2032-operations"
+  }
+ ],
+ "confirmed": 140
+}

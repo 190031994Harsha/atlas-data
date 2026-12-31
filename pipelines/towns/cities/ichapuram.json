@@ -1,0 +1,339 @@
+{
+ "places": [
+  {
+   "id": "o:n2366801502",
+   "en": "Ichchapuram railway station",
+   "te": "ఇచ్చాపురం రైల్వే స్టేషన్",
+   "k": "rail",
+   "at": [
+    84.68069,
+    19.11147
+   ],
+   "by": "a2"
+  },
+  {
+   "id": "o:n10831852884",
+   "en": "APSRTC bus stand",
+   "te": "ఆర్టీసీ బస్టాండ్",
+   "k": "bus",
+   "at": [
+    84.68383,
+    19.10881
+   ],
+   "by": "a2"
+  },
+  {
+   "id": "o:n10834383660",
+   "en": "Private bus stand",
+   "te": "ప్రైవేటు బస్టాండ్",
+   "k": "bus",
+   "at": [
+    84.68433,
+    19.11307
+   ],
+   "by": "a2"
+  },
+  {
+   "id": "o:n7115980691",
+   "en": "Government Hospital",
+   "te": "ప్రభుత్వ ఆసుపత్రి",
+   "k": "health",
+   "at": [
+    84.68559,
+    19.11136
+   ],
+   "by": "a2"
+  },
+  {
+   "id": "ov:54f1cb99-baa5-4a4b-9c4b-c1b02d065f0f",
+   "en": "Swechavathi Ammavaru temple",
+   "te": "స్వేచ్ఛావతి అమ్మవారి ఆలయం",
+   "k": "worship",
+   "at": [
+    84.68975,
+    19.11822
+   ],
+   "by": "a2"
+  },
+  {
+   "id": "o:n11074993969",
+   "en": "Lodduputti Junction bus stop",
+   "k": "bus",
+   "at": [
+    84.67529,
+    19.09234
+   ],
+   "by": "a2"
+  },
+  {
+   "id": "o:w793247983",
+   "en": "Peta Cheruvu",
+   "te": "పేట చెరువు",
+   "k": "water",
+   "at": [
+    84.67496,
+    19.12828
+   ],
+   "by": "a2"
+  },
+  {
+   "id": "o:w792575073",
+   "en": "Voora Cheruvu",
+   "te": "వూర చెరువు",
+   "k": "water",
+   "at": [
+    84.66585,
+    19.1104
+   ],
+   "by": "a2"
+  },
+  {
+   "id": "o:w792474498",
+   "en": "Marri Cheruvu",
+   "te": "మర్రి చెరువు",
+   "k": "water",
+   "at": [
+    84.66968,
+    19.12312
+   ],
+   "by": "a2"
+  }
+ ],
+ "quarters": [
+  {
+   "en": "Toturu",
+   "te": "తోటూరు",
+   "at": [
+    84.67995,
+    19.11655
+   ],
+   "by": "a2"
+  },
+  {
+   "en": "Rattakanna",
+   "te": "రత్తకన్న",
+   "at": [
+    84.66852,
+    19.11048
+   ],
+   "by": "a2"
+  },
+  {
+   "en": "Mandapalli",
+   "te": "మండపల్లి",
+   "at": [
+    84.67172,
+    19.12667
+   ],
+   "by": "a2"
+  },
+  {
+   "en": "Munibhadra",
+   "te": "మునిభద్ర",
+   "at": [
+    84.67172,
+    19.13101
+   ],
+   "by": "a2"
+  },
+  {
+   "en": "Buddepupeta",
+   "at": [
+    84.66501,
+    19.12288
+   ],
+   "by": "a2"
+  }
+ ],
+ "facts": [
+  {
+   "en": "Ichchapuram stands on the Bahuda river, at the border of Andhra Pradesh and Odisha.",
+   "te": "ఇచ్చాపురం బాహుదా నది ఒడ్డున, ఆంధ్రప్రదేశ్–ఒడిశా సరిహద్దులో ఉంది.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 0,
+   "by": "a2"
+  },
+  {
+   "en": "The coastal railway from Cuttack to Vijayawada, which passes through the town, was built and opened between 1893 and 1896.",
+   "te": "ఈ ఊరి మీదుగా వెళ్లే కటక్–విజయవాడ తీర రైలు మార్గాన్ని 1893, 1896 మధ్య నిర్మించి ప్రారంభించారు.",
+   "as_of": "1896",
+   "kind": "reported",
+   "page": 1,
+   "by": "a2"
+  }
+ ],
+ "tour": [
+  {
+   "title": {
+    "en": "A town at the border",
+    "te": "సరిహద్దు ఊరు"
+   },
+   "text": {
+    "en": "Ichchapuram stands at the border of Andhra Pradesh and Odisha, on the Bahuda river. The highway NH16 passes east of the town.",
+    "te": "ఇచ్చాపురం ఆంధ్రప్రదేశ్–ఒడిశా సరిహద్దులో, బాహుదా నది ఒడ్డున ఉంది. జాతీయ రహదారి NH16 ఊరికి తూర్పుగా వెళ్తుంది."
+   },
+   "at": [
+    84.686,
+    19.112
+   ],
+   "zoom": 13.6,
+   "pitch": 45,
+   "bearing": 0,
+   "pages": [
+    0,
+    "src:osm"
+   ]
+  },
+  {
+   "title": {
+    "en": "The railway station",
+    "te": "రైల్వే స్టేషన్"
+   },
+   "text": {
+    "en": "The station lies on the coastal line from Cuttack to Vijayawada. That railway was built and opened between 1893 and 1896.",
+    "te": "ఈ స్టేషన్ కటక్–విజయవాడ తీర రైలు మార్గంలో ఉంది. ఆ మార్గాన్ని 1893, 1896 మధ్య నిర్మించి ప్రారంభించారు."
+   },
+   "at": [
+    84.68069,
+    19.11147
+   ],
+   "zoom": 16.2,
+   "pitch": 55,
+   "bearing": 20,
+   "pages": [
+    1
+   ],
+   "spot": "o:n2366801502"
+  },
+  {
+   "title": {
+    "en": "Two bus stands",
+    "te": "రెండు బస్టాండ్లు"
+   },
+   "text": {
+    "en": "The town has two bus stands near the Main Road: the APSRTC one in the south, and the private one about 500 metres to the north.",
+    "te": "మెయిన్ రోడ్డు దగ్గర రెండు బస్టాండ్లు ఉన్నాయి: దక్షిణాన ఆర్టీసీ బస్టాండ్, దానికి సుమారు 500 మీటర్ల ఉత్తరాన ప్రైవేటు బస్టాండ్."
+   },
+   "at": [
+    84.6841,
+    19.1109
+   ],
+   "zoom": 15.9,
+   "pitch": 55,
+   "bearing": 0,
+   "pages": [
+    "src:osm"
+   ],
+   "spot": "o:n10831852884"
+  },
+  {
+   "title": {
+    "en": "Peta Cheruvu",
+    "te": "పేట చెరువు"
+   },
+   "text": {
+    "en": "North-west of the town lie several tanks. This one is Peta Cheruvu; Marri Cheruvu is a little to the south-west.",
+    "te": "ఊరికి వాయవ్యంలో కొన్ని చెరువులు ఉన్నాయి. ఇది పేట చెరువు; దీనికి కొంచెం నైరుతిలో మర్రి చెరువు ఉంది."
+   },
+   "at": [
+    84.67496,
+    19.12828
+   ],
+   "zoom": 15.6,
+   "pitch": 50,
+   "bearing": -20,
+   "pages": [
+    "src:osm"
+   ],
+   "spot": "o:w793247983"
+  }
+ ],
+ "ride": {
+  "via": [
+   [
+    84.680638,
+    19.10127
+   ],
+   [
+    84.683121,
+    19.108299
+   ],
+   [
+    84.685193,
+    19.115257
+   ],
+   [
+    84.685231,
+    19.115331
+   ],
+   [
+    84.6868,
+    19.119
+   ]
+  ],
+  "say": [
+   {
+    "at": [
+     84.6809,
+     19.1022
+    ],
+    "en": "Main Road",
+    "te": "మెయిన్ రోడ్డు"
+   },
+   {
+    "at": [
+     84.6833,
+     19.1088
+    ],
+    "en": "APSRTC bus stand",
+    "te": "ఆర్టీసీ బస్టాండ్"
+   },
+   {
+    "at": [
+     84.6841,
+     19.1114
+    ],
+    "en": "Government Hospital near by",
+    "te": "దగ్గరలో ప్రభుత్వ ఆసుపత్రి"
+   },
+   {
+    "at": [
+     84.6845,
+     19.1131
+    ],
+    "en": "Private bus stand",
+    "te": "ప్రైవేటు బస్టాండ్"
+   },
+   {
+    "at": [
+     84.6852,
+     19.1153
+    ],
+    "en": "Road to Boddavada"
+   }
+  ]
+ },
+ "read": {
+  "tour": {
+   "by": "a2"
+  },
+  "ride": {
+   "by": "a2"
+  }
+ },
+ "pages": [
+  {
+   "title": "Ichchapuram",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Ichchapuram",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Ichchapuram railway station",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Ichchapuram_railway_station",
+   "opened": "2026-12-31"
+  }
+ ]
+}

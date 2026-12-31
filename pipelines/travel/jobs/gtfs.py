@@ -7,7 +7,7 @@ OUT = Path("work/out")
 z = None
 for url in ("https://files.mobilitydatabase.org/mdb-3050/latest.zip", "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/in-andhra-pradesh-gtfs-3050.zip?alt=media"):
     try:
-        z = zipfile.ZipFile(io.BytesIO(urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "bharat-atlas-travel/0.1"}), timeout=120).read())); print("got", url); break
+        z = zipfile.ZipFile(io.BytesIO(urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "map-data-build/1.0"}), timeout=120).read())); print("got", url); break
     except Exception as e:  # noqa: BLE001
         print(url, e)
 rd = lambda n: csv.DictReader(io.TextIOWrapper(z.open(n), "utf-8-sig"))
