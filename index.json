@@ -1,0 +1,95 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.bizzbuzz.news/national/andhrapradesh/birlanu-to-build-rs-127-cr-cement-board-plant-in-nellore-1378488",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 262859,
+  "text": 3756
+ },
+ {
+  "n": 1,
+  "url": "https://www.outlookbusiness.com/news/birlanu-announces-new-fibre-cement-board-plant-in-andhra-pradesh",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 129655,
+  "text": 5854
+ },
+ {
+  "n": 2,
+  "url": "https://telanganatoday.com/birlanu-to-set-up-rs-127-crore-fibre-cement-board-plant-in-andhra-pradesh",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 120804,
+  "text": 3732
+ },
+ {
+  "n": 3,
+  "url": "https://www.constructionworld.in/amp/policy-updates-and-economic-news/birlanu-to-build-new-fibre-cement-board-plant-in-nellore/82140",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 44276,
+  "text": 2476
+ },
+ {
+  "n": 4,
+  "url": "https://www.uniindia.com/business-economy/business-ap-heritage-paneer-plant/273275",
+  "status": 200,
+  "type": "text/html;charset=UTF-8",
+  "bytes": 149517,
+  "text": 3341
+ },
+ {
+  "n": 5,
+  "url": "https://www.ibef.org/news/kellogg-plans-first-rd-unit-in-india",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 57703,
+  "text": 8040
+ },
+ {
+  "n": 6,
+  "url": "https://www.efftronics.com/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 43935,
+  "text": 3455
+ },
+ {
+  "n": 7,
+  "url": "https://www.prnewswire.com/in/news-releases/godrej-agrovet-signs-mou-with-state-government-of-andhra-pradesh-301768739.html",
+  "status": 200,
+  "type": "text/html",
+  "bytes": 174206,
+  "text": 15949
+ },
+ {
+  "n": 8,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/lokesh-unveils-series-of-it-investments-in-vizag-1923532",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 372364,
+  "text": 5299
+ },
+ {
+  "n": 9,
+  "url": "https://www.bizzbuzz.news/technology/it/andhra-pradesh-gets-its-own-hi-tech-city-software-companies-line-up-which-means-employment-for-thousands-1381700",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 272061,
+  "text": 6211
+ },
+ {
+  "n": 10,
+  "url": "https://eparlib.sansad.in/bitstream/123456789/3020233/1/AU1000_CBSnsj.pdf",
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "n": 11,
+  "url": "https://www.icra.in/Rating/GetRationalReportFilePdf?id=121335",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 361782,
+  "text": 14249
+ }
+]
