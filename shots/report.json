@@ -1,0 +1,90 @@
+[
+ {
+  "name": "state",
+  "ready": true,
+  "readyMs": 8352,
+  "megabytes": 5.76,
+  "kilobytes": {
+   "SITE": 5446,
+   "gibs.earthdata.nasa.gov": 312
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "village-en",
+  "ready": true,
+  "readyMs": 8269,
+  "megabytes": 6.66,
+  "kilobytes": {
+   "SITE": 5757,
+   "gibs.earthdata.nasa.gov": 14,
+   "tiles.maps.eox.at": 215,
+   "tiles.mapterhorn.com": 669
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "capital",
+  "ready": true,
+  "readyMs": 6413,
+  "megabytes": 7.2,
+  "kilobytes": {
+   "SITE": 6153,
+   "gibs.earthdata.nasa.gov": 11,
+   "tiles.maps.eox.at": 272,
+   "tiles.mapterhorn.com": 767
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "estate-te",
+  "ready": true,
+  "readyMs": 6392,
+  "megabytes": 7.06,
+  "kilobytes": {
+   "SITE": 5982,
+   "gibs.earthdata.nasa.gov": 28,
+   "tiles.mapterhorn.com": 924,
+   "tiles.maps.eox.at": 127
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "anakapalli",
+  "ready": true,
+  "readyMs": 3724,
+  "megabytes": 6.4,
+  "kilobytes": {
+   "SITE": 5553,
+   "gibs.earthdata.nasa.gov": 20,
+   "tiles.maps.eox.at": 292,
+   "tiles.mapterhorn.com": 539
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "several-te",
+  "ready": true,
+  "readyMs": 5546,
+  "megabytes": 7.02,
+  "kilobytes": {
+   "SITE": 6077,
+   "gibs.earthdata.nasa.gov": 545,
+   "tiles.maps.eox.at": 136,
+   "tiles.mapterhorn.com": 266
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ }
+]
