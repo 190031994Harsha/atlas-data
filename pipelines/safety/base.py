@@ -12,6 +12,7 @@ NIDM = ("src:nidm-dos", "https://www.nidm.mha.gov.in/PDF/IEC/Dosnewnidm.pdf")
 PIB_W = ("src:pib-helplines-2026", "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2296048")
 PIB_H = ("src:pib-nhai-1033", "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2310140")
 TIR = ("src:tirupati-helpline", "https://tirupati.ap.gov.in/helpline/")
+PRA = "https://prakasam.ap.gov.in/helpline/"      # opened 2026-12-23: "Crime Against Women and Children : 1091 / 112"; the Tirupati page: "Women Helpline / 1091"
 APS = ("src:apsdma-gis", "https://apsdmagis.ap.gov.in/weather-watch/portal-home.html")
 
 NUMBERS = [
@@ -25,6 +26,13 @@ NUMBERS = [
     ("18004250101", "State disaster helpline, toll-free", "రాష్ట్ర విపత్తుల హెల్ప్‌లైన్, టోల్ ఫ్రీ", "State Disaster Management Authority, 24 hours", "రాష్ట్ర విపత్తుల నిర్వహణ సంస్థ, 24 గంటలూ", "more", APS),
 ]
 S, C, N = SRI, CHE, NIDM
+# Where official pages disagree, both stand on the screen. Number: note in both languages, further pages.
+OTHER_NUMBER = {"181": ("The pages of Tirupati and Prakasam districts name 1091.", "తిరుపతి, ప్రకాశం జిల్లాల పేజీల్లో 1091 అని ఉంది.", [TIR, (None, PRA)])}
+# (topic, line): what the other page says in our words, its sentence (the last word is cut off in the text of the PDF), page.
+OTHER_LINE = {("lightning", 6): (
+    "Do not touch the person if they are very wet or lie in water: a current could reach you. The same page also says that a person who was struck carries no electricity.",
+    "ఆ వ్యక్తి బాగా తడిసి ఉంటే లేదా నీటిలో ఉంటే తాకకండి; మీకు కరెంటు తగలవచ్చు. పిడుగు తగిలిన వ్యక్తి శరీరంలో కరెంటు ఉండదని కూడా అదే పేజీ చెబుతోంది.",
+    "Do not touch someone who has been struck by lightning if he or she is very wet or in water: you could be electrocuted because the electrical discharge is still within his or her [...] / Remember, person struck with lightning carry NO electrical [...]", NIDM)}
 # id, title en, te, main page, lines: (en, te, sentences of the page, page)
 ADVICE = [
  ("cyclone", "Cyclone", "తుఫాను", C, [
@@ -95,6 +103,9 @@ def main() -> None:
     for tel, en, te, note, note_te, group, (src, url) in NUMBERS:
         n = {"tel": tel, "name": {"en": en, "te": te}, "group": group, "as_of": DAY, "source": src, "url": url}
         if note: n["note"] = {"en": note, "te": note_te}
+        if tel in OTHER_NUMBER:
+            more, more_te, pages = OTHER_NUMBER[tel]
+            n["note"] = {"en": f"{note}. {more}", "te": f"{note_te}. {more_te}"}; n["also"] = [{**({"source": s} if s else {}), "url": u} for s, u in pages]
         numbers.append(n)
     advice, proof = [], []
     for i, en, te, (src, url), lines in ADVICE:
@@ -105,6 +116,10 @@ def main() -> None:
             also = [{"source": p[0], "url": p[1]} for p in pages if p[1] != url]
             if also: item["also"] = also
             proof.append({"id": i, "line": n, "en": a, "te": b, "page_sentence": sentence, "url": " ".join(p[1] for p in pages)})
+            if (i, n) in OTHER_LINE:
+                oa, ob, o_sentence, o_page = OTHER_LINE[i, n]
+                item["lines"][n - 1]["other"] = {"text": {"en": oa, "te": ob}, "source": o_page[0], "url": o_page[1]}
+                proof.append({"id": i, "line": n, "other": True, "en": oa, "te": ob, "page_sentence": o_sentence, "url": o_page[1]})
         advice.append(item)
     out = ROOT / "out/safety/base.json"; out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps({"as_of": DAY, "numbers": numbers, "advice": advice}, ensure_ascii=False, separators=(",", ":")), "utf-8")
