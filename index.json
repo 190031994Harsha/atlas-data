@@ -1,0 +1,95 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.tatapower.com/news-and-media/media-releases/800mw-renewable-energy-project-in-andhra-pradesh",
+  "status": 200,
+  "type": "text/html;charset=utf-8",
+  "bytes": 257261,
+  "text": 24084
+ },
+ {
+  "n": 1,
+  "url": "https://powerline.net.in/2026/08/03/tata-power-begins-construction-of-800-mw-renewable-energy-project-in-andhra-pradesh/",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 252120,
+  "text": 5277
+ },
+ {
+  "n": 2,
+  "url": "https://deccanchronicle.com/southern-states/andhra-pradesh/sipb-approves-31-projects-of-rs-39436-crore-providing-employment-opportunity-to-111-lakh-people-1949072",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 373698,
+  "text": 5160
+ },
+ {
+  "n": 3,
+  "url": "https://www.outlookbusiness.com/industry/ap-investment-board-approves-projects-worth-rs-44776-crore",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 150309,
+  "text": 9405
+ },
+ {
+  "n": 4,
+  "url": "https://tradebrains.in/money/andhra-pradesh-approves-9076-cr-investment-in-11-projects-to-create-10531-jobs-check-the-locations-and-sectors-in-focus/",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 240412,
+  "text": 7646
+ },
+ {
+  "n": 5,
+  "url": "https://www.energetica-india.net/news/andhra-pradesh-govt-clears-renewable-energy-projects-worth-inr-43358-crore",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 54486,
+  "text": 5503
+ },
+ {
+  "n": 6,
+  "url": "https://solarquarter.com/2026/06/22/andhra-pradesh-clears-%E2%82%B930515-crore-investments-including-%E2%82%B96000-crore-renewable-energy-project/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 639927,
+  "text": 10840
+ },
+ {
+  "n": 7,
+  "url": "https://saurenergy.com/solar-energy-news/two-years-after-nhpc-award-essar-advances-300-mw-hybrid-project-with-ppa-signing-12782482",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 157167,
+  "text": 3785
+ },
+ {
+  "n": 8,
+  "url": "https://theprint.in/economy/resolven-inks-25-year-power-supply-pact-with-seci-for-upcoming-180-mw-wind-energy-project-in-andhra/2910279/",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 1853,
+  "text": 84
+ },
+ {
+  "n": 9,
+  "url": "https://www.pv-magazine-india.com/?p=16432",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 205897,
+  "text": 8767
+ },
+ {
+  "n": 10,
+  "url": "https://www.careratings.com/upload/CompanyFiles/PR/202604140409_Greenko_AP01_IREP_Wind_Private_Limited.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 270506,
+  "text": 55599
+ },
+ {
+  "n": 11,
+  "url": "https://nghm.mnre.gov.in/admin/uploads/1173.pdf",
+  "error": "URLError: <urlopen error timed out>"
+ }
+]
