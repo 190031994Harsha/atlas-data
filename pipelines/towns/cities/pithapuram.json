@@ -9,7 +9,8 @@
     82.25703,
     17.11088
    ],
-   "by": "a6"
+   "by": "a6",
+   "checked_by": "a2"
   },
   {
    "id": "o:n10833934158",
@@ -20,7 +21,8 @@
     82.25568,
     17.12285
    ],
-   "by": "a6"
+   "by": "a6",
+   "checked_by": "a2"
   },
   {
    "id": "o:n4785553000",
@@ -31,7 +33,8 @@
     82.24967,
     17.10797
    ],
-   "by": "a6"
+   "by": "a6",
+   "checked_by": "a2"
   },
   {
    "id": "o:n13906159457",
@@ -42,7 +45,8 @@
     82.24567,
     17.10725
    ],
-   "by": "a6"
+   "by": "a6",
+   "checked_by": "a2"
   },
   {
    "id": "o:w1525661557",
@@ -53,7 +57,8 @@
     82.24544,
     17.10668
    ],
-   "by": "a6"
+   "by": "a6",
+   "checked_by": "a2"
   },
   {
    "id": "o:w1525661556",
@@ -63,7 +68,8 @@
     82.24589,
     17.10689
    ],
-   "by": "a6"
+   "by": "a6",
+   "checked_by": "a2"
   },
   {
    "id": "o:w1525661561",
@@ -73,7 +79,8 @@
     82.25038,
     17.10948
    ],
-   "by": "a6"
+   "by": "a6",
+   "checked_by": "a2"
   },
   {
    "id": "o:w1525661551",
@@ -83,7 +90,8 @@
     82.25222,
     17.11284
    ],
-   "by": "a6"
+   "by": "a6",
+   "checked_by": "a2"
   },
   {
    "id": "o:w1525661554",
@@ -93,7 +101,8 @@
     82.25871,
     17.1256
    ],
-   "by": "a6"
+   "by": "a6",
+   "checked_by": "a2"
   },
   {
    "id": "o:w1525661553",
@@ -103,7 +112,8 @@
     82.25277,
     17.1127
    ],
-   "by": "a6"
+   "by": "a6",
+   "checked_by": "a2"
   },
   {
    "id": "o:w1305160024",
@@ -114,7 +124,8 @@
     82.24642,
     17.10435
    ],
-   "by": "a6"
+   "by": "a6",
+   "checked_by": "a2"
   }
  ],
  "quarters": [
@@ -124,7 +135,8 @@
     82.23848,
     17.1032
    ],
-   "by": "a6"
+   "by": "a6",
+   "checked_by": "a2"
   },
   {
    "en": "Kotta Kompalu",
@@ -132,7 +144,8 @@
     82.26091,
     17.10261
    ],
-   "by": "a6"
+   "by": "a6",
+   "checked_by": "a2"
   },
   {
    "en": "Edukaluvalu",
@@ -140,7 +153,8 @@
     82.25851,
     17.09535
    ],
-   "by": "a6"
+   "by": "a6",
+   "checked_by": "a2"
   },
   {
    "en": "Kamannagaripakalu",
@@ -148,7 +162,8 @@
     82.26613,
     17.09128
    ],
-   "by": "a6"
+   "by": "a6",
+   "checked_by": "a2"
   }
  ],
  "facts": [
@@ -158,7 +173,8 @@
    "as_of": "2026",
    "kind": "reported",
    "page": 0,
-   "by": "a6"
+   "by": "a6",
+   "checked_by": "a2"
   },
   {
    "en": "Pithapuram is named in the pillar inscription of Samudragupta at Prayaga, from about the year 350.",
@@ -166,7 +182,8 @@
    "as_of": "350",
    "kind": "reported",
    "page": 0,
-   "by": "a6"
+   "by": "a6",
+   "checked_by": "a2"
   },
   {
    "en": "The rajas of Pithapuram founded the Pithapur Raja's Government College in Kakinada and paid for the Telugu dictionary Suryarayandhra Nighantuvu.",
@@ -174,7 +191,8 @@
    "as_of": "2026",
    "kind": "reported",
    "page": 1,
-   "by": "a6"
+   "by": "a6",
+   "checked_by": "a2"
   }
  ],
  "tour": [
@@ -351,10 +369,12 @@
  },
  "read": {
   "tour": {
-   "by": "a6"
+   "by": "a6",
+   "checked_by": "a2"
   },
   "ride": {
-   "by": "a6"
+   "by": "a6",
+   "checked_by": "a2"
   }
  },
  "pages": [

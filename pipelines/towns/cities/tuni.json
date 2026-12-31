@@ -9,7 +9,8 @@
     82.54332,
     17.36104
    ],
-   "by": "a6"
+   "by": "a6",
+   "checked_by": "a2"
   },
   {
    "id": "o:n10834383337",
@@ -20,7 +21,8 @@
     82.54323,
     17.36856
    ],
-   "by": "a6"
+   "by": "a6",
+   "checked_by": "a2"
   },
   {
    "id": "o:n10834383360",
@@ -31,7 +33,8 @@
     82.54919,
     17.36282
    ],
-   "by": "a6"
+   "by": "a6",
+   "checked_by": "a2"
   },
   {
    "id": "o:n5073987044",
@@ -42,7 +45,8 @@
     82.54066,
     17.35502
    ],
-   "by": "a6"
+   "by": "a6",
+   "checked_by": "a2"
   },
   {
    "id": "o:w516276588",
@@ -53,7 +57,8 @@
     82.54561,
     17.35873
    ],
-   "by": "a6"
+   "by": "a6",
+   "checked_by": "a2"
   },
   {
    "id": "o:w516276594",
@@ -64,7 +69,8 @@
     82.5456,
     17.35831
    ],
-   "by": "a6"
+   "by": "a6",
+   "checked_by": "a2"
   },
   {
    "id": "o:w516368529",
@@ -75,7 +81,8 @@
     82.54016,
     17.35394
    ],
-   "by": "a6"
+   "by": "a6",
+   "checked_by": "a2"
   },
   {
    "id": "o:w520630837",
@@ -86,7 +93,8 @@
     82.54373,
     17.35727
    ],
-   "by": "a6"
+   "by": "a6",
+   "checked_by": "a2"
   },
   {
    "id": "o:w1245299349",
@@ -96,7 +104,8 @@
     82.54175,
     17.35606
    ],
-   "by": "a6"
+   "by": "a6",
+   "checked_by": "a2"
   },
   {
    "id": "o:w516274122",
@@ -107,7 +116,8 @@
     82.54331,
     17.35597
    ],
-   "by": "a6"
+   "by": "a6",
+   "checked_by": "a2"
   },
   {
    "id": "o:w516278002",
@@ -117,7 +127,8 @@
     82.54619,
     17.35837
    ],
-   "by": "a6"
+   "by": "a6",
+   "checked_by": "a2"
   },
   {
    "id": "o:w548687012",
@@ -128,7 +139,8 @@
     82.54086,
     17.34876
    ],
-   "by": "a6"
+   "by": "a6",
+   "checked_by": "a2"
   },
   {
    "id": "o:w516274119",
@@ -138,7 +150,8 @@
     82.54019,
     17.35751
    ],
-   "by": "a6"
+   "by": "a6",
+   "checked_by": "a2"
   },
   {
    "id": "o:w516415781",
@@ -149,7 +162,8 @@
     82.54154,
     17.36095
    ],
-   "by": "a6"
+   "by": "a6",
+   "checked_by": "a2"
   },
   {
    "id": "o:w548905067",
@@ -160,7 +174,8 @@
     82.54741,
     17.36199
    ],
-   "by": "a6"
+   "by": "a6",
+   "checked_by": "a2"
   }
  ],
  "quarters": [
@@ -171,7 +186,8 @@
     82.5572,
     17.3642
    ],
-   "by": "a6"
+   "by": "a6",
+   "checked_by": "a2"
   },
   {
    "en": "Kummarilova",
@@ -179,7 +195,8 @@
     82.53162,
     17.37788
    ],
-   "by": "a6"
+   "by": "a6",
+   "checked_by": "a2"
   },
   {
    "en": "Rekhavanipalem",
@@ -188,7 +205,8 @@
     82.54259,
     17.37737
    ],
-   "by": "a6"
+   "by": "a6",
+   "checked_by": "a2"
   },
   {
    "en": "S. Annavaram",
@@ -197,7 +215,8 @@
     82.54311,
     17.34566
    ],
-   "by": "a6"
+   "by": "a6",
+   "checked_by": "a2"
   },
   {
    "en": "Edlabiru",
@@ -205,7 +224,8 @@
     82.52071,
     17.34856
    ],
-   "by": "a6"
+   "by": "a6",
+   "checked_by": "a2"
   }
  ],
  "facts": [
@@ -215,7 +235,8 @@
    "as_of": "2026",
    "kind": "reported",
    "page": 0,
-   "by": "a6"
+   "by": "a6",
+   "checked_by": "a2"
   },
   {
    "en": "Tuni is the market town for more than 200 villages around it.",
@@ -223,15 +244,17 @@
    "as_of": "2026",
    "kind": "reported",
    "page": 1,
-   "by": "a6"
+   "by": "a6",
+   "checked_by": "a2"
   },
   {
-   "en": "Mangoes, jaggery, betel leaves and handloom cloth are typical goods of Tuni.",
-   "te": "మామిడి పళ్లు, బెల్లం, తమలపాకులు, చేనేత బట్టలు తుని ప్రత్యేకతలు.",
+   "en": "Mangoes, jaggery, betel leaves and handloom cloth are the main products of Tuni.",
+   "te": "మామిడి పళ్లు, బెల్లం, తమలపాకులు, చేనేత బట్టలు తుని ప్రధాన ఉత్పత్తులు.",
    "as_of": "2026",
    "kind": "reported",
    "page": 0,
-   "by": "a6"
+   "by": "a6",
+   "checked_by": "a2"
   },
   {
    "en": "Weavers in Payakaraopeta have made jamdani sarees since 1994.",
@@ -239,7 +262,8 @@
    "as_of": "1994",
    "kind": "reported",
    "page": 2,
-   "by": "a6"
+   "by": "a6",
+   "checked_by": "a2"
   }
  ],
  "projects": [
@@ -293,8 +317,8 @@
     "te": "మార్కెట్ యార్డ్"
    },
    "text": {
-    "en": "Tuni is the market town for more than 200 villages. Mangoes, jaggery and betel leaves are among its typical goods.",
-    "te": "200కు పైగా గ్రామాలకు తుని వాణిజ్య కేంద్రం. మామిడి పళ్లు, బెల్లం, తమలపాకులు ఇక్కడి ప్రత్యేకతలు."
+    "en": "Tuni is the market town for more than 200 villages. Mangoes, jaggery and betel leaves are among its main products.",
+    "te": "200కు పైగా గ్రామాలకు తుని వాణిజ్య కేంద్రం. మామిడి పళ్లు, బెల్లం, తమలపాకులు ఇక్కడి ప్రధాన ఉత్పత్తుల్లో ఉన్నాయి."
    },
    "at": [
     82.54016,
@@ -433,10 +457,12 @@
  },
  "read": {
   "tour": {
-   "by": "a6"
+   "by": "a6",
+   "checked_by": "a2"
   },
   "ride": {
-   "by": "a6"
+   "by": "a6",
+   "checked_by": "a2"
   }
  },
  "pages": [
