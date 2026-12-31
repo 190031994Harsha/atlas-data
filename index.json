@@ -1,0 +1,34 @@
+[
+ {
+  "n": 0,
+  "url": "https://en.wikipedia.org/wiki/Karnataka",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 1106411,
+  "text": 125035
+ },
+ {
+  "n": 1,
+  "url": "https://en.wikipedia.org/wiki/States_and_union_territories_of_India",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 636770,
+  "text": 56051
+ },
+ {
+  "n": 2,
+  "url": "https://en.wikipedia.org/wiki/List_of_state_and_union_territory_capitals_in_India",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 206766,
+  "text": 12783
+ },
+ {
+  "n": 3,
+  "url": "https://en.wikipedia.org/wiki/Suvarna_Vidhana_Soudha",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 137097,
+  "text": 10148
+ }
+]
