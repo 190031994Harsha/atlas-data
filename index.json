@@ -1,0 +1,92 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.projectstoday.com/News/Greenlam-to-invest-Rs-1147-cr-in-laminate-and-particle-board-plant-in-Andhra",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 127892,
+  "text": 2725
+ },
+ {
+  "n": 1,
+  "url": "https://bizzbuzz.news/industry/mondelez-starts-rs1600-cr-expansion-at-sri-city-plant-1235402",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 258471,
+  "text": 3800
+ },
+ {
+  "n": 2,
+  "url": "https://newsmeter.in/business/pg-technoplast-to-invest-1000-cr-in-andhra-set-up-manufacturing-facility-in-sri-city-755719",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 200147,
+  "text": 5289
+ },
+ {
+  "n": 3,
+  "url": "https://deccanchronicle.com/southern-states/andhra-pradesh/japans-proterial-to-set-up-indias-1st-amorphous-metal-unit-in-aps-sri-city-1940313",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 370324,
+  "text": 4132
+ },
+ {
+  "n": 4,
+  "url": "https://www.muthootsecurities.com/CorporateInfo/ComNews/Syrma-SGS-Technology-Ltd/24253010210",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 131583,
+  "text": 6865
+ },
+ {
+  "n": 5,
+  "url": "https://www.bizzbuzz.news/national/andhrapradesh/syrma-sgs-picks-ap-for-1595-cr-pcb-plant-1377327",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 260486,
+  "text": 3144
+ },
+ {
+  "n": 6,
+  "url": "https://www.projectstoday.com/News/Voltsun-Labs-to-invest-Rs-1743-cr-in-solar-cell-and-module-facility-in-Tirupati",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 128083,
+  "text": 2909
+ },
+ {
+  "n": 7,
+  "url": "https://www.pv-tech.org/rj-corp-invests-us150million-in-2gw-solar-cell-plant-india/",
+  "error": "http 403"
+ },
+ {
+  "n": 8,
+  "url": "https://deccanchronicle.com/southern-states/andhra-pradesh/ultra-mega-global-convention-centre-for-ap-1947126",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 368970,
+  "text": 4338
+ },
+ {
+  "n": 9,
+  "url": "https://sricity.in/ja/?p=6390",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 51455,
+  "text": 3195
+ },
+ {
+  "n": 10,
+  "url": "https://projectstoday.com/News/Ramco-Cements-unveils-Rs-1250-cr-capacity-expansion-plan-in-Andhra-Pradesh",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 129082,
+  "text": 3271
+ },
+ {
+  "n": 11,
+  "url": "https://www.aggbusiness.com/indias-ultratech-ramco-to-set-up-new-cement-plants-in-andhra-pradesh/",
+  "error": "http 403"
+ }
+]
