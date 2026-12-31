@@ -291,6 +291,7 @@ def plug(name, *args):
 
 if __name__ == "__main__":
     plug("opened", sys.modules[__name__])
+    plug("sites")  # where each project stands (data/sites.json, data/line_marks.json)
     own.rename(items)
     plug("telugu")
     print("Telugu lines", lines.fill(items))

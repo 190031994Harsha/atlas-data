@@ -82,6 +82,20 @@
     }
    ]
   },
+  "site": {
+   "type": "object",
+   "required": ["result"],
+   "properties": {
+    "result": {"enum": ["site", "estate", "village", "town", "area", "line"]},
+    "how": {"enum": ["paper_coordinates", "osm_object", "open_dataset", "named_place_only"]},
+    "radius_m": {"type": "number"},
+    "reported": {"type": "boolean"},
+    "source": {"type": "string", "pattern": "^src:[a-z0-9-]+$"},
+    "village": {"type": "object", "required": ["en"]},
+    "other": {"type": "object", "required": ["pin", "source"]}
+   },
+   "additionalProperties": false
+  },
   "position": {
    "enum": [
     "exact",
