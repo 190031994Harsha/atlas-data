@@ -1,0 +1,92 @@
+[
+ {
+  "n": 0,
+  "url": "https://deccanchronicle.com/southern-states/andhra-pradesh/ongole-airport-project-put-on-fast-track-aai-team-to-visit-site-today-1855566",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 369765,
+  "text": 3631
+ },
+ {
+  "n": 1,
+  "url": "https://telanganatoday.com/new-airport-near-nagarjuna-sagar-central-team-visits-site-to-assess-suitability-of-land",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 119769,
+  "text": 3339
+ },
+ {
+  "n": 2,
+  "url": "https://www.ctuap.ac.in/wp-content/uploads/2025/12/Annual-Report-A.Y-2024-25-English.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 13566937,
+  "text": 360709
+ },
+ {
+  "n": 3,
+  "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2292339",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 93262,
+  "text": 12499
+ },
+ {
+  "n": 4,
+  "url": "https://www.maritimegateway.com/kakinada-gateway-port-set-to-be-commissioned-by-early-2027/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 199315,
+  "text": 5568
+ },
+ {
+  "n": 5,
+  "url": "https://environmentclearance.nic.in/writereaddata/Online/EDS/0_0_29_Jul_2021_1633090501ADSBhavanapadu.pdf",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
+ },
+ {
+  "n": 6,
+  "url": "https://www.nsenergybusiness.com/projects/chitravathi-pumped-storage-project-andhra-pradesh-india/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 188480,
+  "text": 9590
+ },
+ {
+  "n": 7,
+  "url": "https://crda.ap.gov.in/apcrdadocs/Environment_New/Amaravati%20Capital%20City%20and%20Inter%20Linked%20Projects/017%20Bungalows%20-%20Judges,%20Ministers%20and%20AIS%20secretaries/Bungalows%20EC.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 4455452,
+  "text": 3796
+ },
+ {
+  "n": 8,
+  "url": "https://www.gktoday.in/andhra-pradesh-issues-orders-for-52-04-sq-km-visakhapatnam-bay-tech-city/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 78724,
+  "text": 6306
+ },
+ {
+  "n": 9,
+  "url": "https://cea.nic.in/wp-content/uploads/pumpedstorage/2026/07/PSP_Under_construction.pdf",
+  "error": "http 404"
+ },
+ {
+  "n": 10,
+  "url": "https://indiaseatradenews.com/proposed-drug-park-to-come-up-in-nakkapalli/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 1894083,
+  "text": 12250
+ },
+ {
+  "n": 11,
+  "url": "https://thesouthfirst.com/andhrapradesh/centres-land-transfer-to-accelerate-mulapeta-port-development-in-srikakulam/",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 133077,
+  "text": 7463
+ }
+]
