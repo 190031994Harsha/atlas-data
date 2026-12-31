@@ -1,0 +1,28 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.cspm.gov.in/",
+  "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+ },
+ {
+  "n": 1,
+  "url": "https://ipm.mospi.gov.in/",
+  "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+ },
+ {
+  "n": 2,
+  "url": "https://nhai.gov.in/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 5431,
+  "text": 116
+ },
+ {
+  "n": 3,
+  "url": "https://www.pib.gov.in/",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 300712,
+  "text": 5157
+ }
+]
