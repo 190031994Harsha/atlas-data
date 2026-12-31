@@ -1,0 +1,50 @@
+[
+ {
+  "n": 0,
+  "url": "https://te.wikipedia.org/wiki/%E0%B0%A4%E0%B1%81%E0%B0%A8%E0%B0%BF",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 194537,
+  "text": 17951
+ },
+ {
+  "n": 1,
+  "url": "https://en.wikipedia.org/wiki/Tuni",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 190513,
+  "text": 20178
+ },
+ {
+  "n": 2,
+  "url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/payakaraopeta-saris-win-markets-weavers-lose-out-1979526",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 79968,
+  "text": 4713
+ },
+ {
+  "n": 3,
+  "url": "https://te.wikipedia.org/wiki/%E0%B0%AA%E0%B0%BE%E0%B0%AF%E0%B0%95%E0%B0%B0%E0%B0%BE%E0%B0%B5%E0%B1%81%E0%B0%AA%E0%B1%87%E0%B0%9F",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 173901,
+  "text": 8473
+ },
+ {
+  "n": 4,
+  "url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/yeleru-reservoir-modernisation-cost-soars-35-fold-to-rs840-crore-from-rs-240-crore-1983393",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 80916,
+  "text": 5245
+ },
+ {
+  "n": 5,
+  "url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/mp-sribharat-reviews-vizag-water-supply-emphasises-desilting-of-yeleru-canal-1986805",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 76706,
+  "text": 4046
+ }
+]
