@@ -90,6 +90,22 @@
     16.78144
    ],
    "by": "t3"
+  },
+  {
+   "id": "c:nuzvid-fort-gate",
+   "en": "Nuzvid Fort gate",
+   "te": "నూజివీడు కోట ద్వారం",
+   "k": "sight",
+   "at": [
+    80.84964,
+    16.79093
+   ],
+   "about": {
+    "en": "The north and south gates of the fort are protected monuments of the state.",
+    "te": "కోట ఉత్తర, దక్షిణ ద్వారాలు రాష్ట్ర రక్షిత కట్టడాలు."
+   },
+   "page": 5,
+   "by": "t3"
   }
  ],
  "quarters": [
@@ -194,15 +210,6 @@
    "as_of": "2026",
    "kind": "reported",
    "page": 3,
-   "by": "a5",
-   "checked_by": "a4"
-  },
-  {
-   "en": "The municipality was formed in 1983.",
-   "te": "నూజివీడు మున్సిపాలిటీ 1983లో ఏర్పడింది.",
-   "as_of": "1983",
-   "kind": "reported",
-   "page": 0,
    "by": "a5",
    "checked_by": "a4"
   },
@@ -402,6 +409,12 @@
    "title": "Vijayawada: Mango farmers learn to use of drones for spraying pesticide",
    "publisher": "The Hans India",
    "url": "https://thehansindia.com/andhra-pradesh/vijayawada-mango-farmers-learn-to-use-of-drones-for-spraying-pesticide-678100",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "List of State Protected Monuments in Andhra Pradesh",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/List_of_State_Protected_Monuments_in_Andhra_Pradesh",
    "opened": "2026-12-31"
   }
  ]

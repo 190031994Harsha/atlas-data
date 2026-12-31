@@ -61,18 +61,6 @@
    "checked_by": "a2"
   },
   {
-   "id": "o:w516276594",
-   "en": "Post Office",
-   "te": "పోస్టాఫీసు",
-   "k": "office",
-   "at": [
-    82.5456,
-    17.35831
-   ],
-   "by": "a6",
-   "checked_by": "a2"
-  },
-  {
    "id": "o:w516368529",
    "en": "Market Yard",
    "te": "మార్కెట్ యార్డ్",
@@ -176,6 +164,17 @@
    ],
    "by": "a6",
    "checked_by": "a2"
+  },
+  {
+   "id": "o:w1419003099",
+   "en": "Talupulamma Temple, Lova",
+   "te": "తలుపులమ్మ ఆలయం",
+   "k": "worship",
+   "at": [
+    82.4955,
+    17.3758
+   ],
+   "by": "lead"
   }
  ],
  "quarters": [
@@ -235,15 +234,6 @@
    "as_of": "2026",
    "kind": "reported",
    "page": 0,
-   "by": "a6",
-   "checked_by": "a2"
-  },
-  {
-   "en": "Tuni is the market town for more than 200 villages around it.",
-   "te": "చుట్టుపక్కల 200కు పైగా గ్రామాలకు తుని వాణిజ్య కేంద్రం.",
-   "as_of": "2026",
-   "kind": "reported",
-   "page": 1,
    "by": "a6",
    "checked_by": "a2"
   },

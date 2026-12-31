@@ -165,8 +165,8 @@
     "te": "చింతలపూడి"
    },
    "text": {
-    "en": "The town gives its name to a lift irrigation scheme. It is meant to bring Godavari water to 2.1 lakh acres and is not finished yet.",
-    "te": "ఒక ఎత్తిపోతల పథకానికి ఈ ఊరి పేరే ఉంది. గోదావరి నీటిని 2.1 లక్షల ఎకరాలకు అందించడం దాని లక్ష్యం. అది ఇంకా పూర్తి కాలేదు."
+    "en": "The town gives its name to a lift irrigation scheme. It is meant to bring Godavari water to farmland and is not finished yet.",
+    "te": "ఒక ఎత్తిపోతల పథకానికి ఈ ఊరి పేరే ఉంది. గోదావరి నీటిని పంట పొలాలకు అందించడం దాని లక్ష్యం. అది ఇంకా పూర్తి కాలేదు."
    },
    "at": [
     80.985,
@@ -311,8 +311,7 @@
  },
  "read": {
   "tour": {
-   "by": "a5",
-   "checked_by": "a4"
+   "by": "a5"
   },
   "ride": {
    "by": "a5",
