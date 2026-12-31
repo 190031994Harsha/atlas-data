@@ -80,6 +80,8 @@ class Shapes(unittest.TestCase):
         track = [at(0, 83.6, 16.7), at(12, 82.0, 16.7), at(24, 80.0, 16.7)]; near = cyclones.closest(track); list_ = cyclones.towns(track)
         self.assertEqual(near["place"]["en"], "Eluru"); self.assertEqual(near["km"], min(t["km"] for t in list_))  # "closest" means closest
         self.assertEqual([t["time"] for t in list_], sorted(t["time"] for t in list_)); self.assertLessEqual(len(list_), 6)
+        self.assertNotIn("open", near); half = cyclones.closest(track[:2]); self.assertTrue(half["open"])  # the forecast ends before the centre has passed
+        self.assertIn("may come closer later", cyclones.texts(half, None)["en"])
 
 
 class Feed(unittest.TestCase):
@@ -92,7 +94,8 @@ class Feed(unittest.TestCase):
     def test_both(self):
         with answers(jtwc=LIVE, shapes=episode()): (i,) = cyclones.run({})["items"]
         self.assertEqual((i["id"], i["cone_by"], i["by"], len(i["areas"]), i["level"]), ("tc:05B:2026", "src:gdacs", "src:jtwc", 2, 3))
-        self.assertIn("Closest pass of the forecast centre", i["text"]["en"]); self.assertIn("IMD uses three minutes", i["text"]["en"]); self.assertNotIn("landfall", i["text"]["en"].lower())
+        self.assertIn("may come closer later", i["text"]["en"])  # the sample ends before the centre has passed
+        self.assertTrue(i["nearest"]["open"]); self.assertIn("IMD uses three minutes", i["text"]["en"]); self.assertNotIn("landfall", i["text"]["en"].lower())
         self.assertEqual(i["title"]["en"], "Arnab: cyclone")
 
     def test_without_cone(self):

@@ -277,6 +277,9 @@
     },
     "place": {
      "$ref": "#/$defs/name"
+    },
+    "open": {
+     "type": "boolean"
     }
    },
    "additionalProperties": false
@@ -303,6 +306,9 @@
      },
      "place": {
       "$ref": "#/$defs/name"
+     },
+     "open": {
+      "type": "boolean"
      }
     }
    }

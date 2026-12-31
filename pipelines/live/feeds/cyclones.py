@@ -106,6 +106,8 @@ def geometry(event: str, episode: str) -> dict:
     return parse_geometry(fetch_json(f"{GDACS}/gdacsapi/api/polygons/getgeometry?eventtype=TC&eventid={int(event)}&episodeid={int(episode)}", timeout=30))
 
 
+# Telugu names where the spelling is known; others stay in Latin letters until somebody who reads Telugu writes them.
+NAMES_TE = {"Montha": "మొంథా", "Arnab": "అర్ణబ్", "Murasu": "మురసు"}
 NEAR, MOST_TOWNS = 100, 6  # km
 
 
@@ -123,30 +125,39 @@ def passes(track: list) -> list[tuple]:
     return list(best.values())
 
 
+def ends(t: dt.datetime, track: list) -> dict:
+    """The nearest moment is the last one of the track: the centre may come closer after it."""
+    return {"open": True} if t >= _time(track[-1]["time"][:-1]) else {}
+
+
 def closest(track: list) -> dict:
     """The town that the centre comes nearest to. Not a landfall."""
     d, t, at, q = min(passes(track), key=lambda v: v[0])
-    return {"km": round(d), "time": iso(t), "at": at, "place": {"en": q[1], "te": q[2]}}
+    return {"km": round(d), "time": iso(t), "at": at, "place": {"en": q[1], "te": q[2]}, **ends(t, track)}
 
 
 def towns(track: list) -> list[dict]:
     """The nearest towns within 100 km of the line of the centre, in the order in which it passes them: the first one matters more than the nearest."""
     near = sorted((v for v in passes(track) if v[0] <= NEAR), key=lambda v: v[0])[:MOST_TOWNS]
-    return [{"km": round(d), "time": iso(t), "place": {"en": q[1], "te": q[2]}} for d, t, _, q in sorted(near, key=lambda v: (v[1], v[0]))]
+    return [{"km": round(d), "time": iso(t), "place": {"en": q[1], "te": q[2]}, **ends(t, track)} for d, t, _, q in sorted(near, key=lambda v: (v[1], v[0]))]
 
 
 # ---------- one storm for the app ----------
 def texts(near: dict, wind: tuple[int, int] | None) -> dict:
     t = dt.datetime.fromisoformat(near["time"].replace("Z", "+00:00")).astimezone(IST); far = max(10, round(near["km"], -1)); place = near["place"]
+    ahead = near.get("open")
     en = f"Mean wind about {wind[0]} km/h now, up to {wind[1]} km/h in the forecast (JTWC, one minute; IMD uses three minutes; gusts are stronger). " if wind else ""
     te = f"సగటు గాలి వేగం ఇప్పుడు గంటకు సుమారు {wind[0]} కి.మీ., అంచనాలో గరిష్ఠంగా {wind[1]} కి.మీ. (JTWC: ఒక నిమిషం సగటు; IMD: మూడు నిమిషాల సగటు). " if wind else ""
+    if ahead:
+        return {"en": en + f"The forecast ends on {t.day} {t:%b}, {t:%H}:00 Indian time; the centre is then about {far} km from {place['en']} and may come closer later. Rain, wind and waves come earlier and reach much further.",
+                "te": te + f"అంచనా {MONTHS_TE[t.month - 1]} {t.day}, {t:%H}:00 వరకే ఉంది; అప్పటికి తుఫాను కేంద్రం {place['te']} నుంచి సుమారు {far} కి.మీ. దూరంలో ఉంటుంది, ఆ తర్వాత ఇంకా దగ్గరకు రావచ్చు. వర్షం, గాలి, అలలు అంతకంటే ముందే వస్తాయి; చాలా దూరం వరకు ఉంటాయి."}
     return {"en": en + f"Closest pass of the forecast centre: about {far} km from {place['en']}, {t.day} {t:%b} about {t:%H}:00 Indian time. Rain, wind and waves come earlier and reach much further.",
             "te": te + f"అంచనా ప్రకారం తుఫాను కేంద్రం {to_te(place['te'])} అత్యంత దగ్గరగా వచ్చేది: {MONTHS_TE[t.month - 1]} {t.day} సుమారు {t:%H}:00 గంటలకు, సుమారు {far} కి.మీ. దూరంలో. వర్షం, గాలి, అలలు అంతకంటే ముందే వస్తాయి; చాలా దూరం వరకు ఉంటాయి."}
 
 
 def finish(name: str, track: list, past: list, strong: bool, wind: tuple[int, int] | None, more: dict) -> dict:
     near = closest(track); en, te = words(track[0].get("knots") if wind else None if strong else 0)
-    return {"title": {"en": f"{name}: {en}", "te": f"{name}: {te}"}, "text": texts(near, wind), "time": track[0]["time"], "at": track[0]["at"], "units": [],
+    return {"title": {"en": f"{name}: {en}", "te": f"{NAMES_TE.get(name, name)}: {te}"}, "text": texts(near, wind), "time": track[0]["time"], "at": track[0]["at"], "units": [],
             "level": 3 if near["km"] < 250 and strong else 2 if near["km"] < 600 else 1, "track": track, "past": past,
             "nearest": near, "towns": towns(track), "nearest_km": near["km"], "nearest_time": near["time"], "official": IMD, **more}
 
