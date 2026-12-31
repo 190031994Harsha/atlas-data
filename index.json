@@ -1,0 +1,31 @@
+[
+ {
+  "n": 0,
+  "url": "https://trodly.com/india/destination-2326/iskcon-sri-sri-radha-gopinath-temple",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 134792,
+  "text": 10391
+ },
+ {
+  "n": 1,
+  "url": "https://asianews.it/news-en/Nirmala-Giri-Mary-Matha:-the-Holy-Door-in-Eluru-36357.html",
+  "error": "http 403"
+ },
+ {
+  "n": 2,
+  "url": "https://web.archive.org/web/2024/https://www.asianews.it/news-en/Nirmala-Giri-Mary-Matha:-the-Holy-Door-in-Eluru-36357.html",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 108774,
+  "text": 10287
+ },
+ {
+  "n": 3,
+  "url": "https://web.archive.org/web/2024/https://rural.tourism.gov.in/iskon-temple-attraction.html",
+  "status": 200,
+  "type": "text/html",
+  "bytes": 40544,
+  "text": 3307
+ }
+]
