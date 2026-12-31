@@ -1,0 +1,42 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.gulftoday.ae/news/2026/04/29/4b-600km-6-lanes-modi-opens-ganga-expressway-in-uttar-pradesh",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 1777659,
+  "text": 4859
+ },
+ {
+  "n": 1,
+  "url": "https://www.onmanorama.com/news/kerala/2026/10/24/more-than-100-days-after-kalladi-landslip-twin-tunnel-road-project-awaits-safety-reports.html",
+  "status": 200,
+  "type": "text/html;charset=utf-8",
+  "bytes": 336645,
+  "text": 7309
+ },
+ {
+  "n": 2,
+  "url": "https://theprint.in/india/southbound-carriageway-of-coastal-road-in-mumbai-opens-for-traffic/1997322",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 1853,
+  "text": 84
+ },
+ {
+  "n": 3,
+  "url": "https://www.newsonair.gov.in/prime-minister-narendra-modi-to-inaugurate-ganga-expressway-in-hardoi-today/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 78476,
+  "text": 3190
+ },
+ {
+  "n": 4,
+  "url": "https://swarajyamag.com/amp/story/news-brief/varanasikolkata-expressway-progress-slows-in-west-bengal-as-alignment-revision-stalls-work",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 62738,
+  "text": 3766
+ }
+]
