@@ -1,0 +1,89 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.businesstoday.in/india/story/adani-begins-construction-of-10432-dharavi-homes-in-mumbai-when-will-residents-get-their-keys-561142-2026-10-12",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 771457,
+  "text": 8410
+ },
+ {
+  "n": 1,
+  "url": "https://www.business-standard.com/india-news/dharavi-masterplan-to-be-implemented-in-phases-drp-ceo-125060901086_1.html",
+  "error": "http 403"
+ },
+ {
+  "n": 2,
+  "url": "https://ddnews.gov.in/en/nmhc-lothal-phase-1a-crosses-82-completion-13-nations-join-indias-maritime-heritage-project/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 59536,
+  "text": 7071
+ },
+ {
+  "n": 3,
+  "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2024/oct/doc20241010413701.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 888108,
+  "text": 11069
+ },
+ {
+  "n": 4,
+  "url": "https://eparlib.sansad.in/bitstream/123456789/3017672/1/AU2192_9KSUrv.pdf",
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "n": 5,
+  "url": "https://www.dtnext.in/news/tamilnadu/aiims-phase-1-works-90-complete-says-rti-reply",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 714463,
+  "text": 2342
+ },
+ {
+  "n": 6,
+  "url": "https://swarajyamag.com/infrastructure/tamil-nadus-voc-port-to-get-rs-17167-crore-outer-harbour-and-container-terminal-expansion",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 273830,
+  "text": 3262
+ },
+ {
+  "n": 7,
+  "url": "https://www.theweek.in/news/maritime/2026/10/12/thoothukudi-projects-govt-voc-port-container-terminal.amp.html",
+  "status": 200,
+  "type": "text/html",
+  "bytes": 5178,
+  "text": 306
+ },
+ {
+  "n": 8,
+  "url": "https://fintechbiznews.com/fintech-technology/gift-city-ranks-37th-globally-26th-for-fintech",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 35488,
+  "text": 7068
+ },
+ {
+  "n": 9,
+  "url": "https://www.newkerala.com/news/a/gift-city-climbs-37th-globally-emerging-as-indias-534.htm",
+  "error": "http 403"
+ },
+ {
+  "n": 10,
+  "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251128709401.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 896303,
+  "text": 26474
+ },
+ {
+  "n": 11,
+  "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2088596",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 114868,
+  "text": 19356
+ }
+]
