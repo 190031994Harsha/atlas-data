@@ -1,0 +1,87 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.greentribunal.gov.in/sites/default/files/news_updates/Final-%20Report%20of%20Edibel%20Oil%20Industries%20in%20Legal%20Size-Page.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 8221266,
+  "text": 155146
+ },
+ {
+  "n": 1,
+  "url": "https://thehansindia.com/posts/index/Andhra-Pradesh/2018-02-07/CSIR-research-centre-to-come-up-in-Amaravati/357099",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 916023,
+  "text": 7446
+ },
+ {
+  "n": 2,
+  "url": "https://assets.thehansindia.com/andhra-pradesh/six-more-institutions-get-land-in-amaravati-982177",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 916466,
+  "text": 7263
+ },
+ {
+  "n": 3,
+  "url": "https://www.theweek.in/wire-updates/national/2025/06/23/mes11-ap-land-institutions.html",
+  "status": 200,
+  "type": "text/html",
+  "bytes": 5143,
+  "text": 283
+ },
+ {
+  "n": 4,
+  "url": "https://telanganatoday.com/chandrababu-naidu-inaugurates-rs-405-crore-gold-mining-project-in-kurnool",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 129415,
+  "text": 7812
+ },
+ {
+  "n": 5,
+  "url": "https://www.deccanherald.com/business/companies/raymond-group-to-invest-rs-1000-cr-in-aerospace-automotive-sectors-in-andhra-3765291",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 1344231,
+  "text": 5820
+ },
+ {
+  "n": 6,
+  "url": "https://www.projectstoday.com/News/Raymond-Group-to-invest-nearly-Rs-1000-cr-in-Andhra-Pradesh-for-aerospace-auto-units",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 128455,
+  "text": 2894
+ },
+ {
+  "n": 7,
+  "url": "https://www.businesstoday.in/india/story/andhra-pradeshs-rayalaseema-attracts-rs4-58-lakh-crore-investments-across-275-projects-set-to-create-3-57-lakh-jobs-542496-2026-07-13",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 775915,
+  "text": 8301
+ },
+ {
+  "n": 8,
+  "url": "https://globallinker.com/seller/ms-agarwal-foundries-private-limited",
+  "error": "http 403"
+ },
+ {
+  "n": 9,
+  "url": "https://www.iamrenew.com/environment/jitf-infralogistics-to-develop-twin-waste-to-energy-projects-in-andhra-pradesh/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 104769,
+  "text": 5268
+ },
+ {
+  "n": 10,
+  "url": "https://www.thehansindia.com/andhra-pradesh/kuppam-set-for-agro-industrial-boom-with-rs-338-cr-investment-974432",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 912585,
+  "text": 6244
+ }
+]
