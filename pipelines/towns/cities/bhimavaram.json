@@ -529,8 +529,8 @@
     "te": "ఊరి మధ్యలో నీళ్లు"
    },
    "text": {
-    "en": "Which water splits the town in two? The Yanamadurru Drain. The highway crosses it here, between two roundabouts. After heavy rain it can overflow.",
-    "te": "ఊరిని రెండుగా చీల్చే నీళ్లు ఏవి? యనమదుర్రు డ్రెయిన్. రెండు రౌండ్‌అబౌట్ల మధ్య హైవే దాన్ని ఇక్కడ దాటుతుంది. భారీ వర్షాలకు ఇది పొంగుతుంది."
+    "en": "Which water splits the town in two? The Yanamadurru Drain. The highway crosses it here. After heavy rain it can overflow.",
+    "te": "ఊరిని రెండుగా చీల్చే నీళ్లు ఏవి? యనమదుర్రు డ్రెయిన్. హైవే దాన్ని ఇక్కడ దాటుతుంది. భారీ వర్షాలకు ఇది పొంగుతుంది."
    },
    "at": [
     81.5229,
@@ -673,6 +673,14 @@
     ],
     "en": "Bridge over the Yanamadurru Drain",
     "te": "యనమదుర్రు డ్రెయిన్ మీద వంతెన"
+   },
+   {
+    "at": [
+     81.5247,
+     16.5446
+    ],
+    "en": "Reliance Mart",
+    "te": "రిలయన్స్ మార్ట్"
    },
    {
     "at": [

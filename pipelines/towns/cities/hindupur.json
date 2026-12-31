@@ -61,56 +61,6 @@
    ]
   },
   {
-   "id": "ov:50186a05-b764-4710-b50e-0c096691d79b",
-   "en": "SDGS Degree College",
-   "te": "ఎస్‌డీజీఎస్ డిగ్రీ కళాశాల",
-   "k": "learn",
-   "at": [
-    77.503,
-    13.8243
-   ]
-  },
-  {
-   "id": "ov:c1ce5d91-e377-4fd4-a13f-21e3c6567cfd",
-   "en": "SBVV Junior and Degree College",
-   "te": "ఎస్‌బీవీవీ జూనియర్, డిగ్రీ కళాశాల",
-   "k": "learn",
-   "at": [
-    77.4938,
-    13.8333
-   ]
-  },
-  {
-   "id": "ov:4655c380-e8c4-43d4-9240-03273363b753",
-   "en": "Sapthagiri College",
-   "te": "సప్తగిరి కళాశాల",
-   "k": "learn",
-   "at": [
-    77.4844,
-    13.8304
-   ]
-  },
-  {
-   "id": "ov:cbcc807d-e209-40aa-9824-dd554b0f9f6a",
-   "en": "Balayesu Degree and PG College",
-   "te": "బాలయేసు డిగ్రీ, పీజీ కళాశాల",
-   "k": "learn",
-   "at": [
-    77.4864,
-    13.8257
-   ]
-  },
-  {
-   "id": "ov:609fbbbe-fe20-4b66-8c44-0aa5078ab2f9",
-   "en": "Suvarna Bharathi Junior College",
-   "te": "సువర్ణ భారతి జూనియర్ కళాశాల",
-   "k": "learn",
-   "at": [
-    77.4972,
-    13.8269
-   ]
-  },
-  {
    "id": "o:w736446765",
    "en": "Chinmaya Vidyalaya",
    "te": "చిన్మయ విద్యాలయ",
@@ -436,8 +386,8 @@
     "te": "వానల్లో పారే నది"
    },
    "text": {
-    "en": "Where is the Penna? Here, north-west of the town, under the road bridge. It is a seasonal river; near Hindupur the Jayamangali joins it.",
-    "te": "పెన్నా ఎక్కడ ఉంది? ఇక్కడే, ఊరికి వాయవ్యాన, రోడ్డు వంతెన కింద. ఇది వానల మీద ఆధారపడే నది. హిందూపురం దగ్గర జయమంగళి దీనిలో కలుస్తుంది."
+    "en": "Where is the Penna? Here, north-west of the town, under the road bridge. The map also calls it Uttara Pinakini. It is a seasonal river; near Hindupur the Jayamangali joins it.",
+    "te": "పెన్నా ఎక్కడ ఉంది? ఇక్కడే, ఊరికి వాయవ్యాన, రోడ్డు వంతెన కింద. దీన్ని ఉత్తర పినాకిని అని కూడా అంటారు. ఇది వానల మీద ఆధారపడే నది. హిందూపురం దగ్గర జయమంగళి దీనిలో కలుస్తుంది."
    },
    "at": [
     77.48252,

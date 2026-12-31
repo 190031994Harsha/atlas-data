@@ -425,9 +425,9 @@
    "page": 0
   },
   {
-   "en": "The Shahi Jamia Masjid was completed in 1662. It was built by Siddi Masud Khan, a noble of African descent who governed Adoni for Bijapur.",
-   "te": "షాహీ జామియా మసీదు 1662లో పూర్తయింది. బీజాపూర్ తరఫున ఆదోనిని పాలించిన, ఆఫ్రికా మూలాలున్న సిద్ది మసూద్ ఖాన్ దీన్ని కట్టించారు.",
-   "as_of": "1662",
+   "en": "The Shahi Jamia Masjid was built in the 17th century by Siddi Masud Khan, a noble of African descent who governed Adoni for Bijapur.",
+   "te": "షాహీ జామియా మసీదును 17వ శతాబ్దంలో సిద్ది మసూద్ ఖాన్ కట్టించారు. ఆఫ్రికా మూలాలున్న ఆయన బీజాపూర్ తరఫున ఆదోనిని పాలించారు.",
+   "as_of": "2026",
    "kind": "reported",
    "page": 4
   },
@@ -520,8 +520,8 @@
     "te": "మార్కెట్ మధ్య మసీదు"
    },
    "text": {
-    "en": "Look for the large open courtyard among the dense houses: the Shahi Jamia Masjid, completed in 1662. The market is all around it.",
-    "te": "కిక్కిరిసిన ఇళ్ల మధ్య పెద్ద ఖాళీ ఆవరణ చూడండి: 1662లో పూర్తయిన షాహీ జామియా మసీదు. చుట్టూ మార్కెట్ ఉంది."
+    "en": "Look for the large open courtyard among the dense houses: the Shahi Jamia Masjid, built in the 17th century. The market is all around it.",
+    "te": "కిక్కిరిసిన ఇళ్ల మధ్య పెద్ద ఖాళీ ఆవరణ చూడండి: 17వ శతాబ్దపు షాహీ జామియా మసీదు. చుట్టూ మార్కెట్ ఉంది."
    },
    "at": [
     77.2723,
@@ -563,8 +563,8 @@
     "te": "ఊరి పైన కోట"
    },
    "text": {
-    "en": "Look down from the fort hills. Bijapur took Adoni in 1558, and in 1786 Tipu Sultan won it after a siege.",
-    "te": "కోట కొండల మీది నుంచి ఊరిని చూడండి. 1558లో ఆదోని బీజాపూర్ చేతికి వెళ్లింది; 1786లో ముట్టడి తర్వాత టిప్పు సుల్తాన్ గెలుచుకున్నాడు."
+    "en": "Look down from the fort hills. The fort was fought over again and again: Bijapur took it from Vijayanagara, and in 1786 Tipu Sultan won it after a siege.",
+    "te": "కోట కొండల మీది నుంచి ఊరిని చూడండి. ఈ కోట కోసం ఎన్నో పోరాటాలు జరిగాయి: విజయనగర సామ్రాజ్యం నుంచి బీజాపూర్ తీసుకుంది; 1786లో ముట్టడి తర్వాత టిప్పు సుల్తాన్ గెలుచుకున్నాడు."
    },
    "at": [
     77.276,
@@ -574,7 +574,7 @@
    "pitch": 58,
    "bearing": 180,
    "pages": [
-    2,
+    8,
     6
    ],
    "spot": "wd:Q17986860"
@@ -717,6 +717,12 @@
    "title": "Adoni railway station",
    "publisher": "Wikimedia contributors",
    "url": "https://en.wikipedia.org/wiki/Adoni_railway_station",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Temple desecration in the sixteenth-century Deccan? The case of the Adoni fort mosque",
+   "publisher": "Paideuma, University Library Frankfurt",
+   "url": "https://journals.ub.uni-frankfurt.de/paideuma/index.php/paideuma/article/download/876/1005/1275",
    "opened": "2026-12-31"
   }
  ],

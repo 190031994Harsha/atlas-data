@@ -520,7 +520,7 @@
    "page": 9
   },
   {
-   "en": "A new Shankar Vilas bridge over the railway was under construction in May 2026. Traffic in Brodipet and Arundelpet was diverted from 21 May 2026.",
+   "en": "A new Sankar Vilas bridge over the railway was under construction in May 2026. Traffic in Brodipet and Arundelpet was diverted from 21 May 2026.",
    "te": "రైల్వే ట్రాక్ మీద కొత్త శంకర్ విలాస్ వంతెన పనులు 2026 మేలో జరుగుతున్నాయి. 2026 మే 21 నుంచి బ్రాడీపేట, అరండల్‌పేటలో వాహనాలను దారి మళ్లించారు.",
    "as_of": "2026-05-21",
    "kind": "reported",
@@ -581,7 +581,7 @@
     "te": "వంతెన ఏది?"
    },
    "text": {
-    "en": "The main road stops at the tracks. A new Shankar Vilas bridge is being built here in place of the old flyover (as of May 2026).",
+    "en": "The main road stops at the tracks. A new Sankar Vilas bridge is being built here in place of the old flyover (as of May 2026).",
     "te": "పెద్ద రోడ్డు పట్టాల దగ్గర ఆగిపోతుంది. పాత ఫ్లైఓవర్ స్థానంలో ఇక్కడ కొత్త శంకర్ విలాస్ వంతెన కడుతున్నారు (2026 మే నాటికి)."
    },
    "at": [
@@ -624,14 +624,14 @@
     "te": "జిన్నా టవర్"
    },
    "text": {
-    "en": "Look for the tower on six pillars. It is named after Muhammad Ali Jinnah and stands on Mahatma Gandhi Road, beside Gandhi Park.",
-    "te": "ఆరు స్తంభాల టవర్ కనిపిస్తోందా? మహమ్మద్ అలీ జిన్నా పేరున్న ఈ టవర్ మహాత్మా గాంధీ రోడ్డులో, గాంధీ పార్కు పక్కనే ఉంది."
+    "en": "Find the crossing beside Gandhi Park: Jinnah Tower stands there, on six pillars. It is named after Muhammad Ali Jinnah and stands on Mahatma Gandhi Road.",
+    "te": "గాంధీ పార్కు పక్కన కూడలి చూడండి: ఆరు స్తంభాల మీద జిన్నా టవర్ అక్కడే ఉంది. మహమ్మద్ అలీ జిన్నా పేరున్న ఈ టవర్ మహాత్మా గాంధీ రోడ్డులో ఉంది."
    },
    "at": [
     80.4475,
     16.2935
    ],
-   "zoom": 16.8,
+   "zoom": 17.2,
    "pitch": 60,
    "bearing": -80,
    "pages": [
@@ -741,8 +741,8 @@
    },
    {
     "at": [
-     80.443,
-     16.2958
+     80.4428,
+     16.2948
     ],
     "en": "AC College and the Women's College",
     "te": "ఏసీ కాలేజీ, మహిళా కళాశాల"
@@ -848,7 +848,7 @@
     80.4132,
     16.293
    ],
-   "what": "Mirchi yard: the open map has only a point. If its halls appear as houses with windows they should be plain halls; not seen, the building tiles for the west of the town were missing on this machine."
+   "what": "Mirchi yard: the open map has only a point. The rows of long halls south of it do stand in the picture (checked 31 December, z 16.2); only the outline and name of the whole yard are missing."
   },
   {
    "for": "tiles",

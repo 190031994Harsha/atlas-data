@@ -695,7 +695,7 @@
    },
    "text": {
     "en": "Find the garden paths beside MG Road: the Ambedkar statue stands above them. With its base it is 206 feet high.",
-    "te": "ఎం.జి. రోడ్డు పక్కన తోట దారులు కనిపిస్తున్నాయా? వాటి మధ్యే ఎత్తైన అంబేద్కర్ విగ్రహం ఉంది. పీఠంతో కలిపి ఎత్తు 206 అడుగులు."
+    "te": "ఎం.జి. రోడ్డు పక్కన తోట దారులు కనిపిస్తున్నాయా? వాటి వెనుకే అంబేద్కర్ విగ్రహం ఉంది. పీఠంతో కలిపి ఎత్తు 206 అడుగులు."
    },
    "at": [
     80.6314,
@@ -930,6 +930,14 @@
     16.5064
    ],
    "what": "Lemon Tree Premier and its neighbours all stand at 13.0 m in the building data, Hyatt Place (80.6705,16.5232) too: this looks like a filled-in value, not a measurement"
+  },
+  {
+   "for": "tiles",
+   "at": [
+    80.6205,
+    16.5135
+   ],
+   "what": "The canal is labelled 'Rivas Canal' in the near and far view; right is Ryves Canal (రైవస్ కాలువ)."
   }
  ]
 }

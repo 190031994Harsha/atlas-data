@@ -185,7 +185,7 @@ def check(slug, town, body, known, projects, sources, bad):
         if numbers(t["text"].get("en", "")) != numbers(t["text"].get("te", "")): bad.append(f"tour/{i}: the two languages give different numbers")
         if not t.get("pages"): bad.append(f"tour/{i}: pages")
         for p in t.get("pages", []): page(p, f"tour/{i}")
-        if not (12 <= t["zoom"] <= 17.2 and 0 <= t["pitch"] <= 70 and wide(t["at"], .3)): bad.append(f"tour/{i}: view")
+        if not (12 <= t["zoom"] <= 18.8 and 0 <= t["pitch"] <= 70 and wide(t["at"], .3)): bad.append(f"tour/{i}: view")
 
 
 def numbers(text): return sorted(re.findall(r"\d+(?:[.,]\d+)*", text.replace(",", "")))

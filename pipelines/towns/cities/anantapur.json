@@ -527,8 +527,8 @@
    "page": 12
   },
   {
-   "en": "The main road through the town, 9.2 km by way of the Collectorate, Suryanagar Road, Subhash Road and the Clock Tower, was widened from two to four lanes. ₹310 crore was sanctioned for it in December 2021.",
-   "te": "కలెక్టరేట్, సూర్యనగర్ రోడ్డు, సుభాష్ రోడ్డు, టవర్ క్లాక్ మీదుగా వెళ్లే 9.2 కి.మీ. ప్రధాన రహదారిని రెండు వరుసల నుంచి నాలుగు వరుసలకు పెంచారు. దీనికి 2021 డిసెంబర్‌లో ₹310 కోట్లు మంజూరయ్యాయి.",
+   "en": "The main road through the town, 9.2 km by way of the Collectorate, Suryanagar Road, Subhash Road and the Clock Tower, was widened from two to four lanes. ₹310 crore was sanctioned in December 2021. In May 2023 the work at Saptagiri Circle was still open.",
+   "te": "కలెక్టరేట్, సూర్యనగర్ రోడ్డు, సుభాష్ రోడ్డు, టవర్ క్లాక్ మీదుగా వెళ్లే 9.2 కి.మీ. ప్రధాన రహదారిని రెండు వరుసల నుంచి నాలుగు వరుసలకు పెంచారు. దీనికి 2021 డిసెంబర్‌లో ₹310 కోట్లు మంజూరయ్యాయి. 2023 మే నాటికి సప్తగిరి సర్కిల్ దగ్గర పని ఇంకా మిగిలి ఉంది.",
    "as_of": "2023",
    "kind": "reported",
    "page": 8
@@ -567,16 +567,16 @@
     "te": "టవర్ క్లాక్"
    },
    "text": {
-    "en": "Find the tower at the crossing. Its sizes hide a date: radius 15 feet, 8 faces, height 47 feet. That is 15 August 1947, the day it was inaugurated.",
-    "te": "కూడలిలో టవర్ కనిపిస్తోందా? కొలతల్లో ఒక తేదీ ఉంది: వ్యాసార్థం 15 అడుగులు, 8 ముఖాలు, ఎత్తు 47 అడుగులు. అంటే 1947 ఆగస్టు 15: ప్రారంభమైన రోజు."
+    "en": "Find the blue tower at the crossing, where the bridge comes down. Its sizes hide a date: radius 15 feet, 8 faces, height 47 feet. That is 15 August 1947, the day it was inaugurated.",
+    "te": "బ్రిడ్జి దిగే కూడలిలో నీలం టవర్ కనిపిస్తోందా? కొలతల్లో ఒక తేదీ ఉంది: వ్యాసార్థం 15 అడుగులు, 8 ముఖాలు, ఎత్తు 47 అడుగులు. అంటే 1947 ఆగస్టు 15: ప్రారంభమైన రోజు."
    },
    "at": [
     77.59622,
     14.68112
    ],
-   "zoom": 17.2,
-   "pitch": 62,
-   "bearing": 20,
+   "zoom": 18.8,
+   "pitch": 66,
+   "bearing": 66,
    "pages": [
     11,
     2
@@ -653,8 +653,8 @@
     "te": "రథంలాంటి ఆలయం"
    },
    "text": {
-    "en": "North of the town, by the highway at Somuladoddi, stands the pink ISKCON temple. It is built in the shape of a chariot and was inaugurated in 2008.",
-    "te": "ఊరికి ఉత్తరాన, సోములదొడ్డి దగ్గర హైవే పక్కన గులాబీ రంగు ఇస్కాన్ ఆలయం ఉంది. దీన్ని రథం ఆకారంలో కట్టారు. 2008లో ప్రారంభమైంది."
+    "en": "North of the town, by the highway at Somuladoddi, is the ISKCON temple, inaugurated in 2008. The map draws only a plain building; the real one is pink and has the shape of a chariot.",
+    "te": "ఊరికి ఉత్తరాన, సోములదొడ్డి దగ్గర హైవే పక్కన ఇస్కాన్ ఆలయం ఉంది. 2008లో ప్రారంభమైంది. మ్యాప్‌లో మామూలు భవనంలా ఉన్నా, అసలు ఆలయం గులాబీ రంగులో, రథం ఆకారంలో ఉంటుంది."
    },
    "at": [
     77.6043,

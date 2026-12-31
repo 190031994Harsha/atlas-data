@@ -235,7 +235,7 @@
   {
    "id": "o:n7246755116",
    "en": "Venkateswara temple by the hill",
-   "te": "వేంకటేశ్వర స్వామి గుడి",
+   "te": "కొండ పక్కన వేంకటేశ్వర స్వామి గుడి",
    "k": "worship",
    "at": [
     80.04536,
@@ -521,8 +521,8 @@
     "te": "ఊళ్లో కొండ"
    },
    "text": {
-    "en": "Find the hill: a patch with many trees in the middle of the houses. The Venkateswara temple stands on its east side, the cricket stadium on its south side.",
-    "te": "కొండ ఎక్కడ ఉందో కనిపెట్టండి: ఇళ్ల మధ్యలో చెట్లు ఎక్కువగా ఉన్న చోటు. దానికి తూర్పున వేంకటేశ్వర స్వామి గుడి, దక్షిణాన క్రికెట్ స్టేడియం ఉన్నాయి."
+    "en": "Find the hill: a patch with many trees in the middle of the houses. The Venkateswara temple stands at its eastern foot, the cricket stadium on its south side.",
+    "te": "కొండ ఎక్కడ ఉందో కనిపెట్టండి: ఇళ్ల మధ్యలో చెట్లు ఎక్కువగా ఉన్న చోటు. దాని తూర్పు అంచున వేంకటేశ్వర స్వామి గుడి, దక్షిణాన క్రికెట్ స్టేడియం ఉన్నాయి."
    },
    "at": [
     80.0415,
@@ -533,7 +533,8 @@
    "bearing": 0,
    "hour": 12,
    "pages": [
-    "src:osm"
+    "src:osm",
+    "src:copernicus-dem"
    ],
    "spot": "o:n7246755116"
   },
@@ -543,8 +544,8 @@
     "te": "చర్చి సెంటర్"
    },
    "text": {
-    "en": "The Jewett Memorial Baptist Church stands at this crossing on Trunk Road. Its pastor says Jewett was praying on the hill when he chose this place. In 2016 the church celebrated 150 years.",
-    "te": "ట్రంక్ రోడ్డు మీద ఈ కూడలిలో జ్యూయెట్ మెమోరియల్ బాప్టిస్ట్ చర్చి ఉంది. జ్యూయెట్ కొండపై ప్రార్థిస్తూ ఈ చోటును ఎంచుకున్నారని పాస్టర్ చెబుతారు. 2016లో చర్చి 150 ఏళ్ల వేడుక జరుపుకుంది."
+    "en": "The Jewett Memorial Baptist Church stands at this crossing on Trunk Road. Its pastor says Jewett was praying on a hill when he chose this place. In 2016 the church celebrated 150 years.",
+    "te": "ట్రంక్ రోడ్డు మీద ఈ కూడలిలో జ్యూయెట్ మెమోరియల్ బాప్టిస్ట్ చర్చి ఉంది. జ్యూయెట్ ఒక కొండపై ప్రార్థిస్తూ ఈ చోటును ఎంచుకున్నారని పాస్టర్ చెబుతారు. 2016లో చర్చి 150 ఏళ్ల వేడుక జరుపుకుంది."
    },
    "at": [
     80.0496,
