@@ -1,0 +1,327 @@
+{
+ "places": [
+  {
+   "id": "o:n10833816474",
+   "en": "APSRTC bus stand",
+   "te": "ఆర్టీసీ బస్టాండ్",
+   "k": "bus",
+   "at": [
+    80.85215,
+    16.36035
+   ],
+   "by": "a7"
+  },
+  {
+   "id": "o:n11586139372",
+   "en": "Rythu Bazaar",
+   "te": "రైతు బజార్",
+   "k": "market",
+   "at": [
+    80.85176,
+    16.36107
+   ],
+   "by": "a7"
+  },
+  {
+   "id": "o:r20989217",
+   "en": "KCP Sugar Factory",
+   "te": "కేసీపీ చక్కెర కర్మాగారం",
+   "k": "work",
+   "at": [
+    80.85798,
+    16.3608
+   ],
+   "by": "a7"
+  },
+  {
+   "id": "o:n13019094833",
+   "en": "Post office",
+   "te": "పోస్టాఫీసు",
+   "k": "office",
+   "at": [
+    80.84452,
+    16.36318
+   ],
+   "by": "a7"
+  },
+  {
+   "id": "o:n6770873379",
+   "en": "Rotary Eye Hospital",
+   "k": "health",
+   "at": [
+    80.85161,
+    16.38066
+   ],
+   "by": "a7"
+  },
+  {
+   "id": "o:n12989800376",
+   "en": "Jamia Masjid",
+   "te": "జామియా మసీదు",
+   "k": "worship",
+   "at": [
+    80.84481,
+    16.36323
+   ],
+   "by": "a7"
+  },
+  {
+   "id": "o:n1914799850",
+   "en": "Sri Venkateswara Swamy Temple",
+   "k": "worship",
+   "at": [
+    80.86792,
+    16.35761
+   ],
+   "by": "a7"
+  },
+  {
+   "id": "ov:d0d6b896-1b49-4a66-889f-de96336bb8b4",
+   "en": "Sri Someswara Swamy Temple",
+   "k": "worship",
+   "at": [
+    80.84194,
+    16.36395
+   ],
+   "by": "a7"
+  }
+ ],
+ "quarters": [
+  {
+   "en": "Yakamuru",
+   "te": "యాకమూరు",
+   "at": [
+    80.83422,
+    16.35946
+   ],
+   "by": "a7"
+  },
+  {
+   "en": "Gandigunta",
+   "at": [
+    80.83719,
+    16.37476
+   ],
+   "by": "a7"
+  },
+  {
+   "en": "Chinna Ogirala",
+   "te": "చిన ఓగిరాల",
+   "at": [
+    80.82401,
+    16.37512
+   ],
+   "by": "a7"
+  }
+ ],
+ "facts": [
+  {
+   "en": "The town lives mainly from farming: rice and sugar cane, watered by canals from the Krishna river.",
+   "te": "ఊరికి వ్యవసాయమే ప్రధాన ఆధారం. కృష్ణా కాలువల నీటితో వరి, చెరకు పండిస్తారు.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 0,
+   "by": "a7"
+  },
+  {
+   "en": "The KCP sugar factory in Vuyyuru dates from 1941, according to Wikipedia.",
+   "te": "వికీపీడియా ప్రకారం ఉయ్యూరులోని కేసీపీ చక్కెర కర్మాగారం 1941 నాటిది.",
+   "as_of": "1941",
+   "kind": "reported",
+   "page": 0,
+   "by": "a7"
+  },
+  {
+   "en": "A research station for sugar cane was set up here in 1978, on 40 acres.",
+   "te": "చెరకు పరిశోధన కేంద్రాన్ని ఇక్కడ 1978లో 40 ఎకరాల్లో ఏర్పాటు చేశారు.",
+   "as_of": "1978",
+   "kind": "reported",
+   "page": 0,
+   "by": "a7"
+  },
+  {
+   "en": "The yearly festival of Veeramma Thalli (Tirunalla) begins on Bhishma Ekadasi, in February.",
+   "te": "వీరమ్మ తల్లి తిరునాళ్ల ఏటా ఫిబ్రవరిలో భీష్మ ఏకాదశి రోజున మొదలవుతుంది.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 0,
+   "by": "a7"
+  }
+ ],
+ "tour": [
+  {
+   "title": {
+    "en": "Rice, cane and canals",
+    "te": "వరి, చెరకు, కాలువలు"
+   },
+   "text": {
+    "en": "Rice and sugar cane grow around Vuyyuru, watered by canals from the Krishna river. The main canal in the town is the Pulleru Canal.",
+    "te": "ఉయ్యూరు చుట్టూ కృష్ణా కాలువల నీటితో వరి, చెరకు పండిస్తారు. ఊళ్లోని ప్రధాన కాలువ పుల్లేరు కాలువ."
+   },
+   "at": [
+    80.8475,
+    16.3645
+   ],
+   "zoom": 13.5,
+   "pitch": 45,
+   "bearing": 0,
+   "pages": [
+    0
+   ]
+  },
+  {
+   "title": {
+    "en": "The sugar factory",
+    "te": "చక్కెర కర్మాగారం"
+   },
+   "text": {
+    "en": "This is where cane becomes sugar: the KCP sugar factory, which dates from 1941 according to Wikipedia.",
+    "te": "చెరకు నుంచి చక్కెర తయారయ్యేది ఇక్కడే. వికీపీడియా ప్రకారం కేసీపీ చక్కెర కర్మాగారం 1941 నాటిది."
+   },
+   "at": [
+    80.85798,
+    16.3608
+   ],
+   "zoom": 15.8,
+   "pitch": 55,
+   "bearing": 0,
+   "pages": [
+    0,
+    "src:osm"
+   ],
+   "spot": "o:r20989217"
+  },
+  {
+   "title": {
+    "en": "Bus stand and market",
+    "te": "బస్టాండ్, రైతు బజార్"
+   },
+   "text": {
+    "en": "The APSRTC bus stand and the Rythu Bazaar lie side by side, just west of the sugar factory.",
+    "te": "ఆర్టీసీ బస్టాండ్, రైతు బజార్ పక్కపక్కనే ఉన్నాయి. చక్కెర కర్మాగారానికి ఇవి పడమరన ఉన్నాయి."
+   },
+   "at": [
+    80.852,
+    16.3607
+   ],
+   "zoom": 16.5,
+   "pitch": 55,
+   "bearing": 0,
+   "pages": [
+    "src:osm"
+   ],
+   "spot": "o:n10833816474"
+  },
+  {
+   "title": {
+    "en": "Rotary Eye Hospital",
+    "te": "రోటరీ కంటి ఆసుపత్రి"
+   },
+   "text": {
+    "en": "The Rotary Eye Hospital, north of the bypass, is a charity hospital funded by the sugar factory and local residents.",
+    "te": "బైపాస్‌కు ఉత్తరాన ఉన్న రోటరీ కంటి ఆసుపత్రి ఒక ధర్మాసుపత్రి. చక్కెర కర్మాగారం, స్థానికులు దీనికి నిధులు ఇస్తారు."
+   },
+   "at": [
+    80.85161,
+    16.38066
+   ],
+   "zoom": 16.2,
+   "pitch": 55,
+   "bearing": 0,
+   "pages": [
+    0,
+    "src:osm"
+   ],
+   "spot": "o:n6770873379"
+  }
+ ],
+ "ride": {
+  "via": [
+   [
+    80.845752,
+    16.372238
+   ],
+   [
+    80.84255,
+    16.364947
+   ],
+   [
+    80.851385,
+    16.361837
+   ],
+   [
+    80.8592,
+    16.3595
+   ],
+   [
+    80.866692,
+    16.358259
+   ]
+  ],
+  "say": [
+   {
+    "at": [
+     80.8445,
+     16.3695
+    ],
+    "en": "Road from the bypass",
+    "te": "బైపాస్ నుంచి వచ్చే రోడ్డు"
+   },
+   {
+    "at": [
+     80.8426,
+     16.3649
+    ],
+    "en": "Centre of the town",
+    "te": "ఊరి నడిబొడ్డు"
+   },
+   {
+    "at": [
+     80.845,
+     16.3631
+    ],
+    "en": "Post office and Jamia Masjid",
+    "te": "పోస్టాఫీసు, జామియా మసీదు"
+   },
+   {
+    "at": [
+     80.852,
+     16.3619
+    ],
+    "en": "Rythu Bazaar and bus stand",
+    "te": "రైతు బజార్, బస్టాండ్"
+   },
+   {
+    "at": [
+     80.858,
+     16.36
+    ],
+    "en": "KCP Sugar Factory",
+    "te": "కేసీపీ చక్కెర కర్మాగారం"
+   },
+   {
+    "at": [
+     80.8665,
+     16.3583
+    ],
+    "en": "Sri Venkateswara Swamy Temple"
+   }
+  ]
+ },
+ "read": {
+  "tour": {
+   "by": "a7"
+  },
+  "ride": {
+   "by": "a7"
+  }
+ },
+ "pages": [
+  {
+   "title": "Vuyyuru",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Vuyyuru",
+   "opened": "2026-12-31"
+  }
+ ]
+}
