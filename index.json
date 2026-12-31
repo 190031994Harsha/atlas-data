@@ -1,0 +1,31 @@
+[
+ {
+  "n": 0,
+  "url": "https://fsi.nic.in/uploads/isfr2023/isfr_book_eng-vol-1_2023.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 20145512,
+  "text": 1167541
+ },
+ {
+  "n": 1,
+  "url": "https://fsi.nic.in/isfr-2023/chapter-2-forest-cover.pdf",
+  "error": "http 302"
+ },
+ {
+  "n": 2,
+  "url": "https://rsdebate.nic.in/bitstream/123456789/757970/1/PQ_267_06022025_U367_p223_p226.pdf",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 280353,
+  "text": 455
+ },
+ {
+  "n": 3,
+  "url": "https://ejalshakti.gov.in/jjmreport/JJMIndia.aspx",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 163532,
+  "text": 6418
+ }
+]
