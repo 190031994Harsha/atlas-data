@@ -1,0 +1,47 @@
+[
+ {
+  "n": 0,
+  "url": "https://commons.wikimedia.org/wiki/Category:Gudivada_Junction_railway_station",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 76536,
+  "text": 4488
+ },
+ {
+  "n": 1,
+  "url": "https://commons.wikimedia.org/wiki/Category:Bobbili_Junction_railway_station",
+  "error": "http 404"
+ },
+ {
+  "n": 2,
+  "url": "https://commons.wikimedia.org/wiki/Category:Bobbili_railway_station",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 65941,
+  "text": 3586
+ },
+ {
+  "n": 3,
+  "url": "https://commons.wikimedia.org/wiki/Category:Tanuku_railway_station",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 47402,
+  "text": 2133
+ },
+ {
+  "n": 4,
+  "url": "https://en.wikipedia.org/wiki/Bobbili_Junction_railway_station",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 167339,
+  "text": 10615
+ },
+ {
+  "n": 5,
+  "url": "https://en.wikipedia.org/wiki/Gudivada_Junction_railway_station",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 141995,
+  "text": 11483
+ }
+]
