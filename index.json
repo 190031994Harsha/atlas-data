@@ -1,0 +1,40 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.cgwb.gov.in/cgwbpnm/public/uploads/documents/17422997841597925224file.pdf",
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "n": 1,
+  "url": "https://www.cgwb.gov.in/cgwbpnm/download/1374",
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "n": 2,
+  "url": "https://www.cgwb.gov.in/cgwbpnm/download/1377",
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "n": 3,
+  "url": "https://www.cgwb.gov.in/cgwbpnm/public/uploads/documents/17403925871746746222file.pdf",
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "n": 4,
+  "url": "https://cgwb.gov.in/cgwbpnm/public/uploads/documents/17401272561531530641file.pdf",
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "n": 5,
+  "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2206073",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 1408358,
+  "text": 255204
+ },
+ {
+  "n": 6,
+  "url": "https://www.cgwb.gov.in/cgwbpnm/download/1373",
+  "error": "URLError: <urlopen error timed out>"
+ }
+]
