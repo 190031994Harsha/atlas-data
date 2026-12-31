@@ -1,0 +1,68 @@
+[
+ {
+  "n": 0,
+  "url": "https://inkl.com/news/a-p-investment-board-gives-nod-for-projects-worth-rs-81-000-crore-mostly-in-green-energy-sector",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 66448,
+  "text": 6821
+ },
+ {
+  "n": 1,
+  "url": "https://www.energetica-india.net/news/purvah-green-secures-government-order-for-350-mw-wind-project-in-andhra-pradesh",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 53686,
+  "text": 5208
+ },
+ {
+  "n": 2,
+  "url": "https://www.inkl.com/news/andhra-pradesh-sipb-clears-adani-group-s-3-700-mw-green-energy-projects",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 65923,
+  "text": 6842
+ },
+ {
+  "n": 3,
+  "url": "https://powerpeakdigest.com/essar-group-600-mw-renewable-andhra-pradesh/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 203886,
+  "text": 6827
+ },
+ {
+  "n": 4,
+  "url": "https://www.saurenergy.com/solar-energy-news/ap-govt-scales-up-koppolu-psp-to-24-gw-from-360-mw-under-clean-energy-policy-11460777",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 161469,
+  "text": 5323
+ },
+ {
+  "n": 5,
+  "url": "https://www.energetica-india.net/news/ap-cabinet-clears-renewable-energy-projects-cancels-delayed-pumped-storage-project",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 55676,
+  "text": 6045
+ },
+ {
+  "n": 6,
+  "url": "https://cea.nic.in/wp-content/uploads/ptcc_route_app/2026/02/AND_787_RAC.pdf",
+  "error": "http 404"
+ },
+ {
+  "n": 7,
+  "url": "https://eparlib.nic.in/bitstream/123456789/2978724/1/AU1595_Kph8Au.pdf",
+  "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+ },
+ {
+  "n": 8,
+  "url": "https://www.power-technology.com/marketdata/power-plant-profile-pedakota-india/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 262933,
+  "text": 11580
+ }
+]
