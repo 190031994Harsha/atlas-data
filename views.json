@@ -1,0 +1,42 @@
+[
+ {
+  "name": "23-vizag-10",
+  "query": "?q=2",
+  "hash": "#v=10/17.7/83.25/-40/54&h=11",
+  "width": 1280,
+  "height": 800,
+  "wait": 25000,
+  "alone": true,
+  "eval": "new Promise(r=>{const t=Date.now(),f=()=>(window.atlasSolid?.stats?.().drawn>0||Date.now()-t>25000)?r():setTimeout(f,500);f()})"
+ },
+ {
+  "name": "26-kurnool-11",
+  "query": "?q=2",
+  "hash": "#v=11/15.83/78.04/0/56&h=15",
+  "width": 1280,
+  "height": 800,
+  "wait": 25000,
+  "alone": true,
+  "eval": "new Promise(r=>{const t=Date.now(),f=()=>(window.atlasSolid?.stats?.().drawn>0||Date.now()-t>25000)?r():setTimeout(f,500);f()})"
+ },
+ {
+  "name": "27-kakinada-11.5",
+  "query": "?q=2",
+  "hash": "#v=11.5/16.96/82.25/-30/57&h=10",
+  "width": 1280,
+  "height": 800,
+  "wait": 25000,
+  "alone": true,
+  "eval": "new Promise(r=>{const t=Date.now(),f=()=>(window.atlasSolid?.stats?.().drawn>0||Date.now()-t>25000)?r():setTimeout(f,500);f()})"
+ },
+ {
+  "name": "30-rajahmundry-13-night",
+  "query": "?q=2",
+  "hash": "#v=12.9/17/81.78/30/60&h=20",
+  "width": 1280,
+  "height": 800,
+  "wait": 25000,
+  "alone": true,
+  "eval": "new Promise(r=>{const t=Date.now(),f=()=>(window.atlasSolid?.stats?.().drawn>0||Date.now()-t>25000)?r():setTimeout(f,500);f()})"
+ }
+]
