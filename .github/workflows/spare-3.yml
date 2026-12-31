@@ -1,58 +1,13 @@
-# repair: writes files of the release `tiles` again without the features of rules/no_label.yaml, group fuel_storage. Prints only counts. Nothing is replaced before the check passes.
-#   gh workflow run spare-3.yml --ref BRANCH -f what=tiles     places, base and buildings.pmtiles
-#   gh workflow run spare-3.yml --ref BRANCH -f what=extract   ap.osm.pbf, the filtered extract from which other builds start
+# India: reference photos with free licences for the hand-made miniatures (looked at only, never published with the app).
 name: spare-3
-on:
-  workflow_dispatch:
-    inputs: { what: { description: "tiles or extract", default: tiles } }
+on: { workflow_dispatch: { inputs: { only: { description: "ids with | between, empty = all", default: "" }, name: { description: "hand-over branch try/<name>", default: "india-photos" } } } }
 permissions: { contents: write }
 jobs:
-  extract:
-    if: ${{ inputs.what == 'extract' }}
+  photos:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
-    env: { GH_TOKEN: "${{ github.token }}" }
+    timeout-minutes: 30
+    env: { GH_TOKEN: "${{ github.token }}", ONLY: "${{ inputs.only }}", NAME: "${{ inputs.name }}" }
     steps:
       - uses: actions/checkout@v7
-      - uses: actions/setup-python@v7
-        with: { python-version: "3.13" }
-      - run: pip install -q -r requirements.txt osmium shapely pyyaml
-      - name: Filter, look again, then replace
-        run: |
-          set -euo pipefail
-          mkdir old new
-          gh release download tiles --repo "$GITHUB_REPOSITORY" --dir old --pattern ap.osm.pbf
-          python3 -m pipelines.common.osm_filter old/ap.osm.pbf new/ap.osm.pbf
-          test "$(stat -c %s new/ap.osm.pbf)" -gt "$(( $(stat -c %s old/ap.osm.pbf) * 95 / 100 ))"
-          python3 - <<'PY'
-          import osmium
-          from pipelines.common.no_label import NoLabel
-          r = NoLabel(); left = sum(r.verdict({k: v for k, v in o.tags}).drop for o in osmium.FileProcessor("new/ap.osm.pbf").with_filter(osmium.filter.EmptyTagFilter()))
-          print("left:", left)
-          raise SystemExit(left > 0)
-          PY
-          gh release upload tiles new/ap.osm.pbf --repo "$GITHUB_REPOSITORY" --clobber
-  strip:
-    if: ${{ inputs.what != 'extract' }}
-    runs-on: ubuntu-latest
-    timeout-minutes: 20
-    env: { GH_TOKEN: "${{ github.token }}" }
-    steps:
-      - uses: actions/checkout@v7
-      - uses: actions/setup-python@v7
-        with: { python-version: "3.13" }
-      - run: pip install -q -r requirements.txt pmtiles mapbox-vector-tile
-      - name: Strip, check, then replace
-        run: |
-          set -euo pipefail
-          mkdir old new report
-          for x in places:p base:pois buildings:b; do
-            f="${x%%:*}.pmtiles"
-            gh release download tiles --repo "$GITHUB_REPOSITORY" --dir old --pattern "$f"
-            python3 tools/strip_tiles.py "old/$f" "new/$f" "${x##*:}"
-            # a second pass must find nothing
-            python3 tools/strip_tiles.py "new/$f" again.pmtiles "${x##*:}" | tee pass2.txt
-            grep -q ' 0 features dropped' pass2.txt
-          done
-          python3 tools/check_tiles.py new --full --out report > check.txt 2>&1 || { echo "check failed, nothing replaced"; exit 1; }
-          gh release upload tiles new/places.pmtiles new/base.pmtiles new/buildings.pmtiles --repo "$GITHUB_REPOSITORY" --clobber
+      - run: pip install -q pyyaml
+      - run: python3 -m pipelines.india.photos pipelines/india/candidates.json photos

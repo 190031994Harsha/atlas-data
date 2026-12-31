@@ -1,0 +1,1971 @@
+{
+ "sources": [
+  {
+   "id": "src:in-known-jammu-kashmir",
+   "title": "Jammu and Kashmir (union territory)",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Jammu_and_Kashmir_(union_territory)",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-pampore",
+   "title": "Pampore",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Pampore",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-pashmina",
+   "title": "Pashmina",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Pashmina",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-himachal",
+   "title": "Himachal Pradesh",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Himachal_Pradesh",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-kullu-shawl",
+   "title": "Kullu shawl",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Kullu_shawl",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-kalka-shimla",
+   "title": "Kalka–Shimla Railway",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Kalka%E2%80%93Shimla_Railway",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-punjab",
+   "title": "Punjab, India",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Punjab,_India",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-phulkari",
+   "title": "Phulkari",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Phulkari",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-chandigarh",
+   "title": "Chandigarh",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Chandigarh",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-rock-garden",
+   "title": "Rock Garden of Chandigarh",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Rock_Garden_of_Chandigarh",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-uttarakhand",
+   "title": "Uttarakhand",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Uttarakhand",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-valley-flowers",
+   "title": "Valley of Flowers National Park",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Valley_of_Flowers_National_Park",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-aipan",
+   "title": "Aipan art",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Aipan_art",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-haryana",
+   "title": "Haryana",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Haryana",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-sultanpur",
+   "title": "Sultanpur National Park",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Sultanpur_National_Park",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-rakhigarhi",
+   "title": "Rakhigarhi",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Rakhigarhi",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-panipat",
+   "title": "Panipat",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Panipat",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-delhi",
+   "title": "Delhi",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Delhi",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-iron-pillar",
+   "title": "Iron pillar of Delhi",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Iron_pillar_of_Delhi",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-khari-baoli",
+   "title": "Khari Baoli",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Khari_Baoli",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-rajasthan",
+   "title": "Rajasthan",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Rajasthan",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-blue-pottery",
+   "title": "Blue Pottery of Jaipur",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Blue_Pottery_of_Jaipur",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-uttar-pradesh",
+   "title": "Uttar Pradesh",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Uttar_Pradesh",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-taj-mahal",
+   "title": "Taj Mahal",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Taj_Mahal",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-chikan",
+   "title": "Chikan (embroidery)",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Chikan_(embroidery)",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-kannauj",
+   "title": "Kannauj Perfume",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Kannauj_Perfume",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-bihar",
+   "title": "Bihar",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Bihar",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-madhubani",
+   "title": "Madhubani art",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Madhubani_art",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-fox-nut",
+   "title": "Euryale ferox",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Euryale_ferox",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-sikkim",
+   "title": "Sikkim",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Sikkim",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-temi",
+   "title": "Temi Tea Garden",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Temi_Tea_Garden",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-arunachal",
+   "title": "Arunachal Pradesh",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Arunachal_Pradesh",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-ziro",
+   "title": "Ziro",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Ziro",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-apatani",
+   "title": "Apatani people",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Apatani_people",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-namdapha",
+   "title": "Namdapha National Park",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Namdapha_National_Park",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-nagaland",
+   "title": "Nagaland",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Nagaland",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-hornbill",
+   "title": "Hornbill Festival",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Hornbill_Festival",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-naga-shawl",
+   "title": "Naga shawl",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Naga_shawl",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-amur-falcon",
+   "title": "Amur falcon",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Amur_falcon",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-dzukou",
+   "title": "Dzükou Valley",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Dz%C3%BCkou_Valley",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-manipur",
+   "title": "Manipur",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Manipur",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-ima-keithel",
+   "title": "Ima Keithel",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Ima_Keithel",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-loktak",
+   "title": "Loktak Lake",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Loktak_Lake",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-keibul",
+   "title": "Keibul Lamjao National Park",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Keibul_Lamjao_National_Park",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-mizoram",
+   "title": "Mizoram",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Mizoram",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-cheraw",
+   "title": "Cheraw dance",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Cheraw_dance",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-tripura",
+   "title": "Tripura",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Tripura",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-unakoti",
+   "title": "Unakoti",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Unakoti",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-neermahal",
+   "title": "Neermahal",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Neermahal",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-meghalaya",
+   "title": "Meghalaya",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Meghalaya",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-root-bridge",
+   "title": "Living root bridge",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Living_root_bridge",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-mawsynram",
+   "title": "Mawsynram",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Mawsynram",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-kongthong",
+   "title": "Kongthong",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Kongthong",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-assam",
+   "title": "Assam",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Assam",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-kaziranga",
+   "title": "Kaziranga National Park",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Kaziranga_National_Park",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-muga",
+   "title": "Muga silk",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Muga_silk",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-west-bengal",
+   "title": "West Bengal",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/West_Bengal",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-sundarbans",
+   "title": "Sundarbans",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Sundarbans",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-darjeeling-tea",
+   "title": "Darjeeling tea",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Darjeeling_tea",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-kantha",
+   "title": "Kantha",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Kantha",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-darjeeling-rail",
+   "title": "Darjeeling Himalayan Railway",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Darjeeling_Himalayan_Railway",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-jharkhand",
+   "title": "Jharkhand",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Jharkhand",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-hundru",
+   "title": "Hundru Falls",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Hundru_Falls",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-sohrai",
+   "title": "Sohrai and Khovar painting",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Sohrai_and_Khovar_painting",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-maluti",
+   "title": "Maluti temples",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Maluti_temples",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-odisha",
+   "title": "Odisha",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Odisha",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-chilika",
+   "title": "Chilika Lake",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Chilika_Lake",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-pattachitra",
+   "title": "Pattachitra",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Pattachitra",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-chhattisgarh",
+   "title": "Chhattisgarh",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Chhattisgarh",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-chitrakote",
+   "title": "Chitrakote Falls",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Chitrakote_Falls",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-dhokra",
+   "title": "Dhokra",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Dhokra",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-madhya-pradesh",
+   "title": "Madhya Pradesh",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Madhya_Pradesh",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-marble-rocks",
+   "title": "Marble Rocks",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Marble_Rocks",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-chanderi",
+   "title": "Chanderi sari",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Chanderi_sari",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-bhimbetka",
+   "title": "Bhimbetka rock shelters",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Bhimbetka_rock_shelters",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-gujarat",
+   "title": "Gujarat",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Gujarat",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-asiatic-lion",
+   "title": "Asiatic lion",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Asiatic_lion",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-rann",
+   "title": "Rann of Kutch",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Rann_of_Kutch",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-amul",
+   "title": "Amul",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Amul",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-maharashtra",
+   "title": "Maharashtra",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Maharashtra",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-lonar",
+   "title": "Lonar Lake",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Lonar_Lake",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-warli",
+   "title": "Warli painting",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Warli_painting",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-karnataka",
+   "title": "Karnataka",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Karnataka",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-coffee",
+   "title": "Coffee production in India",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Coffee_production_in_India",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-channapatna",
+   "title": "Channapatna toys",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Channapatna_toys",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-bidri",
+   "title": "Bidriware",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Bidriware",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-goa",
+   "title": "Goa",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Goa",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-dudhsagar",
+   "title": "Dudhsagar Falls",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Dudhsagar_Falls",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-feni",
+   "title": "Feni (liquor)",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Feni_(liquor)",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-lakshadweep",
+   "title": "Lakshadweep",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Lakshadweep",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-kerala",
+   "title": "Kerala",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Kerala",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-backwaters",
+   "title": "Kerala backwaters",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Kerala_backwaters",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-kurinji",
+   "title": "Strobilanthes kunthiana",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Strobilanthes_kunthiana",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-kathakali",
+   "title": "Kathakali",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Kathakali",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-tamil-nadu",
+   "title": "Tamil Nadu",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Tamil_Nadu",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-nilgiri-rail",
+   "title": "Nilgiri Mountain Railway",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Nilgiri_Mountain_Railway",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-kanchipuram",
+   "title": "Kanchipuram silk sari",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Kanchipuram_silk_sari",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-puducherry",
+   "title": "Puducherry (union territory)",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Puducherry_(union_territory)",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-yanam",
+   "title": "Yanam",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Yanam",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-andaman",
+   "title": "Andaman and Nicobar Islands",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Andaman_and_Nicobar_Islands",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-barren",
+   "title": "Barren Island (Andaman Islands)",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Barren_Island_(Andaman_Islands)",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-telangana",
+   "title": "Telangana",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Telangana",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-kuntala",
+   "title": "Kuntala Waterfall",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Kuntala_Waterfall",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-pochampally",
+   "title": "Pochampally sari",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Pochampally_sari",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-bathukamma",
+   "title": "Bathukamma",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Bathukamma",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-ramappa",
+   "title": "Ramappa Temple",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Ramappa_Temple",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-ladakh",
+   "title": "Ladakh",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Ladakh",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-hemis",
+   "title": "Hemis National Park",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Hemis_National_Park",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-ice-stupa",
+   "title": "Ice stupa",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Ice_stupa",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-dnh",
+   "title": "Dadra and Nagar Haveli",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Dadra_and_Nagar_Haveli",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-diu",
+   "title": "Diu, India",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Diu,_India",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-bastar-dussehra",
+   "title": "Bastar Dussehra",
+   "publisher": "Incredible India, Ministry of Tourism",
+   "url": "https://www.incredibleindia.gov.in/en/festivals-and-events/chhattisgarh/bastar-dussehra",
+   "licence": "link only",
+   "terms_note": "Page opened; single facts in own words, with a link",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-economy-sikkim",
+   "title": "Economy of Sikkim",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Economy_of_Sikkim",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-puducherry-languages",
+   "title": "Official languages of Puducherry",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Official_languages_of_Puducherry",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-dnhdd-voyage",
+   "title": "Dadra and Nagar Haveli and Daman and Diu",
+   "publisher": "Wikivoyage contributors",
+   "url": "https://en.wikivoyage.org/wiki/Dadra_and_Nagar_Haveli_and_Daman_and_Diu",
+   "licence": "link only",
+   "terms_note": "Page opened; single facts in own words, with a link",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-langar",
+   "title": "Langar at the Golden Temple",
+   "publisher": "goldentempleamritsar.org",
+   "url": "https://www.goldentempleamritsar.org/langar-community-kitchen/langar-at-golden-temple.php",
+   "licence": "link only",
+   "terms_note": "Page opened; single facts in own words, with a link",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-melocanna",
+   "title": "Melocanna baccifera",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Melocanna_baccifera",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only, own words",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-known-ladakh-languages",
+   "title": "Hindi, Bhoti, Urdu, Purgi among 5 languages notified as official languages of Ladakh",
+   "publisher": "Kashmir Vision",
+   "url": "https://kashmirvision.in/2025/06/03/hindi-bhoti-urdu-purgi-among-5-languages-notified-as-official-languages-of-ladakh/",
+   "licence": "link only",
+   "terms_note": "Page opened; single facts in own words, with a link",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  }
+ ],
+ "states": {
+  "s:1": {
+   "known": {
+    "en": "Apple orchards, walnuts and the saffron fields of Pampore in the Kashmir Valley. Weavers turn fine pashmina wool into shawls, and the local willow wood becomes cricket bats.",
+    "te": "కశ్మీర్ లోయలో ఆపిల్ తోటలు, అక్రోట్లు, పాంపోర్ కుంకుమపువ్వు పొలాలు ఉన్నాయి. ఇక్కడ మెత్తని పష్మినా ఉన్నితో శాలువాలు నేస్తారు, విల్లో చెట్టు కలపతో క్రికెట్ బ్యాట్లు చేస్తారు."
+   },
+   "known_sources": [
+    "src:in-known-jammu-kashmir",
+    "src:in-known-pampore",
+    "src:in-known-pashmina"
+   ],
+   "wonder": {
+    "text": {
+     "en": "About 90% of India's saffron crop comes from the area around the town of Pampore. By 2023 the harvest had declined.",
+     "te": "మన దేశంలో పండే కుంకుమపువ్వులో దాదాపు 90 శాతం పాంపోర్ పట్టణం చుట్టుపక్కలే పండుతుంది. 2023 నాటికి దిగుబడి తగ్గింది."
+    },
+    "source": "src:in-known-pampore"
+   },
+   "languages": {
+    "en": "Kashmiri (53%), Dogri (20.5%), Gujari (9.5%)",
+    "te": "కశ్మీరీ (53%), డోగ్రీ (20.5%), గుజరీ (9.5%)"
+   },
+   "languages_source": "src:in-known-jammu-kashmir"
+  },
+  "s:2": {
+   "known": {
+    "en": "Apple orchards on the hills, and the forests of the Great Himalayan National Park, a World Heritage Site. In Kullu, weavers make shawls with bright geometric patterns.",
+    "te": "కొండల మీద ఆపిల్ తోటలు, ప్రపంచ వారసత్వ స్థలమైన గ్రేట్ హిమాలయన్ నేషనల్ పార్క్ అడవులు ఇక్కడ ఉన్నాయి. కుల్లులో త్రిభుజాలు, చతురస్రాల వంటి డిజైన్లతో రంగురంగుల శాలువాలు నేస్తారు."
+   },
+   "known_sources": [
+    "src:in-known-himachal",
+    "src:in-known-kullu-shawl"
+   ],
+   "wonder": {
+    "text": {
+     "en": "The narrow-gauge Kalka–Shimla railway goes through 102 tunnels on its way up into the hills.",
+     "te": "కల్కా–సిమ్లా చిన్న రైలు కొండల పైకి వెళ్లే దారిలో 102 సొరంగాల గుండా వెళ్తుంది."
+    },
+    "source": "src:in-known-kalka-shimla"
+   },
+   "languages": {
+    "en": "Hindi (official), Pahari languages; Sanskrit is the additional official language",
+    "te": "హిందీ (అధికార భాష), పహాడీ భాషలు; సంస్కృతం అదనపు అధికార భాష"
+   },
+   "languages_source": "src:in-known-himachal"
+  },
+  "s:3": {
+   "known": {
+    "en": "The Sutlej, Beas and Ravi flow through the state, whose name means land of five rivers. Women embroider flowers on phulkari shawls, and bhangra music is known around the world.",
+    "te": "సట్లెజ్, బియాస్, రావి నదులు ఇక్కడ ప్రవహిస్తాయి; పంజాబ్ అంటే ఐదు నదుల నేల. ఇక్కడి స్త్రీలు శాలువాల మీద పూలు కుట్టి ఫుల్కారీ చేస్తారు. భాంగ్రా సంగీతం ప్రపంచమంతా తెలుసు."
+   },
+   "known_sources": [
+    "src:in-known-punjab",
+    "src:in-known-phulkari"
+   ],
+   "wonder": {
+    "text": {
+     "en": "@@",
+     "te": "@@"
+    },
+    "source": "src:in-known-langar"
+   },
+   "languages": {
+    "en": "Punjabi (official; first language of about 90%)",
+    "te": "పంజాబీ (అధికార భాష; దాదాపు 90% మంది మాతృభాష)"
+   },
+   "languages_source": "src:in-known-punjab"
+  },
+  "s:4": {
+   "known": {
+    "en": "Belts of parks run through the city's sectors, and Sukhna Lake has a Garden of Silence. In the Rock Garden, broken bangles, tiles, pipes and pots have become sculptures, set among waterfalls.",
+    "te": "నగరంలోని సెక్టార్ల గుండా పార్కులు వరుసగా సాగుతాయి; సుఖ్నా సరస్సు దగ్గర ‘నిశ్శబ్ద వనం’ ఉంది. రాక్ గార్డెన్‌లో పగిలిన గాజులు, టైల్స్, పైపులు, కుండలతో చేసిన శిల్పాలు, వాటి మధ్య జలపాతాలు ఉన్నాయి."
+   },
+   "known_sources": [
+    "src:in-known-chandigarh",
+    "src:in-known-rock-garden"
+   ],
+   "wonder": {
+    "text": {
+     "en": "The Rock Garden was begun in secret in 1957. When the authorities discovered it in 1975, it had already grown to 12 acres.",
+     "te": "రాక్ గార్డెన్ పని 1957లో రహస్యంగా మొదలైంది. 1975లో అధికారులు దాన్ని గుర్తించేసరికి అది అప్పటికే 12 ఎకరాలకు పెరిగింది."
+    },
+    "source": "src:in-known-rock-garden"
+   },
+   "languages": {
+    "en": "Hindi and English (official), Punjabi",
+    "te": "హిందీ, ఇంగ్లీషు (అధికార భాషలు), పంజాబీ"
+   },
+   "languages_source": "src:in-known-chandigarh"
+  },
+  "s:5": {
+   "known": {
+    "en": "High mountain meadows full of blossoms in the Valley of Flowers, which visitors reach on foot. In Kumaon, people paint aipan, ritual patterns on brick-red walls, for festive occasions at home.",
+    "te": "పూల లోయలో (వ్యాలీ ఆఫ్ ఫ్లవర్స్) ఎత్తైన కొండల మధ్య పూలతో నిండిన పచ్చిక మైదానాలు ఉన్నాయి; అక్కడికి నడిచి వెళ్లాలి. కుమావూ ప్రాంతంలో శుభకార్యాలకు ఇంటి ఎర్రటి గోడల మీద ‘ఐపణ్’ అనే సంప్రదాయ డిజైన్లు వేస్తారు."
+   },
+   "known_sources": [
+    "src:in-known-valley-flowers",
+    "src:in-known-aipan"
+   ],
+   "wonder": {
+    "text": {
+     "en": "In 1931, British mountaineers who had lost their way happened upon the Valley of Flowers. A later study counted 520 kinds of alpine plants.",
+     "te": "1931లో దారి తప్పిన బ్రిటిష్ పర్వతారోహకులకు ఈ పూల లోయ అనుకోకుండా కనిపించింది. తర్వాత ఒక అధ్యయనంలో ఎత్తైన కొండల్లో పెరిగే 520 రకాల మొక్కలను లెక్కించారు."
+    },
+    "source": "src:in-known-valley-flowers"
+   },
+   "languages": {
+    "en": "Hindi (official), Garhwali, Kumaoni; Sanskrit is the second official language",
+    "te": "హిందీ (అధికార భాష), గఢ్వాలీ, కుమావునీ; సంస్కృతం రెండో అధికార భాష"
+   },
+   "languages_source": "src:in-known-uttarakhand"
+  },
+  "s:6": {
+   "known": {
+    "en": "Every year more than 100 species of migratory birds come to the Sultanpur wetland to feed and spend the winter. Panipat makes woven modha stools and pachranga, a pickle named after five colours.",
+    "te": "ఏటా 100కు పైగా జాతుల వలస పక్షులు ఆహారం కోసం, చలికాలం గడపడానికి సుల్తాన్‌పూర్ చిత్తడి నేలకు వస్తాయి. పానిపట్‌లో అల్లిన మోఢా పీటలు, ‘ఐదు రంగులు’ అనే అర్థం వచ్చే పచరంగా ఊరగాయ తయారవుతాయి."
+   },
+   "known_sources": [
+    "src:in-known-sultanpur",
+    "src:in-known-haryana",
+    "src:in-known-panipat"
+   ],
+   "wonder": {
+    "text": {
+     "en": "Mounds at the village of Rakhigarhi hide one of the five largest settlements of the Harappan civilisation, at least 80 hectares in size.",
+     "te": "రాఖీగఢీ గ్రామంలోని దిబ్బల కింద హరప్పా నాగరికత నాటి ఐదు అతిపెద్ద ఊళ్లలో ఒకటి ఉంది. దాని విస్తీర్ణం కనీసం 80 హెక్టార్లు."
+    },
+    "source": "src:in-known-rakhigarhi"
+   },
+   "languages": {
+    "en": "Hindi (official), Haryanvi, Punjabi (second official language)",
+    "te": "హిందీ (అధికార భాష), హర్యాన్వీ, పంజాబీ (రెండో అధికార భాష)"
+   },
+   "languages_source": "src:in-known-haryana"
+  },
+  "s:7": {
+   "known": {
+    "en": "An iron pillar with an inscription from Gupta times stands beside the Qutb Minar. In Old Delhi, the Khari Baoli street market has sold spices, nuts, herbs and tea since the 17th century.",
+    "te": "కుతుబ్ మినార్ పక్కన గుప్తుల కాలం నాటి శాసనం ఉన్న ఇనుప స్తంభం ఉంది. పాత ఢిల్లీలోని ఖారీ బావలీ వీధిలో 17వ శతాబ్దం నుంచి మసాలా దినుసులు, గింజలు, మూలికలు, టీ అమ్ముతున్నారు."
+   },
+   "known_sources": [
+    "src:in-known-iron-pillar",
+    "src:in-known-khari-baoli"
+   ],
+   "wonder": {
+    "text": {
+     "en": "The iron pillar weighs more than six tonnes, and its metal strongly resists rust. Its inscription has been dated to the early 5th century.",
+     "te": "ఈ ఇనుప స్తంభం బరువు ఆరు టన్నులకు పైనే; దీని లోహం తుప్పును బాగా తట్టుకుంటుంది. దీని మీది శాసనం 5వ శతాబ్దం తొలి సగం నాటిదని అంచనా."
+    },
+    "source": "src:in-known-iron-pillar"
+   },
+   "languages": {
+    "en": "Hindi (81%), Punjabi (7%), Urdu (6%)",
+    "te": "హిందీ (81%), పంజాబీ (7%), ఉర్దూ (6%)"
+   },
+   "languages_source": "src:in-known-delhi"
+  },
+  "s:8": {
+   "known": {
+    "en": "Desert dunes, forts, stepwells and carved temples. Jaipur makes blue pottery, and Bagru and Sanganer are known for their printed cloth; carpets and wooden furniture are made here too.",
+    "te": "ఎడారి ఇసుక దిబ్బలు, కోటలు, మెట్ల బావులు, శిల్పాలున్న గుడులు ఇక్కడ ఉన్నాయి. జైపూర్ నీలి రంగు ‘బ్లూ పాటరీ’కి, బగ్రూ, సాంగానేర్ అద్దకపు బట్టలకు పేరు; తివాచీలు, చెక్క సామాను కూడా చేస్తారు."
+   },
+   "known_sources": [
+    "src:in-known-rajasthan",
+    "src:in-known-blue-pottery"
+   ],
+   "wonder": {
+    "text": {
+     "en": "Jaipur's blue pottery is made without clay. The dough is quartz powder, powdered glass, fuller's earth, borax, gum and water.",
+     "te": "జైపూర్ బ్లూ పాటరీలో బంకమట్టి వాడరు. క్వార్ట్జ్ రాతి పొడి, గాజు పొడి, ముల్తానీ మట్టి, బోరాక్స్, జిగురు, నీళ్లు కలిపి ముద్ద చేస్తారు."
+    },
+    "source": "src:in-known-blue-pottery"
+   },
+   "languages": {
+    "en": "Hindi (official), English (additional official)",
+    "te": "హిందీ (అధికార భాష), ఇంగ్లీషు (అదనపు అధికార భాష)"
+   },
+   "languages_source": "src:in-known-rajasthan"
+  },
+  "s:9": {
+   "known": {
+    "en": "The Taj Mahal at Agra, built of white marble inlaid with semi-precious stones. Lucknow is a centre of delicate chikan hand embroidery, and Kannauj makes perfume from flowers such as jasmine.",
+    "te": "ఆగ్రాలో తెల్లని పాలరాయిలో రంగు రాళ్లు పొదిగి కట్టిన తాజ్ మహల్ ఉంది. లక్నో సున్నితమైన చికన్ చేతి ఎంబ్రాయిడరీకి కేంద్రం; కన్నౌజ్‌లో మల్లె వంటి పూలతో అత్తరు చేస్తారు."
+   },
+   "known_sources": [
+    "src:in-known-taj-mahal",
+    "src:in-known-chikan",
+    "src:in-known-kannauj"
+   ],
+   "wonder": {
+    "text": {
+     "en": "Perfumers in Kannauj also use soil: it goes into mitti attar, a scent made for the monsoon season.",
+     "te": "కన్నౌజ్‌లో మట్టితో కూడా అత్తరు చేస్తారు! వానాకాలం కోసం చేసే ఆ పరిమళం పేరు ‘మిట్టీ అత్తర్’."
+    },
+    "source": "src:in-known-kannauj"
+   },
+   "languages": {
+    "en": "Hindi (official), Urdu (second official language), Bhojpuri (about 11%)",
+    "te": "హిందీ (అధికార భాష), ఉర్దూ (రెండో అధికార భాష), భోజ్‌పురీ (దాదాపు 11%)"
+   },
+   "languages_source": "src:in-known-uttar-pradesh"
+  },
+  "s:10": {
+   "known": {
+    "en": "The Ganga flows across the state from west to east, and a sanctuary at Vikramshila is home to its river dolphins. Mithila is known for Madhubani paintings; farmers grow litchi, mango and makhana.",
+    "te": "గంగానది రాష్ట్రం మీదుగా పడమర నుంచి తూర్పుకు ప్రవహిస్తుంది; విక్రమశిల అభయారణ్యంలో గంగా డాల్ఫిన్లు ఉన్నాయి. మిథిలా ప్రాంతం మధుబని చిత్రాలకు పేరు; రైతులు లీచీ, మామిడి, మఖానా పండిస్తారు."
+   },
+   "known_sources": [
+    "src:in-known-bihar",
+    "src:in-known-madhubani"
+   ],
+   "wonder": {
+    "text": {
+     "en": "Over 90% of India's makhana (fox nuts) grows in Bihar. Harvesters traditionally dive to the bottom of ponds, without breathing equipment, to collect the seeds.",
+     "te": "మన దేశపు మఖానాలో 90 శాతానికి పైగా బీహార్‌లోనే పండుతుంది. సంప్రదాయంగా రైతులు శ్వాస పరికరాలు లేకుండా చెరువుల్లోకి మునిగి గింజలు తీస్తారు."
+    },
+    "source": "src:in-known-fox-nut"
+   },
+   "languages": {
+    "en": "Hindi (official), Urdu (second official language), Bihari languages",
+    "te": "హిందీ (అధికార భాష), ఉర్దూ (రెండో అధికార భాష), బిహారీ భాషలు"
+   },
+   "languages_source": "src:in-known-bihar"
+  },
+  "s:11": {
+   "known": {
+    "en": "Kangchenjunga, the world's third-highest mountain, towers over a state with around 5,000 kinds of flowering plants. Farmers grow rice on terraces, and the Temi garden has produced tea since 1969.",
+    "te": "ప్రపంచంలో మూడో ఎత్తైన పర్వతం కాంచనజంగ ఇక్కడ ఉంది; దాదాపు 5,000 రకాల పూల మొక్కలు పెరుగుతాయి. కొండ మెట్ల పొలాల్లో వరి పండిస్తారు; 1969లో మొదలైన టెమీ తోటలో టీ పండుతుంది."
+   },
+   "known_sources": [
+    "src:in-known-sikkim",
+    "src:in-known-temi"
+   ],
+   "wonder": {
+    "text": {
+     "en": "Sikkim was declared a 100% organic farming state in 2016. It had banned chemical fertilisers and pesticides.",
+     "te": "2016లో సిక్కింను నూరు శాతం సేంద్రియ వ్యవసాయ రాష్ట్రంగా ప్రకటించారు. ఇక్కడ రసాయన ఎరువులు, పురుగుమందులను నిషేధించారు."
+    },
+    "source": "src:in-known-economy-sikkim"
+   },
+   "languages": {
+    "en": "Nepali, Bhutia, Lepcha, Limbu and other official languages",
+    "te": "నేపాలీ, భూటియా, లెప్చా, లింబూ, ఇంకా ఇతర అధికార భాషలు"
+   },
+   "languages_source": "src:in-known-sikkim"
+  },
+  "s:12": {
+   "known": {
+    "en": "Pine-covered hills around the Ziro valley, and the rainforests of Namdapha with six kinds of hornbill. The Apatani people grow rice on irrigated terraces, weave patterned cloth and work with cane and bamboo.",
+    "te": "జీరో లోయ చుట్టూ పైన్ చెట్ల కొండలు, ఆరు రకాల హార్న్‌బిల్ పక్షులున్న నందఫా అడవులు ఇక్కడ ఉన్నాయి. అపతానీ ప్రజలు నీరు పారే మెట్ల పొలాల్లో వరి పండిస్తారు, డిజైన్ల బట్టలు నేస్తారు, వెదురు, బెత్తంతో వస్తువులు చేస్తారు."
+   },
+   "known_sources": [
+    "src:in-known-ziro",
+    "src:in-known-namdapha",
+    "src:in-known-apatani"
+   ],
+   "wonder": {
+    "text": {
+     "en": "With only 17 people per square kilometre (2011 census), this is the most thinly populated state in India.",
+     "te": "ఇక్కడ చదరపు కిలోమీటరుకు 17 మందే ఉంటారు (2011 జనగణన). దేశంలో జనసాంద్రత అతి తక్కువగా ఉన్న రాష్ట్రం ఇదే."
+    },
+    "source": "src:in-known-arunachal"
+   },
+   "languages": {
+    "en": "Nyishi (20.7%), Adi (17.4%), Nepali (6.9%)",
+    "te": "నిషీ (20.7%), ఆదీ (17.4%), నేపాలీ (6.9%)"
+   },
+   "languages_source": "src:in-known-arunachal"
+  },
+  "s:13": {
+   "known": {
+    "en": "The Dzükou Valley, with rhododendrons, orchids and dwarf bamboo, lies high above Kohima. Weavers make patterned Naga shawls, and songs, dances and food fill the Hornbill Festival from 1 to 10 December.",
+    "te": "కోహిమా దగ్గర ఎత్తైన జుకో లోయలో రోడోడెండ్రాన్ పూలు, ఆర్కిడ్లు, పొట్టి వెదురు పెరుగుతాయి. ప్రత్యేక డిజైన్ల నాగా శాలువాలు నేస్తారు. డిసెంబర్ 1 నుంచి 10 వరకు హార్న్‌బిల్ పండుగలో పాటలు, నృత్యాలు, వంటకాలు ఉంటాయి."
+   },
+   "known_sources": [
+    "src:in-known-dzukou",
+    "src:in-known-naga-shawl",
+    "src:in-known-hornbill"
+   ],
+   "wonder": {
+    "text": {
+     "en": "Amur falcons stop at the village of Pangti on their way from Siberia and northern China to Africa.",
+     "te": "సైబీరియా, ఉత్తర చైనా నుంచి ఆఫ్రికాకు ఎగిరి వెళ్లే అముర్ డేగలు దారిలో పాంగ్తీ గ్రామం దగ్గర ఆగుతాయి."
+    },
+    "source": "src:in-known-amur-falcon"
+   },
+   "languages": {
+    "en": "English (official), Nagamese (widely spoken)",
+    "te": "ఇంగ్లీషు (అధికార భాష), నాగామీస్ (ఎక్కువగా మాట్లాడతారు)"
+   },
+   "languages_source": "src:in-known-nagaland"
+  },
+  "s:14": {
+   "known": {
+    "en": "Loktak Lake, where fishing families live on floating islands of plants called phumdis. In Imphal, all the stalls of the Ima Keithel, the Mothers' Market, are run by women.",
+    "te": "లోక్తాక్ సరస్సులో ‘ఫుమ్దీ’ అనే తేలే మొక్కల దీవుల మీద జాలరులు నివసిస్తారు. ఇంఫాల్‌లోని ఇమా కైథెల్ (అమ్మల బజారు)లో దుకాణాలన్నీ మహిళలే నడుపుతారు."
+   },
+   "known_sources": [
+    "src:in-known-loktak",
+    "src:in-known-ima-keithel"
+   ],
+   "wonder": {
+    "text": {
+     "en": "Keibul Lamjao, on Loktak Lake, is the world's only floating national park. It covers 40 square kilometres.",
+     "te": "లోక్తాక్ సరస్సు మీది కైబుల్ లంజావ్ ప్రపంచంలో నీటిపై తేలే ఏకైక జాతీయ ఉద్యానవనం. దీని విస్తీర్ణం 40 చదరపు కిలోమీటర్లు."
+    },
+    "source": "src:in-known-keibul"
+   },
+   "languages": {
+    "en": "Meitei, also called Manipuri (official)",
+    "te": "మైతేయి, అంటే మణిపురీ (అధికార భాష)"
+   },
+   "languages_source": "src:in-known-manipur"
+  },
+  "s:15": {
+   "known": {
+    "en": "@@",
+    "te": "@@"
+   },
+   "known_sources": [
+    "src:in-known-mizoram",
+    "src:in-known-cheraw"
+   ],
+   "wonder": {
+    "text": {
+     "en": "@@",
+     "te": "@@"
+    },
+    "source": "src:in-known-melocanna"
+   },
+   "languages": {
+    "en": "Mizo and English (official)",
+    "te": "మిజో, ఇంగ్లీషు (అధికార భాషలు)"
+   },
+   "languages_source": "src:in-known-mizoram"
+  },
+  "s:16": {
+   "known": {
+    "en": "Gods carved into the hillside at Unakoti between the 7th and 9th centuries, and Neermahal, a palace in the middle of Rudrasagar Lake. Craftspeople work with bamboo and cane; farmers grow rubber and tea.",
+    "te": "ఉనకోటి కొండరాళ్ల మీద 7–9 శతాబ్దాల్లో చెక్కిన దేవతల శిల్పాలు, రుద్రసాగర్ సరస్సు మధ్యలో నీర్‌మహల్ ప్యాలెస్ ఉన్నాయి. వెదురు, బెత్తంతో వస్తువులు చేస్తారు; రబ్బరు, టీ పండిస్తారు."
+   },
+   "known_sources": [
+    "src:in-known-unakoti",
+    "src:in-known-neermahal",
+    "src:in-known-tripura"
+   ],
+   "wonder": {
+    "text": {
+     "en": "Unakoti means 'one less than a crore': legend counts 99,99,999 figures here. The central Shiva head is about 30 feet high.",
+     "te": "ఉనకోటి అంటే ‘కోటికి ఒకటి తక్కువ’. ఇక్కడ 99,99,999 విగ్రహాలు ఉన్నాయని కథ. మధ్యలోని శివుడి తల ఎత్తు దాదాపు 30 అడుగులు."
+    },
+    "source": "src:in-known-unakoti"
+   },
+   "languages": {
+    "en": "Bengali, Kokborok and English (official)",
+    "te": "బెంగాలీ, కోక్‌బొరోక్, ఇంగ్లీషు (అధికార భాషలు)"
+   },
+   "languages_source": "src:in-known-tripura"
+  },
+  "s:17": {
+   "known": {
+    "en": "Mawsynram in the Khasi Hills receives the highest rainfall in India. Over the streams, Khasi and Jaintia villagers grow living bridges from the roots of rubber fig trees.",
+    "te": "ఖాసీ కొండల్లోని మౌసిన్‌రామ్‌లో దేశంలోనే ఎక్కువ వర్షం కురుస్తుంది. ఖాసీ, జైంతియా గ్రామస్థులు రబ్బరు మర్రి చెట్ల వేర్లను వాగుల మీదుగా పెంచి, ప్రాణమున్న వంతెనలు తయారు చేస్తారు."
+   },
+   "known_sources": [
+    "src:in-known-mawsynram",
+    "src:in-known-root-bridge"
+   ],
+   "wonder": {
+    "text": {
+     "en": "In the village of Kongthong, every mother gives her newborn a tune as a name, and villagers call each other by whistling it.",
+     "te": "కోంగ్‌థాంగ్ గ్రామంలో ప్రతి తల్లి తన బిడ్డకు ఒక రాగాన్నే పేరుగా పెడుతుంది. ఊరివాళ్లు ఆ రాగాన్ని ఈల వేసి ఒకరినొకరు పిలుచుకుంటారు."
+    },
+    "source": "src:in-known-kongthong"
+   },
+   "languages": {
+    "en": "Khasi (34%), Garo (32%), English; all three are official",
+    "te": "ఖాసీ (34%), గారో (32%), ఇంగ్లీషు; మూడూ అధికార భాషలే"
+   },
+   "languages_source": "src:in-known-meghalaya"
+  },
+  "s:18": {
+   "known": {
+    "en": "Kaziranga, on the edge of the Brahmaputra, where rhinos and elephants graze in tall grass. Weavers make cloth from golden muga, a wild silk of Assam; the village of Sualkuchi is famous for silk.",
+    "te": "బ్రహ్మపుత్ర ఒడ్డున కాజీరంగాలో ఎత్తైన గడ్డి మధ్య ఖడ్గమృగాలు, ఏనుగులు మేస్తాయి. అస్సాంలో దొరికే బంగారు రంగు అడవి పట్టు ‘ముగా’తో బట్టలు నేస్తారు; సువాల్‌కుచి గ్రామం పట్టుకు పేరు పొందింది."
+   },
+   "known_sources": [
+    "src:in-known-kaziranga",
+    "src:in-known-muga"
+   ],
+   "wonder": {
+    "text": {
+     "en": "Muga silk can be washed by hand, and its shine increases with every wash. It received a geographical indication in 2007.",
+     "te": "ముగా పట్టును చేత్తో ఉతకవచ్చు; ఉతికిన కొద్దీ దాని మెరుపు పెరుగుతుంది. దీనికి 2007లో భౌగోళిక గుర్తింపు (GI) వచ్చింది."
+    },
+    "source": "src:in-known-muga"
+   },
+   "languages": {
+    "en": "Assamese and Bodo (official); Bengali is official in the Barak Valley",
+    "te": "అస్సామీ, బోడో (అధికార భాషలు); బరాక్ లోయలో బెంగాలీ అధికార భాష"
+   },
+   "languages_source": "src:in-known-assam"
+  },
+  "s:19": {
+   "known": {
+    "en": "Tigers live among the mangroves and tidal creeks of the Sundarbans, and tea grows on the hills of Darjeeling. Women stitch kantha, layering old saris into quilts with a simple running stitch.",
+    "te": "సుందర్బన్స్ మడ అడవుల్లో, ఆటుపోట్ల కాలువల మధ్య పులులు తిరుగుతాయి; డార్జిలింగ్ కొండల మీద టీ పండుతుంది. పాత చీరలను పొరలుగా పేర్చి, సాధారణ కుట్టుతో స్త్రీలు ‘కాంథా’ దుప్పట్లు కుడతారు."
+   },
+   "known_sources": [
+    "src:in-known-sundarbans",
+    "src:in-known-darjeeling-tea",
+    "src:in-known-kantha"
+   ],
+   "wonder": {
+    "text": {
+     "en": "On steep slopes, the Darjeeling toy train moves forward, then reverses, then moves forward again to gain height. The line was built between 1879 and 1881.",
+     "te": "ఏటవాలు కొండల్లో డార్జిలింగ్ టాయ్ ట్రైన్ ముందుకు, వెనక్కి, మళ్లీ ముందుకు నడుస్తూ పైకి ఎక్కుతుంది. ఈ రైలు మార్గాన్ని 1879–1881 మధ్య కట్టారు."
+    },
+    "source": "src:in-known-darjeeling-rail"
+   },
+   "languages": {
+    "en": "Bengali and English (official); Nepali is also official in the Darjeeling hills",
+    "te": "బెంగాలీ, ఇంగ్లీషు (అధికార భాషలు); డార్జిలింగ్ కొండల్లో నేపాలీ కూడా"
+   },
+   "languages_source": "src:in-known-west-bengal"
+  },
+  "s:20": {
+   "known": {
+    "en": "The name means land of forests; at Hundru Falls the Subarnarekha river drops 98 metres. In Hazaribagh, Sohrai and Khovar wall paintings show animals and plants at harvest time and at weddings.",
+    "te": "జార్ఖండ్ అంటే అడవుల నేల; హుండ్రు జలపాతం దగ్గర సువర్ణరేఖ నది 98 మీటర్ల ఎత్తు నుంచి దూకుతుంది. హజారీబాగ్‌లో పంట పండుగకు, పెళ్లిళ్లకు గోడల మీద జంతువులు, మొక్కలతో సోహ్రాయ్, ఖోవర్ చిత్రాలు వేస్తారు."
+   },
+   "known_sources": [
+    "src:in-known-jharkhand",
+    "src:in-known-hundru",
+    "src:in-known-sohrai"
+   ],
+   "wonder": {
+    "text": {
+     "en": "The village of Maluti once had 108 terracotta temples within 350 metres; 72 of them still stand.",
+     "te": "మలూటి గ్రామంలో ఒకప్పుడు 350 మీటర్ల పరిధిలోనే 108 టెర్రకోట గుడులు ఉండేవి. వాటిలో 72 ఇంకా నిలిచి ఉన్నాయి."
+    },
+    "source": "src:in-known-maluti"
+   },
+   "languages": {
+    "en": "Hindi (official); also Santali, Nagpuri, Khortha, Ho, Kurukh",
+    "te": "హిందీ (అధికార భాష); ఇంకా సంతాలీ, నాగ్‌పురీ, ఖోర్ఠా, హో, కురుఖ్"
+   },
+   "languages_source": "src:in-known-jharkhand"
+  },
+  "s:21": {
+   "known": {
+    "en": "Chilika, a lagoon of 900 to 1,165 square kilometres with over 225 kinds of birds and Irrawaddy dolphins. In the village of Raghurajpur near Puri, artists paint pattachitra scrolls with natural colours.",
+    "te": "చిలికా సరస్సు విస్తీర్ణం 900 నుంచి 1,165 చదరపు కిలోమీటర్లు; అక్కడ 225కు పైగా పక్షి జాతులు, ఇరావడి డాల్ఫిన్లు ఉన్నాయి. పూరీ దగ్గరి రఘురాజ్‌పూర్‌లో కళాకారులు సహజ రంగులతో పటచిత్రాలు వేస్తారు."
+   },
+   "known_sources": [
+    "src:in-known-chilika",
+    "src:in-known-pattachitra"
+   ],
+   "wonder": {
+    "text": {
+     "en": "Pattachitra painters use no pencil: they draw straight with the brush, on cloth coated with chalk and gum from tamarind or guar seeds.",
+     "te": "పటచిత్ర కళాకారులు పెన్సిల్ వాడరు; నేరుగా కుంచెతోనే గీస్తారు. బట్టకు సుద్ద, చింతగింజల లేదా గోరుచిక్కుడు గింజల జిగురు పూసి దాని మీద బొమ్మలు వేస్తారు."
+    },
+    "source": "src:in-known-pattachitra"
+   },
+   "languages": {
+    "en": "Odia (official; 82.7%)",
+    "te": "ఒడియా (అధికార భాష; 82.7%)"
+   },
+   "languages_source": "src:in-known-odisha"
+  },
+  "s:22": {
+   "known": {
+    "en": "The Indravati, which joins the Godavari, falls 29 metres at Chitrakote and spreads nearly 300 metres wide in the monsoon. Known as India's rice bowl, the state also has dhokra metal casters who shape figures in wax.",
+    "te": "గోదావరిలో కలిసే ఇంద్రావతి నది చిత్రకోట్ దగ్గర 29 మీటర్లు కిందికి దూకుతుంది; వానాకాలంలో దాదాపు 300 మీటర్ల వెడల్పు ఉంటుంది. ఈ రాష్ట్రాన్ని దేశపు అన్నపు గిన్నె అంటారు; మైనంతో అచ్చు చేసి డోక్రా లోహపు బొమ్మలు పోస్తారు."
+   },
+   "known_sources": [
+    "src:in-known-chitrakote",
+    "src:in-known-chhattisgarh",
+    "src:in-known-dhokra"
+   ],
+   "wonder": {
+    "text": {
+     "en": "In Bastar, Dussehra lasts about 75 days. It is not about Rama and Ravana, but honours the goddess Danteshwari.",
+     "te": "బస్తర్‌లో దసరా దాదాపు 75 రోజులు జరుగుతుంది. ఇది రాముడు, రావణుడి కథ గురించి కాదు; దంతేశ్వరి అమ్మవారి పండుగ."
+    },
+    "source": "src:in-known-bastar-dussehra"
+   },
+   "languages": {
+    "en": "Hindi and Chhattisgarhi (official)",
+    "te": "హిందీ, ఛత్తీస్‌గఢీ (అధికార భాషలు)"
+   },
+   "languages_source": "src:in-known-chhattisgarh"
+  },
+  "s:23": {
+   "known": {
+    "en": "Near Jabalpur, the Narmada has cut a gorge about 8 kilometres long through marble rocks, which visitors see by rowing boat. The town of Chanderi weaves saris of silk and cotton with coin, flower and peacock designs.",
+    "te": "జబల్‌పూర్ దగ్గర నర్మదా నది పాలరాతి కొండలను కోసి దాదాపు 8 కిలోమీటర్ల లోయ చేసింది; పడవలో వెళ్లి చూడవచ్చు. చందేరీ పట్టణంలో నాణేలు, పూలు, నెమళ్ల డిజైన్లతో పట్టు, నూలు చీరలు నేస్తారు."
+   },
+   "known_sources": [
+    "src:in-known-marble-rocks",
+    "src:in-known-chanderi"
+   ],
+   "wonder": {
+    "text": {
+     "en": "The oldest paintings in the Bhimbetka rock shelters are dated to about 10,000 BCE. They show animals, hunting and early dancing.",
+     "te": "భీంబెట్కా రాతి గుహల్లోని అతి పాత చిత్రాలు దాదాపు క్రీ.పూ. 10,000 నాటివి. వాటిలో జంతువులు, వేట, నృత్యాలు కనిపిస్తాయి."
+    },
+    "source": "src:in-known-bhimbetka"
+   },
+   "languages": {
+    "en": "Hindi (official), Bhil languages in the west",
+    "te": "హిందీ (అధికార భాష), పడమటి ప్రాంతంలో భిల్ భాషలు"
+   },
+   "languages_source": "src:in-known-madhya-pradesh"
+  },
+  "s:24": {
+   "known": {
+    "en": "The forest of Gir, home of the Asiatic lion, and the wide salt marshes of the Rann of Kutch. Dairy farming works through village cooperatives; the Amul brand belongs to 3.6 million milk producers.",
+    "te": "ఆసియా సింహాలు ఉండే గిర్ అడవి, విశాలమైన కచ్ రణ్ ఉప్పు చిత్తడి నేలలు ఇక్కడ ఉన్నాయి. పాడి పరిశ్రమ గ్రామ సహకార సంఘాల ద్వారా నడుస్తుంది; అమూల్ బ్రాండు 36 లక్షల మంది పాల ఉత్పత్తిదారులది."
+   },
+   "known_sources": [
+    "src:in-known-asiatic-lion",
+    "src:in-known-rann",
+    "src:in-known-amul"
+   ],
+   "wonder": {
+    "text": {
+     "en": "Wild Asiatic lions live only in Gujarat today. A survey in May 2025 counted 891 of them.",
+     "te": "అడవిలో స్వేచ్ఛగా తిరిగే ఆసియా సింహాలు ఇప్పుడు గుజరాత్‌లోనే ఉన్నాయి. 2025 మే నెల లెక్క ప్రకారం వాటి సంఖ్య 891."
+    },
+    "source": "src:in-known-asiatic-lion"
+   },
+   "languages": {
+    "en": "Gujarati (official; 86%), Hindi",
+    "te": "గుజరాతీ (అధికార భాష; 86%), హిందీ"
+   },
+   "languages_source": "src:in-known-gujarat"
+  },
+  "s:27": {
+   "known": {
+    "en": "Lonar, a salty lake in a crater 1.8 kilometres wide, made by a meteorite. Warli villagers paint life on red-earth walls with circles, triangles and squares; Kolhapur is famous for its spicy tambda-pandhra rassa.",
+    "te": "ఉల్క పడి ఏర్పడిన 1.8 కిలోమీటర్ల వెడల్పు గుంతలో లోణార్ ఉప్పు సరస్సు ఉంది. వార్లీ ప్రజలు ఎర్రమట్టి గోడల మీద వృత్తాలు, త్రిభుజాలు, చతురస్రాలతో బొమ్మలు వేస్తారు; కొల్హాపూర్ ‘తాంబ్డా–పాంఢ్రా రస్సా’ మాంసం కూరకు పేరు."
+   },
+   "known_sources": [
+    "src:in-known-lonar",
+    "src:in-known-warli",
+    "src:in-known-maharashtra"
+   ],
+   "wonder": {
+    "text": {
+     "en": "In June 2020 the water of Lonar Lake changed from green to reddish pink.",
+     "te": "2020 జూన్‌లో లోణార్ సరస్సు నీళ్లు ఆకుపచ్చ రంగు నుంచి ఎర్రటి గులాబీ రంగులోకి మారాయి."
+    },
+    "source": "src:in-known-lonar"
+   },
+   "languages": {
+    "en": "Marathi (official; 68.9%), Hindi, Urdu",
+    "te": "మరాఠీ (అధికార భాష; 68.9%), హిందీ, ఉర్దూ"
+   },
+   "languages_source": "src:in-known-maharashtra"
+  },
+  "s:29": {
+   "known": {
+    "en": "Shaded coffee estates in the hills grow about 71% of India's coffee. Channapatna makes wooden toys and dolls, and craftspeople in Bidar make black bidriware metal decorated with inlay.",
+    "te": "కొండల మీద చెట్ల నీడలో పెరిగే కాఫీ తోటలు దేశపు కాఫీలో దాదాపు 71 శాతం ఇస్తాయి. చన్నపట్నలో చెక్క బొమ్మలు చేస్తారు; బీదర్‌లో నల్లని లోహం మీద డిజైన్లు పొదిగి బిద్రీ వస్తువులు చేస్తారు."
+   },
+   "known_sources": [
+    "src:in-known-coffee",
+    "src:in-known-channapatna",
+    "src:in-known-bidri"
+   ],
+   "wonder": {
+    "text": {
+     "en": "Indian coffee growing goes back to the 17th century, when Baba Budan brought seven beans from Yemen to Mysore, hidden in his beard.",
+     "te": "మన దేశంలో కాఫీ సాగు 17వ శతాబ్దంలో మొదలైంది. బాబా బుడన్ యెమెన్ నుంచి ఏడు కాఫీ గింజలను గడ్డంలో దాచి మైసూరుకు తెచ్చారు."
+    },
+    "source": "src:in-known-coffee"
+   },
+   "languages": {
+    "en": "Kannada (official; 66%), Urdu, Tulu, Konkani, Kodava",
+    "te": "కన్నడ (అధికార భాష; 66%), ఉర్దూ, తుళు, కొంకణి, కొడవ"
+   },
+   "languages_source": "src:in-known-karnataka"
+  },
+  "s:30": {
+   "known": {
+    "en": "Dudhsagar Falls drops 310 metres amid forest in the Western Ghats. Rice with fish curry is the daily meal, coconut goes into much of the cooking, and villagers crush cashew apples for their juice.",
+    "te": "పడమటి కనుమల అడవుల్లో దూధ్‌సాగర్ జలపాతం 310 మీటర్ల ఎత్తు నుంచి దూకుతుంది. ఇక్కడ రోజూ అన్నం, చేపల కూర తింటారు; వంటల్లో కొబ్బరి బాగా వాడతారు. గ్రామాల్లో జీడిమామిడి పండ్లను నలిపి రసం తీస్తారు."
+   },
+   "known_sources": [
+    "src:in-known-dudhsagar",
+    "src:in-known-goa",
+    "src:in-known-feni"
+   ],
+   "wonder": {
+    "text": {
+     "en": "In 1760, coffee plants were shipped from Goa to Brazil to help start coffee growing there.",
+     "te": "1760లో గోవా నుంచి కాఫీ మొక్కలను ఓడలో బ్రెజిల్‌కు పంపారు. అక్కడ కాఫీ సాగు మొదలుపెట్టడానికి అవి ఉపయోగపడ్డాయి."
+    },
+    "source": "src:in-known-coffee"
+   },
+   "languages": {
+    "en": "Konkani (official); Marathi may also be used for official purposes",
+    "te": "కొంకణి (అధికార భాష); అధికారిక పనులకు మరాఠీ కూడా వాడవచ్చు"
+   },
+   "languages_source": "src:in-known-goa"
+  },
+  "s:31": {
+   "known": {
+    "en": "Coral atolls with wide, shallow lagoons, 78 species of coral and more than 600 kinds of sea fish. Island families live from fishing, mostly tuna, from coconut palms and from tourism.",
+    "te": "ఇవి పగడపు దీవులు; చుట్టూ విశాలమైన లోతు తక్కువ నీళ్లు, 78 రకాల పగడాలు, 600కు పైగా రకాల సముద్రపు చేపలు ఉన్నాయి. ఇక్కడివారు చేపల వేట (ఎక్కువగా ట్యూనా), కొబ్బరి, పర్యాటకంతో జీవిస్తారు."
+   },
+   "known_sources": [
+    "src:in-known-lakshadweep"
+   ],
+   "wonder": {
+    "text": {
+     "en": "Lakshadweep means 'one lakh islands', but there are only 36, and people live on ten of them.",
+     "te": "లక్షద్వీప్ అంటే ‘లక్ష దీవులు’. కానీ ఉన్నవి 36 మాత్రమే; వాటిలో పదింటిలోనే ప్రజలు ఉంటారు."
+    },
+    "source": "src:in-known-lakshadweep"
+   },
+   "languages": {
+    "en": "Jeseri (a dialect of Malayalam), Mahl on Minicoy; English (official)",
+    "te": "జెసెరి (మలయాళం మాండలికం), మినికాయ్‌లో మహల్; ఇంగ్లీషు (అధికార భాష)"
+   },
+   "languages_source": "src:in-known-lakshadweep"
+  },
+  "s:32": {
+   "known": {
+    "en": "More than 900 kilometres of backwaters, lagoons and canals, where houseboats that once carried rice now carry visitors. Pepper, cardamom and other spices grow here; Kathakali actors tell stories with painted faces and hand signs.",
+    "te": "900 కిలోమీటర్లకు పైగా బ్యాక్‌వాటర్స్, కాలువలు ఉన్నాయి; ఒకప్పుడు ధాన్యం మోసిన పడవలు ఇప్పుడు పర్యాటకులను తిప్పుతాయి. మిరియాలు, యాలకుల వంటి సుగంధ ద్రవ్యాలు పండుతాయి; కథాకళి కళాకారులు ముఖానికి రంగులు వేసి, సైగలతో కథ చెబుతారు."
+   },
+   "known_sources": [
+    "src:in-known-backwaters",
+    "src:in-known-kerala",
+    "src:in-known-kathakali"
+   ],
+   "wonder": {
+    "text": {
+     "en": "In the hills, the blue neelakurinji blossoms only once in 12 years. It flowered in 2006.",
+     "te": "ఇక్కడి కొండల్లో నీలకురింజి అనే నీలి పువ్వు 12 ఏళ్లకు ఒక్కసారే పూస్తుంది. 2006లో అది పూసింది."
+    },
+    "source": "src:in-known-kurinji"
+   },
+   "languages": {
+    "en": "Malayalam (official)",
+    "te": "మలయాళం (అధికార భాష)"
+   },
+   "languages_source": "src:in-known-kerala"
+  },
+  "s:33": {
+   "known": {
+    "en": "A toy train has climbed into the Nilgiri hills since 1908. Kanchipuram weaves heavy silk saris with patterns from temples, leaves, birds and animals; about 5,000 families did this work in 2008.",
+    "te": "1908 నుంచి టాయ్ ట్రైన్ నీలగిరి కొండల పైకి ఎక్కుతోంది. కాంచీపురంలో గుడి శిల్పాలు, ఆకులు, పక్షులు, జంతువుల డిజైన్లతో బరువైన పట్టు చీరలు నేస్తారు; 2008లో దాదాపు 5,000 కుటుంబాలు ఈ పనిలో ఉన్నాయి."
+   },
+   "known_sources": [
+    "src:in-known-nilgiri-rail",
+    "src:in-known-kanchipuram"
+   ],
+   "wonder": {
+    "text": {
+     "en": "The Nilgiri train is India's only rack railway, gripping a toothed rail on steep parts. The ride up takes about 290 minutes, down 215.",
+     "te": "పళ్ల పట్టాను పట్టుకుని ఏటవాలు ఎక్కే రైలు దేశంలో నీలగిరిలో మాత్రమే ఉంది. పైకి వెళ్లడానికి దాదాపు 290 నిమిషాలు, కిందికి 215 నిమిషాలు పడుతుంది."
+    },
+    "source": "src:in-known-nilgiri-rail"
+   },
+   "languages": {
+    "en": "Tamil (official; 88.4%), English (additional official)",
+    "te": "తమిళం (అధికార భాష; 88.4%), ఇంగ్లీషు (అదనపు అధికార భాష)"
+   },
+   "languages_source": "src:in-known-tamil-nadu"
+  },
+  "s:34": {
+   "known": {
+    "en": "Four small districts on the coast, far apart: Puducherry, Karaikal and Yanam on the Bay of Bengal, Mahe on the other side of India. All were once French, and French is still an official language.",
+    "te": "తీరంలో దూరదూరంగా నాలుగు చిన్న జిల్లాలు: పుదుచ్చేరి, కారైకాల్, యానాం బంగాళాఖాతం వైపు, మాహే దేశానికి అవతలి తీరంలో ఉన్నాయి. ఇవన్నీ ఒకప్పుడు ఫ్రెంచివారి పాలనలో ఉండేవి; ఫ్రెంచి ఇప్పటికీ ఒక అధికార భాష."
+   },
+   "known_sources": [
+    "src:in-known-puducherry",
+    "src:in-known-puducherry-languages"
+   ],
+   "wonder": {
+    "text": {
+     "en": "Yanam, in the Godavari delta, is surrounded by Andhra Pradesh. It was a French colony for nearly 200 years, and one canal is still called the French Channel.",
+     "te": "గోదావరి డెల్టాలోని యానాం చుట్టూ ఆంధ్ర ప్రదేశే ఉంది. దాదాపు 200 ఏళ్లు అది ఫ్రెంచి వలస; అక్కడి ఒక కాలువను ఇప్పటికీ ‘ఫ్రెంచ్ ఛానల్’ అంటారు."
+    },
+    "source": "src:in-known-yanam"
+   },
+   "languages": {
+    "en": "Tamil, English, Malayalam, Telugu, French (official)",
+    "te": "తమిళం, ఇంగ్లీషు, మలయాళం, తెలుగు, ఫ్రెంచి (అధికార భాషలు)"
+   },
+   "languages_source": "src:in-known-puducherry-languages"
+  },
+  "s:35": {
+   "known": {
+    "en": "836 islands and islets with beaches, coral reefs and 38 species of mangroves; people live permanently on only 31. Nearly half the people work in farming, and more than 13 in 100 speak Telugu.",
+    "te": "చిన్నా పెద్దా 836 దీవులు; బీచ్‌లు, పగడపు దిబ్బలు, 38 రకాల మడ చెట్లు ఉన్నాయి. 31 దీవుల్లోనే ప్రజలు శాశ్వతంగా ఉంటారు. దాదాపు సగం మంది వ్యవసాయం చేస్తారు; నూటికి 13 మందికి పైగా తెలుగు మాట్లాడతారు."
+   },
+   "known_sources": [
+    "src:in-known-andaman"
+   ],
+   "wonder": {
+    "text": {
+     "en": "Barren Island, where nobody lives, is the only confirmed active volcano in the Indian subcontinent. It erupted as recently as 2025.",
+     "te": "ఎవరూ నివసించని బారెన్ దీవి భారత ఉపఖండంలో క్రియాశీలంగా ఉన్నట్టు నిర్ధారించిన ఏకైక అగ్నిపర్వతం. అది 2025లో కూడా బద్దలైంది."
+    },
+    "source": "src:in-known-barren"
+   },
+   "languages": {
+    "en": "Bengali (28.5%), Tamil (15.2%), Telugu (13.2%), Hindi (12.9%, official)",
+    "te": "బెంగాలీ (28.5%), తమిళం (15.2%), తెలుగు (13.2%), హిందీ (12.9%, అధికార భాష)"
+   },
+   "languages_source": "src:in-known-andaman"
+  },
+  "s:36": {
+   "known": {
+    "en": "Kuntala Waterfall drops 150 feet in the forests of Adilabad. Pochampally weaves ikat saris with geometric patterns, and at Bathukamma women sing and circle around towers of seasonal flowers.",
+    "te": "ఆదిలాబాద్ అడవుల్లో కుంటాల జలపాతం 150 అడుగుల ఎత్తు నుంచి దూకుతుంది. పోచంపల్లిలో గళ్లు, గీతల డిజైన్లతో ఇక్కత్ చీరలు నేస్తారు. బతుకమ్మ పండుగలో స్త్రీలు పూల గోపురాల చుట్టూ తిరుగుతూ పాటలు పాడతారు."
+   },
+   "known_sources": [
+    "src:in-known-kuntala",
+    "src:in-known-pochampally",
+    "src:in-known-bathukamma"
+   ],
+   "wonder": {
+    "text": {
+     "en": "The tower of the Ramappa Temple is built of light, spongy bricks, and its foundation rests on a pit filled with 3 metres of sand.",
+     "te": "రామప్ప గుడి గోపురాన్ని స్పాంజిలా తేలికైన ఇటుకలతో కట్టారు. పునాది కింద 3 మీటర్ల లోతు గుంతను ఇసుకతో నింపారు."
+    },
+    "source": "src:in-known-ramappa"
+   },
+   "languages": {
+    "en": "Telugu (official; about 75%), Urdu (second official language; 12%)",
+    "te": "తెలుగు (అధికార భాష; దాదాపు 75%), ఉర్దూ (రెండో అధికార భాష; 12%)"
+   },
+   "languages_source": "src:in-known-telangana"
+  },
+  "s:37": {
+   "known": {
+    "en": "A high, cold desert where snow leopards and blue sheep live in Hemis National Park. Changthangi goats shed fine pashmina wool every spring, which people comb out by hand rather than shear.",
+    "te": "ఇది ఎత్తైన, చల్లని ఎడారి; హెమిస్ నేషనల్ పార్క్‌లో మంచు చిరుతలు, నీలి గొర్రెలు ఉంటాయి. చాంగ్‌థాంగీ మేకలు ఏటా వసంతంలో మెత్తని పష్మినా ఉన్నిని రాలుస్తాయి; దాన్ని కత్తిరించకుండా దువ్వి తీస్తారు."
+   },
+   "known_sources": [
+    "src:in-known-ladakh",
+    "src:in-known-hemis",
+    "src:in-known-pashmina"
+   ],
+   "wonder": {
+    "text": {
+     "en": "Winter water is frozen into tall cones called ice stupas, to irrigate fields in spring. A prototype begun in October 2013 lasted until 18 May 2014.",
+     "te": "చలికాలపు నీటిని ‘ఐస్ స్తూపం’ అనే ఎత్తైన శంఖం ఆకారపు మంచు కుప్పగా గడ్డకట్టిస్తారు; వసంతంలో అది పొలాలకు నీరిస్తుంది. 2013 అక్టోబర్‌లో మొదలుపెట్టిన తొలి నమూనా 2014 మే 18 వరకు కరగలేదు."
+    },
+    "source": "src:in-known-ice-stupa"
+   },
+   "languages": {
+    "en": "@@",
+    "te": "@@"
+   },
+   "languages_source": "src:in-known-ladakh-languages"
+  },
+  "s:38": {
+   "known": {
+    "en": "Forests, hills and the Daman Ganga river around Silvassa, and the island of Diu, a fishing town with an old Portuguese fort and churches. Nagar Haveli is a home of the Warli people and their language.",
+    "te": "సిల్వాసా చుట్టూ అడవులు, కొండలు, దమన్ గంగా నది ఉన్నాయి; డయ్యూ దీవిలో పాత పోర్చుగీసు కోట, చర్చిలు ఉన్న జాలరుల పట్టణం ఉంది. నగర్ హవేలీలో వార్లీ ప్రజలు ఉంటారు; వారికి సొంత భాష ఉంది."
+   },
+   "known_sources": [
+    "src:in-known-dnh",
+    "src:in-known-diu",
+    "src:in-known-dnhdd-voyage"
+   ],
+   "wonder": {
+    "text": {
+     "en": "People in Diu still speak a creole that grew out of Portuguese. St Paul's Church there, completed in 1610, is still in use.",
+     "te": "డయ్యూలో పోర్చుగీసు నుంచి పుట్టిన ఒక మిశ్రమ భాషను ఇప్పటికీ మాట్లాడతారు. 1610లో పూర్తయిన అక్కడి సెయింట్ పాల్ చర్చి ఇప్పటికీ వాడుకలో ఉంది."
+    },
+    "source": "src:in-known-diu"
+   },
+   "languages": {
+    "en": "Gujarati and Hindi (official), Marathi, Konkani",
+    "te": "గుజరాతీ, హిందీ (అధికార భాషలు), మరాఠీ, కొంకణి"
+   },
+   "languages_source": "src:in-known-dnhdd-voyage"
+  }
+ }
+}
