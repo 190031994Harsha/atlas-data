@@ -1,0 +1,55 @@
+[
+ {
+  "n": 0,
+  "url": "https://commons.wikimedia.org/wiki/File:Southern_gateway_to_the_citadel_of_the_Kangla_fort_in_Imphal.jpg",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 164718,
+  "text": 8944
+ },
+ {
+  "n": 1,
+  "url": "https://commons.wikimedia.org/wiki/File:Kangla_Fort,_Manipur,_India_3.jpg",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 158135,
+  "text": 8602
+ },
+ {
+  "n": 2,
+  "url": "https://en.wikipedia.org/wiki/Howrah_Bridge",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 404967,
+  "text": 48181
+ },
+ {
+  "n": 3,
+  "url": "https://en.wikipedia.org/wiki/Open_Hand_Monument",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 171423,
+  "text": 14270
+ },
+ {
+  "n": 4,
+  "url": "https://en.wikipedia.org/wiki/Minicoy_Island_Lighthouse",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 131532,
+  "text": 10478
+ },
+ {
+  "n": 5,
+  "url": "https://eastkhasihills.gov.in/tourist-place/double-decker-living-root-bridge/",
+  "error": "http 404"
+ },
+ {
+  "n": 6,
+  "url": "https://en.wikipedia.org/wiki/List_of_lighthouses_in_India",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 182443,
+  "text": 11301
+ }
+]
