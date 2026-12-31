@@ -1,0 +1,74 @@
+[
+ {
+  "n": 0,
+  "url": "https://en.wikipedia.org/wiki/Solomon%27s_Temple,_Aizawl",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 160617,
+  "text": 11731
+ },
+ {
+  "n": 1,
+  "url": "https://en.wikipedia.org/wiki/Kamakhya_Temple",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 335879,
+  "text": 37554
+ },
+ {
+  "n": 2,
+  "url": "https://en.wikipedia.org/wiki/Padmanabhaswamy_Temple",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 733435,
+  "text": 84296
+ },
+ {
+  "n": 3,
+  "url": "https://en.wikipedia.org/wiki/Brihadisvara_Temple,_Thanjavur",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 735498,
+  "text": 71209
+ },
+ {
+  "n": 4,
+  "url": "https://en.wikipedia.org/wiki/Sanchi",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 1035785,
+  "text": 147602
+ },
+ {
+  "n": 5,
+  "url": "https://whc.unesco.org/en/list/524",
+  "status": 200,
+  "type": "text/html;charset=UTF-8",
+  "bytes": 145149,
+  "text": 20470
+ },
+ {
+  "n": 6,
+  "url": "https://whc.unesco.org/en/list/250",
+  "status": 200,
+  "type": "text/html;charset=UTF-8",
+  "bytes": 151052,
+  "text": 26527
+ },
+ {
+  "n": 7,
+  "url": "https://www.keralatourism.org/destination/padmanabha-swamy-temple/216",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 105333,
+  "text": 98
+ },
+ {
+  "n": 8,
+  "url": "https://spst.in/",
+  "status": 200,
+  "type": "text/html",
+  "bytes": 1633,
+  "text": 40
+ }
+]
