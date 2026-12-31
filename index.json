@@ -1,0 +1,92 @@
+[
+ {
+  "n": 0,
+  "url": "https://nhidcl.com/en/comment/4",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
+ },
+ {
+  "n": 1,
+  "url": "https://andamansheekha.com/91387/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 132679,
+  "text": 5402
+ },
+ {
+  "n": 2,
+  "url": "https://www.nbmcw.com/news/andaman-launches-twin-bridge-projects.html",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 87129,
+  "text": 6752
+ },
+ {
+  "n": 3,
+  "url": "https://psuwatch.com/amp/story/newsupdates/talcher-fertiliser-plant-revival-faces-delays-due-to-covid-19-chinese-contractor-issues",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 45323,
+  "text": 3575
+ },
+ {
+  "n": 4,
+  "url": "https://eparlib.sansad.in/bitstream/123456789/2981787/1/932.pdf",
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "n": 5,
+  "url": "https://www.psuconnect.in/railway-news/bhanupalli-bilaspur-beri-63-km-new-rail-line-sanctioned-at-rs6753-crore",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 109260,
+  "text": 6341
+ },
+ {
+  "n": 6,
+  "url": "https://www.constructionworld.in/policy-updates-and-economic-news/gevra-mine-expansion-asias-largest-mine-in-the-making/52134",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 297323,
+  "text": 16146
+ },
+ {
+  "n": 7,
+  "url": "https://reachladakh.com/news/social-news/advisor-dr-pawan-kotwal-reviews-progress-of-sindhu-central-university-campus-construction",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 38511,
+  "text": 4371
+ },
+ {
+  "n": 8,
+  "url": "https://www.dinamalar.com/news/kalvimalar-news-en/sindhu-central-university39s-transit-campus-inaugurated-in-ladakh-first-convocation-held/56467",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 462785,
+  "text": 4766
+ },
+ {
+  "n": 9,
+  "url": "https://www.gem.wiki/Gevra_coal_mine",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 85595,
+  "text": 7893
+ },
+ {
+  "n": 10,
+  "url": "https://www.gem.wiki/Lara_Integrated_Thermal_Power_Project",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 158958,
+  "text": 22885
+ },
+ {
+  "n": 11,
+  "url": "https://news24online.com/business/secl-to-make-gevra-coal-mine-largest-in-world-with-rs-12000-crore-investment/142784/",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 232063,
+  "text": 6307
+ }
+]
