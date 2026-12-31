@@ -1,0 +1,83 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.ctuil.in/uploads/assets/178642512119Status-of%20ISTS-TBCB_SR_%20projects-Jul26.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 244772,
+  "text": 57398
+ },
+ {
+  "n": 1,
+  "url": "https://www.ctuil.in/uploads/assets/178348965742Status-of%20ISTS-TBCB-SR_Jun'26.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 266469,
+  "text": 53499
+ },
+ {
+  "n": 2,
+  "url": "https://www.uniindia.com/business-economy/business-ap-rinl-sribharat/264750",
+  "status": 200,
+  "type": "text/html;charset=UTF-8",
+  "bytes": 149771,
+  "text": 3480
+ },
+ {
+  "n": 3,
+  "url": "https://steel.gov.in/sites/default/files/2026-08/LU.%203711.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 672132,
+  "text": 3500
+ },
+ {
+  "n": 4,
+  "url": "https://www.porttechnology.org/news/cargo-handling/adani-krishnapatnam-port-nears-record-60-mmt/",
+  "error": "http 403"
+ },
+ {
+  "n": 5,
+  "url": "https://mercomindia.com/worlds-largest-solar-park-kurnool-cusp-completion",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 64706,
+  "text": 3938
+ },
+ {
+  "n": 6,
+  "url": "https://rsdebate.nic.in/bitstream/123456789/737458/1/PQ_259_21032023_U2368_p366_p368.pdf",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 280353,
+  "text": 455
+ },
+ {
+  "n": 7,
+  "url": "https://cea.nic.in/api/dashboardReports/view-pdf/en/e0013ba1-180b-4e6b-9475-761598fe3842",
+  "error": "http 404"
+ },
+ {
+  "n": 8,
+  "url": "https://cea.nic.in/api/dashboardReports/view-pdf/hi/d996361e-c7af-4edc-a51a-ddce1d06a424",
+  "error": "http 404"
+ },
+ {
+  "n": 9,
+  "url": "https://cea.nic.in/wp-content/uploads/hpm/2025/12/QTY122.pdf",
+  "error": "http 404"
+ },
+ {
+  "n": 10,
+  "url": "https://powerline.net.in/2026/06/23/resonia-secures-kurnool-iv-rez-transmission-project-in-telangana/",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 249528,
+  "text": 5325
+ },
+ {
+  "n": 11,
+  "url": "https://www.newkerala.com/news/a/visakhapatnam-steel-plant-back-path-profitability-says-cmd-489.htm",
+  "error": "http 403"
+ }
+]
