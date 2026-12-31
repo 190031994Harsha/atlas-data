@@ -1,0 +1,81 @@
+[
+ {
+  "n": 0,
+  "url": "https://aladigitallibrary.in/bitstream/123456789/4357/20/Unstarred%20Question%20with%20Reply%20Budget%20Session%202026%2024th%20July%202026%20Friday%20Q%20No%20517.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 685309,
+  "text": 48255
+ },
+ {
+  "n": 1,
+  "url": "https://new.census.gov.in/nada/index.php/catalog/47148",
+  "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+ },
+ {
+  "n": 2,
+  "url": "https://new.census.gov.in/nada/index.php/catalog/47152",
+  "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+ },
+ {
+  "n": 3,
+  "url": "https://website.rbi.org.in/documents/d/rbi/HSIS202526_T4",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 158863,
+  "text": 12360
+ },
+ {
+  "n": 4,
+  "url": "https://website.rbi.org.in/documents/d/rbi/HSIS202526_T7",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 158871,
+  "text": 12361
+ },
+ {
+  "n": 5,
+  "url": "https://website.rbi.org.in/documents/d/rbi/HSIS202526_T140",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 157304,
+  "text": 12360
+ },
+ {
+  "n": 6,
+  "url": "https://eparlib.sansad.in/bitstream/123456789/3021702/1/AU1550_C0eysl.pdf",
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "n": 7,
+  "url": "https://website.rbi.org.in/web/rbi/-/publications/table-4-state-wise-infant-mortality-rate",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 158863,
+  "text": 12360
+ },
+ {
+  "n": 8,
+  "url": "https://des.delhi.gov.in/sites/default/files/2026-07/ar.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 3165617,
+  "text": 512061
+ },
+ {
+  "n": 9,
+  "url": "https://ejalshakti.gov.in/JJM/JJMReports/Physical/JJMRep_FHTCCoverage.aspx",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 335368,
+  "text": 8564
+ },
+ {
+  "n": 10,
+  "url": "https://ruralindiaonline.org/en/library/resource/india-state-of-forest-report-2023-volumes-iii/",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 44427,
+  "text": 170
+ }
+]
