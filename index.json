@@ -1,0 +1,83 @@
+[
+ {
+  "n": 0,
+  "url": "https://en.wikipedia.org/wiki/Suryalanka",
+  "error": "http 404"
+ },
+ {
+  "n": 1,
+  "url": "https://en.wikipedia.org/wiki/Suryalanka_Beach",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 92786,
+  "text": 4642
+ },
+ {
+  "n": 2,
+  "url": "https://en.wikipedia.org/wiki/Vodarevu",
+  "error": "http 404"
+ },
+ {
+  "n": 3,
+  "url": "https://en.wikipedia.org/wiki/Chirala-Perala_movement",
+  "error": "http 404"
+ },
+ {
+  "n": 4,
+  "url": "https://en.wikipedia.org/wiki/Penumudi\u2013Puligadda_Bridge",
+  "error": "UnicodeEncodeError: 'ascii' codec can't encode character '\\u2013' in position 18: ordinal not in range(128)"
+ },
+ {
+  "n": 5,
+  "url": "https://en.wikipedia.org/wiki/Ramateertham",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 213017,
+  "text": 16112
+ },
+ {
+  "n": 6,
+  "url": "https://en.wikipedia.org/wiki/Ethipothala_Falls",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 144086,
+  "text": 9888
+ },
+ {
+  "n": 7,
+  "url": "https://en.wikipedia.org/wiki/Ponnur",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 199104,
+  "text": 17320
+ },
+ {
+  "n": 8,
+  "url": "https://en.wikipedia.org/wiki/Bapatla",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 294544,
+  "text": 27810
+ },
+ {
+  "n": 9,
+  "url": "https://en.wikipedia.org/wiki/Nellimarla",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 143485,
+  "text": 11726
+ },
+ {
+  "n": 10,
+  "url": "https://en.wikipedia.org/wiki/Macherla",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 165214,
+  "text": 11692
+ },
+ {
+  "n": 11,
+  "url": "https://templesinindiainfo.com/?p=16561",
+  "error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+ }
+]
