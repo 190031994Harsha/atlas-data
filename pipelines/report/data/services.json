@@ -1,5 +1,5 @@
 {
- "how": "Offices of the departments for health, school, ration, land. Everything with state 'open' is NOT published: build.py takes an entry only with state 'confirmed', an opened official page, the day, and the words of the page that prove number and duty ('quote'). `ask`: numbers of the questions in the list of open questions. `for`: kind, parts, where (village or town), step 1 = in charge first, 2 = next. Optional with proof: needs, time, takes (en, te).",
+ "how": "Offices of the departments for health, school, ration, land. Everything with state 'open' is NOT published: build.py takes an entry only with state 'confirmed', an opened official page, the day, and the words of the page that prove number and duty ('quote'). `ask`: numbers of the questions in the list of open questions. `for`: kind, parts, where (village or town), step 1 = in charge first, 2 = next. Optional with proof: needs, time, takes (en, te). Optional in `for`: district (only there), why (key of the words of the app). `ways[].label` = words of a visit.",
  "channels": [
   {
    "id": "health-line",
@@ -83,14 +83,10 @@
   {
    "id": "ration-line",
    "name": {
-    "en": "Ration helpline (Civil Supplies)",
-    "te": "రేషన్ హెల్ప్‌లైన్ (పౌర సరఫరాల శాఖ)"
+    "en": "Ration helpdesk for Andhra Pradesh",
+    "te": "ఆంధ్రప్రదేశ్ రేషన్ హెల్ప్‌డెస్క్"
    },
-   "state": "open",
-   "ask": [
-    "R1",
-    "R2"
-   ],
+   "state": "confirmed",
    "for": [
     {
      "kind": "ration",
@@ -99,11 +95,33 @@
       "weight",
       "card"
      ],
-     "step": 1
+     "step": 2,
+     "why": "helpdesk"
     }
    ],
-   "ways": [],
-   "pages": []
+   "ways": [
+    {
+     "way": "call",
+     "value": "1967"
+    },
+    {
+     "way": "call",
+     "value": "1800-425-2977"
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://nfsa.gov.in/State/AP",
+     "kind": "official"
+    }
+   ],
+   "checked_on": "2026-12-31",
+   "quote": "Ration Card Management System https://epds2.ap.gov.in/ / Helpdesk No. : 1967 / 18004252977",
+   "why_step_2": "The page names a helpdesk, not a duty for closed shops or short weight, and carries no date: so the secretariat stays first.",
+   "takes": {
+    "en": "The page gives only the numbers. It does not say which complaints they take, and it carries no date.",
+    "te": "ఆ పేజీలో నంబర్లు మాత్రమే ఉన్నాయి. ఏ ఫిర్యాదులు తీసుకుంటారో, ఆ పేజీ ఎప్పటిదో అందులో లేదు."
+   }
   },
   {
    "id": "ration-district",
@@ -132,25 +150,44 @@
   {
    "id": "land-survey",
    "name": {
-    "en": "Mandal surveyor",
-    "te": "మండల సర్వేయర్"
+    "en": "Mandal surveyor, at the Tahsildar's office",
+    "te": "మండల సర్వేయర్, తహసీల్దార్ ఆఫీసు"
    },
-   "state": "open",
-   "ask": [
-    "L1",
-    "L2"
-   ],
+   "state": "confirmed",
    "for": [
     {
      "kind": "land",
      "parts": [
-      "survey"
+      "survey",
+      "public"
      ],
-     "step": 1
+     "step": 1,
+     "why": "surveyor"
     }
    ],
-   "ways": [],
-   "pages": []
+   "ways": [
+    {
+     "way": "visit",
+     "value": "Tahsildar's office of the mandal",
+     "label": {
+      "en": "At the Tahsildar's office of the mandal",
+      "te": "మండల తహసీల్దార్ ఆఫీసులో"
+     }
+    }
+   ],
+   "pages": [
+    {
+     "url": "https://konaseema.ap.gov.in/survey-land-records/",
+     "kind": "official"
+    }
+   ],
+   "checked_on": "2026-12-31",
+   "quote": "Regular administration in Tahsildars offices in the Mandals the Mndal Surveyors will attend the Land related works i e., House sites Survey, Demarcation of “F” -line boundaries, Patta sub-divisions, Land Acquisition, Alienation, Assignment, LCC, Encroachment survey in Govt. lands.",
+   "why_all_districts": "The sentence speaks of 'the Mandals' and of a duty, not of a special rule of Konaseema; the page then speaks of a survey of the whole state. It is still the page of one district, so the app names it (`takes`).",
+   "takes": {
+    "en": "House sites, boundaries (\"F\" line), sub-divisions, survey of encroachments on government land. So says the page of Konaseema district; we found no page for the whole state.",
+    "te": "ఇళ్ల స్థలాల సర్వే, హద్దులు (\"F\" లైన్), సబ్ డివిజన్లు, ప్రభుత్వ భూమి ఆక్రమణల సర్వే. ఇది కోనసీమ జిల్లా పేజీలో ఉంది; రాష్ట్రం మొత్తానికి చెప్పే పేజీ మాకు దొరకలేదు."
+   }
   },
   {
    "id": "land-tahsildar",
@@ -184,6 +221,141 @@
    ],
    "ways": [],
    "pages": []
+  },
+  {
+   "id": "land-survey-district",
+   "name": {
+    "en": "Assistant Director of Survey, district",
+    "te": "జిల్లా సర్వే శాఖ అసిస్టెంట్ డైరెక్టర్"
+   },
+   "state": "confirmed",
+   "checked_on": "2026-12-31",
+   "pages": [
+    {
+     "url": "https://konaseema.ap.gov.in/survey-land-records/",
+     "kind": "official"
+    }
+   ],
+   "quote": "In District level the Assistant Director will monitor the above Survey works among the district with the help of two Inspectors of Survey",
+   "for": [
+    {
+     "kind": "land",
+     "parts": [
+      "survey",
+      "public"
+     ],
+     "step": 2,
+     "why": "surveyNext"
+    }
+   ],
+   "takes": {
+    "en": "Watches over the survey work in the district. So says the page of Konaseema district.",
+    "te": "జిల్లాలో సర్వే పనులను పర్యవేక్షిస్తారు. ఇది కోనసీమ జిల్లా పేజీలో ఉంది."
+   },
+   "ways": [
+    {
+     "way": "visit",
+     "value": "survey and land records office of the district",
+     "label": {
+      "en": "At the survey and land records office of the district",
+      "te": "జిల్లా సర్వే, భూమి రికార్డుల ఆఫీసులో"
+     }
+    }
+   ]
+  },
+  {
+   "id": "meeseva",
+   "name": {
+    "en": "MeeSeva centre",
+    "te": "మీసేవ కేంద్రం"
+   },
+   "state": "confirmed",
+   "checked_on": "2026-12-31",
+   "pages": [
+    {
+     "url": "https://ananthapuramu.ap.gov.in/service/revenue-services/",
+     "kind": "official"
+    }
+   ],
+   "quote": "A number of services are provided to the citizens through Meeseva. ... Pattadar Pass Book Replacement Service (EPASSBOOK- Replacement) / New Pattadhar Passbook(EPASSBOOK-New) / MUTATION / MUTATION AND E-PASSBOOK",
+   "for": [
+    {
+     "kind": "land",
+     "parts": [
+      "passbook"
+     ],
+     "step": 1,
+     "why": "apply"
+    },
+    {
+     "kind": "land",
+     "parts": [
+      "records"
+     ],
+     "step": 2,
+     "why": "apply"
+    }
+   ],
+   "takes": {
+    "en": "New passbook, replacement of a passbook, change of the owner in the records (mutation). So says the page of Ananthapuramu district. It does not name the correction of mistakes.",
+    "te": "కొత్త పాస్‌బుక్, పాస్‌బుక్ మార్పిడి, రికార్డుల్లో యజమాని మార్పు (మ్యుటేషన్). ఇది అనంతపురం జిల్లా పేజీలో ఉంది. తప్పుల సవరణ గురించి ఆ పేజీలో లేదు."
+   },
+   "ways": [
+    {
+     "way": "visit",
+     "value": "nearest MeeSeva centre",
+     "label": {
+      "en": "At the nearest MeeSeva centre",
+      "te": "దగ్గరలోని మీసేవ కేంద్రంలో"
+     }
+    }
+   ]
+  },
+  {
+   "id": "power-prakasam",
+   "name": {
+    "en": "Electricity complaints, Prakasam district",
+    "te": "కరెంటు ఫిర్యాదులు, ప్రకాశం జిల్లా"
+   },
+   "state": "confirmed",
+   "checked_on": "2026-12-31",
+   "pages": [
+    {
+     "url": "https://prakasam.ap.gov.in/helpline/",
+     "kind": "official"
+    }
+   ],
+   "quote": "Electricity Complaints : 155333",
+   "for": [
+    {
+     "kind": "electricity",
+     "district": "d:517",
+     "step": 1,
+     "why": "districtPage"
+    }
+   ],
+   "ways": [
+    {
+     "way": "call",
+     "value": "155333"
+    }
+   ]
   }
- ]
+ ],
+ "also": {
+  "pgrs": [
+   {
+    "way": "call",
+    "value": "1902",
+    "page": "https://prakasam.ap.gov.in/helpline/",
+    "checked_on": "2026-12-31",
+    "quote": "Citizen’s Call Center : 1902",
+    "said": {
+     "en": "The page of Prakasam district names another number, \"Citizen's Call Center\":",
+     "te": "ప్రకాశం జిల్లా పేజీలో మరో నంబర్ ఉంది (Citizen's Call Center):"
+    }
+   }
+  ]
+ },
+ "also_how": "Two official pages differ: both are shown, 1100 (FAQ of the state system, opened 23 December 2026) first."
 }
