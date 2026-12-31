@@ -1,0 +1,92 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ongole-steps-up-development-works-as-city-marks-150-years-1981766",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 367116,
+  "text": 3306
+ },
+ {
+  "n": 1,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ongole-gears-up-for-150th-anniversary-makeover-1977659",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 366387,
+  "text": 3129
+ },
+ {
+  "n": 2,
+  "url": "https://www.thehansindia.com/news/cities/ongole/ongole-gears-up-for-grand-150th-anniversary-celebrations-1126775",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 913467,
+  "text": 5900
+ },
+ {
+  "n": 3,
+  "url": "https://www.thehansindia.com/news/cities/ongole/ongole-utsavam-organised-1127375",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 916382,
+  "text": 7818
+ },
+ {
+  "n": 4,
+  "url": "https://www.thehansindia.com/news/cities/ongole/ongole-municipality-to-mark-150-yrs-with-a-day-long-celebration-1127100",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 912575,
+  "text": 5427
+ },
+ {
+  "n": 5,
+  "url": "https://tobaccoboard.com/aplatform.php",
+  "error": "URLError: <urlopen error [Errno 111] Connection refused>"
+ },
+ {
+  "n": 6,
+  "url": "https://templesinindiainfo.com/ongole-sri-prasanna-chennakesava-swamy-temple-timings-address-seva/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 78942,
+  "text": 5631
+ },
+ {
+  "n": 7,
+  "url": "https://www.flixbus.in/bus/ongole/ongole-chuch-centre-s",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 98607,
+  "text": 2749
+ },
+ {
+  "n": 8,
+  "url": "https://www.flixbus.in/bus/ongole/ongole-addanki-bus-stand-n",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 98725,
+  "text": 2771
+ },
+ {
+  "n": 9,
+  "url": "https://en.wikipedia.org/wiki/Ongole_bus_station",
+  "error": "http 404"
+ },
+ {
+  "n": 10,
+  "url": "https://www.bu.edu/missiology/missionary-biography/c-d/clough-john-everett-1836-1910-and-emma-rauschenbusch-1859-1940/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 107634,
+  "text": 4582
+ },
+ {
+  "n": 11,
+  "url": "https://en.wikipedia.org/wiki/Andhra_Kesari_University",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 114993,
+  "text": 6546
+ }
+]
