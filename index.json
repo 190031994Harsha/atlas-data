@@ -1,0 +1,34 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.aiib.org/en/projects/details/2025/_download/India/LRP_Renew.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 3612326,
+  "text": 221806
+ },
+ {
+  "n": 1,
+  "url": "https://www.aiib.org/en/projects/details/2026/_download/India/Updated-PSI_P000967_India-ReNew-Peak-Power-Project_August-17-2026.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 233390,
+  "text": 14685
+ },
+ {
+  "n": 2,
+  "url": "https://www.seci.co.in/uploads/media/Wind_installed_capacity_status_as_on_30_06_2026.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 582538,
+  "text": 75023
+ },
+ {
+  "n": 3,
+  "url": "https://www.ctuil.in/uploads/ists_joint_coordination_meetings/minutes/177694959769Letter%20and%20Minutes%20of%2053rd%20JCC%20of%20SR.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 2287297,
+  "text": 1215874
+ }
+]
