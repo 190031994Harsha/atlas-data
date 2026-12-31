@@ -1,0 +1,80 @@
+[
+ {
+  "n": 0,
+  "url": "https://gcatholic.org/churches/asia/3317.htm",
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "n": 1,
+  "url": "https://kadapa.ap.gov.in/cp-brown/",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 2,
+  "url": "https://kadapa.ap.gov.in/?p=26440",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 3,
+  "url": "https://kadapa.ap.gov.in/?p=36427",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 4,
+  "url": "https://apsac.ap.gov.in/wp-content/uploads/2025/01/Kadapa/ULB_Kadapa.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 720127,
+  "text": 14801
+ },
+ {
+  "n": 5,
+  "url": "https://inkl.com/news/kadapa-bears-the-brunt-of-floods-as-buggavanka-goes-in-spate",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 67597,
+  "text": 8217
+ },
+ {
+  "n": 6,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/kadapa-airport-set-for-infrastructure-upgrade-to-receive-bigger-aircraft-1964279",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 371069,
+  "text": 4790
+ },
+ {
+  "n": 7,
+  "url": "https://www.thehansindia.com/andhra-pradesh/cpbrcl-a-treasure-house-of-knowledge-701611",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 917974,
+  "text": 8803
+ },
+ {
+  "n": 8,
+  "url": "https://en.wikipedia.org/wiki/Sri_Lakshmi_Venkateshwara_Swamy_Devasthanam,_Devuni_Kadapa",
+  "error": "http 404"
+ },
+ {
+  "n": 9,
+  "url": "https://tirupatitirumalainfo.com/lakshmi-venkateswara-temple-devuni-kadapa/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 418874,
+  "text": 14680
+ },
+ {
+  "n": 10,
+  "url": "https://www.kadapa.info/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 126297,
+  "text": 5990
+ },
+ {
+  "n": 11,
+  "url": "https://en.wikipedia.org/wiki/Kadapa_bus_station",
+  "error": "http 404"
+ }
+]
