@@ -1,0 +1,76 @@
+[
+ {
+  "n": 0,
+  "url": "https://cdma.ap.gov.in/en/node/397",
+  "error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
+ },
+ {
+  "n": 1,
+  "url": "https://theandhrasugars.com/sugars/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 155212,
+  "text": 2861
+ },
+ {
+  "n": 2,
+  "url": "https://en.wikipedia.org/wiki/Narasapuram_railway_station",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 174038,
+  "text": 12016
+ },
+ {
+  "n": 3,
+  "url": "https://en.wikipedia.org/wiki/Akividu_railway_station",
+  "error": "http 404"
+ },
+ {
+  "n": 4,
+  "url": "https://en.wikipedia.org/wiki/National_Institute_of_Technology,_Andhra_Pradesh",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 170815,
+  "text": 12616
+ },
+ {
+  "n": 5,
+  "url": "https://www.nitandhra.ac.in/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 0,
+  "text": 0
+ },
+ {
+  "n": 6,
+  "url": "https://etvbharat.com/en/!state/andhra-pradesh-narasapur-crochet-lace-craft-bags-gi-tag-enn24072902835",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 191874,
+  "text": 3785
+ },
+ {
+  "n": 7,
+  "url": "https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/713",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 39952,
+  "text": 2671
+ },
+ {
+  "n": 8,
+  "url": "https://en.wikipedia.org/wiki/Palakol",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 381282,
+  "text": 35188
+ },
+ {
+  "n": 9,
+  "url": "https://en.wikipedia.org/wiki/Akiveedu",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 121536,
+  "text": 8035
+ }
+]
