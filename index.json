@@ -1,0 +1,95 @@
+[
+ {
+  "n": 0,
+  "url": "https://en.wikipedia.org/wiki/Pampore",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 208643,
+  "text": 17104
+ },
+ {
+  "n": 1,
+  "url": "https://en.wikipedia.org/wiki/Kullu_shawl",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 112780,
+  "text": 7212
+ },
+ {
+  "n": 2,
+  "url": "https://en.wikipedia.org/wiki/Phulkari",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 342202,
+  "text": 41920
+ },
+ {
+  "n": 3,
+  "url": "https://en.wikipedia.org/wiki/Rock_Garden_of_Chandigarh",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 164349,
+  "text": 12545
+ },
+ {
+  "n": 4,
+  "url": "https://en.wikipedia.org/wiki/Valley_of_Flowers_National_Park",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 324870,
+  "text": 32438
+ },
+ {
+  "n": 5,
+  "url": "https://en.wikipedia.org/wiki/Surajkund_International_Crafts_Mela",
+  "error": "http 404"
+ },
+ {
+  "n": 6,
+  "url": "https://en.wikipedia.org/wiki/Iron_pillar_of_Delhi",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 325690,
+  "text": 39096
+ },
+ {
+  "n": 7,
+  "url": "https://en.wikipedia.org/wiki/Blue_Pottery_of_Jaipur",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 130683,
+  "text": 13812
+ },
+ {
+  "n": 8,
+  "url": "https://en.wikipedia.org/wiki/Chikan_(embroidery)",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 185955,
+  "text": 15053
+ },
+ {
+  "n": 9,
+  "url": "https://en.wikipedia.org/wiki/Madhubani_art",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 254579,
+  "text": 21366
+ },
+ {
+  "n": 10,
+  "url": "https://en.wikipedia.org/wiki/Temi_Tea_Garden",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 126521,
+  "text": 11367
+ },
+ {
+  "n": 11,
+  "url": "https://en.wikipedia.org/wiki/Ziro",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 234836,
+  "text": 21889
+ }
+]
