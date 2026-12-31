@@ -1,0 +1,86 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.narendramodi.in/prime-minister-narendra-modi-to-visit-rajasthan-on-17th-december",
+  "error": "TimeoutError: The read operation timed out"
+ },
+ {
+  "n": 1,
+  "url": "https://www.pmindia.gov.in/en/news_updates/pm-participates-in-ek-varsh-parinaam-utkarsh-completion-of-one-year-of-state-government-programme-in-jaipur-rajasthan/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 81942,
+  "text": 21246
+ },
+ {
+  "n": 2,
+  "url": "https://www.projectsmonitor.com/?p=7350",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 113539,
+  "text": 5062
+ },
+ {
+  "n": 3,
+  "url": "https://www.energetica-india.net/news/investment-approval-for-construction-of-pakal-dul-hydroelectric-project",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 49516,
+  "text": 5281
+ },
+ {
+  "n": 4,
+  "url": "https://www.oneindia.com/2006/07/06/cabinet-okays-tehri-pumped-storage-plant-at-rs-165760-crores-1152185216.html",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 538836,
+  "text": 4801
+ },
+ {
+  "n": 5,
+  "url": "https://cea.nic.in/wp-content/uploads/pumpedstorage/2025/04/PSP_Under_Construction.pdf",
+  "error": "http 404"
+ },
+ {
+  "n": 6,
+  "url": "https://www.dailypioneer.com/2019/business/cabinet-approves-rs-22-594-cr-expansion-of-numaligarh-refinery.html",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 549039,
+  "text": 3086
+ },
+ {
+  "n": 7,
+  "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1533525",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 89107,
+  "text": 9107
+ },
+ {
+  "n": 8,
+  "url": "https://theprint.in/economy/thdc-india-looks-to-fully-operationalise-1000-mw-pumped-storage-project-in-jan-2026/2792365",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 1853,
+  "text": 84
+ },
+ {
+  "n": 9,
+  "url": "https://eparlib.sansad.in/bitstream/123456789/2988708/1/AU1435_ybiSQ3.pdf",
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "n": 10,
+  "url": "https://www.business-standard.com/india-news/north-india-s-largest-floating-solar-project-commissioned-in-omkareshwar-124081000416_1.html",
+  "error": "http 403"
+ },
+ {
+  "n": 11,
+  "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1503197",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 102231,
+  "text": 8797
+ }
+]
