@@ -1,0 +1,31 @@
+[
+ {
+  "n": 0,
+  "url": "https://commons.wikimedia.org/wiki/Category:Gandikota",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 106168,
+  "text": 6037
+ },
+ {
+  "n": 1,
+  "url": "https://commons.wikimedia.org/wiki/Category:Gandikota_Fort",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 219661,
+  "text": 12743
+ },
+ {
+  "n": 2,
+  "url": "https://en.wikipedia.org/wiki/Gandikota",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 178877,
+  "text": 15167
+ },
+ {
+  "n": 3,
+  "url": "https://commons.wikimedia.org/w/index.php?search=gandikota+granary",
+  "error": "robots.txt says no"
+ }
+]
