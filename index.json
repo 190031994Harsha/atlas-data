@@ -1,0 +1,89 @@
+[
+ {
+  "n": 0,
+  "url": "https://thehansindia.com/posts/index/Andhra-Pradesh/2017-04-25/Street-vendors-fruit-sellers-occupy-vacant-bus-stand/295536",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 916679,
+  "text": 6257
+ },
+ {
+  "n": 1,
+  "url": "https://thehansindia.com/posts/index/Andhra-Pradesh/2017-09-01/Stage-set-for-sale-of-Chittoor-Dairy/323300",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 916824,
+  "text": 7072
+ },
+ {
+  "n": 2,
+  "url": "https://bharatkheti.com/mandi/andhra-pradesh/chittor/chittoor",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 327321,
+  "text": 23726
+ },
+ {
+  "n": 3,
+  "url": "https://www.napanta.com/hi/market-price/andhra-pradesh/chittor/chittoor",
+  "error": "http 403"
+ },
+ {
+  "n": 4,
+  "url": "https://www.deccanchronicle.com/nation/in-other-news/280921/chittoor-poised-for-big-leap-with-industrial-corridors.html",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 371523,
+  "text": 4956
+ },
+ {
+  "n": 5,
+  "url": "https://www.thehansindia.com/posts/index/Andhra-Pradesh/2016-01-17/Apollo-Hospitals-to-take-over-Chittoor-Sugars/200678",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 914516,
+  "text": 6424
+ },
+ {
+  "n": 6,
+  "url": "https://apeda.gov.in/node/31",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 71708,
+  "text": 6055
+ },
+ {
+  "n": 7,
+  "url": "https://www.chinimandi.com/andhra-pradesh-sugarcane-acreage-in-chittoor-plunges-as-mill-closures-push-farmers-towards-alternative-crops/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 320313,
+  "text": 11346
+ },
+ {
+  "n": 8,
+  "url": "https://ageconsearch.umn.edu/record/204682/files/06-Pramod%20Kumar.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 120088,
+  "text": 76512
+ },
+ {
+  "n": 9,
+  "url": "https://www.magzter.com/stories/newspaper/The-New-Indian-Express-Tirupati/65-KM-ROAD-WIDENING-PROJ-TO-END-TRAFFIC-WOES",
+  "error": "http 403"
+ },
+ {
+  "n": 10,
+  "url": "https://en.wikivoyage.org/wiki/Chittoor",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 94176,
+  "text": 10860
+ },
+ {
+  "n": 11,
+  "url": "https://en.wikipedia.org/wiki/Neeva_River",
+  "error": "http 404"
+ }
+]
