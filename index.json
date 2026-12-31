@@ -1,0 +1,68 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.ctuil.in/uploads/assets/175862531939List%20of%20applicant%20due%20for%20compliance%20Spet%20to%20Dec'25.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 182436,
+  "text": 53915
+ },
+ {
+  "n": 1,
+  "url": "https://ctuil.in/uploads/assets/178696849492Approved_GNA_Reg17%20July2026.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 238276,
+  "text": 75692
+ },
+ {
+  "n": 2,
+  "url": "https://ctuil.in/uploads/assets/170046131650Connectivity%20Granted_Transition.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 676433,
+  "text": 125688
+ },
+ {
+  "n": 3,
+  "url": "https://www.ctuil.in/uploads/assets/174618112346pdf_Conn%20under%2037.1_37.2_37.6_310325.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 405941,
+  "text": 96347
+ },
+ {
+  "n": 4,
+  "url": "https://ctuil.in/uploads/assets/174618128450List%20of%20connectivity%20to%20be%20made%20effective_310325_statewise.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 727091,
+  "text": 146210
+ },
+ {
+  "n": 5,
+  "url": "https://nghm.mnre.gov.in/admin/uploads/1112.pdf",
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "n": 6,
+  "url": "https://nghm.mnre.gov.in/admin/uploads/1161.pdf",
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "n": 7,
+  "url": "https://www.aiib.org/en/projects/details/2025/_download/India/ESCAR_Renew.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 4461431,
+  "text": 464232
+ },
+ {
+  "n": 8,
+  "url": "https://www.aiib.org/en/projects/details/2025/_download/India/Updated-PSI_P000967_India-ReNew-Peak-Power-Project_Nov.-16-2025_vf.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 165858,
+  "text": 14740
+ }
+]
