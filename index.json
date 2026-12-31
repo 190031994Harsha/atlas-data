@@ -1,0 +1,82 @@
+[
+ {
+  "n": 0,
+  "url": "https://en.wikipedia.org/wiki/Jangareddygudem",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 148702,
+  "text": 11690
+ },
+ {
+  "n": 1,
+  "url": "https://www.oneindia.com/2007/04/18/virginia-tobacco-farmers-boycott-auction-1176912411.html",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 541567,
+  "text": 6136
+ },
+ {
+  "n": 2,
+  "url": "https://eluru.ap.gov.in/history/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 130665,
+  "text": 3516
+ },
+ {
+  "n": 3,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/temple-tourism-circuit-planned-around-jangareddygudem-2017920",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 367325,
+  "text": 3601
+ },
+ {
+  "n": 4,
+  "url": "https://en.wikipedia.org/wiki/Nuzvid",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 211163,
+  "text": 15997
+ },
+ {
+  "n": 5,
+  "url": "https://en.wikipedia.org/wiki/Rajiv_Gandhi_University_of_Knowledge_Technologies,_Nuzvid",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 94224,
+  "text": 5997
+ },
+ {
+  "n": 6,
+  "url": "https://www.thehansindia.com/andhra-pradesh/meka-dynasty-dominates-nuzvid-the-land-of-zamindars-846401",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 917712,
+  "text": 8630
+ },
+ {
+  "n": 7,
+  "url": "https://en.wikipedia.org/wiki/Nuzvid_Estate",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 83372,
+  "text": 5080
+ },
+ {
+  "n": 8,
+  "url": "https://en.wikipedia.org/wiki/Tiruvuru",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 162230,
+  "text": 13770
+ },
+ {
+  "n": 9,
+  "url": "https://en.wikipedia.org/wiki/National_Highway_30_%28India%29",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 295328,
+  "text": 14448
+ }
+]
