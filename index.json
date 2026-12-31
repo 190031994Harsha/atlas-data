@@ -1,0 +1,77 @@
+[
+ {
+  "n": 0,
+  "url": "https://yappe.in/andhra-pradesh/proddatur/sivalayam-temple/106184",
+  "status": 200,
+  "type": "text/html;charset=UTF-8",
+  "bytes": 53524,
+  "text": 8521
+ },
+ {
+  "n": 1,
+  "url": "https://yappe.in/andhra-pradesh/proddatur/tb-complex/685991",
+  "status": 200,
+  "type": "text/html;charset=UTF-8",
+  "bytes": 53551,
+  "text": 7129
+ },
+ {
+  "n": 2,
+  "url": "https://www.pilgrimaide.com/temples/sri-vasavi-kanyaka-parameswari-temple",
+  "error": "http 403"
+ },
+ {
+  "n": 3,
+  "url": "https://www.etvbharat.com/english/national/state/andhra-pradesh/300-kg-of-gold-seized-in-proddatur-town-of-andhra-pradesh/na20231022205944495495121",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 181450,
+  "text": 2873
+ },
+ {
+  "n": 4,
+  "url": "https://deccanchronicle.com/nation/in-other-news/130221/illegal-gold-trade-rampant-in-kadapa-district.html",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 367089,
+  "text": 3738
+ },
+ {
+  "n": 5,
+  "url": "https://en.wikipedia.org/wiki/Yerraguntla%E2%80%93Nandyal_section",
+  "error": "http 404"
+ },
+ {
+  "n": 6,
+  "url": "https://en.wikipedia.org/wiki/Nandyal%E2%80%93Yerraguntla_line",
+  "error": "http 404"
+ },
+ {
+  "n": 7,
+  "url": "https://web.archive.org/web/2025/https://cdma.ap.gov.in/en/about-us-63",
+  "error": "http 404"
+ },
+ {
+  "n": 8,
+  "url": "https://proddatur.cdma.ap.gov.in/en/about-us",
+  "error": "http 404"
+ },
+ {
+  "n": 9,
+  "url": "https://www.wikidata.org/wiki/Q30592927",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 90187,
+  "text": 3666
+ },
+ {
+  "n": 10,
+  "url": "https://www.onefivenine.com/india/villages/Cuddapah/Proddatur/Guruvaiah-thota-Rameswaram",
+  "error": "http 403"
+ },
+ {
+  "n": 11,
+  "url": "https://web.archive.org/web/2025/https://kadapa.ap.gov.in/municipality/proddatur-municipality/",
+  "error": "http 404"
+ }
+]
