@@ -188,8 +188,8 @@ def f_coast(i, district):
         return fact(f"{f['value']} km of this district's coast lost land from 1990 to 2021.", f"1990 నుండి 2021 వరకు ఈ జిల్లాలో {f['value']} కి.మీ. తీరం కోతకు గురైంది.", f["source"])
 
 
-def f_work(i):
-    if i == "p:krishnapatnam-port-phase-2":
+def f_work(i, official=False):
+    if i == "p:krishnapatnam-port-phase-2" and not official:
         text = load("projects/item/krishnapatnam-port-phase-2.json")["today"]["en"]
         assert "11 berths working, 37.8 million tonnes handled from April to November 2024" in text
         return fact("11 berths handled 37.8 million tonnes from April to November 2024.", "2024 ఏప్రిల్ నుండి నవంబర్ వరకు 11 బెర్తుల్లో 3.78 కోట్ల టన్నుల సరుకు రవాణా జరిగింది.",
@@ -197,10 +197,20 @@ def f_work(i):
     if i in WORKS:
         slug, en, te = WORKS[i]
         item = load(f"projects/item/{slug}.json")
-        p, status = max(item["progress"], key=lambda x: x["date"]), STATUS[item["status"]]
-        y, m = p["date"].split("-")
-        assert p["percent"] < 100 and (item["status"] != "preparation" or p["percent"] == 0), slug
-        return fact(f"{en}: {status[0]} in {MONTHS[m][0]} {y}, {p['percent']:g} % done.", f"{te}: {y} {MONTHS[m][1]} నాటికి {status[1]}, {p['percent']:g} % పూర్తి.", p["source"])
+        newest = max(item["progress"], key=lambda x: x["date"])
+        press = lambda p: p["source"].startswith("src:o-")  # noqa: E731    opened press pages; the others are official papers
+        # An older official figure is not left out for a newer one of the press: both are told, each with its date and its source.
+        paper = max((p for p in item["progress"] if not press(p)), key=lambda x: x["date"], default=None) if press(newest) else None
+        if official:
+            return paper and told(paper, slug, en, te, STATUS["construction"] if paper["percent"] > 0 else STATUS[item["status"]], False)
+        return told(newest, slug, en, te, STATUS[item["status"]], press(newest))
+
+
+def told(p, slug, en, te, status, press):
+    y, m = p["date"].split("-")
+    assert p["percent"] < 100, slug
+    return fact(f"{en}: {status[0]} in {MONTHS[m][0]} {y}, {p['percent']:g} % done{', says a press report' if press else ''}.",
+                f"{te}: {y} {MONTHS[m][1]} నాటికి {status[1]}, {p['percent']:g} % పూర్తి{' (పత్రికా వార్త)' if press else ''}.", p["source"])
 
 
 def f_what(kind, district, en):
@@ -232,7 +242,7 @@ def facts_of(i, p, osm, district, names):
         some = [x for x in (work, river, sea, *rare, near, *(f for _, f in common), far, f_people(i)) if x]
         return some[:2]
     coast = p["kind"] in ("beach", "port", "delta") and f_coast(i, district)
-    some = [x for x in (work, river, coast, *rare, near, *(f for e, f in common if e <= .35)) if x]
+    some = [x for x in (f_work(i, True), work, river, coast, *rare, near, *(f for e, f in common if e <= .35)) if x]
     return (some + [f_what(p["kind"], names[district], p["name"]["en"]), far])[:2] if len(some) != 1 else [some[0], far]
 
 
