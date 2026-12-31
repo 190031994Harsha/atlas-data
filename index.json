@@ -1,0 +1,56 @@
+[
+ {
+  "n": 0,
+  "url": "http://environmentclearance.nic.in/writereaddata/Online/TOR/26_Oct_2021_16460360076861116ToR.pdf",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
+ },
+ {
+  "n": 1,
+  "url": "http://environmentclearance.nic.in/writereaddata/Online/TOR/31_Aug_2021_12434652778776008PFR.pdf",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
+ },
+ {
+  "n": 2,
+  "url": "http://environmentclearance.nic.in/writereaddata/Online/TOR/12_Oct_2021_11491224011357279PFR.pdf",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
+ },
+ {
+  "n": 3,
+  "url": "http://environmentclearance.nic.in/writereaddata/Online/TOR/11_Oct_2021_11414961045458643PFR.pdf",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
+ },
+ {
+  "n": 4,
+  "url": "https://web.archive.org/web/2026id_/https://environmentclearance.nic.in/writereaddata/Online/TOR/26_Oct_2021_16460360076861116ToR.pdf",
+  "error": "http 404"
+ },
+ {
+  "n": 5,
+  "url": "https://nghm.mnre.gov.in/admin/uploads/1050.pdf",
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "n": 6,
+  "url": "https://ammoniaenergy.org/articles/am-green-taps-engineering-electrolysis-providers-for-renewable-mega-project",
+  "status": 200,
+  "type": "text/html",
+  "bytes": 76804,
+  "text": 5642
+ },
+ {
+  "n": 7,
+  "url": "https://powerline.net.in/2021/08/16/33-24-gw-phsp-projects-to-be-set-up-in-three-districts-of-andhra-pradesh/",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 249390,
+  "text": 5086
+ },
+ {
+  "n": 8,
+  "url": "https://www.gem.wiki/Rajupalem_hydroelectric_plant",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 45119,
+  "text": 2759
+ }
+]
