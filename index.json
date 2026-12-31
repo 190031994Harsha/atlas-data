@@ -1,0 +1,89 @@
+[
+ {
+  "n": 0,
+  "url": "https://en.wikipedia.org/wiki/Tirupati",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 901995,
+  "text": 94110
+ },
+ {
+  "n": 1,
+  "url": "https://en.wikipedia.org/wiki/Govindaraja_Temple,_Tirupati",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 167328,
+  "text": 13659
+ },
+ {
+  "n": 2,
+  "url": "https://en.wikipedia.org/wiki/Kapila_Theertham",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 233585,
+  "text": 18770
+ },
+ {
+  "n": 3,
+  "url": "https://en.wikipedia.org/wiki/Sri_Venkateswara_University",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 181336,
+  "text": 14532
+ },
+ {
+  "n": 4,
+  "url": "https://cdma.ap.gov.in/en/node/70",
+  "error": "http 404"
+ },
+ {
+  "n": 5,
+  "url": "https://tirupati.ap.gov.in/tirupati-urban-development-authority-tuda/",
+  "error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
+ },
+ {
+  "n": 6,
+  "url": "https://tirupati.ap.gov.in/district-profile/",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 7,
+  "url": "https://tudaap.in/about.php",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 28416,
+  "text": 4176
+ },
+ {
+  "n": 8,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/tirupatis-southern-rail-terminal-near-ready-full-upgrade-by-year-end-1892316",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 371308,
+  "text": 4864
+ },
+ {
+  "n": 9,
+  "url": "https://www.thehansindia.com/andhra-pradesh/cm-ys-jagan-mohan-reddy-inaugurates-srinivasa-setu-flyover-823845",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 905858,
+  "text": 5021
+ },
+ {
+  "n": 10,
+  "url": "https://tirumala.org/TemplesAtTirupathi.aspx",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 75394,
+  "text": 12028
+ },
+ {
+  "n": 11,
+  "url": "https://en.wikipedia.org/wiki/Tirupati_Main_railway_station",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 234685,
+  "text": 15265
+ }
+]
