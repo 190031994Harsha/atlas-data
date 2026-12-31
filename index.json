@@ -1,0 +1,83 @@
+[
+ {
+  "n": 0,
+  "url": "https://gmcguntur.ap.gov.in/history",
+  "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+ },
+ {
+  "n": 1,
+  "url": "https://guntur.ap.gov.in/?p=34303",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 2,
+  "url": "https://guntur.ap.gov.in/?p=27224",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 3,
+  "url": "https://en.wikipedia.org/wiki/Guntur",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 734150,
+  "text": 64187
+ },
+ {
+  "n": 4,
+  "url": "https://en.wikipedia.org/wiki/Timeline_of_Guntur",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 199728,
+  "text": 13438
+ },
+ {
+  "n": 5,
+  "url": "https://en.wikipedia.org/wiki/Jinnah_Tower",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 123134,
+  "text": 8371
+ },
+ {
+  "n": 6,
+  "url": "https://gunturmedicalcollege.edu.in/about-us/",
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "n": 7,
+  "url": "https://www.accollegeguntur.com/history.php",
+  "error": "URLError: <urlopen error [Errno 111] Connection refused>"
+ },
+ {
+  "n": 8,
+  "url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/nandivelugu-rob-nearing-completion-says-pemmasani-1999354",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 74506,
+  "text": 3269
+ },
+ {
+  "n": 9,
+  "url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/pemmasani-unveils-civic-development-plans-for-guntur-1972052",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 76502,
+  "text": 4078
+ },
+ {
+  "n": 10,
+  "url": "https://assets.thehansindia.com/andhra-pradesh/rob-will-be-completed-as-per-schedule-dr-pemmasani-1035907",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 906378,
+  "text": 5032
+ },
+ {
+  "n": 11,
+  "url": "https://en.wikipedia.org/wiki/Guntur_Junction_railway_station",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 224862,
+  "text": 15466
+ }
+]
