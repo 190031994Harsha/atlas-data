@@ -1,0 +1,36 @@
+[
+ {
+  "n": 0,
+  "url": "https://commons.wikimedia.org/w/index.php?search=Kangla+Sha+statue&ns6=1&limit=60",
+  "error": "robots.txt says no"
+ },
+ {
+  "n": 1,
+  "url": "https://commons.wikimedia.org/w/index.php?search=%22Kangla+Sa%22&ns6=1&limit=60",
+  "error": "robots.txt says no"
+ },
+ {
+  "n": 2,
+  "url": "https://commons.wikimedia.org/wiki/Category:Kangla_Sha",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 122812,
+  "text": 8785
+ },
+ {
+  "n": 3,
+  "url": "https://en.wikipedia.org/wiki/Kangl%C4%81_sh%C4%81",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 266421,
+  "text": 20780
+ },
+ {
+  "n": 4,
+  "url": "https://en.wikipedia.org/wiki/Kangla_Fort",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 320103,
+  "text": 24482
+ }
+]
