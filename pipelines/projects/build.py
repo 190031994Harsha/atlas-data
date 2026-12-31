@@ -104,7 +104,7 @@ for r in data("mospi_ap.json"):
     if r["approved"]:
         e["timeline"].append({"date": r["approved"], "type": "approved", "text": {"en": "Approved", "te": "ఆమోదం"}, "source": MO})
     if r["start"]:
-        e["timeline"].append({"date": r["start"], "type": "started", "text": {"en": "Start date in the report", "te": "నివేదికలోని ప్రారంభ తేదీ"}, "source": MO})
+        e["timeline"].append({"date": r["start"], "type": "started", "text": {"en": "Start date in the report", "te": "నివేదికలో ఉన్న పని మొదలు తేదీ"}, "source": MO})
     if first:
         e["timeline"].append({"date": first, "type": "target", "text": {"en": "Earliest completion date given in the reports", "te": "నివేదికల్లో కనిపించిన తొలి గడువు"}, "source": first_src})
     before, changes = None, []
@@ -158,7 +158,7 @@ for r in data("mospi_done.json"):
     target = r["doc_revised"] or r["doc"]
     e = {"id": r["id"], "name": {"en": en, "te": te}, "official_name": clean(r["name"]), "kind": kind, "status": "operating", "status_as_of": r["report"], "completed": r["report"], "completed_on": r["completed_on"], "district": f"d:{d}" if d.strip() else None, "at": None, "position": "district",
          "money": [{"crore": r[k], "what": w, "as_of": r["report"], "source": src} for k, w in (("cost", "sanctioned"), ("cost_revised", "revised"), ("spent", "spent")) if r[k] and not (k == "cost_revised" and r[k] == r["cost"])],
-         "timeline": [{"date": r[k], "type": t, "text": {"en": x, "te": y}, "source": src} for k, t, x, y in (("approved", "approved", "Approved", "ఆమోదం"), ("start", "started", "Start date in the report", "నివేదికలోని ప్రారంభ తేదీ"), ("doc", "target", "Original completion date in the report", "నివేదికలో మొదట చెప్పిన గడువు")) if r[k]],
+         "timeline": [{"date": r[k], "type": t, "text": {"en": x, "te": y}, "source": src} for k, t, x, y in (("approved", "approved", "Approved", "ఆమోదం"), ("start", "started", "Start date in the report", "నివేదికలో ఉన్న పని మొదలు తేదీ"), ("doc", "target", "Original completion date in the report", "నివేదికలో మొదట చెప్పిన గడువు")) if r[k]],
          "target": {"date": target, "first_target": r["doc"], "source": src} if target else None, "promoter": clean(r["agency"]), "confidence": "high", "updated": TODAY, "sec": "central", "page": [r["page"]],
          "today": {"en": f"The ministry's report of {men} lists it as completed.", "te": f"{mte} నాటి కేంద్ర మంత్రిత్వ శాఖ నివేదికలో ఇది పూర్తయినట్లు ఉంది."}}
     e["timeline"].append({"date": r["completed_on"] or r["report"], "type": "completed", "source": src, "text": {"en": "Completed" if r["completed_on"] else f"Listed as completed in the report of {men}", "te": "పూర్తయింది" if r["completed_on"] else f"{mte} నివేదికలో పూర్తయినట్లు ఉంది"}})
@@ -210,7 +210,7 @@ for n, r in NHAI.items():
         continue
     e = {"id": f"p:nhai-{n}-{re.sub('[^a-z0-9]+', '-', TITLE[n].lower()).strip('-')[:40].strip('-')}", "name": {"en": TITLE[n]}, "official_name": clean(r["name"]), "kind": "road", "status": "construction", "status_as_of": "2026-12-01",
          "money": [{"crore": r["crore"], "what": "sanctioned", "as_of": "2026-12-01", "source": NH}] if r["crore"] else [], "facts": contract_facts(r)[:1], "promoter": "National Highways Authority of India (NHAI)", "confidence": "high", "updated": TODAY, "sec": "road",
-         "timeline": [{"date": iso(r["awarded"]), "type": "approved", "text": {"en": f"Contract awarded to {r['contractor']}", "te": "కాంట్రాక్టు ఇచ్చారు"}, "source": NH}, {"date": iso(r["start"]), "type": "started", "text": {"en": "Start date", "te": "ప్రారంభ తేదీ"}, "source": NH}]}
+         "timeline": [{"date": iso(r["awarded"]), "type": "approved", "text": {"en": f"Contract awarded to {r['contractor']}", "te": "కాంట్రాక్టు ఇచ్చారు"}, "source": NH}, {"date": iso(r["start"]), "type": "started", "text": {"en": "Start date", "te": "పని మొదలు తేదీ"}, "source": NH}]}
     place(e, f"nhai:{n}")
     add(e)
 

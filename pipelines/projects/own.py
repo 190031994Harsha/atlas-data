@@ -86,7 +86,7 @@ OWN = [
     P("machilipatnam-port", "Machilipatnam port", "మచిలీపట్నం పోర్టు", "port", "Krishna", [81.2329, 16.2186], "exact", "construction", "2024-11",
       promoter="Machilipatnam port company of the state maritime board", progress=[prog("2024-11", 28.09)], money=[money(5155.73, "sanctioned", "2024-11")],
       timeline=[line("2022-08-26", "approved", "Construction contract signed (₹3,668.83 crore, 36 months)", "నిర్మాణ ఒప్పందం కుదిరింది (₹3,668.83 కోట్లు, 36 నెలలు)"), line("2023-02-28", "approved", "Environmental clearance", "పర్యావరణ అనుమతి"),
-                line("2023-04-21", "started", "Work began", "పనులు ప్రారంభం")],
+                line("2023-04-21", "started", "Work began", "పనులు మొదలయ్యాయి")],
       today=L("Four berths being built. By part: breakwaters 56.69%, berths 40.38%, dredging 19.60%, buildings on shore 19.60% (November 2024).",
               "నాలుగు బెర్తుల నిర్మాణం జరుగుతోంది. భాగాల వారీగా: బ్రేక్‌వాటర్లు 56.69%, బెర్తులు 40.38%, డ్రెడ్జింగ్ 19.60%, తీరంలోని భవనాలు 19.60% (నవంబర్ 2024)."),
       future={**L("Phase 1: 35 million tonnes a year. " + PORT_FUTURE, "మొదటి దశ: ఏడాదికి 3.5 కోట్ల టన్నులు. ఈ పోర్టుకు 2047 నాటికి రెండో దశను కూడా మారిటైమ్ బోర్డు ప్రతిపాదిస్తోంది."), "source": SES}),
@@ -98,7 +98,7 @@ OWN = [
       future={**L("Phase 1: 23.5 million tonnes a year. " + PORT_FUTURE, "మొదటి దశ: ఏడాదికి 2.35 కోట్ల టన్నులు. ఈ పోర్టుకు 2047 నాటికి రెండో దశను కూడా మారిటైమ్ బోర్డు ప్రతిపాదిస్తోంది."), "source": SES}),
     P("kakinada-gateway-port", "Kakinada Gateway port", "కాకినాడ గేట్‌వే పోర్టు", "port", "Kakinada", None, "district", "construction", "2024-11",
       promoter="Kakinada Gateway Port Limited", progress=[prog("2024-11", 22.57)], money=[money(2123, "estimate", "2024-11")],
-      timeline=[line("2018", "approved", "Concession agreement signed"), line("2022", "started", "Work began", "పనులు ప్రారంభం")],
+      timeline=[line("2018", "approved", "Concession agreement signed"), line("2022", "started", "Work began", "పనులు మొదలయ్యాయి")],
       today=L("Three berths being built, one for coal and two for general cargo: 22.57% in November 2024.", "మూడు బెర్తుల నిర్మాణం జరుగుతోంది, ఒకటి బొగ్గుకు, రెండు సాధారణ సరుకుకు: 2024 నవంబర్ నాటికి 22.57%."),
       future={**L("16 million tonnes a year when complete. " + PORT_FUTURE, "పూర్తయితే ఏడాదికి 1.6 కోట్ల టన్నులు. ఈ పోర్టుకు 2047 నాటికి రెండో దశను కూడా మారిటైమ్ బోర్డు ప్రతిపాదిస్తోంది."), "source": SES}),
     P("krishnapatnam-port-phase-2", "Krishnapatnam port, phase 2", "కృష్ణపట్నం పోర్టు, రెండో దశ", "port", "Sri Potti Sri Ramulu Nellore", [80.1428, 14.2428], "exact", "partly_operating", "2024-11",
@@ -124,7 +124,7 @@ OWN = [
 ] + [
     P("dagadarthi-airport", "Dagadarthi airport", "దగదర్తి విమానాశ్రయం", "airport", "Sri Potti Sri Ramulu Nellore", "Dagadarti@Sri Potti", "approximate", "preparation", "2024-12",
       money=[money(1499.17, "estimate", "2024-12"), money(116.88, "spent", "2024-12")],
-      today=L("635 of 1,380 acres bought; 481 acres of forest land still to be obtained; the call for a developer is being prepared (December 2024).", "1,380 ఎకరాల్లో 635 ఎకరాలు కొన్నారు; 481 ఎకరాల అటవీ భూమి ఇంకా రావాలి; నిర్మాణ సంస్థను ఎంచుకునే ప్రకటన సిద్ధమవుతోంది (డిసెంబర్ 2024).")),
+      today=L("635 of 1,380 acres bought; 481 acres of forest land still to be obtained; the call for a developer is being prepared (December 2024).", "1,380 ఎకరాల్లో 635 ఎకరాలు కొన్నారు; 481 ఎకరాల అటవీ భూమి ఇంకా రావాలి; అభివృద్ధి సంస్థను (డెవలపర్) ఎంచుకునే ప్రకటన సిద్ధమవుతోంది (డిసెంబర్ 2024).")),
     P("kurnool-airport-city", "Kurnool airport: airport city", "కర్నూలు విమానాశ్రయం: ఎయిర్‌పోర్ట్ సిటీ", "airport", "Kurnool", [78.1652, 15.7157], "exact", "partly_operating", "2024-12",
       money=[money(180, "spent", "2024-12")], timeline=[line("2021-03-25", "completed", "Airport in operation", "విమానాశ్రయం వాడుకలోకి వచ్చింది")],
       today=L("The airport works. Development of 541.22 acres of land beside it is under way (December 2024).", "విమానాశ్రయం పనిచేస్తోంది. పక్కనున్న 541.22 ఎకరాల భూమి అభివృద్ధి జరుగుతోంది (డిసెంబర్ 2024).")),
@@ -160,7 +160,7 @@ OWN = [
       future={**L("Nine theme cities with 14.89 lakh planned jobs: finance 4.30 lakh, electronics 2.74, media 1.54, tourism 1.54, knowledge 1.20, health 1.05, sports 1.05, justice 0.90, government 0.59.",
                   "తొమ్మిది థీమ్ నగరాలు, 14.89 లక్షల ఉద్యోగాల ప్రణాళిక: ఆర్థిక రంగం 4.30 లక్షలు, ఎలక్ట్రానిక్స్ 2.74, మీడియా 1.54, పర్యాటకం 1.54, విజ్ఞానం 1.20, ఆరోగ్యం 1.05, క్రీడలు 1.05, న్యాయం 0.90, ప్రభుత్వం 0.59."), "source": GIS}),
     P("amaravati-outer-ring-road", "Amaravati outer ring road", "అమరావతి ఔటర్ రింగ్ రోడ్డు", "road", None, "=ring", "exact", "announced", "2026-12-23",
-      today=L("A draft line of 188 km in the plan of the capital authority.", "రాజధాని సంస్థ ప్రణాళికలో 188 కి.మీ. ముసాయిదా మార్గం.")),
+      today=L("A draft line of 188 km in the plan of the capital authority.", "రాజధాని ప్రాధికార సంస్థ ప్రణాళికలో 188 కి.మీ. ముసాయిదా మార్గం.")),
 ]
 
 # Irrigation, annexures 7.2 to 7.6 of the survey (percent of work done, target year or remark). Joined with MoSPI: Polavaram, Thotapalli.
