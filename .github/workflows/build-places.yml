@@ -19,7 +19,7 @@ jobs:
       - run: python -m pipelines.places.places work/ap.osm.pbf work/raw.osm.pbf /tmp/overture.parquet work/places.ndjson
       - run: |
           tippecanoe -q -o work/full.pmtiles -Z5 -z14 -r1 --no-tile-size-limit --no-feature-limit -P --attribution '© OpenStreetMap; Overture Maps' work/places.ndjson
-          python -m pipelines.common.thin work/full.pmtiles work/places.pmtiles --inside p
+          python -m pipelines.common.thin work/full.pmtiles work/places.pmtiles
           ls -la work/*.pmtiles && python -m pipelines.common.tiles_check work/places.pmtiles
       - run: gh release upload "$TO" work/places.pmtiles --clobber
       - run: mkdir hand && gzip -9c work/places.ndjson > hand/places.ndjson.gz && bash pipelines/common/handover.sh hand try/base-places
