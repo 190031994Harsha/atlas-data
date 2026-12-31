@@ -569,7 +569,7 @@
    ],
    "takes": {
     "en": "Roads, drains, parks, open plots and donated land of the village council. Tanks, grazing land and burial grounds are a shared duty with the Revenue Department. The rules are of 2011; we did not check later changes.",
-    "te": "పంచాయతీ రోడ్లు, కాలువలు, పార్కులు, ఖాళీ స్థలాలు, దానంగా ఇచ్చిన భూమి. చెరువులు, మేత భూములు, శ్మశానాలు రెవెన్యూ శాఖతో కలిసి చూస్తారు. ఇవి 2011 నిబంధనలు; తర్వాతి మార్పులు మేము చూడలేదు."
+    "te": "పంచాయతీ రోడ్లు, మురుగు కాలువలు, పార్కులు, ఖాళీ స్థలాలు, దానంగా ఇచ్చిన భూమి. చెరువులు, మేత భూములు, శ్మశానాలు రెవెన్యూ శాఖతో కలిసి చూస్తారు. ఇవి 2011 నిబంధనలు; తర్వాతి మార్పులు మేము చూడలేదు."
    }
   },
   {
@@ -801,7 +801,7 @@
    "id": "line-women",
    "name": {
     "en": "Woman in trouble: 112, 1091",
-    "te": "మహిళలకు వేధింపులు: 112, 1091"
+    "te": "ఆపదలో ఉన్న మహిళలకు: 112, 1091"
    },
    "state": "confirmed",
    "checked_on": "2026-12-31",
@@ -966,7 +966,7 @@
    ],
    "takes": {
     "en": "Hail, flooding of the field, cloudburst; harvested crops after a cyclone or rain out of season. For drought or flood over a wide area no single report is needed.",
-    "te": "వడగళ్లు, పొలం మునక, కుండపోత వాన; తుఫాను లేదా అకాల వర్షంతో కోసిన పంట నష్టం. పెద్ద ప్రాంతంలో కరువు లేదా వరదకు విడిగా చెప్పనవసరం లేదు."
+    "te": "వడగళ్లు, పొలం మునక, కుండపోత వాన; కోసిన పంటకు తుఫాను లేదా అకాల వర్షం వల్ల నష్టం. పెద్ద ప్రాంతంలో కరువు లేదా వరదకు విడిగా చెప్పనవసరం లేదు."
    }
   }
  ],

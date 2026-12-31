@@ -12,6 +12,7 @@ on:
       branch: { description: "branch with the built app and views.json", required: true }
       data: { description: "branch whose out/ folder is used", default: main }
       tiles: { description: "add the tile files (slower)", default: "yes" }
+      next: { description: "yes = the candidates of the release tiles-next instead of the published tiles", default: "no" }
       public: { description: "yes = open the published site", default: "no" }
 permissions: { contents: write }
 jobs:
@@ -38,6 +39,7 @@ jobs:
           mkdir -p _site/data _site/tiles
           python3 data/tools/catalog.py && cp -r data/out/. _site/data/
           if [ "${{ inputs.tiles }}" = "yes" ]; then gh release download tiles --repo "$GITHUB_REPOSITORY" --dir _site/tiles --pattern '*.pmtiles' || echo "no tiles yet"; fi
+          if [ "${{ inputs.next }}" = "yes" ]; then gh release download tiles-next --repo "$GITHUB_REPOSITORY" --dir _site/tiles --pattern '*.pmtiles' --clobber; fi
       - name: Take every fourth picture
         env: { PUBLIC: "${{ inputs.public }}" }
         run: |

@@ -118,7 +118,7 @@ with (HERE.parents[1] / "sources.csv").open(encoding="utf-8", newline="") as f:
 used, WHEN = {}, {}  # lines for sources.csv; source -> (publisher, date of the page or None)
 KNOWN = {"src:ap-projects-2026-11": "2026-11", "src:ap-ses-2024-25": "2024-12", "src:nhai-2026-12": "2026-12-01"}
 WIKI_NOTE = "from Wikipedia, its own source not opened"
-WIKI_CARD = {"en": "Its stage, a date or an amount here comes from Wikipedia, its own source not opened.", "te": "ఇక్కడి దశ, తేదీ లేదా మొత్తం వికీపీడియా నుంచి తీసుకున్నది; దాని అసలు మూలాన్ని తెరిచి చూడలేదు."}
+WIKI_CARD = {"en": "Its stage, a date or an amount here comes from Wikipedia, its own source not opened.", "te": "ఇక్కడి దశ, తేదీ లేదా మొత్తం వికీపీడియా నుంచి తీసుకున్నది; దాని అసలు ఆధారాన్ని తెరిచి చూడలేదు."}
 
 
 def day_of(text):
@@ -534,7 +534,7 @@ class Round:
                 if who(row["source"])[0] == who(old[0]["source"])[0]:
                     self.count("figures of the same paper, another month: ours stays")
                 elif abs(old[0]["crore"] - row["crore"]) > 0.02 * old[0]["crore"]:
-                    label, o = {"spent": ("Spent", "ఖర్చు"), "announced": ("Investment", "పెట్టుబడి")}.get(m["what"], ("Cost", "వ్యయం")), old[0]
+                    label, o = {"spent": ("Spent", "ఖర్చు చేసినది"), "announced": ("Investment", "పెట్టుబడి")}.get(m["what"], ("Cost", "వ్యయం")), old[0]
                     views.append({"topic": L(*label), "views": [{"text": rupees(o), "source": o["source"]},
                                                               {"text": rupees(row), "source": row["source"]}]})
                 continue

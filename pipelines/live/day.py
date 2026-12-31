@@ -145,7 +145,7 @@ def cyclone(r: dict, date: str) -> dict | None:
         return None
     c = min(rows, key=lambda c: (-c["level"], c["km"])); far = f"{round(c['km'], -1):,}"; at = clock(c["time"], date); by = "GDACS" if c["by"] == "src:gdacs" else "JTWC"
     return entry("cyclone", f"{c['title']['en']}. Centre about {far} km from {c['near']['en']} at {at[0]} ({by}). Official warnings: IMD.",
-                 f"{c['title'].get('te', c['title']['en'])}. {at[1]}కి తుఫాను కేంద్రం {c['near']['te']} నుంచి సుమారు {far} కి.మీ. దూరంలో ఉంది ({by}). అధికారిక హెచ్చరికలు: IMD.", c["by"], c["time"], c["level"])
+                 f"{c['title'].get('te', c['title']['en'])}. {at[1]}కి దీని కేంద్రం {c['near']['te']} నుంచి సుమారు {far} కి.మీ. దూరంలో ఉంది ({by}). అధికారిక హెచ్చరికలు: IMD.", c["by"], c["time"], c["level"])
 
 
 def sea(r: dict, date: str) -> dict | None:

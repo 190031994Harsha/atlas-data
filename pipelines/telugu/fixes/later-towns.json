@@ -1,0 +1,681 @@
+[
+ {
+  "id": "data:towns/cities/jaggayyapeta.json#tour[1].text.te",
+  "en": "People called the mound Dhana Bodu, hill of wealth. James Burgess excavated it in 1882 and found a main stupa and a number of small ones.",
+  "was": "ఈ దిబ్బను స్థానికులు ‘సంపద దిబ్బ’ అనే అర్థం వచ్చే పేరుతో పిలిచేవారు. 1882లో జేమ్స్ బర్జెస్ ఇక్కడ తవ్వకాలు జరిపి ఒక ప్రధాన స్తూపాన్ని, మరికొన్ని చిన్న స్తూపాలను గుర్తించారు.",
+  "te": "ఈ దిబ్బను స్థానికులు ధనబోడు అని పిలిచేవారు; అంటే సంపద దిబ్బ. 1882లో జేమ్స్ బర్జెస్ ఇక్కడ తవ్వకాలు జరిపి ఒక ప్రధాన స్తూపాన్ని, మరికొన్ని చిన్న స్తూపాలను గుర్తించారు.",
+  "why": "name Dhana Bodu was left out"
+ },
+ {
+  "id": "data:towns/cities/jangareddygudem.json#facts[2].te",
+  "en": "The state government plans a temple tourism circuit around the town: Dwaraka Tirumala, Maddi Anjaneya Swamy, Parijatagiri and Gubbala Mangamma.",
+  "was": "ఊరి చుట్టూ ఆలయ పర్యాటక సర్క్యూట్‌ను రాష్ట్ర ప్రభుత్వం ప్రతిపాదిస్తోంది: ద్వారకా తిరుమల, మద్ది ఆంజనేయస్వామి, పారిజాతగిరి, గుబ్బల మంగమ్మ ఆలయాలు.",
+  "te": "ఊరి చుట్టూ ఆలయ పర్యాటక సర్క్యూట్ రాష్ట్ర ప్రభుత్వ ప్రణాళికలో ఉంది: ద్వారకా తిరుమల, మద్ది ఆంజనేయస్వామి, పారిజాతగిరి, గుబ్బల మంగమ్మ ఆలయాలు.",
+  "why": "planned, not proposed; glossary stage word"
+ },
+ {
+  "id": "data:towns/cities/macherla.json#tour[3].text.te",
+  "en": "West of the station lies a cement factory. Cement is made from limestone, and this district has plenty of it.",
+  "was": "స్టేషన్‌కు పడమరన సిమెంట్ ఫ్యాక్టరీ ఉంది. సిమెంట్ తయారీకి సున్నపురాయి కావాలి; అది ఈ జిల్లాలో దొరుకుతుంది.",
+  "te": "స్టేషన్‌కు పడమరన సిమెంట్ ఫ్యాక్టరీ ఉంది. సిమెంట్ తయారీకి సున్నపురాయి కావాలి; అది ఈ జిల్లాలో పుష్కలంగా దొరుకుతుంది.",
+  "why": "\"plenty of it\" was missing"
+ },
+ {
+  "id": "data:towns/cities/chirala.json#facts[1].te",
+  "en": "In 1919 the government joined Chirala and Perala into one municipality to collect more tax. The residents opposed it.",
+  "was": "ఎక్కువ పన్ను వసూలు కోసం ప్రభుత్వం 1919లో చీరాల, పేరాల గ్రామాలను కలిపి మున్సిపాలిటీ చేసింది. ప్రజలు దాన్ని వ్యతిరేకించారు.",
+  "te": "ఎక్కువ పన్ను వసూలు కోసం ప్రభుత్వం 1919లో చీరాల, పేరాలను కలిపి ఒకే మున్సిపాలిటీ చేసింది. ప్రజలు దాన్ని వ్యతిరేకించారు.",
+  "why": "\"villages\" added, \"one\" was missing"
+ },
+ {
+  "id": "data:towns/cities/gudivada.json#ride.say[0].te",
+  "en": "Road from Gudivada Junction",
+  "was": "గుడివాడ జంక్షన్ రోడ్డు",
+  "te": "గుడివాడ జంక్షన్ నుంచి వచ్చే రోడ్డు",
+  "why": "road from the junction, not its name"
+ },
+ {
+  "id": "data:towns/cities/mummidivaram.json#facts[1].te",
+  "en": "The Balayogi temple is a main sight of Mummidivaram. It is named after a yogi who began his penance here in the 1950s.",
+  "was": "ముమ్మిడివరంలో బాలయోగి దేవాలయం ముఖ్య పర్యాటక ఆకర్షణ. 1950 దశాబ్దంలో ఇక్కడ తపస్సు మొదలుపెట్టిన యోగి పేరు దీనికి ఉంది.",
+  "te": "ముమ్మిడివరంలో చూడదగ్గ ముఖ్య ప్రదేశం బాలయోగి దేవాలయం. 1950లలో ఇక్కడ తపస్సు మొదలుపెట్టిన యోగి పేరే దీనికి పెట్టారు.",
+  "why": "unnatural decade; glossary word for sight"
+ },
+ {
+  "id": "data:towns/cities/ichapuram.json#tour[2].text.te",
+  "en": "The town has two bus stands near the Main Road: the APSRTC one in the south, and the private one about 500 metres to the north.",
+  "was": "మెయిన్ రోడ్డు దగ్గర రెండు బస్టాండ్లు ఉన్నాయి: దక్షిణాన ఆర్టీసీ బస్టాండ్, దానికి సుమారు 500 మీటర్ల ఉత్తరాన ప్రైవేటు బస్టాండ్.",
+  "te": "మెయిన్ రోడ్డు దగ్గర రెండు బస్టాండ్లు ఉన్నాయి: దక్షిణాన ఆర్టీసీ బస్టాండ్, దానికి ఉత్తరాన సుమారు 500 మీటర్ల దూరంలో ప్రైవేటు బస్టాండ్.",
+  "why": "clumsy distance and direction"
+ },
+ {
+  "id": "data:towns/cities/amadalavalasa.json#facts[1].te",
+  "en": "The cooperative sugar factory of the town was sold in 2003. Its farmers went to the High Court and got an order in their favour, says a press report of 2017.",
+  "was": "ఈ ఊరి సహకార చక్కెర కర్మాగారాన్ని 2003లో అమ్మేశారు. రైతులు హైకోర్టుకు వెళ్లి తమకు అనుకూలంగా ఉత్తర్వు పొందారని 2017 నాటి పత్రికా కథనం చెబుతోంది.",
+  "te": "ఈ ఊరి సహకార చక్కెర కర్మాగారాన్ని 2003లో అమ్మారు. రైతులు హైకోర్టుకు వెళ్లి తమకు అనుకూలంగా ఉత్తర్వు పొందారని 2017 నాటి పత్రికా కథనం చెబుతోంది.",
+  "why": "neutral \"sold\", not \"sold off\""
+ },
+ {
+  "id": "data:towns/cities/amadalavalasa.json#facts[0].te",
+  "en": "Srikakulam Road station is in this town. It lies on the main line between Howrah and Chennai and has four platforms.",
+  "was": "శ్రీకాకుళం రోడ్ స్టేషన్ ఈ ఊళ్లోనే ఉంది. ఇది హౌరా–చెన్నై ప్రధాన రైలు మార్గంలో ఉంది; నాలుగు ప్లాట్‌ఫారాలు ఉన్నాయి.",
+  "te": "శ్రీకాకుళం రోడ్ స్టేషన్ ఈ ఊళ్లోనే ఉంది. ఇది హౌరా–చెన్నై ప్రధాన రైలు మార్గంలో ఉంది; నాలుగు ప్లాట్‌ఫాంలు ఉన్నాయి.",
+  "why": "glossary spelling of platform"
+ },
+ {
+  "id": "data:towns/cities/amadalavalasa.json#tour[1].text.te",
+  "en": "The station has four platforms and two entrances: one on the Amadalavalasa side, one at Mettakkivalasa.",
+  "was": "ఈ స్టేషన్‌లో నాలుగు ప్లాట్‌ఫారాలు, రెండు ప్రవేశ ద్వారాలు ఉన్నాయి: ఒకటి ఆమదాలవలస వైపు, ఒకటి మెట్టక్కివలస వైపు.",
+  "te": "ఈ స్టేషన్‌లో నాలుగు ప్లాట్‌ఫాంలు, రెండు ప్రవేశ ద్వారాలు ఉన్నాయి: ఒకటి ఆమదాలవలస వైపు, ఒకటి మెట్టక్కివలస వైపు.",
+  "why": "glossary spelling of platform"
+ },
+ {
+  "id": "data:towns/cities/mandapeta.json#facts[2].te",
+  "en": "The municipality was established on 1 October 1958.",
+  "was": "పురపాలక సంఘం 1958 అక్టోబర్ 1న ఏర్పడింది.",
+  "te": "మున్సిపాలిటీ 1958 అక్టోబర్ 1న ఏర్పడింది.",
+  "why": "glossary word for municipality"
+ },
+ {
+  "id": "data:towns/cities/mandapeta.json#tour[1].text.te",
+  "en": "The municipality was established on 1 October 1958. The old name of the town is Mandavyapuram.",
+  "was": "పురపాలక సంఘం 1958 అక్టోబర్ 1న ఏర్పడింది. ఊరి పాత పేరు మాండవ్యపురం.",
+  "te": "మున్సిపాలిటీ 1958 అక్టోబర్ 1న ఏర్పడింది. ఊరి పాత పేరు మాండవ్యపురం.",
+  "why": "glossary word for municipality"
+ },
+ {
+  "id": "data:towns/cities/bapatla.json#places[12].about.te",
+  "en": "Founded on 11 July 1945.",
+  "was": "1945 జులై 11న ఏర్పాటైంది.",
+  "te": "1945 జూలై 11న ఏర్పాటైంది.",
+  "why": "July spelled as elsewhere in atlas"
+ },
+ {
+  "id": "data:towns/cities/bapatla.json#facts[1].te",
+  "en": "The Agricultural College was founded on 11 July 1945. It is the oldest college of Acharya N. G. Ranga Agricultural University.",
+  "was": "వ్యవసాయ కళాశాల 1945 జులై 11న ఏర్పాటైంది. ఆచార్య ఎన్.జి. రంగా వ్యవసాయ విశ్వవిద్యాలయంలో ఇదే అన్నిటికంటే పాత కళాశాల.",
+  "te": "వ్యవసాయ కళాశాల 1945 జూలై 11న ఏర్పాటైంది. ఆచార్య ఎన్.జి. రంగా వ్యవసాయ విశ్వవిద్యాలయంలో ఇదే అన్నిటికంటే పాత కళాశాల.",
+  "why": "July spelled as elsewhere in atlas"
+ },
+ {
+  "id": "data:towns/cities/bapatla.json#tour[3].text.te",
+  "en": "South of the main road lies the Agricultural College. It was founded on 11 July 1945, before independence.",
+  "was": "మెయిన్ రోడ్డుకు దక్షిణాన వ్యవసాయ కళాశాల ఉంది. ఇది స్వాతంత్ర్యానికి ముందే, 1945 జులై 11న ఏర్పాటైంది.",
+  "te": "మెయిన్ రోడ్డుకు దక్షిణాన వ్యవసాయ కళాశాల ఉంది. ఇది స్వాతంత్ర్యానికి ముందే, 1945 జూలై 11న ఏర్పాటైంది.",
+  "why": "July spelled as elsewhere in atlas"
+ },
+ {
+  "id": "data:towns/cities/nellimarla.json#facts[0].te",
+  "en": "The town's jute mill was temporarily shut in July 2024, a newspaper reported. Until 1994 more than 6,000 people worked there.",
+  "was": "ఊళ్లోని జూట్ మిల్లు 2024 జులైలో తాత్కాలికంగా మూతపడిందని ఒక పత్రిక రాసింది. 1994 వరకు అక్కడ 6,000 మందికి పైగా పనిచేశారు.",
+  "te": "ఊళ్లోని జూట్ మిల్లు 2024 జూలైలో తాత్కాలికంగా మూతపడిందని ఒక పత్రిక రాసింది. 1994 వరకు అక్కడ 6,000 మందికి పైగా పనిచేశారు.",
+  "why": "July spelled as elsewhere in atlas"
+ },
+ {
+  "id": "data:towns/cities/palakollu.json#tour[3].title.te",
+  "en": "Shambhuni Cheruvu",
+  "was": "రోడ్డు పక్కన చెరువు",
+  "te": "శంభుని చెరువు",
+  "why": "name of the tank was left out"
+ },
+ {
+  "id": "data:towns/cities/palakollu.json#tour[3].text.te",
+  "en": "Can you find the tank beside the Achanta road? The map calls it Shambhuni Cheruvu.",
+  "was": "ఆచంట రోడ్డు పక్కన చెరువు కనిపిస్తోందా?",
+  "te": "ఆచంట రోడ్డు పక్కన చెరువు కనిపిస్తోందా? మ్యాప్‌లో దాని పేరు శంభుని చెరువు.",
+  "why": "second sentence with the name missing"
+ },
+ {
+  "id": "data:towns/cities/palasa-kasibugga.json#facts[1].te",
+  "en": "The municipality of the twin towns Palasa and Kasibugga was formed in 2000.",
+  "was": "జంట పట్టణాలు పలాస, కాశీబుగ్గలకు కలిపి 2000లో మున్సిపాలిటీ ఏర్పడింది.",
+  "te": "జంట పట్టణాలైన పలాస, కాశీబుగ్గలకు కలిపి 2000లో మున్సిపాలిటీ ఏర్పడింది.",
+  "why": "grammar: ending on twin towns"
+ },
+ {
+  "id": "data:towns/cities/piduguralla.json#facts[0].te",
+  "en": "Piduguralla is called the Lime City: limestone is quarried here and burnt in many kilns.",
+  "was": "పిడుగురాళ్లను లైమ్ సిటీ అంటారు: ఇక్కడ సున్నపురాయిని తవ్వి, బట్టీల్లో కాలుస్తారు.",
+  "te": "పిడుగురాళ్లను లైమ్ సిటీ అంటారు: ఇక్కడ సున్నపురాయిని తవ్వి, చాలా బట్టీల్లో కాలుస్తారు.",
+  "why": "\"many\" kilns was missing"
+ },
+ {
+  "id": "data:towns/cities/rajam.json#tour[1].text.te",
+  "en": "The APSRTC bus stand, the court and the Government Hospital lie within about 200 metres of each other, on both sides of the main road.",
+  "was": "ఆర్టీసీ బస్టాండ్, కోర్టు, ప్రభుత్వ ఆసుపత్రి సుమారు 200 మీటర్ల లోపే ఉన్నాయి. అవి మెయిన్ రోడ్డుకు రెండు వైపులా ఉన్నాయి.",
+  "te": "ఆర్టీసీ బస్టాండ్, కోర్టు, ప్రభుత్వ ఆసుపత్రి ఒకదానికొకటి సుమారు 200 మీటర్ల లోపే ఉన్నాయి. అవి మెయిన్ రోడ్డుకు రెండు వైపులా ఉన్నాయి.",
+  "why": "\"of each other\" was missing"
+ },
+ {
+  "id": "data:towns/cities/ramachandrapuram.json#tour[2].text.te",
+  "en": "Around the Shivalayam the map shows several temples only a short walk apart, among them those of Durga and Sai Baba.",
+  "was": "శివాలయం చుట్టూ నడిచి వెళ్లేంత దూరంలో పలు గుళ్లు ఉన్నాయి. వాటిలో దుర్గాదేవి గుడి, సాయిబాబా గుడి ఉన్నాయి.",
+  "te": "మ్యాప్‌లో శివాలయం చుట్టూ, కొద్ది దూరం నడిస్తే చేరేంత దగ్గరలో పలు గుళ్లు కనిపిస్తాయి. వాటిలో దుర్గాదేవి గుడి, సాయిబాబా గుడి ఉన్నాయి.",
+  "why": "\"map shows\", \"only a short walk\" missing"
+ },
+ {
+  "id": "data:towns/cities/repalle.json#tour[1].text.te",
+  "en": "Why do the tracks stop here? Repalle is the end of the branch line from Tenali, opened in January 1916.",
+  "was": "పట్టాలు ఇక్కడే ఎందుకు ఆగుతాయి? తెనాలి నుంచి వచ్చే రైలు మార్గానికి రేపల్లె చివరి స్టేషన్. ఇది 1916 జనవరిలో ప్రారంభమైంది.",
+  "te": "పట్టాలు ఇక్కడే ఎందుకు ఆగుతాయి? తెనాలి నుంచి వచ్చే బ్రాంచి రైలు మార్గానికి రేపల్లె చివరి స్టేషన్. ఈ మార్గం 1916 జనవరిలో ప్రారంభమైంది.",
+  "why": "branch line missing; unclear what opened"
+ },
+ {
+  "id": "data:towns/cities/samalkot.json#tour[1].text.te",
+  "en": "Changing from train to bus is a short walk here: the APSRTC bus stand is close to Samalkot Junction.",
+  "was": "ఇక్కడ రైలు దిగి బస్సు ఎక్కడం సులువు: సామర్లకోట జంక్షన్ దగ్గరే ఆర్టీసీ బస్టాండ్ ఉంది.",
+  "te": "ఇక్కడ రైలు దిగి కొద్ది దూరం నడిస్తే బస్సు ఎక్కవచ్చు: సామర్లకోట జంక్షన్ దగ్గరే ఆర్టీసీ బస్టాండ్ ఉంది.",
+  "why": "said \"easy\" instead of \"short walk\""
+ },
+ {
+  "id": "data:towns/cities/sattenapalle.json#tour[1].text.te",
+  "en": "The railway from Guntur to Macherla opened in 1930. Since 1989 trains can go on from here to Secunderabad.",
+  "was": "గుంటూరు–మాచెర్ల రైలు మార్గం 1930లో ప్రారంభమైంది. 1989 నుంచి ఇక్కడి నుంచి సికింద్రాబాద్‌కు కూడా రైళ్లు వెళ్తున్నాయి.",
+  "te": "గుంటూరు–మాచెర్ల రైలు మార్గం 1930లో ప్రారంభమైంది. ఇక్కడి నుంచి సికింద్రాబాద్‌కు కూడా 1989 నుంచి రైళ్లు వెళ్లే వీలుంది.",
+  "why": "two \"from\" side by side; \"can go\""
+ },
+ {
+  "id": "data:towns/cities/tadepalligudem.json#tour[1].text.te",
+  "en": "The station has 3 platforms and lies on the line between Visakhapatnam and Vijayawada.",
+  "was": "ఈ స్టేషన్‌లో 3 ప్లాట్‌ఫారాలు ఉన్నాయి. ఇది విశాఖపట్నం–విజయవాడ మార్గంలో ఉంది.",
+  "te": "ఈ స్టేషన్‌లో 3 ప్లాట్‌ఫాంలు ఉన్నాయి. ఇది విశాఖపట్నం–విజయవాడ మార్గంలో ఉంది.",
+  "why": "glossary word for platform"
+ },
+ {
+  "id": "data:towns/cities/tiruvuru.json#facts[1].te",
+  "en": "The town's municipal body was set up in 2011 and covers 27.67 sq km.",
+  "was": "తిరువూరు పట్టణ పురపాలక సంస్థ 2011లో ఏర్పడింది. దాని విస్తీర్ణం 27.67 చ.కి.మీ.",
+  "te": "తిరువూరు మున్సిపల్ సంస్థ 2011లో ఏర్పడింది. దాని విస్తీర్ణం 27.67 చ.కి.మీ.",
+  "why": "doubled word; glossary form of municipal"
+ },
+ {
+  "id": "data:towns/cities/tuni.json#places[14].te",
+  "en": "Talupulamma Temple, Lova",
+  "was": "తలుపులమ్మ ఆలయం",
+  "te": "తలుపులమ్మ ఆలయం, లోవ",
+  "why": "place name Lova was missing"
+ },
+ {
+  "id": "data:towns/cities/vuyyuru.json#tour[2].text.te",
+  "en": "The APSRTC bus stand and the Rythu Bazaar lie side by side, just west of the sugar factory.",
+  "was": "ఆర్టీసీ బస్టాండ్, రైతు బజార్ పక్కపక్కనే ఉన్నాయి. చక్కెర కర్మాగారానికి ఇవి పడమరన ఉన్నాయి.",
+  "te": "ఆర్టీసీ బస్టాండ్, రైతు బజార్ పక్కపక్కనే ఉన్నాయి. ఇవి చక్కెర కర్మాగారానికి పడమరన, దగ్గరలోనే ఉన్నాయి.",
+  "why": "\"just\" west was missing"
+ },
+ {
+  "id": "data:towns/cities/yeleswaram.json#facts[2].te",
+  "en": "A drinking water scheme of Rs 56.78 crore is sanctioned for Yeleswaram, with an intake well in the Yeleru reservoir and a treatment plant for 18 million litres a day.",
+  "was": "ఏలేశ్వరానికి రూ.56.78 కోట్ల తాగునీటి పథకం మంజూరైంది. ఏలేరు జలాశయంలో ఇన్‌టేక్ బావి, రోజుకు 18 మిలియన్ లీటర్ల నీటి శుద్ధి కేంద్రం ఇందులో ఉన్నాయి.",
+  "te": "ఏలేశ్వరానికి రూ.56.78 కోట్ల తాగునీటి పథకం మంజూరైంది. ఏలేరు జలాశయంలో ఇన్‌టేక్ బావి, రోజుకు 1.8 కోట్ల లీటర్ల నీటిని శుద్ధి చేసే కేంద్రం ఇందులో ఉన్నాయి.",
+  "why": "crore instead of million; clearer"
+ },
+ {
+  "id": "data:towns/cities/ysr-tadigadapa.json#facts[0].te",
+  "en": "The municipal town was made by merging four village bodies: Tadigadapa, Kanuru, Yenamalakuduru and Poranki.",
+  "was": "తాడిగడప, కానూరు, యనమలకుదురు, పోరంకి అనే నాలుగు గ్రామ పంచాయతీలను కలిపి ఈ పురపాలక పట్టణాన్ని ఏర్పాటు చేశారు.",
+  "te": "తాడిగడప, కానూరు, యనమలకుదురు, పోరంకి అనే నాలుగు గ్రామ పంచాయతీలను కలిపి ఈ మున్సిపాలిటీని ఏర్పాటు చేశారు.",
+  "why": "glossary word for municipality"
+ },
+ {
+  "id": "data:towns/cities/ysr-tadigadapa.json#tour[0].text.te",
+  "en": "Tadigadapa, Kanuru, Yenamalakuduru and Poranki were four village bodies. They were merged into one municipal town.",
+  "was": "తాడిగడప, కానూరు, యనమలకుదురు, పోరంకి ఒకప్పుడు నాలుగు గ్రామ పంచాయతీలు. వాటిని కలిపి ఒకే పురపాలక పట్టణం చేశారు.",
+  "te": "తాడిగడప, కానూరు, యనమలకుదురు, పోరంకి ఒకప్పుడు నాలుగు గ్రామ పంచాయతీలు. వాటిని కలిపి ఒకే మున్సిపాలిటీగా చేశారు.",
+  "why": "glossary word for municipality"
+ },
+ {
+  "id": "data:towns/cities/ysr-tadigadapa.json#facts[1].te",
+  "en": "The municipality was formed on 31 December 2020. An Act of October 2025 changed its name from YSR Tadigadapa to Tadigadapa.",
+  "was": "ఈ మున్సిపాలిటీ 2020 డిసెంబర్ 31న ఏర్పడింది. 2025 అక్టోబర్‌లో వచ్చిన చట్టం దీని పేరును వైఎస్‌ఆర్ తాడిగడప నుంచి తాడిగడపగా మార్చింది.",
+  "te": "ఈ మున్సిపాలిటీ 2020 డిసెంబర్ 31న ఏర్పడింది. 2025 అక్టోబర్‌లో వచ్చిన చట్టం దీని పేరును వైఎస్సార్ తాడిగడప నుంచి తాడిగడపగా మార్చింది.",
+  "why": "YSR spelled as elsewhere in the data"
+ },
+ {
+  "id": "data:towns/cities/ysr-tadigadapa.json#facts[2].te",
+  "en": "V.R. Siddhartha Engineering College was established in 1977. It is now a deemed university, the Siddhartha Academy of Higher Education.",
+  "was": "వి.ఆర్. సిద్ధార్థ ఇంజినీరింగ్ కళాశాలను 1977లో స్థాపించారు. ఇప్పుడు ఇది డీమ్డ్ విశ్వవిద్యాలయం.",
+  "te": "వి.ఆర్. సిద్ధార్థ ఇంజినీరింగ్ కళాశాలను 1977లో స్థాపించారు. ఇప్పుడు ఇది సిద్ధార్థ అకాడమీ ఆఫ్ హయ్యర్ ఎడ్యుకేషన్ అనే డీమ్డ్ విశ్వవిద్యాలయం.",
+  "why": "new name of the university was missing"
+ },
+ {
+  "id": "data:towns/cities/addanki.json#places[3].te",
+  "en": "Narasimha Swamy Temple, Singarakonda",
+  "was": "నరసింహస్వామి ఆలయం",
+  "te": "నరసింహస్వామి ఆలయం, సింగరకొండ",
+  "why": "place Singarakonda was missing"
+ },
+ {
+  "id": "data:towns/cities/addanki.json#tour[2].text.te",
+  "en": "The APSRTC bus stand lies beside the main highway. By road it is about 36 km to Ongole. Which way would you go?",
+  "was": "ఆర్టీసీ బస్టాండ్ ప్రధాన రహదారి పక్కనే ఉంది. ఇక్కడి నుంచి ఒంగోలు సుమారు 36 కి.మీ. ఎటు వెళ్లాలో చెప్పగలరా?",
+  "te": "ఆర్టీసీ బస్టాండ్ ప్రధాన రహదారి పక్కనే ఉంది. ఇక్కడి నుంచి రోడ్డు మార్గంలో ఒంగోలు సుమారు 36 కి.మీ. ఎటు వెళ్లాలో చెప్పగలరా?",
+  "why": "\"by road\" was missing"
+ },
+ {
+  "id": "data:towns/cities/alluru.json#facts[3].te",
+  "en": "The town has two old temples, of Siddeshwara and of Gopalaswamy. Both have inscriptions in stone.",
+  "was": "ఊళ్లో సిద్ధేశ్వర, గోపాలస్వామి ఆలయాలనే రెండు పాత గుళ్లు ఉన్నాయి. రెండింటిలోనూ శాసనాలు ఉన్నాయి.",
+  "te": "ఊళ్లో సిద్ధేశ్వర, గోపాలస్వామి ఆలయాలనే రెండు పాత గుళ్లు ఉన్నాయి. రెండింటిలోనూ రాతి శాసనాలు ఉన్నాయి.",
+  "why": "\"in stone\" was missing"
+ },
+ {
+  "id": "data:towns/cities/atmakur-nandyal.json#places[7].te",
+  "en": "Senior Civil Judge's Court",
+  "was": "కోర్టు",
+  "te": "సీనియర్ సివిల్ జడ్జి కోర్టు",
+  "why": "which court was missing"
+ },
+ {
+  "id": "data:towns/cities/b-kothakota.json#places[2].te",
+  "en": "Primary Health Centre",
+  "was": "బీ.కొత్తకోట ప్రాథమిక ఆరోగ్య కేంద్రం",
+  "te": "బి.కొత్తకోట ప్రాథమిక ఆరోగ్య కేంద్రం",
+  "why": "one spelling of the town name"
+ },
+ {
+  "id": "data:towns/cities/bethamcherla.json#places[4].te",
+  "en": "Primary Health Centre",
+  "was": "బేతంచర్ల ప్రాథమిక ఆరోగ్య కేంద్రం",
+  "te": "బేతంచెర్ల ప్రాథమిక ఆరోగ్య కేంద్రం",
+  "why": "one spelling of the town name"
+ },
+ {
+  "id": "data:towns/cities/badvel.json#tour[0].text.te",
+  "en": "The town belongs to two mandals, Badvel and Gopavaram. Can you see how the houses follow the main roads?",
+  "was": "ఈ ఊరు బద్వేలు, గోపవరం అనే రెండు మండలాల్లో ఉంది. రోడ్ల వెంబడి ఇళ్లు ఎలా పెరిగాయో చూడండి.",
+  "te": "ఈ ఊరు బద్వేలు, గోపవరం అనే రెండు మండలాల్లో ఉంది. ప్రధాన రోడ్ల వెంబడి ఇళ్లు ఎలా ఉన్నాయో చూడండి.",
+  "why": "\"main\" missing; \"grew\" was added"
+ },
+ {
+  "id": "data:towns/cities/badvel.json#tour[3].text.te",
+  "en": "Highway NH-67 curves around the town in the north. Can you find the bridges where it passes over other roads?",
+  "was": "జాతీయ రహదారి 67 ఊరికి ఉత్తరం వైపు నుంచి వంపు తిరిగి వెళ్తుంది. దాని వంతెనలు ఎక్కడ ఉన్నాయో కనిపెట్టగలరా?",
+  "te": "జాతీయ రహదారి 67 ఊరికి ఉత్తరం వైపు నుంచి వంపు తిరిగి వెళ్తుంది. అది వేరే రోడ్ల మీదుగా దాటే వంతెనలు ఎక్కడ ఉన్నాయో కనిపెట్టగలరా?",
+  "why": "\"over other roads\" was missing"
+ },
+ {
+  "id": "data:towns/cities/bethamcherla.json#tour[3].text.te",
+  "en": "The bus stand and the government polytechnic lie near each other in the north of the town. Can you find the large college ground?",
+  "was": "బస్టాండ్, ప్రభుత్వ పాలిటెక్నిక్ కళాశాల ఊరికి ఉత్తరాన దగ్గరదగ్గరగా ఉన్నాయి. కళాశాల ఆవరణ ఎక్కడుందో చూడండి.",
+  "te": "బస్టాండ్, ప్రభుత్వ పాలిటెక్నిక్ కళాశాల ఊరికి ఉత్తరాన దగ్గరదగ్గరగా ఉన్నాయి. కళాశాల పెద్ద ఆవరణ ఎక్కడుందో చూడండి.",
+  "why": "\"large\" was missing"
+ },
+ {
+  "id": "data:towns/cities/chimakurthy.json#tour[3].text.te",
+  "en": "On the Ongole side of the town the map shows the Hari Hara Kshetram temple and, south of the road, an engineering college.",
+  "was": "ఊరికి ఒంగోలు వైపున రోడ్డు దగ్గర ఒక గుడి ఉంది. రోడ్డుకు దక్షిణాన ఇంజినీరింగ్ కళాశాల ఉంది. రెండూ కనిపిస్తున్నాయా?",
+  "te": "మ్యాప్‌లో ఊరికి ఒంగోలు వైపున హరిహర క్షేత్రం గుడి, రోడ్డుకు దక్షిణాన ఒక ఇంజినీరింగ్ కళాశాల కనిపిస్తాయి.",
+  "why": "temple name missing; a question was added"
+ },
+ {
+  "id": "data:towns/cities/darsi.json#places[4].te",
+  "en": "Gundlakamma river",
+  "was": "గుండ్లకమ్మ",
+  "te": "గుండ్లకమ్మ నది",
+  "why": "\"river\" was missing"
+ },
+ {
+  "id": "data:towns/cities/darsi.json#facts[2].te",
+  "en": "A canal of the Nagarjuna Sagar project passes through Darsi and brings water for fields and for drinking.",
+  "was": "నాగార్జునసాగర్ ప్రాజెక్టు కాలువ దర్శి మీదుగా వెళ్తుంది. పొలాలకు, తాగడానికి నీళ్లు దీని నుంచే వస్తాయి.",
+  "te": "నాగార్జునసాగర్ ప్రాజెక్టు కాలువ దర్శి మీదుగా వెళ్తుంది. పొలాలకు, తాగడానికి నీళ్లు తెస్తుంది.",
+  "why": "said \"only from this canal\""
+ },
+ {
+  "id": "data:towns/cities/darsi.json#tour[0].text.te",
+  "en": "Can you follow the canal through Darsi? It carries water of the Nagarjuna Sagar project to fields and homes.",
+  "was": "దర్శి మీదుగా వెళ్లే కాలువను కనిపెట్టగలరా? నాగార్జునసాగర్ ప్రాజెక్టు నీళ్లు దీని ద్వారానే పొలాలకు, ఇళ్లకు వస్తాయి.",
+  "te": "దర్శి మీదుగా వెళ్లే కాలువను కనిపెట్టగలరా? నాగార్జునసాగర్ ప్రాజెక్టు నీళ్లు దీని ద్వారా పొలాలకు, ఇళ్లకు వస్తాయి.",
+  "why": "said \"only through this canal\""
+ },
+ {
+  "id": "data:towns/cities/darsi.json#ride.say[3].te",
+  "en": "Canal and Bhaskara cinema",
+  "was": "కాలువ, సినిమా హాలు",
+  "te": "కాలువ, భాస్కర సినిమా హాలు",
+  "why": "name of the cinema was missing"
+ },
+ {
+  "id": "data:towns/cities/gooty.json#tour[2].title.te",
+  "en": "A junction of four lines",
+  "was": "నాలుగు దారుల జంక్షన్",
+  "te": "నాలుగు రైలు మార్గాల జంక్షన్",
+  "why": "railway lines, not roads"
+ },
+ {
+  "id": "data:towns/cities/jammalamadugu.json#places[3].te",
+  "en": "Government Ayurvedic Hospital",
+  "was": "ఆయుర్వేద ఆసుపత్రి",
+  "te": "ప్రభుత్వ ఆయుర్వేద ఆసుపత్రి",
+  "why": "\"Government\" was missing"
+ },
+ {
+  "id": "data:towns/cities/kalyandurg.json#facts[1].te",
+  "en": "Several hundred megalithic monuments, among them stone chambers and circles of stones, stand at the foot and on the slopes of the Akkamma hills near the town.",
+  "was": "పట్టణ సమీపంలోని అక్కమ్మ కొండల దిగువన, వాలుల్లో కొన్ని వందల బృహత్ శిలాయుగ కట్టడాలు ఉన్నాయి. వాటిలో రాతి గదులు, రాళ్ల వలయాలు ఉన్నాయి.",
+  "te": "పట్టణం దగ్గరి అక్కమ్మ కొండల దిగువన, వాలుల్లో కొన్ని వందల బృహత్ శిలాయుగ కట్టడాలు ఉన్నాయి. వాటిలో రాతి గదులు, రాళ్ల వలయాలు ఉన్నాయి.",
+  "why": "glossary: not the bookish word"
+ },
+ {
+  "id": "data:towns/cities/kalyandurg.json#tour[2].text.te",
+  "en": "This temple bears the name of Akkamma. So do hills near the town: several hundred megalithic monuments stand at their foot and on their slopes.",
+  "was": "ఇది అక్కమ్మ గుడి. పట్టణ సమీపంలోని కొండలకూ అదే పేరు. ఆ కొండల దిగువన, వాలుల్లో కొన్ని వందల బృహత్ శిలాయుగ కట్టడాలు ఉన్నాయి.",
+  "te": "ఇది అక్కమ్మ గుడి. పట్టణం దగ్గరి కొండలకూ అదే పేరు. ఆ కొండల దిగువన, వాలుల్లో కొన్ని వందల బృహత్ శిలాయుగ కట్టడాలు ఉన్నాయి.",
+  "why": "glossary: not the bookish word"
+ },
+ {
+  "id": "data:towns/cities/kandukur.json#tour[2].title.te",
+  "en": "Old bazaar streets",
+  "was": "బజారు వీధులు",
+  "te": "పాత బజారు వీధులు",
+  "why": "\"old\" was missing"
+ },
+ {
+  "id": "data:towns/cities/kandukur.json#tour[3].text.te",
+  "en": "North of the town is a large tank, about 750 m long on the map. It is called YSR Summer Storage Tank.",
+  "was": "ఊరికి ఉత్తరాన పెద్ద చెరువు ఉంది. మ్యాప్‌లో దీని పొడవు సుమారు 750 మీటర్లు. వేసవి కోసం నీళ్లు నిల్వ చేసే చెరువు ఇది.",
+  "te": "ఊరికి ఉత్తరాన పెద్ద చెరువు ఉంది. మ్యాప్‌లో దీని పొడవు సుమారు 750 మీటర్లు. దీని పేరు వైఎస్సార్ సమ్మర్ స్టోరేజ్ ట్యాంక్.",
+  "why": "name of the tank was missing"
+ },
+ {
+  "id": "data:towns/cities/kandukur.json#ride.say[4].te",
+  "en": "DV Nagar, road to Singarayakonda",
+  "was": "సింగరాయకొండ రోడ్డు",
+  "te": "డీవీ నగర్, సింగరాయకొండ రోడ్డు",
+  "why": "DV Nagar was missing"
+ },
+ {
+  "id": "data:towns/cities/kavali.json#tour[4].text.te",
+  "en": "South of the town centre lie two large tanks: Papi Reddy Cheruvu in the east and the Musunuru tank in the west. Which looks longer to you?",
+  "was": "ఊరికి దక్షిణాన రెండు పెద్ద చెరువులు ఉన్నాయి: ఒకటి తూర్పున, మరొకటి పడమర. పడమరది ముసునూరు చెరువు. మీకు ఏది పొడవుగా కనిపిస్తోంది?",
+  "te": "ఊరికి దక్షిణాన రెండు పెద్ద చెరువులు ఉన్నాయి: తూర్పున పాపిరెడ్డి చెరువు, పడమర ముసునూరు చెరువు. మీకు ఏది పొడవుగా కనిపిస్తోంది?",
+  "why": "name of the eastern tank was missing"
+ },
+ {
+  "id": "data:towns/cities/dharmavaram.json#facts[3].te",
+  "en": "Dharmavaram Junction has 5 platforms. The line to Pakala branches off here from the Guntakal–Bengaluru line.",
+  "was": "ధర్మవరం జంక్షన్‌లో 5 ప్లాట్‌ఫారాలు ఉన్నాయి. గుంతకల్లు–బెంగళూరు మార్గం నుంచి పాకాల వైపు రైలు మార్గం ఇక్కడే విడిపోతుంది.",
+  "te": "ధర్మవరం జంక్షన్‌లో 5 ప్లాట్‌ఫాంలు ఉన్నాయి. గుంతకల్లు–బెంగళూరు మార్గం నుంచి పాకాల వైపు రైలు మార్గం ఇక్కడే విడిపోతుంది.",
+  "why": "glossary word for platform"
+ },
+ {
+  "id": "data:towns/cities/dharmavaram.json#tour[1].text.te",
+  "en": "Can you find the place where the railway lines meet? The station has 5 platforms. One line goes from here to Pakala.",
+  "was": "రైలు మార్గాలు కలిసే చోటు కనిపిస్తోందా? ఈ స్టేషన్‌లో 5 ప్లాట్‌ఫారాలు ఉన్నాయి. ఇక్కడి నుంచి ఒక మార్గం పాకాల వెళ్తుంది.",
+  "te": "రైలు మార్గాలు కలిసే చోటు కనిపిస్తోందా? ఈ స్టేషన్‌లో 5 ప్లాట్‌ఫాంలు ఉన్నాయి. ఇక్కడి నుంచి ఒక మార్గం పాకాల వెళ్తుంది.",
+  "why": "glossary word for platform"
+ },
+ {
+  "id": "data:towns/cities/jammalamadugu.json#places[2].about.te",
+  "en": "Named after the doctor and missionary Thomas Vincent Campbell, who helped to found it.",
+  "was": "దీని స్థాపనకు తోడ్పడిన వైద్యుడు, మిషనరీ థామస్ విన్సెంట్ క్యాంప్‌బెల్ పేరు దీనికి పెట్టారు.",
+  "te": "దీని స్థాపనకు తోడ్పడిన డాక్టర్, మిషనరీ థామస్ విన్సెంట్ క్యాంప్‌బెల్ పేరు దీనికి పెట్టారు.",
+  "why": "glossary word for doctor"
+ },
+ {
+  "id": "data:towns/cities/jammalamadugu.json#tour[2].text.te",
+  "en": "Thomas Vincent Campbell, a doctor and missionary who died in 1930, helped to found this hospital. Close by, two main roads meet. Can you find the junction?",
+  "was": "ఈ ఆసుపత్రి స్థాపనకు థామస్ విన్సెంట్ క్యాంప్‌బెల్ అనే వైద్యుడు, మిషనరీ తోడ్పడ్డారు. ఆయన 1930లో మరణించారు. దగ్గర్లోనే రెండు ప్రధాన రోడ్లు కలుస్తాయి. ఆ కూడలి కనిపిస్తోందా?",
+  "te": "ఈ ఆసుపత్రి స్థాపనకు థామస్ విన్సెంట్ క్యాంప్‌బెల్ అనే డాక్టర్, మిషనరీ తోడ్పడ్డారు. ఆయన 1930లో మరణించారు. దగ్గర్లోనే రెండు ప్రధాన రోడ్లు కలుస్తాయి. ఆ కూడలి కనిపిస్తోందా?",
+  "why": "glossary word for doctor"
+ },
+ {
+  "id": "data:towns/cities/kuppam.json#tour[1].text.te",
+  "en": "The bus stand and Kuppam Central Park are close together, a little over 100 m apart. Which of the two lies further north?",
+  "was": "బస్టాండ్, కుప్పం సెంట్రల్ పార్క్ పక్కపక్కనే, 100 మీటర్లకు కాస్త ఎక్కువ దూరంలో ఉన్నాయి. రెండింటిలో ఉత్తరం వైపు ఉన్నది ఏది?",
+  "te": "బస్టాండ్, కుప్పం సెంట్రల్ పార్క్ దగ్గర దగ్గరే ఉన్నాయి; మధ్య దూరం 100 మీటర్లకు కాస్త ఎక్కువ. రెండింటిలో ఉత్తరం వైపు ఉన్నది ఏది?",
+  "why": "said side by side, yet 100 m apart"
+ },
+ {
+  "id": "data:towns/cities/madakasira.json#tour[3].text.te",
+  "en": "Highway NH544E does not go through the middle of the town. It passes on the south-east side.",
+  "was": "ఎన్‌హెచ్544ఈ హైవే ఊరి మధ్య నుంచి వెళ్లదు. ఆగ్నేయం వైపు నుంచి సాగుతుంది.",
+  "te": "NH544E హైవే ఊరి మధ్య నుంచి వెళ్లదు. ఆగ్నేయం వైపు నుంచి సాగుతుంది.",
+  "why": "road number stays in Latin letters"
+ },
+ {
+  "id": "data:towns/cities/nandikotkur.json#tour[3].text.te",
+  "en": "The highway NH340C does not go through the streets: it bends around the south and east of the town. Where does the main street meet it?",
+  "was": "ఎన్‌హెచ్340సీ హైవే వీధుల్లోంచి వెళ్లదు: ఊరికి దక్షిణం, తూర్పు వైపుల నుంచి తిరిగి వెళ్తుంది. ప్రధాన వీధి దాన్ని ఎక్కడ కలుస్తుంది?",
+  "te": "NH340C హైవే వీధుల్లోంచి వెళ్లదు: ఊరికి దక్షిణం, తూర్పు వైపుల నుంచి తిరిగి వెళ్తుంది. ప్రధాన వీధి దాన్ని ఎక్కడ కలుస్తుంది?",
+  "why": "road number stays in Latin letters"
+ },
+ {
+  "id": "data:towns/cities/markapur.json#facts[1].te",
+  "en": "In 2014 only 60 of 300 slate units were working in Markapuram and three other mandals. Decorative slate for floors and house fronts had gone to China, Australia and Europe.",
+  "was": "2014లో మార్కాపురం, మరో మూడు మండలాల్లోని 300 పలకల యూనిట్లలో 60 మాత్రమే నడుస్తున్నాయి. నేలకు, ఇంటి ముందు భాగానికి వాడే అలంకార పలకలు చైనా, ఆస్ట్రేలియా, యూరప్‌కు ఎగుమతయ్యేవి.",
+  "te": "2014లో మార్కాపురం, మరో మూడు మండలాల్లోని 300 పలకల యూనిట్లలో 60 మాత్రమే నడుస్తుండేవి. నేలకు, ఇంటి ముందు భాగానికి వాడే అలంకార పలకలు చైనా, ఆస్ట్రేలియా, యూరప్‌కు ఎగుమతయ్యేవి.",
+  "why": "2014 state was told as present"
+ },
+ {
+  "id": "data:towns/cities/markapur.json#tour[0].text.te",
+  "en": "Can you find the temple in the middle of the town? The story goes that a milkmaid called Marika built a small temple here, and the town took her name.",
+  "was": "ఊరి మధ్యలో గుడిని గుర్తించగలరా? మారిక అనే మహిళ ఇక్కడ చిన్న గుడి కట్టిందని, ఆమె పేరే ఊరికి వచ్చిందని కథ.",
+  "te": "ఊరి మధ్యలో గుడిని గుర్తించగలరా? మారిక అనే పాలమ్మే మహిళ ఇక్కడ చిన్న గుడి కట్టిందని, ఆమె పేరే ఊరికి వచ్చిందని కథ.",
+  "why": "milkmaid was missing"
+ },
+ {
+  "id": "data:towns/cities/markapur.json#tour[3].title.te",
+  "en": "The big tank",
+  "was": "ఊరి చెరువు",
+  "te": "పెద్ద చెరువు",
+  "why": "big was missing"
+ },
+ {
+  "id": "data:towns/cities/mydukur.json#places[3].te",
+  "en": "Government Ayurvedic Hospital",
+  "was": "మైదుకూరు ఆయుర్వేద ఆసుపత్రి",
+  "te": "మైదుకూరు ప్రభుత్వ ఆయుర్వేద ఆసుపత్రి",
+  "why": "Government was missing"
+ },
+ {
+  "id": "data:towns/cities/mydukur.json#facts[0].te",
+  "en": "Mydukur is known for turmeric. Of 7,000 acres of it in Kadapa district, nearly 3,500 are in the Mydukur constituency, a newspaper reported.",
+  "was": "మైదుకూరు పేరు చెప్పగానే పసుపు గుర్తొస్తుంది. కడప జిల్లాలో 7,000 ఎకరాల్లో పసుపు పండితే, అందులో దాదాపు 3,500 ఎకరాలు మైదుకూరు నియోజకవర్గంలోనే ఉన్నాయని ఒక పత్రిక రాసింది.",
+  "te": "మైదుకూరు పసుపుకు పేరున్న ఊరు. కడప జిల్లాలో 7,000 ఎకరాల్లో పసుపు పండితే, అందులో దాదాపు 3,500 ఎకరాలు మైదుకూరు నియోజకవర్గంలోనే ఉన్నాయని ఒక పత్రిక రాసింది.",
+  "why": "said more than the English"
+ },
+ {
+  "id": "data:towns/cities/mydukur.json#tour[1].text.te",
+  "en": "The roads from Proddatur and Badvel meet the main road at this roundabout. Can you find the small circle?",
+  "was": "ప్రొద్దుటూరు, బద్వేలు రోడ్లు ఇక్కడ మెయిన్ రోడ్డును కలుస్తాయి. ఆ గుండ్రటి కూడలి కనిపిస్తోందా?",
+  "te": "ప్రొద్దుటూరు, బద్వేలు రోడ్లు ఇక్కడ మెయిన్ రోడ్డును కలుస్తాయి. ఆ చిన్న సర్కిల్ కనిపిస్తోందా?",
+  "why": "small was missing; glossary word"
+ },
+ {
+  "id": "data:towns/cities/nagari.json#facts[0].te",
+  "en": "Power looms came to Nagari in 1976 and took the place of many handlooms.",
+  "was": "1976లో నగరికి మరమగ్గాలు వచ్చాయి. చేనేత నుంచి చాలామంది వాటికి మారారు.",
+  "te": "1976లో నగరికి మరమగ్గాలు వచ్చాయి. చాలా చేనేత మగ్గాల స్థానాన్ని అవి తీసుకున్నాయి.",
+  "why": "looms were replaced, not people switching"
+ },
+ {
+  "id": "data:towns/cities/naidupeta.json#places[4].te",
+  "en": "Swarnamukhi river",
+  "was": "స్వర్ణముఖి",
+  "te": "స్వర్ణముఖి నది",
+  "why": "river was missing"
+ },
+ {
+  "id": "data:towns/cities/naidupeta.json#tour[3].title.te",
+  "en": "Swarnamukhi river",
+  "was": "స్వర్ణముఖి",
+  "te": "స్వర్ణముఖి నది",
+  "why": "river was missing"
+ },
+ {
+  "id": "data:towns/cities/nandikotkur.json#ride.say[1].te",
+  "en": "Nandikotkur Main Road",
+  "was": "నందికొట్కూరు ప్రధాన రహదారి",
+  "te": "నందికొట్కూరు మెయిన్ రోడ్డు",
+  "why": "said highway; other towns say this"
+ },
+ {
+  "id": "data:towns/cities/palamaner.json#facts[2].te",
+  "en": "In July 2017 the foundation stone of a common workshop centre for terracotta was laid at Palamaner; its cost was given as Rs 2 crore.",
+  "was": "2017 జులైలో పలమనేరులో టెర్రకోట కళాకారుల ఉమ్మడి కేంద్రానికి శంకుస్థాపన జరిగింది; ఖర్చు రూ.2 కోట్లని చెప్పారు.",
+  "te": "2017 జూలైలో పలమనేరులో టెర్రకోట ఉమ్మడి వర్క్‌షాప్ కేంద్రానికి శంకుస్థాపన జరిగింది; దాని అంచనా వ్యయం 2 కోట్ల రూపాయలని చెప్పారు.",
+  "why": "workshop missing, artists added; planned cost"
+ },
+ {
+  "id": "data:towns/cities/palamaner.json#tour[0].text.te",
+  "en": "Palamaner lies at about 683 metres, near Karnataka and Tamil Nadu. A bypass now leads around the town. Can you follow it with your eye?",
+  "was": "పలమనేరు సుమారు 683 మీటర్ల ఎత్తులో, కర్ణాటక, తమిళనాడు దగ్గర ఉంది. ఊరి చుట్టూ బైపాస్ ఉంది. అది ఎటు వెళ్తుందో చూడగలరా?",
+  "te": "పలమనేరు సుమారు 683 మీటర్ల ఎత్తులో, కర్ణాటక, తమిళనాడు దగ్గర ఉంది. ఇప్పుడు ఊరి చుట్టూ బైపాస్ ఉంది. అది ఎటు వెళ్తుందో చూడగలరా?",
+  "why": "now was missing"
+ },
+ {
+  "id": "data:towns/cities/pamidi.json#ride.say[2].te",
+  "en": "Across the Penna",
+  "was": "పెన్నా నది",
+  "te": "పెన్నా దాటుతూ",
+  "why": "crossing the river was missing"
+ },
+ {
+  "id": "data:towns/cities/podili.json#places[2].te",
+  "en": "Podili Panchayat Park",
+  "was": "పొదిలి పార్కు",
+  "te": "పొదిలి పంచాయతీ పార్కు",
+  "why": "Panchayat missing in the name"
+ },
+ {
+  "id": "data:towns/cities/podili.json#ride.say[1].te",
+  "en": "Podili Panchayat Park, to the south",
+  "was": "దక్షిణాన పొదిలి పార్కు",
+  "te": "దక్షిణాన పొదిలి పంచాయతీ పార్కు",
+  "why": "Panchayat missing in the name"
+ },
+ {
+  "id": "data:towns/cities/podili.json#facts[0].te",
+  "en": "In 2020 the villages of Kambhalapadu, Madalavaripalem and Nandipalem were merged into the municipal body of Podili.",
+  "was": "కంభాలపాడు, మాదాలవారిపాలెం, నందిపాలెం గ్రామాలను 2020లో పొదిలి పురపాలక సంస్థలో విలీనం చేశారు.",
+  "te": "కంభాలపాడు, మాదాలవారిపాలెం, నందిపాలెం గ్రామాలను 2020లో పొదిలి పట్టణ పాలక సంస్థలో విలీనం చేశారు.",
+  "why": "glossary avoids old word; municipal body"
+ },
+ {
+  "id": "data:towns/cities/punganur.json#facts[2].te",
+  "en": "Punganur became a municipality on 19 January 1985. It was raised to the second grade on 11 August 2023.",
+  "was": "పుంగనూరు 1985 జనవరి 19న మున్సిపాలిటీ అయింది. 2023 ఆగస్టు 11న రెండో గ్రేడ్ మున్సిపాలిటీగా మారింది.",
+  "te": "పుంగనూరు 1985 జనవరి 19న మున్సిపాలిటీ అయింది. 2023 ఆగస్టు 11న దాన్ని రెండో గ్రేడ్‌కు పెంచారు.",
+  "why": "raised, not only changed"
+ },
+ {
+  "id": "data:towns/cities/punganur.json#tour[2].text.te",
+  "en": "Punganur was the seat of a zamindari estate. The palace dates from 1866 or earlier, sources differ. The Someswara temple stands within its grounds.",
+  "was": "పుంగనూరు ఒకప్పటి జమీందారీ కేంద్రం. రాజభవనం 1866 నాటిది లేదా అంతకంటే పాతది, ఆధారాలు వేర్వేరు. సోమేశ్వర ఆలయం ఆ ఆవరణలోనే ఉంది.",
+  "te": "పుంగనూరు ఒకప్పటి జమీందారీ కేంద్రం. రాజభవనం 1866 నాటిది లేదా అంతకంటే పాతది; ఆధారాలు వేర్వేరుగా చెబుతున్నాయి. సోమేశ్వర ఆలయం ఆ ఆవరణలోనే ఉంది.",
+  "why": "unclear: sources differ"
+ },
+ {
+  "id": "data:towns/cities/punganur.json#tour[3].text.te",
+  "en": "Main Road and the road to Kolar meet in the south of the town. Can you find where the road to Kolar goes west?",
+  "was": "ఊరికి దక్షిణాన మెయిన్ రోడ్డు, కోలార్ రోడ్డు కలుస్తాయి. కోలార్ రోడ్డు పడమరకు ఎటు వెళ్తుందో కనిపెట్టగలరా?",
+  "te": "ఊరి దక్షిణ భాగంలో మెయిన్ రోడ్డు, కోలార్ రోడ్డు కలుస్తాయి. కోలార్ రోడ్డు ఎక్కడ పడమరకు వెళ్తుందో కనిపెట్టగలరా?",
+  "why": "in the south, not outside; where garbled"
+ },
+ {
+  "id": "data:towns/cities/rajampet.json#tour[1].text.te",
+  "en": "Government Hospital, bus stand and Sai Baba temple stand close together in the north of the town. Can you find all three?",
+  "was": "ఊరికి ఉత్తరాన ప్రభుత్వ ఆసుపత్రి, బస్టాండ్, సాయిబాబా గుడి దగ్గర దగ్గరగా ఉన్నాయి. మూడింటినీ కనిపెట్టగలరా?",
+  "te": "ఊరి ఉత్తర భాగంలో ప్రభుత్వ ఆసుపత్రి, బస్టాండ్, సాయిబాబా గుడి దగ్గర దగ్గరగా ఉన్నాయి. మూడింటినీ కనిపెట్టగలరా?",
+  "why": "in the north, not outside the town"
+ },
+ {
+  "id": "data:towns/cities/rayachoti.json#tour[2].text.te",
+  "en": "The Mandavi or Mandavya river passes the town. The Veerabhadra Swamy temple of Rayachoti stands on its bank. Can you follow the river?",
+  "was": "మాండవ్య నది ఊరి పక్క నుంచి వెళ్తుంది. రాయచోటి వీరభద్రస్వామి ఆలయం ఈ నది ఒడ్డునే ఉంది. నది ఎటు వెళ్తుందో చూడగలరా?",
+  "te": "మాండవి లేదా మాండవ్య నది ఊరి పక్క నుంచి వెళ్తుంది. రాయచోటి వీరభద్రస్వామి ఆలయం ఈ నది ఒడ్డునే ఉంది. నది ఎటు వెళ్తుందో చూడగలరా?",
+  "why": "second name of river was missing"
+ },
+ {
+  "id": "data:towns/cities/rayadurg.json#tour[2].title.te",
+  "en": "Vatlukunta",
+  "was": "వట్లుకుంట నీళ్లు",
+  "te": "వట్లుకుంట",
+  "why": "title is only the name"
+ },
+ {
+  "id": "data:towns/cities/rayadurg.json#tour[2].text.te",
+  "en": "Can you find the water among the houses? This is Vatlukunta, a small lake beside the Ballari road.",
+  "was": "ఇళ్ల మధ్య నీళ్లు ఎక్కడున్నాయో చూడండి. ఇది బళ్లారి రోడ్డు పక్కన ఉన్న వట్లుకుంట.",
+  "te": "ఇళ్ల మధ్య నీళ్లు ఎక్కడున్నాయో చూడండి. ఇది బళ్లారి రోడ్డు పక్కన ఉన్న చిన్న చెరువు, వట్లుకుంట.",
+  "why": "small lake was missing"
+ },
+ {
+  "id": "data:towns/cities/srikalahasti.json#tour[0].text.te",
+  "en": "The temple stands on the bank of the Swarnamukhi, with a rocky hill close beside it. Its Vayu Lingam stands for the wind. Can you find the gate towers?",
+  "was": "స్వర్ణముఖి ఒడ్డున, కొండను ఆనుకుని ఆలయం ఉంది. ఇక్కడి వాయులింగం వాయువుకు ప్రతీక. గోపురాలు కనిపిస్తున్నాయా?",
+  "te": "స్వర్ణముఖి ఒడ్డున, రాతి కొండ పక్కనే ఆలయం ఉంది. ఇక్కడి వాయులింగం వాయువుకు ప్రతీక. గోపురాలు కనిపిస్తున్నాయా?",
+  "why": "rocky was missing"
+ },
+ {
+  "id": "data:towns/cities/sullurupeta.json#tour[1].text.te",
+  "en": "Suburban trains from Chennai cross the state border and come up to this station. It has three platforms. Can you find the tracks?",
+  "was": "చెన్నై సబర్బన్ రైళ్లు రాష్ట్ర సరిహద్దు దాటి ఈ స్టేషన్ వరకు వస్తాయి. ఇక్కడ మూడు ప్లాట్‌ఫారాలు ఉన్నాయి. పట్టాలు కనిపిస్తున్నాయా?",
+  "te": "చెన్నై సబర్బన్ రైళ్లు రాష్ట్ర సరిహద్దు దాటి ఈ స్టేషన్ వరకు వస్తాయి. ఇక్కడ మూడు ప్లాట్‌ఫాంలు ఉన్నాయి. పట్టాలు కనిపిస్తున్నాయా?",
+  "why": "glossary word for platform"
+ },
+ {
+  "id": "data:towns/cities/tadipatri.json#ride.say[0].te",
+  "en": "Tadipatri Main Road",
+  "was": "తాడిపత్రి మెయిన్ రోడ్",
+  "te": "తాడిపత్రి మెయిన్ రోడ్డు",
+  "why": "glossary spelling of road"
+ },
+ {
+  "id": "data:towns/cities/yemmiganur.json#tour[1].text.te",
+  "en": "One quarter close to the Main Road is called Weavers Colony, in a town known for handloom cloth. Can you make out its streets?",
+  "was": "చేనేతకు పేరున్న ఈ ఊరిలో మెయిన్ రోడ్ దగ్గర ఒక ప్రాంతం పేరే చేనేత కాలనీ. దాని వీధులు గుర్తుపట్టగలరా?",
+  "te": "చేనేతకు పేరున్న ఈ ఊరిలో మెయిన్ రోడ్డు దగ్గర ఒక ప్రాంతం పేరే చేనేత కాలనీ. దాని వీధులు గుర్తుపట్టగలరా?",
+  "why": "glossary spelling of road"
+ },
+ {
+  "id": "data:towns/cities/venkatagiri.json#tour[1].text.te",
+  "en": "The state road crosses a bridge south of the centre and then passes the APSRTC bus stand. Can you find both?",
+  "was": "ఊరి నడుమ నుంచి దక్షిణంగా వచ్చే రోడ్డు వంతెన దాటి ఆర్టీసీ బస్టాండ్ పక్క నుంచి వెళ్తుంది. రెండూ కనిపిస్తున్నాయా?",
+  "te": "రాష్ట్ర రహదారి ఊరి మధ్య భాగానికి దక్షిణాన ఒక వంతెన దాటి, తర్వాత ఆర్టీసీ బస్టాండ్ పక్క నుంచి వెళ్తుంది. రెండూ కనిపిస్తున్నాయా?",
+  "why": "state road and place of bridge lost"
+ },
+ {
+  "id": "data:towns/cities/yemmiganur.json#tour[4].text.te",
+  "en": "South of Yemmiganur is the village of Gudikal with a larger tank. Compare it with the town's tank: which one is wider?",
+  "was": "ఎమ్మిగనూరుకు దక్షిణాన గుడికళ్ ఊరు, దాని పెద్ద చెరువు ఉన్నాయి. ఊరి చెరువుతో పోల్చి చూడండి: ఏది వెడల్పు?",
+  "te": "ఎమ్మిగనూరుకు దక్షిణాన గుడికళ్ ఊరు ఉంది. అక్కడి చెరువు ఇంకా పెద్దది. ఊరి చెరువుతో పోల్చి చూడండి: ఏది వెడల్పు?",
+  "why": "larger, not just large"
+ },
+ {
+  "id": "data:towns/cities/yerraguntla.json#places[0].te",
+  "en": "Yerraguntla Junction railway station",
+  "was": "యర్రగుంట్ల రైల్వే స్టేషన్",
+  "te": "యర్రగుంట్ల జంక్షన్ రైల్వే స్టేషన్",
+  "why": "Junction missing in the name"
+ },
+ {
+  "id": "data:towns/cities/yerraguntla.json#facts[1].te",
+  "en": "India Cements bought a cement plant at Yerraguntla from the Cement Corporation of India in 1998. UltraTech took over India Cements in December 2024.",
+  "was": "యర్రగుంట్లలోని ఒక సిమెంట్ కర్మాగారాన్ని ఇండియా సిమెంట్స్ 1998లో సిమెంట్ కార్పొరేషన్ ఆఫ్ ఇండియా నుంచి కొన్నది. 2024 డిసెంబర్‌లో ఇండియా సిమెంట్స్‌ను అల్ట్రాటెక్ తీసుకుంది.",
+  "te": "యర్రగుంట్లలోని ఒక సిమెంట్ కర్మాగారాన్ని ఇండియా సిమెంట్స్ 1998లో సిమెంట్ కార్పొరేషన్ ఆఫ్ ఇండియా నుంచి కొన్నది. 2024 డిసెంబర్‌లో ఇండియా సిమెంట్స్‌ను అల్ట్రాటెక్ సొంతం చేసుకుంది.",
+  "why": "took over, clearer verb"
+ },
+ {
+  "id": "data:towns/cities/yerraguntla.json#tour[3].text.te",
+  "en": "Cement is made at Yerraguntla. One plant came to India Cements in 1998; UltraTech took over that company in December 2024.",
+  "was": "యర్రగుంట్లలో సిమెంట్ తయారవుతుంది. ఒక కర్మాగారం 1998లో ఇండియా సిమెంట్స్ చేతికి వచ్చింది. ఆ కంపెనీని 2024 డిసెంబర్‌లో అల్ట్రాటెక్ తీసుకుంది.",
+  "te": "యర్రగుంట్లలో సిమెంట్ తయారవుతుంది. ఒక కర్మాగారం 1998లో ఇండియా సిమెంట్స్ చేతికి వచ్చింది. ఆ కంపెనీని 2024 డిసెంబర్‌లో అల్ట్రాటెక్ సొంతం చేసుకుంది.",
+  "why": "took over, clearer verb"
+ },
+ {
+  "id": "data:towns/cities/yerraguntla.json#facts[2].te",
+  "en": "Zuari Cement's Yerraguntla plant dates from 1985. Its capacity is given as 4.6 million tonnes a year.",
+  "was": "జువారీ సిమెంట్ యర్రగుంట్ల కర్మాగారం 1985 నాటిది. దాని సామర్థ్యం ఏడాదికి 4.6 మిలియన్ టన్నులని నమోదైంది.",
+  "te": "జువారీ సిమెంట్ యర్రగుంట్ల కర్మాగారం 1985 నాటిది. దాని సామర్థ్యం ఏడాదికి 46 లక్షల టన్నులని నమోదైంది.",
+  "why": "lakhs are spoken; same amount"
+ },
+ {
+  "id": "data:towns/cities/yerraguntla.json#tour[1].text.te",
+  "en": "The highways 67, 544F and 716 meet beside the bus stand. Find the road that runs south to Vempalle.",
+  "was": "67, 544F, 716 నంబర్ల హైవేలు బస్టాండ్ పక్కనే కలుస్తాయి. దక్షిణాన వేంపల్లెకు వెళ్లే రోడ్డును కనిపెట్టండి.",
+  "te": "67, 544F, 716 నంబర్ల హైవేలు బస్టాండ్ పక్కనే కలుస్తాయి. దక్షిణానికి, వేంపల్లె వైపు వెళ్లే రోడ్డును కనిపెట్టండి.",
+  "why": "road runs south, direction clearer"
+ }
+]

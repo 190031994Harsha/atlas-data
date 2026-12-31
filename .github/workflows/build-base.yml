@@ -42,6 +42,7 @@ jobs:
         if: inputs.fresh == 'no'
         run: |
           pip install -q -r pipelines/base/requirements.txt && mv work/ap.osm.pbf work/plain.osm.pbf
+          python -c 'from pipelines.common.osm_filter import again; again("work/plain.osm.pbf", "work/clean.osm.pbf")' && mv work/clean.osm.pbf work/plain.osm.pbf   # the rules may have grown since
           python -m pipelines.base.osm_telugu work/plain.osm.pbf work/ap.osm.pbf && rm work/plain.osm.pbf
           python -c 'import sys; from pipelines.common.osm_filter import leaks; n = sum(leaks("work/ap.osm.pbf").values()); print("left over with Telugu names:", n); sys.exit(n > 0)'
           gh release upload "$TO" work/ap.osm.pbf --clobber

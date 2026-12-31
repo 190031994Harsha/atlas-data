@@ -24,7 +24,7 @@ SMALL = {"en": "By car, one way, dry road, to the nearest one known to our map. 
 MIDDLE = {"en": "Middle village: half of the villages are nearer, half farther. Towns are not counted.",
           "te": "మధ్య గ్రామం: సగం గ్రామాలు ఇంతకంటే దగ్గర, సగం దూరం. పట్టణాలను లెక్కించలేదు."}
 FOR_ALL = {"en": " Hospitals for one kind of patient only, such as maternity or fever hospitals, are not counted here.", "te": " ప్రసూతి, జ్వరాల ఆసుపత్రుల వంటి ఒకే రకం రోగుల ఆసుపత్రులను ఇక్కడ లెక్కించలేదు."}
-DRIVE = {"en": "By car, one way, dry road, to the nearest one known to our map.", "te": "కారులో, ఒక వైపు, పొడి రోడ్డు మీద, మా పటానికి తెలిసిన దగ్గరి చోటికి."}
+DRIVE = {"en": "By car, one way, dry road, to the nearest one known to our map.", "te": "కారులో, వెళ్లే ప్రయాణం మాత్రమే, పొడి రోడ్డు మీద, మా మ్యాప్‌కు తెలిసిన వాటిలో అన్నిటికంటే దగ్గరి చోటికి."}
 
 
 def small(m):

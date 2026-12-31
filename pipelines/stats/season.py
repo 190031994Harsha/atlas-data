@@ -31,7 +31,7 @@ METRICS = [
       ("Printed in the monthly season and crop report of the state for October 2026.", "రాష్ట్ర ప్రభుత్వ 2026 అక్టోబర్ నెల సీజన్, పంటల నివేదికలో ఇచ్చినది.")),
     m("rain_2026", "Rain from June to October 2026", "2026 జూన్ నుంచి అక్టోబర్ వరకు వర్షం", "mm", "none", "0", "2026-10-31", RAIN_SRC, "official", SEASON,
       ("Printed in the monthly season and crop report of the state for October 2026.", "రాష్ట్ర ప్రభుత్వ 2026 అక్టోబర్ నెల సీజన్, పంటల నివేదికలో ఇచ్చినది.")),
-    m("drought_2026_share", "Mandals declared drought-hit, share of all", "కరువు మండలాలుగా ప్రకటించిన వాటి వాటా", "%", "low", "0", "2026-10-31", DRY_SRC, "estimated", KHARIF,
+    m("drought_2026_share", "Mandals declared drought-hit, share of all", "మొత్తం మండలాల్లో కరువు మండలాలుగా ప్రకటించిన వాటి వాటా", "%", "low", "0", "2026-10-31", DRY_SRC, "estimated", KHARIF,
       ("Numbers by district from press reports: a table of the first order (388 mandals) and the 24 mandals of the second. A district that no order names has 0.", "జిల్లాల లెక్క పత్రికా కథనాల నుంచి: మొదటి ఉత్తర్వు పట్టిక (388 మండలాలు), రెండో ఉత్తర్వులోని 24 మండలాలు. ఉత్తర్వుల్లో పేరు లేని జిల్లాకు 0."),
       method="Mandals declared in the orders of 1 and 31 October 2026 divided by all mandals of the district; 21 districts add up to the 412 of the state."),
     m("drought_2026", "Mandals declared drought-hit", "కరువు మండలాలుగా ప్రకటించినవి", "mandals", "low", "0", "2026-10-31", DRY_SRC, "reported", KHARIF,

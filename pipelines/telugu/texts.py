@@ -2,6 +2,7 @@
 
     python -m pipelines.telugu.texts list                 writes pipelines/telugu/texts.json and pipelines/telugu/work/<group>.json
     python -m pipelines.telugu.texts apply FIXES.json     [{id, was, te, why?}]: changes the sources, out/ and keeps them in pipelines/telugu/fixes.json
+    python -m pipelines.telugu.texts refresh FIXES.json   the source is right, but out/ was built before it (after a join): puts the present text into out/
     python -m pipelines.telugu.texts check                has a later run of a pipeline brought an old text back?   (cure: apply pipelines/telugu/fixes.json)
     python -m pipelines.telugu.texts words GLOSSARY.md    texts that hold a word of the column "not" of docs/TELUGU.md
 
@@ -662,10 +663,51 @@ def main(argv):
     cmd = argv[0] if argv else ""
     if cmd == "list": cmd_list()
     elif cmd == "apply" and len(argv) > 1: return bool(cmd_apply(argv[1]))
+    elif cmd == "refresh" and len(argv) > 1: cmd_refresh(argv[1])
     elif cmd == "check": return cmd_check()
     elif cmd == "words" and len(argv) > 1: cmd_words(*argv[1:3])
     else: print(__doc__); return 2
     return 0
+
+
+def cmd_refresh(path):
+    """The source has the better text already, but out/ was built before it (after a join): old texts of FIXES that still stand in out/ are replaced
+    by what the source says now. Whole values, with values in {holes} kept; long pieces also inside a longer value. Nothing else is touched."""
+    a = Atlas(); entries = a.entries(); by_id = {i: e for e in entries for i in e["ids"] if e["texts"]}
+    whole, inside, open_ = {}, {}, []
+    for f in json.loads(Path(path).read_text("utf-8")):
+        e = by_id.get(f["id"])
+        if e is None or f["was"] == e["te"] or sorted(HOLE.findall(f["was"])) != sorted(HOLE.findall(e["te"])): continue
+        folders = WRITES.get(f["id"].split(":", 1)[1].split("/")[0], ())
+        if HOLE.search(f["was"]):
+            names = HOLE.findall(f["was"])
+            if len(set(names)) == len(names) and letters(HOLE.sub("", f["was"])) > 12:
+                like = lambda text: re.compile("(.+?)".join(map(re.escape, HOLE.split(plain(text)))), re.S)
+                open_.append((like(f["was"]), names, e["te"], folders, like(e["te"])))
+        else:
+            whole[f.get("en"), plain(f["was"])] = e["te"]
+            if len(f["was"]) >= 25: inside[plain(f["was"])] = (e["te"], folders)
+    count, moved = Counter(), {}
+    for p, f, src in out_files(names=True):
+        if NAMES_OUT.search(f) and not f.startswith("search/") or p.suffix == ".xml": continue
+        edits = []
+        for t in json_texts(src, f):
+            now = plain(t.te); new = whole.get((t.en, now))
+            if f.startswith("search/"):
+                if new: edits.append((t.edits(new, src), t.way)); count[f] += 1; moved[t.te] = new
+                continue
+            if new is None:
+                for pattern, names, te, folders, present in open_:
+                    if f.startswith(folders) and not present.fullmatch(now) and (m := pattern.fullmatch(now)): new = HOLE.sub(lambda h: dict(zip(names, m.groups()))[h[0]], te); break
+            if new is None:
+                new = now
+                for old, (te, folders) in inside.items():
+                    if old in new and plain(te) not in new and f.startswith(folders): new = new.replace(old, te)
+            if new != now: edits.append((t.edits(new, src), t.way)); count[f] += 1
+        if edits: write(p, src, edits)
+    if moved: search_again(moved)
+    print(sum(count.values()), "old texts replaced in", len(count), "files of out/:", dict(Counter(f.split("/")[0] for f in count.elements())))
+
 
 
 if __name__ == "__main__": sys.exit(int(main(sys.argv[1:])))

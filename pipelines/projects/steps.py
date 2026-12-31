@@ -78,7 +78,7 @@ OWN = {
     "vamsadhara-stage-2": [("2027-07", "phase", "This phase is to be finished.", "ఈ దశ పూర్తి కావాలి.")],
     "vedavathi-lift": [("2028-06", "finished", "The lift scheme is to be finished.", "ఎత్తిపోతల పథకం పూర్తి కావాలి.")],
     "veligonda": [("2027-07", "phase", "The remaining works of the first phase are to be finished.", "మొదటి దశలో మిగిలిన పనులు పూర్తి కావాలి."), ("2028", "phase", "The second phase is to be finished.", "రెండో దశ పూర్తి కావాలి.")],
-    "visakhapatnam-railway-station": [("2028", "finished", "The station with 14 platforms is to be finished.", "14 ప్లాట్‌ఫారాలతో స్టేషన్ పూర్తి కావాలి.")],
+    "visakhapatnam-railway-station": [("2028", "finished", "The station with 14 platforms is to be finished.", "14 ప్లాట్‌ఫాంలతో స్టేషన్ పూర్తి కావాలి.")],
     "websol-naidupeta-solar-factory": [("2027-07", "phase", "First phase of production.", "ఉత్పత్తి తొలి దశ."), ("2028-07", "phase", "Second phase of production.", "ఉత్పత్తి రెండో దశ.")],
     "adani-titanium-srikakulam": [("2032", "finished", "The complex is to be complete.", "సముదాయం పూర్తి కావాలి.")],
     "advanced-system-in-package-technologies": [("2027-12", "open", "Volume production is to begin.", "భారీ ఉత్పత్తి మొదలు కావాలి.")],

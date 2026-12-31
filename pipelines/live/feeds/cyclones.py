@@ -147,12 +147,12 @@ def texts(near: dict, wind: tuple[int, int] | None) -> dict:
     t = dt.datetime.fromisoformat(near["time"].replace("Z", "+00:00")).astimezone(IST); far = max(10, round(near["km"], -1)); place = near["place"]
     ahead = near.get("open")
     en = f"Mean wind about {wind[0]} km/h now, up to {wind[1]} km/h in the forecast (JTWC, one minute; IMD uses three minutes; gusts are stronger). " if wind else ""
-    te = f"సగటు గాలి వేగం ఇప్పుడు గంటకు సుమారు {wind[0]} కి.మీ., అంచనాలో గరిష్ఠంగా {wind[1]} కి.మీ. (JTWC: ఒక నిమిషం సగటు; IMD: మూడు నిమిషాల సగటు). " if wind else ""
+    te = f"సగటు గాలి వేగం ఇప్పుడు గంటకు సుమారు {wind[0]} కి.మీ., అంచనాలో గరిష్ఠంగా {wind[1]} కి.మీ. (JTWC: ఒక నిమిషం సగటు; IMD: మూడు నిమిషాల సగటు; ఈదురుగాలుల వేగం ఇంతకంటే ఎక్కువ). " if wind else ""
     if ahead:
         return {"en": en + f"The forecast ends on {t.day} {t:%b}, {t:%H}:00 Indian time; the centre is then about {far} km from {place['en']} and may come closer later. Rain, wind and waves come earlier and reach much further.",
-                "te": te + f"అంచనా {MONTHS_TE[t.month - 1]} {t.day}, {t:%H}:00 వరకే ఉంది; అప్పటికి తుఫాను కేంద్రం {place['te']} నుంచి సుమారు {far} కి.మీ. దూరంలో ఉంటుంది, ఆ తర్వాత ఇంకా దగ్గరకు రావచ్చు. వర్షం, గాలి, అలలు అంతకంటే ముందే వస్తాయి; చాలా దూరం వరకు ఉంటాయి."}
+                "te": te + f"అంచనా {MONTHS_TE[t.month - 1]} {t.day}, {t:%H}:00 (భారత సమయం) వరకే ఉంది; అప్పటికి దీని కేంద్రం {place['te']} నుంచి సుమారు {far} కి.మీ. దూరంలో ఉంటుంది, ఆ తర్వాత ఇంకా దగ్గరకు రావచ్చు. వర్షం, గాలి, అలలు అంతకంటే ముందే వస్తాయి; చాలా దూరం వరకు ఉంటాయి."}
     return {"en": en + f"Closest pass of the forecast centre: about {far} km from {place['en']}, {t.day} {t:%b} about {t:%H}:00 Indian time. Rain, wind and waves come earlier and reach much further.",
-            "te": te + f"అంచనా ప్రకారం తుఫాను కేంద్రం {to_te(place['te'])} అత్యంత దగ్గరగా వచ్చేది: {MONTHS_TE[t.month - 1]} {t.day} సుమారు {t:%H}:00 గంటలకు, సుమారు {far} కి.మీ. దూరంలో. వర్షం, గాలి, అలలు అంతకంటే ముందే వస్తాయి; చాలా దూరం వరకు ఉంటాయి."}
+            "te": te + f"అంచనా ప్రకారం దీని కేంద్రం {to_te(place['te'])} అత్యంత దగ్గరగా వచ్చేది: {MONTHS_TE[t.month - 1]} {t.day} సుమారు {t:%H}:00 గంటలకు (భారత సమయం), సుమారు {far} కి.మీ. దూరంలో. వర్షం, గాలి, అలలు అంతకంటే ముందే వస్తాయి; చాలా దూరం వరకు ఉంటాయి."}
 
 
 def finish(name: str, track: list, past: list, strong: bool, wind: tuple[int, int] | None, more: dict) -> dict:
