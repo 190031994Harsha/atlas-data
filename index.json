@@ -1,0 +1,98 @@
+[
+ {
+  "n": 0,
+  "url": "https://en.wikipedia.org/wiki/Majlis_Park_metro_station",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 613873,
+  "text": 26610
+ },
+ {
+  "n": 1,
+  "url": "https://www.deccanherald.com/india/karnataka/bengaluru/karnataka-cabinet-okays-rs-972990-crore-cost-hike-for-namma-metros-phase-2-3553615",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 1344500,
+  "text": 5104
+ },
+ {
+  "n": 2,
+  "url": "https://www.outlookindia.com/national/pm-modi-inaugurates-metro-s-pink-line-in-bengaluru-travels-along-with-cm-shivakumar",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 227375,
+  "text": 8523
+ },
+ {
+  "n": 3,
+  "url": "https://en.wikipedia.org/wiki/Jayadeva_Hospital_metro_station",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 378222,
+  "text": 25785
+ },
+ {
+  "n": 4,
+  "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2061653",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 121212,
+  "text": 18128
+ },
+ {
+  "n": 5,
+  "url": "https://indianinfrastructure.com/2026/10/12/poonamallee-vadapalani-stretch-under-chennai-metro-project-phase-ii-gets-inaugurated/",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 223871,
+  "text": 4101
+ },
+ {
+  "n": 6,
+  "url": "https://en.wikipedia.org/wiki/Poonamallee_metro_station",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 562968,
+  "text": 40239
+ },
+ {
+  "n": 7,
+  "url": "https://www.jica.go.jp/english/overseas/india/information/press/2025/1574477_59609.html",
+  "status": 200,
+  "type": "text/html",
+  "bytes": 45003,
+  "text": 5509
+ },
+ {
+  "n": 8,
+  "url": "https://en.wikipedia.org/wiki/Line_3_(Mumbai_Metro)",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 975777,
+  "text": 92624
+ },
+ {
+  "n": 9,
+  "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1564350",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 91491,
+  "text": 9531
+ },
+ {
+  "n": 10,
+  "url": "https://www.gktoday.in/patna-metro-services-extend-to-malahi-pakri/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 77494,
+  "text": 5691
+ },
+ {
+  "n": 11,
+  "url": "https://en.wikipedia.org/wiki/Patliputra_Bus_Terminal_metro_station",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 188102,
+  "text": 9527
+ }
+]
