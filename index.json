@@ -1,0 +1,87 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-government-clears-iskcon-project-below-penukonda-hill-1929689",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 366599,
+  "text": 3214
+ },
+ {
+  "n": 1,
+  "url": "https://www.lemontreehotels.com/tirupati-hotels",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 147900,
+  "text": 15574
+ },
+ {
+  "n": 2,
+  "url": "https://www.lemontreehotels.com/uploads/factsheet/6992f2aa0ac26LTPTP%20-%20Factsheet%2016.02.2026.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 188744,
+  "text": 12679
+ },
+ {
+  "n": 3,
+  "url": "https://www.bwhotelier.com/article/lemon-tree-hotels-launches-its-sixth-property-in-andhra-pradesh-with-lemon-tree-premier-tirupati-573997",
+  "error": "http 403"
+ },
+ {
+  "n": 4,
+  "url": "https://www.yovizag.com/?p=106115",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 190792,
+  "text": 6654
+ },
+ {
+  "n": 5,
+  "url": "https://www.bizzbuzz.news/national/varun-group-to-redevelop-taj-gateway-hotel-in-vizag-with-600-cr-investment-1235997",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 262732,
+  "text": 4858
+ },
+ {
+  "n": 6,
+  "url": "https://www.deccanherald.com/india/andhra-pradesh/tirupati-to-get-multi-state-300-acre-expo-on-hinduism-hindutva-in-a-mega-township-3837988",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 1354526,
+  "text": 8738
+ },
+ {
+  "n": 7,
+  "url": "https://www.projectstoday.com/News/Gandikota-tourism-project-launched-in-Andhra-Pradesh-Rs-500-cr-MoUs-signed",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 128186,
+  "text": 2991
+ },
+ {
+  "n": 8,
+  "url": "https://thesouthfirst.com/andhrapradesh/andhra-pradesh-cabinet-clears-metro-projects-green-hydrogen-valley-and-major-investments",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 130576,
+  "text": 5031
+ },
+ {
+  "n": 9,
+  "url": "https://thesouthfirst.com/news/andhra-pradesh-cabinet-clears-fresh-land-pooling-for-amaravati-development/",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 146157,
+  "text": 13275
+ },
+ {
+  "n": 10,
+  "url": "https://www.outlookindia.com/announcements/ap-tourism-minister-kandula-durgesh-delivers-a-key-address-at-the-31st-cii-summit-announces-1196-crore-investments",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 233681,
+  "text": 14289
+ }
+]
