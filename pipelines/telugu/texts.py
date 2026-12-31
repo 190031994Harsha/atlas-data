@@ -682,25 +682,30 @@ def cmd_refresh(path):
         if HOLE.search(f["was"]):
             names = HOLE.findall(f["was"])
             if len(set(names)) == len(names) and letters(HOLE.sub("", f["was"])) > 12:
-                open_.append((re.compile("(.+?)".join(map(re.escape, HOLE.split(plain(f["was"])))), re.S), names, e["te"], folders))
+                like = lambda text: re.compile("(.+?)".join(map(re.escape, HOLE.split(plain(text)))), re.S)
+                open_.append((like(f["was"]), names, e["te"], folders, like(e["te"])))
         else:
             whole[f.get("en"), plain(f["was"])] = e["te"]
             if len(f["was"]) >= 25: inside[plain(f["was"])] = (e["te"], folders)
-    count = Counter()
+    count, moved = Counter(), {}
     for p, f, src in out_files(names=True):
-        if NAMES_OUT.search(f) or p.suffix == ".xml": continue
+        if NAMES_OUT.search(f) and not f.startswith("search/") or p.suffix == ".xml": continue
         edits = []
         for t in json_texts(src, f):
             now = plain(t.te); new = whole.get((t.en, now))
+            if f.startswith("search/"):
+                if new: edits.append((t.edits(new, src), t.way)); count[f] += 1; moved[t.te] = new
+                continue
             if new is None:
-                for pattern, names, te, folders in open_:
-                    if f.startswith(folders) and (m := pattern.fullmatch(now)): new = HOLE.sub(lambda h: dict(zip(names, m.groups()))[h[0]], te); break
+                for pattern, names, te, folders, present in open_:
+                    if f.startswith(folders) and not present.fullmatch(now) and (m := pattern.fullmatch(now)): new = HOLE.sub(lambda h: dict(zip(names, m.groups()))[h[0]], te); break
             if new is None:
                 new = now
                 for old, (te, folders) in inside.items():
-                    if old in new and te not in new and f.startswith(folders): new = new.replace(old, te)
+                    if old in new and plain(te) not in new and f.startswith(folders): new = new.replace(old, te)
             if new != now: edits.append((t.edits(new, src), t.way)); count[f] += 1
         if edits: write(p, src, edits)
+    if moved: search_again(moved)
     print(sum(count.values()), "old texts replaced in", len(count), "files of out/:", dict(Counter(f.split("/")[0] for f in count.elements())))
 
 
