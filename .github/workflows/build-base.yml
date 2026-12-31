@@ -1,10 +1,17 @@
+# Zoom 14 is the last one: the app draws it larger. Zoom 15 alone had 124 of 244 MB.
 # Base map of Andhra Pradesh plus 30 km: OpenStreetMap, cleaned with the no-label rules, then Planetiler with the Protomaps profile.
 name: build-base
 on:
   workflow_dispatch:
-    inputs: { fresh: { description: "yes = fetch OpenStreetMap again, no = use the cleaned extract of the release", default: "yes" } }
+    inputs:
+      fresh: { description: "yes = fetch OpenStreetMap again, no = use the cleaned extract of the release", type: string, default: "yes" }
+      to: { description: "release that takes the files: tiles-next (trial, looked at by rebuild.yml) or tiles", type: string, default: tiles-next }
+  workflow_call:
+    inputs:
+      fresh: { type: string, default: "yes" }
+      to: { type: string, default: tiles-next }
 permissions: { contents: write }
-env: { GH_TOKEN: "${{ github.token }}" }
+env: { GH_TOKEN: "${{ github.token }}", TO: "${{ inputs.to || 'tiles-next' }}" }
 jobs:
   osm:
     if: inputs.fresh != 'no'
@@ -16,7 +23,8 @@ jobs:
         with: { python-version: "3.13" }
       - run: pip install -q -r pipelines/base/requirements.txt && sudo apt-get install -y -qq osmium-tool >/dev/null && python -m pytest -q pipelines/common
       - run: bash pipelines/base/osm.sh
-      - run: gh release upload tiles work/ap.osm.pbf work/area.geojson --clobber
+      - run: gh release view "$TO" >/dev/null 2>&1 || gh release create "$TO" --prerelease --title "Next tile files" --notes "Files of the running rebuild, not checked yet. The site takes the release tiles." --target main
+      - run: gh release upload "$TO" work/ap.osm.pbf work/area.geojson --clobber
   tiles:
     needs: osm
     if: ${{ !cancelled() && needs.osm.result != 'failure' }}
@@ -28,26 +36,38 @@ jobs:
         with: { python-version: "3.13" }
       - uses: actions/setup-java@v5
         with: { distribution: temurin, java-version: "21" }
-      - run: pip install -q pmtiles pyyaml && gh release download tiles -p ap.osm.pbf -p area.geojson -D work
+      - run: pip install -q pmtiles pyyaml mapbox-vector-tile deflate && mkdir -p work && for f in ap.osm.pbf area.geojson; do gh release download "$TO" -p $f -D work || gh release download tiles -p $f -D work; done
+      - name: Newest Telugu names for an extract that was cleaned before
+        if: inputs.fresh == 'no'
+        run: |
+          pip install -q -r pipelines/base/requirements.txt && mv work/ap.osm.pbf work/plain.osm.pbf
+          python -m pipelines.base.osm_telugu work/plain.osm.pbf work/ap.osm.pbf && rm work/plain.osm.pbf
+          python -c 'import sys; from pipelines.common.osm_filter import leaks; n = sum(leaks("work/ap.osm.pbf").values()); print("left over with Telugu names:", n); sys.exit(n > 0)'
+          gh release upload "$TO" work/ap.osm.pbf --clobber
       - name: Tiles
         run: |
           set -euo pipefail
           git clone -q --depth 1 https://github.com/protomaps/basemaps work/basemaps
           B=work/basemaps/tiles/src/main/java/com/protomaps/basemap/Basemap.java
           sed -i 's/if (layer.isEmpty() || layer.equals(Boundaries.LAYER_NAME))/if (layer.equals("never"))/' $B && grep -q '"never"' $B
-          # names in Telugu, English and Hindi; the profile has no Telugu and two dozen languages that nobody needs here
+          # names in Telugu, English and Hindi (name:te:by = rule: put together by us); the profile has no Telugu and two dozen languages that nobody needs here
           python - <<'PY'
           import re
           p = "work/basemaps/tiles/src/main/java/com/protomaps/basemap/names/OsmNames.java"; s = open(p).read()
-          s, n = re.subn(r"ALLOWED_LANGS = new String\[\]\{.*?\};", 'ALLOWED_LANGS = new String[]{"te", "en", "hi"};', s, flags=re.S)
+          s, n = re.subn(r"ALLOWED_LANGS = new String\[\]\{.*?\};", 'ALLOWED_LANGS = new String[]{"te", "te:by", "en", "hi"};', s, flags=re.S)
           assert n == 1; open(p, "w").write(s)
           PY
+          python pipelines/base/profile.py work/basemaps/tiles/src/main/java/com/protomaps/basemap/layers
           (cd work/basemaps/tiles && mvn -q -B -DskipTests -Dspotless.check.skip=true package)
           mkdir -p work/basemaps/tiles/data/sources
           mv work/ap.osm.pbf work/basemaps/tiles/data/sources/ap.osm.pbf; cp work/area.geojson work/basemaps/tiles/
           cd work/basemaps/tiles
-          java -Xmx12g -jar target/*-with-deps.jar --area=ap --download --clip=area.geojson --maxzoom=15 --output=base.pmtiles --force 2>&1 | grep -vE '^\s*$|%' | tail -60
-          mv base.pmtiles ../../base.pmtiles
-          ls -la ../../base.pmtiles
+          java -Xmx12g -jar target/*-with-deps.jar --area=ap --download --clip=area.geojson --maxzoom=14 --output=base.pmtiles --force 2>&1 | grep -vE '^\s*$|%' | tail -60
+          mv base.pmtiles ../../full.pmtiles
+      - name: Only what the app reads
+        run: |
+          python -m pipelines.common.thin work/full.pmtiles work/base.pmtiles --layers earth,landcover,landuse,water,roads,places \
+            --drop-keys 'sort_key,wikidata,population,script*,name2,name3,elevation,route,network*,shield_text*,pgf:*,name:zh*'
+          ls -la work/*.pmtiles
       - run: python -m pipelines.common.tiles_check work/base.pmtiles --forbid-layer boundaries
-      - run: gh release upload tiles work/base.pmtiles --clobber
+      - run: gh release upload "$TO" work/base.pmtiles --clobber

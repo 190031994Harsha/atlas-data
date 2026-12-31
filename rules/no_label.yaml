@@ -28,7 +28,8 @@ groups:
       - {operator:type: military}
     name_words: ["army", "air force", "airforce", "naval", "navy", "coast guard", "defence research", "drdo", "missile",
                  "cantonment", "regiment", "ammunition", "ordnance", "armoury", "torpedo", "submarine base", "commando"]
-    name_regex: ['\bINS [A-Z][a-z]+', '\bIAF\b', '\bCRPF\b', '\bBSF\b', '\bSFC\b']
+    name_regex: ['(?i)\bINS\s+[a-z]{2,}', '\bIAF\b', '\bCRPF\b', '\bBSF\b', '\bSFC\b']
+    # ship names in any mix of capitals (31 December 2026: three spellings had passed); `highway` below means roads only, a stop is not forgiven (no_label.py, ROADS)
     ignore_when: [{place: "*"}, {highway: "*"}, {railway: station}]   # a colony or road name is not an installation
   - id: radar
     entries: [12, 34]

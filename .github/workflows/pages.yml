@@ -40,10 +40,10 @@ jobs:
           python3 data/tools/catalog.py
           cp -r data/out/. _site/data/
           gh release download tiles --repo "$GITHUB_REPOSITORY" --dir tiles --pattern '*.pmtiles' || echo "no tiles yet"
-          rm -f tiles/imagery-2018.pmtiles tiles/imagery-2021.pmtiles   # the app does not use them (28 MB)
-          # Stopgap until base, places and buildings are built again with the better filter (rules/no_label.yaml, fuel_storage); without it nothing is published.
-          pip install -q pmtiles mapbox-vector-tile pyyaml
-          for x in places:p base:pois buildings:b; do f="tiles/${x%%:*}.pmtiles"; [ -e "$f" ] || continue; python3 code/tools/strip_tiles.py "$f" clean.pmtiles "${x##*:}"; mv clean.pmtiles "$f"; done
+          rm -f tiles/imagery-2018.pmtiles tiles/imagery-2021.pmtiles tiles/buildings-sample.pmtiles   # the app does not use them (32 MB)
+          # The base map of before 31 December (last zoom 15) holds points and house numbers that may not go out: then take the checked one of `tiles-next`.
+          pip install -q pmtiles
+          python3 -c 'import sys; from pmtiles.reader import MmapSource, Reader; sys.exit(Reader(MmapSource(open("tiles/base.pmtiles", "rb"))).header()["max_zoom"] > 14)' || { rm tiles/base.pmtiles; gh release download tiles-next --repo "$GITHUB_REPOSITORY" --dir tiles --pattern base.pmtiles; }
           for f in tiles/*.pmtiles; do [ -e "$f" ] || continue; python3 code/tools/pieces.py "$f" _site/tiles --size 20000000 | tee "$f.json"; done
           python3 - <<'PY'
           import json, glob, os

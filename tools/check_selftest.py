@@ -58,18 +58,19 @@ def tiles_test(tmp: Path) -> None:
     good = {"attribution": "invented"}
     first = lambda z: sum(4 ** i for i in range(z))
     expect("tile numbers are read correctly", [pm.tile_xyz(first(1) + i) for i in range(4)] == [(1, 0, 0), (1, 0, 1), (1, 1, 1), (1, 1, 0)] and pm.tile_xyz(19078479) == (12, 3423, 1763))
-    bad = layer("pois", [({"name": "Lemon Army Camp", "kind": "attraction"}, 1), ({"name": "Lemon Petroleum Depot", "kind": "fuel"}, 1), ({"name": "Terminal of Lemon", "kind": "industrial"}, 1), ({"name": "Lemon Depot", "kind": "fuel"}, 1), ({"name": "Lemon LPG Limited", "kind": "industrial"}, 1), ({"name": "Lemon Shop"}, 1), ({"name": "Lemon's House"}, 1)]) + \
+    bad = layer("stops", [({"name": n, "kind": "bus_stop"}, 1) for n in ("INS LEMON", "Ins Lemon", "ins lemon")]) + layer("pois", [({"name": "Lemon Army Camp", "kind": "attraction"}, 1), ({"name": "Lemon Petroleum Depot", "kind": "fuel"}, 1), ({"name": "Terminal of Lemon", "kind": "industrial"}, 1), ({"name": "Lemon Depot", "kind": "fuel"}, 1), ({"name": "Lemon LPG Limited", "kind": "industrial"}, 1), ({"name": "Lemon Shop"}, 1), ({"name": "Lemon's House"}, 1)]) + \
         layer("roads", [({"name": "Old Cantonment Road", "kind": "minor_road"}, 2)]) + layer("places", [({"name": "Lemon Cantonment", "kind": "locality", "kind_detail": "town"}, 1)]) + \
         layer("landuse", [({"kind": "naval_base"}, 3)]) + layer("boundaries", [({"kind": "country"}, 2), ({"kind": "region"}, 2)])
     clean = layer("pois", [({"name": "Lemon Shop"}, 1), ({"name": "Lemon Military Hotel", "kind": "restaurant"}, 1), ({"name": "Lemon Bus Depot", "kind": "industrial"}, 1), ({"name": "Lemon cold storage", "kind": "industrial"}, 1),
                            ({"name": "Lemon Depot", "kind": "bus_station"}, 1), ({"name": "Lemon Oil Petrol Pump", "kind": "fuel"}, 1), ({"name": "Lemon Auto LPG", "kind": "fuel"}, 1)])
-    archive(tmp / "base.pmtiles", {first(z): (bad if z == 9 else clean) for z in range(16)}, (0, 15), good)
+    archive(tmp / "base.pmtiles", {first(z): (bad if z == 9 else clean) for z in range(15)}, (0, 14), good)
     archive(tmp / "buildings.pmtiles", {first(13): layer("b", [({"h": 60, "a": 80, "t": 1}, 3)]), first(14): layer("b", [({"h": 60, "a": 80, "t": 77}, 3)])}, (13, 14), good | {"made": "C:\\Users\\Lemon\\x"})
     archive(tmp / "people.pmtiles", {first(z): layer("d", [({"n": 1000}, 1), ({"n": 500}, 1)]) for z in range(3, 13)}, (3, 12), good)
     r = cc.Report("t"); check_tiles.check(tmp, True, 50, r, 2, people=3000); f = {(b, c): (a, n) for (a, b, c), n in r.rows.items()}
     get = lambda file, part: next(((a, n) for (b, c), (a, n) in f.items() if b == file and part in c), None)
-    expect("forbidden name is found once, false friends are left alone", get("base.pmtiles", "name of the forbidden group military") == ("stop", 1))
+    expect("forbidden name is found once, false friends are left alone", get("base.pmtiles", "layer pois: name of the forbidden group military") == ("stop", 1))
     expect("stores of fuel are found in any order of words and with the tag of a pump; pumps, bus depots and cold stores are left alone", get("base.pmtiles", "name of the forbidden group fuel_storage") == ("stop", 4))
+    expect("ship names are found in any capitals, on a bus stop too", get("base.pmtiles", "layer stops: name of the forbidden group military") == ("stop", 3))
     expect("home of a person", get("base.pmtiles", "home with the name") == ("small", 1))
     expect("forbidden kind", get("base.pmtiles", "forbidden kind") == ("stop", 1))
     expect("foreign border is a stop, state line is not", get("base.pmtiles", "border of a country") == ("stop", 1) and get("base.pmtiles", "border tag") == ("soon", 1))
