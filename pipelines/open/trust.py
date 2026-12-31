@@ -15,7 +15,7 @@ cc = dl.cc
 HERE = Path(__file__).resolve().parent
 T = dl.T
 UNIT = {"districts": T("districts", "జిల్లాలు"), "mandals": T("mandals", "మండలాలు"), "villages": T("villages", "గ్రామాలు"), "towns": T("towns", "పట్టణాలు"), "states": T("states and territories", "రాష్ట్రాలు, కేంద్రపాలిత ప్రాంతాలు"),
-        "projects": T("projects", "ప్రాజెక్టులు"), "pictures": T("sights with a picture", "చిత్రం ఉన్న ప్రదేశాలు"), "te": T("villages with a Telugu name", "తెలుగు పేరు ఉన్న గ్రామాలు"), "pins": T("projects with a place on the map", "మ్యాప్‌లో స్థానం ఉన్న ప్రాజెక్టులు")}
+        "projects": T("projects", "ప్రాజెక్టులు"), "pictures": T("sights with a picture", "చిత్రం ఉన్న చూడదగ్గ ప్రదేశాలు"), "te": T("villages with a Telugu name", "తెలుగు పేరు ఉన్న గ్రామాలు"), "pins": T("projects with a place on the map", "మ్యాప్‌లో స్థానం ఉన్న ప్రాజెక్టులు")}
 
 
 def rows(x) -> list:

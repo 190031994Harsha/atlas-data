@@ -404,7 +404,7 @@ class Atlas:
             near = sorted((km(u["centre"], v["centre"]), v["id"], v) for v in c)[:6]
             if len(near) == 6 and near[-1][0] <= r * 5.2:
                 break
-        return (f"<h2>{two('దగ్గరి గ్రామాలు (నేరుగా కొలిస్తే, కి.మీ.)', 'Nearest villages, km as the crow flies')}</h2><p>"
+        return (f"<h2>{two('అన్నిటికంటే దగ్గరి గ్రామాలు (నేరుగా కొలిస్తే, కి.మీ.)', 'Nearest villages, km as the crow flies')}</h2><p>"
                 + " · ".join(f"<a href=../{num(i)}/>{self.short(v)}</a>\u00a0{'&lt;1' if d < 1 else int(d + .5)}" for d, i, v in near))
 
     def reach_part(self, uid: str, used: list[str]) -> str:

@@ -41,7 +41,7 @@ HIDDEN_NOTE = re.compile(r"^With the mandals")
 WHY_OUTLINE = {"en": "Worked out with the outlines of mandals and villages. We may show these outlines, but nobody has allowed us to pass on what is made from them.",
                "te": "మండలాలు, గ్రామాల సరిహద్దులతో లెక్కించినది. ఈ సరిహద్దులను మేము చూపించవచ్చు, కానీ వాటితో తయారుచేసినదాన్ని ఇతరులకు ఇవ్వడానికి మాకు ఎవరూ అనుమతి ఇవ్వలేదు."}
 
-NAMES = {"id": ("", "Code of the unit: letter and number of the Local Government Directory", "జిల్లా, మండలం, పట్టణం లేదా గ్రామం కోడ్: Local Government Directory (LGD) అక్షరం, సంఖ్య"),
+NAMES = {"id": ("", "Code of the unit: letter and number of the Local Government Directory", "జిల్లా, మండలం, పట్టణం లేదా గ్రామం కోడ్: ఒక అక్షరం, Local Government Directory (LGD) సంఖ్య"),
          "name_en": ("", "Name in English", "ఇంగ్లీషు పేరు"), "name_te": ("", "Name in Telugu, empty if not known", "తెలుగు పేరు; తెలియకపోతే ఖాళీ"),
          "district_id": ("", "Code of the district", "జిల్లా కోడ్"), "district_en": ("", "District, in English", "జిల్లా (ఇంగ్లీషులో)"), "district_te": ("", "District, in Telugu", "జిల్లా (తెలుగులో)"),
          "mandal_id": ("", "Code of the mandal", "మండల కోడ్"), "mandal_en": ("", "Mandal, in English", "మండలం (ఇంగ్లీషులో)"), "mandal_te": ("", "Mandal, in Telugu", "మండలం (తెలుగులో)")}
