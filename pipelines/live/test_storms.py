@@ -77,8 +77,9 @@ class Shapes(unittest.TestCase):
 
     def test_first_town_counts(self):
         at = lambda h, x, y: {"time": f"2026-10-2{7 + h // 24}T{h % 24:02}:00:00Z", "at": [x, y]}
-        near = cyclones.closest([at(0, 83.6, 16.7), at(12, 82.0, 16.7), at(24, 80.0, 16.7)])
-        self.assertEqual((near["place"]["en"], near["time"]), ("Kakinada", "2026-10-27T10:00:00Z")); self.assertLess(near["km"], 40)
+        track = [at(0, 83.6, 16.7), at(12, 82.0, 16.7), at(24, 80.0, 16.7)]; near = cyclones.closest(track); list_ = cyclones.towns(track)
+        self.assertEqual(near["place"]["en"], "Eluru"); self.assertEqual(near["km"], min(t["km"] for t in list_))  # "closest" means closest
+        self.assertEqual([t["time"] for t in list_], sorted(t["time"] for t in list_)); self.assertLessEqual(len(list_), 6)
 
 
 class Feed(unittest.TestCase):

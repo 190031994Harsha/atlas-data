@@ -10,7 +10,7 @@ from __future__ import annotations
 import csv, json, sys
 from pathlib import Path
 from .common import ROOT, iso
-from .feeds.cyclones import _time, closest, parse_geometry
+from .feeds.cyclones import _time, closest, parse_geometry, towns
 
 OUT = ROOT / "out/live/storms"
 # file, id, name (Telugu only where the spelling is sure), IBTrACS id, GDACS event, number of episodes
@@ -39,7 +39,7 @@ def real_track(rows: list[dict]) -> tuple[list, bool]:
 
 def forecast(number: int, data: dict) -> dict:
     g = parse_geometry(data); ahead = [p for p in g["points"] if p["time"] >= g["known_until"]]
-    return {"episode": number, "known_until": g["known_until"], "points": g["points"], "cone": g["cone"] if SHAPES else None, "areas": g["areas"] if SHAPES else [], "nearest": closest(ahead)}
+    return {"episode": number, "known_until": g["known_until"], "points": g["points"], "cone": g["cone"] if SHAPES else None, "areas": g["areas"] if SHAPES else [], "nearest": closest(ahead), "towns": towns(ahead)}
 
 
 def build(slug: str, storm: str, name: dict, sid: str, event: int, episodes: int, rows: list[dict], folder: Path) -> dict:
@@ -50,7 +50,7 @@ def build(slug: str, storm: str, name: dict, sid: str, event: int, episodes: int
             forecasts.append(forecast(n, json.loads(path.read_text("utf-8"))))
         else:
             missing.append(n)
-    return {"id": storm, "name": name, "from": track[0]["time"], "to": track[-1]["time"], "provisional": provisional, "track": track, "nearest": closest(track),
+    return {"id": storm, "name": name, "from": track[0]["time"], "to": track[-1]["time"], "provisional": provisional, "track": track, "nearest": closest(track), "towns": towns(track),
             "forecasts": forecasts, "missing": missing, "issued": "unknown", "shapes": SHAPES,  # the files tell until when positions were known, not when they were published
             "track_source": "src:ibtracs", "forecast_source": "src:gdacs", "sources": ["src:ibtracs", "src:gdacs", "src:jtwc"],
             "url": f"https://www.gdacs.org/report.aspx?eventtype=TC&eventid={event}"}

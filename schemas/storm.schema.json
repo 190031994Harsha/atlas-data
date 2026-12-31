@@ -157,6 +157,9 @@
      },
      "nearest": {
       "$ref": "#/$defs/nearest"
+     },
+     "towns": {
+      "$ref": "#/$defs/towns"
      }
     }
    }
@@ -188,6 +191,9 @@
   "url": {
    "type": "string",
    "pattern": "^https://"
+  },
+  "towns": {
+   "$ref": "#/$defs/towns"
   }
  },
  "$defs": {
@@ -274,6 +280,32 @@
     }
    },
    "additionalProperties": false
+  },
+  "towns": {
+   "type": "array",
+   "maxItems": 6,
+   "items": {
+    "type": "object",
+    "required": [
+     "km",
+     "time",
+     "place"
+    ],
+    "additionalProperties": false,
+    "properties": {
+     "km": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 100
+     },
+     "time": {
+      "$ref": "#/$defs/time"
+     },
+     "place": {
+      "$ref": "#/$defs/name"
+     }
+    }
+   }
   }
  }
 }

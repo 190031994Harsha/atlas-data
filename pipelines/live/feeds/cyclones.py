@@ -106,12 +106,11 @@ def geometry(event: str, episode: str) -> dict:
     return parse_geometry(fetch_json(f"{GDACS}/gdacsapi/api/polygons/getgeometry?eventtype=TC&eventid={int(event)}&episodeid={int(episode)}", timeout=30))
 
 
-NEAR = 50  # km
+NEAR, MOST_TOWNS = 100, 6  # km
 
 
-def closest(track: list) -> dict:
-    """Closest pass of the forecast centre by the larger towns of the state, on straight lines between the positions, to the hour.
-    If it comes within 50 km of several towns, the one it passes first counts: a town further inland, half a day later, would sound too calm."""
+def passes(track: list) -> list[tuple]:
+    """For every larger town of the state: when the centre is nearest to it, on straight lines between the positions, to the hour. (km, time, position, town)"""
     best: dict[str, tuple] = {}
     for a, b in zip(track, track[1:] or track):
         t1, t2 = (_time(p["time"][:-1]) for p in (a, b)); hours = max(1, round((t2 - t1).total_seconds() / 3600))
@@ -121,9 +120,19 @@ def closest(track: list) -> dict:
                 d = km(x, y, q[3], q[4])
                 if q[0] not in best or d < best[q[0]][0]:
                     best[q[0]] = (d, t, [round(x, 2), round(y, 2)], q)
-    near = [v for v in best.values() if v[0] <= NEAR]
-    d, t, at, q = min(near, key=lambda v: (v[1], v[0])) if near else min(best.values(), key=lambda v: v[0])
+    return list(best.values())
+
+
+def closest(track: list) -> dict:
+    """The town that the centre comes nearest to. Not a landfall."""
+    d, t, at, q = min(passes(track), key=lambda v: v[0])
     return {"km": round(d), "time": iso(t), "at": at, "place": {"en": q[1], "te": q[2]}}
+
+
+def towns(track: list) -> list[dict]:
+    """The nearest towns within 100 km of the line of the centre, in the order in which it passes them: the first one matters more than the nearest."""
+    near = sorted((v for v in passes(track) if v[0] <= NEAR), key=lambda v: v[0])[:MOST_TOWNS]
+    return [{"km": round(d), "time": iso(t), "place": {"en": q[1], "te": q[2]}} for d, t, _, q in sorted(near, key=lambda v: (v[1], v[0]))]
 
 
 # ---------- one storm for the app ----------
@@ -139,7 +148,7 @@ def finish(name: str, track: list, past: list, strong: bool, wind: tuple[int, in
     near = closest(track); en, te = words(track[0].get("knots") if wind else None if strong else 0)
     return {"title": {"en": f"{name}: {en}", "te": f"{name}: {te}"}, "text": texts(near, wind), "time": track[0]["time"], "at": track[0]["at"], "units": [],
             "level": 3 if near["km"] < 250 and strong else 2 if near["km"] < 600 else 1, "track": track, "past": past,
-            "nearest": near, "nearest_km": near["km"], "nearest_time": near["time"], "official": IMD, **more}
+            "nearest": near, "towns": towns(track), "nearest_km": near["km"], "nearest_time": near["time"], "official": IMD, **more}
 
 
 def item(storm: dict, url: str) -> dict:

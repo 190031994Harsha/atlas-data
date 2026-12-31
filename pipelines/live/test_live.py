@@ -96,6 +96,15 @@ class Parsers(unittest.TestCase):
             f = news.run({"news": {"items": [], "read": {"en": "2026-12-23T15:00:00Z", "te": "2026-12-23T15:15:00Z"}}})
         self.assertEqual((f["read"], f["found"]), ({"en": "2026-12-23T15:15:00Z", "te": "2026-12-23T15:15:00Z"}, 5))
 
+    def test_headlines_of_a_paper_are_not_about_the_state(self):
+        def row(title, telugu=True): return ["1", "20261231060000", "", "example.org", "https://example.org/story/1", *[""] * 20, "srclc:tel" if telugu else "", f"<PAGE_TITLE>{title}</PAGE_TITLE>"]
+        for title in ("Netanyahu-Residence-Dispute: నెతన్యాహు తిష్ట..! Andhra Prabha Top Story", "Woolworths-Loss-5400-Crore: వూల్వర్త్స్ గుల్ల..! Andhra Prabha Crime Story",
+                      "Iran-Energy-Crisis: ఇరాన్ ఇంధన సంక్షోభం Andhra Prabha Top Story"):
+            self.assertIsNone(news.entry(row(title), True), title)
+        self.assertIsNone(news.entry(row("Crime rate declined in Guntur district by 5.34% in 2026", False), False))
+        self.assertIsNotNone(news.entry(row("Vizag's Kailasagiri set for new 1.25-km ropeway by 2028", False), False))
+        dwaraka = news.entry(row("రేపటి నుంచి ద్వారకా తిరుమల ఆలయంలో దర్శనానికి డ్రెస్ కోడ్"), True); self.assertIsNotNone(dwaraka); self.assertNotIn("at", dwaraka)
+
     def test_air_index(self):
         self.assertEqual([air.sub_index(v, air.PM25) for v in (30, 60, 90, 120, 250, 999)], [50, 100, 200, 300, 400, 500])
 
