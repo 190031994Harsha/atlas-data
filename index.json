@@ -1,0 +1,44 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-government-clears-iskcon-project-below-penukonda-hill-1929689",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 366599,
+  "text": 3214
+ },
+ {
+  "n": 1,
+  "url": "https://www.marriott.com/en-us/hotels/tircy-courtyard-tirupati/overview/",
+  "error": "http 403"
+ },
+ {
+  "n": 2,
+  "url": "https://travellingforbusiness.co.uk/news/courtyard-by-marriott-debuts-in-andhra-pradesh-with-the-opening-of-courtyard-by-marriott-tirupati/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 66787,
+  "text": 6855
+ },
+ {
+  "n": 3,
+  "url": "https://crda.ap.gov.in/APCRDAV2/Views/Statusofeconomicprojectsreport.aspx",
+  "error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
+ },
+ {
+  "n": 4,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-approves-rs-140-crore-itc-branded-four-star-hotel-project-in-nellore-1973157",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 369493,
+  "text": 4105
+ },
+ {
+  "n": 5,
+  "url": "https://tradebrains.in/money/andhra-pradesh-approves-9076-cr-investment-in-11-projects-to-create-10531-jobs-check-the-locations-and-sectors-in-focus/",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 240412,
+  "text": 7646
+ }
+]
