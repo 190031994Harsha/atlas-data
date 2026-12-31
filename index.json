@@ -1,0 +1,92 @@
+[
+ {
+  "n": 0,
+  "url": "https://scr.indianrailways.gov.in/cris//uploads/files/1724051338793-GY%20SCR%20INFORMATION%20for%20SCR%20Website%2003.08.2024.pdf",
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "n": 1,
+  "url": "https://en.wikipedia.org/wiki/Guntakal_Junction_railway_station",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 195039,
+  "text": 13000
+ },
+ {
+  "n": 2,
+  "url": "https://en.wikipedia.org/wiki/Diesel_Loco_Shed,_Guntakal",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 172936,
+  "text": 12449
+ },
+ {
+  "n": 3,
+  "url": "https://en.wikipedia.org/wiki/Guntakal",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 203614,
+  "text": 16504
+ },
+ {
+  "n": 4,
+  "url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/deeksha-devotees-throng-kasapuram-anjanadri-2016145",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 74929,
+  "text": 3453
+ },
+ {
+  "n": 5,
+  "url": "https://www.inkl.com/news/cotton-purchase-centre-at-gooty-on-the-anvil-anantapur-mp",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 66682,
+  "text": 8040
+ },
+ {
+  "n": 6,
+  "url": "https://en.wikipedia.org/wiki/Puttaparthi",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 209200,
+  "text": 17314
+ },
+ {
+  "n": 7,
+  "url": "https://en.wikipedia.org/wiki/Sri_Sathya_Sai_Institute_of_Higher_Learning",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 135136,
+  "text": 7965
+ },
+ {
+  "n": 8,
+  "url": "https://www.sathyasai.org/saihealth/pnhosp.htm",
+  "status": 200,
+  "type": "text/html;charset=UTF-8",
+  "bytes": 16785,
+  "text": 4983
+ },
+ {
+  "n": 9,
+  "url": "https://en.wikipedia.org/wiki/Sathya_Sai_Prasanthi_Nilayam_railway_station",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 178130,
+  "text": 11173
+ },
+ {
+  "n": 10,
+  "url": "https://www.museumsofindia.org/museum/10043/chaitanya-jyoti-museum",
+  "error": "http 503"
+ },
+ {
+  "n": 11,
+  "url": "https://web.archive.org/web/2025/https://srisathyasai.ap.gov.in/about-district/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 120117,
+  "text": 5225
+ }
+]
