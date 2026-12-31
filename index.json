@@ -1,0 +1,50 @@
+[
+ {
+  "n": 0,
+  "url": "https://bapatla.ap.gov.in/?p=2805",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 135506,
+  "text": 4712
+ },
+ {
+  "n": 1,
+  "url": "https://te.wikipedia.org/wiki/%E0%B0%9A%E0%B1%80%E0%B0%B0%E0%B0%BE%E0%B0%B2_%E0%B0%AA%E0%B1%87%E0%B0%B0%E0%B0%BE%E0%B0%B2_%E0%B0%89%E0%B0%A6%E0%B1%8D%E0%B0%AF%E0%B0%AE%E0%B0%82",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 80361,
+  "text": 3622
+ },
+ {
+  "n": 2,
+  "url": "https://en.wikipedia.org/wiki/Penumudi%E2%80%93Puligadda_Bridge",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 83878,
+  "text": 6104
+ },
+ {
+  "n": 3,
+  "url": "https://en.wikipedia.org/wiki/Ramateertham",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 213017,
+  "text": 16112
+ },
+ {
+  "n": 4,
+  "url": "https://te.wikipedia.org/wiki/%E0%B0%97%E0%B1%81%E0%B0%B0%E0%B0%9C%E0%B0%BE%E0%B0%B2",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 159896,
+  "text": 9047
+ },
+ {
+  "n": 5,
+  "url": "https://en.wikipedia.org/wiki/Ethipothala_Falls",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 144086,
+  "text": 9888
+ }
+]
