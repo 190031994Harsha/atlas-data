@@ -1,0 +1,52 @@
+[
+ {
+  "n": 0,
+  "url": "https://nhai.gov.in/nhai/sites/default/files/2020/Modified%20Technical%20Schedules%20BCE_SCHEDULE%20A%20to%20D%20Ph-III_PKG-III.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 3719197,
+  "text": 384161
+ },
+ {
+  "n": 1,
+  "url": "https://nhai.gov.in/nhai/sites/default/files/2020/Technical%20Schedules%20%28A%20to%20D%29_BCE_Ph%201_Pkg%202_27.10.20.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 4186639,
+  "text": 460783
+ },
+ {
+  "n": 2,
+  "url": "https://environmentclearance.nic.in/writereaddata/Online/TOR/13_Mar_2018_180100510TPR8FS7Jbriefsummary.pdf",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
+ },
+ {
+  "n": 3,
+  "url": "https://environmentclearance.nic.in/writereaddata/Online/TOR/13_Mar_2018_190336030E2ERUWYNfeasibilityreport.pdf",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
+ },
+ {
+  "n": 4,
+  "url": "https://en.wikipedia.org/wiki/Bangalore%E2%80%93Chennai_Expressway",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 273417,
+  "text": 28702
+ },
+ {
+  "n": 5,
+  "url": "https://themetrorailguy.com/nhai-bangalore-chennai-expressway-information-route-map-status/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 109670,
+  "text": 13706
+ },
+ {
+  "n": 6,
+  "url": "https://morth.nic.in/sites/default/files/4-NH-NH_SO_235436.pdf",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 42539,
+  "text": 65
+ }
+]
