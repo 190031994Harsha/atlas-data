@@ -1,0 +1,86 @@
+[
+ {
+  "n": 0,
+  "url": "https://en.wikipedia.org/wiki/Amalapuram",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 200916,
+  "text": 18176
+ },
+ {
+  "n": 1,
+  "url": "https://konaseema.ap.gov.in/district-profile/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 130461,
+  "text": 4579
+ },
+ {
+  "n": 2,
+  "url": "https://konaseema.ap.gov.in/?p=30963",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 335693,
+  "text": 86283
+ },
+ {
+  "n": 3,
+  "url": "https://en.wikipedia.org/wiki/Mummidivaram",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 122292,
+  "text": 9865
+ },
+ {
+  "n": 4,
+  "url": "https://cdma.ap.gov.in/en/about-mummidivaram-municipality",
+  "error": "http 404"
+ },
+ {
+  "n": 5,
+  "url": "https://konaseema.ap.gov.in/places-of-tourist-2/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 145610,
+  "text": 13059
+ },
+ {
+  "n": 6,
+  "url": "https://cdma.ap.gov.in/en/about-ramachandrapuram-municipality",
+  "error": "http 404"
+ },
+ {
+  "n": 7,
+  "url": "https://en.wikipedia.org/wiki/Ramachandrapuram,_Konaseema_district",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 156330,
+  "text": 12980
+ },
+ {
+  "n": 8,
+  "url": "https://en.wikipedia.org/wiki/Konaseema_Institute_of_Medical_Sciences",
+  "error": "http 404"
+ },
+ {
+  "n": 9,
+  "url": "https://en.wikipedia.org/wiki/Kakinada%E2%80%93Kotipalli_line",
+  "error": "http 404"
+ },
+ {
+  "n": 10,
+  "url": "https://konaseema.ap.gov.in/?p=28673",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 145610,
+  "text": 13059
+ },
+ {
+  "n": 11,
+  "url": "https://en.wikipedia.org/wiki/G._M._C._Balayogi",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 143109,
+  "text": 9809
+ }
+]
