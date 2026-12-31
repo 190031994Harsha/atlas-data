@@ -1,0 +1,55 @@
+[
+ {
+  "name": "home-phone",
+  "ready": true,
+  "readyMs": 3014,
+  "megabytes": 4.58,
+  "kilobytes": {
+   "SITE": 1868,
+   "gibs.earthdata.nasa.gov": 2679,
+   "raw.githubusercontent.com": 31
+  },
+  "errors": []
+ },
+ {
+  "name": "anakapalli",
+  "ready": true,
+  "readyMs": 9769,
+  "megabytes": 4.66,
+  "kilobytes": {
+   "SITE": 3214,
+   "gibs.earthdata.nasa.gov": 49,
+   "tiles.maps.eox.at": 454,
+   "tiles.mapterhorn.com": 913,
+   "raw.githubusercontent.com": 31
+  },
+  "errors": []
+ },
+ {
+  "name": "projects-panel",
+  "ready": true,
+  "readyMs": 3342,
+  "megabytes": 2.55,
+  "kilobytes": {
+   "SITE": 2349,
+   "gibs.earthdata.nasa.gov": 40,
+   "tiles.maps.eox.at": 131,
+   "raw.githubusercontent.com": 31
+  },
+  "errors": []
+ },
+ {
+  "name": "india",
+  "ready": true,
+  "readyMs": 7480,
+  "megabytes": 3.09,
+  "kilobytes": {
+   "SITE": 2347,
+   "gibs.earthdata.nasa.gov": 715,
+   "raw.githubusercontent.com": 31
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 ()"
+  ]
+ }
+]
