@@ -1,0 +1,89 @@
+[
+ {
+  "n": 0,
+  "url": "https://en.wikipedia.org/wiki/Bapatla",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 294555,
+  "text": 27810
+ },
+ {
+  "n": 1,
+  "url": "https://en.wikipedia.org/wiki/Agricultural_College,_Bapatla",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 87585,
+  "text": 7727
+ },
+ {
+  "n": 2,
+  "url": "https://en.wikipedia.org/wiki/Chirala",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 209284,
+  "text": 16164
+ },
+ {
+  "n": 3,
+  "url": "https://thehansindia.com/featured/sunday-hans/the-glory-and-story-of-chirala-770849",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 916452,
+  "text": 8580
+ },
+ {
+  "n": 4,
+  "url": "https://en.wikipedia.org/wiki/Duggirala_Gopalakrishnayya",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 163497,
+  "text": 13514
+ },
+ {
+  "n": 5,
+  "url": "https://www.siasat.com/a-page-from-history-duggirala-organized-protest-against-government-in-1921-1949454/",
+  "error": "http 403"
+ },
+ {
+  "n": 6,
+  "url": "https://en.wikipedia.org/wiki/Repalle",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 232167,
+  "text": 18577
+ },
+ {
+  "n": 7,
+  "url": "https://en.wikipedia.org/wiki/Tenali%E2%80%93Repalle_branch_line",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 136943,
+  "text": 5537
+ },
+ {
+  "n": 8,
+  "url": "https://en.wikipedia.org/wiki/Ponnur",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 199095,
+  "text": 17320
+ },
+ {
+  "n": 9,
+  "url": "https://templesinindiainfo.com/?p=16561",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 79794,
+  "text": 6640
+ },
+ {
+  "n": 10,
+  "url": "https://guntur.ap.gov.in/?p=2805",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 11,
+  "url": "https://sadashree.substack.com/p/ponnur",
+  "error": "http 403"
+ }
+]
