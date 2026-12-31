@@ -11,3 +11,8 @@ jobs:
       - uses: actions/checkout@v7
       - run: pip install -q pyyaml
       - run: python3 -m pipelines.landmarks.refs "pipelines/landmarks/$LIST" refs
+        if: inputs.list != 'relief.json'
+      - if: inputs.list == 'relief.json'
+        run: |
+          timeout 900 python3 -m pipelines.landmarks.relief pipelines/landmarks/relief.json relief
+          bash pipelines/common/handover.sh relief "try/$NAME"
