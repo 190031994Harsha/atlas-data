@@ -1,0 +1,95 @@
+[
+ {
+  "n": 0,
+  "url": "https://newsonair.gov.in/andhra-pradesh-foundation-stone-laid-for-four-lane-rob-between-guntur-and-nambur/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 79007,
+  "text": 3840
+ },
+ {
+  "n": 1,
+  "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2315288",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 111123,
+  "text": 15933
+ },
+ {
+  "n": 2,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/somanna-highlights-ap-railway-expansion-as-rs-108-cr-guntur-rob-gets-underway-1990821",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 382382,
+  "text": 4228
+ },
+ {
+  "n": 3,
+  "url": "https://swarajyamag.com/infrastructure/railways-begins-rs-108-crore-four-lane-rob-project-between-guntur-and-nambur-in-andhra-pradesh",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 271126,
+  "text": 3326
+ },
+ {
+  "n": 4,
+  "url": "https://www.newkerala.com/news/a/foundation-stone-laid-4-lane-road-over-bridge-between-337.htm",
+  "error": "http 403"
+ },
+ {
+  "n": 5,
+  "url": "https://en.wikipedia.org/wiki/Simhachalam_Temple",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 745207,
+  "text": 79703
+ },
+ {
+  "n": 6,
+  "url": "https://en.wikipedia.org/wiki/Beach_Road,_Visakhapatnam",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 179945,
+  "text": 13466
+ },
+ {
+  "n": 7,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/traffic-diversions-announced-for-shankar-vilas-bridge-works-in-guntur-1958005",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 368552,
+  "text": 3468
+ },
+ {
+  "n": 8,
+  "url": "https://thehansindia.com/andhra-pradesh/centre-releases-rs-98-cr-for-new-flyover-in-guntur-city-914728",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 902113,
+  "text": 3578
+ },
+ {
+  "n": 9,
+  "url": "https://en.wikipedia.org/wiki/Benz_Circle_Flyover",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 92233,
+  "text": 6376
+ },
+ {
+  "n": 10,
+  "url": "https://en.wikipedia.org/wiki/Simhachalam",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 745179,
+  "text": 79696
+ },
+ {
+  "n": 11,
+  "url": "https://en.wikipedia.org/wiki/Visakhapatnam_Port",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 164760,
+  "text": 12165
+ }
+]
