@@ -1,0 +1,47 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.puratattva.in/lepakshi-the-town-of-veerabhadra/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 296927,
+  "text": 31310
+ },
+ {
+  "n": 1,
+  "url": "https://indiancolumbus.blogspot.com/2025/10/lepakshi-temple-layout-veerabhadra.html",
+  "error": "http 429"
+ },
+ {
+  "n": 2,
+  "url": "https://realbharat.org/lepakshi-temple-every-stone-has-a-story-to-tell/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 94214,
+  "text": 14957
+ },
+ {
+  "n": 3,
+  "url": "https://indianvagabond.com/2017/06/30/gandikota-fort/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 390030,
+  "text": 20135
+ },
+ {
+  "n": 4,
+  "url": "https://en.wikipedia.org/wiki/Gandikota",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 178877,
+  "text": 15167
+ },
+ {
+  "n": 5,
+  "url": "https://en.wikipedia.org/wiki/Madhavaraya_Temple,_Gandikota",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 127715,
+  "text": 9247
+ }
+]
