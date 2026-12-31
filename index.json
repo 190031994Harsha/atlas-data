@@ -1,0 +1,81 @@
+[
+ {
+  "n": 0,
+  "url": "https://templesinindiainfo.com/?p=126116",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 76303,
+  "text": 4167
+ },
+ {
+  "n": 1,
+  "url": "https://te.wikipedia.org/wiki/%E0%B0%AE%E0%B0%BE%E0%B0%9A%E0%B1%86%E0%B0%B0%E0%B1%8D%E0%B0%B2",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 186182,
+  "text": 11924
+ },
+ {
+  "n": 2,
+  "url": "https://palnadu.ap.gov.in/about-district/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 140908,
+  "text": 4215
+ },
+ {
+  "n": 3,
+  "url": "https://en.wikipedia.org/wiki/Akividu",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 121268,
+  "text": 8004
+ },
+ {
+  "n": 4,
+  "url": "https://te.wikipedia.org/wiki/%E0%B0%86%E0%B0%95%E0%B0%BF%E0%B0%B5%E0%B1%80%E0%B0%A1%E0%B1%81",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 186688,
+  "text": 10266
+ },
+ {
+  "n": 5,
+  "url": "https://en.wikipedia.org/wiki/Akividu_railway_station",
+  "error": "http 404"
+ },
+ {
+  "n": 6,
+  "url": "https://en.wikipedia.org/wiki/Kolleru_Lake",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 221307,
+  "text": 19462
+ },
+ {
+  "n": 7,
+  "url": "https://westgodavari.ap.gov.in/fisheries/",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 8,
+  "url": "https://en.wikipedia.org/wiki/Akiveedu_railway_station",
+  "error": "http 404"
+ },
+ {
+  "n": 9,
+  "url": "https://en.wikipedia.org/wiki/Palnadu_district",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 252017,
+  "text": 20771
+ },
+ {
+  "n": 10,
+  "url": "https://en.wikipedia.org/wiki/Vijayawada%E2%80%93Nidadavolu_loop_line",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 253260,
+  "text": 9390
+ }
+]
