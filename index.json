@@ -1,0 +1,74 @@
+[
+ {
+  "n": 0,
+  "url": "https://en.wikipedia.org/wiki/Sattenapalle",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 180177,
+  "text": 13417
+ },
+ {
+  "n": 1,
+  "url": "https://en.wikipedia.org/wiki/Pagidipalli%E2%80%93Nallapadu_section",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 160432,
+  "text": 7288
+ },
+ {
+  "n": 2,
+  "url": "https://en.wikipedia.org/wiki/Sattenapalle_railway_station",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 163933,
+  "text": 9647
+ },
+ {
+  "n": 3,
+  "url": "https://en.wikipedia.org/wiki/Vinukonda",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 188969,
+  "text": 15082
+ },
+ {
+  "n": 4,
+  "url": "https://www.thehansindia.com/andhra-pradesh/two-lakh-devotees-attend-vinukonda-tirunallu-752870",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 906648,
+  "text": 4426
+ },
+ {
+  "n": 5,
+  "url": "https://en.wikipedia.org/wiki/Vinukonda_railway_station",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 158079,
+  "text": 9430
+ },
+ {
+  "n": 6,
+  "url": "https://en.wikipedia.org/wiki/Nadikudi%E2%80%93Srikalahasti_section",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 184474,
+  "text": 7037
+ },
+ {
+  "n": 7,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/nsp-committee-urges-early-completion-of-chintalapudi-lift-scheme-1968418",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 370395,
+  "text": 4495
+ },
+ {
+  "n": 8,
+  "url": "https://en.wikipedia.org/wiki/Chintalapudi,_Eluru_district",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 112425,
+  "text": 8816
+ }
+]
