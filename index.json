@@ -1,0 +1,34 @@
+[
+ {
+  "n": 0,
+  "url": "https://en.wikipedia.org/wiki/Duggirala_Gopalakrishnayya",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 163497,
+  "text": 13514
+ },
+ {
+  "n": 1,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/andhra-pradesh-nellimarla-jute-mill-shut-down-employees-in-trouble-1309275",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 368372,
+  "text": 3381
+ },
+ {
+  "n": 2,
+  "url": "https://thehansindia.com/featured/sunday-hans/the-glory-and-story-of-chirala-770849",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 916443,
+  "text": 8586
+ },
+ {
+  "n": 3,
+  "url": "https://en.wikipedia.org/wiki/Chirala",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 209284,
+  "text": 16164
+ }
+]
