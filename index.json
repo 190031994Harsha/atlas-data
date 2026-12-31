@@ -1,0 +1,98 @@
+[
+ {
+  "n": 0,
+  "url": "https://en.wikipedia.org/wiki/Clock_Tower,_Anantapur",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 91522,
+  "text": 6501
+ },
+ {
+  "n": 1,
+  "url": "https://en.wikipedia.org/wiki/Anantapur",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 294097,
+  "text": 27981
+ },
+ {
+  "n": 2,
+  "url": "https://www.deccanchronicle.com/nation/in-other-news/280523/clock-tower-bridge-in-anantapur-to-open-today.html",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 367951,
+  "text": 3099
+ },
+ {
+  "n": 3,
+  "url": "https://en.wikivoyage.org/wiki/Anantapur",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 174713,
+  "text": 10199
+ },
+ {
+  "n": 4,
+  "url": "https://ananthapuramu.ap.gov.in/heritage-tourism/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 144161,
+  "text": 8365
+ },
+ {
+  "n": 5,
+  "url": "https://gdcatp.ac.in/home/collegehistory",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 83120,
+  "text": 19742
+ },
+ {
+  "n": 6,
+  "url": "https://en.wikipedia.org/wiki/Eluru",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 725788,
+  "text": 86195
+ },
+ {
+  "n": 7,
+  "url": "https://en.wikipedia.org/wiki/Eluru_Buddha_Park",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 122027,
+  "text": 7595
+ },
+ {
+  "n": 8,
+  "url": "https://web.archive.org/web/2025/https://eluru.ap.gov.in/about-district/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 129746,
+  "text": 7542
+ },
+ {
+  "n": 9,
+  "url": "https://en.wikipedia.org/wiki/Ongole",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 293139,
+  "text": 28464
+ },
+ {
+  "n": 10,
+  "url": "https://www.thehansindia.com/posts/index/Andhra-Pradesh/2016-05-28/Jewett-Church-celebrates-150-years-of-service/230904",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 914364,
+  "text": 6326
+ },
+ {
+  "n": 11,
+  "url": "https://www.thehansindia.com/news/cities/ongole/ongole-municipality-to-mark-150-yrs-with-a-day-long-celebration-1127100",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 903343,
+  "text": 3557
+ }
+]
