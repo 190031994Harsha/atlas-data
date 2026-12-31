@@ -143,7 +143,7 @@ s:35,s_infant_deaths_2024,9
 s:36,s_infant_deaths_2024,17
 s:37,s_infant_deaths_2024,3
 s:38,s_infant_deaths_2024,
-s:1,s_life_expectancy,74.4
+s:1,s_life_expectancy,
 s:2,s_life_expectancy,74.4
 s:3,s_life_expectancy,70.8
 s:4,s_life_expectancy,
@@ -212,6 +212,6 @@ s:32,s_highways_km,1858
 s:33,s_highways_km,7000
 s:34,s_highways_km,64
 s:35,s_highways_km,331
-s:36,s_highways_km,
+s:36,s_highways_km,4926
 s:37,s_highways_km,
 s:38,s_highways_km,

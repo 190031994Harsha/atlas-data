@@ -261,46 +261,6 @@
    "publish": "figures"
   },
   {
-   "id": "src:in-wp-dholera",
-   "title": "Dholera (Wikipedia)",
-   "publisher": "Wikipedia contributors",
-   "url": "https://en.wikipedia.org/wiki/Dholera",
-   "licence": "CC BY-SA 4.0",
-   "terms_note": "Single figures and facts with a link",
-   "retrieved_at": "2026-12-31",
-   "publish": "figures"
-  },
-  {
-   "id": "src:in-wp-sanand",
-   "title": "Sanand (Wikipedia)",
-   "publisher": "Wikipedia contributors",
-   "url": "https://en.wikipedia.org/wiki/Sanand",
-   "licence": "CC BY-SA 4.0",
-   "terms_note": "Single figures and facts with a link",
-   "retrieved_at": "2026-12-31",
-   "publish": "figures"
-  },
-  {
-   "id": "src:in-wp-jagiroad",
-   "title": "Jagiroad (Wikipedia)",
-   "publisher": "Wikipedia contributors",
-   "url": "https://en.wikipedia.org/wiki/Jagiroad",
-   "licence": "CC BY-SA 4.0",
-   "terms_note": "Single figures and facts with a link",
-   "retrieved_at": "2026-12-31",
-   "publish": "figures"
-  },
-  {
-   "id": "src:in-wp-dharavi",
-   "title": "Dharavi (Wikipedia)",
-   "publisher": "Wikipedia contributors",
-   "url": "https://en.wikipedia.org/wiki/Dharavi",
-   "licence": "CC BY-SA 4.0",
-   "terms_note": "Single figures and facts with a link",
-   "retrieved_at": "2026-12-31",
-   "publish": "figures"
-  },
-  {
    "id": "src:in-pmi-micron",
    "title": "Semiconductor assembly and test plant at Sanand inaugurated, 28 February 2026",
    "publisher": "Prime Minister's Office",
@@ -311,31 +271,11 @@
    "publish": "figures"
   },
   {
-   "id": "src:in-ent-micron",
-   "title": "Micron to scale Sanand chip output",
-   "publisher": "Entrepreneur India",
-   "url": "https://india.entrepreneur.com/business-news/micron-to-scale-sanand-chip-output-to-hundreds-of-millions",
-   "licence": "press report, all rights reserved",
-   "terms_note": "Single figures and facts with a link",
-   "retrieved_at": "2026-12-31",
-   "publish": "figures"
-  },
-  {
    "id": "src:in-pib-jagiroad",
    "title": "Visit to the semiconductor plant at Jagiroad (release 2198056)",
    "publisher": "Press Information Bureau",
    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2198056",
    "licence": "government release",
-   "terms_note": "Single figures and facts with a link",
-   "retrieved_at": "2026-12-31",
-   "publish": "figures"
-  },
-  {
-   "id": "src:in-tata-osat",
-   "title": "Semiconductor assembly and test facility in Assam",
-   "publisher": "Tata Group",
-   "url": "https://tata.com/newsroom/business/first-indian-semiconductor-assembly-test-facility",
-   "licence": "company release",
    "terms_note": "Single figures and facts with a link",
    "retrieved_at": "2026-12-31",
    "publish": "figures"
@@ -555,6 +495,26 @@
    "title": "National Maritime Heritage Complex: phase 1 to be ready by July 2026 (6 May 2026)",
    "publisher": "Asianet Newsable (ANI)",
    "url": "https://newsable.asianetnews.com/india/national-maritime-heritage-complex-phase-1-to-be-ready-by-july-2026-articleshow-7zed5vv",
+   "licence": "press report, all rights reserved",
+   "terms_note": "Single figures and facts with a link",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-mg-vadhvan-review",
+   "title": "Minister reviews the Vadhvan Port project, 14 December 2026",
+   "publisher": "Maritime Gateway",
+   "url": "https://www.maritimegateway.com/sonowal-reviews-%e2%82%b976220-crore-vadhvan-port-project-and-meets-first-terminal-trainees/",
+   "licence": "press report, all rights reserved",
+   "terms_note": "Single figures and facts with a link",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-dg-lothal-2022",
+   "title": "National Maritime Heritage Complex: first phase to complete by March 2024 (10 September 2022)",
+   "publisher": "DeshGujarat",
+   "url": "https://deshgujarat.com/2022/09/10/national-maritime-heritage-complex-1st-phase-to-complete-in-march-2024",
    "licence": "press report, all rights reserved",
    "terms_note": "Single figures and facts with a link",
    "retrieved_at": "2026-12-31",
@@ -1036,18 +996,34 @@
      "source": "src:in-fpj-vadhvan"
     },
     {
+     "date": "2026-03",
+     "text": {
+      "en": "Government tells Parliament that the first phase moves from 2029-30 to 2031-32",
+      "te": "మొదటి దశ గడువు 2029-30 నుంచి 2031-32కు మారిందని ప్రభుత్వం పార్లమెంటుకు తెలిపింది"
+     },
+     "source": "src:in-mg-vadhvan-review"
+    },
+    {
      "date": "2026-06",
      "text": {
       "en": "High Court allows clearing of mangroves for the land fill",
       "te": "భూమి పూడిక కోసం మడ చెట్ల తొలగింపుకు హైకోర్టు అనుమతి"
      },
      "source": "src:in-fpj-vadhvan-hc"
+    },
+    {
+     "date": "2026-09-11",
+     "text": {
+      "en": "Minister says the port is on track for completion by 2030",
+      "te": "ఓడరేవు 2030 నాటికి పూర్తవుతుందని మంత్రి చెప్పారు"
+     },
+     "source": "src:in-aurum-vadhvan"
     }
    ],
    "target": {
-    "date": "2030",
-    "first_target": null,
-    "source": "src:in-aurum-vadhvan"
+    "date": "2032-03",
+    "first_target": "2030-03",
+    "source": "src:in-mg-vadhvan-review"
    },
    "about": {
     "en": "A new deep-water port off the coast of Palghar district, for very large container ships. New road links are planned to carry the goods inland.",
@@ -1703,30 +1679,38 @@
      "source": "src:in-pib-lothal"
     },
     {
+     "date": "2022-09",
+     "text": {
+      "en": "First phase planned for March 2024",
+      "te": "మొదటి దశను 2024 మార్చికి పూర్తి చేయాలని ప్రణాళిక"
+     },
+     "source": "src:in-dg-lothal-2022"
+    },
+    {
+     "date": "2026-05-06",
+     "text": {
+      "en": "Minister sets July 2026 as the target for the first phase",
+      "te": "మొదటి దశకు 2026 జూలైని గడువుగా మంత్రి నిర్ణయించారు"
+     },
+     "source": "src:in-asianet-lothal"
+    },
+    {
      "date": "2026",
      "text": {
       "en": "Phase 1A at about 82 percent; new date 31 October 2026",
       "te": "దశ 1ఎ సుమారు 82 శాతం పూర్తి; కొత్త గడువు 2026 అక్టోబర్ 31"
      },
      "source": "src:in-dd-lothal"
-    },
-    {
-     "date": "2028",
-     "text": {
-      "en": "Whole complex to open (planned)",
-      "te": "మొత్తం సముదాయం ప్రారంభం (ప్రణాళిక)"
-     },
-     "source": "src:in-mg-lothal"
     }
    ],
    "target": {
-    "date": "2026-10-31",
-    "first_target": "2024-03",
-    "source": "src:in-dd-lothal"
+    "date": "2028",
+    "first_target": null,
+    "source": "src:in-mg-lothal"
    },
    "about": {
-    "en": "A large museum park on India's history at sea, near the old Indus Valley port of Lothal. The date given here is that of its first part, phase 1A.",
-    "te": "సింధు నాగరికత నాటి లోథల్ రేవు దగ్గర, భారత సముద్రయాన చరిత్రపై కడుతున్న పెద్ద మ్యూజియం సముదాయం. ఇక్కడ ఇచ్చిన గడువు మొదటి భాగానిది (దశ 1ఎ)."
+    "en": "A large museum park on India's history at sea, near the old Indus Valley port of Lothal. Its first part (phase 1A) had 31 October 2026 as its target; the whole complex is planned to open in 2028.",
+    "te": "సింధు నాగరికత నాటి లోథల్ రేవు దగ్గర, భారత సముద్రయాన చరిత్రపై కడుతున్న పెద్ద మ్యూజియం సముదాయం. మొదటి భాగం (దశ 1ఎ) గడువు 2026 అక్టోబర్ 31; మొత్తం సముదాయాన్ని 2028లో తెరవాలని ప్రణాళిక."
    },
    "mospi": null,
    "confidence": "medium"

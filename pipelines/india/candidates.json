@@ -231,7 +231,10 @@
 24.808
 ],
 "osm": "kangla-gate",
-"radius": 150
+"radius": 150,
+"files": [
+"File:A colossal pair of classical statues dedicated to Kanglasha, the ancient Meitei dragon lion deity, standing inside the Kangla Fort in Imphal.jpg"
+]
 },
 {
 "id": "solomons-temple",
@@ -523,7 +526,12 @@
 11.6739
 ],
 "osm": "cellular-jail",
-"radius": 150
+"radius": 150,
+"files": [
+"File:Cellular Jail, Port Blair.jpg",
+"File:Cellular Jail Entrance.jpg",
+"File:Cellular Jail.jpg"
+]
 },
 {
 "id": "charminar",
