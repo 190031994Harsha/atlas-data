@@ -1,0 +1,98 @@
+[
+ {
+  "n": 0,
+  "url": "https://en.wikipedia.org/wiki/Gudivada",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 239035,
+  "text": 21583
+ },
+ {
+  "n": 1,
+  "url": "https://en.wikipedia.org/wiki/Gudivada_Junction_railway_station",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 141995,
+  "text": 11483
+ },
+ {
+  "n": 2,
+  "url": "https://te.wikipedia.org/wiki/%E0%B0%97%E0%B1%81%E0%B0%A1%E0%B0%BF%E0%B0%B5%E0%B0%BE%E0%B0%A1",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 259184,
+  "text": 22971
+ },
+ {
+  "n": 3,
+  "url": "https://en.wikipedia.org/wiki/Pedana",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 179480,
+  "text": 14983
+ },
+ {
+  "n": 4,
+  "url": "https://en.wikipedia.org/wiki/Pedana_kalamkari",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 88816,
+  "text": 4796
+ },
+ {
+  "n": 5,
+  "url": "https://en.wikipedia.org/wiki/Vuyyuru",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 200468,
+  "text": 19855
+ },
+ {
+  "n": 6,
+  "url": "https://www.kcpsugar.com/?p=894",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 180975,
+  "text": 5962
+ },
+ {
+  "n": 7,
+  "url": "https://www.kcpsugar.com/wp-content/uploads/2022/07/Details-of-Company-Buisness-1.pdf",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 180975,
+  "text": 5962
+ },
+ {
+  "n": 8,
+  "url": "https://en.wikipedia.org/wiki/YSR_Tadigadapa",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 109120,
+  "text": 7253
+ },
+ {
+  "n": 9,
+  "url": "https://en.wikipedia.org/wiki/Tadigadapa",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 108824,
+  "text": 7216
+ },
+ {
+  "n": 10,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ysr-tadigadapa-is-only-tadigadapa-now-1910966",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 363466,
+  "text": 2437
+ },
+ {
+  "n": 11,
+  "url": "https://prsindia.org/files/bills_acts/bills_states/andhra-pradesh/2025/Bill25of2025AP.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 464082,
+  "text": 3827
+ }
+]
