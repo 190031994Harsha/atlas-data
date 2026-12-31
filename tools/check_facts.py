@@ -548,7 +548,7 @@ def show(root: Path, n: int, seed: int, flagship: bool) -> None:
     """A reading list for the person or program that opens the sources again."""
     src, out, rows = cc.sources(root), root / "out", []
     for p in sorted(out.rglob("*.json")):
-        d = cc.read_json(p); rel = str(p.relative_to(root))
+        d = cc.read_json(p); rel = p.relative_to(root).as_posix()
         if flagship and "projects/item/" in rel and d.get("confidence") == "high" and d.get("today"):
             rows += [(rel, "status", d["status"], d["status_as_of"], text_of(d["name"]), s) for s in sorted({x["source"] for _, x in walk(d) if isinstance(x.get("source"), str)})]
         elif not flagship:
