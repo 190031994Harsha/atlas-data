@@ -1,0 +1,89 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.the2states.com/raheja-group-to-invest-%E2%82%B92172-crore-in-vizag/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 264916,
+  "text": 3942
+ },
+ {
+  "n": 1,
+  "url": "https://www.bizzbuzz.news/national/andhrapradesh/raheja-group-mulls2172-cr-investment-in-it-commercial-towers-in-vizag-1375207",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 270428,
+  "text": 4512
+ },
+ {
+  "n": 2,
+  "url": "https://www.stockgro.club/posts/nikita-jaiswal/premier-energies-approves-5-947-crore-wafer-plant-491738ce-5937-4825-9ee3-7d96acca4a30/",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 322772,
+  "text": 8272
+ },
+ {
+  "n": 3,
+  "url": "https://www.pv-tech.org/premier-energies-moves-ahead-with-10gw-ingot-wafer-facility-in-andhra-pradesh-india/",
+  "error": "http 403"
+ },
+ {
+  "n": 4,
+  "url": "https://www.energetica-india.net/news/premier-energies-to-launch-solar-manufacturing-hub-in-nellore-andhra-pradesh",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 55996,
+  "text": 6444
+ },
+ {
+  "n": 5,
+  "url": "https://www.angelone.in/news/economy/andhra-pradesh-government-allots-854-97-acres-for-reliance-s-1-08-lakh-crore-ai-data-centre",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 261247,
+  "text": 18246
+ },
+ {
+  "n": 6,
+  "url": "https://swarajyamag.com/infrastructure/andhra-pradesh-approves-rs-31387-crore-green-ai-data-centre-in-visakhapatnam-with-512-mw-capacity",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 274275,
+  "text": 3068
+ },
+ {
+  "n": 7,
+  "url": "https://www.newsbytesapp.com/news/business/renew-energy-awaiting-andhra-pradesh-nod-for-rs85200cr-data-center/tldr",
+  "error": "http 403"
+ },
+ {
+  "n": 8,
+  "url": "https://environmentclearance.nic.in/writereaddata/Online/TOR/09_Aug_2022_17521554311602747PFR.pdf",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
+ },
+ {
+  "n": 9,
+  "url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/after-two-decades-lull-ksez-starts-luring-industries-has-mous-of-15l-crore-1971552",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 80000,
+  "text": 5024
+ },
+ {
+  "n": 10,
+  "url": "https://chemindigest.com/apollo-to-invest-funds-to-expand-andhra-pradesh-plant-capacity-by-fy29/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 468269,
+  "text": 11647
+ },
+ {
+  "n": 11,
+  "url": "https://thesouthfirst.com/andhrapradesh/andhra-pradesh-it-minister-lokesh-lays-foundation-for-lg-facility-in-sri-city",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 131062,
+  "text": 6341
+ }
+]
