@@ -1,0 +1,42 @@
+[
+ {
+  "n": 0,
+  "url": "https://thehindubhaskar.blogspot.com/2014/03/town-hall-in-shambles-hindu.html",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 60853,
+  "text": 4050
+ },
+ {
+  "n": 1,
+  "url": "https://www.thehansindia.com/posts/index/Hans/2014-12-18/Rajahmundrys-abode-of-reforms/121812",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 911844,
+  "text": 6392
+ },
+ {
+  "n": 2,
+  "url": "https://chapter.intach.org/godavari-chapters/heritage4.html",
+  "status": 200,
+  "type": "text/html",
+  "bytes": 4312,
+  "text": 1410
+ },
+ {
+  "n": 3,
+  "url": "https://en.wikipedia.org/wiki/Kandukuri_Veeresalingam",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 179786,
+  "text": 16008
+ },
+ {
+  "n": 4,
+  "url": "https://deccanchronicle.com/southern-states/andhra-pradesh/veeresalingams-town-hall-seeks-donations-for-maintenance-1868268",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 371143,
+  "text": 4873
+ }
+]
