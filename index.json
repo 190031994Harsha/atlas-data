@@ -1,0 +1,89 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/traffic-diversions-announced-for-shankar-vilas-bridge-works-in-guntur-1958005",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 368552,
+  "text": 3468
+ },
+ {
+  "n": 1,
+  "url": "https://www.thehansindia.com/andhra-pradesh/agency-entrusted-with-demolition-of-bridge-at-shankar-vilas-1032646",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 913512,
+  "text": 6109
+ },
+ {
+  "n": 2,
+  "url": "https://thehansindia.com/andhra-pradesh/centre-releases-rs-98-cr-for-new-flyover-in-guntur-city-914728",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 908399,
+  "text": 4901
+ },
+ {
+  "n": 3,
+  "url": "https://thehansindia.com/posts/index/Andhra-Pradesh/2016-10-26/Brodipet-needs-another-flyover/261011",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 915436,
+  "text": 7003
+ },
+ {
+  "n": 4,
+  "url": "https://museumsofindia.org/museum/10015/baudhasree-archaeological-museum",
+  "error": "http 503"
+ },
+ {
+  "n": 5,
+  "url": "https://www.business-standard.com/article/Markets/Fresh-crop-seen-boosting-Guntur-chilli-mandi-volumes-105092201013_1.html",
+  "error": "http 403"
+ },
+ {
+  "n": 6,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/accelerate-construction-of-robs-in-guntur-pemmasani-1941748",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 365226,
+  "text": 2800
+ },
+ {
+  "n": 7,
+  "url": "https://en.wikipedia.org/wiki/Transport_in_Guntur",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 734599,
+  "text": 64244
+ },
+ {
+  "n": 8,
+  "url": "https://en.wikipedia.org/wiki/Guntur_Medical_College",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 117240,
+  "text": 9363
+ },
+ {
+  "n": 9,
+  "url": "https://theprint.in/india/1-landmark-2-stories-no-clarity-on-name-this-is-aps-jinnah-tower-at-heart-of-jagan-bjp-row/815078",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 1853,
+  "text": 84
+ },
+ {
+  "n": 10,
+  "url": "https://gmcguntur.ap.gov.in/engineering",
+  "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+ },
+ {
+  "n": 11,
+  "url": "https://en.wikipedia.org/wiki/Hindu_College,_Guntur",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 126610,
+  "text": 10200
+ }
+]
