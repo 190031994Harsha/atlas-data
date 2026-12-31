@@ -1,0 +1,19 @@
+12-31 12:31:56.226  4340  4436 E chromium: [ERROR:simple_version_upgrade.cc(152)] Failed to write a new fake index.
+12-31 12:31:56.229  4340  4437 E chromium: [ERROR:simple_version_upgrade.cc(152)] Failed to write a new fake index.
+12-31 12:31:57.358  4340  4340 I Atlas   : Atlas: test note
+12-31 12:32:02.468  4340  4340 I Atlas   : Atlas: test note
+12-31 12:32:12.514  4340  4340 I Atlas   : Atlas: test note
+12-31 12:32:32.549  4340  4340 I Atlas   : Atlas: test note
+12-31 12:33:12.590  4340  4340 I Atlas   : Atlas: test note
+12-31 12:34:27.338  8514  8514 I Atlas   : Atlas: test note
+12-31 12:34:32.357  8514  8514 I Atlas   : Atlas: test note
+12-31 12:34:42.376  8514  8514 I Atlas   : Atlas: test note
+12-31 12:35:02.391  8514  8514 I Atlas   : Atlas: test note
+12-31 12:35:42.406  8514  8514 I Atlas   : Atlas: test note
+12-31 12:36:39.726  9820  9873 W chromium: [WARNING:dns_config_service_android.cc(115)] Failed to read DnsConfig.
+12-31 12:36:39.888  9820  9820 I Atlas   : Atlas: test note
+12-31 12:36:44.907  9820  9820 I Atlas   : Atlas: test note
+12-31 12:36:54.923  9820  9820 I Atlas   : Atlas: test note
+12-31 12:37:14.943  9820  9820 I Atlas   : Atlas: test note
+12-31 12:37:54.960  9820  9820 I Atlas   : Atlas: test note
+12-31 12:38:46.441  9820  9820 I Atlas   : Atlas: test note

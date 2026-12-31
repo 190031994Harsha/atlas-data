@@ -1,0 +1,600 @@
+12-31 12:49:57.669  7234  7298 E chromium:                   if ((((webgl_fa7f624db8ab37d1 < <number>) && (!webgl_8ebb304dcf987666)) && (webgl_923fda302fcd342 < <number>)))
+12-31 12:49:57.669  7234  7298 E chromium:                   {
+12-31 12:49:57.669  7234  7298 E chromium:                     discard;
+12-31 12:49:57.669  7234  7298 E chromium:                   }
+12-31 12:49:57.669  7234  7298 E chromium:                   const highp float s18e3 = <number>;
+12-31 12:49:57.669  7234  7298 E chromium:                   (webgl_af8fa9a77f5d5ef6 = mix(vec3(0.16, 0.16, 0.16), (webgl_b85d8bb90a795ac0 * s18e3), <number>));
+12-31 12:49:57.669  7234  7298 E chromium:                 }
+12-31 12:49:57.669  7234  7298 E chromium:                 else
+12-31 12:49:57.669  7234  7298 E chromium:                 {
+12-31 12:49:57.669  7234  7298 E chromium:                   const highp int s18e4 = 8;
+12-31 12:49:57.669  7234  7298 E chromium:                   if ((webgl_f906dc94cbf2ab16 == s18e4))
+12-31 12:49:57.669  7234  7298 E chromium:                   {
+12-31 12:49:57.669  7234  7298 E chromium:                     (webgl_af8fa9a77f5d5ef6 = vec3(0.02, 0.02, 0.02));
+12-31 12:49:57.669  7234  7298 E chromium:                   }
+12-31 12:49:57.669  7234  7298 E chromium:                   else
+12-31 12:49:57.669  7234  7298 E chromium:                   {
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp int s18e5 = 9;
+12-31 12:49:57.669  7234  7298 E chromium:                     if ((webgl_f906dc94cbf2ab16 == s18e5))
+12-31 12:49:57.669  7234  7298 E chromium:                     {
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s18e6 = 2.0;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s18e7 = 7.0;
+12-31 12:49:57.669  7234  7298 E chromium:                     highp float webgl_7cac0bd1a28a3c29 = webgl_181b8552835f28b5(vec3(webgl_43996f27e0337d4.x, s18e6, s18e7));
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp vec3 s18e8 = vec3(<number>, 0.16, <number>);
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp vec3 s18e9 = vec3(<number>, <number>, <number>);
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp vec3 s18ea = vec3(<number>, <number>, <number>);
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp vec3 s18eb = vec3(0.5, <number>, 0.1);
+12-31 12:49:57.669  7234  7298 E chromium:                     highp vec3 webgl_2420662cd003acfa = (((webgl_7cac0bd1a28a3c29 < <number>)) ? (s18e8) : ((((webgl_7cac0bd1a28a3c29 < <number>)) ? (s18e9) : ((((webgl_7cac0bd1a28a3c29 < 0.75)) ? (s18ea) : (s18eb))))));
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s18ec = 1.4;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s18ed = 0.5;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s18ee = 2.0;
+12-31 12:49:57.669  7234  7298 E chromium:                     highp float webgl_f53b663898aab9d3 = smoothstep(<number>, <number>, (abs((fract((webgl_a64ad46774c18510.x * s18ec)) - s18ed)) * s18ee));
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp vec3 s18ef = vec3(0.62, 0.62, 0.62);
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s18f0 = 1.25;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s18f1 = <number>;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s18f2 = 0.75;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s18f3 = <number>;
+12-31 12:49:57.669  7234  7298 E chromium:                     (webgl_af8fa9a77f5d5ef6 = (mix(webgl_2420662cd003acfa, (((webgl_7cac0bd1a28a3c29 > 0.5)) ? (s18ef) : ((webgl_2420662cd003acfa * s18f0))), (webgl_f53b663898aab9d3 * s18f1)) * (s18f2 + (s18f3 * webgl_407702aa97da7ae3.y))));
+12-31 12:49:57.669  7234  7298 E chromium:                     }
+12-31 12:49:57.669  7234  7298 E chromium:                     else
+12-31 12:49:57.669  7234  7298 E chromium:                     {
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp int s18f4 = 10;
+12-31 12:49:57.669  7234  7298 E chromium:                     if ((webgl_f906dc94cbf2ab16 == s18f4))
+12-31 12:49:57.669  7234  7298 E chromium:                     {
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s18f5 = 6.0;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s18f6 = 3.0;
+12-31 12:49:57.669  7234  7298 E chromium:                     highp float webgl_7cac0bd1a28a3c29 = webgl_181b8552835f28b5(vec3(webgl_43996f27e0337d4.x, s18f5, s18f6));
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s18f7 = 1.0;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s18f8 = 9.0;
+12-31 12:49:57.669  7234  7298 E chromium:                     highp float webgl_9377a7185b56856b = webgl_181b8552835f28b5(vec3(webgl_43996f27e0337d4.x, s18f7, s18f8));
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp vec3 s18f9 = vec3(<number>, <number>, <number>);
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp vec3 s18fa = vec3(<number>, 0.12, <number>);
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp vec3 s18fb = vec3(<number>, <number>, <number>);
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp vec3 s18fc = vec3(0.02, <number>, 0.1);
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp vec3 s18fd = vec3(<number>, <number>, <number>);
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp vec3 s18fe = vec3(0.1, 0.1, 0.1);
+12-31 12:49:57.669  7234  7298 E chromium:                     highp vec3 webgl_2420662cd003acfa = (((webgl_7cac0bd1a28a3c29 < 0.2)) ? (s18f9) : ((((webgl_7cac0bd1a28a3c29 < 0.38)) ? (s18fa) : ((((webgl_7cac0bd1a28a3c29 < <number>)) ? (s18fb) : ((((webgl_7cac0bd1a28a3c29 < <number>)) ? (s18fc) : ((((webgl_7cac0bd1a28a3c29 < <number>)) ? (s18fd) : (s18fe))))))))));
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s18ff = <number>;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s1900 = 0.25;
+12-31 12:49:57.669  7234  7298 E chromium:                     (webgl_af8fa9a77f5d5ef6 = (webgl_2420662cd003acfa * (s18ff + (s1900 * webgl_407702aa97da7ae3.y))));
+12-31 12:49:57.669  7234  7298 E chromium:                     if ((abs(webgl_913bf6e156bb077c.z) < 0.5))
+12-31 12:49:57.669  7234  7298 E chromium:                     {
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s1901 = <number>;
+12-31 12:49:57.669  7234  7298 E chromium:                     (webgl_af8fa9a77f5d5ef6 = mix(webgl_af8fa9a77f5d5ef6, (webgl_af8fa9a77f5d5ef6 * s1901), step(webgl_a64ad46774c18510.x, <number>)));
+12-31 12:49:57.669  7234  7298 E chromium:                     }
+12-31 12:49:57.669  7234  7298 E chromium:                     if ((webgl_e1f779cfdf4fc673 > 0.0))
+12-31 12:49:57.669  7234  7298 E chromium:                     {
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s1902 = 8.0;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s1903 = 5.0;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s1904 = <number>;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s1905 = 1.0;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s1906 = <number>;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s1907 = <number>;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s1908 = 1.9;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s1909 = -1.6;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s190a = <number>;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s190b = 3.5;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s190c = <number>;
+12-31 12:49:57.669  7234  7298 E chromium:                     (webgl_a3fa687e610e8127 = (((webgl_af8fa9a77f5d5ef6 * webgl_a1439b6f49d89883()) * (((webgl_181b8552835f28b5(vec3(webgl_43996f27e0337d4.x, s1902, s1903)) < (webgl_fde090d2b1d00cc2.y + s1904))) ? (s1905) : (s1906))) * (((webgl_9377a7185b56856b < 0.34)) ? (s1907) : ((((webgl_9377a7185b56856b < <number>)) ? ((s1908 * exp((s1909 * abs((webgl_a64ad46774c18510.y - (((webgl_9377a7185b56856b < <number>)) ? (s190a) : (s190b)))))))) : (s190c))))));
+12-31 12:49:57.669  7234  7298 E chromium:                     }
+12-31 12:49:57.669  7234  7298 E chromium:                     }
+12-31 12:49:57.669  7234  7298 E chromium:                     else
+12-31 12:49:57.669  7234  7298 E chromium:                     {
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp int s190d = 11;
+12-31 12:49:57.669  7234  7298 E chromium:                     if ((webgl_f906dc94cbf2ab16 == s190d))
+12-31 12:49:57.669  7234  7298 E chromium:                     {
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s190e = <number>;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s190f = 0.5;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s1910 = <number>;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s1911 = <number>;
+12-31 12:49:57.669  7234  7298 E chromium:                     (webgl_af8fa9a77f5d5ef6 = ((webgl_102d49b1991c102e(vec3(<number>, <number>, 0.47)) * (s190e + (s190f * webgl_407702aa97da7ae3.y))) * (s1910 + (s1911 * webgl_f46997e4bdf622cf.x))));
+12-31 12:49:57.669  7234  7298 E chromium:                     }
+12-31 12:49:57.669  7234  7298 E chromium:                     else
+12-31 12:49:57.669  7234  7298 E chromium:                     {
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp int s1912 = 12;
+12-31 12:49:57.669  7234  7298 E chromium:                     if ((webgl_f906dc94cbf2ab16 == s1912))
+12-31 12:49:57.669  7234  7298 E chromium:                     {
+12-31 12:49:57.669  7234  7298 E chromium:                     (webgl_af8fa9a77f5d5ef6 = vec3(0.75, 0.5, 0.12));
+12-31 12:49:57.669  7234  7298 E chromium:                     (webgl_69a4fd5b0993af3c = <number>);
+12-31 12:49:57.669  7234  7298 E chromium:                     }
+12-31 12:49:57.669  7234  7298 E chromium:                     else
+12-31 12:49:57.669  7234  7298 E chromium:                     {
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp int s1913 = 13;
+12-31 12:49:57.669  7234  7298 E chromium:                     if ((webgl_f906dc94cbf2ab16 == s1913))
+12-31 12:49:57.669  7234  7298 E chromium:                     {
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp vec3 s1914 = vec3(<number>, <number>, <number>);
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s1915 = <number>;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s1916 = 0.2;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s1917 = 0.5;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s1918 = <number>;
+12-31 12:49:57.669  7234  7298 E chromium:                     (webgl_af8fa9a77f5d5ef6 = ((s1914 * (s1915 + (s1916 * webgl_407702aa97da7ae3.y))) * (((webgl_913bf6e156bb077c.z > 0.5)) ? (s1917) : (s1918))));
+12-31 12:49:57.669  7234  7298 E chromium:                     }
+12-31 12:49:57.669  7234  7298 E chromium:                     else
+12-31 12:49:57.669  7234  7298 E chromium:                     {
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp int s1919 = 14;
+12-31 12:49:57.669  7234  7298 E chromium:                     if ((webgl_f906dc94cbf2ab16 == s1919))
+12-31 12:49:57.669  7234  7298 E chromium:                     {
+12-31 12:49:57.669  7234  7298 E chromium:                     (webgl_af8fa9a77f5d5ef6 = vec3(<number>, <number>, <number>));
+12-31 12:49:57.669  7234  7298 E chromium:                     }
+12-31 12:49:57.669  7234  7298 E chromium:                     else
+12-31 12:49:57.669  7234  7298 E chromium:                     {
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp int s191a = 15;
+12-31 12:49:57.669  7234  7298 E chromium:                     if ((webgl_f906dc94cbf2ab16 == s191a))
+12-31 12:49:57.669  7234  7298 E chromium:                     {
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s191b = <number>;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s191c = 12.0;
+12-31 12:49:57.669  7234  7298 E chromium:                     highp vec2 webgl_f11883644371609f = vec2((webgl_a64ad46774c18510.x * s191b), (webgl_a64ad46774c18510.y * s191c));
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s191d = 0.5;
+12-31 12:49:57.669  7234  7298 E chromium:                     (webgl_f11883644371609f.x += (s191d * mod(floor(webgl_f11883644371609f.y), 2.0)));
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s191e = 1.2;
+12-31 12:49:57.669  7234  7298 E chromium:                     highp float webgl_fa7f624db8ab37d1 = clamp((s191e - fwidth(webgl_f11883644371609f.y)), 0.0, 1.0);
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s191f = 0.5;
+12-31 12:49:57.669  7234  7298 E chromium:                     highp vec2 webgl_4d6affc453758824 = abs((fract(webgl_f11883644371609f) - s191f));
+12-31 12:49:57.669  7234  7298 E chromium:                     highp float webgl_ca2971eec2444330 = (max(smoothstep(0.44, 0.5, webgl_4d6affc453758824.x), smoothstep(<number>, 0.5, webgl_4d6affc453758824.y)) * webgl_fa7f624db8ab37d1);
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s1920 = 0.75;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s1921 = 0.5;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s1922 = 3.0;
+12-31 12:49:57.669  7234  7298 E chromium:                     (webgl_af8fa9a77f5d5ef6 = mix((webgl_102d49b1991c102e(vec3(<number>, 0.34, <number>)) * (s1920 + (s1921 * webgl_181b8552835f28b5(vec3(floor(webgl_f11883644371609f), s1922))))), vec3(<number>, 0.38, <number>), webgl_ca2971eec2444330));
+12-31 12:49:57.669  7234  7298 E chromium:                     }
+12-31 12:49:57.669  7234  7298 E chromium:                     else
+12-31 12:49:57.669  7234  7298 E chromium:                     {
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp int s1923 = 18;
+12-31 12:49:57.669  7234  7298 E chromium:                     if ((webgl_f906dc94cbf2ab16 == s1923))
+12-31 12:49:57.669  7234  7298 E chromium:                     {
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp vec3 s1924 = vec3(0.1, <number>, <number>);
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s1925 = <number>;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s1926 = <number>;
+12-31 12:49:57.669  7234  7298 E chromium:                     (webgl_af8fa9a77f5d5ef6 = (s1924 * (s1925 + (s1926 * webgl_407702aa97da7ae3.y))));
+12-31 12:49:57.669  7234  7298 E chromium:                     }
+12-31 12:49:57.669  7234  7298 E chromium:                     else
+12-31 12:49:57.669  7234  7298 E chromium:                     {
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp int s1927 = 17;
+12-31 12:49:57.669  7234  7298 E chromium:                     if ((webgl_f906dc94cbf2ab16 == s1927))
+12-31 12:49:57.669  7234  7298 E chromium:                     {
+12-31 12:49:57.669  7234  7298 E chromium:                     (webgl_af8fa9a77f5d5ef6 = vec3(<number>, <number>, 0.1));
+12-31 12:49:57.669  7234  7298 E chromium:                     (webgl_69a4fd5b0993af3c = 1.0);
+12-31 12:49:57.669  7234  7298 E chromium:                     (webgl_16acd0245a4d4c65 = 1.0);
+12-31 12:49:57.669  7234  7298 E chromium:                     }
+12-31 12:49:57.669  7234  7298 E chromium:                     else
+12-31 12:49:57.669  7234  7298 E chromium:                     {
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp int s1928 = 20;
+12-31 12:49:57.669  7234  7298 E chromium:                     if ((webgl_f906dc94cbf2ab16 == s1928))
+12-31 12:49:57.669  7234  7298 E chromium:                     {
+12-31 12:49:57.669  7234  7298 E chromium:                     (webgl_af8fa9a77f5d5ef6 = vec3(0.34, <number>, 0.38));
+12-31 12:49:57.669  7234  7298 E chromium:                     (webgl_69a4fd5b0993af3c = <number>);
+12-31 12:49:57.669  7234  7298 E chromium:                     }
+12-31 12:49:57.669  7234  7298 E chromium:                     else
+12-31 12:49:57.669  7234  7298 E chromium:                     {
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp int s1929 = 21;
+12-31 12:49:57.669  7234  7298 E chromium:                     if ((webgl_f906dc94cbf2ab16 == s1929))
+12-31 12:49:57.669  7234  7298 E chromium:                     {
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp vec3 s192a = vec3(<number>, <number>, 0.1);
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s192b = <number>;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s192c = <number>;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s192d = <number>;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s192e = <number>;
+12-31 12:49:57.669  7234  7298 E chromium:                     (webgl_af8fa9a77f5d5ef6 = ((s192a * (s192b + (s192c * webgl_407702aa97da7ae3.y))) * (s192d + (s192e * webgl_f46997e4bdf622cf.x))));
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s192f = 1.4;
+12-31 12:49:57.669  7234  7298 E chromium:                     (webgl_a3fa687e610e8127 = (((webgl_af8fa9a77f5d5ef6 * webgl_182bfc747e018034(webgl_25032e1c8d2b74c.xy)) * webgl_e1f779cfdf4fc673) * s192f));
+12-31 12:49:57.669  7234  7298 E chromium:                     }
+12-31 12:49:57.669  7234  7298 E chromium:                     else
+12-31 12:49:57.669  7234  7298 E chromium:                     {
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp int s1930 = 22;
+12-31 12:49:57.669  7234  7298 E chromium:                     if ((webgl_f906dc94cbf2ab16 == s1930))
+12-31 12:49:57.669  7234  7298 E chromium:                     {
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s1931 = 2.2;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s1932 = <number>;
+12-31 12:49:57.669  7234  7298 E chromium:                     highp vec2 webgl_f11883644371609f = vec2((webgl_a64ad46774c18510.x * s1931), (webgl_a64ad46774c18510.y * s1932));
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s1933 = 1.3;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s1934 = 2.2;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s1935 = 2.0;
+12-31 12:49:57.669  7234  7298 E chromium:                     highp float webgl_fa7f624db8ab37d1 = clamp((s1933 - (fwidth((webgl_a64ad46774c18510.x * s1934)) * s1935)), 0.0, 1.0);
+12-31 12:49:57.669  7234  7298 E chromium:                     (webgl_af8fa9a77f5d5ef6 = mix(vec3(<number>, 0.215, 0.145), vec3(<number>, 0.13, 0.105), smoothstep(<number>, 0.75, webgl_407702aa97da7ae3.y)));
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s1936 = <number>;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s1937 = 0.56;
+12-31 12:49:57.669  7234  7298 E chromium:                     (webgl_af8fa9a77f5d5ef6 *= (s1936 + (s1937 * mix(0.5, texture(webgl_33d289bd55872ecf, webgl_f11883644371609f).x, webgl_fa7f624db8ab37d1))));
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s1938 = 1.0;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s1939 = 0.12;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s193a = <number>;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s193b = 0.5;
+12-31 12:49:57.669  7234  7298 E chromium:                     (webgl_af8fa9a77f5d5ef6 *= (s1938 - ((s1939 * smoothstep(0.2, 1.0, fract(((webgl_a64ad46774c18510.y * s193a) + (webgl_407702aa97da7ae3.y * s193b))))) * webgl_fa7f624db8ab37d1)));
+12-31 12:49:57.669  7234  7298 E chromium:                     }
+12-31 12:49:57.669  7234  7298 E chromium:                     else
+12-31 12:49:57.669  7234  7298 E chromium:                     {
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp int s193c = 26;
+12-31 12:49:57.669  7234  7298 E chromium:                     if ((webgl_f906dc94cbf2ab16 == s193c))
+12-31 12:49:57.669  7234  7298 E chromium:                     {
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s193d = 1.2;
+12-31 12:49:57.669  7234  7298 E chromium:                     highp float webgl_fa7f624db8ab37d1 = (fwidth(webgl_8a2cd551af4855fd.x) / s193d);
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp vec3 s193e = vec3(<number>, <number>, <number>);
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s193f = <number>;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s1940 = 0.5;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s1941 = 1.2;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s1942 = 1.4;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s1943 = <number>;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s1944 = 0.75;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s1945 = <number>;
+12-31 12:49:57.669  7234  7298 E chromium:                     (webgl_af8fa9a77f5d5ef6 = (((webgl_913bf6e156bb077c.z > 0.5)) ? (((((webgl_7e471acfcf109568 == 1)) ? (s193e) : (mix(vec3(<number>, 0.22, 0.14), vec3(<number>, 0.13, <number>), smoothstep(0.38, <number>, webgl_407702aa97da7ae3.y)))) * (s193f + (s1940 * webgl_f46997e4bdf622cf.x)))) : ((mix(vec3(0.015, 0.015, 0.015), vec3(<number>, <number>, 0.02), mix(step(0.5, fract((webgl_8a2cd551af4855fd.x / s1941))), 0.5, clamp(((webgl_fa7f624db8ab37d1 * s1942) - s1943), 0.0, 1.0))) * (s1944 + (s1945 * webgl_407702aa97da7ae3.y))))));
+12-31 12:49:57.669  7234  7298 E chromium:                     }
+12-31 12:49:57.669  7234  7298 E chromium:                     else
+12-31 12:49:57.669  7234  7298 E chromium:                     {
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp int s1946 = 27;
+12-31 12:49:57.669  7234  7298 E chromium:                     if ((webgl_f906dc94cbf2ab16 == s1946))
+12-31 12:49:57.669  7234  7298 E chromium:                     {
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s1947 = 1.3;
+12-31 12:49:57.669  7234  7298 E chromium:                     (webgl_af8fa9a77f5d5ef6 = (mix(vec3(<number>, <number>, 0.022), vec3(0.11, 0.16, 0.035), webgl_f46997e4bdf622cf.y) * (<number> + (<number> * texture(webgl_33d289bd55872ecf, (webgl_8a2cd551af4855fd * s1947)).x))));
+12-31 12:49:57.669  7234  7298 E chromium:                     }
+12-31 12:49:57.669  7234  7298 E chromium:                     else
+12-31 12:49:57.669  7234  7298 E chromium:                     {
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp int s1948 = 28;
+12-31 12:49:57.669  7234  7298 E chromium:                     if ((webgl_f906dc94cbf2ab16 == s1948))
+12-31 12:49:57.669  7234  7298 E chromium:                     {
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s1949 = 1.5;
+12-31 12:49:57.669  7234  7298 E chromium:                     highp vec2 webgl_f11883644371609f = (webgl_8a2cd551af4855fd / s1949);
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s194a = 0.5;
+12-31 12:49:57.669  7234  7298 E chromium:                     (webgl_f11883644371609f.y += (s194a * mod(floor(webgl_f11883644371609f.x), 2.0)));
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s194b = 0.5;
+12-31 12:49:57.669  7234  7298 E chromium:                     highp vec2 webgl_4d6affc453758824 = abs((fract(webgl_f11883644371609f) - s194b));
+12-31 12:49:57.669  7234  7298 E chromium:                     highp float webgl_fa7f624db8ab37d1 = max(fwidth(webgl_f11883644371609f.x), fwidth(webgl_f11883644371609f.y));
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp vec3 s194c = vec3(<number>, <number>, <number>);
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s194d = <number>;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s194e = <number>;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s194f = <number>;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s1950 = 0.12;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s1951 = 2.0;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s1952 = 1.0;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s1953 = <number>;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s1954 = 0.47;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s1955 = 1.2;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s1956 = 3.0;
+12-31 12:49:57.669  7234  7298 E chromium:                     (webgl_af8fa9a77f5d5ef6 = (((s194c * (s194d + (s194e * webgl_407702aa97da7ae3.y))) * (s194f + (s1950 * webgl_181b8552835f28b5(vec3(floor(webgl_f11883644371609f), s1951))))) * (s1952 - ((s1953 * smoothstep((s1954 - webgl_fa7f624db8ab37d1), <number>, max(webgl_4d6affc453758824.x, webgl_4d6affc453758824.y))) * clamp((s1955 - (webgl_fa7f624db8ab37d1 * s1956)), 0.0, 1.0)))));
+12-31 12:49:57.669  7234  7298 E chromium:                     }
+12-31 12:49:57.669  7234  7298 E chromium:                     else
+12-31 12:49:57.669  7234  7298 E chromium:                     {
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp int s1957 = 29;
+12-31 12:49:57.669  7234  7298 E chromium:                     if ((webgl_f906dc94cbf2ab16 == s1957))
+12-31 12:49:57.669  7234  7298 E chromium:                     {
+12-31 12:49:57.669  7234  7298 E chromium:                     (webgl_af8fa9a77f5d5ef6 = vec3(0.02, 0.02, 0.02));
+12-31 12:49:57.669  7234  7298 E chromium:                     }
+12-31 12:49:57.669  7234  7298 E chromium:                     else
+12-31 12:49:57.669  7234  7298 E chromium:                     {
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp int s1958 = 31;
+12-31 12:49:57.669  7234  7298 E chromium:                     if ((webgl_f906dc94cbf2ab16 == s1958))
+12-31 12:49:57.669  7234  7298 E chromium:                     {
+12-31 12:49:57.669  7234  7298 E chromium:                     if ((webgl_7e471acfcf109568 == 0))
+12-31 12:49:57.669  7234  7298 E chromium:                     {
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s1959 = 0.62;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s195a = 0.5;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s195b = <number>;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s195c = <number>;
+12-31 12:49:57.669  7234  7298 E chromium:                     (webgl_af8fa9a77f5d5ef6 = ((mix(webgl_102d49b1991c102e(vec3(0.5, <number>, 0.34)), webgl_102d49b1991c102e(vec3(<number>, <number>, <number>)), webgl_1d97fdcd2d3da347) * (s1959 + (s195a * webgl_407702aa97da7ae3.y))) * (s195b + (s195c * webgl_f46997e4bdf622cf.x))));
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s195d = <number>;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s195e = 0.5;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s195f = <number>;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s1960 = <number>;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s1961 = <number>;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s1962 = <number>;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s1963 = 1.0;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s1964 = <number>;
+12-31 12:49:57.669  7234  7298 E chromium:                     (webgl_af8fa9a77f5d5ef6 = mix(webgl_af8fa9a77f5d5ef6, (webgl_102d49b1991c102e(vec3(<number>, <number>, 0.25)) * (s195d + (s195e * webgl_f46997e4bdf622cf.x))), ((smoothstep(<number>, 0.56, ((webgl_407702aa97da7ae3.z * s195f) + (webgl_407702aa97da7ae3.y * s1960))) * (((webgl_913bf6e156bb077c.z > <number>)) ? (s1961) : (s1962))) * (s1963 - (s1964 * webgl_1d97fdcd2d3da347)))));
+12-31 12:49:57.669  7234  7298 E chromium:                     }
+12-31 12:49:57.669  7234  7298 E chromium:                     else
+12-31 12:49:57.669  7234  7298 E chromium:                     {
+12-31 12:49:57.669  7234  7298 E chromium:                     if ((webgl_7e471acfcf109568 == 1))
+12-31 12:49:57.669  7234  7298 E chromium:                     {
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp vec2 s1965 = vec2(1.6, <number>);
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s1966 = 0.5;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s1967 = <number>;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s1968 = 0.0;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s1969 = 0.5;
+12-31 12:49:57.669  7234  7298 E chromium:                     highp vec2 webgl_4d6affc453758824 = abs((fract(((webgl_a64ad46774c18510 * s1965) + vec2((s1966 * mod(floor((webgl_a64ad46774c18510.y * s1967)), 2.0)), s1968))) - s1969));
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s196a = 1.2;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s196b = 2.0;
+12-31 12:49:57.669  7234  7298 E chromium:                     highp float webgl_fa7f624db8ab37d1 = clamp((s196a - (fwidth(webgl_a64ad46774c18510.x) * s196b)), 0.0, 1.0);
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s196c = <number>;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s196d = 0.5;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s196e = 1.0;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s196f = <number>;
+12-31 12:49:57.669  7234  7298 E chromium:                     (webgl_af8fa9a77f5d5ef6 = ((webgl_102d49b1991c102e(vec3(<number>, <number>, <number>)) * (s196c + (s196d * webgl_407702aa97da7ae3.y))) * (s196e - ((s196f * webgl_fa7f624db8ab37d1) * smoothstep(<number>, 0.5, max(webgl_4d6affc453758824.x, webgl_4d6affc453758824.y))))));
+12-31 12:49:57.669  7234  7298 E chromium:                     }
+12-31 12:49:57.669  7234  7298 E chromium:                     else
+12-31 12:49:57.669  7234  7298 E chromium:                     {
+12-31 12:49:57.669  7234  7298 E chromium:                     if ((webgl_7e471acfcf109568 == 4))
+12-31 12:49:57.669  7234  7298 E chromium:                     {
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp vec3 s1970 = vec3(0.62, <number>, <number>);
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s1971 = <number>;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s1972 = <number>;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s1973 = <number>;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s1974 = 0.2;
+12-31 12:49:57.669  7234  7298 E chromium:                     (webgl_af8fa9a77f5d5ef6 = ((s1970 * (s1971 + (s1972 * webgl_407702aa97da7ae3.y))) * (s1973 + (s1974 * webgl_f46997e4bdf622cf.x))));
+12-31 12:49:57.669  7234  7298 E chromium:                     }
+12-31 12:49:57.669  7234  7298 E chromium:                     else
+12-31 12:49:57.669  7234  7298 E chromium:                     {
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp vec3 s1975 = vec3(0.17, 0.17, <number>);
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s1976 = <number>;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s1977 = <number>;
+12-31 12:49:57.669  7234  7298 E chromium:                     (webgl_af8fa9a77f5d5ef6 = ((((webgl_7e471acfcf109568 == 2)) ? (mix(vec3(0.022, 0.07, <number>), vec3(<number>, 0.092, <number>), webgl_1d97fdcd2d3da347)) : (s1975)) * (s1976 + (s1977 * webgl_407702aa97da7ae3.y))));
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s1978 = 1.0;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s1979 = 0.5;
+12-31 12:49:57.669  7234  7298 E chromium:                     (webgl_69a4fd5b0993af3c = (((webgl_7e471acfcf109568 == 2)) ? (s1978) : (s1979)));
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s197a = <number>;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s197b = 0.012;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s197c = <number>;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s197d = 0.02;
+12-31 12:49:57.669  7234  7298 E chromium:                     highp vec2 webgl_8f212d831e847c86 = ((texture(webgl_33d289bd55872ecf, ((webgl_25032e1c8d2b74c.xy * s197a) + (webgl_3694a605ecefecf * s197b))).xy + (<number> * texture(webgl_33d289bd55872ecf, ((webgl_25032e1c8d2b74c.xy * s197c) - (webgl_3694a605ecefecf * s197d))).xy)) - <number>);
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s197e = 0.12;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s197f = 0.07;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s1980 = 1.0;
+12-31 12:49:57.669  7234  7298 E chromium:                     (webgl_913bf6e156bb077c = normalize(vec3((webgl_8f212d831e847c86 * (((webgl_7e471acfcf109568 == 2)) ? (s197e) : (s197f))), s1980)));
+12-31 12:49:57.669  7234  7298 E chromium:                     }
+12-31 12:49:57.669  7234  7298 E chromium:                     }
+12-31 12:49:57.669  7234  7298 E chromium:                     }
+12-31 12:49:57.669  7234  7298 E chromium:                     }
+12-31 12:49:57.669  7234  7298 E chromium:                     else
+12-31 12:49:57.669  7234  7298 E chromium:                     {
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp int s1981 = 16;
+12-31 12:49:57.669  7234  7298 E chromium:                     if ((webgl_f906dc94cbf2ab16 == s1981))
+12-31 12:49:57.669  7234  7298 E chromium:                     {
+12-31 12:49:57.669  7234  7298 E chromium:                     (webgl_af8fa9a77f5d5ef6 = vec3(0.5, 0.5, 0.5));
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp vec3 s1982 = vec3(1.0, <number>, <number>);
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s1983 = 4.0;
+12-31 12:49:57.669  7234  7298 E chromium:                     (webgl_a3fa687e610e8127 = ((s1982 * webgl_e1f779cfdf4fc673) * s1983));
+12-31 12:49:57.669  7234  7298 E chromium:                     }
+12-31 12:49:57.669  7234  7298 E chromium:                     else
+12-31 12:49:57.669  7234  7298 E chromium:                     {
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp int s1984 = 30;
+12-31 12:49:57.669  7234  7298 E chromium:                     if ((webgl_f906dc94cbf2ab16 == s1984))
+12-31 12:49:57.669  7234  7298 E chromium:                     {
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s1985 = 0.0;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s1986 = 19.0;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s1987 = <number>;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s1988 = 0.25;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s1989 = <number>;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s198a = 0.14;
+12-31 12:49:57.669  7234  7298 E chromium:                     (webgl_af8fa9a77f5d5ef6 = ((webgl_6e1ab3653d741ae6[int(clamp(float(min(webgl_e9002959fc29d032, 19)), s1985, s1986))] * (s1987 + (s1988 * webgl_407702aa97da7ae3.y))) * (s1989 + (s198a * webgl_f46997e4bdf622cf.x))));
+12-31 12:49:57.669  7234  7298 E chromium:                     if (((webgl_e9002959fc29d032 > 11) && (webgl_e9002959fc29d032 < 16)))
+12-31 12:49:57.669  7234  7298 E chromium:                     {
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s198b = 1.8;
+12-31 12:49:57.669  7234  7298 E chromium:                     (webgl_a3fa687e610e8127 = ((webgl_af8fa9a77f5d5ef6 * webgl_a1439b6f49d89883()) * s198b));
+12-31 12:49:57.669  7234  7298 E chromium:                     }
+12-31 12:49:57.669  7234  7298 E chromium:                     }
+12-31 12:49:57.669  7234  7298 E chromium:                     else
+12-31 12:49:57.669  7234  7298 E chromium:                     {
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp int s198c = 19;
+12-31 12:49:57.669  7234  7298 E chromium:                     if ((webgl_f906dc94cbf2ab16 == s198c))
+12-31 12:49:57.669  7234  7298 E chromium:                     {
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s198d = 1.9;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s198e = 1.2;
+12-31 12:49:57.669  7234  7298 E chromium:                     highp vec2 webgl_f11883644371609f = vec2((webgl_a64ad46774c18510.x * s198d), (webgl_a64ad46774c18510.y * s198e));
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s198f = 1.4;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s1990 = 1.5;
+12-31 12:49:57.669  7234  7298 E chromium:                     highp float webgl_fa7f624db8ab37d1 = clamp((s198f - (fwidth(webgl_f11883644371609f.x) * s1990)), 0.0, 1.0);
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s1991 = 0.5;
+12-31 12:49:57.669  7234  7298 E chromium:                     highp vec2 webgl_4d6affc453758824 = (fract(webgl_f11883644371609f) - s1991);
+12-31 12:49:57.669  7234  7298 E chromium:                     highp float webgl_66f079f502466f01 = (smoothstep(0.34, <number>, abs(webgl_4d6affc453758824.x)) * smoothstep(<number>, <number>, abs(webgl_4d6affc453758824.y)));
+12-31 12:49:57.669  7234  7298 E chromium:                     highp float webgl_a0a9f498a6ad55f6 = smoothstep(<number>, <number>, abs(webgl_4d6affc453758824.y));
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp int s1992 = 5;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp int s1993 = 3;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp int s1994 = 15;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s1995 = 0.0;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s1996 = 31.0;
+12-31 12:49:57.669  7234  7298 E chromium:                     highp vec3 webgl_551a3e37719eb964 = (((webgl_e9002959fc29d032 == 0)) ? (webgl_4d2d50b28e8acd6f) : (mix(vec3(<number>, <number>, 0.38), webgl_b0443a7bedd470c0[int(clamp(float((((webgl_418dfd92d46d2d70 + (int(floor(webgl_f11883644371609f.x)) * s1992)) + (int(floor(webgl_f11883644371609f.y)) * s1993)) & s1994)), s1995, s1996))], <number>)));
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s1997 = 1.0;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s1998 = <number>;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s1999 = 1.0;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s199a = 0.2;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s199b = <number>;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s199c = <number>;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s199d = <number>;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s199e = 0.25;
+12-31 12:49:57.669  7234  7298 E chromium:                     (webgl_af8fa9a77f5d5ef6 = ((webgl_551a3e37719eb964 * mix(<number>, (((s1997 - (s1998 * webgl_66f079f502466f01)) * (s1999 + (s199a * webgl_a0a9f498a6ad55f6))) * (s199b + (s199c * webgl_f46997e4bdf622cf.x))), webgl_fa7f624db8ab37d1)) * (s199d + (s199e * webgl_407702aa97da7ae3.y))));
+12-31 12:49:57.669  7234  7298 E chromium:                     }
+12-31 12:49:57.669  7234  7298 E chromium:                     else
+12-31 12:49:57.669  7234  7298 E chromium:                     {
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp int s199f = 23;
+12-31 12:49:57.669  7234  7298 E chromium:                     if ((webgl_f906dc94cbf2ab16 == s199f))
+12-31 12:49:57.669  7234  7298 E chromium:                     {
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s19a0 = 255.0;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s19a1 = <number>;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s19a2 = 0.2;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s19a3 = <number>;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s19a4 = 0.1;
+12-31 12:49:57.669  7234  7298 E chromium:                     (webgl_af8fa9a77f5d5ef6 = ((webgl_102d49b1991c102e((webgl_43996f27e0337d4.xyz / s19a0)) * (s19a1 + (s19a2 * webgl_407702aa97da7ae3.y))) * (s19a3 + (s19a4 * webgl_f46997e4bdf622cf.x))));
+12-31 12:49:57.669  7234  7298 E chromium:                     }
+12-31 12:49:57.669  7234  7298 E chromium:                     else
+12-31 12:49:57.669  7234  7298 E chromium:                     {
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp int s19a5 = 25;
+12-31 12:49:57.669  7234  7298 E chromium:                     if ((webgl_f906dc94cbf2ab16 == s19a5))
+12-31 12:49:57.669  7234  7298 E chromium:                     {
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s19a6 = <number>;
+12-31 12:49:57.669  7234  7298 E chromium:                     highp float webgl_f11883644371609f = (webgl_a64ad46774c18510.x / s19a6);
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s19a7 = 1.6;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s19a8 = 1.6;
+12-31 12:49:57.669  7234  7298 E chromium:                     highp float webgl_fa7f624db8ab37d1 = clamp((s19a7 - (fwidth(webgl_f11883644371609f) * s19a8)), 0.0, 1.0);
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s19a9 = <number>;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s19aa = <number>;
+12-31 12:49:57.669  7234  7298 E chromium:                     (webgl_af8fa9a77f5d5ef6 = (mix(vec3(<number>, <number>, <number>), mix(vec3(<number>, <number>, 0.63), vec3(<number>, <number>, <number>), step(0.5, fract(webgl_f11883644371609f))), webgl_fa7f624db8ab37d1) * (s19a9 + (s19aa * webgl_407702aa97da7ae3.y))));
+12-31 12:49:57.669  7234  7298 E chromium:                     }
+12-31 12:49:57.669  7234  7298 E chromium:                     else
+12-31 12:49:57.669  7234  7298 E chromium:                     {
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp int s19ab = 24;
+12-31 12:49:57.669  7234  7298 E chromium:                     if ((webgl_f906dc94cbf2ab16 == s19ab))
+12-31 12:49:57.669  7234  7298 E chromium:                     {
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s19ac = <number>;
+12-31 12:49:57.669  7234  7298 E chromium:                     highp vec2 webgl_f11883644371609f = vec2((webgl_a64ad46774c18510.x / s19ac), webgl_a64ad46774c18510.y);
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s19ad = 1.5;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s19ae = 1.6;
+12-31 12:49:57.669  7234  7298 E chromium:                     highp float webgl_fa7f624db8ab37d1 = clamp((s19ad - (fwidth(webgl_f11883644371609f.x) * s19ae)), 0.0, 1.0);
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s19af = 0.5;
+12-31 12:49:57.669  7234  7298 E chromium:                     highp vec2 webgl_4d6affc453758824 = vec2((fract(webgl_f11883644371609f.x) - s19af), fract(webgl_f11883644371609f.y));
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s19b0 = 2.0;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s19b1 = 5.0;
+12-31 12:49:57.669  7234  7298 E chromium:                     highp float webgl_8f212d831e847c86 = webgl_181b8552835f28b5(vec3(floor(webgl_f11883644371609f.x), (floor(webgl_f11883644371609f.y) + s19b0), s19b1));
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s19b2 = 0.25;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s19b3 = 0.34;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s19b4 = <number>;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s19b5 = 1.7;
+12-31 12:49:57.669  7234  7298 E chromium:                     highp float webgl_85916f7dd460d31f = (step(abs(webgl_4d6affc453758824.x), (((webgl_4d6affc453758824.y < <number>)) ? (s19b2) : ((s19b3 - ((webgl_4d6affc453758824.y - s19b4) * s19b5))))) * step(0.14, webgl_4d6affc453758824.y));
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s19b6 = <number>;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s19b7 = 0.62;
+12-31 12:49:57.669  7234  7298 E chromium:                     highp float webgl_b471beaea8f9866b = step(length(vec2(webgl_4d6affc453758824.x, ((webgl_4d6affc453758824.y - s19b6) * s19b7))), 0.13);
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s19b8 = 255.0;
+12-31 12:49:57.669  7234  7298 E chromium:                     highp vec3 webgl_58fddf0f77a8caef = webgl_102d49b1991c102e((webgl_43996f27e0337d4.xyz / s19b8));
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s19b9 = 24.0;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s19ba = 0.0;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s19bb = 31.0;
+12-31 12:49:57.669  7234  7298 E chromium:                     highp vec3 webgl_7c1d2b819370aa98 = webgl_b0443a7bedd470c0[int(clamp(float(int((webgl_8f212d831e847c86 * s19b9))), s19ba, s19bb))];
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s19bc = <number>;
+12-31 12:49:57.669  7234  7298 E chromium:                     highp vec3 webgl_2932119a18315d = mix(webgl_58fddf0f77a8caef, (webgl_58fddf0f77a8caef * s19bc), webgl_85916f7dd460d31f);
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s19bd = 1.05;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s19be = <number>;
+12-31 12:49:57.669  7234  7298 E chromium:                     (webgl_2932119a18315d = mix(webgl_2932119a18315d, (((webgl_7e471acfcf109568 == 1)) ? ((mix(webgl_7c1d2b819370aa98, webgl_58fddf0f77a8caef, 0.25) * s19bd)) : ((webgl_58fddf0f77a8caef * s19be))), webgl_b471beaea8f9866b));
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s19bf = 1.0;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s19c0 = <number>;
+12-31 12:49:57.669  7234  7298 E chromium:                     (webgl_2932119a18315d *= (s19bf - ((s19c0 * step(0.44, abs(webgl_4d6affc453758824.x))) * step(webgl_4d6affc453758824.y, <number>))));
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s19c1 = <number>;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s19c2 = <number>;
+12-31 12:49:57.669  7234  7298 E chromium:                     const highp float s19c3 = 0.2;
+12-31 12:49:57.669  7234  7298 E chromium:                     (webgl_af8fa9a77f5d5ef6 = (mix((webgl_58fddf0f77a8caef * s19c1), webgl_2932119a18315d, (webgl_fa7f624db8ab37d1 * step(abs(webgl_913bf6e156bb077c.z), 0.5))) * (s19c2 + (s19c3 * webgl_407702aa97da7ae3.y))));
+12-31 12:49:57.669  7234  7298 E chromium:                     }
+12-31 12:49:57.669  7234  7298 E chromium:                     }
+12-31 12:49:57.669  7234  7298 E chromium:                     }
+12-31 12:49:57.669  7234  7298 E chromium:                     }
+12-31 12:49:57.669  7234  7298 E chromium:                     }
+12-31 12:49:57.669  7234  7298 E chromium:                     }
+12-31 12:49:57.669  7234  7298 E chromium:                     }
+12-31 12:49:57.669  7234  7298 E chromium:                     }
+12-31 12:49:57.669  7234  7298 E chromium:                     }
+12-31 12:49:57.669  7234  7298 E chromium:                     }
+12-31 12:49:57.669  7234  7298 E chromium:                     }
+12-31 12:49:57.669  7234  7298 E chromium:                     }
+12-31 12:49:57.669  7234  7298 E chromium:                     }
+12-31 12:49:57.669  7234  7298 E chromium:                     }
+12-31 12:49:57.669  7234  7298 E chromium:                     }
+12-31 12:49:57.669  7234  7298 E chromium:                     }
+12-31 12:49:57.669  7234  7298 E chromium:                     }
+12-31 12:49:57.669  7234  7298 E chromium:                     }
+12-31 12:49:57.669  7234  7298 E chromium:                     }
+12-31 12:49:57.669  7234  7298 E chromium:                     }
+12-31 12:49:57.669  7234  7298 E chromium:                     }
+12-31 12:49:57.669  7234  7298 E chromium:                     }
+12-31 12:49:57.669  7234  7298 E chromium:                     }
+12-31 12:49:57.669  7234  7298 E chromium:                   }
+12-31 12:49:57.669  7234  7298 E chromium:                 }
+12-31 12:49:57.669  7234  7298 E chromium:               }
+12-31 12:49:57.669  7234  7298 E chromium:             }
+12-31 12:49:57.669  7234  7298 E chromium:           }
+12-31 12:49:57.669  7234  7298 E chromium:         }
+12-31 12:49:57.669  7234  7298 E chromium:       }
+12-31 12:49:57.669  7234  7298 E chromium:     }
+12-31 12:49:57.669  7234  7298 E chromium:   }
+12-31 12:49:57.669  7234  7298 E chromium:   const highp float s19c4 = 1.0;
+12-31 12:49:57.669  7234  7298 E chromium:   const highp float s19c5 = 1.0;
+12-31 12:49:57.669  7234  7298 E chromium:   highp vec4 webgl_8a4ff8aee8807966 = mix(vec4(10000.0, 10000.0, 10000.0, 10000.0), (vec4(webgl_5e53e8e1ac4c4d45.x, (s19c4 - webgl_5e53e8e1ac4c4d45.x), webgl_5e53e8e1ac4c4d45.y, (s19c5 - webgl_5e53e8e1ac4c4d45.y)) * webgl_dbed34a30cee28c2), webgl_332cd11039904e42);
+12-31 12:49:57.669  7234  7298 E chromium:   const highp float s19c6 = 1.0;
+12-31 12:49:57.669  7234  7298 E chromium:   highp float webgl_950f6131436f5b76 = (s19c6 - smoothstep(0.0, 160.0, min(min(webgl_8a4ff8aee8807966.x, webgl_8a4ff8aee8807966.y), min(webgl_8a4ff8aee8807966.z, webgl_8a4ff8aee8807966.w))));
+12-31 12:49:57.669  7234  7298 E chromium:   const highp int s19c7 = 0;
+12-31 12:49:57.669  7234  7298 E chromium:   const highp int s19c8 = 1;
+12-31 12:49:57.669  7234  7298 E chromium:   const highp int s19c9 = 2;
+12-31 12:49:57.669  7234  7298 E chromium:   const highp int s19ca = 3;
+12-31 12:49:57.669  7234  7298 E chromium:   if (((webgl_950f6131436f5b76 > 0.0) && ((((webgl_f906dc94cbf2ab16 == s19c7) || (webgl_f906dc94cbf2ab16 == s19c8)) || (webgl_f906dc94cbf2ab16 == s19c9)) || (webgl_f906dc94cbf2ab16 == s19ca))))
+12-31 12:49:57.669  7234  7298 E chromium:   {
+12-31 12:49:57.669  7234  7298 E chromium:     const highp int s19cb = 0;
+12-31 12:49:57.669  7234  7298 E chromium:     const highp float s19cc = 0.75;
+12-31 12:49:57.669  7234  7298 E chromium:     const highp float s19cd = <number>;
+12-31 12:49:57.669  7234  7298 E chromium:     const highp float s19ce = <number>;
+12-31 12:49:57.669  7234  7298 E chromium:     (webgl_af8fa9a77f5d5ef6 = mix(webgl_af8fa9a77f5d5ef6, (webgl_4d2d50b28e8acd6f * (((webgl_f906dc94cbf2ab16 == s19cb)) ? (s19cc) : (s19cd))), (webgl_950f6131436f5b76 * s19ce)));
+12-31 12:49:57.669  7234  7298 E chromium:     const highp float s19cf = 1.0;
+12-31 12:49:57.669  7234  7298 E chromium:     (webgl_69a4fd5b0993af3c *= (s19cf - webgl_950f6131436f5b76));
+12-31 12:49:57.669  7234  7298 E chromium:   }
+12-31 12:49:57.669  7234  7298 E chromium:   highp float webgl_2dae893403c437da = webgl_bd478038460ce514.z;
+12-31 12:49:57.669  7234  7298 E chromium:   if ((webgl_2dae893403c437da > 0.0))
+12-31 12:49:57.669  7234  7298 E chromium:   {
+12-31 12:49:57.669  7234  7298 E chromium:     const highp float s19d0 = 1.0;
+12-31 12:49:57.669  7234  7298 E chromium:     const highp float s19d1 = 0.34;
+12-31 12:49:57.669  7234  7298 E chromium:     const highp float s19d2 = 1.0;
+12-31 12:49:57.669  7234  7298 E chromium:     const highp float s19d3 = <number>;
+12-31 12:49:57.669  7234  7298 E chromium:     const highp float s19d4 = <number>;
+12-31 12:49:57.669  7234  7298 E chromium:     (webgl_af8fa9a77f5d5ef6 *= (s19d0 - ((s19d1 * webgl_2dae893403c437da) * (((webgl_913bf6e156bb077c.z > 0.5)) ? (s19d2) : ((s19d3 + (s19d4 * smoothstep(<number>, <number>, webgl_407702aa97da7ae3.w))))))));
+12-31 12:49:57.669  7234  7298 E chromium:     if ((webgl_913bf6e156bb077c.z > <number>))
+12-31 12:49:57.669  7234  7298 E chromium:     {
+12-31 12:49:57.669  7234  7298 E chromium:       const highp float s19d5 = 0.07;
+12-31 12:49:57.669  7234  7298 E chromium:       (webgl_69a4fd5b0993af3c = max(webgl_69a4fd5b0993af3c, (webgl_2dae893403c437da * (<number> + (<number> * smoothstep(0.44, <number>, texture(webgl_33d289bd55872ecf, (webgl_25032e1c8d2b74c.xy * s19d5)).y))))));
+12-31 12:49:57.669  7234  7298 E chromium:     }
+12-31 12:49:57.669  7234  7298 E chromium:   }
+12-31 12:49:57.669  7234  7298 E chromium:   highp float webgl_c4ac92e971d907b1 = max(dot(webgl_913bf6e156bb077c, webgl_f3f9277bcd74f62e), 0.0);
+12-31 12:49:57.669  7234  7298 E chromium:   const highp float s19d6 = 0.0;
+12-31 12:49:57.669  7234  7298 E chromium:   highp float webgl_d65fa7a7a417382 = (((webgl_c4ac92e971d907b1 > 0.0)) ? (webgl_6f6ddcfdfa5a4a99(webgl_c033e16357e3a16f, webgl_7df348c3acafc32a)) : (s19d6));
+12-31 12:49:57.669  7234  7298 E chromium:   highp vec4 webgl_fdd2b749f31a3929 = texture(webgl_1bd4684f24c7de0b, webgl_5e53e8e1ac4c4d45);
+12-31 12:49:57.669  7234  7298 E chromium:   const highp float s19d7 = <number>;
+12-31 12:49:57.669  7234  7298 E chromium:   highp float webgl_b65268dacba3203c = exp(((-max(webgl_72be1b399d0ae7cb, 0.0)) * s19d7));
+12-31 12:49:57.669  7234  7298 E chromium:   const highp float s19d8 = 0.0;
+12-31 12:49:57.669  7234  7298 E chromium:   highp float webgl_51723efa14e100db = (((webgl_913bf6e156bb077c.z > 0.5)) ? (s19d8) : (webgl_fdd2b749f31a3929.x));
+12-31 12:49:57.669  7234  7298 E chromium:   const highp float s19d9 = 1.0;
+12-31 12:49:57.669  7234  7298 E chromium:   const highp float s19da = <number>;
+12-31 12:49:57.669  7234  7298 E chromium:   const highp float s19db = <number>;
+12-31 12:49:57.669  7234  7298 E chromium:   const highp float s19dc = 1.0;
+12-31 12:49:57.669  7234  7298 E chromium:   (webgl_4d22c72c42373233 *= (s19d9 - (((s19da * webgl_b65268dacba3203c) * (s19db + webgl_51723efa14e100db)) * (s19dc - abs(webgl_913bf6e156bb077c.z)))));
+12-31 12:49:57.669  7234  7298 E chromium:   const highp float s19dd = 0.12;
+12-31 12:49:57.669  7234  7298 E chromium:   const highp float s19de = 1.0;
+12-31 12:49:57.669  7234  7298 E chromium:   (webgl_4d22c72c42373233 *= mix(1.0, <number>, ((webgl_51723efa14e100db * exp(((-max(webgl_72be1b399d0ae7cb, 0.0)) * s19dd))) * (s19de - abs(webgl_913bf6e156bb077c.z)))));
+12-31 12:49:57.669  7234  7298 E chromium:   const highp float s19df = 0.5;
+12-31 12:49:57.669  7234  7298 E chromium:   const highp float s19e0 = 0.5;
+12-31 12:49:57.669  7234  7298 E chromium:   highp vec3 webgl_29341798b02ca2e6 = (((webgl_635b1f43e9149c05 * webgl_c4ac92e971d907b1) * webgl_d65fa7a7a417382) + (mix(webgl_8c8f5d56942537dd, webgl_77888baff5d2843b, (s19df + (s19e0 * webgl_913bf6e156bb077c.z))) * webgl_4d22c72c42373233));
+12-31 12:49:57.669  7234  7298 E chromium:   if ((webgl_64905b602fffb574.z > 0.0))
+12-31 12:49:57.669  7234  7298 E chromium:   {
+12-31 12:49:57.669  7234  7298 E chromium:     const highp float s19e1 = 1.0;
+12-31 12:49:57.669  7234  7298 E chromium:     const highp float s19e2 = <number>;
+12-31 12:49:57.669  7234  7298 E chromium:     const highp float s19e3 = 0.12;
+12-31 12:49:57.669  7234  7298 E chromium:     (webgl_29341798b02ca2e6 += ((webgl_b91428e26491e1b2(webgl_913bf6e156bb077c) * webgl_4d22c72c42373233) * (s19e1 - ((s19e2 * webgl_51723efa14e100db) * exp(((-max(webgl_72be1b399d0ae7cb, 0.0)) * s19e3))))));
+12-31 12:49:57.669  7234  7298 E chromium:   }
+12-31 12:49:57.669  7234  7298 E chromium:   if ((webgl_e1f779cfdf4fc673 > 0.0))
+12-31 12:49:57.669  7234  7298 E chromium:   {
+12-31 12:49:57.669  7234  7298 E chromium:     const highp float s19e4 = 1.05;
+12-31 12:49:57.669  7234  7298 E chromium:     const highp float s19e5 = 2.0;
+12-31 12:49:57.669  7234  7298 E chromium:     const highp float s19e6 = 0.2;
+12-31 12:49:57.669  7234  7298 E chromium:     const highp float s19e7 = 1.0;
+12-31 12:49:57.669  7234  7298 E chromium:     (webgl_29341798b02ca2e6 += (((((webgl_182bfc747e018034(webgl_25032e1c8d2b74c.xy) * webgl_fdd2b749f31a3929.y) * webgl_e1f779cfdf4fc673) * s19e4) * exp(((-max((webgl_72be1b399d0ae7cb - s19e5), 0.0)) * s19e6))) * (((webgl_913bf6e156bb077c.z > 0.5)) ? (mix(<number>, 0.1, smoothstep(1.2, 3.0, webgl_72be1b399d0ae7cb))) : (s19e7))));
+12-31 12:49:57.669  7234  7298 E chromium:     const highp int s19e8 = 19;
+12-31 12:49:57.669  7234  7298 E chromium:     const highp int s19e9 = 24;
+12-31 12:49:57.669  7234  7298 E chromium:     const highp int s19ea = 25;
+12-31 12:49:57.669  7234  7298 E chromium:     const highp int s19eb = 23;
+12-31 12:49:57.669  7234  7298 E chromium:     const highp int s19ec = 10;
+12-31 12:49:57.669  7234  7298 E chromium:     const highp int s19ed = 11;
+12-31 12:49:57.669  7234  7298 E chromium:     const highp int s19ee = 12;
+12-31 12:49:57.669  7234  7298 E chromium:     if ((((((((webgl_f906dc94cbf2ab16 == s19e8) || (webgl_f906dc94cbf2ab16 == s19e9)) || (webgl_f906dc94cbf2ab16 == s19ea)) || (webgl_f906dc94cbf2ab16 == s19eb)) || (webgl_7e471acfcf109568 == s19ec)) || (webgl_7e471acfcf109568 == s19ed)) || (webgl_7e471acfcf109568 == s19ee)))
+12-31 12:49:57.669  7234  7298 E chromium:     {
+12-31 12:49:57.669  7234  7298 E chromium:       const highp int s19ef = 12;
+12-31 12:49:57.669  7234  7298 E chromium:       const highp vec3 s19f0 = vec3(0.62, 1.0, <number>);
+12-31 12:49:57.669  7234  7298 E chromium:       const highp vec3 s19f1 = vec3(1.0, <number>, <number>);
+12-31 12:49:57.669  7234  7298 E chromium:       const highp float s19f2 = 0.62;
+12-31 12:49:57.669  7234  7298 E chromium:       const highp float s19f3 = 0.1;
+12-31 12:49:57.669  7234  7298 E chromium:       const highp float s19f4 = <number>;
+12-31 12:49:57.669  7234  7298 E chromium:       const highp float s19f5 = 1.0;
+12-31 12:49:57.669  7234  7298 E chromium:       const highp float s19f6 = <number>;
+12-31 12:49:57.669  7234  7298 E chromium:       (webgl_29341798b02ca2e6 += (((((((webgl_7e471acfcf109568 == s19ef)) ? (s19f0) : (s19f1)) * webgl_e1f779cfdf4fc673) * ((((webgl_fde090d2b1d00cc2.x > <number>) && (webgl_fde090d2b1d00cc2.x < 22.0))) ? (s19f2) : (s19f3))) * exp(((-max(webgl_72be1b399d0ae7cb, 0.0)) * s19f4))) * (s19f5 - (s19f6 * abs(webgl_913bf6e156bb077c.z)))));
+12-31 12:49:57.669  7234  7298 E chromium:     }
+12-31 12:49:57.669  7234  7298 E chromium:   }
+12-31 12:49:57.669  7234  7298 E chromium:   highp vec3 webgl_9ad720003c909ae4 = (webgl_af8fa9a77f5d5ef6 * webgl_29341798b02ca2e6);
+12-31 12:49:57.669  7234  7298 E chromium:   if ((webgl_69a4fd5b0993af3c > 0.0))
+12-31 12:49:57.669  7234  7298 E chromium:   {
+12-31 12:49:57.669  7234  7298 E chromium:     highp vec3 webgl_183a462b924c2d48 = reflect((-webgl_d20db6ff1febb0ef), webgl_913bf6e156bb077c);
+12-31 12:49:57.669  7234  7298 E chromium:     const highp float s19f7 = <number>;
+12-31 12:49:57.669  7234  7298 E chromium:     const highp float s19f8 = 0.75;
+12-31 12:49:57.669  7234  7298 E chromium:     const highp float s19f9 = 1.0;
+12-31 12:49:57.669  7234  7298 E chromium:     highp float webgl_bd502fb9618690f7 = (s19f7 + (s19f8 * pow((s19f9 - max(dot(webgl_913bf6e156bb077c, webgl_d20db6ff1febb0ef), 0.0)), 4.0)));
+12-31 12:49:57.669  7234  7298 E chromium:     const highp float s19fa = 1.6;
+12-31 12:49:57.669  7234  7298 E chromium:     highp vec3 webgl_136aa2988a66a964 = mix((webgl_78a116bac8d64858 * webgl_78a116bac8d64858), webgl_77888baff5d2843b, clamp((webgl_183a462b924c2d48.z * s19fa), 0.0, 1.0));
+12-31 12:49:57.669  7234  7298 E chromium:     (webgl_9ad720003c909ae4 = mix(webgl_9ad720003c909ae4, webgl_136aa2988a66a964, clamp((webgl_bd502fb9618690f7 * webgl_69a4fd5b0993af3c), 0.0, <number>)));
+12-31 12:49:57.669  7234  7298 E chromium:     const highp float s19fb = 3.0;
+12-31 12:49:57.669  7234  7298 E chromium:     (webgl_9ad720003c909ae4 += ((((webgl_635b1f43e9149c05 * webgl_d65fa7a7a417382) * webgl_69a4fd5b0993af3c) * pow(max(dot(webgl_183a462b924c2d48, webgl_f3f9277bcd74f62e), 0.0), 180.0)) * s19fb));
+12-31 12:49:57.669  7234  7298 E chromium:   }
+12-31 12:49:57.669  7234  7298 E chromium:   const highp float s19fc = 1.0;
+12-31 12:49:57.669  7234  7298 E chromium:   (webgl_7ee689ba03587a69 = vec4(webgl_709f3dfbe4f62203(webgl_aaf93665dc8157c((webgl_9ad720003c909ae4 + webgl_a3fa687e610e8127)), webgl_7b74ea61d88d6675, (-webgl_d20db6ff1febb0ef)), s19fc));
+12-31 12:49:57.669  7234  7298 E chromium: }
+12-31 12:49:57.669  7234  7298 E chromium: 
+12-31 12:49:57.669  7234  7298 E chromium: --info-log--
+12-31 12:49:57.669  7234  7298 E chromium: ERROR: 0:1045: 'y' : memory exhausted 
+12-31 12:49:57.669  7234  7298 E chromium: 
+12-31 12:49:58.334  7234  7234 I Atlas   : Atlas: test page
+12-31 12:52:18.826  7234  7234 I Atlas   : Atlas: test print

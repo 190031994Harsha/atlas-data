@@ -1,0 +1,1108 @@
+[
+ {
+  "api": 33,
+  "tests": [
+   {
+    "name": "installs and starts",
+    "ok": false,
+    "seconds": 131,
+    "proof": {
+     "install": "Success",
+     "questions_left": 60,
+     "words_of_the_app": [
+      "The first start needs the internet. As soon as there is a connection, the map opens by itself.&#10;&#10;మొదటిసారి తెరవడానికి ఇంటర్నెట్ కావాలి. కనెక్షన్ రాగానే మ",
+      "Try again  ·  మళ్లీ ప్రయత్నించండి"
+     ]
+    },
+    "note": "not within 120 s: data-ready=yes",
+    "machine": {
+     "host_load": [
+      2.5,
+      2.2,
+      1
+     ],
+     "phone_load": "4.11 4.56 1.99 1/3032 8186",
+     "memory": "MemTotal: 4007912 kB MemAvailable: 1728508 kB",
+     "busiest": [
+      "0.0 144M zygote64",
+      "0.0 8.2M wpa_supplicant",
+      "0.0 6.8M wificond",
+      "0.0  80M webview_zygote",
+      "0.0 6.5M vold",
+      "0.0 5.3M ueventd"
+     ]
+    }
+   },
+   {
+    "name": "second start is faster, a value in localStorage stays, no service worker",
+    "ok": false,
+    "seconds": 0,
+    "proof": {},
+    "note": "no page in the list",
+    "machine": {
+     "host_load": [
+      2.4,
+      2.1,
+      1
+     ],
+     "phone_load": "4.11 4.56 1.99 1/2995 8256",
+     "memory": "MemTotal: 4007912 kB MemAvailable: 1691768 kB",
+     "busiest": [
+      "0.0 144M zygote64",
+      "0.0 8.2M wpa_supplicant",
+      "0.0 6.8M wificond",
+      "0.0  80M webview_zygote",
+      "0.0 6.5M vold",
+      "0.0 5.3M ueventd"
+     ]
+    }
+   },
+   {
+    "name": "search a town and open its card",
+    "ok": false,
+    "seconds": 0,
+    "proof": {},
+    "note": "no page in the list",
+    "machine": {
+     "host_load": [
+      2.4,
+      2.1,
+      1
+     ],
+     "phone_load": "4.35 4.60 2.01 1/2979 8321",
+     "memory": "MemTotal: 4007912 kB MemAvailable: 1687556 kB",
+     "busiest": [
+      "0.0 144M zygote64",
+      "0.0 8.2M wpa_supplicant",
+      "0.0 6.8M wificond",
+      "0.0  80M webview_zygote",
+      "0.0 6.5M vold",
+      "0.0 5.3M ueventd"
+     ]
+    }
+   },
+   {
+    "name": "voices of the phone",
+    "ok": false,
+    "seconds": 2,
+    "proof": {},
+    "note": "no page in the list",
+    "machine": {
+     "host_load": [
+      2.3,
+      2.1,
+      1
+     ],
+     "phone_load": "4.00 4.52 2.00 1/2979 8372",
+     "memory": "MemTotal: 4007912 kB MemAvailable: 1687980 kB",
+     "busiest": [
+      "0.0 144M zygote64",
+      "0.0 8.2M wpa_supplicant",
+      "0.0 6.8M wificond",
+      "0.0  80M webview_zygote",
+      "0.0 6.5M vold",
+      "0.0 5.3M ueventd"
+     ]
+    }
+   },
+   {
+    "name": "position refused: the app says so and goes on",
+    "ok": false,
+    "seconds": 0,
+    "proof": {},
+    "note": "no page in the list",
+    "machine": {
+     "host_load": [
+      2.1,
+      2.1,
+      1
+     ],
+     "phone_load": "4.00 4.52 2.00 1/2987 8431",
+     "memory": "MemTotal: 4007912 kB MemAvailable: 1688168 kB",
+     "busiest": [
+      "0.0 144M zygote64",
+      "0.0 8.2M wpa_supplicant",
+      "0.0 6.8M wificond",
+      "0.0  80M webview_zygote",
+      "0.0 6.5M vold",
+      "0.0 5.3M ueventd"
+     ]
+    }
+   },
+   {
+    "name": "keeps a region (small)",
+    "ok": false,
+    "seconds": 103,
+    "proof": {},
+    "note": "not within 90 s: data-ready=yes",
+    "machine": {
+     "host_load": [
+      0.7,
+      1.6,
+      0.9
+     ],
+     "phone_load": "0.78 3.24 1.81 1/2949 9164",
+     "memory": "MemTotal: 4007912 kB MemAvailable: 1696736 kB",
+     "busiest": [
+      "0.0 144M zygote64",
+      "0.0 8.2M wpa_supplicant",
+      "0.0 6.8M wificond",
+      "0.0  80M webview_zygote",
+      "0.0 6.5M vold",
+      "0.0 5.3M ueventd"
+     ]
+    }
+   },
+   {
+    "name": "a real drive begins",
+    "ok": false,
+    "seconds": 0,
+    "proof": {},
+    "note": "no page in the list",
+    "machine": {
+     "host_load": [
+      0.7,
+      1.6,
+      0.9
+     ],
+     "phone_load": "0.72 3.19 1.80 1/2895 9222",
+     "memory": "MemTotal: 4007912 kB MemAvailable: 1703504 kB",
+     "busiest": [
+      "0.0 144M zygote64",
+      "0.0 8.2M wpa_supplicant",
+      "0.0 6.8M wificond",
+      "0.0  80M webview_zygote",
+      "0.0 6.5M vold",
+      "0.0 5.3M ueventd"
+     ]
+    }
+   },
+   {
+    "name": "screen off for 5 minutes",
+    "ok": false,
+    "seconds": 0,
+    "proof": {},
+    "note": "no drive",
+    "machine": {
+     "host_load": [
+      0.7,
+      1.6,
+      0.9
+     ],
+     "phone_load": "0.72 3.19 1.80 1/2895 9270",
+     "memory": "MemTotal: 4007912 kB MemAvailable: 1698596 kB",
+     "busiest": [
+      "0.0 144M zygote64",
+      "0.0 8.2M wpa_supplicant",
+      "0.0 6.8M wificond",
+      "0.0  80M webview_zygote",
+      "0.0 6.5M vold",
+      "0.0 5.3M ueventd"
+     ]
+    }
+   },
+   {
+    "name": "another app in front",
+    "ok": false,
+    "seconds": 0,
+    "proof": {},
+    "note": "no trip",
+    "machine": {
+     "host_load": [
+      0.7,
+      1.6,
+      0.9
+     ],
+     "phone_load": "0.66 3.13 1.79 1/2896 9318",
+     "memory": "MemTotal: 4007912 kB MemAvailable: 1755076 kB",
+     "busiest": [
+      "0.0 142M zygote64",
+      "0.0 8.2M wpa_supplicant",
+      "0.0 6.5M wificond",
+      "0.0  80M webview_zygote",
+      "0.0 6.5M vold",
+      "0.0 5.3M ueventd"
+     ]
+    }
+   },
+   {
+    "name": "renderer killed during a trip",
+    "ok": false,
+    "seconds": 0,
+    "proof": {},
+    "note": "no drive",
+    "machine": {
+     "host_load": [
+      0.9,
+      1.6,
+      0.9
+     ],
+     "phone_load": "0.66 3.13 1.79 1/2902 9373",
+     "memory": "MemTotal: 4007912 kB MemAvailable: 1717520 kB",
+     "busiest": [
+      "0.0 142M zygote64",
+      "0.0 8.2M wpa_supplicant",
+      "0.0 6.5M wificond",
+      "0.0  80M webview_zygote",
+      "0.0 6.5M vold",
+      "0.0 5.3M ueventd"
+     ]
+    }
+   },
+   {
+    "name": "the service ends with the trip",
+    "ok": false,
+    "seconds": 0,
+    "proof": {},
+    "note": "no page in the list",
+    "machine": {
+     "host_load": [
+      0.9,
+      1.6,
+      0.9
+     ],
+     "phone_load": "0.61 3.08 1.78 1/2908 9431",
+     "memory": "MemTotal: 4007912 kB MemAvailable: 1691868 kB",
+     "busiest": [
+      "0.0 142M zygote64",
+      "0.0 8.2M wpa_supplicant",
+      "0.0 6.5M wificond",
+      "0.0  80M webview_zygote",
+      "0.0 6.5M vold",
+      "0.0 5.3M ueventd"
+     ]
+    }
+   },
+   {
+    "name": "trip ends from the notice",
+    "ok": false,
+    "seconds": 0,
+    "proof": {},
+    "note": "no page in the list",
+    "machine": {
+     "host_load": [
+      0.8,
+      1.6,
+      0.9
+     ],
+     "phone_load": "0.61 3.08 1.78 1/2914 9488",
+     "memory": "MemTotal: 4007912 kB MemAvailable: 1668736 kB",
+     "busiest": [
+      "0.0 142M zygote64",
+      "0.0 8.2M wpa_supplicant",
+      "0.0 6.5M wificond",
+      "0.0  80M webview_zygote",
+      "0.0 6.5M vold",
+      "0.0 5.3M ueventd"
+     ]
+    }
+   },
+   {
+    "name": "Telugu: signs and, without a voice, a sound",
+    "ok": false,
+    "seconds": 0,
+    "proof": {},
+    "note": "no page in the list",
+    "machine": {
+     "host_load": [
+      0.8,
+      1.6,
+      0.9
+     ],
+     "phone_load": "0.56 3.03 1.77 1/2921 9546",
+     "memory": "MemTotal: 4007912 kB MemAvailable: 1676320 kB",
+     "busiest": [
+      "0.0 142M zygote64",
+      "0.0 8.2M wpa_supplicant",
+      "0.0 6.5M wificond",
+      "0.0  80M webview_zygote",
+      "0.0 6.5M vold",
+      "0.0 5.3M ueventd"
+     ]
+    }
+   },
+   {
+    "name": "a phone that gives no direction (bearing 0): the trip still finds the road",
+    "ok": false,
+    "seconds": 0,
+    "proof": {},
+    "note": "no page in the list",
+    "machine": {
+     "host_load": [
+      1,
+      1.6,
+      0.9
+     ],
+     "phone_load": "0.56 3.03 1.77 1/2927 9603",
+     "memory": "MemTotal: 4007912 kB MemAvailable: 1665564 kB",
+     "busiest": [
+      "0.0 142M zygote64",
+      "0.0 8.2M wpa_supplicant",
+      "0.0 6.5M wificond",
+      "0.0  80M webview_zygote",
+      "0.0 6.5M vold",
+      "0.0 5.3M ueventd"
+     ]
+    }
+   },
+   {
+    "name": "slow net with a kept region",
+    "ok": null,
+    "seconds": 0,
+    "proof": {},
+    "machine": {
+     "host_load": [
+      1.2,
+      1.6,
+      0.9
+     ],
+     "phone_load": "0.68 3.01 1.77 2/2937 9661",
+     "memory": "MemTotal: 4007912 kB MemAvailable: 1666716 kB",
+     "busiest": [
+      "0.0 142M zygote64",
+      "0.0 8.2M wpa_supplicant",
+      "0.0 6.5M wificond",
+      "0.0  80M webview_zygote",
+      "0.0 6.5M vold",
+      "0.0 5.3M ueventd"
+     ]
+    }
+   },
+   {
+    "name": "no network: start, search, route and drive",
+    "ok": false,
+    "seconds": 146,
+    "proof": {
+     "net": false
+    },
+    "note": "not within 120 s: data-ready=yes",
+    "machine": {
+     "host_load": [
+      0.4,
+      1.2,
+      0.9
+     ],
+     "phone_load": "0.37 2.16 1.65 1/2891 10845",
+     "memory": "MemTotal: 4007912 kB MemAvailable: 1722136 kB",
+     "busiest": [
+      "0.0 142M zygote64",
+      "0.0  11M wpa_supplicant",
+      "0.0 6.6M wificond",
+      "0.0  80M webview_zygote",
+      "0.0 6.5M vold",
+      "0.0 5.3M ueventd"
+     ]
+    }
+   },
+   {
+    "name": "print window for a school sheet",
+    "ok": false,
+    "seconds": 0,
+    "proof": {},
+    "note": "no page in the list",
+    "machine": {
+     "host_load": [
+      0.3,
+      1.2,
+      0.9
+     ],
+     "phone_load": "0.37 2.16 1.65 1/2893 10901",
+     "memory": "MemTotal: 4007912 kB MemAvailable: 1710672 kB",
+     "busiest": [
+      "0.0 142M zygote64",
+      "0.0  11M wpa_supplicant",
+      "0.0 6.6M wificond",
+      "0.0  80M webview_zygote",
+      "0.0 6.5M vold",
+      "0.0 5.3M ueventd"
+     ]
+    }
+   },
+   {
+    "name": "turned phone, back button",
+    "ok": false,
+    "seconds": 97,
+    "proof": {
+     "net": true
+    },
+    "note": "not within 90 s: data-ready=yes",
+    "machine": {
+     "host_load": [
+      0.3,
+      1,
+      0.8
+     ],
+     "phone_load": "0.18 1.58 1.49 1/2867 11491",
+     "memory": "MemTotal: 4007912 kB MemAvailable: 1698032 kB",
+     "busiest": [
+      "0.0 142M zygote64",
+      "0.0  11M wpa_supplicant",
+      "0.0 6.6M wificond",
+      "0.0  80M webview_zygote",
+      "0.0 6.5M vold",
+      "0.0 5.3M ueventd"
+     ]
+    }
+   },
+   {
+    "name": "no account name in the log or on a screen, no crash of the app",
+    "ok": true,
+    "seconds": 0,
+    "proof": {
+     "lines": 183,
+     "with_name": 0,
+     "tags_with_name": [],
+     "with_address": 0,
+     "with_position": 0,
+     "crashes": 0,
+     "not_answering": 0,
+     "screens_with_name": [],
+     "screens_with_address": [],
+     "ended_by_the_phone": 0,
+     "of_these_drawing_of_the_emulator": 0
+    }
+   },
+   {
+    "name": "activity destroyed behind another app (\"do not keep activities\")",
+    "ok": null,
+    "seconds": 0,
+    "proof": {},
+    "machine": {
+     "host_load": [
+      0.3,
+      1,
+      0.8
+     ],
+     "phone_load": "0.32 1.59 1.49 1/2812 11572",
+     "memory": "MemTotal: 4007912 kB MemAvailable: 1724572 kB",
+     "busiest": [
+      "0.0 142M zygote64",
+      "0.0  11M wpa_supplicant",
+      "0.0 6.6M wificond",
+      "0.0  80M webview_zygote",
+      "0.0 6.5M vold",
+      "0.0 5.3M ueventd"
+     ]
+    }
+   }
+  ],
+  "facts": {
+   "webview": "109.<number>.123",
+   "android": "13"
+  },
+  "minutes": 8.8
+ },
+ {
+  "api": 35,
+  "tests": [
+   {
+    "name": "installs and starts",
+    "ok": true,
+    "seconds": 47,
+    "proof": {
+     "install": "Success",
+     "questions_left": 51,
+     "ready_ms": 30504,
+     "listening": true,
+     "info": {
+      "version": "trial 1",
+      "sdk": 35,
+      "telugu": false,
+      "ear": true,
+      "probe": true,
+      "trip": false,
+      "asked": 209,
+      "outside": 75
+     },
+     "tier": 1
+    }
+   },
+   {
+    "name": "second start is faster, a value in localStorage stays, no service worker",
+    "ok": true,
+    "seconds": 40,
+    "proof": {
+     "ready_ms": 26341,
+     "kept": "yes",
+     "service_worker": false
+    }
+   },
+   {
+    "name": "search a town and open its card",
+    "ok": true,
+    "seconds": 27,
+    "proof": {
+     "first": "Guntur District",
+     "card": "Guntur"
+    }
+   },
+   {
+    "name": "voices of the phone",
+    "ok": true,
+    "seconds": 14,
+    "proof": {
+     "english": 9,
+     "telugu": 0,
+     "only_with_net": 8,
+     "page_sees": 17,
+     "heard_by_the_phone": {
+      "players": 4,
+      "started": true
+     },
+     "over": "end",
+     "events": {
+      "start": 1,
+      "end": 1
+     }
+    }
+   },
+   {
+    "name": "position refused: the app says so and goes on",
+    "ok": true,
+    "seconds": 33,
+    "proof": {
+     "asked": [
+      "app: The map needs your position to show where you are and to guide you. It stays on this phone.",
+      "phone: Allow Bharat Atlas to access this device’s location?"
+     ],
+     "page_was_told": "error 1",
+     "still_works": true
+    }
+   },
+   {
+    "name": "keeps a region (small)",
+    "ok": true,
+    "seconds": 81,
+    "proof": {
+     "room_mb": 4909,
+     "button": "Save · 32 MB",
+     "now": {
+      "state": "ready",
+      "part": 1,
+      "mb": 32
+     },
+     "seconds": 24,
+     "mb": 32
+    }
+   },
+   {
+    "name": "a real drive begins",
+    "ok": true,
+    "seconds": 74,
+    "proof": {
+     "km": 35.5,
+     "steps": 13,
+     "engine": "own",
+     "asked": [
+      "app: During a drive a quiet notice shows the next turn, also on the locked screen, with a button to end it.",
+      "phone: Allow Bharat Atlas to send you notifications?",
+      "app: So that the voice goes on with the screen off Some phones (Xiaomi, Realme, Oppo, Vivo, Samsung and others) stop apps when the screen is off: in the app settings, under Battery, choose “Unrestricted” or “No restrictions”.",
+      "left open"
+     ],
+     "hint_while_standing": true,
+     "hint_gone_after_s": 3,
+     "played_by": "grpc",
+     "speed_direction_accuracy": [
+      4.7,
+      142.9,
+      5
+     ],
+     "played": [
+      4.7,
+      142.9
+     ],
+     "trip": {
+      "state": "on",
+      "sign": "3 50m JS Raju Road then 1.0 km",
+      "left": "1 h 5 min 35 km",
+      "speed": "17"
+     },
+     "positions": 52,
+     "with_speed": 52,
+     "with_heading": 33,
+     "said": [
+      "Go towards JS Raju Road.",
+      "In 250 metres, at the roundabout take the third exit onto JS Raju Road.",
+      "In 150 metres, at the roundabout take the third exit."
+     ],
+     "states": {
+      "waiting": 1,
+      "on": 69
+     },
+     "late": {
+      "under_4_s": 5,
+      "under_1_s": 33,
+      "under_2_s": 7,
+      "under_8_s": 4
+     },
+     "busy": {
+      "sum_ms": 2915,
+      "longest_ms": 209,
+      "over_1_s": 0
+     },
+     "service": {
+      "runs": true,
+      "line": "isForeground=true foregroundId=11 types=0x00000008 foregroundNoti=Notification(channel=dri",
+      "foreground": true
+     },
+     "notice": {
+      "title": "50 m · Roundabout",
+      "text": "JS Raju Road"
+     },
+     "lock": true
+    }
+   },
+   {
+    "name": "screen off for 5 minutes",
+    "ok": true,
+    "seconds": 311,
+    "proof": {
+     "phone": "Asleep",
+     "doze_at_minute": 2.3,
+     "out_of_doze_at": 4,
+     "doze": "Now forced in to deep idle mode",
+     "before": "1 h 35 km",
+     "after": "57 min 33 km",
+     "state": "on",
+     "ticks_per_minute": [
+      240,
+      240,
+      240,
+      240
+     ],
+     "longest_pause_ms": 6019,
+     "positions_per_minute": [
+      58,
+      54,
+      57,
+      59
+     ],
+     "longest_gap_ms": 4474,
+     "oldest_position_ms": 8,
+     "spoken": {
+      "start": 6,
+      "end": 6,
+      "error": 0
+     },
+     "said": [
+      "93 s: In 500 metres, at the roundabout take the second exit.",
+      "104 s: In 150 metres: It gets dark.",
+      "148 s: In 150 metres, at the roundabout take the second exit.",
+      "174 s: Take the second exit.",
+      "205 s: Turn left here.",
+      "258 s: Turn left here."
+     ],
+     "sound_seen": 1,
+     "notices": 25,
+     "notice_examples": [
+      "1.7 km · Take the road on the right | Kanakadurga Varadhi Road",
+      "1.5 km · Take the road on the right | Kanakadurga Varadhi Road",
+      "1.4 km · Take the road on the right | Kanakadurga Varadhi Road"
+     ],
+     "driven_m": 1857,
+     "page_m": 2000,
+     "states": [
+      "on"
+     ],
+     "still_off": "Asleep",
+     "service": {
+      "runs": true,
+      "line": "isForeground=true foregroundId=11 types=0x00000008 foregroundNoti=Notification(channel=dri",
+      "foreground": true
+     }
+    }
+   },
+   {
+    "name": "another app in front",
+    "ok": true,
+    "seconds": 56,
+    "proof": {
+     "in_front": "com.android.settings",
+     "positions": 44,
+     "driven_m": 673,
+     "before": "57 min 33 km",
+     "after": "56 min 33 km",
+     "notice": {
+      "title": "600 m · Take the road on the right",
+      "text": "Kanakadurga Varadhi Road"
+     },
+     "longest_gap_ms": 1690,
+     "oldest_position_ms": 3633,
+     "at_once": "on",
+     "back": "on",
+     "on_again_after_s": 6
+    }
+   },
+   {
+    "name": "renderer killed during a trip",
+    "ok": true,
+    "seconds": 47,
+    "proof": {
+     "pid": "5204",
+     "same_app": true,
+     "page_again_s": 9,
+     "trip": "on",
+     "service": {
+      "runs": true,
+      "line": "isForeground=true foregroundId=11 types=0x00000008 foregroundNoti=Notification(channel=dri",
+      "foreground": true
+     },
+     "notice": {
+      "title": "New route…",
+      "text": "Drive on, a new route follows"
+     },
+     "resumed": true,
+     "renderer_gone": [
+      "crash true"
+     ],
+     "last_words": [
+      "signal 5 (SIGTRAP), code 128 (SI_KERNEL), fault addr --------",
+      "#00 pc 0000000006931636  /data/app/~~dqCCsJ923B7EIHgAUgwzeg==/com.google.android.trichromelibrary_636771938-YeaLDLRK7I3v8R4OqyihOw==/TrichromeLibrary.",
+      "#01 pc 0000000002729972  /data/app/~~dqCCsJ923B7EIHgAUgwzeg==/com.google.android.trichromelibrary_636771938-YeaLDLRK7I3v8R4OqyihOw==/TrichromeLibrary.",
+      "#02 pc 00000000028ccd53  /data/app/~~dqCCsJ923B7EIHgAUgwzeg==/com.google.android.trichromelibrary_636771938-YeaLDLRK7I3v8R4OqyihOw==/TrichromeLibrary.",
+      "#03 pc 00000000028cc6db  /data/app/~~dqCCsJ923B7EIHgAUgwzeg==/com.google.android.trichromelibrary_636771938-YeaLDLRK7I3v8R4OqyihOw==/TrichromeLibrary.",
+      "#04 pc 00000000028ccae8  /data/app/~~dqCCsJ923B7EIHgAUgwzeg==/com.google.android.trichromelibrary_636771938-YeaLDLRK7I3v8R4OqyihOw==/TrichromeLibrary.",
+      "#05 pc 00000000028bf6b6  /data/app/~~dqCCsJ923B7EIHgAUgwzeg==/com.google.android.trichromelibrary_636771938-YeaLDLRK7I3v8R4OqyihOw==/TrichromeLibrary.",
+      "#06 pc 00000000028bf2dd  /data/app/~~dqCCsJ923B7EIHgAUgwzeg==/com.google.android.trichromelibrary_636771938-YeaLDLRK7I3v8R4OqyihOw==/TrichromeLibrary.",
+      "#07 pc 00000000028cc6db  /data/app/~~dqCCsJ923B7EIHgAUgwzeg==/com.google.android.trichromelibrary_636771938-YeaLDLRK7I3v8R4OqyihOw==/TrichromeLibrary.",
+      "#08 pc 00000000028cbd9c  /data/app/~~dqCCsJ923B7EIHgAUgwzeg==/com.google.android.trichromelibrary_636771938-YeaLDLRK7I3v8R4OqyihOw==/TrichromeLibrary.",
+      "#09 pc 00000000028cb213  /data/app/~~dqCCsJ923B7EIHgAUgwzeg==/com.google.android.trichromelibrary_636771938-YeaLDLRK7I3v8R4OqyihOw==/TrichromeLibrary."
+     ]
+    }
+   },
+   {
+    "name": "the service ends with the trip",
+    "ok": true,
+    "seconds": 14,
+    "proof": {
+     "before": {
+      "runs": true,
+      "line": "isForeground=true foregroundId=11 types=0x00000008 foregroundNoti=Notification(channel=dri",
+      "foreground": true
+     },
+     "end_pressed": 1,
+     "after": {
+      "runs": false,
+      "line": "",
+      "foreground": false
+     },
+     "notice": null,
+     "lock": false
+    }
+   },
+   {
+    "name": "trip ends from the notice",
+    "ok": true,
+    "seconds": 55,
+    "proof": {
+     "button": "End",
+     "service": {
+      "runs": false,
+      "line": "",
+      "foreground": false
+     },
+     "trip": null
+    }
+   },
+   {
+    "name": "Telugu: signs and, without a voice, a sound",
+    "ok": true,
+    "seconds": 61,
+    "proof": {
+     "lang": "te",
+     "telugu_voice": 0,
+     "asked": [],
+     "trip": {
+      "state": "on",
+      "sign": "13కి.మీ. ఈ రోడ్డు మీదే వెళ్లండి తర్వాత 25 కి.మీ.",
+      "left": "52 ని. 30 కి.మీ.",
+      "speed": "53"
+     },
+     "notice": {
+      "title": "13 కి.మీ. · నేరుగా వెళ్లండి",
+      "text": "ఈ రోడ్డు మీదే వెళ్లండి"
+     },
+     "said": [],
+     "end_pressed": 1,
+     "back_to": "en"
+    }
+   },
+   {
+    "name": "a phone that gives no direction (bearing 0): the trip still finds the road",
+    "ok": null,
+    "seconds": 0,
+    "proof": {},
+    "machine": {
+     "host_load": [
+      7.2,
+      4.4,
+      2.7
+     ],
+     "phone_load": "3.95 2.72 2.31 3/2128 6822",
+     "memory": "MemTotal: 4013940 kB MemAvailable: 1949364 kB",
+     "busiest": [
+      "0.0 180M zygote64",
+      "0.0 7.5M wpa_supplicant",
+      "0.0 6.3M wificond",
+      "0.0  89M webview_zygote",
+      "0.0 7.3M vold",
+      "0.0 5.3M ueventd"
+     ]
+    }
+   },
+   {
+    "name": "slow net with a kept region",
+    "ok": true,
+    "seconds": 44,
+    "proof": {
+     "ready_ms": 18199,
+     "map_ms": 13995
+    }
+   },
+   {
+    "name": "no network: start, search, route and drive",
+    "ok": true,
+    "seconds": 326,
+    "proof": {
+     "net": false,
+     "ready_ms": 14586,
+     "page_knows": true,
+     "map_after_s": 11,
+     "roads_drawn": 567,
+     "search_file": [
+      200,
+      45086
+     ],
+     "search": "Tenali",
+     "km": 25.2,
+     "steps": 7,
+     "asked": 0,
+     "on_after_s": 14,
+     "speed_direction_accuracy": [
+      6.95,
+      258.14,
+      5
+     ],
+     "played": [
+      6.9,
+      258.1
+     ],
+     "longest_gap_ms": 2622,
+     "oldest_position_ms": 3800,
+     "start_pressed": 1,
+     "until_on": {
+      "seconds": 11,
+      "states": {
+       "waiting": 1,
+       "on": 11
+      },
+      "late": {
+       "under_4_s": 2,
+       "under_2_s": 1,
+       "under_1_s": 6
+      },
+      "longest_gap_ms": 2622,
+      "oldest_ms": 3800,
+      "busy": {
+       "sum_ms": 181,
+       "longest_ms": 105,
+       "over_1_s": 0
+      },
+      "requests": 75,
+      "left_to_the_net": 37
+     },
+     "before": "50 min 25 km",
+     "after": "49 min 25 km",
+     "state": "on",
+     "driven_m": 385,
+     "said": 4,
+     "drive": {
+      "seconds": 42,
+      "states": {
+       "on": 85
+      },
+      "late": {
+       "under_1_s": 34,
+       "under_4_s": 2,
+       "under_2_s": 1
+      },
+      "longest_gap_ms": 1724,
+      "oldest_ms": 3290,
+      "busy": {
+       "sum_ms": 630,
+       "longest_ms": 96,
+       "over_1_s": 0
+      },
+      "requests": 285,
+      "left_to_the_net": 227
+     },
+     "map": {
+      "zoom": 18.9,
+      "route_layers": [
+       "nav-dark hidden",
+       "nav-arms-case",
+       "nav-arms",
+       "nav-case",
+       "nav-line",
+       "nav-done"
+      ],
+      "route_drawn": 15,
+      "roads": 45,
+      "all": 198,
+      "context_lost": false
+     },
+     "end_pressed": 1,
+     "plain": {
+      "address": "?q=0",
+      "tier": 0,
+      "km": 25.2,
+      "steps": 7,
+      "asked": 0,
+      "on_after_s": 22,
+      "speed_direction_accuracy": [
+       9.38,
+       197.97,
+       5
+      ],
+      "played": [
+       9.4,
+       198
+      ],
+      "longest_gap_ms": 6422,
+      "oldest_position_ms": 2449,
+      "start_pressed": 1,
+      "until_on": {
+       "seconds": 19,
+       "states": {
+        "waiting": 30,
+        "on": 7
+       },
+       "late": {
+        "under_2_s": 2,
+        "under_1_s": 17,
+        "under_4_s": 1
+       },
+       "longest_gap_ms": 6422,
+       "oldest_ms": 2449,
+       "busy": {
+        "sum_ms": 573,
+        "longest_ms": 97,
+        "over_1_s": 0
+       },
+       "requests": 57,
+       "left_to_the_net": 4
+      },
+      "before": "50 min 25 km",
+      "after": "49 min 25 km",
+      "state": "on",
+      "driven_m": 394,
+      "said": 3,
+      "drive": {
+       "seconds": 44,
+       "states": {
+        "on": 87
+       },
+       "late": {
+        "under_1_s": 37,
+        "under_2_s": 3
+       },
+       "longest_gap_ms": 2148,
+       "oldest_ms": 1416,
+       "busy": {
+        "sum_ms": 696,
+        "longest_ms": 123,
+        "over_1_s": 0
+       },
+       "requests": 78,
+       "left_to_the_net": 2
+      },
+      "map": {
+       "zoom": 18.9,
+       "route_layers": [
+        "nav-dark hidden",
+        "nav-arms-case",
+        "nav-arms",
+        "nav-case",
+        "nav-line",
+        "nav-done"
+       ],
+       "route_drawn": 14,
+       "roads": 28,
+       "all": 214,
+       "context_lost": false
+      },
+      "end_pressed": 1
+     }
+    }
+   },
+   {
+    "name": "print window for a school sheet",
+    "ok": true,
+    "seconds": 10,
+    "proof": {
+     "window": true,
+     "back": true
+    }
+   },
+   {
+    "name": "turned phone, back button",
+    "ok": true,
+    "seconds": 11,
+    "proof": {
+     "net": true,
+     "wide": true,
+     "page_kept": true,
+     "panel_before": true,
+     "closed_after_ms": 100,
+     "panel_after": false,
+     "alive": true
+    }
+   },
+   {
+    "name": "no account name in the log or on a screen, no crash of the app",
+    "ok": true,
+    "seconds": 1,
+    "proof": {
+     "lines": 7428,
+     "with_name": 0,
+     "tags_with_name": [],
+     "with_address": 0,
+     "with_position": 0,
+     "crashes": 0,
+     "not_answering": 0,
+     "screens_with_name": [],
+     "screens_with_address": [],
+     "ended_by_the_phone": 0,
+     "of_these_drawing_of_the_emulator": 0
+    }
+   },
+   {
+    "name": "activity destroyed behind another app (\"do not keep activities\")",
+    "ok": true,
+    "seconds": 219,
+    "proof": {
+     "state": "DESTROYED",
+     "setting": "1",
+     "activity": "destroyed",
+     "service": {
+      "runs": true,
+      "line": "isForeground=true foregroundId=11 types=0x00000008 foregroundNoti=Notification(channel=dri",
+      "foreground": true
+     },
+     "page": {
+      "positions": 67,
+      "said": 4
+     },
+     "before": "1 h 35 km",
+     "after": "60 min 35 km",
+     "end_pressed": 1
+    }
+   }
+  ],
+  "facts": {
+   "webview": "124.<number>.219",
+   "android": "15"
+  },
+  "minutes": 24.6
+ }
+]
