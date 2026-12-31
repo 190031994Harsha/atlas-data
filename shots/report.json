@@ -1,0 +1,121 @@
+[
+ {
+  "name": "amaravati-2030",
+  "ready": true,
+  "readyMs": 6641,
+  "megabytes": 7.33,
+  "kilobytes": {
+   "localhost:4173": 6113,
+   "gibs.earthdata.nasa.gov": 26,
+   "tiles.maps.eox.at": 350,
+   "thumb.wikimedia.org": 114,
+   "tiles.mapterhorn.com": 727
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "amaravati-phone-2035",
+  "ready": true,
+  "readyMs": 6246,
+  "megabytes": 6.36,
+  "kilobytes": {
+   "localhost:4173": 5549,
+   "gibs.earthdata.nasa.gov": 26,
+   "tiles.maps.eox.at": 169,
+   "tiles.mapterhorn.com": 532,
+   "thumb.wikimedia.org": 81
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "amaravati-2047-close",
+  "ready": true,
+  "readyMs": 5876,
+  "megabytes": 6.2,
+  "kilobytes": {
+   "localhost:4173": 5750,
+   "gibs.earthdata.nasa.gov": 11,
+   "tiles.maps.eox.at": 142,
+   "tiles.mapterhorn.com": 297,
+   "thumb.wikimedia.org": 6
+  },
+  "errors": [
+   "module did not start base Error: no answer within 3 s\n    at http://localhost:4173/assets/index-Dg3HSEkZ.js:976:9059",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "datapage-790",
+  "ready": true,
+  "readyMs": 5849,
+  "megabytes": 5.72,
+  "kilobytes": {
+   "localhost:4173": 5267,
+   "gibs.earthdata.nasa.gov": 452
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "state-2035",
+  "ready": true,
+  "readyMs": 7302,
+  "megabytes": 5.32,
+  "kilobytes": {
+   "localhost:4173": 4810,
+   "gibs.earthdata.nasa.gov": 317,
+   "tiles.maps.eox.at": 189
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "gunt-dark-2030",
+  "ready": true,
+  "readyMs": 3922,
+  "megabytes": 6.9,
+  "kilobytes": {
+   "localhost:4173": 5771,
+   "gibs.earthdata.nasa.gov": 6,
+   "tiles.maps.eox.at": 333,
+   "tiles.mapterhorn.com": 788
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "port-2030",
+  "ready": true,
+  "readyMs": 6394,
+  "megabytes": 6.25,
+  "kilobytes": {
+   "localhost:4173": 5350,
+   "gibs.earthdata.nasa.gov": 16,
+   "tiles.maps.eox.at": 339,
+   "tiles.mapterhorn.com": 545
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "state-phone",
+  "ready": true,
+  "readyMs": 11652,
+  "megabytes": 5.3,
+  "kilobytes": {
+   "localhost:4173": 5192,
+   "gibs.earthdata.nasa.gov": 105
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ }
+]
