@@ -1,0 +1,42 @@
+[
+ {
+  "n": 0,
+  "url": "https://te.wikipedia.org/wiki/%E0%B0%AE%E0%B1%81%E0%B0%AE%E0%B1%8D%E0%B0%AE%E0%B0%BF%E0%B0%A1%E0%B0%BF%E0%B0%B5%E0%B0%B0%E0%B0%82",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 145584,
+  "text": 7911
+ },
+ {
+  "n": 1,
+  "url": "https://en.wikipedia.org/wiki/Tanuku",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 207715,
+  "text": 16549
+ },
+ {
+  "n": 2,
+  "url": "https://theandhrasugars.com/sugars/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 155212,
+  "text": 2861
+ },
+ {
+  "n": 3,
+  "url": "https://en.wikipedia.org/wiki/Rajam",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 136042,
+  "text": 10995
+ },
+ {
+  "n": 4,
+  "url": "https://en.wikipedia.org/wiki/Narasapuram",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 292948,
+  "text": 25703
+ }
+]
