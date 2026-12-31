@@ -133,7 +133,9 @@ def village(name, d, mandal=None, level="village"):
         hit = next((h for pool in ([p for p in own if p["level"] == "town"], seats, own, osm) if (h := [p for p in pool if p["key"] == k and (not ms or p["m"] in ms)])), [])
     elif ms:
         inside = lambda pool: [p for p in pool if p["m"] in ms]  # noqa: E731
-        hit = next((h for pool in (own, osm, seats) if (h := [p for p in inside(pool) if p["key"] == k])), []) or next((h for pool in (own, osm) if (h := [p for p in inside(pool) if fuzz.ratio(p["key"], k) >= 85])), [])
+        hit = next((h for pool in (own, osm, seats) if (h := [p for p in inside(pool) if p["key"] == k])), [])
+        beside = [p for p in osm if p["key"] == k and p["m"] not in ms and any(metres(p["at"], q["at"]) < 15_000 for q in inside(seats))]  # the map knows a mandal only by the nearest village
+        hit = hit or (beside if len(beside) == 1 else []) or next((h for pool in (own, osm) if (h := [p for p in inside(pool) if fuzz.ratio(p["key"], k) >= 85])), [])
     else:
         hit = []
     if not hit:
@@ -149,6 +151,13 @@ def village(name, d, mandal=None, level="village"):
         return None, f"village {name!r} not in our lists" + (f" (mandal {mandal!r})" if mandal else "")
     if max(metres(hit[0]["at"], p["at"]) for p in hit) > 5000:
         return None, f"{name!r} occurs more than once in this mandal"
+    if hit[0].get("rough"):  # a point that our list only estimates: the settlement of the open map instead, else no mark if several villages share it
+        near = [p for p in places() if p["level"] == "osm" and metres(p["at"], hit[0]["at"]) < 12_000 and (p["key"] == hit[0]["key"] or fuzz.ratio(p["key"], hit[0]["key"]) >= 90 or re.sub("^pata|^kota|^chintala", "", p["key"]) == hit[0]["key"])]
+        if near:
+            best = max(near, key=lambda p: (fuzz.ratio(p["key"], hit[0]["key"]), -metres(p["at"], hit[0]["at"])))
+            return {**hit[0], "at": best["at"], "rough": False}, ""
+        if sum(p["level"] == "village" and p["at"] == hit[0]["at"] for p in places()) > 1:
+            return None, f"the point of {name!r} in our lists is only an estimate"
     return hit[0], ""
 
 
@@ -355,10 +364,11 @@ def look(r, project):
         how = "named_place_only"
         if r["result"] == "town" and found and (found["id"] in cities() or found["level"] == "mandal" and any(p["id"] in cities() and metres(p["at"], found["at"]) < 6000 for p in places())):
             return f, None  # a large city tells a visitor no more than the district
-        if found:
+        if found and not (settlement and metres(o["at"], found["at"]) < 12_000):
             at, pin = found["at"], found["name"]
         elif settlement:
-            at, pin = o["at"], {"en": o["name"], **({"te": o["te"]} if o.get("te") else {})}
+            at, pin = o["at"], found["name"] if found else {"en": o["name"], **({"te": o["te"]} if o.get("te") else {})}
+            found = None
         else:
             return f + [why or "no named place"], None
     elif o and how == "osm_object":
