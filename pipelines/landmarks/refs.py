@@ -49,7 +49,7 @@ for n, c in enumerate(cands):
         for m in re.finditer(r'/commons/thumb/([0-9a-f]/[0-9a-f]{2}/([^/"?]+))/', b.split('id="mw-category-media"')[-1]):
             t = urllib.parse.unquote(html.unescape(m[2])).replace("_", " ")
             if t not in [f[0] for f in files] and not re.search("inscription|interior|inside", t, re.I): files.append([t, html.unescape(m[1])])
-    for t, path in files[:8]:
+    for t, path in files[:5]:
         if not rules.name_ok(t) or bad.search(t): continue
         if not path: q = t.replace(" ", "_"); h = hashlib.md5(q.encode()).hexdigest(); path = f"{h[0]}/{h[:2]}/{urllib.parse.quote(q)}"
         name = path.split("/")[-1]; row = {"title": t, "page": "https://commons.wikimedia.org/wiki/File:" + name}
@@ -66,5 +66,5 @@ for n, c in enumerate(cands):
         if x: x = re.sub(r"\s+", " ", html.unescape(re.sub("<[^>]+>", " ", x[1]))).strip()[:300]
         if x and rules.name_ok(x) and not bad.search(x): row["text"] = x
     (d / "pictures.json").write_text(json.dumps(credit, ensure_ascii=False, indent=0), "utf-8"); print(c["id"], len(lines), len(credit), flush=True)
-    if n % 12 == 11: hand()
+    if n % 8 == 7: hand()
 hand()
