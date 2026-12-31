@@ -1,0 +1,95 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.thehansindia.com/news/cities/amaravati/government-clears-rs-445-cr-fishing-harbour-for-srikakulam-1151758",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 913907,
+  "text": 5792
+ },
+ {
+  "n": 1,
+  "url": "https://www.thehansindia.com/andhra-pradesh/juvvaladinne-harbour-opened-to-private-operator-ahead-of-launch-1095777",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 911658,
+  "text": 5767
+ },
+ {
+  "n": 2,
+  "url": "https://www.thehansindia.com/andhra-pradesh/andhra-pradesh-adds-11-more-projects-to-irrigation-calendar-1076939",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 914843,
+  "text": 6828
+ },
+ {
+  "n": 3,
+  "url": "https://www.thehansindia.com/news/cities/anantapur/ensure-fodder-water-for-summer-1155580",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 909788,
+  "text": 4390
+ },
+ {
+  "n": 4,
+  "url": "https://www.thehansindia.com/news/cities/amaravati/cm-naidu-orders-immediate-fodder-supply-to-anantapur-sri-sathya-sai-districts-1141609",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 915168,
+  "text": 5876
+ },
+ {
+  "n": 5,
+  "url": "https://www.thehansindia.com/news/cities/visakhapatnam/railway-board-member-inspects-scor-headquarters-works-1148519",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 912572,
+  "text": 5161
+ },
+ {
+  "n": 6,
+  "url": "https://www.thehansindia.com/news/cities/amaravati/hyd-vja-highway-to-become-rs-10287-cr-economic-lifeline-1155475",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 909478,
+  "text": 6067
+ },
+ {
+  "n": 7,
+  "url": "https://www.businessworld.in/article/bpcl-clears-rs-1-27-lakh-cr-refinery-petrochemical-project-in-andhra-pradesh-635698",
+  "error": "http 403"
+ },
+ {
+  "n": 8,
+  "url": "https://swarajyamag.com/infrastructure/bpcl-clears-rs-127-lakh-crore-greenfield-refinery-and-petrochemical-complex-in-andhra-pradesh-targets-july-2032-operations",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 275601,
+  "text": 3315
+ },
+ {
+  "n": 9,
+  "url": "https://swarajyamag.com/news-brief/jsw-infrastructure-wins-ramayapatnam-port-concession-in-andhra-pradesh-with-rs-1500-crore-upfront-premium",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 268610,
+  "text": 3079
+ },
+ {
+  "n": 10,
+  "url": "https://swarajyamag.com/amp/story/news-brief/foundation-laid-for-rs-136-lakh-crore-amns-steel-plant-in-andhra-pradesh-naidu-says-it-will-create-a-steel-city",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 63961,
+  "text": 4196
+ },
+ {
+  "n": 11,
+  "url": "https://swarajyamag.com/amp/story/news-brief%2Frailways-targets-dpr-completion-for-three-new-bullet-train-corridors-by-march-2027-report",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 62860,
+  "text": 3658
+ }
+]
