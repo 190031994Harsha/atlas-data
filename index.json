@@ -1,0 +1,79 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.newprojectstracker.com/capex-news/andhra-pradesh-govt-approves-two-renewable-energy-projects",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 3540286,
+  "text": 261424
+ },
+ {
+  "n": 1,
+  "url": "https://www.magzter.com/en/stories/newspaper/The-New-Indian-Express-Tadepalligudem/TWO-RENEWABLE-ENERGY-PROJECTS-GET-NOD",
+  "error": "http 403"
+ },
+ {
+  "n": 2,
+  "url": "https://www.energetica-india.net/news/andhra-pradesh-govt-clears-renewable-energy-projects-worth-inr-43358-crore",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 12206,
+  "text": 82
+ },
+ {
+  "n": 3,
+  "url": "https://mercomindia.com/tata-power-begins-work-on-800-mw-wind-solar-project-in-andhra-pradesh",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 66760,
+  "text": 3575
+ },
+ {
+  "n": 4,
+  "url": "https://www.saurenergy.com/solar-energy-news/tata-power-begins-construction-of-800-mw-wind-solar-bess-project-in-andhra-pradesh-12213824",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 166728,
+  "text": 6180
+ },
+ {
+  "n": 5,
+  "url": "https://renewablewatch.in/tag/ecoren-group/",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 163244,
+  "text": 2025
+ },
+ {
+  "n": 6,
+  "url": "https://renewablewatch.in/2025/11/17/hfe-inks-rs-300-billion-mou-with-andhra-pradesh-government/",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 227533,
+  "text": 3455
+ },
+ {
+  "n": 7,
+  "url": "https://www.deccanchronicle.com/business/hero-future-energies-signs-mou-with-ap-govt-for-30k-crore-1917619",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 371268,
+  "text": 5746
+ },
+ {
+  "n": 8,
+  "url": "https://taiyangnews.info/markets/andhra-pradesh-powering-ahead-with-5-gw-re",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 421159,
+  "text": 3473
+ },
+ {
+  "n": 9,
+  "url": "https://www.pv-magazine-india.com/2025/05/19/renew-breaks-ground-on-inr-22000-crore-hybrid-renewable-energy-project-in-andhra-pradesh",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 203012,
+  "text": 7545
+ }
+]
