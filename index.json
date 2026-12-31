@@ -1,0 +1,95 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/social-worker-advices-to-state-acquiring-government-lands-for-airport-1955907",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 75281,
+  "text": 3502
+ },
+ {
+  "n": 1,
+  "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2069_tmZ7X4.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 256861,
+  "text": 10656
+ },
+ {
+  "n": 2,
+  "url": "https://parivesh.nic.in/utildoc/89858497_1722601778606.pdf",
+  "error": "URLError: <urlopen error [Errno 111] Connection refused>"
+ },
+ {
+  "n": 3,
+  "url": "https://www.pharmabiz.com/NewsDetails.aspx?aid=185346&sid=1",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 56636,
+  "text": 5486
+ },
+ {
+  "n": 4,
+  "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2224376",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 166435,
+  "text": 33499
+ },
+ {
+  "n": 5,
+  "url": "https://www.nbmcw.com/news/ap-invites-bids-for-1-769-cr-water-infra-project.html",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 87542,
+  "text": 6736
+ },
+ {
+  "n": 6,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/rammohan-naidu-launches-265-crore-water-scheme-in-srikakulam-1888164",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 366087,
+  "text": 3069
+ },
+ {
+  "n": 7,
+  "url": "https://thecoastaltimes.in/ctuaps-permanent-campus-to-open-doors-from-2026-27/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 86060,
+  "text": 4026
+ },
+ {
+  "n": 8,
+  "url": "https://www.jbic.go.jp/en/business-areas/environment/projects/image/000007591.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 160638,
+  "text": 10570
+ },
+ {
+  "n": 9,
+  "url": "https://propnewstime.com/getdetailsStories/MjYwNTk=/andhra-pradesh-sanctions-over-inr-500-crore-to-acquire-land-for-dugarajapatnam-port-and-shipbuilding-cluster",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 208313,
+  "text": 20031
+ },
+ {
+  "n": 10,
+  "url": "https://thehansindia.com/posts/index/Andhra-Pradesh/2018-12-14/No-takers-for-water-supply-barrage-tenders/458849",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 911465,
+  "text": 5414
+ },
+ {
+  "n": 11,
+  "url": "https://www.vizagforever.com/post/20-crore-research-centre-opens-at-andhra-medical-college",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 1286748,
+  "text": 2806
+ }
+]
