@@ -1,0 +1,95 @@
+[
+ {
+  "n": 0,
+  "url": "https://te.wikipedia.org/wiki/%E0%B0%97%E0%B1%81%E0%B0%B0%E0%B0%9C%E0%B0%BE%E0%B0%B2",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 159896,
+  "text": 9047
+ },
+ {
+  "n": 1,
+  "url": "https://te.wikipedia.org/wiki/%E0%B0%AA%E0%B1%8A%E0%B0%A8%E0%B1%8D%E0%B0%A8%E0%B1%82%E0%B0%B0%E0%B1%81",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 228766,
+  "text": 17491
+ },
+ {
+  "n": 2,
+  "url": "https://te.wikipedia.org/wiki/%E0%B0%A8%E0%B1%86%E0%B0%B2%E0%B1%8D%E0%B0%B2%E0%B0%BF%E0%B0%AE%E0%B0%B0%E0%B1%8D%E0%B0%B2",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 150917,
+  "text": 7218
+ },
+ {
+  "n": 3,
+  "url": "https://te.wikipedia.org/wiki/%E0%B0%B8%E0%B1%82%E0%B0%B0%E0%B1%8D%E0%B0%AF%E0%B0%B2%E0%B0%82%E0%B0%95",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 105957,
+  "text": 8167
+ },
+ {
+  "n": 4,
+  "url": "https://te.wikipedia.org/wiki/%E0%B0%9A%E0%B1%80%E0%B0%B0%E0%B0%BE%E0%B0%B2_%E0%B0%AA%E0%B1%87%E0%B0%B0%E0%B0%BE%E0%B0%B2_%E0%B0%89%E0%B0%A6%E0%B1%8D%E0%B0%AF%E0%B0%AE%E0%B0%82",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 80361,
+  "text": 3622
+ },
+ {
+  "n": 5,
+  "url": "https://commons.wikimedia.org/wiki/File:Ponnur_Anjaneya_Swamy_Temple_01.jpg",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 110696,
+  "text": 6338
+ },
+ {
+  "n": 6,
+  "url": "https://commons.wikimedia.org/wiki/Category:Ponnur",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 62268,
+  "text": 3128
+ },
+ {
+  "n": 7,
+  "url": "https://vizianagaram.ap.gov.in/?p=37864",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 8,
+  "url": "https://en.wikipedia.org/wiki/Ramateertham",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 213017,
+  "text": 16112
+ },
+ {
+  "n": 9,
+  "url": "https://en.wikipedia.org/wiki/Nellimarla",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 143484,
+  "text": 11726
+ },
+ {
+  "n": 10,
+  "url": "https://commons.wikimedia.org/wiki/File:Gurazala_temple.jpg",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 97350,
+  "text": 4904
+ },
+ {
+  "n": 11,
+  "url": "https://bapatla.ap.gov.in/?p=3362",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 151271,
+  "text": 3564
+ }
+]
