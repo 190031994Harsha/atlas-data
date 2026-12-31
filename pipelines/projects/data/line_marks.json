@@ -1,0 +1,1494 @@
+{
+"p:adoni-bypass": {
+"at": [
+77.30059,
+15.61081
+],
+"how": "course",
+"km": 8.7
+},
+"p:alavalapadu-lift": {
+"at": [
+78.38558,
+14.41928
+],
+"how": "point",
+"osm": "node/5647119188",
+"exact": false,
+"pin": {
+"en": "Alavalapadu"
+},
+"pin_source": "src:osm"
+},
+"p:amaravati-outer-ring-road": {
+"at": [
+80.655,
+16.7286
+],
+"how": "course",
+"km": 188.7
+},
+"p:amaravati-railway": {
+"at": [
+80.41954,
+16.58036
+],
+"how": "course",
+"km": 56.4
+},
+"p:amaravati-seed-access-road": {
+"at": [
+80.52294,
+16.53195
+],
+"how": "course",
+"km": 19.2
+},
+"p:amaravati-trunk-roads-layouts": {
+"at": [
+80.46746,
+16.50692
+],
+"how": "course",
+"km": 181.1
+},
+"p:anandapuram-anakapalli-road": {
+"at": [
+83.16433,
+17.80966
+],
+"how": "course",
+"km": 50.8
+},
+"p:anantapur-muchukota-road": {
+"at": [
+77.73389,
+14.77765
+],
+"how": "course",
+"km": 37.2
+},
+"p:arakkonam-renigunta-third-fourth-line": {
+"at": [
+79.56431,
+13.3526
+],
+"how": "course",
+"km": 68.3
+},
+"p:atmakur-nandyal-road": {
+"at": [
+78.5265,
+15.59213
+],
+"how": "course",
+"km": 30.6
+},
+"p:ballari-chikjajur-doubling": {
+"at": [
+76.73877,
+14.71079
+],
+"how": "course",
+"km": 139.2
+},
+"p:ballari-guntakal-third-fourth-line": {
+"at": [
+77.15538,
+15.16123
+],
+"how": "course",
+"km": 50.3
+},
+"p:bellary-byrapura-road": {
+"at": [
+76.83325,
+14.96824
+],
+"how": "course",
+"km": 50.9
+},
+"p:bhadrachalam-konta-road": {
+"at": [
+81.14405,
+17.74786
+],
+"how": "course",
+"km": 67.5
+},
+"p:bhadrak-vizianagaram-third-line": {
+"at": [
+84.27167,
+18.57013
+],
+"how": "course",
+"km": 230.5
+},
+"p:blr-chennai-expressway-2-1": {
+"at": [
+78.51797,
+13.07111
+],
+"how": "course",
+"km": 25.0
+},
+"p:blr-chennai-expressway-2-2": {
+"at": [
+78.73708,
+13.18442
+],
+"how": "course",
+"km": 31.0
+},
+"p:blr-chennai-expressway-2-3": {
+"at": [
+78.99472,
+13.17854
+],
+"how": "course",
+"km": 29.0
+},
+"p:blr-chennai-expressway-3-1": {
+"at": [
+79.20229,
+13.0838
+],
+"how": "course",
+"km": 24.0
+},
+"p:blr-vijayawada-1": {
+"at": [
+77.79302,
+13.95852
+],
+"how": "course",
+"km": 24.3
+},
+"p:blr-vijayawada-10": {
+"at": [
+79.16323,
+15.10078
+],
+"how": "course",
+"km": 24.5
+},
+"p:blr-vijayawada-11": {
+"at": [
+79.36535,
+15.26051
+],
+"how": "course",
+"km": 31.9
+},
+"p:blr-vijayawada-12": {
+"at": [
+79.57664,
+15.41639
+],
+"how": "course",
+"km": 25.5
+},
+"p:blr-vijayawada-13": {
+"at": [
+79.75059,
+15.59448
+],
+"how": "course",
+"km": 29.1
+},
+"p:blr-vijayawada-14": {
+"at": [
+79.94828,
+15.76247
+],
+"how": "course",
+"km": 28.6
+},
+"p:blr-vijayawada-2": {
+"at": [
+77.93001,
+14.10756
+],
+"how": "course",
+"km": 21.4
+},
+"p:blr-vijayawada-3": {
+"at": [
+78.07123,
+14.26829
+],
+"how": "course",
+"km": 26.3
+},
+"p:blr-vijayawada-4": {
+"at": [
+78.26394,
+14.3886
+],
+"how": "course",
+"km": 24.3
+},
+"p:blr-vijayawada-5": {
+"at": [
+78.48222,
+14.52201
+],
+"how": "course",
+"km": 32.6
+},
+"p:blr-vijayawada-6": {
+"at": [
+78.68352,
+14.72177
+],
+"how": "course",
+"km": 31.0
+},
+"p:blr-vijayawada-7": {
+"at": [
+78.82339,
+14.86992
+],
+"how": "course",
+"km": 16.0
+},
+"p:blr-vijayawada-8": {
+"at": [
+78.97214,
+14.94202
+],
+"how": "course",
+"km": 20.0
+},
+"p:blr-vijayawada-9": {
+"at": [
+79.09025,
+14.98504
+],
+"how": "course",
+"km": 7.5
+},
+"p:cbr-right-canal": {
+"at": [
+77.9634,
+14.55265
+],
+"how": "point",
+"osm": "way/498289263",
+"exact": false,
+"pin": {
+"en": "Chitravathi balancing reservoir"
+},
+"pin_source": "src:osm"
+},
+"p:chaparathipalem-lambasingi-road": {
+"at": [
+82.35701,
+17.86434
+],
+"how": "course",
+"km": 40.4
+},
+"p:chennai-tada-road": {
+"at": [
+80.14229,
+13.35035
+],
+"how": "course",
+"km": 33.0
+},
+"p:chilakaluripet-nekarikallu-road": {
+"at": [
+80.0521,
+16.23644
+],
+"how": "course",
+"km": 40.4
+},
+"p:chillakuru-turpukanupur-road": {
+"at": [
+80.01248,
+14.14022
+],
+"how": "course",
+"km": 31.6
+},
+"p:chintakunta-adoni-road": {
+"at": [
+77.2232,
+15.38593
+],
+"how": "course",
+"km": 48.4
+},
+"p:chintalapudi-lift": {
+"at": [
+81.43984,
+17.17163
+],
+"how": "course",
+"km": 67.0
+},
+"p:chittoor-thatchur-1": {
+"at": [
+79.25438,
+13.2284
+],
+"how": "course",
+"km": 43.8
+},
+"p:chittoor-thatchur-2": {
+"at": [
+79.51261,
+13.3164
+],
+"how": "course",
+"km": 17.6
+},
+"p:convent-sheelanagar-road": {
+"at": [
+83.24245,
+17.71841
+],
+"how": "course",
+"km": 10.6
+},
+"p:dindi-digamarru-losari-road": {
+"at": [
+81.64617,
+16.42352
+],
+"how": "course",
+"km": 43.9
+},
+"p:duvvada-simhachalam-third-fourth-line": {
+"at": [
+83.19758,
+17.72099
+],
+"how": "course",
+"km": 11.0
+},
+"p:galeru-nagari-1": {
+"at": [
+78.22781,
+15.37472
+],
+"how": "course",
+"km": 161.2
+},
+"p:galeru-nagari-2": {
+"at": [
+78.39427,
+14.41228
+],
+"how": "course",
+"km": 33.5
+},
+"p:gammon-junction-flyover": {
+"at": [
+81.83774,
+17.04041
+],
+"how": "point",
+"osm": "way/288592363",
+"exact": true,
+"pin": {
+"en": "Gammon Junction, NH-16"
+},
+"pin_source": "src:osm"
+},
+"p:gandikota-tunnel": {
+"at": [
+78.2571,
+14.8329
+],
+"how": "point",
+"osm": "way/498296331",
+"exact": false,
+"pin": {
+"en": "Gandikota tunnel"
+},
+"pin_source": "src:osm"
+},
+"p:gnss-canal-56": {
+"at": [
+78.38515,
+14.63743
+],
+"how": "course",
+"km": 59.9
+},
+"p:godavari-delta": {
+"at": [
+81.77637,
+16.93681
+],
+"how": "point",
+"osm": "way/59530676",
+"exact": false,
+"pin": {
+"en": "Dowleswaram barrage"
+},
+"pin_source": "src:osm"
+},
+"p:gondiguda-araku-road": {
+"at": [
+82.84429,
+18.33943
+],
+"how": "course",
+"km": 24.7
+},
+"p:gooty-pendakallu-doubling": {
+"at": [
+77.60232,
+15.26997
+],
+"how": "course",
+"km": 29.4
+},
+"p:gooty-rail-flyover": {
+"at": [
+77.62524,
+15.14955
+],
+"how": "point",
+"osm": "node/603465385",
+"exact": false,
+"pin": {
+"en": "Gooty Junction"
+},
+"pin_source": "src:osm"
+},
+"p:gopalapatnam-duvvada-thadi-lines": {
+"at": [
+83.14781,
+17.70164
+],
+"how": "course",
+"km": 19.2
+},
+"p:gorantla-hindupur-road": {
+"at": [
+77.6224,
+13.92838
+],
+"how": "course",
+"km": 38.0
+},
+"p:gudivada-rail-bridges": {
+"at": [
+81.00142,
+16.42274
+],
+"how": "course",
+"km": 1.3
+},
+"p:gudur-renigunta-third-line": {
+"at": [
+79.62399,
+13.89733
+],
+"how": "course",
+"km": 83.0
+},
+"p:gummidipundi-gudur-third-fourth-line": {
+"at": [
+79.97122,
+13.77165
+],
+"how": "course",
+"km": 90.1
+},
+"p:guntakal-guntur-doubling": {
+"at": [
+78.95358,
+15.38875
+],
+"how": "course",
+"km": 401.4
+},
+"p:guntakal-rail-over-rail": {
+"at": [
+77.35062,
+15.17795
+],
+"how": "course",
+"km": 8.8
+},
+"p:guntur-bibinagar-doubling": {
+"at": [
+79.87547,
+16.47846
+],
+"how": "course",
+"km": 148.3
+},
+"p:handri-neeva-1": {
+"at": [
+77.55846,
+15.43732
+],
+"how": "course",
+"km": 216.4
+},
+"p:handri-neeva-2": {
+"at": [
+77.98951,
+14.26283
+],
+"how": "course",
+"km": 328.3
+},
+"p:hyderabad-vijayawada-nh-65-six-lanes": {
+"at": [
+80.22001,
+16.84228
+],
+"how": "course",
+"km": 124.4
+},
+"p:jammalamadugu-road-1": {
+"at": [
+78.39892,
+14.9094
+],
+"how": "course",
+"km": 14.8
+},
+"p:julekal-dinnedevarapadu-road": {
+"at": [
+77.90261,
+15.87741
+],
+"how": "course",
+"km": 38.2
+},
+"p:kadapa-bangalore-line": {
+"at": [
+78.73537,
+14.45575
+],
+"how": "course",
+"km": 21.3
+},
+"p:kalyandurg-molakalmuru-road": {
+"at": [
+77.01269,
+14.69962
+],
+"how": "course",
+"km": 46.2
+},
+"p:kanpur-canal": {
+"at": [
+79.78979,
+14.45583
+],
+"how": "course",
+"km": 45.4
+},
+"p:kazipet-vijayawada-third-line": {
+"at": [
+80.36854,
+16.92006
+],
+"how": "course",
+"km": 110.5
+},
+"p:khammam-devarapalle-3": {
+"at": [
+80.82204,
+17.14594
+],
+"how": "course",
+"km": 42.1
+},
+"p:khammam-devarapalle-4": {
+"at": [
+81.13642,
+17.09497
+],
+"how": "course",
+"km": 27.4
+},
+"p:khammam-devarapalle-5": {
+"at": [
+81.40102,
+17.08018
+],
+"how": "course",
+"km": 29.5
+},
+"p:khammam-vijayawada-2": {
+"at": [
+80.41639,
+16.91492
+],
+"how": "course",
+"km": 29.8
+},
+"p:khammam-vijayawada-3": {
+"at": [
+80.55336,
+16.68932
+],
+"how": "course",
+"km": 29.7
+},
+"p:kondamodu-perecherla-road": {
+"at": [
+80.13081,
+16.40128
+],
+"how": "course",
+"km": 49.5
+},
+"p:kothapalli-gorantla-road": {
+"at": [
+77.9704,
+13.99575
+],
+"how": "course",
+"km": 59.6
+},
+"p:kottavalasa-koraput-doubling": {
+"at": [
+82.95515,
+18.30289
+],
+"how": "course",
+"km": 187.0
+},
+"p:kottavalasa-vizianagaram-fourth-line": {
+"at": [
+83.27292,
+18.01305
+],
+"how": "course",
+"km": 35.2
+},
+"p:koyyuru-chaparathipalem-road": {
+"at": [
+82.38396,
+17.71294
+],
+"how": "course",
+"km": 45.4
+},
+"p:krishna-delta": {
+"at": [
+80.60591,
+16.50854
+],
+"how": "point",
+"osm": "way/146363785",
+"exact": false,
+"pin": {
+"en": "Prakasam barrage, Vijayawada"
+},
+"pin_source": "src:osm"
+},
+"p:krishnapatnam-port-road-1": {
+"at": [
+79.98,
+14.27439
+],
+"how": "course",
+"km": 18.0
+},
+"p:kuppam-branch-canal": {
+"at": [
+78.34433,
+12.74523
+],
+"how": "point",
+"osm": "node/3312922678",
+"exact": false,
+"pin": {
+"en": "Kuppam"
+},
+"pin_source": "src:osm"
+},
+"p:lambasingi-paderu-road": {
+"at": [
+82.51584,
+17.99671
+],
+"how": "course",
+"km": 47.2
+},
+"p:losari-machavaram-road": {
+"at": [
+81.27557,
+16.35876
+],
+"how": "course",
+"km": 50.3
+},
+"p:macherla-dachepalli-road": {
+"at": [
+79.53948,
+16.55254
+],
+"how": "course",
+"km": 44.0
+},
+"p:madanapalle-pileru-road": {
+"at": [
+78.72647,
+13.64604
+],
+"how": "course",
+"km": 51.2
+},
+"p:malugur-palasamudram-doubling": {
+"at": [
+77.54157,
+13.89167
+],
+"how": "point",
+"osm": "node/389475324",
+"exact": false,
+"pin": {
+"en": "Malugur railway station"
+},
+"pin_source": "src:osm"
+},
+"p:mandlem-atmakur-road": {
+"at": [
+78.47188,
+15.84778
+],
+"how": "course",
+"km": 34.5
+},
+"p:marikuppam-kuppam-line": {
+"at": [
+78.26772,
+12.87256
+],
+"how": "course",
+"km": 10.5
+},
+"p:motumari-vishnupuram-doubling": {
+"at": [
+79.9763,
+16.82047
+],
+"how": "course",
+"km": 88.6
+},
+"p:muchukota-bugga-road": {
+"at": [
+78.00887,
+14.87664
+],
+"how": "course",
+"km": 31.7
+},
+"p:muddanur-kothapalli-road": {
+"at": [
+78.23725,
+14.49435
+],
+"how": "course",
+"km": 57.7
+},
+"p:mydukur-badvel-road": {
+"at": [
+78.91416,
+14.71242
+],
+"how": "course",
+"km": 42.3
+},
+"p:nadikude-srikalahasti-line": {
+"at": [
+79.65102,
+15.65925
+],
+"how": "course",
+"km": 126.3
+},
+"p:naidupeta-turpukanupur-road": {
+"at": [
+79.99528,
+14.0189
+],
+"how": "course",
+"km": 35.3
+},
+"p:nandigama-kanchikacherla-bypass": {
+"at": [
+80.3939,
+16.65904
+],
+"how": "course",
+"km": 13.9
+},
+"p:nandyal-road-167k": {
+"at": [
+78.33709,
+15.22523
+],
+"how": "course",
+"km": 66.0
+},
+"p:narasannapeta-odisha-road": {
+"at": [
+84.0421,
+18.60879
+],
+"how": "course",
+"km": 42.1
+},
+"p:nellore-railway-station": {
+"at": [
+79.99023,
+14.46197
+],
+"how": "point",
+"osm": "node/706944559",
+"exact": true,
+"pin": {
+"en": "Nellore railway station"
+},
+"pin_source": "src:osm"
+},
+"p:nh-216h-nuzvid-laxmipuram": {
+"at": [
+80.76475,
+16.95996
+],
+"how": "course",
+"km": 44.7
+},
+"p:nhai-1-nh-67-bridge-repair-near-kadirinayunipal": {
+"at": [
+79.24038,
+14.6585
+],
+"how": "point",
+"osm": "way/1164786348",
+"exact": false,
+"pin": {
+"en": "Kadirinayunipalle"
+},
+"pin_source": "src:osm"
+},
+"p:nhai-12-nh-565-road-lighting-at-venkatagiri": {
+"at": [
+79.59575,
+13.9546
+],
+"how": "point",
+"osm": "way/1292552895",
+"exact": false,
+"pin": {
+"en": "Venkatagiri"
+},
+"pin_source": "src:osm"
+},
+"p:nhai-2-nh-16-service-road-opposite-kaza": {
+"at": [
+80.53931,
+16.39069
+],
+"how": "point",
+"osm": "way/845261048",
+"exact": false,
+"pin": {
+"en": "Kaza"
+},
+"pin_source": "src:osm"
+},
+"p:nhai-31-nh-516f-achampeta-junction-port-road-fou": {
+"at": [
+82.27596,
+16.98544
+],
+"how": "course",
+"km": 14.7
+},
+"p:nhai-5-nh-16-interchange-for-bhogapuram-airport": {
+"at": [
+83.47134,
+17.99493
+],
+"how": "point",
+"osm": "way/1546370546",
+"exact": true,
+"pin": {
+"en": "Airport approach road at NH-16"
+},
+"pin_source": "src:osm"
+},
+"p:nhai-57-nh-67-strengthening-chunchuluru-to-nello": {
+"at": [
+79.64914,
+14.6286
+],
+"how": "course",
+"km": 85.4
+},
+"p:nhai-58-nh-716-strengthening-renigunta-to-kadapa": {
+"at": [
+79.22592,
+14.09435
+],
+"how": "course",
+"km": 129.2
+},
+"p:nhai-6-nh-30-railway-bridge-near-ibrahimpatnam": {
+"at": [
+80.54741,
+16.62803
+],
+"how": "point",
+"osm": "way/1534787538",
+"exact": true,
+"pin": {
+"en": "Railway bridge on NH-30 near Ibrahimpatnam"
+},
+"pin_source": "src:osm"
+},
+"p:nidadavolu-duvvada-third-fourth-line": {
+"at": [
+82.37262,
+17.23437
+],
+"how": "course",
+"km": 205.5
+},
+"p:orampadu-renigunta-road": {
+"at": [
+79.39302,
+13.85745
+],
+"how": "course",
+"km": 58.8
+},
+"p:owk-gandikota-canal": {
+"at": [
+78.24503,
+15.00904
+],
+"how": "course",
+"km": 53.2
+},
+"p:pabr-stage-2": {
+"at": [
+77.44272,
+14.74217
+],
+"how": "course",
+"km": 115.3
+},
+"p:paderu-gondiguda-road": {
+"at": [
+82.73566,
+18.17142
+],
+"how": "course",
+"km": 27.6
+},
+"p:pamarru-akividu-road": {
+"at": [
+81.13825,
+16.46663
+],
+"how": "course",
+"km": 63.6
+},
+"p:pasarlapudi-dindi-road": {
+"at": [
+81.86409,
+16.47123
+],
+"how": "course",
+"km": 19.0
+},
+"p:pbc-modernisation": {
+"at": [
+78.10187,
+14.5679
+],
+"how": "course",
+"km": 23.2
+},
+"p:penukonda-dharmavaram-doubling": {
+"at": [
+77.62403,
+14.27516
+],
+"how": "course",
+"km": 41.8
+},
+"p:pileru-kalur-road": {
+"at": [
+79.17854,
+13.64573
+],
+"how": "course",
+"km": 38.3
+},
+"p:polavaram-left-main-canal": {
+"at": [
+82.31677,
+17.23162
+],
+"how": "course",
+"km": 172.7
+},
+"p:pondavakkam-road": {
+"at": [
+79.74388,
+13.33904
+],
+"how": "course",
+"km": 34.7
+},
+"p:porumamilla-road": {
+"at": [
+78.97643,
+14.97052
+],
+"how": "course",
+"km": 37.1
+},
+"p:pushkara-lift": {
+"at": [
+81.66285,
+17.25227
+],
+"how": "point",
+"osm": "node/4780804501",
+"exact": false,
+"pin": {
+"en": "Purushottapatnam"
+},
+"pin_source": "src:osm"
+},
+"p:puttaparthi-kodur-road": {
+"at": [
+77.76932,
+14.04983
+],
+"how": "course",
+"km": 42.6
+},
+"p:puttur-border-road": {
+"at": [
+79.57686,
+13.34345
+],
+"how": "course",
+"km": 40.3
+},
+"p:raipur-vizag-1": {
+"at": [
+83.18165,
+18.44459
+],
+"how": "course",
+"km": 31.8
+},
+"p:raipur-vizag-2": {
+"at": [
+83.26793,
+18.26288
+],
+"how": "course",
+"km": 24.3
+},
+"p:raipur-vizag-3": {
+"at": [
+83.25181,
+18.04909
+],
+"how": "course",
+"km": 24.0
+},
+"p:raipur-vizag-4": {
+"at": [
+83.15496,
+17.88506
+],
+"how": "course",
+"km": 19.6
+},
+"p:rajahmundry-railway-station": {
+"at": [
+81.78396,
+16.98404
+],
+"how": "point",
+"osm": "node/1128723515",
+"exact": true,
+"pin": {
+"en": "Rajahmundry railway station"
+},
+"pin_source": "src:osm"
+},
+"p:rampachodavaram-koyyuru-road": {
+"at": [
+82.06803,
+17.43256
+],
+"how": "course",
+"km": 70.9
+},
+"p:ranasthalam-elevated-road": {
+"at": [
+83.6893,
+18.2011
+],
+"how": "point",
+"osm": "way/396206759",
+"exact": false,
+"pin": {
+"en": "Ranasthalam, junction on NH-16"
+},
+"pin_source": "src:osm"
+},
+"p:rayachoti-vempalli-road": {
+"at": [
+78.60837,
+14.21572
+],
+"how": "course",
+"km": 53.8
+},
+"p:rayadurg-tumakuru-line": {
+"at": [
+77.16643,
+14.44658
+],
+"how": "course",
+"km": 115.0
+},
+"p:renigunta-naidupeta-road": {
+"at": [
+79.71,
+13.76953
+],
+"how": "course",
+"km": 55.2
+},
+"p:road-365bb": {
+"at": [
+81.24756,
+17.20632
+],
+"how": "course",
+"km": 40.7
+},
+"p:sabbavaram-sheelanagar-road": {
+"at": [
+83.18013,
+17.7562
+],
+"how": "course",
+"km": 12.1
+},
+"p:samarlakota-achampeta-road": {
+"at": [
+82.19593,
+17.03017
+],
+"how": "course",
+"km": 11.4
+},
+"p:siddapuram-lift": {
+"at": [
+78.69224,
+15.85511
+],
+"how": "point",
+"osm": "way/1562572317",
+"exact": false,
+"pin": {
+"en": "Siddapuram tank"
+},
+"pin_source": "src:osm"
+},
+"p:simhachalam-rail-flyover": {
+"at": [
+83.19237,
+17.77948
+],
+"how": "course",
+"km": 7.8
+},
+"p:somasila-swarnamukhi-link": {
+"at": [
+79.54767,
+13.88473
+],
+"how": "course",
+"km": 42.3
+},
+"p:south-coast-railway-headquarters": {
+"at": [
+83.30284,
+17.76342
+],
+"how": "point",
+"osm": "node/5491436983",
+"exact": false,
+"pin": {
+"en": "Mudasarlova, Visakhapatnam"
+},
+"pin_source": "src:osm"
+},
+"p:srbc-gorakallu": {
+"at": [
+78.30567,
+15.47386
+],
+"how": "course",
+"km": 146.2
+},
+"p:srbc-lining-1": {
+"at": [
+78.36384,
+15.7213
+],
+"how": "course",
+"km": 58.6
+},
+"p:srbc-lining-2": {
+"at": [
+78.22781,
+15.37472
+],
+"how": "course",
+"km": 134.2
+},
+"p:tadipatri-bypass": {
+"at": [
+77.99218,
+14.96565
+],
+"how": "course",
+"km": 6.1
+},
+"p:tadipudi-lift": {
+"at": [
+81.66234,
+17.14188
+],
+"how": "point",
+"osm": "way/1376708430",
+"exact": false,
+"pin": {
+"en": "Bank of the Godavari below Tadipudi"
+},
+"pin_source": "src:osm"
+},
+"p:telugu-ganga": {
+"at": [
+79.73174,
+13.7944
+],
+"how": "course",
+"km": 388.0
+},
+"p:thamminapatnam-mollur-road": {
+"at": [
+80.06153,
+14.23844
+],
+"how": "course",
+"km": 17.5
+},
+"p:thotapalli-barrage": {
+"at": [
+83.57655,
+18.48618
+],
+"how": "course",
+"km": 135.7
+},
+"p:thotapalli-old-canal": {
+"at": [
+83.48897,
+18.76356
+],
+"how": "point",
+"osm": "way/1243544558",
+"exact": false,
+"pin": {
+"en": "Thotapalli barrage"
+},
+"pin_source": "src:osm"
+},
+"p:tindivanam-nagari-line": {
+"at": [
+79.53777,
+13.28709
+],
+"how": "course",
+"km": 31.5
+},
+"p:tirupati-katpadi-doubling": {
+"at": [
+79.10005,
+13.37687
+],
+"how": "course",
+"km": 104.9
+},
+"p:tirupati-railway-station": {
+"at": [
+79.41953,
+13.62829
+],
+"how": "point",
+"osm": "node/2671295577",
+"exact": true,
+"pin": {
+"en": "Tirupati railway station"
+},
+"pin_source": "src:osm"
+},
+"p:tungabhadra-high-canal": {
+"at": [
+77.10325,
+14.80399
+],
+"how": "course",
+"km": 90.9
+},
+"p:vadlapudi-gate-line": {
+"at": [
+83.1876,
+17.69332
+],
+"how": "point",
+"osm": "node/5491604348",
+"exact": false,
+"pin": {
+"en": "Vadlapudi"
+},
+"pin_source": "src:osm"
+},
+"p:vakalapudi-annavaram-road": {
+"at": [
+82.39451,
+17.13736
+],
+"how": "course",
+"km": 40.1
+},
+"p:vedadri-lift": {
+"at": [
+80.13005,
+16.80898
+],
+"how": "point",
+"osm": "node/5377980360",
+"exact": false,
+"pin": {
+"en": "Vedadri"
+},
+"pin_source": "src:osm"
+},
+"p:venkatanagaram-lift": {
+"at": [
+81.75572,
+17.06526
+],
+"how": "point",
+"osm": "node/12103756812",
+"exact": false,
+"pin": {
+"en": "Venkatanagaram"
+},
+"pin_source": "src:osm"
+},
+"p:vijayawada-bypass-3": {
+"at": [
+80.6983,
+16.56933
+],
+"how": "course",
+"km": 29.3
+},
+"p:vijayawada-bypass-4": {
+"at": [
+80.54315,
+16.48123
+],
+"how": "course",
+"km": 17.5
+},
+"p:vijayawada-gudur-third-line": {
+"at": [
+80.04886,
+15.42426
+],
+"how": "course",
+"km": 293.8
+},
+"p:vijayawada-machilipatnam-six-lanes": {
+"at": [
+80.90494,
+16.34104
+],
+"how": "course",
+"km": 66.6
+},
+"p:vijayawada-nidamanuru-mahanadu-flyover": {
+"at": [
+80.69397,
+16.51973
+],
+"how": "course",
+"km": 6.4
+},
+"p:vijayawada-railway-station": {
+"at": [
+80.61957,
+16.51797
+],
+"how": "point",
+"osm": "node/2669085040",
+"exact": true,
+"pin": {
+"en": "Vijayawada railway station"
+},
+"pin_source": "src:osm"
+},
+"p:visakhapatnam-gopalapatnam-third-fourth-line": {
+"at": [
+83.26313,
+17.73396
+],
+"how": "course",
+"km": 6.9
+},
+"p:visakhapatnam-railway-station": {
+"at": [
+83.29062,
+17.72143
+],
+"how": "point",
+"osm": "node/600807132",
+"exact": true,
+"pin": {
+"en": "Visakhapatnam railway station"
+},
+"pin_source": "src:osm"
+},
+"p:vizianagaram-titlagarh-third-line": {
+"at": [
+83.43887,
+18.79735
+],
+"how": "course",
+"km": 162.9
+}
+}

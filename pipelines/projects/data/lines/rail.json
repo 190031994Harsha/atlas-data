@@ -1,0 +1,1508 @@
+{
+ "nadikude-srikalahasti-line": {
+  "result": "course",
+  "net": "rail",
+  "legs": [
+   [
+    {
+     "at": [
+      79.925553,
+      16.474044
+     ],
+     "en": "New Piduguralla Junction",
+     "osm": "node/14191115562"
+    },
+    {
+     "at": [
+      79.818878,
+      16.102253
+     ],
+     "en": "Savalyapuram Junction",
+     "osm": "node/1867097063"
+    }
+   ],
+   [
+    {
+     "at": [
+      79.637914,
+      15.979807
+     ],
+     "en": "Gundlakamma Junction, start of the new line",
+     "osm": "way/1076453514"
+    },
+    {
+     "at": [
+      79.500236,
+      15.358313
+     ],
+     "en": "Kanigiri, end of the mapped line",
+     "osm": "way/1076454905"
+    }
+   ]
+  ],
+  "length_km": 308.7,
+  "length_from": "official_name",
+  "why_length": "Only the two sections in use are drawn, New Piduguralla to Savalyapuram and Gundlakamma to Kanigiri; no paper we read gives the course of the rest.",
+  "by": "rail",
+  "checked_by": ""
+ },
+ "gooty-pendakallu-doubling": {
+  "result": "course",
+  "net": "rail",
+  "legs": [
+   [
+    {
+     "at": [
+      77.62509,
+      15.14938
+     ],
+     "en": "Gooty Junction",
+     "osm": "node/603465385"
+    },
+    {
+     "at": [
+      77.648713,
+      15.374492
+     ],
+     "en": "Pendekallu Junction",
+     "osm": "node/603465403"
+    }
+   ]
+  ],
+  "length_km": 29.225,
+  "length_from": "official_name",
+  "by": "rail",
+  "checked_by": ""
+ },
+ "guntakal-rail-over-rail": {
+  "result": "course",
+  "net": "rail",
+  "legs": [
+   [
+    {
+     "at": [
+      77.340053,
+      15.165461
+     ],
+     "en": "Guntakal West",
+     "osm": "node/5063554286"
+    },
+    {
+     "at": [
+      77.363212,
+      15.187048
+     ],
+     "en": "Line north of Guntakal West",
+     "osm": "way/245638432"
+    }
+   ],
+   [
+    {
+     "at": [
+      77.364317,
+      15.192666
+     ],
+     "en": "New line, start",
+     "osm": "way/1268172380"
+    },
+    {
+     "at": [
+      77.386051,
+      15.213068
+     ],
+     "en": "New line, end",
+     "osm": "way/1268172380"
+    }
+   ],
+   [
+    {
+     "at": [
+      77.386094,
+      15.213042
+     ],
+     "en": "Junction towards Mallappa Gate",
+     "osm": "way/1302198939"
+    },
+    {
+     "at": [
+      77.387087,
+      15.223651
+     ],
+     "en": "Mallappa Gate",
+     "osm": "node/2526956196"
+    }
+   ]
+  ],
+  "length_km": 9.64,
+  "length_from": "official_name",
+  "by": "rail",
+  "checked_by": ""
+ },
+ "simhachalam-rail-flyover": {
+  "result": "course",
+  "net": "rail",
+  "legs": [
+   [
+    {
+     "at": [
+      83.195405,
+      17.814105
+     ],
+     "en": "Pendurthi",
+     "osm": "node/2523216570"
+    },
+    {
+     "at": [
+      83.209183,
+      17.752082
+     ],
+     "en": "Simhachalam North",
+     "osm": "node/1054294098"
+    }
+   ]
+  ],
+  "length_km": 7.135,
+  "length_from": "official_name",
+  "by": "rail",
+  "checked_by": ""
+ },
+ "vadlapudi-gate-line": {
+  "result": "point",
+  "at": [
+   83.1876,
+   17.69332
+  ],
+  "osm": "node/5491604348",
+  "place": "Vadlapudi",
+  "reason": "The other end of this line, Gate Junction, is not on the open map, so only Vadlapudi is marked.",
+  "by": "rail",
+  "checked_by": ""
+ },
+ "gudur-renigunta-third-line": {
+  "result": "course",
+  "net": "rail",
+  "legs": [
+   [
+    {
+     "at": [
+      79.845092,
+      14.147962
+     ],
+     "en": "Gudur Junction",
+     "osm": "node/817723541"
+    },
+    {
+     "at": [
+      79.507054,
+      13.639156
+     ],
+     "en": "Renigunta Junction",
+     "osm": "node/2527695091"
+    }
+   ]
+  ],
+  "length_km": 83.17,
+  "length_from": "official_name",
+  "by": "rail",
+  "checked_by": ""
+ },
+ "kotipalli-narsapur-line": {
+  "result": "straight",
+  "net": "rail",
+  "legs": [
+   [
+    {
+     "at": [
+      82.04387,
+      16.70985
+     ],
+     "en": "Kotipalli",
+     "osm": "node/6168961612"
+    },
+    {
+     "at": [
+      82.04451,
+      16.66824
+     ],
+     "en": "Godavari bridge at Kotipalli, south end",
+     "osm": "way/1042518768"
+    },
+    {
+     "at": [
+      81.96374,
+      16.53521
+     ],
+     "en": "Bridge at Bodasakurru, east end",
+     "osm": "way/1103996093"
+    },
+    {
+     "at": [
+      81.9314,
+      16.5137
+     ],
+     "en": "Bridge at Bodasakurru, west end",
+     "osm": "way/1481464862"
+    },
+    {
+     "at": [
+      81.69979,
+      16.44419
+     ],
+     "en": "Narasapur",
+     "osm": "node/726285052"
+    }
+   ]
+  ],
+  "length_km": 57.21,
+  "length_from": "official_name",
+  "reason": "Only the river bridges are on the open map; the course between them is not published, so straight lines join them.",
+  "by": "rail",
+  "checked_by": ""
+ },
+ "guntakal-guntur-doubling": {
+  "result": "course",
+  "net": "rail",
+  "legs": [
+   [
+    {
+     "at": [
+      77.370027,
+      15.174102
+     ],
+     "en": "Guntakal Junction",
+     "osm": "node/2671230617"
+    },
+    {
+     "at": [
+      77.648713,
+      15.374492
+     ],
+     "en": "Pendekallu Junction",
+     "osm": "node/603465403"
+    },
+    {
+     "at": [
+      77.869082,
+      15.394584
+     ],
+     "en": "Dhone Junction",
+     "osm": "node/603465469"
+    },
+    {
+     "at": [
+      78.469764,
+      15.469644
+     ],
+     "en": "Nandyal",
+     "osm": "node/732205732"
+    },
+    {
+     "at": [
+      78.925959,
+      15.37957
+     ],
+     "en": "Giddalur",
+     "osm": "node/726283907"
+    },
+    {
+     "at": [
+      79.303264,
+      15.715208
+     ],
+     "en": "Markapur Road",
+     "osm": "node/2526938690"
+    },
+    {
+     "at": [
+      79.74648,
+      16.049705
+     ],
+     "en": "Vinukonda",
+     "osm": "node/2526939046"
+    },
+    {
+     "at": [
+      80.040645,
+      16.230102
+     ],
+     "en": "Narasaraopet",
+     "osm": "node/1489699708"
+    },
+    {
+     "at": [
+      80.443488,
+      16.301139
+     ],
+     "en": "Guntur Junction",
+     "osm": "node/678453460"
+    }
+   ]
+  ],
+  "length_km": 401.47,
+  "length_from": "official_name",
+  "by": "rail",
+  "checked_by": ""
+ },
+ "vijayawada-gudur-third-line": {
+  "result": "course",
+  "net": "rail",
+  "legs": [
+   [
+    {
+     "at": [
+      80.618994,
+      16.5182
+     ],
+     "en": "Vijayawada Junction",
+     "osm": "node/2669085040"
+    },
+    {
+     "at": [
+      80.640775,
+      16.241316
+     ],
+     "en": "Tenali Junction",
+     "osm": "node/1063494651"
+    },
+    {
+     "at": [
+      80.057397,
+      15.497524
+     ],
+     "en": "Ongole",
+     "osm": "node/5002940204"
+    },
+    {
+     "at": [
+      79.989735,
+      14.462109
+     ],
+     "en": "Nellore",
+     "osm": "node/706944559"
+    },
+    {
+     "at": [
+      79.845315,
+      14.147915
+     ],
+     "en": "Gudur Junction",
+     "osm": "node/817723541"
+    }
+   ]
+  ],
+  "length_km": 287.67,
+  "length_from": "official_name",
+  "by": "rail",
+  "checked_by": ""
+ },
+ "kadapa-bangalore-line": {
+  "result": "course",
+  "net": "rail",
+  "legs": [
+   [
+    {
+     "at": [
+      78.828887,
+      14.451294
+     ],
+     "en": "Kadapa",
+     "osm": "node/706944591"
+    },
+    {
+     "at": [
+      78.640446,
+      14.431637
+     ],
+     "en": "Pendlimarri",
+     "osm": "node/6063285104"
+    }
+   ]
+  ],
+  "length_km": 255.4,
+  "length_from": "official_name",
+  "why_length": "Only the finished part from Kadapa to Pendlimarri is drawn; no paper we read gives the course of the rest.",
+  "by": "rail",
+  "checked_by": ""
+ },
+ "ballari-chikjajur-doubling": {
+  "result": "course",
+  "net": "rail",
+  "legs": [
+   [
+    {
+     "at": [
+      76.92359,
+      15.145829
+     ],
+     "en": "Ballari Junction",
+     "osm": "node/6132090321"
+    },
+    {
+     "at": [
+      76.857115,
+      14.704893
+     ],
+     "en": "Rayadurg Junction",
+     "osm": "node/1153239712"
+    },
+    {
+     "at": [
+      76.660122,
+      14.31531
+     ],
+     "en": "Challakere",
+     "osm": "node/1153239946"
+    },
+    {
+     "at": [
+      76.486484,
+      14.208924
+     ],
+     "en": "Edge of the map towards Chikjajur",
+     "osm": "way/51570722"
+    }
+   ]
+  ],
+  "length_km": 185,
+  "length_from": "official_name",
+  "why_length": "The other part lies outside the map of the state and is not drawn: only the part inside is shown.",
+  "by": "rail",
+  "checked_by": ""
+ },
+ "marikuppam-kuppam-line": {
+  "result": "course",
+  "net": "rail",
+  "legs": [
+   [
+    {
+     "at": [
+      78.263895,
+      12.918889
+     ],
+     "en": "Marikuppam",
+     "osm": "node/4133754822"
+    },
+    {
+     "at": [
+      78.264332,
+      12.826704
+     ],
+     "en": "End of the mapped works south of Marikuppam",
+     "osm": "way/839917188"
+    }
+   ]
+  ],
+  "length_km": 23.7,
+  "length_from": "official_name",
+  "why_length": "Only the northern part from Marikuppam is on the open map as a line being built; the rest to Kuppam is not drawn.",
+  "by": "rail",
+  "checked_by": "check-20"
+ },
+ "rayadurg-tumakuru-line": {
+  "result": "course",
+  "net": "rail",
+  "legs": [
+   [
+    {
+     "at": [
+      76.85718,
+      14.705199
+     ],
+     "en": "Rayadurg Junction",
+     "osm": "node/1153239712"
+    },
+    {
+     "at": [
+      77.119571,
+      14.569397
+     ],
+     "en": "Kalyanadurga",
+     "osm": "node/6120517290"
+    },
+    {
+     "at": [
+      77.28384,
+      13.973759
+     ],
+     "en": "End of the mapped works south of Pavagada",
+     "osm": "way/1533898932"
+    }
+   ]
+  ],
+  "length_km": 213,
+  "length_from": "official_name",
+  "why_length": "Drawn from Rayadurg to the end of the works on the open map south of Pavagada; the course of the rest to Tumakuru is not published in a paper we read.",
+  "by": "rail",
+  "checked_by": ""
+ },
+ "train-protection-scr": {
+  "result": "out",
+  "reason": "A safety system on many railway lines, not one line on the ground.",
+  "by": "rail",
+  "checked_by": ""
+ },
+ "akola-dhone-doubling": {
+  "result": "out",
+  "length_km": 626,
+  "reason": "Only the southern end of this line of 626 km lies in the map of the state.",
+  "by": "rail",
+  "checked_by": ""
+ },
+ "vizianagaram-titlagarh-third-line": {
+  "result": "course",
+  "net": "rail",
+  "legs": [
+   [
+    {
+     "at": [
+      83.395707,
+      18.111402
+     ],
+     "en": "Vizianagaram Junction",
+     "osm": "node/600748572"
+    },
+    {
+     "at": [
+      83.346132,
+      18.576385
+     ],
+     "en": "Bobbili Junction",
+     "osm": "node/1491590450"
+    },
+    {
+     "at": [
+      83.427157,
+      18.769903
+     ],
+     "en": "Parvatipuram",
+     "osm": "node/2522658673"
+    },
+    {
+     "at": [
+      83.410415,
+      19.175661
+     ],
+     "en": "Rayagada",
+     "osm": "node/718624754"
+    },
+    {
+     "at": [
+      83.461055,
+      19.491757
+     ],
+     "en": "Edge of the map towards Titlagarh",
+     "osm": "way/1454086917"
+    }
+   ]
+  ],
+  "length_km": 264.6,
+  "length_from": "official_name",
+  "why_length": "The other part lies outside the map of the state and is not drawn: only the part inside is shown.",
+  "by": "rail",
+  "checked_by": ""
+ },
+ "kottavalasa-koraput-doubling": {
+  "result": "course",
+  "net": "rail",
+  "legs": [
+   [
+    {
+     "at": [
+      83.186246,
+      17.889972
+     ],
+     "en": "Kottavalasa Junction",
+     "osm": "node/2523216647"
+    },
+    {
+     "at": [
+      82.865192,
+      18.332706
+     ],
+     "en": "Araku",
+     "osm": "node/2523199054"
+    },
+    {
+     "at": [
+      82.667316,
+      18.566665
+     ],
+     "en": "Machkunda Road",
+     "osm": "node/7009674074"
+    },
+    {
+     "at": [
+      82.72877,
+      18.761574
+     ],
+     "en": "Koraput side, edge of the map",
+     "osm": "way/231126204"
+    }
+   ]
+  ],
+  "length_km": 189.278,
+  "length_from": "official_name",
+  "by": "rail",
+  "checked_by": ""
+ },
+ "malkangiri-pandurangapuram-line": {
+  "result": "straight",
+  "net": "rail",
+  "legs": [
+   [
+    {
+     "at": [
+      81.8811,
+      18.31615
+     ],
+     "en": "Malkangiri, end of the line from Jeypore",
+     "osm": "way/1272558730"
+    },
+    {
+     "at": [
+      80.89401,
+      17.6688
+     ],
+     "en": "Bhadrachalam",
+     "osm": "node/571122172"
+    },
+    {
+     "at": [
+      80.76526,
+      17.71977
+     ],
+     "en": "Pandurangapuram",
+     "osm": "node/978654985"
+    }
+   ]
+  ],
+  "length_km": 173.61,
+  "length_from": "official_name",
+  "reason": "No paper we read shows the course; straight lines join Malkangiri, Bhadrachalam and Pandurangapuram.",
+  "by": "rail",
+  "checked_by": ""
+ },
+ "tindivanam-nagari-line": {
+  "result": "course",
+  "net": "rail",
+  "legs": [
+   [
+    {
+     "at": [
+      79.572602,
+      13.319338
+     ],
+     "en": "Ekambarakuppam",
+     "osm": "node/2527952352"
+    },
+    {
+     "at": [
+      79.476138,
+      13.307145
+     ],
+     "en": "End of the mapped works near Podaturpettai",
+     "osm": "way/1454581965"
+    }
+   ],
+   [
+    {
+     "at": [
+      79.40601,
+      13.095464
+     ],
+     "en": "Mapped works, north end",
+     "osm": "way/1445972059"
+    },
+    {
+     "at": [
+      79.368927,
+      12.973372
+     ],
+     "en": "Mapped works near Walajah Road",
+     "osm": "way/1445972059"
+    }
+   ]
+  ],
+  "length_km": 179.2,
+  "length_from": "official_name",
+  "why_length": "Only two pieces near Nagari and Walajah Road are on the open map as a line being built; the rest is not drawn, and Tindivanam lies outside the map of the state.",
+  "by": "rail",
+  "checked_by": "check-20"
+ },
+ "tirupati-katpadi-doubling": {
+  "result": "course",
+  "net": "rail",
+  "legs": [
+   [
+    {
+     "at": [
+      79.419748,
+      13.628123
+     ],
+     "en": "Tirupati",
+     "osm": "node/2671295577"
+    },
+    {
+     "at": [
+      79.114238,
+      13.451214
+     ],
+     "en": "Pakala Junction",
+     "osm": "node/600364313"
+    },
+    {
+     "at": [
+      79.103465,
+      13.218625
+     ],
+     "en": "Chittoor",
+     "osm": "node/985349610"
+    },
+    {
+     "at": [
+      79.136996,
+      12.972507
+     ],
+     "en": "Katpadi Junction",
+     "osm": "node/7711861257"
+    }
+   ]
+  ],
+  "length_km": 104.39,
+  "length_from": "official_name",
+  "by": "rail",
+  "checked_by": ""
+ },
+ "renigunta-gooty-bypass-lines": {
+  "result": "out",
+  "reason": "Three separate short bypass lines at Renigunta, Wadi and Gooty, not one line.",
+  "by": "rail",
+  "checked_by": ""
+ },
+ "motumari-vishnupuram-doubling": {
+  "result": "course",
+  "net": "rail",
+  "legs": [
+   [
+    {
+     "at": [
+      80.320489,
+      16.956653
+     ],
+     "en": "Motumari",
+     "osm": "node/1734925615"
+    },
+    {
+     "at": [
+      80.113639,
+      16.891083
+     ],
+     "en": "Jaggayyapeta Town",
+     "osm": "node/738225631"
+    },
+    {
+     "at": [
+      79.637577,
+      16.710027
+     ],
+     "en": "Vishnupuram",
+     "osm": "node/2962456918"
+    }
+   ]
+  ],
+  "length_km": 88.81,
+  "length_from": "official_name",
+  "by": "rail",
+  "checked_by": ""
+ },
+ "guntur-bibinagar-doubling": {
+  "result": "course",
+  "net": "rail",
+  "legs": [
+   [
+    {
+     "at": [
+      80.443341,
+      16.301426
+     ],
+     "en": "Guntur Junction",
+     "osm": "node/678453460"
+    },
+    {
+     "at": [
+      80.15207,
+      16.405514
+     ],
+     "en": "Sattenapalli",
+     "osm": "node/2747618661"
+    },
+    {
+     "at": [
+      79.724795,
+      16.590689
+     ],
+     "en": "Nadikudi Junction",
+     "osm": "node/738225624"
+    },
+    {
+     "at": [
+      79.533702,
+      16.860093
+     ],
+     "en": "Miryalaguda",
+     "osm": "node/6629495563"
+    },
+    {
+     "at": [
+      79.453533,
+      16.96196
+     ],
+     "en": "Edge of the map towards Bibinagar",
+     "osm": "way/322187622"
+    }
+   ]
+  ],
+  "length_km": 248,
+  "length_from": "official_name",
+  "why_length": "The other part lies outside the map of the state and is not drawn: only the part inside is shown.",
+  "by": "rail",
+  "checked_by": ""
+ },
+ "amaravati-railway": {
+  "result": "course",
+  "plan": {
+   "file": "out/projects/capital/lines.geojson",
+   "feature": 3
+  },
+  "length_km": 57,
+  "length_from": "official_name",
+  "note": "Planned line in the plan of the capital authority.",
+  "by": "lines",
+  "checked_by": "check-20"
+ },
+ "kazipet-railway-factory": {
+  "result": "out",
+  "reason": "The factory stands at Kazipet in Telangana, outside the map of the state.",
+  "by": "rail",
+  "checked_by": ""
+ },
+ "kazipet-vijayawada-third-line": {
+  "result": "course",
+  "net": "rail",
+  "legs": [
+   [
+    {
+     "at": [
+      80.618954,
+      16.518218
+     ],
+     "en": "Vijayawada Junction",
+     "osm": "node/2669085040"
+    },
+    {
+     "at": [
+      80.366303,
+      16.92186
+     ],
+     "en": "Madhira",
+     "osm": "node/1734929360"
+    },
+    {
+     "at": [
+      80.139651,
+      17.24606
+     ],
+     "en": "Khammam",
+     "osm": "node/2763475230"
+    },
+    {
+     "at": [
+      80.164561,
+      17.335482
+     ],
+     "en": "Edge of the map towards Kazipet",
+     "osm": "way/245184747"
+    }
+   ]
+  ],
+  "length_km": 219.64,
+  "length_from": "official_name",
+  "why_length": "The other part lies outside the map of the state and is not drawn: only the part inside is shown.",
+  "by": "rail",
+  "checked_by": ""
+ },
+ "vijayawada-railway-bypass": {
+  "result": "out",
+  "reason": "Two separate new bypass lines at Vijayawada and Kazipet; no paper we read names their ends or shows their course.",
+  "by": "rail",
+  "checked_by": ""
+ },
+ "kottavalasa-vizianagaram-fourth-line": {
+  "result": "course",
+  "net": "rail",
+  "legs": [
+   [
+    {
+     "at": [
+      83.186246,
+      17.889972
+     ],
+     "en": "Kottavalasa Junction",
+     "osm": "node/2523216647"
+    },
+    {
+     "at": [
+      83.396117,
+      18.111266
+     ],
+     "en": "Vizianagaram Junction",
+     "osm": "node/600748572"
+    }
+   ]
+  ],
+  "length_km": 34.7,
+  "length_from": "official_name",
+  "by": "rail",
+  "checked_by": ""
+ },
+ "gopalapatnam-duvvada-thadi-lines": {
+  "result": "course",
+  "net": "rail",
+  "legs": [
+   [
+    {
+     "at": [
+      83.231459,
+      17.741065
+     ],
+     "en": "Gopalapatnam",
+     "osm": "way/394633383"
+    },
+    {
+     "at": [
+      83.220876,
+      17.736702
+     ],
+     "en": "Junction west of Gopalapatnam",
+     "osm": "way/394633383"
+    }
+   ],
+   [
+    {
+     "at": [
+      83.221515,
+      17.736787
+     ],
+     "en": "Junction west of Gopalapatnam",
+     "osm": "way/394718112"
+    },
+    {
+     "at": [
+      83.191776,
+      17.717057
+     ],
+     "en": "Line by Jaggayyapalem",
+     "osm": "way/829770107"
+    },
+    {
+     "at": [
+      83.150273,
+      17.702206
+     ],
+     "en": "Duvvada",
+     "osm": "node/1054408140"
+    },
+    {
+     "at": [
+      83.06801,
+      17.686002
+     ],
+     "en": "Thadi",
+     "osm": "node/1056560987"
+    }
+   ]
+  ],
+  "length_km": 19.08,
+  "length_from": "official_name",
+  "by": "rail",
+  "checked_by": ""
+ },
+ "malugur-palasamudram-doubling": {
+  "result": "point",
+  "at": [
+   77.541574,
+   13.891668
+  ],
+  "osm": "node/389475324",
+  "place": "Malugur railway station",
+  "length_km": 17.98,
+  "reason": "The course from Malugur to Palasamudram is not in the map, so only the station is marked.",
+  "by": "rail",
+  "checked_by": "check-doubts"
+ },
+ "duvvada-simhachalam-third-fourth-line": {
+  "result": "course",
+  "net": "rail",
+  "legs": [
+   [
+    {
+     "at": [
+      83.150273,
+      17.702206
+     ],
+     "en": "Duvvada",
+     "osm": "node/1054408140"
+    },
+    {
+     "at": [
+      83.208979,
+      17.751719
+     ],
+     "en": "Simhachalam North",
+     "osm": "node/1054294098"
+    }
+   ]
+  ],
+  "length_km": 20.543,
+  "length_from": "official_name",
+  "why_length": "The length in the paper fits both new tracks counted one by one; the line on the map is counted once.",
+  "by": "rail",
+  "checked_by": ""
+ },
+ "gooty-rail-flyover": {
+  "result": "point",
+  "at": [
+   77.62524,
+   15.14955
+  ],
+  "osm": "node/603465385",
+  "place": "Gooty Junction",
+  "reason": "The flyover is planned at Gooty; its course is not published in a paper we read.",
+  "by": "rail",
+  "checked_by": ""
+ },
+ "yerpedu-pudi-bypass-line": {
+  "result": "straight",
+  "net": "rail",
+  "legs": [
+   [
+    {
+     "at": [
+      79.57506,
+      13.6874
+     ],
+     "en": "Yerpedu",
+     "osm": "node/2527746729"
+    },
+    {
+     "at": [
+      79.50794,
+      13.55327
+     ],
+     "en": "Pudi",
+     "osm": "node/5282980468"
+    }
+   ]
+  ],
+  "length_km": 25.36,
+  "length_from": "official_name",
+  "reason": "A new line whose course no paper we read shows; the straight line joins Yerpedu and Pudi stations.",
+  "by": "rail",
+  "checked_by": ""
+ },
+ "visakhapatnam-gopalapatnam-third-fourth-line": {
+  "result": "course",
+  "net": "rail",
+  "legs": [
+   [
+    {
+     "at": [
+      83.290097,
+      17.721242
+     ],
+     "en": "Visakhapatnam",
+     "osm": "node/600807132"
+    },
+    {
+     "at": [
+      83.231508,
+      17.7411
+     ],
+     "en": "Gopalapatnam",
+     "osm": "node/2965492164"
+    }
+   ]
+  ],
+  "length_km": 15.31,
+  "length_from": "official_name",
+  "why_length": "The length in the paper fits both new tracks counted one by one; the line on the map is counted once.",
+  "by": "rail",
+  "checked_by": ""
+ },
+ "bhadrak-vizianagaram-third-line": {
+  "result": "course",
+  "net": "rail",
+  "legs": [
+   [
+    {
+     "at": [
+      83.396117,
+      18.111266
+     ],
+     "en": "Vizianagaram Junction",
+     "osm": "node/600748572"
+    },
+    {
+     "at": [
+      83.903922,
+      18.408782
+     ],
+     "en": "Srikakulam Road",
+     "osm": "node/2522874162"
+    },
+    {
+     "at": [
+      84.421812,
+      18.756528
+     ],
+     "en": "Palasa",
+     "osm": "node/2522862175"
+    },
+    {
+     "at": [
+      84.797545,
+      19.296586
+     ],
+     "en": "Brahmapur",
+     "osm": "node/3992510387"
+    },
+    {
+     "at": [
+      84.902386,
+      19.358104
+     ],
+     "en": "Edge of the map towards Bhadrak",
+     "osm": "way/241131734"
+    }
+   ]
+  ],
+  "length_km": 525,
+  "length_from": "official_name",
+  "why_length": "The other part lies outside the map of the state and is not drawn: only the part inside is shown.",
+  "by": "rail",
+  "checked_by": ""
+ },
+ "penukonda-dharmavaram-doubling": {
+  "result": "course",
+  "net": "rail",
+  "legs": [
+   [
+    {
+     "at": [
+      77.595104,
+      14.100287
+     ],
+     "en": "Penukonda Junction",
+     "osm": "node/389475369"
+    },
+    {
+     "at": [
+      77.715629,
+      14.426142
+     ],
+     "en": "Dharmavaram Junction",
+     "osm": "node/5090393473"
+    }
+   ]
+  ],
+  "length_km": 41.5,
+  "length_from": "official_name",
+  "by": "rail",
+  "checked_by": ""
+ },
+ "rajahmundry-railway-station": {
+  "result": "point",
+  "at": [
+   81.78396,
+   16.98404
+  ],
+  "osm": "node/1128723515",
+  "place": "Rajahmundry railway station",
+  "exact": true,
+  "reason": "One station, not a line.",
+  "by": "rail",
+  "checked_by": ""
+ },
+ "hyderabad-amaravati-chennai-high-speed-rail": {
+  "result": "out",
+  "reason": "The route is not fixed yet; the railway ministry said in December 2026 that route and land surveys have begun.",
+  "by": "rail",
+  "checked_by": ""
+ },
+ "hyderabad-bengaluru-high-speed-rail": {
+  "result": "out",
+  "reason": "The route is not fixed yet; the railway ministry said in December 2026 that route and land surveys have begun.",
+  "by": "rail",
+  "checked_by": ""
+ },
+ "vijayawada-metro": {
+  "result": "straight",
+  "net": "rail",
+  "legs": [
+   [
+    {
+     "at": [
+      80.61757,
+      16.50999
+     ],
+     "en": "Pandit Nehru Bus Station",
+     "osm": "way/911898464"
+    },
+    {
+     "at": [
+      80.72737,
+      16.46802
+     ],
+     "en": "Penamaluru",
+     "osm": "way/911898464"
+    }
+   ],
+   [
+    {
+     "at": [
+      80.6173,
+      16.50885
+     ],
+     "en": "Pandit Nehru Bus Station",
+     "osm": "way/851795087"
+    },
+    {
+     "at": [
+      80.80352,
+      16.54113
+     ],
+     "en": "Gannavaram",
+     "osm": "way/851795087"
+    }
+   ]
+  ],
+  "length_km": 38.4,
+  "length_from": "src:o-newsmeter-in-cbdc44",
+  "note": "The dashed lines join the ends named in the survey of August 2026.",
+  "by": "rail",
+  "checked_by": "",
+  "reason": "Only an older plan is in the map; the course of the plan of 2026 is not published there."
+ },
+ "vijayawada-railway-station": {
+  "result": "point",
+  "at": [
+   80.61957,
+   16.51797
+  ],
+  "osm": "node/2669085040",
+  "place": "Vijayawada railway station",
+  "exact": true,
+  "reason": "One station, not a line.",
+  "by": "rail",
+  "checked_by": ""
+ },
+ "tirupati-railway-station": {
+  "result": "point",
+  "at": [
+   79.41953,
+   13.62829
+  ],
+  "osm": "node/2671295577",
+  "place": "Tirupati railway station",
+  "exact": true,
+  "reason": "One station, not a line.",
+  "by": "rail",
+  "checked_by": ""
+ },
+ "south-coast-railway-headquarters": {
+  "result": "point",
+  "at": [
+   83.30284,
+   17.76342
+  ],
+  "osm": "node/5491436983",
+  "place": "Mudasarlova, Visakhapatnam",
+  "reason": "One building site at Mudasarlova; the mark shows the locality.",
+  "by": "rail",
+  "checked_by": ""
+ },
+ "south-coast-railway-zone": {
+  "result": "out",
+  "reason": "A whole railway zone with many lines, not one line.",
+  "by": "rail",
+  "checked_by": ""
+ },
+ "visakhapatnam-metro": {
+  "result": "out",
+  "reason": "The metro company says the routes will be settled after clearance, and the open map shows no lines.",
+  "by": "rail",
+  "checked_by": ""
+ },
+ "visakhapatnam-railway-station": {
+  "result": "point",
+  "at": [
+   83.29062,
+   17.72143
+  ],
+  "osm": "node/600807132",
+  "place": "Visakhapatnam railway station",
+  "exact": true,
+  "reason": "One station, not a line.",
+  "by": "rail",
+  "checked_by": ""
+ },
+ "nidadavolu-duvvada-third-fourth-line": {
+  "result": "course",
+  "net": "rail",
+  "legs": [
+   [
+    {
+     "at": [
+      81.674927,
+      16.898108
+     ],
+     "en": "Nidadavolu Junction",
+     "osm": "node/2887058133"
+    },
+    {
+     "at": [
+      81.784386,
+      16.983701
+     ],
+     "en": "Rajahmundry",
+     "osm": "node/1128723515"
+    },
+    {
+     "at": [
+      82.169227,
+      17.045222
+     ],
+     "en": "Samalkot Junction",
+     "osm": "node/726377237"
+    },
+    {
+     "at": [
+      83.150849,
+      17.703016
+     ],
+     "en": "Duvvada",
+     "osm": "node/1054408140"
+    }
+   ]
+  ],
+  "length_km": 198,
+  "length_from": "src:o-ddnews-gov-in-26d888",
+  "by": "rail",
+  "checked_by": ""
+ },
+ "arakkonam-renigunta-third-fourth-line": {
+  "result": "course",
+  "net": "rail",
+  "legs": [
+   [
+    {
+     "at": [
+      79.663956,
+      13.081366
+     ],
+     "en": "Arakkonam Junction",
+     "osm": "node/5273664184"
+    },
+    {
+     "at": [
+      79.612112,
+      13.17985
+     ],
+     "en": "Tiruttani",
+     "osm": "node/5286998287"
+    },
+    {
+     "at": [
+      79.506756,
+      13.637033
+     ],
+     "en": "Renigunta Junction",
+     "osm": "node/2527695091"
+    }
+   ]
+  ],
+  "length_km": 77,
+  "length_from": "src:o-sansad-in-3f2025",
+  "by": "rail",
+  "checked_by": ""
+ },
+ "ballari-guntakal-third-fourth-line": {
+  "result": "course",
+  "net": "rail",
+  "legs": [
+   [
+    {
+     "at": [
+      76.92359,
+      15.145829
+     ],
+     "en": "Ballari Junction",
+     "osm": "node/6132090321"
+    },
+    {
+     "at": [
+      77.369969,
+      15.173947
+     ],
+     "en": "Guntakal Junction",
+     "osm": "node/2671230617"
+    }
+   ]
+  ],
+  "length_km": 46,
+  "length_from": "src:o-sansad-in-3f2025",
+  "by": "rail",
+  "checked_by": ""
+ },
+ "gummidipundi-gudur-third-fourth-line": {
+  "result": "course",
+  "net": "rail",
+  "legs": [
+   [
+    {
+     "at": [
+      80.122934,
+      13.410492
+     ],
+     "en": "Gummidipundi",
+     "osm": "node/5311732626"
+    },
+    {
+     "at": [
+      79.845315,
+      14.147915
+     ],
+     "en": "Gudur Junction",
+     "osm": "node/817723541"
+    }
+   ]
+  ],
+  "length_km": 90,
+  "length_from": "src:o-sansad-in-3f2025",
+  "by": "rail",
+  "checked_by": ""
+ },
+ "nellore-railway-station": {
+  "result": "point",
+  "at": [
+   79.99023,
+   14.46197
+  ],
+  "osm": "node/706944559",
+  "place": "Nellore railway station",
+  "exact": true,
+  "reason": "One station, not a line.",
+  "by": "rail",
+  "checked_by": ""
+ }
+}

@@ -1,0 +1,942 @@
+{
+ "thotapalli-barrage": {
+  "result": "course",
+  "net": "water",
+  "names": [
+   "Thotapalli Right Main Canal",
+   "Thotapalli Gajapathinagaram Branch"
+  ],
+  "all": true,
+  "by": "canal",
+  "checked_by": "",
+  "note": "Both canals carry the name of the project in the map; the state survey names the Gajapathinagaram branch as part of it."
+ },
+ "pushkara-lift": {
+  "result": "point",
+  "at": [
+   81.662846,
+   17.252272
+  ],
+  "osm": "node/4780804501",
+  "place": "Purushottapatnam",
+  "exact": false,
+  "reason": "The audit office names a pump house of the scheme at this village on the Godavari; which of the unnamed canals nearby belongs to it is not certain.",
+  "by": "canal",
+  "checked_by": ""
+ },
+ "tadipudi-lift": {
+  "result": "point",
+  "at": [
+   81.662342,
+   17.141882
+  ],
+  "osm": "way/1376708430",
+  "place": "Bank of the Godavari below Tadipudi",
+  "reason": "The canal carries no name in the map, so only the place of the intake is shown.",
+  "by": "canal",
+  "checked_by": ""
+ },
+ "venkatanagaram-lift": {
+  "result": "point",
+  "at": [
+   81.75572,
+   17.06526
+  ],
+  "osm": "node/12103756812",
+  "place": "Venkatanagaram",
+  "exact": false,
+  "reason": "The canals are not in the map; the mark stands at the village on the Godavari that gives the scheme its name.",
+  "by": "canal",
+  "checked_by": ""
+ },
+ "uttarandhra-sujala-sravanthi": {
+  "result": "out",
+  "reason": "Digging has only begun and the course of the canal is not in the map.",
+  "by": "canal",
+  "checked_by": ""
+ },
+ "chintalapudi-lift": {
+  "result": "course",
+  "net": "water",
+  "names": [
+   "CHLIS Main Canal"
+  ],
+  "all": true,
+  "by": "canal",
+  "checked_by": "check-20",
+  "note": "Named in the map with the short name of the Chintalapudi lift irrigation scheme. The map shows it with small gaps, which are left open. Its first piece from the Godavari has no name in the map and is not drawn."
+ },
+ "somasila-high-canal-1": {
+  "result": "out",
+  "reason": "The high level canal is not in the map.",
+  "by": "canal",
+  "checked_by": ""
+ },
+ "somasila-high-canal-2": {
+  "result": "out",
+  "reason": "The high level canal is not in the map.",
+  "by": "canal",
+  "checked_by": ""
+ },
+ "somasila-swarnamukhi-link": {
+  "result": "course",
+  "net": "water",
+  "legs": [
+   [
+    {
+     "at": [
+      79.523163,
+      14.050914
+     ],
+     "en": "canal near Althurupadu",
+     "osm": "way/1024421938"
+    },
+    {
+     "at": [
+      79.595323,
+      13.727861
+     ],
+     "en": "canal near Merlapaka",
+     "osm": "way/1024421937"
+    }
+   ]
+  ],
+  "by": "canal",
+  "checked_by": "",
+  "note": "Without a name in the map. It runs from Althurupadu, where a report says water enters the link canal, to the reservoir near Merlapaka, its reported end. The part between the Somasila dam and Althurupadu is not in the map. https://www.thehansindia.com/posts/index/Andhra-Pradesh/2019-02-10/Govt-sanctions-292-crore-to-extend-SS-Link-Canal/491663"
+ },
+ "handri-neeva-1": {
+  "result": "course",
+  "net": "water",
+  "names": [
+   "HNSS"
+  ],
+  "legs": [
+   [
+    {
+     "at": [
+      78.231583,
+      15.896993
+     ],
+     "en": "head of the canal at Malyala",
+     "osm": "way/666494754"
+    },
+    {
+     "at": [
+      77.655312,
+      15.461338
+     ],
+     "en": "canal near Pattikonda",
+     "osm": "way/100019089"
+    },
+    {
+     "at": [
+      77.249221,
+      14.885018
+     ],
+     "en": "canal near Indravathi",
+     "osm": "way/332581454"
+    },
+    {
+     "at": [
+      77.259925,
+      14.728004
+     ],
+     "en": "canal at Jidipalli, before the reservoir",
+     "osm": "way/332581454"
+    }
+   ]
+  ],
+  "length_km": 216.3,
+  "length_from": "https://thesouthfirst.com/news/in-renewed-push-to-drought-proof-rayalaseema-andhra-cm-naidu-commissions-handri-neeva-canal-works",
+  "by": "canal",
+  "checked_by": "",
+  "note": "Named in the map. Phase I ends at the Jeedipalli reservoir, 216 km from Malyala; the map gives the same length."
+ },
+ "handri-neeva-2": {
+  "result": "course",
+  "net": "water",
+  "names": [
+   "HNSS"
+  ],
+  "legs": [
+   [
+    {
+     "at": [
+      77.259925,
+      14.728004
+     ],
+     "en": "canal at Jidipalli, before the reservoir",
+     "osm": "way/332581454"
+    },
+    {
+     "at": [
+      77.277564,
+      14.667541
+     ],
+     "en": "canal after the Jeedipalli reservoir",
+     "osm": "way/587585230"
+    },
+    {
+     "at": [
+      77.569469,
+      14.253444
+     ],
+     "en": "canal near Gollapalli reservoir",
+     "osm": "way/666494741"
+    },
+    {
+     "at": [
+      78.086376,
+      14.232035
+     ],
+     "en": "canal north of Kadiri",
+     "osm": "way/666501839"
+    },
+    {
+     "at": [
+      78.540109,
+      13.941419
+     ],
+     "en": "canal near Mittamdlapalle",
+     "osm": "way/667254761"
+    },
+    {
+     "at": [
+      78.840621,
+      13.790113
+     ],
+     "en": "end of the canal before the Adavipalli reservoir",
+     "osm": "way/667245198"
+    }
+   ]
+  ],
+  "length_km": 348.7,
+  "length_from": "https://www.thehansindia.com/posts/index/Andhra-Pradesh/2017-10-26/Handri-Neeva-Sujala-Sravanti-poised-for-completion-by-year-end/335310",
+  "by": "canal",
+  "checked_by": "",
+  "note": "Main canal from the Jeedipalli reservoir (km 216.3) to the Adavipalli reservoir; whole canal 565 km. The branches to Madakasira and Punganur also belong to phase II and are not drawn."
+ },
+ "telugu-ganga": {
+  "result": "course",
+  "net": "water",
+  "legs": [
+   [
+    {
+     "at": [
+      78.526889,
+      15.808947
+     ],
+     "en": "Banakacherla",
+     "osm": "way/45073153"
+    },
+    {
+     "at": [
+      78.599614,
+      15.734308
+     ],
+     "en": "Velugodu reservoir",
+     "osm": "way/45073169"
+    },
+    {
+     "at": [
+      78.894298,
+      14.802289
+     ],
+     "en": "Brahmamgari Matam reservoir",
+     "osm": "way/202572328"
+    }
+   ],
+   [
+    {
+     "at": [
+      79.300518,
+      14.486249
+     ],
+     "en": "Somasila reservoir",
+     "osm": "way/32872889"
+    },
+    {
+     "at": [
+      79.607175,
+      14.339163
+     ],
+     "en": "Kandaleru reservoir",
+     "osm": "way/32872889"
+    }
+   ],
+   [
+    {
+     "at": [
+      79.607175,
+      14.339163
+     ],
+     "en": "Kandaleru reservoir",
+     "osm": "way/32872889"
+    },
+    {
+     "at": [
+      79.919,
+      13.359
+     ],
+     "en": "state line of Tamil Nadu",
+     "osm": "way/28050360"
+    }
+   ]
+  ],
+  "by": "canal",
+  "checked_by": "check-20",
+  "note": "First and last part named in the map (TGP Link canal, Telugu Ganga Main Canal, Telugu Ganga). The canal from Somasila to Kandaleru joins the two reservoirs. Between Brahmamgari Matam and Somasila the water runs in the river: no line."
+ },
+ "galeru-nagari-1": {
+  "result": "course",
+  "net": "water",
+  "names": [
+   "GNSS",
+   "Gandikota Tunnel"
+  ],
+  "legs": [
+   [
+    {
+     "at": [
+      78.403832,
+      15.58027
+     ],
+     "en": "Gorakallu",
+     "osm": "way/333087280"
+    },
+    {
+     "at": [
+      78.086556,
+      15.225004
+     ],
+     "en": "canal before the Owk reservoir",
+     "osm": "way/1331392853"
+    }
+   ],
+   [
+    {
+     "at": [
+      78.094298,
+      15.180626
+     ],
+     "en": "Owk reservoir",
+     "osm": "way/262081078"
+    },
+    {
+     "at": [
+      78.273881,
+      14.851026
+     ],
+     "en": "entrance of the Gandikota tunnel",
+     "osm": "way/498296331"
+    },
+    {
+     "at": [
+      78.240321,
+      14.81484
+     ],
+     "en": "exit of the Gandikota tunnel",
+     "osm": "way/195783988"
+    }
+   ],
+   [
+    {
+     "at": [
+      78.257611,
+      14.76076
+     ],
+     "en": "main canal at Gandikota",
+     "osm": "way/195783992"
+    },
+    {
+     "at": [
+      78.404902,
+      14.559748
+     ],
+     "en": "main canal, km 32.64",
+     "osm": "way/195783992"
+    }
+   ]
+  ],
+  "by": "canal",
+  "checked_by": "",
+  "note": "Flood canal Gorakallu - Owk - Gandikota with the tunnel, then the main canal to km 32.64; the reservoirs between them are left open. Named in the map. The first stage of the main canal ends at km 32.64 according to government records quoted in a report of January 2019: https://www.thehansindia.com/posts/index/Latest-News/2019-01-10/Story-on-GNSS-from-Kadapa/472992"
+ },
+ "galeru-nagari-2": {
+  "result": "course",
+  "net": "water",
+  "names": [
+   "GNSS"
+  ],
+  "legs": [
+   [
+    {
+     "at": [
+      78.404902,
+      14.559748
+     ],
+     "en": "main canal, km 32.64",
+     "osm": "way/195783992"
+    },
+    {
+     "at": [
+      78.373664,
+      14.483985
+     ],
+     "en": "main canal near Narepalli",
+     "osm": "way/195783992"
+    }
+   ],
+   [
+    {
+     "at": [
+      78.369942,
+      14.471624
+     ],
+     "en": "main canal near Kondreddipalle",
+     "osm": "way/1444464821"
+    },
+    {
+     "at": [
+      78.472422,
+      14.409121
+     ],
+     "en": "end of the canal in the map",
+     "osm": "way/294001884"
+    }
+   ]
+  ],
+  "by": "canal",
+  "checked_by": "",
+  "note": "Only the part that is in the map; the way on to Railway Koduru and Nagari is not. Named in the map. The first stage of the main canal ends at km 32.64 according to government records quoted in a report of January 2019: https://www.thehansindia.com/posts/index/Latest-News/2019-01-10/Story-on-GNSS-from-Kadapa/472992"
+ },
+ "guru-raghavendra-lift": {
+  "result": "out",
+  "reason": "The scheme consists of several lifts and their fields, not of one canal.",
+  "by": "canal",
+  "checked_by": ""
+ },
+ "cbr-right-canal": {
+  "result": "point",
+  "at": [
+   77.963399,
+   14.552647
+  ],
+  "osm": "way/498289263",
+  "place": "Chitravathi balancing reservoir",
+  "reason": "The canal carries no name in the map and has two beginnings there; the mark stands where it leaves the reservoir.",
+  "by": "canal",
+  "checked_by": "check-20"
+ },
+ "pbc-modernisation": {
+  "result": "course",
+  "net": "water",
+  "names": [
+   "Pulivendula branch"
+  ],
+  "all": true,
+  "by": "canal",
+  "checked_by": "",
+  "note": "Named in the map: main line of the Pulivendula Branch Canal (PBC). Its many side canals are not drawn."
+ },
+ "srbc-gorakallu": {
+  "result": "course",
+  "net": "water",
+  "names": [
+   "Srisailam right bank canal"
+  ],
+  "all": true,
+  "by": "canal",
+  "checked_by": "",
+  "note": "Named in the map: from Banakacherla by Gorakallu and Owk to the end of the canal."
+ },
+ "pabr-stage-2": {
+  "result": "course",
+  "net": "water",
+  "names": [
+   "PABR Right Main Canal"
+  ],
+  "all": true,
+  "by": "canal",
+  "checked_by": "",
+  "note": "Named in the map: the right canal of the Penna Ahobilam reservoir (PABR), which serves stage II."
+ },
+ "korisapadu-lift": {
+  "result": "out",
+  "reason": "The canals of this lift scheme are not in the map.",
+  "by": "canal",
+  "checked_by": ""
+ },
+ "siddapuram-lift": {
+  "result": "point",
+  "at": [
+   78.69224,
+   15.85511
+  ],
+  "osm": "way/1562572317",
+  "place": "Siddapuram tank",
+  "exact": false,
+  "reason": "The canals are not in the map; the mark stands at the Siddapuram tank, which gives the scheme its name.",
+  "by": "canal",
+  "checked_by": ""
+ },
+ "thotapalli-old-canal": {
+  "result": "point",
+  "at": [
+   83.488967,
+   18.763562
+  ],
+  "osm": "way/1243544558",
+  "place": "Thotapalli barrage",
+  "reason": "The old canals carry no name in the map; the mark stands at the barrage where they begin.",
+  "by": "canal",
+  "checked_by": "check-doubts"
+ },
+ "yeleru-delta": {
+  "result": "out",
+  "reason": "The works are spread over many small canals of the delta.",
+  "by": "canal",
+  "checked_by": ""
+ },
+ "godavari-delta": {
+  "result": "point",
+  "at": [
+   81.77637,
+   16.93681
+  ],
+  "osm": "way/59530676",
+  "place": "Dowleswaram barrage",
+  "exact": false,
+  "reason": "Many canals over the whole delta; the mark stands at the barrage where they begin.",
+  "by": "canal",
+  "checked_by": ""
+ },
+ "krishna-delta": {
+  "result": "point",
+  "at": [
+   80.60591,
+   16.50854
+  ],
+  "osm": "way/146363785",
+  "place": "Prakasam barrage, Vijayawada",
+  "exact": false,
+  "reason": "Many canals over the whole delta; the mark stands at the barrage where they begin.",
+  "by": "canal",
+  "checked_by": ""
+ },
+ "kanpur-canal": {
+  "result": "course",
+  "net": "water",
+  "legs": [
+   [
+    {
+     "at": [
+      79.740992,
+      14.571458
+     ],
+     "en": "right bank of the Penna at Sangam",
+     "osm": "way/136726687"
+    },
+    {
+     "at": [
+      79.858509,
+      14.34868
+     ],
+     "en": "end of the canal near Kanupuru",
+     "osm": "way/136726676"
+    }
+   ]
+  ],
+  "by": "canal",
+  "checked_by": "check-20",
+  "note": "Without a name in the map. It is the canal that leaves the right bank at Sangam, where the Kanpur (Kanupur) canal is fed, and it ends near the village Kanupuru."
+ },
+ "pennar-delta": {
+  "result": "out",
+  "reason": "The works are spread over many canals of the delta.",
+  "by": "canal",
+  "checked_by": ""
+ },
+ "tungabhadra-high-canal": {
+  "result": "course",
+  "net": "water",
+  "legs": [
+   [
+    {
+     "at": [
+      76.956836,
+      14.99897
+     ],
+     "en": "canal near Bommanahal, where it enters Andhra Pradesh",
+     "osm": "way/100481862"
+    },
+    {
+     "at": [
+      77.055412,
+      14.811397
+     ],
+     "en": "canal at Kanekallu",
+     "osm": "way/166907252"
+    },
+    {
+     "at": [
+      77.205289,
+      14.909907
+     ],
+     "en": "canal near Nimbagal",
+     "osm": "way/133354923"
+    },
+    {
+     "at": [
+      77.32977,
+      14.856783
+     ],
+     "en": "end of the canal above the Mid Pennar reservoir",
+     "osm": "way/385832945"
+    }
+   ]
+  ],
+  "length_km": 84.2,
+  "length_from": "https://ananthapuramu.ap.gov.in/?p=25350",
+  "by": "canal",
+  "checked_by": "check-20",
+  "note": "High Level Main Canal in Andhra Pradesh, km 105.437 near Bommanahal to km 189.680, as the district page gives for the modernisation; joins the way named High Level canal (HLC)."
+ },
+ "tungabhadra-low-canal": {
+  "result": "out",
+  "reason": "The paper does not say which part of the canal is modernised.",
+  "by": "canal",
+  "checked_by": "check-doubts"
+ },
+ "rayalaseema-lift": {
+  "result": "out",
+  "reason": "The canal of this scheme cannot be told apart from others in the map.",
+  "by": "canal",
+  "checked_by": ""
+ },
+ "srbc-lining-1": {
+  "result": "course",
+  "net": "water",
+  "names": [
+   "Srisailam right bank"
+  ],
+  "legs": [
+   [
+    {
+     "at": [
+      78.52578,
+      15.81198
+     ],
+     "en": "Banakacherla",
+     "osm": "way/45073135"
+    },
+    {
+     "at": [
+      78.403832,
+      15.58027
+     ],
+     "en": "Gorakallu",
+     "osm": "way/333087280"
+    }
+   ]
+  ],
+  "by": "canal",
+  "checked_by": "",
+  "note": "Named in the map, from Banakacherla to the point where the flood canal leaves at Gorakallu."
+ },
+ "srbc-lining-2": {
+  "result": "course",
+  "net": "water",
+  "names": [
+   "Srisailam right bank",
+   "GNSS"
+  ],
+  "legs": [
+   [
+    {
+     "at": [
+      78.403832,
+      15.58027
+     ],
+     "en": "Gorakallu",
+     "osm": "way/333087280"
+    },
+    {
+     "at": [
+      78.094511,
+      15.240092
+     ],
+     "en": "canal before the Owk reservoir",
+     "osm": "way/333087281"
+    }
+   ],
+   [
+    {
+     "at": [
+      78.403832,
+      15.58027
+     ],
+     "en": "Gorakallu",
+     "osm": "way/333087280"
+    },
+    {
+     "at": [
+      78.086556,
+      15.225004
+     ],
+     "en": "canal before the Owk reservoir",
+     "osm": "way/1331392853"
+    }
+   ]
+  ],
+  "by": "canal",
+  "checked_by": "",
+  "note": "Two canals side by side from Gorakallu to Owk, both named in the map: the Srisailam right bank canal and the GNSS flood canal."
+ },
+ "vedavathi-lift": {
+  "result": "out",
+  "reason": "Works have hardly begun and the canals are not in the map.",
+  "by": "canal",
+  "checked_by": ""
+ },
+ "rds-right-canal": {
+  "result": "out",
+  "reason": "Less than one percent is built and the course is not in the map.",
+  "by": "canal",
+  "checked_by": ""
+ },
+ "owk-gandikota-canal": {
+  "result": "course",
+  "net": "water",
+  "names": [
+   "GNSS"
+  ],
+  "legs": [
+   [
+    {
+     "at": [
+      78.094298,
+      15.180626
+     ],
+     "en": "Owk reservoir",
+     "osm": "way/262081078"
+    },
+    {
+     "at": [
+      78.273881,
+      14.851026
+     ],
+     "en": "entrance of the Gandikota tunnel",
+     "osm": "way/498296331"
+    }
+   ]
+  ],
+  "by": "canal",
+  "checked_by": "",
+  "note": "Named in the map (GNSS Flood Flow Canal), from the Owk reservoir to the entrance of the Gandikota tunnel."
+ },
+ "gandikota-tunnel": {
+  "result": "point",
+  "at": [
+   78.2571,
+   14.8329
+  ],
+  "osm": "way/498296331",
+  "place": "Gandikota tunnel",
+  "reason": "The course of the additional tunnel is not published; the mark stands at the present tunnel.",
+  "by": "canal",
+  "checked_by": ""
+ },
+ "kundu-lift": {
+  "result": "out",
+  "reason": "The canals of this lift scheme are not in the map.",
+  "by": "canal",
+  "checked_by": ""
+ },
+ "chakrayapeta-lift": {
+  "result": "out",
+  "reason": "The canals of this lift scheme are not in the map.",
+  "by": "canal",
+  "checked_by": "check-doubts"
+ },
+ "gnss-canal-56": {
+  "result": "course",
+  "net": "water",
+  "names": [
+   "GNSS"
+  ],
+  "legs": [
+   [
+    {
+     "at": [
+      78.257611,
+      14.76076
+     ],
+     "en": "main canal at Gandikota",
+     "osm": "way/195783992"
+    },
+    {
+     "at": [
+      78.373664,
+      14.483985
+     ],
+     "en": "main canal near Narepalli",
+     "osm": "way/195783992"
+    }
+   ],
+   [
+    {
+     "at": [
+      78.369942,
+      14.471624
+     ],
+     "en": "main canal near Kondreddipalle",
+     "osm": "way/1444464821"
+    },
+    {
+     "at": [
+      78.423899,
+      14.39818
+     ],
+     "en": "main canal near Pamuluru, km 56",
+     "osm": "way/294001885"
+    }
+   ]
+  ],
+  "length_km": 56,
+  "length_from": "https://www.greentribunal.gov.in/sites/default/files/news_updates/13721.pdf",
+  "by": "canal",
+  "checked_by": "",
+  "note": "Named in the map. A government order puts km 56 of the main canal near Pamuluru village."
+ },
+ "alavalapadu-lift": {
+  "result": "point",
+  "at": [
+   78.38558,
+   14.41928
+  ],
+  "osm": "node/5647119188",
+  "place": "Alavalapadu",
+  "exact": false,
+  "reason": "The scheme lifts water from the GNSS main canal to the Alavalapadu tank; the mark stands at the village.",
+  "by": "canal",
+  "checked_by": ""
+ },
+ "galivedu-lift": {
+  "result": "out",
+  "reason": "The canals of this lift scheme are not in the map.",
+  "by": "canal",
+  "checked_by": ""
+ },
+ "palnadu-lift": {
+  "result": "out",
+  "reason": "The canals of this lift scheme are not in the map.",
+  "by": "canal",
+  "checked_by": ""
+ },
+ "varikapudisela-lift-1": {
+  "result": "out",
+  "reason": "The canals of this lift scheme are not in the map.",
+  "by": "canal",
+  "checked_by": ""
+ },
+ "varikapudisela-lift-2": {
+  "result": "out",
+  "reason": "The canals of this lift scheme are not in the map.",
+  "by": "canal",
+  "checked_by": ""
+ },
+ "vedadri-lift": {
+  "result": "point",
+  "at": [
+   80.13005,
+   16.80898
+  ],
+  "osm": "node/5377980360",
+  "place": "Vedadri",
+  "exact": false,
+  "reason": "The canals are not in the map; the mark stands at the village that gives the scheme its name.",
+  "by": "canal",
+  "checked_by": ""
+ },
+ "guntur-channel": {
+  "result": "out",
+  "reason": "The extension is not built and its course is not in the map.",
+  "by": "canal",
+  "checked_by": ""
+ },
+ "yeleru-tandava-link": {
+  "result": "out",
+  "reason": "The link is not built and its course is not in the map.",
+  "by": "canal",
+  "checked_by": ""
+ },
+ "kuppam-branch-canal": {
+  "result": "point",
+  "at": [
+   78.34433,
+   12.74523
+  ],
+  "osm": "node/3312922678",
+  "place": "Kuppam",
+  "exact": false,
+  "reason": "Only short pieces of the 131 km canal are in the map; the mark stands at Kuppam.",
+  "by": "canal",
+  "checked_by": ""
+ },
+ "polavaram-left-main-canal": {
+  "result": "course",
+  "net": "water",
+  "names": [
+   "Polavaram Left Main Canal",
+   "Polavaram Project Left"
+  ],
+  "legs": [
+   [
+    {
+     "at": [
+      81.695319,
+      17.259876
+     ],
+     "en": "tunnel at the Polavaram dam",
+     "osm": "way/1069251511"
+    },
+    {
+     "at": [
+      82.205307,
+      17.236402
+     ],
+     "en": "canal near Prathipadu",
+     "osm": "way/395577116"
+    },
+    {
+     "at": [
+      82.879448,
+      17.632709
+     ],
+     "en": "end of the canal in the map",
+     "osm": "way/834619089"
+    }
+   ]
+  ],
+  "length_km": 213,
+  "length_from": "src:o-telanganatoday-com-cd4d89",
+  "why_length": "Only the part that is in the map; the far end of the canal is unfinished.",
+  "by": "canal",
+  "checked_by": "",
+  "note": "Named in the map; it passes Payakaraopeta, where the water was released."
+ },
+ "polavaram-nallamala-sagar-link": {
+  "result": "out",
+  "reason": "The plan is only announced; no fixed course is known.",
+  "by": "canal",
+  "checked_by": ""
+ },
+ "godavari-cauvery-link": {
+  "result": "out",
+  "reason": "The plan is only announced and even its starting point is open.",
+  "by": "canal",
+  "checked_by": ""
+ }
+}

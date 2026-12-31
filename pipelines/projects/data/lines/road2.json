@@ -1,0 +1,702 @@
+{
+ "mandlem-atmakur-road": {
+  "result": "course",
+  "net": "road",
+  "refs": [
+   "NH340C"
+  ],
+  "legs": [
+   [
+    {
+     "at": [
+      78.327396,
+      15.858716
+     ],
+     "en": "Mandlem",
+     "osm": "way/1435572979"
+    },
+    {
+     "at": [
+      78.609262,
+      15.879853
+     ],
+     "en": "Atmakur, where the four lanes end",
+     "osm": "way/1304218381"
+    }
+   ]
+  ],
+  "length_km": 35.5,
+  "length_from": "official_name",
+  "note": "The four lanes in the map end 34.5 km after Mandlem, east of Atmakur; design km 30.600 to 66.115.",
+  "by": "road2",
+  "checked_by": ""
+ },
+ "muchukota-bugga-road": {
+  "result": "course",
+  "net": "road",
+  "refs": [
+   "NH544D"
+  ],
+  "legs": [
+   [
+    {
+     "at": [
+      77.87487,
+      14.84936
+     ],
+     "en": "Muchukota",
+     "osm": "node/245629452"
+    },
+    {
+     "at": [
+      78.01695,
+      15.00868
+     ],
+     "en": "Bugga",
+     "osm": "node/13563832665"
+    }
+   ]
+  ],
+  "length_km": 32.0,
+  "length_from": "official_name",
+  "by": "road2",
+  "checked_by": ""
+ },
+ "muddanur-kothapalli-road": {
+  "result": "course",
+  "net": "road",
+  "refs": [
+   "NH716G"
+  ],
+  "legs": [
+   [
+    {
+     "at": [
+      78.39354,
+      14.68803
+     ],
+     "en": "Muddanur",
+     "osm": "node/2953117180"
+    },
+    {
+     "at": [
+      78.2031,
+      14.27884
+     ],
+     "en": "B. Kothapalli",
+     "osm": "node/5477389355"
+    }
+   ]
+  ],
+  "length_km": 56.5,
+  "length_from": "official_name",
+  "by": "road2",
+  "checked_by": "",
+  "note": "B. Kothapalli is Bandamidapalle Kothapalli in the map."
+ },
+ "orampadu-renigunta-road": {
+  "result": "course",
+  "net": "road",
+  "refs": [
+   "NH716"
+  ],
+  "legs": [
+   [
+    {
+     "at": [
+      79.2641,
+      14.06176
+     ],
+     "en": "China Orampadu",
+     "osm": "node/3320572936"
+    },
+    {
+     "at": [
+      79.51052,
+      13.63845
+     ],
+     "en": "Renigunta",
+     "osm": "node/335866163"
+    }
+   ]
+  ],
+  "length_km": 57.735,
+  "length_from": "src:nhai-2026-12",
+  "by": "road2",
+  "checked_by": ""
+ },
+ "paderu-gondiguda-road": {
+  "result": "course",
+  "net": "road",
+  "refs": [
+   "NH516E"
+  ],
+  "legs": [
+   [
+    {
+     "at": [
+      82.66322,
+      18.07915
+     ],
+     "en": "Paderu",
+     "osm": "node/245643475"
+    },
+    {
+     "at": [
+      82.79056,
+      18.26582
+     ],
+     "en": "Gondiguda",
+     "osm": "node/12088673083"
+    }
+   ]
+  ],
+  "by": "road2",
+  "checked_by": "",
+  "note": "Several hamlets are called Gondiguda; only this one lies at NH-516E. The paper gives no length."
+ },
+ "pamarru-akividu-road": {
+  "result": "course",
+  "net": "road",
+  "refs": [
+   "NH165"
+  ],
+  "legs": [
+   [
+    {
+     "at": [
+      80.96059,
+      16.32264
+     ],
+     "en": "Pamarru",
+     "osm": "node/2283890637"
+    },
+    {
+     "at": [
+      81.37328,
+      16.58205
+     ],
+     "en": "Akividu",
+     "osm": "node/245637103"
+    }
+   ]
+  ],
+  "length_km": 64.02,
+  "length_from": "official_name",
+  "by": "road2",
+  "checked_by": ""
+ },
+ "pasarlapudi-dindi-road": {
+  "result": "course",
+  "net": "road",
+  "refs": [
+   "NH216"
+  ],
+  "legs": [
+   [
+    {
+     "at": [
+      81.93831,
+      16.51295
+     ],
+     "en": "Pasarlapudi",
+     "osm": "node/5564452853"
+    },
+    {
+     "at": [
+      81.78753,
+      16.44814
+     ],
+     "en": "Dindi",
+     "osm": "node/11687257322"
+    }
+   ]
+  ],
+  "length_km": 21.34,
+  "length_from": "official_name",
+  "by": "road2",
+  "checked_by": ""
+ },
+ "mydukur-badvel-road": {
+  "result": "course",
+  "net": "road",
+  "refs": [
+   "NH67"
+  ],
+  "legs": [
+   [
+    {
+     "at": [
+      78.72433,
+      14.71418
+     ],
+     "en": "Mydukur",
+     "osm": "way/1451312752"
+    },
+    {
+     "at": [
+      79.089336,
+      14.744896
+     ],
+     "en": "Badvel, where the four lanes end",
+     "osm": "way/291808179"
+    }
+   ]
+  ],
+  "length_km": 45.14,
+  "length_from": "official_name",
+  "by": "road2",
+  "checked_by": ""
+ },
+ "nandigama-kanchikacherla-bypass": {
+  "result": "course",
+  "net": "road",
+  "refs": [
+   "NH65"
+  ],
+  "legs": [
+   [
+    {
+     "at": [
+      80.26876,
+      16.79512
+     ],
+     "en": "Nandigama, west end of the bypass",
+     "osm": "way/591387694"
+    },
+    {
+     "at": [
+      80.29852,
+      16.75137
+     ],
+     "en": "Nandigama, east end of the bypass",
+     "osm": "way/1154449876"
+    }
+   ],
+   [
+    {
+     "at": [
+      80.3803,
+      16.6882
+     ],
+     "en": "Kanchikacherla, west end of the bypass",
+     "osm": "way/1234170731"
+    },
+    {
+     "at": [
+      80.41896,
+      16.64926
+     ],
+     "en": "Kanchikacherla, east end of the bypass",
+     "osm": "way/1188941353"
+    }
+   ]
+  ],
+  "length_km": 14.34,
+  "length_from": "https://nhai.gov.in/nhai/Doc/29sep17/4.%20Tech%20Schedules%20A%20to%20D%2C%20H%20%26%20J_Nadigama%20Kanchikacherla.pdf",
+  "note": "NHAI schedules of 2017: design km 220.700 to 227.480 and 238.200 to 245.760, together 14.34 km. Ends: where the old town road leaves and meets NH-65.",
+  "by": "road2",
+  "checked_by": ""
+ },
+ "nandyal-road-167k": {
+  "result": "course",
+  "net": "road",
+  "refs": [
+   "NH167K"
+  ],
+  "legs": [
+   [
+    {
+     "at": [
+      78.48066,
+      15.47363
+     ],
+     "en": "Nandyal",
+     "osm": "node/245632119"
+    },
+    {
+     "at": [
+      78.402042,
+      14.973248
+     ],
+     "en": "border of the districts Nandyal and Kadapa",
+     "osm": "way/1445379809"
+    }
+   ]
+  ],
+  "length_km": 62.01,
+  "length_from": "official_name",
+  "by": "road2",
+  "checked_by": "",
+  "note": "From Nandyal the road shares 10.7 km with NH-544D."
+ },
+ "narasannapeta-odisha-road": {
+  "result": "course",
+  "net": "road",
+  "refs": [
+   "NH326A"
+  ],
+  "legs": [
+   [
+    {
+     "at": [
+      84.097486,
+      18.760723
+     ],
+     "en": "border of Odisha",
+     "osm": "way/846301641"
+    },
+    {
+     "at": [
+      84.05383,
+      18.42573
+     ],
+     "en": "Narasannapeta",
+     "osm": "way/386510931"
+    }
+   ]
+  ],
+  "length_km": 41.979,
+  "length_from": "official_name",
+  "note": "The paper leaves out km 2.255 to 3.372 and km 36.820 to 38.275; they are drawn through.",
+  "by": "road2",
+  "checked_by": ""
+ },
+ "nh-205-balance": {
+  "result": "out",
+  "reason": "The paper names only remaining works on NH-205, without places or kilometres.",
+  "by": "road2",
+  "checked_by": ""
+ },
+ "paderu-bypass": {
+  "result": "out",
+  "reason": "No paper we could open shows where the bypass leaves the old road and where it meets it again.",
+  "by": "road2",
+  "checked_by": ""
+ },
+ "pileru-kalur-road": {
+  "result": "course",
+  "net": "road",
+  "refs": [
+   "NH71"
+  ],
+  "legs": [
+   [
+    {
+     "at": [
+      79.01121,
+      13.652493
+     ],
+     "en": "km 55.900, counted back from Kalur",
+     "osm": "way/1503939575"
+    },
+    {
+     "at": [
+      79.320077,
+      13.613102
+     ],
+     "en": "km 92.800, counted back from Kalur",
+     "osm": "way/241245075"
+    }
+   ],
+   [
+    {
+     "at": [
+      79.333,
+      13.610243
+     ],
+     "en": "km 94.500, counted back from Kalur",
+     "osm": "way/1469750729"
+    },
+    {
+     "at": [
+      79.342065,
+      13.601387
+     ],
+     "en": "Kalur",
+     "osm": "node/335868773"
+    }
+   ]
+  ],
+  "length_km": 38.117,
+  "length_from": "official_name",
+  "note": "Kalur is Kaloor near Chandragiri in the map. The three kilometre points are counted back along NH-71 from Kalur, km 95.717.",
+  "by": "road2",
+  "checked_by": ""
+ },
+ "porumamilla-road": {
+  "result": "course",
+  "net": "road",
+  "refs": [
+   "NH167B"
+  ],
+  "legs": [
+   [
+    {
+     "at": [
+      78.73152,
+      14.72578
+     ],
+     "en": "Mydukur",
+     "osm": "node/2476343456"
+    },
+    {
+     "at": [
+      79.087012,
+      15.002302
+     ],
+     "en": "border of the districts Kadapa and Nellore",
+     "osm": "way/386575564"
+    }
+   ]
+  ],
+  "length_km": 36.335,
+  "length_from": "official_name",
+  "cut": [
+   22.3,
+   58.635
+  ],
+  "chain_km": 58.635,
+  "note": "Kilometres counted from Mydukur; the map gives 59.8 km from there to the border, the paper 58.635.",
+  "by": "road2",
+  "checked_by": ""
+ },
+ "puttaparthi-kodur-road": {
+  "result": "course",
+  "net": "road",
+  "refs": [
+   "NH342"
+  ],
+  "legs": [
+   [
+    {
+     "at": [
+      77.824563,
+      14.169327
+     ],
+     "en": "Puttaparthi",
+     "osm": "way/1543948133"
+    },
+    {
+     "at": [
+      77.72264,
+      13.87148
+     ],
+     "en": "Kodur",
+     "osm": "way/1136529606"
+    }
+   ]
+  ],
+  "note": "The paper gives no length.",
+  "by": "road2",
+  "checked_by": ""
+ },
+ "rampachodavaram-koyyuru-road": {
+  "result": "course",
+  "net": "road",
+  "refs": [
+   "NH516E"
+  ],
+  "legs": [
+   [
+    {
+     "at": [
+      81.80148,
+      17.40189
+     ],
+     "en": "road to Rampachodavaram",
+     "osm": "way/834011566"
+    },
+    {
+     "at": [
+      82.23492,
+      17.64135
+     ],
+     "en": "road to Koyyuru",
+     "osm": "way/1449655802"
+    }
+   ]
+  ],
+  "length_km": 70.12,
+  "length_from": "official_name",
+  "note": "NH-516E passes both towns; the ends are the junctions with the town roads.",
+  "by": "road2",
+  "checked_by": ""
+ },
+ "ranasthalam-elevated-road": {
+  "result": "point",
+  "at": [
+   83.6893,
+   18.2011
+  ],
+  "osm": "way/396206759",
+  "place": "Ranasthalam, junction on NH-16",
+  "exact": false,
+  "reason": "The paper names the town and kilometres of NH-16, but no places at the two ends of the elevated road.",
+  "by": "road2",
+  "checked_by": ""
+ },
+ "ranipet-border-road": {
+  "result": "out",
+  "reason": "The paper does not say whether the work follows the old road or the new bypass of Ranipet.",
+  "by": "road2",
+  "checked_by": "lines"
+ },
+ "rayachoti-vempalli-road": {
+  "result": "course",
+  "net": "road",
+  "refs": [
+   "NH440"
+  ],
+  "legs": [
+   [
+    {
+     "at": [
+      78.75102,
+      14.05552
+     ],
+     "en": "Rayachoti",
+     "osm": "node/2476310458"
+    },
+    {
+     "at": [
+      78.45653,
+      14.35714
+     ],
+     "en": "Vempalle",
+     "osm": "way/1230518198"
+    }
+   ]
+  ],
+  "length_km": 53.59,
+  "length_from": "official_name",
+  "by": "road2",
+  "checked_by": ""
+ },
+ "renigunta-naidupeta-road": {
+  "result": "course",
+  "net": "road",
+  "refs": [
+   "NH71"
+  ],
+  "legs": [
+   [
+    {
+     "at": [
+      79.51727,
+      13.63232
+     ],
+     "en": "Renigunta",
+     "osm": "way/1337311259"
+    },
+    {
+     "at": [
+      79.74646,
+      13.78779
+     ],
+     "en": "Poyya",
+     "osm": "node/5532793024"
+    },
+    {
+     "at": [
+      79.90895,
+      13.90312
+     ],
+     "en": "Naidupeta",
+     "osm": "way/1468636270"
+    }
+   ]
+  ],
+  "length_km": 58.8,
+  "length_from": "official_name",
+  "by": "road2",
+  "checked_by": ""
+ },
+ "road-365bb": {
+  "result": "course",
+  "net": "road",
+  "refs": [
+   "NH365BB"
+  ],
+  "legs": [
+   [
+    {
+     "at": [
+      81.13372,
+      17.21269
+     ],
+     "en": "Jeelugumilli",
+     "osm": "way/488969693"
+    },
+    {
+     "at": [
+      81.363612,
+      17.216275
+     ],
+     "en": "km 26 from Jeelugumilli",
+     "osm": "way/488969710"
+    }
+   ],
+   [
+    {
+     "at": [
+      81.512364,
+      17.207798
+     ],
+     "en": "LND Peta",
+     "osm": "way/485301527"
+    },
+    {
+     "at": [
+      81.63665,
+      17.21747
+     ],
+     "en": "Pattiseema",
+     "osm": "way/767782116"
+    }
+   ]
+  ],
+  "length_km": 40.422,
+  "length_from": "official_name",
+  "note": "Km 0 at Jeelugumilli: km 45.2 falls at LND Peta and km 59.6 at Pattiseema.",
+  "by": "road2",
+  "checked_by": ""
+ },
+ "tadipatri-bypass": {
+  "result": "course",
+  "net": "road",
+  "refs": [
+   "NH67"
+  ],
+  "legs": [
+   [
+    {
+     "at": [
+      77.9668,
+      14.9537
+     ],
+     "en": "Tadipatri bypass, west end",
+     "osm": "way/1546656035"
+    },
+    {
+     "at": [
+      78.01823,
+      14.97614
+     ],
+     "en": "Tadipatri bypass, east end",
+     "osm": "way/1546656032"
+    }
+   ]
+  ],
+  "length_km": 6.285,
+  "length_from": "official_name",
+  "by": "road2",
+  "checked_by": ""
+ },
+ "thimmapuram-gurajanapalli-road": {
+  "result": "out",
+  "reason": "The paper gives 15.0 km, but NH-216 between the two places is 18.2 km long in the map, and we have not yet found an official paper that explains the difference.",
+  "by": "road2",
+  "checked_by": ""
+ }
+}
