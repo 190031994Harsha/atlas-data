@@ -1,0 +1,89 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.origin-gi.com/wp-content/uploads/2017/01/156-mangalagiri-sarees-and-fabrics.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 1927969,
+  "text": 25785
+ },
+ {
+  "n": 1,
+  "url": "https://en.wikipedia.org/wiki/Lakshmi_Narasimha_Temple,_Mangalagiri",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 174792,
+  "text": 12182
+ },
+ {
+  "n": 2,
+  "url": "https://hindupad.com/mangalagiri-lakshmi-narasimha-swamy-temple/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 101768,
+  "text": 6027
+ },
+ {
+  "n": 3,
+  "url": "https://en.wikipedia.org/wiki/K_L_University",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 188991,
+  "text": 18000
+ },
+ {
+  "n": 4,
+  "url": "https://en.wikipedia.org/wiki/NRI_Medical_College",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 114005,
+  "text": 8833
+ },
+ {
+  "n": 5,
+  "url": "https://www.spacesworks.com/en/in/6783",
+  "error": "http 404"
+ },
+ {
+  "n": 6,
+  "url": "https://apiic.in/contact-us/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 202343,
+  "text": 18102
+ },
+ {
+  "n": 7,
+  "url": "https://en.wikipedia.org/wiki/Andhra_Pradesh_Industrial_Infrastructure_Corporation",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 208679,
+  "text": 16760
+ },
+ {
+  "n": 8,
+  "url": "https://haailand.com/about.html",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 40636,
+  "text": 3917
+ },
+ {
+  "n": 9,
+  "url": "https://en.wikipedia.org/wiki/Krishna_Canal_Junction_railway_station",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 274864,
+  "text": 15053
+ },
+ {
+  "n": 10,
+  "url": "https://en.wikipedia.org/wiki/Undavalli,_Tadepalli_mandal",
+  "error": "http 404"
+ },
+ {
+  "n": 11,
+  "url": "https://www.incredibleindia.gov.in/en/andhra-pradesh/vijayawada/undavalli-caves",
+  "error": "http 404"
+ }
+]
