@@ -1,0 +1,95 @@
+[
+ {
+  "n": 0,
+  "url": "https://en.wikipedia.org/wiki/Paritala_Anjaneya_Temple",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 213596,
+  "text": 15738
+ },
+ {
+  "n": 1,
+  "url": "https://en.wikipedia.org/wiki/Belum_Caves",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 275204,
+  "text": 21794
+ },
+ {
+  "n": 2,
+  "url": "https://en.wikipedia.org/wiki/Proddatur_railway_station",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 106147,
+  "text": 6265
+ },
+ {
+  "n": 3,
+  "url": "https://lighthouse.nic.in/lighthouses/vishakhapatnam/vakalapudi-lighthouse",
+  "error": "http 404"
+ },
+ {
+  "n": 4,
+  "url": "https://en.wikipedia.org/wiki/Machilipatnam_Lighthouse",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 89545,
+  "text": 5498
+ },
+ {
+  "n": 5,
+  "url": "https://www.holidify.com/places/anantapur/iskcon-temple-sightseeing-4063.html",
+  "status": 200,
+  "type": "text/html;charset=UTF-8",
+  "bytes": 253908,
+  "text": 4429
+ },
+ {
+  "n": 6,
+  "url": "https://www.thehansindia.com/andhra-pradesh/cpbrcl-a-treasure-house-of-knowledge-701611",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 917974,
+  "text": 8803
+ },
+ {
+  "n": 7,
+  "url": "https://web.archive.org/web/2022/https://irrigationap.cgg.gov.in/wrd/static/approjects/yeleru.html",
+  "status": 200,
+  "type": "text/html",
+  "bytes": 14300,
+  "text": 2170
+ },
+ {
+  "n": 8,
+  "url": "https://en.wikipedia.org/wiki/Srisailam_Dam",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 269737,
+  "text": 27437
+ },
+ {
+  "n": 9,
+  "url": "https://en.wikipedia.org/wiki/Dowleswaram_Barrage",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 187584,
+  "text": 16327
+ },
+ {
+  "n": 10,
+  "url": "https://en.wikipedia.org/wiki/Thotapalli_Barrage",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 105087,
+  "text": 7834
+ },
+ {
+  "n": 11,
+  "url": "https://www.trawell.in/andhra/araku-valley/tribal-museum",
+  "status": 200,
+  "type": "text/html;charset=ISO-8859-1",
+  "bytes": 95742,
+  "text": 8806
+ }
+]
