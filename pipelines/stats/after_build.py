@@ -214,7 +214,7 @@ def basis(f):
 
 
 OLD_TE = {"Srikakulam": "శ్రీకాకుళం", "Vizianagaram": "విజయనగరం", "Visakhapatnam": "విశాఖపట్నం", "East Godavari": "తూర్పు గోదావరి", "West Godavari": "పశ్చిమ గోదావరి", "Krishna": "కృష్ణా", "Guntur": "గుంటూరు", "Prakasam": "ప్రకాశం",
-          "Sri Potti Sriramulu Nellore": "శ్రీ పొట్టి శ్రీరాములు నెల్లూరు", "Y.S.R.": "వైయస్ఆర్ కడప", "Kurnool": "కర్నూలు", "Anantapur": "అనంతపురం", "Chittoor": "చిత్తూరు"}
+          "Sri Potti Sriramulu Nellore": "శ్రీ పొట్టి శ్రీరాములు నెల్లూరు", "Y.S.R.": "వైఎస్సార్ కడప", "Kurnool": "కర్నూలు", "Anantapur": "అనంతపురం", "Chittoor": "చిత్తూరు"}
 INCOME_EN = "Printed in annexure 4 of the state's income report (page 106), not worked out by us: net district product for each person of the projected population. The base year 2011-12 is being replaced; new figures will differ."
 INCOME_TE = "రాష్ట్ర ఆదాయ నివేదిక అనుబంధం 4 (పేజీ 106)లో ఉన్న సంఖ్య; మేము లెక్కించినది కాదు. జిల్లా నికర ఉత్పత్తిని అంచనా జనాభాతో భాగిస్తే వచ్చేది. ఆధార సంవత్సరం 2011-12ను మారుస్తున్నారు; కొత్త సంఖ్యలు వేరుగా ఉంటాయి."
 
