@@ -1,0 +1,74 @@
+[
+ {
+  "n": 0,
+  "url": "https://civilsupplies.ap.gov.in/",
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "n": 1,
+  "url": "https://civilsupplies.ap.gov.in/Contacts.jsp",
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "n": 2,
+  "url": "https://aepos.ap.gov.in/PMU.jsp",
+  "error": "http 404"
+ },
+ {
+  "n": 3,
+  "url": "https://nfsa.gov.in/State/AP",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 630920,
+  "text": 10367
+ },
+ {
+  "n": 4,
+  "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1695567",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 386365,
+  "text": 61830
+ },
+ {
+  "n": 5,
+  "url": "https://konaseema.ap.gov.in/survey-land-records/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 131391,
+  "text": 5364
+ },
+ {
+  "n": 6,
+  "url": "https://services.india.gov.in/service/detail/f-line-petitions-andhra-pradesh",
+  "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+ },
+ {
+  "n": 7,
+  "url": "https://srikakulam.ap.gov.in/service/revenue-services/",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 8,
+  "url": "https://eastgodavari.ap.gov.in/service/revenue-services/",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 9,
+  "url": "https://ananthapuramu.ap.gov.in/service/revenue-services/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 142310,
+  "text": 6487
+ },
+ {
+  "n": 10,
+  "url": "https://meebhoomi.ap.gov.in/",
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "n": 11,
+  "url": "https://kurnool.ap.gov.in/health/",
+  "error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
+ }
+]
