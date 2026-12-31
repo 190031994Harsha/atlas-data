@@ -93,15 +93,31 @@ def test_trust(made):
         for source in s["sources"]: assert set(source) == {"id", "title", "publisher", "url", "licence", "publish", "retrieved"}
 
 
-def test_unknown_entry_gets_a_plain_row(tmp_path, capsys):
+def test_sets_are_complete():
+    hand = json.loads((ROOT / "pipelines/open/sets.json").read_text("utf-8")); ids = [s["id"] for s in hand]; assert len(ids) == len(set(ids)) and "not-described" not in ids
+    for s in hand:
+        texts = [s["title"], s["what"], *s["gaps"], *([s["checked"]] if s["checked"] else [])]
+        assert all(t["en"] and re.search("[\u0c00-\u0c7f]", t["te"]) and sorted(re.findall(r"\{\w+\}", t["en"])) == sorted(re.findall(r"\{\w+\}", t["te"])) for t in texts), s["id"]
+        assert s["group"] in {"map", "pictures", "people", "numbers", "projects", "problems", "live", "travel"} and s["covers"], s["id"]
+
+
+def test_families_of_files_make_one_row(made):
+    ids = {s["id"] for s in made[2]["sets"]}
+    assert {"reach", "safety", "school-sheet", "nearest", "roof", "promises"} <= ids and not any(re.search(r"-\d{3}$", i) for i in ids)
+    reach = next(s for s in made[2]["sets"] if s["id"] == "reach"); assert 15000 < reach["coverage"][0]["have"] < reach["coverage"][0]["of"] == made[2]["numbers"]["villages"]
+
+
+def test_unknown_entries_share_one_row(tmp_path, capsys):
     (tmp_path / "out").mkdir()
     for p in (ROOT / "out").iterdir():
         if p.name != "catalog.json" and p.name != "catalog.d": (tmp_path / "out" / p.name).symlink_to(p)
     (tmp_path / "sources.csv").write_bytes((ROOT / "sources.csv").read_bytes())
-    (tmp_path / "out/catalog.d").mkdir(); (tmp_path / "out/catalog.d/new.json").write_text(json.dumps([{"id": "brand-new", "sources": ["src:osm", "src:nobody"]}]))
-    t = trust.make(tmp_path / "out", tmp_path / "to", NOW)
-    row = next(s for s in t["sets"] if s["id"] == "brand-new"); assert [s["id"] for s in row["sources"]] == ["src:osm"] and row["checked"] is None
-    assert "::warning::catalogue entry brand-new" in capsys.readouterr().out
+    (tmp_path / "out/catalog.d").mkdir(); (tmp_path / "out/catalog.d/new.json").write_text(json.dumps([{"id": "base"}, {"id": "brand-new-502", "sources": ["src:osm", "src:nobody"], "built_at": NOW}, {"id": "brand-new-503", "sources": ["src:osm"]}]))
+    t = trust.make(tmp_path / "out", tmp_path / "to", NOW); assert not any(s["id"].startswith("brand-new") for s in t["sets"])
+    row = next(s for s in t["sets"] if s["id"] == "not-described"); assert [s["id"] for s in row["sources"]] == ["src:osm"] and row["checked"] is None
+    assert row["title"]["en"] == "New today, not yet described: 2 files" and "2" in row["title"]["te"] and "brand" not in json.dumps(row)
+    said = capsys.readouterr().out; assert all(f"::warning::catalogue entry brand-new-{n}" in said for n in (502, 503))
+    later = trust.make(tmp_path / "out", tmp_path / "to", "2026-12-24T18:00:00Z"); assert next(s for s in later["sets"] if s["id"] == "not-described")["title"]["en"] == "New, not yet described: 2 files"
 
 
 def test_guard(made, tmp_path, capsys, monkeypatch):

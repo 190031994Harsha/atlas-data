@@ -17,5 +17,5 @@ Runs inside `pages.yml` at the moment of publishing; nothing of it is committed.
 
 - **A file is offered only if every source has `publish=data` in `sources.csv`.** Sources that the published file does not name stand in `HIDDEN` and `HIDDEN_METRICS` in `downloads.py`,
   each with the program that uses them. If a source changes to `data`, or the way a file is made changes, take the entry out: the file then appears by itself.
-- New data set: add its catalogue id to a set in `sets.json`, or write a new set. Until then it appears as a plain row with a warning in the log.
+- New data set: add its catalogue id to a set in `sets.json`, or write a new set. Until then all such files share one row, and the log names each of them.
 - `checked` in `sets.json` must be literally true. `null` means that only the builder looked.
