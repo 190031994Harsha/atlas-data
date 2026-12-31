@@ -1,0 +1,95 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.thehansindia.com/news/cities/amaravati/x-1157360",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 918830,
+  "text": 8364
+ },
+ {
+  "n": 1,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/x-2017563",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 377970,
+  "text": 6353
+ },
+ {
+  "n": 2,
+  "url": "https://www.theweek.in/wire-updates/national/2026/12/26/andhra-records-progress-in-irrigation-industry-technology-and-welfare-in-2026.html",
+  "status": 200,
+  "type": "text/html",
+  "bytes": 5222,
+  "text": 334
+ },
+ {
+  "n": 3,
+  "url": "https://solarquarter.com/2026/12/23/juno-joule-secures-e29-97-million-german-grant-for-260-mw-green-hydrogen-project-in-andhra-pradesh/",
+  "error": "http 404"
+ },
+ {
+  "n": 4,
+  "url": "https://www.maritimegateway.com/germany-awards-e29-97-million-grant-for-juno-joules-green-ammonia-export-project-in-andhra-pradesh/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 207996,
+  "text": 8908
+ },
+ {
+  "n": 5,
+  "url": "https://www.thehansindia.com/amp/news/cities/amaravati/within-12-months-of-laying-foundation-reliance-opens-asias-largest-beverage-plant-in-kurnool-1144570",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 56679,
+  "text": 3365
+ },
+ {
+  "n": 6,
+  "url": "https://yourstory.com/2026/12/andhra-pradesh-to-build-indias-largest-electronics-components-plant",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 227978,
+  "text": 8783
+ },
+ {
+  "n": 7,
+  "url": "https://www.autocarindia.com/car-news/kia-to-establish-second-india-manufacturing-facility-in-andhra-pradesh-441316",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 1173521,
+  "text": 7272
+ },
+ {
+  "n": 8,
+  "url": "https://www.angelone.in/news/economy/andhra-pradesh-launches-construction-of-jsw-rayalaseema-steel-plant-in-kadapa-with-36-350-crore-outlay",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 260125,
+  "text": 18361
+ },
+ {
+  "n": 9,
+  "url": "https://www.outlookindia.com/national/andhra-pradesh-cm-launches-kadapa-steel-plant-construction-work-2",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 223189,
+  "text": 7807
+ },
+ {
+  "n": 10,
+  "url": "https://www.maritimegateway.com/boskalis-starts-12-million-cubic-metre-channel-dredging-at-kakinada-gateway-port/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 203473,
+  "text": 6453
+ },
+ {
+  "n": 11,
+  "url": "https://www.bizzbuzz.news/national/andhrapradesh/sri-city-to-get-6000-acres-for-expansion-as-a-model-global-hub-1377710",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 263935,
+  "text": 4462
+ }
+]
