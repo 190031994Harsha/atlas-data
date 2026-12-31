@@ -1,0 +1,35 @@
+[
+ {
+  "n": 0,
+  "url": "https://photon.komoot.io/api/?q=TUDA%20Tirupati&limit=10",
+  "error": "robots.txt says no"
+ },
+ {
+  "n": 1,
+  "url": "https://photon.komoot.io/api/?q=TUDA%20Circle&lat=13.635&lon=79.42&limit=10",
+  "error": "robots.txt says no"
+ },
+ {
+  "n": 2,
+  "url": "https://photon.komoot.io/api/?q=Mahathi%20Auditorium&lat=13.635&lon=79.42&limit=5",
+  "error": "robots.txt says no"
+ },
+ {
+  "n": 3,
+  "url": "https://overpass-api.de/api/interpreter?data=[out:json];nwr(13.58,79.35,13.68,79.49)[name~\"TUDA|Municipal%20Corporation|Mahathi|Mahati|Rythu\",i];out%20center%20tags;",
+  "error": "robots.txt says no"
+ },
+ {
+  "n": 4,
+  "url": "https://wanderlog.com/place/details/12338754/leela-mahal-circle",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 289276,
+  "text": 13159
+ },
+ {
+  "n": 5,
+  "url": "https://www.wikidata.org/w/index.php?search=TUDA+Tirupati",
+  "error": "robots.txt says no"
+ }
+]
