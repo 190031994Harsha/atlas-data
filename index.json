@@ -1,0 +1,26 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.hindu-blog.com/2020/08/mangalagiri-temple-panakala-narasimha.html",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 170411,
+  "text": 13919
+ },
+ {
+  "n": 1,
+  "url": "https://trawell.in/andhra/vijayawada/mangalagiri-lakshmi-narasimha-temple",
+  "status": 200,
+  "type": "text/html;charset=ISO-8859-1",
+  "bytes": 94482,
+  "text": 8504
+ },
+ {
+  "n": 2,
+  "url": "https://en.wikipedia.org/wiki/Guntur_Junction_railway_station",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 224497,
+  "text": 15466
+ }
+]
