@@ -1,16 +1,21 @@
-# Telugu names of villages: raw rows from Wikidata, handed back on the public branch try/telugu-out.
-# gh workflow run spare-1.yml --ref <branch>; then see pipelines/base/telugu_names.py
+# Soft picture of the depth of the sea (pipelines/far/sea.py) into the release `tiles` as sea.pmtiles. About five minutes.
+# gh workflow run spare-1.yml --ref <branch> -f publish=yes|no; the file and the clipped coast are also handed over on try/far-sea-file
 name: spare-1
-on: { workflow_dispatch: {} }
+on:
+  workflow_dispatch:
+    inputs: { publish: { description: "yes: upload to the release", default: "no" } }
 permissions: { contents: write }
 jobs:
-  telugu:
+  sea:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 25
     env: { GH_TOKEN: "${{ github.token }}" }
     steps:
       - uses: actions/checkout@v7
-      - run: pip install -q pyyaml
-      - run: mkdir -p hand && set -o pipefail && timeout 25m python3 -u -m pipelines.base.telugu_names fetch hand 2>&1 | tee hand/report.txt
-      - if: always()
-        run: bash pipelines/common/handover.sh hand try/telugu-out
+      - run: pip install -q numpy scipy pillow pmtiles shapely pyshp pytest && python3 -m pytest -q pipelines/far/test_sea.py
+      - run: python3 -m pipelines.far.sea coast work && mkdir -p hand && cp work/coast.json hand/
+      - run: python3 -m pipelines.far.sea build work hand/sea.pmtiles && ls -l hand
+      - if: ${{ !cancelled() }}
+        run: bash pipelines/common/handover.sh hand try/far-sea-file
+      - if: inputs.publish == 'yes'
+        run: gh release upload tiles hand/sea.pmtiles --clobber
