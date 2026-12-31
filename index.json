@@ -1,0 +1,31 @@
+[
+ {
+  "n": 0,
+  "url": "https://thehansindia.com/posts/index/Andhra-Pradesh/2017-04-17/Revival-of-Amudalavalasa-sugar-factory-on-cards/293909",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 911869,
+  "text": 5244
+ },
+ {
+  "n": 1,
+  "url": "https://thehansindia.com/posts/index/Andhra-Pradesh/2016-11-25/Co-operative-sugar-factory-to-be-revived/265598",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 911628,
+  "text": 4810
+ },
+ {
+  "n": 2,
+  "url": "https://fibre2fashion.com/news/textile-news/india-sets-up-international-lace-trade-centre-in-narsapur-249418-newsdetails.htm",
+  "error": "http 405"
+ },
+ {
+  "n": 3,
+  "url": "https://www.epch.in/narsapur-glance",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 97088,
+  "text": 8927
+ }
+]
