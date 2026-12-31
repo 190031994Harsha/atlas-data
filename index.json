@@ -1,0 +1,92 @@
+[
+ {
+  "n": 0,
+  "url": "https://en.wikipedia.org/wiki/Samalkot_Junction_railway_station",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 289865,
+  "text": 19573
+ },
+ {
+  "n": 1,
+  "url": "https://en.wikipedia.org/wiki/Tuni",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 190513,
+  "text": 20178
+ },
+ {
+  "n": 2,
+  "url": "https://en.wikipedia.org/wiki/Yeleswaram",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 108823,
+  "text": 8035
+ },
+ {
+  "n": 3,
+  "url": "https://en.wikipedia.org/wiki/Yeleswaram_mandal",
+  "error": "http 404"
+ },
+ {
+  "n": 4,
+  "url": "https://en.wikipedia.org/wiki/List_of_Monuments_of_National_Importance_in_Andhra_Pradesh",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 661350,
+  "text": 38132
+ },
+ {
+  "n": 5,
+  "url": "https://en.wikipedia.org/wiki/Kukkuteswara_Temple",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 127570,
+  "text": 8480
+ },
+ {
+  "n": 6,
+  "url": "https://en.wikipedia.org/wiki/Talupulamma_Talli",
+  "error": "http 404"
+ },
+ {
+  "n": 7,
+  "url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/mp-sribharat-reviews-vizag-water-supply-emphasises-desilting-of-yeleru-canal-1986805",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 76706,
+  "text": 4046
+ },
+ {
+  "n": 8,
+  "url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/1000-cusecs-of-water-to-be-released-to-yeleru-reservoir-says-deputy-cm-1974728",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 79011,
+  "text": 4685
+ },
+ {
+  "n": 9,
+  "url": "https://en.wikipedia.org/wiki/Kakinada_district",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 229004,
+  "text": 18092
+ },
+ {
+  "n": 10,
+  "url": "https://en.wikipedia.org/wiki/Tuni_railway_station",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 52121,
+  "text": 2374
+ },
+ {
+  "n": 11,
+  "url": "https://en.wikipedia.org/wiki/Pithapuram_Estate",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 96482,
+  "text": 5575
+ }
+]
