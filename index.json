@@ -1,0 +1,77 @@
+[
+ {
+  "n": 0,
+  "url": "https://spsnellore.ap.gov.in/?p=46274",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 1,
+  "url": "https://spsnellore.ap.gov.in/bara-shaheed-dargah-nellore/",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 2,
+  "url": "https://en.wikipedia.org/wiki/Bara_Shaheed_Dargah",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 89050,
+  "text": 5003
+ },
+ {
+  "n": 3,
+  "url": "https://spsnellore.ap.gov.in/mines-geology/",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 4,
+  "url": "https://spsnellore.ap.gov.in/?p=31620",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 5,
+  "url": "https://spsnellore.ap.gov.in/event/rottela-panduga/",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 6,
+  "url": "https://deccanchronicle.com/nation/politics/150921/citizenry-opposing-takeover-of-vr-college-in-nellore.html",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 369859,
+  "text": 4304
+ },
+ {
+  "n": 7,
+  "url": "https://en.wikipedia.org/wiki/Transport_in_Nellore",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 155943,
+  "text": 9721
+ },
+ {
+  "n": 8,
+  "url": "https://en.wikipedia.org/wiki/Nellore_Municipal_Corporation",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 278869,
+  "text": 28520
+ },
+ {
+  "n": 9,
+  "url": "https://spsnellore.ap.gov.in/?p=46270",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 10,
+  "url": "https://spsnellore.ap.gov.in/?p=46262",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 11,
+  "url": "https://theprint.in/india/cm-inaugurates-2-new-barrages-across-penna-river/1118432/",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 1853,
+  "text": 84
+ }
+]
