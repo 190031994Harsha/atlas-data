@@ -1,0 +1,47 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.careratings.com/upload/CompanyFiles/PR/202503130309_Godaavari_Labs_Private_Limited.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 134489,
+  "text": 15539
+ },
+ {
+  "n": 1,
+  "url": "https://www.thehansindia.com/news/cities/visakhapatnam/rajamahendravaram-cm-ys-jagan-mohan-reddy-lays-stone-for-factory-expansion-in-khandavilli-827593",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 912619,
+  "text": 5805
+ },
+ {
+  "n": 2,
+  "url": "https://www.icra.in/Rating/GetRationalReportFilePdf?id=121335",
+  "error": "http 404"
+ },
+ {
+  "n": 3,
+  "url": "https://www.prnewswire.com/in/news-releases/godrej-agrovet-signs-mou-with-state-government-of-andhra-pradesh-301768739.html",
+  "status": 200,
+  "type": "text/html",
+  "bytes": 174206,
+  "text": 15949
+ },
+ {
+  "n": 4,
+  "url": "https://www.thehansindia.com/news/cities/nellore/nellore-to-be-developed-as-industrial-hub-narayana-1149964",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 915614,
+  "text": 6920
+ },
+ {
+  "n": 5,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/stone-laid-for-two-800-crore-units-at-iffco-kisan-sez-in-nellore-1924155",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 380816,
+  "text": 11500
+ }
+]
