@@ -1,0 +1,36 @@
+[
+ {
+  "n": 0,
+  "url": "https://cercind.gov.in/2025/orders/463-TL-2025.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 221396,
+  "text": 19341
+ },
+ {
+  "n": 1,
+  "url": "https://cercind.gov.in/2025/orders/462-AT-2025.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 284999,
+  "text": 41015
+ },
+ {
+  "n": 2,
+  "url": "https://cercind.gov.in/2026/orders/505-TL-2026.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 323551,
+  "text": 71847
+ },
+ {
+  "n": 3,
+  "url": "https://nghm.mnre.gov.in/admin/uploads/1112.pdf",
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "n": 4,
+  "url": "https://nghm.mnre.gov.in/admin/uploads/1161.pdf",
+  "error": "URLError: <urlopen error timed out>"
+ }
+]
