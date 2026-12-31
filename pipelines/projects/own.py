@@ -27,7 +27,7 @@ ENRICH = {
                   line("2014", "milestone", "Made a national project by the AP Reorganisation Act", "ఏపీ పునర్విభజన చట్టంతో జాతీయ ప్రాజెక్టు అయింది")],
         disagree=[{"topic": L("How much is done", "ఎంత పూర్తయింది"), "views": [
             {"text": L("MoSPI: {percent}% physical progress ({month})"), "source": MO},
-            {"text": L("State survey: overall 53.47%; works alone 77%; land acquisition and resettlement 23% (December 2024)", "రాష్ట్ర సర్వే: మొత్తం 53.47%; పనులు మాత్రమే 77%; భూసేకరణ, పునరావాసం 23% (డిసెంబర్ 2024)"), "source": SES},
+            {"text": L("State survey: overall 53.47%; works alone 77%; \"23% progress is achieved considering Land Acquisition and Rehabilitation & Resettlement\" (December 2024)", "రాష్ట్ర సర్వే: మొత్తం 53.47%; పనులు మాత్రమే 77%; \"భూసేకరణ, పునరావాసం పరిగణనలోకి తీసుకుంటే 23% పురోగతి\" (డిసెంబర్ 2024)"), "source": SES},
             {"text": L("Same survey, annexure 7.2: 78.64% of the work done, target 2027"), "source": SES}]}],
         problems=[{"text": L("The state's survey of 2024-25 reports 23% progress \"considering land acquisition and rehabilitation and resettlement\"; it does not explain the figure further."), "source": SES}]),
     "thotapalli-barrage": dict(name_te="తోటపల్లి బ్యారేజీ", today=L("{percent}% complete by the MoSPI report of {month}; the original date in the reports is {first}.", "{month} నివేదిక ప్రకారం {percent}% పూర్తి; నివేదికల్లో ఉన్న అసలు గడువు {first}."),

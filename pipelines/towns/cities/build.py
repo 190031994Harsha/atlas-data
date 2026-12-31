@@ -272,7 +272,7 @@ def main():
         clean = lambda d, *keys: {k: d[k] for k in keys if d.get(k) not in (None, "", {})}  # noqa: E731
         dump(target, {
             "id": tid, "slug": slug, "name": body["name"], "bbox": body["bbox"],
-            "places": [{**clean(p, "id", "en", "te", "k", "at", "about"), **({"page": cite(p["page"])} if "page" in p else {})} for p in town["places"]],
+            "places": [{**clean(p, "id", "en", "te", "k", "at", "about", "from"), **({"page": cite(p["page"])} if "page" in p else {})} for p in town["places"]],
             "quarters": [clean(q, "en", "te", "at") for q in town.get("quarters", [])],
             "tall": [{**clean(t, "en", "te", "at", "floors", "height", "as_of", "measured"), **({"page": cite(t["page"])} if "page" in t else {})} for t in town.get("tall", [])],
             "facts": [{**clean(f, "en", "te", "as_of", "kind"), "page": cite(f["page"])} for f in town.get("facts", [])],

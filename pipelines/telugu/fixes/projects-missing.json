@@ -407,13 +407,6 @@
  },
  {
   "file": "pipelines/projects/data/opened_2026-12-23.json",
-  "path": "entries[88].disagree[0].views[1].text",
-  "en": "The two-city total of 21,616 crore rupees less 11,498 crore for Visakhapatnam leaves 10,118 crore for Vijayawada (own calculation, August 2026 total).",
-  "te": "రెండు నగరాల మొత్తం ₹21,616 కోట్లలో విశాఖపట్నం ₹11,498 కోట్లు తీసేస్తే విజయవాడకు ₹10,118 కోట్లు మిగులుతుంది (మా సొంత లెక్క; మొత్తం 2026 ఆగస్టు నాటిది).",
-  "out": "out/projects/item/vijayawada-metro.json#disagree[0].views[1].text"
- },
- {
-  "file": "pipelines/projects/data/opened_2026-12-23.json",
   "path": "entries[88].disagree[1].topic",
   "en": "Has the Centre approved it?",
   "te": "కేంద్రం ఆమోదించిందా?",

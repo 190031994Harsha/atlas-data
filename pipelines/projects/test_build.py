@@ -164,7 +164,10 @@ for (id_, topic) in derive.OTHER_THINGS | derive.TWICE:  # different things are 
     assert topic not in [d["topic"]["en"] for d in item[id_]["disagree"]], (id_, topic)
 for (id_, topic) in derive.OTHER_THINGS:
     assert len([t for t in item[id_]["timeline"] if t["text"]["en"].startswith(topic + ": ")]) > 1, (id_, topic)
-assert not any("53.47" in json.dumps(d) for d in item["p:polavaram"]["disagree"]) and any("overall 53.47%; works alone 77%; land acquisition and resettlement 23%" in t["text"]["en"] for t in item["p:polavaram"]["timeline"])
+assert not any("53.47" in json.dumps(d) for d in item["p:polavaram"]["disagree"]) and any('overall 53.47%; works alone 77%; "23% progress is achieved considering Land Acquisition and Rehabilitation & Resettlement"' in t["text"]["en"] for t in item["p:polavaram"]["timeline"])
+said = {i: json.dumps(item[i], ensure_ascii=False) for i in ("p:vijayawada-metro", "p:nellore-railway-station", "p:berger-paints-hindupur", "p:berger-paints-india-expansion")}  # found by the final test of 31 December 2026
+assert "10,118" not in said["p:vijayawada-metro"] and "38.4" not in said["p:vijayawada-metro"] and "among 17" not in said["p:nellore-railway-station"]  # no subtraction of ours, nothing the page does not say
+assert item["p:berger-paints-india-expansion"]["name"]["en"] in item["p:berger-paints-hindupur"]["today"]["en"] and item["p:berger-paints-hindupur"]["name"]["en"] in item["p:berger-paints-india-expansion"]["today"]["en"]
 names = [(e["district"], e["name"]["en"].lower()) for e in item.values() if e["sec"] == "list"]
 assert len(names) == len(set(names))  # the paper's rows of one company in one district can be told apart
 
