@@ -1,0 +1,98 @@
+[
+ {
+  "n": 0,
+  "url": "https://en.wikipedia.org/wiki/Bobbili",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 178380,
+  "text": 14502
+ },
+ {
+  "n": 1,
+  "url": "https://en.wikipedia.org/wiki/Bobbili_veena",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 90028,
+  "text": 4829
+ },
+ {
+  "n": 2,
+  "url": "https://en.wikipedia.org/wiki/Bobbili_Fort",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 152666,
+  "text": 16066
+ },
+ {
+  "n": 3,
+  "url": "https://en.wikipedia.org/wiki/Battle_of_Bobbili",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 101926,
+  "text": 9577
+ },
+ {
+  "n": 4,
+  "url": "https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/203",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 49654,
+  "text": 2244
+ },
+ {
+  "n": 5,
+  "url": "https://en.wikipedia.org/wiki/Nellimarla",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 143485,
+  "text": 11726
+ },
+ {
+  "n": 6,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/andhra-pradesh-nellimarla-jute-mill-shut-down-employees-in-trouble-1309275",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 368372,
+  "text": 3381
+ },
+ {
+  "n": 7,
+  "url": "https://en.wikipedia.org/wiki/Champavathi_River",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 121161,
+  "text": 7741
+ },
+ {
+  "n": 8,
+  "url": "https://yesveesbi.blogspot.com/2024/09/temple-info-2364-anjaneyaswamy-temple.html",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 270969,
+  "text": 26649
+ },
+ {
+  "n": 9,
+  "url": "https://indiantempleslist.blogspot.com/2016/03/ponnur-veera-anjaneya-swamy-temple-in-guntur-district.html",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 168063,
+  "text": 7584
+ },
+ {
+  "n": 10,
+  "url": "https://en.wikipedia.org/wiki/Bhavanarayana_Temple",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 246185,
+  "text": 19248
+ },
+ {
+  "n": 11,
+  "url": "https://gotirupati.com/?p=15225",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 81131,
+  "text": 4028
+ }
+]
