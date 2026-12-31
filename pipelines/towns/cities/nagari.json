@@ -188,8 +188,235 @@
   }
  ],
  "tall": [],
- "facts": [],
+ "facts": [
+  {
+   "en": "Power looms came to Nagari in 1976 and took the place of many handlooms.",
+   "te": "1976లో నగరికి మరమగ్గాలు వచ్చాయి. చేనేత నుంచి చాలామంది వాటికి మారారు.",
+   "as_of": "1976",
+   "kind": "reported",
+   "page": 0
+  },
+  {
+   "en": "A newspaper counts nearly 16,000 power looms, on which about 25,000 families depend. It says the trade has shrunk.",
+   "te": "నగరిలో దాదాపు 16,000 మరమగ్గాలున్నాయని, వాటిపై సుమారు 25,000 కుటుంబాలు ఆధారపడ్డాయని ఒక పత్రిక రాసింది. ఈ పరిశ్రమ తగ్గిందని కూడా చెప్పింది.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 0
+  },
+  {
+   "en": "Another newspaper spoke of 40,000 power looms in and around Nagari before the lockdown of 2020. They make shirt cloth, chudidar material and lungis.",
+   "te": "2020 లాక్‌డౌన్‌కు ముందు నగరి, చుట్టుపక్కల 40,000 మరమగ్గాలు నడిచేవని మరో పత్రిక రాసింది. చొక్కా గుడ్డ, చుడీదార్ గుడ్డ, లుంగీలు నేస్తారు.",
+   "as_of": "2020",
+   "kind": "reported",
+   "page": 1
+  },
+  {
+   "en": "Nagari is the headquarters of a mandal in the Nagari revenue division.",
+   "te": "నగరి మండల కేంద్రం. ఇది నగరి రెవెన్యూ డివిజన్‌లో ఉంది.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 2
+  }
+ ],
  "projects": [],
- "pages": [],
+ "tour": [
+  {
+   "title": {
+    "en": "A town of power looms",
+    "te": "మరమగ్గాల ఊరు"
+   },
+   "text": {
+    "en": "Nagari and the places around it weave cloth on power looms. They came here in 1976. The highway from Chennai to Tirupati passes by. Can you find it?",
+    "te": "నగరిలో, చుట్టుపక్కల ఊళ్లలో మరమగ్గాలపై బట్టలు నేస్తారు. అవి 1976లో వచ్చాయి. చెన్నై–తిరుపతి హైవే ఇటుగానే వెళ్తుంది. కనిపిస్తోందా?"
+   },
+   "at": [
+    79.5835,
+    13.319
+   ],
+   "zoom": 13.8,
+   "pitch": 46,
+   "bearing": 0,
+   "pages": [
+    0,
+    "src:osm"
+   ]
+  },
+  {
+   "title": {
+    "en": "Around the bus stand",
+    "te": "బస్టాండ్ చుట్టూ"
+   },
+   "text": {
+    "en": "The roads from Pallipattu and Nagalapuram meet beside the bus stand of Nagari. Can you find the open yard for the buses?",
+    "te": "పళ్లిపట్టు, నాగలాపురం నుంచి వచ్చే రోడ్లు నగరి బస్టాండ్ పక్కన కలుస్తాయి. బస్సులు ఆగే ఖాళీ స్థలం కనిపిస్తోందా?"
+   },
+   "at": [
+    79.58573,
+    13.319
+   ],
+   "zoom": 16.3,
+   "pitch": 55,
+   "bearing": 20,
+   "pages": [
+    "src:osm"
+   ],
+   "spot": "o:w1250353887"
+  },
+  {
+   "title": {
+    "en": "Ekambarakuppam",
+    "te": "ఏకాంబరకుప్పం"
+   },
+   "text": {
+    "en": "West of the railway lies Ekambarakuppam. A newspaper names it among the places where families live from weaving. It has its own railway station.",
+    "te": "పట్టాలకు పడమరన ఏకాంబరకుప్పం ఉంది. నేతపై బతికే కుటుంబాలున్న ఊళ్లలో దీన్నీ ఒక పత్రిక పేర్కొంది. ఇక్కడ రైల్వే స్టేషన్ కూడా ఉంది."
+   },
+   "at": [
+    79.569,
+    13.3175
+   ],
+   "zoom": 15.4,
+   "pitch": 52,
+   "bearing": -20,
+   "pages": [
+    1,
+    "src:osm"
+   ],
+   "spot": "o:n2527952352"
+  },
+  {
+   "title": {
+    "en": "Nagari River",
+    "te": "నగరి నది"
+   },
+   "text": {
+    "en": "The Nagari River passes close to the town. Follow its bed: how many bridges can you find?",
+    "te": "నగరి నది ఊరికి దగ్గరగా వెళ్తుంది. నది వెంట చూడండి: ఎన్ని వంతెనలు కనిపిస్తున్నాయి?"
+   },
+   "at": [
+    79.55954,
+    13.3145
+   ],
+   "zoom": 14.8,
+   "pitch": 50,
+   "bearing": 0,
+   "pages": [
+    "src:osm"
+   ],
+   "spot": "o:w1530023197"
+  },
+  {
+   "title": {
+    "en": "The expressway",
+    "te": "ఎక్స్‌ప్రెస్‌వే"
+   },
+   "text": {
+    "en": "South of the town, near Nagari station, the Chittoor–Thatchur Expressway crosses the Chennai–Tirupati highway. Can you see where?",
+    "te": "ఊరికి దక్షిణాన, నగరి స్టేషన్ దగ్గర చిత్తూరు–తచ్చూరు ఎక్స్‌ప్రెస్‌వే చెన్నై–తిరుపతి హైవేను దాటుతుంది. ఎక్కడో కనిపిస్తోందా?"
+   },
+   "at": [
+    79.5825,
+    13.3012
+   ],
+   "zoom": 15,
+   "pitch": 50,
+   "bearing": 30,
+   "pages": [
+    "src:osm"
+   ]
+  }
+ ],
+ "ride": {
+  "via": [
+   [
+    79.5926,
+    13.3182
+   ],
+   [
+    79.586,
+    13.3194
+   ],
+   [
+    79.5796,
+    13.3197
+   ],
+   [
+    79.573,
+    13.3189
+   ],
+   [
+    79.5668,
+    13.3178
+   ]
+  ],
+  "say": [
+   {
+    "at": [
+     79.592,
+     13.3183
+    ],
+    "en": "Chennai–Tirupati highway",
+    "te": "చెన్నై–తిరుపతి హైవే"
+   },
+   {
+    "at": [
+     79.5892,
+     13.319
+    ],
+    "en": "C.S.I. Hospital"
+   },
+   {
+    "at": [
+     79.5859,
+     13.3194
+    ],
+    "en": "Nagari bus stand",
+    "te": "నగరి బస్టాండ్"
+   },
+   {
+    "at": [
+     79.5797,
+     13.3197
+    ],
+    "en": "Pudupet"
+   },
+   {
+    "at": [
+     79.573,
+     13.3189
+    ],
+    "en": "Ekambarakuppam station",
+    "te": "ఏకాంబరకుప్పం స్టేషన్"
+   },
+   {
+    "at": [
+     79.5668,
+     13.3178
+    ],
+    "en": "Ekambarakuppam",
+    "te": "ఏకాంబరకుప్పం"
+   }
+  ]
+ },
+ "pages": [
+  {
+   "title": "Ruling NDA Alliance fulfils Pre-Poll Free Power Promise To Weavers In AP",
+   "publisher": "Deccan Chronicle",
+   "url": "https://deccanchronicle.com/southern-states/andhra-pradesh/ruling-nda-alliance-fulfils-pre-poll-free-power-promise-to-weavers-in-ap-1948163",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Tirupati: Covid hits power looms of Mini Manchester hard",
+   "publisher": "The Hans India",
+   "url": "https://www.thehansindia.com/andhra-pradesh/tirupati-covid-hits-power-looms-of-mini-manchester-hard-617567",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Nagari, Andhra Pradesh",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Nagari,_Andhra_Pradesh",
+   "opened": "2026-12-31"
+  }
+ ],
  "mistakes": []
 }

@@ -1,0 +1,338 @@
+{
+ "places": [
+  {
+   "id": "o:n2562484862",
+   "en": "APSRTC bus stand",
+   "te": "రాయచోటి ఆర్టీసీ బస్ స్టేషన్",
+   "k": "bus",
+   "at": [
+    78.74865,
+    14.05742
+   ],
+   "by": "b4"
+  },
+  {
+   "id": "o:n7113914057",
+   "en": "Government Hospital",
+   "te": "రాయచోటి ప్రభుత్వ ఆసుపత్రి",
+   "k": "health",
+   "at": [
+    78.74777,
+    14.05794
+   ],
+   "by": "b4"
+  },
+  {
+   "id": "o:n12595903819",
+   "en": "Rythu Bazaar",
+   "te": "రైతు బజార్",
+   "k": "market",
+   "at": [
+    78.74724,
+    14.05811
+   ],
+   "by": "b4"
+  },
+  {
+   "id": "o:n12595985213",
+   "en": "Shiva temple",
+   "te": "శివాలయం",
+   "k": "worship",
+   "at": [
+    78.74859,
+    14.05901
+   ],
+   "by": "b4"
+  },
+  {
+   "id": "o:w1462395773",
+   "en": "Collectorate (district headquarters until the end of 2025)",
+   "te": "కలెక్టరేట్",
+   "k": "office",
+   "at": [
+    78.75404,
+    14.08887
+   ],
+   "by": "b4"
+  },
+  {
+   "id": "o:w165066845",
+   "en": "Mandavi River",
+   "k": "water",
+   "at": [
+    78.73127,
+    14.03545
+   ],
+   "by": "b4"
+  }
+ ],
+ "quarters": [
+  {
+   "id": "o:n5426230659",
+   "en": "Masapet",
+   "te": "మాసాపేట",
+   "at": [
+    78.75081,
+    14.07262
+   ],
+   "by": "b4"
+  },
+  {
+   "id": "o:n13045421728",
+   "en": "Kothapeta",
+   "te": "కొత్తపేట",
+   "at": [
+    78.74646,
+    14.05271
+   ],
+   "by": "b4"
+  },
+  {
+   "id": "o:n13045421727",
+   "en": "Saraswathi Nagar",
+   "at": [
+    78.73976,
+    14.05602
+   ],
+   "by": "b4"
+  },
+  {
+   "id": "o:n13045421726",
+   "en": "Ramapuram",
+   "te": "రామాపురం",
+   "at": [
+    78.73771,
+    14.05307
+   ],
+   "by": "b4"
+  },
+  {
+   "id": "o:n13045421733",
+   "en": "Balaji Nagar",
+   "at": [
+    78.75746,
+    14.06241
+   ],
+   "by": "b4"
+  },
+  {
+   "id": "o:n13045421732",
+   "en": "Raju Colony",
+   "at": [
+    78.75645,
+    14.05553
+   ],
+   "by": "b4"
+  },
+  {
+   "id": "o:n13045421731",
+   "en": "S.N. Colony",
+   "at": [
+    78.75337,
+    14.05047
+   ],
+   "by": "b4"
+  },
+  {
+   "id": "o:n13045421729",
+   "en": "Green Lands Colony",
+   "at": [
+    78.74229,
+    14.05041
+   ],
+   "by": "b4"
+  }
+ ],
+ "tall": [],
+ "facts": [
+  {
+   "en": "The Veerabhadra Swamy temple stands on the bank of the Mandavya river. Sources differ on its age: about 1,000 years or about 500.",
+   "te": "వీరభద్రస్వామి ఆలయం మాండవ్య నది ఒడ్డున ఉంది. దాని వయసుపై ఆధారాలు వేర్వేరు: సుమారు 1,000 ఏళ్లు లేదా సుమారు 500 ఏళ్లు.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 0
+  },
+  {
+   "en": "Rayachoti was the headquarters of Annamayya district until 31 December 2025. Madanapalle took its place.",
+   "te": "2025 డిసెంబర్ 31 వరకు రాయచోటి అన్నమయ్య జిల్లా కేంద్రం. ఆ తర్వాత మదనపల్లె జిల్లా కేంద్రమైంది.",
+   "as_of": "2025-12-31",
+   "kind": "reported",
+   "page": 0
+  },
+  {
+   "en": "Rayachoti remains the headquarters of its revenue division.",
+   "te": "రాయచోటి తన రెవెన్యూ డివిజన్‌కు కేంద్రంగా కొనసాగుతోంది.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 0
+  }
+ ],
+ "projects": [],
+ "tour": [
+  {
+   "title": {
+    "en": "Bus stand and hospital",
+    "te": "బస్టాండ్, ఆసుపత్రి"
+   },
+   "text": {
+    "en": "Bus stand, Government Hospital and the farmers' market lie close together. Can you find all three?",
+    "te": "బస్టాండ్, ప్రభుత్వ ఆసుపత్రి, రైతు బజార్ దగ్గర దగ్గరగా ఉన్నాయి. మూడింటినీ కనిపెట్టగలరా?"
+   },
+   "at": [
+    78.7481,
+    14.0577
+   ],
+   "zoom": 16.5,
+   "pitch": 55,
+   "bearing": 0,
+   "pages": [
+    "src:osm"
+   ],
+   "spot": "o:n2562484862"
+  },
+  {
+   "title": {
+    "en": "Where the big roads meet",
+    "te": "పెద్ద రోడ్లు కలిసే చోటు"
+   },
+   "text": {
+    "en": "The road to Kadiri goes west from here, the road to Rajampet goes east. Which one passes the bus stand?",
+    "te": "ఇక్కడి నుంచి కదిరి రోడ్డు పడమరకు, రాజంపేట రోడ్డు తూర్పుకు వెళ్తాయి. బస్టాండ్ పక్క నుంచి వెళ్లేది ఏది?"
+   },
+   "at": [
+    78.75185,
+    14.0578
+   ],
+   "zoom": 16,
+   "pitch": 55,
+   "bearing": 0,
+   "pages": [
+    "src:osm"
+   ]
+  },
+  {
+   "title": {
+    "en": "River and temple",
+    "te": "నది, ఆలయం"
+   },
+   "text": {
+    "en": "The Mandavi river passes the town. The Veerabhadra Swamy temple of Rayachoti stands on its bank. Can you follow the river?",
+    "te": "మాండవి నది ఊరి పక్క నుంచి వెళ్తుంది. రాయచోటి వీరభద్రస్వామి ఆలయం ఈ నది ఒడ్డునే ఉంది. నది ఎటు వెళ్తుందో చూడగలరా?"
+   },
+   "at": [
+    78.742,
+    14.05
+   ],
+   "zoom": 14,
+   "pitch": 50,
+   "bearing": -30,
+   "pages": [
+    "src:osm",
+    0
+   ]
+  },
+  {
+   "title": {
+    "en": "Collectorate",
+    "te": "కలెక్టరేట్"
+   },
+   "text": {
+    "en": "North of the town stands the Collectorate. Rayachoti was the headquarters of Annamayya district until 31 December 2025, then Madanapalle.",
+    "te": "ఊరికి ఉత్తరాన కలెక్టరేట్ ఉంది. 2025 డిసెంబర్ 31 వరకు రాయచోటి అన్నమయ్య జిల్లా కేంద్రం. తర్వాత మదనపల్లె అయింది."
+   },
+   "at": [
+    78.75404,
+    14.08887
+   ],
+   "zoom": 15.8,
+   "pitch": 55,
+   "bearing": 0,
+   "pages": [
+    "src:osm",
+    0
+   ],
+   "spot": "o:w1462395773"
+  }
+ ],
+ "ride": {
+  "via": [
+   [
+    78.738328,
+    14.055978
+   ],
+   [
+    78.744323,
+    14.057156
+   ],
+   [
+    78.751754,
+    14.056913
+   ],
+   [
+    78.752669,
+    14.062359
+   ],
+   [
+    78.753222,
+    14.067298
+   ]
+  ],
+  "say": [
+   {
+    "at": [
+     78.73976,
+     14.05602
+    ],
+    "en": "We come from the west, past Saraswathi Nagar.",
+    "te": "పడమర నుంచి సరస్వతి నగర్ మీదుగా వస్తున్నాం."
+   },
+   {
+    "at": [
+     78.74836,
+     14.057
+    ],
+    "en": "Bus stand on the left",
+    "te": "ఎడమ వైపు బస్టాండ్"
+   },
+   {
+    "at": [
+     78.75185,
+     14.0578
+    ],
+    "en": "The road to Rajampet goes east; we go north.",
+    "te": "రాజంపేట రోడ్డు తూర్పుకు వెళ్తుంది. మనం ఉత్తరానికి."
+   },
+   {
+    "at": [
+     78.7527,
+     14.0625
+    ],
+    "en": "Kotapalli quarter on the right",
+    "te": "కుడి వైపు కోటపల్లి ప్రాంతం"
+   },
+   {
+    "at": [
+     78.753222,
+     14.067298
+    ],
+    "en": "Beyond the bridge the ride ends.",
+    "te": "వంతెన దాటాక ప్రయాణం ముగుస్తుంది."
+   }
+  ]
+ },
+ "pages": [
+  {
+   "title": "Rayachoti (Wikipedia)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Rayachoti",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Veerabhadra Swamy Temple, Rayachoti, Kadapa",
+   "publisher": "HinduPad",
+   "url": "https://hindupad.com/veerabhadra-swamy-temple-rayachoti-kadapa/",
+   "opened": "2026-12-31"
+  }
+ ],
+ "mistakes": []
+}

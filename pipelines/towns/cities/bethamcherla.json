@@ -1,0 +1,285 @@
+{
+ "places": [
+  {
+   "id": "o:n2082189502",
+   "en": "Bethamcherla railway station",
+   "te": "బేతంచెర్ల రైల్వే స్టేషన్",
+   "k": "rail",
+   "at": [
+    78.14845,
+    15.44937
+   ],
+   "by": "b2"
+  },
+  {
+   "id": "o:n10840265005",
+   "en": "APSRTC bus stand",
+   "te": "ఆర్టీసీ బస్టాండ్",
+   "k": "bus",
+   "at": [
+    78.15224,
+    15.45807
+   ],
+   "by": "b2"
+  },
+  {
+   "id": "o:w1563813791",
+   "en": "Government Polytechnic College",
+   "te": "ప్రభుత్వ పాలిటెక్నిక్ కళాశాల",
+   "k": "learn",
+   "at": [
+    78.14999,
+    15.45747
+   ],
+   "by": "b2"
+  },
+  {
+   "id": "c:bethamcherla-billasurgam-caves",
+   "en": "Billasurgam Caves",
+   "k": "sight",
+   "at": [
+    78.1853,
+    15.437
+   ],
+   "by": "b2",
+   "about": {
+    "en": "Stone tools of early people were found in these caves.",
+    "te": "ఈ గుహల్లో ఆదిమానవుల రాతి పనిముట్లు దొరికాయి."
+   },
+   "page": 2
+  }
+ ],
+ "quarters": [
+  {
+   "id": "o:n14235006264",
+   "en": "Kotha Peta",
+   "te": "కొత్తపేట",
+   "at": [
+    78.14883,
+    15.45101
+   ],
+   "by": "b2"
+  },
+  {
+   "id": "o:n14235006265",
+   "en": "NGOs Colony",
+   "at": [
+    78.15333,
+    15.45377
+   ],
+   "by": "b2"
+  }
+ ],
+ "tall": [],
+ "facts": [
+  {
+   "en": "Stone slabs are polished here. A 2017 report says the town once had 500 polishing units; about 70 had closed as granite, marble and tiles took over.",
+   "te": "ఇక్కడ రాతి పలకలకు పాలిష్ పెడతారు. ఒకప్పుడు 500 యూనిట్లు ఉండేవని, గ్రానైట్, మార్బుల్, టైల్స్ రాకతో సుమారు 70 మూతపడ్డాయని 2017 కథనం చెబుతోంది.",
+   "as_of": "2017-12-22",
+   "kind": "reported",
+   "page": 0
+  },
+  {
+   "en": "The Billasurgam caves near the town were noted by Captain Newbold in 1844. Robert Bruce Foote dug there in the late 1800s.",
+   "te": "ఊరి దగ్గరి బిల్లసర్గం గుహలను 1844లో కెప్టెన్ న్యూబోల్డ్ గుర్తించారు. 1800ల చివర్లో రాబర్ట్ బ్రూస్ ఫుట్ అక్కడ తవ్వకాలు జరిపారు.",
+   "as_of": "2025-04-08",
+   "kind": "reported",
+   "page": 2
+  }
+ ],
+ "projects": [],
+ "tour": [
+  {
+   "title": {
+    "en": "Town between two roads",
+    "te": "రోడ్ల మధ్య ఊరు"
+   },
+   "text": {
+    "en": "The main road runs through the town, and the highway to Dhone passes beside it. Can you find both?",
+    "te": "ప్రధాన రహదారి ఊరి మధ్య నుంచి వెళ్తుంది. డోన్ వెళ్లే హైవే పక్కగా సాగుతుంది. రెండూ కనిపించాయా?"
+   },
+   "at": [
+    78.1485,
+    15.4535
+   ],
+   "zoom": 14,
+   "pitch": 45,
+   "bearing": 0,
+   "pages": [
+    "src:osm"
+   ]
+  },
+  {
+   "title": {
+    "en": "The railway station",
+    "te": "రైల్వే స్టేషన్"
+   },
+   "text": {
+    "en": "The station lies at the southern end of the town, close to the main road. Can you follow the tracks?",
+    "te": "స్టేషన్ ఊరికి దక్షిణ చివర, ప్రధాన రహదారి దగ్గరే ఉంది. పట్టాలు ఎటు వెళ్తున్నాయో చూడండి."
+   },
+   "at": [
+    78.14845,
+    15.44937
+   ],
+   "zoom": 16,
+   "pitch": 55,
+   "bearing": 0,
+   "pages": [
+    "src:osm"
+   ],
+   "spot": "o:n2082189502"
+  },
+  {
+   "title": {
+    "en": "A town of stone slabs",
+    "te": "రాతి పలకల ఊరు"
+   },
+   "text": {
+    "en": "Orders for polished slabs came from Tamil Nadu, Karnataka and Maharashtra. Then granite, marble and tiles came, and many units closed.",
+    "te": "పాలిష్ పలకలకు తమిళనాడు, కర్ణాటక, మహారాష్ట్రల నుంచి ఆర్డర్లు వచ్చేవి. గ్రానైట్, మార్బుల్, టైల్స్ వచ్చాక చాలా యూనిట్లు మూతపడ్డాయి."
+   },
+   "at": [
+    78.1515,
+    15.4555
+   ],
+   "zoom": 15,
+   "pitch": 50,
+   "bearing": 0,
+   "pages": [
+    0
+   ]
+  },
+  {
+   "title": {
+    "en": "Bus stand and college",
+    "te": "బస్టాండ్, కళాశాల"
+   },
+   "text": {
+    "en": "The bus stand and the government polytechnic lie near each other in the north of the town. Can you find the large college ground?",
+    "te": "బస్టాండ్, ప్రభుత్వ పాలిటెక్నిక్ కళాశాల ఊరికి ఉత్తరాన దగ్గరదగ్గరగా ఉన్నాయి. కళాశాల ఆవరణ ఎక్కడుందో చూడండి."
+   },
+   "at": [
+    78.1511,
+    15.4577
+   ],
+   "zoom": 16,
+   "pitch": 55,
+   "bearing": 0,
+   "pages": [
+    "src:osm"
+   ],
+   "spot": "o:n10840265005"
+  },
+  {
+   "title": {
+    "en": "Caves of early people",
+    "te": "ఆదిమానవుల గుహలు"
+   },
+   "text": {
+    "en": "The Billasurgam caves lie south-east of the town. Diggers found stone chisels, scrapers and arrow tips here. See the road that leads to them?",
+    "te": "బిల్లసర్గం గుహలు ఊరికి ఆగ్నేయంగా ఉన్నాయి. తవ్వకాల్లో రాతి ఉలులు, గీకుడు రాళ్లు, బాణపు మొనలు దొరికాయి. అక్కడికి వెళ్లే దారి కనిపించిందా?"
+   },
+   "at": [
+    78.1853,
+    15.437
+   ],
+   "zoom": 15.5,
+   "pitch": 55,
+   "bearing": 0,
+   "pages": [
+    1,
+    2,
+    "src:osm"
+   ],
+   "spot": "c:bethamcherla-billasurgam-caves"
+  }
+ ],
+ "ride": {
+  "via": [
+   [
+    78.1454,
+    15.4478
+   ],
+   [
+    78.1508,
+    15.4574
+   ],
+   [
+    78.154,
+    15.4596
+   ]
+  ],
+  "say": [
+   {
+    "at": [
+     78.1454,
+     15.4478
+    ],
+    "en": "In from the Dhone side",
+    "te": "డోన్ వైపు నుంచి ఊళ్లోకి"
+   },
+   {
+    "at": [
+     78.14845,
+     15.44937
+    ],
+    "en": "On the right: the railway station",
+    "te": "కుడి వైపు రైల్వే స్టేషన్"
+   },
+   {
+    "at": [
+     78.14883,
+     15.45101
+    ],
+    "en": "Kotha Peta",
+    "te": "కొత్తపేట"
+   },
+   {
+    "at": [
+     78.1494,
+     15.454
+    ],
+    "en": "A road turns off to the north-west",
+    "te": "వాయవ్యం వైపు ఒక రోడ్డు చీలుతుంది"
+   },
+   {
+    "at": [
+     78.14999,
+     15.45747
+    ],
+    "en": "The government polytechnic",
+    "te": "ప్రభుత్వ పాలిటెక్నిక్ కళాశాల"
+   },
+   {
+    "at": [
+     78.154,
+     15.4596
+    ],
+    "en": "The Cement Nagar road starts here",
+    "te": "సిమెంట్ నగర్ రోడ్డు ఇక్కడ మొదలవుతుంది"
+   }
+  ]
+ },
+ "pages": [
+  {
+   "title": "Polished slab stone units fall on hard times",
+   "publisher": "The Hans India",
+   "url": "https://thehansindia.com/posts/index/Andhra-Pradesh/2017-12-22/Polished-slab-stone-units-fall-on-hard-times/347176",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Billa Surgam",
+   "publisher": "GrottoMap",
+   "url": "https://grottomap.org/entrance/7oLVyOoI/billa_surgam",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Just 280 km from Hyderabad lie Billasurgam Caves older than time",
+   "publisher": "The Siasat Daily",
+   "url": "https://www.siasat.com/just-280-km-from-hyderabad-lie-billasurgam-caves-older-than-time-3204723/",
+   "opened": "2026-12-31"
+  }
+ ],
+ "mistakes": []
+}

@@ -36,6 +36,8 @@
   {
    "id": "o:w627116239",
    "en": "Sri Chengalamma Temple",
+   "te": "చెంగాళమ్మ గుడి",
+   "te_page": 1,
    "k": "worship",
    "at": [
     80.01303,
@@ -178,9 +180,125 @@
   }
  ],
  "tall": [],
- "facts": [],
+ "facts": [
+  {
+   "en": "Pulicat Lake lies east of the town. About 15,000 greater flamingos are reported there every year, along with pelicans and storks.",
+   "te": "ఊరికి తూర్పున పులికాట్ సరస్సు ఉంది. ఏటా సుమారు 15,000 ఫ్లెమింగోలు, వాటితో పాటు పెలికాన్లు, కొంగలు ఇక్కడికి వస్తాయని అంచనా.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 3
+  },
+  {
+   "en": "The two-day Flamingo Festival at Pulicat Lake is planned for 9 and 10 January 2027.",
+   "te": "పులికాట్ సరస్సు దగ్గర రెండు రోజుల ఫ్లెమింగో ఫెస్టివల్‌ను 2027 జనవరి 9, 10 తేదీల్లో జరపాలని నిర్ణయించారు.",
+   "as_of": "2026-12",
+   "kind": "reported",
+   "page": 4
+  },
+  {
+   "en": "Suburban trains from Chennai run as far as Sullurupeta, across the state border.",
+   "te": "చెన్నై సబర్బన్ రైళ్లు రాష్ట్ర సరిహద్దు దాటి సూళ్లూరుపేట వరకు వస్తాయి.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 2
+  },
+  {
+   "en": "The Chengalamma temple stands south of the bus stand, north of the river Kalangi.",
+   "te": "చెంగాళమ్మ గుడి బస్టాండ్‌కు దక్షిణాన, కాళంగి నదికి ఉత్తరాన ఉంది.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 0
+  }
+ ],
  "projects": [],
- "tour": [],
+ "tour": [
+  {
+   "title": {
+    "en": "Chengalamma temple",
+    "te": "చెంగాళమ్మ గుడి"
+   },
+   "text": {
+    "en": "South of the bus stand, close to the river Kalangi, stands the Chengalamma temple. Can you find the river?",
+    "te": "బస్టాండ్‌కు దక్షిణాన, కాళంగి నదికి దగ్గర్లో చెంగాళమ్మ గుడి ఉంది. నది ఎక్కడుందో కనిపిస్తోందా?"
+   },
+   "at": [
+    80.013,
+    13.6908
+   ],
+   "zoom": 15.7,
+   "pitch": 55,
+   "bearing": 0,
+   "pages": [
+    0,
+    "src:osm"
+   ],
+   "spot": "o:w627116239"
+  },
+  {
+   "title": {
+    "en": "Last stop from Chennai",
+    "te": "చెన్నై రైళ్ల చివరి స్టేషన్"
+   },
+   "text": {
+    "en": "Suburban trains from Chennai cross the state border and come up to this station. It has three platforms. Can you find the tracks?",
+    "te": "చెన్నై సబర్బన్ రైళ్లు రాష్ట్ర సరిహద్దు దాటి ఈ స్టేషన్ వరకు వస్తాయి. ఇక్కడ మూడు ప్లాట్‌ఫారాలు ఉన్నాయి. పట్టాలు కనిపిస్తున్నాయా?"
+   },
+   "at": [
+    80.0186,
+    13.6972
+   ],
+   "zoom": 16,
+   "pitch": 55,
+   "bearing": 10,
+   "pages": [
+    2
+   ],
+   "spot": "o:n5311732630"
+  },
+  {
+   "title": {
+    "en": "Hospital and court",
+    "te": "ఆసుపత్రి, కోర్టు"
+   },
+   "text": {
+    "en": "A few hundred metres north of the station stand the Area Hospital and, a little further east, the court.",
+    "te": "స్టేషన్‌కు ఉత్తరాన కొన్ని వందల మీటర్ల దూరంలో ఏరియా ఆసుపత్రి ఉంది. దానికి కొంచెం తూర్పున కోర్టు ఉంది."
+   },
+   "at": [
+    80.0198,
+    13.7008
+   ],
+   "zoom": 16.3,
+   "pitch": 55,
+   "bearing": 0,
+   "pages": [
+    "src:osm"
+   ],
+   "spot": "o:w627118123"
+  },
+  {
+   "title": {
+    "en": "Towards Pulicat Lake",
+    "te": "పులికాట్ సరస్సు వైపు"
+   },
+   "text": {
+    "en": "Look east: Pulicat Lake begins here. About 15,000 greater flamingos are reported there every year.",
+    "te": "తూర్పు వైపు చూడండి: పులికాట్ సరస్సు ఇక్కడి నుంచి మొదలవుతుంది. ఏటా సుమారు 15,000 ఫ్లెమింగోలు వస్తాయని అంచనా."
+   },
+   "at": [
+    80.057,
+    13.697
+   ],
+   "zoom": 13.4,
+   "pitch": 50,
+   "bearing": 90,
+   "pages": [
+    3,
+    "src:osm"
+   ],
+   "spot": "o:w117609818"
+  }
+ ],
  "ride": {
   "via": [
    [
@@ -214,14 +332,6 @@
    [
     80.0232,
     13.7002
-   ],
-   [
-    80.0209,
-    13.701
-   ],
-   [
-    80.0189,
-    13.6969
    ]
   ],
   "say": [
@@ -231,7 +341,7 @@
      13.6912
     ],
     "en": "Chengalamma Temple",
-    "te": "చెంగాళమ్మ ఆలయం"
+    "te": "చెంగాళమ్మ గుడి"
    },
    {
     "at": [
@@ -262,27 +372,50 @@
      80.0209,
      13.7039
     ],
-    "en": "Down to the lake road",
-    "te": "సరస్సు రోడ్డు వైపు"
+    "en": "Eastern side of the town",
+    "te": "ఊరికి తూర్పు వైపు"
    },
    {
     "at": [
-     80.0211,
-     13.701
+     80.0231,
+     13.7003
     ],
-    "en": "Court",
-    "te": "కోర్టు"
-   },
-   {
-    "at": [
-     80.0189,
-     13.697
-    ],
-    "en": "Sullurupeta railway station",
-    "te": "సూళ్లూరుపేట రైల్వే స్టేషన్"
+    "en": "Road towards Pulicat Lake",
+    "te": "పులికాట్ సరస్సు వైపు దారి"
    }
   ]
  },
- "pages": [],
+ "pages": [
+  {
+   "title": "Sullurpeta",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Sullurpeta",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "సూళ్లూరుపేట",
+   "publisher": "Wikimedia contributors",
+   "url": "https://te.wikipedia.org/wiki/%E0%B0%B8%E0%B1%82%E0%B0%B3%E0%B1%8D%E0%B0%B2%E0%B1%82%E0%B0%B0%E0%B1%81%E0%B0%AA%E0%B1%87%E0%B0%9F",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Sullurupeta railway station",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Sullurupeta_railway_station",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Pulicat Lake",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Pulicat_Lake",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Flamingo Festival To Showcase Pulicat's Ecological Wealth, Tourism Potential",
+   "publisher": "Deccan Chronicle",
+   "url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/flamingo-festival-to-showcase-pulicats-ecological-wealth-tourism-potential-2018450",
+   "opened": "2026-12-31"
+  }
+ ],
  "mistakes": []
 }

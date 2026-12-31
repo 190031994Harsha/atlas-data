@@ -134,15 +134,112 @@
   }
  ],
  "tall": [],
- "facts": [],
+ "facts": [
+  {
+   "en": "Puttur Kattu, a traditional way of setting broken bones with bandages, carries the name of the town. A journal described it in 2011.",
+   "te": "విరిగిన ఎముకలకు కట్టు కట్టే సంప్రదాయ పద్ధతి 'పుత్తూరు కట్టు'కు ఈ ఊరి పేరే వచ్చింది. 2011లో ఒక పత్రిక దీనిపై వ్యాసం ప్రచురించింది.",
+   "as_of": "2011",
+   "kind": "reported",
+   "page": 0
+  },
+  {
+   "en": "Puttur is on the railway route between Mumbai and Chennai, about 100 km from Chennai and 40 km from Tirupati.",
+   "te": "పుత్తూరు ముంబై-చెన్నై రైలు మార్గంలో ఉంది. చెన్నై నుంచి సుమారు 100 కి.మీ., తిరుపతి నుంచి 40 కి.మీ. దూరం.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 0
+  }
+ ],
  "projects": [],
- "tour": [],
+ "tour": [
+  {
+   "title": {
+    "en": "Station in the middle of the town",
+    "te": "ఊరి మధ్యలో స్టేషన్"
+   },
+   "text": {
+    "en": "Can you find the tracks through the town? Puttur station is on the route between Mumbai and Chennai.",
+    "te": "ఊళ్లోంచి వెళ్లే పట్టాలు కనిపిస్తున్నాయా? పుత్తూరు స్టేషన్ ముంబై-చెన్నై మార్గంలో ఉంది."
+   },
+   "at": [
+    79.5528,
+    13.4395
+   ],
+   "zoom": 15.8,
+   "pitch": 55,
+   "bearing": 0,
+   "pages": [
+    0,
+    "src:osm"
+   ],
+   "spot": "o:n5311732456"
+  },
+  {
+   "title": {
+    "en": "The long bridge",
+    "te": "పొడవైన వంతెన"
+   },
+   "text": {
+    "en": "North of the station a road bridge crosses the railway. On the map it is more than 700 m long. Where does it begin?",
+    "te": "స్టేషన్‌కు ఉత్తరాన రైలు పట్టాల మీదుగా రోడ్డు వంతెన ఉంది. మ్యాప్‌లో దీని పొడవు 700 మీటర్లకు పైనే. అది ఎక్కడ మొదలవుతుంది?"
+   },
+   "at": [
+    79.5507,
+    13.4451
+   ],
+   "zoom": 15.7,
+   "pitch": 55,
+   "bearing": -20,
+   "pages": [
+    "src:osm"
+   ]
+  },
+  {
+   "title": {
+    "en": "Rachapalem and Puttur Kattu",
+    "te": "రాచపాలెం, పుత్తూరు కట్టు"
+   },
+   "text": {
+    "en": "Beside the Tirupati road lies Rachapalem. The map marks a bone-setting hospital here; the traditional treatment is known as Puttur Kattu.",
+    "te": "తిరుపతి రోడ్డు పక్కనే రాచపాలెం ఉంది. ఇక్కడ ఎముకల కట్టు ఆసుపత్రి ఉన్నట్లు మ్యాప్ చూపిస్తోంది. ఈ సంప్రదాయ వైద్యాన్ని పుత్తూరు కట్టు అంటారు."
+   },
+   "at": [
+    79.5447,
+    13.454
+   ],
+   "zoom": 15.6,
+   "pitch": 52,
+   "bearing": -15,
+   "pages": [
+    1,
+    "src:osm"
+   ],
+   "spot": "o:n7806946567"
+  },
+  {
+   "title": {
+    "en": "The polytechnic at Pillaripattu",
+    "te": "పాలిటెక్నిక్ కళాశాల"
+   },
+   "text": {
+    "en": "East of the highway stands the Government Polytechnic College. Can you find its grounds?",
+    "te": "హైవేకు తూర్పున ప్రభుత్వ పాలిటెక్నిక్ కళాశాల ఉంది. దాని ప్రాంగణం ఎక్కడుందో గుర్తుపట్టగలరా?"
+   },
+   "at": [
+    79.5665,
+    13.4492
+   ],
+   "zoom": 15.7,
+   "pitch": 52,
+   "bearing": 20,
+   "pages": [
+    "src:osm"
+   ],
+   "spot": "o:w1435228157"
+  }
+ ],
  "ride": {
   "via": [
-   [
-    79.5613,
-    13.4295
-   ],
    [
     79.5568,
     13.4312
@@ -179,11 +276,11 @@
   "say": [
    {
     "at": [
-     79.5611,
-     13.4296
+     79.5568,
+     13.4312
     ],
-    "en": "Chennai-Tirupati highway",
-    "te": "చెన్నై-తిరుపతి హైవే"
+    "en": "In from the highway",
+    "te": "హైవే నుంచి ఊళ్లోకి"
    },
    {
     "at": [
@@ -223,7 +320,7 @@
      13.4515
     ],
     "en": "Tirupati Road",
-    "te": "తిరుపతి రోడ్"
+    "te": "తిరుపతి రోడ్డు"
    },
    {
     "at": [
@@ -235,6 +332,19 @@
    }
   ]
  },
- "pages": [],
+ "pages": [
+  {
+   "title": "Puttur, Andhra Pradesh",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Puttur,_Andhra_Pradesh",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "This Traditional, Ayurvedic Bone Setting Technique Is Still Preferred Over Modern Ways By Many In South",
+   "publisher": "ED Times",
+   "url": "https://edtimes.in/?p=145608",
+   "opened": "2026-12-31"
+  }
+ ],
  "mistakes": []
 }

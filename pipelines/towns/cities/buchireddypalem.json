@@ -1,0 +1,313 @@
+{
+ "places": [
+  {
+   "id": "o:n9800635721",
+   "en": "Buchireddypalem X Roads",
+   "te": "బుచ్చిరెడ్డిపాలెం క్రాస్ రోడ్స్",
+   "k": "circle",
+   "at": [
+    79.87307,
+    14.53757
+   ],
+   "by": "b2"
+  },
+  {
+   "id": "o:n10833561945",
+   "en": "APSRTC bus stand",
+   "te": "ఆర్టీసీ బస్టాండ్",
+   "k": "bus",
+   "at": [
+    79.88165,
+    14.53247
+   ],
+   "by": "b2"
+  },
+  {
+   "id": "o:n7803454567",
+   "en": "Government Hospital",
+   "te": "ప్రభుత్వ ఆసుపత్రి",
+   "k": "health",
+   "at": [
+    79.88315,
+    14.54036
+   ],
+   "by": "b2"
+  },
+  {
+   "id": "wd:Q17069954",
+   "en": "Kodandarama Swamy Temple",
+   "te": "బుచ్చిరెడ్డిపాలెం కోదండరామ ఆలయం",
+   "k": "worship",
+   "at": [
+    79.88167,
+    14.54556
+   ],
+   "by": "b2",
+   "about": {
+    "en": "Begun in 1765 and completed in 1784.",
+    "te": "నిర్మాణం 1765లో మొదలై 1784లో పూర్తయింది."
+   },
+   "page": 0
+  },
+  {
+   "id": "o:w1293964516",
+   "en": "Kondalamma Temple, Vavveru",
+   "k": "worship",
+   "at": [
+    79.86457,
+    14.5501
+   ],
+   "by": "b2"
+  }
+ ],
+ "quarters": [
+  {
+   "id": "o:n5760223797",
+   "en": "Isakapalem",
+   "te": "ఇసకపాలెం",
+   "at": [
+    79.89222,
+    14.54169
+   ],
+   "by": "b2"
+  },
+  {
+   "id": "o:n5760223800",
+   "en": "Gollapalem",
+   "te": "గొల్లపాలెం",
+   "at": [
+    79.89529,
+    14.54469
+   ],
+   "by": "b2"
+  },
+  {
+   "id": "o:n5760223793",
+   "en": "Vaddepalem",
+   "at": [
+    79.88103,
+    14.52123
+   ],
+   "by": "b2"
+  }
+ ],
+ "tall": [],
+ "facts": [
+  {
+   "en": "The Kodandarama Swamy temple was begun in 1765 and completed in 1784. The Dodla family built it.",
+   "te": "కోదండరామ స్వామి ఆలయ నిర్మాణం 1765లో మొదలై 1784లో పూర్తయింది. దీన్ని దొడ్ల కుటుంబం కట్టించింది.",
+   "as_of": "1784",
+   "kind": "reported",
+   "page": 0
+  },
+  {
+   "en": "The yearly Brahmotsavams begin on Sri Rama Navami. The temple chariot is 40 feet high.",
+   "te": "ఏటా శ్రీరామ నవమి నుంచి బ్రహ్మోత్సవాలు జరుగుతాయి. ఆలయ రథం ఎత్తు 40 అడుగులు.",
+   "as_of": "2026-03-28",
+   "kind": "reported",
+   "page": 1
+  },
+  {
+   "en": "The Kanigiri reservoir lies beside the town. Its five main canals were laid out to water more than 1.5 lakh acres.",
+   "te": "కనిగిరి రిజర్వాయర్ ఊరి పక్కనే ఉంది. 1.5 లక్షల ఎకరాలకు పైగా నీరివ్వడానికి దీని ఐదు ప్రధాన కాలువలను నిర్మించారు.",
+   "as_of": "2025-05-27",
+   "kind": "reported",
+   "page": 2
+  },
+  {
+   "en": "Buchireddypalem became a nagar panchayat in 2020 and a grade 2 municipality in 2025.",
+   "te": "బుచ్చిరెడ్డిపాలెం 2020లో నగర పంచాయతీ, 2025లో గ్రేడ్ 2 మున్సిపాలిటీ అయింది.",
+   "as_of": "2025",
+   "kind": "reported",
+   "page": 3
+  }
+ ],
+ "projects": [],
+ "tour": [
+  {
+   "title": {
+    "en": "A town by the highway",
+    "te": "హైవే పక్కన ఊరు"
+   },
+   "text": {
+    "en": "The highway NH67 runs along the south-west of the town, and Nellore is 15 km away. Can you find the road that leads into the town?",
+    "te": "ఊరికి నైరుతి వైపు ఎన్‌హెచ్67 హైవే వెళ్తుంది. నెల్లూరు 15 కి.మీ. దూరం. ఊళ్లోకి వెళ్లే రోడ్డు కనిపించిందా?"
+   },
+   "at": [
+    79.8805,
+    14.5385
+   ],
+   "zoom": 14,
+   "pitch": 45,
+   "bearing": 0,
+   "pages": [
+    3,
+    "src:osm"
+   ]
+  },
+  {
+   "title": {
+    "en": "The X Roads",
+    "te": "క్రాస్ రోడ్స్"
+   },
+   "text": {
+    "en": "On the map this crossing on the highway is called the X Roads. Which of its roads leads to the south-west?",
+    "te": "హైవే మీది ఈ కూడలి పేరు మ్యాప్‌లో క్రాస్ రోడ్స్. ఇందులో నైరుతి వైపు వెళ్లే రోడ్డు ఏది?"
+   },
+   "at": [
+    79.87307,
+    14.53757
+   ],
+   "zoom": 16.2,
+   "pitch": 55,
+   "bearing": 0,
+   "pages": [
+    "src:osm"
+   ],
+   "spot": "o:n9800635721"
+  },
+  {
+   "title": {
+    "en": "The bus stand",
+    "te": "బస్టాండ్"
+   },
+   "text": {
+    "en": "The bus stand lies just south of the highway, where the Jonnawada road starts. Can you find its yard?",
+    "te": "హైవేకి కాస్త దక్షిణాన, జొన్నవాడ రోడ్డు మొదలయ్యే చోట బస్టాండ్ ఉంది. దాని ఆవరణ కనిపించిందా?"
+   },
+   "at": [
+    79.88165,
+    14.53247
+   ],
+   "zoom": 16.4,
+   "pitch": 55,
+   "bearing": 0,
+   "pages": [
+    "src:osm"
+   ],
+   "spot": "o:n10833561945"
+  },
+  {
+   "title": {
+    "en": "The Rama temple",
+    "te": "రామాలయం"
+   },
+   "text": {
+    "en": "The temple was completed in 1784. Its gateway tower is given as 100 feet high, and its tank covers 2.5 acres. Can you find the water?",
+    "te": "ఈ ఆలయం 1784లో పూర్తయింది. దీని రాజగోపురం ఎత్తు 100 అడుగులని, కోనేరు 2.5 ఎకరాలని చెబుతారు. ఆ నీళ్లు కనిపించాయా?"
+   },
+   "at": [
+    79.88167,
+    14.54556
+   ],
+   "zoom": 15.8,
+   "pitch": 52,
+   "bearing": 0,
+   "pages": [
+    1
+   ],
+   "spot": "wd:Q17069954"
+  }
+ ],
+ "ride": {
+  "via": [
+   [
+    79.8823,
+    14.5326
+   ],
+   [
+    79.8785,
+    14.5346
+   ],
+   [
+    79.8821,
+    14.5404
+   ],
+   [
+    79.8833,
+    14.5427
+   ],
+   [
+    79.881449,
+    14.544159
+   ]
+  ],
+  "say": [
+   {
+    "at": [
+     79.8823,
+     14.5326
+    ],
+    "en": "The bus stand",
+    "te": "బస్టాండ్"
+   },
+   {
+    "at": [
+     79.8803,
+     14.5337
+    ],
+    "en": "On the highway NH67",
+    "te": "ఎన్‌హెచ్67 హైవే మీద"
+   },
+   {
+    "at": [
+     79.8785,
+     14.5346
+    ],
+    "en": "We turn into the town",
+    "te": "ఊళ్లోకి తిరుగుతున్నాం"
+   },
+   {
+    "at": [
+     79.8804,
+     14.5378
+    ],
+    "en": "Up the main street",
+    "te": "ప్రధాన వీధి వెంట"
+   },
+   {
+    "at": [
+     79.88315,
+     14.54036
+    ],
+    "en": "The government hospital",
+    "te": "ప్రభుత్వ ఆసుపత్రి"
+   },
+   {
+    "at": [
+     79.88167,
+     14.54556
+    ],
+    "en": "Near the Rama temple of 1784",
+    "te": "1784 నాటి రామాలయం దగ్గర"
+   }
+  ]
+ },
+ "pages": [
+  {
+   "title": "Kodandarama Temple, Buchireddipalem",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Kodandarama_Temple,_Buchireddipalem",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Dream-inspired temple draws devotees to Buchireddypalem",
+   "publisher": "Deccan Chronicle",
+   "url": "https://deccanchronicle.com/southern-states/andhra-pradesh/dream-inspired-temple-draws-devotees-to-buchireddypalem-1946896",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Cracks in Ageing Kanigiri Reservoir Demands Urgent Action",
+   "publisher": "Deccan Chronicle",
+   "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/cracks-in-ageing-kanigiri-reservoir-demands-urgent-action-1881690",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Buchireddypalem",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Buchireddypalem",
+   "opened": "2026-12-31"
+  }
+ ],
+ "mistakes": []
+}

@@ -142,9 +142,109 @@
   }
  ],
  "tall": [],
- "facts": [],
+ "facts": [
+  {
+   "en": "Venkatagiri sarees are woven in and around the town. They are registered as a geographical indication.",
+   "te": "వెంకటగిరి చీరలను ఈ ఊళ్లో, చుట్టుపక్కల నేస్తారు. వీటికి భౌగోళిక గుర్తింపు (జీఐ) ఉంది.",
+   "as_of": "2019",
+   "kind": "reported",
+   "page": 1
+  },
+  {
+   "en": "The railway station is on the branch line between Gudur and Katpadi.",
+   "te": "ఇక్కడి రైల్వే స్టేషన్ గూడూరు-కాట్పాడి బ్రాంచ్ మార్గంలో ఉంది.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 0
+  }
+ ],
  "projects": [],
- "tour": [],
+ "tour": [
+  {
+   "title": {
+    "en": "Town of the Venkatagiri saree",
+    "te": "వెంకటగిరి చీరల ఊరు"
+   },
+   "text": {
+    "en": "The saree woven here carries the name of the town and is registered as a geographical indication. Can you follow the main road through the middle?",
+    "te": "ఇక్కడ నేసే చీరకు ఊరి పేరే ఉంది. దానికి భౌగోళిక గుర్తింపు కూడా ఉంది. ఊరి మధ్యలోంచి వెళ్లే మెయిన్ రోడ్డును గుర్తుపట్టగలరా?"
+   },
+   "at": [
+    79.5809,
+    13.9585
+   ],
+   "zoom": 14.8,
+   "pitch": 50,
+   "bearing": 0,
+   "pages": [
+    1
+   ]
+  },
+  {
+   "title": {
+    "en": "Bus stand and bridge",
+    "te": "బస్టాండ్, వంతెన"
+   },
+   "text": {
+    "en": "The state road crosses a bridge south of the centre and then passes the APSRTC bus stand. Can you find both?",
+    "te": "ఊరి నడుమ నుంచి దక్షిణంగా వచ్చే రోడ్డు వంతెన దాటి ఆర్టీసీ బస్టాండ్ ముందుకు వెళ్తుంది. రెండూ కనిపిస్తున్నాయా?"
+   },
+   "at": [
+    79.5833,
+    13.9518
+   ],
+   "zoom": 16,
+   "pitch": 55,
+   "bearing": -30,
+   "pages": [
+    "src:osm"
+   ],
+   "spot": "o:n10833403781"
+  },
+  {
+   "title": {
+    "en": "The railway station",
+    "te": "రైల్వే స్టేషన్"
+   },
+   "text": {
+    "en": "The station lies about 2 km from the bus stand, on the branch line between Gudur and Katpadi.",
+    "te": "బస్టాండ్ నుంచి సుమారు 2 కి.మీ. దూరంలో స్టేషన్ ఉంది. ఇది గూడూరు-కాట్పాడి బ్రాంచ్ మార్గంలో ఉంది."
+   },
+   "at": [
+    79.6043,
+    13.9446
+   ],
+   "zoom": 15.6,
+   "pitch": 52,
+   "bearing": 20,
+   "pages": [
+    0,
+    "src:osm"
+   ],
+   "spot": "o:n1844931498"
+  },
+  {
+   "title": {
+    "en": "Telugu Ganga",
+    "te": "తెలుగు గంగ"
+   },
+   "text": {
+    "en": "North-east of the town the map names this water Telugu Ganga. Can you follow it with your eyes?",
+    "te": "ఊరికి ఈశాన్యంలో ఉన్న ఈ నీటి మార్గాన్ని మ్యాప్ తెలుగు గంగ అని చూపిస్తోంది. దాని వెంట చూపు సాగించండి."
+   },
+   "at": [
+    79.5976,
+    13.9747
+   ],
+   "zoom": 15.2,
+   "pitch": 50,
+   "bearing": 0,
+   "pages": [
+    "src:osm"
+   ],
+   "spot": "o:w325449364"
+  }
+ ],
  "ride": {
   "via": [
    [
@@ -225,8 +325,8 @@
      79.5944,
      13.9482
     ],
-    "en": "Crossing with the bypass",
-    "te": "బైపాస్ కూడలి"
+    "en": "Crossing with the Yerpedu road",
+    "te": "ఏర్పేడు రోడ్డు కూడలి"
    },
    {
     "at": [
@@ -238,6 +338,25 @@
    }
   ]
  },
- "pages": [],
+ "pages": [
+  {
+   "title": "Venkatagiri",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Venkatagiri",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Venkatagiri sari",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Venkatagiri_sari",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Gudur–Katpadi branch line",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Gudur%E2%80%93Katpadi_branch_line",
+   "opened": "2026-12-31"
+  }
+ ],
  "mistakes": []
 }

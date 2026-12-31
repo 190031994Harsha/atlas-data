@@ -47,6 +47,8 @@
   {
    "id": "o:w136726663",
    "en": "Swarnamukhi river",
+   "te": "స్వర్ణముఖి",
+   "te_page": 2,
    "k": "water",
    "at": [
     79.875,
@@ -138,9 +140,117 @@
   }
  ],
  "tall": [],
- "facts": [],
+ "facts": [
+  {
+   "en": "Naidupeta stands beside the river Swarnamukhi, which rises near Pakala and flows for about 130 km.",
+   "te": "నాయుడుపేట స్వర్ణముఖి నది పక్కన ఉంది. ఈ నది పాకాల దగ్గర పుట్టి సుమారు 130 కి.మీ. ప్రవహిస్తుంది.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 3
+  },
+  {
+   "en": "National Highway 71 ends near Naidupeta. It comes from Madanapalle through Tirupati and is 190.6 km long.",
+   "te": "జాతీయ రహదారి 71 నాయుడుపేట దగ్గర ముగుస్తుంది. మదనపల్లె నుంచి తిరుపతి మీదుగా వచ్చే ఈ దారి పొడవు 190.6 కి.మీ.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 1
+  },
+  {
+   "en": "The railway station is on the line between Chennai and Vijayawada.",
+   "te": "ఇక్కడి రైల్వే స్టేషన్ చెన్నై-విజయవాడ మార్గంలో ఉంది.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 0
+  }
+ ],
  "projects": [],
- "tour": [],
+ "tour": [
+  {
+   "title": {
+    "en": "Where two highways meet",
+    "te": "రెండు హైవేలు కలిసే చోటు"
+   },
+   "text": {
+    "en": "Can you find the loops of road south-east of the town? Here National Highway 71 from Tirupati meets National Highway 16.",
+    "te": "ఊరికి ఆగ్నేయంలో వంపులు తిరిగిన రోడ్లు కనిపిస్తున్నాయా? తిరుపతి నుంచి వచ్చే జాతీయ రహదారి 71 ఇక్కడ జాతీయ రహదారి 16ను కలుస్తుంది."
+   },
+   "at": [
+    79.909,
+    13.9028
+   ],
+   "zoom": 14.9,
+   "pitch": 50,
+   "bearing": -20,
+   "pages": [
+    1,
+    "src:osm"
+   ]
+  },
+  {
+   "title": {
+    "en": "Station and bus stand",
+    "te": "స్టేషన్, బస్టాండ్"
+   },
+   "text": {
+    "en": "The railway station and the APSRTC bus stand are only about 300 m apart. Can you find the tracks?",
+    "te": "రైల్వే స్టేషన్‌కు, ఆర్టీసీ బస్టాండ్‌కు మధ్య దూరం సుమారు 300 మీటర్లే. పట్టాలు కనిపిస్తున్నాయా?"
+   },
+   "at": [
+    79.9009,
+    13.9074
+   ],
+   "zoom": 16,
+   "pitch": 55,
+   "bearing": 0,
+   "pages": [
+    "src:osm"
+   ],
+   "spot": "o:n5311732632"
+  },
+  {
+   "title": {
+    "en": "Clock Tower Road and the park",
+    "te": "క్లాక్ టవర్ రోడ్డు, పార్కు"
+   },
+   "text": {
+    "en": "From the Government Hospital the Clock Tower Road runs west. Follow it with your eyes: Naidupeta Park lies near its end.",
+    "te": "ప్రభుత్వ ఆసుపత్రి దగ్గర నుంచి క్లాక్ టవర్ రోడ్డు పడమరకు వెళ్తుంది. దాని వెంట చూడండి: చివర దగ్గర నాయుడుపేట పార్కు ఉంది."
+   },
+   "at": [
+    79.8945,
+    13.907
+   ],
+   "zoom": 15.7,
+   "pitch": 55,
+   "bearing": -60,
+   "pages": [
+    "src:osm"
+   ],
+   "spot": "o:w1066667353"
+  },
+  {
+   "title": {
+    "en": "The Swarnamukhi",
+    "te": "స్వర్ణముఖి"
+   },
+   "text": {
+    "en": "The Swarnamukhi passes west of the town. It comes from Srikalahasti and goes on to the Bay of Bengal. Which way does it bend?",
+    "te": "ఊరికి పడమర వైపు స్వర్ణముఖి నది ఉంది. శ్రీకాళహస్తి మీదుగా వచ్చి బంగాళాఖాతంలో కలుస్తుంది. నది ఎటు వంపు తిరిగిందో చూడండి."
+   },
+   "at": [
+    79.878,
+    13.902
+   ],
+   "zoom": 14.4,
+   "pitch": 50,
+   "bearing": -30,
+   "pages": [
+    2,
+    "src:osm"
+   ],
+   "spot": "o:w136726663"
+  }
+ ],
  "ride": {
   "via": [
    [
@@ -187,7 +297,7 @@
      13.902
     ],
     "en": "Naidupeta Main Road",
-    "te": "నాయుడుపేట మెయిన్ రోడ్"
+    "te": "నాయుడుపేట మెయిన్ రోడ్డు"
    },
    {
     "at": [
@@ -211,7 +321,7 @@
      13.9071
     ],
     "en": "Clock Tower Road",
-    "te": "క్లాక్ టవర్ రోడ్"
+    "te": "క్లాక్ టవర్ రోడ్డు"
    },
    {
     "at": [
@@ -231,6 +341,31 @@
    }
   ]
  },
- "pages": [],
+ "pages": [
+  {
+   "title": "Naidupeta",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Naidupeta",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "National Highway 71 (India)",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/National_Highway_71_(India)",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "నాయుడుపేట",
+   "publisher": "Wikimedia contributors",
+   "url": "https://te.wikipedia.org/wiki/%E0%B0%A8%E0%B0%BE%E0%B0%AF%E0%B1%81%E0%B0%A1%E0%B1%81%E0%B0%AA%E0%B1%87%E0%B0%9F",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Swarnamukhi",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Swarnamukhi",
+   "opened": "2026-12-31"
+  }
+ ],
  "mistakes": []
 }
