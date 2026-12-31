@@ -1,0 +1,92 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2157088",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 88827,
+  "text": 8387
+ },
+ {
+  "n": 1,
+  "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1995650",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 92551,
+  "text": 9361
+ },
+ {
+  "n": 2,
+  "url": "https://www.narendramodi.in/prime-minister-narendra-modi-inaugurates-sudarshan-setu-connecting-okha-mainland-and-beyt-dwarka-island-in-gujarat",
+  "error": "TimeoutError: The read operation timed out"
+ },
+ {
+  "n": 3,
+  "url": "https://www.deccanherald.com/india/maharashtra/indias-longest-greenfield-road-project-samruddhi-mahamarg-fully-ready-now-3570712",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 1345624,
+  "text": 5995
+ },
+ {
+  "n": 4,
+  "url": "https://www.thehansindia.com/news/national/cm-fadnavis-inaugurates-final-phase-of-nagpur-mumbai-samruddhi-mahamarg-says-path-to-prosperity-delivered-977364",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 909616,
+  "text": 5511
+ },
+ {
+  "n": 5,
+  "url": "https://www.freepressjournal.in/mumbai/mumbai-coastal-road-south-now-open-24x7-cm-devendra-fadnavis-warns-youth-against-speeding-and-stunts",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 109533,
+  "text": 5731
+ },
+ {
+  "n": 6,
+  "url": "https://business-standard.com/economy/news/mumbai-gets-its-first-coastal-road-to-open-for-people-on-tuesday-124031100892_1.html",
+  "error": "http 403"
+ },
+ {
+  "n": 7,
+  "url": "https://www.onmanorama.com/news/kerala/2026/12/08/stalled-twin-tunnel-road-project-to-wayanad-cpm-to-agitate-for-resumption.html",
+  "status": 200,
+  "type": "text/html;charset=utf-8",
+  "bytes": 338431,
+  "text": 9601
+ },
+ {
+  "n": 8,
+  "url": "https://www.onmanorama.com/news/kerala/2026/11/21/delay-after-landslide-may-push-wayanad-tunnel-cost-up-by-865-crore.html",
+  "status": 200,
+  "type": "text/html;charset=utf-8",
+  "bytes": 328985,
+  "text": 7324
+ },
+ {
+  "n": 9,
+  "url": "https://www.deccanchronicle.com/amp/southern-states/telangana/land-acquisition-for-rrr-north-completed-says-komatireddy-1994524",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 74177,
+  "text": 3276
+ },
+ {
+  "n": 10,
+  "url": "https://www.oneindia.com/hyderabad/hyderabad-regional-ring-road-northern-stretch-gets-fresh-nhai-tenders-for-9-362-crore-project-8095087.html",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 559634,
+  "text": 8420
+ },
+ {
+  "n": 11,
+  "url": "https://www.sentinelassam.com/topheadlines/fresh-bids-for-kaziranga-elevated-corridor-project-costing-rs-482914-crore",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 824466,
+  "text": 4247
+ }
+]
