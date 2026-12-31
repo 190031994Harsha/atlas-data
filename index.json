@@ -1,0 +1,76 @@
+[
+ {
+  "n": 0,
+  "url": "https://cercind.gov.in/SPN/463-TL-2025%20(ToI-2.7.2025).pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 451051,
+  "text": 6209
+ },
+ {
+  "n": 1,
+  "url": "https://www.icra.in/Rating/GetRationalReportFilePdf?id=140631",
+  "error": "http 404"
+ },
+ {
+  "n": 2,
+  "url": "https://www.icra.in/Rating/GetRationalReportFilePdf?id=140632",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 537046,
+  "text": 18656
+ },
+ {
+  "n": 3,
+  "url": "https://www.ctuil.in/uploads/assets/178642512119Status-of%20ISTS-TBCB_SR_%20projects-Jul26.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 244772,
+  "text": 57398
+ },
+ {
+  "n": 4,
+  "url": "https://cea.nic.in/wp-content/uploads/transmission/2026/05/Report_TBCB_UC-1.pdf",
+  "error": "http 404"
+ },
+ {
+  "n": 5,
+  "url": "https://taiyangnews.info/business/andhra-pradesh-clears-large-solar-generation-manufacturing-projects",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 418178,
+  "text": 4060
+ },
+ {
+  "n": 6,
+  "url": "https://www.angelone.in/news/economy/andhra-pradesh-govt-approves-2-600-mw-renewable-energy-projects-worth-43-358-crore",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 225487,
+  "text": 17728
+ },
+ {
+  "n": 7,
+  "url": "https://www.pv-magazine-india.com/2026/05/21/saels-600-mw-kadapa-solar-plant-to-be-inaugurated-tomorrow/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 199996,
+  "text": 7615
+ },
+ {
+  "n": 8,
+  "url": "https://aiib.org/en/projects/details/2025/_download/India/Final-ESIA-Report_SAEL_300-MW-Solar-Power-Plant_AP_v08_19-March-2025.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 25477804,
+  "text": 1419314
+ },
+ {
+  "n": 9,
+  "url": "https://www.nbmcw.com/news/hero-future-energies-secures-rs-1-908-cr-funding-for-120-mw-hybrid-renewable-project-in-ap.html",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 88582,
+  "text": 6927
+ }
+]
