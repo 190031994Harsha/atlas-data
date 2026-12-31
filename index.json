@@ -1,0 +1,42 @@
+[
+ {
+  "n": 0,
+  "url": "https://en.wikisource.org/wiki/A_Revised_and_Enlarged_Account_of_the_Bobbili_Zemindari/Bobbili_Zemindari",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 81197,
+  "text": 13626
+ },
+ {
+  "n": 1,
+  "url": "https://en.wikisource.org/wiki/The_Aristocracy_of_Southern_India/Chapter_2",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 113551,
+  "text": 36325
+ },
+ {
+  "n": 2,
+  "url": "https://en.wikipedia.org/wiki/Bobbili_Estate",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 98260,
+  "text": 5936
+ },
+ {
+  "n": 3,
+  "url": "https://en.wikipedia.org/wiki/Bobbili_Fort",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 152666,
+  "text": 16066
+ },
+ {
+  "n": 4,
+  "url": "https://en.wikipedia.org/wiki/Tandra_Paparayudu",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 91088,
+  "text": 7755
+ }
+]
