@@ -1,0 +1,83 @@
+[
+ {
+  "n": 0,
+  "url": "https://web.archive.org/web/2025/https://kurnool.ap.gov.in/culture-heritage/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 126761,
+  "text": 10299
+ },
+ {
+  "n": 1,
+  "url": "https://web.archive.org/web/2025/https://kurnool.ap.gov.in/places-of-interest/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 155775,
+  "text": 12927
+ },
+ {
+  "n": 2,
+  "url": "https://web.archive.org/web/2024/https://cdma.ap.gov.in/en/node/640",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 83525,
+  "text": 17777
+ },
+ {
+  "n": 3,
+  "url": "https://web.archive.org/web/2024/https://cdma.ap.gov.in/sites/default/files/Adoni%20Municipality%20e-news%20letter1.pdf",
+  "error": "URLError: <urlopen error [Errno 111] Connection refused>"
+ },
+ {
+  "n": 4,
+  "url": "https://theislamicheritage.com/detail/The-Shahi-Jami-Masjid-of-Adoni",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 12066,
+  "text": 1567
+ },
+ {
+  "n": 5,
+  "url": "https://trawell.in/andhra/kurnool/adoni-fort",
+  "status": 200,
+  "type": "text/html;charset=ISO-8859-1",
+  "bytes": 89150,
+  "text": 8975
+ },
+ {
+  "n": 6,
+  "url": "https://web.archive.org/web/2024/https://utsav.gov.in/view-event/sri-ranamandal-anjaneya-swamy-rathostavam-2",
+  "error": "URLError: <urlopen error [Errno 111] Connection refused>"
+ },
+ {
+  "n": 7,
+  "url": "https://web.archive.org/web/2024/https://theadoni.blogspot.com/",
+  "error": "URLError: <urlopen error [Errno 111] Connection refused>"
+ },
+ {
+  "n": 8,
+  "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Adoni",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 59464,
+  "text": 2913
+ },
+ {
+  "n": 9,
+  "url": "https://web.archive.org/web/2024/https://cdma.ap.gov.in/en/adone",
+  "error": "URLError: <urlopen error [Errno 111] Connection refused>"
+ },
+ {
+  "n": 10,
+  "url": "https://deccanchronicle.com/southern-states/andhra-pradesh/delays-bog-down-construction-of-adoni-medical-college-1824731",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 368715,
+  "text": 3704
+ },
+ {
+  "n": 11,
+  "url": "https://en.wikisource.org/wiki/The_Imperial_Gazetteer_of_India/Adoni_Town",
+  "error": "http 404"
+ }
+]
