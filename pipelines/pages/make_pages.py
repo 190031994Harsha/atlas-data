@@ -27,16 +27,16 @@ CSS = (":root{color-scheme:light dark}body{max-width:42em;margin:auto;padding:0 
        "li{margin:.4em 0}.b,a[href*='#s=']{display:block;padding:.6em;border:2px solid;text-align:center;font-weight:bold}")
 # Village pages come 17,957 times: shorter heads for the groups of their table, same content.
 VILLAGE_HEAD = {
-    "tap_water": ("Jal Jeevan Mission, 22-12-2026: రాష్ట్రం నివేదించినది, కొలిచినది కాదు", "Reported by the state, not measured"),
-    "km_station": ("OpenStreetMap, సరళ రేఖలో, అంచనా", "In a straight line, estimated"),
-    "km_highway": ("OpenStreetMap, సరళ రేఖలో, అంచనా", "In a straight line, estimated")}
+    "tap_water": ("Jal Jeevan Mission, 22-12-2026: రాష్ట్రం తెలిపినది, కొలిచినది కాదు", "Reported by the state, not measured"),
+    "km_station": ("OpenStreetMap, నేరుగా కొలిస్తే, అంచనా", "In a straight line, estimated"),
+    "km_highway": ("OpenStreetMap, నేరుగా కొలిస్తే, అంచనా", "In a straight line, estimated")}
 STATUS = {
     "announced": ("ప్రకటించారు", "announced"), "approved": ("ఆమోదించారు", "approved"), "preparation": ("సన్నాహాలు", "preparation"),
-    "construction": ("నిర్మాణంలో", "under construction"), "partly_operating": ("పాక్షికంగా పనిచేస్తోంది", "partly working"),
+    "construction": ("నిర్మాణంలో", "under construction"), "partly_operating": ("కొంత భాగం పనిచేస్తోంది", "partly working"),
     "operating": ("పనిచేస్తోంది", "working"), "stalled": ("ఆగిపోయింది", "stopped"), "cancelled": ("రద్దయింది", "cancelled")}
 KIND = {"official": ("అధికారిక", "official"), "estimated": ("అంచనా", "estimated"), "measured": ("కొలిచినది", "measured"),
         "reported": ("నివేదిక", "reported"), "planned": ("లక్ష్యం", "planned")}
-REPORTED = ("రాష్ట్రం నివేదించినది, కొలిచినది కాదు", "as reported by the state, not measured")
+REPORTED = ("రాష్ట్రం తెలిపినది, కొలిచినది కాదు", "as reported by the state, not measured")
 LEVEL = {"v": ("గ్రామం", "Village"), "m": ("మండలం", "Mandal"), "d": ("జిల్లా", "District"), "t": ("పట్టణం", "Town")}
 SOURCE = {   # short names; every other source shows its publisher
     "src:osm": "OpenStreetMap", "src:census-2011": "Census of India 2011", "src:jjm": "Jal Jeevan Mission", "src:lgd": "Local Government Directory",
@@ -316,7 +316,7 @@ class Atlas:
         return self.flat("m" if uid[0] == "m" else "d", self.house_group(uid, used) + list(groups.items())), notes
 
     def no_houses(self, uid: str) -> tuple[str, str]:
-        return ("భవనాలు (పటంలోని సరిహద్దు ఈ చోటికి సరిపోదు)", "buildings (the outline on the map does not fit this place)") if uid in self.odd else ("భవనాలు", "buildings")
+        return ("భవనాలు (మ్యాప్‌లోని సరిహద్దు ఈ చోటికి సరిపోలేదు)", "buildings (the outline on the map does not fit this place)") if uid in self.odd else ("భవనాలు", "buildings")
 
     def misfit(self, uid: str, n: int) -> bool:
         """The number of roofs cannot belong to this place; the same rule as `misfit` in the story of the app."""
@@ -351,7 +351,7 @@ class Atlas:
         if not found:
             return ""
         where = ("మండలం మధ్య నుంచి ", ", from the middle of the mandal") if mandal else ("", "")
-        head = f"<h2>{two(f'ప్రాజెక్టులు: {where[0]}10 కి.మీ. లోపు (సరళ రేఖలో)', f'Projects within 10 km, straight line{where[1]}')}</h2><ul>"
+        head = f"<h2>{two(f'ప్రాజెక్టులు: {where[0]}10 కి.మీ. లోపు (నేరుగా కొలిస్తే)', f'Projects within 10 km, straight line{where[1]}')}</h2><ul>"
         rest = f"<p>{two(f'మొత్తం {len(found)}; దగ్గరివి {most} ఇక్కడ.', f'{len(found)} in all; the nearest {most} are shown.')}" if len(found) > most else ""
         return head + "".join(self.project(p, d, used) for d, p in found[:most]) + "</ul>" + rest
 
@@ -550,7 +550,7 @@ class Atlas:
             rows = [(label.get("te") or "", label["en"], round(mine[kind][0]), "") for kind, label in top["kinds"].items() if isinstance(mine.get(kind), list) and mine[kind] and isinstance(mine[kind][0], (int, float)) and isinstance(label, dict) and label.get("en")] if top and isinstance(mine, dict) else []
             if rows:
                 used.append(top.get("source", "src:osm")); te, e = date(top["as_of"])
-                groups.append(((f"కారులో ఎన్ని నిమిషాలు; రద్దీ లేకుండా · {te} · {KIND['estimated'][0]}. అత్యవసరంలో 108 లేదా 112", f"Minutes by car, no traffic; nearest known to our map · {e} · {KIND['estimated'][1]}. In an emergency call 108 or 112"), rows))
+                groups.append(((f"కారులో ఎన్ని నిమిషాలు; ట్రాఫిక్ లేనప్పుడు; మా మ్యాప్‌కు తెలిసిన వాటిలో అన్నిటికంటే దగ్గరిది · {te} · {KIND['estimated'][0]}. అత్యవసరమైతే 108కి లేదా 112కి ఫోన్ చేయండి", f"Minutes by car, no traffic; nearest known to our map · {e} · {KIND['estimated'][1]}. In an emergency call 108 or 112"), rows))
             if u.get("area_km2"):
                 used.append("src:osm"); groups.append((None, [("విస్తీర్ణం, చ.కి.మీ. (OpenStreetMap 2026, అంచనా)", "Area on the map, km², estimated", number(u["area_km2"], "0.0"), "")]))
             groups += self.house_group(uid, used)
