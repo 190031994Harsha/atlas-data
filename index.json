@@ -1,0 +1,89 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.deccanchronicle.com/amp/nation/current-affairs/070219/anantapur-tamarind-farmers-incur-losses-with-price-fluctuation.html",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 72872,
+  "text": 3240
+ },
+ {
+  "n": 1,
+  "url": "https://wiki.fibis.org/w/Hindupur-Yesvantpur_Railway",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 27777,
+  "text": 3985
+ },
+ {
+  "n": 2,
+  "url": "https://wiki.fibis.org/w/Guntakal-Mysore_Frontier_Railway",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 23402,
+  "text": 1730
+ },
+ {
+  "n": 3,
+  "url": "https://en.wikipedia.org/wiki/Guntakal%E2%80%93Bangalore_section",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 173439,
+  "text": 6672
+ },
+ {
+  "n": 4,
+  "url": "https://www.goodreturns.in/company/super-spinning-mills/history.html",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 475700,
+  "text": 8696
+ },
+ {
+  "n": 5,
+  "url": "https://archive.org/stream/imperialgazettee13greauoft/imperialgazettee13greauoft_djvu.txt",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 1489171,
+  "text": 1162745
+ },
+ {
+  "n": 6,
+  "url": "https://archive.org/stream/imperialgazettee13grea/imperialgazettee13grea_djvu.txt",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 1478480,
+  "text": 1160251
+ },
+ {
+  "n": 7,
+  "url": "https://en.wikipedia.org/wiki/Hindupur",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 200174,
+  "text": 17447
+ },
+ {
+  "n": 8,
+  "url": "https://www.wikiwand.com/en/articles/Hindupur",
+  "error": "http 403"
+ },
+ {
+  "n": 9,
+  "url": "https://eparlib.sansad.in/bitstream/123456789/458828/1/71311.pdf",
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "n": 10,
+  "url": "https://web.archive.org/web/2025/https://srisathyasai.ap.gov.in/?p=29444",
+  "status": 200,
+  "type": "text/html",
+  "bytes": 151588,
+  "text": 4789
+ },
+ {
+  "n": 11,
+  "url": "https://web.archive.org/web/2025/https://cdma.ap.gov.in/en/node/1623",
+  "error": "http 404"
+ }
+]
