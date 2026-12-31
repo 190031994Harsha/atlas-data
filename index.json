@@ -1,0 +1,79 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.thehansindia.com/news/cities/tirupathi/sri-city-hosts-standardisation-awareness-and-signs-mou-with-fsme-1041916",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 912491,
+  "text": 5179
+ },
+ {
+  "n": 1,
+  "url": "https://www.bizzbuzz.news/national/andhrapradesh/sri-city-organises-awareness-meet-on-standardisation-1384444",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 262622,
+  "text": 3748
+ },
+ {
+  "n": 2,
+  "url": "https://www.thehansindia.com/news/cities/tirupathi/tirupati-regional-summit-signs-67-mous-worth-rs-11731-cr-1136184",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 916999,
+  "text": 7509
+ },
+ {
+  "n": 3,
+  "url": "https://sricity.in/en/?p=6379",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 50832,
+  "text": 3605
+ },
+ {
+  "n": 4,
+  "url": "https://swarajyamag.com/news-brief/andhra-pradesh-secures-rs-11732-crore-investment-proposals-at-tirupati-regional-conference",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 272942,
+  "text": 3674
+ },
+ {
+  "n": 5,
+  "url": "https://www.business-standard.com/industry/news/andhra-electronics-investments-cii-summit-125111401953_1.html",
+  "error": "http 403"
+ },
+ {
+  "n": 6,
+  "url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/ap-proposes-29-mous-to-develop-amaravati-quantum-valley-2016138",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 74335,
+  "text": 2956
+ },
+ {
+  "n": 7,
+  "url": "https://www.theweek.in/wire-updates/business/2026/02/27/japans-proterial-to-invest-usd-80-mn-to-set-up-indias-first-amorphous-metal-unit-in-andhra.html",
+  "status": 200,
+  "type": "text/html",
+  "bytes": 5260,
+  "text": 347
+ },
+ {
+  "n": 8,
+  "url": "https://tradebrains.in/money/andhra-pradesh-approves-land-for-data-centres-solar-parks-defence-hubs-tech-parks-check-locations-of-upcoming-projects-12768241",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 243155,
+  "text": 8948
+ },
+ {
+  "n": 9,
+  "url": "https://www.deccanherald.com/amp/story/india%2Fandhra-pradesh%2Fit-major-cognizant-realty-giant-sattva-break-ground-for-major-projects-in-vizag-3829206",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 246414,
+  "text": 5830
+ }
+]
