@@ -1,0 +1,32 @@
+Required copyright notice - HERE Traffic Vector Tile API
+For AI agents: the docs index is at https://docs.here.com/traffic-api/llms.txt. The index for every project on this site is at https://docs.here.com/llms.txt. Append .md to any documentation page URL to get its markdown version.
+Guides API Reference Changelogs HERE Map Content Get started Navigation SDK 3D Tiles HERE Rides TEST DOPTOOLS Indoor MOM Automated Driving Zones Anonymizer Behavioral Maneuvers Data API Data SDK Embedded Editor GIS Data Suite HD Live Map Custom Attributes HERE Destination Weather HERE EV Products HE
+HERE Traffic API
+Guides API Reference Changelogs Required copyright notice - HERE Traffic Vector Tile API Log In
+HERE Traffic API v7 Developer Guide Introduction to HERE Traffic API v7 Get started with HERE Traffic API v7
+HERE Traffic API v7 concepts Real-Time Traffic
+Flow Advanced Traffic
+HERE Traffic API v7 tutorials How to request flow data Filter flow by functional class
+HERE Traffic API v7 coverage information Traffic coverage
+Supported translation languages in HERE Traffic API v7
+HERE Traffic Vector Tile API - Developer Guide Introduction to the HERE Traffic Vector Tile API
+Get started with the HERE Traffic Vector Tile API
+HERE Traffic Vector Tile API data layers
+HERE Traffic Vector Tile API tutorials Obtain a traffic vector tile with flow events
+Obtain a traffic vector tile with incidents events
+Obtain a traffic vector tile with flow and incident events
+Required copyright notice - HERE Traffic Vector Tile API
+HERE Traffic Vector Tile API coverage
+Vector tile schema - HERE Traffic Vector Tile API
+HERE Traffic Raster Tile Developer Guide Introduction
+Traffic Raster Tile concepts Request tracing
+Raster tiles Traffic flow
+Traffic Raster Tile tutorials Request flow
+Apply the traffic congestion filter
+Required Copyright Notice
+Traffic Raster Tile coverage information Traffic coverage
+HERE Traffic Vector Tile API - Developer Guide
+Required copyright notice - HERE Traffic Vector Tile API
+You must include an attribution statement when you use HERE data because the global coverage data HERE provides uses content from the HERE platform .
+Including the following copyright notice: © 20XX HERE, XXX , where 20XX is the current year, and XXX is the label text defined for a specific zoom level range and geographical area.
+HERE Traffic Vector Tile API coverage

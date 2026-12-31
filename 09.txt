@@ -1,0 +1,32 @@
+Copyrights | Map Display API (v2) Docs
+Map Display API
+Copyrights
+Copyrights
+Copyrights
+The Copyrights API is designed to serve copyright information for the Map Display services. As an alternative to copyrights for map request, you can receive copyrights for the map service called captions .
+Map Copyrights
+The schema for the map copyrights request:
+https:// {baseURL} /map/ {versionNumber} /copyrights?key ={Your_API_key}
+Request parameters (Map Copyrights)
+The response body will contain copyrights in a plain text format.
+Copyrights in plain text format
+© 1992 - 2026 TomTom. All rights reserved. This material is proprietary and the subject of copyright protection,
+Based on https://www.tomtom.com/legal/en_gb/product-attributions/
+The second year in the copyright line is always the current year.
+Map Service Copyrights
+The schema for the map service copyrights:
+https:// {baseURL} /map/ {versionNumber} /copyrights/caption.json?key ={Your_API_Key}
+Request parameters (Map Service Copyrights)
+For the map service copyright request, the response body will contain a copyrights caption in JSON format.
+"copyrightsCaption" : "©TomTom"
+The Map Display API Copyrights service for an invalid request returns a response body in XML or JSON format. The XML format is returned by default. To have an error response returned in JSON format, application/json has to be specified in the Accept HTTP request header.
+matches the ETag of the requested copyrights.
+Copyrights API service.
+Service Unavailable : TomTom Copyrights API service is unable to
+The Maps Copyrights API allows cross-origin resource sharing (CORS).
+The Maps Copyrights API provides ETag and supports the
+Map Copyrights
+Request parameters (Map Copyrights)
+Map Service Copyrights
+Request parameters (Map Service Copyrights)
+Copyright © 2026 TomTom International BV. All rights reserved.

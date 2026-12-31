@@ -1,0 +1,73 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.tomtom.com/legal/en_us/terms-of-use/",
+  "status": 200,
+  "type": "text/html",
+  "bytes": 151769,
+  "text": 32044
+ },
+ {
+  "n": 1,
+  "url": "https://www.tomtom.com/legal/",
+  "status": 200,
+  "type": "text/html",
+  "bytes": 88404,
+  "text": 4401
+ },
+ {
+  "n": 2,
+  "url": "https://developer.tomtom.com/maps-apis-terms-and-conditions",
+  "error": "http 404"
+ },
+ {
+  "n": 3,
+  "url": "https://developer.tomtom.com/legal",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 30623,
+  "text": 322
+ },
+ {
+  "n": 4,
+  "url": "https://docs.tomtom.com/legal/legal-overview",
+  "error": "http 404"
+ },
+ {
+  "n": 5,
+  "url": "https://www.here.com/en-gb/terms/here-platform-terms",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 274306,
+  "text": 42670
+ },
+ {
+  "n": 6,
+  "url": "https://legal.here.com/en-gb/terms/here-platform-terms",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 274306,
+  "text": 42670
+ },
+ {
+  "n": 7,
+  "url": "https://docs.here.com/traffic-api/docs/required-copyright-notice-developer-s-guide",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 340480,
+  "text": 4618
+ },
+ {
+  "n": 8,
+  "url": "https://developers.here.com/terms-and-conditions",
+  "error": "URLError: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1081)>"
+ },
+ {
+  "n": 9,
+  "url": "https://docs.tomtom.com/map-display-api/documentation/copyrights",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 128507,
+  "text": 7038
+ }
+]
