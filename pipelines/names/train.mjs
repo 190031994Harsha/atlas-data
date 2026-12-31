@@ -1,5 +1,5 @@
 // The speller for names without a sourced Telugu form. Needs both repositories side by side (the reading side of the model is part of the app).
-//   node pipelines/names/train.mjs measure   -> ten parts, each spelled by a model that has not seen it: work/names/measure.json
+//   node pipelines/names/train.mjs measure   -> ten parts, each spelled by a model that has not seen it: pipelines/names/measure.json
 //   node pipelines/names/train.mjs table     -> learns from all pairs, writes app/src/modules/base/spell/table.json
 //   node pipelines/names/train.mjs spell < names.json > telugu.json   (names of villages; used by own.py)
 import { registerHooks } from 'node:module';
@@ -80,7 +80,7 @@ function measure() {
   const out = Object.fromEntries(Object.entries(sum).map(([who, s]) => [who, { names: s.names, exact: share(s.exact, s.names), exact_palle_either: share(s.exact_palle, s.names), exact_but_length_and_retroflex: share(s.exact_loose, s.names), edits_per_name: share(s.edits, s.names), edits_per_sound: share(s.edits, s.sounds) }]));
   out.sources_agree_with_themselves = { names: two, share: share(agree, two) };
   mkdirSync(resolve(ROOT, 'work/names'), { recursive: true });
-  writeFileSync(resolve(ROOT, 'work/names/measure.json'), JSON.stringify(out, null, 1));
+  writeFileSync(resolve(ROOT, 'pipelines/names/measure.json'), JSON.stringify(out, null, 1));
   console.log(JSON.stringify(out, null, 1));
 }
 

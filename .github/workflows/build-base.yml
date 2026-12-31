@@ -16,6 +16,7 @@ jobs:
         with: { python-version: "3.13" }
       - run: pip install -q -r pipelines/base/requirements.txt && sudo apt-get install -y -qq osmium-tool >/dev/null && python -m pytest -q pipelines/common
       - run: bash pipelines/base/osm.sh
+      - run: python -m pipelines.names.apply osm work/ap.osm.pbf work/named.osm.pbf && mv work/named.osm.pbf work/ap.osm.pbf
       - run: gh release upload tiles work/ap.osm.pbf work/area.geojson --clobber
   tiles:
     needs: osm

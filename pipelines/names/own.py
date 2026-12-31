@@ -1,6 +1,6 @@
 """out/names/own.json: Telugu for villages that have none in the sources, written by us from the English spelling. A sourced name always wins.
 
-  node pipelines/names/train.mjs measure   # about 10 minutes, writes work/names/measure.json
+  node pipelines/names/train.mjs measure   # about 10 minutes, writes pipelines/names/measure.json
   node pipelines/names/train.mjs table     # the table of the app
   python pipelines/names/own.py
 Never copy these names into a field `te`: they belong only into the card, with the note that they are ours.
@@ -16,7 +16,7 @@ from pipelines.common.no_label import NoLabel  # noqa: E402
 key = lambda en: re.sub(r"[^a-z]", "", en.lower())
 units = [u for f in sorted((ROOT / "out/units/villages").glob("*.json")) for u in json.loads(f.read_text(encoding="utf-8"))["units"]]
 rules = NoLabel()
-measured = json.loads((ROOT / "work/names/measure.json").read_text(encoding="utf-8"))["model"]
+measured = json.loads((ROOT / "pipelines/names/measure.json").read_text(encoding="utf-8"))["model"]
 
 # The same English name, written in one and the same way in at least three sourced villages, and in three of five or more of all of them.
 same: dict[str, Counter] = defaultdict(Counter)
