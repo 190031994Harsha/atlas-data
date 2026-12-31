@@ -1,0 +1,87 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/2-acres-allotted-for-bjp-office-in-amaravati-1891303",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 367136,
+  "text": 3821
+ },
+ {
+  "n": 1,
+  "url": "https://assets.thehansindia.com/andhra-pradesh/andhra-pradesh-revokes-land-allotments-for-13-companies-in-amaravati-952680",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 916948,
+  "text": 6834
+ },
+ {
+  "n": 2,
+  "url": "https://assets.thehansindia.com/andhra-pradesh/six-more-institutions-get-land-in-amaravati-982177",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 915988,
+  "text": 7095
+ },
+ {
+  "n": 3,
+  "url": "https://www.ap7am.com/en/96751/ap-government-reviews-past-land-allocations-in-amaravati",
+  "error": "http 403"
+ },
+ {
+  "n": 4,
+  "url": "https://crda.ap.gov.in/APCRDADOCS/GOSACTSRULES/Capital%20City/01~17252026MAUD_MS1_E.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 42153,
+  "text": 6092
+ },
+ {
+  "n": 5,
+  "url": "https://crda.ap.gov.in/APCRDADOCS/GOSACTSRULES/APCRDA/01~13092026MAUD_40676_MS41_E.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 256427,
+  "text": 36500
+ },
+ {
+  "n": 6,
+  "url": "https://crda.ap.gov.in/APCRDADOCS/GOSACTSRULES/APCRDA/01~14232025MAUD_RT201_E.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 126725,
+  "text": 55060
+ },
+ {
+  "n": 7,
+  "url": "https://crda.ap.gov.in/APCRDADOCS/GOSACTSRULES/Capital%20City/01~17102025MAUD_MS277_E.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 375020,
+  "text": 30994
+ },
+ {
+  "n": 8,
+  "url": "https://www.deccanherald.com/amp/story/india%2Fandhra-pradesh%2Fandhra-cabinet-approves-land-allocations-to-various-entities-in-amaravati-3450822",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 238879,
+  "text": 3133
+ },
+ {
+  "n": 9,
+  "url": "https://www.devdiscourse.com/article/science-environment/3468328-amaravati-allocates-land-to-boost-institutional-growth",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 91739,
+  "text": 4962
+ },
+ {
+  "n": 10,
+  "url": "https://crda.ap.gov.in/APCRDADOCS/GOSACTSRULES/Capital%20City/01~16202025MAUD_RT1116_E.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 46890,
+  "text": 7113
+ }
+]
