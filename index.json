@@ -1,0 +1,63 @@
+[
+ {
+  "n": 0,
+  "url": "https://crda.ap.gov.in/apcrdadocs/Environment_New/Amaravati%20Capital%20City%20and%20Inter%20Linked%20Projects/007%20Secretariat%20Staff%20Housing%20Project/007%20EMP-SECRETARIAT%20STAFF%20HOUSING.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 1478235,
+  "text": 49291
+ },
+ {
+  "n": 1,
+  "url": "https://parivesh.nic.in/utildoc/89858497_1722601778606.pdf",
+  "error": "URLError: <urlopen error [Errno 111] Connection refused>"
+ },
+ {
+  "n": 2,
+  "url": "https://deccanchronicle.com/southern-states/andhra-pradesh/kurnool-drone-hub-set-to-propel-industrial-growth-1833891",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 368624,
+  "text": 3709
+ },
+ {
+  "n": 3,
+  "url": "https://www.cmch-vellore.edu/cmc-vellore-to-set-up-a-new-medical-college-at-chittoor",
+  "status": 200,
+  "type": "text/html",
+  "bytes": 51881,
+  "text": 6080
+ },
+ {
+  "n": 4,
+  "url": "https://www.outlookbusiness.com/corporate/andhra-clears-tata-power-renewables-10-gw-ingot-and-wafer-project",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 145452,
+  "text": 7951
+ },
+ {
+  "n": 5,
+  "url": "https://www.yovizag.com/?p=109718",
+  "status": 200,
+  "type": "text/markdown; charset=utf-8",
+  "bytes": 3907,
+  "text": 0
+ },
+ {
+  "n": 6,
+  "url": "https://crda.ap.gov.in/APCRDAV2/Views/Statusofeconomicprojectsreport.aspx",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 88324,
+  "text": 6808
+ },
+ {
+  "n": 7,
+  "url": "https://thesouthfirst.com/andhrapradesh/andhra-plans-rs-500-crore-ntr-statue-at-neerukonda-amid-fiscal-strain/",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 129519,
+  "text": 5782
+ }
+]
