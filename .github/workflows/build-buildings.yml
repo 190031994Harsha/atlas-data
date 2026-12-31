@@ -135,5 +135,5 @@ jobs:
           wc -l hand/built.geojsonl
           ./tippecanoe-bin/tippecanoe -q -P -f -o built.pmtiles -l c -Z6 -z12 -r1 -B6 --no-tile-size-limit --no-feature-limit -T a:int -T b:int -T c:int -T r:int -T q:int \
             -N "Buildings per cell 2016, 2019, 2023" -A "Google Open Buildings (CC BY 4.0)" hand/built.geojsonl
-          ls -l built.pmtiles; python pipelines/buildings/count_features.py built.pmtiles $(wc -l < hand/built.geojsonl); rm hand/built.geojsonl; gh release upload tiles built.pmtiles --clobber
+          ls -l built.pmtiles; python pipelines/buildings/count_features.py built.pmtiles $(wc -l < hand/built.geojsonl); rm hand/built.geojsonl; gh release upload "$TO" built.pmtiles --clobber
           bash pipelines/common/handover.sh hand try/buildings-houses
