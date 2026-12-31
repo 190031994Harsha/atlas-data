@@ -11,7 +11,8 @@ jobs:
       - uses: actions/checkout@v7
       - run: pip install -q pymupdf shapely pyyaml
       - env: { URL: "${{ inputs.url }}", MONTH: "${{ inputs.month }}" }
-        run: timeout 900 python3 pipelines/projects/fetch_flash.py "$MONTH" "$URL"
+        run: |
+          if [ "$URL" = find ]; then timeout 300 python3 pipelines/projects/find_flash.py; else timeout 900 python3 pipelines/projects/fetch_flash.py "$MONTH" "$URL"; fi
       - if: always()
         env: { GH_TOKEN: "${{ github.token }}" }
         run: bash pipelines/common/handover.sh hand try/facts3-mospi
