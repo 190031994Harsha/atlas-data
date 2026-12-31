@@ -1,0 +1,76 @@
+[
+ {
+  "n": 0,
+  "url": "https://news.metal.com/newscontent/ZYXNB4H2STY5DCO7ZQJDWY4EEXOKEBGDAD4RX5Y-jsw-apmdc-iron-ore-project-in-indias-prakasam-targets-march-2027-mining-start",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 56281,
+  "text": 26795
+ },
+ {
+  "n": 1,
+  "url": "https://news.metal.com/newscontent/103500634",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 55512,
+  "text": 27473
+ },
+ {
+  "n": 2,
+  "url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/public-hearing-held-in-kakinada-over-safone-india-aviation-biofuel-project-1988270",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 77608,
+  "text": 4092
+ },
+ {
+  "n": 3,
+  "url": "https://www.qcintel.com/biofuels/article/saf-one-allotted-land-for-saf-plant-in-india-s-andhra-pradesh-67712.html",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 31209,
+  "text": 4988
+ },
+ {
+  "n": 4,
+  "url": "https://parivesh.nic.in/certificates/MAA_MAHAMAYA_INDUSTRIES_LTD/38/66566749/IA_AP_IND1_472204_2024_66566758_-signed.pdf",
+  "error": "URLError: <urlopen error [Errno 111] Connection refused>"
+ },
+ {
+  "n": 5,
+  "url": "https://parivesh.nic.in/certificates/TGV_SRAAC_LIMITED/5/114942218/IA_AP_IND3_514939_2024_114942221_-signed.pdf",
+  "error": "URLError: <urlopen error [Errno 111] Connection refused>"
+ },
+ {
+  "n": 6,
+  "url": "https://www.coromandel.biz/wp-content/uploads/2026/05/2-EC_-10.08.2025.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 298967,
+  "text": 80227
+ },
+ {
+  "n": 7,
+  "url": "https://assets.thehansindia.com/andhra-pradesh/expansion-plans-of-seil-set-to-transform-industrial-landscape-of-vizianagaram-1024016",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 917304,
+  "text": 7699
+ },
+ {
+  "n": 8,
+  "url": "https://www.thehansindia.com/news/cities/visakhapatnam/expansion-project-of-seil-vizag-profiles-to-generate-3000-jobs-1137718",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 911870,
+  "text": 4784
+ },
+ {
+  "n": 9,
+  "url": "https://portfolio-pplus.com/SiteMains/Details/1337",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 141704,
+  "text": 9231
+ }
+]
