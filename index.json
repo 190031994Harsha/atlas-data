@@ -1,0 +1,92 @@
+[
+ {
+  "n": 0,
+  "url": "https://en.wikipedia.org/wiki/Maharajah%27s_College",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 160878,
+  "text": 19011
+ },
+ {
+  "n": 1,
+  "url": "https://mansasedu.org/mansas.html",
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "n": 2,
+  "url": "https://newsmeter.in/regional/andhra-pradesh/sirimanotsavam-lakhs-of-devotes-throng-vizianagaram-to-celebrate-festival-post-covid-701957",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 199494,
+  "text": 4243
+ },
+ {
+  "n": 3,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/thousands-flock-to-vizianagaram-to-witness-sirimanotsavam-1830386",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 368148,
+  "text": 3881
+ },
+ {
+  "n": 4,
+  "url": "https://thehansindia.com/andhra-pradesh/devotional-fervour-marks-sirimanu-utsav-914687",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 909345,
+  "text": 6144
+ },
+ {
+  "n": 5,
+  "url": "https://www.incredibleindia.gov.in/en/festivals-and-events/andhra-pradesh/pydithalli-ammavari-jatara",
+  "status": 200,
+  "type": "text/html;charset=utf-8",
+  "bytes": 476665,
+  "text": 22855
+ },
+ {
+  "n": 6,
+  "url": "https://en.vikaspedia.in/viewcontent/aspirational-districts/andhra-pradesh/vizianagaram/know-your-district/places-to-visit-in-vizianagaram-district?lgn=en",
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "n": 7,
+  "url": "https://yovizag.com/?p=68110",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 200635,
+  "text": 8752
+ },
+ {
+  "n": 8,
+  "url": "https://yovizag.com/?p=64702",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 194537,
+  "text": 6977
+ },
+ {
+  "n": 9,
+  "url": "https://thehansindia.com/andhra-pradesh/vizianagaram-medical-college-built-at-a-cost-of-rs-500-cr-822815",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 914241,
+  "text": 6596
+ },
+ {
+  "n": 10,
+  "url": "https://inkl.com/news/andhra-pradesh-over-3-5-lakh-devotees-witness-sirimanotsavam-procession-in-vizianagaram",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 67535,
+  "text": 7969
+ },
+ {
+  "n": 11,
+  "url": "https://bizzbuzz.news/bizz-talk/vizianagaram-industry-reeling-under-pressure-773900",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 256827,
+  "text": 3497
+ }
+]
