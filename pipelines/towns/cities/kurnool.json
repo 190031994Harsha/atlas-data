@@ -557,8 +557,8 @@
     "te": "పాత బురుజు"
    },
    "text": {
-    "en": "Look for the old tower by the road: Konda Reddy Fort. The fort dates from the 1530s; its name recalls a ruler of Alampur who was held prisoner here.",
-    "te": "రోడ్డు పక్కన పాత బురుజు కనిపిస్తోందా? అదే కొండారెడ్డి బురుజు. కోటను 1530ల్లో కట్టారు. ఇక్కడ బందీగా ఉన్న అలంపురం పాలకుడి పేరే దీనికి వచ్చింది."
+    "en": "Look for the old tower by the road: Konda Reddy Fort. The fort dates from about 1530; its name recalls a ruler of Alampur who was held prisoner here.",
+    "te": "రోడ్డు పక్కన పాత బురుజు కనిపిస్తోందా? అదే కొండారెడ్డి బురుజు. కోటను 1530 ప్రాంతంలో కట్టారు. ఇక్కడ బందీగా ఉన్న అలంపురం పాలకుడి పేరే దీనికి వచ్చింది."
    },
    "at": [
     78.04865,
@@ -569,7 +569,8 @@
    "bearing": 30,
    "pages": [
     4,
-    3
+    3,
+    0
    ],
    "spot": "o:w617360757"
   },
@@ -579,8 +580,8 @@
     "te": "హంద్రి ఒడ్డున సమాధి"
    },
    "text": {
-    "en": "Abdul Wahab Khan, who ruled Kurnool for 16 years in the 17th century, is buried here above the Handri. Next door is Osmania College, established in 1947.",
-    "te": "17వ శతాబ్దంలో 16 ఏళ్లు కర్నూలును పాలించిన అబ్దుల్ వహాబ్ ఖాన్ సమాధి ఇది, హంద్రి ఒడ్డున ఉంది. పక్కనే 1947లో ఏర్పాటైన ఉస్మానియా కళాశాల."
+    "en": "Look for the tomb of Abdul Wahab Khan, also called Gol Gummaz, on the bank of the Handri. Next door is Osmania College, established in 1947.",
+    "te": "హంద్రి ఒడ్డున అబ్దుల్ వహాబ్ ఖాన్ సమాధి కనిపిస్తోందా? దీన్ని గోల్ గుమ్మజ్ అని కూడా అంటారు. పక్కనే 1947లో ఏర్పాటైన ఉస్మానియా కళాశాల."
    },
    "at": [
     78.04656,
@@ -590,8 +591,8 @@
    "pitch": 60,
    "bearing": -20,
    "pages": [
-    11,
-    7
+    7,
+    "src:osm"
    ],
    "spot": "o:w742784121"
   },

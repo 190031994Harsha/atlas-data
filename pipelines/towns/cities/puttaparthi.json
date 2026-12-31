@@ -1,16 +1,6 @@
 {
  "places": [
   {
-   "id": "ov:ac233860-5c58-4dac-b887-b3abb043a64e",
-   "en": "Gopuram gate, Prasanthi Nilayam",
-   "te": "గోపురం గేటు, ప్రశాంతి నిలయం",
-   "k": "sight",
-   "at": [
-    77.8112,
-    14.1662
-   ]
-  },
-  {
    "id": "o:w329839526",
    "en": "Sai Kulwant Hall",
    "te": "సాయి కుల్వంత్ హాల్",
@@ -121,8 +111,8 @@
    "te": "సూపర్ స్పెషాలిటీ ఆసుపత్రి",
    "k": "health",
    "at": [
-    77.7757,
-    14.1506
+    77.777,
+    14.1519
    ],
    "about": {
     "en": "Opened on 22 November 1991.",
@@ -360,10 +350,10 @@
     "te": "ఈ ఊరి పాత పేరు ఏమిటి? గొల్లపల్లి. చిత్రావతి పక్కన ఉన్న పుట్టల వల్ల కొత్త పేరు వచ్చిందని జిల్లా యంత్రాంగం చెబుతోంది."
    },
    "at": [
-    77.8135,
+    77.8115,
     14.161
    ],
-   "zoom": 14.2,
+   "zoom": 14.5,
    "pitch": 45,
    "bearing": 0,
    "pages": [
@@ -398,8 +388,8 @@
     "te": "స్టేడియం పక్కన మ్యూజియం"
    },
    "text": {
-    "en": "Which building has a curved roof and two domes? The Chaitanya Jyoti Museum, beside the Hill View Stadium of 1985.",
-    "te": "వంపు తిరిగిన కప్పు, రెండు గుమ్మటాలు ఉన్న భవనం ఏది? 1985 నాటి హిల్ వ్యూ స్టేడియం పక్కనున్న చైతన్య జ్యోతి మ్యూజియం."
+    "en": "Which building has a wide roof between two domes? The Chaitanya Jyoti Museum, beside the Hill View Stadium of 1985.",
+    "te": "రెండు గుమ్మటాల మధ్య వెడల్పైన కప్పు ఉన్న భవనం ఏది? 1985 నాటి హిల్ వ్యూ స్టేడియం పక్కనున్న చైతన్య జ్యోతి మ్యూజియం."
    },
    "at": [
     77.8099,
@@ -442,14 +432,14 @@
     "te": "పెద్ద ఆసుపత్రి"
    },
    "text": {
-    "en": "West of the town stands the super speciality hospital, opened on 22 November 1991. Can you see how its wings curve?",
-    "te": "ఊరికి పడమరన సూపర్ స్పెషాలిటీ ఆసుపత్రి ఉంది. ఇది 1991 నవంబర్ 22న ప్రారంభమైంది. దాని భవనాల వంపు కనిపిస్తోందా?"
+    "en": "West of the town stands the super speciality hospital, opened on 22 November 1991. Can you find its group of large roofs?",
+    "te": "ఊరికి పడమరన సూపర్ స్పెషాలిటీ ఆసుపత్రి ఉంది. ఇది 1991 నవంబర్ 22న ప్రారంభమైంది. దాని పెద్ద కప్పుల వరుస కనిపిస్తోందా?"
    },
    "at": [
-    77.7768,
-    14.1518
+    77.777,
+    14.1521
    ],
-   "zoom": 16.2,
+   "zoom": 16.4,
    "pitch": 55,
    "bearing": 0,
    "pages": [
@@ -546,8 +536,8 @@
      77.8113,
      14.1662
     ],
-    "en": "Gopuram gate, Prasanthi Nilayam",
-    "te": "గోపురం గేటు, ప్రశాంతి నిలయం"
+    "en": "Prasanthi Nilayam",
+    "te": "ప్రశాంతి నిలయం"
    },
    {
     "at": [
@@ -615,6 +605,22 @@
     14.162
    ],
    "what": "The university has two entries: ov:d180240c... at [77.8126, 14.1620] and the right one, o:n3077720271, at [77.8092, 14.1632]."
+  },
+  {
+   "for": "near",
+   "at": [
+    77.8125,
+    14.16368
+   ],
+   "what": "The sign of p:puttaparthi-kodur-road (NH-342) stands on the town centre and covers it; on the map NH-342 passes about 1 to 2 km east. Better on that road, near [77.8232, 14.1725]."
+  },
+  {
+   "for": "near",
+   "at": [
+    77.777,
+    14.1519
+   ],
+   "what": "The base sign of the super speciality hospital stands about 200 m south-west of its large building at [77.7775, 14.1519]."
   },
   {
    "for": "telugu",

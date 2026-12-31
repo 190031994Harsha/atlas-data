@@ -687,10 +687,10 @@
     "te": "ఎరుపు, తెలుపు చారల వాకలపూడి లైట్‌హౌస్ ఎత్తు 45 మీటర్లు; 2004 నుంచి పనిచేస్తోంది. దూరంగా ఆగ్నేయాన సముద్రంలో 16 కి.మీ. ఇసుక దిబ్బ హోప్ ఐలాండ్ ఉంది."
    },
    "at": [
-    82.2836,
-    17.0143
+    82.2831,
+    17.0144
    ],
-   "zoom": 15.4,
+   "zoom": 15.9,
    "pitch": 60,
    "bearing": 100,
    "spot": "l:vakalapudi-lighthouse",
@@ -904,6 +904,14 @@
     16.94289
    ],
    "what": "'annamma cheruvu', 'boat club pond', 'saibaba temple' and other labels start with a small letter; 'Kalinada police department' is a misspelling."
+  },
+  {
+   "for": "near",
+   "at": [
+    82.2342,
+    16.9427
+   ],
+   "what": "Kakinada canal just east of the Jagannaickpur bridge: about eight houses stand in the water by the south bank (seen at the end of the ride). Either the canal is drawn too wide there or the houses must go."
   }
  ]
 }

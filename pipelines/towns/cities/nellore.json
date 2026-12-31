@@ -199,7 +199,11 @@
     79.9843,
     14.4696
    ],
-   "page": 5
+   "page": 4,
+   "about": {
+    "en": "Opened on 6 September 2022.",
+    "te": "2022 సెప్టెంబర్ 6న ప్రారంభమైంది."
+   }
   },
   {
    "id": "o:n1474287036",
@@ -359,7 +363,7 @@
    ]
   },
   {
-   "en": "Harinathapuram",
+   "en": "Haranathapuram",
    "te": "హరనాథపురం",
    "at": [
     79.98793,
@@ -647,14 +651,14 @@
     "te": "ట్రంకు రోడ్డు"
    },
    "text": {
-    "en": "Trunk Road runs from the statue of A.C. Subba Reddy, at the front here, south to VRC Centre. Can you find the roundabout there?",
-    "te": "ముందున్న ఏసీ సుబ్బారెడ్డి విగ్రహం నుంచి ట్రంకు రోడ్డు దక్షిణంగా వీఆర్సీ సెంటర్ దాకా వెళ్తుంది. అక్కడి రౌండ్‌అబౌట్ కనిపించిందా?"
+    "en": "Trunk Road runs south from the statue of A.C. Subba Reddy to VRC Centre. Can you find the roundabout there?",
+    "te": "ఏసీ సుబ్బారెడ్డి విగ్రహం నుంచి ట్రంకు రోడ్డు దక్షిణంగా వీఆర్సీ సెంటర్ దాకా వెళ్తుంది. అక్కడి రౌండ్‌అబౌట్ కనిపించిందా?"
    },
    "at": [
-    79.9838,
-    14.4525
+    79.983,
+    14.453
    ],
-   "zoom": 16.3,
+   "zoom": 15.8,
    "pitch": 58,
    "bearing": 190,
    "pages": [
@@ -668,8 +672,8 @@
     "te": "వీఆర్సీ సెంటర్"
    },
    "text": {
-    "en": "The crossing is named after V.R. College. Look for the open ground beside it, with the Town Hall at its north end.",
-    "te": "వీఆర్ కాలేజీ వల్లే ఈ కూడలికి ఆ పేరు. పక్కన ఉన్న మైదానం చూడండి; దాని ఉత్తరాన టౌన్ హాల్ ఉంది."
+    "en": "Look for the open ground beside VRC Centre. The Town Hall and VR High School, opened in 1875, stand along its north side.",
+    "te": "వీఆర్సీ సెంటర్ పక్కన ఉన్న మైదానం చూడండి. దాని ఉత్తరం వైపు టౌన్ హాల్, 1875లో మొదలైన వీఆర్ హైస్కూల్ ఉన్నాయి."
    },
    "at": [
     79.9828,
