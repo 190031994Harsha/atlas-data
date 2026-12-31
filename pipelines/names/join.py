@@ -161,7 +161,7 @@ def villages(hand: Path) -> tuple[dict, list]:
 
 # Names that stand in the list of villages today and are another place or broken. "" = no name until a source has one, else the census code leads to the right one.
 FIX = {f"v:{c}": None for c in "582553 579968 583600 587330 587771 583582 595992 583641 584879 592609 583468 586661 587395 581254 583210 585305 586536 586631 586671".split()}
-DROP = {"v:596252": "another village", "v:595909": "another village", "v:592574": "number of the other part", "v:929887": "broken letters", "v:929902": "number that the village does not have"}
+DROP = {"v:596252": "another village", "v:595909": "another village", "v:592574": "number of the other part", "v:929887": "broken letters", "v:929902": "number that the village does not have", "o:n1068785214": "Telugu name of another hill", "o:w116300109": "Telugu name of another structure"}
 SET = {"v:592145": ["కోడూరు - II", "wikidata P5578", "census read"], "v:930555": ["కల్లూరు", "src:osm, full stop taken off", "census read"]}
 
 
@@ -310,7 +310,7 @@ def main(hand: Path, todo_only: bool) -> None:
         for x in vt + pt: print(*x, sep=" | ")
         return
     for i, x in SET.items(): v[i] = x
-    v = {i: x for i, x in v.items() if i not in DROP}
+    v, p = ({i: x for i, x in q.items() if i not in DROP} for q in (v, p))
     head = {"about": "Telugu names: id -> [name, source, way of joining]. Ways: see join.py. A row of this file wins over an older name; an id in 'drop' loses its name.",
             "licence": "Wikidata: CC0. OpenStreetMap: ODbL 1.0. tewiki = Telugu Wikipedia, names taken as facts from titles and lists, CC BY-SA 4.0, contributors named by the article.", "retrieved": "2026-12-31", "drop": DROP}
     lines = ",\n".join(f"{json.dumps(k)}: {json.dumps(x, ensure_ascii=False)}" for k, x in sorted({**v, **p}.items()))
