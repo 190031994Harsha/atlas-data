@@ -1,0 +1,80 @@
+[
+ {
+  "n": 0,
+  "url": "https://rsdebate.nic.in/bitstream/123456789/757970/1/PQ_267_06022025_U367_p223_p226.pdf",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 280353,
+  "text": 455
+ },
+ {
+  "n": 1,
+  "url": "https://rbidocs.rbi.org.in/rdocs/Publications/PDFs/02CONTENTS267289FDC9483A419B9033649445B7C5F2.PDF",
+  "status": 200,
+  "type": "text/html",
+  "bytes": 45975,
+  "text": 232
+ },
+ {
+  "n": 2,
+  "url": "https://website.rbi.org.in/web/rbi/-/publications/table-7-state-wise-life-expectancy",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 157304,
+  "text": 12360
+ },
+ {
+  "n": 3,
+  "url": "https://website.rbi.org.in/web/rbi/-/publications/table-6-state-wise-literacy-rate",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 158863,
+  "text": 12360
+ },
+ {
+  "n": 4,
+  "url": "https://www.education.gov.in/sites/upload_files/mhrd/files/parliament_annexure_en/RSUQ_2133_en.pdf",
+  "error": "http 404"
+ },
+ {
+  "n": 5,
+  "url": "https://www.education.gov.in/sites/upload_files/mhrd/files/parliament_annexure_en/RSUQ_536_en.pdf",
+  "error": "http 404"
+ },
+ {
+  "n": 6,
+  "url": "https://www.education.gov.in/sites/upload_files/mhrd/files/parliament_annexure_en/RSUQ_2905_en.pdf",
+  "error": "http 404"
+ },
+ {
+  "n": 7,
+  "url": "https://eparlib.sansad.in/bitstream/123456789/2996349/2/AU100_a0extZ_hindi.pdf",
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "n": 8,
+  "url": "https://eparlib.sansad.in/bitstream/123456789/2996501/1/AU30_UnYLM9.pdf",
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "n": 9,
+  "url": "https://ejalshakti.gov.in/jjmreport/JJMIndia.aspx",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 163532,
+  "text": 6418
+ },
+ {
+  "n": 10,
+  "url": "https://eparlib.sansad.in/bitstream/123456789/3022366/1/AU2108_xc46tL.pdf",
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "n": 11,
+  "url": "https://rbi.org.in/scriptS/PublicationsView.aspx?id=23448",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 64624,
+  "text": 6349
+ }
+]
