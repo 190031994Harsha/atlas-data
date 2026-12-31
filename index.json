@@ -1,0 +1,63 @@
+[
+ {
+  "n": 0,
+  "url": "https://assets.thehansindia.com/andhra-pradesh/renewable-power-projects-worth-rs-25000-cr-to-be-set-up-in-ap-1015090",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 918125,
+  "text": 7692
+ },
+ {
+  "n": 1,
+  "url": "https://www.constructionworld.in/energy-infrastructure/power-and-renewable-energy/andhra-approves-rs-250-billion-green-energy-projects/80334",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 301263,
+  "text": 17537
+ },
+ {
+  "n": 2,
+  "url": "https://powerpeakdigest.com/?p=25469",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 201253,
+  "text": 7103
+ },
+ {
+  "n": 3,
+  "url": "https://solarquarter.com/2025/08/05/seci-invites-bids-for-600-mw-1200-mwh-battery-energy-storage-system-with-15-year-maintenance/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 640185,
+  "text": 11066
+ },
+ {
+  "n": 4,
+  "url": "https://swarajyamag.com/amp/story/news-brief/naidu-lays-foundation-for-seven-major-industries-worth-rs-2203-crore-in-kuppam-pitches-vision-for-100-per-cent-solar-powered-constituency",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 63694,
+  "text": 3863
+ },
+ {
+  "n": 5,
+  "url": "https://www.newsdrum.in/national/cm-naidu-lays-foundation-for-rs-2203-cr-industrial-projects-in-kuppam-10639324",
+  "error": "http 403"
+ },
+ {
+  "n": 6,
+  "url": "https://www.entrepreneur.com/en-in/news-and-trends/ace-international-raises-usd-35-mn-to-expand-dairy/500155",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 135589,
+  "text": 4661
+ },
+ {
+  "n": 7,
+  "url": "https://www.ndb.int/wp-content/uploads/2025/12/Projects_Summary-for-Public-Disclosure_SAEL.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 132653,
+  "text": 5530
+ }
+]
