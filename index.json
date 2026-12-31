@@ -1,0 +1,83 @@
+[
+ {
+  "n": 0,
+  "url": "https://eastgodavari.ap.gov.in/tourist-place/sir-arthur-cotton-museum",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 1,
+  "url": "https://eastgodavari.ap.gov.in/tourist-place/rajamahendravaram/",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 2,
+  "url": "https://eastgodavari.ap.gov.in/?p=1532",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 3,
+  "url": "https://eastgodavari.ap.gov.in/?p=3621",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 4,
+  "url": "https://en.wikipedia.org/wiki/Andhra_Paper",
+  "error": "http 404"
+ },
+ {
+  "n": 5,
+  "url": "https://en.wikipedia.org/wiki/Rajahmundry_Central_Prison",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 133583,
+  "text": 9112
+ },
+ {
+  "n": 6,
+  "url": "https://assets.thehansindia.com/andhra-pradesh/3-months-after-opening-morampudi-flyover-remains-incomplete-929132",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 907149,
+  "text": 5403
+ },
+ {
+  "n": 7,
+  "url": "https://en.wikipedia.org/wiki/Godavari_railway_station",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 202277,
+  "text": 12916
+ },
+ {
+  "n": 8,
+  "url": "https://rmc.ap.gov.in/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 2505,
+  "text": 57
+ },
+ {
+  "n": 9,
+  "url": "https://andhrapaper.com/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 55798,
+  "text": 4961
+ },
+ {
+  "n": 10,
+  "url": "https://en.wikipedia.org/wiki/Dowleswaram",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 125044,
+  "text": 8165
+ },
+ {
+  "n": 11,
+  "url": "https://www.incredibleindia.gov.in/en/andhra-pradesh/rajahmundry",
+  "status": 200,
+  "type": "text/html;charset=utf-8",
+  "bytes": 592708,
+  "text": 25531
+ }
+]
