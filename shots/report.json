@@ -1,0 +1,74 @@
+[
+ {
+  "name": "seam-6.8",
+  "ready": true,
+  "readyMs": 3715,
+  "megabytes": 5.88,
+  "kilobytes": {
+   "localhost:4173": 5600,
+   "gibs.earthdata.nasa.gov": 283
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "phone-7",
+  "ready": true,
+  "readyMs": 4492,
+  "megabytes": 6.53,
+  "kilobytes": {
+   "localhost:4173": 5916,
+   "gibs.earthdata.nasa.gov": 177,
+   "tiles.maps.eox.at": 263,
+   "tiles.mapterhorn.com": 172
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "seam-7.4",
+  "ready": true,
+  "readyMs": 2739,
+  "megabytes": 6.57,
+  "kilobytes": {
+   "localhost:4173": 6091,
+   "gibs.earthdata.nasa.gov": 221,
+   "tiles.maps.eox.at": 262
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "seam-8.0",
+  "ready": true,
+  "readyMs": 4911,
+  "megabytes": 5.93,
+  "kilobytes": {
+   "localhost:4173": 5275,
+   "gibs.earthdata.nasa.gov": 70,
+   "tiles.maps.eox.at": 332,
+   "tiles.mapterhorn.com": 250
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "seam-8.5",
+  "ready": true,
+  "readyMs": 5005,
+  "megabytes": 7.54,
+  "kilobytes": {
+   "localhost:4173": 6028,
+   "gibs.earthdata.nasa.gov": 70,
+   "tiles.maps.eox.at": 596,
+   "tiles.mapterhorn.com": 843
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ }
+]
