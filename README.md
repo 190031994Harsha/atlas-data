@@ -4,7 +4,7 @@ Programs and small published files behind Bharat Atlas, an independent 3D atlas 
 Not a government site.
 
 - `CONTRACT.md`: formats of all published files. `schemas/`: the same for machines.
-- `sources.csv`: every source with its licence. Data derived from OpenStreetMap is under the ODbL; other files name their licence in `out/catalog.json`.
+- `sources.csv`: every source with its licence. Data derived from OpenStreetMap is under the ODbL; `out/catalog.json` names the sources of each file, and the licence of each source stands in `sources.csv`.
 - `rules/no_label.yaml`: kinds of places that maps of India may not label. The build removes them.
 - `pipelines/`: how the files are made. `out/`: the small files. Tile files are in the release `tiles`.
 
