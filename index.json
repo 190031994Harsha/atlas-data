@@ -1,0 +1,83 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.rgmcet.edu.in/NAAC/2023/1.3.3/Project%20Reports/2018-19-Projects/2018-19-CE-WATER%20DISTRIBUTION%20NETWORK%20OF%20NANDYAL%20BY%20USING%20WaterGEMS%20SOFTWARE-6.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 3071569,
+  "text": 82034
+ },
+ {
+  "n": 1,
+  "url": "https://branches.hfs.in/location/andhra-pradesh/nandyal",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 41122,
+  "text": 1063
+ },
+ {
+  "n": 2,
+  "url": "https://web.archive.org/web/2025/https://nandyal.ap.gov.in/public-utilities/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 180966,
+  "text": 6710
+ },
+ {
+  "n": 3,
+  "url": "https://web.archive.org/web/2025/https://nandyal.ap.gov.in/contact-us/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 112987,
+  "text": 3355
+ },
+ {
+  "n": 4,
+  "url": "https://www.justdial.com/Nandyal/Suraj-Residency-Opp-Municipal-Office-Gandhi-Chowk/9999P8514-8514-190724173125-H8G2_BZDET",
+  "error": "TimeoutError: The read operation timed out"
+ },
+ {
+  "n": 5,
+  "url": "https://deccanchronicle.com/southern-states/andhra-pradesh/nandyal-yet-to-acquire-orderliness-of-city-cum-district-headquarters-1826255",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 369133,
+  "text": 4162
+ },
+ {
+  "n": 6,
+  "url": "https://web.archive.org/web/2025/https://nandyal.ap.gov.in/public-utility-category/postal/",
+  "error": "URLError: <urlopen error [Errno 111] Connection refused>"
+ },
+ {
+  "n": 7,
+  "url": "https://mana-raayalaseema.blogspot.com/2012/01/nine-temples-of-nandi-nava-nandulu.html",
+  "error": "http 429"
+ },
+ {
+  "n": 8,
+  "url": "https://rayalaseematoursandtravels.blogspot.com/2016/10/nava-nandis.html",
+  "error": "http 429"
+ },
+ {
+  "n": 9,
+  "url": "https://www.deccanchronicle.com/nation/in-other-news/080621/pil-opposes-rars-land-for-medical-college.html",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 367959,
+  "text": 3719
+ },
+ {
+  "n": 10,
+  "url": "https://www.inkl.com/news/move-to-allot-part-of-agri-research-station-s-lands-to-college-opposed",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 67139,
+  "text": 8304
+ },
+ {
+  "n": 11,
+  "url": "https://www.hindu-blog.com/2022/07/nine-nandi-temples-in-andhra-pradesh.html",
+  "error": "http 429"
+ }
+]
