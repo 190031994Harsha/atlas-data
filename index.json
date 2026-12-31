@@ -1,0 +1,46 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/3-day-saluru-syamalamba-festival-from-today-1879582",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 366265,
+  "text": 3478
+ },
+ {
+  "n": 1,
+  "url": "https://www.thehansindia.com/andhra-pradesh/shyamalamba-festival-returns-after-15-years-in-saluru-968540",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 914562,
+  "text": 6639
+ },
+ {
+  "n": 2,
+  "url": "https://te.wikipedia.org/wiki/\u0c2a\u0c3e\u0c32\u0c15\u0c4a\u0c02\u0c21",
+  "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 10-16: ordinal not in range(128)"
+ },
+ {
+  "n": 3,
+  "url": "https://te.wikipedia.org/wiki/\u0c38\u0c3e\u0c32\u0c42\u0c30\u0c41",
+  "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 10-15: ordinal not in range(128)"
+ },
+ {
+  "n": 4,
+  "url": "https://te.wikipedia.org/wiki/\u0c2a\u0c3e\u0c30\u0c4d\u0c35\u0c24\u0c40\u0c2a\u0c41\u0c30\u0c02",
+  "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 10-20: ordinal not in range(128)"
+ },
+ {
+  "n": 5,
+  "url": "https://parvathipurammanyam.ap.gov.in/te/",
+  "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+ },
+ {
+  "n": 6,
+  "url": "https://en.wikipedia.org/wiki/Salur_mandal",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 143374,
+  "text": 10159
+ }
+]
