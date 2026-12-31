@@ -1,0 +1,50 @@
+[
+ {
+  "n": 0,
+  "url": "https://greenkogroup.com/ap01.php",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 24450,
+  "text": 5781
+ },
+ {
+  "n": 1,
+  "url": "https://theprint.in/economy/acmes-400-mw-solar-project-sees-rapid-progress-in-andhra-pradesh/2826785",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 1853,
+  "text": 84
+ },
+ {
+  "n": 2,
+  "url": "https://newsmeter.in/nation/clean-energy-boost-andhra-approves-200-tpd-compressed-biogas-project-in-palnadu-763751",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 197960,
+  "text": 4037
+ },
+ {
+  "n": 3,
+  "url": "https://assets.thehansindia.com/andhra-pradesh/renewable-power-projects-worth-rs-25000-cr-to-be-set-up-in-ap-1015090",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 918195,
+  "text": 7713
+ },
+ {
+  "n": 4,
+  "url": "https://mercomindia.com/andhra-pradesh-greenko-solar-wind-storage/",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 62597,
+  "text": 2139
+ },
+ {
+  "n": 5,
+  "url": "https://www.nsenergybusiness.com/projects/am-green-ammonia-kakinada-project-india/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 188701,
+  "text": 9013
+ }
+]
