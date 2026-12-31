@@ -1,0 +1,33 @@
+[
+ {
+  "n": 0,
+  "url": "http://parvathipurammanyam.ap.gov.in/festival/sri-sri-sri-kota-durgamma-ammavaru/",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 1,
+  "url": "https://web.archive.org/web/2025/https://parvathipurammanyam.ap.gov.in/festival/sri-sri-sri-kota-durgamma-ammavaru/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 93708,
+  "text": 3131
+ },
+ {
+  "n": 2,
+  "url": "https://web.archive.org/web/2025/https://cdma.ap.gov.in/en/node/1194",
+  "error": "http 404"
+ },
+ {
+  "n": 3,
+  "url": "https://jainqq.org/pagetext/Epigraphia_Indica_Vol_19/032573/216",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 43171,
+  "text": 4834
+ },
+ {
+  "n": 4,
+  "url": "https://en.wikipedia.org/wiki/Panchadarla",
+  "error": "http 404"
+ }
+]
