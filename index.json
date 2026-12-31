@@ -1,0 +1,87 @@
+[
+ {
+  "n": 0,
+  "url": "https://projectstoday.com/News/Ramco-Cements-unveils-Rs-1250-cr-capacity-expansion-plan-in-Andhra-Pradesh",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 129082,
+  "text": 3271
+ },
+ {
+  "n": 1,
+  "url": "https://cemnet.com/News/story/176384/the-ramco-cements-announces-expansion-plans.html",
+  "error": "http 403"
+ },
+ {
+  "n": 2,
+  "url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/kadapa-carving-new-identity-as-cctv-manufacturing-hub-1975274",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 76957,
+  "text": 4206
+ },
+ {
+  "n": 3,
+  "url": "https://www.newprojectstracker.com/capex-news/andhra-pradesh-cabinet-clears-it-park-project-in-visakhapatnam",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 3539065,
+  "text": 260634
+ },
+ {
+  "n": 4,
+  "url": "https://www.yovizag.com/land-alloted-for-lulu-mall-in-harbour-park-visakhapatnam",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 189221,
+  "text": 6228
+ },
+ {
+  "n": 5,
+  "url": "https://propnewstime.com/getdetailsStories/MjMwOTQ=/lulu-group-revives-vizag-mall-project-with-inr-1-066-cr-plan-and-fresh-mou-with-ap-govt",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 206682,
+  "text": 18764
+ },
+ {
+  "n": 6,
+  "url": "https://newsable.asianetnews.com/india/ysrcp-to-review-tdp-govt-s-land-deals-slams-allotment-to-firm-articleshow-8rc0qyx",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 343637,
+  "text": 7604
+ },
+ {
+  "n": 7,
+  "url": "https://thehansindia.com/news/cities/vijayawada/state-emerges-as-electronics-manufacturing-hub-785144",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 912770,
+  "text": 6835
+ },
+ {
+  "n": 8,
+  "url": "https://www.dtnext.in/news/business/vayona-energy-to-scale-up-nellore-blade-manufacturing-facility",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 746880,
+  "text": 3000
+ },
+ {
+  "n": 9,
+  "url": "https://www.gktoday.in/naidu-inaugurates-jonnagiri-gold-project-lays-foundation-for-processing-plant-expansion/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 78695,
+  "text": 5943
+ },
+ {
+  "n": 10,
+  "url": "https://chemindigest.com/?p=81751",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 468112,
+  "text": 11040
+ }
+]
