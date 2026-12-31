@@ -1,0 +1,84 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/lokesh-says-orvakal-campa-cola-plant-exemplifies-aps-speed-of-doing-business-2006749",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 74426,
+  "text": 3043
+ },
+ {
+  "n": 1,
+  "url": "https://www.uniindia.com/south-india/business-ap-reliance-consumer-products/253346",
+  "status": 200,
+  "type": "text/html;charset=UTF-8",
+  "bytes": 149597,
+  "text": 3353
+ },
+ {
+  "n": 2,
+  "url": "https://www.gulte.com/political-news/443455/speed-of-doing-business-reliance-commissions-orvakal-plant-in-12-months",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 185260,
+  "text": 4469
+ },
+ {
+  "n": 3,
+  "url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/cm-opens-action-tesa-plant-in-anakapalli-urges-youth-to-skill-up-2016824",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 80661,
+  "text": 5618
+ },
+ {
+  "n": 4,
+  "url": "https://www.thehansindia.com/amp/news/cities/visakhapatnam/cm-naidu-inaugurates-action-tesas-integrated-manufacturing-facility-in-rambilli-1155033",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 61770,
+  "text": 3988
+ },
+ {
+  "n": 5,
+  "url": "https://pv-magazine.com/2026/12/14/greenko-begins-construction-of-its-1-6-gw-pumped-storage-project-in-karnataka",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 235548,
+  "text": 10099
+ },
+ {
+  "n": 6,
+  "url": "https://powerline.net.in/2026/03/16/greenko-focusing-on-large-scale-energy-storage-solutions/",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 267930,
+  "text": 13860
+ },
+ {
+  "n": 7,
+  "url": "https://cea.nic.in/wp-content/uploads/rpm_division/2024/08/Status_Report_on_Development_of_UMREPP_Solar_Parks_in_the_Country_June_2024.pdf",
+  "error": "http 404"
+ },
+ {
+  "n": 8,
+  "url": "https://www.kia.com/in/discover-kia/kia-in-india/india-plant.html",
+  "status": 200,
+  "type": "text/html",
+  "bytes": 77878,
+  "text": 4370
+ },
+ {
+  "n": 9,
+  "url": "https://cea.nic.in/api/dashboardReports/view-pdf/en/e0013ba1-180b-4e6b-9475-761598fe3842",
+  "error": "http 404"
+ },
+ {
+  "n": 10,
+  "url": "https://www.sricity.in/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 84473,
+  "text": 4424
+ }
+]
