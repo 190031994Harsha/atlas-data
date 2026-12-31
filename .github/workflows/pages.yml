@@ -89,7 +89,7 @@ jobs:
           public=(); if [ "$SITE_PUBLIC" = yes ]; then public=(--public); fi
           # Without the plain pages (about 130 MB) the site may have 845 MB; above that village pages lose the smaller census rows (about 11 MB) before nothing can be published.
           lean=(); before=$(du -sb _site | cut -f1)
-          if [ "$LEAN" = true ] || [ "$before" -gt 845000000 ]; then lean=(--lean); echo "::warning::Village pages without the smaller census rows: the site is nearly full ($((before / 1000000)) MB before the plain pages)"; fi
+          if [ "$LEAN" = true ] || [ "$before" -gt 845000000 ]; then lean=(--lean); echo "::warning::Village pages without the smaller census rows, by hand or because the site is nearly full ($((before / 1000000)) MB before the plain pages)"; fi
           python3 code/pipelines/pages/make_pages.py _site "${lean[@]}" --base-url "$BASE_URL" --data data/out --previews previews "${public[@]}"
       - name: Make the downloads and the page of sources
         run: |
