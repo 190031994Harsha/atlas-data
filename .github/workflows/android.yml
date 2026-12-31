@@ -1,0 +1,93 @@
+# Trial package of the Android app. Started by android/test/push.sh (private repository), which puts the tree on the public throw-away branches
+#   try/android-<name>   compile only: both packages and the check of what is in them (about 2 minutes)
+#   ... with a file android/ONLY (a pattern of test names) in the tree: also those tests in the emulator; pictures and report on try/android-<name>-out
+#   try/android          the same, then the emulator; pictures, report and record on the branch try/android-out
+# Release: only from try/android, by hand with release=true or with a file android/RELEASE in the tree. The key is made here and thrown away.
+name: android
+run-name: android ${{ github.ref_name }}
+on:
+  push: { branches: ["try/android", "try/android-*", "!try/android-out", "!try/android-*-out"] }
+  workflow_dispatch:
+    inputs:
+      release: { description: "put the package into the release `android`", type: boolean, default: false }
+permissions: { contents: write }
+concurrency: { group: "android-${{ github.ref_name }}", cancel-in-progress: true }
+env:
+  GRADLE: "8.14.3"
+  GRADLE_SHA256: bd71102213493060956ec229d946beee57158dbd89d0e62b91bca0fa2c5f3531
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    outputs: { release: "${{ steps.want.outputs.release }}", emulator: "${{ steps.want.outputs.emulator }}" }
+    steps:
+      - uses: actions/checkout@v7
+      - id: want
+        env: { ASKED: "${{ inputs.release }}" }
+        run: |
+          r=no; if [ "$GITHUB_REF_NAME" = try/android ] && { [ "$ASKED" = true ] || [ -f android/RELEASE ]; }; then r=yes; fi
+          echo "release=$r" >> "$GITHUB_OUTPUT"
+          e=no; if [ "$GITHUB_REF_NAME" = try/android ] || [ -f android/ONLY ]; then e=yes; fi
+          echo "emulator=$e" >> "$GITHUB_OUTPUT"
+      - name: Build
+        timeout-minutes: 9
+        run: bash android/test/build.sh
+      - name: What is in the package
+        run: python3 android/test/check.py out
+      - uses: actions/upload-artifact@v7
+        if: ${{ !cancelled() }}
+        with: { name: packages, path: out, retention-days: 90, if-no-files-found: ignore }
+  emulator:
+    needs: build
+    if: needs.build.outputs.emulator == 'yes'
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    # The old phone shows what happens there; it does not hold up a release.
+    continue-on-error: ${{ matrix.api < 33 }}
+    strategy: { fail-fast: false, matrix: { api: [35, 33] } }
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/download-artifact@v7
+        with: { name: packages, path: out }
+      - uses: actions/setup-node@v7
+        with: { node-version: 24 }
+      - name: Start the emulator
+        timeout-minutes: 10
+        run: bash android/test/emulator.sh ${{ matrix.api }}
+      - name: Try the app
+        timeout-minutes: 42
+        env: { API: "${{ matrix.api }}" }
+        run: node android/test/drive.mjs out/probe.apk "seen/api-$API"
+      - uses: actions/upload-artifact@v7
+        if: ${{ !cancelled() }}
+        with: { name: "seen-${{ matrix.api }}", path: seen, retention-days: 3, if-no-files-found: ignore }
+  collect:
+    needs: [build, emulator]
+    if: ${{ !cancelled() && needs.build.outputs.emulator == 'yes' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/download-artifact@v7
+        with: { path: got }
+      - run: pip install -q pillow
+      - name: One report (stops if the account name stands in it)
+        run: python3 android/test/collect.py got hand
+      - name: Put it on its own branch (one commit, always replaced)
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          set -euo pipefail
+          cd hand && git init -q -b out && git config user.name "Bharat Atlas" && git config user.email "builder@bharatatlas.invalid"
+          git add -A && git commit -qm "Android trial: what was seen"
+          timeout 120 git push -q --force "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}" out:refs/heads/${GITHUB_REF_NAME}-out
+  release:
+    needs: [build, emulator]
+    if: needs.build.outputs.release == 'yes'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/download-artifact@v7
+        with: { name: packages, path: out }
+      - env: { GH_TOKEN: "${{ github.token }}" }
+        run: bash android/test/release.sh out

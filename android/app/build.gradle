@@ -1,0 +1,52 @@
+plugins { id 'com.android.application' }
+
+// Given with -P: repoId (number of the public repository), site (own domain, later), probe=true (events for the tests also in the release package),
+// number (running number), keyFile + keyPass + keyAlias (a throw-away key; without one the release package stays unsigned and test/build.sh signs it).
+def given = { String name, String other -> providers.gradleProperty(name).getOrElse(other) }
+def repoId = given('repoId', '')
+def site = given('site', '')
+if (!(repoId ==~ /\d*/)) throw new GradleException('repoId must be a number, never a name')
+if (site && !(site ==~ /https:\/\/[\w.\/-]+\//)) throw new GradleException('site must be https://.../ with a slash at the end')
+if (!repoId && !site) logger.warn('Neither -PrepoId nor -Psite: the app will not find its address.')
+
+android {
+    namespace 'in.bharatatlas.trial'
+    compileSdk 36
+
+    defaultConfig {
+        applicationId 'in.bharatatlas.trial'
+        minSdk 26
+        targetSdk 36
+        versionCode given('number', '1').toInteger()
+        versionName "trial ${given('number', '1')}"
+        buildConfigField 'String', 'REPO_ID', "\"${repoId}\""
+        buildConfigField 'String', 'SITE', "\"${site}\""
+    }
+    buildFeatures { buildConfig true }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    if (project.hasProperty('keyFile')) signingConfigs {
+        trial {
+            storeFile file(project.property('keyFile'))
+            storePassword given('keyPass', '')
+            keyAlias given('keyAlias', 'trial')
+            keyPassword given('keyPass', '')
+        }
+    }
+    buildTypes {
+        debug { buildConfigField 'boolean', 'PROBE', 'true' }
+        release {
+            buildConfigField 'boolean', 'PROBE', given('probe', 'false').toBoolean().toString()
+            minifyEnabled false
+            if (project.hasProperty('keyFile')) signingConfig signingConfigs.trial
+        }
+    }
+    lint {
+        checkReleaseBuilds false
+        abortOnError false
+    }
+    // No list of libraries inside the package: there are none.
+    dependenciesInfo { includeInApk false; includeInBundle false }
+}

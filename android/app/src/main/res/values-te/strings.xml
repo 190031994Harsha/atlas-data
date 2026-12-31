@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">భారత్ అట్లాస్</string>
+    <string name="allow">కొనసాగించండి</string>
+    <string name="not_now">ఇప్పుడు వద్దు</string>
+    <string name="open_settings">సెట్టింగ్స్ తెరవండి</string>
+    <string name="why_microphone">మాట్లాడి అడగడానికి మైక్ కావాలి. మీరు బటన్ నొక్కిన తర్వాతే అది వింటుంది.</string>
+    <string name="why_camera">ఇక్కడ ఫోటో తీయడానికి కెమెరా కావాలి. కెమెరా దృశ్యం కనిపిస్తున్నప్పుడు మాత్రమే అది పని చేస్తుంది.</string>
+    <string name="blocked">మీరు ఇంతకుముందు అనుమతి ఇవ్వలేదు. ఫోన్ సెట్టింగ్స్‌లో, అనుమతుల కింద, ఇవ్వవచ్చు.</string>
+    <string name="no_net">మొదటిసారి తెరవడానికి ఇంటర్నెట్ కావాలి. కనెక్షన్ రాగానే మ్యాప్ దానంతట అదే తెరుచుకుంటుంది.</string>
+    <string name="later">ప్రస్తుతం చాలా ఫోన్‌లు ఒకేసారి అడుగుతున్నాయి. కొన్ని నిమిషాల్లో యాప్ దానంతట అదే మళ్లీ ప్రయత్నిస్తుంది.</string>
+    <string name="no_page">ఇంటర్నెట్ లేకుండా ఈ పేజీ తెరవలేము. కనెక్షన్ రాగానే దానంతట అదే తెరుచుకుంటుంది.</string>
+    <string name="again">మళ్లీ ప్రయత్నించండి</string>
+    <string name="too_old">ఈ ఫోన్‌లోని “Android System WebView” పాతది, మ్యాప్ తెరుచుకోదు. దాన్ని (లేదా Chrome) అప్‌డేట్ చేసి, యాప్‌ను మళ్లీ తెరవండి.</string>
+    <string name="update">అప్‌డేట్ చేయండి</string>
+    <string name="broken">మ్యాప్ చాలాసార్లు ఆగిపోయింది. ఫోన్‌లో మెమరీ తక్కువగా ఉండవచ్చు. ఇతర యాప్‌లను మూసి మళ్లీ ప్రయత్నించండి.</string>
+    <string name="saved">Downloadsలో సేవ్ అయింది</string>
+    <string name="not_saved">సేవ్ కాలేదు</string>
+    <string name="no_app">దీన్ని తెరిచే యాప్ ఈ ఫోన్‌లో లేదు</string>
+</resources>
