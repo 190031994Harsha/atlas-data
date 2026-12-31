@@ -1,0 +1,23 @@
+[
+ {
+  "n": 0,
+  "url": "https://rsdebate.nic.in/bitstream/123456789/757829/1/PQ_267_03022025_U32_p199_p200.pdf",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 280353,
+  "text": 455
+ },
+ {
+  "n": 1,
+  "url": "https://eparlib.nic.in/bitstream/123456789/2981053/1/AU541_3uL6JH.pdf",
+  "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+ },
+ {
+  "n": 2,
+  "url": "https://theprint.in/india/governance/15-airports-by-2031-more-andhras-grand-roadmap-to-become-a-strategic-aviation-hub-of-the-south/2987204/",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 1853,
+  "text": 84
+ }
+]
