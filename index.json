@@ -1,0 +1,33 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.wikidata.org/wiki/Q485550",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 133727,
+  "text": 4831
+ },
+ {
+  "n": 1,
+  "url": "https://hub.toolforge.org/enwiki:Chilika_Lake?site=wikidata",
+  "error": "robots.txt says no"
+ },
+ {
+  "n": 2,
+  "url": "https://hub.toolforge.org/enwiki:Chilika_Lake?format=json",
+  "error": "robots.txt says no"
+ },
+ {
+  "n": 3,
+  "url": "https://hub.toolforge.org/enwiki:Chilika_Lake",
+  "error": "robots.txt says no"
+ },
+ {
+  "n": 4,
+  "url": "https://www.wikidata.org/wiki/Q191314",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 259750,
+  "text": 9505
+ }
+]
