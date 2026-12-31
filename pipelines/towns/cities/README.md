@@ -21,3 +21,5 @@ published heights in `out/towns/fixes.json` (ids `c-...`), the places in `out/se
 - `page`: number in `pages`, or an id of `sources.csv` such as `"src:osm"`. A page counts only if it was opened.
 - `tall`: only named houses that the public uses or offices, malls, hotels, hospitals; no homes. `floors` or `height` (m) published on the page. `"measured": true` with `height` = from the satellite, without `page`.
 - `mistakes`: faults of the general program (`for`: near, tiles, far, landmarks2, telugu); not published in `out/`.
+
+Heights of the streets of a ride: `heights.py` -> `heights.json` (run it after changing a ride).

@@ -221,6 +221,8 @@ def main():
         for b in bad: print("   ", b)
         if bad: failed += 1; continue
         if o.check: continue
+        high = read(HERE / "heights.json").get(slug)   # heights.py; the camera needs them until the map knows the land
+        line = {**line, **({"h": high} if high else {})}
         cite = lambda x: x if isinstance(x, int) else {"src": x}  # noqa: E731
         clean = lambda d, *keys: {k: d[k] for k in keys if d.get(k) not in (None, "", {})}  # noqa: E731
         dump(target, {

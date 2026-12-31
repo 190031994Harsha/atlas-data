@@ -157,7 +157,7 @@
   {
    "id": "o:w758926890",
    "en": "Government General Hospital",
-   "te": "ప్రభుత్వ ఆసుపత్రి",
+   "te": "ప్రభుత్వ సర్వజన ఆసుపత్రి",
    "k": "health",
    "at": [
     81.13867,
@@ -465,7 +465,7 @@
  "facts": [
   {
    "en": "The English founded a settlement here in 1611. It was their headquarters until they moved to Madras in 1641.",
-   "te": "ఇంగ్లీషువారు 1611లో ఇక్కడ స్థిరపడ్డారు. 1641లో మద్రాసుకు మారేవరకు వారి ప్రధాన కేంద్రం ఇదే.",
+   "te": "ఇంగ్లీషువారు 1611లో ఇక్కడ స్థావరం ఏర్పాటు చేశారు. 1641లో మద్రాసుకు మారేవరకు వారి ప్రధాన కేంద్రం ఇదే.",
    "as_of": "1641",
    "kind": "official",
    "page": 0
@@ -537,7 +537,7 @@
    },
    "text": {
     "en": "This quarter, Valandapalem, is named after the Dutch, who sold Kalamkari cloth overseas; their cemetery is still kept here. Parasupeta, elsewhere in town, is named after the French.",
-    "te": "కలంకారీ వస్త్రాలను విదేశాలకు పంపిన డచ్చివారి వల్ల ఈ వలందపాలానికి ఆ పేరు వచ్చింది. వారి శ్మశానవాటిక ఇప్పటికీ ఇక్కడ ఉంది. ఊళ్లోని పరాసుపేట పేరు ఫ్రెంచివారి వల్ల వచ్చింది."
+    "te": "కలంకారీ వస్త్రాలను విదేశాలకు పంపిన డచ్చివారి వల్ల ఈ వలందపాలేనికి ఆ పేరు వచ్చింది. వారి శ్మశానవాటిక ఇప్పటికీ ఇక్కడ ఉంది. ఊళ్లోని పరాసుపేట పేరు ఫ్రెంచివారి వల్ల వచ్చింది."
    },
    "at": [
     81.144,
@@ -692,7 +692,7 @@
      16.176
     ],
     "en": "Government General Hospital",
-    "te": "ప్రభుత్వ ఆసుపత్రి"
+    "te": "ప్రభుత్వ సర్వజన ఆసుపత్రి"
    },
    {
     "at": [
