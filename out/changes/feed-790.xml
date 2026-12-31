@@ -2,12 +2,22 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
  <id>urn:bharat-atlas:changes:790</id>
  <title>Bharat Atlas: what changed, Markapuram | భారత్ అట్లాస్: ఏం మారింది, మార్కాపురం</title>
- <updated>2026-12-23T00:00:00+05:30</updated>
+ <updated>2026-12-31T00:00:00+05:30</updated>
  <author>
   <name>Bharat Atlas</name>
  </author>
  <link rel="self" type="application/atom+xml" href="feed-790.xml" />
  <link rel="alternate" type="text/html" href="../../#s=d:790" />
+ <entry>
+  <id>urn:bharat-atlas:change:farm-solar-plants-markapuram-kusum:added:2026-12-31</id>
+  <title>Solar plants for farm pumps around Tripurantakam: added to the atlas | త్రిపురాంతకం పరిసరాల్లో వ్యవసాయ పంపులకు సోలార్ ప్లాంట్లు: అట్లాస్‌లో చేర్చాం</title>
+  <updated>2026-12-31T00:00:00+05:30</updated>
+  <category term="added" />
+  <link rel="alternate" type="text/html" href="../../#s=p:farm-solar-plants-markapuram-kusum" />
+  <link rel="via" href="https://news.metal.com/newscontent/R2V4HUZYWWMWYGJNAZBMRYSW73HQDLFTO7MDHZQ-smm-news-flash-andhra-pradesh-inaugurates-65-mw-solar-plant-in-715-mw-farm-power-program" title="SMM (Shanghai Metals Market), 28 December 2026" />
+  <content type="text">December 2026: added to the atlas. Compared with December 2026. Source: SMM (Shanghai Metals Market), 28 December 2026, SMM (Shanghai Metals Market).
+2026 డిసెంబర్: అట్లాస్‌లో చేర్చాం. పోల్చినది: 2026 డిసెంబర్. మూలం: SMM (Shanghai Metals Market), 28 December 2026, SMM (Shanghai Metals Market).</content>
+ </entry>
  <entry>
   <id>urn:bharat-atlas:change:blr-vijayawada-11:moved_on:2026-07</id>
   <title>Bengaluru–Vijayawada expressway, package 11 (Chandrasekharapuram to Polavaram): work 60.8% → 64.2% | బెంగళూరు–విజయవాడ ఎక్స్‌ప్రెస్‌వే, ప్యాకేజీ 11: పని 60.8% → 64.2%</title>

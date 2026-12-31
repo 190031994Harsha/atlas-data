@@ -180,6 +180,16 @@ if bare:
     print("without Telugu:", len(bare), sorted({(b[1], b[2]) for b in bare})[:20])
 
 
+# 9. The facts opened again (reopened.py): every row of the file that asks for something has an entry in the table, and the new state is in the build
+import joined, reopened  # noqa: E402,E401
+assert reopened.numbers() == {r[0] for r in reopened.ROWS} and len(reopened.numbers()) == 29
+failed = [(no, id_, what, key) for no, id_, what, key, new in reopened.ROWS if not reopened.holds(item["p:" + id_], what, key, new)]
+assert not failed, failed
+assert not [k for k in [*joined.JOIN, *joined.LEFT_OUT] if "p:" + k in item]  # joined or left out: never a second entry
+assert item["p:upper-sileru-psp"]["status"] == "construction" and item["p:upper-sileru-psp"]["target"]["date"] == "2029-02"
+assert not [e["id"] for e in item.values() if e["status"] == "cancelled" and (e.get("target") or e.get("future"))]
+
+
 def reading():
     """An invented reading round, in memory."""
     src = lambda n, day, kind="press": {"url": f"https://{n}.test/x", "publisher": n, "date": day, "type": kind}  # noqa: E731

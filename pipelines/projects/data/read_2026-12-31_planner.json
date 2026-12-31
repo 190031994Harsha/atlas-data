@@ -1,0 +1,281 @@
+{
+ "collected": "2026-12-31",
+ "how": "Answers of the planner of 31 December 2026 (docs/council/_ask-laptop.md in the private repository, 13:45): pages opened from India by one reader and tested by a second.",
+ "entries": [
+  {
+   "slug": "nh-216h-nuzvid-laxmipuram",
+   "type": "project",
+   "name_en": "NH-216H: Nuzvid to Laxmipuram, two lanes with paved shoulders",
+   "name_te": "NH-216H: నూజివీడు నుంచి లక్ష్మీపురం వరకు రెండు వరుసల రహదారి",
+   "kind": "road",
+   "district": "Eluru",
+   "place": "Nuzvid",
+   "status": "approved",
+   "status_as_of": "2026-12-03",
+   "status_reason": "The Union road minister announced the approval on 3 December 2026. The day of the order itself stands on none of the pages read; the highway authority's list of 1 December has no work on this road.",
+   "today_en": "The Union government has approved the widening of 47 km of the highway between Nuzvid and Laxmipuram. The road minister announced it on 3 December 2026. No contract is reported.",
+   "today_te": "నూజివీడు, లక్ష్మీపురం మధ్య 47 కిలోమీటర్ల జాతీయ రహదారి విస్తరణకు కేంద్రం ఆమోదం తెలిపింది. కేంద్ర రహదారుల మంత్రి 2026 డిసెంబర్ 3న దీన్ని ప్రకటించారు. కాంట్రాక్టు ఇచ్చినట్లు నివేదికలు లేవు.",
+   "future_en": "The road is to get two lanes with paved shoulders. The pages we read give no date for the works.",
+   "future_te": "రెండు వరుసలతో పాటు ఇరువైపులా పక్కా అంచులు వేస్తారు. పనుల తేదీ చూసిన పేజీల్లో లేదు.",
+   "money": [
+    {
+     "crore": 694,
+     "what": "sanctioned",
+     "as_of": "2026-12-03",
+     "source_url": "https://newsonair.gov.in/govt-approves-%E2%82%B9694-crore-for-upgradation-of-47-km-nuzvid-laxmipuram-highway-in-andhra-pradesh/"
+    }
+   ],
+   "facts": [
+    {
+     "key": "length",
+     "value": 47,
+     "unit": "km",
+     "as_of": "2026-12-03",
+     "text": "Length of the road to be widened.",
+     "text_te": "విస్తరించే రహదారి పొడవు.",
+     "source_url": "https://newsonair.gov.in/govt-approves-%E2%82%B9694-crore-for-upgradation-of-47-km-nuzvid-laxmipuram-highway-in-andhra-pradesh/"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-03",
+     "type": "approved",
+     "text_en": "The Union road minister announces the approval.",
+     "text_te": "కేంద్ర రహదారుల మంత్రి ఆమోదాన్ని ప్రకటించారు.",
+     "source_url": "https://newsonair.gov.in/govt-approves-%E2%82%B9694-crore-for-upgradation-of-47-km-nuzvid-laxmipuram-highway-in-andhra-pradesh/"
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://newsonair.gov.in/govt-approves-%E2%82%B9694-crore-for-upgradation-of-47-km-nuzvid-laxmipuram-highway-in-andhra-pradesh/",
+     "publisher": "News On AIR (All India Radio)",
+     "date": "2026-12-03",
+     "type": "official"
+    },
+    {
+     "url": "https://swarajyamag.com/news-brief/andhra-pradesh-to-get-rs-694-crore-highway-upgrade-for-47-km-nuzvidlaxmipuram-route",
+     "publisher": "Swarajya",
+     "date": "2026-12-03",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "id": "p:raiden-infotech-india",
+   "type": "project",
+   "facts": [
+    {
+     "key": "distance",
+     "value": 120,
+     "unit": "metres",
+     "as_of": "2026-09-14",
+     "text": "Distance from the site at Adavivaram and Mudasarlova to the Mudasarlova drinking water reservoir (about), acknowledged by the state.",
+     "text_te": "అడవివరం, ముడసర్లోవ స్థలం నుంచి ముడసర్లోవ తాగునీటి జలాశయానికి దూరం (సుమారు); రాష్ట్రం దీన్ని అంగీకరించింది.",
+     "source_url": "https://www.livelaw.in/high-court/andhra-pradesh-high-court/ap-high-court-issues-notice-pil-challenges-google-adani-data-centre-project-cites-environmental-concerns-549989"
+    },
+    {
+     "key": "distance",
+     "value": 850,
+     "unit": "metres",
+     "as_of": "2026-09-14",
+     "text": "Distance from that site to the Kambalakonda wildlife sanctuary (about), from the government's clearance portal according to the state environment authority. The petitioner says 860 metres, a certificate of the forest department 750 metres.",
+     "text_te": "ఆ స్థలం నుంచి కంబాలకొండ వన్యప్రాణి అభయారణ్యానికి దూరం (సుమారు); ప్రభుత్వ అనుమతుల పోర్టల్‌లోని లెక్క అని రాష్ట్ర పర్యావరణ సంస్థ చెప్పింది. పిటిషనర్ లెక్క 860 మీటర్లు, అటవీ శాఖ ధ్రువపత్రంలో 750 మీటర్లు.",
+     "source_url": "https://www.livelaw.in/high-court/andhra-pradesh-high-court/ap-high-court-issues-notice-pil-challenges-google-adani-data-centre-project-cites-environmental-concerns-549989"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.livelaw.in/high-court/andhra-pradesh-high-court/ap-high-court-issues-notice-pil-challenges-google-adani-data-centre-project-cites-environmental-concerns-549989",
+     "publisher": "LiveLaw",
+     "date": "2026-09-14",
+     "type": "press"
+    },
+    {
+     "url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/ngt-seeks-centres-reply-on-vizag-data-centre-clearance-1996511",
+     "publisher": "Deccan Chronicle",
+     "type": "press",
+     "date": "2026-10-16"
+    },
+    {
+     "url": "https://constructiondigital.com/news/google-builds-its-largest-overseas-ai-data-centre-in-india",
+     "publisher": "Construction Digital",
+     "type": "press",
+     "date": "2026-08-12"
+    }
+   ],
+   "disagree": [
+    {
+     "topic": "Distance from the Adavivaram campus to the wildlife sanctuary",
+     "topic_te": "అడవివరం క్యాంపస్ నుంచి వన్యప్రాణి అభయారణ్యానికి దూరం",
+     "views": [
+      {
+       "text": "About 850 metres, on the government's clearance portal according to the state environment authority.",
+       "text_te": "సుమారు 850 మీటర్లు; ప్రభుత్వ అనుమతుల పోర్టల్‌లోని లెక్క అని రాష్ట్ర పర్యావరణ సంస్థ చెప్పింది.",
+       "source_url": "https://www.livelaw.in/high-court/andhra-pradesh-high-court/ap-high-court-issues-notice-pil-challenges-google-adani-data-centre-project-cites-environmental-concerns-549989"
+      },
+      {
+       "text": "About 750 metres, and 470 metres from its protected edge zone, in the complaint to the tribunal.",
+       "text_te": "ట్రైబ్యునల్‌కు ఇచ్చిన ఫిర్యాదు ప్రకారం సుమారు 750 మీటర్లు; అభయారణ్యం రక్షిత సరిహద్దు ప్రాంతం నుంచి 470 మీటర్లు.",
+       "source_url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/ngt-seeks-centres-reply-on-vizag-data-centre-clearance-1996511"
+      },
+      {
+       "text": "860 metres.",
+       "text_te": "860 మీటర్లు.",
+       "source_url": "https://constructiondigital.com/news/google-builds-its-largest-overseas-ai-data-centre-in-india"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p:kuppam-airport",
+   "type": "project",
+   "facts": [
+    {
+     "key": "cost",
+     "value": 734,
+     "unit": "crore rupees",
+     "as_of": "2026-11-07",
+     "text": "Estimated cost of the first phase alone.",
+     "text_te": "మొదటి దశ ఒక్కదానికే అంచనా వ్యయం.",
+     "source_url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/kuppam-airport-gets-centres-site-clearance-2002425"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-11-07",
+     "type": "milestone",
+     "text_en": "The central government is reported to have cleared the site.",
+     "text_te": "స్థలానికి కేంద్రం అనుమతి ఇచ్చినట్లు నివేదిక.",
+     "source_url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/kuppam-airport-gets-centres-site-clearance-2002425"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/kuppam-airport-gets-centres-site-clearance-2002425",
+     "publisher": "Deccan Chronicle",
+     "date": "2026-11-07",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "id": "p:bulk-drug-park",
+   "type": "project",
+   "disagree": [
+    {
+     "topic": "Progress of the works",
+     "topic_te": "పనుల పురోగతి",
+     "views": [
+      {
+       "text": "The Union ministry, 6 February 2026: contracts awarded, fence finished, water pipeline being laid.",
+       "text_te": "కేంద్ర శాఖ, 2026 ఫిబ్రవరి 6: కాంట్రాక్టులు ఇచ్చారు, కంచె పూర్తయింది, నీటి పైప్‌లైన్ వేస్తున్నారు.",
+       "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2224376"
+      },
+      {
+       "text": "A business paper, 29 January 2026: hardly any progress, the shared works still have to be built.",
+       "text_te": "ఒక వ్యాపార పత్రిక, 2026 జనవరి 29: పురోగతి దాదాపు లేదు, ఉమ్మడి సదుపాయాలు ఇంకా కట్టాల్సి ఉంది.",
+       "source_url": "https://www.bizzbuzz.news/national/andhrapradesh/pollution-fears-cast-cloud-of-uncertainty-over-bulk-drug-park-1384715"
+      },
+      {
+       "text": "The parliamentary panel's report speaks of advanced stages in all three parks (April 2026).",
+       "text_te": "మూడు పార్కుల్లోనూ పనులు చాలా వరకు ముందుకెళ్లాయని పార్లమెంటరీ కమిటీ నివేదిక చెబుతోంది (2026 ఏప్రిల్).",
+       "source_url": "https://www.pharmabiz.com/NewsDetails.aspx?aid=185346&sid=1"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2224376",
+     "publisher": "Press Information Bureau, Ministry of Chemicals and Fertilizers",
+     "date": "2026-02-06",
+     "type": "official"
+    },
+    {
+     "url": "https://www.bizzbuzz.news/national/andhrapradesh/pollution-fears-cast-cloud-of-uncertainty-over-bulk-drug-park-1384715",
+     "publisher": "Bizz Buzz",
+     "date": "2026-01-29",
+     "type": "press"
+    },
+    {
+     "url": "https://www.pharmabiz.com/NewsDetails.aspx?aid=185346&sid=1",
+     "publisher": "Pharmabiz",
+     "type": "press",
+     "date": "2026-04-14"
+    }
+   ]
+  },
+  {
+   "id": "p:amaravati-capital-city",
+   "type": "project",
+   "facts": [
+    {
+     "key": "area",
+     "value": 1269,
+     "unit": "acres",
+     "as_of": "2026-05-30",
+     "text": "Land given to 114 institutions by the end of May 2026, 70 of them public and 44 private, as the municipal minister said.",
+     "text_te": "2026 మే చివరికి 114 సంస్థలకు ఇచ్చిన భూమి; వీటిలో 70 ప్రభుత్వ, 44 ప్రైవేటు సంస్థలని పురపాలక మంత్రి చెప్పారు.",
+     "source_url": "https://ntvtelugu.com/andhra-pradesh-news/amaravathi/amaravati-allocates-1269-acres-to-114-organizations-says-minister-narayana-975376.html"
+    },
+    {
+     "key": "count",
+     "value": 20,
+     "unit": "institutions",
+     "as_of": "2026-05-30",
+     "text": "Institutions whose buildings were under construction at the end of May 2026; the report does not name them.",
+     "text_te": "2026 మే చివరికి భవనాలు నిర్మాణంలో ఉన్న సంస్థలు; పేర్లు నివేదికలో లేవు.",
+     "source_url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/mumbais-film-industry-seeks-land-in-amaravati-1960030"
+    },
+    {
+     "key": "count",
+     "value": 9,
+     "unit": "institutions",
+     "as_of": "2026-05-30",
+     "text": "Institutions whose projects were counted as completed at the end of May 2026.",
+     "text_te": "2026 మే చివరికి ప్రాజెక్టులు పూర్తయినట్లు లెక్కించిన సంస్థలు.",
+     "source_url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/mumbais-film-industry-seeks-land-in-amaravati-1960030"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/mumbais-film-industry-seeks-land-in-amaravati-1960030",
+     "publisher": "Deccan Chronicle",
+     "date": "2026-05-30",
+     "type": "press"
+    },
+    {
+     "url": "https://ntvtelugu.com/andhra-pradesh-news/amaravathi/amaravati-allocates-1269-acres-to-114-organizations-says-minister-narayana-975376.html",
+     "publisher": "NTV Telugu",
+     "date": "2026-05-30",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "id": "p:veligonda",
+   "type": "project",
+   "facts": [
+    {
+     "key": "spent",
+     "value": 7983,
+     "unit": "crore rupees",
+     "as_of": "2026-08-31",
+     "text": "Given by the public broadcaster for the finished first phase. No figure for the second phase alone was found.",
+     "text_te": "పూర్తయిన మొదటి దశకు ప్రభుత్వ ప్రసార సంస్థ చెప్పిన మొత్తం. రెండో దశకు మాత్రమే లెక్క దొరకలేదు.",
+     "source_url": "https://newsonair.gov.in/andhra-pradesh-cm-n-chandrababu-naidu-inaugurates-first-phase-of-veligonda-project/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://newsonair.gov.in/andhra-pradesh-cm-n-chandrababu-naidu-inaugurates-first-phase-of-veligonda-project/",
+     "publisher": "News On AIR (All India Radio)",
+     "date": "2026-08-31",
+     "type": "official"
+    }
+   ]
+  }
+ ]
+}

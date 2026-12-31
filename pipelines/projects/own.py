@@ -27,7 +27,7 @@ ENRICH = {
                   line("2014", "milestone", "Made a national project by the AP Reorganisation Act", "జాతీయ ప్రాజెక్టుగా గుర్తింపు")],
         disagree=[{"topic": L("How much is done", "ఎంత పూర్తయింది"), "views": [
             {"text": L("MoSPI: {percent}% physical progress ({month})"), "source": MO},
-            {"text": L("State survey: overall 53.47%, works 77%, with land and resettlement counted (December 2024)"), "source": SES},
+            {"text": L("State survey: overall 53.47%; works alone 77%; land acquisition and resettlement 23% (December 2024)", "రాష్ట్ర సర్వే: మొత్తం 53.47%; పనులు మాత్రమే 77%; భూసేకరణ, పునరావాసం 23% (డిసెంబర్ 2024)"), "source": SES},
             {"text": L("Same survey, annexure 7.2: 78.64% of the work done, target 2027"), "source": SES}]}],
         problems=[{"text": L("The state's survey of 2024-25 reports 23% progress \"considering land acquisition and rehabilitation and resettlement\"; it does not explain the figure further."), "source": SES}]),
     "thotapalli-barrage": dict(name_te="తోటపల్లి బ్యారేజీ", today=L("{percent}% complete by the MoSPI report of {month}; the earliest date in the reports is {first}.", "{month} నివేదిక ప్రకారం {percent}% పూర్తి; నివేదికల్లో కనిపించిన తొలి గడువు {first}."),
@@ -75,7 +75,7 @@ def prog(date, pct, what=None, src=SES):
     return {"date": date, "percent": pct, "source": src, **({"what": L(what)} if what else {})}
 
 
-FISH = {"Sanctioned and contracted; the survey reports no work yet (November 2024).": "మంజూరై, కాంట్రాక్టు ఇచ్చారు; ఇంకా పనులు మొదలైనట్లు సర్వేలో లేదు (నవంబర్ 2024).",
+FISH = {"Sanctioned and contracted; the survey of 2024-25 names begun preparatory works only at Budagatlapalem and Pudimadaka.": "మంజూరై, కాంట్రాక్టు ఇచ్చారు; సన్నాహక పనులు మొదలైనట్లు 2024-25 సర్వే బుడగట్లపాలెం, పూడిమడకలకు మాత్రమే చెబుతోంది.",
         "Preparatory works for breakwater and roads have begun (November 2024).": "బ్రేక్‌వాటర్, రోడ్ల సన్నాహక పనులు మొదలయ్యాయి (నవంబర్ 2024)."}
 PORT_FUTURE = "The maritime board also proposes a second phase of this port by 2047."
 OWN = [
@@ -83,8 +83,8 @@ OWN = [
       promoter="Ramayapatnam Port Development Corporation (state)",
       money=[money(4929.39, "sanctioned", "2024-11")],
       timeline=[line("2020-02", "approved", "State allows a company for the port"), line("2021-07-30", "started", "Construction contract signed (₹2,634.65 crore)", "నిర్మాణ ఒప్పందం కుదిరింది (₹2,634.65 కోట్లు)")],
-      today=L("Four berths being built. By part: breakwaters 82.18%, dredging 56.80%, berths 39.15%, buildings on shore 20.84% (November 2024); no total shown.",
-              "నాలుగు బెర్తుల నిర్మాణం జరుగుతోంది. భాగాల వారీగా: బ్రేక్‌వాటర్లు 82.18%, డ్రెడ్జింగ్ 56.80%, బెర్తులు 39.15%, తీరంలోని భవనాలు 20.84% (నవంబర్ 2024); మొత్తం శాతం చూపలేదు."),
+      today=L("Four berths being built. By part: breakwaters 82.18%, dredging 56.80%, berths 39.15%, buildings on shore 20.84% (November 2024). The survey prints an overall 30.09%, the same figure as for Mulapeta.",
+              "నాలుగు బెర్తుల నిర్మాణం జరుగుతోంది. భాగాల వారీగా: బ్రేక్‌వాటర్లు 82.18%, డ్రెడ్జింగ్ 56.80%, బెర్తులు 39.15%, తీరంలోని భవనాలు 20.84% (నవంబర్ 2024). సర్వేలో మొత్తం 30.09% అని ఉంది (మూలపేటకూ అదే సంఖ్య)."),
       future={**L("Phase 1: 34.04 million tonnes a year. " + PORT_FUTURE, "మొదటి దశ: ఏడాదికి 3.4 కోట్ల టన్నులు."), "source": SES}),
     P("machilipatnam-port", "Machilipatnam port", "మచిలీపట్నం పోర్టు", "port", "Krishna", [81.2329, 16.2186], "exact", "construction", "2024-11",
       promoter="Machilipatnam port company of the state maritime board", progress=[prog("2024-11", 28.09)], money=[money(5155.73, "sanctioned", "2024-11")],
@@ -96,8 +96,8 @@ OWN = [
     P("mulapeta-port", "Mulapeta port (formerly Bhavanapadu)", "మూలపేట పోర్టు (పాత పేరు భావనపాడు)", "port", "Srikakulam", None, "district", "construction", "2024-11",
       promoter="State maritime board", money=[money(4361.91, "sanctioned", "2024-11")],
       timeline=[line("2022-08-02", "approved", "Construction contract signed (₹2,949.70 crore, 30 months)", "నిర్మాణ ఒప్పందం కుదిరింది (₹2,949.70 కోట్లు, 30 నెలలు)"), line("2023-05-31", "approved", "Environmental clearance", "పర్యావరణ అనుమతి")],
-      today=L("Four berths being built. By part: breakwaters 41.38%, dredging 41.93%, berths 31.73% (November 2024); no total shown. Land purchase was still going on.",
-              "నాలుగు బెర్తుల నిర్మాణం జరుగుతోంది. భాగాల వారీగా: బ్రేక్‌వాటర్లు 41.38%, డ్రెడ్జింగ్ 41.93%, బెర్తులు 31.73% (నవంబర్ 2024); మొత్తం శాతం చూపలేదు."),
+      today=L("Four berths being built. By part: breakwaters 41.38%, dredging 41.93%, berths 31.73% (November 2024). The survey prints an overall 30.09%, the same figure as for Ramayapatnam. Land purchase was still going on.",
+              "నాలుగు బెర్తుల నిర్మాణం జరుగుతోంది. భాగాల వారీగా: బ్రేక్‌వాటర్లు 41.38%, డ్రెడ్జింగ్ 41.93%, బెర్తులు 31.73% (నవంబర్ 2024). సర్వేలో మొత్తం 30.09% అని ఉంది (రామాయపట్నానికీ అదే సంఖ్య). భూసేకరణ ఇంకా కొనసాగుతోంది."),
       future={**L("Phase 1: 23.5 million tonnes a year. " + PORT_FUTURE, "మొదటి దశ: ఏడాదికి 2.35 కోట్ల టన్నులు."), "source": SES}),
     P("kakinada-gateway-port", "Kakinada Gateway port", "కాకినాడ గేట్‌వే పోర్టు", "port", "Kakinada", None, "district", "construction", "2024-11",
       promoter="Kakinada Gateway Port Limited", progress=[prog("2024-11", 22.57)], money=[money(2123, "estimate", "2024-11")],
@@ -119,11 +119,11 @@ OWN = [
     P(f"{s}-fishing-harbour", f"{en} fishing harbour", f"{te} ఫిషింగ్ హార్బర్", "port", d, at, "approximate", st, "2024-11",
       timeline=[line("2022-10-20", "approved", "Contract for five harbours signed (₹1,495.35 crore, 18 months)")], target=dict(date="2024-04", first_target="2024-04", source=SES), today=L(t, FISH[t]))
     for s, en, te, d, at, st, t in (
-        ("biyyaputhippa", "Biyyaputhippa", "బియ్యపుతిప్ప", "West Godavari", "Biyaputippa@West", "preparation", "Sanctioned and contracted; the survey reports no work yet (November 2024)."),
-        ("kothapatnam", "Kothapatnam", "కొత్తపట్నం", "Prakasam", "Kothapatnam@Prakasam", "preparation", "Sanctioned and contracted; the survey reports no work yet (November 2024)."),
+        ("biyyaputhippa", "Biyyaputhippa", "బియ్యపుతిప్ప", "West Godavari", "Biyaputippa@West", "preparation", "Sanctioned and contracted; the survey of 2024-25 names begun preparatory works only at Budagatlapalem and Pudimadaka."),
+        ("kothapatnam", "Kothapatnam", "కొత్తపట్నం", "Prakasam", "Kothapatnam@Prakasam", "preparation", "Sanctioned and contracted; the survey of 2024-25 names begun preparatory works only at Budagatlapalem and Pudimadaka."),
         ("pudimadaka", "Pudimadaka", "పూడిమడక", "Anakapalli", "Pudimadaka@Anakapalli", "construction", "Preparatory works for breakwater and roads have begun (November 2024)."),
         ("budagatlapalem", "Budagatlapalem", "బుడగట్లపాలెం", "Srikakulam", "Bodagutlapalem@Srikakulam", "construction", "Preparatory works for breakwater and roads have begun (November 2024)."),
-        ("vodarevu", "Vodarevu", "వాడరేవు", "Bapatla", "Vadarevu@Bapatla", "preparation", "Sanctioned and contracted; the survey reports no work yet (November 2024)."))
+        ("vodarevu", "Vodarevu", "వాడరేవు", "Bapatla", "Vadarevu@Bapatla", "preparation", "Sanctioned and contracted; the survey of 2024-25 names begun preparatory works only at Budagatlapalem and Pudimadaka."))
 ] + [
     P("dagadarthi-airport", "Dagadarthi airport", "దగదర్తి విమానాశ్రయం", "airport", "Sri Potti Sri Ramulu Nellore", "Dagadarti@Sri Potti", "approximate", "preparation", "2024-12",
       money=[money(1499.17, "estimate", "2024-12"), money(116.88, "spent", "2024-12")],
@@ -139,7 +139,7 @@ OWN = [
                          ("tadepalligudem-airport", "Tadepalligudem", "తాడేపల్లిగూడెం", "West Godavari"), ("kuppam-airport", "Kuppam", "కుప్పం", "Chittoor"), ("ongole-airport", "Ongole", "ఒంగోలు", "Prakasam"))
 ] + [
     P("bulk-drug-park", "Bulk drug park", "బల్క్ డ్రగ్ పార్క్", "industry", "Anakapalli", None, "district", "construction", "2024-12",
-      today=L("A park of 2,002 acres in the Visakhapatnam node of the industrial corridor, helped by the central Department of Pharmaceuticals. The survey calls the first group of works advanced (December 2024).", "విశాఖపట్నం పారిశ్రామిక నోడ్‌లో 2,002 ఎకరాల పార్క్; కేంద్ర ఫార్మాస్యూటికల్స్ శాఖ సాయం చేస్తోంది (డిసెంబర్ 2024).")),
+      today=L("A park of 2,002 acres in the Visakhapatnam node of the industrial corridor, helped by the central Department of Pharmaceuticals. The survey gives no progress for the park (December 2024).", "విశాఖపట్నం పారిశ్రామిక నోడ్‌లో 2,002 ఎకరాల పార్క్; కేంద్ర ఫార్మాస్యూటికల్స్ శాఖ ఆర్థిక సాయం ఉంది. పార్క్ పురోగతిని సర్వే చెప్పలేదు (డిసెంబర్ 2024).")),
     P("mallavalli-food-park", "Mallavalli mega food park", "మల్లవల్లి మెగా ఫుడ్ పార్క్", "industry", "Krishna", None, "district", "construction", "2024-12", money=[money(112.97, "estimate", "2024-12")],
       today=L("Works at the central processing centre are complete; trial run pending (December 2024).", "ప్రధాన కేంద్రం పనులు పూర్తి; ట్రయల్ రన్ మిగిలి ఉంది (డిసెంబర్ 2024).")),
     P("polavaram-hydro", "Polavaram hydropower plant, 960 MW", "పోలవరం జలవిద్యుత్ కేంద్రం, 960 మెగావాట్లు", "energy", "Eluru", [81.6736, 17.2832], "exact", "construction", "2024-12",
@@ -147,14 +147,14 @@ OWN = [
     P("upper-sileru-psp", "Upper Sileru pumped storage, 1,350 MW", "ఎగువ సీలేరు పంప్డ్ స్టోరేజ్, 1,350 మెగావాట్లు", "energy", "Alluri Sitharama Raju", None, "district", "announced", "2024-12",
       target=dict(date="2029-03", first_target=None, source=SES), today=L("Planned: eight units in 2027-28 and one in 2028-29 (December 2024).", "ప్రణాళిక: 2027-28లో ఎనిమిది యూనిట్లు, 2028-29లో ఒకటి (డిసెంబర్ 2024).")),
 ] + [
-    P(f"{s}-psp", f"{en} pumped storage, {mw:,} MW", f"{te} పంప్డ్ స్టోరేజ్, {mw:,} మెగావాట్లు", "energy", None, None, "district", "approved", "2024-12", today=L("One of six pumped storage projects approved by the state. The power company of the state and NHPC signed for five of them in September 2024.", "రాష్ట్రం ఆమోదించిన ఆరు పంప్డ్ స్టోరేజ్ ప్రాజెక్టుల్లో ఇది ఒకటి. వాటిలో ఐదింటికి రాష్ట్ర విద్యుత్ సంస్థ, ఎన్‌హెచ్‌పీసీ 2024 సెప్టెంబర్‌లో ఒప్పందం చేసుకున్నాయి."))
+    P(f"{s}-psp", f"{en} pumped storage, {mw:,} MW", f"{te} పంప్డ్ స్టోరేజ్, {mw:,} మెగావాట్లు", "energy", None, None, "district", "approved", "2024-12", today=L("One of six pumped storage projects approved by the state. The state's generation company and NHPC agreed in September 2024 on a joint venture for five new pumped storage projects; the survey does not say which.", "రాష్ట్రం ఆమోదించిన ఆరు పంప్డ్ స్టోరేజ్ ప్రాజెక్టుల్లో ఇది ఒకటి. ఐదు కొత్త పంప్డ్ స్టోరేజ్ ప్రాజెక్టుల కోసం రాష్ట్ర విద్యుత్ ఉత్పత్తి సంస్థ, ఎన్‌హెచ్‌పీసీ 2024 సెప్టెంబర్‌లో జాయింట్ వెంచర్ ఒప్పందం చేసుకున్నాయి; అవి ఏవో సర్వే చెప్పలేదు."))
     for s, en, te, mw in (("kamalapadu", "Kamalapadu", "కమలపాడు", 950), ("yaganti", "Yaganti", "యాగంటి", 1000), ("gadikota", "Gadikota", "గడికోట", 1200), ("aravetipalli", "Aravetipalli", "అరవేటిపల్లి", 1320),
                           ("deenepalli", "Deenepalli", "దీనేపల్లి", 750), ("rajupalem", "Rajupalem", "రాజుపాలెం", 800))
 ] + [
     P("amaravati-government-complex", "Amaravati government complex", "అమరావతి ప్రభుత్వ సముదాయం", "city", "Guntur", "=government", "exact", "preparation", "2026-12-23", promoter="Capital Region Development Authority (APCRDA)",
       today=L("The plan has 152 plots on 6.77 km² with a fixed floor-space index.",
               "6.77 చ.కి.మీ.లో 152 ప్లాట్లు, ప్రతి ప్లాట్‌కు అనుమతించిన అంతస్తుల సూచికతో ప్రణాళిక."),
-      future={**L("Offices, courts, assembly, culture, education and health plots with a floor-space index between 3 and 15. In the future view the plots show the possible volume by the rules, not a design.",
+      future={**L("Plots for mixed use, culture, education, health, housing and special purposes with a floor-space index between 3 and 15. In the future view the plots show the possible volume by the rules, not a design.",
                   "కార్యాలయాలు, న్యాయస్థానాలు, శాసనసభ, సంస్కృతి, విద్య, ఆరోగ్య ప్లాట్లు; అంతస్తుల సూచిక 3 నుంచి 15 వరకు. భవిష్యత్ దృశ్యంలో ఇవి నిబంధనల ప్రకారం సాధ్యమయ్యే పరిమాణాలు, డిజైన్ కాదు."), "source": GIS}),
     P("amaravati-seed-area", "Amaravati start-up (seed) area", "అమరావతి సీడ్ రాజధాని ప్రాంతం", "city", "Guntur", "=seed", "exact", "preparation", "2026-12-23", promoter="Capital Region Development Authority (APCRDA)",
       today=L("6.84 km² by the river, 51 plots in the plan.", "నది పక్కన 6.84 చ.కి.మీ., 51 ప్లాట్లు."), future={**L("Business district, town centre, education and housing plots."), "source": GIS}),
@@ -186,7 +186,7 @@ IRRIGATION = [
     ("galeru-nagari-1", "Galeru-Nagari (GNSS), phase I", "గాలేరు-నగరి, మొదటి దశ", "canal", None, 95, "2025", 256050),
     ("galeru-nagari-2", "Galeru-Nagari (GNSS), phase II", "గాలేరు-నగరి, రెండో దశ", "canal", None, 63.56, "2026", None),
     ("guru-raghavendra-lift", "GKLIS lift irrigation with micro irrigation", None, "canal", None, 96, None, 24700),
-    ("cbr-right-canal", "CBR right canal", None, "canal", None, 94.76, "closed", 33400),
+    ("cbr-right-canal", "CBR right canal", None, "canal", None, 94.76, "rest", 33400),
     ("pbc-modernisation", "Modernisation of the PBC canal system", None, "canal", None, 76, "rest", None),
     ("srbc-gorakallu", "SRBC with Gorakallu balancing reservoir", "ఎస్‌ఆర్‌బీసీ, గోరుకల్లు బ్యాలెన్సింగ్ జలాశయం", "canal", None, 91.5, "closed", 36064),
     ("pabr-stage-2", "PABR stage II", None, "canal", None, 96, "land", 42600),
@@ -237,6 +237,30 @@ IRRIGATION = [
 
 # Rows of the state's list that carry only the name of a company, although our own text says what is built: id -> name of the work. The company's name in the paper stays findable (`official_name`, `also`).
 NAMES = {
+    "renew-photovoltaics": ("ReNew solar ingot and wafer factory, Anakapalli", "ReNew సోలార్ ఇంగాట్, వేఫర్ ఫ్యాక్టరీ, అనకాపల్లి"),
+    "skicorp": ("SKICORP shoe industry park, Annamayya district", "SKICORP పాదరక్షల పారిశ్రామిక పార్కు, అన్నమయ్య జిల్లా"),
+    "jakson-integrated-solar": ("Jakson solar cell factory, Orvakal", "Jakson సోలార్ సెల్ ఫ్యాక్టరీ, ఓర్వకల్లు"),
+    "renaissance-solar-and-electronic-material": ("Renaissance solar and electronic material factory, Kurnool district", "Renaissance సౌర, ఎలక్ట్రానిక్ పదార్థాల ఫ్యాక్టరీ, కర్నూలు జిల్లా"),
+    "jai-raj-ispat": ("Jai Raj Ispat steel plant, second phase, Orvakal", "Jai Raj Ispat ఉక్కు కర్మాగారం రెండో దశ, ఓర్వకల్లు"),
+    "shyam-sel-power-sspl": ("Shyam Metalics steel projects, Nellore district", "Shyam Metalics ఉక్కు ప్రాజెక్టులు, నెల్లూరు జిల్లా"),
+    "nan-silox-greenmet": ("NAN Silox GreenMet battery recycling plant, Naidupeta", "NAN Silox GreenMet బ్యాటరీ రీసైక్లింగ్ ప్లాంటు, నాయుడుపేట"),
+    "nan-magnetech": ("NAN MagneTech magnet factory, Naidupeta", "NAN MagneTech అయస్కాంతాల ఫ్యాక్టరీ, నాయుడుపేట"),
+    "berry-alloys": ("Berry Alloys manganese and steel material works, Bobbili", "Berry Alloys మాంగనీస్, ఉక్కు ముడిపదార్థాల కర్మాగారం, బొబ్బిలి"),
+    "ravali-spinners": ("Ravali Spinners mill enlargement, West Godavari", "Ravali Spinners మిల్లు విస్తరణ, పశ్చిమ గోదావరి"),
+    "carbon-cosmo-advanced": ("Carbon Cosmo battery material factory, Naidupeta", "Carbon Cosmo బ్యాటరీ పదార్థాల ఫ్యాక్టరీ, నాయుడుపేట"),
+    "dixon-technologies-india": ("Dixon: a further factory, Tirupati", "Dixon: మరో ఫ్యాక్టరీ, తిరుపతి"),
+    "renew-vyoman-power": ("ReNew Vyoman power project with batteries", "ReNew Vyoman బ్యాటరీలతో కూడిన విద్యుత్ ప్రాజెక్టు"),
+    "aig-hospitals": ("AIG Hospitals campus, Visakhapatnam", "ఏఐజీ హాస్పిటల్స్ క్యాంపస్, విశాఖపట్నం"),
+    "om-shree-bhavana-sai": ("Hyatt hotel, Amaravati (Om Shree Bhavana Sai)", "హయత్ హోటల్, అమరావతి (Om Shree Bhavana Sai)"),
+    "gv-estates": ("GV Estates hotel, Amaravati", "GV Estates హోటల్, అమరావతి"),
+    "malaxmi-infra-ventures-india": ("Malaxmi Infra Ventures hotel, Amaravati", "Malaxmi Infra Ventures హోటల్, అమరావతి"),
+    "rainbow-children-hospital": ("Rainbow Children's hospital, Amaravati", "రెయిన్‌బో పిల్లల ఆసుపత్రి, అమరావతి"),
+    "manjeera-hotels": ("Manjeera hotel, Amaravati", "మంజీరా హోటల్, అమరావతి"),
+    "amaravati-educational-cultural-academy-dav-schoo": ("DAV School, Amaravati", "డీఏవీ పాఠశాల, అమరావతి"),
+    "punjab-national-bank": ("Punjab National Bank: office and housing, Amaravati", "పంజాబ్ నేషనల్ బ్యాంక్: కార్యాలయం, గృహాలు, అమరావతి"),
+    "southern-globe-hotels-resorts": ("Courtyard by Marriott, Amaravati", "కోర్ట్‌యార్డ్ బై మారియట్ హోటల్, అమరావతి"),
+    "dasapalla-amaravati-hotels": ("Daspalla hotel, Amaravati", "దసపల్లా హోటల్, అమరావతి"),
+    "green-park-hotels-and-resorts": ("Green Park hotel, Amaravati", "గ్రీన్ పార్క్ హోటల్, అమరావతి"),
     "reliance-industries-2": ("Reliance: 500 biogas plants", "రిలయన్స్: 500 బయోగ్యాస్ ప్లాంట్లు"),
     "reliance-industries-3": ("Reliance Industries: renewable energy", "రిలయన్స్ ఇండస్ట్రీస్: పునరుత్పాదక ఇంధనం"),  # the paper gives only the department
     "am-green-metals-and-materials": ("AM Green aluminium complex, Kakinada", "AM Green అల్యూమినియం సముదాయం, కాకినాడ"),

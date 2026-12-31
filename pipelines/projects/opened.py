@@ -9,9 +9,10 @@ import csv, difflib, hashlib, json, re
 from pathlib import Path
 from urllib.parse import urlsplit
 import derive, rules
+from joined import DISTRICTS_OF, EDIT, JOIN, KEEP, LEFT_OUT, MONEY, NO_MONEY, REPLACE, answers
 
 HERE = Path(__file__).parent
-LATER = ["opened_2026-12-31.json", "read_2026-12-31_*.json"]  # in this order, then by name
+LATER = ["opened_2026-12-31.json", "plots_2026-12-31.json", "read_2026-12-31_*.json"]  # in this order, then by name
 FILE = HERE / "data/opened_2026-12-23.json"
 MONTH = "January February March April May June July August September October November December".split()
 
@@ -152,7 +153,8 @@ def plain(t):
     """Our own way of working does not belong into texts for visitors."""
     t = FACT_TEXT.get(t, t)
     for a, b in ((r"\bopened pages\b", "pages we read"), (r"\bopened page\b", "page we read"), (r"\ban page we read\b", "a page we read"), (r"\b([Tt]he) opened (reports?)\b", r"\1 \2"), (r"in the pages opened", "in the pages we read"),
-                 (r"No page opened reports", "No page we read reports"), (r"could be opened", "was found"), (r"\bfirst promised for\b", "first named for")):
+                 (r"No page opened reports", "No page we read reports"), (r"could be opened", "was found"), (r"\bfirst promised for\b", "first named for"),
+                 (r"\bopened (pages?|reports?)\b", r"\1 we read"), (r"\b(pages?) opened\b(?! on\b)", r"\1 we read")):
         t = re.sub(a, b, t)
     return t
 
@@ -332,6 +334,7 @@ def apply(items, api):
         if e and not e.get("district") and not e.get("districts"):
             e.update({"districts": codes} if len(codes) > 1 else {"district": codes[0]})
     later(items, te, inside, api)
+    reopened.apply(items)
     for e in items:
         encyclopaedia(e)
     print("opened pages:", n, "| Telugu", sum(1 for v in te.values() if v.get("today")), "| sources", len(used))
@@ -465,14 +468,16 @@ class Round:
 
     def update(self, e, x):
         x = self.parts(e, x)
+        strict = x.get("strict")  # a figure of another thing under the same key never replaces ours
         src, kinds = make_source(x, self.day), {s["url"]: s.get("type") for s in x["sources"]}
         for s in x["sources"]:
             src(s["url"])
         central, listed, fresh = e["sec"] == "central", e["sec"] == "list", e.get("status") is None
         slug_te = self.te.get(f"{x.get('slug')}@{self.day}") or (self.te.get(x.get("slug")) if fresh else None) or {}
         if not fresh:
+            plain_row = listed and not e.get("checked")  # "announced" of the state's list is no finding about the stage: any page that tells one is better
             for f in ("status", "today", "future", "target"):
-                self.stamps.setdefault((e["id"], f), e["status_as_of"])
+                self.stamps.setdefault((e["id"], f), "" if plain_row else e["status_as_of"])
         read_on = max([d for d in (day_of(s.get("date")) for s in x["sources"]) if d and d <= self.day] + ([x["status_as_of"]] if x.get("status_as_of") else []), default=self.day)
         first = next((src(s["url"]) for s in x["sources"] if "wikipedia" not in s["url"]), src(x["sources"][0]["url"]))
 
@@ -487,7 +492,12 @@ class Round:
             if not fresh and status != e["status"]:
                 self.say(e, "status", e["status"], e["status_as_of"], "->", status, as_of, "" if x.get("today_en") else "| the text of the card is still the older one: read it")
             e["status"], e["status_as_of"] = status, as_of
+            if status == "cancelled":  # what was planned is no plan any more
+                e.pop("future", None)
+                e.pop("target", None)
             paper = next((s["url"] for s in x["sources"] if s.get("date") == as_of and "wikipedia" not in s["url"]), None)
+            if not paper and strict:  # the day is that of an event; the first paper of that day or later that is no encyclopaedia tells it
+                paper = next((s["url"] for s in sorted(x["sources"], key=lambda s: str(s.get("date") or "9")) if "wikipedia" not in s["url"] and not before(str(s.get("date") or "9999"), as_of)), None)
             e.pop("status_source", None)
             if paper:
                 e["status_source"] = src(paper)  # the paper of that day; "What changed" names it
@@ -535,7 +545,7 @@ class Round:
                 self.say(e, "money", m["what"], old[0]["crore"], "->", row["crore"])
             e["money"] = [o for o in e.get("money") or [] if o["what"] != m["what"]] + [row]
         if not x.get("money") and fresh:
-            costs = [f for f in x.get("facts") or [] if f["key"] == "cost" and f["unit"] == "crore rupees" and f.get("source_url")]
+            costs = [f for f in x.get("facts") or [] if f["key"] == "cost" and f["unit"] == "crore rupees" and f.get("source_url") and x.get("slug") not in NO_MONEY]
             if len(costs) == 1:
                 t = costs[0]["text"].lower()
                 e["money"] = [{"crore": costs[0]["value"], "what": "sanctioned" if re.search(r"sanction|approved", t) and "not an approved" not in t else "announced" if "invest" in t else "estimate", "as_of": costs[0]["as_of"], "source": src(costs[0]["source_url"])}]
@@ -543,7 +553,7 @@ class Round:
                 self.say(e, len(costs), "costs, none taken as the cost of the whole:", [c["value"] for c in costs])
 
         t = x.get("target")
-        t = {"date": t, "first_target": x.get("first_target"), "source_url": None} if isinstance(t, str) else t or {}
+        t = {"date": t, "first_target": x.get("first_target"), "source_url": next((r.get("source_url") for r in x.get("timeline") or [] if r.get("date") == t), None)} if isinstance(t, str) else t or {}
         if t.get("date") and ISO.fullmatch(t["date"]):
             of = src(t["source_url"]) if t.get("source_url") else first
             old, start = e.get("target") or {}, t.get("first_target") if ISO.fullmatch(t.get("first_target") or "") else None
@@ -592,6 +602,8 @@ class Round:
             peers = [o for o in facts if (o["key"], o["unit"]) == (f["key"], f["unit"])]
             twin = next((o for o in peers if o["value"] == f["value"]), None)
             single = twin or (peers[0] if len(peers) == 1 and f["key"] not in ("other", "sum_of_part") and self.alike(peers[0].get("note"), f["note"]) and sum((o["key"], o["unit"]) == (f["key"], f["unit"]) for o in new) == 1 and not peers[0]["source"].startswith(("src:ap-projects", "src:mospi", "src:nhai")) else None)
+            if strict and single is not None and single is not twin and (x["slug"], f["key"]) not in REPLACE:
+                single = None
             if single is None:
                 facts.append(f)
             elif before(f["as_of"], single["as_of"]):
@@ -621,13 +633,52 @@ class Round:
         e["opened"] = e["updated"] = self.day
 
 
+def prepared(x, target=None, how="all"):
+    """An entry of the rounds with facts read in India, with our own decisions (joined.py): the entry it belongs to, what is taken from it, the sum of the whole."""
+    x = {**x, "strict": True}
+    if target:
+        x["id"] = "p:" + target
+    x["facts"] = [f for f in x["facts"] if not (f["key"] == "share" and f["unit"] == "percent" and f["value"] > 100)]  # use compared with capacity is no share of anything
+    keep = {"status", "today", "future", "target"} if how == "part" else KEEP.get(x["slug"], set())
+    for k in keep:
+        for name in {"status": ("status", "status_as_of"), "target": ("target", "first_target")}.get(k, (k + "_en",)):
+            x.pop(name, None)
+    if how == "part":
+        x.pop("name_en", None)
+        x.pop("promoter", None)
+        x["money"] = []
+    if re.match(r"No further", x.get("future_en") or ""):
+        x.pop("future_en")
+    x.update(EDIT.get(x["slug"], {}))
+    if x["slug"] == "google-ai-hub-visakhapatnam":  # the size of this campus is told differently in two papers, one of them unread
+        x["timeline"] = [{**t, "text": t["text"].replace("512 MW campus", "campus")} for t in x["timeline"]]
+    for crore, what in MONEY.get(x["slug"], []):
+        f = next(f for f in x["facts"] if f["key"] == "cost" and f["value"] == crore)
+        x["money"] = [*(x.get("money") or []), {"crore": crore, "what": what, "as_of": f["as_of"], "source_url": f["source_url"]}]
+    return x
+
+
 def later(items, te, inside, api):
     stamps, have = {}, {e["id"]: e for e in items}
     for path in [p for pattern in LATER for p in sorted((HERE / "data").glob(pattern))]:
         body = json.loads(path.read_text("utf-8"))
         day = body.get("collected") or "2026-12-31"
         r = Round(day, te, stamps)
+        rows, late = [], []
         for x in body["entries"]:
+            if path.name.startswith("opened_"):
+                late += answers(x)
+            how = JOIN.get(x.get("slug"))
+            if x.get("slug") in LEFT_OUT or path.name.startswith("plots_") and not x.get("id"):
+                r.count("left out" if x.get("slug") in LEFT_OUT else "plots without an entry of ours")
+            elif not path.name.startswith(("opened_", "plots_")):
+                rows.append(x)
+            elif how:
+                rows += [prepared(x, target, how[1]) for target in how[0].split()]
+                r.log.append(f"{x['slug']}: joined with {how[0]} ({how[1]})")
+            else:
+                rows.append(prepared(x))
+        for x in rows + late:
             if x.get("type", "project") != "project" or x.get("slug") in SKIP:
                 r.count("other type or left out")
                 continue
@@ -660,6 +711,8 @@ def later(items, te, inside, api):
                     e["district"] = named[0]
                 items.append(e)
                 have[e["id"]] = e
+                if slug in DISTRICTS_OF:
+                    e.update({"districts": DISTRICTS_OF[slug]} if len(DISTRICTS_OF[slug]) > 1 else {"district": DISTRICTS_OF[slug][0]})
                 r.count("new")
             else:
                 r.count("updated")
@@ -674,6 +727,11 @@ def later(items, te, inside, api):
             print("   ", line)
 
 
+def paper(url, publisher, date, type_="press", day="2026-12-31"):
+    """Id of a single page named in a table of ours."""
+    return make_source({"sources": [{"url": url, "publisher": publisher, "date": date, "type": type_}]}, day)(url)
+
+
 def register():
     path = HERE.parents[1] / "sources.csv"
     used.setdefault("src:wikipedia-coordinates", ["src:wikipedia-coordinates", "Coordinates of places", "Wikipedia contributors", "https://en.wikipedia.org/wiki/Special:Nearby", "CC BY-SA 4.0", "Coordinates only", "2026-12-23", "data"])
@@ -685,3 +743,6 @@ def register():
             if not text.endswith("\n"):
                 f.write("\n")
             csv.writer(f, lineterminator="\n").writerows(new)
+
+
+import reopened  # noqa: E402  (it uses paper() of this file)

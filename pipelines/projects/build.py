@@ -107,6 +107,9 @@ for r in data("mospi_ap.json"):
     dates = sorted(FIRST.get(r["code"], []) + ([{"first": r["doc"], "report": last, "page": r["page"]}] if r["doc"] and r["doc"] not in {x["first"] for x in FIRST.get(r["code"], [])} else []), key=lambda x: (x["first"], x["report"]))
     use = [x for x in dates if not x.get("odd")] or dates  # a date a few months after the approval looks like a slip: shown, not used
     first, first_src = (use[0]["first"], source(use[0]["report"])) if use else (None, None)
+    promised = min(((t, m) for m, _, _, t, _ in r["series"] if t), default=None)  # earliest promise of the series: a report can print a date before the "original" one
+    if first and promised and promised[0] < first:
+        first, first_src = promised[0], source(promised[1])
     target = r["doc_revised"] or r["doc"]
     pct, open_ = r["percent"], r["percent"] < 100
     e = {"id": f"p:{slug}", "name": {"en": title}, "official_name": clean(r["name"]), "kind": kind, "status": "construction" if pct > 0 else "preparation", "status_as_of": last,
@@ -215,8 +218,9 @@ for slug, en, te, kind, dist, pct, mark, acres in own.IRRIGATION:
     if text:
         early = status == "stalled"  # the survey says only that the contract was closed: the words shown to people say no more
         e["today"] = {"en": text + (" (survey, December 2024)" if early else " (December 2024)"), **({"te": TE_REMARK[mark] + (" (సర్వే, డిసెంబర్ 2024)" if early else " (డిసెంబర్ 2024)")} if mark in TE_REMARK else {})}
+    both = (" (phases I and II together)", " (రెండు దశలు కలిపి)") if e["id"] in ("p:handri-neeva-1", "p:galeru-nagari-1") else ("", "")  # one cell of annexure 7.2 for both phases
     if acres:
-        e["future"] = {"en": f"Planned: water for {derive.grouped(acres)} acres, new or stabilised irrigation.", "te": f"ప్రణాళిక: {derive.grouped(acres)} ఎకరాలకు సాగునీరు (కొత్తది లేదా స్థిరీకరణ).", "source": SES}
+        e["future"] = {"en": f"Planned: {derive.grouped(acres)} acres of new irrigation{both[0]}. Land whose water is to be made secure stands apart in the survey.", "te": f"ప్రణాళిక: {derive.grouped(acres)} ఎకరాలకు కొత్తగా సాగునీరు{both[1]}. ఇప్పటికే సాగునీరున్న భూముల స్థిరీకరణ లెక్క సర్వేలో వేరుగా ఉంది.", "source": SES}
     add(e)
 
 # 3. Highway contracts that MoSPI does not list ------------------------------------------------------------------------------------

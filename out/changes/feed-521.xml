@@ -9,6 +9,16 @@
  <link rel="self" type="application/atom+xml" href="feed-521.xml" />
  <link rel="alternate" type="text/html" href="../../#s=d:521" />
  <entry>
+  <id>urn:bharat-atlas:change:berry-alloys:status:2026-12-31</id>
+  <title>Berry Alloys manganese and steel material works, Bobbili: announced → preparation | Berry Alloys మాంగనీస్, ఉక్కు ముడిపదార్థాల కర్మాగారం, బొబ్బిలి: ప్రకటించారు → సన్నాహాలు</title>
+  <updated>2026-12-31T00:00:00+05:30</updated>
+  <category term="status" />
+  <link rel="alternate" type="text/html" href="../../#s=p:berry-alloys" />
+  <link rel="via" href="https://www.deccanchronicle.com/southern-states/andhra-pradesh/apiic-to-act-tough-against-firms-over-unpaid-land-costs-2018186" title="Deccan Chronicle, 28 December 2026" />
+  <content type="text">December 2026: announced → preparation. Compared with December 2026. Source: Deccan Chronicle, 28 December 2026, Deccan Chronicle.
+2026 డిసెంబర్: ప్రకటించారు → సన్నాహాలు. పోల్చినది: 2026 డిసెంబర్. మూలం: Deccan Chronicle, 28 December 2026, Deccan Chronicle.</content>
+ </entry>
+ <entry>
   <id>urn:bharat-atlas:change:steel-exchange-india:status:2026-12-31</id>
   <title>Steel Exchange India special steel plant, Malliveedu: approved → preparation | Steel Exchange India ప్రత్యేక ఉక్కు ప్లాంటు, మల్లివీడు: ఆమోదించారు → సన్నాహాలు</title>
   <updated>2026-12-31T00:00:00+05:30</updated>
@@ -17,6 +27,16 @@
   <link rel="via" href="https://www.thehansindia.com/news/cities/visakhapatnam/cm-naidu-lays-stone-for-steel-plant-in-vizianagaram-says-beginning-of-industrial-growth-1154869" title="The Hans India, 23 December 2026" />
   <content type="text">December 2026: approved → preparation. Compared with December 2026. Source: The Hans India, 23 December 2026, The Hans India.
 2026 డిసెంబర్: ఆమోదించారు → సన్నాహాలు. పోల్చినది: 2026 డిసెంబర్. మూలం: The Hans India, 23 December 2026, The Hans India.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:hira-electro-smelter-bobbili:added:2026-12-31</id>
+  <title>Hira Electro Smelter sinter plant, Bobbili: added to the atlas | Hira Electro Smelter సింటర్ ప్లాంటు, బొబ్బిలి: అట్లాస్‌లో చేర్చాం</title>
+  <updated>2026-12-31T00:00:00+05:30</updated>
+  <category term="added" />
+  <link rel="alternate" type="text/html" href="../../#s=p:hira-electro-smelter-bobbili" />
+  <link rel="via" href="https://www.etvbharat.com/en/business/andhra-pradesh-attracts-rs-38362-crore-investment-proposals-from-adani-kia-saint-gobain-20398-jobs-expected-enn26112102703" title="ETV Bharat, 21 November 2026" />
+  <content type="text">November 2026: added to the atlas. Compared with December 2026. Source: ETV Bharat, 21 November 2026, ETV Bharat.
+2026 నవంబర్: అట్లాస్‌లో చేర్చాం. పోల్చినది: 2026 డిసెంబర్. మూలం: ETV Bharat, 21 November 2026, ETV Bharat.</content>
  </entry>
  <entry>
   <id>urn:bharat-atlas:change:raipur-vizag-2:finished:2026-11</id>
@@ -487,25 +507,5 @@
   <link rel="via" href="https://www.mospi.gov.in/uploads/release_calendar/1772018007609_FlashReport_January_2026.pdf" title="Flash report on central sector projects, January 2026" />
   <content type="text">January 2026: date due by the month of the report moved to a later month, December 2025 → December 2026. Compared with December 2025. Source: Flash report on central sector projects, January 2026, Ministry of Statistics and Programme Implementation.
 2026 జనవరి: నివేదిక నెలలోపు ఉన్న గడువును తర్వాతి నెలకు మార్చారు, 2025 డిసెంబర్ → 2026 డిసెంబర్. పోల్చినది: 2025 డిసెంబర్. మూలం: Flash report on central sector projects, January 2026, Ministry of Statistics and Programme Implementation.</content>
- </entry>
- <entry>
-  <id>urn:bharat-atlas:change:tribal-university:moved_on:2026-01</id>
-  <title>Central Tribal University campus, phase 1: work 38% → 40% | కేంద్రీయ గిరిజన విశ్వవిద్యాలయ క్యాంపస్, మొదటి దశ: పని 38% → 40%</title>
-  <updated>2026-12-23T00:00:00+05:30</updated>
-  <category term="moved_on" />
-  <link rel="alternate" type="text/html" href="../../#s=p:tribal-university" />
-  <link rel="via" href="https://www.mospi.gov.in/uploads/release_calendar/1772018007609_FlashReport_January_2026.pdf" title="Flash report on central sector projects, January 2026" />
-  <content type="text">January 2026: work 38% → 40%. Compared with December 2025. Source: Flash report on central sector projects, January 2026, Ministry of Statistics and Programme Implementation.
-2026 జనవరి: పని 38% → 40%. పోల్చినది: 2025 డిసెంబర్. మూలం: Flash report on central sector projects, January 2026, Ministry of Statistics and Programme Implementation.</content>
- </entry>
- <entry>
-  <id>urn:bharat-atlas:change:tribal-university:moved_on:2025-12</id>
-  <title>Central Tribal University campus, phase 1: work 32% → 38% | కేంద్రీయ గిరిజన విశ్వవిద్యాలయ క్యాంపస్, మొదటి దశ: పని 32% → 38%</title>
-  <updated>2026-12-23T00:00:00+05:30</updated>
-  <category term="moved_on" />
-  <link rel="alternate" type="text/html" href="../../#s=p:tribal-university" />
-  <link rel="via" href="https://paimana-proj.mospi.gov.in/ReportPage/ViewPdf?id=1314&amp;path=Content%5CArchiveReport%5Cflash%5C2025-26%5CFlashReport_December_2025.pdf" title="Flash report on central sector projects, December 2025" />
-  <content type="text">December 2025: work 32% → 38%. Compared with November 2025. Source: Flash report on central sector projects, December 2025, Ministry of Statistics and Programme Implementation.
-2025 డిసెంబర్: పని 32% → 38%. పోల్చినది: 2025 నవంబర్. మూలం: Flash report on central sector projects, December 2025, Ministry of Statistics and Programme Implementation.</content>
  </entry>
 </feed>

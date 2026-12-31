@@ -309,7 +309,13 @@ def survey_percent(e):
             t["text"] = {"en": f"The state's survey gives {m[1]}% of the work done ({en})", "te": f"రాష్ట్ర సర్వే ప్రకారం {m[1]}% పని పూర్తి ({te})"}
 
 
+SURVEY = "src:ap-ses-2024-25"
+
+
 def run(items, who):
+    for e in items:  # an entry of the survey that carries no source of its own names the survey: no entry without a paper
+        if e["sec"] == "state" and '"source": "src:' not in json.dumps(e):
+            e["status_source"] = SURVEY
     several(items)
     for e in items:
         for step in (begun, little_spent, lapsed, named_city, survey_percent):
@@ -327,7 +333,7 @@ def run(items, who):
         done = next((x["date"] for x in e.get("timeline") or [] if x["type"] == "completed"), None)
         if e.get("completed"):
             done = e.get("completed_on")  # only a day of completion that the report prints
-        e["late_months"] = late(t.get("first_target"), t.get("date") if open_ or not done else done, e["status_as_of"], open_) if t.get("date") and not (e.get("completed") and not done) else None
+        e["late_months"] = late(t.get("first_target"), t.get("date") if open_ or not done else done, e["status_as_of"], open_) if t.get("date") and not ((e.get("completed") or e["status"] == "operating") and not done) else None  # finished on a day that no paper names: no lateness
         e["passed"] = passed(t.get("date"), open_, e["status_as_of"]) or None
         e["breaks"], e["still_since"], e["pace"] = course(e.get("progress") or [])
         if not open_:
@@ -364,7 +370,10 @@ def index_row(e):
     first_of = lambda k: next((x["date"] for x in e["timeline"] if x["type"] == k), None)  # noqa: E731
     if e["sec"] == "list":  # the sum of the state's own list, so that rows and totals agree; other sums stand in the card
         c = cost_of(e, ("announced",)) or c
-    row = {"id": e["id"], "name": e["name"], "kind": e["kind"], "status": e["status"], "at": e["at"], "position": e["position"], "district": e["district"], "percent": pr[-1]["percent"] if pr else None, "crore": c and c["crore"],
+    # the paper under the sum of this row (else of its stage): the app names it and never infers one
+    known = lambda rows: next((x["source"] for x in reversed(rows or []) if x.get("source") and "wikipedia" not in x["source"]), None)  # noqa: E731
+    paper = (c or {}).get("source") or e.get("status_source") or known(pr) or known(e.get("timeline")) or known(e.get("facts")) or known(e.get("money")) or t.get("source") or known([e.get("future") or {}])
+    row = {"id": e["id"], **({"paper": paper} if e["sec"] != "list" and paper else {}), "name": e["name"], "kind": e["kind"], "status": e["status"], "at": e["at"], "position": e["position"], "district": e["district"], "percent": pr[-1]["percent"] if pr else None, "crore": c and c["crore"],
            "target": t.get("date"), "late_months": e.get("late_months") if e["status"] not in ("operating", "cancelled") else None, "confidence": e["confidence"], "sec": e["sec"], "as_of": e["status_as_of"], "start": first_of("started"), "done": e.get("completed_on") if e.get("completed") else first_of("completed"), "completed": e.get("completed"), "first": t.get("first_target"),
            "steps": sorted({int(s["by"][:4]) for s in e.get("steps") or []}) or None, "word": e.get("word"), "flag": e.get("flag"), "passed": e.get("passed"), "checked": e.get("checked"), "group": e.get("group"), "districts": e.get("districts"), "also": e.get("also") or None}
     return {k: v for k, v in row.items() if v is not None or k in ("at", "district")}

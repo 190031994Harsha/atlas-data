@@ -1,6 +1,7 @@
 """Capital plan layers for the map from the public map service of the capital authority.
 
 python pipelines/projects/capital.py FOLDER_WITH_GEOJSON      (release `raw`, apcrda.zip)   -> out/projects/capital/*.geojson
+python pipelines/projects/capital.py plots                   only the later papers on the plots (data/plots_2026-12-31.json) -> allotments.geojson
 Not used on purpose: gas pipelines, high-voltage lines, village and parcel outlines, plot numbers.
 Possible volume of a plot: floor area = plot area x floor-space index; height = index / share of ground covered (0.4) x 3.5 m a floor.
 """
@@ -13,6 +14,53 @@ sys.path.insert(0, str(Path(__file__).parent))
 import rules
 sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
 from pipelines.common.no_label import NoLabel
+
+LATER = {  # plot in the layer of February 2025 -> the same plot in the papers read on 31 December 2026
+    "VIT-AP University": "vit-ap-campus", "Amrita University": "amrita-campus", "National Institute of Design (NID)": "nid-campus", "Employees' State Insurance Corporation (ESIC)": "esic-hospital-medical-college",
+    "Tirumala Tirupati Devasthanams (TTD)": "ttd-temple-venkatapalem", "XLRI": "xlri-campus", "Pullela Gopichand Badminton Academy": "gopichand-badminton-academy", "International cricket academy": "international-cricket-academy",
+    "Brahma Kumaris Educational Society": "brahma-kumaris-centre", "AP Non Resident Telugu Society (APNRT)": "apnrts-plot", "CITD": "citd", "Kendriya Vidyalaya 2": "kendriya-vidyalaya", "Global Indian International School": "giis-school",
+    "Civil Services Institute": "civil-services-institute", "Ryan International School": "ryan-school", "Podar International School": "podar-school", "Chinmaya Mission School": "chinmaya-school", "DAV School": "dav-school",
+    "NSM Public School": "st-mathews-school", "Daspalla Hotels": "hotel-daspalla", "Manjeera Hotel and Resort": "hotel-manjeera", "Green Park Hotels and Resorts": "hotel-green-park", "Kandhari Hotels": "hotel-kandhari",
+    "Ramakrishna Mission": "ramakrishna-mission", "NABARD": "nabard", "Bank of Baroda": "bank-of-baroda", "Bank of India": "bank-of-india", "State Bank of India": "sbi-office-housing", "Zoological Survey of India": "zoological-survey",
+    "Videsh Bhavan, Ministry of External Affairs": "videsh-bhavan", "Department of Posts": "posts-department", "IGNOU": "ignou-centre", "L&T Construction Skills Training Institute": "lt-education-plot",
+    "Canara Bank": "canara-bank", "Basavatarakam cancer foundation": "basavatarakam-cancer-hospital"}
+GIVEN_UP = {"GRT Hotels and Resorts", "Splendor Landbase, hotel"}  # reported on 30 May 2026
+
+
+def newer(features):
+    """Adds stage, stage_as_of, village, paper_acres and paper where a later paper speaks of the same plot. Same = the institution, and an area within a quarter of the one in the layer; otherwise the plot may have moved."""
+    import opened
+    rows = {e["slug"][10:]: e for e in json.loads((Path(__file__).parent / "data/plots_2026-12-31.json").read_text("utf-8"))["entries"]}
+    n, checks = 0, NoLabel()
+    for f in features:
+        p = f["properties"]
+        for k in ("stage", "stage_as_of", "village", "paper_acres", "paper"):
+            p.pop(k, None)
+        e = rows["land-allotments-total"] if p["en"] in GIVEN_UP else rows.get(LATER.get(p["en"], ""))
+        if not e:
+            continue
+        areas = [a for a in e["facts"] if a["key"] == "area" and a["unit"] == "acres"]
+        if p["en"] in GIVEN_UP:
+            s = e["sources"][0]
+            p.update(stage="cancelled", stage_as_of=e["status_as_of"], paper=opened.paper(s["url"], s["publisher"], s["date"]))
+        else:
+            a = min(areas, key=lambda a: abs(a["value"] - p["acres"]), default=None)
+            village = e["place"].split(",")[0]
+            if not a or not 0.75 <= a["value"] / p["acres"] <= 1.34 or not (rules.ok(village) and checks.name_ok(village)):
+                continue
+            s = next(s for s in e["sources"] if s["url"] == a["source_url"])
+            p.update(stage=e["status"], stage_as_of=e["status_as_of"], village=village, paper_acres=a["value"], paper=opened.paper(s["url"], s["publisher"], s["date"], s["type"]))
+        n += 1
+    opened.register()
+    print("plots with a later paper:", n, "of", len(features))
+
+
+if sys.argv[1:] == ["plots"]:
+    path = Path(__file__).resolve().parents[2] / "out/projects/capital/allotments.geojson"
+    body = json.loads(path.read_text("utf-8"))
+    newer(body["features"])
+    path.write_text(json.dumps(body, ensure_ascii=False, separators=(",", ":")), "utf-8")
+    sys.exit()
 
 SRC, OUT = Path(sys.argv[1]), Path(__file__).resolve().parents[2] / "out/projects/capital"
 OUT.mkdir(parents=True, exist_ok=True)
@@ -192,6 +240,7 @@ for f in load("AmaravatiCapitalCityLayers_25"):
     c = s.representative_point()
     allotted.append(feat(geom(s, 0.000005), id=f"allotted-{len(allotted) + 1}", en=known[0], te=known[1], group=None if raw in SLIPS else GROUPS.get(" ".join(p["category"].split())),
                          acres=round(p["area_ac"], 2), at=[round(c.x, 6), round(c.y, 6)]))
+newer(allotted)
 save("allotments", allotted, "2025-02")
 
 lines = []

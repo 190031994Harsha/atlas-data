@@ -58,6 +58,7 @@ MONTH = {m: said(f"2000-{i + 1:02d}")[1].split()[1] for i, m in enumerate(EN)}
 NAMED = "(" + "|".join(EN) + r") (20\d\d)"
 RULES = [(re.compile(p + r"\.?"), te) for p, te in (  # one sentence form each, with figures, dates and names taken over as they are
     (r"Contract awarded to (.+?)", lambda m: f"{m[1]} సంస్థకు కాంట్రాక్టు ఇచ్చారు"),
+    (r"Cost in the railway ministry's answer in the Lok Sabha of 30 December 2026, for ([\d,]+) km", lambda m: f"2026 డిసెంబర్ 30న లోక్‌సభలో రైల్వే శాఖ సమాధానంలోని వ్యయం, {m[1]} కిలోమీటర్లకు."),
     (r"([\d.]+) percent", lambda m: f"{m[1]} శాతం."),
     (r"About ([\d.]+) percent", lambda m: f"సుమారు {m[1]} శాతం."),
     (r"([\d,.]+) acres", lambda m: f"{m[1]} ఎకరాలు."),

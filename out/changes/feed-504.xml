@@ -9,6 +9,16 @@
  <link rel="self" type="application/atom+xml" href="feed-504.xml" />
  <link rel="alternate" type="text/html" href="../../#s=d:504" />
  <entry>
+  <id>urn:bharat-atlas:change:gandikota-pumped-storage-adani-1000mw:added:2026-12-31</id>
+  <title>Gandikota pumped storage plant (first project, 1,000 MW): added to the atlas | గండికోట పంప్డ్ స్టోరేజ్ ప్లాంటు (మొదటి ప్రాజెక్టు, 1,000 మెగావాట్లు): అట్లాస్‌లో చేర్చాం</title>
+  <updated>2026-12-31T00:00:00+05:30</updated>
+  <category term="added" />
+  <link rel="alternate" type="text/html" href="../../#s=p:gandikota-pumped-storage-adani-1000mw" />
+  <link rel="via" href="https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2069_tmZ7X4.pdf" title="Lok Sabha, answer of the Ministry of Power, 30 July 2026" />
+  <content type="text">July 2026: added to the atlas. Compared with December 2026. Source: Lok Sabha, answer of the Ministry of Power, 30 July 2026, Lok Sabha, answer of the Ministry of Power.
+2026 జూలై: అట్లాస్‌లో చేర్చాం. పోల్చినది: 2026 డిసెంబర్. మూలం: Lok Sabha, answer of the Ministry of Power, 30 July 2026, Lok Sabha, answer of the Ministry of Power.</content>
+ </entry>
+ <entry>
   <id>urn:bharat-atlas:change:blr-vijayawada-7:date_later:2026-11</id>
   <title>Bengaluru–Vijayawada expressway, package 7 (Audireddipalle to Mallapalle): date still ahead moved later still, April 2027 → July 2027 | బెంగళూరు–విజయవాడ ఎక్స్‌ప్రెస్‌వే, ప్యాకేజీ 7: ఇంకా గడువు మిగిలి ఉండగానే మరింత పొడిగించారు, 2027 ఏప్రిల్ → 2027 జూలై</title>
   <updated>2026-12-31T00:00:00+05:30</updated>
@@ -497,15 +507,5 @@
   <link rel="via" href="https://paimana-proj.mospi.gov.in/ReportPage/ViewPdf?id=1320&amp;path=Content%5CArchiveReport%5Cflash%5C2026-27/FlashReport_May2026.pdf" title="Flash report on central sector projects, May 2026" />
   <content type="text">May 2026: work 65.77% → 67.98%. Compared with April 2026. Source: Flash report on central sector projects, May 2026, Ministry of Statistics and Programme Implementation.
 2026 మే: పని 65.77% → 67.98%. పోల్చినది: 2026 ఏప్రిల్. మూలం: Flash report on central sector projects, May 2026, Ministry of Statistics and Programme Implementation.</content>
- </entry>
- <entry>
-  <id>urn:bharat-atlas:change:blr-vijayawada-8:moved_on:2026-05</id>
-  <title>Bengaluru–Vijayawada expressway, package 8 (Mallapalle to Kavulakuntla): work 56.01% → 58.08% | బెంగళూరు–విజయవాడ ఎక్స్‌ప్రెస్‌వే, ప్యాకేజీ 8: పని 56.01% → 58.08%</title>
-  <updated>2026-12-23T00:00:00+05:30</updated>
-  <category term="moved_on" />
-  <link rel="alternate" type="text/html" href="../../#s=p:blr-vijayawada-8" />
-  <link rel="via" href="https://paimana-proj.mospi.gov.in/ReportPage/ViewPdf?id=1320&amp;path=Content%5CArchiveReport%5Cflash%5C2026-27/FlashReport_May2026.pdf" title="Flash report on central sector projects, May 2026" />
-  <content type="text">May 2026: work 56.01% → 58.08%. Compared with April 2026. Source: Flash report on central sector projects, May 2026, Ministry of Statistics and Programme Implementation.
-2026 మే: పని 56.01% → 58.08%. పోల్చినది: 2026 ఏప్రిల్. మూలం: Flash report on central sector projects, May 2026, Ministry of Statistics and Programme Implementation.</content>
  </entry>
 </feed>

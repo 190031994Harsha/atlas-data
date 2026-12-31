@@ -114,6 +114,14 @@ def sources_of(item):
     return {"percent": last("progress"), "target": (item.get("target") or {}).get("source"), "crore": money, "status": item.get("status_source") or last("timeline") or last("progress") or money or last("facts")}
 
 
+ORDER_OF_STAGES = ["announced", "approved", "preparation", "construction", "partly_operating", "operating"]
+
+
+def finer(a, b):
+    """2028 -> 2028-08: the same promise told more exactly, not a new date."""
+    return bool(a and b) and (a.startswith(b) or b.startswith(a))
+
+
 def from_builds(old, new, full, today, against):
     """Items between two builds. An entry whose own date (as_of) did not advance was corrected by us: no item. MoSPI figures are left to the reports."""
     items, corrected = [], 0
@@ -130,9 +138,14 @@ def from_builds(old, new, full, today, against):
         if not n[4] or not o[4] or n[4] <= o[4]:
             corrected += 1
             continue
+        # What only makes the atlas more exact is no news of the project: a stage set back, a year that gets its month, the sum of another newspaper (two papers count different parts).
+        back = o[0] in ORDER_OF_STAGES and n[0] in ORDER_OF_STAGES and ORDER_OF_STAGES.index(n[0]) < ORDER_OF_STAGES.index(o[0])
+        press = lambda k: str(src[k]).startswith("src:o-")  # noqa: E731
+        if back or finer(o[2], n[2]) and o[2] != n[2] or press("crore") and o[3] != n[3]:
+            corrected += 1
         mospi = lambda k: str(src[k]).startswith("src:mospi-")  # noqa: E731
-        steps = [(percent_kind(o[1], n[1]), "percent", o[1], n[1]), (date_kind(o[2], n[2], today[:7]), "target", o[2], n[2]), (cost_kind(o[3], n[3]), "crore", o[3], n[3])]
-        if o[0] != n[0] and not mospi("status") and not (mospi("percent") and {o[0], n[0]} == {"preparation", "construction"}):  # a stage from the ministry is told by its report
+        steps = [(percent_kind(o[1], n[1]), "percent", o[1], n[1]), (None if finer(o[2], n[2]) else date_kind(o[2], n[2], today[:7]), "target", o[2], n[2]), (None if press("crore") else cost_kind(o[3], n[3]), "crore", o[3], n[3])]
+        if o[0] != n[0] and not back and not mospi("status") and not (mospi("percent") and {o[0], n[0]} == {"preparation", "construction"}):  # a stage from the ministry is told by its report
             items.append({"id": pid, "what": "status", "before": o[0], "after": n[0], "source": src["status"]})
         items += [{"id": pid, "what": k, "before": a, "after": b, "source": src[f]} for k, f, a, b in steps if k and not mospi(f)]
     items = [{**i, "against": against, "seen": today, "dated": new[i["id"]][4]} for i in items if i["source"]]  # `dated`: the day the paper speaks of

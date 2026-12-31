@@ -50,6 +50,13 @@ assert "అక్టోబర్\u200cలోపు ఉన్న 15 గడువ�
 assert c.sentence("2026-10", {"moved_on": 1})["te"].startswith("2026 అక్టోబర్\u200cలో: ఒక ప్రాజెక్టులో")
 assert c.te_in("2026-08") == "2026 ఆగస్టులో" and c.money(1234567.5) == "12,34,567.5" and c.money(300) == "300"
 
+# Corrections of the atlas are no news
+o_, n_ = {"p:x": ["construction", None, "2028", 100, "2026-10"]}, {"p:x": ["preparation", None, "2028-08", 160, "2026-12"]}
+full_ = lambda pid: {"money": [{"what": "sanctioned", "source": "src:o-a"}], "timeline": [{"source": "src:o-a"}], "target": {"source": "src:o-a"}}  # noqa: E731
+assert c.from_builds(o_, n_, full_, "2026-12-31", "2026-12-23")[0] == []
+assert [i["what"] for i in c.from_builds(o_, {"p:x": ["operating", None, "2029-02", 100, "2026-12"]}, full_, "2026-12-31", "2026-12-23")[0]] == ["status", "date_later"]
+assert [i["what"] for i in c.from_builds(o_, {"p:x": ["cancelled", None, "2028", 100, "2026-12"]}, full_, "2026-12-31", "2026-12-23")[0]] == ["status"]
+
 # Every month since October 2026 a second way: straight from the rows, in the words of the rules, without from_reports
 read = lambda n: json.loads((ROOT / f"pipelines/projects/data/{n}.json").read_text("utf-8"))  # noqa: E731
 D = read("mospi_ap") + [r for r in read("mospi_done") if "series" in r]

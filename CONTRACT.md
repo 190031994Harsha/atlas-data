@@ -274,3 +274,6 @@ other than the Survey of India outline; text or pictures copied from newspapers 
 - 2026-12-31, facts3, `out/reach/index.json` `kinds[].note` {en, te} (optional): what a kind leaves out; `care` holds no hospital for one kind of patient (maternity, fever and the like).
 - 2026-12-31, facts3, `stats/extra/season.json`: `rain_2026_change`, `rain_2026` (June to October), `drought_2026_share`, `drought_2026` (mandals declared) for 28 districts and the state.
 - 2026-12-31, facts3, `stats/state_facts.json` lines: `group` (money, work, energy, transport, homes, health, learning); `kind` may be `official`.
+- 2026-12-31, facts3, `projects/index.json` rows: `paper` = source id of the paper that gives the sum of the row (`crore`), else its stage. Missing in the state's list (always the list) and where only Wikipedia is known. The app names this paper and never infers one from `sec` or a date.
+- 2026-12-31, facts3, `projects/capital/allotments.geojson` properties: optional `stage`, `stage_as_of`, `village`, `paper_acres`, `paper` (newer paper on the same plot).
+- 2026-12-31, facts3, `changes/`: what only makes the atlas more exact (a stage set back, a year that gets its month, the sum of another newspaper) is no item.
