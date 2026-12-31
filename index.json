@@ -1,0 +1,23 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/cabinet-nod-for-dagadarthi-greenfield-airport-to-boost-nellores-economy-1929694",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 369902,
+  "text": 4317
+ },
+ {
+  "n": 1,
+  "url": "https://assets.thehansindia.com/andhra-pradesh/long-delayed-dagadarthi-airport-finally-cleared-for-takeoff-1053931",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 916633,
+  "text": 7808
+ },
+ {
+  "n": 2,
+  "url": "https://www.newindianexpress.com/states/andhra-pradesh/2026/Dec/29/two-ethanol-projects-get-environmental-clearance-in-nellore",
+  "error": "http 404"
+ }
+]
