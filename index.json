@@ -1,0 +1,95 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.maritimegateway.com/andhra-pradesh-approves-%e2%82%b91615-crore-rail-cargo-terminal-near-ramayapatnam-corridor",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 201035,
+  "text": 5866
+ },
+ {
+  "n": 1,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-clears-land-for-visakhapatnam-google-ai-hub-logistics-park-1970406",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 369602,
+  "text": 4075
+ },
+ {
+  "n": 2,
+  "url": "https://nsearchives.nseindia.com/corporate/SIGACHI_13062025084713_PressReleaseIntimation1306.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 1792564,
+  "text": 5465
+ },
+ {
+  "n": 3,
+  "url": "https://www.chettinadcement.com/wp-content/uploads/environment-reports/compliance-reports/datchepalli-works/EC-Compliance_Oct25-Mar26_Plant_Chettinad-Cement_Dachepalli_AP.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 7220082,
+  "text": 137958
+ },
+ {
+  "n": 4,
+  "url": "https://propnewstime.com/latestnewsstories/MjMwOTQ=/lulu-group-revives-vizag-mall-project-with-inr-1-066-cr-plan-and-fresh-mou-with-ap-govt",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 206682,
+  "text": 18764
+ },
+ {
+  "n": 5,
+  "url": "https://bioenergytimes.com/?p=17274",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 503625,
+  "text": 9298
+ },
+ {
+  "n": 6,
+  "url": "https://www.goodreturns.in/news/pharma-stock-gets-tor-nod-for-new-api-specialty-chemicals-facility-in-andhra-pradesh-1435603.html",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 453904,
+  "text": 8740
+ },
+ {
+  "n": 7,
+  "url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/ap-cm-chandrababu-naidu-lays-foundation-for-rs-5194-cr-green-steel-plant-in-vizianagaram-2016722",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 81193,
+  "text": 4802
+ },
+ {
+  "n": 8,
+  "url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/ap-allots-land-for-industrial-projects-in-north-andhra-1970206",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 73069,
+  "text": 2776
+ },
+ {
+  "n": 9,
+  "url": "https://themachinemaker.com/news/action-tesa-inaugurates-%e2%82%b9700-crore-manufacturing-facility-in-andhra-pradesh/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 307602,
+  "text": 6923
+ },
+ {
+  "n": 10,
+  "url": "https://www.steeltimesint.com/news/danieli-corus-receives-order-from-amns-for-new-greenfield-pellet-plant",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 36993,
+  "text": 1681
+ },
+ {
+  "n": 11,
+  "url": "https://www.amns.in/Ap",
+  "error": "URLError: <urlopen error timed out>"
+ }
+]
