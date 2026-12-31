@@ -9,7 +9,8 @@
     81.29547,
     17.11701
    ],
-   "by": "a5"
+   "by": "a5",
+   "checked_by": "a4"
   },
   {
    "id": "o:w1360619851",
@@ -20,7 +21,8 @@
     81.29429,
     17.12157
    ],
-   "by": "a5"
+   "by": "a5",
+   "checked_by": "a4"
   },
   {
    "id": "o:w1360630764",
@@ -31,7 +33,8 @@
     81.29629,
     17.12187
    ],
-   "by": "a5"
+   "by": "a5",
+   "checked_by": "a4"
   },
   {
    "id": "o:n13088333861",
@@ -42,7 +45,8 @@
     81.28955,
     17.13214
    ],
-   "by": "a5"
+   "by": "a5",
+   "checked_by": "a4"
   },
   {
    "id": "o:n13088333862",
@@ -53,7 +57,8 @@
     81.2884,
     17.13258
    ],
-   "by": "a5"
+   "by": "a5",
+   "checked_by": "a4"
   },
   {
    "id": "o:n9732119210",
@@ -64,7 +69,8 @@
     81.29424,
     17.13991
    ],
-   "by": "a5"
+   "by": "a5",
+   "checked_by": "a4"
   },
   {
    "id": "o:n13088333863",
@@ -75,7 +81,8 @@
     81.28746,
     17.13295
    ],
-   "by": "a5"
+   "by": "a5",
+   "checked_by": "a4"
   },
   {
    "id": "o:n13088396933",
@@ -86,7 +93,8 @@
     81.29846,
     17.12156
    ],
-   "by": "a5"
+   "by": "a5",
+   "checked_by": "a4"
   },
   {
    "id": "o:n13088391322",
@@ -97,7 +105,8 @@
     81.29926,
     17.12252
    ],
-   "by": "a5"
+   "by": "a5",
+   "checked_by": "a4"
   },
   {
    "id": "o:n13088470278",
@@ -108,7 +117,8 @@
     81.29544,
     17.12728
    ],
-   "by": "a5"
+   "by": "a5",
+   "checked_by": "a4"
   },
   {
    "id": "o:w1424032793",
@@ -119,7 +129,8 @@
     81.30418,
     17.12195
    ],
-   "by": "a5"
+   "by": "a5",
+   "checked_by": "a4"
   },
   {
    "id": "o:w1360641812",
@@ -130,7 +141,8 @@
     81.28439,
     17.11482
    ],
-   "by": "a5"
+   "by": "a5",
+   "checked_by": "a4"
   },
   {
    "id": "o:w1360628394",
@@ -141,7 +153,8 @@
     81.28835,
     17.11678
    ],
-   "by": "a5"
+   "by": "a5",
+   "checked_by": "a4"
   },
   {
    "id": "o:w1424032795",
@@ -152,7 +165,8 @@
     81.31254,
     17.12327
    ],
-   "by": "a5"
+   "by": "a5",
+   "checked_by": "a4"
   }
  ],
  "quarters": [
@@ -163,7 +177,8 @@
     81.27752,
     17.1447
    ],
-   "by": "a5"
+   "by": "a5",
+   "checked_by": "a4"
   },
   {
    "en": "Guravaigudem",
@@ -172,7 +187,8 @@
     81.28007,
     17.09556
    ],
-   "by": "a5"
+   "by": "a5",
+   "checked_by": "a4"
   },
   {
    "en": "Konguvarigudem",
@@ -180,7 +196,8 @@
     81.26861,
     17.10026
    ],
-   "by": "a5"
+   "by": "a5",
+   "checked_by": "a4"
   }
  ],
  "facts": [
@@ -190,7 +207,8 @@
    "as_of": "2026",
    "kind": "reported",
    "page": 0,
-   "by": "a5"
+   "by": "a5",
+   "checked_by": "a4"
   },
   {
    "en": "Jangareddygudem is one of the three revenue divisions of Eluru district, as arranged on 2 April 2022.",
@@ -198,7 +216,8 @@
    "as_of": "2022",
    "kind": "official",
    "page": 2,
-   "by": "a5"
+   "by": "a5",
+   "checked_by": "a4"
   },
   {
    "en": "The state government plans a temple tourism circuit around the town: Dwaraka Tirumala, Maddi Anjaneya Swamy, Parijatagiri and Gubbala Mangamma.",
@@ -206,7 +225,8 @@
    "as_of": "2026",
    "kind": "reported",
    "page": 3,
-   "by": "a5"
+   "by": "a5",
+   "checked_by": "a4"
   }
  ],
  "tour": [
@@ -356,10 +376,12 @@
  },
  "read": {
   "tour": {
-   "by": "a5"
+   "by": "a5",
+   "checked_by": "a4"
   },
   "ride": {
-   "by": "a5"
+   "by": "a5",
+   "checked_by": "a4"
   }
  },
  "pages": [

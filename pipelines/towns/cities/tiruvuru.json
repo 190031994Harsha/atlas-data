@@ -9,7 +9,8 @@
     80.61024,
     17.11727
    ],
-   "by": "a5"
+   "by": "a5",
+   "checked_by": "a4"
   },
   {
    "id": "o:n7116293040",
@@ -20,7 +21,8 @@
     80.61011,
     17.11447
    ],
-   "by": "a5"
+   "by": "a5",
+   "checked_by": "a4"
   },
   {
    "id": "o:n13584199303",
@@ -31,27 +33,8 @@
     80.61106,
     17.12416
    ],
-   "by": "a5"
-  },
-  {
-   "id": "o:w903019046",
-   "en": "Sri Krishna Picture Palace",
-   "k": "hall",
-   "at": [
-    80.60954,
-    17.11221
-   ],
-   "by": "a5"
-  },
-  {
-   "id": "o:w903019045",
-   "en": "Sri Venkateshwara Picture Palace",
-   "k": "hall",
-   "at": [
-    80.60955,
-    17.11249
-   ],
-   "by": "a5"
+   "by": "a5",
+   "checked_by": "a4"
   }
  ],
  "quarters": [
@@ -61,7 +44,8 @@
     80.61824,
     17.13469
    ],
-   "by": "a5"
+   "by": "a5",
+   "checked_by": "a4"
   },
   {
    "en": "PT Kotturu",
@@ -69,7 +53,8 @@
     80.60007,
     17.09299
    ],
-   "by": "a5"
+   "by": "a5",
+   "checked_by": "a4"
   }
  ],
  "facts": [
@@ -79,7 +64,8 @@
    "as_of": "2026",
    "kind": "reported",
    "page": 0,
-   "by": "a5"
+   "by": "a5",
+   "checked_by": "a4"
   },
   {
    "en": "The municipality was formed in 2011 and covers 27.67 sq km.",
@@ -87,7 +73,8 @@
    "as_of": "2011",
    "kind": "reported",
    "page": 0,
-   "by": "a5"
+   "by": "a5",
+   "checked_by": "a4"
   },
   {
    "en": "National Highway 30 runs past Tiruvuru to Vijayawada.",
@@ -95,7 +82,8 @@
    "as_of": "2026",
    "kind": "reported",
    "page": 1,
-   "by": "a5"
+   "by": "a5",
+   "checked_by": "a4"
   }
  ],
  "ride": {
@@ -136,14 +124,6 @@
    },
    {
     "at": [
-     80.609266,
-     17.1119
-    ],
-    "en": "Cinema halls",
-    "te": "సినిమా హాళ్లు"
-   },
-   {
-    "at": [
      80.609,
      17.1146
     ],
@@ -170,7 +150,8 @@
  },
  "read": {
   "ride": {
-   "by": "a5"
+   "by": "a5",
+   "checked_by": "a4"
   }
  },
  "pages": [

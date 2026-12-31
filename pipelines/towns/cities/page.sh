@@ -14,7 +14,9 @@ while [ $i -lt 200 ]; do
   case "$state" in completed*) break;; esac
 done
 echo "run $run: $state"
-t=$(mktemp -d); git fetch -q --no-tags --depth 1 origin "+refs/heads/try/$name-facts:refs/pages/$name" && git archive "refs/pages/$name" | tar -x -C "$t"   # an own ref: helpers work side by side
+t=$(mktemp -d);
+for try in 1 2 3; do git fetch -q --no-tags origin "+refs/heads/try/$name-facts:refs/pages/$name" && break; sleep $((try * 3)); done   # an own ref, no --depth: helpers work side by side and git allows one change of its shallow file at a time
+git archive "refs/pages/$name" | tar -x -C "$t"
 python3 - "$t" <<'P'
 import json, sys
 from pathlib import Path
