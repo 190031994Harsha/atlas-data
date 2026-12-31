@@ -1,0 +1,89 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.afgc.asso.fr/app/uploads/2018/05/156-Kanappan.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 522374,
+  "text": 15558
+ },
+ {
+  "n": 1,
+  "url": "https://en.wikipedia.org/wiki/Godavari_Arch_Bridge",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 228363,
+  "text": 24548
+ },
+ {
+  "n": 2,
+  "url": "https://en.wikipedia.org/wiki/Godavari_Bridge",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 185834,
+  "text": 14771
+ },
+ {
+  "n": 3,
+  "url": "https://en.wikipedia.org/wiki/Guntur_Junction_railway_station",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 224496,
+  "text": 15466
+ },
+ {
+  "n": 4,
+  "url": "https://en.wikipedia.org/wiki/Buddha_Park,_Eluru",
+  "error": "http 404"
+ },
+ {
+  "n": 5,
+  "url": "https://en.wikipedia.org/wiki/Kailasagiri",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 172246,
+  "text": 13237
+ },
+ {
+  "n": 6,
+  "url": "https://en.wikipedia.org/wiki/Nagarjunakonda",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 282373,
+  "text": 29097
+ },
+ {
+  "n": 7,
+  "url": "https://en.wikipedia.org/wiki/Dwarapudi",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 98062,
+  "text": 5361
+ },
+ {
+  "n": 8,
+  "url": "https://en.wikipedia.org/wiki/Rajahmundry_ISKCON_Temple",
+  "error": "http 404"
+ },
+ {
+  "n": 9,
+  "url": "https://en.wikipedia.org/wiki/Tallapaka",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 52057,
+  "text": 2362
+ },
+ {
+  "n": 10,
+  "url": "https://commons.wikimedia.org/wiki/File:Annamayya_at_Rajampet%2C_Kadapa_District.JPG",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 118865,
+  "text": 7243
+ },
+ {
+  "n": 11,
+  "url": "https://en.wikipedia.org/wiki/Hanuman_Junction,_Krishna_district",
+  "error": "http 404"
+ }
+]
