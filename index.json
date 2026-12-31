@@ -1,0 +1,77 @@
+[
+ {
+  "n": 0,
+  "url": "https://en.wikipedia.org/wiki/Adoni",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 288758,
+  "text": 29982
+ },
+ {
+  "n": 1,
+  "url": "https://en.wikipedia.org/wiki/Shahi_Jamia_Mosque",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 192662,
+  "text": 16205
+ },
+ {
+  "n": 2,
+  "url": "https://kurnool.ap.gov.in/?p=2811",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 3,
+  "url": "https://kurnool.ap.gov.in/?p=2809",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 4,
+  "url": "https://cdma.ap.gov.in/en/node/640",
+  "error": "http 404"
+ },
+ {
+  "n": 5,
+  "url": "https://sjcknl.edu.in/hostel/page/origin-and-history-of-adoni",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 31809,
+  "text": 5319
+ },
+ {
+  "n": 6,
+  "url": "https://cdma.ap.gov.in/sites/default/files/Adoni%20Municipality%20e-news%20letter1.pdf",
+  "error": "http 404"
+ },
+ {
+  "n": 7,
+  "url": "https://utsav.gov.in/view-event/sri-ranamandal-anjaneya-swamy-rathostavam-2",
+  "error": "http 500"
+ },
+ {
+  "n": 8,
+  "url": "https://en.wikipedia.org/wiki/Adoni_railway_station",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 177208,
+  "text": 10113
+ },
+ {
+  "n": 9,
+  "url": "https://en.wikipedia.org/wiki/Siege_of_Adoni",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 92001,
+  "text": 6359
+ },
+ {
+  "n": 10,
+  "url": "https://theadoni.blogspot.com",
+  "error": "http 429"
+ },
+ {
+  "n": 11,
+  "url": "https://kurnool.ap.gov.in/?p=31875",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ }
+]
