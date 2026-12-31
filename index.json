@@ -1,0 +1,89 @@
+[
+ {
+  "n": 0,
+  "url": "https://en.wikipedia.org/wiki/Chittoor",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 335140,
+  "text": 32086
+ },
+ {
+  "n": 1,
+  "url": "https://web.archive.org/web/2025/https://chittoor.ap.gov.in/about-district/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 129392,
+  "text": 5958
+ },
+ {
+  "n": 2,
+  "url": "https://cdma.ap.gov.in/en/node/626",
+  "error": "http 404"
+ },
+ {
+  "n": 3,
+  "url": "https://en.wikipedia.org/wiki/Chittoor_railway_station",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 159588,
+  "text": 8549
+ },
+ {
+  "n": 4,
+  "url": "https://en.wikipedia.org/wiki/Cattamanchi_Ramalinga_Reddy",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 133989,
+  "text": 12504
+ },
+ {
+  "n": 5,
+  "url": "https://krishijagran.com/news/amul-faces-fresh-controversy-regarding-ap-dairy-project/?amp=1",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 102364,
+  "text": 4752
+ },
+ {
+  "n": 6,
+  "url": "https://thesouthfirst.com/news/why-amuls-andhra-pradesh-entry-has-sparked-a-political-slugfest-with-tdp-and-ysrcp-trading-charges",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 141181,
+  "text": 10786
+ },
+ {
+  "n": 7,
+  "url": "https://web.archive.org/web/2025/https://chittoor.ap.gov.in/history/",
+  "error": "URLError: <urlopen error [Errno 111] Connection refused>"
+ },
+ {
+  "n": 8,
+  "url": "https://en.wikipedia.org/wiki/Chittoor_district",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 349422,
+  "text": 34669
+ },
+ {
+  "n": 9,
+  "url": "https://en.wikipedia.org/wiki/Gudur%E2%80%93Katpadi_branch_line",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 263423,
+  "text": 7158
+ },
+ {
+  "n": 10,
+  "url": "https://chittoor.ap.gov.in/about-district/",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 11,
+  "url": "https://en.wikipedia.org/wiki/Chittoor_Municipal_Corporation",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 152452,
+  "text": 12206
+ }
+]
