@@ -550,7 +550,7 @@
      "unit": "lakh tonnes",
      "as_of": "2026-04-17",
      "text": "Waste processed, of 153 lakh tonnes named at a review of the Chief Minister. The report calls it waste since June 2024; the minister later called it old waste from before.",
-     "text_te": "ముఖ్యమంత్రి సమీక్షలో చెప్పిన 153 లక్షల టన్నుల పట్టణ చెత్తలో శుద్ధి చేసినది.",
+     "text_te": "ముఖ్యమంత్రి సమీక్షలో చెప్పిన 153 లక్షల టన్నుల పట్టణ చెత్తలో శుద్ధి చేసినది. 2024 జూన్ తర్వాత వచ్చిన చెత్త అని కథనం; అంతకు ముందు నాటి పాత చెత్త అని తర్వాత మంత్రి చెప్పారు.",
      "source_url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-cm-sets-ambitious-swachh-targets-visakhapatnam-leads-state-rankings-1951057"
     },
     {
@@ -1111,6 +1111,118 @@
      "publisher": "The South First",
      "date": "2026-09-13",
      "type": "press"
+    }
+   ]
+  },
+  {
+   "id": "x:groundwater-over-used",
+   "type": "problem",
+   "note": "Read from India on 31 December 2026 by the planner, both papers as text; cleared for publication. 2024: names in Annexure IV(A), printed pages 83-84, percentages in Annexure VI, printed pages 92-115. 2025: list GWRA-2025, 679 units of the state. The papers print the districts of before 31 December 2025; the districts here are those of today.",
+   "mandals": [
+    {
+     "district": "Palnadu",
+     "names": [
+      "Bollapalle",
+      "Durgi",
+      "Veldurthi"
+     ]
+    },
+    {
+     "district": "Markapuram",
+     "names": [
+      "Pedaaraveedu",
+      "Pullalacheruvu",
+      "Racherla"
+     ]
+    },
+    {
+     "district": "Sri Sathya Sai",
+     "names": [
+      "Gandlapenta",
+      "Hindupur",
+      "Rolla",
+      "Tanakal"
+     ]
+    },
+    {
+     "district": "Srikakulam",
+     "names": [
+      "Laveru",
+      "Ranastalam"
+     ]
+    }
+   ],
+   "use_2024": {
+    "Veldurthi": 134,
+    "Pullalacheruvu": 192,
+    "Pedaaraveedu": 188,
+    "Racherla": 102,
+    "Gandlapenta": 167,
+    "Hindupur": 141,
+    "Tanakal": 134,
+    "Rolla": 120,
+    "Ranastalam": 151
+   },
+   "facts": [
+    {
+     "key": "mandals_over_exploited",
+     "value": 12,
+     "unit": "mandals",
+     "as_of": "2025",
+     "text": "List of 2025, of 679 units",
+     "text_te": "2025 జాబితా; 679 యూనిట్లలో",
+     "source_url": "https://cgwb.gov.in/cgwbpnm/public/uploads/documents/1767356717630008751file.pdf"
+    },
+    {
+     "key": "mandals_critical",
+     "value": 3,
+     "unit": "mandals",
+     "as_of": "2025",
+     "text": "List of 2025: Nindra, Agali and Visakhapatnam Rural",
+     "text_te": "2025 జాబితా: నిండ్ర, అగలి, విశాఖపట్నం రూరల్",
+     "source_url": "https://cgwb.gov.in/cgwbpnm/public/uploads/documents/1767356717630008751file.pdf"
+    },
+    {
+     "key": "mandals_semi_critical",
+     "value": 24,
+     "unit": "mandals",
+     "as_of": "2025",
+     "text": "List of 2025",
+     "text_te": "2025 జాబితా",
+     "source_url": "https://cgwb.gov.in/cgwbpnm/public/uploads/documents/1767356717630008751file.pdf"
+    },
+    {
+     "key": "mandals_over_exploited_2024",
+     "value": 9,
+     "unit": "mandals",
+     "as_of": "2024",
+     "text": "Report of 2024, of 679 units",
+     "text_te": "2024 నివేదిక; 679 యూనిట్లలో",
+     "source_url": "https://cgwb.gov.in/cgwbpnm/public/uploads/documents/1748236616187388804file.pdf"
+    },
+    {
+     "key": "groundwater_intensity_highest",
+     "value": 192,
+     "unit": "% of yearly supply",
+     "as_of": "2024",
+     "text": "Pullalacheruvu mandal",
+     "text_te": "పుల్లలచెరువు మండలం",
+     "source_url": "https://cgwb.gov.in/cgwbpnm/public/uploads/documents/1748236616187388804file.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://cgwb.gov.in/cgwbpnm/public/uploads/documents/1748236616187388804file.pdf",
+     "publisher": "Central Ground Water Board",
+     "title": "Dynamic ground water resources of India, 2024",
+     "date": "2025-03",
+     "type": "official"
+    },
+    {
+     "url": "https://cgwb.gov.in/cgwbpnm/public/uploads/documents/1767356717630008751file.pdf",
+     "publisher": "Central Ground Water Board",
+     "title": "GWRA 2025, list of units with category",
+     "type": "official"
     }
    ]
   }

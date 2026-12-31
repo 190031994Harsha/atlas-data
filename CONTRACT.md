@@ -272,3 +272,5 @@ other than the Survey of India outline; text or pictures copied from newspapers 
 - 2026-12-31, facts3, `density` of a district uses the area inside the outline of our map (`units/districts.json`), the same that cards print.
 - 2026-12-31, facts3, `out/problems/index.json`: `status` has a fourth value `unclear` ("not known today": our papers end at a date and none tells the state since); `why` {en, te} = the reason for the status in a few words; `status_rule` {en, te} = the one rule for all; `district_count` = districts counted by the source of the main figure.
 - 2026-12-31, facts3, `out/reach/index.json` `kinds[].note` {en, te} (optional): what a kind leaves out; `care` holds no hospital for one kind of patient (maternity, fever and the like).
+- 2026-12-31, facts3, `stats/extra/season.json`: `rain_2026_change`, `rain_2026` (June to October), `drought_2026_share`, `drought_2026` (mandals declared) for 28 districts and the state.
+- 2026-12-31, facts3, `stats/state_facts.json` lines: `group` (money, work, energy, transport, homes, health, learning); `kind` may be `official`.
