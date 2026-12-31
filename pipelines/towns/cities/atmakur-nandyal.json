@@ -194,12 +194,12 @@
    "checked_by": "c2"
   },
   {
-   "en": "The Nallamala forest surrounds the town.",
-   "te": "ఊరి చుట్టూ నల్లమల అడవి ఉంది.",
+   "en": "The Nallamala forest is close by: the road to Velugodu runs through it, about 7 km from the town.",
+   "te": "నల్లమల అడవి దగ్గర్లోనే ఉంది. ఊరికి సుమారు 7 కి.మీ. దూరంలో వెలుగోడు రోడ్డు ఈ అడవి గుండా వెళ్తుంది.",
    "as_of": "2026",
    "kind": "reported",
-   "page": 0,
-   "by": "b1"
+   "page": 2,
+   "by": "c2"
   },
   {
    "en": "Atmakur became the seat of a revenue division on 4 April 2022, when Nandyal district was formed. The division has 10 mandals.",
@@ -401,6 +401,12 @@
    "title": "Atmakur revenue division, Nandyal district",
    "publisher": "Wikimedia contributors",
    "url": "https://en.wikipedia.org/wiki/Atmakur_revenue_division,_Nandyal_district",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "ఆత్మకూరు (నంద్యాల జిల్లా)",
+   "publisher": "Wikimedia contributors",
+   "url": "https://te.wikipedia.org/wiki/%E0%B0%86%E0%B0%A4%E0%B1%8D%E0%B0%AE%E0%B0%95%E0%B1%82%E0%B0%B0%E0%B1%81_%28%E0%B0%A8%E0%B0%82%E0%B0%A6%E0%B1%8D%E0%B0%AF%E0%B0%BE%E0%B0%B2_%E0%B0%9C%E0%B0%BF%E0%B0%B2%E0%B1%8D%E0%B0%B2%E0%B0%BE%29",
    "opened": "2026-12-31"
   }
  ],

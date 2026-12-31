@@ -9,7 +9,8 @@
     78.73178,
     14.72399
    ],
-   "by": "b3"
+   "by": "b3",
+   "checked_by": "c3"
   },
   {
    "id": "o:w1525180543",
@@ -19,7 +20,8 @@
     78.73215,
     14.72646
    ],
-   "by": "b3"
+   "by": "b3",
+   "checked_by": "c3"
   },
   {
    "id": "o:n10833452438",
@@ -30,7 +32,8 @@
     78.72209,
     14.7275
    ],
-   "by": "b3"
+   "by": "b3",
+   "checked_by": "c3"
   },
   {
    "id": "o:n7113913906",
@@ -41,7 +44,8 @@
     78.72589,
     14.73581
    ],
-   "by": "b3"
+   "by": "b3",
+   "checked_by": "c3"
   },
   {
    "id": "o:w1478517117",
@@ -51,7 +55,8 @@
     78.74928,
     14.73867
    ],
-   "by": "b3"
+   "by": "b3",
+   "checked_by": "c3"
   }
  ],
  "quarters": [
@@ -62,7 +67,8 @@
     78.72729,
     14.7342
    ],
-   "by": "b3"
+   "by": "b3",
+   "checked_by": "c3"
   },
   {
    "id": "o:n12484665732",
@@ -71,7 +77,8 @@
     78.73075,
     14.72806
    ],
-   "by": "b3"
+   "by": "b3",
+   "checked_by": "c3"
   },
   {
    "id": "o:n5725011573",
@@ -80,16 +87,8 @@
     78.73899,
     14.70725
    ],
-   "by": "b3"
-  },
-  {
-   "id": "o:n5725011572",
-   "en": "Saravayapalle",
-   "at": [
-    78.72936,
-    14.7091
-   ],
-   "by": "b3"
+   "by": "b3",
+   "checked_by": "c3"
   }
  ],
  "tall": [],
@@ -100,7 +99,8 @@
    "as_of": "2026-07-04",
    "kind": "reported",
    "page": 0,
-   "by": "b3"
+   "by": "b3",
+   "checked_by": "c3"
   },
   {
    "en": "Every Saturday a large weekly market is held in Mydukur.",
@@ -108,7 +108,8 @@
    "as_of": "2026",
    "kind": "reported",
    "page": 1,
-   "by": "b3"
+   "by": "b3",
+   "checked_by": "c3"
   },
   {
    "en": "Farmers here also grow the Krishnapuram onion, which finds buyers in Singapore and Sri Lanka.",
@@ -116,7 +117,8 @@
    "as_of": "2026",
    "kind": "reported",
    "page": 1,
-   "by": "b3"
+   "by": "b3",
+   "checked_by": "c3"
   },
   {
    "en": "The highways NH-40 and NH-67 meet at Mydukur.",
@@ -124,7 +126,8 @@
    "as_of": "2026",
    "kind": "reported",
    "page": 2,
-   "by": "b3"
+   "by": "b3",
+   "checked_by": "c3"
   }
  ],
  "projects": [],
@@ -153,7 +156,7 @@
   {
    "title": {
     "en": "Royal Circle",
-    "te": "చిన్న సర్కిల్"
+    "te": "గుండ్రటి కూడలి"
    },
    "text": {
     "en": "The roads from Proddatur and Badvel meet the main road at this roundabout. Can you find the small circle?",
@@ -309,5 +312,15 @@
    "opened": "2026-12-31"
   }
  ],
- "mistakes": []
+ "mistakes": [],
+ "read": {
+  "tour": {
+   "by": "b3",
+   "checked_by": "c3"
+  },
+  "ride": {
+   "by": "b3",
+   "checked_by": "c3"
+  }
+ }
 }

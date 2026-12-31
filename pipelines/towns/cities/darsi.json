@@ -166,8 +166,7 @@
     1,
     "src:osm"
    ],
-   "spot": "o:w732944675",
-   "checked_by": "c2"
+   "spot": "o:w732944675"
   },
   {
    "title": {
@@ -188,8 +187,7 @@
    "pages": [
     2,
     "src:osm"
-   ],
-   "checked_by": "c2"
+   ]
   },
   {
    "title": {
@@ -211,8 +209,7 @@
     1,
     "src:osm"
    ],
-   "spot": "o:n10833634141",
-   "checked_by": "c2"
+   "spot": "o:n10833634141"
   },
   {
    "title": {
@@ -233,8 +230,7 @@
    "pages": [
     "src:osm"
    ],
-   "spot": "o:w1254895962",
-   "checked_by": "c2"
+   "spot": "o:w1254895962"
   }
  ],
  "ride": {
@@ -317,8 +313,7 @@
     "en": "Towards the Model School",
     "te": "మోడల్ స్కూల్ వైపు"
    }
-  ],
-  "checked_by": "c2"
+  ]
  },
  "pages": [
   {
@@ -340,5 +335,15 @@
    "opened": "2026-12-31"
   }
  ],
- "mistakes": []
+ "mistakes": [],
+ "read": {
+  "tour": {
+   "by": "b1",
+   "checked_by": "c2"
+  },
+  "ride": {
+   "by": "b1",
+   "checked_by": "c2"
+  }
+ }
 }

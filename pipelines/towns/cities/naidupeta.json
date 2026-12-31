@@ -156,7 +156,8 @@
    "as_of": "2026",
    "kind": "reported",
    "page": 0,
-   "by": "b8"
+   "by": "b8",
+   "checked_by": "c8"
   }
  ],
  "projects": [],
@@ -180,8 +181,7 @@
    "pages": [
     1,
     "src:osm"
-   ],
-   "checked_by": "c8"
+   ]
   },
   {
    "title": {
@@ -202,8 +202,7 @@
    "pages": [
     "src:osm"
    ],
-   "spot": "o:n5311732632",
-   "checked_by": "c8"
+   "spot": "o:n5311732632"
   },
   {
    "title": {
@@ -224,8 +223,7 @@
    "pages": [
     "src:osm"
    ],
-   "spot": "o:w1066667353",
-   "checked_by": "c8"
+   "spot": "o:w1066667353"
   },
   {
    "title": {
@@ -247,8 +245,7 @@
     2,
     "src:osm"
    ],
-   "spot": "o:w136726663",
-   "checked_by": "c8"
+   "spot": "o:w136726663"
   }
  ],
  "ride": {
@@ -339,8 +336,7 @@
     "en": "Bridge on the road west",
     "te": "పడమటి దారిలో వంతెన"
    }
-  ],
-  "checked_by": "c8"
+  ]
  },
  "pages": [
   {
@@ -368,5 +364,15 @@
    "opened": "2026-12-31"
   }
  ],
- "mistakes": []
+ "mistakes": [],
+ "read": {
+  "tour": {
+   "by": "b8",
+   "checked_by": "c8"
+  },
+  "ride": {
+   "by": "b8",
+   "checked_by": "c8"
+  }
+ }
 }

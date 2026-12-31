@@ -211,8 +211,7 @@
     "src:osm",
     0
    ],
-   "spot": "o:n706944499",
-   "checked_by": "c6"
+   "spot": "o:n706944499"
   },
   {
    "title": {
@@ -233,8 +232,7 @@
    "pages": [
     "src:osm"
    ],
-   "spot": "o:n10603586322",
-   "checked_by": "c6"
+   "spot": "o:n10603586322"
   },
   {
    "title": {
@@ -256,8 +254,7 @@
     "src:osm",
     2
    ],
-   "spot": "o:w1563023489",
-   "checked_by": "c6"
+   "spot": "o:w1563023489"
   },
   {
    "title": {
@@ -277,8 +274,7 @@
    "bearing": -20,
    "pages": [
     1
-   ],
-   "checked_by": "c6"
+   ]
   }
  ],
  "ride": {
@@ -361,8 +357,7 @@
     "en": "Mannur: end of the ride",
     "te": "మన్నూరు: ఇక్కడితో ప్రయాణం ముగిసింది"
    }
-  ],
-  "checked_by": "c6"
+  ]
  },
  "pages": [
   {
@@ -384,5 +379,15 @@
    "opened": "2026-12-31"
   }
  ],
- "mistakes": []
+ "mistakes": [],
+ "read": {
+  "tour": {
+   "by": "b4",
+   "checked_by": "c6"
+  },
+  "ride": {
+   "by": "b4",
+   "checked_by": "c6"
+  }
+ }
 }

@@ -14,7 +14,8 @@
     "te": "గుంతకల్లు-రేణిగుంట రైలు మార్గంలో ఉంది."
    },
    "page": 0,
-   "by": "b3"
+   "by": "b3",
+   "checked_by": "c3"
   },
   {
    "id": "o:n7809531419",
@@ -25,7 +26,8 @@
     78.66925,
     14.59688
    ],
-   "by": "b3"
+   "by": "b3",
+   "checked_by": "c3"
   },
   {
    "id": "ov:e55b976f-b818-46bd-9d0b-856f36cb6899",
@@ -46,16 +48,8 @@
     78.65791,
     14.58302
    ],
-   "by": "b3"
-  },
-  {
-   "id": "o:n13042942605",
-   "en": "Papagni Nagar",
-   "at": [
-    78.6794,
-    14.57524
-   ],
-   "by": "b3"
+   "by": "b3",
+   "checked_by": "c3"
   }
  ],
  "tall": [],
@@ -66,7 +60,8 @@
    "as_of": "2026",
    "kind": "reported",
    "page": 1,
-   "by": "b3"
+   "by": "b3",
+   "checked_by": "c3"
   },
   {
    "en": "Kamalapuram became a nagar panchayat in 2019, together with villages around it.",
@@ -74,7 +69,8 @@
    "as_of": "2019",
    "kind": "reported",
    "page": 2,
-   "by": "b3"
+   "by": "b3",
+   "checked_by": "c3"
   },
   {
    "en": "The town has a station on the railway line from Guntakal to Renigunta.",
@@ -82,7 +78,8 @@
    "as_of": "2026",
    "kind": "reported",
    "page": 0,
-   "by": "b3"
+   "by": "b3",
+   "checked_by": "c3"
   }
  ],
  "projects": [],
@@ -106,7 +103,8 @@
    "pages": [
     1,
     "src:osm"
-   ]
+   ],
+   "checked_by": "c3"
   },
   {
    "title": {
@@ -128,7 +126,8 @@
     0,
     "src:osm"
    ],
-   "spot": "o:n2527611118"
+   "spot": "o:n2527611118",
+   "checked_by": "c3"
   },
   {
    "title": {
@@ -136,8 +135,8 @@
     "te": "హైవే వంతెన"
    },
    "text": {
-    "en": "South-east of the town the highway crosses a river on a bridge of about 535 metres. Can you see how much of the bed is sand and how much water?",
-    "te": "ఊరికి ఆగ్నేయంగా హైవే సుమారు 535 మీటర్ల వంతెన మీదుగా నదిని దాటుతుంది. నదిలో నీళ్లు ఎంత, ఇసుక ఎంత కనిపిస్తున్నాయి?"
+    "en": "South of the town the highway crosses a river on a bridge of about 535 metres. Can you see how much of the bed is sand and how much water?",
+    "te": "ఊరికి దక్షిణాన హైవే సుమారు 535 మీటర్ల వంతెన మీదుగా నదిని దాటుతుంది. నదిలో నీళ్లు ఎంత, ఇసుక ఎంత కనిపిస్తున్నాయి?"
    },
    "at": [
     78.6735,
@@ -148,7 +147,8 @@
    "bearing": 10,
    "pages": [
     "src:osm"
-   ]
+   ],
+   "checked_by": "c3"
   },
   {
    "title": {
@@ -168,7 +168,8 @@
    "bearing": 30,
    "pages": [
     "src:osm"
-   ]
+   ],
+   "checked_by": "c3"
   }
  ],
  "ride": {
@@ -203,8 +204,8 @@
      78.6625,
      14.5868
     ],
-    "en": "Kamalapuram road",
-    "te": "కమలాపురం రోడ్డు"
+    "en": "Khajipeta - Kamalapuram Road",
+    "te": "ఖాజీపేట-కమలాపురం రోడ్డు"
    },
    {
     "at": [
@@ -238,7 +239,8 @@
     "en": "A small bridge ahead",
     "te": "ముందు ఒక చిన్న వంతెన"
    }
-  ]
+  ],
+  "checked_by": "c3"
  },
  "pages": [
   {

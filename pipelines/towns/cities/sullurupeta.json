@@ -193,8 +193,7 @@
    "as_of": "2026",
    "kind": "reported",
    "page": 3,
-   "by": "b8",
-   "checked_by": "c8"
+   "by": "c8"
   },
   {
    "en": "The next Flamingo Festival is planned for 9 and 10 January 2027. The district administration has begun to prepare it.",
@@ -202,8 +201,7 @@
    "as_of": "2026-12",
    "kind": "reported",
    "page": 4,
-   "by": "b8",
-   "checked_by": "c8"
+   "by": "c8"
   },
   {
    "en": "Suburban trains from Chennai run as far as Sullurupeta, across the state border.",
@@ -220,7 +218,8 @@
    "as_of": "2026",
    "kind": "reported",
    "page": 0,
-   "by": "b8"
+   "by": "b8",
+   "checked_by": "c8"
   }
  ],
  "projects": [],

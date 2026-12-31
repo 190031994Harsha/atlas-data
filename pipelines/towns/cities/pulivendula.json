@@ -198,8 +198,7 @@
    "pages": [
     "src:osm"
    ],
-   "spot": "o:n13476006467",
-   "checked_by": "c6"
+   "spot": "o:n13476006467"
   },
   {
    "title": {
@@ -220,8 +219,7 @@
    "pages": [
     "src:osm"
    ],
-   "spot": "o:n10836276677",
-   "checked_by": "c6"
+   "spot": "o:n10836276677"
   },
   {
    "title": {
@@ -242,8 +240,7 @@
    "pages": [
     "src:osm"
    ],
-   "spot": "o:n10833452427",
-   "checked_by": "c6"
+   "spot": "o:n10833452427"
   },
   {
    "title": {
@@ -265,8 +262,7 @@
     "src:osm",
     2
    ],
-   "spot": "o:w1435589294",
-   "checked_by": "c6"
+   "spot": "o:w1435589294"
   },
   {
    "title": {
@@ -288,8 +284,7 @@
     "src:osm",
     1
    ],
-   "spot": "o:w1152231852",
-   "checked_by": "c6"
+   "spot": "o:w1152231852"
   }
  ],
  "ride": {
@@ -364,8 +359,7 @@
     "en": "New bus stand: end of the ride",
     "te": "కొత్త బస్టాండ్: ఇక్కడితో ప్రయాణం ముగిసింది"
    }
-  ],
-  "checked_by": "c6"
+  ]
  },
  "pages": [
   {
@@ -387,5 +381,15 @@
    "opened": "2026-12-31"
   }
  ],
- "mistakes": []
+ "mistakes": [],
+ "read": {
+  "tour": {
+   "by": "b4",
+   "checked_by": "c6"
+  },
+  "ride": {
+   "by": "b4",
+   "checked_by": "c6"
+  }
+ }
 }

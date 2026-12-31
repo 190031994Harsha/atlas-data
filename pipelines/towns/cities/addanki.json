@@ -206,8 +206,7 @@
    "pages": [
     0,
     "src:osm"
-   ],
-   "checked_by": "c2"
+   ]
   },
   {
    "title": {
@@ -229,8 +228,7 @@
     1,
     "src:osm"
    ],
-   "spot": "o:n13341738193",
-   "checked_by": "c2"
+   "spot": "o:n13341738193"
   },
   {
    "title": {
@@ -252,8 +250,7 @@
     0,
     "src:osm"
    ],
-   "spot": "o:n11501956264",
-   "checked_by": "c2"
+   "spot": "o:n11501956264"
   },
   {
    "title": {
@@ -274,8 +271,7 @@
    "pages": [
     "src:osm",
     0
-   ],
-   "checked_by": "c2"
+   ]
   },
   {
    "title": {
@@ -299,8 +295,7 @@
     3,
     "src:osm"
    ],
-   "spot": "o:n6884663258",
-   "checked_by": "c2"
+   "spot": "o:n6884663258"
   }
  ],
  "ride": {
@@ -371,8 +366,7 @@
     "en": "Long bridge west of the town",
     "te": "ఊరికి పడమర పొడవాటి వంతెన"
    }
-  ],
-  "checked_by": "c2"
+  ]
  },
  "pages": [
   {
@@ -400,5 +394,15 @@
    "opened": "2026-12-31"
   }
  ],
- "mistakes": []
+ "mistakes": [],
+ "read": {
+  "tour": {
+   "by": "b1",
+   "checked_by": "c2"
+  },
+  "ride": {
+   "by": "b1",
+   "checked_by": "c2"
+  }
+ }
 }

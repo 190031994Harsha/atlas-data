@@ -14,7 +14,8 @@
     "te": "అరక్కోణం, కాట్పాడి వైపు వెళ్లే రైలు మార్గాలు ఇక్కడే ప్రధాన మార్గం నుంచి విడిపోతాయి."
    },
    "page": 0,
-   "by": "b3"
+   "by": "b3",
+   "checked_by": "c3"
   },
   {
    "id": "o:n2913493814",
@@ -25,7 +26,8 @@
     79.85525,
     14.1444
    ],
-   "by": "b3"
+   "by": "b3",
+   "checked_by": "c3"
   },
   {
    "id": "o:w1362529239",
@@ -36,7 +38,8 @@
     79.84764,
     14.14695
    ],
-   "by": "b3"
+   "by": "b3",
+   "checked_by": "c3"
   },
   {
    "id": "o:n7805630936",
@@ -47,7 +50,8 @@
     79.84857,
     14.14661
    ],
-   "by": "b3"
+   "by": "b3",
+   "checked_by": "c3"
   },
   {
    "id": "o:n2913497216",
@@ -58,7 +62,8 @@
     79.85004,
     14.14588
    ],
-   "by": "b3"
+   "by": "b3",
+   "checked_by": "c3"
   },
   {
    "id": "o:w1362529226",
@@ -68,7 +73,8 @@
     79.83359,
     14.15286
    ],
-   "by": "b3"
+   "by": "b3",
+   "checked_by": "c3"
   },
   {
    "id": "o:w1486463200",
@@ -78,7 +84,8 @@
     79.83975,
     14.13963
    ],
-   "by": "b3"
+   "by": "b3",
+   "checked_by": "c3"
   },
   {
    "id": "o:w1486457539",
@@ -89,7 +96,8 @@
     79.83714,
     14.13841
    ],
-   "by": "b3"
+   "by": "b3",
+   "checked_by": "c3"
   },
   {
    "id": "o:w1486457540",
@@ -99,7 +107,8 @@
     79.83532,
     14.13645
    ],
-   "by": "b3"
+   "by": "b3",
+   "checked_by": "c3"
   },
   {
    "id": "o:n2913491207",
@@ -111,7 +120,8 @@
     14.15775
    ],
    "te_page": 3,
-   "by": "b3"
+   "by": "b3",
+   "checked_by": "c3"
   },
   {
    "id": "o:w1559831836",
@@ -123,7 +133,8 @@
     14.16733
    ],
    "te_page": 3,
-   "by": "b3"
+   "by": "b3",
+   "checked_by": "c3"
   },
   {
    "id": "o:n2913478591",
@@ -134,7 +145,8 @@
     79.84443,
     14.14115
    ],
-   "by": "b3"
+   "by": "b3",
+   "checked_by": "c3"
   },
   {
    "id": "o:w1425331440",
@@ -144,7 +156,8 @@
     79.83998,
     14.12944
    ],
-   "by": "b3"
+   "by": "b3",
+   "checked_by": "c3"
   },
   {
    "id": "o:n2913514100",
@@ -154,7 +167,8 @@
     79.84687,
     14.14945
    ],
-   "by": "b3"
+   "by": "b3",
+   "checked_by": "c3"
   },
   {
    "id": "o:n11063687812",
@@ -165,7 +179,8 @@
     79.86353,
     14.1384
    ],
-   "by": "b3"
+   "by": "b3",
+   "checked_by": "c3"
   }
  ],
  "quarters": [
@@ -176,7 +191,8 @@
     79.84931,
     14.15458
    ],
-   "by": "b3"
+   "by": "b3",
+   "checked_by": "c3"
   },
   {
    "id": "o:n13096710285",
@@ -185,7 +201,8 @@
     79.85454,
     14.15752
    ],
-   "by": "b3"
+   "by": "b3",
+   "checked_by": "c3"
   },
   {
    "id": "o:n13096710281",
@@ -194,7 +211,8 @@
     79.82985,
     14.13029
    ],
-   "by": "b3"
+   "by": "b3",
+   "checked_by": "c3"
   },
   {
    "id": "o:n13096710280",
@@ -203,7 +221,8 @@
     79.84151,
     14.14536
    ],
-   "by": "b3"
+   "by": "b3",
+   "checked_by": "c3"
   },
   {
    "id": "o:n13096710282",
@@ -212,7 +231,8 @@
     79.84491,
     14.15319
    ],
-   "by": "b3"
+   "by": "b3",
+   "checked_by": "c3"
   },
   {
    "id": "o:n13109947235",
@@ -221,7 +241,8 @@
     79.85701,
     14.14818
    ],
-   "by": "b3"
+   "by": "b3",
+   "checked_by": "c3"
   },
   {
    "id": "o:n13096710284",
@@ -230,17 +251,8 @@
     79.84774,
     14.15055
    ],
-   "by": "b3"
-  },
-  {
-   "id": "o:n5451334743",
-   "en": "Chillakur",
-   "te": "చిల్లకూరు",
-   "at": [
-    79.86421,
-    14.13071
-   ],
-   "by": "b3"
+   "by": "b3",
+   "checked_by": "c3"
   }
  ],
  "tall": [],
@@ -251,7 +263,8 @@
    "as_of": "2022",
    "kind": "reported",
    "page": 1,
-   "by": "b3"
+   "by": "b3",
+   "checked_by": "c3"
   },
   {
    "en": "The belts of mica around Gudur are described as the second largest in India. Mica mining is one of the town's trades.",
@@ -259,7 +272,8 @@
    "as_of": "2026",
    "kind": "reported",
    "page": 2,
-   "by": "b3"
+   "by": "b3",
+   "checked_by": "c3"
   },
   {
    "en": "A state institute in Gudur teaches ceramic technology. Its diploma includes one year of training in a factory.",
@@ -267,15 +281,17 @@
    "as_of": "2026",
    "kind": "reported",
    "page": 4,
-   "by": "b3"
+   "by": "b3",
+   "checked_by": "c3"
   },
   {
-   "en": "The railway link between Vijayawada and Chennai, on which Gudur lies, was completed in 1899.",
-   "te": "గూడూరు మీదుగా వెళ్లే విజయవాడ-చెన్నై రైలు మార్గం 1899లో పూర్తయింది.",
+   "en": "The railway link between Vijayawada and Chennai, on which Gudur lies, was established in 1899.",
+   "te": "గూడూరు మీదుగా వెళ్లే విజయవాడ-చెన్నై రైలు మార్గం 1899లో ఏర్పడింది.",
    "as_of": "1899",
    "kind": "reported",
    "page": 0,
-   "by": "b3"
+   "by": "b3",
+   "checked_by": "c3"
   }
  ],
  "projects": [],
@@ -500,5 +516,15 @@
    "opened": "2026-12-31"
   }
  ],
- "mistakes": []
+ "mistakes": [],
+ "read": {
+  "tour": {
+   "by": "b3",
+   "checked_by": "c3"
+  },
+  "ride": {
+   "by": "b3",
+   "checked_by": "c3"
+  }
+ }
 }

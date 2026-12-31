@@ -214,8 +214,7 @@
    "pages": [
     2,
     "src:osm"
-   ],
-   "checked_by": "c2"
+   ]
   },
   {
    "title": {
@@ -237,8 +236,7 @@
     0,
     "src:osm"
    ],
-   "spot": "o:n10833620075",
-   "checked_by": "c2"
+   "spot": "o:n10833620075"
   },
   {
    "title": {
@@ -259,8 +257,7 @@
    "pages": [
     "src:osm"
    ],
-   "spot": "o:n5095250095",
-   "checked_by": "c2"
+   "spot": "o:n5095250095"
   },
   {
    "title": {
@@ -281,8 +278,7 @@
    "pages": [
     "src:osm"
    ],
-   "spot": "o:w962810343",
-   "checked_by": "c2"
+   "spot": "o:w962810343"
   }
  ],
  "ride": {
@@ -352,8 +348,7 @@
     "en": "DV Nagar, road to Singarayakonda",
     "te": "సింగరాయకొండ రోడ్డు"
    }
-  ],
-  "checked_by": "c2"
+  ]
  },
  "pages": [
   {
@@ -381,5 +376,15 @@
    "opened": "2026-12-31"
   }
  ],
- "mistakes": []
+ "mistakes": [],
+ "read": {
+  "tour": {
+   "by": "b1",
+   "checked_by": "c2"
+  },
+  "ride": {
+   "by": "b1",
+   "checked_by": "c2"
+  }
+ }
 }

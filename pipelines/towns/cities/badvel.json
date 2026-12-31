@@ -9,7 +9,8 @@
     79.06098,
     14.73633
    ],
-   "by": "b3"
+   "by": "b3",
+   "checked_by": "c3"
   },
   {
    "id": "o:n7113914051",
@@ -20,17 +21,18 @@
     79.05796,
     14.73374
    ],
-   "by": "b3"
+   "by": "b3",
+   "checked_by": "c3"
   },
   {
-   "id": "ov:63dd3a88-43bc-4053-ba5d-6dc813a6dbe7",
+   "id": "ov:b88b734b-891a-483b-946a-8c5ba09fe3d7",
    "en": "SBVR Degree College",
    "k": "learn",
    "at": [
-    79.0522,
-    14.7378
+    79.0525,
+    14.7352
    ],
-   "by": "b3"
+   "by": "c3"
   }
  ],
  "quarters": [
@@ -41,7 +43,8 @@
     79.05731,
     14.73102
    ],
-   "by": "b3"
+   "by": "b3",
+   "checked_by": "c3"
   },
   {
    "id": "o:n13190072863",
@@ -51,7 +54,8 @@
     79.05185,
     14.73023
    ],
-   "by": "b3"
+   "by": "b3",
+   "checked_by": "c3"
   },
   {
    "id": "o:n13190072879",
@@ -60,7 +64,8 @@
     79.06291,
     14.73604
    ],
-   "by": "b3"
+   "by": "b3",
+   "checked_by": "c3"
   },
   {
    "id": "o:n13190072878",
@@ -69,7 +74,8 @@
     79.06146,
     14.73474
    ],
-   "by": "b3"
+   "by": "b3",
+   "checked_by": "c3"
   },
   {
    "id": "o:n13190072880",
@@ -78,7 +84,8 @@
     79.07421,
     14.73826
    ],
-   "by": "b3"
+   "by": "b3",
+   "checked_by": "c3"
   },
   {
    "id": "o:n5941188840",
@@ -88,17 +95,8 @@
     79.04497,
     14.73328
    ],
-   "by": "b3"
-  },
-  {
-   "id": "o:n5465011251",
-   "en": "Agraharam",
-   "te": "అగ్రహారం",
-   "at": [
-    79.06793,
-    14.75618
-   ],
-   "by": "b3"
+   "by": "b3",
+   "checked_by": "c3"
   }
  ],
  "tall": [],
@@ -109,7 +107,8 @@
    "as_of": "2026",
    "kind": "reported",
    "page": 0,
-   "by": "b3"
+   "by": "b3",
+   "checked_by": "c3"
   },
   {
    "en": "Badvel has been the headquarters of a revenue division since 2021.",
@@ -117,15 +116,17 @@
    "as_of": "2021",
    "kind": "reported",
    "page": 1,
-   "by": "b3"
+   "by": "b3",
+   "checked_by": "c3"
   },
   {
-   "en": "A factory for wood panels opened at Gopavaram near Badvel in December 2023.",
-   "te": "బద్వేలు దగ్గర గోపవరంలో 2023 డిసెంబరులో చెక్క ప్యానెళ్ల ఫ్యాక్టరీ ప్రారంభమైంది.",
+   "en": "A factory for wood panels opened at Badvel in December 2023.",
+   "te": "బద్వేలులో 2023 డిసెంబరులో చెక్క ప్యానెళ్ల ఫ్యాక్టరీ ప్రారంభమైంది.",
    "as_of": "2023",
    "kind": "reported",
    "page": 2,
-   "by": "b3"
+   "by": "b3",
+   "checked_by": "c3"
   }
  ],
  "projects": [],
@@ -149,7 +150,8 @@
    "pages": [
     3,
     "src:osm"
-   ]
+   ],
+   "checked_by": "c3"
   },
   {
    "title": {
@@ -169,7 +171,8 @@
    "bearing": 0,
    "pages": [
     "src:osm"
-   ]
+   ],
+   "checked_by": "c3"
   },
   {
    "title": {
@@ -190,7 +193,8 @@
    "pages": [
     "src:osm"
    ],
-   "spot": "o:n10833342544"
+   "spot": "o:n10833342544",
+   "checked_by": "c3"
   },
   {
    "title": {
@@ -210,7 +214,8 @@
    "bearing": 10,
    "pages": [
     "src:osm"
-   ]
+   ],
+   "checked_by": "c3"
   }
  ],
  "ride": {
@@ -284,7 +289,8 @@
     "en": "NH-67 bypass",
     "te": "జాతీయ రహదారి 67 బైపాస్"
    }
-  ]
+  ],
+  "checked_by": "c3"
  },
  "pages": [
   {

@@ -14,7 +14,8 @@
     "te": "2016లో ప్రారంభమైన నంద్యాల-ఎర్రగుంట్ల రైలు మార్గంలో ఉంది."
    },
    "page": 0,
-   "by": "b3"
+   "by": "b3",
+   "checked_by": "c3"
   },
   {
    "id": "o:n10833452425",
@@ -25,7 +26,8 @@
     78.38653,
     14.84149
    ],
-   "by": "b3"
+   "by": "b3",
+   "checked_by": "c3"
   },
   {
    "id": "o:n7810163396",
@@ -36,11 +38,12 @@
     14.844
    ],
    "about": {
-    "en": "Named after the doctor and missionary Thomas Vincent Campbell, who started it.",
-    "te": "దీన్ని ప్రారంభించిన వైద్యుడు, మిషనరీ థామస్ విన్సెంట్ క్యాంప్‌బెల్ పేరు దీనికి పెట్టారు."
+    "en": "Named after the doctor and missionary Thomas Vincent Campbell, who helped to found it.",
+    "te": "దీని స్థాపనకు తోడ్పడిన వైద్యుడు, మిషనరీ థామస్ విన్సెంట్ క్యాంప్‌బెల్ పేరు దీనికి పెట్టారు."
    },
    "page": 1,
-   "by": "b3"
+   "by": "b3",
+   "checked_by": "c3"
   },
   {
    "id": "o:n7810163359",
@@ -51,7 +54,8 @@
     78.3837,
     14.8498
    ],
-   "by": "b3"
+   "by": "b3",
+   "checked_by": "c3"
   },
   {
    "id": "c:jammalamadugu-narapura-temple",
@@ -64,7 +68,8 @@
    ],
    "te_page": 3,
    "page": 2,
-   "by": "b3"
+   "by": "b3",
+   "checked_by": "c3"
   }
  ],
  "quarters": [
@@ -75,7 +80,8 @@
     78.38393,
     14.8423
    ],
-   "by": "b3"
+   "by": "b3",
+   "checked_by": "c3"
   },
   {
    "id": "o:n5444546541",
@@ -85,17 +91,8 @@
     78.38191,
     14.86108
    ],
-   "by": "b3"
-  },
-  {
-   "id": "o:n5444546542",
-   "en": "Dommaranandyala",
-   "te": "దొమ్మరనంద్యాల",
-   "at": [
-    78.3647,
-    14.86431
-   ],
-   "by": "b3"
+   "by": "b3",
+   "checked_by": "c3"
   },
   {
    "id": "o:n5549913623",
@@ -104,7 +101,8 @@
     78.39604,
     14.83176
    ],
-   "by": "b3"
+   "by": "b3",
+   "checked_by": "c3"
   }
  ],
  "tall": [],
@@ -115,7 +113,8 @@
    "as_of": "2008",
    "kind": "reported",
    "page": 3,
-   "by": "b3"
+   "by": "b3",
+   "checked_by": "c3"
   },
   {
    "en": "The railway line from Nandyal to Yerraguntla, on which the town has its station, opened on 23 August 2016.",
@@ -123,7 +122,8 @@
    "as_of": "2016",
    "kind": "reported",
    "page": 0,
-   "by": "b3"
+   "by": "b3",
+   "checked_by": "c3"
   },
   {
    "en": "The town's name is said to come from a pool overgrown with reeds.",
@@ -131,15 +131,17 @@
    "as_of": "2026",
    "kind": "reported",
    "page": 4,
-   "by": "b3"
+   "by": "b3",
+   "checked_by": "c3"
   },
   {
-   "en": "Dr Thomas Vincent Campbell (1863 to 1930) started the hospital that carries his name today.",
-   "te": "డాక్టర్ థామస్ విన్సెంట్ క్యాంప్‌బెల్ (1863-1930) ప్రారంభించిన ఆసుపత్రి ఇప్పుడు ఆయన పేరుతోనే ఉంది.",
+   "en": "Dr Thomas Vincent Campbell (1863 to 1930) helped to found the hospital that carries his name today.",
+   "te": "డాక్టర్ థామస్ విన్సెంట్ క్యాంప్‌బెల్ (1863-1930) స్థాపనకు తోడ్పడిన ఆసుపత్రి ఇప్పుడు ఆయన పేరుతోనే ఉంది.",
    "as_of": "1930",
    "kind": "reported",
    "page": 1,
-   "by": "b3"
+   "by": "b3",
+   "checked_by": "c3"
   }
  ],
  "projects": [],
@@ -162,7 +164,8 @@
    "bearing": 0,
    "pages": [
     "src:osm"
-   ]
+   ],
+   "checked_by": "c3"
   },
   {
    "title": {
@@ -182,7 +185,8 @@
    "bearing": 20,
    "pages": [
     "src:osm"
-   ]
+   ],
+   "checked_by": "c3"
   },
   {
    "title": {
@@ -190,8 +194,8 @@
     "te": "డాక్టర్ క్యాంప్‌బెల్ ఆసుపత్రి"
    },
    "text": {
-    "en": "This hospital goes back to Thomas Vincent Campbell, a doctor and missionary who died in 1930. Close by, two main roads meet.",
-    "te": "ఈ ఆసుపత్రిని థామస్ విన్సెంట్ క్యాంప్‌బెల్ అనే వైద్యుడు, మిషనరీ ప్రారంభించారు. ఆయన 1930లో మరణించారు. దీని దగ్గర్లోనే రెండు ప్రధాన రోడ్లు కలుస్తాయి."
+    "en": "Thomas Vincent Campbell, a doctor and missionary who died in 1930, helped to found this hospital. Close by, two main roads meet. Can you find the junction?",
+    "te": "ఈ ఆసుపత్రి స్థాపనకు థామస్ విన్సెంట్ క్యాంప్‌బెల్ అనే వైద్యుడు, మిషనరీ తోడ్పడ్డారు. ఆయన 1930లో మరణించారు. దగ్గర్లోనే రెండు ప్రధాన రోడ్లు కలుస్తాయి. ఆ కూడలి కనిపిస్తోందా?"
    },
    "at": [
     78.3837,
@@ -204,7 +208,8 @@
     1,
     "src:osm"
    ],
-   "spot": "o:n7810163396"
+   "spot": "o:n7810163396",
+   "checked_by": "c3"
   },
   {
    "title": {
@@ -226,7 +231,8 @@
     2,
     3
    ],
-   "spot": "c:jammalamadugu-narapura-temple"
+   "spot": "c:jammalamadugu-narapura-temple",
+   "checked_by": "c3"
   },
   {
    "title": {
@@ -248,7 +254,8 @@
     0,
     "src:osm"
    ],
-   "spot": "o:n2062017044"
+   "spot": "o:n2062017044",
+   "checked_by": "c3"
   }
  ],
  "ride": {
@@ -327,7 +334,8 @@
     "en": "Road to the north",
     "te": "ఉత్తరం వైపు రోడ్డు"
    }
-  ]
+  ],
+  "checked_by": "c3"
  },
  "pages": [
   {

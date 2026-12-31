@@ -158,13 +158,12 @@
  "tall": [],
  "facts": [
   {
-   "en": "Venkatagiri sarees are woven in and around the town. They are registered as a geographical indication.",
-   "te": "వెంకటగిరి చీరలను ఈ ఊళ్లో, చుట్టుపక్కల నేస్తారు. వీటికి భౌగోళిక గుర్తింపు (జీఐ) ఉంది.",
-   "as_of": "2019",
-   "kind": "reported",
-   "page": 1,
-   "by": "b8",
-   "checked_by": "c8"
+   "en": "Venkatagiri sarees carry the name of the town. They are registered as a geographical indication; the certificate is dated 11 May 2011.",
+   "te": "వెంకటగిరి చీరలకు ఈ ఊరి పేరే ఉంది. వీటికి భౌగోళిక గుర్తింపు (జీఐ) ఉంది. ధ్రువపత్రం తేదీ 2011 మే 11.",
+   "as_of": "2011-05-11",
+   "kind": "official",
+   "page": 3,
+   "by": "c8"
   },
   {
    "en": "The railway station is on the branch line between Gudur and Katpadi.",
@@ -378,6 +377,12 @@
    "title": "Gudur–Katpadi branch line",
    "publisher": "Wikimedia contributors",
    "url": "https://en.wikipedia.org/wiki/Gudur%E2%80%93Katpadi_branch_line",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "GI register, application 189: Venkatagiri Sarees",
+   "publisher": "Geographical Indications Registry, Government of India",
+   "url": "https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/189",
    "opened": "2026-12-31"
   }
  ],

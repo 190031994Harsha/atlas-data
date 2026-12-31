@@ -290,17 +290,15 @@
    "as_of": "2017-02",
    "kind": "reported",
    "page": 3,
-   "by": "b8",
-   "checked_by": "c8"
+   "by": "c8"
   },
   {
-   "en": "Srikalahasti Kalamkari, cloth painted by hand and dyed, is registered as a geographical indication.",
-   "te": "చేత్తో బొమ్మలు గీసి రంగులద్దే శ్రీకాళహస్తి కలంకారీ వస్త్రానికి భౌగోళిక గుర్తింపు (జీఐ) ఉంది.",
-   "as_of": "2019",
-   "kind": "reported",
-   "page": 1,
-   "by": "b8",
-   "checked_by": "c8"
+   "en": "The cloth art Srikalahasti Kalamkari is registered as a geographical indication. The certificate is dated 12 January 2006.",
+   "te": "శ్రీకాళహస్తి కలంకారీ వస్త్రకళకు భౌగోళిక గుర్తింపు (జీఐ) ఉంది. ధ్రువపత్రం తేదీ 2006 జనవరి 12.",
+   "as_of": "2006-01-12",
+   "kind": "official",
+   "page": 6,
+   "by": "c8"
   }
  ],
  "projects": [],
@@ -346,8 +344,7 @@
    "bearing": -20,
    "pages": [
     3
-   ],
-   "checked_by": "c8"
+   ]
   },
   {
    "title": {
@@ -548,6 +545,12 @@
    "title": "శ్రీకాళహస్తీశ్వర దేవస్థానం",
    "publisher": "Wikimedia contributors",
    "url": "https://te.wikipedia.org/wiki/%E0%B0%B6%E0%B1%8D%E0%B0%B0%E0%B1%80%E0%B0%95%E0%B0%BE%E0%B0%B3%E0%B0%B9%E0%B0%B8%E0%B1%8D%E0%B0%A4%E0%B1%80%E0%B0%B6%E0%B1%8D%E0%B0%B5%E0%B0%B0%20%E0%B0%A6%E0%B1%87%E0%B0%B5%E0%B0%B8%E0%B1%8D%E0%B0%A5%E0%B0%BE%E0%B0%A8%E0%B0%82",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "GI register, application 28: Srikalahasthi Kalamkari",
+   "publisher": "Geographical Indications Registry, Government of India",
+   "url": "https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/28",
    "opened": "2026-12-31"
   }
  ],

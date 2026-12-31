@@ -121,8 +121,7 @@
    "pages": [
     0,
     "src:osm"
-   ],
-   "checked_by": "c2"
+   ]
   },
   {
    "title": {
@@ -144,8 +143,7 @@
     1,
     "src:osm"
    ],
-   "spot": "o:n10833512347",
-   "checked_by": "c2"
+   "spot": "o:n10833512347"
   },
   {
    "title": {
@@ -166,8 +164,7 @@
    "pages": [
     "src:osm"
    ],
-   "spot": "o:n2332927438",
-   "checked_by": "c2"
+   "spot": "o:n2332927438"
   },
   {
    "title": {
@@ -188,8 +185,7 @@
    "pages": [
     "src:osm"
    ],
-   "spot": "o:n2392801481",
-   "checked_by": "c2"
+   "spot": "o:n2392801481"
   }
  ],
  "ride": {
@@ -260,8 +256,7 @@
     "en": "Engineering college south of the road",
     "te": "రోడ్డుకు దక్షిణాన ఇంజినీరింగ్ కళాశాల"
    }
-  ],
-  "checked_by": "c2"
+  ]
  },
  "pages": [
   {
@@ -277,5 +272,15 @@
    "opened": "2026-12-31"
   }
  ],
- "mistakes": []
+ "mistakes": [],
+ "read": {
+  "tour": {
+   "by": "b1",
+   "checked_by": "c2"
+  },
+  "ride": {
+   "by": "b1",
+   "checked_by": "c2"
+  }
+ }
 }
