@@ -1,0 +1,86 @@
+[
+ {
+  "n": 0,
+  "url": "https://en.wikipedia.org/wiki/Vijayawada",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 999225,
+  "text": 91905
+ },
+ {
+  "n": 1,
+  "url": "https://en.wikipedia.org/wiki/Statue_of_Social_Justice",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 199456,
+  "text": 14046
+ },
+ {
+  "n": 2,
+  "url": "https://en.wikipedia.org/wiki/Kanaka_Durga_Varadhi",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 103977,
+  "text": 7333
+ },
+ {
+  "n": 3,
+  "url": "https://en.wikipedia.org/wiki/Kanaka_Durga_Flyover",
+  "error": "http 404"
+ },
+ {
+  "n": 4,
+  "url": "https://en.wikipedia.org/wiki/Benz_Circle",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 106478,
+  "text": 6339
+ },
+ {
+  "n": 5,
+  "url": "https://en.wikipedia.org/wiki/Prakasam_Barrage",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 174291,
+  "text": 13420
+ },
+ {
+  "n": 6,
+  "url": "https://en.wikipedia.org/wiki/Vijayawada_Junction_railway_station",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 257267,
+  "text": 18540
+ },
+ {
+  "n": 7,
+  "url": "https://en.wikipedia.org/wiki/Pandit_Nehru_bus_station",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 141525,
+  "text": 11184
+ },
+ {
+  "n": 8,
+  "url": "https://en.wikipedia.org/wiki/Bapu_Museum",
+  "error": "http 404"
+ },
+ {
+  "n": 9,
+  "url": "https://en.wikipedia.org/wiki/Gandhi_Hill",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 109085,
+  "text": 6015
+ },
+ {
+  "n": 10,
+  "url": "https://ntr.ap.gov.in/about-district/",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 11,
+  "url": "https://krishna.ap.gov.in/top-tourist-places/",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ }
+]
