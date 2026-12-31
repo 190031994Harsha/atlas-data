@@ -2,6 +2,7 @@
 
   python3 -m pipelines.far.sea coast WORK          clips the open water polygons of OpenStreetMap (needs open internet)
   python3 -m pipelines.far.sea build WORK OUT      depths + coast -> OUT
+  python3 -m pipelines.far.sea shore BASE OUT      line of the shore from our own base.pmtiles -> out/far/shore.geojson (for the surf in the app)
 
 Depth: ETOPO1 (NOAA, public domain) as it stands in the open terrain tiles on Amazon's store. Only colour comes out: no numbers, no names, no lines.
 Only the open sea is painted: inlets narrower than about 1.5 km, river mouths, lagoons and lakes stay as the satellite picture shows them.
@@ -20,7 +21,7 @@ LOW, HIGH, SIDE = 4, 9, 512
 DEPTH_ZOOM = 7  # 1.2 km a pixel; the grid behind it has 1.85 km
 
 # Depth in metres and colour. The deep end is near the blue of NASA's picture, into which the edge fades.
-SCALE = [(0, (74, 146, 156)), (12, (56, 128, 146)), (35, (40, 107, 134)), (80, (30, 88, 121)), (200, (22, 68, 105)), (800, (17, 53, 91)),
+SCALE = [(0, (64, 124, 132)), (12, (49, 109, 125)), (35, (36, 93, 117)), (80, (27, 78, 107)), (200, (21, 63, 96)), (800, (16, 50, 86)),
          (1800, (14, 43, 79)), (2800, (11, 34, 68)), (3600, (9, 28, 60))]
 
 
@@ -80,6 +81,49 @@ def coast(work):
             out += [mapping(p) for p in getattr(g, "geoms", [g]) if p.geom_type == "Polygon" and not p.is_empty]
     (work / "coast.json").write_text(json.dumps([[[[round(x), round(y)] for x, y in ring] for ring in p["coordinates"]] for p in out], separators=(",", ":")))
     print(len(out), "pieces of sea")
+
+
+def shore(base, out, z=12):
+    """The shore as lines with the sea on the right hand. Only edges that sea and land share count: the base map is cut off 30 km outside the
+    state, and a line along that cut in the open sea would look like a border."""
+    import gzip
+    import mapbox_vector_tile, shapely
+    from pmtiles.reader import MmapSource, Reader
+    from shapely.geometry import LineString, box, shape
+    from shapely.ops import linemerge, unary_union
+    r = Reader(MmapSource(open(base, "rb"))); size = 2 * HALF / 2 ** z; unit = size / 4096
+    x0, y0 = tile_of(79.3, 20.3, z); x1, y1 = tile_of(86.0, 12.4, z)
+    seas, lands = [], []
+    for y in range(y0, y1 + 1):
+        for x in range(x0, x1 + 1):
+            raw = r.get(z, x, y)
+            if not raw:
+                continue
+            t = mapbox_vector_tile.decode(gzip.decompress(raw), default_options={"y_coord_down": True})
+            sea = [shape(f["geometry"]).buffer(0) for f in t.get("water", {}).get("features", []) if f["properties"].get("kind") == "ocean" and "olygon" in f["geometry"]["type"]]
+            if not sea:
+                continue
+            put = lambda g: shapely.transform(g, lambda c: np.c_[c[:, 0] * unit + x * size - HALF, HALF - y * size - c[:, 1] * unit])
+            cell = box(0, 0, 4096, 4096)
+            seas.append(put(unary_union(sea).intersection(cell)))
+            lands += [put(shape(f["geometry"]).buffer(0).intersection(cell)) for f in t.get("earth", {}).get("features", []) if "olygon" in f["geometry"]["type"]]
+    sea = unary_union([g.buffer(unit) for g in seas]); land = unary_union([g.buffer(unit) for g in lands])
+    wide = sea.buffer(-600).buffer(640)  # without narrow inlets and river mouths, as in `open_sea`
+    edge = sea.boundary.intersection(land.buffer(6 * unit)).intersection(wide.buffer(60))
+    lines = linemerge(edge) if edge.geom_type != "LineString" else edge
+    features = []
+    for line in getattr(lines, "geoms", [lines]):
+        if line.length < 1500:
+            continue
+        line = line.simplify(18)
+        a = line.interpolate(0.5, normalized=True); b = line.interpolate(line.project(a) + 5)
+        side = LineString([(a.x, a.y), (a.x + (b.y - a.y) * 12, a.y - (b.x - a.x) * 12)]).interpolate(1, normalized=True)  # 60 m to the right
+        if not sea.contains(side):
+            line = line.reverse()
+        features.append([[round(x / HALF * 180, 4), round(math.degrees(2 * math.atan(math.exp(y / HALF * math.pi)) - math.pi / 2), 4)] for x, y in line.coords])
+    Path(out).parent.mkdir(parents=True, exist_ok=True)
+    Path(out).write_text(json.dumps({"type": "Feature", "properties": {}, "geometry": {"type": "MultiLineString", "coordinates": features}}, separators=(",", ":")))
+    print(len(features), "lines,", sum(map(len, features)), "points,", Path(out).stat().st_size, "bytes")
 
 
 def depths(z, x0, y0, x1, y1, work):
@@ -177,5 +221,7 @@ def build(work, out):
 
 
 if __name__ == "__main__":
+    if sys.argv[1] == "shore":
+        sys.exit(shore(sys.argv[2], sys.argv[3]))
     folder = Path(sys.argv[2]); folder.mkdir(parents=True, exist_ok=True)
     coast(folder) if sys.argv[1] == "coast" else build(folder, sys.argv[3])
