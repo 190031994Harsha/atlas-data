@@ -1,0 +1,83 @@
+[
+ {
+  "n": 0,
+  "url": "https://en.wikipedia.org/wiki/LIC_Building,_Visakhapatnam",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 143055,
+  "text": 11939
+ },
+ {
+  "n": 1,
+  "url": "https://en.wikipedia.org/wiki/Visakhapatnam_Port",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 164759,
+  "text": 12165
+ },
+ {
+  "n": 2,
+  "url": "https://en.wikipedia.org/wiki/Visakha_Museum",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 159780,
+  "text": 18571
+ },
+ {
+  "n": 3,
+  "url": "https://en.wikipedia.org/wiki/Kailasagiri",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 172606,
+  "text": 13237
+ },
+ {
+  "n": 4,
+  "url": "https://en.wikipedia.org/wiki/Inorbit_Mall",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 283928,
+  "text": 21274
+ },
+ {
+  "n": 5,
+  "url": "https://yovizag.com/do-you-know-how-old-these-10-iconic-places-in-visakhapatnam-are",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 207350,
+  "text": 10670
+ },
+ {
+  "n": 6,
+  "url": "https://visakhapatnam.ap.gov.in/tourist-places/",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 7,
+  "url": "https://www.constructionworld.in/policy-updates-and-economic-news/vizag-opens-55-metre-glass-skywalk-at-kailasagiri/82717",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 297831,
+  "text": 15272
+ },
+ {
+  "n": 8,
+  "url": "https://www.meetings-conventions.com/Meeting-Event-Venues/Vishakhapatnam-India/Convention-Hotel/Green-Park-p4383704",
+  "error": "http 403"
+ },
+ {
+  "n": 9,
+  "url": "https://www.meetings-conventions.com/Meeting-Event-Venues/Vishakhapatnam-India/Convention-Hotel/The-Park-Vishakhapatnam-p2895074",
+  "error": "http 403"
+ },
+ {
+  "n": 10,
+  "url": "https://www.northstarmeetingsgroup.com/Meeting-Event-Venues/Vishakhapatnam-India/Convention-Hotel/Hotel-Daspalla-p52700545",
+  "error": "http 403"
+ },
+ {
+  "n": 11,
+  "url": "https://www.amimagazine.global/Meeting-Event-Venues/Vishakhapatnam-India/Convention-Hotel/WelcomHotel-Devee-Grand-Bay-p58029722",
+  "error": "http 403"
+ }
+]
