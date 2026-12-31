@@ -145,6 +145,9 @@ assert all(len(g["members"]) > 1 and all(item[m]["group"] == k for m in g["membe
 found = read("search/projects.json")["rows"]
 assert len(found) == len(index) and all(isinstance(r[3], (int, float)) and isinstance(r[4], (int, float)) for r in found)
 assert all("contract ended before the work was complete" in e["today"]["en"].lower() for e in item.values() if e["status"] == "stalled" and e["status_as_of"] == "2024-12")
+assert all(x.get("as_of") for e in item.values() for k in ("money", "jobs", "facts") for x in e.get(k) or [])  # no number without a date
+assert {e["promoter"].split(";")[0].split(",")[0] for e in item.values() if "APCRDA" in e.get("promoter", "")} == {"Andhra Pradesh Capital Region Development Authority (APCRDA)"}
+
 # 7. Wikipedia (docs/council/promise.md, Q1), disagreements, later reading rounds
 with (HERE.parents[1] / "sources.csv").open(encoding="utf-8", newline="") as f:
     wiki = {r["id"] for r in csv.DictReader(f) if "wikipedia.org" in r["url"]}

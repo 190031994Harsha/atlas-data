@@ -263,7 +263,7 @@ for r in data("state.json"):
     d = CODE.get(r["district"])
     en, te = WORD[r["word"]]
     e = {"id": "p:" + re.sub("[^a-z0-9]+", "-", title.lower()).strip("-")[:48].strip("-"), "name": {"en": title}, "official_name": name, "kind": kind, "district": d, "at": None, "position": "district", "status": "announced", "status_as_of": "2026-11",
-         "money": [{"crore": r["crore"], "what": "announced", "as_of": "2026-11", "source": ST}] if r["crore"] else [], "jobs": [{"value": r["jobs"], "what": "announced", "source": ST}] if r["jobs"] else [], "timeline": [],
+         "money": [{"crore": r["crore"], "what": "announced", "as_of": "2026-11", "source": ST}] if r["crore"] else [], "jobs": [{"value": r["jobs"], "what": "announced", "as_of": "2026-11", "source": ST}] if r["jobs"] else [], "timeline": [],
          "today": {"en": en, "te": te}, "facts": [{"key": "state_word", "value": r["word"] if r["word"] != "open" else "to be converted", "unit": "", "as_of": "2026-11", "kind": "official", "source": ST},
                                                  {"key": "department", "value": r["dept"], "unit": "", "as_of": "2026-11", "kind": "official", "source": ST}],
          "confidence": "medium", "updated": TODAY, "sec": "list", "word": r["word"], "page": r["page"]}

@@ -319,13 +319,20 @@ def survey_percent(e):
 SURVEY = "src:ap-ses-2024-25"
 
 
+def one_name(e):
+    """One authority, one spelling: the full name with the short one behind it."""
+    if e.get("promoter"):
+        e["promoter"] = re.sub(r"^Government of Andhra Pradesh \(APCRDA\)|^(?:Andhra Pradesh )?Capital Region Development Authority(?: \(APCRDA\))?|^APCRDA\b", "Andhra Pradesh Capital Region Development Authority (APCRDA)", e["promoter"])
+        e["promoter"] = e["promoter"].replace("; builder Larsen", "; builder: Larsen")
+
+
 def run(items, who):
     for e in items:  # an entry of the survey that carries no source of its own names the survey: no entry without a paper
         if e["sec"] == "state" and '"source": "src:' not in json.dumps(e):
             e["status_source"] = SURVEY
     several(items)
     for e in items:
-        for step in (begun, little_spent, lapsed, named_city, survey_percent):
+        for step in (begun, little_spent, lapsed, named_city, survey_percent, one_name):
             step(e)
     for e in items:
         if e.get("confidence") == "high" and press_only(e):
