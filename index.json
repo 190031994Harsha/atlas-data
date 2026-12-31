@@ -1,0 +1,89 @@
+[
+ {
+  "n": 0,
+  "url": "https://propnewstime.com/latestnewsstories/MzY0MjY=/guntur-civic-body-rolls-out-inr-53-76-crore-urban-upgrade-plan",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 203597,
+  "text": 19035
+ },
+ {
+  "n": 1,
+  "url": "https://www.deccanchronicle.com/nation/current-affairs/201216/plan-to-widen-roads-at-14-centres-in-guntur.html",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 366825,
+  "text": 3941
+ },
+ {
+  "n": 2,
+  "url": "http://guntur.ap.gov.in/municipal-corporations/",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 3,
+  "url": "http://guntur.ap.gov.in/?p=34303",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 4,
+  "url": "https://en.wikipedia.org/wiki/Andhra_Christian_College",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 175149,
+  "text": 20529
+ },
+ {
+  "n": 5,
+  "url": "https://en.wikipedia.org/wiki/Guntur_Municipal_Corporation",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 196683,
+  "text": 13701
+ },
+ {
+  "n": 6,
+  "url": "https://newsonair.gov.in/andhra-pradesh-foundation-stone-laid-for-four-lane-rob-between-guntur-and-nambur/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 78912,
+  "text": 3848
+ },
+ {
+  "n": 7,
+  "url": "https://angrau.ac.in/downloads/AMIC/OutlookReports/2022/3-Chilli%20Outlook%20Report%20-%20January%20to%20December%202022.pdf",
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "n": 8,
+  "url": "https://asiainch.org/museum/boudhasree-archaeological-museum/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 49456,
+  "text": 1734
+ },
+ {
+  "n": 9,
+  "url": "https://en.wikipedia.org/wiki/Guntur_Medical_College",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 117239,
+  "text": 9363
+ },
+ {
+  "n": 10,
+  "url": "https://en.wikipedia.org/wiki/Inner_Ring_Road,_Guntur",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 92206,
+  "text": 3916
+ },
+ {
+  "n": 11,
+  "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2315288",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 111122,
+  "text": 15933
+ }
+]
