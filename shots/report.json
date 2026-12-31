@@ -1,0 +1,125 @@
+[
+ {
+  "name": "alipiri",
+  "ready": true,
+  "readyMs": 5912,
+  "megabytes": 7.85,
+  "kilobytes": {
+   "SITE": 7646,
+   "tiles.mapterhorn.com": 178,
+   "gibs.earthdata.nasa.gov": 14,
+   "tiles.maps.eox.at": 15
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "ameen-peer-dargah",
+  "ready": true,
+  "readyMs": 7139,
+  "megabytes": 8.04,
+  "kilobytes": {
+   "SITE": 7874,
+   "tiles.mapterhorn.com": 120,
+   "gibs.earthdata.nasa.gov": 15,
+   "tiles.maps.eox.at": 29
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "kanipakam",
+  "ready": true,
+  "readyMs": 10836,
+  "megabytes": 7.24,
+  "kilobytes": {
+   "SITE": 6939,
+   "gibs.earthdata.nasa.gov": 14,
+   "tiles.maps.eox.at": 28,
+   "tiles.mapterhorn.com": 244,
+   "thumb.wikimedia.org": 19
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "kailasagiri",
+  "ready": true,
+  "readyMs": 5458,
+  "megabytes": 8.86,
+  "kilobytes": {
+   "SITE": 8733,
+   "tiles.mapterhorn.com": 78,
+   "gibs.earthdata.nasa.gov": 6,
+   "tiles.maps.eox.at": 28,
+   "thumb.wikimedia.org": 20
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "gurramkonda-fort",
+  "ready": true,
+  "readyMs": 9755,
+  "megabytes": 7.58,
+  "kilobytes": {
+   "SITE": 6920,
+   "gibs.earthdata.nasa.gov": 14,
+   "tiles.mapterhorn.com": 526,
+   "tiles.maps.eox.at": 106,
+   "thumb.wikimedia.org": 18
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "nandigama-muneru-bridge",
+  "ready": true,
+  "readyMs": 9748,
+  "megabytes": 6.92,
+  "kilobytes": {
+   "SITE": 6719,
+   "tiles.mapterhorn.com": 173,
+   "gibs.earthdata.nasa.gov": 16,
+   "tiles.maps.eox.at": 15
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "cp-brown-library",
+  "ready": true,
+  "readyMs": 7941,
+  "megabytes": 8.11,
+  "kilobytes": {
+   "SITE": 7944,
+   "tiles.mapterhorn.com": 120,
+   "gibs.earthdata.nasa.gov": 15,
+   "tiles.maps.eox.at": 30
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "madanapalle-jcm-church",
+  "ready": true,
+  "readyMs": 6724,
+  "megabytes": 7.92,
+  "kilobytes": {
+   "SITE": 7615,
+   "gibs.earthdata.nasa.gov": 14,
+   "tiles.mapterhorn.com": 265,
+   "tiles.maps.eox.at": 22
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ }
+]
