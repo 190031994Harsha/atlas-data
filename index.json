@@ -1,0 +1,67 @@
+[
+ {
+  "n": 0,
+  "url": "https://en.wikipedia.org/wiki/Cellular_Jail",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 247735,
+  "text": 26920
+ },
+ {
+  "n": 1,
+  "url": "https://en.wikipedia.org/wiki/Aayi_Mandapam",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 84242,
+  "text": 4574
+ },
+ {
+  "n": 2,
+  "url": "https://www.tourism.rajasthan.gov.in/hawa-mahal.html",
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "n": 3,
+  "url": "https://www.britannica.com/topic/Hawa-Mahal",
+  "error": "http 403"
+ },
+ {
+  "n": 4,
+  "url": "https://en.wikipedia.org/wiki/Mysore_Palace",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 664465,
+  "text": 72960
+ },
+ {
+  "n": 5,
+  "url": "https://mysorepalace.karnataka.gov.in/",
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "n": 6,
+  "url": "https://karnatakatourism.org/tour-item/mysuru-palace/",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 144765,
+  "text": 14071
+ },
+ {
+  "n": 7,
+  "url": "https://southandaman.nic.in/tourist-place/cellular-jail/",
+  "error": "http 404"
+ },
+ {
+  "n": 8,
+  "url": "https://fr.wikipedia.org/wiki/Monument_du_Parc",
+  "error": "http 404"
+ },
+ {
+  "n": 9,
+  "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1845827",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 105461,
+  "text": 7661
+ }
+]
