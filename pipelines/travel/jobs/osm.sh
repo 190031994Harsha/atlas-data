@@ -29,11 +29,12 @@ osmium getid -r all.osm.pbf -I arms-only.osm.pbf -o arms.osm.pbf
 osmium merge raw-all.osm.pbf arms.osm.pbf -o with-arms.osm.pbf && mv with-arms.osm.pbf raw-all.osm.pbf
 PIP="pip install -q osmium shapely numpy pyyaml scipy"
 if [ -n "${STREETS:-}" ]; then   # graph.sh: all small streets of the state and 30 km around it, places and house numbers. They go through the no-label filter like everything else.
-  $PIP; osmium tags-filter all.osm.pbf r/ISO3166-2=IN-AP -o state0.osm.pbf; osmium time-filter -F osh.pbf state0.osm.pbf -o state.osm.pbf -f pbf
+  $PIP; osmium time-filter -F osh.pbf all.osm.pbf -o one.osm.pbf -f pbf      # one version of each object, `osmium extract` insists on it
+  osmium tags-filter one.osm.pbf r/ISO3166-2=IN-AP -o state.osm.pbf
   python3 ../../pipelines/travel/jobs/near.py state.osm.pbf near.geojson
-  osmium extract -s complete_ways -p near.geojson all.osm.pbf -o near.osm.pbf
-  osmium tags-filter near.osm.pbf w/highway=$SMALL,pedestrian nwr/addr:housenumber -o streets.osm.pbf
-  osmium merge raw-all.osm.pbf streets.osm.pbf -o with-streets.osm.pbf && mv with-streets.osm.pbf raw-all.osm.pbf; rm near.osm.pbf streets.osm.pbf
+  osmium extract -s complete_ways -p near.geojson one.osm.pbf -o near.osm.pbf
+  osmium tags-filter near.osm.pbf w/highway=$SMALL,pedestrian nwr/addr:housenumber nwr/highway=bus_stop n/traffic_calming w/waterway=canal,river -o streets.osm.pbf
+  osmium merge raw-all.osm.pbf streets.osm.pbf -o with-streets.osm.pbf && mv with-streets.osm.pbf raw-all.osm.pbf; rm one.osm.pbf near.osm.pbf streets.osm.pbf
 fi
 # The extracts are cut at slightly different minutes, so an object can be there in two versions: keep the newest.
 osmium time-filter -F osh.pbf raw-all.osm.pbf -o newest.osm.pbf -f pbf && mv newest.osm.pbf raw-all.osm.pbf
@@ -49,6 +50,8 @@ osmium tags-filter all.osm.pbf \
   nwr/amenity=place_of_worship nwr/healthcare=hospital nwr/route=ferry -o "$OUT"/places.osm.pbf
 if [ -n "${STREETS:-}" ]; then
   osmium tags-filter all.osm.pbf nwr/place=city,town,village,suburb,neighbourhood,quarter,hamlet nwr/addr:housenumber -o "$OUT"/search.osm.pbf
+  osmium tags-filter all.osm.pbf nwr/amenity=place_of_worship,fuel,bus_station,marketplace,school,hospital,cinema,clock nwr/highway=bus_stop nwr/railway=station,level_crossing \
+    nwr/man_made nwr/historic nwr/tourism=artwork nwr/memorial n/traffic_calming w/waterway=canal,river -o "$OUT"/marks.osm.pbf
   osmium fileinfo -e -g data.timestamp.last all.osm.pbf | tee "$OUT"/time.txt      # the newest change in the data: part of the stamp that ties streets and core together
 fi
 osmium tags-filter all.osm.pbf r/boundary=administrative -o adm0.osm.pbf

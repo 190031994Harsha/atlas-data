@@ -21,3 +21,27 @@ Readers ignore bytes after what they know.
 ## Zoom 10: names and doors for the search
 UTF-8 JSON: `{"s": [[x, y, "English", "Telugu", "locality"], ...], "d": [[x, y, "housenumber", "street"], ...]}`; x, y in degrees x 1e5 relative to nothing (absolute).
 `s`: named streets, one entry per street and locality (pieces of the same name within about 1 km are one; the point lies on the street). `d`: only `addr:housenumber` with `addr:street`; never a name of a house, a family or a person; no `addr:housename`.
+
+## Zoom 11: landmarks for turns, and speed breakers
+UTF-8 JSON: `{"l": [[x, y, "kind", "English", "Telugu"], ...], "h": [[x, y], ...]}`; x, y in degrees x 1e5, absolute. At most about 1.5 MB in all.
+`l`: only what lies within 60 m of a road of the core or the streets. Kinds: `temple`, `mosque`, `church`, `worship` (other or unknown religion), `fuel`, `bus` (bus stations; bus stops only with a name and in towns),
+`rail` (station), `gate` (level crossing), `canal`, `river` (middle of a road bridge over it), `statue` (also clock towers), `tank` (water tower), `school`, `hospital`, `market`, `cinema`.
+Both names may be empty: the kind is enough. A hospital named after a doctor and anything that looks like a person's home has no name here. The same kind twice within 60 m is there once, unless both have different names.
+`h`: `traffic_calming` = bump, hump, table, cushion, mini_bumps, rumble_strip or yes, at a point of our roads. Only what is mapped: no entry does not mean that there is no speed breaker.
+
+## Additions (31 December 2026, by the pipeline; nothing above changes its meaning)
+- `cls` bits 0-2 can also be 0 to 4 (motorway ... tertiary, as in the core): about 1,700 pieces of main roads that hang on the core only over small streets, or end at a closed gate.
+- Limits, kind 6 value 1: **foot only, no vehicle at all** (`highway=pedestrian`). Such an edge has class 7 and the flag 64 (no motorbikes). Routes for cars, motorbikes and cycles must leave it out;
+  that everything can be reached from everywhere holds without these edges, too.
+- `flags` 1 (one side of a divided road) is worked out among the small streets only.
+- An edge never begins and ends at the same point: a loop has a free point in its middle. Two edges may join the same two points.
+- A bollard, a block or a locked gate ends the street on both sides. The two ends are different free points, 1 to 2 m apart.
+- A forbidden turn between two streets of different tiles cannot be written; the build reports how many there are (`bans lost between two tiles`).
+- `locality` in the search is "Quarter, Town" when a quarter or village lies in or near a town, else one name; empty if no place is near. Names of main roads are in `s` as well,
+  except those longer than 60 km in all.
+- Left out: names that fall under `rules/no_label.yaml` and names that look like the home of a person ("... house", "way to my home").
+
+## Build and numbers
+`gh workflow run build-travel.yml --ref BRANCH -f task=graph.sh` builds the core and the streets in one job, puts `streets.pmtiles` into the release `tiles`
+and hands over `roads-*.bin` and `streets-report.json` (km by class, sizes, stamp) on `try/travel-graph`. The new `roads-*.bin` must be merged for the streets to work: the app compares the stamp.
+Reader and writer in Python: `streets.py` (`decode`, `encode`); test: `python -m pytest -q pipelines/travel/test_streets.py`.

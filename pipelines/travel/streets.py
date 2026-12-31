@@ -3,7 +3,7 @@
     python pipelines/travel/streets.py work/osm work out/travel work/streets.pmtiles
 
 Runs graph.py first (roads-core.bin and roads-shape-NN.bin come from the same run) and then hangs the small streets on it.
-Reads besides: work/osm/search.osm.pbf (places and house numbers, already through the no-label filter).
+Reads besides: work/osm/search.osm.pbf (places and house numbers) and marks.osm.pbf (landmarks, speed breakers, rivers and canals), both already through the no-label filter.
 Format of the file: pipelines/travel/STREETS.md.  Prints totals only, never a name.
 """
 from __future__ import annotations
@@ -20,13 +20,13 @@ from pipelines.travel.graph import varint
 SMALL = {"unclassified": 5, "residential": 6, "living_street": 6, "road": 6, "service": 7, "pedestrian": 7}
 NOT_SERVICE = {"driveway", "parking_aisle", "emergency_access", "drive-through"}
 FOOT_ONLY = 6                                           # kind in the limits: no vehicle at all
-Z_GRAPH, Z_SEARCH = 12, 10
+Z_GRAPH, Z_MARKS, Z_SEARCH = 12, 11, 10
 TOL = 0.00003                                           # simplification, degrees (3 m)
 CITIES = {"Vijayawada": (80.55, 16.45, 80.75, 16.58), "Visakhapatnam": (83.08, 17.58, 83.44, 17.92), "Tirupati": (79.35, 13.58, 79.50, 13.70), "Kurnool": (77.94, 15.72, 78.10, 15.88)}
 
 # A street name that is really the house of somebody, or the way to it. Public houses (guest house, light house) are no homes.
 PUBLIC_HOUSE = re.compile(r"\b(?:guest|light|power|rest|ware|round|custom|customs|court|club|pump|opera|slaughter|state|town|traveller'?s|inspection|clearing|old age|green|boat)[\s-]*(?:house|home)\b", re.I)
-HOME = re.compile(r"\b(?:house|houses|home|homes|residence|residency|niwas|nivas|nivasam|nilayam|nilayamu|illu|gruham|gruha|kutir|kuteer|farm\s?house|villa)\b|\b[sdwc]/o\b|\b(?:my|our|mr|mrs|shri\.? ?mr)\b|\bgaru\b|'s (?:place|house|home|street to)|ఇల్లు|ఇంటి|నిలయం|నివాస|గృహ|గారి", re.I)
+HOME = re.compile(r"\b(?:house|houses|home|homes|residence|residency|niwas|nivas|nivasam|nilayam|nilayamu|illu|gruham|gruha|kutir|kuteer|farm\s?house|villa|private|family|farm|own)\b|\b[sdwc]/o\b|\b(?:my|our|mr|mrs|shri\.? ?mr)\b|\bgaru\b|'s (?:place|house|home|street to)|ఇల్లు|ఇంటి|నిలయం|నివాస|గృహ|గారి", re.I)
 NUMBER = re.compile(r"(?=.*\d)[0-9A-Za-z/\\\-.,# &]{1,20}")
 
 
@@ -70,6 +70,14 @@ def encode(nodes: list, edges: list, bans: list, limits: list, names: list) -> b
         out += [varint([a, b - a, length]), bytes((cls, flags)), varint(v)]
     out.append(varint([len(bans)] + [k for t in bans for k in t] + [len(limits)] + [k for t in limits for k in t]))
     return b"".join(out)
+
+
+def tidy(nodes: list, edges: list, bans: list, limits: list) -> tuple[list, list, list, list]:
+    """Neighbours in space become neighbours in the file: 2 % smaller."""
+    no = sorted(range(len(nodes)), key=lambda i: g.hilbert((nodes[i][0] - 7_000_000) & 0x1fffff, (nodes[i][1] - 1_000_000) & 0x1fffff, 1 << 21)); new = {i: k for k, i in enumerate(no)}
+    edges = [(new[a], new[b], *r) for a, b, *r in edges]; eo = sorted(range(len(edges)), key=lambda i: edges[i][:2]); en = {i: k for k, i in enumerate(eo)}
+    turn = lambda k: k if k & 1 else en[k >> 1] * 2
+    return [nodes[i] for i in no], [edges[i] for i in eo], sorted((turn(f), new[n], turn(t)) for f, n, t in bans), sorted((en[e], k, v) for e, k, v in limits)
 
 
 def decode(b: bytes) -> tuple[list, list, list, list, list]:
@@ -194,8 +202,8 @@ def heights(core, attached: dict, refs: list, where: dict, pieces: list, length:
     return h
 
 
-def build(core, ways: list, where: dict) -> tuple[dict, dict]:
-    """Tiles {(x, y): bytes before packing} and numbers for the report."""
+def build(core, ways: list, where: dict) -> tuple[dict, dict, list]:
+    """Tiles {(x, y): bytes before packing}, numbers for the report, and the streets that were kept."""
     where = {**core.where, **where}
     attached = {}                                                           # point inside a core edge -> (edge, share of its length from a to b)
     want = {r for refs, *_ in ways for r in refs}
@@ -267,13 +275,13 @@ def build(core, ways: list, where: dict) -> tuple[dict, dict]:
             key = home.pop(); t = tiles[key]; row = tuple(v for c, i in (x, z) for v in (2 * i + 1 if c else 2 * place[i],))
             row = (row[0], t.ids[via], row[1])
             if (key, row) not in written: written.add((key, row)); t.bans.append(row)
-    out = {k: encode(t.nodes, t.edges, t.bans, sorted(t.limits), [list(n) for n in t.names]) for k, t in tiles.items()}
+    out = {k: encode(*tidy(t.nodes, t.edges, t.bans, t.limits), [list(n) for n in t.names]) for k, t in tiles.items()}
     names = {5: "unclassified", 6: "residential", 7: "service"}; names.update(enumerate(g.CLASSES))
     info = {"km": {names[c]: v for c, v in km["kept"].items()}, "km before": {names[c]: v for c, v in km["all"].items()}, "edges": len(pieces), "nodes": len(refs_),
             "on core nodes": sum(r in core.nid for r in refs_), "on core edges": sum(r in attached and r not in core.nid for r in refs_), "points": int(sum(len(e[7]) for t in tiles.values() for e in t.edges)),
             "bans": len(written), "bans lost between two tiles": two_tiles, "limits": sum(len(t.limits) for t in tiles.values()), "named edges": sum(any(p[1][4]) for p in pieces),
             "residential share on the core": round(km["kept"].get(6, 0) / max(1, km["all"].get(6, 0)), 4)}
-    return out, info
+    return out, info, pieces
 
 
 class SimpleTile:
@@ -305,6 +313,8 @@ class Localities:
                 self.areas.append((s, k, label)); m = s.representative_point(); rows[k].append((m.x, m.y, label))
         self.tree = shapely.STRtree([a[0] for a in self.areas]); self.k = np.array([math.cos(math.radians(16)), 1]) * 111_195
         self.near = {k: (cKDTree(np.array([r[:2] for r in v]) * self.k), [r[2] for r in v]) for k, v in rows.items()}
+    def in_town(self, x: float, y: float) -> bool:
+        return any(self.near[k][0].query(np.array([x, y]) * self.k)[0] <= RADIUS[k] for k in ("town", "city") if k in self.near)
     def of(self, x: float, y: float) -> str:
         best = {}
         for k, (tree, label) in self.near.items():
@@ -355,6 +365,86 @@ def doors(path: Path, near, names: Names) -> list:
     return sorted(out)
 
 
+# ---------------------------------------------------------------- landmarks and speed breakers
+
+RAISED = {"bump", "hump", "table", "cushion", "mini_bumps", "rumble_strip", "yes"}
+WORSHIP = {"hindu": "temple", "muslim": "mosque", "christian": "church"}
+MARKS_MAX = 1_500_000
+DOCTOR = re.compile(r"\b(?:dr|doctor)\b|డాక్టర్|డా\.", re.I)
+def mark_kind(t: dict) -> str:
+    a, h, r, m = t.get("amenity"), t.get("historic"), t.get("railway"), t.get("man_made")
+    if a == "place_of_worship": return WORSHIP.get(t.get("religion", ""), "worship")
+    if a in ("fuel", "school", "hospital", "cinema"): return a
+    if a == "marketplace": return "market"
+    if a == "bus_station" or t.get("highway") == "bus_stop": return "bus"
+    if r == "station" and t.get("station") not in ("subway", "miniature"): return "rail"
+    if r == "level_crossing": return "gate"
+    if m == "water_tower": return "tank"
+    if t.get("memorial") == "statue" or t.get("statue") or t.get("artwork_type") == "statue" or m == "statue" or t.get("tower:type") in ("clock", "clock_tower") or (a == "clock" and t.get("display") == "analog" and t.get("support") == "tower") or h == "statue": return "statue"
+    return ""
+
+
+def landmarks(path: Path, core, streets: list, where: dict, places, names: Names) -> tuple[dict, dict]:
+    """Zoom 11: what one sees from the road, within 60 m of it. The kind is enough; a name is shown only if it is no person's."""
+    k = places.k; roads = core.pieces + streets
+    off = np.cumsum([0] + [len(p[0]) for p in roads]); xy = np.array([where[r] for p in roads for r in p[0]]) * k
+    lines = shapely.linestrings(xy, indices=np.repeat(np.arange(len(roads)), np.diff(off))); tree = shapely.STRtree(lines)
+    on_road = {r for p in roads for r in p[0]}; make = osmium.geom.WKBFactory(); rows, humps, water, kinds = [], set(), [], []
+    for o in osmium.FileProcessor(str(path)).with_areas().with_filter(osmium.filter.EmptyTagFilter()):
+        t = {x.k: x.v for x in o.tags}
+        if o.is_node():
+            if t.get("traffic_calming") in RAISED and o.id in on_road: humps.add((round(o.lon * 1e5), round(o.lat * 1e5)))
+            x, y = o.lon, o.lat
+        elif o.is_way() and t.get("waterway") in ("canal", "river") and t.get("tunnel", "no") == "no":
+            p = [(n.lon, n.lat) for n in o.nodes if n.location.valid()]
+            if len(p) > 1: water.append(shapely.linestrings(np.array(p) * k)); kinds.append((t["waterway"], g.name_of(t)[1:]))
+            continue
+        elif o.is_area() and mark_kind(t):
+            try: m = shapely.from_wkb(make.create_multipolygon(o)).representative_point()
+            except RuntimeError: continue
+            x, y = m.x, m.y
+        else: continue
+        kind = mark_kind(t)
+        if not kind: continue
+        name = g.name_of(t)[1:]
+        if not all(names.rules.name_ok(n) and names.rules.name_ok(n, k=kind) for n in name): continue
+        if kind == "bus" and t.get("highway") == "bus_stop" and not (any(name) and places.in_town(x, y)): continue
+        if any(private(n) or (kind == "hospital" and DOCTOR.search(n)) for n in name): name = ("", "")
+        rows.append((x, y, kind, *name))
+    if rows:
+        near = np.unique(tree.query(shapely.points(np.array([r[:2] for r in rows]) * k), predicate="dwithin", distance=60)[0]); rows = [rows[i] for i in near]
+    # bridges of roads over water: the middle of the bridge
+    span = [i for i, p in enumerate(roads) if p[1][2] & g.F_BRIDGE and not any(a == g.TUNNEL for a, _ in p[1][6])]
+    if span and water:
+        i, j = shapely.STRtree(water).query([lines[i] for i in span], predicate="intersects"); seen = set()
+        for a, b in sorted(zip(i.tolist(), j.tolist()), key=lambda q: (kinds[q[1]][0] != "river", not any(kinds[q[1]][1]))):     # a named river before a nameless canal
+            if a in seen: continue
+            seen.add(a); m = shapely.get_coordinates(shapely.line_interpolate_point(lines[span[a]], 0.5, normalized=True))[0] / k; kind, name = kinds[b]
+            rows.append((*m, kind, *(name if all(names.ok(n) for n in name) else ("", ""))))
+    # the same thing mapped twice, or a bridge for each direction: once within 60 m, the one with a name first
+    from scipy.spatial import cKDTree
+    rows = sorted(rows, key=lambda r: (r[2], not any(r[3:]), r[3:], r[:2])); by, out = defaultdict(list), []
+    for r in rows: by[r[2]].append(r)
+    for l in by.values():
+        pairs = defaultdict(list)
+        for a, b in cKDTree(np.array([r[:2] for r in l]) * k).query_pairs(60): pairs[max(a, b)].append(min(a, b))
+        gone = set()
+        for i, r in enumerate(l):
+            if any(o not in gone and (not any(r[3:]) or l[o][3:] == r[3:]) for o in pairs[i]): gone.add(i)
+            else: out.append((round(r[0] * 1e5), round(r[1] * 1e5), *r[2:]))
+    less = [("school",), ("worship", "hospital", "market"), ("temple", "mosque", "church")]; dropped = []
+    while True:
+        tiles = defaultdict(lambda: {"l": [], "h": []})
+        for r in sorted(out): tiles[tile_of(*r[:2], Z_MARKS)]["l"].append(r)
+        for r in sorted(humps): tiles[tile_of(*r, Z_MARKS)]["h"].append(r)
+        packed = {key: json.dumps(v, ensure_ascii=False, separators=(",", ":")).encode() for key, v in tiles.items()}
+        if sum(len(gzip.compress(b)) for b in packed.values()) <= MARKS_MAX or not less: break
+        weak = less.pop(0); dropped += weak; out = [r for r in out if r[2] not in weak or any(r[3:])]
+    count = defaultdict(int)
+    for r in out: count[r[2]] += 1; count["named"] += any(r[3:])
+    return packed, {**dict(sorted(count.items())), "speed breakers": len(humps), "nameless ones dropped for size": dropped}
+
+
 def pack(b: bytes) -> bytes:
     """gzip; with the package zopfli the same format, some percent smaller."""
     try:
@@ -363,10 +453,10 @@ def pack(b: bytes) -> bytes:
     except ImportError: return gzip.compress(b, 9, mtime=0)
 
 
-def write(path: Path, graph_tiles: dict, search: dict, meta: dict, box: tuple) -> dict:
+def write(path: Path, graph_tiles: dict, marks: dict, search: dict, meta: dict, box: tuple) -> dict:
     from pmtiles.tile import Compression, TileType, zxy_to_tileid
     from pmtiles.writer import Writer
-    packed = {zxy_to_tileid(z, *k): ((z, *k), pack(b)) for z, d in ((Z_SEARCH, search), (Z_GRAPH, graph_tiles)) for k, b in d.items()}
+    packed = {zxy_to_tileid(z, *k): ((z, *k), pack(b)) for z, d in ((Z_SEARCH, search), (Z_MARKS, marks), (Z_GRAPH, graph_tiles)) for k, b in d.items()}
     with path.open("wb") as f:
         w = Writer(f)
         for i in sorted(packed): w.write_tile(i, packed[i][1])
@@ -379,7 +469,7 @@ def write(path: Path, graph_tiles: dict, search: dict, meta: dict, box: tuple) -
         part = [n for (z, x, y), n in size.items() if z == Z_GRAPH and x0 <= x <= x1 and y0 <= y <= y1]; return {"tiles": len(part), "bytes": sum(part)}
     big = max(size, key=size.get)
     return {"bytes": path.stat().st_size, "graph tiles": len(graph_tiles), "graph bytes": sum(n for k, n in size.items() if k[0] == Z_GRAPH), "search bytes": sum(n for k, n in size.items() if k[0] == Z_SEARCH),
-            "biggest tile": {"tile": big, "bytes": size[big]}, "biggest search tile": max((n for k, n in size.items() if k[0] == Z_SEARCH), default=0), "towns": {k: of(b) for k, b in CITIES.items()}}
+            "landmark bytes": sum(n for k, n in size.items() if k[0] == Z_MARKS), "biggest tile": {"tile": big, "bytes": size[big]}, "biggest search tile": max((n for k, n in size.items() if k[0] == Z_SEARCH), default=0), "towns": {k: of(b) for k, b in CITIES.items()}}
 
 
 def main(src: Path, work: Path, out: Path, target: Path) -> None:
@@ -388,7 +478,7 @@ def main(src: Path, work: Path, out: Path, target: Path) -> None:
     print(len(ways), "small ways")
     lost = [(p, a[:4] + (names.clean(a[4]),) + a[5:], *w) for p, a, *w in core.lost if shapely.contains_xy(core.near, *core.where[p[len(p) // 2]])]
     print("main roads that hang on the core only over streets, or not at all:", len(lost))
-    tiles, info = build(core, ways + lost, where); everywhere = {**core.where, **where}
+    tiles, info, kept = build(core, ways + lost, where); everywhere = {**core.where, **where}
     places = Localities(src / "search.osm.pbf", names); rows = []
     for refs, at, *_ in ways + [(p[0], p[1][:4] + (names.clean(p[1][4]),) + p[1][5:]) for p in core.pieces]:
         if not (at[4][1] or at[4][2]): continue
@@ -398,8 +488,9 @@ def main(src: Path, work: Path, out: Path, target: Path) -> None:
     for r in sorted(s, key=lambda r: r[2:]): search[tile_of(r[0], r[1], Z_SEARCH)]["s"].append(r)
     for r in d: search[tile_of(r[0], r[1], Z_SEARCH)]["d"].append(r)
     search = {k: json.dumps(v, ensure_ascii=False, separators=(",", ":")).encode() for k, v in search.items()}
-    size = write(target, tiles, search, {"name": "streets", "core": core.stamp, "osm": core.osm, "license": "ODbL", "attribution": "OpenStreetMap contributors (ODbL 1.0)"}, core.near.bounds)
-    info = {"core": core.stamp, **info, "named streets": len(s), "doors": len(d), "names left out": names.dropped, **size}
+    marks, count = landmarks(src / "marks.osm.pbf", core, kept, everywhere, places, names)
+    size = write(target, tiles, marks, search, {"name": "streets", "core": core.stamp, "osm": core.osm, "license": "ODbL", "attribution": "OpenStreetMap contributors (ODbL 1.0)"}, core.near.bounds)
+    info = {"core": core.stamp, **info, "named streets": len(s), "doors": len(d), "landmarks": count, "names left out": names.dropped, **size}
     print(json.dumps(info, indent=1)); target.with_suffix(".json").write_text(json.dumps(info, indent=1))
 
 

@@ -19,7 +19,7 @@ def world(ways, restrict=(), blocked=()):
     main = attrs(cls=4, name=("SH 1", "", "")); nid = {1: 0, 3: 1, 5: 2}
     core = SimpleNamespace(pieces=[([1, 2, 3], main, 900, 900), ([3, 4, 5], main, 901, 901)], nid=nid, where={n: where[n] for n in range(1, 6)}, nh={1: 10.0, 3: 20.0, 5: 30.0},
                            q=np.round(np.array([where[r] for r in nid]) * 1e5).astype(int), smooth=[np.linspace(10, 20, 9), np.linspace(20, 30, 9)], restrict=list(restrict), blocked=set(blocked), dem=Flat())
-    tiles, info = s.build(core, [(r, a, i, i) for i, (r, a) in enumerate(ways)], where)
+    tiles, info, _ = s.build(core, [(r, a, i, i) for i, (r, a) in enumerate(ways)], where)
     return [s.decode(b) for b in tiles.values()], info
 
 
@@ -64,7 +64,7 @@ def test_bytes():
 def test_file(tmp_path):
     from pmtiles.reader import MmapSource, Reader
     b = s.encode([(8050000, 1650000, 0, 0, 0)], [], [], [], [["", "", ""]]); key = s.tile_of(8050000, 1650000, 12); f = tmp_path / "x.pmtiles"
-    s.write(f, {key: b}, {s.tile_of(8050000, 1650000, 10): b'{"s":[],"d":[]}'}, {"core": "1-2-x"}, (76, 12, 85, 20))
+    s.write(f, {key: b}, {}, {s.tile_of(8050000, 1650000, 10): b'{"s":[],"d":[]}'}, {"core": "1-2-x"}, (76, 12, 85, 20))
     with f.open("rb") as h:
         r = Reader(MmapSource(h)); assert gzip.decompress(r.get(12, *key)) == b and r.metadata()["core"] == "1-2-x" and r.header()["min_zoom"] == 10
         assert json.loads(gzip.decompress(r.get(10, key[0] >> 2, key[1] >> 2))) == {"s": [], "d": []}
@@ -80,3 +80,22 @@ def test_streets_of_one_name():
     places = SimpleNamespace(k=np.array([106_000, 111_195]), of=lambda x, y: "Here")
     row = lambda x, m=300: (("", "Lotus Street", ""), x, 16.5, m)
     assert len(s.named_streets([row(80.500), row(80.505), row(80.600)], places)) == 2
+
+
+def test_landmarks(tmp_path):
+    import osmium
+    from osmium.osm.mutable import Node, Way
+    f = tmp_path / "m.osm.pbf"
+    with osmium.SimpleWriter(str(f)) as w:
+        for i, x, y, t in ((1, 80.501, 16.5003, {"amenity": "place_of_worship", "religion": "hindu", "name": "Lotus Temple"}), (2, 80.501, 16.5004, {"amenity": "place_of_worship", "religion": "hindu"}),
+                           (3, 80.501, 16.51, {"amenity": "school", "name": "Far School"}), (4, 80.502, 16.5001, {"amenity": "hospital", "name": "Dr Somebody Hospital"}),
+                           (5, 80.5025, 16.5, {"traffic_calming": "hump"}), (6, 80.5025, 16.6, {"traffic_calming": "hump"}), (7, 80.503, 16.499, {}), (8, 80.503, 16.501, {})):
+            w.add_node(Node(id=i, location=(x, y), tags=t, version=1))
+        w.add_way(Way(id=1, nodes=[7, 8], tags={"waterway": "canal", "name": "Main Canal"}, version=1))
+    where = {10: (80.500, 16.5), 5: (80.5025, 16.5), 11: (80.5028, 16.5), 12: (80.5032, 16.5)}
+    core = SimpleNamespace(pieces=[([10, 5, 11], attrs(cls=4), 1, 1), ([11, 12], attrs(cls=4, flags=g.F_BRIDGE), 1, 1)])
+    places = SimpleNamespace(k=np.array([106_600, 111_195]), in_town=lambda x, y: True)
+    tiles, count = s.landmarks(f, core, [], where, places, s.Names()); (t,) = map(json.loads, tiles.values())
+    assert sorted(r[2:] for r in t["l"]) == [["canal", "Main Canal", ""], ["hospital", "", ""], ["temple", "Lotus Temple", ""]]
+    assert t["h"] == [[8050250, 1650000]] and count["speed breakers"] == 1
+    assert [r[0] for r in t["l"] if r[2] == "canal"] == [8050300]
