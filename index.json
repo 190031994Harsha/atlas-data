@@ -1,0 +1,63 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.angelone.in/news/share-market/raymond-group-to-inject-1-000-crore-into-new-aerospace-and-auto-units-in-andhra-pradesh",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 216787,
+  "text": 17744
+ },
+ {
+  "n": 1,
+  "url": "https://www.sahi.com/news/raymond-unit-to-invest-430-crore-in-gudipalli-greenfield-plant-over-five-years",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 301433,
+  "text": 11293
+ },
+ {
+  "n": 2,
+  "url": "https://www.angelone.in/news/market-updates/reliance-consumer-products-to-invest-768-crore-in-kurnool-food-park",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 226445,
+  "text": 17666
+ },
+ {
+  "n": 3,
+  "url": "https://www.gktoday.in/naidu-inaugurates-jonnagiri-gold-project-lays-foundation-for-processing-plant-expansion/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 78695,
+  "text": 5943
+ },
+ {
+  "n": 4,
+  "url": "https://www.pv-magazine-india.com/2025/11/18/pvv-infra-to-set-up-1-gw-n-type-topcon-solar-cell-manufacturing-facility-in-visakhapatnam/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 202619,
+  "text": 6786
+ },
+ {
+  "n": 5,
+  "url": "https://www.saurenergy.com/solar-energy-news/pvv-infra-plans-12-gw-topcon-cell-plant-1-gw-module-unit-in-andhra-pradesh-11092836",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 159422,
+  "text": 4795
+ },
+ {
+  "n": 6,
+  "url": "https://countercurrents.org/subtopics/scientists-for-people/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 154405,
+  "text": 8061
+ },
+ {
+  "n": 7,
+  "url": "https://electrosteel.com/investor/shareholder-information-annual-return.php",
+  "error": "http 403"
+ }
+]
