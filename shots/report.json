@@ -1,0 +1,115 @@
+[
+ {
+  "name": "06-state-phone",
+  "ready": true,
+  "readyMs": 4473,
+  "megabytes": 4.67,
+  "kilobytes": {
+   "localhost:4173": 4391,
+   "gibs.earthdata.nasa.gov": 275
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "CHK0|{\"zoom\":4.98,\"marks\":0,\"real\":0,\"all\":0,\"groups\":{},\"nameOverBody\":0,\"pairs\":[],\"bodyOverBody\":0,\"names\":15,\"by\":{\"state-names\":9,\"india-names\":6},\"flat\":[],\"solid\":0,\"off\":[],\"missing\":[],\"extra\":[],\"chip\":\"\",\"hid\":true,\"waited\":19349}"
+  ]
+ },
+ {
+  "name": "17-godavari-8-phone",
+  "ready": true,
+  "readyMs": 6343,
+  "megabytes": 6.34,
+  "kilobytes": {
+   "localhost:4173": 5358,
+   "gibs.earthdata.nasa.gov": 108,
+   "tiles.maps.eox.at": 167,
+   "tiles.mapterhorn.com": 710
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "CHK0|{\"zoom\":8,\"marks\":8,\"real\":8,\"all\":47,\"groups\":{\"landmarks\":3,\"projects\":4,\"sights\":1},\"nameOverBody\":0,\"pairs\":[],\"bodyOverBody\":0,\"names\":11,\"by\":{\"base-label-city\":4,\"solid-names\":3,\"units-district-name\":3,\"india-names\":1},\"flat\":[[\"projects-pin\",3],[\"projects-alone\"",
+   "CHK1|,1],[\"travel-sights\",1]],\"solid\":4,\"off\":[0,0,0,0,0,0,1,0],\"missing\":[],\"extra\":[],\"chip\":\"8 of 47 shown \u00b7 list\",\"hid\":false,\"waited\":44363}"
+  ]
+ },
+ {
+  "name": "11-krishna-7",
+  "ready": false,
+  "errors": [
+   "gave up after 109 s"
+  ]
+ },
+ {
+  "name": "18-srisailam-8.6",
+  "ready": false,
+  "errors": [
+   "gave up after 109 s"
+  ]
+ },
+ {
+  "name": "12-krishna-7-phone",
+  "ready": true,
+  "readyMs": 7896,
+  "megabytes": 6.3,
+  "kilobytes": {
+   "localhost:4173": 5689,
+   "gibs.earthdata.nasa.gov": 177,
+   "tiles.maps.eox.at": 263,
+   "tiles.mapterhorn.com": 172
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "CHK0|{\"zoom\":7,\"marks\":8,\"real\":8,\"all\":30,\"groups\":{\"landmarks\":4,\"projects\":4},\"nameOverBody\":0,\"pairs\":[],\"bodyOverBody\":0,\"names\":18,\"by\":{\"base-label-city\":9,\"base-label-first\":1,\"units-district-name\":3,\"india-names\":5},\"flat\":[[\"projects-far\",4]],\"solid\":6,\"off\":[0,0,0",
+   "CHK1|,0,0,0,0,0],\"missing\":[],\"extra\":[],\"chip\":\"8 of 30 shown \u00b7 list\",\"hid\":false,\"waited\":30029}"
+  ]
+ },
+ {
+  "name": "20-tirupati-9-phone",
+  "ready": true,
+  "readyMs": 5535,
+  "megabytes": 7.13,
+  "kilobytes": {
+   "localhost:4173": 5501,
+   "gibs.earthdata.nasa.gov": 55,
+   "tiles.maps.eox.at": 346,
+   "tiles.mapterhorn.com": 1229
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "CHK0|{\"zoom\":9,\"marks\":7,\"real\":7,\"all\":29,\"groups\":{\"landmarks\":1,\"projects\":5,\"sights\":1},\"nameOverBody\":0,\"pairs\":[],\"bodyOverBody\":0,\"names\":28,\"by\":{\"base-label-city\":1,\"units-mandal-name\":23,\"india-names\":4},\"flat\":[[\"projects-pin\",5],[\"travel-sights\",1]],\"solid\":1,\"of",
+   "CHK1|f\":[27,0,0,0,0,0,0],\"missing\":[],\"extra\":[],\"chip\":\"7 of 29 shown \u00b7 list\",\"hid\":false,\"waited\":19066}"
+  ]
+ },
+ {
+  "name": "14-north-coast-8-phone-te",
+  "ready": true,
+  "readyMs": 8901,
+  "megabytes": 5.96,
+  "kilobytes": {
+   "localhost:4173": 5346,
+   "gibs.earthdata.nasa.gov": 73,
+   "tiles.maps.eox.at": 194,
+   "tiles.mapterhorn.com": 344
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "CHK0|{\"zoom\":8,\"marks\":8,\"real\":8,\"all\":68,\"groups\":{\"landmarks\":3,\"projects\":4,\"sights\":1},\"nameOverBody\":0,\"pairs\":[],\"bodyOverBody\":0,\"names\":11,\"by\":{\"base-label-city\":3,\"solid-names\":3,\"units-district-name\":3,\"india-names\":2},\"flat\":[[\"projects-pin\",4],[\"travel-sights\",",
+   "CHK1|1]],\"solid\":3,\"off\":[2,0,0,0,0,0,0,1],\"missing\":[],\"extra\":[],\"chip\":\"68\u0c32\u0c4b 8 \u0c1a\u0c42\u0c2a\u0c3e\u0c02 \u00b7 \u0c1c\u0c3e\u0c2c\u0c3f\u0c24\u0c3e\",\"hid\":false,\"waited\":36433}"
+  ]
+ },
+ {
+  "name": "25-vijayawada-10.5-phone-te",
+  "ready": true,
+  "readyMs": 8956,
+  "megabytes": 5.92,
+  "kilobytes": {
+   "localhost:4173": 5152,
+   "gibs.earthdata.nasa.gov": 26,
+   "tiles.maps.eox.at": 226,
+   "tiles.mapterhorn.com": 518
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "CHK0|{\"zoom\":10.5,\"marks\":8,\"real\":8,\"all\":37,\"groups\":{\"landmarks\":1,\"projects\":6,\"sights\":1},\"nameOverBody\":0,\"pairs\":[],\"bodyOverBody\":0,\"names\":13,\"by\":{\"base-label-city\":2,\"solid-names\":1,\"units-mandal-name\":4,\"base-label-shield\":3,\"projects-alone\":2,\"projects-pin\":1},\"",
+   "CHK1|flat\":[[\"projects-pin\",4],[\"projects-alone\",2],[\"travel-sights\",1]],\"solid\":3,\"off\":[0,0,0,1,0,0,0,0],\"missing\":[],\"extra\":[],\"chip\":\"37\u0c32\u0c4b 8 \u0c1a\u0c42\u0c2a\u0c3e\u0c02 \u00b7 \u0c1c\u0c3e\u0c2c\u0c3f\u0c24\u0c3e\",\"hid\":false,\"waited\":42648}"
+  ]
+ }
+]
