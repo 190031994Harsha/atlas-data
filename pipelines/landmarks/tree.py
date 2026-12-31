@@ -24,7 +24,10 @@ def page(url):
     return ""
 
 
-def fine(t): return rules.name_ok(t) and not bad.search(t)
+PHONE = re.compile(r"(?<!\d)(?:\+?91[-_ ]?)?[6-9]\d{4}[-_ ]?\d{5}(?!\d)|@")  # private details in titles
+
+
+def fine(t): return rules.name_ok(t) and not bad.search(t) and not PHONE.search(t)
 def save():
     (out / "tree.json").write_text(json.dumps(tree, ensure_ascii=False, indent=0), "utf-8")
     subprocess.run(["bash", "pipelines/common/handover.sh", str(out), f"try/{os.environ['NAME']}"], check=False, stdout=subprocess.DEVNULL)
