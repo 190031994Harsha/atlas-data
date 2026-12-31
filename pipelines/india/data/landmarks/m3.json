@@ -79,6 +79,16 @@
    "terms_note": "Facts only; no text copied",
    "retrieved_at": "2026-12-31",
    "publish": "figures"
+  },
+  {
+   "id": "src:in-dd360-baidyanath",
+   "title": "Baidyanath Dham Deoghar",
+   "publisher": "Divya Darshan 360",
+   "url": "https://divyadarshan360.com/blog/temple/popular/baidyanath-deoghar-jharkhand",
+   "licence": "Not stated",
+   "terms_note": "Facts only; no text copied",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
   }
  ],
  "items": [
@@ -251,14 +261,26 @@
    "zoom": 17.6,
    "pitch": 62,
    "about": {
-    "en": "Shiva temple in Deoghar, one of the twelve Jyotirlingas, with 21 more temples around the main shrine. The nearest main railway junction, Jasidih, is about 7 km away.",
-    "te": "దేవఘర్‌లో ఉన్న శివాలయం ఇది; పన్నెండు జ్యోతిర్లింగాల్లో ఒకటి, ప్రధాన ఆలయం చుట్టూ మరో 21 ఆలయాలు ఉన్నాయి. దగ్గరి ప్రధాన రైల్వే జంక్షన్ జసీడీ సుమారు 7 కి.మీ. దూరంలో ఉంది."
+    "en": "Shiva temple in Deoghar, one of the twelve Jyotirlingas, facing east. Long red threads tie its tower to that of the Parvati temple opposite; they stand for the knot of marriage.",
+    "te": "దేవఘర్‌లో ఉన్న శివాలయం ఇది; పన్నెండు జ్యోతిర్లింగాల్లో ఒకటి, తూర్పు ముఖంగా ఉంది. దీని శిఖరాన్ని ఎదురుగా ఉన్న పార్వతి ఆలయ శిఖరంతో పొడవైన ఎర్ర దారాలు కలుపుతాయి; ఇవి పెళ్లి ముడికి గుర్తు."
    },
-   "about_source": "src:in-wp-baidyanath",
-   "sizes": [],
+   "about_source": "src:in-dd360-baidyanath",
+   "sizes": [
+    {
+     "label": {
+      "en": "Height of the main temple (72 feet)",
+      "te": "ప్రధాన ఆలయం ఎత్తు (72 అడుగులు)"
+     },
+     "value": 22,
+     "unit": "m",
+     "as_of": "2026-12-31",
+     "kind": "reported",
+     "source": "src:in-dd360-baidyanath"
+    }
+   ],
    "by_eye": {
-    "en": "Only two of the 22 temples are drawn, with the red threads hanging between their tops; heights, bands and front halls are by eye, from photos.",
-    "te": "22 ఆలయాల్లో రెండే గీశాం, వాటి శిఖరాల మధ్య వేలాడే ఎర్ర దారాలతో సహా; ఎత్తులు, అడ్డ గీతలు, ముందు మండపాలు ఫోటోలు చూసి అంచనాతో గీసినవి."
+    "en": "Only two of the 22 temples are drawn; the height of the second, the bands and front halls are by eye, from photos.",
+    "te": "22 ఆలయాల్లో రెండే గీశాం; రెండో ఆలయం ఎత్తు, అడ్డ గీతలు, ముందు మండపాలు ఫోటోలు చూసి అంచనాతో గీసినవి."
    }
   },
   {
