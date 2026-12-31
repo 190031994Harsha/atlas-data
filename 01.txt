@@ -1,0 +1,40 @@
+Limits · Cloudflare Workers docs Skip to content Documentation Index
+/ Limits
+Limits
+Last updated Dec 22, 2026 | Copy as Markdown | View as Markdown | Agent setup Overview Spending limits Account plan limits Request and response limits CPU time Memory Duration Runtime updates Daily requests Subrequests Worker-to-Worker subrequests Simultaneous open connections Environment variables 
+Spending limits
+To limit usage charges across your account, configure a Workers spending limit . A limit can reject new invocations once its threshold is reached. It is separate from the request, CPU time, and resource limits on this page.
+Account plan limits
+Workers Free
+No limit
+CPU time
+30 days
+30 days
+For some Workers limits, the dashboard prompts you to upgrade from Workers Free to Workers Paid.
+Request a limit increase
+Open Limits in the Cloudflare dashboard ↗︎ . To find it from your account, go to Settings > Limits under Manage account .
+Select Request increase , then choose the product and limit. If the product is listed but the limit is missing, select Other and describe the limit.
+If Cloudflare can increase the limit, we will contact you with next steps.
+Request and response limits
+Limit
+No enforced limit
+For incoming requests to a Worker on your domain, request body size limits depend on the domain's Cloudflare plan, not your Workers plan. Requests exceeding these limits return a 413 Request entity too large error.
+Free
+Up to 5 GB (self-serve)
+Enterprise customers can adjust the maximum request body size up to 5 GB themselves from the zone's Network page ( Maximum Upload Size ). For limits above 5 GB, contact your account team or Cloudflare Support .
+Cloudflare limits each HTTP request body sent to an external service by a Durable Object or through a Container outbound handler to 100 MiB by default . Increasing Maximum Upload Size for your domain does not increase this limit. Refer to the product limits for upload guidance and how to request an 
+Cloudflare does not enforce response body size limits. CDN cache limits apply: 512 MB for Free, Pro, and Business plans, and 5 GB for Enterprise. On Enterprise, requests that use Origin Range Requests have a default limit of 200 GB. To turn on Origin Range Requests for a fetch() request, set cf.orig
+CPU time
+CPU time measures how long the CPU spends executing your Worker code. Waiting on network requests (such as fetch() calls, KV reads, or database queries) does not count toward CPU time.
+Limit
+Workers Free
+CPU time per HTTP request
+CPU time per Cron Trigger
+Most Workers consume very little CPU time. The average Worker uses approximately 2.2 ms per request. Heavier workloads that handle authentication, server-side rendering, or parse large payloads typically use 10-20 ms.
+Each isolate has some built-in flexibility to allow for cases where your Worker infrequently runs over the configured limit. If your Worker starts hitting the limit consistently, its execution will be terminated according to the limit configured.
+Cloudflare sets the default CPU time limit on each Worker version at upload time, based on your account plan at that moment. Versions deployed before you upgrade from Workers Free to Workers Paid do not automatically receive the Workers Paid default for their invocation type. Deploy a new version to
+Error: exceeded CPU time limit
+When a Worker exceeds its CPU time limit, Cloudflare returns Error 1102 to the client with the message Worker exceeded resource limits . In the dashboard, this appears as Exceeded CPU limit in the Errors by outcome panel on the Metrics tab. In analytics and Logpush, the invocation outcome is exceede
+To resolve a CPU time limit error:
+Increase the CPU time limit — On Workers Paid, you can raise the CPU time limit for HTTP requests and Cron Triggers with intervals under one hour.
+Optimize your code — Use CPU profiling with DevTools to identify CPU-intensive sections of your code.

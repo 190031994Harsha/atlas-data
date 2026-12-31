@@ -1,0 +1,40 @@
+Last updated Dec 30, 2026 | Copy as Markdown | View as Markdown | Agent setup Overview R2 pricing Free tier Storage usage Class A operations Class B operations Free operations Bandwidth Data retrieval Minimum storage duration Basin Catalog pricing Data migration pricing Super Slurper Sippy Pricing c
+All included usage is on a monthly basis.
+R2 Standard storage pricing is changing from $0.015 / GB-month to $0.0185 / GB-month:
+New pay-as-you-go subscriptions: If you subscribe or re-subscribe on or after January 1, 2027, you pay $0.0185 / GB-month from the start.
+Existing pay-as-you-go subscriptions: If your subscription started before January 1, 2027, you keep the $0.015 / GB-month rate until March 15, 2027, then pay $0.0185 / GB-month.
+Contract customers: Your current contract rates stay the same until your contract renews.
+All other R2 rates stay the same, and egress remains free.
+$0.0185 / GB-month
+$0.01 / GB-month
+$4.50 / million requests
+$9.00 / million requests
+$0.36 / million requests
+$0.90 / million requests
+$0.01 / GB
+Free 1
+Free 1
+Default: up to 100 Gbps upload and 100 Gbps download per account 2
+Default: up to 100 Gbps upload and 100 Gbps download per account 2
+First 100,000 included + $0.10 per additional bucket per month
+First 100,000 included + $0.10 per additional bucket per month
+The bucket allowance is shared across all storage classes and applies regardless of your Workers plan. Refer to R2 limits for bucket creation limits and how to request a limit increase.
+If you have performed one million and one operations, you will be billed for two million operations.
+If you have used 1.1 GB-month, you will be billed for 2 GB-month.
+If you have retrieved data (for infrequent access storage) for 1.1 GB, you will be billed for 2 GB.
+Free tier
+You can use the following amount of storage and operations each month for free.
+Free
+10 GB-month / month
+1 million requests / month
+10 million requests / month
+Free 1
+The free tier only applies to Standard storage, and does not apply to Infrequent Access storage.
+Storage is billed using gigabyte-month (GB-month) as the billing metric. A GB-month is calculated by averaging the peak storage per day over a billing period (30 days).
+Storing 1 GB constantly for 30 days will be charged as 1 GB-month.
+Storing 3 GB constantly for 30 days will be charged as 3 GB-month.
+Storing 1 GB for 5 days and 3 GB for the remaining 25 days uses approximately 2.67 GB-month ( (1 GB × 5 + 3 GB × 25) / 30 ). Cloudflare rounds this up to 3 GB-month before applying included usage and rates.
+For objects stored in Infrequent Access storage, you will be charged for the object for the minimum storage duration even if the object was deleted or moved before the duration specified.
+Class A Operations include ListBuckets , PutBucket , ListObjects , PutObject , CopyObject , CompleteMultipartUpload , CreateMultipartUpload , LifecycleStorageTierTransition , ListMultipartUploads , UploadPart , UploadPartCopy , ListParts , PutBucketEncryption , PutBucketCors and PutBucketLifecycleCo
+Class B Operations include HeadBucket , HeadObject , GetObject , UsageSummary , GetBucketEncryption , GetBucketLocation , GetBucketCors and GetBucketLifecycleConfiguration .
+Free operations

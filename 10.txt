@@ -1,0 +1,37 @@
+Billing and Limitations · Cloudflare Workers docs Skip to content Documentation Index
+/ Billing and Limitations
+Billing and Limitations
+Last updated Nov 12, 2026 | Copy as Markdown | View as Markdown | Agent setup Overview Billing Limitations Range requests Troubleshooting
+Requests to static assets are free and unlimited. Requests to the Worker script (for example, in the case of SSR content) are billed according to Workers pricing. Refer to pricing for an example.
+Important note for free tier users : When using run_worker_first , requests matching the specified patterns will always invoke your Worker script. If you exceed your free tier request limits, these requests will receive a 429 (Too Many Requests) response instead of falling back to static asset servi
+Limitations
+See the Platform Limits
+When a request for a static asset includes a Range header, Workers returns 200 OK with the full file instead of 206 Partial Content , and the response has no Content-Range or Accept-Ranges header. Some clients need range support, for example Safari when it plays video.
+Limitations
+Billing and Limitations
+Migration Guides Migrate from Vercel to Cloudflare Workers Overview
+Migrate from Pages to Workers
+Migrate from Firebase Hosting to Workers
+Migrate from GitHub Pages to Workers
+Migrate from Netlify to Workers
+Federated credentials (OIDC) Beta Overview
+Federated credentials ↗︎ Beta
+Rate Limiting
+Limits & pricing
+Limitations
+Known limitations
+Profiling CPU usage
+Migration guides Migrate to Vitest plugin
+Migrate from Vitest 3 to Vitest 4
+Migrate from Miniflare 2's test environments
+Migrate from unstable_dev
+Migrate from createTestHarness()
+Migrations Migrate from Wrangler v3 to v4
+Migrate from Wrangler v2 to v3
+Migrate from Wrangler v1 to v2 Wrangler v1 (legacy) Overview
+1. Migrate webpack projects
+Migrate from v1 to v2
+Supported crates
+Limits
+Spending limits
+Migrate from Service Workers to ES Modules

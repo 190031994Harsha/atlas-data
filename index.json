@@ -1,0 +1,98 @@
+[
+ {
+  "n": 0,
+  "url": "https://developers.cloudflare.com/workers/platform/pricing/",
+  "status": 200,
+  "type": "text/html",
+  "bytes": 294280,
+  "text": 38110
+ },
+ {
+  "n": 1,
+  "url": "https://developers.cloudflare.com/workers/platform/limits/",
+  "status": 200,
+  "type": "text/html",
+  "bytes": 266093,
+  "text": 31823
+ },
+ {
+  "n": 2,
+  "url": "https://developers.cloudflare.com/r2/pricing/",
+  "status": 200,
+  "type": "text/html",
+  "bytes": 147227,
+  "text": 14678
+ },
+ {
+  "n": 3,
+  "url": "https://developers.cloudflare.com/d1/platform/pricing/",
+  "status": 200,
+  "type": "text/html",
+  "bytes": 133691,
+  "text": 11299
+ },
+ {
+  "n": 4,
+  "url": "https://developers.cloudflare.com/d1/reference/time-travel/",
+  "status": 200,
+  "type": "text/html",
+  "bytes": 144322,
+  "text": 11677
+ },
+ {
+  "n": 5,
+  "url": "https://developers.cloudflare.com/turnstile/plans/",
+  "status": 200,
+  "type": "text/html",
+  "bytes": 106476,
+  "text": 4310
+ },
+ {
+  "n": 6,
+  "url": "https://developers.cloudflare.com/waf/rate-limiting-rules/",
+  "status": 200,
+  "type": "text/html",
+  "bytes": 160115,
+  "text": 13918
+ },
+ {
+  "n": 7,
+  "url": "https://developers.cloudflare.com/cloudflare-one/setup/",
+  "status": 200,
+  "type": "text/html",
+  "bytes": 316577,
+  "text": 21951
+ },
+ {
+  "n": 8,
+  "url": "https://www.cloudflare.com/plans/zero-trust-services/",
+  "status": 200,
+  "type": "text/html",
+  "bytes": 729223,
+  "text": 63563
+ },
+ {
+  "n": 9,
+  "url": "https://developers.cloudflare.com/cloudflare-one/account-limits/",
+  "status": 200,
+  "type": "text/html",
+  "bytes": 306511,
+  "text": 23766
+ },
+ {
+  "n": 10,
+  "url": "https://developers.cloudflare.com/workers/static-assets/billing-and-limitations/",
+  "status": 200,
+  "type": "text/html",
+  "bytes": 183544,
+  "text": 12034
+ },
+ {
+  "n": 11,
+  "url": "https://developers.cloudflare.com/cloudflare-one/access-controls/applications/http-apps/self-hosted-public-app/",
+  "status": 200,
+  "type": "text/html",
+  "bytes": 342054,
+  "text": 29819
+ }
+]

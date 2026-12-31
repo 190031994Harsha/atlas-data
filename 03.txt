@@ -1,0 +1,34 @@
+Last updated Oct 30, 2026 | Copy as Markdown | View as Markdown | Agent setup Overview Billing metrics Definitions Frequently Asked Questions Will D1 always have a Free plan? What happens if I exceed the daily limits on reads and writes, or the total storage limit, on the Free plan? What happens if 
+Storage : You are only billed for storage above the included limits of your plan.
+Databases : The Workers Paid plan includes 100,000 databases per account. Each additional database costs $0.10 per month.
+Workers Free
+5 million / day
+First 25 billion / month included + $0.001 / million rows
+First 50 million / month included + $1.00 / million rows
+Storage (per GB stored)
+5 GB (total)
+First 5 GB included + $0.75 / GB-mo
+First 100,000 included + $0.10 per additional database per month.
+You pay $0.10 per month for each D1 database above the included amount, even when it is empty or receives no traffic. Usage and storage are billed separately.
+Refer to D1 limits for database creation and storage limits.
+To accurately track your usage, use the meta object , GraphQL Analytics API , or the Cloudflare dashboard ↗︎ . Select your D1 database, then view: Metrics > Row Metrics.
+Rows written measure how many rows were written to D1 database. Write operations include INSERT , UPDATE , and DELETE . Each of these operations contribute towards rows written. A query that INSERT 10 rows into a users table would count as 10 rows written.
+DDL operations (for example, CREATE , ALTER , and DROP ) are used to define or modify the structure of a database. They may contribute to a mix of read rows and write rows. Ensure you are accurately tracking your usage through the available tools ( meta object , GraphQL Analytics API , or the Cloudf
+Indexes will add an additional written row when writes include the indexed column, as there are two rows written: one to the table itself, and one to the index. The performance benefit of an index and reduction in rows read will, in nearly all cases, offset this additional write.
+Free daily usage limits reset at 00:00 UTC. Monthly included usage resets based on your monthly subscription renewal date, which is determined by the day you first subscribed.
+Will D1 always have a Free plan?
+Yes, the Workers Free plan will always include the ability to prototype and experiment with D1 for free.
+What happens if I exceed the daily limits on reads and writes, or the total storage limit, on the Free plan?
+When your account hits the daily read and/or write limits, you will not be able to run queries against D1. D1 API will return errors to your client indicating that your daily limits have been exceeded. Once you have reached your included storage limit, you will need to delete unused databases or cle
+Upgrading to the Workers Paid plan will remove these limits, typically within minutes.
+What happens if I exceed the monthly included reads, writes and/or storage on the paid tier?
+These are also included in the D1 Cloudflare dashboard ↗︎ and the analytics API , allowing you to attribute read and write volumes to specific databases, time periods, or both.
+Yes, any queries you run against your remote database – whether from the dashboard, cf , or Wrangler – including inserting ( INSERT ) existing data into a new database, table scans ( SELECT * FROM table ), or creating indexes count as either reads or writes.
+The Workers Paid plan includes 100,000 databases per account. Each additional database costs $0.10 per month. Query and storage charges apply separately.
+For example, 100,020 databases existing for a full billing month cost (100,020 - 100,000) × $0.10 = $2.00 for the 20 additional databases.
+Previous Demos and architectures Next Limits Was this helpful?
+Will D1 always have a Free plan?
+What happens if I exceed the daily limits on reads and writes, or the total storage limit, on the Free plan?
+What happens if I exceed the monthly included reads, writes and/or storage on the paid tier?
+Limits
+Generated columns

@@ -1,0 +1,30 @@
+Account limits · Cloudflare One docs Skip to content Documentation Index
+/ Account limits
+Account limits
+This page lists the default account limits for rules, applications, fields, and other features. These limits may be increased on Enterprise accounts. To request a limit increase, contact your account team.
+Limit
+The infrastructure targets limit counts IP and hostname targets together.
+Zero Trust Free
+Limit
+HTTP policies using Forward (beta) count toward the HTTP policy limit. Invoked Workers are subject to Workers limits , including memory, CPU, subrequest, and background execution limits.
+Limit
+Limit
+Limited by 1 MB configuration size
+Published applications (public hostnames) do not count toward the routes limit. For details, refer to Published application limits .
+Limit
+Limit
+Zero Trust Free: 10
+Zero Trust Free: 100
+Limit
+Certificates generated per day
+Character limit
+Limit
+Migrate 1.1.1.1 app
+Known limitations
+Pingboard
+Create Rate Limiting policies Beta
+Integrate Workers Beta Overview
+Manage integrated directories Manage groups in your directory
+Known limitations
+PingFederate
+Account limits

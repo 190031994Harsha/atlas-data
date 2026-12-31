@@ -1,0 +1,14 @@
+In the Domain dropdown, select the domain that will represent the application. Domains must belong to an active zone in your Cloudflare account. You can use wildcards to protect multiple parts of an application that share a root path.
+(Optional) To limit the identity providers that users can log in with, find their IDs:
+cf zero-trust access applications create --body "$( cat app.json)"
+To change the application later, run cf zero-trust access applications update <APP_ID> --body "$(cat app.json)" . The update replaces the whole application, so the file must include every setting that you want to keep.
+For the hostname you want to update, enter a pattern, then select Add path pattern . Use /health for an exact path or /assets/* to match paths under /assets/ . A pattern does not include an implicit wildcard. To match both /health and /health/ , add them separately.
+Migrate 1.1.1.1 app
+Known limitations
+Pingboard
+Create Rate Limiting policies Beta
+Integrate Workers Beta Overview
+Manage integrated directories Manage groups in your directory
+Known limitations
+PingFederate
+Account limits
