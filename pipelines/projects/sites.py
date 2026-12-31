@@ -563,11 +563,11 @@ def apply(items, *_):
     with (ROOT / "sources.csv").open(encoding="utf-8", newline="") as f:
         have = {r["url"]: r["id"] for r in csv.DictReader(f)}
     ids, new = set(have.values()), {}
-    te = json.loads((HERE / "data/pins_te.json").read_text("utf-8"))  # names of places that the map has only in Latin letters
+    te = json.loads((HERE / "data/pins_te.json").read_text("utf-8"))  # names of places that the map has only in Latin letters, or spells wrongly
 
     def both(p):
         p = {**p, "en": TIDY.get(p["en"], p["en"])}
-        return p if p.get("te") or p["en"] not in te else {**p, "te": te[p["en"]]}
+        return {**p, "te": te[p["en"]]} if p["en"] in te else p  # our own spelling wins
 
     def of(url, who, day):
         if "openstreetmap.org" in url:
@@ -579,6 +579,7 @@ def apply(items, *_):
                 new[i] = [i, ", ".join(x for x in (who, day) if x), who, url, "link only", "Page opened on 31 December 2026; own words, single figures with a link", "2026-12-31", "figures"]
         return have[url]
     named = {e["id"]: e.get("district") for e in items}
+    towns = {plain(t["name"]["en"]) for t in read("out/units/towns.json")["units"]}
     for e in items:
         if e["kind"] in LINES:
             m = lines.get(e["id"])
@@ -594,7 +595,8 @@ def apply(items, *_):
         s = sites.get(e["id"])
         if not s or e.get("position") == "exact" and s.get("position") != "exact":
             continue
-        if e.get("at") and s["result"] in ("village", "town", "area") and (s["result"] == "area" or metres(e["at"], s["at"]) < 5000):
+        nearer = s["result"] == "village" and e.get("pin") and e.get("position") != "exact" and plain(e["pin"]["en"]) in towns and plain(s["pin"]["en"]) != plain(e["pin"]["en"])  # the older mark is only the town, the paper names the village
+        if e.get("at") and not nearer and s["result"] in ("village", "town", "area") and (s["result"] == "area" or metres(e["at"], s["at"]) < 5000):
             continue  # the mark we have is at least as near
         src = of(s["url"], s.get("publisher"), s.get("page_date")) if s.get("url") else None
         e["site"] = {"result": s["result"], **({"source": src} if src else {}), **{k: s[k] for k in ("how", "radius_m", "reported") if s.get(k)}}
