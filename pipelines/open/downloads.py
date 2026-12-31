@@ -38,8 +38,8 @@ HIDDEN = {
 HIDDEN_METRICS = {"population_estimate": ["src:des-ddp-2025", OUTLINES]}      # WorldPop scaled to the projection of the state
 # A district total with these words in its note holds mandals whose figure is only printed in the handbooks (pipelines/stats/build.py).
 HIDDEN_NOTE = re.compile(r"^With the mandals")
-WHY_OUTLINE = {"en": "Worked out with the outlines of mandals and villages. We may show these outlines, but nobody has allowed us to pass on what is made from them.",
-               "te": "మండలాలు, గ్రామాల సరిహద్దులతో లెక్కించినది. ఈ సరిహద్దులను మేము చూపించవచ్చు, కానీ వాటితో తయారుచేసినదాన్ని ఇతరులకు ఇవ్వడానికి మాకు ఎవరూ అనుమతి ఇవ్వలేదు."}
+WHY_OUTLINE = {"en": "Worked out with the outlines of mandals and villages. We show these outlines and name their source, but we have no permission for them yet. So we do not pass on what is made from them.",
+               "te": "మండలాలు, గ్రామాల సరిహద్దులతో లెక్కించినది. ఈ సరిహద్దులను ఆధారం పేరుతో చూపిస్తున్నాం, కానీ వాటికి మాకు ఇంకా అనుమతి లేదు. అందుకే వాటితో తయారుచేసినదాన్ని ఇతరులకు ఇవ్వడం లేదు."}
 
 NAMES = {"id": ("", "Code of the unit: letter and number of the Local Government Directory", "జిల్లా, మండలం, పట్టణం లేదా గ్రామం కోడ్: ఒక అక్షరం, Local Government Directory (LGD) సంఖ్య"),
          "name_en": ("", "Name in English", "ఇంగ్లీషు పేరు"), "name_te": ("", "Name in Telugu, empty if not known", "తెలుగు పేరు; తెలియకపోతే ఖాళీ"),
@@ -294,7 +294,7 @@ FILES = [  # file, group, title, what, sources, licence, credit, maker
 NO_TERMS = T("The publisher has not said that the whole table may be passed on, so we offer no table. Your browser loads the figures that the atlas shows; the rights stay with the publisher.", "మొత్తం పట్టికను ఇతరులకు ఇవ్వవచ్చని ప్రచురణకర్త చెప్పలేదు, అందుకే పట్టిక ఇవ్వడం లేదు. అట్లాస్ చూపించే సంఖ్యలను మీ బ్రౌజర్ లోడ్ చేసుకుంటుంది; హక్కులు ప్రచురణకర్తవే.")
 REFUSED = [
     (T("Outline of India and of the states", "భారతదేశం, రాష్ట్రాల సరిహద్దులు"), T("The Survey of India gives it out itself, with terms of its own. Please take it there.", "సర్వే ఆఫ్ ఇండియా దీన్ని సొంత నిబంధనలతో తానే ఇస్తోంది. అక్కడి నుంచే తీసుకోండి."), ["src:soi-outline", "src:soi-states"]),
-    (T("Outlines, centres and areas of mandals and villages", "మండలాలు, గ్రామాల సరిహద్దులు, కేంద్రాలు, విస్తీర్ణం"), T("The government office has not said that others may pass them on. We offer no file; your browser loads them to draw the map.", "వీటిని ఇతరులు పంచవచ్చని ప్రభుత్వ కార్యాలయం చెప్పలేదు. ఫైలుగా ఇవ్వడం లేదు; మ్యాప్ గీయడానికి మీ బ్రౌజర్ లోడ్ చేసుకుంటుంది."), [OUTLINES]),
+    (T("Outlines, centres and areas of mandals and villages", "మండలాలు, గ్రామాల సరిహద్దులు, కేంద్రాలు, విస్తీర్ణం"), T("The government office has not said that others may use them or pass them on. We offer no file; your browser loads them to draw the map.", "వీటిని ఇతరులు వాడవచ్చని గానీ, పంచవచ్చని గానీ ప్రభుత్వ కార్యాలయం చెప్పలేదు. ఫైలుగా ఇవ్వడం లేదు; మ్యాప్ గీయడానికి మీ బ్రౌజర్ లోడ్ చేసుకుంటుంది."), [OUTLINES]),
     (T("Income and output of the districts", "జిల్లాల ఆదాయం, ఉత్పత్తి"), NO_TERMS, ["src:des-ddp-2025"]),
     (T("Banks, schools, health centres, pensions, rain, farming, vehicles, power", "బ్యాంకులు, బడులు, ఆరోగ్య కేంద్రాలు, పింఛన్లు, వాన, వ్యవసాయం, వాహనాలు, కరెంటు"), NO_TERMS, ["src:des-handbooks-2024", "src:des-abstract-2024"]),
     (T("Population today (projection and our estimate)", "నేటి జనాభా (రాష్ట్ర అంచనా, మా అంచనా)"), T("The projection may not be copied as a table, and our own estimate is scaled to it.", "రాష్ట్రం వేసిన అంచనాను పట్టికగా కాపీ చేయకూడదు; మా సొంత అంచనాను దానికి సరిపడేలా లెక్కించాం."), ["src:des-ddp-2025", "src:projection-2036", OUTLINES]),

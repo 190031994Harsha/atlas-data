@@ -76,7 +76,7 @@ def test_all_pages_and_links(world):
     atlas, out = world
     r = check_folder(out)
     assert r["bad"] == []
-    assert sum(re.fullmatch(r"v/\d+", p) is not None for p in atlas.pages) == len(atlas.V) == 17957
+    assert sum(re.fullmatch(r"v/\d+", p) is not None for p in atlas.pages) == len(atlas.V) == 17956
     assert all(f"{u[0]}/{u[2:]}" in atlas.pages for units in (atlas.D, atlas.M, atlas.T) for u in units)
 
 

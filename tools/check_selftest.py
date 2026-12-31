@@ -58,7 +58,7 @@ def tiles_test(tmp: Path) -> None:
     good = {"attribution": "invented"}
     first = lambda z: sum(4 ** i for i in range(z))
     expect("tile numbers are read correctly", [pm.tile_xyz(first(1) + i) for i in range(4)] == [(1, 0, 0), (1, 0, 1), (1, 1, 1), (1, 1, 0)] and pm.tile_xyz(19078479) == (12, 3423, 1763))
-    bad = layer("stops", [({"name": n, "kind": "bus_stop"}, 1) for n in ("INS LEMON", "Ins Lemon", "ins lemon")]) + layer("pois", [({"name": "Lemon Army Camp", "kind": "attraction"}, 1), ({"name": "Lemon Petroleum Depot", "kind": "fuel"}, 1), ({"name": "Terminal of Lemon", "kind": "industrial"}, 1), ({"name": "Lemon Depot", "kind": "fuel"}, 1), ({"name": "Lemon LPG Limited", "kind": "industrial"}, 1), ({"name": "Lemon Shop"}, 1), ({"name": "Lemon's House"}, 1)]) + \
+    bad = layer("stops", [({"name": n, "kind": "bus_stop"}, 1) for n in ("INS LEMON", "Ins Lemon", "ins lemon", "Lemon Shar bus stop", "Lemon Crpf Gate", "Lemon Sfc Chicken")]) + layer("pois", [({"name": "Lemon Army Camp", "kind": "attraction"}, 1), ({"name": "Lemon Petroleum Depot", "kind": "fuel"}, 1), ({"name": "Terminal of Lemon", "kind": "industrial"}, 1), ({"name": "Lemon Depot", "kind": "fuel"}, 1), ({"name": "Lemon LPG Limited", "kind": "industrial"}, 1), ({"name": "Lemon Shop"}, 1), ({"name": "Lemon's House"}, 1)]) + \
         layer("roads", [({"name": "Old Cantonment Road", "kind": "minor_road"}, 2)]) + layer("places", [({"name": "Lemon Cantonment", "kind": "locality", "kind_detail": "town"}, 1)]) + \
         layer("landuse", [({"kind": "naval_base"}, 3)]) + layer("boundaries", [({"kind": "country"}, 2), ({"kind": "region"}, 2)])
     clean = layer("pois", [({"name": "Lemon Shop"}, 1), ({"name": "Lemon Military Hotel", "kind": "restaurant"}, 1), ({"name": "Lemon Bus Depot", "kind": "industrial"}, 1), ({"name": "Lemon cold storage", "kind": "industrial"}, 1),
@@ -70,7 +70,8 @@ def tiles_test(tmp: Path) -> None:
     get = lambda file, part: next(((a, n) for (b, c), (a, n) in f.items() if b == file and part in c), None)
     expect("forbidden name is found once, false friends are left alone", get("base.pmtiles", "layer pois: name of the forbidden group military") == ("stop", 1))
     expect("stores of fuel are found in any order of words and with the tag of a pump; pumps, bus depots and cold stores are left alone", get("base.pmtiles", "name of the forbidden group fuel_storage") == ("stop", 4))
-    expect("ship names are found in any capitals, on a bus stop too", get("base.pmtiles", "layer stops: name of the forbidden group military") == ("stop", 3))
+    expect("ship names are found in any capitals, on a bus stop too", get("base.pmtiles", "layer stops: name of the forbidden group military") == ("stop", 4))
+    expect("initials are found in any capitals, a food shop is left alone", get("base.pmtiles", "layer stops: name of the forbidden group space") == ("stop", 1))
     expect("home of a person", get("base.pmtiles", "home with the name") == ("small", 1))
     expect("forbidden kind", get("base.pmtiles", "forbidden kind") == ("stop", 1))
     expect("foreign border is a stop, state line is not", get("base.pmtiles", "border of a country") == ("stop", 1) and get("base.pmtiles", "border tag") == ("soon", 1))
@@ -168,6 +169,11 @@ def cut_test(tmp: Path) -> None:
         d = tmp / name[:4]; d.mkdir(); archive(d / name, {first: l}, (14, 14), {})
         r = cc.Report("c"); check_cut.run(tmp / "a.osm", d, r, tmp / "nothing")
         expect(f"{name}: {'left over inside a forbidden area is found' if want else 'trees alone are no finding'}", any(k[0] == "stop" for k in r.rows) == want)
+    root = tmp / "root"; (root / "out/projects/item").mkdir(parents=True); (root / "out/projects/item/lemon.json").write_text(json.dumps({"id": "p:lemon", "at": [w + half / 2, (s + n) / 2]}), "utf-8")
+    seen = []
+    for local in (False, True):
+        r = cc.Report("c"); check_cut.run(tmp / "a.osm", tmp / "nothing", r, root, local); seen.append([k[1] for k in r.rows if k[0] == "stop"])
+    expect("a project inside such an area is found; the public log says only its folder", seen == [["out/projects/item/ (file not named)"], ["out/projects/item/lemon.json"]])
 
 
 if __name__ == "__main__":
