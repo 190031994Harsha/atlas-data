@@ -1,0 +1,26 @@
+[
+ {
+  "n": 0,
+  "url": "https://aiib.org/en/projects/details/2025/_download/India/Final-ESIA-Report_SAEL_300-MW-Solar-Power-Plant_AP_v08_19-March-2025.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 25477804,
+  "text": 1419314
+ },
+ {
+  "n": 1,
+  "url": "https://www.aiib.org/en/projects/details/2025/_download/India/ESCAR_Renew.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 4461431,
+  "text": 464232
+ },
+ {
+  "n": 2,
+  "url": "https://www.aiib.org/en/projects/details/2026/_download/India/Updated-PSI_P000967_India-ReNew-Peak-Power-Project_August-17-2026.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 233390,
+  "text": 14685
+ }
+]
