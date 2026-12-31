@@ -1,0 +1,89 @@
+[
+ {
+  "n": 0,
+  "url": "https://crda.ap.gov.in/APCRDADOCS/GOSACTSRULES/Capital%20City/01~11312024MAUD_34822_MS134.pdf",
+  "error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
+ },
+ {
+  "n": 1,
+  "url": "https://crda.ap.gov.in/APCRDADOCS/GOSACTSRULES/APCRDA/01~20432025MAUD_RT315_E.pdf",
+  "error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
+ },
+ {
+  "n": 2,
+  "url": "https://www.ap7am.com/en/117823/andhra-pradesh-second-phase-of-land-pooling-begins-in-amaravati",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 219287,
+  "text": 9531
+ },
+ {
+  "n": 3,
+  "url": "https://assets.thehansindia.com/andhra-pradesh/apcrda-opens-phase-2-amaravati-land-pooling-1028624",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 913568,
+  "text": 6352
+ },
+ {
+  "n": 4,
+  "url": "https://thesouthfirst.com/andhrapradesh/despite-opposition-andhra-pradesh-government-launches-second-phase-of-amaravati-land-pooling/",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 136203,
+  "text": 8757
+ },
+ {
+  "n": 5,
+  "url": "https://www.power-technology.com/data-insights/power-plant-profile-ayana-kadapa-solar-pv-park-india/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 263061,
+  "text": 11557
+ },
+ {
+  "n": 6,
+  "url": "https://nicdc.in/projects/12-new-projects/kopparthy-andhra-pradesh",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain "
+ },
+ {
+  "n": 7,
+  "url": "https://www.pv-magazine-india.com/2025/05/19/renew-breaks-ground-on-inr-22000-crore-hybrid-renewable-energy-project-in-andhra-pradesh",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 203012,
+  "text": 7545
+ },
+ {
+  "n": 8,
+  "url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/ap-cm-clears-rs-88625-crore-investments-54419-jobs-promised-2007667",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 76973,
+  "text": 4139
+ },
+ {
+  "n": 9,
+  "url": "https://www.indianchemicalnews.com/opinion/andhra-pradesh-advancing-into-developing-an-integrated-green-hydrogen-economy-33160",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 143147,
+  "text": 27685
+ },
+ {
+  "n": 10,
+  "url": "https://thehansindia.com/posts/index/Andhra-Pradesh/2017-05-13/AP-plans-two-barrages-across-Krishna-river/299670",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 919198,
+  "text": 7623
+ },
+ {
+  "n": 11,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/second-phase-of-land-pooling-starts-in-amaravati-1921731",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 368138,
+  "text": 3893
+ }
+]
