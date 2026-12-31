@@ -1,0 +1,47 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.constructionworld.in/transport-infrastructure/highways-and-roads-infrastructure/rs-8404.1-million-nh-365bb-upgrade-to-boost-farm-to-market-access/96637",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 300436,
+  "text": 17403
+ },
+ {
+  "n": 1,
+  "url": "https://www.constructionworld.in/transport-infrastructure/highways-and-roads-infrastructure/rs-368-crore-sanctioned-for-jeelugumillikovvur-highway/87945",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 300454,
+  "text": 17467
+ },
+ {
+  "n": 2,
+  "url": "https://www.gulte.com/political-news/428163/polavaram-gets-%e2%82%b9840-cr-highway-boost",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 177231,
+  "text": 3043
+ },
+ {
+  "n": 3,
+  "url": "https://en.wikipedia.org/wiki/National_Highway_365BB_(India)",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 237213,
+  "text": 11855
+ },
+ {
+  "n": 4,
+  "url": "https://eparlib.nic.in/bitstream/123456789/2970497/1/AU1886.pdf",
+  "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+ },
+ {
+  "n": 5,
+  "url": "https://propnewstime.com/latestnewsstories/MzUzNjM=/andhra-pradesh-gets-inr-840-crore-approval-for-nh-365bb-upgrade",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 203112,
+  "text": 18526
+ }
+]
