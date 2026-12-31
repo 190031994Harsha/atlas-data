@@ -1,6 +1,7 @@
 """Where a project stands: finds, checks and joins the readings in data/sites_*.json.
 
     python pipelines/projects/sites.py index EXTRACT.osm.pbf         named objects of the (already cleaned) open map -> work/sites/objects.json   (3 minutes, once)
+    python pipelines/projects/sites.py ask EXTRACT.osm.pbf           looks up objects without a name that a reading refers to (1 minute)
     python pipelines/projects/sites.py find "words" [--district NAME] [--mandal NAME] [--near LON,LAT]     villages, towns and map objects with that name
     python pipelines/projects/sites.py propose p:id [p:id ...]       map objects in the district whose name is like the project's
     python pipelines/projects/sites.py check FILE                    what is wrong with a file of readings
@@ -76,8 +77,10 @@ def mandals():
 def places():
     """Villages, mandal seats and towns of our own lists: [{level, id, name, d, m, at}]."""
     out = []
+    seat = read("out/reach/index.json")["seats"]
     for m in mandals().values():
-        out.append({"level": "mandal", "id": m["id"], "name": m["name"], "d": m["parent"], "m": m["id"], "at": m["centre"]})
+        if seat.get(m["id"]):  # the place itself, not the middle of the mandal
+            out.append({"level": "mandal", "id": m["id"], "name": m["name"], "d": m["parent"], "m": m["id"], "at": seat[m["id"]][:2]})
     for f in sorted((ROOT / "out/units/villages").glob("*.json")):
         for v in json.loads(f.read_text("utf-8"))["units"]:
             if v.get("centre"):
@@ -105,26 +108,40 @@ def code(name):
 
 
 def village(name, d, mandal=None, level="village"):
-    """(place, reason). A name that occurs more than once in the district needs its mandal."""
+    """(place, reason). A name that occurs more than once in the district needs its mandal; a mandal that does not fit is forgiven only if the name occurs once in the whole district."""
     from rapidfuzz import fuzz
     k = plain(name)
-    pool = [p for p in places() if (d is None or p["d"] == d) and p["level"] in (("village", "town") if level == "village" else ("town", "mandal", "village"))]
+    here = [p for p in places() if d is None or p["d"] == d]
+    own = [p for p in here if p["level"] in ("village", "town")]
+    seats, osm = [p for p in here if p["level"] == "mandal"], [p for p in here if p["level"] == "osm"]
+    ms = None
     if mandal:
         mk = plain(mandal)
-        ms = {i for i, m in mandals().items() if (d is None or m["parent"] == d) and (plain(m["name"]["en"]) == mk or fuzz.ratio(plain(m["name"]["en"]), mk) >= 88)}
-        if not ms:
-            return None, f"mandal {mandal!r} not found in the district"
-        pool = [p for p in pool if p["m"] in ms]
-    hit = [p for p in pool if p["key"] == k] or [p for p in places() if p["level"] == "osm" and p["key"] == k and p["d"] == d and (not mandal or p["m"] in ms)] or ([p for p in pool if fuzz.ratio(p["key"], k) >= 88] if mandal else [])
-    if not hit:
-        return None, f"village {name!r} not in our lists" + (f" for mandal {mandal!r}" if mandal else "")
+        ms = {i for i, m in mandals().items() if (d is None or m["parent"] == d) and (plain(m["name"]["en"]) == mk or len(mk) > 4 and plain(m["name"]["en"]).startswith(mk) or fuzz.ratio(plain(m["name"]["en"]), mk) >= 88)}
     if level == "town":
-        hit = [p for p in hit if p["level"] == "town"] or [p for p in hit if p["level"] == "mandal"] or hit
-    if len({p["m"] for p in hit}) > 1 or not mandal and d is None and len(hit) > 1:
-        return None, f"{name!r} occurs {len(hit)} times: name the mandal ({', '.join(sorted({mandals()[p['m']]['name']['en'] for p in hit if p['m']}))})"
+        hit = next((h for pool in ([p for p in own if p["level"] == "town"], seats, own, osm) if (h := [p for p in pool if p["key"] == k and (not ms or p["m"] in ms)])), [])
+    elif ms:
+        inside = lambda pool: [p for p in pool if p["m"] in ms]  # noqa: E731
+        hit = next((h for pool in (own, osm, seats) if (h := [p for p in inside(pool) if p["key"] == k])), []) or next((h for pool in (own, osm) if (h := [p for p in inside(pool) if fuzz.ratio(p["key"], k) >= 88])), [])
+    else:
+        hit = []
+    if not hit:
+        hit = [p for p in own if p["key"] == k]
+        hit += [p for p in osm if p["key"] == k and all(metres(p["at"], q["at"]) > 3000 for q in hit)]
+        hit = hit or [p for p in seats if p["key"] == k]
+        if len(hit) > 1:
+            return None, f"{name!r} occurs {len(hit)} times" + (f", none in mandal {mandal!r}" if mandal else ": name the mandal")
+    if not hit:
+        return None, f"village {name!r} not in our lists" + (f" (mandal {mandal!r})" if mandal else "")
     if max(metres(hit[0]["at"], p["at"]) for p in hit) > 5000:
         return None, f"{name!r} occurs more than once in this mandal"
     return hit[0], ""
+
+
+def osm_id(text):
+    """'o:w12', 'w12', 'way/12' -> 'way/12'."""
+    m = re.match(r"(?:o:)?(n|w|r)(?:ode|ay|elation)?/?(\d+)$", text or "")
+    return f"{dict(n='node', w='way', r='relation')[m[1]]}/{m[2]}" if m else text
 
 
 # --- the open map -----------------------------------------------------------------------------------------------------------------
@@ -173,7 +190,35 @@ def objects():
 
 @functools.cache
 def by_osm():
-    return {o["osm"]: o for o in objects()}
+    asked = WORK / "asked.json"
+    return {o["osm"]: o for o in objects()} | (json.loads(asked.read_text("utf-8")) if asked.exists() else {})
+
+
+def ask(pbf):
+    """Objects named in the readings that have no name in the map (or are roads): looked up by their id in the cleaned map -> work/sites/asked.json."""
+    import osmium, shapely
+    from shapely import wkb
+    known, want, out, make, clean = by_osm(), set(), {}, osmium.geom.WKBFactory(), NoLabel()
+    for path in [*(HERE / "data").glob("sites_*.json"), *(WORK / "out").glob("*.json")]:
+        body = json.loads(path.read_text("utf-8"))
+        want |= {osm_id(r["osm"]) for r in (body["rows"] if isinstance(body, dict) else body) if r.get("osm") and osm_id(r["osm"]) not in known}
+    ids = {k: {int(w.split("/")[1]) for w in want if w.startswith(k)} for k in ("node", "way", "relation")}
+    for o in osmium.FileProcessor(str(pbf)).with_areas().with_filter(osmium.filter.EmptyTagFilter()):
+        kind = "node" if o.is_node() else ("way" if o.from_way() else "relation") if o.is_area() else "way" if o.is_way() else "relation"
+        i = o.orig_id() if o.is_area() else o.id
+        if i not in ids[kind] or kind == "relation" and not o.is_area():
+            continue
+        t = {x.k: x.v for x in o.tags}
+        try:
+            g = shapely.Point(o.location.lon, o.location.lat) if o.is_node() else wkb.loads(make.create_multipolygon(o) if o.is_area() else make.create_linestring(o), hex=True)
+        except (RuntimeError, osmium.InvalidLocationError):
+            continue
+        if clean.clean(t):
+            c = g.representative_point(); w, s, e, n = g.bounds; at = [round(c.x, 5), round(c.y, 5)]
+            out[f"{kind}/{i}"] = {"osm": f"{kind}/{i}", "name": t.get("name:en") or t.get("name") or "", **({"te": t["name:te"]} if "name:te" in t else {}), "at": at, "r": round(metres((w, s), (e, n)) / 2), "d": district_of(at), "tags": {k: t[k] for k in TAGS if k in t}}
+    old = json.loads((WORK / "asked.json").read_text("utf-8")) if (WORK / "asked.json").exists() else {}
+    (WORK / "asked.json").write_text(json.dumps(old | out, ensure_ascii=False), "utf-8")
+    print("asked", len(want), "found", len(out))
 
 
 def show(o, more=""):
@@ -222,9 +267,31 @@ def propose(ids):
 ok_name = functools.cache(NoLabel)
 
 
+def names_of(text):
+    """'Tutipala (Tootipala), Rayapudi and X' -> the single names in this order."""
+    t = re.sub(r"\b(?:probable|largest part|see note|also|wind part|rural|first two villages|last two villages)\b[^)]*", " ", text or "", flags=re.I) if "(" in (text or "") else (text or "")
+    return [x.strip(" .") for x in re.split(r"[(),/;]| and | or | also ", t) if len(x.strip(" .")) > 2]
+
+
+def first_village(r, d):
+    why = ""
+    town = r["result"] == "town"
+    for v in names_of(r.get("village") or (r.get("place") if r["result"] in ("village", "town") else "")):
+        for m in names_of(r.get("mandal")) or [None]:
+            p, reason = village(v, d, m, "town" if town else "village")
+            if p:
+                return p, ""
+            why = why or reason
+    return None, why or "village missing"
+
+
+OFFICIAL = re.compile(r"\.(?:gov|nic)\.in$|(?:^|\.)(?:pib|sansad|eparlib)\.", re.I)
+
+
 def look(r, project):
     """(faults, accepted row or None). The accepted row holds only what is published."""
     f, d = [], project and project.get("district")
+    r = {**r, "osm": osm_id(r.get("osm"))} if r.get("osm") else r
     say = f.append
     if not project:
         return ["unknown id"], None
@@ -234,70 +301,79 @@ def look(r, project):
         return ["result"], None
     if r["result"] == "not_found" or r.get("drop"):
         return ["at must be null"] if r.get("at") and not r.get("drop") else [], None
-    if r.get("how") not in HOW and r["result"] != "area":
+    how, url = r.get("how"), r.get("url") or ""
+    if r["result"] != "area" and how not in HOW:
         say("how")
-    url = r.get("url") or ""
-    if not url.startswith("http") and not r.get("osm"):
+    if r["result"] != "area" and not url.startswith("http") and not r.get("osm"):
         say("url or osm missing")
-    if MAPS.search(urlsplit(url).netloc) or MAPS.search(url[:60]):
+    if MAPS.search(urlsplit(url).netloc):
         say("map service not allowed")
-    text = " | ".join(str(r.get(k) or "") for k in ("place", "village", "mandal", "says", "note"))
-    if not all(rules.ok(str(r.get(k) or "")) and ok_name().name_ok(str(r.get(k) or ""), place="village") for k in ("place", "village", "mandal", "says", "note")):
+    words = [str(r.get(k) or "") for k in ("place", "village", "mandal", "says", "note")]
+    if not all(rules.ok(w) and ok_name().name_ok(w, place="village") for w in words):
         return ["withheld"], None
-    if PLOT.search(text) or re.search(r"(?<!\d)[6-9]\d{9}(?!\d)", text):
+    if PLOT.search(" | ".join(words)) or re.search(r"(?<!\d)[6-9]\d{9}(?!\d)", " | ".join(words)):
         say("a survey number or a telephone number")
+    host = urlsplit(url).netloc
+    kind = r.get("kind") or ("official" if OFFICIAL.search(host) else "press" if url and "openstreetmap" not in host else "map")
     if r["result"] == "area":
         return f, None if f else {"result": "area", "url": url, "publisher": r.get("publisher"), "page_date": r.get("page_date")}
-    at, pin, found = r.get("at"), None, None
-    if r.get("village"):
-        found, why = village(r["village"], d, r.get("mandal"), "town" if r["result"] == "town" else "village")
-        if not found:
-            say(why)
-    elif r["result"] in ("village", "town"):
-        say("village missing")
-    if r["result"] in ("village", "town") or r.get("how") == "named_place_only":
-        if not found:
-            return f + ([] if f else ["no named place"]), None
-        at, pin = found["at"], found["name"]
-    if r.get("osm"):
-        o = by_osm().get(r["osm"])
-        if not o:
-            say("this map object is not in the cleaned map")
-        elif not at or r["result"] in ("site", "estate") and r.get("how") == "osm_object":
-            at = o["at"]
-            pin = {"en": o["name"], **({"te": o["te"]} if o.get("te") else {})} if o["name"].isascii() else {"en": r.get("place") or o["name"]}
-    if not at:
-        return f + ["at missing"], None
+    named = r["result"] in ("village", "town")
+    found, why = first_village(r, d) if r.get("village") or named else (None, "")
+    o = by_osm().get(r["osm"]) if r.get("osm") else None
+    if r.get("osm") and not o and how == "osm_object" and not found:
+        say("this map object is not in the cleaned map")
+    settlement = o and o["tags"].get("place")
+    at, pin, radius = r.get("at"), None, r.get("radius_m")
+    if named or how == "named_place_only" or how == "osm_object" and not o:
+        how = "named_place_only"
+        if found:
+            at, pin = found["at"], found["name"]
+        elif settlement:
+            at, pin = o["at"], {"en": o["name"], **({"te": o["te"]} if o.get("te") else {})}
+        else:
+            return f + [why or "no named place"], None
+    elif o and how == "osm_object":
+        at, radius = o["at"], max(o["r"], radius or 0)
+        pin = {"en": o["name"], **({"te": o["te"]} if o.get("te") else {})} if o["name"] and o["name"].isascii() else None
+    elif not found and r.get("village") and r["result"] != "site" and kind == "press":
+        say(why)
     if not (isinstance(at, list) and len(at) == 2 and 76.7 < at[0] < 84.9 and 12.5 < at[1] < 19.2):
-        return f + ["at is not [lon, lat] in the state"], None
-    if d and not within(at, d):
+        return f + ["at is missing or not [lon, lat] in the state"], None
+    if d and not within(at, d, 3000 if project["kind"] == "port" else 700):
         say(f"outside {districts()[d]} (lies in {districts().get(district_of(at))})")
     if not d and not district_of(at):
         say("outside the state")
-    if found and metres(at, found["at"]) > 5000 and not (r.get("how") == "osm_object" and (by_osm().get(r.get("osm")) or {}).get("r", 0) > metres(at, found["at"])):
+    if found and metres(at, found["at"]) > 5000 + (o["r"] if o else 0):
         say(f"{metres(at, found['at']) / 1000:.1f} km from the village it names")
-    radius = r.get("radius_m")
-    press = r.get("kind") == "press"
-    exact = r["result"] == "site" and r["how"] in ("paper_coordinates", "osm_object") and radius is not None and radius <= 300 and not press
     if f:
         return f, None
-    en = (r.get("place") if r["how"] != "named_place_only" and r["result"] not in ("village", "town") else None) or (pin or {}).get("en") or r.get("village")
-    out = {"result": r["result"], "how": r["how"], "at": [round(at[0], 5), round(at[1], 5)], "position": "exact" if exact else "approximate", "pin": pin if pin and pin["en"] == en else {"en": en},
+    exact = r["result"] == "site" and radius is not None and radius <= 300 and (how == "osm_object" and not settlement or how == "paper_coordinates" and kind != "press")
+    level = "village" if how == "named_place_only" and r["result"] in ("site", "estate") else r["result"]
+    given = r.get("place") if how != "named_place_only" and r["result"] in ("site", "estate") else None
+    given = given if given and len(given) <= 60 else None
+    en = (pin or {}).get("en") if how == "osm_object" and pin else given or (pin or {}).get("en") or (found or {}).get("name", {}).get("en")
+    if not en:
+        return ["place missing"], None
+    out = {"result": level, "how": how, "at": [round(at[0], 5), round(at[1], 5)], "position": "exact" if exact else "approximate", "pin": pin if pin and pin["en"] == en else {"en": en},
            "district": d or district_of(at), "url": url or f"https://www.openstreetmap.org/{r['osm']}", "publisher": r.get("publisher") or ("OpenStreetMap" if not url else None), "page_date": r.get("page_date")}
-    if radius:
-        out["radius_m"] = radius
-    if press:
+    if radius and level in ("site", "estate"):
+        out["radius_m"] = round(radius)
+    if kind == "press":
         out["reported"] = True
-    if r.get("osm"):
+    if r.get("osm") and how == "osm_object":
         out["osm"] = r["osm"]
-    if found and r["how"] != "named_place_only" and r["result"] in ("site", "estate"):
+    if found and how != "named_place_only":
         out["village"] = found["name"]
     return [], out
 
 
+OURS = "sites_2026-12-31_readings.json"
+
+
 def readings():
-    """All rows of all files, file by file."""
-    for p in sorted((HERE / "data").glob("sites_*.json")):
+    """All rows of all files, file by file. Drafts of helpers in work/sites/out are taken in place of the joined file of our own."""
+    drafts = sorted((WORK / "out").glob("*.json"))
+    for p in [p for p in sorted((HERE / "data").glob("sites_*.json")) if not (drafts and p.name == OURS)] + drafts:
         body = json.loads(p.read_text("utf-8"))
         for r in body["rows"] if isinstance(body, dict) else body:
             yield p.name, r
@@ -360,9 +436,11 @@ RANK = {"site": 0, "estate": 1, "village": 2, "town": 3, "area": 4}
 def join(files):
     if not files:
         sys.exit("join needs the open land-use files (pipelines/projects/README_sites.md)")
-    known, take, n = projects(), defaultdict(list), Counter()
+    known, take, n, ours = projects(), defaultdict(list), Counter(), []
     for name, r in readings():
         faults, got = look(r, known.get(r.get("id")))
+        if "sites_" not in name:
+            ours.append((r, got))
         n["readings"] += 1; n["without a point"] += not got and not faults
         n["left out by the checks"] += bool(faults)
         if got:
@@ -376,6 +454,7 @@ def join(files):
             if g.get("at") and (len(areas) and areas.points_inside([g["at"][0]], [g["at"][1]])[0]):
                 n["refused"] += 1
                 continue
+            g["ok"] = True
             fine.append((day, g))
         if not fine:
             continue
@@ -394,6 +473,11 @@ def join(files):
         out[i] = g
     if not n.pop("areas"):
         sys.exit("no protected areas were read: nothing written")
+    if ours:  # what is published of our own readings: accepted rows as they are, all others only as "not found", whatever the reason
+        keep = [{k: v for k, v in r.items() if v not in (None, "")} if g and (g.get("ok") or g["result"] == "area") else {"id": r["id"], "result": "not_found", "opened": "2026-12-31"} for r, g in ours if r.get("id") in known]
+        (HERE / "data" / OURS).write_text('{"rows": [\n' + ",\n".join(json.dumps(r, ensure_ascii=False) for r in keep) + "\n]}\n", "utf-8")
+    for g in out.values():
+        g.pop("ok", None)
     (HERE / "data/sites.json").write_text("{\n" + ",\n".join(json.dumps(k) + ": " + json.dumps(v, ensure_ascii=False) for k, v in out.items()) + "\n}\n", "utf-8")
     print(dict(n), "| written:", len(out), dict(Counter(v.get("position", "area") + " " + v["result"] for v in out.values())))
 
@@ -412,6 +496,10 @@ def apply(items, *_):
     with (ROOT / "sources.csv").open(encoding="utf-8", newline="") as f:
         have = {r["url"]: r["id"] for r in csv.DictReader(f)}
     ids, new = set(have.values()), {}
+    te = json.loads((HERE / "data/pins_te.json").read_text("utf-8"))  # names of places that the map has only in Latin letters
+
+    def both(p):
+        return p if p.get("te") or p["en"] not in te else {**p, "te": te[p["en"]]}
 
     def of(url, who, day):
         if "openstreetmap.org" in url:
@@ -436,17 +524,17 @@ def apply(items, *_):
         if not s or e.get("position") == "exact" and s.get("position") != "exact":
             continue
         src = of(s["url"], s.get("publisher"), s.get("page_date"))
-        e["site"] = {"result": s["result"], "source": src, **{k: s[k] for k in ("how", "radius_m", "reported", "village") if s.get(k)}}
+        e["site"] = {"result": s["result"], "source": src, **{k: s[k] for k in ("how", "radius_m", "reported") if s.get(k)}}
         if s["result"] == "area":
             e.update(at=None, position="district")
             e.pop("pin", None); e.pop("pin_source", None)
             continue
-        e.update(at=s["at"], position=s["position"], pin=s["pin"], pin_source="src:osm" if s["how"] != "paper_coordinates" else src)
+        e.update(at=s["at"], position=s["position"], pin=both(s["pin"]), pin_source="src:osm" if s["how"] != "paper_coordinates" else src)
         if not e.get("district") and e["sec"] != "list" and not e.get("districts"):
             e["district"] = s["district"]
         if s.get("other"):
             o = s["other"]
-            e["site"]["other"] = {"pin": o["pin"], "source": of(o["url"], o.get("publisher"), o.get("page_date"))}
+            e["site"]["other"] = {"pin": both(o["pin"]), "source": of(o["url"], o.get("publisher"), o.get("page_date"))}
     if new:
         with (ROOT / "sources.csv").open("a", encoding="utf-8", newline="") as f:
             csv.writer(f, lineterminator="\n").writerows(new[k] for k in sorted(new))
@@ -465,7 +553,7 @@ if __name__ == "__main__":
         find(" ".join(rest), **opts)
     elif what == "check":
         sys.exit(1 if check(rest[0]) else 0)
-    elif what in ("index", "propose", "join", "count"):
-        {"index": lambda: index(rest[0]), "propose": lambda: propose(rest), "join": lambda: join(rest), "count": count}[what]()
+    elif what in ("index", "ask", "propose", "join", "count"):
+        {"index": lambda: index(rest[0]), "propose": lambda: propose(rest), "join": lambda: join(rest), "ask": lambda: ask(rest[0]), "count": count}[what]()
     else:
         sys.exit(__doc__)

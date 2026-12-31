@@ -163,7 +163,7 @@ assert len(names) == len(set(names))  # the paper's rows of one company in one d
 # 8. Words: Telugu for every visible text of an important project, Indian grouping of figures, dates that are over, parts and wholes
 import telugu  # noqa: E402
 NO_TELUGU = set()  # (id, English) of important projects that may stay without
-bare = [(e["id"], p, t["en"]) for e in item.values() for p, t in telugu.texts(e) if not t.get("te")]
+bare = [(e["id"], p, t["en"]) for e in item.values() for p, t in telugu.texts(e) if not t.get("te") and p not in ("pin", "site.other.pin")]  # names of places may stay in Latin letters: a guess would be worse
 assert not [b for b in bare if item[b[0]].get("flag") and (b[0], b[2]) not in NO_TELUGU], [b for b in bare if item[b[0]].get("flag")]
 assert not [t["en"] for e in item.values() for _, t in telugu.texts(e) if t["en"] != telugu.indian(t["en"])]
 assert telugu.indian("150,000 and 1,234 and 12,345,678.5 of 4,447") == "1,50,000 and 1,234 and 1,23,45,678.5 of 4,447" and telugu.indian("1,50,000") == "1,50,000"
@@ -220,4 +220,25 @@ def reading():
 
 
 reading()
+
+# 10. Places (sites.py): no mark outside its district, `exact` only with its own rule, a village only once, nothing from a map service
+import sites  # noqa: E402
+place = json.loads((HERE / "data/sites.json").read_text("utf-8"))
+wrong = [e["id"] for e in item.values() if e.get("site") and e["at"] and e["kind"] not in sites.LINES and e["district"] and not sites.within(e["at"], e["district"], 3000 if e["kind"] == "port" else 700)]
+assert not wrong, wrong
+for k, s in place.items():
+    assert k in item and item[k]["kind"] not in sites.LINES, k
+    assert not sites.MAPS.search(sites.urlsplit(s["url"]).netloc), k
+    if s["result"] == "area":
+        assert item[k]["at"] is None and item[k]["position"] == "district" and "pin" not in item[k], k
+        continue
+    assert s["pin"]["en"] and s["at"] and (s["position"] != "exact" or s["result"] == "site" and s["radius_m"] <= 300 and s["how"] in ("osm_object", "paper_coordinates")), k
+    assert s["how"] != "paper_coordinates" or s["position"] != "exact" or not s.get("reported"), k
+    assert row[k]["at"] == item[k]["at"], k
+assert sites.plain("Atchuthapuram") == sites.plain("Achutapuram") or sites.plain("Tutipala") == sites.plain("Thootipala")
+assert sites.village("Regulapadu", "d:743")[0] is None and sites.village("Thullur", "d:506", "Thullur")[0]  # a name that repeats needs its mandal
+probe = {"id": "p:x", "result": "site", "at": [79.9, 14.4], "how": "paper_coordinates", "radius_m": 200, "url": "https://paper.test/x", "publisher": "x", "kind": "company"}
+own_ = lambda **k: sites.look({**probe, **k}, {"id": "p:x", "kind": "industry", "district": "d:515"})  # noqa: E731
+assert own_()[0] == ["place missing"] and own_(place="Plant")[1]["position"] == "exact" and own_(place="Plant", kind="press")[1]["position"] == "approximate" and own_(place="Plant", radius_m=900)[1]["position"] == "approximate"
+assert own_(at=[82.0, 17.0], place="Plant")[0] and own_(url="https://maps.google.com/x", place="Plant")[0] and own_(place="Plant", note="Sy. No. 12")[0] and sites.look(probe, {"id": "p:x", "kind": "road"})[0]
 print(f"fine: {len(index)} entries, {len(ran_out)} with a passed date (all with lateness), {seen_break} with a break, {len(check)} rows in the check, {len(cells)} cells, {len(groups)} groups")
