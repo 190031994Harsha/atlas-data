@@ -1,0 +1,92 @@
+[
+ {
+  "n": 0,
+  "url": "https://en.wikipedia.org/wiki/Lakshmi_Narasimha_Temple,_Mangalagiri",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 174792,
+  "text": 12182
+ },
+ {
+  "n": 1,
+  "url": "https://en.wikipedia.org/wiki/List_of_tallest_gopurams",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 458571,
+  "text": 40936
+ },
+ {
+  "n": 2,
+  "url": "https://guntur.ap.gov.in/?p=33196",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 3,
+  "url": "https://web.archive.org/web/2025/https://guntur.ap.gov.in/tourist-place/mangalagiri/",
+  "error": "http 404"
+ },
+ {
+  "n": 4,
+  "url": "https://en.wikipedia.org/wiki/Undavalli_Caves",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 184509,
+  "text": 13243
+ },
+ {
+  "n": 5,
+  "url": "https://www.aiimsmangalagiri.edu.in/about-us/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 104819,
+  "text": 17557
+ },
+ {
+  "n": 6,
+  "url": "https://en.wikipedia.org/wiki/All_India_Institute_of_Medical_Sciences,_Mangalagiri",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 119546,
+  "text": 7580
+ },
+ {
+  "n": 7,
+  "url": "https://www.projectstoday.com/News/APIIC-Tower-inaugurated-in-Andhra-Pradesh",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 48026,
+  "text": 2714
+ },
+ {
+  "n": 8,
+  "url": "https://en.wikipedia.org/wiki/Mangalagiri_sarees_and_fabrics",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 114640,
+  "text": 7315
+ },
+ {
+  "n": 9,
+  "url": "https://en.wikipedia.org/wiki/Mangalagiri_Tadepalli_Municipal_Corporation",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 183102,
+  "text": 15919
+ },
+ {
+  "n": 10,
+  "url": "https://en.wikipedia.org/wiki/Mangalagiri_railway_station",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 169227,
+  "text": 10270
+ },
+ {
+  "n": 11,
+  "url": "https://hindupad.com/mangalagiri-temple-raja-gopuram-gali-gopuram/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 115291,
+  "text": 4505
+ }
+]
