@@ -14,7 +14,7 @@ import shapely
 from rapidfuzz import fuzz
 from scipy.spatial import cKDTree
 from pipelines.base.fold import fold
-from pipelines.common.no_label import CONTACT, NoLabel
+from pipelines.common.no_label import CONTACT, HOME_NAME, NoLabel
 from pipelines.common.osm_filter import cut_areas
 
 AMENITY = {**dict.fromkeys("restaurant cafe fast_food food_court ice_cream bar pub biergarten".split(), ("food", 7)),
@@ -115,7 +115,7 @@ def from_osm(path: str) -> list[dict]:
         en, te = names(tags)
         en, te = ('' if JUNK.search(x) or CONTACT.search(x) else x for x in (en, te))      # numbers of telephones, addresses of web pages
         if not en and not te: continue
-        if DOCTOR.search(en): continue
+        if DOCTOR.search(en) or HOME_NAME.search(en): continue
         if tags.get("amenity") == "hospital" and (tags.get("emergency") == "yes" or tags.get("beds") or "wikidata" in tags): r = 5
         if "wikidata" in tags or "wikipedia" in tags:
             r = max(0, min(r - 2, 3) if k in ("sight", "worship", "museum", "park", "beach", "water", "college", "airport", "port") else r if k == "rail" else r - 1)
@@ -173,7 +173,7 @@ def main(ap: str, raw: str, overture: str, out: str) -> None:
         if not k: count["left out: kind not used"] += 1; continue
         # sights, parks and beaches are often put at the wrong spot ("..., Goa" in Vijayawada): only sure ones
         if (row["confidence"] or 0) < (0.85 if k in ("sight", "park", "beach", "museum", "airport", "rail") else 0.6) or ELSEWHERE.search(name) or row["operating_status"] in ("permanently_closed", "temporarily_closed"): count["left out: not sure enough or closed"] += 1; continue
-        if len(name) < 3 or len(name) > 70 or JUNK.search(name) or CONTACT.search(name) or PERSON.search(name): count["left out: name of a person, too short or no name"] += 1; continue
+        if len(name) < 3 or len(name) > 70 or JUNK.search(name) or CONTACT.search(name) or PERSON.search(name) or HOME_NAME.search(name): count["left out: name of a person, too short or no name"] += 1; continue
         if no or not fine(k, name): continue        # not counted
         te = name if INDIC.search(name) else ""
         en = "" if te and not re.search(r"[A-Za-z]{3}", name) else name

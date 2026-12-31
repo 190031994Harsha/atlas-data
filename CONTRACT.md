@@ -69,7 +69,7 @@ pieces, so the app must use its own `PiecesSource`.
 
 | File | Layers and attributes | Zoom |
 |---|---|---|
-| `base.pmtiles` | Protomaps basemap layers, made from filtered OpenStreetMap data for Andhra Pradesh plus a 30 km rim | 0 to 15 |
+| `base.pmtiles` | Protomaps basemap layers, made from filtered OpenStreetMap data for Andhra Pradesh plus a 30 km rim; the app draws zoom 14 larger | 0 to 14 (until 31 December 2026: 15) |
 | `india.pmtiles` | roads, rails, water, places of India, small scale, no borders | 0 to 9 |
 | `units.pmtiles` | `district`, `mandal`, `village`, `town`: `id`, `en`, `te` | 4 to 13 |
 | `buildings.pmtiles` | `b`: `h` height in decimetres, `a` area m2, `t` type code, `y` first year seen (2016 to 2023), `n` name if public | 13 to 14 |
