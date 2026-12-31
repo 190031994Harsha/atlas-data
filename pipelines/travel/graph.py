@@ -140,6 +140,12 @@ def limits_of(t: dict) -> tuple:
     return tuple(x for x in out if x[1])
 
 
+def allowed(rules: NoLabel, n: str, k: str | None = None) -> bool:
+    """The no-label rules, also for names in other capitals than the rule file writes them (some of its patterns look at capitals)."""
+    if any(re.search(r.pattern, n, re.I) for q in rules.groups for r in q.regex): return False
+    return all(rules.name_ok(x) and (k is None or rules.name_ok(x, k=k)) for x in {n, n.upper()})
+
+
 def signs(s: str | None, rules: NoLabel) -> str:
     """`destination` of a road as on the sign: Latin names only, at most three. It is no name key of the no-label filter, so every part is checked here."""
     parts = [text(p) for p in re.split(r"[;|]", s or "")]
@@ -298,6 +304,7 @@ def main(src: Path, work: Path, out: Path) -> SimpleNamespace:
             d = oneway(t); refs = [r for r, _, _ in nodes]
             if d < 0: refs.reverse()
             fl, name = flags_of(t), name_of(t)
+            if not all(allowed(rules, n) for n in name[1:]): name = (name[0], "", "")     # the road stays, such a name goes
             limits = limits_of(t)
             speed = kmh(t.get("maxspeed") or (t.get("maxspeed:forward") if d else None))
             ways.append((o.id, refs, CLASSES.index(c), abs(d), fl, lanes_of(t), name, speed, limits))

@@ -45,7 +45,7 @@ class Names:
     def __init__(self): self.rules, self.seen, self.dropped, self.kept, self.plain = NoLabel(), {}, 0, set(), set()
     def ok(self, n: str) -> bool:
         if n not in self.seen:
-            self.seen[n] = not n or (self.rules.name_ok(n) and not private(n)); self.dropped += not self.seen[n]
+            self.seen[n] = not n or (g.allowed(self.rules, n) and not private(n)); self.dropped += not self.seen[n]
         return self.seen[n]
     def clean(self, name: tuple[str, str, str]) -> tuple[str, str, str]:
         ref = name[0] if self.ok(name[0]) else ""
@@ -315,7 +315,7 @@ class Localities:
         make = osmium.geom.WKBFactory(); self.areas = []; rows = defaultdict(list)
         for o in osmium.FileProcessor(str(path)).with_areas().with_filter(osmium.filter.KeyFilter("place")):
             k = o.tags.get("place"); n = g.name_of({x.k: x.v for x in o.tags}); label = n[1] or n[2]
-            if k not in RADIUS or not label or not names.rules.name_ok(label): continue
+            if k not in RADIUS or not label or not g.allowed(names.rules, label): continue
             if o.is_node(): rows[k].append((o.lon, o.lat, label))
             elif o.is_area():
                 try: s = shapely.from_wkb(make.create_multipolygon(o))
@@ -431,7 +431,7 @@ def landmarks(path: Path, core, streets: list, where: dict, places, names: Names
         kind = mark_kind(t)
         if not kind: continue
         name = g.name_of(t)[1:]
-        if not all(names.rules.name_ok(n) and names.rules.name_ok(n, k=kind) for n in name): continue
+        if not all(g.allowed(names.rules, n, kind) for n in name): continue
         if kind == "bus" and t.get("highway") == "bus_stop" and not (any(name) and places.in_town(x, y)): continue
         kind, *name = mark_name(kind, t)
         if kind: rows.append((x, y, kind, *name))

@@ -112,3 +112,11 @@ def test_only_names_of_streets():
     for bad in ("Somebody Rao", "Dr Somebody", "Lotus Residence Road", "Lotus Villa", "Somebody"): assert n.clean(("", bad, "")) == ("", "", ""), bad
     for good in ("4th line", "Eluru Road", "Gandhinagar", "Pedda veedhi", "NH 16", "2nd Cross"): assert n.clean(("SH 1", good, "")) == ("SH 1", good, ""), good
     assert n.clean(("", "Lotus Street", "లోటస్")) == ("", "Lotus Street", "") and n.clean(("", "", "లోటస్ వీధి"))[2]
+
+
+def test_names_are_checked_whatever_their_capitals():
+    from pipelines.common.no_label import NoLabel
+    from pipelines.travel.graph import allowed
+    rules = NoLabel()
+    for n in ("INS Example", "Ins Example", "ins example", "INS EXAMPLE"): assert not allowed(rules, n)      # an invented name
+    for n in ("Station Road", "Insurance Colony Main Road", "Bus Depot"): assert allowed(rules, n)
