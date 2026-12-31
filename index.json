@@ -1,0 +1,73 @@
+[
+ {
+  "n": 0,
+  "url": "https://en.wikipedia.org/wiki/Christ_Church,_Shimla",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 103766,
+  "text": 8067
+ },
+ {
+  "n": 1,
+  "url": "https://en.wikipedia.org/wiki/Basilica_of_Bom_Jesus",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 169225,
+  "text": 11160
+ },
+ {
+  "n": 2,
+  "url": "https://en.wikipedia.org/wiki/Mary_Help_of_Christians_Cathedral,_Kohima",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 96031,
+  "text": 6921
+ },
+ {
+  "n": 3,
+  "url": "https://en.wikipedia.org/wiki/St._Paul%27s_Church,_Diu",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 128176,
+  "text": 11300
+ },
+ {
+  "n": 4,
+  "url": "https://en.wikipedia.org/wiki/Golden_Temple",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 932833,
+  "text": 111073
+ },
+ {
+  "n": 5,
+  "url": "https://diu.gov.in/st-paul-church.php",
+  "error": "http 404"
+ },
+ {
+  "n": 6,
+  "url": "https://hpshimla.nic.in/tourist-place/christ-church/",
+  "error": "http 404"
+ },
+ {
+  "n": 7,
+  "url": "https://kohima.nic.in/tourist-places/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 134206,
+  "text": 2469
+ },
+ {
+  "n": 8,
+  "url": "https://goa-tourism.com/basilica-of-bom-jesus/",
+  "error": "URLError: <urlopen error [Errno 111] Connection refused>"
+ },
+ {
+  "n": 9,
+  "url": "https://asi.nic.in/basilica-of-bom-jesus/",
+  "status": 200,
+  "type": "text/html;charset=UTF-8",
+  "bytes": 8360928,
+  "text": 7791
+ }
+]
