@@ -31,7 +31,7 @@ godavari = tour("godavari", ("Down the Godavari", "గోదావరి వె�
           "గోదావరి పుట్టిన చోటు నుంచి అరేబియా సముద్రం 80 కిలోమీటర్లే, కానీ నది 1,465 కిలోమీటర్లు ప్రవహించి దేశం అవతలి వైపుకు వెళ్తుంది. అది ఎక్కడ ముగుస్తుంది?"), [WIKI], spot="o:r9282307"),
     step([81.65, 17.275], 13, 50, -10, ("A dam grows", "డ్యామ్ కడుతున్నారు"),
          (f"Polavaram dam is under construction. The central report says {percent('polavaram', '2026-11', MO)}% done in November 2026; the state's survey said 53.47% overall in December 2024: 77% for the works alone, 23% for land and new homes.",
-          f"పోలవరం డ్యామ్ నిర్మాణంలో ఉంది. కేంద్ర నివేదిక: 2026 నవంబర్‌కు {percent('polavaram', '2026-11', MO)}%; రాష్ట్ర సర్వే ప్రకారం 2024 డిసెంబర్‌కు మొత్తం 53.47%: పనులు మాత్రమే 77%, భూసేకరణ, పునరావాసం 23%."), [MO, SES], ["projects"], "p:polavaram"),
+          f"పోలవరం డ్యామ్ నిర్మాణంలో ఉంది. కేంద్ర నివేదిక: 2026 నవంబర్ నాటికి {percent('polavaram', '2026-11', MO)}% పూర్తి; రాష్ట్ర సర్వే ప్రకారం 2024 డిసెంబర్‌కు మొత్తం 53.47%: పనులు మాత్రమే 77%, భూసేకరణ, పునరావాసం 23%."), [MO, SES], ["projects"], "p:polavaram"),
     step([81.635, 17.2177], 13.6, 40, 0, ("A temple midstream", "నది మధ్యలో గుడి"),
          ("Find the tiny island in the blue-green water. A temple of Veerabhadra stands on it; the place is called Pattiseema.",
           "నీలి ఆకుపచ్చ నీళ్లలో ఉన్న చిన్న దీవిని కనుక్కోండి. దానిపై వీరభద్ర స్వామి ఆలయం ఉంది; ఆ చోటి పేరు పట్టిసీమ."), [WIKI], spot="o:n4294978201"),

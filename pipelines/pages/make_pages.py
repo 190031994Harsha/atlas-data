@@ -24,7 +24,7 @@ CSS = (":root{color-scheme:light dark}body{max-width:42em;margin:auto;padding:0 
        # Numbers of village and mandal pages: the words of a row stand in the style file (`Atlas.label`), :before = label, :after = date, source and kind of the
        # group that begins with it. Without the file `hidden` holds, so a number never stands there without its words.
        "#n{display:block!important}#n p{display:flex;flex-wrap:wrap;column-gap:9px;border-top:1px solid #999;padding:4px 0;margin:0}#n p:before{flex:1;white-space:pre-line}"
-       "#n p:after{order:-1;font-size:.85em;white-space:pre-line}#n i{font:inherit;min-width:5em;text-align:right}#n:before{font-weight:bold;font-size:1.1em;content:'అంకెలు Numbers'}"
+       "#n p:after{order:-1;font-size:.85em;white-space:pre-line}#n i{font:inherit;min-width:5em;text-align:right}#n:before{font-weight:bold;font-size:1.1em;content:'సంఖ్యలు Numbers'}"
        "li{margin:.4em 0}.b,a[href*='#s=']{display:block;padding:.6em;border:2px solid;text-align:center;font-weight:bold}")
 # Village pages come 17,957 times: shorter heads for the groups of their table, same content.
 VILLAGE_HEAD = {
@@ -511,7 +511,7 @@ class Atlas:
         if h: brief.append(f"2023లో {group(h[3])} భవనాలు, షెడ్లతో సహా")
         te, e = self.story(u)
         if not te:
-            te.append("ఈ గ్రామం గురించి ఇంకా అంకెలు లేవు."); e.append("No figures about this village yet.")
+            te.append("ఈ గ్రామం గురించి ఇంకా లెక్కలు లేవు."); e.append("No figures about this village yet.")
         body = (f"<p><a href={up}places/>ఆంధ్రప్రదేశ్</a>" + "".join(f" › <a href={up}{c['id'][0]}/{num(c['id'])}/>{self.both(c)}</a>" for c in (d, m))
                 + self.headline(u).replace("<h1", "<h1 id=v", 1).rsplit("<p>", 1)[0] + f"<p>{' '.join(te)}<p lang=en>{' '.join(e)}")
         if u.get("doubtful"):       # the map shows it at a wrong place: do not say that it shows the middle of the mandal

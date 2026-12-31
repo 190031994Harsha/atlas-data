@@ -69,7 +69,7 @@ RATES = {"health_centres": "health_centres_rate", "schools": "schools_rate", "sc
 BAND = {"schools": (.0004, .0045), "schools_high": (.00005, .0012), "anganwadis": (.0003, .0050)}
 CUT = {"Gurthedu": "Y. Ramavaram", "Adoni-2": "Adoni"}  # made after the books were printed: the old mandal holds both
 REGROUPED = T("Sum of today's mandals from the District Handbooks 2024", "జిల్లా హ్యాండ్‌బుక్‌లు 2024 నుండి నేటి మండలాల మొత్తం")
-TWO = T("For the old {} district the state prints two totals: {} in the handbook, {} in the Statistical Abstract.", "పాత {} జిల్లాకు ప్రభుత్వ పుస్తకాల్లో రెండు అంకెలు: హ్యాండ్‌బుక్‌లో {}, స్టాటిస్టికల్ అబ్‌స్ట్రాక్ట్‌లో {}.")
+TWO = T("For the old {} district the state prints two totals: {} in the handbook, {} in the Statistical Abstract.", "పాత {} జిల్లాకు ప్రభుత్వ పుస్తకాల్లో రెండు వేర్వేరు మొత్తాలు: హ్యాండ్‌బుక్‌లో {}, స్టాటిస్టికల్ అబ్‌స్ట్రాక్ట్‌లో {}.")
 
 
 def regroup(read, write):
@@ -216,7 +216,7 @@ def basis(f):
 OLD_TE = {"Srikakulam": "శ్రీకాకుళం", "Vizianagaram": "విజయనగరం", "Visakhapatnam": "విశాఖపట్నం", "East Godavari": "తూర్పు గోదావరి", "West Godavari": "పశ్చిమ గోదావరి", "Krishna": "కృష్ణా", "Guntur": "గుంటూరు", "Prakasam": "ప్రకాశం",
           "Sri Potti Sriramulu Nellore": "శ్రీ పొట్టి శ్రీరాములు నెల్లూరు", "Y.S.R.": "వైయస్ఆర్ కడప", "Kurnool": "కర్నూలు", "Anantapur": "అనంతపురం", "Chittoor": "చిత్తూరు"}
 INCOME_EN = "Printed in annexure 4 of the state's income report (page 106), not worked out by us: net district product for each person of the projected population. The base year 2011-12 is being replaced; new figures will differ."
-INCOME_TE = "రాష్ట్ర ఆదాయ నివేదిక అనుబంధం 4 (పేజీ 106)లో ఉన్న సంఖ్య; మేం లెక్కించింది కాదు. జిల్లా నికర ఉత్పత్తిని అంచనా జనాభాతో భాగిస్తే వచ్చేది. ఆధార సంవత్సరం 2011-12ను మారుస్తున్నారు; కొత్త సంఖ్యలు వేరుగా ఉంటాయి."
+INCOME_TE = "రాష్ట్ర ఆదాయ నివేదిక అనుబంధం 4 (పేజీ 106)లో ఉన్న సంఖ్య; మేము లెక్కించినది కాదు. జిల్లా నికర ఉత్పత్తిని అంచనా జనాభాతో భాగిస్తే వచ్చేది. ఆధార సంవత్సరం 2011-12ను మారుస్తున్నారు; కొత్త సంఖ్యలు వేరుగా ఉంటాయి."
 
 
 def telugu(d):
