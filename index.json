@@ -1,0 +1,92 @@
+[
+ {
+  "n": 0,
+  "url": "https://assets.thehansindia.com/andhra-pradesh/renewable-power-projects-worth-rs-25000-cr-to-be-set-up-in-ap-1015090",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 918114,
+  "text": 7682
+ },
+ {
+  "n": 1,
+  "url": "https://www.constructionworld.in/energy-infrastructure/power-and-renewable-energy/andhra-approves-rs-250-billion-green-energy-projects/80334",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 301263,
+  "text": 17537
+ },
+ {
+  "n": 2,
+  "url": "https://www.outlookbusiness.com/industry/andhra-govt-approves-chroma-ator-power-products-to-establish-200-biogas-plants",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 144425,
+  "text": 7284
+ },
+ {
+  "n": 3,
+  "url": "https://newsmeter.in/nation/clean-energy-boost-andhra-approves-200-tpd-compressed-biogas-project-in-palnadu-763751",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 197960,
+  "text": 4037
+ },
+ {
+  "n": 4,
+  "url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/essar-to-invest-rs-4500-cr-in-300-mw-renewable-energy-project-in-ap-2001619",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 79543,
+  "text": 4737
+ },
+ {
+  "n": 5,
+  "url": "https://telanganatoday.com/andhra-pradesh-govt-clears-15-projects-worth-rs-44776-crore",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 120967,
+  "text": 4047
+ },
+ {
+  "n": 6,
+  "url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/ap-sipb-clears-19-projects-worth-120826-crore-2015304",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 78517,
+  "text": 4838
+ },
+ {
+  "n": 7,
+  "url": "https://telanganatoday.com/nod-for-major-industries-in-andhra-pradesh",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 119917,
+  "text": 3765
+ },
+ {
+  "n": 8,
+  "url": "https://telanganatoday.com/green-signal-to-investments-worth-rs-24985-crore-in-andhra-pradesh",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 120740,
+  "text": 4208
+ },
+ {
+  "n": 9,
+  "url": "https://nghm.mnre.gov.in/admin/uploads/1050.pdf",
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "n": 10,
+  "url": "https://nghm.mnre.gov.in/admin/uploads/1776341273_1018.pdf",
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "n": 11,
+  "url": "https://www.thehansindia.com/news/cities/amaravati/govt-clears-rs-13506-cr-investments-in-cement-green-steel-and-bulk-drugs-1147661",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 914615,
+  "text": 6168
+ }
+]
