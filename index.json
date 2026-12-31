@@ -1,0 +1,42 @@
+[
+ {
+  "n": 0,
+  "url": "https://telanganatoday.com/andhra-cyclone-murasu-claimed-eight-lives-caused-rs-1918-crore-loss",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 126128,
+  "text": 5957
+ },
+ {
+  "n": 1,
+  "url": "https://newsonair.gov.in/central-team-arrives-in-andhra-pradesh-to-assess-cyclone-arnab-damage/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 78873,
+  "text": 4074
+ },
+ {
+  "n": 2,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/cyclone-arnab-claims-9-lives-devastates-crops-in-14-ap-dists-1999772",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 375634,
+  "text": 6826
+ },
+ {
+  "n": 3,
+  "url": "https://assets.thehansindia.com/andhra-pradesh/flood-prevention-works-done-in-record-time-minister-984013",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 905795,
+  "text": 4799
+ },
+ {
+  "n": 4,
+  "url": "https://www.thenewsminute.com/andhra-pradesh/andhra-srikakulam-municipal-commissioner-suspended-over-diarrhoea-outbreak",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 574399,
+  "text": 3939
+ }
+]
