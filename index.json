@@ -1,0 +1,60 @@
+[
+ {
+  "n": 0,
+  "url": "https://ntr.ap.gov.in/tourist-place/kanaka-durga-temple-vijayawada/",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 1,
+  "url": "https://utsav.gov.in/view-darshan/sri-kanakadurga-temple-1",
+  "error": "TimeoutError: The read operation timed out"
+ },
+ {
+  "n": 2,
+  "url": "https://photodharma.net/India/Amaravati-Dhyana-Buddha/index.htm",
+  "status": 200,
+  "type": "text/html",
+  "bytes": 67534,
+  "text": 4913
+ },
+ {
+  "n": 3,
+  "url": "https://veludharan.blogspot.com/2025/05/dhyana-buddha-statue-amaravathi.html",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 211311,
+  "text": 18252
+ },
+ {
+  "n": 4,
+  "url": "https://trawell.in/andhra/vijayawada/kanaka-durga-temple",
+  "status": 200,
+  "type": "text/html;charset=ISO-8859-1",
+  "bytes": 95036,
+  "text": 9402
+ },
+ {
+  "n": 5,
+  "url": "https://www.oneindia.com/temples/kanaka-durga-temple-vijayawada-i458",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 543431,
+  "text": 10662
+ },
+ {
+  "n": 6,
+  "url": "https://www.thehansindia.com/posts/index/Travel/2014-10-25/Seated-Buddha-to-preside-over-Vijayawada-City/113028",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 907618,
+  "text": 4575
+ },
+ {
+  "n": 7,
+  "url": "https://traveltriangle.com/blog/kanaka-durga-temple/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 508456,
+  "text": 40359
+ }
+]
