@@ -1,0 +1,70 @@
+[
+ {
+  "n": 0,
+  "url": "https://cdma.ap.gov.in/en/node/671",
+  "error": "http 404"
+ },
+ {
+  "n": 1,
+  "url": "https://eastgodavari.ap.gov.in/?p=212945",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 2,
+  "url": "https://en.wikipedia.org/wiki/Mummidivaram",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 122292,
+  "text": 9865
+ },
+ {
+  "n": 3,
+  "url": "https://cdma.ap.gov.in/en/about-ichapuram-municipality",
+  "error": "http 404"
+ },
+ {
+  "n": 4,
+  "url": "https://cdma.ap.gov.in/en/node/1292",
+  "error": "http 404"
+ },
+ {
+  "n": 5,
+  "url": "https://telanganatoday.com/rs-700-cr-sujaladhara-project-rs-85-cr-kidney-hospital-inaugurated-in-palasa",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 122053,
+  "text": 4610
+ },
+ {
+  "n": 6,
+  "url": "https://deccanchronicle.com/southern-states/andhra-pradesh/first-kidney-transplant-performed-successfully-at-palasa-hospital-1943619",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 368112,
+  "text": 3663
+ },
+ {
+  "n": 7,
+  "url": "https://www.hospitalmanagement.net/news/dr-ysr-kidney-research-centre/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 290782,
+  "text": 11802
+ },
+ {
+  "n": 8,
+  "url": "https://commons.wikimedia.org/wiki/File:%E0%B0%97%E0%B0%A1%E0%B0%BF%E0%B0%AF%E0%B0%B0_%E0%B0%B8%E0%B1%8D%E0%B0%A4%E0%B0%82%E0%B0%AD%E0%B0%82_%E0%B0%B8%E0%B1%86%E0%B0%82%E0%B0%9F%E0%B0%B0%E0%B1%8D_IMG_20190526_225221.jpg",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 112468,
+  "text": 5777
+ },
+ {
+  "n": 9,
+  "url": "https://theandhrasugars.com/contact-us/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 172047,
+  "text": 4262
+ }
+]
