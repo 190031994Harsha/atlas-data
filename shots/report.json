@@ -1,0 +1,127 @@
+[
+ {
+  "name": "attirala-parasurama",
+  "ready": true,
+  "readyMs": 9996,
+  "megabytes": 6.88,
+  "kilobytes": {
+   "SITE": 6702,
+   "gibs.earthdata.nasa.gov": 15,
+   "tiles.mapterhorn.com": 135,
+   "tiles.maps.eox.at": 17,
+   "thumb.wikimedia.org": 16
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "kambaduru-mallikarjuna",
+  "ready": true,
+  "readyMs": 10045,
+  "megabytes": 6.74,
+  "kilobytes": {
+   "SITE": 6590,
+   "tiles.mapterhorn.com": 126,
+   "gibs.earthdata.nasa.gov": 13,
+   "tiles.maps.eox.at": 9
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "gandikota",
+  "ready": true,
+  "readyMs": 18990,
+  "megabytes": 6.71,
+  "kilobytes": {
+   "SITE": 6519,
+   "tiles.mapterhorn.com": 139,
+   "gibs.earthdata.nasa.gov": 14,
+   "tiles.maps.eox.at": 27,
+   "thumb.wikimedia.org": 16
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "nandalur-soumyanatha",
+  "ready": true,
+  "readyMs": 13645,
+  "megabytes": 6.97,
+  "kilobytes": {
+   "SITE": 6743,
+   "tiles.mapterhorn.com": 184,
+   "gibs.earthdata.nasa.gov": 15,
+   "tiles.maps.eox.at": 10,
+   "thumb.wikimedia.org": 17
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "keelapatla-temple",
+  "ready": true,
+  "readyMs": 9054,
+  "megabytes": 7.89,
+  "kilobytes": {
+   "SITE": 7092,
+   "gibs.earthdata.nasa.gov": 28,
+   "tiles.mapterhorn.com": 697,
+   "tiles.maps.eox.at": 77
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "chandragiri-fort",
+  "ready": true,
+  "readyMs": 9381,
+  "megabytes": 7.53,
+  "kilobytes": {
+   "SITE": 7087,
+   "tiles.mapterhorn.com": 377,
+   "gibs.earthdata.nasa.gov": 14,
+   "tiles.maps.eox.at": 20,
+   "thumb.wikimedia.org": 28
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "devuni-kadapa",
+  "ready": true,
+  "readyMs": 9386,
+  "megabytes": 7.55,
+  "kilobytes": {
+   "SITE": 7312,
+   "tiles.mapterhorn.com": 196,
+   "gibs.earthdata.nasa.gov": 15,
+   "tiles.maps.eox.at": 23
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "penna-ahobilam",
+  "ready": true,
+  "readyMs": 7710,
+  "megabytes": 6.93,
+  "kilobytes": {
+   "SITE": 6662,
+   "tiles.mapterhorn.com": 211,
+   "gibs.earthdata.nasa.gov": 13,
+   "tiles.maps.eox.at": 28,
+   "thumb.wikimedia.org": 18
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ }
+]
