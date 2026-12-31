@@ -1,0 +1,69 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.ndb.int/wp-content/uploads/2025/12/Projects_Summary-for-Public-Disclosure_SAEL.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 132653,
+  "text": 5530
+ },
+ {
+  "n": 1,
+  "url": "https://www.projectstoday.com/News/Andhra-Pradesh-SIPB-approves-Rs-25000-cr-worth-RE-projects-of-TPREL-ACME-Urja-One",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 128960,
+  "text": 2887
+ },
+ {
+  "n": 2,
+  "url": "https://www.cea.nic.in/wp-content/uploads/ptcc_route_app/2026/05/AND_785.pdf",
+  "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
+ },
+ {
+  "n": 3,
+  "url": "http://cea.nic.in/wp-content/uploads/ptcc_route_app/2026/05/AND_785.pdf",
+  "error": "http 404"
+ },
+ {
+  "n": 4,
+  "url": "https://cea.nic.in/wp-content/uploads/ptcc_route_app/2026/05/AND_785.pdf?mode=view",
+  "error": "http 404"
+ },
+ {
+  "n": 5,
+  "url": "https://cea.nic.in/wp-content/uploads/ptcc_route_app/2026/02/AND_786.pdf",
+  "error": "http 404"
+ },
+ {
+  "n": 6,
+  "url": "https://webcache.googleusercontent.com/search?q=cache:cea.nic.in/wp-content/uploads/ptcc_route_app/2026/05/AND_785.pdf",
+  "error": "robots.txt says no"
+ },
+ {
+  "n": 7,
+  "url": "https://www.business-standard.com/companies/news/tata-power-suzlon-rs-6000-cr-andhra-pradesh-wind-project-125081201578_1.html",
+  "error": "http 403"
+ },
+ {
+  "n": 8,
+  "url": "https://indianinfrastructure.com/news/resolven-secures-order-for-150-mw-hybrid-project-in-andhra-pradesh-12813314",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 220580,
+  "text": 3792
+ },
+ {
+  "n": 9,
+  "url": "https://www.icra.in/Rating/GetRationalReportFilePdf?id=142796",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 919640,
+  "text": 50924
+ },
+ {
+  "n": 10,
+  "url": "https://web.archive.org/web/2025/https://cea.nic.in/wp-content/uploads/ptcc_route_app/2025/08/AND_780.pdf",
+  "error": "http 404"
+ }
+]
