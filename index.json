@@ -1,0 +1,67 @@
+[
+ {
+  "n": 0,
+  "url": "https://archive.org/stream/imperialgazettee05greauoft/imperialgazettee05greauoft_djvu.txt",
+  "error": "http 404"
+ },
+ {
+  "n": 1,
+  "url": "https://journals.ub.uni-frankfurt.de/paideuma/index.php/paideuma/article/download/876/1005/1275",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 5112029,
+  "text": 34923
+ },
+ {
+  "n": 2,
+  "url": "https://en.bharatpedia.org/wiki/Shahi_Jamia_Mosque",
+  "error": "http 403"
+ },
+ {
+  "n": 3,
+  "url": "https://en.wikipedia.org/wiki/Siddi_Masud",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 85937,
+  "text": 5047
+ },
+ {
+  "n": 4,
+  "url": "https://en.wikipedia.org/wiki/Sikandar_Adil_Shah",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 120140,
+  "text": 8562
+ },
+ {
+  "n": 5,
+  "url": "https://www.careers360.com/colleges/sapthagiri-degree-and-pg-college-hindupur",
+  "error": "http 403"
+ },
+ {
+  "n": 6,
+  "url": "https://www.shiksha.com/college/sapthagiri-degree-and-pg-college-hindupur-68793",
+  "error": "http 403"
+ },
+ {
+  "n": 7,
+  "url": "https://www.careers360.com/colleges/saradamba-dasa-govindaiah-setty-college-hindupur",
+  "error": "http 403"
+ },
+ {
+  "n": 8,
+  "url": "https://www.manabadi.co.in/C/4906/Sri-Balaji-Vidya-Vihar-Degree-College",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 77634,
+  "text": 3132
+ },
+ {
+  "n": 9,
+  "url": "https://en.wikipedia.org/wiki/West_Godavari_district",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 389797,
+  "text": 37767
+ }
+]
