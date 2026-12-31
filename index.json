@@ -1,0 +1,95 @@
+[
+ {
+  "n": 0,
+  "url": "https://dnrcollege.org/en/?p=1189",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 94439,
+  "text": 9140
+ },
+ {
+  "n": 1,
+  "url": "https://inkl.com/news/andhra-pradesh-over-25-000-people-visit-alluri-sitarama-raju-s-statue",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 67898,
+  "text": 8189
+ },
+ {
+  "n": 2,
+  "url": "https://www.realjourneytravels.com/?p=95426",
+  "error": "http 404"
+ },
+ {
+  "n": 3,
+  "url": "https://chaibisket.com/bhimavaram-mavullamma-temple",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 252047,
+  "text": 4062
+ },
+ {
+  "n": 4,
+  "url": "https://en.wikipedia.org/wiki/Bhimavaram%E2%80%93Narasapur_branch_line",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 121215,
+  "text": 4326
+ },
+ {
+  "n": 5,
+  "url": "https://web.archive.org/web/2025/https://westgodavari.ap.gov.in/?p=35365",
+  "status": 200,
+  "type": "text/html",
+  "bytes": 151578,
+  "text": 4786
+ },
+ {
+  "n": 6,
+  "url": "https://en.wikipedia.org/wiki/Vijayawada%E2%80%93Nidadavolu_loop_line",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 253260,
+  "text": 9390
+ },
+ {
+  "n": 7,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/bhimavaram-starts-drive-to-clear-roadside-encroachments-1920354",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 367454,
+  "text": 2905
+ },
+ {
+  "n": 8,
+  "url": "https://en.wikipedia.org/wiki/West_Godavari_district",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 389833,
+  "text": 37767
+ },
+ {
+  "n": 9,
+  "url": "https://en.wikipedia.org/wiki/Bhimavaram_Town_Halt_railway_station",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 246083,
+  "text": 12946
+ },
+ {
+  "n": 10,
+  "url": "https://commons.wikimedia.org/wiki/Category:Bhimavaram",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 100247,
+  "text": 5206
+ },
+ {
+  "n": 11,
+  "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1839190",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 120893,
+  "text": 21013
+ }
+]
