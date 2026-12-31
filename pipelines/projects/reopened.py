@@ -89,6 +89,8 @@ STAGE_PAPER = {
     "waaree-energy-storage-systems-wesspl": ("src:o-powerline-net-in-226115", "2026-02-20"),      # approved in principle by the investment board
     "royal-enfield": ("src:o-thehansindia-com-5836f1", "2026-05-08"),                             # cleared by the investment board; the page of 18 May speaks of a plan only
     "am-ai-factory": ("src:o-deccanchronicle-com-b1c9bd", "2026-11-10"),                          # cleared by the cabinet
+    "data-centre-holdings-india": ("src:o-aptopnews-com-563043", "2026-08-12"),                   # approved by the investment board
+    "tillman": ("src:o-analyticsindiamag-com-4becba", "2025-11-13"),                              # memorandum: announced
     "dalmia-cement-bharat-expansion-2": ("src:o-nbmcw-com-3c5de2", "2026-07-15"),                 # foundation stone laid, no building reported: preparation, as in all entries of this kind
 }
 STAGE = {"dalmia-cement-bharat-expansion-2": "preparation"}  # was "approved"; no page speaks of an approval
