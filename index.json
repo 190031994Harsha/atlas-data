@@ -1,0 +1,86 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.thenewsminute.com/andhra-pradesh/andhra-high-court-moves-new-building-amaravati-inaugurated-cji-96143",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 574912,
+  "text": 3249
+ },
+ {
+  "n": 1,
+  "url": "https://vajiramandravi.com/current-affairs/sangameswara-temple/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 346140,
+  "text": 9320
+ },
+ {
+  "n": 2,
+  "url": "https://parvathipurammanyam.ap.gov.in/festival/sri-sri-sri-kota-durgamma-ammavaru/",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 3,
+  "url": "https://telanganatoday.com/andhra-pradesh-cm-unveils-206-feet-tall-ambedkar-statue-in-vijayawada",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 120710,
+  "text": 4197
+ },
+ {
+  "n": 4,
+  "url": "https://utsav.gov.in/view-event/sri-roopala-sangameswara-swamy-rathostavam-2",
+  "error": "http 500"
+ },
+ {
+  "n": 5,
+  "url": "https://www.scribd.com/document/635001646/SRBPH",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 3038,
+  "text": 237
+ },
+ {
+  "n": 6,
+  "url": "https://rural.tourism.gov.in/iskon-temple-attraction.html",
+  "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+ },
+ {
+  "n": 7,
+  "url": "https://elurutourism.ap.gov.in/buddhapark.html",
+  "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+ },
+ {
+  "n": 8,
+  "url": "https://en.wikipedia.org/wiki/Tuni_bus_station",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 90063,
+  "text": 3985
+ },
+ {
+  "n": 9,
+  "url": "https://en.wikipedia.org/wiki/Ukkunagaram",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 267659,
+  "text": 26523
+ },
+ {
+  "n": 10,
+  "url": "https://thehansindia.com/andhra-pradesh/anantapur-guntakal-station-to-get-facelift-with-115-crore-676406",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 910161,
+  "text": 5987
+ },
+ {
+  "n": 11,
+  "url": "https://www.incredibleindia.gov.in/en/andhra-pradesh/visakhapatnam/kursura-submarine-museum",
+  "status": 200,
+  "type": "text/html;charset=utf-8",
+  "bytes": 478079,
+  "text": 19270
+ }
+]
