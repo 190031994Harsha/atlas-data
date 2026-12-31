@@ -32,7 +32,8 @@ TABLE = {"bank_branches": "14.3", "schools": "17.2, 17.3 and 17.4", "schools_hig
          "pensions": "20.14", "paddy_area": "5.4", "hospital_beds": "2.1", "roads_length": "13", "livestock_2012": "7.2", "poultry_2012": "7.2"}
 SCHOOLS = "Primary, upper primary and high schools, printed in three tables of the District Handbook 2024, added together."
 EN = "Two tables of the state differ: the mandals in the District Handbook add up to {}."
-TE = "రెండు ప్రభుత్వ పట్టికల్లో తేడా ఉంది: జిల్లా హ్యాండ్‌బుక్‌లోని మండలాలన్నీ కూడితే {}."
+TE = "ప్రభుత్వ పట్టికలు రెండింటిలో తేడా ఉంది: జిల్లా హ్యాండ్‌బుక్‌లో మండలాల మొత్తం {}."  # the wording of the reader (pipelines/telugu/fixes.json), so that a second run finds its own note
+TE_OLD = "రెండు ప్రభుత్వ పట్టికల్లో తేడా ఉంది: జిల్లా హ్యాండ్‌బుక్‌లోని మండలాలన్నీ కూడితే {}."
 
 
 def indian(n):
@@ -43,7 +44,9 @@ def indian(n):
 def with_note(fact, extra):
     note = dict(fact.get("note") or {})
     for lang, form, x in (("en", EN, extra), ("te", TE, extra)):
-        old = re.sub(r"\s*" + re.escape(form).replace(r"\{\}", r"[\d,]+"), "", note.get(lang, "")).strip()
+        old = note.get(lang, "")
+        for f in (form, TE_OLD):
+            old = re.sub(r"\s*" + re.escape(f).replace(r"\{\}", r"[\d,]+"), "", old).strip()
         end = "" if not old or old[-1] in ".!?" else "."
         note[lang] = (old + end + " " if x and old else old) + (form.format(indian(x)) if x else "")
     note = {k: v for k, v in note.items() if v}
@@ -239,6 +242,14 @@ def density(d, outline):
             f.pop("note")
 
 
+def roads(d, outline):
+    """Roads per 100 km2 of a district: as with the density, the area of the card and never a second one (the state's books still count some districts with older borders)."""
+    length, f = (next((x for x in d["facts"] if x["key"] == k), None) for k in ("roads_length", "road_density"))
+    if length and f and f["source"] != HB:  # those of the handbooks are worked out with the outline already, see `regroup`
+        f["value"], f["kind"] = round(length["value"] / outline * 100), "estimated"
+        f["method"] = "Length of national, state and Panchayat Raj roads divided by the area inside the outline of our map."
+
+
 def main():
     outline = {u["id"][2:]: u["area_km2"] for u in json.loads((OUT / "units/districts.json").read_text("utf-8"))["units"]}
     read = lambda lev, c: json.loads((UNIT / lev / f"{c}.json").read_text("utf-8"))  # noqa: E731
@@ -271,15 +282,16 @@ def main():
                     with_note(f, s if far else None)
                 if far:
                     noted.append(f"{d['name']['en']} {k} {f['value']:g} / mandals {s:g}")
-        density(d, outline[c]); telugu(d)
+        density(d, outline[c]); roads(d, outline[c]); telugu(d)
         for f in d["facts"]:
             f["basis"] = basis(f)
         changed += write("district", c, d)
     assert len(out) == len(WRONG_SCHOOLS) and len(land) == len(WRONG_LAND), (out, land)
-    p = OUT / "stats/matrix/district.json"; old = p.read_text("utf-8"); t = json.loads(old); k = t["metrics"].index("density")
+    p = OUT / "stats/matrix/district.json"; old = p.read_text("utf-8"); t = json.loads(old)
     for n, u in enumerate(t["units"]):
-        f = next((x for x in json.loads((OUT / f"stats/unit/district/{u[2:]}.json").read_text("utf-8"))["facts"] if x["key"] == "density"), None)
-        t["values"][n][k] = f and f["value"]
+        have = {x["key"]: x["value"] for x in json.loads((OUT / f"stats/unit/district/{u[2:]}.json").read_text("utf-8"))["facts"]}
+        for k in ("density", "road_density"):
+            t["values"][n][t["metrics"].index(k)] = have.get(k)
     new = json.dumps(t, ensure_ascii=False, separators=(",", ":"))
     if new != old:
         p.write_text(new, "utf-8"); changed += 1
