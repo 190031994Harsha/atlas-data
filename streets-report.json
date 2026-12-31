@@ -1,0 +1,93 @@
+{
+ "core": "151577-121155-2026-12-30T18:24:10Z",
+ "km": {
+  "motorway": 1,
+  "trunk": 22,
+  "primary": 2,
+  "secondary": 77,
+  "tertiary": 807,
+  "unclassified": 74596,
+  "residential": 100328,
+  "service": 7274
+ },
+ "km before": {
+  "motorway": 30,
+  "trunk": 70,
+  "primary": 8,
+  "secondary": 77,
+  "tertiary": 965,
+  "unclassified": 75361,
+  "residential": 100767,
+  "service": 7404
+ },
+ "edges": 1362949,
+ "nodes": 1252382,
+ "on core nodes": 8384,
+ "on core edges": 260075,
+ "points": 1353171,
+ "bans": 0,
+ "bans lost between two tiles": 0,
+ "limits": 1131,
+ "named edges": 12824,
+ "residential share on the core": 0.9956,
+ "named streets": 15040,
+ "doors": 1616,
+ "landmarks": {
+  "bus": 3789,
+  "canal": 6676,
+  "church": 859,
+  "cinema": 356,
+  "fuel": 4441,
+  "gate": 1899,
+  "hospital": 6315,
+  "market": 212,
+  "mosque": 516,
+  "named": 24012,
+  "rail": 415,
+  "river": 4194,
+  "school": 2193,
+  "statue": 527,
+  "tank": 753,
+  "temple": 4268,
+  "worship": 265,
+  "speed breakers": 2964,
+  "nameless ones dropped for size": []
+ },
+ "different names": {
+  "rules or home": 142,
+  "no street word": 1129,
+  "kept": 23648
+ },
+ "bytes": 15384732,
+ "graph tiles": 2667,
+ "graph bytes": 14443730,
+ "search bytes": 300125,
+ "landmark bytes": 632597,
+ "biggest tile": {
+  "tile": [
+   12,
+   2965,
+   1857
+  ],
+  "bytes": 120836
+ },
+ "biggest search tile": 13778,
+ "towns": {
+  "Vijayawada": {
+   "tiles": 9,
+   "bytes": 385925
+  },
+  "Visakhapatnam": {
+   "tiles": 21,
+   "bytes": 533297
+  },
+  "Tirupati": {
+   "tiles": 8,
+   "bytes": 199961
+  },
+  "Kurnool": {
+   "tiles": 9,
+   "bytes": 119004
+  }
+ }
+}
