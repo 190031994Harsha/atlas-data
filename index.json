@@ -1,0 +1,46 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/rs-2254-crore-kadaparenigunta-4-lane-greenfield-highway-work-gathers-pace-2000993",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 368640,
+  "text": 3443
+ },
+ {
+  "n": 1,
+  "url": "https://environmentclearance.nic.in/writereaddata/Online/TOR/25_Jan_2022_12423577061873881Annexure-PFR.pdf",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
+ },
+ {
+  "n": 2,
+  "url": "https://environmentclearance.nic.in/writereaddata/Online/TOR/06_Jul_2018_1823518604H64RSJFAlignmentReport.pdf",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
+ },
+ {
+  "n": 3,
+  "url": "https://egazette.gov.in/WriteReadData/2025/269018.pdf",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
+ },
+ {
+  "n": 4,
+  "url": "https://swarajyamag.com/amp/story/news-brief/nhai-revives-long-pending-elevated-corridor-plan-on-chennai-kolkata-highway-after-state-assurances",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 62867,
+  "text": 4062
+ },
+ {
+  "n": 5,
+  "url": "https://theprint.in/india/gadkari-okays-4-laning-of-nh-716-in-andhra-pradesh-for-rs-1732-66-cr/1243996",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 1853,
+  "text": 84
+ },
+ {
+  "n": 6,
+  "url": "https://eparlib.sansad.in/bitstream/123456789/2998601/1/AU2026_ofQk0H.pdf",
+  "error": "URLError: <urlopen error timed out>"
+ }
+]
