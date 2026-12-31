@@ -213,7 +213,34 @@ def basis(f):
     return "old" if f["source"] == "src:nfhs-6" else "today"
 
 
+OLD_TE = {"Srikakulam": "శ్రీకాకుళం", "Vizianagaram": "విజయనగరం", "Visakhapatnam": "విశాఖపట్నం", "East Godavari": "తూర్పు గోదావరి", "West Godavari": "పశ్చిమ గోదావరి", "Krishna": "కృష్ణా", "Guntur": "గుంటూరు", "Prakasam": "ప్రకాశం",
+          "Sri Potti Sriramulu Nellore": "శ్రీ పొట్టి శ్రీరాములు నెల్లూరు", "Y.S.R.": "వైయస్ఆర్ కడప", "Kurnool": "కర్నూలు", "Anantapur": "అనంతపురం", "Chittoor": "చిత్తూరు"}
+INCOME_EN = "Printed in annexure 4 of the state's income report (page 106), not worked out by us: net district product for each person of the projected population. The base year 2011-12 is being replaced; new figures will differ."
+INCOME_TE = "రాష్ట్ర ఆదాయ నివేదిక అనుబంధం 4 (పేజీ 106)లో ఉన్న సంఖ్య; మేం లెక్కించింది కాదు. జిల్లా నికర ఉత్పత్తిని అంచనా జనాభాతో భాగిస్తే వచ్చేది. ఆధార సంవత్సరం 2011-12ను మారుస్తున్నారు; కొత్త సంఖ్యలు వేరుగా ఉంటాయి."
+
+
+def telugu(d):
+    """Notes whose Telugu said less than the English."""
+    for f in d["facts"]:
+        note = f.get("note") or {}
+        if m := re.match(r"Old district (.+?) \(borders of 2011\)(; small sample)?", note.get("en", "")):
+            note["te"] = f"పాత {OLD_TE[m[1]]} జిల్లా సంఖ్య (2011 సరిహద్దులు)" + ("; సర్వేలో కొద్ది మందినే అడిగారు" if m[2] else "")
+        if note.get("en", "").startswith(INCOME_EN) and not note.get("te", "").startswith(INCOME_TE):
+            note["te"] = " ".join(x for x in (INCOME_TE, note.get("te")) if x)
+
+
+def density(d, outline):
+    """People per km2 of a district: always with the area inside the outline of today, the area that the card and the data page print."""
+    people, f = (next((x for x in d["facts"] if x["key"] == k), None) for k in ("population", "density"))
+    if people and f:
+        f["value"], f["kind"] = float(round(people["value"] / outline)), "estimated"
+        f["method"] = "Projected population divided by the area inside the outline of our map."
+        if (f.get("note") or {}).get("en", "").startswith("Area measured"):
+            f.pop("note")
+
+
 def main():
+    outline = {u["id"][2:]: u["area_km2"] for u in json.loads((OUT / "units/districts.json").read_text("utf-8"))["units"]}
     read = lambda lev, c: json.loads((UNIT / lev / f"{c}.json").read_text("utf-8"))  # noqa: E731
     def write(lev, c, d):
         p = UNIT / lev / f"{c}.json"; s = json.dumps(d, ensure_ascii=False, separators=(",", ":"))
@@ -244,10 +271,18 @@ def main():
                     with_note(f, s if far else None)
                 if far:
                     noted.append(f"{d['name']['en']} {k} {f['value']:g} / mandals {s:g}")
+        density(d, outline[c]); telugu(d)
         for f in d["facts"]:
             f["basis"] = basis(f)
         changed += write("district", c, d)
     assert len(out) == len(WRONG_SCHOOLS) and len(land) == len(WRONG_LAND), (out, land)
+    p = OUT / "stats/matrix/district.json"; old = p.read_text("utf-8"); t = json.loads(old); k = t["metrics"].index("density")
+    for n, u in enumerate(t["units"]):
+        f = next((x for x in json.loads((OUT / f"stats/unit/district/{u[2:]}.json").read_text("utf-8"))["facts"] if x["key"] == "density"), None)
+        t["values"][n][k] = f and f["value"]
+    new = json.dumps(t, ensure_ascii=False, separators=(",", ":"))
+    if new != old:
+        p.write_text(new, "utf-8"); changed += 1
     p = OUT / "stats/matrix/mandal.json"; old = p.read_text("utf-8"); t = json.loads(old)
     for i, k in enumerate(t["metrics"]):
         if k in SCHOOL_KEYS or k in LAND_KEYS:

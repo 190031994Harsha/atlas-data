@@ -268,3 +268,5 @@ other than the Survey of India outline; text or pictures copied from newspapers 
 - 2026-12-31, facts3, `stats/unit/district`: every fact has `basis`: `today` (borders of today), `old` (borders before 31 December 2025) or `mandals` (added up from the mandals that belong to the district today, all of them or no figure).
 - 2026-12-31, facts3, `stats/metrics.json`: new `roads_length` (state, district; no longer in `extra/farm.json`), `livestock_2012`, `poultry_2012` (district, mandal; the books head these tables 2012, never mixed with the census of 2019); `hospital_beds` also by mandal.
 - 2026-12-31, facts3, `out/problems`: new kind `heat` (hot season; level by the highest temperature measured: 3 = 47 °C or more, 2 = 45 to under 47, 1 = lower).
+- 2026-12-31, facts3, `changes/<month>.json` items found by comparing builds: `dated` = the day the paper speaks of; `changes/index.json` months: `older` = how many of the items happened before the month and were learned only now (the sentence counts them apart).
+- 2026-12-31, facts3, `density` of a district uses the area inside the outline of our map (`units/districts.json`), the same that cards print.
