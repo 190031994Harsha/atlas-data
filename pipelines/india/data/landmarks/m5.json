@@ -81,7 +81,7 @@
    "pitch": 64,
    "about": {
     "en": "A five-storey palace front of red and pink sandstone, built in 1799 by Maharaja Sawai Pratap Singh. It is named after its 953 small windows, which let the wind through.",
-    "te": "ఎరుపు, గులాబీ రంగు ఇసుకరాయితో కట్టిన ఐదు అంతస్తుల మహల్ ఇది; 1799లో మహారాజా సవాయి ప్రతాప్ సింగ్ కట్టించారు. గాలి ఆడే 953 చిన్న కిటికీల వల్లే దీనికి ఈ పేరు వచ్చింది."
+    "te": "ఎరుపు, గులాబీ రంగు ఇసుకరాయితో కట్టిన ఐదు అంతస్తుల ప్యాలెస్ ముందు భాగం ఇది; 1799లో మహారాజా సవాయి ప్రతాప్ సింగ్ కట్టించారు. గాలి ఆడే 953 చిన్న కిటికీల వల్లే దీనికి ఈ పేరు వచ్చింది."
    },
    "about_source": "src:in-wp-hawa-mahal",
    "sizes": [
@@ -107,7 +107,7 @@
    "state": "s:29",
    "name": {
     "en": "Mysore Palace",
-    "te": "మైసూర్ ప్యాలెస్"
+    "te": "మైసూరు ప్యాలెస్"
    },
    "kind": "palace",
    "year": "1912",
@@ -161,7 +161,7 @@
    ],
    "by_eye": {
     "en": "The front follows a photo, its length with the corner towers the map outline; sides, back and court are by eye.",
-    "te": "ముందు భాగం ఫోటో చూసి చేసినది; మూల బురుజులతో కలిపి పొడవు మ్యాపు ప్రకారం; పక్కలు, వెనుక భాగం, లోపలి ఆవరణ కంటి అంచనా."
+    "te": "ముందు భాగం ఫోటో చూసి చేసినది; మూల బురుజులతో కలిపి పొడవు మ్యాప్ ప్రకారం; పక్కలు, వెనుక భాగం, లోపలి ఆవరణ అంచనా."
    }
   },
   {
@@ -183,14 +183,14 @@
    "pitch": 64,
    "about": {
     "en": "The former royal palace of Tripura, built between 1899 and 1901 under Maharaja Radha Kishore Manikya. The Tripura Legislative Assembly met here until 2011; now it is the state museum.",
-    "te": "ఇది త్రిపుర రాజుల పాత ప్యాలెస్; మహారాజా రాధా కిశోర్ మాణిక్య కాలంలో 1899-1901 మధ్య కట్టారు. 2011 వరకు త్రిపుర శాసనసభ ఇక్కడే జరిగేది; ఇప్పుడు ఇది రాష్ట్ర మ్యూజియం."
+    "te": "ఇది త్రిపుర రాజుల పాత ప్యాలెస్; మహారాజా రాధా కిశోర్ మాణిక్య కాలంలో 1899-1901 మధ్య కట్టారు. 2011 వరకు త్రిపుర శాసనసభ ఇక్కడే సమావేశమయ్యేది; ఇప్పుడు ఇది రాష్ట్ర మ్యూజియం."
    },
    "about_source": "src:in-wp-ujjayanta-palace",
    "sizes": [
     {
      "label": {
       "en": "Height of the largest dome",
-      "te": "పెద్ద గోపురం ఎత్తు"
+      "te": "అతి పెద్ద గుమ్మటం ఎత్తు"
      },
      "value": 26,
      "unit": "m",
@@ -201,29 +201,29 @@
    ],
    "by_eye": {
     "en": "Windows, stairs and the back are by eye; the long low east wing is left out.",
-    "te": "కిటికీలు, మెట్లు, వెనుక భాగం కంటి అంచనా; తూర్పు వైపున్న పొడవైన చిన్న భాగాన్ని చూపలేదు."
+    "te": "కిటికీలు, మెట్లు, వెనుక భాగం అంచనా; తూర్పు వైపున్న పొడవైన, ఎత్తు తక్కువ భాగాన్ని చూపలేదు."
    }
   },
   {
    "id": "cellular-jail",
    "state": "s:35",
    "name": {
-    "en": "Cellular Jail, Port Blair",
-    "te": "సెల్యులార్ జైల్, పోర్ట్ బ్లెయిర్"
+    "en": "Cellular Jail, Sri Vijaya Puram (Port Blair)",
+    "te": "సెల్యులార్ జైల్, శ్రీ విజయపురం (పోర్ట్ బ్లెయిర్)"
    },
    "kind": "monument",
    "year": "1906",
    "at": [
-    92.748055,
-    11.67455
+    92.748101,
+    11.674857
    ],
    "bearing": 90,
-   "look": 320,
-   "zoom": 16.6,
+   "look": 305,
+   "zoom": 17.2,
    "pitch": 60,
    "about": {
     "en": "A prison of the colonial government, built between 1896 and 1906, where many people of the freedom movement were held. Of its seven wings around a tower three still stand; the place is now a national memorial.",
-    "te": "వలస ప్రభుత్వం 1896-1906 మధ్య కట్టిన జైలు ఇది; స్వాతంత్ర్య ఉద్యమంలో పాల్గొన్న ఎంతోమందిని ఇక్కడ ఉంచారు. మధ్య బురుజు చుట్టూ ఉన్న ఏడు భాగాల్లో మూడు ఇంకా నిలిచి ఉన్నాయి; ఇప్పుడు ఇది జాతీయ స్మారకం."
+    "te": "వలస ప్రభుత్వం 1896-1906 మధ్య కట్టిన జైలు ఇది; స్వాతంత్ర్య ఉద్యమంలో పాల్గొన్న ఎంతోమందిని ఇక్కడ ఉంచారు. మధ్య బురుజు చుట్టూ ఉన్న ఏడు విభాగాల్లో మూడు ఇంకా నిలిచి ఉన్నాయి; ఇప్పుడు ఇది జాతీయ స్మారకం."
    },
    "about_source": "src:in-wp-cellular-jail",
    "sizes": [
@@ -251,8 +251,8 @@
     }
    ],
    "by_eye": {
-    "en": "Position and length of the wings follow the map, the arches a photo; heights and the tower are by eye. The entrance building is left out.",
-    "te": "భాగాల స్థానం, పొడవు మ్యాపు ప్రకారం; కమానులు ఫోటో చూసి చేసినవి; ఎత్తులు, బురుజు కంటి అంచనా. ప్రవేశ భవనాన్ని చూపలేదు."
+    "en": "Only the inner 45 metres of each wing are shown; in reality the wings are longer. Their position follows the map, arches and colours follow photos, heights and the tower are by eye. The entrance building is left out.",
+    "te": "ఒక్కో విభాగంలో బురుజు వైపున్న 45 మీటర్లే చూపాం; నిజానికి అవి ఇంకా పొడవుగా ఉంటాయి. వాటి స్థానం మ్యాప్ ప్రకారం, కమానులు, రంగులు ఫోటోల ప్రకారం; ఎత్తులు, బురుజు అంచనా. ప్రవేశ భవనాన్ని చూపలేదు."
    }
   },
   {
@@ -273,13 +273,13 @@
    "pitch": 62,
    "about": {
     "en": "A white monument in the middle of Bharathi Park, built in the time of Napoleon III, Emperor of France. It recalls how the town got its water, and bears the name of Aayi, who gave up her house for a reservoir.",
-    "te": "భారతి పార్కు మధ్యలో ఉన్న తెల్లని కట్టడం ఇది; ఫ్రాన్స్ చక్రవర్తి మూడో నెపోలియన్ కాలంలో కట్టారు. ఊరికి నీళ్లు వచ్చిన సందర్భానికి గుర్తు ఇది; నీటి కుంట కోసం తన ఇంటిని వదులుకున్న ఆయి పేరు పెట్టారు."
+    "te": "భారతి పార్కు మధ్యలో ఉన్న తెల్లని కట్టడం ఇది; ఫ్రాన్స్ చక్రవర్తి మూడో నెపోలియన్ కాలంలో కట్టారు. ఊరికి నీళ్లు వచ్చిన సందర్భానికి గుర్తు ఇది; చెరువు కోసం తన ఇంటిని వదులుకున్న ఆయి పేరు పెట్టారు."
    },
    "about_source": "src:in-wp-aayi-mandapam",
    "sizes": [],
    "by_eye": {
     "en": "The shape follows photos; size and direction are by eye, no measured figure was found.",
-    "te": "ఆకారం ఫోటోలు చూసి చేసినది; పరిమాణం, దిశ కంటి అంచనా, కొలిచిన అంకెలు దొరకలేదు."
+    "te": "ఆకారం ఫోటోలు చూసి చేసినది; పరిమాణం, దిశ అంచనా, కొలిచిన అంకెలు దొరకలేదు."
    }
   }
  ]

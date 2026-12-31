@@ -77,7 +77,7 @@
    "state": "s:24",
    "name": {
     "en": "Statue of Unity",
-    "te": "ఐక్యతా ప్రతిమ"
+    "te": "ఐక్యతా విగ్రహం (స్టాచ్యూ ఆఫ్ యూనిటీ)"
    },
    "kind": "statue",
    "year": "2018",
@@ -91,7 +91,7 @@
    "pitch": 62,
    "about": {
     "en": "A bronze statue of Sardar Vallabhbhai Patel, India's first home minister, on an island in the Narmada river. It is the tallest statue in the world; visitors go up to a gallery 153 metres high.",
-    "te": "భారత తొలి హోం మంత్రి సర్దార్ వల్లభాయ్ పటేల్ కాంస్య విగ్రహం. ఇది నర్మదా నదిలోని ఒక దీవిపై ఉంది. ప్రపంచంలో అన్నిటికన్నా ఎత్తైన విగ్రహం ఇదే; సందర్శకులు 153 మీటర్ల ఎత్తులోని గ్యాలరీ వరకు వెళ్ళవచ్చు."
+    "te": "భారత తొలి హోం మంత్రి సర్దార్ వల్లభాయ్ పటేల్ కాంస్య విగ్రహం. ఇది నర్మదా నదిలోని ఒక దీవిపై ఉంది. ప్రపంచంలో అన్నిటికన్నా ఎత్తైన విగ్రహం ఇదే; సందర్శకులు 153 మీటర్ల ఎత్తులోని గ్యాలరీ వరకు వెళ్లవచ్చు."
    },
    "about_source": "src:in-wp-statue-of-unity",
    "sizes": [
@@ -120,7 +120,7 @@
    ],
    "by_eye": {
     "en": "The widths of the figure, the folds, the bands on the base and the colours are by eye.",
-    "te": "విగ్రహం వెడల్పులు, వస్త్రం మడతలు, పీఠంపై గీతలు, రంగులు ఫొటోలు చూసి అంచనాగా వేసినవి."
+    "te": "విగ్రహం వెడల్పులు, వస్త్రం మడతలు, పీఠంపై గీతలు, రంగులు ఫోటోలు చూసి అంచనాగా వేసినవి."
    }
   },
   {
@@ -137,20 +137,19 @@
     29.96153
    ],
    "bearing": 99,
-   "look": 9,
+   "look": 352,
    "zoom": 18,
    "pitch": 64,
    "about": {
     "en": "A bronze chariot with Krishna and Arjuna at the Brahma Sarovar, the great bathing tank of Kurukshetra. It recalls the teaching of the Bhagavad Gita, which tradition places in Kurukshetra.",
-    "te": "కురుక్షేత్రంలోని పెద్ద స్నాన సరస్సు బ్రహ్మ సరోవర్ దగ్గర ఉన్న కృష్ణార్జునుల కాంస్య రథం. భగవద్గీత ఉపదేశాన్ని ఇది గుర్తు చేస్తుంది; ఆ ఉపదేశం కురుక్షేత్రంలోనే జరిగిందని సంప్రదాయం చెబుతుంది."
+    "te": "కురుక్షేత్రంలోని పెద్ద పుణ్యస్నానాల సరోవరం బ్రహ్మ సరోవర్ దగ్గర ఉన్న కృష్ణార్జునుల కాంస్య రథం. భగవద్గీత ఉపదేశాన్ని ఇది గుర్తు చేస్తుంది; ఆ ఉపదేశం కురుక్షేత్రంలోనే జరిగిందని సంప్రదాయం చెబుతుంది."
    },
    "about_source": "src:in-wp-brahma-sarovar",
    "sizes": [],
    "by_eye": {
-    "en": "No measured size and no exact position were found: size, shape, base, spot and direction are by eye.",
-    "te": "కొలతలు, కచ్చితమైన స్థానం దొరకలేదు: పరిమాణం, ఆకారం, పీఠం, చోటు, దిశ అన్నీ అంచనాగా వేసినవి."
-   },
-   "unseen": true
+    "en": "The shape follows two photos. No measured size and no exact position were found: size, base, spot and direction are by eye.",
+    "te": "ఆకారం రెండు ఫోటోలు చూసి చేసినది. కొలతలు, కచ్చితమైన స్థానం దొరకలేదు: పరిమాణం, పీఠం, చోటు, దిశ అంచనాగా వేసినవి."
+   }
   },
   {
    "id": "buddha-park-ravangla",
@@ -171,7 +170,7 @@
    "pitch": 64,
    "about": {
     "en": "A seated Buddha of 60 tonnes of copper above the hill town of Ravangla. It marks 2,550 years since the birth of Gautama Buddha and was consecrated by the 14th Dalai Lama on 25 March 2013.",
-    "te": "రావంగ్లా కొండ పట్టణం దగ్గర 60 టన్నుల రాగితో చేసిన, కూర్చున్న బుద్ధ విగ్రహం. గౌతమ బుద్ధుడు పుట్టి 2,550 ఏళ్ళు అయిన సందర్భంగా దీన్ని కట్టారు; 2013 మార్చి 25న 14వ దలైలామా దీన్ని ప్రతిష్ఠించారు."
+    "te": "రావంగ్లా కొండ పట్టణం పైన 60 టన్నుల రాగితో చేసిన, కూర్చున్న బుద్ధ విగ్రహం. గౌతమ బుద్ధుడు పుట్టి 2,550 ఏళ్లు అయిన సందర్భంగా దీన్ని కట్టారు; 2013 మార్చి 25న 14వ దలైలామా దీన్ని ప్రతిష్ఠించారు."
    },
    "about_source": "src:in-wp-buddha-park-of-ravangla",
    "sizes": [
@@ -189,7 +188,7 @@
    ],
    "by_eye": {
     "en": "The height is taken with the temple under the statue; the widths, the painted panels and the colours are by eye.",
-    "te": "కింద ఉన్న ఆలయంతో కలిపి ఈ ఎత్తు తీసుకున్నాం; వెడల్పులు, రంగుల పలకలు, రంగులు ఫొటోలు చూసి అంచనాగా వేసినవి."
+    "te": "కింద ఉన్న ఆలయంతో కలిపి ఈ ఎత్తు తీసుకున్నాం; వెడల్పులు, రంగుల పలకలు, రంగులు ఫోటోలు చూసి అంచనాగా వేసినవి."
    }
   },
   {
@@ -211,7 +210,7 @@
    "pitch": 64,
    "about": {
     "en": "A white domed stupa on a hilltop above Leh, built by Japanese and Ladakhi Buddhists as a sign of world peace. It holds relics of the Buddha at its base.",
-    "te": "లేహ్ పట్టణం పైన కొండ మీద ఉన్న తెల్లని గోపురపు స్తూపం. ప్రపంచ శాంతికి గుర్తుగా జపాన్, లద్దాఖ్ బౌద్ధులు కలిసి దీన్ని కట్టారు. దీని అడుగున బుద్ధుని అవశేషాలు ఉన్నాయి."
+    "te": "లేహ్ పట్టణం పైన కొండ మీద ఉన్న తెల్లని గుమ్మటం గల స్తూపం. ప్రపంచ శాంతికి గుర్తుగా జపాన్, లడఖ్ బౌద్ధులు కలిసి దీన్ని కట్టారు. దీని అడుగున బుద్ధుని అవశేషాలు ఉన్నాయి."
    },
    "about_source": "src:in-wp-shanti-stupa-ladakh",
    "sizes": [
@@ -229,7 +228,7 @@
    ],
    "by_eye": {
     "en": "The round outline and the side of the stairs come from the map; the height and the details are measured by eye in photos.",
-    "te": "గుండ్రటి ఆకారం, మెట్లు ఉన్న వైపు మ్యాప్ నుంచి తీసుకున్నాం; ఎత్తు, మిగతా వివరాలు ఫొటోలు చూసి అంచనాగా వేసినవి."
+    "te": "గుండ్రటి ఆకారం, మెట్లు ఉన్న వైపు మ్యాప్ నుంచి తీసుకున్నాం; ఎత్తు, మిగతా వివరాలు ఫోటోలు చూసి అంచనాగా వేసినవి."
    }
   },
   {
@@ -258,7 +257,7 @@
     {
      "label": {
       "en": "Height of the main dome",
-      "te": "ప్రధాన గోపురం ఎత్తు"
+      "te": "ప్రధాన గుమ్మటం ఎత్తు"
      },
      "value": 17.6,
      "unit": "m",

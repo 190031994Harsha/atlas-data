@@ -14,6 +14,7 @@ from pipelines.common.no_label import NoLabel
 ROOT = Path(__file__).resolve().parents[2]
 DATA, OUT = ROOT / "pipelines/india/data", ROOT / "out/india"
 RIM_KM = 25
+SAFE_KM = 30  # for the close view of a landmark: the outline of the units is simplified, so five kilometres more
 # Outline of India without neighbours behind it: the sea. Nearest points of the outline inside these boxes do not count as a land border.
 COAST = [(68.0, 6.0, 80.4, 22.9), (79.0, 6.0, 87.9, 21.4), (92.0, 6.0, 95.0, 14.0), (71.0, 7.5, 74.5, 12.5)]
 rules, bad = NoLabel(), []
@@ -108,7 +109,7 @@ for m in marks:
     for s in m.get("sizes") or []:
         if not all(s.get(k) for k in ("label", "value", "unit", "as_of", "kind", "source")): bad.append(f"{m['id']}: size not complete")
     m.pop("rim", None)
-    if border_km(m["at"]) < RIM_KM: m["rim"] = True
+    if border_km(m["at"]) < SAFE_KM: m["rim"] = True; print("only from far:", m["id"], round(border_km(m["at"]), 1), "km")
 order = {i: n for n, i in enumerate(units)}
 marks.sort(key=lambda m: order.get(m["state"], 99))
 

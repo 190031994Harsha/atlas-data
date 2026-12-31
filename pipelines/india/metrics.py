@@ -31,7 +31,7 @@ METRICS = [
            "2024, sample registration", "2024, నమూనా నమోదు",
            "In small states and union territories few births are counted: their figure is an average of three years, and it can jump.",
            "చిన్న రాష్ట్రాల్లో, కేంద్రపాలిత ప్రాంతాల్లో నమూనా చిన్నది: అక్కడ ఇది మూడేళ్ల సగటు, ఏటా బాగా మారవచ్చు.",
-           unit_label={"en": "per 1,000 live births", "te": "1,000 జననాలకు"}, rate=True),
+           unit_label={"en": "per 1,000 live births", "te": "(1,000 జననాలకు)"}, rate=True),
     metric("s_life_expectancy", "health", "years", "2023", "src:in-rbi-states-2025-life", "high", "0.0",
            "Life expectancy at birth", "పుట్టినప్పుడు సగటు ఆయుర్దాయం",
            "2019 to 2023, sample registration", "2019 నుండి 2023, నమూనా నమోదు",

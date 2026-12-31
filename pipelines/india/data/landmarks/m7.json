@@ -41,10 +41,10 @@
    "publish": "figures"
   },
   {
-   "id": "src:in-commons-kangla-gate",
-   "title": "Southern gateway to the citadel of the Kangla fort in Imphal",
-   "publisher": "Wikimedia Commons",
-   "url": "https://commons.wikimedia.org/wiki/File:Southern_gateway_to_the_citadel_of_the_Kangla_fort_in_Imphal.jpg",
+   "id": "src:in-wp-kangla-sha",
+   "title": "Kanglā shā",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Kangl%C4%81_sh%C4%81",
    "licence": "CC BY-SA 4.0",
    "terms_note": "Facts only; no text copied",
    "retrieved_at": "2026-12-31",
@@ -108,7 +108,7 @@
    "state": "s:17",
    "name": {
     "en": "Double living root bridge, Nongriat",
-    "te": "రెండంతస్తుల సజీవ వేరు వంతెన, నోంగ్రియాట్"
+    "te": "రెండంతస్తుల సజీవ వేర్ల వంతెన, నోంగ్రియాట్"
    },
    "kind": "bridge",
    "at": [
@@ -128,7 +128,7 @@
     {
      "label": {
       "en": "Longest known root bridge, at Rangthylliang (more than)",
-      "te": "తెలిసిన వాటిలో అతి పొడవైన వేరు వంతెన, రంగ్‌థిల్లియాంగ్‌లో (ఇంతకంటే ఎక్కువ)"
+      "te": "తెలిసిన వాటిలో అతి పొడవైన వేర్ల వంతెన, రంగ్‌థిల్లియాంగ్‌లో (ఇంతకంటే ఎక్కువ)"
      },
      "value": 50,
      "unit": "m",
@@ -248,28 +248,63 @@
    "id": "kangla-gate",
    "state": "s:14",
    "name": {
-    "en": "Citadel gate, Kangla Fort, Imphal",
-    "te": "కాంగ్లా కోట లోపలి ద్వారం, ఇంఫాల్"
+    "en": "Kangla Sha, Kangla Fort, Imphal",
+    "te": "కాంగ్లా షా, కాంగ్లా కోట, ఇంఫాల్"
    },
-   "kind": "gate",
+   "kind": "statue",
    "at": [
-    93.943,
-    24.808
+    93.94264,
+    24.807475
    ],
-   "bearing": 90,
-   "look": 0,
-   "zoom": 18.2,
+   "bearing": 180,
+   "look": 50,
+   "zoom": 18.6,
    "pitch": 64,
    "about": {
-    "en": "Southern brick gate of the citadel inside Kangla Fort, with a round porch on four columns. It leads to the ruins of Sanggai Yumpham, the residence of the Meitei kings of Manipur.",
-    "te": "కాంగ్లా కోట లోపలి భాగానికి ఉన్న దక్షిణపు ఇటుక ద్వారం ఇది; ముందు నాలుగు స్తంభాల గుండ్రని మండపం ఉంది. మణిపూర్‌ను పాలించిన మైతేయి రాజుల నివాసం సాంగ్గై యుంఫామ్ శిథిలాలకు ఇది దారి తీస్తుంది."
+    "en": "Two white guardian beasts of Meitei tradition, with the body of a lion and the head of a dragon with two horns, in Kangla Fort. Earlier statues here were destroyed in 1891; the Government of Manipur rebuilt them in 2006.",
+    "te": "కాంగ్లా కోటలో ఉన్న రెండు తెల్లని విగ్రహాలు ఇవి; మైతేయి సంప్రదాయంలో కాపలా కాసే ఈ జీవికి సింహం శరీరం, రెండు కొమ్ముల డ్రాగన్ తల ఉంటాయి. ఇక్కడి పాత విగ్రహాలను 1891లో కూల్చేశారు; మణిపూర్ ప్రభుత్వం 2006లో వాటిని మళ్లీ కట్టించింది."
    },
-   "about_source": "src:in-commons-kangla-gate",
-   "sizes": [],
+   "about_source": "src:in-wp-kangla-sha",
+   "sizes": [
+    {
+     "label": {
+      "en": "Height of each statue",
+      "te": "ఒక్కో విగ్రహం ఎత్తు"
+     },
+     "value": 5.88,
+     "unit": "m",
+     "as_of": "2026-12-31",
+     "kind": "reported",
+     "source": "src:in-wp-kangla-sha"
+    },
+    {
+     "label": {
+      "en": "Length of each statue",
+      "te": "ఒక్కో విగ్రహం పొడవు"
+     },
+     "value": 4.66,
+     "unit": "m",
+     "as_of": "2026-12-31",
+     "kind": "reported",
+     "source": "src:in-wp-kangla-sha"
+    },
+    {
+     "label": {
+      "en": "Breadth of each statue",
+      "te": "ఒక్కో విగ్రహం వెడల్పు"
+     },
+     "value": 1.83,
+     "unit": "m",
+     "as_of": "2026-12-31",
+     "kind": "reported",
+     "source": "src:in-wp-kangla-sha"
+    }
+   ],
    "by_eye": {
-    "en": "All measures are by eye, from photos; its exact place inside the fort is not known to us.",
-    "te": "కొలతలన్నీ ఫోటోలు చూసి అంచనాతో గీసినవి; కోట లోపల దీని కచ్చితమైన స్థానం మాకు తెలియదు."
-   }
+    "en": "Height, length and breadth follow the source (converted from feet); the shape follows photos. The distance between the two, the paving and the direction are by eye.",
+    "te": "ఎత్తు, పొడవు, వెడల్పు మూలం ప్రకారం (అడుగుల నుంచి మార్చినవి); ఆకారం ఫోటోల ప్రకారం. రెండింటి మధ్య దూరం, కింది ఇటుక నేల, దిశ అంచనా."
+   },
+   "year": "2006"
   }
  ]
 }
