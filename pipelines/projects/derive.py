@@ -168,6 +168,11 @@ def newest(e, what):
 
 
 ORIGINAL = ("Original completion date", "Original cost")  # should never change: two statements of one ministry stand side by side, whatever lies between them
+# Statements about different things (the whole dam and two of its parts; work for builders and jobs in the finished plant): each one is told in the timeline, none contradicts the other.
+OTHER_THINGS = {("p:polavaram", "How far the main dam is"), ("p:arcelormittal-nippon-steel-plant", "Jobs")}
+# The same disagreement a second time under another heading: the fuller one stays.
+TWICE = {("p:renew-green-data-centre", "Investment"), ("p:renew-green-data-centre", "Investment in the data centre"), ("p:berger-paints-hindupur", "Investment"),
+         ("p:mulapeta-port", "Date of opening"), ("p:kakinada-gateway-port", "End of the first phase"), ("p:kakinada-gateway-port", "Date promised today")}
 SAME_TIME = 100  # days: one quarter and a few days between two reports
 
 
@@ -183,10 +188,12 @@ def disagreements(e, who):
         if d["topic"]["en"] in ORIGINAL:
             keep.append(d)
             continue
+        if (e.get("id"), d["topic"]["en"]) in TWICE:
+            continue
         dated = [(day_number(day), v) for v in d["views"] if (day := who(v["source"])[1])]
         newest_ = max((n for n, _ in dated), default=0)
         now = [v for n, v in dated if newest_ - n <= SAME_TIME]
-        if len({who(v["source"])[0] for v in now}) > 1:
+        if (e.get("id"), d["topic"]["en"]) not in OTHER_THINGS and len({who(v["source"])[0] for v in now}) > 1:
             keep.append({**d, "views": now})
         else:
             now = []
@@ -312,13 +319,20 @@ def survey_percent(e):
 SURVEY = "src:ap-ses-2024-25"
 
 
+def one_name(e):
+    """One authority, one spelling: the full name with the short one behind it."""
+    if e.get("promoter"):
+        e["promoter"] = re.sub(r"^Government of Andhra Pradesh \(APCRDA\)|^(?:Andhra Pradesh )?Capital Region Development Authority(?: \(APCRDA\))?|^APCRDA\b", "Andhra Pradesh Capital Region Development Authority (APCRDA)", e["promoter"])
+        e["promoter"] = e["promoter"].replace("; builder Larsen", "; builder: Larsen")
+
+
 def run(items, who):
     for e in items:  # an entry of the survey that carries no source of its own names the survey: no entry without a paper
         if e["sec"] == "state" and '"source": "src:' not in json.dumps(e):
             e["status_source"] = SURVEY
     several(items)
     for e in items:
-        for step in (begun, little_spent, lapsed, named_city, survey_percent):
+        for step in (begun, little_spent, lapsed, named_city, survey_percent, one_name):
             step(e)
     for e in items:
         if e.get("confidence") == "high" and press_only(e):

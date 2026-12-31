@@ -145,6 +145,9 @@ assert all(len(g["members"]) > 1 and all(item[m]["group"] == k for m in g["membe
 found = read("search/projects.json")["rows"]
 assert len(found) == len(index) and all(isinstance(r[3], (int, float)) and isinstance(r[4], (int, float)) for r in found)
 assert all("contract ended before the work was complete" in e["today"]["en"].lower() for e in item.values() if e["status"] == "stalled" and e["status_as_of"] == "2024-12")
+assert all(x.get("as_of") for e in item.values() for k in ("money", "jobs", "facts") for x in e.get(k) or [])  # no number without a date
+assert {e["promoter"].split(";")[0].split(",")[0] for e in item.values() if "APCRDA" in e.get("promoter", "")} == {"Andhra Pradesh Capital Region Development Authority (APCRDA)"}
+
 # 7. Wikipedia (docs/council/promise.md, Q1), disagreements, later reading rounds
 with (HERE.parents[1] / "sources.csv").open(encoding="utf-8", newline="") as f:
     wiki = {r["id"] for r in csv.DictReader(f) if "wikipedia.org" in r["url"]}
@@ -157,6 +160,11 @@ for e in item.values():
     assert e["confidence"] == "low" or not (used <= wiki and used or any(m["source"] in wiki for m in e.get("money") or []) or (e.get("target") or {}).get("source") in wiki), e["id"]
     assert all(s["source"] and s["kind"] == "planned" for s in e.get("steps") or [])
 assert not any(v["topic"]["en"] not in derive.ORIGINAL and len({opened.who(s["source"])[0] for s in v["views"]}) < 2 for e in item.values() for v in e.get("disagree") or [] if any("mospi" in s["source"] for s in v["views"]))  # the ministry does not contradict itself by going on
+for (id_, topic) in derive.OTHER_THINGS | derive.TWICE:  # different things are no disagreement (the survey's 53.47 %, 77 % and 23 % of the dam neither), and none stands there twice
+    assert topic not in [d["topic"]["en"] for d in item[id_]["disagree"]], (id_, topic)
+for (id_, topic) in derive.OTHER_THINGS:
+    assert len([t for t in item[id_]["timeline"] if t["text"]["en"].startswith(topic + ": ")]) > 1, (id_, topic)
+assert not any("53.47" in json.dumps(d) for d in item["p:polavaram"]["disagree"]) and any("overall 53.47%; works alone 77%; land acquisition and resettlement 23%" in t["text"]["en"] for t in item["p:polavaram"]["timeline"])
 names = [(e["district"], e["name"]["en"].lower()) for e in item.values() if e["sec"] == "list"]
 assert len(names) == len(set(names))  # the paper's rows of one company in one district can be told apart
 
