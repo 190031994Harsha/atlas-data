@@ -14,7 +14,8 @@ on:
       what: { description: "all, base, units, places, buildings or check", type: string, default: all }
       promote: { description: "yes = files that pass go into the release tiles", type: string, default: "no" }
       fresh: { description: "no = take the cleaned extract that is there, only with new Telugu names", type: string, default: "yes" }
-  workflow_call: { inputs: { fresh: { type: string, default: "yes" }, what: { type: string, default: all }, promote: { type: string, default: "no" } } }
+      files: { description: "with promote: only these files, separated by blanks (empty = all)", type: string, default: "" }
+  workflow_call: { inputs: { files: { type: string, default: "" }, fresh: { type: string, default: "yes" }, what: { type: string, default: all }, promote: { type: string, default: "no" } } }
 permissions: { contents: write }
 jobs:
   base:
@@ -68,13 +69,13 @@ jobs:
     if: ${{ !cancelled() && needs.names.result == 'success' && needs.cut.result == 'success' && inputs.promote == 'yes' }}
     runs-on: ubuntu-latest
     timeout-minutes: 30
-    env: { GH_TOKEN: "${{ github.token }}" }
+    env: { GH_TOKEN: "${{ github.token }}", FILES: "${{ inputs.files }}" }
     steps:
       - name: Keep the files of before, then replace
         run: |
           set -euo pipefail
           export GH_REPO="$GITHUB_REPOSITORY"; mkdir next before
-          gh release download tiles-next --dir next
+          if [ -n "$FILES" ]; then for f in $FILES; do gh release download tiles-next --dir next --pattern "$f"; done; else gh release download tiles-next --dir next; fi
           (cd next && ls) | while read -r f; do gh release download tiles --dir before --pattern "$f" || echo "$f is new"; done
           gh release view tiles-before >/dev/null 2>&1 || gh release create tiles-before --prerelease --title "Tile files before the last rebuild" --notes "Only for going back." --target main
           gh release upload tiles-before before/* --clobber
