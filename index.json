@@ -1,0 +1,92 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.asianews.it/news-en/Nirmala-Giri-Mary-Matha:-the-Holy-Door-in-Eluru-36357.html",
+  "error": "http 403"
+ },
+ {
+  "n": 1,
+  "url": "https://catholicsindia.in/pilgrim-centre/?pdb=197",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 185243,
+  "text": 9828
+ },
+ {
+  "n": 2,
+  "url": "https://traveltriangle.com/blog/iskcon-temple-rajahmundry/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 509126,
+  "text": 40817
+ },
+ {
+  "n": 3,
+  "url": "https://en.wikipedia.org/wiki/Eluru_Buddha_Park",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 122027,
+  "text": 7595
+ },
+ {
+  "n": 4,
+  "url": "https://en.wikipedia.org/wiki/Sunkesula_Barrage",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 93680,
+  "text": 5293
+ },
+ {
+  "n": 5,
+  "url": "https://web.archive.org/web/2023/https://krmb.gov.in/html/project12.html",
+  "status": 200,
+  "type": "text/html",
+  "bytes": 14068,
+  "text": 1157
+ },
+ {
+  "n": 6,
+  "url": "https://isharethese.com/?p=797",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 250469,
+  "text": 9365
+ },
+ {
+  "n": 7,
+  "url": "https://www.holidify.com/places/kurnool/buddha-statue-sightseeing-6238.html",
+  "status": 200,
+  "type": "text/html;charset=UTF-8",
+  "bytes": 253980,
+  "text": 5664
+ },
+ {
+  "n": 8,
+  "url": "https://visakhapatnam.ap.gov.in/museums/",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 9,
+  "url": "https://www.inkl.com/news/andhra-pradesh-all-48-radial-gates-at-polavaram-erected",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 66016,
+  "text": 6627
+ },
+ {
+  "n": 10,
+  "url": "https://prnewswire.com/in/news-releases/first-fruits-of-polavaram-project-to-reach-godavari-delta-830077541.html",
+  "status": 200,
+  "type": "text/html",
+  "bytes": 162958,
+  "text": 17118
+ },
+ {
+  "n": 11,
+  "url": "https://www.manavoice.in/news/dwarapudi-ayyappa-temple-guide",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 47397,
+  "text": 6473
+ }
+]
