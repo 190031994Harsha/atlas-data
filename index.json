@@ -1,0 +1,74 @@
+[
+ {
+  "n": 0,
+  "url": "https://rbi.org.in/Scripts/PublicationsView.aspx?id=23453",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 86885,
+  "text": 6604
+ },
+ {
+  "n": 1,
+  "url": "https://rbi.org.in/Scripts/PublicationsView.aspx?id=23456",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 137360,
+  "text": 15275
+ },
+ {
+  "n": 2,
+  "url": "https://rbi.org.in/Scripts/PublicationsView.aspx?id=23459",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 70701,
+  "text": 5189
+ },
+ {
+  "n": 3,
+  "url": "https://rbi.org.in/Scripts/PublicationsView.aspx?id=23548",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 88810,
+  "text": 9244
+ },
+ {
+  "n": 4,
+  "url": "https://rbi.org.in/Scripts/PublicationsView.aspx?id=23550",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 76836,
+  "text": 6330
+ },
+ {
+  "n": 5,
+  "url": "https://rbi.org.in/Scripts/PublicationsView.aspx?id=23589",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 91230,
+  "text": 8648
+ },
+ {
+  "n": 6,
+  "url": "https://rbi.org.in/Scripts/PublicationsView.aspx?id=23588",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 90231,
+  "text": 8856
+ },
+ {
+  "n": 7,
+  "url": "https://rbi.org.in/Scripts/PublicationsView.aspx?id=23590",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 91798,
+  "text": 8873
+ },
+ {
+  "n": 8,
+  "url": "https://rbi.org.in/Scripts/PublicationsView.aspx?id=23549",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 83039,
+  "text": 6754
+ }
+]
