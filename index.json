@@ -1,0 +1,89 @@
+[
+ {
+  "n": 0,
+  "url": "https://te.wikipedia.org/wiki/%E0%B0%A8%E0%B0%BF%E0%B0%A1%E0%B0%A6%E0%B0%B5%E0%B1%8B%E0%B0%B2%E0%B1%81",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 181383,
+  "text": 12048
+ },
+ {
+  "n": 1,
+  "url": "https://te.wikipedia.org/wiki/%E0%B0%A8%E0%B0%82%E0%B0%A6%E0%B0%BF%E0%B0%97%E0%B0%BE%E0%B0%AE",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 243156,
+  "text": 17917
+ },
+ {
+  "n": 2,
+  "url": "https://te.wikipedia.org/wiki/%E0%B0%AA%E0%B0%BE%E0%B0%B2%E0%B0%95%E0%B1%8A%E0%B0%82%E0%B0%A1_%E0%B0%AE%E0%B0%82%E0%B0%A1%E0%B0%B2%E0%B0%82",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 147272,
+  "text": 6258
+ },
+ {
+  "n": 3,
+  "url": "https://te.wikipedia.org/wiki/%E0%B0%95%E0%B1%8B%E0%B0%9F_%E0%B0%B8%E0%B0%A4%E0%B1%8D%E0%B0%A4%E0%B1%86%E0%B0%AE%E0%B1%8D%E0%B0%AE_%E0%B0%A6%E0%B1%87%E0%B0%B5%E0%B0%BE%E0%B0%B2%E0%B0%AF%E0%B0%82",
+  "error": "http 404"
+ },
+ {
+  "n": 4,
+  "url": "https://te.wikipedia.org/wiki/%E0%B0%A8%E0%B0%B0%E0%B1%8D%E0%B0%B8%E0%B1%80%E0%B0%AA%E0%B0%9F%E0%B1%8D%E0%B0%A8%E0%B0%82",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 143088,
+  "text": 6401
+ },
+ {
+  "n": 5,
+  "url": "https://te.wikipedia.org/wiki/%E0%B0%B8%E0%B0%BE%E0%B0%B2%E0%B1%82%E0%B0%B0%E0%B1%81",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 160223,
+  "text": 8472
+ },
+ {
+  "n": 6,
+  "url": "https://te.wikipedia.org/wiki/%E0%B0%AE%E0%B0%82%E0%B0%A1%E0%B0%AA%E0%B1%87%E0%B0%9F",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 142657,
+  "text": 7591
+ },
+ {
+  "n": 7,
+  "url": "https://te.wikipedia.org/wiki/%E0%B0%B5%E0%B1%87%E0%B0%82%E0%B0%97%E0%B0%BF_%E0%B0%9A%E0%B0%BE%E0%B0%B3%E0%B1%81%E0%B0%95%E0%B1%8D%E0%B0%AF%E0%B1%81%E0%B0%B2%E0%B1%81",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 241747,
+  "text": 18245
+ },
+ {
+  "n": 8,
+  "url": "https://web.archive.org/web/2023/https://parvathipurammanyam.ap.gov.in/te/festival/sri-sri-sri-kota-durgamma-ammavaru/",
+  "error": "http 404"
+ },
+ {
+  "n": 9,
+  "url": "https://web.archive.org/web/2022/https://srikakulam.ap.gov.in/te/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 176342,
+  "text": 5728
+ },
+ {
+  "n": 10,
+  "url": "https://web.archive.org/web/2023/https://cdma.ap.gov.in/node/686",
+  "error": "http 404"
+ },
+ {
+  "n": 11,
+  "url": "https://en.wikipedia.org/wiki/Rudrama_Devi",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 318512,
+  "text": 37196
+ }
+]
