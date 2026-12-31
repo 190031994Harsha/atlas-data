@@ -1,0 +1,53 @@
+[
+ {
+  "n": 0,
+  "url": "https://en.wikipedia.org/wiki/Ichchapuram",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 173920,
+  "text": 15064
+ },
+ {
+  "n": 1,
+  "url": "https://telugupatham.blogspot.com/search/label/SWECHAVATHI%20temple",
+  "error": "robots.txt says no"
+ },
+ {
+  "n": 2,
+  "url": "https://te.wikipedia.org/wiki/%E0%B0%87%E0%B0%9A%E0%B1%8D%E0%B0%9B%E0%B0%BE%E0%B0%AA%E0%B1%81%E0%B0%B0%E0%B0%82",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 262513,
+  "text": 20990
+ },
+ {
+  "n": 3,
+  "url": "https://konaseema.ap.gov.in/?p=28673",
+  "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+ },
+ {
+  "n": 4,
+  "url": "https://cdma.ap.gov.in/en/about-ramachandrapuram-municipality",
+  "error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
+ },
+ {
+  "n": 5,
+  "url": "https://westgodavari.splenden.in/?p=4000",
+  "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+ },
+ {
+  "n": 6,
+  "url": "https://narsapuram.splenden.in/?p=1592",
+  "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+ },
+ {
+  "n": 7,
+  "url": "https://palasa.splenden.in/?p=2014",
+  "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+ },
+ {
+  "n": 8,
+  "url": "https://aphistoricaltemples.blogspot.com/2015/04/sri-adikesava-embermannar-swamy.html",
+  "error": "http 429"
+ }
+]
