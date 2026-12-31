@@ -1,0 +1,55 @@
+[
+ {
+  "n": 0,
+  "url": "https://nominatim.openstreetmap.org/search?format=jsonv2&countrycodes=in&limit=5&q=Gosikhurd+Dam",
+  "error": "robots.txt says no"
+ },
+ {
+  "n": 1,
+  "url": "https://photon.komoot.io/api/?limit=6&q=Navnera",
+  "error": "robots.txt says no"
+ },
+ {
+  "n": 2,
+  "url": "https://photon.komoot.io/api/?limit=6&q=Nonera+Barrage+Kota",
+  "error": "robots.txt says no"
+ },
+ {
+  "n": 3,
+  "url": "https://photon.komoot.io/api/?limit=6&q=Daudhan",
+  "error": "robots.txt says no"
+ },
+ {
+  "n": 4,
+  "url": "https://photon.komoot.io/api/?limit=6&q=Numaligarh+Refinery",
+  "error": "robots.txt says no"
+ },
+ {
+  "n": 5,
+  "url": "https://photon.komoot.io/api/?limit=6&q=Gose+Khurd",
+  "error": "robots.txt says no"
+ },
+ {
+  "n": 6,
+  "url": "https://photon.komoot.io/api/?limit=6&q=Narlapur+reservoir+Telangana",
+  "error": "robots.txt says no"
+ },
+ {
+  "n": 7,
+  "url": "https://photon.komoot.io/api/?limit=6&q=Medigadda",
+  "error": "robots.txt says no"
+ },
+ {
+  "n": 8,
+  "url": "https://en.wikipedia.org/wiki/Gosikhurd_dam",
+  "error": "http 404"
+ },
+ {
+  "n": 9,
+  "url": "https://en.wikipedia.org/wiki/Panna_Tiger_Reserve",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 187789,
+  "text": 13380
+ }
+]
