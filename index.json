@@ -1,0 +1,70 @@
+[
+ {
+  "n": 0,
+  "url": "https://en.wikipedia.org/wiki/Alluri_Sitarama_Raju",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 358263,
+  "text": 39120
+ },
+ {
+  "n": 1,
+  "url": "https://en.wikipedia.org/wiki/Rampa_Rebellion_of_1922",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 145796,
+  "text": 13488
+ },
+ {
+  "n": 2,
+  "url": "https://en.wikipedia.org/wiki/Narsipatnam",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 154144,
+  "text": 11433
+ },
+ {
+  "n": 3,
+  "url": "https://indianculture.gov.in/node/2796629",
+  "error": "http 403"
+ },
+ {
+  "n": 4,
+  "url": "https://www.thehansindia.com/andhra-pradesh/manyam-veerudu-rattled-british-with-primitive-arms-751912",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 917257,
+  "text": 7641
+ },
+ {
+  "n": 5,
+  "url": "https://ruralindiaonline.org/article/godavari-and-the-police-still-await-an-attack",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 314983,
+  "text": 9887
+ },
+ {
+  "n": 6,
+  "url": "https://te.wikipedia.org/wiki/\u0c05\u0c32\u0c4d\u0c32\u0c42\u0c30\u0c3f_\u0c38\u0c40\u0c24\u0c3e\u0c30\u0c3e\u0c2e\u0c30\u0c3e\u0c1c\u0c41",
+  "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 10-16: ordinal not in range(128)"
+ },
+ {
+  "n": 7,
+  "url": "https://te.wikipedia.org/wiki/\u0c28\u0c30\u0c4d\u0c38\u0c40\u0c2a\u0c1f\u0c4d\u0c28\u0c02",
+  "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 10-19: ordinal not in range(128)"
+ },
+ {
+  "n": 8,
+  "url": "https://te.wikipedia.org/wiki/\u0c38\u0c3e\u0c32\u0c42\u0c30\u0c41",
+  "error": "UnicodeEncodeError: 'ascii' codec can't encode characters in position 10-15: ordinal not in range(128)"
+ },
+ {
+  "n": 9,
+  "url": "https://en.wikipedia.org/wiki/Salur",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 165793,
+  "text": 12903
+ }
+]
