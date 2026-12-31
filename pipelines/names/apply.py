@@ -68,17 +68,21 @@ def published() -> None:
 
 def extract(src: str, dst: str) -> None:
     import osmium
-    te, rules, n = {k[2:]: v for k, v in names()[0].items() if k.startswith("o:")}, NoLabel(), 0
+    (named, drop), rules, n, gone = names(), NoLabel(), 0, 0
+    te, drop = {k[2:]: v for k, v in named.items() if k.startswith("o:")}, {k[2:] for k in drop if k.startswith("o:")}
     with osmium.SimpleWriter(dst, overwrite=True) as w:
         for o in osmium.FileProcessor(src):
             i = f"{o.type_str()}{o.id}"
+            if i in drop and "name:te" in o.tags:      # the name of another place
+                w.add(o.replace(tags={x.k: x.v for x in o.tags if not x.k.startswith("name:te")})); gone += 1
+                continue
             if i in te:
                 t = {x.k: x.v for x in o.tags}
                 if "name:te" not in t and ("name" in t or "name:en" in t) and not rules.verdict({**t, "name:te": te[i]}).drop:
                     w.add(o.replace(tags={**t, "name:te": te[i]})); n += 1
                     continue
             w.add(o)
-    print("name:te added to", n, "of", len(te))
+    print("name:te added to", n, "of", len(te), "taken off", gone)
 
 
 if __name__ == "__main__": extract(*sys.argv[2:4]) if sys.argv[1:2] == ["osm"] else published()

@@ -1,4 +1,4 @@
-{"about": "Telugu names: id -> [name, source, way of joining]. Ways: see join.py. A row of this file wins over an older name; an id in 'drop' loses its name.", "licence": "Wikidata: CC0. OpenStreetMap: ODbL 1.0. tewiki = Telugu Wikipedia, names taken as facts from titles and lists, CC BY-SA 4.0, contributors named by the article.", "retrieved": "2026-12-31", "drop": {"v:596252": "another village", "v:595909": "another village", "v:592574": "number of the other part", "v:929887": "broken letters", "v:929902": "number that the village does not have"}, "names": {
+{"about": "Telugu names: id -> [name, source, way of joining]. Ways: see join.py. A row of this file wins over an older name; an id in 'drop' loses its name.", "licence": "Wikidata: CC0. OpenStreetMap: ODbL 1.0. tewiki = Telugu Wikipedia, names taken as facts from titles and lists, CC BY-SA 4.0, contributors named by the article.", "retrieved": "2026-12-31", "drop": {"v:596252": "another village", "v:595909": "another village", "v:592574": "number of the other part", "v:929887": "broken letters", "v:929902": "number that the village does not have", "o:n1068785214": "Telugu name of another hill", "o:w116300109": "Telugu name of another structure"}, "names": {
 "c:cheyyar": ["చెయ్యార్", "wikidata:Q5094634", "name"],
 "c:dantewada": ["దంతేవాడ", "wikidata:Q3921198", "name"],
 "c:denkanikottai": ["డెంకనికొట్టాయ్", "wikidata:Q1190831", "name"],
@@ -1521,7 +1521,6 @@
 "o:w1123795371": ["జాతీయ వాతావరణ పరిశోధనా ప్రయోగశాల", "wikidata:Q6970824", "tag"],
 "o:w114419947": ["మైలవరం ఆనకట్ట", "wikidata:Q15260512", "name"],
 "o:w115877871": ["రైవాడ రిజర్వాయర్", "wikidata:Q48729357", "tag"],
-"o:w116300109": ["పోతిరెడ్డిపాడు హెడ్‌రెగ్యులేటర్", "wikidata:Q7234901", "tag"],
 "o:w1167601678": ["కాట్పడి జంక్షను", "wikidata:Q4801373", "tag"],
 "o:w120272987": ["క్రిస్టియన్ వైద్య కళాశాల, వెల్లూరు", "wikidata:Q3532259", "tag"],
 "o:w1213256446": ["ఆదర్శ్ నగర్", "wikidata:Q65058901", "tag"],
