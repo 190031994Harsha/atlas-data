@@ -301,6 +301,11 @@ if __name__ == "__main__":
     derive.run(items, importlib.import_module("opened").who)
     own.clearer(items)
     telugu.finish(items)
+    # The middle of a town of several hundred square kilometres says nothing about the place of a work: then only the district is named.
+    wide = {tuple(t["centre"]) for t in json.loads((ROOT / "out/units/towns.json").read_text("utf-8"))["units"] if t.get("centre") and (t.get("area_km2") or 0) > 300}
+    for e in items:
+        if e.get("at") and e.get("pin") and tuple(e["at"]) in wide:
+            e.update(at=None, position="district", pin=None, pin_source=None)
     # Write ----------------------------------------------------------------------------------------------------------------------------
     bad = [1 for e in items if not rules.ok(" ".join([*e["name"].values(), e.get("official_name", ""), *e.get("also", [])]))]
     if bad:
