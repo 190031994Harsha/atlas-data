@@ -1,0 +1,47 @@
+[
+ {
+  "n": 0,
+  "url": "https://deccanchronicle.com/southern-states/andhra-pradesh/naidu-launches-2314-crore-industrial-projects-offering-3550-jobs-in-kuppam-2013366",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 371805,
+  "text": 4809
+ },
+ {
+  "n": 1,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/industrial-push-to-generate-over-70000-jobs-in-kuppam-1968184",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 369985,
+  "text": 4771
+ },
+ {
+  "n": 2,
+  "url": "https://aptopnews.com/en/articles/sipb-clears-rs-2-08-lakh-crore-investments-in-25-projects",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 141473,
+  "text": 8666
+ },
+ {
+  "n": 3,
+  "url": "https://www.digitimes.com/news/a20260806VL217/asip-tech-osat-bga-packaging-production-plant.html",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 146712,
+  "text": 4123
+ },
+ {
+  "n": 4,
+  "url": "https://news.cognizant.com/2025-12-12-Cognizant-breaks-ground-on-8000-seater-campus-in-Visakhapatnam",
+  "error": "http 403"
+ },
+ {
+  "n": 5,
+  "url": "https://analyticsindiamag.com/ai-news-updates/andhra-signs-rs15000-cr-mou-with-tillman-global-holdings-for-300-mw-data-centre-in-vizag",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 190387,
+  "text": 6651
+ }
+]
