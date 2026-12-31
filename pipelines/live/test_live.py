@@ -87,6 +87,27 @@ class Parsers(unittest.TestCase):
             self.assertIsNone(news.entry(line(slogan, lang="srclc:tel;eng:Moses"), True))
         self.assertEqual(news.entry(line("విజయవాడలో కొత్త గ్రంథాలయం ప్రారంభం", lang="srclc:tel;eng:Moses"), True)["place"], "vijayawada")
 
+    def test_party_politics_and_mockery_are_left_out_for_all_alike(self):
+        for title in ("ఆక్రమణకు గురి అవుతున్న మున్సిపల్ స్థలాల్లో పేదలకు ఇళ్ల స్థలాలు ఇవ్వాలి-సిపిఐ నంద్యాల పట్టణ కార్యదర్శి ప్రసాద్", "Leaders call for united agitation against Amaravati ORR land acquisition",
+                      "Raptadu Attack Case: హేమంత్ కాలు భద్రపరిచారు.. హైకోర్టుకు తెలిపిన ఏపీ ప్రభుత్వం", "Google project, data centres will transform North Andhra into AI hub, says Andhra CM Naidu",
+                      "Woolworths-Loss-5400-Crore: వూల్‌వర్త్స్ గుల్ల గుల్ల‌..!", "Assam-Chutia-Controversy: చుటియా చిచ్చు..!"):  # real ones
+            self.assertIsNotNone(news.unwanted(title), title)
+        # One party, every spelling; and the same sentence for every party.
+        for party in ("సీపీఐ", "సిపిఐ", "సి.పి.ఐ", "సీపీఎం", "సిపిఎం", "టీడీపీ", "టిడిపి", "టి.డి.పి.", "తెలుగుదేశం", "తెలుగు దేశం", "తెదేపా", "వైసీపీ", "వైసిపి", "వైఎస్సార్‌సీపీ", "వైఎస్ఆర్ సిపి", "వైకాపా",
+                      "బీజేపీ", "బిజెపి", "భాజపా", "కాంగ్రెస్", "కాంగ్రెస్‌", "జనసేన", "జన సేన", "ఎన్డీఏ", "ఎన్‌డీఏ", "బీఎస్పీ", "TDP", "T.D.P.", "YSRCP", "YSR CP", "BJP", "B.J.P.", "CPI", "CPI(M)", "CPM", "Jana Sena", "Congress", "BSP"):
+            self.assertEqual(news.unwanted(f"విజయవాడలో {party} సభ"), "party", party)
+        for name in ("Chandrababu", "Jagan", "Lokesh", "Pawan Kalyan", "Sharmila", "చంద్రబాబు", "జగన్", "లోకేష్", "లోకేశ్", "పవన్"):
+            self.assertEqual(news.unwanted(f"{name} visits Guntur"), "said", name)
+
+    def test_useful_headlines_stay(self):
+        for title in ("Andhra Pradesh CM Naidu lays foundation stone for ₹5,194-cr. SEIL steel plant, inaugurates ₹1,233-cr. Action TESA unit", "AP High Court Jobs: ఏపీ హైకోర్టు, జిల్లా కోర్టుల్లో ఉద్యోగాలకు నోటిఫికేషన్",
+                      "Amrit Bharat station works in Nellore progressing at brisk pace, says Railway Minister", "Work Begins To Replace 117 Damaged Gates At Dowleswaram Barrage", "Tirumala: తిరుమలలో తగ్గిన భక్తుల రద్దీ",
+                      "Andhra Pradesh plans quantum cybersecurity task force as India prepares for encryption threats", "కాకినాడలో గాలి నాణ్యతపై నిరంతర నిఘా!", "తిరుమల శ్రీవారి ఆలయం ముందు గజరాజుల ఘీంకారాలు..",  # real ones
+                      # made up: words that only look like a party, a politician or a crime
+                      "Blast furnace restarted at Visakhapatnam steel plant", "Science Congress opens in Tirupati", "New building for a local body in Guntur", "ఏపీలో మహిళలకు ఉచిత బస్సు ప్రయాణం", "విజయవాడలో బాలికల పాఠశాల ప్రారంభం",
+                      "విశాఖలో జగన్నాథ రథయాత్ర", "గుంటూరులో కొత్త ఫైర్ స్టేషన్", "ప్రజలు అప్రమత్తంగా ఉండాలి: కలెక్టర్", "New road in YSR Kadapa district"):
+            self.assertIsNone(news.unwanted(title), title)
+
     def test_a_file_that_is_not_there_yet_is_asked_for_again(self):
         last = dt.datetime(2026, 12, 23, 15, 30, tzinfo=dt.timezone.utc)
         def read(stamp, telugu):
