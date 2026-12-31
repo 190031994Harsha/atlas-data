@@ -28,6 +28,10 @@ from pipelines.common.no_label import NoLabel  # noqa: E402
 
 LINES = {"road", "rail", "canal", "metro"}
 MOVED = {"d:517": ["d:790"], "d:745": ["d:791"], "d:753": ["d:504", "d:752"], "d:503": ["d:753"], "d:752": ["d:515"], "d:515": ["d:517"], "d:750": ["d:517"], "d:747": ["d:505"], "d:519": ["d:743"], "d:521": ["d:743"]}  # papers of 2025 name the old district (borders of April 2022 and of 31 December 2025)
+ESTATES = [(re.compile(w, re.I), o) for w, o in (  # estates that papers name without a village -> object of the open map
+    (r"\bsri ?city\b", "node/2077919813"), (r"naidupeta (?:mpsez|sez|industrial park|phase)", "way/1575667409"), (r"kakinada sez|\bksez\b", "way/1305155081"), (r"pharma city", "way/398535446"), (r"brandix", "way/1514769059"),
+    (r"kopparth[iy]", "way/591311245"), (r"it sez", "node/13586469143"), (r"millennium tower|it hill no\. ?3", "node/14182496086"), (r"iffco", "node/5484247307"), (r"attivaram", "way/1575667410"))]
+SEATS = re.compile(r"orvakal|bobbili", re.I)  # estates beside the seat of the mandal of the same name, not on the open map: the mark stands at the seat
 RESULT, HOW = {"site", "estate", "village", "town", "area", "not_found"}, {"paper_coordinates", "osm_object", "open_dataset", "named_place_only"}
 MAPS = re.compile(r"(?:^|\.)(?:google\.|goo\.gl|bing\.|apple\.|waze\.|here\.com)|maps\.app", re.I)
 PLOT = re.compile(r"\b(?:sy|survey|r\.?s|l\.?p)\.?\s*(?:no|number)s?\b", re.I)
@@ -102,6 +106,11 @@ def places():
     return out
 
 
+@functools.cache
+def cities():
+    return {t["id"] for t in read("out/units/towns.json")["units"] if t["type"]["en"] == "Municipal corporation"}
+
+
 def code(name):
     """District code of a name as written in papers."""
     k = plain(name or "")
@@ -117,13 +126,14 @@ def village(name, d, mandal=None, level="village"):
     seats, osm = [p for p in here if p["level"] == "mandal"], [p for p in here if p["level"] == "osm"]
     ms = None
     if mandal:
+        mandal = {"gsigadam": "Ganguvarisigadam"}.get(re.sub("[^a-z]", "", mandal.lower()), mandal)
         mk = plain(mandal)
         ms = {i for i, m in mandals().items() if (d is None or m["parent"] == d) and (plain(m["name"]["en"]) == mk or len(mk) > 4 and plain(m["name"]["en"]).startswith(mk) or fuzz.ratio(plain(m["name"]["en"]), mk) >= 88)}
     if level == "town":
         hit = next((h for pool in ([p for p in own if p["level"] == "town"], seats, own, osm) if (h := [p for p in pool if p["key"] == k and (not ms or p["m"] in ms)])), [])
     elif ms:
         inside = lambda pool: [p for p in pool if p["m"] in ms]  # noqa: E731
-        hit = next((h for pool in (own, osm, seats) if (h := [p for p in inside(pool) if p["key"] == k])), []) or next((h for pool in (own, osm) if (h := [p for p in inside(pool) if fuzz.ratio(p["key"], k) >= 88])), [])
+        hit = next((h for pool in (own, osm, seats) if (h := [p for p in inside(pool) if p["key"] == k])), []) or next((h for pool in (own, osm) if (h := [p for p in inside(pool) if fuzz.ratio(p["key"], k) >= 85])), [])
     else:
         hit = []
     if not hit:
@@ -324,6 +334,12 @@ def look(r, project):
     kind = r.get("kind") or ("official" if OFFICIAL.search(host) else "press" if url and "openstreetmap" not in host else "map")
     if r["result"] == "area":
         return f, None if f else {"result": "area", "url": url, "publisher": r.get("publisher"), "page_date": r.get("page_date")}
+    if r["result"] == "estate" and not r.get("osm"):
+        hit = next((o for w, o in ESTATES if w.search(r.get("place") or "") and o in by_osm()), None)
+        if hit and (not r.get("at") or r.get("how") == "named_place_only"):
+            r = {**r, "osm": hit, "how": "osm_object"}
+        elif not hit and not r.get("village") and SEATS.search(r.get("place") or ""):
+            r = {**r, "result": "town", "village": SEATS.search(r["place"])[0], "how": "named_place_only"}
     named = r["result"] in ("village", "town")
     if named and re.search(r"\bprobabl|\bperhaps|\blikely\b", f"{r.get('village')} {r.get('mandal')}", re.I):
         return f + ["a guess is no reading"], None
@@ -337,6 +353,8 @@ def look(r, project):
     at, pin, radius = r.get("at"), None, r.get("radius_m")
     if named or how == "named_place_only" or how == "osm_object" and not o:
         how = "named_place_only"
+        if r["result"] == "town" and found and (found["id"] in cities() or found["level"] == "mandal" and any(p["id"] in cities() and metres(p["at"], found["at"]) < 6000 for p in places())):
+            return f, None  # a large city tells a visitor no more than the district
         if found:
             at, pin = found["at"], found["name"]
         elif settlement:
