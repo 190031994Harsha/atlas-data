@@ -38,9 +38,11 @@ while line and n < job["pages"] and time.time() - began < 1500:
         b = page(url)
         for m in re.finditer(r'href="/wiki/Category:([^"#?]+)"[^>]*title="Category:', b.split('id="mw-subcategories"')[-1].split('id="mw-category-media"')[0] if 'id="mw-subcategories"' in b else ""): subs.append(html.unescape(urllib.parse.unquote(m[1])).replace("_", " "))
         g = b.split('id="mw-category-media"')[-1] if 'id="mw-category-media"' in b else ""
-        for m in re.finditer(r'<img[^>]+src="(https://upload\.wikimedia\.org/wikipedia/commons/thumb/[^"]+)"', g):
-            f = urllib.parse.unquote(m[1].split("/")[-2]).replace("_", " ")
-            if fine(f): files.append([f, m[1].split("/thumb/")[1].rsplit("/", 1)[0]])
+        got = set()
+        for m in re.finditer(r'/commons/thumb/([0-9a-f]/[0-9a-f]{2}/([^/"?]+))/', g or b):
+            f = urllib.parse.unquote(html.unescape(m[2])).replace("_", " ")
+            if f not in got and fine(f): got.add(f); files.append([f, html.unescape(m[1])])
+        if n == 3: i = b.find("gallerybox"); print("sample", b[i:i + 700].replace("\n", " "), flush=True)
         nx = re.search(r'href="(/w/index\.php\?title=Category:[^"]+filefrom=[^"]+)"', g)
         if not nx or True: break
     if not fine(c): continue
@@ -48,5 +50,5 @@ while line and n < job["pages"] and time.time() - began < 1500:
     for s in subs:
         if s not in seen and depth < job.get("depth", 5) and fine(s) and not stop.search(s): seen.add(s); line.append((s, depth + 1))
     if n % 20 == 0: print(round(time.time() - began), n, len(line), "waits", wait429, flush=True)
-    if n % 120 == 0: save()
+    if n in (25, 60) or n % 120 == 0: save()
 save(); print("pages", n, "left", len(line))
