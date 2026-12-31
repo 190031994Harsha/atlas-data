@@ -57,7 +57,7 @@ def build() -> dict:
         if f.stem == "index": continue
         c = json.loads(f.read_text(encoding="utf-8"))
         town, te = c["name"]["en"], c["name"].get("te", "")
-        for kind, en_words, te_words in (("rail", ("railway station", "station", "junction"), ("రైల్వే స్టేషన్", "స్టేషన్")), ("bus", ("bus stand", "bus station", "RTC bus stand", "bus complex", "RTC complex"), ("బస్టాండ్", "బస్ స్టేషన్", "బస్ స్టాండ్"))):
+        for kind, en_words, te_words in (("rail", ("railway station", "station", "junction"), ("రైల్వే స్టేషన్", "స్టేషన్")), ("bus", ("bus stand", "bus station", "RTC bus stand", "RTC bus station", "APSRTC bus stand", "bus complex", "RTC complex"), ("బస్టాండ్", "బస్ స్టేషన్", "బస్ స్టాండ్", "ఆర్టీసీ బస్టాండ్", "ఆర్టీసీ కాంప్లెక్స్"))):
             # The first one in the list of the town is its main station; "Kakinada Town" is what people there say as well.
             first = next((x for x in c["places"] if x["k"] == kind and x["id"].split(":")[0] in ("o", "ov", "wd")), None)
             if not first or not all(rules.name_ok(v) for v in (first["en"], first.get("te")) if v): continue
