@@ -1,0 +1,92 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.deccanchronicle.com/nation/in-other-news/280523/clock-tower-bridge-in-anantapur-to-open-today.html",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 367951,
+  "text": 3099
+ },
+ {
+  "n": 1,
+  "url": "https://thehansindia.com/amp/andhra-pradesh/officials-weigh-ways-to-develop-anantasagaram-910139",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 51268,
+  "text": 1823
+ },
+ {
+  "n": 2,
+  "url": "https://www.padayatra.com/padayatra-new/?p=2038",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 80603,
+  "text": 4533
+ },
+ {
+  "n": 3,
+  "url": "https://en.wikivoyage.org/wiki/Anantapur",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 174713,
+  "text": 10199
+ },
+ {
+  "n": 4,
+  "url": "https://ananthapuramu.ap.gov.in/how-to-reach/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 138932,
+  "text": 4148
+ },
+ {
+  "n": 5,
+  "url": "https://ananthapuramu.ap.gov.in/public-utilities/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 143683,
+  "text": 3073
+ },
+ {
+  "n": 6,
+  "url": "https://www.jntua.ac.in/about-university/",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 2405,
+  "text": 66
+ },
+ {
+  "n": 7,
+  "url": "https://www.skuniversity.ac.in/",
+  "status": 200,
+  "type": "text/html",
+  "bytes": 159516,
+  "text": 38
+ },
+ {
+  "n": 8,
+  "url": "https://en.wikipedia.org/wiki/Peddamma_Thalli_Temple",
+  "error": "http 404"
+ },
+ {
+  "n": 9,
+  "url": "https://en.wikipedia.org/wiki/Rural_Development_Trust",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 95240,
+  "text": 9075
+ },
+ {
+  "n": 10,
+  "url": "https://en.wikipedia.org/wiki/Anantapur_Municipal_Corporation",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 143382,
+  "text": 12012
+ },
+ {
+  "n": 11,
+  "url": "https://zpananthapuramu.ap.gov.in/DistrictProfile.html",
+  "error": "URLError: <urlopen error timed out>"
+ }
+]
