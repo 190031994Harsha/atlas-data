@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Data License</title>
+    <meta http-equiv="content-type" content="text/html; charset=utf-8" />
+    <meta name="content-language" content="en" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" href="/img/favicon.png" type="image/png">
+    <link rel="stylesheet" type="text/css" href="/css/common.css" />
+
+
+</head>
+<body>
+    <div id="wrap">
+        <div id="header" class="invers">
+            <a href="/" id="title">Data Derived from OpenStreetMap for Download</a>
+        </div>
+        <div id="menu" class="invers">
+            <ul>
+                <li><a href="/info/">Info</a>
+                    <ul>
+                        <li><a href="/info/formats.html">Formats</a></li>
+                        <li><a href="/info/projections.html">Projections</a></li>
+                        <li><a href="/info/downloading.html">Downloading</a></li>
+                        <li><a href="/info/license.html">License</a></li>
+                    </ul>
+                </li>
+                <li><a href="/data/">Data</a>
+                    <ul>
+                        <li><a href="/data/">All datasets</a></li>
+                        <li><a href="/data/coast.html">Coastline datasets</a></li>
+                        <li><a href="/data/icesheet.html">Antarctic icesheet</a></li>
+                    </ul>
+                </li>
+                <li><a href="/processing/">Processing</a>
+                    <ul>
+                        <li><a href="/processing/coastline.html">Coastline</a>
+                        <li><a href="/processing/icesheet.html">Icesheet</a>
+                        <li><a href="/processing/software.html">Software</a>
+                    </ul>
+                </li>
+                <li><a href="/contact.html">Contact</a>
+                </li>
+            </ul>
+        </div>
+        <div id="main">
+            <div id="content">
+<h1>License</h1>
+
+<p>Data for download on this site is derived from OpenStreetMap data and
+Copyright OpenStreetMap contributors.</p>
+
+<p>As required by this license all files containing data directly based on
+the original OpenStreetMap data are available under the same license as the
+original OpenStreetMap data, the <a class="extlink"
+href="https://osmfoundation.org/wiki/Licence">Open Database License
+(ODbL)</a>.</p>
+
+<p>If you are using this data we'd be happy if you mention this
+site or link to it. But you are not required to do so.</p>
+
+<p>For more information about this license as applied to OSM <a class="extlink"
+href="https://www.openstreetmap.org/copyright">see the OSM site</a>.</p>
+
+
+
+            </div>
+        </div>
+    </div>
+    <div id="footer" class="invers">
+        <div id="footer-inner">
+            <a href="/internal/">Internal</a> &middot;
+            <a href="/impressum.html">Impressum / Imprint</a>
+        </div>
+    </div>
+</body>
+</html>

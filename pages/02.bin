@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Water polygons</title>
+    <meta http-equiv="content-type" content="text/html; charset=utf-8" />
+    <meta name="content-language" content="en" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" href="/img/favicon.png" type="image/png">
+    <link rel="stylesheet" type="text/css" href="/css/common.css" />
+
+
+    <script src="/js/util.js"></script>
+    <script src="/js/get-file-change-date.js"></script>
+
+</head>
+<body>
+    <div id="wrap">
+        <div id="header" class="invers">
+            <a href="/" id="title">Data Derived from OpenStreetMap for Download</a>
+        </div>
+        <div id="menu" class="invers">
+            <ul>
+                <li><a href="/info/">Info</a>
+                    <ul>
+                        <li><a href="/info/formats.html">Formats</a></li>
+                        <li><a href="/info/projections.html">Projections</a></li>
+                        <li><a href="/info/downloading.html">Downloading</a></li>
+                        <li><a href="/info/license.html">License</a></li>
+                    </ul>
+                </li>
+                <li><a href="/data/">Data</a>
+                    <ul>
+                        <li><a href="/data/">All datasets</a></li>
+                        <li><a href="/data/coast.html">Coastline datasets</a></li>
+                        <li><a href="/data/icesheet.html">Antarctic icesheet</a></li>
+                    </ul>
+                </li>
+                <li><a href="/processing/">Processing</a>
+                    <ul>
+                        <li><a href="/processing/coastline.html">Coastline</a>
+                        <li><a href="/processing/icesheet.html">Icesheet</a>
+                        <li><a href="/processing/software.html">Software</a>
+                    </ul>
+                </li>
+                <li><a href="/contact.html">Contact</a>
+                </li>
+            </ul>
+        </div>
+        <div id="main">
+            <div id="content">
+<div class="titleimg" style="background-image: url(/img/data-water-polygons.png);">
+</div>
+
+<h1>Water polygons</h1>
+
+<p>Polygons for oceans and seas. These polygons are split into smaller
+overlapping chunks that are easier and faster to work with.</p>
+
+<h2>Description</h2>
+
+<p>The data has been derived from OpenStreetMap ways tagged with
+<tt>natural=coastline</tt>. Ways are assembled into polygons and then
+split. Some errors in the OSM data are repaired in the process.
+<a href="/processing/coastline.html">Learn more about the coastline processing...</a></p>
+
+<p>This dataset only contains bodies of water bordered by ways tagged
+<tt>natural=coastline</tt>, it does not contain lakes, reservoirs, etc.
+tagged with <tt>natural=water</tt> etc.</p>
+
+<p>Where polygons have been split they overlap slightly to help avoiding
+rendering artefacts at the seams.</p>
+
+<h2>Variants</h2>
+
+<ul>
+    <li>The data is available in <a href="/info/projections.html#wgs84">WGS84</a>
+    and <a href="/info/projections.html#mercator">Mercator</a>
+    projection.</li>
+</ul>
+
+<h2>See also</h2>
+
+<a href="/data/land-polygons.html">Land polygons</a> &middot;
+<a href="/data/coastlines.html">Coastlines</a>
+
+<h2>Download</h2>
+
+<table class="download">
+<tr>
+    <td class="left"><a class="btn" href="/download/water-polygons-split-4326.zip">Download</a></td>
+    <td class="right">Format: <a href="/info/formats.html#">Shapefile</a>,
+            Projection: <a href="/info/projections.html#">WGS84</a><br/>
+            (Large polygons are split)
+    </td>
+    <td id="last-change-water-polygons-split-4326.zip"></td>
+    <script>get_file_change_date('water-polygons-split-4326.zip');</script>
+</tr>
+
+<tr>
+    <td class="left"><a class="btn" href="/download/water-polygons-split-3857.zip">Download</a></td>
+    <td class="right">Format: <a href="/info/formats.html#">Shapefile</a>,
+            Projection: <a href="/info/projections.html#">Mercator</a><br/>
+            (Large polygons are split)
+    </td>
+    <td id="last-change-water-polygons-split-3857.zip"></td>
+    <script>get_file_change_date('water-polygons-split-3857.zip');</script>
+</tr>
+
+<tr>
+    <td class="left"><a class="btn" href="/download/simplified-water-polygons-split-3857.zip">Download</a></td>
+    <td class="right">Format: <a href="/info/formats.html#">Shapefile</a>,
+            Projection: <a href="/info/projections.html#">Mercator</a><br/>
+            (Simplified polygons, use for  zoom level 0-9)
+    </td>
+    <td id="last-change-simplified-water-polygons-split-3857.zip"></td>
+    <script>get_file_change_date('simplified-water-polygons-split-3857.zip');</script>
+</tr>
+
+</table>
+
+
+<h2>License</h2>
+
+<p>Data is copyright OpenStreetMap contributors and available under the
+ODbL. <a href="/info/license.html">More...</a></p>
+
+
+
+<h2>Notes</h2>
+
+<p>The coastline in OpenStreetMap is often broken. The update process will try
+to repair it, but this does not always work. If the OSM data can't be repaired
+automatically, the data here will not be updated.</p>
+
+
+
+
+            </div>
+        </div>
+    </div>
+    <div id="footer" class="invers">
+        <div id="footer-inner">
+            <a href="/internal/">Internal</a> &middot;
+            <a href="/impressum.html">Impressum / Imprint</a>
+        </div>
+    </div>
+</body>
+</html>
