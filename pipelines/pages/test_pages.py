@@ -36,13 +36,16 @@ def check_folder(out: Path) -> dict:
         rows = re.findall(r"<p id=([a-z0-9]+)>", table[1]) if table else []
         if set(rows) - marks[style] or len(set(rows)) != len(rows) or (table and table[1].count("<p") != len(rows)):
             bad.append((rel, "a number without words"))
-        if len(raw) > (mp.STOP if rel == "places/sources" else mp.LIMIT) or "<script" in text or " onclick" in text:
+        if len(raw) > (mp.LIMIT if rel[0] in "vt" else mp.STOP) or "<script" in text or " onclick" in text:
             bad.append((rel, "size or script"))
         for href in re.findall(r'<a [^>]*?href="?([^">\s]+)', text):
             if href.startswith("https://") or href.startswith("http://"):
                 continue
             links += 1
             path, _, mark = href.partition("#")
+            if not path and not mark.startswith("s="):       # to a place on the same page
+                if f"id={mark}>" not in text: bad.append((rel, href))
+                continue
             target = list(Path(rel).parts)
             for part in path.strip("/").split("/"):
                 target = target[:-1] if part == ".." else target + [part]
@@ -82,6 +85,14 @@ def test_every_village_is_reached_from_its_mandal(world):
     for mid in list(atlas.M)[::40]:
         text = "".join(p.read_text(encoding="utf-8") for p in (out / "m" / mid[2:]).rglob("index.html"))
         assert all(f"v/{v['id'][2:]}/>" in text for v in atlas.children[mid])
+
+
+def test_mandal_leads_to_its_villages_at_the_top(world):
+    atlas, out = world
+    for uid in atlas.M:
+        text = text_of(out, uid); at = text.find("Villages of this mandal")
+        assert 0 < at < text.index("<h2>"), uid
+        assert mp.LIST_AT not in text, uid
 
 
 def test_approximate_village_has_no_distances(world):
@@ -191,10 +202,11 @@ if __name__ == "__main__":
 
 def test_figures_that_cannot_belong_to_the_place_are_left_out(world):
     atlas, out = world
-    for uid in ("m:4865", "v:582062", "v:586752"):      # 385,384 buildings for 116,349 people; a village larger than its mandal; 11,216 buildings for 196 people
-        assert uid in atlas.odd
-        text = seen(out, uid)
-        assert ("does not fit this place" in text or atlas.V.get(uid, {}).get("approximate")) and "Buildings, sheds too" not in text and "buildings (sheds too)" not in text
+    named = {"m:4865", "v:582062", "v:586752"}          # 385,384 buildings for 116,349 people; a village larger than its mandal; 11,216 buildings for 196 people
+    assert named <= atlas.odd
+    for uid in atlas.odd:
+        text = seen(out, uid); vague = atlas.V.get(uid, {}).get("approximate")       # without a known place the page says that instead
+        assert ("We do not know the exact position" if vague else "does not fit this place") in text and "Buildings, sheds too" not in text and "buildings (sheds too)" not in text
     assert mp.value(6.5, "km", "0", "km_station").startswith("7 ")      # halves go up, as in the app
 
 
@@ -230,3 +242,13 @@ def test_two_labels_never_share_a_mark():
     a = mp.Atlas.__new__(mp.Atlas); a.labels = {"v": {}}
     marks = [a.label("v", f"te{i}", f"en{i}") for i in range(3000)]
     assert len(set(marks)) == 3000 and a.label("v", "te7", "en7") == marks[7] and not {"n", "v", "near"} & set(marks)
+
+
+def test_units_are_shown():
+    """A unit is either written behind the number or stands in the label; a new one has to be decided here."""
+    in_label = {"people", "people/km2", "branches", "per 10,000", "per 1,000", "households", "women", "girls", "km/100 km2", "vehicles", "cards", "schools", "colleges", "centres", "hospitals", "beds",
+                "stations", "per 1,000 live births", "animals", "birds", "buildings", "jobs"}
+    out = mp.ROOT / "out/stats"; extra = [mp.load(out / "extra" / n, {}) for n in mp.load(out / "extra/index.json", [])]
+    metrics = mp.load(out / "metrics.json") + [m for x in extra for m in x.get("metrics", [])]
+    assert {m["unit"] for m in metrics} <= in_label | mp.UNIT.keys() | {"INR", "crore INR"}
+    assert mp.value(37.94, "°C", "0.0", "heat_max") == "37.9 °C" and mp.value(0.456, "nW/cm2/sr", "0.00", "night_lights") == "0.46 nW/cm²/sr" and mp.number(1234.5, "0.00") == "1,234.50" and mp.number(-0.001, "0.00") == "0.00"
