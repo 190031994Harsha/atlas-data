@@ -1,0 +1,92 @@
+[
+ {
+  "n": 0,
+  "url": "https://en.wikipedia.org/wiki/Medigadda_Barrage",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 152911,
+  "text": 12223
+ },
+ {
+  "n": 1,
+  "url": "https://en.wikipedia.org/wiki/Kaleshwaram_Lift_Irrigation_Project",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 252653,
+  "text": 25503
+ },
+ {
+  "n": 2,
+  "url": "https://en.wikipedia.org/wiki/Gosi_Khurd_Irrigation_Project",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 95384,
+  "text": 8574
+ },
+ {
+  "n": 3,
+  "url": "https://en.wikipedia.org/wiki/Gosekhurd_Dam",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 101427,
+  "text": 6506
+ },
+ {
+  "n": 4,
+  "url": "https://en.wikipedia.org/wiki/Navnera_Barrage",
+  "error": "http 404"
+ },
+ {
+  "n": 5,
+  "url": "https://telanganatoday.com/three-kaleshwaram-barrages-may-need-rs-2500-crore-for-restoration",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 123866,
+  "text": 5376
+ },
+ {
+  "n": 6,
+  "url": "https://theprint.in/india/kaleshwaram-barrage-repairs-to-be-over-by-mid-2027-telangana-minister/2978239",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 1853,
+  "text": 84
+ },
+ {
+  "n": 7,
+  "url": "https://en.wikipedia.org/wiki/Narlapur",
+  "error": "http 404"
+ },
+ {
+  "n": 8,
+  "url": "https://en.wikipedia.org/wiki/Panna_National_Park",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 187454,
+  "text": 13338
+ },
+ {
+  "n": 9,
+  "url": "https://www.gktoday.in/pakal-dul-and-kiru-hydropower-projects-rescheduled-for-2027/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 78996,
+  "text": 6743
+ },
+ {
+  "n": 10,
+  "url": "https://understandupsc.com/live/shorts/ken-betwa-link-project-rs-12594-crore-spent-of-rs-44605-crore-completion-target-2030/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 85660,
+  "text": 21189
+ },
+ {
+  "n": 11,
+  "url": "https://www.thehansindia.com/news/cities/hyderabad/cm-revanth-reddy-sets-december-deadline-for-kaleshwaram-repairs-1139676",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 906050,
+  "text": 4667
+ }
+]
