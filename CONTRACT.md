@@ -256,3 +256,6 @@ other than the Survey of India outline; text or pictures copied from newspapers 
   {way: call|portal|mail|visit|app, value, steps}, pages {url, kind: official|press}, checked_on`); `power` (district id: ids of the electricity companies that name the district themselves; missing = not confirmed).
 - 2026-12-23, report, `report/area/<district code>.json`: `mandals [[en, te]]`, `villages [[en, te, lon, lat, number of the mandal]]` (only with a known position), `towns {id, en, te, at, m, corp, o}`,
   `roads {number: [line]}` (national and state highways, 12 m). Rings and lines are flat whole numbers of 1e-5 degree: first point, then differences. From OpenStreetMap (ODbL) and LGD.
+- 2026-12-31, telugu, `out/names/own.json` (app id `names-own`): `{as_of, source, kind: "estimated", method {en, te}, accuracy, from, names: {"v:<code>": Telugu}}`: villages that have no Telugu name in any source, **written by us**
+  from the English spelling. Only for the inside of a card, with the note that it is ours. Never copy it into a field `te`, a tile, the search, a label, a list, a page or a story; as soon as a source has the name, the source wins
+  and the entry disappears. `accuracy` is measured on sourced villages that the speller had not seen. Program: `pipelines/names/` (`train.mjs`, `own.py`); the reading side of the model is part of the app.

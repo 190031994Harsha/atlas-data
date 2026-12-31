@@ -2,7 +2,7 @@
 from __future__ import annotations
 import datetime as dt, html, math, re
 import xml.etree.ElementTree as ET
-from ..common import FeedError, feed, fetch, iso, km, now, to_te
+from ..common import FeedError, feed, fetch, iso, km, now
 from ..places import PLACES
 
 NAME = "cyclones"
@@ -20,7 +20,7 @@ def degrees(text: str) -> float:
 
 def words(knots: int) -> tuple[str, str]:
     """Classes of the India Meteorological Department (three-minute wind); JTWC gives one-minute wind, so this is only a rough word."""
-    if knots >= 120: return "super cyclonic storm", "సూపర్ సైక్లోన్"
+    if knots >= 120: return "super cyclonic storm", "సూపర్ తుఫాను"
     if knots >= 90: return "extremely severe cyclonic storm", "అత్యంత తీవ్ర తుఫాను"
     if knots >= 64: return "very severe cyclonic storm", "అతి తీవ్ర తుఫాను"
     if knots >= 48: return "severe cyclonic storm", "తీవ్ర తుఫాను"
@@ -68,7 +68,7 @@ def item(storm: dict, url: str) -> dict:
     distance, point, place = nearest; strongest = max(p["kmh"] for p in t); en, te = words(t[0]["knots"])
     lvl = 3 if distance < 250 and point["knots"] >= 34 else 2 if distance < 600 else 1
     text_en = (f"Wind about {t[0]['kmh']} km/h now, up to {strongest} km/h in the forecast. Closest to the towns of Andhra Pradesh: about {round(distance, -1):.0f} km from {place[1]}.")
-    text_te = f"గాలి వేగం ఇప్పుడు సుమారు గంటకు {t[0]['kmh']} కి.మీ. {to_te(place[2])} అత్యంత దగ్గరగా సుమారు {round(distance, -1):.0f} కి.మీ."
+    text_te = f"ఇప్పుడు గాలి వేగం గంటకు సుమారు {t[0]['kmh']} కి.మీ., ముందస్తు అంచనా ప్రకారం గరిష్ఠంగా గంటకు {strongest} కి.మీ. తుఫాను దారికి ఆంధ్రప్రదేశ్ పట్టణాల్లో అన్నిటికంటే దగ్గరైనది {place[2]}: సుమారు {round(distance, -1):.0f} కి.మీ."
     return {"id": f"tc:{storm['id']}:{storm['start'].year}", "title": {"en": f"{storm['name']}: {en}", "te": f"{storm['name']}: {te}"}, "text": {"en": text_en, "te": text_te},
             "time": iso(storm["start"]), "level": lvl, "at": t[0]["at"], "units": [], "track": t, "past": storm["past"], "cone": cone(t), "nearest_km": round(distance),
             "nearest_time": point["time"], "url": url, "official": IMD}
