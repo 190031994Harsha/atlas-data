@@ -69,13 +69,16 @@ for n, c in enumerate(cands):
     known = [s["picture"]["file"] for s in sights.values() if s.get("picture") and c["at"] and abs(s["at"][0] - c["at"][0]) < 0.002 and abs(s["at"][1] - c["at"][1]) < 0.002]
     pages = []
     ask = dict(action="query", prop="imageinfo", iiprop="url|extmetadata", iiurlwidth=960)
+    if c.get("files"):  # chosen by hand after the survey: exactly these
+        for k in range(0, len(c["files"]), 10): pages += api("commons.wikimedia.org", titles="|".join("File:" + x for x in c["files"][k:k + 10]), **ask).get("query", {}).get("pages", [])
+        order = {x.replace("_", " "): i for i, x in enumerate(c["files"])}; pages.sort(key=lambda p: order.get(p["title"][5:], 99)); known = []
     if known: pages += api("commons.wikimedia.org", titles="|".join("File:" + k for k in known[:1]), **ask).get("query", {}).get("pages", [])
-    for s in c["commons"]:
+    for s in ([] if c.get("files") else c["commons"]):
         r = api("commons.wikimedia.org", generator="search", gsrsearch=f"{s} filetype:bitmap", gsrnamespace=6, gsrlimit=8, **ask).get("query", {}).get("pages", [])
         pages += sorted(r, key=lambda p: p.get("index", 0))[: 6 if len(c["commons"]) == 1 else 3]
     print(c["id"], "found", len(pages), flush=True)
     for p in pages:
-        if len(credit) >= 5 or not p.get("imageinfo"): continue
+        if len(credit) >= (8 if c.get("files") else 5) or not p.get("imageinfo"): continue
         i = p["imageinfo"][0]; m = i.get("extmetadata", {}); t = p["title"]
         if t in seen or not rules.name_ok(t) or bad.search(t) or bad.search(re.sub("<[^>]+>", " ", m.get("ImageDescription", {}).get("value", ""))): continue
         seen.add(t); b = get(i.get("thumburl") or i["url"], True)
