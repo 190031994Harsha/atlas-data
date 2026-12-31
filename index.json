@@ -1,0 +1,74 @@
+[
+ {
+  "n": 0,
+  "url": "https://en.wikipedia.org/wiki/Saluru",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 166053,
+  "text": 12932
+ },
+ {
+  "n": 1,
+  "url": "https://en.wikipedia.org/wiki/Parvathipuram_railway_station",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 185101,
+  "text": 10604
+ },
+ {
+  "n": 2,
+  "url": "https://www.thehansindia.com/posts/index/Andhra-Pradesh/2016-06-18/Diesel-price-hike-hits-lorry-owners-hard/235944",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 915028,
+  "text": 6208
+ },
+ {
+  "n": 3,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/3-day-saluru-syamalamba-festival-from-today-1879582",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 366265,
+  "text": 3478
+ },
+ {
+  "n": 4,
+  "url": "https://en.wikipedia.org/wiki/Elamanchili",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 149057,
+  "text": 13289
+ },
+ {
+  "n": 5,
+  "url": "https://en.wikipedia.org/wiki/Elamanchili_railway_station",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 170368,
+  "text": 10867
+ },
+ {
+  "n": 6,
+  "url": "https://en.wikipedia.org/wiki/Parvathipuram_Manyam_district",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 214411,
+  "text": 16068
+ },
+ {
+  "n": 7,
+  "url": "https://en.wikipedia.org/wiki/Parvathipuram_Municipality",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 100744,
+  "text": 5681
+ },
+ {
+  "n": 8,
+  "url": "https://en.wikipedia.org/wiki/Parvathipuram,_Andhra_Pradesh",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 229974,
+  "text": 21103
+ }
+]
