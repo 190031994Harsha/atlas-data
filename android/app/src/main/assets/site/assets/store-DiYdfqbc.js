@@ -1,0 +1,1 @@
+import{y as e}from"./index-CdOt3IpL.js";var t=e(()=>({a:null,b:null,view:`area`,mode:`car`,minutes:30,picking:null})),n=t.setState,r=t.getState;function i(e,t){n(t?{a:t,view:`area`,picking:null}:{view:`area`,picking:null}),e.openPanel(`reach`)}export{r as getArea,i as openArea,n as setArea,t as useArea};
