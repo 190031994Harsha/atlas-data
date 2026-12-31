@@ -1,0 +1,44 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.cwc.gov.in/sites/default/files/nrld06042018.pdf",
+  "error": "http 401"
+ },
+ {
+  "n": 1,
+  "url": "https://cwc.gov.in/sites/default/files/16-history-irrigation-development-andhra-pradesh.pdf",
+  "error": "http 401"
+ },
+ {
+  "n": 2,
+  "url": "https://cag.gov.in/uploads/download_audit_report/2012/Andhra_Pradesh_jalayagnam_report_2_2012_chapter_8.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 4366176,
+  "text": 172738
+ },
+ {
+  "n": 3,
+  "url": "https://cag.gov.in/uploads/download_audit_report/2012/Andhra_Pradesh_jalayagnam_report_2_2012_chapter_10_appendices.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 221952,
+  "text": 96044
+ },
+ {
+  "n": 4,
+  "url": "https://en.wikipedia.org/wiki/List_of_dams_and_reservoirs_in_Andhra_Pradesh",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 196078,
+  "text": 11529
+ },
+ {
+  "n": 5,
+  "url": "https://sakti.in/classic/godavaribasin/irrigationa-Eastgodavari.htm",
+  "status": 200,
+  "type": "text/html",
+  "bytes": 30510,
+  "text": 7878
+ }
+]
