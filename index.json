@@ -1,0 +1,35 @@
+[
+ {
+  "n": 0,
+  "url": "https://photon.komoot.io/api/?q=Nirath&lat=31.4&lon=77.5&limit=3",
+  "error": "robots.txt says no"
+ },
+ {
+  "n": 1,
+  "url": "https://www.wikidata.org/w/index.php?search=Nirath&ns0=1",
+  "error": "robots.txt says no"
+ },
+ {
+  "n": 2,
+  "url": "https://en.wikipedia.org/w/index.php?search=Nirath+Satluj&ns0=1",
+  "error": "robots.txt says no"
+ },
+ {
+  "n": 3,
+  "url": "https://overpass-api.de/api/interpreter?data=%5Bout%3Ajson%5D%3Bnode%5Bname~%22%5ENir%28a%29%3Fth%22%5D%2831.2%2C77.3%2C31.6%2C77.8%29%3Bout%3B",
+  "error": "robots.txt says no"
+ },
+ {
+  "n": 4,
+  "url": "https://en.wikipedia.org/wiki/Rampur_Hydropower_Project",
+  "error": "http 404"
+ },
+ {
+  "n": 5,
+  "url": "https://en.wikipedia.org/wiki/Nirmand",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 186745,
+  "text": 21197
+ }
+]
