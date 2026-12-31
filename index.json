@@ -1,0 +1,77 @@
+[
+ {
+  "n": 0,
+  "url": "https://greenkogroup.com/assets/Investor%20pdf's/Greenko%20AP01%20IREP%20Environmental%20Compliance%20%20June%202026.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 7650599,
+  "text": 249079
+ },
+ {
+  "n": 1,
+  "url": "https://cea.nic.in/wp-content/uploads/ptcc_route_app/2026/04/AND_793_and_794.pdf",
+  "error": "http 404"
+ },
+ {
+  "n": 2,
+  "url": "https://cea.nic.in/wp-content/uploads/ptcc_route_app/2026/01/AND_770_Modification.pdf",
+  "error": "http 404"
+ },
+ {
+  "n": 3,
+  "url": "https://cea.nic.in/wp-content/uploads/ptcc_route_app/2026/01/AND_774_RAC.pdf",
+  "error": "http 404"
+ },
+ {
+  "n": 4,
+  "url": "https://cea.nic.in/wp-content/uploads/ptcc_route_app/2026/05/AND_795_to_801_RAC.pdf",
+  "error": "http 404"
+ },
+ {
+  "n": 5,
+  "url": "https://cea.nic.in/wp-content/uploads/ptcc_route_app/2026/02/AND_788_RAC.pdf",
+  "error": "http 404"
+ },
+ {
+  "n": 6,
+  "url": "https://cea.nic.in/wp-content/uploads/ptcc_route_app/2026/01/AND_769_Modification.pdf",
+  "error": "http 404"
+ },
+ {
+  "n": 7,
+  "url": "https://www.outlookbusiness.com/industry/ap-investment-board-approves-projects-worth-rs-44776-crore",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 150309,
+  "text": 9405
+ },
+ {
+  "n": 8,
+  "url": "https://www.magzter.com/en/stories/newspaper/The-New-Indian-Express-Tadepalligudem/TWO-RENEWABLE-ENERGY-PROJECTS-GET-NOD",
+  "error": "http 403"
+ },
+ {
+  "n": 9,
+  "url": "https://gem.wiki/Ananthapuramu_(Ecoren)_wind_farm",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 45190,
+  "text": 2830
+ },
+ {
+  "n": 10,
+  "url": "https://www.jswenergy.in/?p=2560",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 79206,
+  "text": 4998
+ },
+ {
+  "n": 11,
+  "url": "https://www.lokmattimes.com/national/andhra-investment-board-clears-projects-worth-over-rs-39000-crore/amp",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 79161,
+  "text": 6418
+ }
+]
