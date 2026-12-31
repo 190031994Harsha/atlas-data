@@ -1,0 +1,92 @@
+[
+ {
+  "n": 0,
+  "url": "https://namsai.nic.in/tourist-place/golden-pagoda/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 124905,
+  "text": 3455
+ },
+ {
+  "n": 1,
+  "url": "https://indianculture.gov.in/states-of-india/north-east-india/tales-from-the-hinterland",
+  "error": "http 403"
+ },
+ {
+  "n": 2,
+  "url": "https://www.incredibleindia.gov.in/en/arunachal-pradesh/namsai",
+  "status": 200,
+  "type": "text/html;charset=utf-8",
+  "bytes": 593857,
+  "text": 24122
+ },
+ {
+  "n": 3,
+  "url": "https://nenow.in/?p=75646",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 161864,
+  "text": 4288
+ },
+ {
+  "n": 4,
+  "url": "https://www.incredibleindia.gov.in/en/ladakh/leh/shanti-stupa",
+  "status": 200,
+  "type": "text/html;charset=utf-8",
+  "bytes": 491423,
+  "text": 21138
+ },
+ {
+  "n": 5,
+  "url": "https://www.veenaworld.com/blog/shanti-stupa",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 2156941,
+  "text": 37659
+ },
+ {
+  "n": 6,
+  "url": "https://artsandculture.google.com/asset/chariot-depicting-a-scene-from-the-mahabharata/ZgGYhsdeF-vWpg",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 959642,
+  "text": 1422
+ },
+ {
+  "n": 7,
+  "url": "https://en.wikipedia.org/wiki/File:Shri_Krishna_Chariot.jpg",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 100672,
+  "text": 11515
+ },
+ {
+  "n": 8,
+  "url": "https://m.tribuneindia.com/news/haryana/kurukshetra-to-have-4-bronze-statues-159714",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 0,
+  "text": 0
+ },
+ {
+  "n": 9,
+  "url": "https://en.wikipedia.org/wiki/Ram_V._Sutar",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 298323,
+  "text": 34849
+ },
+ {
+  "n": 10,
+  "url": "https://commons.wikimedia.org/wiki/Category:Shanti_Stupa,_Leh",
+  "error": "http 404"
+ },
+ {
+  "n": 11,
+  "url": "https://statueofunity.in/",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 730074,
+  "text": 16458
+ }
+]
