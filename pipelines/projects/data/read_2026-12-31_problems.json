@@ -25,7 +25,35 @@
   {
    "id": "x:groundwater",
    "type": "problem",
-   "checked": "2026-12-31",
+   "facts": [
+    {
+     "key": "depth_rayalaseema",
+     "value": 14.14,
+     "unit": "metres below ground",
+     "as_of": "2026-10-04",
+     "text": "Mean depth of the groundwater in Rayalaseema at the end of the monsoon; 8.55 metres in the coastal districts.",
+     "text_te": "వర్షాకాలం చివర రాయలసీమలో భూగర్భ జలాల సగటు లోతు; కోస్తాలో 8.55 మీటర్లు.",
+     "source_url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/groundwater-levels-in-ap-fall-further-at-the-end-of-sw-monsoon-1993073"
+    },
+    {
+     "key": "depth_eluru",
+     "value": 22.35,
+     "unit": "metres below ground",
+     "as_of": "2026-10-04",
+     "text": "Eluru district, the deepest mean level of all districts.",
+     "text_te": "ఏలూరు జిల్లా; అన్ని జిల్లాల్లో అత్యంత లోతు.",
+     "source_url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/groundwater-levels-in-ap-fall-further-at-the-end-of-sw-monsoon-1993073"
+    },
+    {
+     "key": "depth_sri_sathya_sai",
+     "value": 21.18,
+     "unit": "metres below ground",
+     "as_of": "2026-10-04",
+     "text": "Sri Sathya Sai district, the deepest in Rayalaseema.",
+     "text_te": "శ్రీ సత్యసాయి జిల్లా; రాయలసీమలో అత్యంత లోతు.",
+     "source_url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/groundwater-levels-in-ap-fall-further-at-the-end-of-sw-monsoon-1993073"
+    }
+   ],
    "sources": [
     {
      "url": "https://d1iqs11s118g8j.cloudfront.net/uploads/index-docs/AP_Socio_Economic_Survey_2024_25.pdf",
@@ -39,6 +67,12 @@
      "publisher": "Press Information Bureau, Ministry of Jal Shakti",
      "date": "2025-12",
      "type": "official"
+    },
+    {
+     "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/groundwater-levels-in-ap-fall-further-at-the-end-of-sw-monsoon-1993073",
+     "publisher": "Deccan Chronicle",
+     "date": "2026-10-04",
+     "type": "press"
     }
    ]
   },

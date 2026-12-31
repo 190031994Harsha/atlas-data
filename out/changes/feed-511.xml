@@ -9,6 +9,16 @@
  <link rel="self" type="application/atom+xml" href="feed-511.xml" />
  <link rel="alternate" type="text/html" href="../../#s=d:511" />
  <entry>
+  <id>urn:bharat-atlas:change:reliance-consumer-products-2:status:2026-12-31</id>
+  <title>Reliance Consumer Products (₹1,622 crore): announced → working | Reliance Consumer Products: ఫుడ్ ప్రాసెసింగ్ రంగం (₹1,622 కోట్లు): ప్రకటించారు → పనిచేస్తోంది</title>
+  <updated>2026-12-31T00:00:00+05:30</updated>
+  <category term="status" />
+  <link rel="alternate" type="text/html" href="../../#s=p:reliance-consumer-products-2" />
+  <link rel="via" href="https://www.thehansindia.com/amp/news/cities/amaravati/within-12-months-of-laying-foundation-reliance-opens-asias-largest-beverage-plant-in-kurnool-1144570" title="The Hans India, 22 November 2026" />
+  <content type="text">December 2026: announced → working. Compared with December 2026. Source: The Hans India, 22 November 2026, The Hans India.
+2026 డిసెంబర్: ప్రకటించారు → పనిచేస్తోంది. పోల్చినది: 2026 డిసెంబర్. మూలం: The Hans India, 22 November 2026, The Hans India.</content>
+ </entry>
+ <entry>
   <id>urn:bharat-atlas:change:gooty-pendakallu-doubling:moved_on:2026-11</id>
   <title>Gooty to Pendekallu: second track, 29 km: work 64% → 66% | గుత్తి–పెండేకల్లు రెండో రైలు మార్గం, 29 కి.మీ.: పని 64% → 66%</title>
   <updated>2026-12-31T00:00:00+05:30</updated>
@@ -497,15 +507,5 @@
   <link rel="via" href="https://www.mospi.gov.in/uploads/release_calendar/1774601220124_FlashReport_February_2026.pdf" title="Flash report on central sector projects, February 2026" />
   <content type="text">February 2026: work 12% → 17%. Compared with January 2026. Source: Flash report on central sector projects, February 2026, Ministry of Statistics and Programme Implementation.
 2026 ఫిబ్రవరి: పని 12% → 17%. పోల్చినది: 2026 జనవరి. మూలం: Flash report on central sector projects, February 2026, Ministry of Statistics and Programme Implementation.</content>
- </entry>
- <entry>
-  <id>urn:bharat-atlas:change:kurnool-4-grid:moved_on:2026-02</id>
-  <title>Kurnool-IV renewable zone: grid link for 4.5 GW: work 9% → 12% | కర్నూలు-4 పునరుత్పాదక విద్యుత్ జోన్: 4.5 గిగావాట్ల గ్రిడ్ అనుసంధానం: పని 9% → 12%</title>
-  <updated>2026-12-23T00:00:00+05:30</updated>
-  <category term="moved_on" />
-  <link rel="alternate" type="text/html" href="../../#s=p:kurnool-4-grid" />
-  <link rel="via" href="https://www.mospi.gov.in/uploads/release_calendar/1774601220124_FlashReport_February_2026.pdf" title="Flash report on central sector projects, February 2026" />
-  <content type="text">February 2026: work 9% → 12%. Compared with January 2026. Source: Flash report on central sector projects, February 2026, Ministry of Statistics and Programme Implementation.
-2026 ఫిబ్రవరి: పని 9% → 12%. పోల్చినది: 2026 జనవరి. మూలం: Flash report on central sector projects, February 2026, Ministry of Statistics and Programme Implementation.</content>
  </entry>
 </feed>

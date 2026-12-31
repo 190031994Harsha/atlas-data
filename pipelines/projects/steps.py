@@ -12,6 +12,7 @@ Sources of the rows: the field `steps` of the items, the target date of the item
 A date that has passed is no plan, stopped and cancelled projects have none, and a lapsed date is never moved on to a later year.
 """
 import json
+import re
 import sys
 from datetime import date
 from pathlib import Path
@@ -82,7 +83,10 @@ OWN = {
 }
 # Alignments and outlines that an official layer gives: {id: (file in out/projects/capital, English name of the feature, tolerance)}
 SHAPES = {"amaravati-railway": ("lines", "Railway line to Amaravati, planned line", 0.0004)}
-OPEN_WORDS, PHASE_WORDS = ("open", "start", "begin", "production", "admission", "first train", "first flight", "in use"), ("phase", "stage", "first part")
+DONE = re.compile(r"^(to be finished|the (works|whole|[a-z]+( [a-z]+)?) (is|are) to (end|be finished|be ready|be complete))", re.I)
+OPEN = re.compile(r"\b(open|opens|opened|start|begin|begins|production|admission|commercial operation|in use)\b", re.I)
+PART = re.compile(r"\b(phase|stage|first part|together|another|second)\b", re.I)
+NAMED = re.compile(r"(?<!report of )\b(" + "|".join(MONTHS) + r") (20\d\d)\b")
 
 
 def last_month(by: str) -> str:
@@ -98,8 +102,15 @@ def due_words(source: str) -> dict:
 
 
 def guess(text: str) -> str:
-    low = text.lower()
-    return "phase" if any(w in low for w in PHASE_WORDS) else "open" if any(w in low for w in OPEN_WORDS) else "finished"
+    """What the sentence promises. In doubt only a part: a whole that nobody promised must not appear."""
+    return "phase" if PART.search(text) else "finished" if DONE.search(text) else "open" if OPEN.search(text) else "phase"
+
+
+def sharp(by: str, text: str) -> str:
+    """A reader may give only the year of the time bar (2030) while the sentence names the month (October 2028): the month counts."""
+    named = [f"{y}-{MONTHS.index(m) + 1:02d}" for m, y in NAMED.findall(text)]
+    named = [d for d in named if d[:4] <= by]
+    return max(named) if len(by) == 4 and named else by
 
 
 def plans(item: dict, today: str) -> list[dict]:
@@ -119,10 +130,7 @@ def plans(item: dict, today: str) -> list[dict]:
     for s in item.get("steps") or []:
         if s.get("kind", "planned") != "planned" or not s.get("source") or not s.get("by"):
             continue
-        by = str(s["by"])
-        old = [k for k in rows if k[:4] == by[:4] and (k.startswith(by) or by.startswith(k))]
-        for k in old:
-            del rows[k]
+        by = sharp(str(s["by"]), s["text"]["en"])
         rows[by] = {"by": by, "state": s["state"] if s.get("state") in STATES else guess(s["text"]["en"]), "text": {k: v for k, v in s["text"].items() if v}, "source": s["source"]}
     return sorted((r for r in rows.values() if last_month(r["by"]) >= today[:7]), key=lambda r: last_month(r["by"]))
 

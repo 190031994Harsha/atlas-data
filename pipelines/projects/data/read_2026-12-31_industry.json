@@ -673,7 +673,7 @@
    ],
    "facts": [
     {
-     "key": "central_share",
+     "key": "other",
      "value": 80,
      "unit": "crore rupees",
      "as_of": "2026-02-11",
@@ -731,8 +731,8 @@
      "text": "Spent up to October 2026."
     }
    ],
-   "today_en": "Power Grid is building a substation and high-voltage lines that will carry solar and wind power from the Kurnool area. The Union report puts the work at 41.54 percent in October 2026.",
-   "today_te": "కర్నూలు ప్రాంత సౌర, పవన విద్యుత్‌ను తరలించే సబ్‌స్టేషన్, హై వోల్టేజ్ లైన్లను పవర్ గ్రిడ్ నిర్మిస్తోంది. 2026 అక్టోబర్ నాటికి 41.54 శాతం పని పూర్తయిందని కేంద్ర నివేదిక.",
+   "today_en": "Power Grid is building a substation and high-voltage lines that will carry renewable power from the Kurnool area. The Union report puts the work at 41.54 percent in October 2026.",
+   "today_te": "కర్నూలు ప్రాంత పునరుత్పాదక విద్యుత్‌ను తరలించే సబ్‌స్టేషన్, హై వోల్టేజ్ లైన్లను పవర్ గ్రిడ్ నిర్మిస్తోంది. 2026 అక్టోబర్ నాటికి 41.54 శాతం పని పూర్తయిందని కేంద్ర నివేదిక.",
    "future_en": "The lines are now expected in September 2027, six months after the first date.",
    "future_te": "లైన్లు 2027 సెప్టెంబర్‌లో సిద్ధమవుతాయని అంచనా; మొదటి గడువు కంటే ఆరు నెలలు ఆలస్యం.",
    "steps": [
@@ -798,8 +798,8 @@
      "text": "Spent up to October 2026."
     }
    ],
-   "today_en": "A substation and high-voltage lines for solar and wind power are being built in the Anantapur area. The Union report puts the work at 70 percent in October 2026.",
-   "today_te": "అనంతపురం ప్రాంతంలో సౌర, పవన విద్యుత్ కోసం సబ్‌స్టేషన్, హై వోల్టేజ్ లైన్లు నిర్మిస్తున్నారు. 2026 అక్టోబర్ నాటికి 70 శాతం పని పూర్తయిందని కేంద్ర నివేదిక.",
+   "today_en": "A substation and high-voltage lines for renewable power are being built in the Anantapur area. The Union report puts the work at 70 percent in October 2026.",
+   "today_te": "అనంతపురం ప్రాంతంలో పునరుత్పాదక విద్యుత్ కోసం సబ్‌స్టేషన్, హై వోల్టేజ్ లైన్లు నిర్మిస్తున్నారు. 2026 అక్టోబర్ నాటికి 70 శాతం పని పూర్తయిందని కేంద్ర నివేదిక.",
    "future_en": "The report still names the first date, March 2027.",
    "future_te": "మొదటి గడువైన 2027 మార్చినే నివేదిక ఇప్పటికీ చూపుతోంది.",
    "steps": [
@@ -911,7 +911,7 @@
      "text": "Spent up to October 2026."
     }
    ],
-   "today_en": "Roads, water, power and drains for the industrial area at Orvakal are being built. The Union report puts the work at 25 percent in October 2026.",
+   "today_en": "Basic infrastructure for the industrial area at Orvakal is being built. The Union report puts the work at 25 percent in October 2026.",
    "today_te": "ఓర్వకల్లు పారిశ్రామిక ప్రాంతంలో మౌలిక వసతులు నిర్మిస్తున్నారు. 2026 అక్టోబర్ నాటికి 25 శాతం పని పూర్తయిందని కేంద్ర నివేదిక.",
    "steps": [
     {
@@ -977,7 +977,7 @@
      "text": "Spent up to October 2026."
     }
    ],
-   "today_en": "Roads, water, power and drains for the industrial area at Kopparthy are being built. The Union report puts the work at 6.25 percent in October 2026.",
+   "today_en": "Basic infrastructure for the industrial area at Kopparthy is being built. The Union report puts the work at 6.25 percent in October 2026.",
    "today_te": "కొప్పర్తి పారిశ్రామిక ప్రాంతంలో మౌలిక వసతులు నిర్మిస్తున్నారు. 2026 అక్టోబర్ నాటికి 6.25 శాతం పని పూర్తయిందని కేంద్ర నివేదిక.",
    "steps": [
     {
@@ -1079,6 +1079,1099 @@
      "date": "2025-03",
      "type": "official",
      "page": 117
+    }
+   ]
+  },
+  {
+   "id": "p:ntpc-green-hydrogen-hub-pudimadaka",
+   "type": "project",
+   "checked": "2026-12-31",
+   "status": "preparation",
+   "status_as_of": "2026-12-23",
+   "status_reason": "In May 2026 a consultant was still being sought for the detailed project report of the jetty, and in December 2026 the first ammonia plant in the hub was still choosing a builder.",
+   "money": [
+    {
+     "crore": 185000,
+     "what": "announced",
+     "as_of": "2025-01-07",
+     "source_url": "https://ntpc.co.in/node/2044",
+     "text": "Approximate investment expected by the company, renewable power plants included."
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-05",
+     "type": "milestone",
+     "text_en": "NTPC invites bids for a consultant to prepare the project report for a jetty and a pipeline.",
+     "text_te": "జెట్టీ, పైప్‌లైన్ ప్రాజెక్టు నివేదిక కోసం కన్సల్టెంట్‌ను NTPC ఆహ్వానించింది.",
+     "source_url": "https://www.maritimegateway.com/germany-awards-e29-97-million-grant-for-juno-joules-green-ammonia-export-project-in-andhra-pradesh/"
+    },
+    {
+     "date": "2026-12-22",
+     "type": "milestone",
+     "text_en": "Juno Joule announces a German grant of up to €29.97 million for its ammonia plant at the hub.",
+     "text_te": "హబ్‌లోని తన అమ్మోనియా ప్లాంటుకు జర్మనీ నుంచి 2.997 కోట్ల యూరోల సాయం వచ్చిందని Juno Joule ప్రకటన.",
+     "source_url": "https://www.maritimegateway.com/germany-awards-e29-97-million-grant-for-juno-joules-green-ammonia-export-project-in-andhra-pradesh/"
+    }
+   ],
+   "today_en": "The hub is being prepared on 1,600 acres. In December 2026 Germany granted up to €29.97 million for its first export plant for green ammonia, by Juno Joule. That company has finished the basic engineering and is choosing a builder.",
+   "today_te": "1,600 ఎకరాల్లో హబ్‌కు సన్నాహాలు జరుగుతున్నాయి. ఇక్కడ Juno Joule కట్టనున్న గ్రీన్ అమ్మోనియా ప్లాంటుకు జర్మనీ 2026 డిసెంబర్‌లో 2.997 కోట్ల యూరోల వరకు సాయం మంజూరు చేసింది. కంపెనీ నిర్మాణ సంస్థను ఎంపిక చేస్తోంది.",
+   "steps": [
+    {
+     "by": "2030",
+     "text_en": "The first phase of the Juno Joule plant is to start in the last quarter of 2029: 600 tonnes of green ammonia a day.",
+     "text_te": "Juno Joule ప్లాంటు మొదటి దశ 2029 చివరి త్రైమాసికంలో మొదలవ్వాలి: రోజుకు 600 టన్నుల గ్రీన్ అమ్మోనియా.",
+     "source_url": "https://www.maritimegateway.com/germany-awards-e29-97-million-grant-for-juno-joules-green-ammonia-export-project-in-andhra-pradesh/"
+    }
+   ],
+   "facts": [
+    {
+     "key": "area",
+     "value": 1600,
+     "unit": "acres",
+     "as_of": "2025-01-07",
+     "text": "Area of the hub.",
+     "source_url": "https://ntpc.co.in/node/2044"
+    },
+    {
+     "key": "capacity",
+     "value": 1500,
+     "unit": "tonnes a day",
+     "as_of": "2025-01-07",
+     "text": "Green hydrogen planned for the whole hub.",
+     "source_url": "https://ntpc.co.in/node/2044"
+    },
+    {
+     "key": "capacity",
+     "value": 260,
+     "unit": "MW",
+     "as_of": "2026-12-23",
+     "text": "Size of the first electrolyser plant of Juno Joule.",
+     "source_url": "https://www.maritimegateway.com/germany-awards-e29-97-million-grant-for-juno-joules-green-ammonia-export-project-in-andhra-pradesh/"
+    },
+    {
+     "key": "capacity",
+     "value": 600,
+     "unit": "tonnes a day",
+     "as_of": "2026-12-23",
+     "text": "Green ammonia planned in the first phase of Juno Joule.",
+     "source_url": "https://www.maritimegateway.com/germany-awards-e29-97-million-grant-for-juno-joules-green-ammonia-export-project-in-andhra-pradesh/"
+    }
+   ],
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://www.maritimegateway.com/germany-awards-e29-97-million-grant-for-juno-joules-green-ammonia-export-project-in-andhra-pradesh/",
+     "publisher": "Maritime Gateway",
+     "date": "2026-12-23",
+     "type": "press"
+    },
+    {
+     "url": "https://www.thehansindia.com/news/cities/visakhapatnam/german-grant-boosts-pudimadaka-green-hydrogen-project-1154793",
+     "publisher": "The Hans India",
+     "date": "2026-12-23",
+     "type": "press"
+    },
+    {
+     "url": "https://ntpc.co.in/node/2044",
+     "publisher": "NTPC Limited",
+     "date": "2025-01-07",
+     "type": "company"
+    }
+   ]
+  },
+  {
+   "id": "p:polavaram-hydro",
+   "type": "project",
+   "checked": "2026-12-31",
+   "status": "construction",
+   "status_as_of": "2026-02-10",
+   "status_reason": "The chief secretary reported progress in civil, electrical and mechanical works at a review on 10 February 2026. No newer figure for the power station was found.",
+   "target": {
+    "date": "2028-12",
+    "source_url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/960-mw-polavaram-hydel-power-generation-targeted-by-july-2027-1936305"
+   },
+   "timeline": [
+    {
+     "date": "2027-07",
+     "type": "target",
+     "text_en": "First six or seven of twelve machines planned for June or July 2027.",
+     "text_te": "పన్నెండులో మొదటి ఆరు–ఏడు యూనిట్లు 2027 జూన్–జూలైలో.",
+     "source_url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/960-mw-polavaram-hydel-power-generation-targeted-by-july-2027-1936305"
+    },
+    {
+     "date": "2028-12",
+     "type": "target",
+     "text_en": "Whole power station planned to be complete.",
+     "text_te": "మొత్తం విద్యుత్ కేంద్రం పూర్తి లక్ష్యం.",
+     "source_url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/960-mw-polavaram-hydel-power-generation-targeted-by-july-2027-1936305"
+    }
+   ],
+   "today_en": "The power station with twelve machines of 80 MW is under construction. A state review in February 2026 reported progress in the building works and the machinery.",
+   "today_te": "80 మెగావాట్ల పన్నెండు యూనిట్లతో విద్యుత్ కేంద్రం నిర్మాణంలో ఉంది. నిర్మాణ, యంత్రాల పనులు సాగుతున్నాయని 2026 ఫిబ్రవరి సమీక్షలో తెలిపారు.",
+   "future_en": "Six or seven machines are to start in June or July 2027, all twelve by December 2028.",
+   "future_te": "ఆరు–ఏడు యూనిట్లు 2027 జూన్–జూలైలో, మొత్తం పన్నెండు 2028 డిసెంబర్ నాటికి మొదలవ్వాలి.",
+   "steps": [
+    {
+     "by": "2027",
+     "text_en": "Six or seven machines are to start in June or July 2027.",
+     "text_te": "2027 జూన్–జూలైలో ఆరు–ఏడు యూనిట్లు మొదలవ్వాలి.",
+     "source_url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/960-mw-polavaram-hydel-power-generation-targeted-by-july-2027-1936305"
+    },
+    {
+     "by": "2030",
+     "text_en": "All twelve machines are to run by December 2028.",
+     "text_te": "2028 డిసెంబర్ నాటికి పన్నెండు యూనిట్లూ పనిచేయాలి.",
+     "source_url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/960-mw-polavaram-hydel-power-generation-targeted-by-july-2027-1936305"
+    }
+   ],
+   "facts": [
+    {
+     "key": "capacity",
+     "value": 960,
+     "unit": "MW",
+     "as_of": "2026-02-10",
+     "text": "Planned size, twelve machines of 80 MW.",
+     "source_url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/960-mw-polavaram-hydel-power-generation-targeted-by-july-2027-1936305"
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/960-mw-polavaram-hydel-power-generation-targeted-by-july-2027-1936305",
+     "publisher": "Deccan Chronicle",
+     "date": "2026-02-10",
+     "type": "press"
+    },
+    {
+     "url": "https://d1iqs11s118g8j.cloudfront.net/uploads/index-docs/AP_Socio_Economic_Survey_2024_25.pdf",
+     "publisher": "Government of Andhra Pradesh, Planning Department",
+     "date": "2025-03",
+     "type": "official",
+     "page": 142
+    }
+   ]
+  },
+  {
+   "id": "p:kamalapadu-psp",
+   "type": "project",
+   "checked": "2026-12-31",
+   "status": "preparation",
+   "status_as_of": "2026-02-27",
+   "status_reason": "After the approval of January 2026 the state power company called for bids for the machines. No award was found.",
+   "timeline": [
+    {
+     "date": "2026-02-27",
+     "type": "milestone",
+     "text_en": "Report that the state power company calls for bids for five machine sets.",
+     "text_te": "ఐదు యంత్రాల కోసం రాష్ట్ర విద్యుత్ సంస్థ టెండర్ పిలిచినట్లు సమాచారం.",
+     "source_url": "https://renewablewatch.in/2026/02/27/apgenco-floats-equipment-tender-for-950-mw-psp/"
+    }
+   ],
+   "today_en": "The state power company called for bids for the five machine sets in February 2026. No page that we opened reports an award or the start of building.",
+   "today_te": "ఐదు యంత్రాల సరఫరాకు రాష్ట్ర విద్యుత్ సంస్థ 2026 ఫిబ్రవరిలో టెండర్ పిలిచింది. కాంట్రాక్టు ఇచ్చినట్లు గానీ, నిర్మాణం మొదలైనట్లు గానీ చూసిన పేజీల్లో లేదు.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://renewablewatch.in/2026/02/27/apgenco-floats-equipment-tender-for-950-mw-psp/",
+     "publisher": "Renewable Watch",
+     "date": "2026-02-27",
+     "type": "press"
+    },
+    {
+     "url": "https://mercomindia.com/andhra-pradesh-invites-bids-for-turbines-for-950-mw-pumped-storage-project",
+     "publisher": "Mercom India",
+     "date": "2026-02",
+     "type": "press"
+    },
+    {
+     "url": "https://d1iqs11s118g8j.cloudfront.net/uploads/index-docs/AP_Socio_Economic_Survey_2024_25.pdf",
+     "publisher": "Government of Andhra Pradesh, Planning Department",
+     "date": "2025-03",
+     "type": "official",
+     "page": 139
+    }
+   ]
+  },
+  {
+   "id": "p:upper-sileru-psp",
+   "type": "project",
+   "checked": "2026-12-31",
+   "steps": [
+    {
+     "by": "2030",
+     "text_en": "The state survey plans eight machines in 2027-28 and the ninth in 2028-29.",
+     "text_te": "ఎనిమిది యూనిట్లు 2027-28లో, తొమ్మిదోది 2028-29లో అని రాష్ట్ర సర్వే ప్రణాళిక.",
+     "source_url": "https://d1iqs11s118g8j.cloudfront.net/uploads/index-docs/AP_Socio_Economic_Survey_2024_25.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.projectstoday.com/News/AP-Gencos-Upper-Sileru-pumped-storage-project-gets-environmental-nod-Rs-13000-cr-outlay",
+     "publisher": "Projects Today",
+     "date": "2025-11",
+     "type": "press"
+    },
+    {
+     "url": "https://d1iqs11s118g8j.cloudfront.net/uploads/index-docs/AP_Socio_Economic_Survey_2024_25.pdf",
+     "publisher": "Government of Andhra Pradesh, Planning Department",
+     "date": "2025-03",
+     "type": "official",
+     "page": 142
+    }
+   ]
+  },
+  {
+   "id": "p:yaganti-psp",
+   "type": "project",
+   "checked": "2026-12-31",
+   "status": "approved",
+   "status_as_of": "2025-01-27",
+   "status_reason": "The state approved the project; a joint company is to prepare the detailed report. No start of building was found.",
+   "promoter": "Joint company of APGENCO and NHPC",
+   "timeline": [
+    {
+     "date": "2025-01",
+     "type": "milestone",
+     "text_en": "The state power company and NHPC form a joint company for five pumped storage projects.",
+     "text_te": "ఐదు పంప్డ్ స్టోరేజ్ ప్రాజెక్టుల కోసం రాష్ట్ర విద్యుత్ సంస్థ, NHPC ఉమ్మడి కంపెనీ ఏర్పాటు.",
+     "source_url": "https://powerline.net.in/2025/01/27/nhpc-and-apgenco-form-jv-to-develop-5-07-gw-psp-projects-in-andhra-pradesh/"
+    }
+   ],
+   "today_en": "The state has approved this pumped storage project of 1,000 MW. A joint company of the state power company and NHPC, formed in January 2025, is to study and plan it. No start of building was found.",
+   "today_te": "1,000 మెగావాట్ల ఈ పంప్డ్ స్టోరేజ్ ప్రాజెక్టును రాష్ట్రం ఆమోదించింది. 2025 జనవరిలో రాష్ట్ర విద్యుత్ సంస్థ, NHPC ఏర్పాటు చేసిన ఉమ్మడి కంపెనీ దీన్ని రూపొందిస్తుంది. నిర్మాణం మొదలైనట్లు సమాచారం దొరకలేదు.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://powerline.net.in/2025/01/27/nhpc-and-apgenco-form-jv-to-develop-5-07-gw-psp-projects-in-andhra-pradesh/",
+     "publisher": "Power Line",
+     "date": "2025-01-27",
+     "type": "press"
+    },
+    {
+     "url": "https://d1iqs11s118g8j.cloudfront.net/uploads/index-docs/AP_Socio_Economic_Survey_2024_25.pdf",
+     "publisher": "Government of Andhra Pradesh, Planning Department",
+     "date": "2025-03",
+     "type": "official",
+     "page": 139
+    }
+   ]
+  },
+  {
+   "id": "p:gadikota-psp",
+   "type": "project",
+   "checked": "2026-12-31",
+   "status": "approved",
+   "status_as_of": "2025-01-27",
+   "status_reason": "The state approved the project; a joint company is to prepare the detailed report. No start of building was found.",
+   "promoter": "Joint company of APGENCO and NHPC",
+   "timeline": [
+    {
+     "date": "2025-01",
+     "type": "milestone",
+     "text_en": "The state power company and NHPC form a joint company for five pumped storage projects.",
+     "text_te": "ఐదు పంప్డ్ స్టోరేజ్ ప్రాజెక్టుల కోసం రాష్ట్ర విద్యుత్ సంస్థ, NHPC ఉమ్మడి కంపెనీ ఏర్పాటు.",
+     "source_url": "https://powerline.net.in/2025/01/27/nhpc-and-apgenco-form-jv-to-develop-5-07-gw-psp-projects-in-andhra-pradesh/"
+    }
+   ],
+   "today_en": "The state has approved this pumped storage project of 1,200 MW. A joint company of the state power company and NHPC, formed in January 2025, is to study and plan it. No start of building was found.",
+   "today_te": "1,200 మెగావాట్ల ఈ పంప్డ్ స్టోరేజ్ ప్రాజెక్టును రాష్ట్రం ఆమోదించింది. 2025 జనవరిలో రాష్ట్ర విద్యుత్ సంస్థ, NHPC ఏర్పాటు చేసిన ఉమ్మడి కంపెనీ దీన్ని రూపొందిస్తుంది. నిర్మాణం మొదలైనట్లు సమాచారం దొరకలేదు.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://powerline.net.in/2025/01/27/nhpc-and-apgenco-form-jv-to-develop-5-07-gw-psp-projects-in-andhra-pradesh/",
+     "publisher": "Power Line",
+     "date": "2025-01-27",
+     "type": "press"
+    },
+    {
+     "url": "https://d1iqs11s118g8j.cloudfront.net/uploads/index-docs/AP_Socio_Economic_Survey_2024_25.pdf",
+     "publisher": "Government of Andhra Pradesh, Planning Department",
+     "date": "2025-03",
+     "type": "official",
+     "page": 139
+    }
+   ]
+  },
+  {
+   "id": "p:aravetipalli-psp",
+   "type": "project",
+   "checked": "2026-12-31",
+   "status": "approved",
+   "status_as_of": "2025-01-27",
+   "status_reason": "The state approved the project; a joint company is to prepare the detailed report. No start of building was found.",
+   "promoter": "Joint company of APGENCO and NHPC",
+   "timeline": [
+    {
+     "date": "2025-01",
+     "type": "milestone",
+     "text_en": "The state power company and NHPC form a joint company for five pumped storage projects.",
+     "text_te": "ఐదు పంప్డ్ స్టోరేజ్ ప్రాజెక్టుల కోసం రాష్ట్ర విద్యుత్ సంస్థ, NHPC ఉమ్మడి కంపెనీ ఏర్పాటు.",
+     "source_url": "https://powerline.net.in/2025/01/27/nhpc-and-apgenco-form-jv-to-develop-5-07-gw-psp-projects-in-andhra-pradesh/"
+    }
+   ],
+   "today_en": "The state has approved this pumped storage project of 1,320 MW. A joint company of the state power company and NHPC, formed in January 2025, is to study and plan it. No start of building was found.",
+   "today_te": "1,320 మెగావాట్ల ఈ పంప్డ్ స్టోరేజ్ ప్రాజెక్టును రాష్ట్రం ఆమోదించింది. 2025 జనవరిలో రాష్ట్ర విద్యుత్ సంస్థ, NHPC ఏర్పాటు చేసిన ఉమ్మడి కంపెనీ దీన్ని రూపొందిస్తుంది. నిర్మాణం మొదలైనట్లు సమాచారం దొరకలేదు.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://powerline.net.in/2025/01/27/nhpc-and-apgenco-form-jv-to-develop-5-07-gw-psp-projects-in-andhra-pradesh/",
+     "publisher": "Power Line",
+     "date": "2025-01-27",
+     "type": "press"
+    },
+    {
+     "url": "https://d1iqs11s118g8j.cloudfront.net/uploads/index-docs/AP_Socio_Economic_Survey_2024_25.pdf",
+     "publisher": "Government of Andhra Pradesh, Planning Department",
+     "date": "2025-03",
+     "type": "official",
+     "page": 139
+    }
+   ]
+  },
+  {
+   "id": "p:deenepalli-psp",
+   "type": "project",
+   "checked": "2026-12-31",
+   "status": "approved",
+   "status_as_of": "2025-01-27",
+   "status_reason": "The state approved the project; a joint company is to prepare the detailed report. No start of building was found.",
+   "promoter": "Joint company of APGENCO and NHPC",
+   "timeline": [
+    {
+     "date": "2025-01",
+     "type": "milestone",
+     "text_en": "The state power company and NHPC form a joint company for five pumped storage projects.",
+     "text_te": "ఐదు పంప్డ్ స్టోరేజ్ ప్రాజెక్టుల కోసం రాష్ట్ర విద్యుత్ సంస్థ, NHPC ఉమ్మడి కంపెనీ ఏర్పాటు.",
+     "source_url": "https://powerline.net.in/2025/01/27/nhpc-and-apgenco-form-jv-to-develop-5-07-gw-psp-projects-in-andhra-pradesh/"
+    }
+   ],
+   "today_en": "The state has approved this pumped storage project of 750 MW. A joint company of the state power company and NHPC, formed in January 2025, is to study and plan it. No start of building was found.",
+   "today_te": "750 మెగావాట్ల ఈ పంప్డ్ స్టోరేజ్ ప్రాజెక్టును రాష్ట్రం ఆమోదించింది. 2025 జనవరిలో రాష్ట్ర విద్యుత్ సంస్థ, NHPC ఏర్పాటు చేసిన ఉమ్మడి కంపెనీ దీన్ని రూపొందిస్తుంది. నిర్మాణం మొదలైనట్లు సమాచారం దొరకలేదు.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://powerline.net.in/2025/01/27/nhpc-and-apgenco-form-jv-to-develop-5-07-gw-psp-projects-in-andhra-pradesh/",
+     "publisher": "Power Line",
+     "date": "2025-01-27",
+     "type": "press"
+    },
+    {
+     "url": "https://d1iqs11s118g8j.cloudfront.net/uploads/index-docs/AP_Socio_Economic_Survey_2024_25.pdf",
+     "publisher": "Government of Andhra Pradesh, Planning Department",
+     "date": "2025-03",
+     "type": "official",
+     "page": 139
+    }
+   ]
+  },
+  {
+   "id": "p:rajupalem-psp",
+   "type": "project",
+   "checked": "2026-12-31",
+   "status": "approved",
+   "status_as_of": "2025-01-27",
+   "status_reason": "The state approved the project; a joint company is to prepare the detailed report. No start of building was found.",
+   "promoter": "Joint company of APGENCO and NHPC",
+   "timeline": [
+    {
+     "date": "2025-01",
+     "type": "milestone",
+     "text_en": "The state power company and NHPC form a joint company for five pumped storage projects.",
+     "text_te": "ఐదు పంప్డ్ స్టోరేజ్ ప్రాజెక్టుల కోసం రాష్ట్ర విద్యుత్ సంస్థ, NHPC ఉమ్మడి కంపెనీ ఏర్పాటు.",
+     "source_url": "https://powerline.net.in/2025/01/27/nhpc-and-apgenco-form-jv-to-develop-5-07-gw-psp-projects-in-andhra-pradesh/"
+    }
+   ],
+   "today_en": "The state has approved this pumped storage project of 800 MW. A joint company of the state power company and NHPC, formed in January 2025, is to study and plan it. No start of building was found.",
+   "today_te": "800 మెగావాట్ల ఈ పంప్డ్ స్టోరేజ్ ప్రాజెక్టును రాష్ట్రం ఆమోదించింది. 2025 జనవరిలో రాష్ట్ర విద్యుత్ సంస్థ, NHPC ఏర్పాటు చేసిన ఉమ్మడి కంపెనీ దీన్ని రూపొందిస్తుంది. నిర్మాణం మొదలైనట్లు సమాచారం దొరకలేదు.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://powerline.net.in/2025/01/27/nhpc-and-apgenco-form-jv-to-develop-5-07-gw-psp-projects-in-andhra-pradesh/",
+     "publisher": "Power Line",
+     "date": "2025-01-27",
+     "type": "press"
+    },
+    {
+     "url": "https://d1iqs11s118g8j.cloudfront.net/uploads/index-docs/AP_Socio_Economic_Survey_2024_25.pdf",
+     "publisher": "Government of Andhra Pradesh, Planning Department",
+     "date": "2025-03",
+     "type": "official",
+     "page": 139
+    }
+   ]
+  },
+  {
+   "id": "p:arcelormittal-nippon-steel-plant",
+   "type": "project",
+   "checked": "2026-12-31",
+   "money": [
+    {
+     "crore": 135964,
+     "what": "announced",
+     "as_of": "2026-03-23",
+     "source_url": "https://www.etvbharat.com/en/state/foundation-stone-laid-for-arcelormittal-steel-plant-in-rajayyapet-enn26032305071",
+     "text": "Both phases together."
+    },
+    {
+     "crore": 80000,
+     "what": "estimate",
+     "as_of": "2026-03-23",
+     "source_url": "https://www.etvbharat.com/en/state/foundation-stone-laid-for-arcelormittal-steel-plant-in-rajayyapet-enn26032305071",
+     "text": "First phase."
+    },
+    {
+     "crore": 69035,
+     "what": "announced",
+     "as_of": "2026-11",
+     "source_url": "https://apiic.in/wp-content/uploads/2026/11/Andhra-Pradesh-Investment-Progress-Report-2026.pdf",
+     "text": "Investment in the list of the state."
+    }
+   ],
+   "steps": [
+    {
+     "by": "2030",
+     "text_en": "Steel production is planned to begin around the turn of 2028 to 2029; the second blast furnace is to be ready by December 2030.",
+     "text_te": "ఉక్కు ఉత్పత్తి 2028 చివరి నుంచి 2029 మధ్య మొదలవ్వాలి; రెండో బ్లాస్ట్ ఫర్నేస్ 2030 డిసెంబర్ నాటికి సిద్ధం కావాలి.",
+     "source_url": "https://swarajyamag.com/amp/story/news-brief/foundation-laid-for-rs-136-lakh-crore-amns-steel-plant-in-andhra-pradesh-naidu-says-it-will-create-a-steel-city"
+    }
+   ],
+   "facts": [
+    {
+     "key": "area",
+     "value": 5465,
+     "unit": "acres",
+     "as_of": "2026-03-23",
+     "text": "Site for both phases.",
+     "source_url": "https://www.etvbharat.com/en/state/foundation-stone-laid-for-arcelormittal-steel-plant-in-rajayyapet-enn26032305071"
+    },
+    {
+     "key": "other",
+     "value": 11198,
+     "unit": "crore rupees",
+     "as_of": "2026-03-23",
+     "text": "Cost of the port planned for the plant.",
+     "source_url": "https://www.etvbharat.com/en/state/foundation-stone-laid-for-arcelormittal-steel-plant-in-rajayyapet-enn26032305071"
+    }
+   ],
+   "disagree": [
+    {
+     "topic_en": "Start of steel production",
+     "views": [
+      {
+       "text_en": "December 2028, the Chief Minister at the ceremony of March 2026.",
+       "source_url": "https://www.etvbharat.com/en/state/foundation-stone-laid-for-arcelormittal-steel-plant-in-rajayyapet-enn26032305071"
+      },
+      {
+       "text_en": "By 2029, in the same report.",
+       "source_url": "https://www.etvbharat.com/en/state/foundation-stone-laid-for-arcelormittal-steel-plant-in-rajayyapet-enn26032305071"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.etvbharat.com/en/state/foundation-stone-laid-for-arcelormittal-steel-plant-in-rajayyapet-enn26032305071",
+     "publisher": "ETV Bharat",
+     "date": "2026-03-23",
+     "type": "press"
+    },
+    {
+     "url": "https://swarajyamag.com/amp/story/news-brief/foundation-laid-for-rs-136-lakh-crore-amns-steel-plant-in-andhra-pradesh-naidu-says-it-will-create-a-steel-city",
+     "publisher": "Swarajya",
+     "date": "2026-03-24",
+     "type": "press"
+    },
+    {
+     "url": "https://apiic.in/wp-content/uploads/2026/11/Andhra-Pradesh-Investment-Progress-Report-2026.pdf",
+     "publisher": "Andhra Pradesh Industrial Infrastructure Corporation",
+     "date": "2026-11",
+     "type": "official",
+     "page": 6
+    }
+   ]
+  },
+  {
+   "id": "p:jsw-steel-plant",
+   "type": "project",
+   "checked": "2026-12-31",
+   "status": "construction",
+   "status_as_of": "2026-07-03",
+   "money": [
+    {
+     "crore": 16350,
+     "what": "announced",
+     "as_of": "2026-07-03",
+     "source_url": "https://www.outlookindia.com/national/andhra-pradesh-cm-launches-kadapa-steel-plant-construction-work-2",
+     "text": "Both phases, official release; the same figure stands in the state list."
+    },
+    {
+     "crore": 4500,
+     "what": "announced",
+     "as_of": "2026-07-03",
+     "source_url": "https://www.outlookindia.com/national/andhra-pradesh-cm-launches-kadapa-steel-plant-construction-work-2",
+     "text": "First phase."
+    },
+    {
+     "crore": 11850,
+     "what": "announced",
+     "as_of": "2026-07-03",
+     "source_url": "https://www.outlookindia.com/national/andhra-pradesh-cm-launches-kadapa-steel-plant-construction-work-2",
+     "text": "Second phase."
+    }
+   ],
+   "steps": [
+    {
+     "by": "2030",
+     "text_en": "Commercial production is to begin by March 2028.",
+     "text_te": "2028 మార్చి నాటికి వాణిజ్య ఉత్పత్తి మొదలవ్వాలి.",
+     "source_url": "https://www.outlookindia.com/national/andhra-pradesh-cm-launches-kadapa-steel-plant-construction-work-2"
+    }
+   ],
+   "disagree": [
+    {
+     "topic_en": "Total investment",
+     "views": [
+      {
+       "text_en": "₹16,350 crore: 4,500 crore first and 11,850 crore later, official release.",
+       "source_url": "https://www.outlookindia.com/national/andhra-pradesh-cm-launches-kadapa-steel-plant-construction-work-2"
+      },
+      {
+       "text_en": "₹36,350 crore, with 24,500 crore for the first phase.",
+       "source_url": "https://www.angelone.in/news/economy/andhra-pradesh-launches-construction-of-jsw-rayalaseema-steel-plant-in-kadapa-with-36-350-crore-outlay"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.outlookindia.com/national/andhra-pradesh-cm-launches-kadapa-steel-plant-construction-work-2",
+     "publisher": "Outlook India (official release)",
+     "date": "2026-07-03",
+     "type": "press"
+    },
+    {
+     "url": "https://www.angelone.in/news/economy/andhra-pradesh-launches-construction-of-jsw-rayalaseema-steel-plant-in-kadapa-with-36-350-crore-outlay",
+     "publisher": "Angel One",
+     "date": "2026-07-03",
+     "type": "press"
+    },
+    {
+     "url": "https://apiic.in/wp-content/uploads/2026/11/Andhra-Pradesh-Investment-Progress-Report-2026.pdf",
+     "publisher": "Andhra Pradesh Industrial Infrastructure Corporation",
+     "date": "2026-11",
+     "type": "official",
+     "page": 12
+    }
+   ]
+  },
+  {
+   "id": "p:lg-electronics-plant",
+   "type": "project",
+   "checked": "2026-12-31",
+   "steps": [
+    {
+     "by": "2030",
+     "text_en": "LG plans to finish the whole site by the financial year 2029-30.",
+     "text_te": "మొత్తం ఫ్యాక్టరీని 2029-30 ఆర్థిక సంవత్సరం నాటికి పూర్తి చేయాలని LG ప్రణాళిక.",
+     "source_url": "https://en.channeliam.com/2026/09/24/lg-electronics-sri-city-plant-production/"
+    }
+   ],
+   "facts": [
+    {
+     "key": "area",
+     "value": 247,
+     "unit": "acres",
+     "as_of": "2026-09-24",
+     "text": "Factory site.",
+     "source_url": "https://en.channeliam.com/2026/09/24/lg-electronics-sri-city-plant-production/"
+    },
+    {
+     "key": "jobs",
+     "value": 1495,
+     "unit": "people",
+     "as_of": "2026-09-24",
+     "text": "Direct jobs expected.",
+     "source_url": "https://en.channeliam.com/2026/09/24/lg-electronics-sri-city-plant-production/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://en.channeliam.com/2026/09/24/lg-electronics-sri-city-plant-production/",
+     "publisher": "Channel IAM",
+     "date": "2026-09-24",
+     "type": "press"
+    },
+    {
+     "url": "https://mbiz.heraldcorp.com/article/10906873",
+     "publisher": "The Herald Business",
+     "date": "2026-10-18",
+     "type": "press"
+    },
+    {
+     "url": "https://apiic.in/wp-content/uploads/2026/11/Andhra-Pradesh-Investment-Progress-Report-2026.pdf",
+     "publisher": "Andhra Pradesh Industrial Infrastructure Corporation",
+     "date": "2026-11",
+     "type": "official",
+     "page": "10, 30"
+    }
+   ]
+  },
+  {
+   "id": "p:bulk-drug-park",
+   "type": "project",
+   "checked": "2026-12-31",
+   "status": "construction",
+   "status_as_of": "2026-02-06",
+   "status_reason": "The Union ministry said on 6 February 2026 that the contracts for roads, power, water, drains and utility buildings were awarded and the work was going on.",
+   "money": [
+    {
+     "crore": 1000,
+     "what": "approved",
+     "as_of": "2026-02-06",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2224376",
+     "text": "Grant of the Union government for the shared facilities."
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-02-06",
+     "type": "milestone",
+     "text_en": "The Union ministry reports contracts awarded, the fence finished and a water pipeline being laid.",
+     "text_te": "కాంట్రాక్టులు ఇచ్చారని, కంచె పూర్తయిందని, నీటి పైప్‌లైన్ వేస్తున్నారని కేంద్ర శాఖ వెల్లడి.",
+     "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2224376"
+    }
+   ],
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2224376",
+     "publisher": "Press Information Bureau, Ministry of Chemicals and Fertilizers",
+     "date": "2026-02-06",
+     "type": "official"
+    },
+    {
+     "url": "https://d1iqs11s118g8j.cloudfront.net/uploads/index-docs/AP_Socio_Economic_Survey_2024_25.pdf",
+     "publisher": "Government of Andhra Pradesh, Planning Department",
+     "date": "2025-03",
+     "type": "official",
+     "page": 117
+    }
+   ]
+  },
+  {
+   "id": "p:sri-city-phase-2",
+   "type": "project",
+   "checked": "2026-12-31",
+   "status": "announced",
+   "status_as_of": "2026-11",
+   "status_reason": "The Chief Minister announced 6,000 acres in November 2025. No order that hands over the land was found.",
+   "timeline": [
+    {
+     "date": "2025-11-15",
+     "type": "milestone",
+     "text_en": "The Chief Minister announces 6,000 acres for the expansion.",
+     "text_te": "విస్తరణకు 6,000 ఎకరాలు ఇస్తామని ముఖ్యమంత్రి ప్రకటన.",
+     "source_url": "https://www.bizzbuzz.news/national/andhrapradesh/sri-city-to-get-6000-acres-for-expansion-as-a-model-global-hub-1377710"
+    }
+   ],
+   "today_en": "In November 2025 the Chief Minister announced 6,000 acres for the expansion of the industrial town. No page that we opened reports the handing over of this land.",
+   "today_te": "ఈ పారిశ్రామిక పట్టణం విస్తరణకు 6,000 ఎకరాలు ఇస్తామని 2025 నవంబర్‌లో ముఖ్యమంత్రి ప్రకటించారు. ఆ భూమి అప్పగించినట్లు చూసిన పేజీల్లో లేదు.",
+   "facts": [
+    {
+     "key": "area",
+     "value": 6000,
+     "unit": "acres",
+     "as_of": "2025-11-15",
+     "text": "Land announced for the expansion.",
+     "source_url": "https://www.bizzbuzz.news/national/andhrapradesh/sri-city-to-get-6000-acres-for-expansion-as-a-model-global-hub-1377710"
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://www.bizzbuzz.news/national/andhrapradesh/sri-city-to-get-6000-acres-for-expansion-as-a-model-global-hub-1377710",
+     "publisher": "Bizz Buzz",
+     "date": "2025-11-15",
+     "type": "press"
+    },
+    {
+     "url": "https://www.constructionworld.in/amp/policy-updates-and-economic-news/naidu-inaugurates-new-units-in-sri-city-clears-12-more-projects/81650",
+     "publisher": "Construction World",
+     "date": "2025-11",
+     "type": "press"
+    },
+    {
+     "url": "https://apiic.in/wp-content/uploads/2026/11/Andhra-Pradesh-Investment-Progress-Report-2026.pdf",
+     "publisher": "Andhra Pradesh Industrial Infrastructure Corporation",
+     "date": "2026-11",
+     "type": "official",
+     "page": 10
+    }
+   ]
+  },
+  {
+   "id": "p:indosol-solar-plant",
+   "type": "project",
+   "checked": "2026-12-31",
+   "status": "preparation",
+   "status_as_of": "2026-01-12",
+   "status_reason": "The state is acquiring land for the large plant. A pilot factory on about 114 acres was planned for the end of 2025; no page that we opened confirms its state, so the item is not put under construction.",
+   "timeline": [
+    {
+     "date": "2025-04-28",
+     "type": "milestone",
+     "text_en": "The company says it has about 114 acres for a first factory of 1 GW.",
+     "text_te": "1 గిగావాట్ మొదటి ఫ్యాక్టరీకి సుమారు 114 ఎకరాలు వచ్చాయని కంపెనీ వెల్లడి.",
+     "source_url": "https://www.projectstoday.com/News/Indosol-Solar-to-achieve-five-GW-ingot-to-module-manufacturing-capacity-in-2026"
+    },
+    {
+     "date": "2025-07",
+     "type": "milestone",
+     "text_en": "Farmers at Karedu object to the taking of farm land at a village meeting.",
+     "text_te": "కరేడు గ్రామసభలో సాగుభూమి సేకరణకు రైతుల అభ్యంతరం.",
+     "source_url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/tension-prevails-in-karedu-over-land-acquisition-for-solar-project-1889392"
+    }
+   ],
+   "today_en": "The state plans to acquire about 8,350 acres in Ulavapadu mandal for a very large solar equipment works. Farmers there oppose it. No newer report on the land or on the first factory was found.",
+   "today_te": "భారీ సౌర పరికరాల కర్మాగారం కోసం ఉలవపాడు మండలంలో సుమారు 8,350 ఎకరాలు సేకరించాలని రాష్ట్రం ప్రణాళిక. అక్కడి రైతులు వ్యతిరేకిస్తున్నారు. భూమిపై గానీ, మొదటి ఫ్యాక్టరీపై గానీ కొత్త సమాచారం దొరకలేదు.",
+   "future_en": "In April 2025 the company aimed at a yearly capacity of about 10 GW by early 2027 and named 30 GW as the full plan.",
+   "future_te": "2027 మొదట్లో ఏడాదికి సుమారు 10 గిగావాట్లు, మొత్తంగా 30 గిగావాట్లు అని కంపెనీ 2025 ఏప్రిల్‌లో చెప్పింది.",
+   "facts": [
+    {
+     "key": "area",
+     "value": 8348,
+     "unit": "acres",
+     "as_of": "2026-01-12",
+     "text": "Farm land that the state plans to acquire.",
+     "source_url": "https://www.barandbench.com/view-point/nellores-lesson-the-legal-dimensions-of-land-acquisition-for-industrial-purposes"
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/tension-prevails-in-karedu-over-land-acquisition-for-solar-project-1889392",
+     "publisher": "Deccan Chronicle",
+     "date": "2025-07",
+     "type": "press"
+    },
+    {
+     "url": "https://www.barandbench.com/view-point/nellores-lesson-the-legal-dimensions-of-land-acquisition-for-industrial-purposes",
+     "publisher": "Bar and Bench (opinion article)",
+     "date": "2026-01-12",
+     "type": "press"
+    },
+    {
+     "url": "https://www.projectstoday.com/News/Indosol-Solar-to-achieve-five-GW-ingot-to-module-manufacturing-capacity-in-2026",
+     "publisher": "Projects Today",
+     "date": "2025-04-28",
+     "type": "press"
+    },
+    {
+     "url": "https://apiic.in/wp-content/uploads/2026/11/Andhra-Pradesh-Investment-Progress-Report-2026.pdf",
+     "publisher": "Andhra Pradesh Industrial Infrastructure Corporation",
+     "date": "2026-11",
+     "type": "official",
+     "page": 8
+    }
+   ]
+  },
+  {
+   "id": "p:visakhapatnam-steel-plant",
+   "type": "project",
+   "checked": "2026-12-31",
+   "status": "operating",
+   "status_as_of": "2026-12-02",
+   "status_reason": "The plant is producing; a cash profit for November 2026 is reported.",
+   "timeline": [
+    {
+     "date": "2026-11",
+     "type": "milestone",
+     "text_en": "A cash profit of ₹11 crore is reported for the month.",
+     "text_te": "ఈ నెలలో ₹11 కోట్ల నగదు లాభం వచ్చినట్లు సమాచారం.",
+     "source_url": "https://www.uniindia.com/business-economy/business-ap-rinl-sribharat/264750"
+    }
+   ],
+   "facts": [
+    {
+     "key": "other",
+     "value": 11,
+     "unit": "crore rupees",
+     "as_of": "2026-11",
+     "text": "Cash profit of the month, named by the local member of parliament.",
+     "source_url": "https://www.uniindia.com/business-economy/business-ap-rinl-sribharat/264750"
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://www.uniindia.com/business-economy/business-ap-rinl-sribharat/264750",
+     "publisher": "United News of India",
+     "date": "2026-12-02",
+     "type": "press"
+    },
+    {
+     "url": "https://thesouthfirst.com/andhrapradesh/after-years-of-losses-centres-support-returns-vizag-steel-plant-to-profitability",
+     "publisher": "The South First",
+     "date": "2026-02-05",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "id": "p:kia-penukonda",
+   "type": "project",
+   "checked": "2026-12-31",
+   "sources": [
+    {
+     "url": "https://www.autocarindia.com/car-news/kia-to-establish-second-india-manufacturing-facility-in-andhra-pradesh-441316",
+     "publisher": "Autocar India",
+     "date": "2026-11-12",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "id": "p:kia-second-plant",
+   "type": "project",
+   "checked": "2026-12-31",
+   "steps": [
+    {
+     "by": "2030",
+     "text_en": "Production is to begin in early 2030.",
+     "text_te": "2030 మొదట్లో ఉత్పత్తి మొదలవ్వాలి.",
+     "source_url": "https://www.autocarindia.com/car-news/kia-to-establish-second-india-manufacturing-facility-in-andhra-pradesh-441316"
+    }
+   ],
+   "facts": [
+    {
+     "key": "area",
+     "value": 465,
+     "unit": "acres",
+     "as_of": "2026-11-12",
+     "text": "Site for the factory and its suppliers.",
+     "source_url": "https://www.autocarindia.com/car-news/kia-to-establish-second-india-manufacturing-facility-in-andhra-pradesh-441316"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.autocarindia.com/car-news/kia-to-establish-second-india-manufacturing-facility-in-andhra-pradesh-441316",
+     "publisher": "Autocar India",
+     "date": "2026-11-12",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "id": "p:raiden-infotech-india",
+   "type": "project",
+   "checked": "2026-12-31",
+   "timeline": [
+    {
+     "date": "2026-12-01",
+     "type": "milestone",
+     "text_en": "Google announces a factory that assembles AI computers and a logistics hub in the state.",
+     "text_te": "రాష్ట్రంలో AI కంప్యూటర్ల అసెంబ్లీ కేంద్రం, లాజిస్టిక్స్ హబ్ ఏర్పాటు చేస్తామని Google ప్రకటన.",
+     "source_url": "https://yourstory.com/2026/12/-google-to-build-ai-hardware-integration-facility-logistics-hub-in-andhra-pradesh"
+    }
+   ],
+   "steps": [
+    {
+     "by": "2030",
+     "text_en": "The first campuses are to open by July 2028.",
+     "text_te": "మొదటి క్యాంపస్‌లు 2028 జూలై నాటికి ప్రారంభం కావాలి.",
+     "source_url": "https://www.outlookbusiness.com/deeptech/tech/google-to-invest-10-bn-in-building-1-gw-data-centre-cluster-at-visakhapatnam"
+    }
+   ],
+   "facts": [
+    {
+     "key": "other",
+     "value": 17700,
+     "unit": "crore rupees",
+     "as_of": "2026-10-16",
+     "text": "Value of the campus at Adavivaram whose clearance is before the National Green Tribunal.",
+     "source_url": "https://www.barandbench.com/news/litigation/ngt-seeks-centres-response-to-plea-against-clearance-for-google-adanis-17700-crore-vizag-data-centre"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://yourstory.com/2026/12/-google-to-build-ai-hardware-integration-facility-logistics-hub-in-andhra-pradesh",
+     "publisher": "YourStory",
+     "date": "2026-12-01",
+     "type": "press"
+    },
+    {
+     "url": "https://www.barandbench.com/news/litigation/ngt-seeks-centres-response-to-plea-against-clearance-for-google-adanis-17700-crore-vizag-data-centre",
+     "publisher": "Bar and Bench",
+     "date": "2026-10-16",
+     "type": "press"
+    },
+    {
+     "url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/ap-government-okays-lease-of-land-in-vizag-for-adani-hyperscale-data-centre-1981218",
+     "publisher": "Deccan Chronicle",
+     "date": "2026-08-21",
+     "type": "press"
+    },
+    {
+     "url": "https://www.outlookbusiness.com/deeptech/tech/google-to-invest-10-bn-in-building-1-gw-data-centre-cluster-at-visakhapatnam",
+     "publisher": "Outlook Business",
+     "date": "2025-10",
+     "type": "press"
+    },
+    {
+     "url": "https://apiic.in/wp-content/uploads/2026/11/Andhra-Pradesh-Investment-Progress-Report-2026.pdf",
+     "publisher": "Andhra Pradesh Industrial Infrastructure Corporation",
+     "date": "2026-11",
+     "type": "official",
+     "page": "14, 32"
+    }
+   ]
+  },
+  {
+   "id": "p:sify-data-centre",
+   "type": "project",
+   "checked": "2026-12-31",
+   "sources": [
+    {
+     "url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/ap-approves-sifys-rs-15266-crore-data-centre-expansion-clears-3-other-tech-projects-1967167",
+     "publisher": "Deccan Chronicle",
+     "date": "2026-06-29",
+     "type": "press"
+    },
+    {
+     "url": "https://tradebrains.in/money/6-major-data-centre-investments-turning-vizag-into-andhra-pradeshs-ai-capital-key-areas-in-focus/",
+     "publisher": "Trade Brains",
+     "date": "2026-07-28",
+     "type": "press"
+    },
+    {
+     "url": "https://apiic.in/wp-content/uploads/2026/11/Andhra-Pradesh-Investment-Progress-Report-2026.pdf",
+     "publisher": "Andhra Pradesh Industrial Infrastructure Corporation",
+     "date": "2026-11",
+     "type": "official",
+     "page": "14, 32"
+    }
+   ]
+  },
+  {
+   "id": "p:data-centre-holdings-india",
+   "type": "project",
+   "checked": "2026-12-31",
+   "sources": [
+    {
+     "url": "https://tradebrains.in/money/6-major-data-centre-investments-turning-vizag-into-andhra-pradeshs-ai-capital-key-areas-in-focus/",
+     "publisher": "Trade Brains",
+     "date": "2026-07-28",
+     "type": "press"
+    },
+    {
+     "url": "https://apiic.in/wp-content/uploads/2026/11/Andhra-Pradesh-Investment-Progress-Report-2026.pdf",
+     "publisher": "Andhra Pradesh Industrial Infrastructure Corporation",
+     "date": "2026-11",
+     "type": "official",
+     "page": 14
+    }
+   ]
+  },
+  {
+   "id": "p:reliance-industries",
+   "type": "project",
+   "checked": "2026-12-31",
+   "sources": [
+    {
+     "url": "https://www.dqindia.com/data-and-ai/reliances-108-lakh-cr-andhra-ai-data-centre-gets-854acre-approval-11862910",
+     "publisher": "Dataquest India",
+     "date": "2026-05-23",
+     "type": "press"
+    },
+    {
+     "url": "https://apiic.in/wp-content/uploads/2026/11/Andhra-Pradesh-Investment-Progress-Report-2026.pdf",
+     "publisher": "Andhra Pradesh Industrial Infrastructure Corporation",
+     "date": "2026-11",
+     "type": "official",
+     "page": 16
+    }
+   ]
+  },
+  {
+   "id": "p:syrma-sgs-technology",
+   "type": "project",
+   "checked": "2026-12-31",
+   "status": "construction",
+   "status_as_of": "2026-12-20",
+   "money": [
+    {
+     "crore": 1076,
+     "what": "announced",
+     "as_of": "2026-12-20",
+     "source_url": "https://yourstory.com/2026/12/andhra-pradesh-to-build-indias-largest-electronics-components-plant",
+     "text": "Factory for printed circuit boards at Naidupeta."
+    }
+   ],
+   "target": {
+    "date": "2027-04",
+    "source_url": "https://yourstory.com/2026/12/andhra-pradesh-to-build-indias-largest-electronics-components-plant"
+   },
+   "steps": [
+    {
+     "by": "2027",
+     "text_en": "Commercial production is to begin in April 2027.",
+     "text_te": "2027 ఏప్రిల్‌లో వాణిజ్య ఉత్పత్తి మొదలవ్వాలి.",
+     "source_url": "https://yourstory.com/2026/12/andhra-pradesh-to-build-indias-largest-electronics-components-plant"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://yourstory.com/2026/12/andhra-pradesh-to-build-indias-largest-electronics-components-plant",
+     "publisher": "YourStory",
+     "date": "2026-12-20",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "id": "p:reliance-consumer-products-2",
+   "type": "project",
+   "checked": "2026-12-31",
+   "status": "operating",
+   "status_as_of": "2026-11-22",
+   "status_reason": "The Hans India reports that the plant at Orvakal was commissioned about 12 months after the foundation stone; the headline of its related report gives ₹1,622 crore for the Kurnool beverage plant.",
+   "place": "Orvakal, Kurnool district",
+   "timeline": [
+    {
+     "date": "2026-11",
+     "type": "completed",
+     "text_en": "The drinks factory at Orvakal is reported as commissioned.",
+     "text_te": "ఓర్వకల్లు పానీయాల ఫ్యాక్టరీ ప్రారంభమైనట్లు సమాచారం.",
+     "source_url": "https://www.thehansindia.com/amp/news/cities/amaravati/within-12-months-of-laying-foundation-reliance-opens-asias-largest-beverage-plant-in-kurnool-1144570"
+    }
+   ],
+   "today_en": "The drinks factory at Orvakal was reported as opened in November 2026, about a year after the foundation stone.",
+   "today_te": "శంకుస్థాపన జరిగిన ఏడాదిలోపే, 2026 నవంబర్‌లో ఓర్వకల్లు పానీయాల ఫ్యాక్టరీ ప్రారంభమైనట్లు సమాచారం.",
+   "facts": [
+    {
+     "key": "jobs",
+     "value": 1200,
+     "unit": "people",
+     "as_of": "2026-11-22",
+     "text": "Direct jobs named by the minister.",
+     "source_url": "https://www.thehansindia.com/amp/news/cities/amaravati/within-12-months-of-laying-foundation-reliance-opens-asias-largest-beverage-plant-in-kurnool-1144570"
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://www.thehansindia.com/amp/news/cities/amaravati/within-12-months-of-laying-foundation-reliance-opens-asias-largest-beverage-plant-in-kurnool-1144570",
+     "publisher": "The Hans India",
+     "date": "2026-11-22",
+     "type": "press"
+    },
+    {
+     "url": "https://apiic.in/wp-content/uploads/2026/11/Andhra-Pradesh-Investment-Progress-Report-2026.pdf",
+     "publisher": "Andhra Pradesh Industrial Infrastructure Corporation",
+     "date": "2026-11",
+     "type": "official",
+     "page": "16, 33"
     }
    ]
   }

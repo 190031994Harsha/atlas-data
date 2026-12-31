@@ -463,6 +463,10 @@ class Round:
             if not fresh and status != e["status"]:
                 self.say(e, "status", e["status"], e["status_as_of"], "->", status, as_of, "" if x.get("today_en") else "| the text of the card is still the older one: read it")
             e["status"], e["status_as_of"] = status, as_of
+            paper = next((s["url"] for s in x["sources"] if s.get("date") == as_of and "wikipedia" not in s["url"]), None)
+            e.pop("status_source", None)
+            if paper:
+                e["status_source"] = src(paper)  # the paper of that day; "What changed" names it
             e["confidence"] = x.get("confidence") or e.get("confidence") or "low"
             e["rests_on_wikipedia"] = wiki_only(x, status) or None
             if listed:

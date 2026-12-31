@@ -1097,5 +1097,6 @@
 "p:gooty-rail-flyover":{"name":"South Central Railway- Rail over Rail double line flyover at Gooty 12 km PB34/CR/2023-24","district":"d:502","kind":"rail","sec":"central"},
 "p:yerpedu-pudi-bypass-line":{"name":"South Central Railway- Bypass line between Yerpedu and Pudi stations 25.36 km PB34/CR/2023-24","district":"d:752","kind":"rail","sec":"central"},
 "p:visakhapatnam-gopalapatnam-third-fourth-line":{"name":"3rd & 4 th line between Visakhapatnam - Gopalapatam 15.31 km PB73/2023-24/NR","district":"d:520","kind":"rail","sec":"central"},
-"p:bhadrak-vizianagaram-third-line":{"name":"Bhadrak-Vizianagaram - 3rd line in balance section 525 km","district":"d:521","kind":"rail","sec":"central"}
+"p:bhadrak-vizianagaram-third-line":{"name":"Bhadrak-Vizianagaram - 3rd line in balance section 525 km","district":"d:521","kind":"rail","sec":"central"},
+"p:hyderabad-vijayawada-nh-65-six-lanes":{"name":"Hyderabad–Vijayawada highway NH-65: six lanes","district":"d:749","kind":"road","sec":"opened"}
 }

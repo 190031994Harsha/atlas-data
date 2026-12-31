@@ -192,7 +192,7 @@ def disagreements(e, who):
         shown = {(f["value"], f["source"]) for f in e.get("facts") or []}
         for v in d["views"]:
             source, topic, day = v["source"], d["topic"], who(v["source"])[1]
-            if v in now or not day or source == ST or any(s == source and isinstance(x, (int, float)) and v["text"]["en"].startswith(f"{x:,.0f}:") for x, s in shown):
+            if v in now or not day or source in (ST, MO) or any(s == source and isinstance(x, (int, float)) and v["text"]["en"].startswith(f"{x:,.0f}:") for x, s in shown):
                 continue  # still a view, undated, or already a figure of the entry
             text = {k: f"{topic[k]}{'' if topic[k].endswith('?') else ':'} {v['text'][k]}" for k in ("en", "te") if topic.get(k) and v["text"].get(k)}
             e["timeline"].append({"date": day, "type": "other", "text": text, "source": source})
@@ -263,6 +263,8 @@ def check_row(e):
 def index_row(e):
     pr, t, c = e.get("progress") or [], e.get("target") or {}, cost_of(e)
     first_of = lambda k: next((x["date"] for x in e["timeline"] if x["type"] == k), None)  # noqa: E731
+    if e["sec"] == "list":  # the sum of the state's own list, so that rows and totals agree; other sums stand in the card
+        c = cost_of(e, ("announced",)) or c
     row = {"id": e["id"], "name": e["name"], "kind": e["kind"], "status": e["status"], "at": e["at"], "position": e["position"], "district": e["district"], "percent": pr[-1]["percent"] if pr else None, "crore": c and c["crore"],
            "target": t.get("date"), "late_months": e.get("late_months") if e["status"] not in ("operating", "cancelled") else None, "confidence": e["confidence"], "sec": e["sec"], "as_of": e["status_as_of"], "start": first_of("started"), "done": e.get("completed_on") if e.get("completed") else first_of("completed"), "completed": e.get("completed"), "first": t.get("first_target"),
            "steps": sorted({int(s["by"][:4]) for s in e.get("steps") or []}) or None, "word": e.get("word"), "flag": e.get("flag"), "passed": e.get("passed"), "checked": e.get("checked"), "group": e.get("group"), "districts": e.get("districts"), "also": e.get("also") or None}
