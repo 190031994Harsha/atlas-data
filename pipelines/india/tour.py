@@ -25,7 +25,7 @@ STEPS = [
     step(("What is being built", "ఏం కడుతున్నారు?"), ("Railways, roads, ports, dams: touch a sign and see the stage, the money and the promised date, each with its source.", "రైలు మార్గాలు, రోడ్లు, ఓడరేవులు, డ్యామ్‌లు: ఒక గుర్తును తాకండి. పని ఏ దశలో ఉందో, ఎంత ఖర్చో, గడువు ఎప్పుడో ఆధారంతో సహా కనిపిస్తాయి."), [80.5, 20.5], 3.8, 30, 0, ["src:mospi-2026-10"], projects=True),
     step(("And home", "ఇక మన ఊరికి"), ("Andhra Pradesh is one of the 36, and the one this atlas knows best. Go closer: every district, mandal and village has its page.", "36లో ఆంధ్రప్రదేశ్ ఒకటి; ఈ అట్లాస్‌కు బాగా తెలిసినది ఇదే. దగ్గరకు రండి: ప్రతి జిల్లాకు, మండలానికి, ఊరికి ఒక పేజీ ఉంది."), [80.7, 15.9], 6.4, 40, 0, ["src:wikipedia-units"]),
 ]
-TOUR = {"id": "india", "title": {"en": "India in three minutes", "te": "మూడు నిమిషాల్లో భారత్"}, "text": {"en": "From ice towers in Ladakh to islands where Telugu is spoken.", "te": "లడఖ్ మంచు స్తూపాల నుంచి తెలుగు వినిపించే దీవుల దాకా."}, "steps": STEPS}
+TOUR = {"id": "india", "title": {"en": "India in three minutes", "te": "మూడు నిమిషాల్లో భారతదేశం"}, "text": {"en": "From ice towers in Ladakh to islands where Telugu is spoken.", "te": "లడఖ్ మంచు స్తూపాల నుంచి తెలుగు వినిపించే దీవుల దాకా."}, "steps": STEPS}
 dump = lambda p, x: p.write_text(json.dumps(x, ensure_ascii=False, separators=(",", ":")), "utf-8")
 dump(OUT / "india.json", TOUR)
 index = json.loads((OUT / "index.json").read_text("utf-8")); line = {"id": "india", "title": TOUR["title"], "text": TOUR["text"], "steps": len(STEPS), "minutes": 3}
