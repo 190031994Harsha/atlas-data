@@ -1,0 +1,92 @@
+[
+ {
+  "n": 0,
+  "url": "https://smartnet.niua.org/sites/default/files/webform/ANNEXURE-2%20(EX%20SYSTEM).pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 612840,
+  "text": 54342
+ },
+ {
+  "n": 1,
+  "url": "https://en.wikipedia.org/wiki/Subbayya_Gari_Hotel",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 109280,
+  "text": 8798
+ },
+ {
+  "n": 2,
+  "url": "https://smartnet.niua.org/sites/default/files/resources/Kakinada_projects.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 389526,
+  "text": 11088
+ },
+ {
+  "n": 3,
+  "url": "https://deccanchronicle.com/nation/current-affairs/180918/kakinada-glass-bridge-ready-for-launch.html",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 366556,
+  "text": 3929
+ },
+ {
+  "n": 4,
+  "url": "https://lighthouse.nic.in/vishakhapatnam/vakalapudi-lighthouse",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 45295,
+  "text": 3544
+ },
+ {
+  "n": 5,
+  "url": "https://www.thehansindia.com/andhra-pradesh/kakinada-construction-of-park-in-vinayaka-sagar-triggers-row-632966",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 908837,
+  "text": 5505
+ },
+ {
+  "n": 6,
+  "url": "https://kakinada.ap.gov.in/history/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 134433,
+  "text": 4999
+ },
+ {
+  "n": 7,
+  "url": "https://en.wikipedia.org/wiki/Jawaharlal_Nehru_Technological_University,_Kakinada",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 152572,
+  "text": 12004
+ },
+ {
+  "n": 8,
+  "url": "https://en.wikipedia.org/wiki/Kakinada_Port_railway_station",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 203354,
+  "text": 14423
+ },
+ {
+  "n": 9,
+  "url": "https://www.jntuk.edu.in/about-us/",
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "n": 10,
+  "url": "https://kakinada.ap.gov.in/tourism/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 143630,
+  "text": 7544
+ },
+ {
+  "n": 11,
+  "url": "https://www.wikiwand.com/en/articles/Coconada",
+  "error": "http 403"
+ }
+]
