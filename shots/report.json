@@ -1,0 +1,127 @@
+[
+ {
+  "name": "06-state-phone",
+  "ready": true,
+  "readyMs": 5479,
+  "megabytes": 4.66,
+  "kilobytes": {
+   "localhost:4173": 4389,
+   "gibs.earthdata.nasa.gov": 275
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "CHK0|{\"zoom\":4.98,\"marks\":0,\"real\":0,\"all\":0,\"groups\":{},\"nameOverBody\":0,\"pairs\":[],\"bodyOverBody\":0,\"names\":14,\"by\":{\"state-names\":8,\"india-names\":6},\"flat\":[],\"solid\":0,\"missing\":[],\"extra\":[],\"chip\":\"\",\"hid\":true}"
+  ]
+ },
+ {
+  "name": "14-north-coast-8-phone-te",
+  "ready": true,
+  "readyMs": 7057,
+  "megabytes": 5.95,
+  "kilobytes": {
+   "localhost:4173": 5345,
+   "gibs.earthdata.nasa.gov": 73,
+   "tiles.maps.eox.at": 194,
+   "tiles.mapterhorn.com": 344
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "CHK0|{\"zoom\":8,\"marks\":8,\"real\":8,\"all\":68,\"groups\":{\"landmarks\":3,\"projects\":4,\"sights\":1},\"nameOverBody\":0,\"pairs\":[],\"bodyOverBody\":0,\"names\":10,\"by\":{\"base-label-city\":3,\"solid-names\":2,\"units-district-name\":3,\"india-names\":2},\"flat\":[[\"projects-pin\",4],[\"travel-sights\",",
+   "CHK1|1]],\"solid\":3,\"missing\":[],\"extra\":[],\"chip\":\"68\u0c32\u0c4b 8 \u0c1a\u0c42\u0c2a\u0c3e\u0c02 \u00b7 \u0c1c\u0c3e\u0c2c\u0c3f\u0c24\u0c3e\",\"hid\":false}"
+  ]
+ },
+ {
+  "name": "07-state-phone-te",
+  "ready": true,
+  "readyMs": 6310,
+  "megabytes": 5.41,
+  "kilobytes": {
+   "localhost:4173": 5129,
+   "gibs.earthdata.nasa.gov": 283
+  },
+  "errors": [
+   "module did not start space Error: no answer within 10 s\n    at http://localhost:4173/assets/index-Cs1FLPmZ.js:976:28184",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "CHK0|{\"zoom\":5.6,\"marks\":8,\"real\":8,\"all\":76,\"groups\":{\"landmarks\":5,\"projects\":3},\"nameOverBody\":4,\"pairs\":[[\"projects-far\",\"l:godavari-arch-bridge\",[265,335,311,380],[275,339,320,386]],[\"projects-far\",\"l:srisailam-dam\",[38,409,85,457],[82,383,128,427]],[\"projects-far\",\"l:k",
+   "CHK1|onda-reddy-fort\",[38,409,85,457],[26,400,64,438]],[\"projects-far\",\"l:tirumala\",[84,478,133,527],[108,519,151,560]]],\"bodyOverBody\":0,\"names\":28,\"by\":{\"state-names\":8,\"base-label-city\":1,\"india-names\":14,\"projects-far\":5},\"flat\":[[\"projects-far\",8]],\"solid\":0,\"missing\":[",
+   "CHK2|\"l:tirumala\",\"l:kanaka-durga\",\"l:srisailam-dam\",\"l:konda-reddy-fort\",\"l:godavari-arch-bridge\",\"p:nadikude-srikalahasti-line\"],\"extra\":[\"p:kurnool-ultra-mega-solar-park\",\"p:blr-vijayawada-4\",\"p:sri-city\",\"p:amaravati-capital-city\",\"p:polavaram\",\"p:kadapa-orampadu-road\"],",
+   "CHK3|\"chip\":\"76\u0c32\u0c4b 8 \u0c1a\u0c42\u0c2a\u0c3e\u0c02 \u00b7 \u0c1c\u0c3e\u0c2c\u0c3f\u0c24\u0c3e\",\"hid\":false}"
+  ]
+ },
+ {
+  "name": "15-rayalaseema-8",
+  "ready": true,
+  "readyMs": 7510,
+  "megabytes": 8.62,
+  "kilobytes": {
+   "localhost:4173": 6595,
+   "gibs.earthdata.nasa.gov": 322,
+   "tiles.maps.eox.at": 597,
+   "tiles.mapterhorn.com": 1110
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "CHK0|{\"zoom\":8,\"marks\":16,\"real\":16,\"all\":218,\"groups\":{\"landmarks\":6,\"projects\":6,\"districts\":2,\"sights\":2},\"nameOverBody\":1,\"pairs\":[[\"projects-alone\",\"l:kanaka-durga\",[1136,101,1168,133],[1146,74,1210,132]]],\"bodyOverBody\":0,\"names\":59,\"by\":{\"base-label-city\":23,\"units-di",
+   "CHK1|strict-name\":10,\"india-names\":12,\"base-label-shield\":5,\"projects-district\":2,\"projects-alone\":2,\"projects-pin\":5},\"flat\":[[\"projects-pin\",9],[\"projects-alone\",3],[\"projects-district\",2],[\"travel-sights\",2]],\"solid\":0,\"missing\":[\"l:tirumala\",\"l:kanaka-durga\",\"l:srisailam",
+   "CHK2|-dam\",\"l:konda-reddy-fort\",\"l:gandikota\",\"l:nagarjuna-sagar-dam\",\"d:754\",\"o:n4523782074\",\"o:n732234962\"],\"extra\":[\"p:blr-vijayawada-14\",\"p:blr-vijayawada-4\",\"p:blr-vijayawada-5\",\"p:blr-vijayawada-6\",\"p:blr-vijayawada-9\",\"p:amaravati-capital-city\",\"d:517\",\"wd:Q2767976\",\"",
+   "CHK3|o:r21203626\"],\"chip\":\"16 of 218 shown \u00b7 list\",\"hid\":false}"
+  ]
+ },
+ {
+  "name": "11-krishna-7",
+  "ready": true,
+  "readyMs": 8247,
+  "megabytes": 7.79,
+  "kilobytes": {
+   "localhost:4173": 6615,
+   "gibs.earthdata.nasa.gov": 399,
+   "tiles.maps.eox.at": 525,
+   "tiles.mapterhorn.com": 254
+  },
+  "errors": [
+   "module did not start base Error: no answer within 3 s\n    at http://localhost:4173/assets/index-Cs1FLPmZ.js:976:28184",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "CHK0|{\"zoom\":7.2,\"marks\":16,\"real\":16,\"all\":66,\"groups\":{\"landmarks\":10,\"projects\":6},\"nameOverBody\":1,\"pairs\":[[\"solid-names\",\"l:araku-museum\",[965,137,1057,153],[983,148,1044,207]]],\"bodyOverBody\":0,\"names\":57,\"by\":{\"base-label-city\":13,\"base-label-first\":1,\"solid-names\":5",
+   "CHK1|,\"units-district-name\":13,\"india-names\":25},\"flat\":[[\"projects-far\",6]],\"solid\":11,\"missing\":[],\"extra\":[],\"chip\":\"16 of 66 shown \u00b7 list\",\"hid\":false}"
+  ]
+ },
+ {
+  "name": "16-godavari-8-night",
+  "ready": true,
+  "readyMs": 8817,
+  "megabytes": 8.84,
+  "kilobytes": {
+   "localhost:4173": 5910,
+   "gibs.earthdata.nasa.gov": 1570,
+   "tiles.maps.eox.at": 407,
+   "tiles.mapterhorn.com": 955
+  },
+  "errors": [
+   "module did not start base Error: no answer within 3 s\n    at http://localhost:4173/assets/index-Cs1FLPmZ.js:976:28184",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)",
+   "CHK0|{\"zoom\":8,\"marks\":16,\"real\":16,\"all\":159,\"groups\":{\"landmarks\":6,\"projects\":6,\"districts\":2,\"sights\":2},\"nameOverBody\":9,\"pairs\":[[\"units-district-name\",\"d:745\",[775,150,865,181],[769,146,871,186]],[\"units-district-name\",\"p:balewadi-data-centre-makavarapalem\",[897,257,9",
+   "CHK1|58,275],[870,228,901,259]],[\"units-district-name\",\"d:743\",[1002,79,1079,108],[989,73,1092,113]],[\"units-district-name\",\"l:godavari-arch-bridge\",[556,364,640,383],[550,302,624,376]],[\"projects-district\",\"p:balewadi-data-centre-makavarapalem\",[891,218,964,245],[870,228,90",
+   "CHK2|1,259]],[\"projects-district\",\"p:balewadi-data-centre-makavarapalem\",[887,216,968,247],[870,228,901,259]]],\"bodyOverBody\":0,\"names\":34,\"by\":{\"base-label-city\":10,\"units-district-name\":8,\"india-names\":3,\"projects-district\":4,\"projects-alone\":5,\"projects-pin\":4},\"flat\":[[\"",
+   "CHK3|projects-pin\",7],[\"projects-alone\",5],[\"projects-district\",2],[\"travel-sights\",2]],\"solid\":0,\"missing\":[\"l:simhachalam\",\"l:arasavalli\",\"l:godavari-arch-bridge\",\"l:annavaram\",\"l:dwaraka-tirumala\",\"l:machilipatnam-lighthouse\",\"p:ntpc-green-hydrogen-hub-pudimadaka\",\"p:raip",
+   "CHK4|ur-vizag-1\",\"p:balewadi-data-centre-makavarapalem\",\"d:745\",\"d:743\",\"wd:Q7559215\"],\"extra\":[\"p:khammam-devarapalle-3\",\"p:vakalapudi-annavaram-road\",\"p:samarlakota-achampeta-road\",\"p:rajahmundry-airport-terminal\",\"p:losari-machavaram-road\",\"p:bhogapuram-airport\",\"p:visakh",
+   "CHK5|apatnam-steel-plant\",\"p:polavaram\",\"p:machilipatnam-port\",\"d:744\",\"d:521\",\"wd:Q24283708\"],\"chip\":\"16 of 159 shown \u00b7 list\",\"hid\":false}"
+  ]
+ },
+ {
+  "name": "13-north-coast-8",
+  "ready": true,
+  "readyMs": 5580,
+  "megabytes": 8.15,
+  "kilobytes": {
+   "localhost:4173": 6003,
+   "gibs.earthdata.nasa.gov": 286,
+   "tiles.maps.eox.at": 482,
+   "tiles.mapterhorn.com": 1376
+  },
+  "errors": [
+   "module did not start space Error: no answer within 10 s\n    at http://localhost:4173/assets/index-Cs1FLPmZ.js:976:28184",
+   "CHK0|\"no order\"",
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ }
+]
