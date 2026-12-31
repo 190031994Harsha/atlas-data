@@ -9,18 +9,8 @@
     81.99779,
     16.57983
    ],
-   "by": "a2"
-  },
-  {
-   "id": "ov:0473d4f8-a93d-4056-8583-885fbc4515cb",
-   "en": "Clock Tower Centre",
-   "te": "గడియార స్తంభం సెంటర్",
-   "k": "circle",
-   "at": [
-    82.00329,
-    16.57751
-   ],
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   },
   {
    "id": "o:n10833897324",
@@ -30,7 +20,8 @@
     82.01844,
     16.58551
    ],
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   },
   {
    "id": "o:n2790256731",
@@ -41,7 +32,8 @@
     82.00859,
     16.58758
    ],
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   },
   {
    "id": "o:n6768492124",
@@ -51,7 +43,8 @@
     82.02242,
     16.59112
    ],
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   },
   {
    "id": "o:w274261321",
@@ -62,7 +55,8 @@
     82.00763,
     16.5875
    ],
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   },
   {
    "id": "o:w269252848",
@@ -73,7 +67,8 @@
     81.99712,
     16.56768
    ],
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   },
   {
    "id": "o:w942546129",
@@ -84,7 +79,8 @@
     82.01247,
     16.5745
    ],
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   },
   {
    "id": "o:w274252088",
@@ -94,7 +90,8 @@
     82.01187,
     16.59826
    ],
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   },
   {
    "id": "o:w274252745",
@@ -104,7 +101,8 @@
     82.01248,
     16.59766
    ],
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   },
   {
    "id": "o:n14049203938",
@@ -115,7 +113,8 @@
     82.0018,
     16.57054
    ],
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   },
   {
    "id": "o:w1324891498",
@@ -126,7 +125,8 @@
     82.00505,
     16.57431
    ],
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   },
   {
    "id": "o:n2784797875",
@@ -137,7 +137,8 @@
     82.01283,
     16.58054
    ],
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   },
   {
    "id": "o:n3407003837",
@@ -148,7 +149,8 @@
     82.00246,
     16.57282
    ],
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   },
   {
    "id": "o:n3406971303",
@@ -159,7 +161,8 @@
     82.00203,
     16.56978
    ],
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   }
  ],
  "quarters": [
@@ -170,7 +173,8 @@
     81.97926,
     16.54828
    ],
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   },
   {
    "en": "Indupalle",
@@ -179,7 +183,8 @@
     81.97802,
     16.57185
    ],
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   },
   {
    "en": "Nadipudi",
@@ -188,7 +193,8 @@
     81.98139,
     16.60486
    ],
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   },
   {
    "en": "Sakuru",
@@ -197,7 +203,8 @@
     81.97199,
     16.57139
    ],
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   },
   {
    "en": "A. Vemavaram",
@@ -206,7 +213,8 @@
     82.01839,
     16.61044
    ],
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   },
   {
    "en": "Vanne Chintalapudi",
@@ -215,7 +223,8 @@
     82.03837,
     16.55797
    ],
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   },
   {
    "en": "Kamanagaruvu",
@@ -223,7 +232,8 @@
     82.03478,
     16.57619
    ],
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   },
   {
    "en": "Perurupeta",
@@ -231,7 +241,8 @@
     81.9904,
     16.54757
    ],
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   }
  ],
  "facts": [
@@ -241,7 +252,8 @@
    "as_of": "2026",
    "kind": "reported",
    "page": 0,
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   },
   {
    "en": "In Konaseema district coconut is grown in 316 villages, on 96,336 acres.",
@@ -249,7 +261,8 @@
    "as_of": "2026",
    "kind": "official",
    "page": 1,
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   },
   {
    "en": "SKBR College was founded in 1951. It is the oldest college in Konaseema.",
@@ -257,7 +270,8 @@
    "as_of": "1951",
    "kind": "reported",
    "page": 0,
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   }
  ],
  "projects": [
@@ -287,12 +301,12 @@
   },
   {
    "title": {
-    "en": "Clock Tower Centre",
-    "te": "గడియార స్తంభం సెంటర్"
+    "en": "In the middle of the town",
+    "te": "ఊరి మధ్యలో"
    },
    "text": {
-    "en": "Several streets of the town meet at this crossing. It is called the Clock Tower Centre.",
-    "te": "ఊళ్లోని పలు వీధులు ఈ కూడలిలో కలుస్తాయి. దీన్ని గడియార స్తంభం సెంటర్ అంటారు."
+    "en": "Several streets of the town meet at this crossing.",
+    "te": "ఊళ్లోని పలు వీధులు ఈ కూడలిలో కలుస్తాయి."
    },
    "at": [
     82.0033,
@@ -302,10 +316,8 @@
    "pitch": 55,
    "bearing": 0,
    "pages": [
-    "src:osm",
-    "src:overture-places"
-   ],
-   "spot": "ov:0473d4f8-a93d-4056-8583-885fbc4515cb"
+    "src:osm"
+   ]
   },
   {
    "title": {
@@ -398,14 +410,6 @@
    },
    {
     "at": [
-     82.0033,
-     16.5775
-    ],
-    "en": "Clock Tower Centre",
-    "te": "గడియార స్తంభం సెంటర్"
-   },
-   {
-    "at": [
      82.0015,
      16.5725
     ],
@@ -424,10 +428,12 @@
  },
  "read": {
   "tour": {
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   },
   "ride": {
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   }
  },
  "pages": [

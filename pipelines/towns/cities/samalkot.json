@@ -9,7 +9,8 @@
     82.16899,
     17.04532
    ],
-   "by": "a6"
+   "by": "a6",
+   "checked_by": "a2"
   },
   {
    "id": "o:n10833934150",
@@ -20,7 +21,8 @@
     82.16798,
     17.0462
    ],
-   "by": "a6"
+   "by": "a6",
+   "checked_by": "a2"
   },
   {
    "id": "o:w956541624",
@@ -31,7 +33,8 @@
     82.17132,
     17.04218
    ],
-   "by": "a6"
+   "by": "a6",
+   "checked_by": "a2"
   },
   {
    "id": "o:n7787847510",
@@ -42,7 +45,8 @@
     82.16462,
     17.04825
    ],
-   "by": "a6"
+   "by": "a6",
+   "checked_by": "a2"
   },
   {
    "id": "o:n7787847484",
@@ -52,7 +56,8 @@
     82.16725,
     17.04459
    ],
-   "by": "a6"
+   "by": "a6",
+   "checked_by": "a2"
   },
   {
    "id": "o:w366335490",
@@ -63,7 +68,8 @@
     82.17087,
     17.0517
    ],
-   "by": "a6"
+   "by": "a6",
+   "checked_by": "a2"
   },
   {
    "id": "o:w1292781853",
@@ -74,18 +80,8 @@
     82.16743,
     17.04597
    ],
-   "by": "a6"
-  },
-  {
-   "id": "o:w103390630",
-   "en": "Food Corporation of India",
-   "te": "భారత ఆహార సంస్థ (ఎఫ్‌సీఐ)",
-   "k": "work",
-   "at": [
-    82.1528,
-    17.0423
-   ],
-   "by": "a6"
+   "by": "a6",
+   "checked_by": "a2"
   },
   {
    "id": "o:n245639451",
@@ -96,7 +92,8 @@
     82.18504,
     17.03372
    ],
-   "by": "a6"
+   "by": "a6",
+   "checked_by": "a2"
   },
   {
    "id": "o:r18506515",
@@ -106,7 +103,8 @@
     82.15955,
     17.04233
    ],
-   "by": "a6"
+   "by": "a6",
+   "checked_by": "a2"
   }
  ],
  "quarters": [
@@ -117,7 +115,8 @@
     82.1674,
     17.07724
    ],
-   "by": "a6"
+   "by": "a6",
+   "checked_by": "a2"
   },
   {
    "en": "Hussainpuram",
@@ -125,7 +124,8 @@
     82.14998,
     17.03312
    ],
-   "by": "a6"
+   "by": "a6",
+   "checked_by": "a2"
   }
  ],
  "facts": [
@@ -135,7 +135,8 @@
    "as_of": "922",
    "kind": "reported",
    "page": 0,
-   "by": "a6"
+   "by": "a6",
+   "checked_by": "a2"
   },
   {
    "en": "It is one of the five Pancharama temples of Shiva.",
@@ -143,7 +144,8 @@
    "as_of": "2026",
    "kind": "official",
    "page": 1,
-   "by": "a6"
+   "by": "a6",
+   "checked_by": "a2"
   },
   {
    "en": "The branch line to Kakinada Port leaves the Howrah to Chennai main line at Samalkot.",
@@ -151,7 +153,8 @@
    "as_of": "2026",
    "kind": "reported",
    "page": 2,
-   "by": "a6"
+   "by": "a6",
+   "checked_by": "a2"
   }
  ],
  "projects": [
@@ -333,10 +336,12 @@
  },
  "read": {
   "tour": {
-   "by": "a6"
+   "by": "a6",
+   "checked_by": "a2"
   },
   "ride": {
-   "by": "a6"
+   "by": "a6",
+   "checked_by": "a2"
   }
  },
  "pages": [

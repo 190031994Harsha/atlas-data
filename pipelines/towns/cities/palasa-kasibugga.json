@@ -9,7 +9,8 @@
     84.42195,
     18.75738
    ],
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   },
   {
    "id": "o:n10831817196",
@@ -20,7 +21,8 @@
     84.41657,
     18.76976
    ],
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   },
   {
    "id": "o:n10834443264",
@@ -31,7 +33,8 @@
     84.41938,
     18.76065
    ],
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   },
   {
    "id": "o:n3079412315",
@@ -42,7 +45,8 @@
     84.41999,
     18.75935
    ],
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   },
   {
    "id": "o:n7115980664",
@@ -53,7 +57,8 @@
     84.42462,
     18.76116
    ],
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   },
   {
    "id": "o:w1491822140",
@@ -64,7 +69,8 @@
     84.42095,
     18.76277
    ],
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   },
   {
    "id": "o:r20365268",
@@ -74,7 +80,8 @@
     84.42495,
     18.76737
    ],
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   },
   {
    "id": "o:w117765851",
@@ -85,7 +92,8 @@
     84.41089,
     18.76204
    ],
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   },
   {
    "id": "o:w1212970215",
@@ -96,7 +104,8 @@
     84.41436,
     18.77428
    ],
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   },
   {
    "id": "o:n13204639839",
@@ -106,7 +115,8 @@
     84.42868,
     18.77385
    ],
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   },
   {
    "id": "o:w1235589687",
@@ -117,7 +127,8 @@
     84.43301,
     18.77718
    ],
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   }
  ],
  "quarters": [
@@ -128,7 +139,8 @@
     84.41685,
     18.76267
    ],
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   },
   {
    "en": "Railway Quarters",
@@ -137,7 +149,8 @@
     84.42343,
     18.76006
    ],
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   },
   {
    "en": "Padmanabhapuram",
@@ -146,7 +159,8 @@
     84.43065,
     18.76814
    ],
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   },
   {
    "en": "Rajagopalapuram",
@@ -155,7 +169,8 @@
     84.41597,
     18.78037
    ],
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   },
   {
    "en": "Nehru Nagar",
@@ -163,7 +178,8 @@
     84.42131,
     18.76129
    ],
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   },
   {
    "en": "Shivaji Nagar",
@@ -171,7 +187,8 @@
     84.4239,
     18.76925
    ],
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   },
   {
    "en": "Thilak Nagar",
@@ -179,7 +196,8 @@
     84.42016,
     18.76817
    ],
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   },
   {
    "en": "Rotary Nagar",
@@ -187,7 +205,8 @@
     84.42049,
     18.77208
    ],
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   }
  ],
  "facts": [
@@ -197,7 +216,8 @@
    "as_of": "2026",
    "kind": "reported",
    "page": 0,
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   },
   {
    "en": "The municipality of the twin towns Palasa and Kasibugga was formed in 2000.",
@@ -205,7 +225,8 @@
    "as_of": "2000",
    "kind": "reported",
    "page": 0,
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   },
   {
    "en": "Palasa station lies on the coastal railway from Cuttack to Vijayawada, built and opened between 1893 and 1896.",
@@ -213,7 +234,8 @@
    "as_of": "1896",
    "kind": "reported",
    "page": 1,
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   }
  ],
  "projects": [
@@ -389,10 +411,12 @@
  },
  "read": {
   "tour": {
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   },
   "ride": {
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   }
  },
  "pages": [

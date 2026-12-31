@@ -9,7 +9,8 @@
     82.28457,
     17.15183
    ],
-   "by": "a6"
+   "by": "a6",
+   "checked_by": "a2"
   },
   {
    "id": "o:n2592346581",
@@ -20,7 +21,8 @@
     82.29048,
     17.15168
    ],
-   "by": "a6"
+   "by": "a6",
+   "checked_by": "a2"
   },
   {
    "id": "o:n7116293087",
@@ -31,7 +33,8 @@
     82.28939,
     17.15702
    ],
-   "by": "a6"
+   "by": "a6",
+   "checked_by": "a2"
   },
   {
    "id": "o:w254457590",
@@ -42,7 +45,8 @@
     82.28661,
     17.15418
    ],
-   "by": "a6"
+   "by": "a6",
+   "checked_by": "a2"
   },
   {
    "id": "o:n9612238381",
@@ -53,7 +57,8 @@
     82.28617,
     17.15182
    ],
-   "by": "a6"
+   "by": "a6",
+   "checked_by": "a2"
   },
   {
    "id": "o:n9612435608",
@@ -64,7 +69,8 @@
     82.282,
     17.15662
    ],
-   "by": "a6"
+   "by": "a6",
+   "checked_by": "a2"
   },
   {
    "id": "o:w253303813",
@@ -74,7 +80,8 @@
     82.28976,
     17.1555
    ],
-   "by": "a6"
+   "by": "a6",
+   "checked_by": "a2"
   },
   {
    "id": "o:w253303811",
@@ -84,7 +91,8 @@
     82.28636,
     17.15061
    ],
-   "by": "a6"
+   "by": "a6",
+   "checked_by": "a2"
   }
  ],
  "quarters": [],
@@ -95,7 +103,8 @@
    "as_of": "2026",
    "kind": "reported",
    "page": 0,
-   "by": "a6"
+   "by": "a6",
+   "checked_by": "a2"
   },
   {
    "en": "Chilli, onions, groundnuts, cotton and rice are grown around the town.",
@@ -103,15 +112,17 @@
    "as_of": "2026",
    "kind": "reported",
    "page": 0,
-   "by": "a6"
+   "by": "a6",
+   "checked_by": "a2"
   },
   {
    "en": "A drinking water scheme of Rs 82.03 crore is sanctioned for Gollaprolu; it includes a 38 km pipeline from the treatment plant at Yeleswaram.",
    "te": "గొల్లప్రోలుకు రూ.82.03 కోట్ల తాగునీటి పథకం మంజూరైంది. ఏలేశ్వరంలోని నీటి శుద్ధి కేంద్రం నుంచి 38 కి.మీ. పైపులైన్ ఇందులో భాగం.",
-   "as_of": "2026",
+   "as_of": "2021",
    "kind": "official",
    "page": 1,
-   "by": "a6"
+   "by": "a6",
+   "checked_by": "a2"
   }
  ],
  "ride": {
@@ -190,7 +201,8 @@
  },
  "read": {
   "ride": {
-   "by": "a6"
+   "by": "a6",
+   "checked_by": "a2"
   }
  },
  "pages": [

@@ -1,0 +1,450 @@
+{
+ "places": [
+  {
+   "id": "o:n10833690016",
+   "en": "APSRTC bus stand",
+   "te": "ఆర్టీసీ బస్టాండ్",
+   "k": "bus",
+   "at": [
+    80.54828,
+    16.07621
+   ],
+   "by": "a3"
+  },
+  {
+   "id": "o:n2525629675",
+   "en": "Nidubrolu railway station",
+   "te": "నిడుబ్రోలు రైల్వే స్టేషన్",
+   "k": "rail",
+   "at": [
+    80.55754,
+    16.06798
+   ],
+   "by": "a3"
+  },
+  {
+   "id": "o:n13518962994",
+   "en": "Municipal office",
+   "te": "మున్సిపల్ కార్యాలయం",
+   "k": "office",
+   "at": [
+    80.54924,
+    16.07929
+   ],
+   "by": "a3"
+  },
+  {
+   "id": "o:n13518962993",
+   "en": "Tahsildar office (MRO)",
+   "te": "ఎమ్మార్వో కార్యాలయం",
+   "k": "office",
+   "at": [
+    80.54984,
+    16.07011
+   ],
+   "by": "a3"
+  },
+  {
+   "id": "o:n13518977026",
+   "en": "Vegetable market",
+   "te": "కూరగాయల మార్కెట్",
+   "k": "market",
+   "at": [
+    80.55004,
+    16.06781
+   ],
+   "by": "a3"
+  },
+  {
+   "id": "o:w846724417",
+   "en": "DVC Stadium",
+   "k": "stadium",
+   "at": [
+    80.55228,
+    16.06847
+   ],
+   "by": "a3"
+  },
+  {
+   "id": "o:n13518962987",
+   "en": "ZP High School, Nidubrolu",
+   "te": "నిడుబ్రోలు జడ్పీ ఉన్నత పాఠశాల",
+   "k": "learn",
+   "at": [
+    80.55241,
+    16.06657
+   ],
+   "by": "a3"
+  },
+  {
+   "id": "ov:92680778-4f85-4324-95a3-eab72178d770",
+   "en": "Anjaneya Swamy Temple",
+   "te": "ఆంజనేయస్వామి గుడి",
+   "k": "worship",
+   "at": [
+    80.54942,
+    16.07481
+   ],
+   "by": "a3"
+  },
+  {
+   "id": "ov:1c617062-41f8-45ed-bedb-2188f646f8a8",
+   "en": "Bhavanarayana Swamy Temple",
+   "k": "worship",
+   "at": [
+    80.55007,
+    16.07062
+   ],
+   "by": "a3"
+  },
+  {
+   "id": "o:n13518977016",
+   "en": "Venkateswara Swamy Temple",
+   "te": "వేంకటేశ్వరస్వామి గుడి",
+   "k": "worship",
+   "at": [
+    80.54954,
+    16.07348
+   ],
+   "by": "a3"
+  },
+  {
+   "id": "o:w1328127715",
+   "en": "Noor Mosque",
+   "k": "worship",
+   "at": [
+    80.54439,
+    16.0684
+   ],
+   "by": "a3"
+  },
+  {
+   "id": "o:n13518962990",
+   "en": "Eidgah",
+   "te": "ఈద్గా",
+   "k": "worship",
+   "at": [
+    80.54146,
+    16.06954
+   ],
+   "by": "a3"
+  },
+  {
+   "id": "o:w1333245501",
+   "en": "Nidubrolu church",
+   "te": "నిడుబ్రోలు చర్చి",
+   "k": "worship",
+   "at": [
+    80.55986,
+    16.06243
+   ],
+   "by": "a3"
+  },
+  {
+   "id": "o:n13518977012",
+   "en": "Old Ponnur church",
+   "k": "worship",
+   "at": [
+    80.54572,
+    16.06534
+   ],
+   "by": "a3"
+  },
+  {
+   "id": "o:n7799990113",
+   "en": "Evangeline Booth Hospital",
+   "k": "health",
+   "at": [
+    80.54951,
+    16.06188
+   ],
+   "by": "a3"
+  }
+ ],
+ "quarters": [
+  {
+   "en": "Nidubrolu",
+   "te": "నిడుబ్రోలు",
+   "at": [
+    80.56307,
+    16.06417
+   ],
+   "by": "a3"
+  },
+  {
+   "en": "Vidyanagar",
+   "at": [
+    80.56257,
+    16.06529
+   ],
+   "by": "a3"
+  },
+  {
+   "en": "Aluru",
+   "te": "ఆలూరు",
+   "at": [
+    80.55749,
+    16.08549
+   ],
+   "by": "a3"
+  },
+  {
+   "en": "Kasukarru",
+   "at": [
+    80.53266,
+    16.06257
+   ],
+   "by": "a3"
+  },
+  {
+   "en": "Itikampadu",
+   "te": "ఇటికంపాడు",
+   "at": [
+    80.52691,
+    16.07159
+   ],
+   "by": "a3"
+  },
+  {
+   "en": "Valasa Malapalli",
+   "te": "వలస మాలపల్లి",
+   "at": [
+    80.53216,
+    16.05165
+   ],
+   "by": "a3"
+  }
+ ],
+ "facts": [
+  {
+   "en": "The Anjaneya statue in the temple here is 24 feet tall, carved from a single stone.",
+   "te": "ఇక్కడి గుడిలోని ఆంజనేయస్వామి విగ్రహం ఎత్తు 24 అడుగులు. దీన్ని ఒకే రాతిలో చెక్కారు.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 0,
+   "by": "a3"
+  },
+  {
+   "en": "A stone inscription in a temple at Nidubrolu records the building of 90 temples in 1132.",
+   "te": "నిడుబ్రోలులోని ఒక గుడిలో ఉన్న శిలాశాసనం 1132లో 90 గుళ్లు కట్టిన విషయం చెబుతుంది.",
+   "as_of": "1132",
+   "kind": "reported",
+   "page": 0,
+   "by": "a3"
+  },
+  {
+   "en": "Paddy is the main crop around the town. Groundnut, cotton and betel are grown too.",
+   "te": "ఊరి చుట్టూ ప్రధాన పంట వరి. వేరుశనగ, పత్తి, తమలపాకు కూడా పండిస్తారు.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 0,
+   "by": "a3"
+  },
+  {
+   "en": "The municipality of Ponnur was established in 1964.",
+   "te": "పొన్నూరు మున్సిపాలిటీ 1964లో ఏర్పాటైంది.",
+   "as_of": "1964",
+   "kind": "reported",
+   "page": 0,
+   "by": "a3"
+  }
+ ],
+ "tour": [
+  {
+   "title": {
+    "en": "Among paddy fields",
+    "te": "వరి పొలాల మధ్య"
+   },
+   "text": {
+    "en": "What grows around Ponnur? Mostly paddy, and also groundnut, cotton and betel.",
+    "te": "పొన్నూరు చుట్టూ ఏం పండుతుంది? ఎక్కువగా వరి. వేరుశనగ, పత్తి, తమలపాకు కూడా పండిస్తారు."
+   },
+   "at": [
+    80.5522,
+    16.0684
+   ],
+   "zoom": 13.6,
+   "pitch": 45,
+   "bearing": 0,
+   "hour": 12,
+   "pages": [
+    0
+   ]
+  },
+  {
+   "title": {
+    "en": "A statue from one stone",
+    "te": "ఒకే రాతి విగ్రహం"
+   },
+   "text": {
+    "en": "The statue of Anjaneya in this temple is 24 feet tall and 12 feet wide. It was carved from one block of black granite.",
+    "te": "ఈ గుడిలోని ఆంజనేయస్వామి విగ్రహం ఎత్తు 24 అడుగులు, వెడల్పు 12 అడుగులు. దీన్ని ఒకే నల్లరాతిలో చెక్కారు."
+   },
+   "at": [
+    80.54942,
+    16.07481
+   ],
+   "zoom": 16.4,
+   "pitch": 56,
+   "bearing": 0,
+   "hour": 12,
+   "spot": "ov:92680778-4f85-4324-95a3-eab72178d770",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "title": {
+    "en": "DVC Stadium",
+    "te": "డీవీసీ స్టేడియం"
+   },
+   "text": {
+    "en": "The DVC Stadium lies west of the railway station. An indoor stadium stands beside it.",
+    "te": "రైల్వే స్టేషన్‌కు పడమరన డీవీసీ స్టేడియం ఉంది. దాని పక్కనే ఇండోర్ స్టేడియం ఉంది."
+   },
+   "at": [
+    80.55228,
+    16.06847
+   ],
+   "zoom": 16.2,
+   "pitch": 54,
+   "bearing": 0,
+   "hour": 12,
+   "spot": "o:w846724417",
+   "pages": [
+    "src:osm"
+   ]
+  },
+  {
+   "title": {
+    "en": "A station with another name",
+    "te": "వేరే పేరున్న స్టేషన్"
+   },
+   "text": {
+    "en": "Looking for Ponnur station? It is called Nidubrolu. A temple inscription at Nidubrolu tells of 90 temples built in 1132.",
+    "te": "పొన్నూరు స్టేషన్ ఎక్కడ? దాని పేరు నిడుబ్రోలు. అక్కడి గుడిలోని శిలాశాసనం 1132లో 90 గుళ్లు కట్టారని చెబుతుంది."
+   },
+   "at": [
+    80.55754,
+    16.06798
+   ],
+   "zoom": 15.8,
+   "pitch": 54,
+   "bearing": 20,
+   "hour": 12,
+   "spot": "o:n2525629675",
+   "pages": [
+    0,
+    "src:osm"
+   ]
+  }
+ ],
+ "ride": {
+  "via": [
+   [
+    80.548808,
+    16.079549
+   ],
+   [
+    80.548937,
+    16.074895
+   ],
+   [
+    80.549658,
+    16.070368
+   ],
+   [
+    80.549862,
+    16.067541
+   ],
+   [
+    80.552176,
+    16.06592
+   ],
+   [
+    80.560019,
+    16.06258
+   ]
+  ],
+  "say": [
+   {
+    "at": [
+     80.54924,
+     16.07929
+    ],
+    "en": "Municipal office",
+    "te": "మున్సిపల్ కార్యాలయం"
+   },
+   {
+    "at": [
+     80.54828,
+     16.07621
+    ],
+    "en": "APSRTC bus stand",
+    "te": "ఆర్టీసీ బస్టాండ్"
+   },
+   {
+    "at": [
+     80.54954,
+     16.07348
+    ],
+    "en": "Venkateswara Swamy Temple",
+    "te": "వేంకటేశ్వరస్వామి గుడి"
+   },
+   {
+    "at": [
+     80.54984,
+     16.07011
+    ],
+    "en": "Tahsildar office",
+    "te": "ఎమ్మార్వో కార్యాలయం"
+   },
+   {
+    "at": [
+     80.55004,
+     16.06781
+    ],
+    "en": "Vegetable market",
+    "te": "కూరగాయల మార్కెట్"
+   },
+   {
+    "at": [
+     80.55241,
+     16.06657
+    ],
+    "en": "ZP High School, Nidubrolu",
+    "te": "నిడుబ్రోలు జడ్పీ ఉన్నత పాఠశాల"
+   },
+   {
+    "at": [
+     80.55986,
+     16.06243
+    ],
+    "en": "Nidubrolu church",
+    "te": "నిడుబ్రోలు చర్చి"
+   }
+  ]
+ },
+ "read": {
+  "tour": {
+   "by": "a3"
+  },
+  "ride": {
+   "by": "a3"
+  }
+ },
+ "pages": [
+  {
+   "title": "Ponnur",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Ponnur",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Ponnur temple",
+   "publisher": "Temples in India Info",
+   "url": "https://templesinindiainfo.com/?p=16561",
+   "opened": "2026-12-31"
+  }
+ ]
+}

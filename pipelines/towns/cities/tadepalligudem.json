@@ -1,0 +1,435 @@
+{
+ "places": [
+  {
+   "id": "o:n708921070",
+   "en": "Tadepalligudem railway station",
+   "te": "తాడేపల్లిగూడెం రైల్వే స్టేషన్",
+   "k": "rail",
+   "at": [
+    81.52659,
+    16.81024
+   ],
+   "by": "a1",
+   "checked_by": "a8"
+  },
+  {
+   "id": "o:n10833934179",
+   "en": "APSRTC bus stand",
+   "te": "ఆర్టీసీ బస్టాండ్",
+   "k": "bus",
+   "at": [
+    81.52354,
+    16.81869
+   ],
+   "by": "a1",
+   "checked_by": "a8"
+  },
+  {
+   "id": "o:n10833934181",
+   "en": "Canal Bus Stop",
+   "te": "కాలువ బస్ స్టాప్",
+   "k": "bus",
+   "at": [
+    81.53211,
+    16.80728
+   ],
+   "by": "a1",
+   "checked_by": "a8"
+  },
+  {
+   "id": "o:n7791833519",
+   "en": "Government Area Hospital",
+   "te": "ప్రభుత్వ ఏరియా ఆసుపత్రి",
+   "k": "health",
+   "at": [
+    81.53889,
+    16.82175
+   ],
+   "by": "a1",
+   "checked_by": "a8"
+  },
+  {
+   "id": "o:w1424015040",
+   "en": "Adikavi Nannaya University Campus",
+   "te": "ఆదికవి నన్నయ విశ్వవిద్యాలయం క్యాంపస్",
+   "k": "learn",
+   "at": [
+    81.52044,
+    16.83423
+   ],
+   "by": "a1",
+   "checked_by": "a8"
+  },
+  {
+   "id": "o:w1067118106",
+   "en": "Sasi Institute of Technology & Engineering",
+   "k": "learn",
+   "at": [
+    81.51892,
+    16.83711
+   ],
+   "by": "a1",
+   "checked_by": "a8"
+  },
+  {
+   "id": "o:w344218940",
+   "en": "Food Corporation of India",
+   "te": "భారత ఆహార సంస్థ (ఎఫ్‌సీఐ)",
+   "k": "work",
+   "at": [
+    81.52409,
+    16.81131
+   ],
+   "by": "a1",
+   "checked_by": "a8"
+  },
+  {
+   "id": "o:w344222674",
+   "en": "Post Office",
+   "te": "పోస్టాఫీసు",
+   "k": "office",
+   "at": [
+    81.52365,
+    16.81183
+   ],
+   "by": "a1",
+   "checked_by": "a8"
+  },
+  {
+   "id": "o:w469346526",
+   "en": "Pampula Cheruvu",
+   "k": "water",
+   "at": [
+    81.54063,
+    16.81518
+   ],
+   "by": "a1",
+   "checked_by": "a8"
+  },
+  {
+   "id": "o:w344210612",
+   "en": "Kondaiah Cheruvu",
+   "k": "water",
+   "at": [
+    81.52118,
+    16.81621
+   ],
+   "by": "a1",
+   "checked_by": "a8"
+  },
+  {
+   "id": "o:w469349402",
+   "en": "Rocket Park",
+   "k": "park",
+   "at": [
+    81.53179,
+    16.81737
+   ],
+   "by": "a1",
+   "checked_by": "a8"
+  },
+  {
+   "id": "o:n13086303107",
+   "en": "Sri Balusulamma Temple",
+   "k": "worship",
+   "at": [
+    81.53094,
+    16.81067
+   ],
+   "by": "a1",
+   "checked_by": "a8"
+  },
+  {
+   "id": "o:n13088193063",
+   "en": "Masjid-e-Quba",
+   "k": "worship",
+   "at": [
+    81.52657,
+    16.79502
+   ],
+   "by": "a1",
+   "checked_by": "a8"
+  },
+  {
+   "id": "o:w344193235",
+   "en": "Lutheran Church",
+   "te": "లూథరన్ చర్చి",
+   "k": "worship",
+   "at": [
+    81.52675,
+    16.81239
+   ],
+   "by": "a1",
+   "checked_by": "a8"
+  }
+ ],
+ "quarters": [
+  {
+   "en": "Old Town",
+   "te": "పాత ఊరు",
+   "at": [
+    81.53373,
+    16.81052
+   ],
+   "by": "a1",
+   "checked_by": "a8"
+  },
+  {
+   "en": "Housing Board Colony",
+   "te": "హౌసింగ్ బోర్డు కాలనీ",
+   "at": [
+    81.51948,
+    16.82626
+   ],
+   "by": "a1",
+   "checked_by": "a8"
+  },
+  {
+   "en": "Seetarampeta",
+   "at": [
+    81.52707,
+    16.8063
+   ],
+   "by": "a1",
+   "checked_by": "a8"
+  },
+  {
+   "en": "Subbaraopeta",
+   "te": "సుబ్బారావుపేట",
+   "at": [
+    81.52754,
+    16.81807
+   ],
+   "by": "a1",
+   "checked_by": "a8"
+  },
+  {
+   "en": "Bhagyalakshmipeta",
+   "at": [
+    81.52637,
+    16.80059
+   ],
+   "by": "a1",
+   "checked_by": "a8"
+  },
+  {
+   "en": "Ganesh Nagar",
+   "te": "గణేష్ నగర్",
+   "at": [
+    81.52653,
+    16.82685
+   ],
+   "by": "a1",
+   "checked_by": "a8"
+  },
+  {
+   "en": "Kunchanapalle",
+   "te": "కుంచనపల్లె",
+   "at": [
+    81.55057,
+    16.81952
+   ],
+   "by": "a1",
+   "checked_by": "a8"
+  },
+  {
+   "en": "Pentapadu",
+   "te": "పెంటపాడు",
+   "at": [
+    81.52607,
+    16.78538
+   ],
+   "by": "a1",
+   "checked_by": "a8"
+  }
+ ],
+ "facts": [
+  {
+   "en": "The National Institute of Technology Andhra Pradesh was founded here in the academic year 2015–16. It is the 31st NIT of the country.",
+   "te": "ఏపీ నేషనల్ ఇన్‌స్టిట్యూట్ ఆఫ్ టెక్నాలజీ (నిట్) 2015–16 విద్యా సంవత్సరంలో ఇక్కడ మొదలైంది. ఇది దేశంలో 31వ నిట్.",
+   "as_of": "2016",
+   "kind": "reported",
+   "page": 0,
+   "by": "a1",
+   "checked_by": "a8"
+  },
+  {
+   "en": "The state horticultural university is at Venkataramannagudem near the town. It was set up in 2007.",
+   "te": "రాష్ట్ర ఉద్యాన విశ్వవిద్యాలయం ఈ ఊరి దగ్గర వెంకటరామన్నగూడెంలో ఉంది. దీన్ని 2007లో ఏర్పాటు చేశారు.",
+   "as_of": "2007",
+   "kind": "reported",
+   "page": 1,
+   "by": "a1",
+   "checked_by": "a8"
+  }
+ ],
+ "pages": [
+  {
+   "title": "National Institute of Technology, Andhra Pradesh",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/National_Institute_of_Technology,_Andhra_Pradesh",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Dr. Y.S.R. Horticultural University",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Dr._Y.S.R._Horticultural_University",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Tadepalligudem railway station",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Tadepalligudem_railway_station",
+   "opened": "2026-12-31"
+  }
+ ],
+ "projects": [
+  "p:nit-andhra-pradesh"
+ ],
+ "tour": [
+  {
+   "title": {
+    "en": "A town of students",
+    "te": "చదువుల ఊరు"
+   },
+   "text": {
+    "en": "Tadepalligudem has the state's National Institute of Technology, founded in 2015–16. The horticultural university is near the town.",
+    "te": "రాష్ట్రంలోని నిట్ తాడేపల్లిగూడెంలో ఉంది; అది 2015–16లో మొదలైంది. ఉద్యాన విశ్వవిద్యాలయం ఊరికి దగ్గరలో ఉంది."
+   },
+   "at": [
+    81.5297,
+    16.8165
+   ],
+   "zoom": 13.2,
+   "pitch": 45,
+   "bearing": 0,
+   "pages": [
+    0,
+    1
+   ]
+  },
+  {
+   "title": {
+    "en": "The railway station",
+    "te": "రైల్వే స్టేషన్"
+   },
+   "text": {
+    "en": "The station has 3 platforms and lies on the line between Visakhapatnam and Vijayawada.",
+    "te": "ఈ స్టేషన్‌లో 3 ప్లాట్‌ఫారాలు ఉన్నాయి. ఇది విశాఖపట్నం–విజయవాడ మార్గంలో ఉంది."
+   },
+   "at": [
+    81.52659,
+    16.81024
+   ],
+   "zoom": 16.2,
+   "pitch": 55,
+   "bearing": 30,
+   "pages": [
+    2
+   ],
+   "spot": "o:n708921070"
+  },
+  {
+   "title": {
+    "en": "Two campuses in the north",
+    "te": "ఉత్తరాన రెండు క్యాంపస్‌లు"
+   },
+   "text": {
+    "en": "North of the town, a campus of Adikavi Nannaya University and an engineering college, the Sasi Institute, lie side by side.",
+    "te": "ఊరికి ఉత్తరాన ఆదికవి నన్నయ విశ్వవిద్యాలయం క్యాంపస్, ఒక ఇంజినీరింగ్ కళాశాల పక్కపక్కనే ఉన్నాయి."
+   },
+   "at": [
+    81.5197,
+    16.8356
+   ],
+   "zoom": 15.6,
+   "pitch": 50,
+   "bearing": 0,
+   "pages": [
+    "src:osm"
+   ],
+   "spot": "o:w1424015040"
+  },
+  {
+   "title": {
+    "en": "A large tank",
+    "te": "పెద్ద చెరువు"
+   },
+   "text": {
+    "en": "Can you find the big tank in the east of the town?",
+    "te": "ఊరికి తూర్పున పెద్ద చెరువు కనిపిస్తోందా?"
+   },
+   "at": [
+    81.54063,
+    16.81518
+   ],
+   "zoom": 15.6,
+   "pitch": 50,
+   "bearing": -20,
+   "pages": [
+    "src:osm"
+   ],
+   "spot": "o:w469346526"
+  }
+ ],
+ "ride": {
+  "via": [
+   [
+    81.524216,
+    16.818712
+   ],
+   [
+    81.525885,
+    16.815351
+   ],
+   [
+    81.528843,
+    16.812274
+   ],
+   [
+    81.531129,
+    16.809233
+   ],
+   [
+    81.531868,
+    16.807226
+   ]
+  ],
+  "say": [
+   {
+    "at": [
+     81.5242,
+     16.8187
+    ],
+    "en": "APSRTC bus stand",
+    "te": "ఆర్టీసీ బస్టాండ్"
+   },
+   {
+    "at": [
+     81.527692,
+     16.81336
+    ],
+    "en": "Lutheran Church nearby",
+    "te": "దగ్గరలో లూథరన్ చర్చి"
+   },
+   {
+    "at": [
+     81.531868,
+     16.807226
+    ],
+    "en": "Canal Bus Stop",
+    "te": "కాలువ బస్ స్టాప్"
+   }
+  ]
+ },
+ "read": {
+  "tour": {
+   "by": "a1",
+   "checked_by": "a8"
+  },
+  "ride": {
+   "by": "a1",
+   "checked_by": "a8"
+  }
+ }
+}

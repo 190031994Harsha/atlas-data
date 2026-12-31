@@ -1,0 +1,350 @@
+{
+ "places": [
+  {
+   "id": "o:n10833796065",
+   "en": "APSRTC bus stand",
+   "te": "ఆర్టీసీ బస్టాండ్",
+   "k": "bus",
+   "at": [
+    80.09841,
+    16.89154
+   ],
+   "by": "a7"
+  },
+  {
+   "id": "o:n10833796081",
+   "en": "Highway bus stop",
+   "te": "హైవే బస్టాప్",
+   "k": "bus",
+   "at": [
+    80.10537,
+    16.91436
+   ],
+   "by": "a7"
+  },
+  {
+   "id": "o:n738225631",
+   "en": "Jaggayyapeta Town railway station",
+   "te": "జగ్గయ్యపేట టౌన్ రైల్వే స్టేషన్",
+   "k": "rail",
+   "at": [
+    80.11393,
+    16.89191
+   ],
+   "by": "a7"
+  },
+  {
+   "id": "wd:Q17986832",
+   "en": "Jaggayyapeta Stupa",
+   "te": "జగ్గయ్యపేట బౌద్ధ స్థూపం",
+   "k": "sight",
+   "at": [
+    80.10645,
+    16.88701
+   ],
+   "by": "a7"
+  },
+  {
+   "id": "o:n9527173188",
+   "en": "Municipal Park",
+   "te": "మున్సిపల్ పార్కు",
+   "k": "park",
+   "at": [
+    80.0993,
+    16.89166
+   ],
+   "by": "a7"
+  },
+  {
+   "id": "o:n9527173189",
+   "en": "Rythu Bazaar",
+   "te": "రైతు బజార్",
+   "k": "market",
+   "at": [
+    80.09644,
+    16.8918
+   ],
+   "by": "a7"
+  },
+  {
+   "id": "o:n7793151862",
+   "en": "St. Ann's Hospital",
+   "k": "health",
+   "at": [
+    80.09546,
+    16.89546
+   ],
+   "by": "a7"
+  },
+  {
+   "id": "o:w1284614961",
+   "en": "Mandava Institute of Engineering and Technology",
+   "k": "learn",
+   "at": [
+    80.11084,
+    16.88547
+   ],
+   "by": "a7"
+  },
+  {
+   "id": "o:w1284558571",
+   "en": "APSWRS Junior College",
+   "k": "learn",
+   "at": [
+    80.08008,
+    16.90239
+   ],
+   "by": "a7"
+  }
+ ],
+ "quarters": [
+  {
+   "en": "D.V.R. Nagar",
+   "at": [
+    80.09632,
+    16.88983
+   ],
+   "by": "a7"
+  },
+  {
+   "en": "Dange Nagar",
+   "at": [
+    80.10321,
+    16.9032
+   ],
+   "by": "a7"
+  },
+  {
+   "en": "Indira Nagar",
+   "at": [
+    80.10705,
+    16.89774
+   ],
+   "by": "a7"
+  },
+  {
+   "en": "Y.Y. Nagar",
+   "at": [
+    80.09743,
+    16.8941
+   ],
+   "by": "a7"
+  },
+  {
+   "en": "Padmavathi Nagar",
+   "at": [
+    80.09718,
+    16.87558
+   ],
+   "by": "a7"
+  },
+  {
+   "en": "Shermohammedpet",
+   "te": "షేర్ మొహమ్మదుపేట",
+   "at": [
+    80.09438,
+    16.92231
+   ],
+   "by": "a7"
+  }
+ ],
+ "facts": [
+  {
+   "en": "Raja Vasireddy Venkatadri Nayudu developed the village of Betavolu and named it after his father Jaggayya.",
+   "te": "రాజా వాసిరెడ్డి వెంకటాద్రి నాయుడు బేతవోలు గ్రామాన్ని అభివృద్ధి చేసి, తన తండ్రి జగ్గయ్య పేరు పెట్టారు.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 0,
+   "by": "a7"
+  },
+  {
+   "en": "The Buddhist stupa is dated to the 2nd century BCE. James Burgess was the first to excavate it, in 1882.",
+   "te": "ఇక్కడి బౌద్ధ స్థూపం క్రీస్తుపూర్వం 2వ శతాబ్దానిదని చెబుతారు. 1882లో జేమ్స్ బర్జెస్ తొలిసారి ఇక్కడ తవ్వకాలు జరిపారు.",
+   "as_of": "1882",
+   "kind": "reported",
+   "page": 1,
+   "by": "a7"
+  },
+  {
+   "en": "Cement plants stand in and around the town, and mangoes (Banginapalli, Totapuri) grow in the orchards.",
+   "te": "పట్టణంలో, చుట్టుపక్కల సిమెంట్ కర్మాగారాలు ఉన్నాయి. తోటల్లో బంగినపల్లి, తోతాపురి మామిడి పండుతుంది.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 0,
+   "by": "a7"
+  },
+  {
+   "en": "The municipality was formed in 1988.",
+   "te": "మున్సిపాలిటీ 1988లో ఏర్పడింది.",
+   "as_of": "1988",
+   "kind": "reported",
+   "page": 0,
+   "by": "a7"
+  }
+ ],
+ "tour": [
+  {
+   "title": {
+    "en": "Named after a father",
+    "te": "తండ్రి పేరుతో ఒక ఊరు"
+   },
+   "text": {
+    "en": "This was once the village of Betavolu. Raja Vasireddy Venkatadri Nayudu developed it and named it after his father Jaggayya.",
+    "te": "ఒకప్పుడు ఇది బేతవోలు గ్రామం. రాజా వాసిరెడ్డి వెంకటాద్రి నాయుడు దీన్ని అభివృద్ధి చేసి తన తండ్రి జగ్గయ్య పేరు పెట్టారు."
+   },
+   "at": [
+    80.1,
+    16.895
+   ],
+   "zoom": 13.4,
+   "pitch": 45,
+   "bearing": 0,
+   "pages": [
+    0
+   ]
+  },
+  {
+   "title": {
+    "en": "The Buddhist stupa",
+    "te": "బౌద్ధ స్థూపం"
+   },
+   "text": {
+    "en": "People called the mound Dhana Bodu, hill of wealth. James Burgess excavated it in 1882 and found a main stupa and a number of small ones.",
+    "te": "ఈ దిబ్బను ధనబోడు అని పిలిచేవారు. 1882లో జేమ్స్ బర్జెస్ ఇక్కడ తవ్వకాలు జరిపి ఒక ప్రధాన స్థూపాన్ని, మరికొన్ని చిన్న స్థూపాలను గుర్తించారు."
+   },
+   "at": [
+    80.10645,
+    16.88701
+   ],
+   "zoom": 16.2,
+   "pitch": 55,
+   "bearing": 0,
+   "pages": [
+    1
+   ],
+   "spot": "wd:Q17986832"
+  },
+  {
+   "title": {
+    "en": "The middle of the town",
+    "te": "ఊరి మధ్యలో"
+   },
+   "text": {
+    "en": "The APSRTC bus stand, the Municipal Park and the Rythu Bazaar lie within a short walk of each other.",
+    "te": "ఆర్టీసీ బస్టాండ్, మున్సిపల్ పార్కు, రైతు బజార్ దగ్గర దగ్గరే ఉన్నాయి. నడిచి వెళ్లొచ్చు."
+   },
+   "at": [
+    80.0982,
+    16.8916
+   ],
+   "zoom": 16.4,
+   "pitch": 55,
+   "bearing": 0,
+   "pages": [
+    "src:osm"
+   ],
+   "spot": "o:n10833796065"
+  },
+  {
+   "title": {
+    "en": "On the highway",
+    "te": "హైవే మీద"
+   },
+   "text": {
+    "en": "National Highway 65, which connects Pune and Machilipatnam, passes north of the town. Here is the highway bus stop.",
+    "te": "పుణె, మచిలీపట్నాలను కలిపే జాతీయ రహదారి 65 ఊరికి ఉత్తరాన వెళ్తుంది. హైవే బస్టాప్ ఇక్కడే ఉంది."
+   },
+   "at": [
+    80.1055,
+    16.9146
+   ],
+   "zoom": 16,
+   "pitch": 55,
+   "bearing": 20,
+   "pages": [
+    0,
+    "src:osm"
+   ],
+   "spot": "o:n10833796081"
+  }
+ ],
+ "ride": {
+  "via": [
+   [
+    80.094459,
+    16.891763
+   ],
+   [
+    80.097542,
+    16.892233
+   ],
+   [
+    80.100519,
+    16.900737
+   ],
+   [
+    80.103781,
+    16.909698
+   ],
+   [
+    80.1055,
+    16.9138
+   ]
+  ],
+  "say": [
+   {
+    "at": [
+     80.0962,
+     16.8919
+    ],
+    "en": "Rythu Bazaar",
+    "te": "రైతు బజార్"
+   },
+   {
+    "at": [
+     80.0982,
+     16.8945
+    ],
+    "en": "Jaggayyapeta Main Road",
+    "te": "జగ్గయ్యపేట మెయిన్ రోడ్"
+   },
+   {
+    "at": [
+     80.1013,
+     16.903
+    ],
+    "en": "Dange Nagar"
+   },
+   {
+    "at": [
+     80.1054,
+     16.9137
+    ],
+    "en": "National Highway 65",
+    "te": "జాతీయ రహదారి 65"
+   }
+  ]
+ },
+ "read": {
+  "tour": {
+   "by": "a7"
+  },
+  "ride": {
+   "by": "a7"
+  }
+ },
+ "pages": [
+  {
+   "title": "Jaggayyapeta",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Jaggayyapeta",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Jaggayyapeta and Andhra's Great Stupa",
+   "publisher": "Live History India",
+   "url": "https://livehistoryindia.com/story/monuments/jaggayapeta-andhras-great-stupa",
+   "opened": "2026-12-31"
+  }
+ ]
+}

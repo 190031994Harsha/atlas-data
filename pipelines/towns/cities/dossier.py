@@ -105,9 +105,9 @@ class Map(osmium.SimpleHandler):
     def area(self, a):
         t = dict(a.tags)
         if a.from_way() or not (t.get("name") or t.get("name:en")): return
-        ring = next(iter(a.outer_rings()), None)
-        if not ring: return
-        xs, ys = [n.lon for n in ring], [n.lat for n in ring]
+        ends = [n for ring in a.outer_rings() for n in ring]   # all parts of an object with several, as the map files do
+        if not ends: return
+        xs, ys = [n.lon for n in ends], [n.lat for n in ends]
         self.take(f"o:r{a.orig_id()}", t, (min(xs) + max(xs)) / 2, (min(ys) + max(ys)) / 2, metres((min(xs), min(ys)), (max(xs), max(ys))))
 
 

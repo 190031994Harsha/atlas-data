@@ -9,7 +9,8 @@
     80.153,
     16.405
    ],
-   "by": "a5"
+   "by": "a5",
+   "checked_by": "a4"
   },
   {
    "id": "o:n10833689968",
@@ -20,7 +21,8 @@
     80.15644,
     16.39308
    ],
-   "by": "a5"
+   "by": "a5",
+   "checked_by": "a4"
   },
   {
    "id": "o:n7113913962",
@@ -31,40 +33,8 @@
     80.14867,
     16.39509
    ],
-   "by": "a5"
-  },
-  {
-   "id": "ov:c43bbbf0-7b9e-4f5b-8402-7987c1017e31",
-   "en": "Municipal office",
-   "te": "మున్సిపల్ కార్యాలయం",
-   "k": "office",
-   "at": [
-    80.14699,
-    16.39291
-   ],
-   "by": "a5"
-  },
-  {
-   "id": "ov:e28f16dc-095c-4226-83af-ab4483837a31",
-   "en": "Public library",
-   "te": "గ్రంథాలయం",
-   "k": "hall",
-   "at": [
-    80.15103,
-    16.39475
-   ],
-   "by": "a5"
-  },
-  {
-   "id": "ov:4fd97d0d-9fed-4538-8d78-879c3953cc82",
-   "en": "ZP Girls High School",
-   "te": "జడ్పీ బాలికల ఉన్నత పాఠశాల",
-   "k": "learn",
-   "at": [
-    80.1502,
-    16.39417
-   ],
-   "by": "a5"
+   "by": "a5",
+   "checked_by": "a4"
   }
  ],
  "quarters": [
@@ -75,7 +45,8 @@
     80.14622,
     16.39167
    ],
-   "by": "a5"
+   "by": "a5",
+   "checked_by": "a4"
   },
   {
    "en": "Nagarjuna Nagar",
@@ -83,7 +54,8 @@
     80.15933,
     16.39728
    ],
-   "by": "a5"
+   "by": "a5",
+   "checked_by": "a4"
   },
   {
    "en": "Nirmala Nagar",
@@ -91,7 +63,8 @@
     80.14435,
     16.40008
    ],
-   "by": "a5"
+   "by": "a5",
+   "checked_by": "a4"
   },
   {
    "en": "Raghuram Nagar",
@@ -99,7 +72,8 @@
     80.15986,
     16.39141
    ],
-   "by": "a5"
+   "by": "a5",
+   "checked_by": "a4"
   },
   {
    "en": "Irukupalem",
@@ -108,7 +82,8 @@
     80.13368,
     16.37598
    ],
-   "by": "a5"
+   "by": "a5",
+   "checked_by": "a4"
   },
   {
    "en": "Kankanalapalli",
@@ -117,7 +92,8 @@
     80.12966,
     16.41446
    ],
-   "by": "a5"
+   "by": "a5",
+   "checked_by": "a4"
   },
   {
    "en": "Bhimavaram",
@@ -126,17 +102,19 @@
     80.17022,
     16.42092
    ],
-   "by": "a5"
+   "by": "a5",
+   "checked_by": "a4"
   }
  ],
  "facts": [
   {
    "en": "The Guntur–Macherla railway opened in 1930. Since 1989 the line through Sattenapalle has also led on to Secunderabad.",
-   "te": "గుంటూరు–మాచర్ల రైలు మార్గం 1930లో ప్రారంభమైంది. 1989 నుంచి సత్తెనపల్లి మీదుగా సికింద్రాబాద్‌కు కూడా రైలు మార్గం ఉంది.",
+   "te": "గుంటూరు–మాచెర్ల రైలు మార్గం 1930లో ప్రారంభమైంది. 1989 నుంచి సత్తెనపల్లి మీదుగా సికింద్రాబాద్‌కు కూడా రైలు మార్గం ఉంది.",
    "as_of": "1989",
    "kind": "reported",
    "page": 1,
-   "by": "a5"
+   "by": "a5",
+   "checked_by": "a4"
   },
   {
    "en": "Sattenapalle is the headquarters of a mandal and gives its name to a revenue division of Palnadu district.",
@@ -144,15 +122,17 @@
    "as_of": "2026",
    "kind": "reported",
    "page": 0,
-   "by": "a5"
+   "by": "a5",
+   "checked_by": "a4"
   },
   {
    "en": "National Highway 167AG passes through the town.",
-   "te": "జాతీయ రహదారి 167AG ఈ పట్టణం మీదుగా వెళ్తుంది.",
+   "te": "జాతీయ రహదారి 167ఏజీ ఈ పట్టణం మీదుగా వెళ్తుంది.",
    "as_of": "2026",
    "kind": "reported",
    "page": 0,
-   "by": "a5"
+   "by": "a5",
+   "checked_by": "a4"
   }
  ],
  "tour": [
@@ -163,7 +143,7 @@
    },
    "text": {
     "en": "National Highway 167AG passes through the town. The railway from Guntur runs north of the centre.",
-    "te": "జాతీయ రహదారి 167AG పట్టణం మీదుగా వెళ్తుంది. గుంటూరు నుంచి వచ్చే రైలు మార్గం ఊరి మధ్యభాగానికి ఉత్తరాన ఉంది."
+    "te": "జాతీయ రహదారి 167ఏజీ పట్టణం మీదుగా వెళ్తుంది. గుంటూరు నుంచి వచ్చే రైలు మార్గం ఊరి మధ్యభాగానికి ఉత్తరాన ఉంది."
    },
    "at": [
     80.15,
@@ -185,7 +165,7 @@
    },
    "text": {
     "en": "The railway from Guntur to Macherla opened in 1930. Since 1989 trains can go on from here to Secunderabad.",
-    "te": "గుంటూరు–మాచర్ల రైలు మార్గం 1930లో ప్రారంభమైంది. 1989 నుంచి ఇక్కడి నుంచి సికింద్రాబాద్ వరకు రైళ్లు వెళ్లగలవు."
+    "te": "గుంటూరు–మాచెర్ల రైలు మార్గం 1930లో ప్రారంభమైంది. 1989 నుంచి ఇక్కడి నుంచి సికింద్రాబాద్ వరకు రైళ్లు వెళ్లగలవు."
    },
    "at": [
     80.153,
@@ -207,7 +187,7 @@
    },
    "text": {
     "en": "From the APSRTC bus stand buses go to Macherla, Amaravati, Narasaraopet and Piduguralla, among other towns.",
-    "te": "ఆర్టీసీ బస్టాండ్ నుంచి మాచర్ల, అమరావతి, నరసరావుపేట, పిడుగురాళ్ల వంటి ఊళ్లకు బస్సులు వెళ్తాయి."
+    "te": "ఆర్టీసీ బస్టాండ్ నుంచి మాచెర్ల, అమరావతి, నరసరావుపేట, పిడుగురాళ్ల వంటి ఊళ్లకు బస్సులు వెళ్తాయి."
    },
    "at": [
     80.15644,
@@ -273,14 +253,6 @@
    },
    {
     "at": [
-     80.15103,
-     16.39475
-    ],
-    "en": "Public library",
-    "te": "గ్రంథాలయం"
-   },
-   {
-    "at": [
      80.14867,
      16.39495
     ],
@@ -305,10 +277,12 @@
  },
  "read": {
   "tour": {
-   "by": "a5"
+   "by": "a5",
+   "checked_by": "a4"
   },
   "ride": {
-   "by": "a5"
+   "by": "a5",
+   "checked_by": "a4"
   }
  },
  "pages": [

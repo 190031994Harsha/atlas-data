@@ -8,7 +8,8 @@
     82.10094,
     16.63909
    ],
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   },
   {
    "id": "o:w1087160397",
@@ -18,18 +19,8 @@
     82.09936,
     16.64039
    ],
-   "by": "a2"
-  },
-  {
-   "id": "ov:d9d1c123-feba-415a-bfd0-6ec9df9b0322",
-   "en": "State Bank of India",
-   "te": "స్టేట్ బ్యాంక్ ఆఫ్ ఇండియా",
-   "k": "office",
-   "at": [
-    82.1053,
-    16.64417
-   ],
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   }
  ],
  "quarters": [
@@ -40,7 +31,8 @@
     82.10991,
     16.66099
    ],
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   },
   {
    "en": "Agraharam",
@@ -49,7 +41,8 @@
     82.11704,
     16.63613
    ],
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   },
   {
    "en": "Balayogi Agraharam",
@@ -57,7 +50,8 @@
     82.10339,
     16.63926
    ],
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   },
   {
    "en": "Chintalameraka",
@@ -65,7 +59,8 @@
     82.10992,
     16.6481
    ],
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   },
   {
    "en": "Mallayapalem",
@@ -73,7 +68,8 @@
     82.10181,
     16.63582
    ],
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   },
   {
    "en": "Rayuduvaripalem",
@@ -81,7 +77,8 @@
     82.09239,
     16.63745
    ],
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   },
   {
    "en": "Pallipalem",
@@ -89,7 +86,8 @@
     82.12047,
     16.64822
    ],
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   },
   {
    "en": "Somidevarapalem",
@@ -97,7 +95,8 @@
     82.11361,
     16.62101
    ],
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   }
  ],
  "facts": [
@@ -107,7 +106,8 @@
    "as_of": "2011",
    "kind": "reported",
    "page": 0,
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   },
   {
    "en": "The highway NH216 passes the town.",
@@ -115,7 +115,8 @@
    "as_of": "2026",
    "kind": "reported",
    "page": 0,
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   }
  ],
  "ride": {
@@ -177,7 +178,8 @@
  },
  "read": {
   "ride": {
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   }
  },
  "pages": [

@@ -9,7 +9,8 @@
     83.6598,
     18.45056
    ],
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   },
   {
    "id": "o:w761624777",
@@ -20,7 +21,8 @@
     83.6595,
     18.44908
    ],
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   },
   {
    "id": "o:n8113732836",
@@ -31,7 +33,8 @@
     83.65887,
     18.44939
    ],
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   },
   {
    "id": "o:n8117755650",
@@ -42,7 +45,8 @@
     83.66299,
     18.44955
    ],
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   },
   {
    "id": "o:n8113732862",
@@ -53,7 +57,8 @@
     83.64721,
     18.45138
    ],
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   },
   {
    "id": "o:r10604019",
@@ -63,27 +68,30 @@
     83.66209,
     18.46681
    ],
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   },
   {
    "id": "o:w871369966",
-   "en": "GCSR Degree College",
+   "en": "Sri GCSR College",
    "k": "learn",
    "at": [
     83.65789,
     18.4621
    ],
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   },
   {
    "id": "o:w868596707",
-   "en": "GCSR College ground",
+   "en": "Sri GCSR College ground",
    "k": "stadium",
    "at": [
     83.65885,
     18.46293
    ],
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   },
   {
    "id": "o:w1469687031",
@@ -94,7 +102,8 @@
     83.66261,
     18.44294
    ],
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   },
   {
    "id": "o:w871042223",
@@ -105,7 +114,8 @@
     83.65056,
     18.45149
    ],
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   },
   {
    "id": "o:w871042221",
@@ -116,7 +126,8 @@
     83.66982,
     18.45101
    ],
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   },
   {
    "id": "o:w871042225",
@@ -126,7 +137,8 @@
     83.64741,
     18.45154
    ],
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   },
   {
    "id": "o:n8115194869",
@@ -137,7 +149,8 @@
     83.66212,
     18.46071
    ],
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   },
   {
    "id": "o:w871175680",
@@ -148,7 +161,8 @@
     83.63337,
     18.45421
    ],
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   },
   {
    "id": "o:w1227642616",
@@ -159,7 +173,8 @@
     83.65892,
     18.45413
    ],
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   }
  ],
  "quarters": [
@@ -170,7 +185,8 @@
     83.66326,
     18.44367
    ],
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   },
   {
    "en": "Kondampeta",
@@ -179,7 +195,8 @@
     83.64864,
     18.45586
    ],
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   },
   {
    "en": "Vandanapeta",
@@ -188,7 +205,8 @@
     83.66491,
     18.43866
    ],
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   },
   {
    "en": "Antakapalle",
@@ -197,7 +215,8 @@
     83.67942,
     18.43969
    ],
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   },
   {
    "en": "Adarsh Nagar",
@@ -205,7 +224,8 @@
     83.64968,
     18.44963
    ],
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   },
   {
    "en": "Prasanthi Nagar",
@@ -213,7 +233,8 @@
     83.66267,
     18.44772
    ],
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   },
   {
    "en": "Sri Krishna Nagar",
@@ -221,7 +242,8 @@
     83.66538,
     18.45548
    ],
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   },
   {
    "en": "Mallayyapeta",
@@ -229,7 +251,8 @@
     83.652,
     18.4503
    ],
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   }
  ],
  "facts": [
@@ -239,7 +262,8 @@
    "as_of": "1757",
    "kind": "reported",
    "page": 0,
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   },
   {
    "en": "GMR Institute of Technology was set up here in 1997 by the GMR Varalakshmi Foundation.",
@@ -247,7 +271,8 @@
    "as_of": "1997",
    "kind": "reported",
    "page": 1,
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   },
   {
    "en": "Rajam became a nagar panchayat in 2005.",
@@ -255,7 +280,8 @@
    "as_of": "2005",
    "kind": "reported",
    "page": 0,
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   }
  ],
  "tour": [
@@ -413,10 +439,12 @@
  },
  "read": {
   "tour": {
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   },
   "ride": {
-   "by": "a2"
+   "by": "a2",
+   "checked_by": "a6"
   }
  },
  "pages": [

@@ -9,7 +9,8 @@
     80.84804,
     16.78151
    ],
-   "by": "a5"
+   "by": "a5",
+   "checked_by": "a4"
   },
   {
    "id": "o:w823478276",
@@ -20,29 +21,30 @@
     80.82443,
     16.79276
    ],
-   "by": "a5"
+   "by": "a5",
+   "checked_by": "a4"
   },
   {
    "id": "o:w823478275",
    "en": "Giffard Memorial Hospital",
-   "te": "గిఫర్డ్ మెమోరియల్ ఆసుపత్రి",
    "k": "health",
    "at": [
     80.84304,
     16.78944
    ],
-   "by": "a5"
+   "by": "a5",
+   "checked_by": "a4"
   },
   {
    "id": "o:w1467101038",
    "en": "METAS Adventist College of Nursing",
-   "te": "మెటాస్ అడ్వెంటిస్ట్ నర్సింగ్ కళాశాల",
    "k": "learn",
    "at": [
     80.84065,
     16.78975
    ],
-   "by": "a5"
+   "by": "a5",
+   "checked_by": "a4"
   },
   {
    "id": "ov:1b1e500b-24d0-4527-b434-ab3f0f171238",
@@ -53,7 +55,8 @@
     80.84107,
     16.78958
    ],
-   "by": "a5"
+   "by": "a5",
+   "checked_by": "a4"
   },
   {
    "id": "o:n13456408028",
@@ -63,38 +66,19 @@
     80.82784,
     16.77072
    ],
-   "by": "a5"
+   "by": "a5",
+   "checked_by": "a4"
   },
   {
    "id": "o:w1246241897",
    "en": "Moghal Cheruvu",
-   "te": "మొఘల్ చెరువు",
    "k": "water",
    "at": [
     80.85617,
     16.78516
    ],
-   "by": "a5"
-  },
-  {
-   "id": "ov:ceb1c402-82af-4f63-8cbc-1e6b7c9b095e",
-   "en": "Dharma Apparao College",
-   "k": "learn",
-   "at": [
-    80.84903,
-    16.78986
-   ],
-   "by": "a5"
-  },
-  {
-   "id": "ov:d09374bf-c8e0-43ff-86e2-f0a4d5567cb4",
-   "en": "SRR ZP High School",
-   "k": "learn",
-   "at": [
-    80.8472,
-    16.78846
-   ],
-   "by": "a5"
+   "by": "a5",
+   "checked_by": "a4"
   }
  ],
  "quarters": [
@@ -105,7 +89,8 @@
     80.85222,
     16.79412
    ],
-   "by": "a5"
+   "by": "a5",
+   "checked_by": "a4"
   },
   {
    "en": "NSP Colony",
@@ -113,7 +98,8 @@
     80.85343,
     16.78979
    ],
-   "by": "a5"
+   "by": "a5",
+   "checked_by": "a4"
   },
   {
    "en": "Ramanagaram",
@@ -121,7 +107,8 @@
     80.85161,
     16.78468
    ],
-   "by": "a5"
+   "by": "a5",
+   "checked_by": "a4"
   },
   {
    "en": "Dandamudi",
@@ -129,7 +116,8 @@
     80.85989,
     16.78523
    ],
-   "by": "a5"
+   "by": "a5",
+   "checked_by": "a4"
   },
   {
    "en": "Nandamuri Peta",
@@ -137,7 +125,8 @@
     80.84702,
     16.7791
    ],
-   "by": "a5"
+   "by": "a5",
+   "checked_by": "a4"
   },
   {
    "en": "Goduguvarigudem",
@@ -145,7 +134,8 @@
     80.82893,
     16.79729
    ],
-   "by": "a5"
+   "by": "a5",
+   "checked_by": "a4"
   },
   {
    "en": "Tukkuluru Center",
@@ -154,7 +144,8 @@
     80.87633,
     16.7768
    ],
-   "by": "a5"
+   "by": "a5",
+   "checked_by": "a4"
   },
   {
    "en": "Pothureddipalle",
@@ -163,7 +154,8 @@
     80.87232,
     16.80521
    ],
-   "by": "a5"
+   "by": "a5",
+   "checked_by": "a4"
   }
  ],
  "facts": [
@@ -173,15 +165,17 @@
    "as_of": "2026",
    "kind": "reported",
    "page": 0,
-   "by": "a5"
+   "by": "a5",
+   "checked_by": "a4"
   },
   {
    "en": "The Nuzvid campus of Rajiv Gandhi University of Knowledge Technologies was founded in 2008.",
-   "te": "రాజీవ్ గాంధీ వైజ్ఞానిక సాంకేతిక విశ్వవిద్యాలయం నూజివీడు ప్రాంగణం 2008లో ఏర్పడింది.",
+   "te": "రాజీవ్ గాంధీ సాంకేతిక వైజ్ఞానిక విశ్వవిద్యాలయం నూజివీడు ప్రాంగణం 2008లో ఏర్పడింది.",
    "as_of": "2008",
    "kind": "reported",
    "page": 1,
-   "by": "a5"
+   "by": "a5",
+   "checked_by": "a4"
   },
   {
    "en": "The Nuzvid zamindari of the Madras Presidency comprised about 288 villages.",
@@ -189,7 +183,8 @@
    "as_of": "2026",
    "kind": "reported",
    "page": 3,
-   "by": "a5"
+   "by": "a5",
+   "checked_by": "a4"
   },
   {
    "en": "The municipality was formed in 1983.",
@@ -197,7 +192,8 @@
    "as_of": "1983",
    "kind": "reported",
    "page": 0,
-   "by": "a5"
+   "by": "a5",
+   "checked_by": "a4"
   }
  ],
  "tour": [
@@ -229,7 +225,7 @@
    },
    "text": {
     "en": "On the western edge lies the Nuzvid campus of Rajiv Gandhi University of Knowledge Technologies, founded in 2008.",
-    "te": "ఊరికి పడమటి అంచున రాజీవ్ గాంధీ వైజ్ఞానిక సాంకేతిక విశ్వవిద్యాలయం నూజివీడు ప్రాంగణం ఉంది. ఇది 2008లో ఏర్పడింది."
+    "te": "ఊరికి పడమటి అంచున రాజీవ్ గాంధీ సాంకేతిక వైజ్ఞానిక విశ్వవిద్యాలయం నూజివీడు ప్రాంగణం ఉంది. ఇది 2008లో ఏర్పడింది."
    },
    "at": [
     80.8244,
@@ -246,12 +242,12 @@
   },
   {
    "title": {
-    "en": "Giffard Memorial Hospital",
-    "te": "గిఫర్డ్ మెమోరియల్ ఆసుపత్రి"
+    "en": "Hospital and nursing college",
+    "te": "ఆసుపత్రి, నర్సింగ్ కళాశాల"
    },
    "text": {
-    "en": "Next to Giffard Memorial Hospital stands the METAS Adventist College of Nursing.",
-    "te": "గిఫర్డ్ మెమోరియల్ ఆసుపత్రి పక్కనే మెటాస్ అడ్వెంటిస్ట్ నర్సింగ్ కళాశాల ఉంది."
+    "en": "Here a hospital and an Adventist college of nursing stand next to each other.",
+    "te": "ఇక్కడ ఒక ఆసుపత్రి, ఒక అడ్వెంటిస్ట్ నర్సింగ్ కళాశాల పక్కపక్కనే ఉన్నాయి."
    },
    "at": [
     80.842,
@@ -267,12 +263,12 @@
   },
   {
    "title": {
-    "en": "Moghal Cheruvu",
-    "te": "మొఘల్ చెరువు"
+    "en": "A tank in the east",
+    "te": "తూర్పున ఒక చెరువు"
    },
    "text": {
-    "en": "This tank, Moghal Cheruvu, lies on the eastern side of the town, close to the road to Eluru.",
-    "te": "ఈ మొఘల్ చెరువు ఊరికి తూర్పున, ఏలూరు రోడ్డుకు దగ్గరలో ఉంది."
+    "en": "This tank lies on the eastern side of the town, close to the road to Eluru.",
+    "te": "ఈ చెరువు ఊరికి తూర్పున, ఏలూరు రోడ్డుకు దగ్గరలో ఉంది."
    },
    "at": [
     80.8562,
@@ -325,18 +321,10 @@
    },
    {
     "at": [
-     80.8485,
-     16.7885
-    ],
-    "en": "SRR ZP High School"
-   },
-   {
-    "at": [
      80.842868,
      16.790764
     ],
-    "en": "Giffard Memorial Hospital",
-    "te": "గిఫర్డ్ మెమోరియల్ ఆసుపత్రి"
+    "en": "Giffard Memorial Hospital"
    },
    {
     "at": [
@@ -358,10 +346,12 @@
  },
  "read": {
   "tour": {
-   "by": "a5"
+   "by": "a5",
+   "checked_by": "a4"
   },
   "ride": {
-   "by": "a5"
+   "by": "a5",
+   "checked_by": "a4"
   }
  },
  "pages": [
