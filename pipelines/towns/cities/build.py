@@ -2,6 +2,7 @@
 
     python pipelines/towns/cities/build.py --roads FOLDER [slug ...]     --roads: the `<slug>.roads.json` of dossier.py; without it a ride keeps its line of the last build
     python pipelines/towns/cities/build.py --check slug                  only checks, writes nothing
+    python pipelines/towns/cities/build.py --draft --roads FOLDER slug   the same for the writer, before somebody else has checked it
     python pipelines/towns/cities/build.py --join --roads FOLDER         all towns, and the files they share: search, fixes.json, sources.csv. Again after every build of out/search
 A place, quarter or fact counts only with `by` and a different `checked_by` in the towns of the second wave (all but FIRST); what lacks them is left out and counted, never published.
 A point inside or at the edge of a protected area is taken out silently and only counted in total (guard.py).
@@ -195,20 +196,20 @@ def check(slug, town, body, known, projects, sources, bad):
         if not (12 <= t["zoom"] <= 18.8 and 0 <= t["pitch"] <= 70 and wide(t["at"], .3)): bad.append(f"tour/{i}: view")
 
 
-def only_checked(slug, town, guard, left):
+def only_checked(slug, town, guard, left, draft=False):
     """Takes out what no second helper has looked at, and what the guard refuses. `left` counts, without saying what."""
     out = dict(town)
     for part in ("places", "quarters", "facts"):
         rows = town.get(part, [])
         if slug not in FIRST:
-            good = [x for x in rows if x.get("by") and x.get("checked_by") and x["by"] != x["checked_by"]]
+            good = [x for x in rows if x.get("by") and (draft or x.get("checked_by") and x["by"] != x["checked_by"])]
             left["unchecked"] += len(rows) - len(good); rows = good
         if part != "facts":
             good = [x for x in rows if not guard.refused(*x["at"])]
             left["guard"] += len(rows) - len(good); rows = good
         out[part] = rows
     lost = {x["id"] for x in town.get("places", [])} - {x["id"] for x in out["places"]}
-    whole = lambda x: x.get("by") and x.get("checked_by") and x["by"] != x["checked_by"]  # noqa: E731
+    whole = lambda x: x.get("by") and (draft or x.get("checked_by") and x["by"] != x["checked_by"])  # noqa: E731
     if slug not in FIRST:
         # Tour and ride carry the two names once, for the whole of it.
         for part in ("tour", "ride"):
@@ -227,7 +228,8 @@ def numbers(text): return sorted(re.findall(r"\d+(?:[.,]\d+)*", text.replace(","
 def main():
     a = argparse.ArgumentParser()
     a.add_argument("slugs", nargs="*"); a.add_argument("--roads", type=Path); a.add_argument("--check", action="store_true"); a.add_argument("--join", action="store_true")
-    o = a.parse_args()
+    a.add_argument("--draft", action="store_true", help="for the writer: like --check, and rows that nobody has checked yet count")
+    o = a.parse_args(); o.check |= o.draft
     codes = read(HERE / "towns.json")
     with (ROOT / "sources.csv").open(encoding="utf-8", newline="") as f:
         rows = list(csv.reader(f))[1:]
@@ -246,7 +248,7 @@ def main():
         if o.slugs and slug not in o.slugs or not src.exists(): continue
         bad, body, target = [], read(OUT / f"towns/{tid[2:]}.json"), OUT / f"cities/{tid[2:]}.json"
         try:
-            town, line = only_checked(slug, read(src), guard, left), None
+            town, line = only_checked(slug, read(src), guard, left, o.draft), None
             old = read(target) if target.exists() else {}
             check(slug, town, body, {k: v for k, v in known.items() if not k.startswith("c:")}, projects, sources, bad)
             line = ride(town, slug, o.roads, old, bad)
@@ -284,7 +286,7 @@ def main():
                        "layers": {x: x in ("base-names", "towns-buildings", "projects" if t.get("projects") else "") for x in LAYERS}, **({"spot": t["spot"]} if t.get("spot") else {}), "sources": [sid(x) for x in t["pages"]]} for t in town["tour"]]})
         made.append(slug)
     if not o.check: index(codes)
-    print(f"left out: {left['unchecked']} not checked by a second helper, {left['guard']} refused by the guard")
+    if not o.draft: print(f"left out: {left['unchecked']} not checked by a second helper, {left['guard']} refused by the guard")
     if o.join: join(codes, sources)
     print(f"{len(made)} written, {failed} with findings")
     return 1 if failed else 0
