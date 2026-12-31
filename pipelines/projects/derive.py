@@ -217,7 +217,19 @@ def tell_apart(items):
             e["name"] = {k: f"{v} ({en if k == 'en' else te})" for k, v in e["name"].items()}
 
 
+PRESS = re.compile(r"deccanchronicle|thehindu|hansindia|newsmeter|thenewsminute|timesofindia|indianexpress|etvbharat|telugubulletin|southfirst|m9-news|wikipedia|hyderabadmail|patrika|sakshi|eenadu|gulte|businessworld|telanganatoday|yourstory", re.I)
+
+
+def press_only(e):
+    """Contract, section 6: `high` needs an official or a company's own document."""
+    found = set(re.findall(r'"source": "(src:[^"]+)"', json.dumps(e)))
+    return bool(found) and all(PRESS.search(s) for s in found)
+
+
 def run(items, who):
+    for e in items:
+        if e.get("confidence") == "high" and press_only(e):
+            e["confidence"] = "medium"
     also = json.loads((DATA / "also.json").read_text("utf-8"))
     groups = json.loads((DATA / "groups.json").read_text("utf-8"))
     for e in items:
