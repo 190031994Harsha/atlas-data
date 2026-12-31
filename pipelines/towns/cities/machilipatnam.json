@@ -55,15 +55,6 @@
    ]
   },
   {
-   "id": "o:n7087973039",
-   "en": "Nair Baddi Centre",
-   "k": "circle",
-   "at": [
-    81.14369,
-    16.18649
-   ]
-  },
-  {
    "id": "o:w798329953",
    "en": "Rythu Bazaar",
    "te": "రైతు బజార్",
@@ -521,8 +512,8 @@
     "te": "బందరు అని ఎందుకంటారు?"
    },
    "text": {
-    "en": "Why do people say Bandar? In Persian the word means port. The Dutch came by sea in 1602, the English in 1611. Look for the old fort beside the canal.",
-    "te": "బందరు అని ఎందుకంటారు? పర్షియన్‌లో ఆ మాటకు రేవు అని అర్థం. సముద్రం మీదుగా 1602లో డచ్చివారు, 1611లో ఇంగ్లీషువారు వచ్చారు. కాలువ పక్కన పాత కోట కనిపిస్తుందా?"
+    "en": "Why do people say Bandar? In Persian the word means port. The Dutch came by sea in 1602, the English in 1611. Find the place of the old fort, beside the canal.",
+    "te": "బందరు అని ఎందుకంటారు? పర్షియన్‌లో ఆ మాటకు రేవు అని అర్థం. సముద్రం మీదుగా 1602లో డచ్చివారు, 1611లో ఇంగ్లీషువారు వచ్చారు. కాలువ పక్కన పాత కోట ఉన్న చోటును కనుక్కోండి."
    },
    "at": [
     81.15,

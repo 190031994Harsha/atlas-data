@@ -516,8 +516,8 @@
     "te": "ఊరి బయట స్టేషన్"
    },
    "text": {
-    "en": "Where does the train stop for Srikakulam? Not in the town: Srikakulam Road station is here in Amadalavalasa, about 13 km to the north.",
-    "te": "శ్రీకాకుళం వెళ్లాలంటే రైలు ఎక్కడ దిగాలి? ఊళ్లో కాదు: శ్రీకాకుళం రోడ్ స్టేషన్ ఇక్కడ ఆమదాలవలసలో, ఊరికి సుమారు 13 కి.మీ. ఉత్తరాన ఉంది."
+    "en": "Where does the train stop for Srikakulam? Not in the town: Srikakulam Road station is here in Amadalavalasa, about 13 km to the north in a straight line.",
+    "te": "శ్రీకాకుళం వెళ్లాలంటే రైలు ఎక్కడ దిగాలి? ఊళ్లో కాదు: శ్రీకాకుళం రోడ్ స్టేషన్ ఇక్కడ ఆమదాలవలసలో, ఊరికి ఉత్తరాన, నేరుగా కొలిస్తే సుమారు 13 కి.మీ. దూరంలో ఉంది."
    },
    "at": [
     83.9039,
@@ -543,9 +543,9 @@
    },
    "at": [
     83.8935,
-    18.2835
+    18.273
    ],
-   "zoom": 13.7,
+   "zoom": 13.4,
    "pitch": 45,
    "bearing": 0,
    "hour": 10,
@@ -560,8 +560,8 @@
     "te": "ఏడు రోడ్లు"
    },
    "text": {
-    "en": "Tell anyone in town \"Edu Rodlu\", seven roads, and they know this crossing. How many can you count? GT Road and the road to Kalingapatnam meet here.",
-    "te": "ఊళ్లో ఎవరికి చెప్పినా తెలిసే కూడలి ఏడు రోడ్లు. మీరు ఎన్ని లెక్కపెట్టగలరు? జీటీ రోడ్, కళింగపట్నం రోడ్ ఇక్కడే కలుస్తాయి."
+    "en": "This crossing is called \"Edu Rodlu\", seven roads. How many can you count? GT Road and the road to Kalingapatnam meet here.",
+    "te": "ఈ కూడలి పేరు ఏడు రోడ్లు. మీరు ఎన్ని లెక్కపెట్టగలరు? జీటీ రోడ్, కళింగపట్నం రోడ్ ఇక్కడే కలుస్తాయి."
    },
    "at": [
     83.89387,
