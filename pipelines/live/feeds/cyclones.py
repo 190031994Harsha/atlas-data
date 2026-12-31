@@ -1,16 +1,18 @@
-"""Tropical cyclones of the North Indian Ocean: JTWC warnings (track, wind) and GDACS. IMD is the official voice for India, so every item links to it."""
+"""Tropical cyclones of the North Indian Ocean: warnings of JTWC (track, wind) and what GDACS publishes from them (positions, cone, wind areas).
+IMD is the official voice for India, so every item links to it. We draw no cone of our own: either GDACS has published one or `cone` is null."""
 from __future__ import annotations
-import datetime as dt, html, math, re
+import datetime as dt, html, re
 import xml.etree.ElementTree as ET
-from ..common import FeedError, feed, fetch, iso, km, now
+from ..common import IST, FeedError, feed, fetch, fetch_json, iso, km, now, to_te
 from ..places import PLACES
 
 NAME = "cyclones"
 EVERY = 0
 IMD = "https://rsmcnewdelhi.imd.gov.in/"
 BOX = (45.0, 0.0, 100.0, 30.0)  # Bay of Bengal and Arabian Sea
-# Average JTWC track error by lead time is not given in the warning; radii of the cone in nautical miles, our own round values.
-CONE = {0: 0, 12: 30, 24: 50, 36: 70, 48: 95, 60: 120, 72: 145, 96: 195, 120: 250}
+GDACS = "https://www.gdacs.org"
+MONTHS_TE = "జనవరి ఫిబ్రవరి మార్చి ఏప్రిల్ మే జూన్ జూలై ఆగస్టు సెప్టెంబర్ అక్టోబర్ నవంబర్ డిసెంబర్".split()
+AREAS = {"Poly_Green": 60, "Poly_Orange": 90, "Poly_Red": 120}  # km/h, as GDACS labels them
 
 
 def degrees(text: str) -> float:
@@ -18,14 +20,9 @@ def degrees(text: str) -> float:
     return -value if text[-1] in "SW" else value
 
 
-def words(knots: int) -> tuple[str, str]:
-    """Classes of the India Meteorological Department (three-minute wind); JTWC gives one-minute wind, so this is only a rough word."""
-    if knots >= 120: return "super cyclonic storm", "సూపర్ తుఫాను"
-    if knots >= 90: return "extremely severe cyclonic storm", "అత్యంత తీవ్ర తుఫాను"
-    if knots >= 64: return "very severe cyclonic storm", "అతి తీవ్ర తుఫాను"
-    if knots >= 48: return "severe cyclonic storm", "తీవ్ర తుఫాను"
-    if knots >= 34: return "cyclonic storm", "తుఫాను"
-    return "depression", "వాయుగుండం"
+def words(knots: int | None) -> tuple[str, str]:
+    """No class of IMD: those are made from a three-minute wind, and only IMD gives them. JTWC measures over one minute."""
+    return ("cyclone", "తుఫాను") if knots is None or knots >= 34 else ("depression", "వాయుగుండం")
 
 
 def parse_tcw(text: str) -> dict:
@@ -46,32 +43,145 @@ def parse_tcw(text: str) -> dict:
     return {"id": head[2], "name": head[3].title(), "number": int(head[4]), "start": start, "track": track, "past": [past[k] for k in sorted(past)]}
 
 
-def cone(track: list) -> dict | None:
-    """Outline around the forecast track: circles that grow with time, joined side by side."""
-    if len(track) < 2:
-        return None
-    left, right = [], []
-    for n, p in enumerate(track):
-        a, b = track[max(0, n - 1)]["at"], track[min(len(track) - 1, n + 1)]["at"]; k = math.cos(math.radians(p["at"][1]))
-        dx, dy = (b[0] - a[0]) * k, b[1] - a[1]; size = math.hypot(dx, dy) or 1; r = CONE.get(p["h"], 2.0 * p["h"]) / 60
-        left.append([round(p["at"][0] - dy / size * r / k, 3), round(p["at"][1] + dx / size * r, 3)])
-        right.append([round(p["at"][0] + dy / size * r / k, 3), round(p["at"][1] - dx / size * r, 3)])
-    turn = math.atan2(right[-1][1] - track[-1]["at"][1], right[-1][0] - track[-1]["at"][0]); x, y = track[-1]["at"]; k = math.cos(math.radians(y))
-    r = CONE.get(track[-1]["h"], 2.0 * track[-1]["h"]) / 60
-    cap = [[round(x + math.cos(turn + math.pi * i / 10) * r / k, 3), round(y + math.sin(turn + math.pi * i / 10) * r, 3)] for i in range(1, 10)]
-    ring = right + cap + left[::-1]
-    return {"type": "Polygon", "coordinates": [ring + [ring[0]]]}
+# ---------- what GDACS publishes ----------
+def _time(text: str) -> dt.datetime:
+    return dt.datetime.fromisoformat(text).replace(tzinfo=dt.timezone.utc)
+
+
+def _centre(ring: list) -> list:
+    xs, ys = [p[0] for p in ring], [p[1] for p in ring]
+    return [round((min(xs) + max(xs)) / 2, 2), round((min(ys) + max(ys)) / 2, 2)]
+
+
+def simple(ring: list, off: float = 0.03) -> list:
+    """Fewer corners (Douglas-Peucker), two decimals (about 1 km)."""
+    def thin(line: list) -> list:
+        if len(line) < 3:
+            return line
+        (x1, y1), (x2, y2) = line[0][:2], line[-1][:2]; dx, dy = x2 - x1, y2 - y1; size = (dx * dx + dy * dy) ** 0.5
+        far, at = max(((abs(dy * (p[0] - x1) - dx * (p[1] - y1)) / size if size else ((p[0] - x1) ** 2 + (p[1] - y1) ** 2) ** 0.5), n) for n, p in enumerate(line[1:-1], 1))
+        return [line[0], line[-1]] if far <= off else thin(line[: at + 1])[:-1] + thin(line[at:])
+    half = max(range(len(ring)), key=lambda n: (ring[n][0] - ring[0][0]) ** 2 + (ring[n][1] - ring[0][1]) ** 2)
+    out = []
+    for p in thin(ring[: half + 1])[:-1] + thin(ring[half:]):
+        q = [round(p[0], 2), round(p[1], 2)]
+        if not out or out[-1] != q:
+            out.append(q)
+    return out
+
+
+def parse_geometry(data: dict) -> dict:
+    """One episode of GDACS: the last known position, all positions with their times, cone and wind areas.
+    The file does not say when it was issued. The earliest date of its shapes is the time of the last known position; everything after it is forecast."""
+    shapes = [(f.get("properties") or {}, f.get("geometry") or {}) for f in data.get("features") or []]
+    dates = [_time(p["polygondate"]) for p, _ in shapes if p.get("polygondate") and (p.get("Class") in AREAS or p.get("Class") == "Poly_Cones")]
+    if not dates:
+        raise FeedError("gdacs: geometry without dates")
+    known = min(dates); points, areas, cone, strong = {}, [], None, False
+    for p, g in shapes:
+        kind = p.get("Class") or ""
+        if g.get("type") != "Polygon" or not g.get("coordinates"):
+            strong |= kind.startswith("Line_Line") and p.get("polygonlabel") in ("TS", "HU")
+            continue
+        ring = g["coordinates"][0]
+        if kind.startswith("Point_Polygon_Point"):
+            m = re.fullmatch(r"(\d\d)/(\d\d) (\d\d):(\d\d) UTC", p.get("polygonlabel") or "")
+            if not m:
+                raise FeedError("gdacs: position without a time")
+            day, month, hour, minute = map(int, m.groups())
+            t = min((dt.datetime(y, month, day, hour, minute, tzinfo=dt.timezone.utc) for y in (known.year - 1, known.year, known.year + 1) if (month, day) != (2, 29) or y % 4 == 0), key=lambda v: abs(v - known))
+            points[t] = {"time": iso(t), "at": _centre(ring), "known": t <= known}
+        elif kind == "Poly_Cones":
+            cone = {"type": "Polygon", "coordinates": [simple(ring)]}
+        elif kind in AREAS and p.get("polygondate"):  # without a date: all times in one shape
+            small = simple(ring)
+            if len(small) > 3:  # no wind of this strength: GDACS then draws a dot
+                areas.append({"time": iso(_time(p["polygondate"])), "kmh": AREAS[kind], "shape": {"type": "Polygon", "coordinates": [small]}})
+    if len(points) < 2 or known not in points:
+        raise FeedError("gdacs: geometry without the last known position")
+    return {"known_until": iso(known), "points": [points[t] for t in sorted(points)], "cone": cone, "areas": sorted(areas, key=lambda a: (a["time"], a["kmh"])), "storm": strong}
+
+
+def geometry(event: str, episode: str) -> dict:
+    return parse_geometry(fetch_json(f"{GDACS}/gdacsapi/api/polygons/getgeometry?eventtype=TC&eventid={int(event)}&episodeid={int(episode)}", timeout=30))
+
+
+# Telugu names where the spelling is known; others stay in Latin letters until somebody who reads Telugu writes them.
+NAMES_TE = {"Montha": "మొంథా", "Arnab": "అర్ణబ్", "Murasu": "మురసు"}
+NEAR, MOST_TOWNS = 100, 6  # km
+
+
+def passes(track: list) -> list[tuple]:
+    """For every larger town of the state: when the centre is nearest to it, on straight lines between the positions, to the hour. (km, time, position, town)"""
+    best: dict[str, tuple] = {}
+    for a, b in zip(track, track[1:] or track):
+        t1, t2 = (_time(p["time"][:-1]) for p in (a, b)); hours = max(1, round((t2 - t1).total_seconds() / 3600))
+        for h in range(hours + 1):
+            x, y = (a["at"][i] + (b["at"][i] - a["at"][i]) * h / hours for i in (0, 1)); t = t1 + (t2 - t1) * h / hours
+            for q in PLACES:
+                d = km(x, y, q[3], q[4])
+                if q[0] not in best or d < best[q[0]][0]:
+                    best[q[0]] = (d, t, [round(x, 2), round(y, 2)], q)
+    return list(best.values())
+
+
+def ends(t: dt.datetime, track: list) -> dict:
+    """The nearest moment is the last one of the track: the centre may come closer after it."""
+    return {"open": True} if t >= _time(track[-1]["time"][:-1]) else {}
+
+
+def closest(track: list) -> dict:
+    """The town that the centre comes nearest to. Not a landfall."""
+    d, t, at, q = min(passes(track), key=lambda v: v[0])
+    return {"km": round(d), "time": iso(t), "at": at, "place": {"en": q[1], "te": q[2]}, **ends(t, track)}
+
+
+def towns(track: list) -> list[dict]:
+    """The nearest towns within 100 km of the line of the centre, in the order in which it passes them: the first one matters more than the nearest."""
+    near = sorted((v for v in passes(track) if v[0] <= NEAR), key=lambda v: v[0])[:MOST_TOWNS]
+    return [{"km": round(d), "time": iso(t), "place": {"en": q[1], "te": q[2]}, **ends(t, track)} for d, t, _, q in sorted(near, key=lambda v: (v[1], v[0]))]
+
+
+# ---------- one storm for the app ----------
+def texts(near: dict, wind: tuple[int, int] | None) -> dict:
+    t = dt.datetime.fromisoformat(near["time"].replace("Z", "+00:00")).astimezone(IST); far = max(10, round(near["km"], -1)); place = near["place"]
+    ahead = near.get("open")
+    en = f"Mean wind about {wind[0]} km/h now, up to {wind[1]} km/h in the forecast (JTWC, one minute; IMD uses three minutes; gusts are stronger). " if wind else ""
+    te = f"సగటు గాలి వేగం ఇప్పుడు గంటకు సుమారు {wind[0]} కి.మీ., అంచనాలో గరిష్ఠంగా {wind[1]} కి.మీ. (JTWC: ఒక నిమిషం సగటు; IMD: మూడు నిమిషాల సగటు). " if wind else ""
+    if ahead:
+        return {"en": en + f"The forecast ends on {t.day} {t:%b}, {t:%H}:00 Indian time; the centre is then about {far} km from {place['en']} and may come closer later. Rain, wind and waves come earlier and reach much further.",
+                "te": te + f"అంచనా {MONTHS_TE[t.month - 1]} {t.day}, {t:%H}:00 వరకే ఉంది; అప్పటికి తుఫాను కేంద్రం {place['te']} నుంచి సుమారు {far} కి.మీ. దూరంలో ఉంటుంది, ఆ తర్వాత ఇంకా దగ్గరకు రావచ్చు. వర్షం, గాలి, అలలు అంతకంటే ముందే వస్తాయి; చాలా దూరం వరకు ఉంటాయి."}
+    return {"en": en + f"Closest pass of the forecast centre: about {far} km from {place['en']}, {t.day} {t:%b} about {t:%H}:00 Indian time. Rain, wind and waves come earlier and reach much further.",
+            "te": te + f"అంచనా ప్రకారం తుఫాను కేంద్రం {to_te(place['te'])} అత్యంత దగ్గరగా వచ్చేది: {MONTHS_TE[t.month - 1]} {t.day} సుమారు {t:%H}:00 గంటలకు, సుమారు {far} కి.మీ. దూరంలో. వర్షం, గాలి, అలలు అంతకంటే ముందే వస్తాయి; చాలా దూరం వరకు ఉంటాయి."}
+
+
+def finish(name: str, track: list, past: list, strong: bool, wind: tuple[int, int] | None, more: dict) -> dict:
+    near = closest(track); en, te = words(track[0].get("knots") if wind else None if strong else 0)
+    return {"title": {"en": f"{name}: {en}", "te": f"{NAMES_TE.get(name, name)}: {te}"}, "text": texts(near, wind), "time": track[0]["time"], "at": track[0]["at"], "units": [],
+            "level": 3 if near["km"] < 250 and strong else 2 if near["km"] < 600 else 1, "track": track, "past": past,
+            "nearest": near, "towns": towns(track), "nearest_km": near["km"], "nearest_time": near["time"], "official": IMD, **more}
 
 
 def item(storm: dict, url: str) -> dict:
-    t = storm["track"]; nearest = min(((km(*p["at"], q[3], q[4]), p, q) for p in t for q in PLACES), key=lambda v: v[0])
-    distance, point, place = nearest; strongest = max(p["kmh"] for p in t); en, te = words(t[0]["knots"])
-    lvl = 3 if distance < 250 and point["knots"] >= 34 else 2 if distance < 600 else 1
-    text_en = (f"Wind about {t[0]['kmh']} km/h now, up to {strongest} km/h in the forecast. Closest to the towns of Andhra Pradesh: about {round(distance, -1):.0f} km from {place[1]}.")
-    text_te = f"ఇప్పుడు గాలి వేగం గంటకు సుమారు {t[0]['kmh']} కి.మీ., ముందస్తు అంచనా ప్రకారం గరిష్ఠంగా గంటకు {strongest} కి.మీ. తుఫాను దారికి ఆంధ్రప్రదేశ్ పట్టణాల్లో అన్నిటికంటే దగ్గరైనది {place[2]}: సుమారు {round(distance, -1):.0f} కి.మీ."
-    return {"id": f"tc:{storm['id']}:{storm['start'].year}", "title": {"en": f"{storm['name']}: {en}", "te": f"{storm['name']}: {te}"}, "text": {"en": text_en, "te": text_te},
-            "time": iso(storm["start"]), "level": lvl, "at": t[0]["at"], "units": [], "track": t, "past": storm["past"], "cone": cone(t), "nearest_km": round(distance),
-            "nearest_time": point["time"], "url": url, "official": IMD}
+    """From the warning of JTWC alone. Cone and wind areas come later, and only from GDACS."""
+    t = storm["track"]
+    return finish(storm["name"], t, storm["past"], any(p["knots"] >= 34 for p in t), (t[0]["kmh"], max(p["kmh"] for p in t)),
+                  {"id": f"tc:{storm['id']}:{storm['start'].year}", "url": url, "by": "src:jtwc", "cone": None, "cone_by": None, "areas": []})
+
+
+def add_shapes(entry: dict, shape: dict) -> None:
+    """Cone and wind areas of GDACS on the track of JTWC, only if both begin at the same known position: an older cone does not fit a newer track."""
+    here = next(p for p in shape["points"] if p["time"] == shape["known_until"])
+    if shape["known_until"] == entry["time"] and km(*here["at"], *entry["at"]) < 30:
+        entry.update(cone=shape["cone"], cone_by="src:gdacs" if shape["cone"] else None, areas=shape["areas"])
+
+
+def from_shapes(name: str, shape: dict, more: dict) -> dict:
+    """Everything from GDACS: positions without wind, because its file gives none."""
+    start = _time(shape["known_until"][:-1])
+    track = [{"h": round((_time(p["time"][:-1]) - start).total_seconds() / 3600), "time": p["time"], "at": p["at"]} for p in shape["points"] if p["time"] >= shape["known_until"]]
+    past = [{"time": p["time"], "at": p["at"]} for p in shape["points"] if p["known"]]
+    return finish(name, track, past, shape["storm"], None, more | {"by": "src:gdacs", "cone": shape["cone"], "cone_by": "src:gdacs" if shape["cone"] else None, "areas": shape["areas"]})
 
 
 def jtwc() -> tuple[list, bool]:
@@ -90,34 +200,58 @@ def jtwc() -> tuple[list, bool]:
 
 
 def gdacs() -> list:
-    root = ET.fromstring(fetch("https://www.gdacs.org/xml/rss.xml", timeout=30)); g = "{http://www.gdacs.org}"; geo = "{http://www.w3.org/2003/01/geo/wgs84_pos#}"; out = []
+    """The storms that GDACS lists as current: event, episode, name, last position."""
+    root = ET.fromstring(fetch(f"{GDACS}/xml/rss.xml", timeout=30)); g = "{http://www.gdacs.org}"; geo = "{http://www.w3.org/2003/01/geo/wgs84_pos#}"; out = []
     for i in root.iter("item"):
         if (i.findtext(g + "eventtype") or "") != "TC" or (i.findtext(g + "iscurrent") or "").lower() != "true":
             continue
         y, x = float(i.findtext(f".//{geo}lat")), float(i.findtext(f".//{geo}long"))
         if not (BOX[0] <= x <= BOX[2] and BOX[1] <= y <= BOX[3]):
             continue
-        name = re.sub(r"-\d+$", "", i.findtext(g + "eventname") or "").title(); color = i.findtext(g + "alertlevel") or "Green"
-        d, place = min((km(x, y, q[3], q[4]), q) for q in PLACES)
-        out.append({"id": f"gdacs:{i.findtext(g + 'eventid')}", "title": {"en": f"{name}: tropical cyclone", "te": f"{name}: తుఫాను"},
-                    "text": {"en": f"GDACS level {color.lower()}. Last position about {round(d, -1):.0f} km from {place[1]}."},
-                    "time": iso(dt.datetime.strptime(i.findtext(g + "todate"), "%a, %d %b %Y %H:%M:%S GMT").replace(tzinfo=dt.timezone.utc)),
-                    "level": 2 if color != "Green" and d < 800 else 1, "at": [x, y], "units": [], "name": name, "by": "src:gdacs",
-                    "url": f"https://www.gdacs.org/report.aspx?eventtype=TC&eventid={i.findtext(g + 'eventid')}", "official": IMD})
+        event, episode = i.findtext(g + "eventid") or "", i.findtext(g + "episodeid") or ""
+        if not event.isdigit():
+            raise ValueError("event without a number")
+        out.append({"event": event, "episode": episode, "name": re.sub(r"-\d+$", "", i.findtext(g + "eventname") or "").title(), "at": [x, y],
+                    "time": iso(dt.datetime.strptime(i.findtext(g + "todate"), "%a, %d %b %Y %H:%M:%S GMT").replace(tzinfo=dt.timezone.utc))})
     return out
 
 
+def shapes_of(e: dict) -> dict:
+    if not e["episode"].isdigit():  # the list gives no episode: ask the event itself
+        details = fetch_json(f"{GDACS}/gdacsapi/api/events/geteventdata?eventtype=TC&eventid={int(e['event'])}", timeout=30)
+        e["episode"] = str((details.get("properties") or {}).get("episodeid") or "")
+        if not e["episode"].isdigit():
+            raise FeedError("gdacs: event without an episode")
+    return geometry(e["event"], e["episode"])
+
+
 def run(old: dict) -> dict:
-    items, missing = [], []
+    items, missing, lost = [], [], 0
     try:
         items, _ = jtwc()
     except (FeedError, ET.ParseError) as e:
-        missing.append(str(e))
-    names = {i["title"]["en"].split(":")[0].lower() for i in items}
+        missing.append(str(e)); lost += 1
     try:
-        items += [i for i in gdacs() if i["name"].lower() not in names]
+        events = gdacs()
     except (FeedError, ET.ParseError, ValueError, TypeError) as e:
-        missing.append(f"gdacs: {str(e)[:100]}")
-    if len(missing) == 2 or (missing and not items):  # "no cyclone" is only said when both sources were read
+        events = []; missing.append(f"gdacs: {str(e)[:100]}"); lost += 1
+    for e in events:
+        try:
+            shape = shapes_of(e)
+        except (FeedError, ValueError, TypeError, KeyError, AttributeError, IndexError) as error:
+            shape = None; missing.append(f"gdacs: shapes: {str(error)[:100]}")
+        same = next((i for i in items if i["title"]["en"].split(":")[0].lower() == e["name"].lower() or km(*i["at"], *e["at"]) < 150), None)
+        if same:
+            if shape:
+                add_shapes(same, shape)
+            continue
+        more = {"id": f"gdacs:{e['event']}", "url": f"{GDACS}/report.aspx?eventtype=TC&eventid={e['event']}"}
+        if shape:
+            items.append(from_shapes(e["name"], shape, more))
+        else:  # we know that there is a storm and where, nothing else
+            d = min(km(*e["at"], q[3], q[4]) for q in PLACES)
+            items.append(more | {"title": {"en": f"{e['name']}: cyclone", "te": f"{e['name']}: తుఫాను"}, "time": e["time"], "at": e["at"], "units": [], "by": "src:gdacs", "level": 2 if d < 800 else 1,
+                                 "text": {"en": "Position of GDACS. The forecast track could not be read.", "te": "GDACS ఇచ్చిన స్థానం. అంచనా మార్గం అందలేదు."}, "cone": None, "official": IMD})
+    if lost == 2 or (lost and not items):  # "no cyclone" is only said when both sources were read
         raise FeedError("; ".join(missing))
-    return feed(NAME, "src:jtwc", "Joint Typhoon Warning Center; GDACS. Official warnings for India: IMD", items, 9, url=IMD, **({"missing": missing} if missing else {}))
+    return feed(NAME, "src:jtwc", "Joint Typhoon Warning Center (track, one-minute wind); GDACS (cone, wind areas). Official warnings for India: IMD", items, 9, url=IMD, **({"missing": missing} if missing else {}))

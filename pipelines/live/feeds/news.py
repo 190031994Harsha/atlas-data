@@ -19,7 +19,7 @@ OTHER = {"visakhapatnam": ["vizag", "vishakhapatnam", "వైజాగ్", "వ
 ABOUT = re.compile(r"andhra|ఆంధ్ర|ఏపీ|\bA\.?P\.? (?:government|govt|cm|cabinet|assembly|high court|police|minister)\b", re.I)
 PRIVATE = re.compile(r"\b(?:murder\w*|kill\w*|dead|death\w*|die[sd]?|dying|suicide\w*|rap(?:e|es|ed|ist)|molest\w*|assault\w*|harass\w*|abuse\w*|arrest\w*|accused|held for|nabbed|booked|jailed|remand\w*|"
                      r"kidnap\w*|abduct\w*|missing|body|bodies|corpse|stab\w*|hacked to|strangl\w*|drown\w*|electrocut\w*|accidents?|crash\w*|mishap|injur\w*|gang\w*|dowry|elope\w*|affair|divorce\w*|"
-                     r"lover|wife|husband|minor girl|woman|girl|boy|obituary|passes away|condol\w*|cheat\w*|fraud\w*|smuggl\w*|ganja|theft|thief|robber\w*|scam\w*|porn\w*|sex\w*|horoscope|astrology)\b"
+                     r"lover|wife|husband|minor girl|woman|girl|boy|obituary|passes away|condol\w*|cheat\w*|fraud\w*|smuggl\w*|ganja|theft|thief|robber\w*|scam\w*|porn\w*|sex\w*|horoscope|astrology|crimes?|drugs?|narcotics?|controvers\w*)\b"
                      r"|హత్య|మృతి|మరణ|ఆత్మహత్య|అత్యాచార|అరెస్ట|ప్రమాద|కిడ్నాప్|దాడి|నిందితు|మహిళ|యువతి|బాలిక|భార్య|భర్త|ప్రేమ|గంజాయి|చోరీ|రాశిఫల|జాతక", re.I)
 # The atlas carries no party politics: names of parties and words of attack.
 PARTY = re.compile(r"\b(?:tdp|ysrcp?|ycp|bjp|congress|jana ?sena|jsp|cpi|cpm|nda|india bloc|jagan|slams?|flays?|blasts?|lashes|hits out|ridicules?|alleges?|allegations?|dares?)\b"
@@ -38,6 +38,12 @@ def looks() -> list:
 
 
 LOOKS = looks()
+DWARAKA = re.compile(r"\bdwaraka[- ]tirumala\b|ద్వారకా?\s*తిరుమల", re.I)
+
+
+# Names of newspapers inside a headline are no place: "... Andhra Prabha Top Story" under news of the whole world.
+PAPERS = re.compile(r"[\s|–—-]*\b(?:andhra (?:prabha|jyothy|jyothi|bhoomi|patrika)|andhrajyothy|ఆంధ్ర\s?(?:ప్రభ|జ్యోతి|భూమి|పత్రిక))\b(?:\s+(?:top|crime|special|exclusive|web|breaking|latest)?\s*(?:story|stories|news))?", re.I)
+SECTION = re.compile(r"\bcrime (?:story|stories|news)\b", re.I)
 
 
 def clean(title: str) -> str:
@@ -56,11 +62,14 @@ def entry(row: list[str], telugu: bool) -> dict | None:
     m = re.search(r"<PAGE_TITLE>(.*?)</PAGE_TITLE>", row[26])
     if not m:
         return None
-    title = clean(m[1])
+    title = clean(PAPERS.sub("", html.unescape(m[1])))
+    if SECTION.search(m[1]):
+        return None
     if not 20 <= len(title) <= 170 or bool(re.search(r"[\u0c00-\u0c7f]", title)) != telugu:
         return None
-    hit = next((p for p, look in LOOKS if look.search(title)), None)
-    if not hit and not ABOUT.search(title) and (telugu or not re.search(r"andhra-?pradesh", row[4], re.I)):
+    named = DWARAKA.sub("", title)  # another temple town, in Eluru district
+    hit = next((p for p, look in LOOKS if look.search(named)), None)
+    if not hit and not ABOUT.search(title) and not DWARAKA.search(title) and (telugu or not re.search(r"andhra-?pradesh", row[4], re.I)):
         return None
     if PRIVATE.search(title) or PARTY.search(title) or (telugu and SAID.search(title)) or not name_ok(title) or not name_ok(re.sub(r"[-_/]", " ", row[4])):
         return None
@@ -115,7 +124,7 @@ def run(old: dict) -> dict:
     limit = iso(now() - dt.timedelta(hours=24)); keys: set[str] = set(); items = []
     for i in sorted(new + before.get("items", []), key=lambda i: i["time"], reverse=True):
         key = re.sub(r"\W+", "", next(iter(i["title"].values())).lower())[:60]
-        if i["time"] < limit or key in keys or i["url"] in keys or PARTY.search(text := next(iter(i["title"].values()))) or SAID.search(text):
+        if i["time"] < limit or key in keys or i["url"] in keys or PARTY.search(text := next(iter(i["title"].values()))) or SAID.search(text) or PAPERS.search(text) or PRIVATE.search(text):
             continue
         keys |= {key, i["url"]}; items.append(i | {"id": f"n:{i['time'][:16]}:{abs(hash_of(i['url'])):x}"})
     return feed(NAME, "src:gdelt", "Headlines found by the GDELT Project (gdeltproject.org); the texts belong to the publishers", items[:80], 6,
