@@ -1,0 +1,27 @@
+[
+ {
+  "n": 0,
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&list=geosearch&gsnamespace=6&gslimit=200&gsradius=4000&format=jsonfm&gscoord=16.6207%7C80.5429",
+  "error": "robots.txt says no"
+ },
+ {
+  "n": 1,
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&list=geosearch&gsnamespace=6&gslimit=200&gsradius=4000&format=jsonfm&gscoord=16.365%7C80.8526",
+  "error": "robots.txt says no"
+ },
+ {
+  "n": 2,
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&list=geosearch&gsnamespace=6&gslimit=200&gsradius=4000&format=jsonfm&gscoord=16.8635%7C81.9301",
+  "error": "robots.txt says no"
+ },
+ {
+  "n": 3,
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&list=geosearch&gsnamespace=6&gslimit=200&gsradius=4000&format=jsonfm&gscoord=16.91%7C81.6732",
+  "error": "robots.txt says no"
+ },
+ {
+  "n": 4,
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&list=geosearch&gsnamespace=6&gslimit=200&gsradius=4000&format=jsonfm&gscoord=18.5176%7C83.205",
+  "error": "robots.txt says no"
+ }
+]
