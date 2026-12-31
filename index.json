@@ -1,0 +1,83 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1565297",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 92055,
+  "text": 10400
+ },
+ {
+  "n": 1,
+  "url": "https://newsonair.gov.in/govt-placed-special-emphasis-on-modernisation-of-railways-its-expansion-over-last-decade-ashwini-vaishnaw/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 79494,
+  "text": 4031
+ },
+ {
+  "n": 2,
+  "url": "https://www.business-standard.com/india-news/govt-completes-long-awaited-1-337-km-eastern-dedicated-freight-corridor-123101301163_1.html",
+  "error": "http 403"
+ },
+ {
+  "n": 3,
+  "url": "https://www.constructionworld.in/amp/transport-infrastructure/metro-rail-and-railways-infrastructure/pm-modi-inaugurates-mumbai-metro-3-final-phase-33.5-km-aqua-line/79979",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 43208,
+  "text": 1262
+ },
+ {
+  "n": 4,
+  "url": "https://www.business-standard.com/india-news/pm-modi-mumbai-metro-line-3-aqua-phase-route-stations-fare-details-125100800963_1.html",
+  "error": "http 403"
+ },
+ {
+  "n": 5,
+  "url": "https://morungexpress.com/imphal-to-become-fifth-northeast-capital-city-on-national-railway-map-by-june-2029",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 83843,
+  "text": 9458
+ },
+ {
+  "n": 6,
+  "url": "https://eparlib.sansad.in/bitstream/123456789/3010084/1/AU5159_bJCNoW.pdf",
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "n": 7,
+  "url": "https://oneindia.com/india/patna-metro-launch-2025-nitish-kumar-unveils-route-stations-fares-timings-and-key-features-7880549.html",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 562196,
+  "text": 9256
+ },
+ {
+  "n": 8,
+  "url": "https://www.gktoday.in/patna-metro-services-extend-to-malahi-pakri/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 77239,
+  "text": 5645
+ },
+ {
+  "n": 9,
+  "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2142990",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 125764,
+  "text": 14477
+ },
+ {
+  "n": 10,
+  "url": "https://www.kolkata.in.emb-japan.go.jp/itpr_en/11_000001_00971.html",
+  "error": "http 403"
+ },
+ {
+  "n": 11,
+  "url": "https://dfccil.com/Home/DynemicPages?MenuId=75",
+  "error": "robots.txt says no"
+ }
+]
