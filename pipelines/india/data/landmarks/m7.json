@@ -1,0 +1,310 @@
+{
+ "sources": [
+  {
+   "id": "src:in-wp-howrah-bridge",
+   "title": "Howrah Bridge",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Howrah_Bridge",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only; no text copied",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-wp-root-bridge",
+   "title": "Living root bridge",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Living_root_bridge",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only; no text copied",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-wp-open-hand",
+   "title": "Open Hand Monument",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Open_Hand_Monument",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only; no text copied",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-wp-minicoy-lighthouse",
+   "title": "Minicoy Island Lighthouse",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Minicoy_Island_Lighthouse",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only; no text copied",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-wp-kangla-sha",
+   "title": "Kanglā shā",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Kangl%C4%81_sh%C4%81",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only; no text copied",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  }
+ ],
+ "items": [
+  {
+   "id": "howrah-bridge",
+   "state": "s:19",
+   "name": {
+    "en": "Howrah Bridge, Kolkata",
+    "te": "హౌరా వంతెన, కోల్‌కతా"
+   },
+   "kind": "bridge",
+   "year": "1943",
+   "at": [
+    88.3468,
+    22.58509
+   ],
+   "bearing": 104.7,
+   "look": 14.7,
+   "zoom": 15.6,
+   "pitch": 66,
+   "about": {
+    "en": "Steel cantilever bridge over the Hooghly between Howrah and Kolkata, opened in 1943 and named Rabindra Setu in 1965 after the poet Rabindranath Tagore. It was put together with rivets, without nuts and bolts.",
+    "te": "హౌరా, కోల్‌కతాల మధ్య హుగ్లీ నదిపై ఉన్న ఉక్కు కాంటిలివర్ వంతెన ఇది; 1943లో ప్రారంభమైంది, 1965లో కవి రవీంద్రనాథ్ ఠాగూర్ పేరు మీద రవీంద్ర సేతు అని పేరు పెట్టారు. నట్లు, బోల్టులు లేకుండా రివెట్లతోనే దీన్ని కట్టారు."
+   },
+   "about_source": "src:in-wp-howrah-bridge",
+   "sizes": [
+    {
+     "label": {
+      "en": "Between the two towers",
+      "te": "రెండు టవర్ల మధ్య దూరం"
+     },
+     "value": 460,
+     "unit": "m",
+     "as_of": "2026-12-31",
+     "kind": "reported",
+     "source": "src:in-wp-howrah-bridge"
+    },
+    {
+     "label": {
+      "en": "Height of the towers",
+      "te": "టవర్ల ఎత్తు"
+     },
+     "value": 85,
+     "unit": "m",
+     "as_of": "2026-12-31",
+     "kind": "reported",
+     "source": "src:in-wp-howrah-bridge"
+    }
+   ],
+   "by_eye": {
+    "en": "The steel beams are drawn thicker than they are, and their pattern is read from a photo.",
+    "te": "ఉక్కు దూలాలను అసలు కంటే లావుగా గీశాం; వాటి అమరికను ఫోటో చూసి గీశాం."
+   }
+  },
+  {
+   "id": "root-bridge",
+   "state": "s:17",
+   "name": {
+    "en": "Double living root bridge, Nongriat",
+    "te": "రెండంతస్తుల సజీవ వేర్ల వంతెన, నోంగ్రియాట్"
+   },
+   "kind": "bridge",
+   "at": [
+    91.671,
+    25.251
+   ],
+   "bearing": 90,
+   "look": 0,
+   "zoom": 7.4,
+   "pitch": 60,
+   "about": {
+    "en": "Khasi and Jaintia people guide the roots of living rubber fig trees across a stream until they carry a person. The double bridge of Nongriat is estimated to be 200 years old.",
+    "te": "ఖాసీ, జైంతియా ప్రజలు బతికి ఉన్న రబ్బరు మర్రి చెట్ల వేర్లను వాగు మీదుగా పెంచి, మనిషి బరువు మోసే వంతెనగా మారుస్తారు. నోంగ్రియాట్‌లోని రెండంతస్తుల వంతెన వయసు సుమారు 200 ఏళ్లు అని అంచనా."
+   },
+   "about_source": "src:in-wp-root-bridge",
+   "sizes": [
+    {
+     "label": {
+      "en": "Longest known root bridge, at Rangthylliang (more than)",
+      "te": "తెలిసిన వాటిలో అతి పొడవైన వేర్ల వంతెన, రంగ్‌థిల్లియాంగ్‌లో (ఇంతకంటే ఎక్కువ)"
+     },
+     "value": 50,
+     "unit": "m",
+     "as_of": "2026-12-31",
+     "kind": "reported",
+     "source": "src:in-wp-root-bridge"
+    }
+   ],
+   "by_eye": {
+    "en": "All measures are by eye, from photos; the place on the map is approximate.",
+    "te": "కొలతలన్నీ ఫోటోలు చూసి అంచనాతో గీసినవి; మ్యాప్‌లో స్థానం సుమారుగా పెట్టాం."
+   }
+  },
+  {
+   "id": "open-hand",
+   "state": "s:4",
+   "name": {
+    "en": "Open Hand Monument, Chandigarh",
+    "te": "ఓపెన్ హ్యాండ్ మాన్యుమెంట్, చండీగఢ్"
+   },
+   "kind": "monument",
+   "year": "1985",
+   "at": [
+    76.807315,
+    30.759022
+   ],
+   "bearing": 143,
+   "look": 53,
+   "zoom": 18.4,
+   "pitch": 66,
+   "about": {
+    "en": "Metal hand by the architect Le Corbusier in the Capitol Complex; it is the emblem of the Government of Chandigarh. It stands for the hand that gives and the hand that takes, and it was made to turn in the wind.",
+    "te": "కాపిటల్ కాంప్లెక్స్‌లో వాస్తుశిల్పి లె కార్బూజియే రూపొందించిన లోహపు చెయ్యి ఇది; చండీగఢ్ ప్రభుత్వ చిహ్నం కూడా ఇదే. ఇచ్చే చెయ్యి, పుచ్చుకునే చెయ్యి అని దీని అర్థం; గాలికి తిరిగేలా దీన్ని తయారు చేశారు."
+   },
+   "about_source": "src:in-wp-open-hand",
+   "sizes": [
+    {
+     "label": {
+      "en": "Height",
+      "te": "ఎత్తు"
+     },
+     "value": 26,
+     "unit": "m",
+     "as_of": "2026-12-31",
+     "kind": "reported",
+     "source": "src:in-wp-open-hand"
+    },
+    {
+     "label": {
+      "en": "Height of the metal part",
+      "te": "లోహ భాగం ఎత్తు"
+     },
+     "value": 14,
+     "unit": "m",
+     "as_of": "2026-12-31",
+     "kind": "reported",
+     "source": "src:in-wp-open-hand"
+    }
+   ],
+   "by_eye": {
+    "en": "The outline of the hand is traced from a photo; the sunken court around it is not drawn.",
+    "te": "చెయ్యి ఆకారాన్ని ఫోటో చూసి గీశాం; చుట్టూ ఉన్న పల్లపు ఆవరణను గీయలేదు."
+   }
+  },
+  {
+   "id": "minicoy-lighthouse",
+   "state": "s:31",
+   "name": {
+    "en": "Minicoy Lighthouse",
+    "te": "మినికాయ్ లైట్‌హౌస్"
+   },
+   "kind": "tower",
+   "year": "1885",
+   "at": [
+    73.02604,
+    8.26933
+   ],
+   "bearing": 90,
+   "look": 0,
+   "zoom": 17.4,
+   "pitch": 66,
+   "about": {
+    "en": "White lighthouse of brick at the southern end of Minicoy island, lit since 2 February 1885. A winding staircase of 216 steps leads to the top.",
+    "te": "మినికాయ్ దీవి దక్షిణ చివర ఉన్న తెల్లని ఇటుక లైట్‌హౌస్ ఇది; 1885 ఫిబ్రవరి 2 నుంచి పనిచేస్తోంది. పైకి వెళ్లడానికి లోపల 216 మెట్లు మెలికలు తిరుగుతూ ఉంటాయి."
+   },
+   "about_source": "src:in-wp-minicoy-lighthouse",
+   "sizes": [
+    {
+     "label": {
+      "en": "Height",
+      "te": "ఎత్తు"
+     },
+     "value": 49.5,
+     "unit": "m",
+     "as_of": "2026-12-31",
+     "kind": "reported",
+     "source": "src:in-wp-minicoy-lighthouse"
+    },
+    {
+     "label": {
+      "en": "Height of the light",
+      "te": "దీపం ఉన్న ఎత్తు"
+     },
+     "value": 47,
+     "unit": "m",
+     "as_of": "2026-12-31",
+     "kind": "reported",
+     "source": "src:in-wp-minicoy-lighthouse"
+    }
+   ],
+   "by_eye": {
+    "en": "Widths, the lantern at the top and the direction of the porch are by eye, from one photo taken from below.",
+    "te": "వెడల్పులు, పైన ఉన్న దీపపు గది, ముందు గది దిశ కింది నుంచి తీసిన ఒకే ఫోటో చూసి అంచనాతో గీసినవి."
+   }
+  },
+  {
+   "id": "kangla-gate",
+   "state": "s:14",
+   "name": {
+    "en": "Kangla Sha, Kangla Fort, Imphal",
+    "te": "కాంగ్లా షా, కాంగ్లా కోట, ఇంఫాల్"
+   },
+   "kind": "statue",
+   "at": [
+    93.94264,
+    24.807475
+   ],
+   "bearing": 180,
+   "look": 50,
+   "zoom": 18.6,
+   "pitch": 64,
+   "about": {
+    "en": "Two white guardian beasts of Meitei tradition, with the body of a lion and the head of a dragon with two horns, in Kangla Fort. Earlier statues here were destroyed in 1891; the Government of Manipur rebuilt them in 2006.",
+    "te": "కాంగ్లా కోటలో ఉన్న రెండు తెల్లని విగ్రహాలు ఇవి; మైతేయి సంప్రదాయంలో కాపలా కాసే ఈ జీవికి సింహం శరీరం, రెండు కొమ్ముల డ్రాగన్ తల ఉంటాయి. ఇక్కడి పాత విగ్రహాలను 1891లో ధ్వంసం చేశారు; మణిపూర్ ప్రభుత్వం 2006లో వాటిని మళ్లీ కట్టించింది."
+   },
+   "about_source": "src:in-wp-kangla-sha",
+   "sizes": [
+    {
+     "label": {
+      "en": "Height of each statue",
+      "te": "ఒక్కో విగ్రహం ఎత్తు"
+     },
+     "value": 5.88,
+     "unit": "m",
+     "as_of": "2026-12-31",
+     "kind": "reported",
+     "source": "src:in-wp-kangla-sha"
+    },
+    {
+     "label": {
+      "en": "Length of each statue",
+      "te": "ఒక్కో విగ్రహం పొడవు"
+     },
+     "value": 4.66,
+     "unit": "m",
+     "as_of": "2026-12-31",
+     "kind": "reported",
+     "source": "src:in-wp-kangla-sha"
+    },
+    {
+     "label": {
+      "en": "Breadth of each statue",
+      "te": "ఒక్కో విగ్రహం వెడల్పు"
+     },
+     "value": 1.83,
+     "unit": "m",
+     "as_of": "2026-12-31",
+     "kind": "reported",
+     "source": "src:in-wp-kangla-sha"
+    }
+   ],
+   "by_eye": {
+    "en": "Height, length and breadth follow the source (converted from feet); the shape follows photos. The distance between the two, the paving and the direction are by eye.",
+    "te": "ఎత్తు, పొడవు, వెడల్పు మూలం ప్రకారం (అడుగుల నుంచి మార్చినవి); ఆకారం ఫోటోల ప్రకారం. రెండింటి మధ్య దూరం, కింద పరిచిన రాళ్లు, దిశ అంచనా."
+   },
+   "year": "2006"
+  }
+ ]
+}

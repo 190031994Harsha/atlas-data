@@ -1,0 +1,286 @@
+{
+ "sources": [
+  {
+   "id": "src:in-wp-golden-temple",
+   "title": "Golden Temple",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Golden_Temple",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only; no text copied",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-wp-christ-church-shimla",
+   "title": "Christ Church, Shimla",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Christ_Church,_Shimla",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only; no text copied",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-wp-bom-jesus",
+   "title": "Basilica of Bom Jesus",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Basilica_of_Bom_Jesus",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only; no text copied",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-wp-kohima-cathedral",
+   "title": "Mary Help of Christians Cathedral, Kohima",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Mary_Help_of_Christians_Cathedral,_Kohima",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only; no text copied",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-wp-st-pauls-diu",
+   "title": "St. Paul's Church, Diu",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/St._Paul%27s_Church,_Diu",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only; no text copied",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-goa-gov-churches",
+   "title": "Basilica, Church for Churches",
+   "publisher": "Government of Goa",
+   "url": "https://www.goa.gov.in/places/basilica-church-for-churches/",
+   "licence": "Government of Goa website, no open licence stated",
+   "terms_note": "Facts only; no text copied",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  }
+ ],
+ "items": [
+  {
+   "id": "golden-temple",
+   "state": "s:3",
+   "name": {
+    "en": "Golden Temple, Amritsar",
+    "te": "స్వర్ణ దేవాలయం, అమృత్‌సర్"
+   },
+   "kind": "temple",
+   "year": "1764",
+   "at": [
+    74.876522,
+    31.619979
+   ],
+   "bearing": 303,
+   "look": 185,
+   "zoom": 18,
+   "pitch": 64,
+   "about": {
+    "en": "The holiest shrine of the Sikhs, called Harmandir Sahib, stands in the middle of a sacred pool. Its gold leaf was added in 1830, a gift of Maharaja Ranjit Singh.",
+    "te": "సిక్కులకు అత్యంత పవిత్రమైన ఈ హర్మందిర్ సాహిబ్ పవిత్ర సరోవరం మధ్యలో ఉంది. దీని బంగారు రేకుల తాపడం 1830లో చేశారు; అది మహారాజా రంజిత్ సింగ్ కానుక."
+   },
+   "about_source": "src:in-wp-golden-temple",
+   "sizes": [
+    {
+     "label": {
+      "en": "Side of the shrine",
+      "te": "మందిరం ఒక వైపు పొడవు"
+     },
+     "value": 12.25,
+     "unit": "m",
+     "as_of": "2026-12-31",
+     "kind": "reported",
+     "source": "src:in-wp-golden-temple"
+    },
+    {
+     "label": {
+      "en": "Side of its marble platform",
+      "te": "పాలరాతి వేదిక ఒక వైపు పొడవు"
+     },
+     "value": 19.7,
+     "unit": "m",
+     "as_of": "2026-12-31",
+     "kind": "reported",
+     "source": "src:in-wp-golden-temple"
+    },
+    {
+     "label": {
+      "en": "Side of the pool, about",
+      "te": "సరోవరం ఒక వైపు పొడవు, సుమారు"
+     },
+     "value": 150,
+     "unit": "m",
+     "as_of": "2026-12-31",
+     "kind": "reported",
+     "source": "src:in-wp-golden-temple"
+    }
+   ],
+   "by_eye": {
+    "en": "Heights and ornaments are by eye from photos; only the inner part of the pool and of the causeway is shown.",
+    "te": "ఎత్తులు, అలంకారాలు ఫోటోలు చూసి వేసిన అంచనా; సరోవరంలో, దారిలో లోపలి భాగం మాత్రమే చూపించాం."
+   }
+  },
+  {
+   "id": "christ-church-shimla",
+   "state": "s:2",
+   "name": {
+    "en": "Christ Church, Shimla",
+    "te": "క్రైస్ట్ చర్చి, సిమ్లా"
+   },
+   "kind": "church",
+   "year": "1857",
+   "at": [
+    77.17603,
+    31.104317
+   ],
+   "bearing": 270,
+   "look": 120,
+   "zoom": 18,
+   "pitch": 64,
+   "about": {
+    "en": "A neo-Gothic church on the Ridge in Shimla, consecrated in 1857. It is the second oldest church in North India, and its outline is seen from many kilometres away.",
+    "te": "సిమ్లాలోని రిడ్జ్ మీద ఉన్న నియో-గోతిక్ చర్చి ఇది; 1857లో ప్రతిష్ఠించారు. ఉత్తర భారతంలో ఇది రెండో అతి పాత చర్చి, చాలా కిలోమీటర్ల దూరం నుంచి కూడా కనిపిస్తుంది."
+   },
+   "about_source": "src:in-wp-christ-church-shimla",
+   "sizes": [],
+   "by_eye": {
+    "en": "The length follows the mapped outline; heights and details are by eye from photos.",
+    "te": "పొడవు మ్యాప్‌లోని ఆకారం ప్రకారం ఉంది; ఎత్తులు, వివరాలు ఫోటోలు చూసి వేసిన అంచనా."
+   }
+  },
+  {
+   "id": "bom-jesus",
+   "state": "s:30",
+   "name": {
+    "en": "Basilica of Bom Jesus, Old Goa",
+    "te": "బసిలికా ఆఫ్ బోమ్ జీసస్, ఓల్డ్ గోవా"
+   },
+   "kind": "church",
+   "year": "1605",
+   "at": [
+    73.91161,
+    15.50088
+   ],
+   "bearing": 286,
+   "look": 128,
+   "zoom": 17.7,
+   "pitch": 64,
+   "about": {
+    "en": "A church in Old Goa, begun in 1594 and consecrated in 1605, part of a World Heritage Site. It holds the body of Saint Francis Xavier.",
+    "te": "ఓల్డ్ గోవాలోని ఈ చర్చి నిర్మాణం 1594లో మొదలైంది, 1605లో ప్రతిష్ఠించారు; ఇది ప్రపంచ వారసత్వ ప్రదేశంలో భాగం. సెయింట్ ఫ్రాన్సిస్ జేవియర్ భౌతికకాయం ఇక్కడే ఉంది."
+   },
+   "about_source": "src:in-wp-bom-jesus",
+   "sizes": [
+    {
+     "label": {
+      "en": "Length (183 feet)",
+      "te": "పొడవు (183 అడుగులు)"
+     },
+     "value": 55.8,
+     "unit": "m",
+     "as_of": "2026-12-31",
+     "kind": "official",
+     "source": "src:in-goa-gov-churches"
+    },
+    {
+     "label": {
+      "en": "Breadth (55 feet)",
+      "te": "వెడల్పు (55 అడుగులు)"
+     },
+     "value": 16.8,
+     "unit": "m",
+     "as_of": "2026-12-31",
+     "kind": "official",
+     "source": "src:in-goa-gov-churches"
+    },
+    {
+     "label": {
+      "en": "Height (61 feet)",
+      "te": "ఎత్తు (61 అడుగులు)"
+     },
+     "value": 18.6,
+     "unit": "m",
+     "as_of": "2026-12-31",
+     "kind": "official",
+     "source": "src:in-goa-gov-churches"
+    }
+   ],
+   "by_eye": {
+    "en": "Length and width follow the mapped outline; heights, the back and the roof are by eye. The house beside the church is left out.",
+    "te": "పొడవు, వెడల్పు మ్యాప్‌లోని ఆకారం ప్రకారం ఉన్నాయి; ఎత్తులు, వెనుక భాగం, పైకప్పు అంచనా. పక్కనే ఉన్న భవనాన్ని చూపించలేదు."
+   }
+  },
+  {
+   "id": "kohima-cathedral",
+   "state": "s:13",
+   "name": {
+    "en": "Kohima Cathedral",
+    "te": "కోహిమా కేథడ్రల్"
+   },
+   "kind": "church",
+   "year": "1991",
+   "at": [
+    94.10478,
+    25.65247
+   ],
+   "bearing": 344,
+   "look": 172,
+   "zoom": 17.4,
+   "pitch": 62,
+   "about": {
+    "en": "The main church of the Catholic diocese of Kohima, consecrated in 1991. Its soaring front is shaped like that of a traditional Naga house.",
+    "te": "కోహిమా క్యాథలిక్ డయోసెస్ ప్రధాన చర్చి ఇది; 1991లో ప్రతిష్ఠించారు. పైకి లేచినట్టున్న దీని ముందు భాగం సంప్రదాయ నాగా ఇంటి ముందు భాగంలా ఉంటుంది."
+   },
+   "about_source": "src:in-wp-kohima-cathedral",
+   "sizes": [
+    {
+     "label": {
+      "en": "Height of the carved wooden crucifix (16 feet)",
+      "te": "చెక్కతో చెక్కిన శిలువ ఎత్తు (16 అడుగులు)"
+     },
+     "value": 4.9,
+     "unit": "m",
+     "as_of": "2026-12-31",
+     "kind": "reported",
+     "source": "src:in-wp-kohima-cathedral"
+    }
+   ],
+   "by_eye": {
+    "en": "All sizes are by eye from two photos and a rough mapped outline; the slope of the hill is simplified, the crosses are drawn larger and the overhang of the great roof shorter than they are.",
+    "te": "కొలతలన్నీ రెండు ఫోటోలు, మ్యాప్‌లోని స్థూల ఆకారం చూసి వేసిన అంచనా; కొండ వాలును సరళంగా చూపించాం; శిలువలను అసలు కంటే పెద్దగా, పెద్ద పైకప్పు ముందుకు వచ్చే భాగాన్ని అసలు కంటే చిన్నగా గీశాం."
+   }
+  },
+  {
+   "id": "st-pauls-diu",
+   "state": "s:38",
+   "name": {
+    "en": "St. Paul's Church, Diu",
+    "te": "సెయింట్ పాల్స్ చర్చి, డయ్యూ"
+   },
+   "kind": "church",
+   "year": "1610",
+   "at": [
+    70.990797,
+    20.714708
+   ],
+   "bearing": 69,
+   "look": 262,
+   "zoom": 18,
+   "pitch": 64,
+   "about": {
+    "en": "A Baroque church built by the Portuguese between 1601 and 1610, still in use. Its white front is richly carved in stucco, while the side walls are plain.",
+    "te": "పోర్చుగీసు వారు 1601 నుంచి 1610 మధ్య కట్టిన బరోక్ శైలి చర్చి ఇది; నేటికీ వాడుకలో ఉంది. తెల్లటి ముందు గోడ నిండా సున్నపు గచ్చు నగిషీలు ఉంటాయి, పక్క గోడలు మాత్రం సాదాగా ఉంటాయి."
+   },
+   "about_source": "src:in-wp-st-pauls-diu",
+   "sizes": [],
+   "by_eye": {
+    "en": "The width follows the mapped outline; only the front part of the long nave is drawn. Heights, the roof and the back are by eye. The college building beside the church is left out.",
+    "te": "వెడల్పు మ్యాప్‌లోని ఆకారం ప్రకారం ఉంది; పొడవైన చర్చి హాలులో ముందు భాగం మాత్రమే గీశాం. ఎత్తులు, పైకప్పు, వెనుక భాగం అంచనా. పక్కనే ఉన్న కాలేజీ భవనాన్ని చూపించలేదు."
+   }
+  }
+ ]
+}

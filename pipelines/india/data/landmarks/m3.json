@@ -1,0 +1,349 @@
+{
+ "sources": [
+  {
+   "id": "src:in-wp-kedarnath",
+   "title": "Kedarnath Temple",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Kedarnath_Temple",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only; no text copied",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-wp-mahabodhi",
+   "title": "Mahabodhi Temple",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Mahabodhi_Temple",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only; no text copied",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-wp-konark",
+   "title": "Konark Sun Temple",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Konark_Sun_Temple",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only; no text copied",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-wp-baidyanath",
+   "title": "Baidyanath Temple",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Baidyanath_Temple",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only; no text copied",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-wp-bhoramdeo",
+   "title": "Bhoramdeo Temple",
+   "publisher": "Wikipedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Bhoramdeo_Temple",
+   "licence": "CC BY-SA 4.0",
+   "terms_note": "Facts only; no text copied",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-unesco-1056",
+   "title": "Mahabodhi Temple Complex at Bodh Gaya",
+   "publisher": "UNESCO World Heritage Centre",
+   "url": "https://whc.unesco.org/en/list/1056",
+   "licence": "Not stated",
+   "terms_note": "Facts only; no text copied",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-unesco-246",
+   "title": "Sun Temple, Konârak",
+   "publisher": "UNESCO World Heritage Centre",
+   "url": "https://whc.unesco.org/en/list/246",
+   "licence": "Not stated",
+   "terms_note": "Facts only; no text copied",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-kawardha-bhoramdeo",
+   "title": "Bhoramdev Temple, Kawardha",
+   "publisher": "District Kabirdham, Government of Chhattisgarh",
+   "url": "https://kawardha.gov.in/en/tourist-place/bhoramdev-templekawardha/",
+   "licence": "Not stated",
+   "terms_note": "Facts only; no text copied",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  },
+  {
+   "id": "src:in-dd360-baidyanath",
+   "title": "Baidyanath Dham Deoghar",
+   "publisher": "Divya Darshan 360",
+   "url": "https://divyadarshan360.com/blog/temple/popular/baidyanath-deoghar-jharkhand",
+   "licence": "Not stated",
+   "terms_note": "Facts only; no text copied",
+   "retrieved_at": "2026-12-31",
+   "publish": "figures"
+  }
+ ],
+ "items": [
+  {
+   "id": "kedarnath",
+   "state": "s:5",
+   "name": {
+    "en": "Kedarnath Temple",
+    "te": "కేదార్‌నాథ్ ఆలయం"
+   },
+   "kind": "temple",
+   "at": [
+    79.0669,
+    30.7352
+   ],
+   "bearing": 180,
+   "look": 28,
+   "zoom": 18,
+   "pitch": 64,
+   "about": {
+    "en": "Shiva temple of large grey stone slabs in the Garhwal Himalaya, near the Mandakini river; one of the twelve Jyotirlingas. Who built it and when is not certain, and because of the weather it is open to the public only from April to November.",
+    "te": "గఢ్వాల్ హిమాలయాల్లో మందాకిని నది దగ్గర పెద్ద బూడిద రంగు రాతి పలకలతో కట్టిన శివాలయం ఇది; పన్నెండు జ్యోతిర్లింగాల్లో ఒకటి. ఎవరు, ఎప్పుడు కట్టారో కచ్చితంగా తెలియదు; వాతావరణం కారణంగా ఏప్రిల్ నుంచి నవంబర్ వరకే భక్తులకు తెరిచి ఉంటుంది."
+   },
+   "about_source": "src:in-wp-kedarnath",
+   "sizes": [
+    {
+     "label": {
+      "en": "Height above sea level",
+      "te": "సముద్ర మట్టం నుంచి ఎత్తు"
+     },
+     "value": 3583,
+     "unit": "m",
+     "as_of": "2026-12-31",
+     "kind": "reported",
+     "source": "src:in-wp-kedarnath"
+    }
+   ],
+   "by_eye": {
+    "en": "All measures of the building are by eye, from photos; its outline is missing on our map.",
+    "te": "ఆలయం కొలతలన్నీ ఫోటోలు చూసి అంచనాతో గీసినవి; మా మ్యాప్‌లో దీని ఆకారం లేదు."
+   }
+  },
+  {
+   "id": "mahabodhi",
+   "state": "s:10",
+   "name": {
+    "en": "Mahabodhi Temple",
+    "te": "మహాబోధి ఆలయం"
+   },
+   "kind": "temple",
+   "year": "5th–6th century",
+   "at": [
+    84.99138,
+    24.69593
+   ],
+   "bearing": 94.4,
+   "look": 300,
+   "zoom": 17,
+   "pitch": 64,
+   "about": {
+    "en": "Brick temple in Bodh Gaya at the place where, in Buddhist belief, the Buddha attained enlightenment; a World Heritage Site. Four smaller towers of the same style surround the high central tower, which was heavily renovated in the 19th century.",
+    "te": "బౌద్ధుల నమ్మకం ప్రకారం బుద్ధుడికి జ్ఞానోదయం కలిగిన చోట, బోధ్ గయలో ఉన్న ఇటుక ఆలయం ఇది; ప్రపంచ వారసత్వ ప్రదేశం. ఎత్తైన మధ్య గోపురం చుట్టూ అదే శైలిలో నాలుగు చిన్న గోపురాలు ఉన్నాయి; మధ్య గోపురానికి 19వ శతాబ్దంలో పెద్ద ఎత్తున మరమ్మతులు జరిగాయి."
+   },
+   "about_source": "src:in-wp-mahabodhi",
+   "sizes": [
+    {
+     "label": {
+      "en": "Height of the temple (UNESCO)",
+      "te": "ఆలయం ఎత్తు (యునెస్కో)"
+     },
+     "value": 50,
+     "unit": "m",
+     "as_of": "2026-12-31",
+     "kind": "official",
+     "source": "src:in-unesco-1056"
+    },
+    {
+     "label": {
+      "en": "Height of the central tower (another figure, Wikipedia)",
+      "te": "మధ్య గోపురం ఎత్తు (మరో లెక్క, వికీపీడియా)"
+     },
+     "value": 55,
+     "unit": "m",
+     "as_of": "2026-12-31",
+     "kind": "reported",
+     "source": "src:in-wp-mahabodhi"
+    },
+    {
+     "label": {
+      "en": "Average height of the temple wall (UNESCO)",
+      "te": "ఆలయ గోడ సగటు ఎత్తు (యునెస్కో)"
+     },
+     "value": 11,
+     "unit": "m",
+     "as_of": "2026-12-31",
+     "kind": "official",
+     "source": "src:in-unesco-1056"
+    }
+   ],
+   "by_eye": {
+    "en": "Drawn 55 m high; the entrance side, the niches and the small towers are by eye.",
+    "te": "55 మీటర్ల ఎత్తుతో గీశాం; ప్రవేశ ద్వారం వైపు, గోడ గూళ్లు, చిన్న గోపురాలు అంచనాతో గీసినవి."
+   }
+  },
+  {
+   "id": "konark",
+   "state": "s:21",
+   "name": {
+    "en": "Konark Sun Temple",
+    "te": "కోణార్క సూర్య దేవాలయం"
+   },
+   "kind": "temple",
+   "year": "1250",
+   "at": [
+    86.09449,
+    19.88756
+   ],
+   "bearing": 90,
+   "look": 320,
+   "zoom": 17,
+   "pitch": 62,
+   "about": {
+    "en": "Temple of the Sun god Surya, built about 1250 as a huge stone chariot with 24 wheels, led by six horses according to UNESCO (others count seven). The great tower fell long ago; the hall in front of it still stands.",
+    "te": "సుమారు 1250లో సూర్యుడి కోసం పెద్ద రాతి రథంలా కట్టిన ఆలయం ఇది; దీనికి 24 చక్రాలు, యునెస్కో ప్రకారం ఆరు గుర్రాలు (కొందరి లెక్కలో ఏడు) ఉన్నాయి. ప్రధాన గోపురం చాలా కాలం క్రితమే కూలిపోయింది; దాని ముందున్న మండపం ఇప్పటికీ నిలిచి ఉంది."
+   },
+   "about_source": "src:in-wp-konark",
+   "sizes": [
+    {
+     "label": {
+      "en": "Height of the standing hall (about)",
+      "te": "నిలిచి ఉన్న మండపం ఎత్తు (సుమారు)"
+     },
+     "value": 39,
+     "unit": "m",
+     "as_of": "2026-12-31",
+     "kind": "reported",
+     "source": "src:in-wp-konark"
+    },
+    {
+     "label": {
+      "en": "Diameter of a wheel (nearly; the same page also says 2.97 m)",
+      "te": "ఒక్కో చక్రం వ్యాసం (దాదాపు; అదే పేజీలో 2.97 మీ. అని కూడా ఉంది)"
+     },
+     "value": 3.7,
+     "unit": "m",
+     "as_of": "2026-12-31",
+     "kind": "reported",
+     "source": "src:in-wp-konark"
+    }
+   ],
+   "by_eye": {
+    "en": "The roof steps, the horses and the ruined part are by eye and simplified; fewer than the 24 wheels are drawn.",
+    "te": "పైకప్పు మెట్లు, గుర్రాలు, శిథిల భాగం అంచనాతో, సరళంగా గీసినవి; 24 చక్రాల్లో కొన్నే గీశాం."
+   }
+  },
+  {
+   "id": "baidyanath",
+   "state": "s:20",
+   "name": {
+    "en": "Baidyanath Temple, Deoghar",
+    "te": "వైద్యనాథ్ ఆలయం, దేవ్‌ఘర్"
+   },
+   "kind": "temple",
+   "at": [
+    86.70013,
+    24.49245
+   ],
+   "bearing": 117,
+   "look": 350,
+   "zoom": 17.6,
+   "pitch": 62,
+   "about": {
+    "en": "Shiva temple in Deoghar, one of the twelve Jyotirlingas, facing east. Long red threads tie its tower to that of the Parvati temple opposite; they stand for the knot of marriage.",
+    "te": "దేవ్‌ఘర్‌లో ఉన్న శివాలయం ఇది; పన్నెండు జ్యోతిర్లింగాల్లో ఒకటి, తూర్పు ముఖంగా ఉంది. దీని శిఖరాన్ని ఎదురుగా ఉన్న పార్వతి ఆలయ శిఖరంతో పొడవైన ఎర్ర దారాలు కలుపుతాయి; ఇవి పెళ్లి ముడికి గుర్తు."
+   },
+   "about_source": "src:in-dd360-baidyanath",
+   "sizes": [
+    {
+     "label": {
+      "en": "Height of the main temple (72 feet)",
+      "te": "ప్రధాన ఆలయం ఎత్తు (72 అడుగులు)"
+     },
+     "value": 22,
+     "unit": "m",
+     "as_of": "2026-12-31",
+     "kind": "reported",
+     "source": "src:in-dd360-baidyanath"
+    }
+   ],
+   "by_eye": {
+    "en": "Only two of the 22 temples are drawn; the height of the second, the bands and front halls are by eye, from photos.",
+    "te": "22 ఆలయాల్లో రెండే గీశాం; రెండో ఆలయం ఎత్తు, అడ్డ గీతలు, ముందు మండపాలు ఫోటోలు చూసి అంచనాతో గీసినవి."
+   }
+  },
+  {
+   "id": "bhoramdeo",
+   "state": "s:22",
+   "name": {
+    "en": "Bhoramdeo Temple",
+    "te": "భోరమ్‌దేవ్ ఆలయం"
+   },
+   "kind": "temple",
+   "year": "7th–11th century",
+   "at": [
+    81.148,
+    22.116
+   ],
+   "bearing": 90,
+   "look": 310,
+   "zoom": 18,
+   "pitch": 63,
+   "about": {
+    "en": "Stone temple of Shiva at the foot of the Maikal hills, 18 km from Kawardha; the district says it was built between the 7th and 11th centuries, Wikipedia gives the 11th. Doors open to the east, south and north; for its sculptures the group is also called the Khajuraho of Chhattisgarh.",
+    "te": "కవర్ధాకు 18 కి.మీ. దూరంలో మైకల్ కొండల పాదాల దగ్గర ఉన్న రాతి శివాలయం ఇది; 7 నుంచి 11వ శతాబ్దాల మధ్య కట్టారని జిల్లా వెబ్‌సైట్, 11వ శతాబ్దానిదని వికీపీడియా చెబుతున్నాయి. తూర్పు, దక్షిణం, ఉత్తరం వైపు ద్వారాలు ఉన్నాయి; శిల్పాల వల్ల ఈ ఆలయ సముదాయాన్ని ఛత్తీస్‌గఢ్ ఖజురహో అని కూడా పిలుస్తారు."
+   },
+   "about_source": "src:in-wp-bhoramdeo",
+   "sizes": [
+    {
+     "label": {
+      "en": "Height of the platform (5 feet)",
+      "te": "వేదిక ఎత్తు (5 అడుగులు)"
+     },
+     "value": 1.5,
+     "unit": "m",
+     "as_of": "2026-12-31",
+     "kind": "official",
+     "source": "src:in-kawardha-bhoramdeo"
+    },
+    {
+     "label": {
+      "en": "Length",
+      "te": "పొడవు"
+     },
+     "value": 18,
+     "unit": "m",
+     "as_of": "2026-12-31",
+     "kind": "reported",
+     "source": "src:in-wp-bhoramdeo"
+    },
+    {
+     "label": {
+      "en": "Width",
+      "te": "వెడల్పు"
+     },
+     "value": 12,
+     "unit": "m",
+     "as_of": "2026-12-31",
+     "kind": "reported",
+     "source": "src:in-wp-bhoramdeo"
+    }
+   ],
+   "by_eye": {
+    "en": "The height of the tower, the porches and the rows of small spires are by eye, from photos.",
+    "te": "గోపురం ఎత్తు, ముఖ మండపాలు, చిన్న శిఖరాల వరుసలు ఫోటోలు చూసి అంచనాతో గీసినవి."
+   }
+  }
+ ]
+}
