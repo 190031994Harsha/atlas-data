@@ -1,0 +1,92 @@
+[
+ {
+  "n": 0,
+  "url": "https://overpass-api.de/api/interpreter?data=%5Bout%3Acsv%28%3A%3Atype%2C%3A%3Aid%2C%3A%3Alat%2C%3A%3Alon%2Cname%2Cnatural%2Cwaterway%2Crailway%2Camenity%2Chighway%2Cplace%2Cwater%3Bfalse%3B%22%7C%22%29%5D%5Btimeout%3A60%5D%3B%28nwr%5B%22natural%22%3D%22water%22%5D%2815.42%2C78.42%2C15.53%2C78.54%29%3Bway%5B%22waterway%22%5D%5B%22name%22%5D%2815.42%2C78.42%2C15.53%2C78.54%29%3Bway%5B%22landuse%22%3D%22reservoir%22%5D%2815.42%2C78.42%2C15.53%2C78.54%29%3Bnode%5B%22railway%22~%22level_crossing%7Cstation%22%5D%2815.42%2C78.42%2C15.53%2C78.54%29%3Bnwr%5B%22amenity%22~%22marketplace%7Ctownhall%7Cbus_station%7Ccinema%7Ccourthouse%7Cpost_office%7Clibrary%7Ctheatre%22%5D%2815.42%2C78.42%2C15.53%2C78.54%29%3Bnwr%5B%22amenity%22%3D%22place_of_worship%22%5D%5B%22name%22%5D%2815.42%2C78.42%2C15.53%2C78.54%29%3Bnwr%5B%22office%22%3D%22government%22%5D%5B%22name%22%5D%2815.42%2C78.42%2C15.53%2C78.54%29%3Bnode%5B%22highway%22%3D%22bus_stop%22%5D%5B%22name%22%5D%2815.42%2C78.42%2C15.53%2C78.54%29%3Bnwr%5B%22place%22%5D%5B%22name%22%5D%2815.42%2C78.42%2C15.53%2C78.54%29%3Bnwr%5B%22leisure%22~%22stadium%7Cpark%22%5D%5B%22name%22%5D%2815.42%2C78.42%2C15.53%2C78.54%29%3Bnwr%5B%22junction%22%5D%5B%22name%22%5D%2815.42%2C78.42%2C15.53%2C78.54%29%3B%29%3Bout%20center%3B",
+  "error": "robots.txt says no"
+ },
+ {
+  "n": 1,
+  "url": "https://nominatim.openstreetmap.org/search?q=cheruvu,+Nandyal&format=json&limit=10",
+  "error": "robots.txt says no"
+ },
+ {
+  "n": 2,
+  "url": "https://en.wikipedia.org/wiki/Diocese_of_Nandyal",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 142546,
+  "text": 11683
+ },
+ {
+  "n": 3,
+  "url": "https://en.wikipedia.org/wiki/Nallapadu%E2%80%93Nandyal_section",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 149173,
+  "text": 6538
+ },
+ {
+  "n": 4,
+  "url": "https://en.wikipedia.org/wiki/Guntakal%E2%80%93Nandyal_section",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 137903,
+  "text": 4319
+ },
+ {
+  "n": 5,
+  "url": "https://en.wikipedia.org/wiki/Kundu_River",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 111019,
+  "text": 8862
+ },
+ {
+  "n": 6,
+  "url": "https://en.wikipedia.org/wiki/K._C._Canal",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 87902,
+  "text": 6242
+ },
+ {
+  "n": 7,
+  "url": "https://web.archive.org/web/2025/https://nandyal.ap.gov.in/temple-tourism/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 121210,
+  "text": 13253
+ },
+ {
+  "n": 8,
+  "url": "https://deccanchronicle.com/nation/in-other-news/140920/flood-threat-haunts-nandyal-district.html",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 366840,
+  "text": 4018
+ },
+ {
+  "n": 9,
+  "url": "https://en.wikipedia.org/wiki/Nandyal",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 264186,
+  "text": 26387
+ },
+ {
+  "n": 10,
+  "url": "https://www.inkl.com/news/kundu-a-bane-for-kurnool-people",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 67601,
+  "text": 8830
+ },
+ {
+  "n": 11,
+  "url": "https://web.archive.org/web/2025/https://nandyal.ap.gov.in/places-of-interest/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 127021,
+  "text": 11799
+ }
+]
