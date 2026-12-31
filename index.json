@@ -1,0 +1,77 @@
+[
+ {
+  "n": 0,
+  "url": "https://archive.sssmediacentre.org/journals/Vol_03/02FEB01/cjyothi.htm",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
+ },
+ {
+  "n": 1,
+  "url": "https://legacy.sathyasai.org/ashrams/prasanthi/outsideinterest.html",
+  "status": 200,
+  "type": "text/html",
+  "bytes": 32460,
+  "text": 15471
+ },
+ {
+  "n": 2,
+  "url": "https://www.museumsofindia.org/museum/10043/chaitanya-jyoti-museum",
+  "error": "http 503"
+ },
+ {
+  "n": 3,
+  "url": "https://sanathanadharma.substack.com/p/ramanarayanam",
+  "error": "http 403"
+ },
+ {
+  "n": 4,
+  "url": "https://www.thehansindia.com/andhra-pradesh/ramanarayanam-temple-is-now-a-destination-point-to-tourists-700405",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 928060,
+  "text": 8395
+ },
+ {
+  "n": 5,
+  "url": "https://vizianagaram.ap.gov.in/temples-in-vizianagaram/",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 6,
+  "url": "https://indiannavy.nic.in/node/1077",
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "n": 7,
+  "url": "https://museumsofindia.org/museum/9964/ins-kurusura-submarine-museum",
+  "error": "http 503"
+ },
+ {
+  "n": 8,
+  "url": "https://yovizag.com/visakhapatnam-steel-plant-facts/amp",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 191244,
+  "text": 7608
+ },
+ {
+  "n": 9,
+  "url": "https://en.wikipedia.org/wiki/Rajam,_Vizianagaram_district",
+  "error": "http 404"
+ },
+ {
+  "n": 10,
+  "url": "https://museologylitreture.blogspot.com/2017/10/nagarjunakonda-museum.html",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 127017,
+  "text": 20058
+ },
+ {
+  "n": 11,
+  "url": "https://www.wikipedia.org/wiki/Dowleswaram_Barrage",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 187584,
+  "text": 16327
+ }
+]
