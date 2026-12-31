@@ -1,0 +1,98 @@
+[
+ {
+  "n": 0,
+  "url": "https://en.wikipedia.org/wiki/Coastal_Road_(Mumbai)",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 441231,
+  "text": 51508
+ },
+ {
+  "n": 1,
+  "url": "https://en.wikipedia.org/wiki/Dwarka_Expressway",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 203601,
+  "text": 17493
+ },
+ {
+  "n": 2,
+  "url": "https://en.wikipedia.org/wiki/Sudarshan_Setu",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 104571,
+  "text": 7346
+ },
+ {
+  "n": 3,
+  "url": "https://en.wikipedia.org/wiki/Varanasi%E2%80%93Kolkata_Expressway",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 208367,
+  "text": 23264
+ },
+ {
+  "n": 4,
+  "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2272639",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 165265,
+  "text": 36836
+ },
+ {
+  "n": 5,
+  "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2220130",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 88951,
+  "text": 10476
+ },
+ {
+  "n": 6,
+  "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2251855",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 153679,
+  "text": 33734
+ },
+ {
+  "n": 7,
+  "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2157088",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 88826,
+  "text": 8387
+ },
+ {
+  "n": 8,
+  "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1995650",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 92549,
+  "text": 9361
+ },
+ {
+  "n": 9,
+  "url": "https://www.businesstoday.in/latest/trends/photo/delhi-mumbai-expressway-whats-open-what-isnt-and-when-it-may-finish-565752-2026-11-05",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 837681,
+  "text": 6226
+ },
+ {
+  "n": 10,
+  "url": "https://www.businesstoday.in/india/story/delhi-mumbai-expressway-completion-pushed-to-2027-28-as-delays-hit-gujarat-stretches-507463-2025-12-19",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 769329,
+  "text": 8275
+ },
+ {
+  "n": 11,
+  "url": "https://www.deccanherald.com/india/chennai-bengaluru-expressway-work-likely-to-be-delayed-by-a-year-4143669",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 1346255,
+  "text": 5294
+ }
+]
