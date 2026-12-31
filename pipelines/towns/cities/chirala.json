@@ -1,0 +1,433 @@
+{
+ "places": [
+  {
+   "id": "o:n11497649373",
+   "en": "APSRTC bus stand",
+   "te": "ఆర్టీసీ బస్టాండ్",
+   "k": "bus",
+   "at": [
+    80.35575,
+    15.83063
+   ],
+   "by": "a3"
+  },
+  {
+   "id": "o:n2332853825",
+   "en": "Chirala railway station",
+   "te": "చీరాల రైల్వే స్టేషన్",
+   "k": "rail",
+   "at": [
+    80.35436,
+    15.83091
+   ],
+   "by": "a3"
+  },
+  {
+   "id": "o:w338921579",
+   "en": "Mahatma Gandhi Cloth Market",
+   "k": "market",
+   "at": [
+    80.3528,
+    15.82771
+   ],
+   "by": "a3"
+  },
+  {
+   "id": "o:w1224920582",
+   "en": "Nehru Vegetable Market",
+   "k": "market",
+   "at": [
+    80.35459,
+    15.82527
+   ],
+   "by": "a3"
+  },
+  {
+   "id": "o:w1224924601",
+   "en": "Municipal office",
+   "te": "మున్సిపల్ కార్యాలయం",
+   "k": "office",
+   "at": [
+    80.35183,
+    15.82858
+   ],
+   "by": "a3"
+  },
+  {
+   "id": "o:n7800531476",
+   "en": "Area hospital",
+   "te": "ఏరియా ఆసుపత్రి",
+   "k": "health",
+   "at": [
+    80.36112,
+    15.82533
+   ],
+   "by": "a3"
+  },
+  {
+   "id": "o:w1224924739",
+   "en": "Head post office",
+   "te": "హెడ్ పోస్టాఫీసు",
+   "k": "office",
+   "at": [
+    80.35188,
+    15.82934
+   ],
+   "by": "a3"
+  },
+  {
+   "id": "o:w263595037",
+   "en": "Boys High School",
+   "te": "బాలుర ఉన్నత పాఠశాల",
+   "k": "learn",
+   "at": [
+    80.35031,
+    15.827
+   ],
+   "by": "a3"
+  },
+  {
+   "id": "o:w1482788392",
+   "en": "Children's park",
+   "te": "పిల్లల పార్కు",
+   "k": "park",
+   "at": [
+    80.35192,
+    15.82789
+   ],
+   "by": "a3"
+  },
+  {
+   "id": "o:n2642043301",
+   "en": "Chinna Ratham Centre",
+   "k": "circle",
+   "at": [
+    80.36206,
+    15.83399
+   ],
+   "by": "a3"
+  },
+  {
+   "id": "o:w259011680",
+   "en": "Madana Gopala Swamy Temple, Perala",
+   "k": "worship",
+   "at": [
+    80.36146,
+    15.83367
+   ],
+   "by": "a3"
+  },
+  {
+   "id": "o:n2692213592",
+   "en": "St. Mark's Lutheran Church",
+   "k": "worship",
+   "at": [
+    80.3587,
+    15.82761
+   ],
+   "by": "a3"
+  },
+  {
+   "id": "o:w259328933",
+   "en": "ITC, ILTD Division",
+   "k": "work",
+   "at": [
+    80.3707,
+    15.83824
+   ],
+   "by": "a3"
+  },
+  {
+   "id": "o:w263599125",
+   "en": "VRS & YRN College",
+   "k": "learn",
+   "at": [
+    80.37885,
+    15.82843
+   ],
+   "by": "a3"
+  },
+  {
+   "id": "o:n2525629341",
+   "en": "Ipurupalem railway station",
+   "te": "ఈపూరుపాలెం రైల్వే స్టేషన్",
+   "k": "rail",
+   "at": [
+    80.38526,
+    15.85193
+   ],
+   "by": "a3"
+  }
+ ],
+ "quarters": [
+  {
+   "en": "Perala",
+   "te": "పేరాల",
+   "at": [
+    80.36445,
+    15.84237
+   ],
+   "by": "a3"
+  },
+  {
+   "en": "Jandrapeta",
+   "at": [
+    80.33625,
+    15.8105
+   ],
+   "by": "a3"
+  },
+  {
+   "en": "Ipurupalem",
+   "te": "ఈపూరుపాలెం",
+   "at": [
+    80.38682,
+    15.84902
+   ],
+   "by": "a3"
+  },
+  {
+   "en": "Uzilipet",
+   "at": [
+    80.35882,
+    15.84046
+   ],
+   "by": "a3"
+  },
+  {
+   "en": "Vijayanagar Colony",
+   "at": [
+    80.37346,
+    15.84692
+   ],
+   "by": "a3"
+  },
+  {
+   "en": "Totavaripalem",
+   "te": "తోటవారిపాలెం",
+   "at": [
+    80.39269,
+    15.84208
+   ],
+   "by": "a3"
+  }
+ ],
+ "facts": [
+  {
+   "en": "Handloom weaving is one of the main industries of the town. Weavers here work with both cotton and silk.",
+   "te": "చేనేత ఈ ఊరి ప్రధాన పరిశ్రమల్లో ఒకటి. ఇక్కడి నేత కార్మికులు నూలు, పట్టు రెండూ నేస్తారు.",
+   "as_of": "2022",
+   "kind": "reported",
+   "page": 1,
+   "by": "a3"
+  },
+  {
+   "en": "In the time of the Non-Cooperation Movement, people here protested against a tax. The cause was the plan to join Chirala and Perala into one municipality.",
+   "te": "సహాయ నిరాకరణ ఉద్యమ కాలంలో ఇక్కడి ప్రజలు పన్నుకు వ్యతిరేకంగా ఆందోళన చేశారు. చీరాల, పేరాల గ్రామాలను కలిపి మున్సిపాలిటీ చేయాలన్న నిర్ణయమే దానికి కారణం.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 2,
+   "by": "a3"
+  }
+ ],
+ "tour": [
+  {
+   "title": {
+    "en": "Town of weavers",
+    "te": "నేత కార్మికుల ఊరు"
+   },
+   "text": {
+    "en": "What is Chirala known for? Handloom cloth. Weaving is one of the main industries here, in cotton and in silk.",
+    "te": "చీరాల దేనికి పేరు పొందింది? చేనేత వస్త్రాలకు. నూలు, పట్టు నేత ఇక్కడి ప్రధాన పరిశ్రమల్లో ఒకటి."
+   },
+   "at": [
+    80.3595,
+    15.832
+   ],
+   "zoom": 13.6,
+   "pitch": 45,
+   "bearing": 0,
+   "hour": 12,
+   "pages": [
+    0,
+    1
+   ]
+  },
+  {
+   "title": {
+    "en": "The cloth market",
+    "te": "వస్త్రాల మార్కెట్"
+   },
+   "text": {
+    "en": "This is the Mahatma Gandhi Cloth Market, near the railway station. Sarees, lungis and towels are made in Chirala.",
+    "te": "రైల్వే స్టేషన్ దగ్గర ఉన్న మహాత్మా గాంధీ వస్త్రాల మార్కెట్ ఇది. చీరాలలో చీరలు, లుంగీలు, తువ్వాళ్లు తయారవుతాయి."
+   },
+   "at": [
+    80.3528,
+    15.82771
+   ],
+   "zoom": 16.5,
+   "pitch": 56,
+   "bearing": 0,
+   "hour": 12,
+   "spot": "o:w338921579",
+   "pages": [
+    1,
+    "src:osm"
+   ]
+  },
+  {
+   "title": {
+    "en": "On the main line",
+    "te": "ప్రధాన రైలు మార్గం"
+   },
+   "text": {
+    "en": "Chirala station lies on the main railway line between Howrah and Chennai. The bus stand is right beside it.",
+    "te": "చీరాల స్టేషన్ హౌరా-చెన్నై ప్రధాన రైలు మార్గంలో ఉంది. బస్టాండ్ దాని పక్కనే ఉంది."
+   },
+   "at": [
+    80.355,
+    15.8308
+   ],
+   "zoom": 16.3,
+   "pitch": 55,
+   "bearing": 30,
+   "hour": 12,
+   "spot": "o:n2332853825",
+   "pages": [
+    0,
+    "src:osm"
+   ]
+  },
+  {
+   "title": {
+    "en": "Perala",
+    "te": "పేరాల"
+   },
+   "text": {
+    "en": "Perala was once a village of its own. The plan to join it with Chirala into one municipality led to a protest against the tax.",
+    "te": "పేరాల ఒకప్పుడు వేరే గ్రామం. దాన్ని చీరాలతో కలిపి మున్సిపాలిటీ చేయాలన్న నిర్ణయం పన్ను వ్యతిరేక ఆందోళనకు దారితీసింది."
+   },
+   "at": [
+    80.36146,
+    15.83367
+   ],
+   "zoom": 15.6,
+   "pitch": 52,
+   "bearing": 0,
+   "hour": 12,
+   "spot": "o:w259011680",
+   "pages": [
+    2,
+    "src:osm"
+   ]
+  }
+ ],
+ "ride": {
+  "via": [
+   [
+    80.355461,
+    15.830999
+   ],
+   [
+    80.352053,
+    15.82906
+   ],
+   [
+    80.353482,
+    15.828048
+   ],
+   [
+    80.354148,
+    15.825396
+   ],
+   [
+    80.35845,
+    15.827993
+   ],
+   [
+    80.362201,
+    15.833124
+   ],
+   [
+    80.3699,
+    15.836862
+   ]
+  ],
+  "say": [
+   {
+    "at": [
+     80.35575,
+     15.83063
+    ],
+    "en": "Bus stand and railway station",
+    "te": "బస్టాండ్, రైల్వే స్టేషన్"
+   },
+   {
+    "at": [
+     80.35188,
+     15.82934
+    ],
+    "en": "Head post office",
+    "te": "హెడ్ పోస్టాఫీసు"
+   },
+   {
+    "at": [
+     80.35459,
+     15.82527
+    ],
+    "en": "Nehru Vegetable Market",
+    "te": "నెహ్రూ కూరగాయల మార్కెట్"
+   },
+   {
+    "at": [
+     80.3587,
+     15.82761
+    ],
+    "en": "St. Mark's Lutheran Church"
+   },
+   {
+    "at": [
+     80.36206,
+     15.83399
+    ],
+    "en": "Chinna Ratham Centre"
+   },
+   {
+    "at": [
+     80.3699,
+     15.836862
+    ],
+    "en": "ITC, ILTD Division"
+   }
+  ]
+ },
+ "read": {
+  "tour": {
+   "by": "a3"
+  },
+  "ride": {
+   "by": "a3"
+  }
+ },
+ "pages": [
+  {
+   "title": "Chirala",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Chirala",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "The glory and story of Chirala",
+   "publisher": "The Hans India",
+   "url": "https://thehansindia.com/featured/sunday-hans/the-glory-and-story-of-chirala-770849",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Duggirala Gopalakrishnayya",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Duggirala_Gopalakrishnayya",
+   "opened": "2026-12-31"
+  }
+ ]
+}

@@ -1,0 +1,387 @@
+{
+ "places": [
+  {
+   "id": "o:n10833811941",
+   "en": "APSRTC bus stand",
+   "te": "ఆర్టీసీ బస్టాండ్",
+   "k": "bus",
+   "at": [
+    80.82803,
+    16.01928
+   ],
+   "by": "a3"
+  },
+  {
+   "id": "o:n708883728",
+   "en": "Repalle railway station",
+   "te": "రేపల్లె రైల్వే స్టేషన్",
+   "k": "rail",
+   "at": [
+    80.82896,
+    16.0194
+   ],
+   "by": "a3"
+  },
+  {
+   "id": "o:n5670944323",
+   "en": "Municipal office",
+   "te": "మున్సిపల్ కార్యాలయం",
+   "k": "office",
+   "at": [
+    80.83026,
+    16.01809
+   ],
+   "by": "a3"
+  },
+  {
+   "id": "o:n5670944322",
+   "en": "Repalle Junior College",
+   "te": "రేపల్లె జూనియర్ కళాశాల",
+   "k": "learn",
+   "at": [
+    80.82732,
+    16.01899
+   ],
+   "by": "a3"
+  },
+  {
+   "id": "o:w1417724600",
+   "en": "Polytechnic College",
+   "k": "learn",
+   "at": [
+    80.82587,
+    16.02022
+   ],
+   "by": "a3"
+  },
+  {
+   "id": "o:n5670947223",
+   "en": "Rajyalakshmi Theatre",
+   "k": "hall",
+   "at": [
+    80.82919,
+    16.01767
+   ],
+   "by": "a3"
+  },
+  {
+   "id": "o:n14389350467",
+   "en": "Big Mosque",
+   "k": "worship",
+   "at": [
+    80.83783,
+    16.02316
+   ],
+   "by": "a3"
+  },
+  {
+   "id": "o:n14389350462",
+   "en": "Madina Mosque",
+   "k": "worship",
+   "at": [
+    80.83358,
+    16.02269
+   ],
+   "by": "a3"
+  },
+  {
+   "id": "o:w1482817581",
+   "en": "Hanuman Temple",
+   "te": "ఆంజనేయస్వామి గుడి",
+   "k": "worship",
+   "at": [
+    80.83949,
+    16.02919
+   ],
+   "by": "a3"
+  },
+  {
+   "id": "o:n13597505488",
+   "en": "Sai Baba Temple",
+   "te": "సాయిబాబా గుడి",
+   "k": "worship",
+   "at": [
+    80.83969,
+    16.03055
+   ],
+   "by": "a3"
+  },
+  {
+   "id": "o:n9748491154",
+   "en": "Shiva Temple, Aravapalle",
+   "te": "శివాలయం",
+   "k": "worship",
+   "at": [
+    80.84297,
+    16.01032
+   ],
+   "by": "a3"
+  },
+  {
+   "id": "o:n13597579622",
+   "en": "RCM Church, Peteru",
+   "te": "ఆర్‌సీఎం చర్చి",
+   "k": "worship",
+   "at": [
+    80.8395,
+    16.03625
+   ],
+   "by": "a3"
+  }
+ ],
+ "quarters": [
+  {
+   "en": "Peteru",
+   "te": "పేటేరు",
+   "at": [
+    80.83963,
+    16.03961
+   ],
+   "by": "a3"
+  },
+  {
+   "en": "Chinna Aravapalle",
+   "at": [
+    80.84374,
+    16.01084
+   ],
+   "by": "a3"
+  },
+  {
+   "en": "Aravapalle",
+   "te": "అరవపల్లి",
+   "at": [
+    80.85413,
+    16.00894
+   ],
+   "by": "a3"
+  },
+  {
+   "en": "Isukapalle",
+   "te": "ఇసుకపల్లె",
+   "at": [
+    80.81634,
+    16.01397
+   ],
+   "by": "a3"
+  },
+  {
+   "en": "Betapudi",
+   "te": "బేతపూడి",
+   "at": [
+    80.80974,
+    16.02329
+   ],
+   "by": "a3"
+  },
+  {
+   "en": "Uppudi",
+   "te": "ఉప్పూడి",
+   "at": [
+    80.83401,
+    16.00303
+   ],
+   "by": "a3"
+  },
+  {
+   "en": "Mariavaripalem",
+   "at": [
+    80.82464,
+    16.03254
+   ],
+   "by": "a3"
+  }
+ ],
+ "facts": [
+  {
+   "en": "The railway from Tenali to Repalle was opened in January 1916.",
+   "te": "తెనాలి నుంచి రేపల్లెకు రైలు మార్గం 1916 జనవరిలో ప్రారంభమైంది.",
+   "as_of": "1916",
+   "kind": "reported",
+   "page": 1,
+   "by": "a3"
+  },
+  {
+   "en": "The municipality of Repalle was established in 1965.",
+   "te": "రేపల్లె మున్సిపాలిటీ 1965లో ఏర్పాటైంది.",
+   "as_of": "1965",
+   "kind": "reported",
+   "page": 0,
+   "by": "a3"
+  }
+ ],
+ "tour": [
+  {
+   "title": {
+    "en": "Near the Krishna",
+    "te": "కృష్ణా నది దగ్గర"
+   },
+   "text": {
+    "en": "Repalle lies near the Krishna river. The municipality was established in 1965.",
+    "te": "రేపల్లె కృష్ణా నది దగ్గర ఉంది. ఇక్కడి మున్సిపాలిటీ 1965లో ఏర్పాటైంది."
+   },
+   "at": [
+    80.8315,
+    16.0193
+   ],
+   "zoom": 13.6,
+   "pitch": 45,
+   "bearing": 0,
+   "hour": 12,
+   "pages": [
+    0
+   ]
+  },
+  {
+   "title": {
+    "en": "End of the line",
+    "te": "రైలు మార్గం చివర"
+   },
+   "text": {
+    "en": "Why do the tracks stop here? Repalle is the end of the branch line from Tenali, opened in January 1916.",
+    "te": "పట్టాలు ఇక్కడే ఎందుకు ఆగుతాయి? తెనాలి నుంచి వచ్చే రైలు మార్గానికి రేపల్లె చివరి స్టేషన్. ఇది 1916 జనవరిలో ప్రారంభమైంది."
+   },
+   "at": [
+    80.82896,
+    16.0194
+   ],
+   "zoom": 16.3,
+   "pitch": 55,
+   "bearing": 0,
+   "hour": 12,
+   "spot": "o:n708883728",
+   "pages": [
+    1,
+    "src:osm"
+   ]
+  },
+  {
+   "title": {
+    "en": "Municipal office",
+    "te": "మున్సిపల్ కార్యాలయం"
+   },
+   "text": {
+    "en": "The municipal office stands south-east of the railway station. The town it looks after covers 10.97 square kilometres.",
+    "te": "మున్సిపల్ కార్యాలయం రైల్వే స్టేషన్‌కు ఆగ్నేయంగా ఉంది. పట్టణ విస్తీర్ణం 10.97 చదరపు కిలోమీటర్లు."
+   },
+   "at": [
+    80.83026,
+    16.01809
+   ],
+   "zoom": 16.5,
+   "pitch": 56,
+   "bearing": 20,
+   "hour": 12,
+   "spot": "o:n5670944323",
+   "pages": [
+    0,
+    "src:osm"
+   ]
+  },
+  {
+   "title": {
+    "en": "Towards Peteru",
+    "te": "పేటేరు వైపు"
+   },
+   "text": {
+    "en": "The road north leads to Peteru. On the way it passes the Hanuman temple and the Sai Baba temple.",
+    "te": "ఉత్తరం వైపు రోడ్డు పేటేరుకు వెళ్తుంది. దారిలో ఆంజనేయస్వామి గుడి, సాయిబాబా గుడి ఉన్నాయి."
+   },
+   "at": [
+    80.8395,
+    16.0299
+   ],
+   "zoom": 15.8,
+   "pitch": 52,
+   "bearing": 0,
+   "hour": 12,
+   "spot": "o:w1482817581",
+   "pages": [
+    "src:osm"
+   ]
+  }
+ ],
+ "ride": {
+  "via": [
+   [
+    80.828091,
+    16.018756
+   ],
+   [
+    80.830443,
+    16.017957
+   ],
+   [
+    80.834375,
+    16.021192
+   ],
+   [
+    80.837929,
+    16.023106
+   ],
+   [
+    80.8397,
+    16.029533
+   ],
+   [
+    80.8395,
+    16.030434
+   ]
+  ],
+  "say": [
+   {
+    "at": [
+     80.82803,
+     16.01928
+    ],
+    "en": "Bus stand and railway station",
+    "te": "బస్టాండ్, రైల్వే స్టేషన్"
+   },
+   {
+    "at": [
+     80.83026,
+     16.01809
+    ],
+    "en": "Municipal office",
+    "te": "మున్సిపల్ కార్యాలయం"
+   },
+   {
+    "at": [
+     80.83783,
+     16.02316
+    ],
+    "en": "Big Mosque"
+   },
+   {
+    "at": [
+     80.83949,
+     16.02919
+    ],
+    "en": "Hanuman Temple",
+    "te": "ఆంజనేయస్వామి గుడి"
+   }
+  ]
+ },
+ "read": {
+  "tour": {
+   "by": "a3"
+  },
+  "ride": {
+   "by": "a3"
+  }
+ },
+ "pages": [
+  {
+   "title": "Repalle",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Repalle",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Tenali–Repalle branch line",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Tenali%E2%80%93Repalle_branch_line",
+   "opened": "2026-12-31"
+  }
+ ]
+}

@@ -1,0 +1,452 @@
+{
+ "places": [
+  {
+   "id": "o:n10831971679",
+   "en": "APSRTC bus stand",
+   "te": "ఆర్టీసీ బస్టాండ్",
+   "k": "bus",
+   "at": [
+    83.34695,
+    18.57253
+   ],
+   "by": "a3"
+  },
+  {
+   "id": "o:n1491590450",
+   "en": "Bobbili Junction railway station",
+   "te": "బొబ్బిలి జంక్షన్ రైల్వే స్టేషన్",
+   "k": "rail",
+   "at": [
+    83.34605,
+    18.57642
+   ],
+   "by": "a3"
+  },
+  {
+   "id": "o:w942406069",
+   "en": "Bobbili Fort",
+   "te": "బొబ్బిలి కోట",
+   "k": "sight",
+   "at": [
+    83.35774,
+    18.5748
+   ],
+   "about": {
+    "en": "Built in the middle of the 19th century.",
+    "te": "19వ శతాబ్దం మధ్యలో కట్టారు."
+   },
+   "page": 2,
+   "by": "a3"
+  },
+  {
+   "id": "o:n1636851963",
+   "en": "Bobbili battle memorial pillar",
+   "k": "sight",
+   "at": [
+    83.36977,
+    18.57819
+   ],
+   "by": "a3"
+  },
+  {
+   "id": "o:n13179768862",
+   "en": "Venugopala Swamy Temple",
+   "k": "worship",
+   "at": [
+    83.35576,
+    18.57557
+   ],
+   "by": "a3"
+  },
+  {
+   "id": "o:w1433971122",
+   "en": "Sai Baba Temple",
+   "te": "సాయిబాబా గుడి",
+   "k": "worship",
+   "at": [
+    83.34789,
+    18.5714
+   ],
+   "by": "a3"
+  },
+  {
+   "id": "o:w150812700",
+   "en": "Church",
+   "te": "చర్చి",
+   "k": "worship",
+   "at": [
+    83.36076,
+    18.57588
+   ],
+   "by": "a3"
+  },
+  {
+   "id": "o:w1433971110",
+   "en": "Raja College Ground",
+   "k": "stadium",
+   "at": [
+    83.35126,
+    18.57243
+   ],
+   "by": "a3"
+  },
+  {
+   "id": "o:n13179762021",
+   "en": "Rajah R.S.R.K. Ranga Rao College",
+   "k": "learn",
+   "at": [
+    83.35006,
+    18.57068
+   ],
+   "by": "a3"
+  },
+  {
+   "id": "o:w1433971113",
+   "en": "Rani Mallamma Devi Park",
+   "k": "park",
+   "at": [
+    83.354,
+    18.57664
+   ],
+   "by": "a3"
+  },
+  {
+   "id": "o:n7114008111",
+   "en": "Government hospital, Gollapalli",
+   "k": "health",
+   "at": [
+    83.37399,
+    18.57179
+   ],
+   "by": "a3"
+  },
+  {
+   "id": "o:w1433971120",
+   "en": "Vasavi Theatre",
+   "k": "hall",
+   "at": [
+    83.35916,
+    18.57423
+   ],
+   "by": "a3"
+  },
+  {
+   "id": "o:n4112917391",
+   "en": "AP Residential School",
+   "te": "ఆంధ్రప్రదేశ్ గురుకుల పాఠశాల",
+   "k": "learn",
+   "at": [
+    83.33465,
+    18.5633
+   ],
+   "by": "a3"
+  },
+  {
+   "id": "o:w1287913140",
+   "en": "Penadasari Banda (tank)",
+   "te": "పెనదసరి బంద",
+   "k": "water",
+   "at": [
+    83.37467,
+    18.56218
+   ],
+   "by": "a3"
+  },
+  {
+   "id": "o:w1288037901",
+   "en": "Yerra Cheruvu (tank)",
+   "te": "యర్రా చెరువు",
+   "k": "water",
+   "at": [
+    83.38658,
+    18.57378
+   ],
+   "by": "a3"
+  }
+ ],
+ "quarters": [
+  {
+   "en": "Old Bobbili",
+   "te": "పాత బొబ్బిలి",
+   "at": [
+    83.36297,
+    18.58607
+   ],
+   "by": "a3"
+  },
+  {
+   "en": "Maharanipeta",
+   "at": [
+    83.36247,
+    18.57891
+   ],
+   "by": "a3"
+  },
+  {
+   "en": "Gollapalli",
+   "at": [
+    83.37239,
+    18.5707
+   ],
+   "by": "a3"
+  },
+  {
+   "en": "Appayyapeta",
+   "at": [
+    83.36453,
+    18.56143
+   ],
+   "by": "a3"
+  },
+  {
+   "en": "Jagannathapuram",
+   "te": "జగన్నాధపురం",
+   "at": [
+    83.3761,
+    18.58222
+   ],
+   "by": "a3"
+  },
+  {
+   "en": "Gunnathotavalasa",
+   "te": "గున్నతోటవలస",
+   "at": [
+    83.34705,
+    18.55786
+   ],
+   "by": "a3"
+  }
+ ],
+ "facts": [
+  {
+   "en": "The Bobbili veena is carved from a single piece of jack wood. It is named after the town and has a geographical indication (GI) tag.",
+   "te": "బొబ్బిలి వీణను ఒకే పనస చెక్కతో చెక్కుతారు. ఊరి పేరుతో ఉన్న ఈ వీణకు భౌగోళిక సూచిక (జీఐ) గుర్తింపు ఉంది.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 1,
+   "by": "a3"
+  },
+  {
+   "en": "On 24 January 1757 the old fort of Bobbili was attacked in the Battle of Bobbili.",
+   "te": "1757 జనవరి 24న బొబ్బిలి యుద్ధంలో పాత కోటపై దాడి జరిగింది.",
+   "as_of": "1757",
+   "kind": "reported",
+   "page": 3,
+   "by": "a3"
+  },
+  {
+   "en": "The present fort was built in the middle of the 19th century. The older mud fort was destroyed in 1757.",
+   "te": "ఇప్పటి కోటను 19వ శతాబ్దం మధ్యలో కట్టారు. పాత మట్టి కోట 1757లో ధ్వంసమైంది.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 2,
+   "by": "a3"
+  },
+  {
+   "en": "The town was founded in the 17th century.",
+   "te": "ఈ ఊరు 17వ శతాబ్దంలో ఏర్పడింది.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 0,
+   "by": "a3"
+  }
+ ],
+ "tour": [
+  {
+   "title": {
+    "en": "Fort and veena",
+    "te": "కోట, వీణ"
+   },
+   "text": {
+    "en": "Bobbili was founded in the 17th century. A battle of 1757 and a musical instrument, the Bobbili veena, carry its name.",
+    "te": "బొబ్బిలి 17వ శతాబ్దంలో ఏర్పడింది. 1757 నాటి బొబ్బిలి యుద్ధానికి, బొబ్బిలి వీణకు ఈ ఊరి పేరే ఉంది."
+   },
+   "at": [
+    83.3565,
+    18.574
+   ],
+   "zoom": 13.8,
+   "pitch": 45,
+   "bearing": 0,
+   "hour": 12,
+   "pages": [
+    0,
+    1,
+    3
+   ]
+  },
+  {
+   "title": {
+    "en": "The present fort",
+    "te": "ఇప్పటి కోట"
+   },
+   "text": {
+    "en": "Is this the fort of the battle? No. That mud fort was destroyed in 1757. This one was built in the middle of the 19th century.",
+    "te": "యుద్ధం జరిగిన కోట ఇదేనా? కాదు. ఆ మట్టి కోట 1757లో ధ్వంసమైంది. దీన్ని 19వ శతాబ్దం మధ్యలో కట్టారు."
+   },
+   "at": [
+    83.35774,
+    18.5748
+   ],
+   "zoom": 16.4,
+   "pitch": 58,
+   "bearing": 0,
+   "hour": 12,
+   "spot": "o:w942406069",
+   "pages": [
+    2,
+    "src:osm"
+   ]
+  },
+  {
+   "title": {
+    "en": "Battle memorial",
+    "te": "యుద్ధ స్తంభం"
+   },
+   "text": {
+    "en": "East of the fort, the map shows a battle memorial pillar. The old fort of Bobbili was attacked on 24 January 1757.",
+    "te": "కోటకు తూర్పున యుద్ధ స్తంభం ఉందని మ్యాప్ చూపిస్తుంది. 1757 జనవరి 24న బొబ్బిలి పాత కోటపై దాడి జరిగింది."
+   },
+   "at": [
+    83.36977,
+    18.57819
+   ],
+   "zoom": 16.4,
+   "pitch": 55,
+   "bearing": 20,
+   "hour": 12,
+   "spot": "o:n1636851963",
+   "pages": [
+    3,
+    "src:osm"
+   ]
+  },
+  {
+   "title": {
+    "en": "Gollapalli and the veena",
+    "te": "గొల్లపల్లి, వీణ"
+   },
+   "text": {
+    "en": "The veena makers' cooperative society has its address in Gollapalli. The instrument is carved from one piece of jack wood.",
+    "te": "వీణ తయారీదారుల సహకార సంఘం చిరునామా గొల్లపల్లిలో ఉంది. ఈ వీణను ఒకే పనస చెక్కతో చెక్కుతారు."
+   },
+   "at": [
+    83.37239,
+    18.5707
+   ],
+   "zoom": 15.6,
+   "pitch": 52,
+   "bearing": 0,
+   "hour": 12,
+   "pages": [
+    1,
+    4
+   ]
+  }
+ ],
+ "ride": {
+  "via": [
+   [
+    83.346543,
+    18.572164
+   ],
+   [
+    83.350898,
+    18.571638
+   ],
+   [
+    83.35876,
+    18.573647
+   ],
+   [
+    83.360763,
+    18.576038
+   ],
+   [
+    83.369762,
+    18.577997
+   ]
+  ],
+  "say": [
+   {
+    "at": [
+     83.34695,
+     18.57253
+    ],
+    "en": "APSRTC bus stand",
+    "te": "ఆర్టీసీ బస్టాండ్"
+   },
+   {
+    "at": [
+     83.35126,
+     18.57243
+    ],
+    "en": "Raja College Ground"
+   },
+   {
+    "at": [
+     83.35774,
+     18.5748
+    ],
+    "en": "Bobbili Fort",
+    "te": "బొబ్బిలి కోట"
+   },
+   {
+    "at": [
+     83.36076,
+     18.57588
+    ],
+    "en": "Church",
+    "te": "చర్చి"
+   },
+   {
+    "at": [
+     83.36977,
+     18.57819
+    ],
+    "en": "Battle memorial pillar",
+    "te": "యుద్ధ స్తంభం"
+   }
+  ]
+ },
+ "read": {
+  "tour": {
+   "by": "a3"
+  },
+  "ride": {
+   "by": "a3"
+  }
+ },
+ "pages": [
+  {
+   "title": "Bobbili",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Bobbili",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Bobbili veena",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Bobbili_veena",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Bobbili Fort",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Bobbili_Fort",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Battle of Bobbili",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Bobbili",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Bobbili Veena, application 203",
+   "publisher": "Geographical Indications Registry, Government of India",
+   "url": "https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/203",
+   "opened": "2026-12-31"
+  }
+ ]
+}

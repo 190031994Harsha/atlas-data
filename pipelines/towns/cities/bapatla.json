@@ -1,0 +1,464 @@
+{
+ "places": [
+  {
+   "id": "o:n10833690018",
+   "en": "APSRTC bus stand",
+   "te": "ఆర్టీసీ బస్టాండ్",
+   "k": "bus",
+   "at": [
+    80.47857,
+    15.90856
+   ],
+   "by": "a3"
+  },
+  {
+   "id": "o:n2967361489",
+   "en": "Bapatla railway station",
+   "te": "బాపట్ల రైల్వే స్టేషన్",
+   "k": "rail",
+   "at": [
+    80.46872,
+    15.90835
+   ],
+   "by": "a3"
+  },
+  {
+   "id": "o:n11204385087",
+   "en": "Clock Tower",
+   "te": "క్లాక్ టవర్",
+   "k": "circle",
+   "at": [
+    80.4681,
+    15.90385
+   ],
+   "by": "a3"
+  },
+  {
+   "id": "o:n11993388859",
+   "en": "Bhavanarayana Temple",
+   "te": "భావనారాయణ స్వామి ఆలయం",
+   "k": "worship",
+   "at": [
+    80.46778,
+    15.90566
+   ],
+   "by": "a3"
+  },
+  {
+   "id": "o:n11993388850",
+   "en": "Market",
+   "te": "మార్కెట్",
+   "k": "market",
+   "at": [
+    80.46582,
+    15.90626
+   ],
+   "by": "a3"
+  },
+  {
+   "id": "o:n11993388849",
+   "en": "Rythu Bazar",
+   "te": "రైతు బజార్",
+   "k": "market",
+   "at": [
+    80.46529,
+    15.90691
+   ],
+   "by": "a3"
+  },
+  {
+   "id": "o:n13028353857",
+   "en": "Municipal office",
+   "te": "మున్సిపల్ కార్యాలయం",
+   "k": "office",
+   "at": [
+    80.47385,
+    15.90635
+   ],
+   "by": "a3"
+  },
+  {
+   "id": "o:n7113913927",
+   "en": "Government hospital",
+   "te": "ప్రభుత్వ ఆసుపత్రి",
+   "k": "health",
+   "at": [
+    80.46964,
+    15.9073
+   ],
+   "by": "a3"
+  },
+  {
+   "id": "o:n11993424979",
+   "en": "Mosque",
+   "te": "మసీదు",
+   "k": "worship",
+   "at": [
+    80.47163,
+    15.9046
+   ],
+   "by": "a3"
+  },
+  {
+   "id": "o:n11204385088",
+   "en": "Head post office",
+   "te": "హెడ్ పోస్టాఫీసు",
+   "k": "office",
+   "at": [
+    80.46799,
+    15.90375
+   ],
+   "by": "a3"
+  },
+  {
+   "id": "o:n12848220081",
+   "en": "Bapatla park",
+   "te": "బాపట్ల పార్కు",
+   "k": "park",
+   "at": [
+    80.47006,
+    15.90822
+   ],
+   "by": "a3"
+  },
+  {
+   "id": "o:w1416319079",
+   "en": "Municipal High School",
+   "te": "మున్సిపల్ ఉన్నత పాఠశాల",
+   "k": "learn",
+   "at": [
+    80.47277,
+    15.90617
+   ],
+   "by": "a3"
+  },
+  {
+   "id": "o:w1417721455",
+   "en": "Agricultural College",
+   "k": "learn",
+   "at": [
+    80.47347,
+    15.89966
+   ],
+   "about": {
+    "en": "Founded on 11 July 1945.",
+    "te": "1945 జులై 11న ఏర్పాటైంది."
+   },
+   "page": 1,
+   "by": "a3"
+  },
+  {
+   "id": "o:w1119817472",
+   "en": "Bapatla College of Arts and Sciences",
+   "k": "learn",
+   "at": [
+    80.48466,
+    15.90913
+   ],
+   "by": "a3"
+  },
+  {
+   "id": "o:w1254512337",
+   "en": "Bapatla Engineering College",
+   "te": "బాపట్ల ఇంజినీరింగ్ కళాశాల",
+   "k": "learn",
+   "at": [
+    80.44149,
+    15.89037
+   ],
+   "by": "a3"
+  }
+ ],
+ "quarters": [
+  {
+   "en": "Railpeta",
+   "at": [
+    80.46823,
+    15.91509
+   ],
+   "by": "a3"
+  },
+  {
+   "en": "Patel Nagar",
+   "at": [
+    80.47586,
+    15.90528
+   ],
+   "by": "a3"
+  },
+  {
+   "en": "Vidya Nagar",
+   "at": [
+    80.48757,
+    15.91194
+   ],
+   "by": "a3"
+  },
+  {
+   "en": "Islampet",
+   "at": [
+    80.46707,
+    15.90305
+   ],
+   "by": "a3"
+  },
+  {
+   "en": "Srungarapuram",
+   "at": [
+    80.47376,
+    15.90443
+   ],
+   "by": "a3"
+  },
+  {
+   "en": "Viswabrahmana Colony",
+   "at": [
+    80.48551,
+    15.91344
+   ],
+   "by": "a3"
+  },
+  {
+   "en": "Vivekananda Colony",
+   "at": [
+    80.47463,
+    15.89454
+   ],
+   "by": "a3"
+  },
+  {
+   "en": "Vijayalakshmipuram",
+   "at": [
+    80.4598,
+    15.90336
+   ],
+   "by": "a3"
+  }
+ ],
+ "facts": [
+  {
+   "en": "The town was formerly called Bhavapattana or Bhavapattu, after the Bhavanarayana temple. The present name comes from these.",
+   "te": "ఈ ఊరి పాత పేర్లు భావపట్టణ, భావపట్టు. భావనారాయణ స్వామి ఆలయం వల్ల వచ్చిన ఆ పేర్ల నుంచే బాపట్ల అయింది.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 0,
+   "by": "a3"
+  },
+  {
+   "en": "The Agricultural College was founded on 11 July 1945. It is the oldest college of Acharya N. G. Ranga Agricultural University.",
+   "te": "వ్యవసాయ కళాశాల 1945 జులై 11న ఏర్పాటైంది. ఆచార్య ఎన్.జి. రంగా వ్యవసాయ విశ్వవిద్యాలయంలో ఇదే అతి పాత కళాశాల.",
+   "as_of": "1945",
+   "kind": "reported",
+   "page": 1,
+   "by": "a3"
+  },
+  {
+   "en": "Paddy farming and fish farming are the main work in the coastal parts of the town.",
+   "te": "ఊరి తీర ప్రాంతాల్లో వరి సాగు, చేపల పెంపకం ప్రధాన వృత్తులు.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 0,
+   "by": "a3"
+  },
+  {
+   "en": "The Clock Tower of 1948 was taken down to widen the road. Rebuilding began in December 2017.",
+   "te": "1948 నాటి క్లాక్ టవర్‌ను రోడ్డు విస్తరణ కోసం తొలగించారు. 2017 డిసెంబర్‌లో మళ్లీ కట్టడం మొదలైంది.",
+   "as_of": "2017",
+   "kind": "reported",
+   "page": 0,
+   "by": "a3"
+  }
+ ],
+ "tour": [
+  {
+   "title": {
+    "en": "A town named after a temple",
+    "te": "గుడి పేరుతో ఊరు"
+   },
+   "text": {
+    "en": "Where does the name Bapatla come from? From Bhavapattana, the older name, which goes back to the Bhavanarayana temple.",
+    "te": "బాపట్ల పేరు ఎలా వచ్చింది? పాత పేరు భావపట్టణ నుంచి. ఆ పేరు భావనారాయణ స్వామి ఆలయం వల్ల వచ్చింది."
+   },
+   "at": [
+    80.4715,
+    15.9055
+   ],
+   "zoom": 13.8,
+   "pitch": 45,
+   "bearing": 0,
+   "hour": 12,
+   "pages": [
+    0
+   ]
+  },
+  {
+   "title": {
+    "en": "Bhavanarayana Temple",
+    "te": "భావనారాయణ స్వామి ఆలయం"
+   },
+   "text": {
+    "en": "This is the temple that gave the town its name. It stands between the railway station and the Clock Tower.",
+    "te": "ఊరికి పేరు ఇచ్చిన ఆలయం ఇదే. ఇది రైల్వే స్టేషన్‌కు, క్లాక్ టవర్‌కు మధ్య ఉంది."
+   },
+   "at": [
+    80.46778,
+    15.90566
+   ],
+   "zoom": 16.8,
+   "pitch": 58,
+   "bearing": 0,
+   "hour": 12,
+   "spot": "o:n11993388859",
+   "pages": [
+    0,
+    "src:osm"
+   ]
+  },
+  {
+   "title": {
+    "en": "The Clock Tower crossing",
+    "te": "క్లాక్ టవర్ కూడలి"
+   },
+   "text": {
+    "en": "The Clock Tower was built in 1948 and taken down to widen the road. Rebuilding began in December 2017.",
+    "te": "క్లాక్ టవర్‌ను 1948లో కట్టారు. రోడ్డు విస్తరణ కోసం తొలగించారు. 2017 డిసెంబర్‌లో మళ్లీ కట్టడం మొదలైంది."
+   },
+   "at": [
+    80.4681,
+    15.90385
+   ],
+   "zoom": 16.6,
+   "pitch": 55,
+   "bearing": 20,
+   "hour": 12,
+   "spot": "o:n11204385087",
+   "pages": [
+    0,
+    "src:osm"
+   ]
+  },
+  {
+   "title": {
+    "en": "Agricultural College",
+    "te": "వ్యవసాయ కళాశాల"
+   },
+   "text": {
+    "en": "South of the main road lies the Agricultural College. It was founded on 11 July 1945, before independence.",
+    "te": "మెయిన్ రోడ్డుకు దక్షిణాన వ్యవసాయ కళాశాల ఉంది. ఇది స్వాతంత్ర్యానికి ముందే, 1945 జులై 11న ఏర్పాటైంది."
+   },
+   "at": [
+    80.47347,
+    15.89966
+   ],
+   "zoom": 15.8,
+   "pitch": 52,
+   "bearing": 0,
+   "hour": 12,
+   "spot": "o:w1417721455",
+   "pages": [
+    1,
+    "src:osm"
+   ]
+  }
+ ],
+ "ride": {
+  "via": [
+   [
+    80.479084,
+    15.908294
+   ],
+   [
+    80.473502,
+    15.906277
+   ],
+   [
+    80.471548,
+    15.904896
+   ],
+   [
+    80.468208,
+    15.903556
+   ],
+   [
+    80.467963,
+    15.90543
+   ],
+   [
+    80.468896,
+    15.907834
+   ]
+  ],
+  "say": [
+   {
+    "at": [
+     80.47857,
+     15.90856
+    ],
+    "en": "APSRTC bus stand",
+    "te": "ఆర్టీసీ బస్టాండ్"
+   },
+   {
+    "at": [
+     80.47385,
+     15.90635
+    ],
+    "en": "Municipal office",
+    "te": "మున్సిపల్ కార్యాలయం"
+   },
+   {
+    "at": [
+     80.47163,
+     15.9046
+    ],
+    "en": "Mosque",
+    "te": "మసీదు"
+   },
+   {
+    "at": [
+     80.4681,
+     15.90385
+    ],
+    "en": "Clock Tower",
+    "te": "క్లాక్ టవర్"
+   },
+   {
+    "at": [
+     80.46778,
+     15.90566
+    ],
+    "en": "Bhavanarayana Temple",
+    "te": "భావనారాయణ స్వామి ఆలయం"
+   },
+   {
+    "at": [
+     80.46872,
+     15.90835
+    ],
+    "en": "Railway station",
+    "te": "రైల్వే స్టేషన్"
+   }
+  ]
+ },
+ "read": {
+  "tour": {
+   "by": "a3"
+  },
+  "ride": {
+   "by": "a3"
+  }
+ },
+ "pages": [
+  {
+   "title": "Bapatla",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Bapatla",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Agricultural College, Bapatla",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Agricultural_College,_Bapatla",
+   "opened": "2026-12-31"
+  }
+ ]
+}
