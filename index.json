@@ -1,0 +1,77 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.ibiblio.org/lighthouse/indse.htm",
+  "error": "http 404"
+ },
+ {
+  "n": 1,
+  "url": "https://en.wikipedia.org/wiki/Allur,_Nellore_district",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 229288,
+  "text": 21835
+ },
+ {
+  "n": 2,
+  "url": "https://en.wikipedia.org/wiki/Alluru,_Nellore_district",
+  "error": "http 404"
+ },
+ {
+  "n": 3,
+  "url": "https://en.wikipedia.org/wiki/Kangundi",
+  "error": "http 404"
+ },
+ {
+  "n": 4,
+  "url": "https://en.wikipedia.org/wiki/Chengalamma_Temple",
+  "error": "http 404"
+ },
+ {
+  "n": 5,
+  "url": "https://en.wikipedia.org/wiki/Gudimallam",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 102477,
+  "text": 7853
+ },
+ {
+  "n": 6,
+  "url": "https://en.wikipedia.org/wiki/Kuppam",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 202141,
+  "text": 19593
+ },
+ {
+  "n": 7,
+  "url": "https://tirupati.ap.gov.in/tourist-place/chengalamma-temple/",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 8,
+  "url": "https://spsnellore.ap.gov.in/tourist-place/jonnawada-temple/",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 9,
+  "url": "https://www.tirumala.org/SriPadmavathiAmmavariTemple.aspx",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 212173,
+  "text": 11272
+ },
+ {
+  "n": 10,
+  "url": "https://tirupati.ap.gov.in/tourist-place/kapila-theertham/",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 11,
+  "url": "https://www.tirumala.org/SriKapileswaraSwamyTemple.aspx",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 212173,
+  "text": 11272
+ }
+]
