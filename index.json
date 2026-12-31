@@ -1,0 +1,86 @@
+[
+ {
+  "n": 0,
+  "url": "https://en.wikipedia.org/wiki/Old_Godavari_Bridge",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 183523,
+  "text": 13895
+ },
+ {
+  "n": 1,
+  "url": "https://en.wikipedia.org/wiki/Godavari_Bridge",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 185834,
+  "text": 14771
+ },
+ {
+  "n": 2,
+  "url": "https://en.wikipedia.org/wiki/Kovvur_railway_station",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 169817,
+  "text": 11805
+ },
+ {
+  "n": 3,
+  "url": "https://en.wikipedia.org/wiki/Alluri_Sitarama_Raju",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 358263,
+  "text": 39120
+ },
+ {
+  "n": 4,
+  "url": "https://anakapalli.ap.gov.in/history/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 128274,
+  "text": 4040
+ },
+ {
+  "n": 5,
+  "url": "https://eastgodavari.ap.gov.in/tourist-places/",
+  "error": "URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>"
+ },
+ {
+  "n": 6,
+  "url": "https://eastgodavari.ap.gov.in/history/",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 7,
+  "url": "https://konaseema.ap.gov.in/district-profile/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 130461,
+  "text": 4579
+ },
+ {
+  "n": 8,
+  "url": "https://ntr.ap.gov.in/district-profile",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 9,
+  "url": "https://theandhrasugars.com/about-us/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 183151,
+  "text": 8543
+ },
+ {
+  "n": 10,
+  "url": "https://en.wikipedia.org/wiki/Nidadavolu%E2%80%93Bhimavaram_branch_line",
+  "error": "http 404"
+ },
+ {
+  "n": 11,
+  "url": "https://www.wisdomlib.org/hinduism/book/the-history-of-andhra-country/d/doc219875.html",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 26644,
+  "text": 5101
+ }
+]
