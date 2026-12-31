@@ -1,0 +1,92 @@
+[
+ {
+  "n": 0,
+  "url": "https://crda.ap.gov.in/crda_norifications/NOT05101512/01~2nd_Semi_Annual_Safeguards_Monitoring_Report_16.03.2026_V4.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 18594038,
+  "text": 632584
+ },
+ {
+  "n": 1,
+  "url": "https://www.civilaviation.gov.in/node/6700",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 58201,
+  "text": 2292
+ },
+ {
+  "n": 2,
+  "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2219527",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 86860,
+  "text": 10073
+ },
+ {
+  "n": 3,
+  "url": "https://thedailyguardian.com/business/civil-aviation-minister-naidu-inaugurates-vijayawada-airport-terminal-building-says-second-terminal-project-to-be-completed-in-three-months20260718225056-738386/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 542361,
+  "text": 7589
+ },
+ {
+  "n": 4,
+  "url": "https://telanganatoday.com/new-terminal-at-rajahmundry-airport-to-be-inaugurated-soon",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 121192,
+  "text": 3996
+ },
+ {
+  "n": 5,
+  "url": "https://www.constructionworld.in/transport-infrastructure/metro-rail-and-railways-infrastructure/pm-asks-andhra-pradesh-to-expedite-railway-land-acquisition/99716",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 299942,
+  "text": 17347
+ },
+ {
+  "n": 6,
+  "url": "https://telanganatoday.com/vijayawada-airport-to-adopt-hub-and-spoke-model-with-new-terminal",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 123051,
+  "text": 4737
+ },
+ {
+  "n": 7,
+  "url": "https://www.thehansindia.com/news/cities/visakhapatnam/scor-gm-conducts-comprehensive-safety-review-meeting-1134454",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 913233,
+  "text": 5410
+ },
+ {
+  "n": 8,
+  "url": "https://www.adb.org/projects/58358-001/main",
+  "error": "http 403"
+ },
+ {
+  "n": 9,
+  "url": "https://documents.worldbank.org/en/publication/documents-reports/documentlist?projid=P507508",
+  "status": 200,
+  "type": "text/html;charset=utf-8",
+  "bytes": 30442,
+  "text": 481
+ },
+ {
+  "n": 10,
+  "url": "https://www.blackridgeresearch.com/project-profiles/raipur-vizag-visakhapatnam-expressway-distance-route-map-cost-opening-completion-latest-update",
+  "status": 200,
+  "type": "text/html",
+  "bytes": 333362,
+  "text": 39646
+ },
+ {
+  "n": 11,
+  "url": "https://themetrorailguy.com/bangalore-vijayawada-expressway-information-status/",
+  "error": "http 404"
+ }
+]
