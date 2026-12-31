@@ -1,6 +1,7 @@
 """Maps for the school sheet: one small file per district, drawn from the finished tiles.
 
     python -m pipelines.play.school FOLDER      (FOLDER holds units, india and base.pmtiles of the release `tiles`)
+    python -m pipelines.play.school lesson      (only the areas and out/play/school/lesson.json; needs no tiles)
 
 Needs numpy, shapely, pmtiles, mapbox-vector-tile. Writes out/play/school/<district code>.json. Nothing here is a figure for visitors:
 numbers come from out/stats and out/units. Lengths are in tenths of a millimetre on a map of 118 by 104 mm, x to the right, y down.
@@ -8,7 +9,10 @@ numbers come from out/stats and out/units. Lengths are in tenths of a millimetre
   id, name, km (kilometres per unit), bar (length of the scale bar in km), size, hq {en, te, at}, outline (path),
   mandals [{n, id, en, te, count, d (path), at, to (only if the number stands beside the outline: the spot it means), also (the number again in other pieces), reach [north, south, east, west]}],
   around [{id, d}] outlines of other districts in the frame, near [{id, kind, en, te, lines, area_km2, border_km, turn (compass direction of the common border), at, size, at2, size2}] neighbours with
-  the place of their name (at2, size2: for two languages), sea (path), sea_at, coast (true if the district itself lies by the sea), rivers [{en, te, through (numbers of mandals), d, bed (area of a wide river), at}], water (path), inset {size, state, here}.
+  the place of their name (at2, size2: for two languages), sea (path), sea_at, coast (true if the district itself lies by the sea), rivers [{en, te, through (numbers of mandals), d, bed (area of a wide river), at}], water (path), inset {size, state, here}, area {km2, as_of, kind, source}.
+
+out/play/school/lesson.json, for the page "Class": areas {district: {km2, as_of, kind, source}}, storms {as_of, source, url, since, near_km, method,
+list {district: [{id, name, year, date, km, kind, kmh, provisional}]}}: date and wind belong to the point of the track nearest to the district, km 0 = the centre passed over it.
 """
 from __future__ import annotations
 import gzip, json, math, sys, unicodedata
@@ -141,7 +145,56 @@ def place(region, avoid, em: float, rows: int, sizes) -> tuple[list[int], int]:
     print("   no room for a name"); return [round(p[0]), round(p[1])], sizes[-1]
 
 
+# Statistical Abstract 2024, table 4.2 "District-wise land utilisation, 2023-24", column 3 "Geographical area", hectares; printed total 1,62,96,690.
+# The density of the district cards (out/stats) is worked out with these areas.
+LAND_USE = {519: 459287, 521: 412399, 743: 365914, 745: 1225330, 520: 104862, 744: 429071, 746: 301979, 747: 208116, 505: 256069, 523: 227835, 748: 657711, 510: 377399, 749: 331618,
+            506: 244245, 750: 382884, 751: 730123, 517: 1432349, 515: 1043975, 511: 797740, 755: 968060, 502: 1020435, 754: 892565, 504: 1122760, 753: 795126, 503: 685898, 752: 822940}
+assert sum(LAND_USE.values()) == 16296690
+NEAR_KM = 50      # a storm "touched" a district if its centre came this near to the outline
+
+
+def areas() -> dict[str, dict]:
+    """The official area where the district still has the borders of the table, else the one measured on the map. The test is the published density: it was worked out with the table only for unchanged districts."""
+    file = read("units/districts.json"); out = {}
+    for u in file["units"]:
+        facts = {f["key"]: f for f in read(f"stats/unit/district/{u['id'][2:]}.json")["facts"]}; ha = LAND_USE.get(int(u["id"][2:]))
+        same = ha and round(facts["population"]["value"] / (ha / 100)) == facts["density"]["value"] and facts["density"]["source"] == "src:des-ddp-2025"
+        out[u["id"]] = {"km2": round(ha / 100, 2), "as_of": "2024-03-31", "kind": "official", "source": "src:des-abstract-2024"} if same else {"km2": u["area_km2"], "as_of": file["as_of"], "kind": "estimated", "source": file["outline_source"]}
+    return out
+
+
+def storms() -> dict:
+    """Every storm of out/safety/tracks.json whose centre came within NEAR_KM of a district."""
+    file = read("safety/tracks.json"); out = {}
+    for f in read("units/districts.geojson")["features"]:
+        g = polys(shape(f["geometry"])); lat = g.centroid.y; k = np.array([111.32 * math.cos(math.radians(lat)), 110.65])
+        flat = lambda geom: shapely.transform(geom, lambda a: a * k)
+        home, rows = flat(g), []
+        for s in file["storms"]:
+            pts = [p[:2] for p in s["points"]]; line = flat(shapely.LineString(pts) if len(pts) > 1 else shapely.Point(pts[0])); km = home.distance(line)
+            if km > NEAR_KM: continue
+            hit = line.intersection(home).centroid if km == 0 else shapely.shortest_line(line, home).interpolate(0)
+            p = min(s["points"], key=lambda p: hit.distance(flat(shapely.Point(p[:2]))))
+            rows.append({"id": s["id"], "name": s["name"], "year": int(p[2][:4]), "date": p[2], "km": round(km), "kind": s["kind"], **({"kmh": p[3]} if p[3] else {}), **({"provisional": True} if s.get("provisional") else {})})
+        out[f["properties"]["id"]] = sorted(rows, key=lambda r: r["date"], reverse=True)
+    return {"as_of": file["as_of"], "source": file["source"], "url": file["url"], "since": min(s["year"] for s in file["storms"]), "near_km": NEAR_KM, "method": {
+        "en": f"Counted by us: storms whose centre passed over the district or within {NEAR_KM} km of its border. Wind and rain reach much farther. Cyclone means that it reached that strength somewhere on its way. The wind is that at the point nearest to the district; it is missing for many early storms and for the newest ones.",
+        "te": f"మేము లెక్కించినది: తుపాను కేంద్రం జిల్లా మీదుగా లేదా సరిహద్దుకు {NEAR_KM} కి.మీ. లోపు వెళ్లినవి. గాలి, వాన ఇంకా చాలా దూరం చేరతాయి. తుపాను అంటే: దారిలో ఎక్కడో ఒకచోట ఆ తీవ్రతకు చేరినది. గాలి వేగం జిల్లాకు దగ్గరగా ఉన్న చోటిది; చాలా పాత తుపానులకు, సరికొత్త వాటికి ఇది లేదు."}, "list": out}
+
+
+def lesson() -> None:
+    area = areas(); folder = OUT / "play/school"; put = lambda p, body: p.write_text(json.dumps(body, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    for d in area:      # the sheet, too, works with these areas
+        p = folder / f"{d[2:]}.json"; body = json.loads(p.read_text(encoding="utf-8")); body["area"] = area[d]
+        for n in body["near"]:
+            if n["id"] in area: n["area_km2"] = area[n["id"]]["km2"]
+        put(p, body)
+    s = storms(); put(folder / "lesson.json", {"areas": area, "storms": s})
+    print("official areas:", sum(a["kind"] == "official" for a in area.values()), "| storms:", {d[2:]: len(v) for d, v in s["list"].items()})
+
+
 def main() -> None:
+    if sys.argv[1] == "lesson": return lesson()
     folder = Path(sys.argv[1])
     units = {u["id"]: u for f in ("districts", "mandals") for u in read(f"units/{f}.json")["units"]}
     raw, info = defaultdict(list), {}
@@ -294,6 +347,7 @@ def main() -> None:
         (OUT / f"play/school/{d[2:]}.json").write_text(text, encoding="utf-8"); size.append(len(text.encode()))
         print(f"{name['en']:28} {size[-1] / 1000:5.1f} KB  {len(items)} outlines, off {off * 100:.2f} %, coast {coast:.0f} km, near {[n['en'] + ' ' + str(n['border_km']) for n in body['near']]}, rivers {[(r['en'], r['through'], 'bed' in r) for r in body['rivers']]}, headquarters {'middle of the mandal' if guess else 'ok'}, beside {sum('to' in m for m in items)}, again {[m['n'] for m in items if 'also' in m]}")
     print("together", round(sum(size) / 1000), "KB, largest", round(max(size) / 1000, 1))
+    lesson()
 
 
 if __name__ == "__main__":
