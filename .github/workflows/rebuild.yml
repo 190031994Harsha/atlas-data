@@ -1,0 +1,81 @@
+# One command builds the map again from today's sources (once a year, or when the rules in rules/no_label.yaml have grown):
+#   gh workflow run rebuild.yml --ref main                      builds base, places and buildings into the release `tiles-next` and checks them (about 1.5 hours)
+#   gh workflow run rebuild.yml --ref main -f promote=yes       the same, and puts them into the release `tiles` if every check has 0 stop
+#   gh workflow run rebuild.yml --ref main -f what=check        only the checks (with -f promote=yes also the last step)
+#   gh workflow run rebuild.yml --ref main -f what=base         one part or several (base,places) and the checks: base, units, places, buildings
+# The lists of districts, mandals, villages and towns come back on the branch try/base-units; copy its folder units/ over out/units and commit.
+# Then `gh workflow run pages.yml --ref main` publishes. The files of before are kept in the release `tiles-before`.
+# Logs are public: they hold files, kinds and counts, never a name or a place that was found.
+name: rebuild
+run-name: rebuild ${{ inputs.what }} ${{ inputs.promote == 'yes' && 'and promote' || '' }}
+on:
+  workflow_dispatch:
+    inputs:
+      what: { description: "all, base, units, places, buildings or check", type: string, default: all }
+      promote: { description: "yes = files that pass go into the release tiles", type: string, default: "no" }
+  workflow_call: { inputs: { what: { type: string, default: all }, promote: { type: string, default: "no" } } }
+permissions: { contents: write }
+jobs:
+  base:
+    if: (inputs.what == 'all' || contains(inputs.what, 'base'))
+    uses: ./.github/workflows/build-base.yml
+    with: { fresh: "yes", to: tiles-next }
+  units:
+    needs: base
+    if: ${{ !cancelled() && needs.base.result != 'failure' && (inputs.what == 'all' || contains(inputs.what, 'units')) }}
+    uses: ./.github/workflows/build-units.yml
+    with: { to: tiles-next }
+  places:
+    needs: base
+    if: ${{ !cancelled() && needs.base.result != 'failure' && (inputs.what == 'all' || contains(inputs.what, 'places')) }}
+    uses: ./.github/workflows/build-places.yml
+    with: { to: tiles-next }
+  buildings:
+    if: (inputs.what == 'all' || contains(inputs.what, 'buildings'))
+    uses: ./.github/workflows/build-buildings.yml
+    with: { mode: state, to: tiles-next }
+  names:
+    needs: [base, units, places, buildings]
+    if: ${{ !cancelled() && !contains(needs.*.result, 'failure') }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env: { GH_TOKEN: "${{ github.token }}" }
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with: { python-version: "3.13" }
+      - run: pip install -q -r requirements.txt shapely numpy
+      - run: mkdir -p tiles && gh release download tiles-next --repo "$GITHUB_REPOSITORY" --dir tiles --pattern '*.pmtiles' && ls -l tiles
+      - run: python tools/check_tiles.py tiles --full --out report
+  cut:
+    needs: [base, units, places, buildings]
+    if: ${{ !cancelled() && !contains(needs.*.result, 'failure') }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env: { GH_TOKEN: "${{ github.token }}" }
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with: { python-version: "3.13" }
+      - run: pip install -q -r pipelines/base/requirements.txt -r requirements.txt && sudo apt-get install -y -qq osmium-tool >/dev/null
+      - run: mkdir -p tiles && gh release download tiles-next --repo "$GITHUB_REPOSITORY" --dir tiles --pattern '*.pmtiles'
+      - name: The unfiltered extract with the 30 km rim, only on this machine
+        run: RAW_ONLY=1 bash pipelines/base/osm.sh
+      - run: python tools/check_cut.py work/raw.osm.pbf tiles --out report
+  promote:
+    needs: [names, cut]
+    if: ${{ !cancelled() && needs.names.result == 'success' && needs.cut.result == 'success' && inputs.promote == 'yes' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env: { GH_TOKEN: "${{ github.token }}" }
+    steps:
+      - name: Keep the files of before, then replace
+        run: |
+          set -euo pipefail
+          export GH_REPO="$GITHUB_REPOSITORY"; mkdir next before
+          gh release download tiles-next --dir next
+          (cd next && ls) | while read -r f; do gh release download tiles --dir before --pattern "$f" || echo "$f is new"; done
+          gh release view tiles-before >/dev/null 2>&1 || gh release create tiles-before --prerelease --title "Tile files before the last rebuild" --notes "Only for going back." --target main
+          gh release upload tiles-before before/* --clobber
+          gh release upload tiles next/* --clobber
+          ls -l next before

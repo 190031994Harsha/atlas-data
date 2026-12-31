@@ -63,7 +63,7 @@ def tiles_test(tmp: Path) -> None:
         layer("landuse", [({"kind": "naval_base"}, 3)]) + layer("boundaries", [({"kind": "country"}, 2), ({"kind": "region"}, 2)])
     clean = layer("pois", [({"name": "Lemon Shop"}, 1), ({"name": "Lemon Military Hotel", "kind": "restaurant"}, 1), ({"name": "Lemon Bus Depot", "kind": "industrial"}, 1), ({"name": "Lemon cold storage", "kind": "industrial"}, 1),
                            ({"name": "Lemon Depot", "kind": "bus_station"}, 1), ({"name": "Lemon Oil Petrol Pump", "kind": "fuel"}, 1), ({"name": "Lemon Auto LPG", "kind": "fuel"}, 1)])
-    archive(tmp / "base.pmtiles", {first(z): (bad if z == 9 else clean) for z in range(16)}, (0, 15), good)
+    archive(tmp / "base.pmtiles", {first(z): (bad if z == 9 else clean) for z in range(15)}, (0, 14), good)
     archive(tmp / "buildings.pmtiles", {first(13): layer("b", [({"h": 60, "a": 80, "t": 1}, 3)]), first(14): layer("b", [({"h": 60, "a": 80, "t": 77}, 3)])}, (13, 14), good | {"made": "C:\\Users\\Lemon\\x"})
     archive(tmp / "people.pmtiles", {first(z): layer("d", [({"n": 1000}, 1), ({"n": 500}, 1)]) for z in range(3, 13)}, (3, 12), good)
     r = cc.Report("t"); check_tiles.check(tmp, True, 50, r, 2, people=3000); f = {(b, c): (a, n) for (a, b, c), n in r.rows.items()}

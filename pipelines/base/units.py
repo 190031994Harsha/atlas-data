@@ -8,6 +8,7 @@ LGD_Villages.parquet, SBM_ULBs.parquet. Writes out/units/*.json, districts.geojs
 Districts and mandals come from OpenStreetMap relations that carry the LGD code (they fit into each other without gaps).
 City mandals that were split after those outlines were drawn are cut with village outlines by today's village codes (SPLIT).
 Where no village outline tells the line, the mandals share one outline and the file says so (SHARED). No line is guessed.
+Villages without outline and settlement: positions.json, made by positions.py from sources that agree; it also lists outlines that sit on another place.
 """
 from __future__ import annotations
 import csv, glob, json, re, sys
@@ -190,6 +191,7 @@ drawn = {c: shapely.union_all(list(g)) for c, g in t[t.code.isin(V)].groupby("co
 area_v = dict(zip(drawn, km2(drawn.values())))
 # numbers, second names and the words for a bird sanctuary or a dig that stand in the name of the place on the map
 NOT_THE_VILLAGE = re.compile(r"\s*(?:@.*|[-–]?\s*\d+|పక్షుల సంరక్షణ కేంద్రం|పురాతత్వ స్థలం)\s*$")
+VOTED = json.loads((Path(__file__).parent / "positions.json").read_text(encoding="utf-8"))
 villages, stat, more = [], Counter(), more_telugu()      # more: names from Wikidata, only where the two sources here have none
 for c, r in V.items():
     m = r["Sub-District Code"]; g = drawn.get(c); wide = fine[group.get(m, m)]
@@ -202,7 +204,11 @@ for c, r in V.items():
     name = text(tidy(r["Village Name (In English)"]), re.sub(r"\s+", " ", te) if te else None)
     if "te" not in name and f"v:{c}" in more: name["te"] = more[f"v:{c}"]; stat["of these from Wikidata"] += 1
     u = {"id": f"v:{c}", "name": name, "parent": f"m:{m}"}
-    if s: u["centre"] = [round(s["at"].x, 5), round(s["at"].y, 5)]
+    if c in VOTED["wrong_outline"] and g is not None:      # the name stays as it was, the place is looked for again
+        g, s = None, settlement(r["Village Name (In English)"], wide); stat["outline of another place left out"] += 1
+    if g is None and c in VOTED["at"]:
+        x, y, who = VOTED["at"][c]; u |= {"centre": [x, y], "centre_source": [VOTED["sources"][w] for w in who]}; stat["position by agreeing sources"] += 1
+    elif s: u["centre"] = [round(s["at"].x, 5), round(s["at"].y, 5)]
     elif g is not None: u["centre"] = inner(g)
     else: u |= {"centre": inner(wide), "approximate": True}; stat["position not known: middle of the mandal"] += 1
     if g is not None:
