@@ -1,0 +1,95 @@
+[
+ {
+  "n": 0,
+  "url": "https://thesouthfirst.com/news/palamuru-rangareddy-lift-irrigation-scheme-in-telangana-gets-new-deadline-december-2027",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 132406,
+  "text": 6910
+ },
+ {
+  "n": 1,
+  "url": "https://www.gktoday.in/pakal-dul-and-kiru-hydropower-projects-rescheduled-for-2027/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 79093,
+  "text": 6765
+ },
+ {
+  "n": 2,
+  "url": "https://www.constructionworld.in/urban-infrastructure/wastewater-and-sewage-treatment/gosikhurd-project-cost-rises-to-rs-259.73-billion-after-new-approval/72674",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 298291,
+  "text": 15745
+ },
+ {
+  "n": 3,
+  "url": "https://telanganatoday.com/three-kaleshwaram-barrages-may-need-rs-2500-crore-for-restoration",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 123866,
+  "text": 5376
+ },
+ {
+  "n": 4,
+  "url": "https://telanganatoday.com/ground-reality-contradicts-telangana-governments-prlis-completion-claims",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 122836,
+  "text": 4668
+ },
+ {
+  "n": 5,
+  "url": "https://indianpsu.com/nhpc-subansiri-lower-project-unit-5-commercial-operation/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 144242,
+  "text": 4821
+ },
+ {
+  "n": 6,
+  "url": "https://www.mercomindia.com/world-largest-solar-park-bhadla",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 62190,
+  "text": 2222
+ },
+ {
+  "n": 7,
+  "url": "https://www.energetica-india.net/news/investment-approval-for-construction-of-pakal-dul-hydroelectric-project",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 49516,
+  "text": 5281
+ },
+ {
+  "n": 8,
+  "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2090177",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 104366,
+  "text": 14169
+ },
+ {
+  "n": 9,
+  "url": "https://www.patrika.com/en/jaipur-news/rajasthans-thirst-to-be-quenched-by-ram-jal-setu-link-project-5-major-works-to-be-completed-at-a-cost-of-rs-14600-crore-20094898",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 460059,
+  "text": 4208
+ },
+ {
+  "n": 10,
+  "url": "https://www.thehindu.com/news/national/telangana/medigadda-barrage-sinks/article67447093.ece",
+  "error": "http 404"
+ },
+ {
+  "n": 11,
+  "url": "https://www.outlookbusiness.com/news/numaligarh-refinery-capacity-expansion-to-be-completed-by-year-end-chairman",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 150903,
+  "text": 8559
+ }
+]
