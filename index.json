@@ -1,0 +1,39 @@
+[
+ {
+  "n": 0,
+  "url": "https://commons.wikimedia.org/wiki/Category:Nuzvid_Fort",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 62871,
+  "text": 2942
+ },
+ {
+  "n": 1,
+  "url": "https://thehansindia.com/andhra-pradesh/vijayawada-mango-farmers-learn-to-use-of-drones-for-spraying-pesticide-678100",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 913068,
+  "text": 6034
+ },
+ {
+  "n": 2,
+  "url": "https://www.deccanherald.com/content/368021/pedana-kalamkari-made-natural-colours.html",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 1345759,
+  "text": 8280
+ },
+ {
+  "n": 3,
+  "url": "https://commons.wikimedia.org/wiki/Category:Gudivada",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 82887,
+  "text": 4726
+ },
+ {
+  "n": 4,
+  "url": "https://commons.wikimedia.org/wiki/Category:Nuzvid_Fort_Gate",
+  "error": "http 404"
+ }
+]
