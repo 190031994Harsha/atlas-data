@@ -348,8 +348,8 @@
     "te": "జంక్షన్"
    },
    "text": {
-    "en": "Look for the platforms between the tracks. The station opened in 1872; today it is the headquarters of a railway division.",
-    "te": "పట్టాల మధ్య ప్లాట్‌ఫారాలు చూడండి. ఈ స్టేషన్ 1872లో ప్రారంభమైంది; ఇప్పుడు ఇది రైల్వే డివిజన్ ప్రధాన కేంద్రం."
+    "en": "Look for the long platform roofs beside the tracks. The station opened in 1872; today it is the headquarters of a railway division.",
+    "te": "పట్టాల పక్కన ప్లాట్‌ఫారాల పొడవాటి కప్పులు చూడండి. ఈ స్టేషన్ 1872లో ప్రారంభమైంది; ఇప్పుడు ఇది రైల్వే డివిజన్ ప్రధాన కేంద్రం."
    },
    "at": [
     77.3683,
@@ -563,6 +563,38 @@
   }
  ],
  "mistakes": [
+  {
+   "for": "telugu",
+   "at": [
+    77.3769,
+    15.163
+   ],
+   "what": "In Telugu the map writes the town twice in one sign, two spellings joined by a semicolon; right is గుంతకల్లు alone (seen on the phone view)."
+  },
+  {
+   "for": "near",
+   "at": [
+    77.3683,
+    15.1746
+   ],
+   "what": "The platforms and platform roofs of Guntakal Junction are drawn as a dense block of houses."
+  },
+  {
+   "for": "near",
+   "at": [
+    77.36076,
+    15.17667
+   ],
+   "what": "Large halls of the loco shed are drawn with several rows of windows like flats; they are industrial halls."
+  },
+  {
+   "for": "telugu",
+   "at": [
+    77.3825,
+    15.1655
+   ],
+   "what": "Two spellings in one town: 'Timmanacherla' (station, quarter) and 'Thimmanacherla' (village sign); one is enough."
+  },
   {
    "for": "telugu",
    "at": [

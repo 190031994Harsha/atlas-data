@@ -520,8 +520,8 @@
      77.8122,
      14.1592
     ],
-    "en": "Hill View Stadium",
-    "te": "హిల్ వ్యూ స్టేడియం"
+    "en": "Indoor Stadium and Hill View Stadium",
+    "te": "ఇండోర్ స్టేడియం, హిల్ వ్యూ స్టేడియం"
    },
    {
     "at": [
@@ -605,6 +605,14 @@
     14.162
    ],
    "what": "The university has two entries: ov:d180240c... at [77.8126, 14.1620] and the right one, o:n3077720271, at [77.8092, 14.1632]."
+  },
+  {
+   "for": "near",
+   "at": [
+    77.81337,
+    14.1588
+   ],
+   "what": "The Indoor Sports Stadium is drawn as a block with several rows of windows like flats; it is one sports hall."
   },
   {
    "for": "near",
