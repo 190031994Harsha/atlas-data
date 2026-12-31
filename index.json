@@ -1,0 +1,92 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.businesstoday.in/auto/story/hero-motocorp-to-set-up-second-parts-plant-in-tirupati-announces-rs3200-crore-investment-540385-2026-07-01",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 764496,
+  "text": 7163
+ },
+ {
+  "n": 1,
+  "url": "https://www.gktoday.in/hero-motocorp-lays-foundation-for-%e2%82%b9750-crore-global-parts-centre-in-tirupati-district/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 78398,
+  "text": 5832
+ },
+ {
+  "n": 2,
+  "url": "https://w.media/airtrunk-planning-1-8-gw-of-data-center-capacity-in-andhra-pradesh/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 238923,
+  "text": 7458
+ },
+ {
+  "n": 3,
+  "url": "https://www.thehansindia.com/posts/index/Andhra-Pradesh/2017-01-23/Food-Park-to-boost-food-processing-industry/275265",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 916024,
+  "text": 6571
+ },
+ {
+  "n": 4,
+  "url": "https://dgma.gov.in/naval-architecture/greenfield-clusters/greenfield-shipbuilding-clusters-andhra-pradesh-dugarajapatnam",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 1007009,
+  "text": 60788
+ },
+ {
+  "n": 5,
+  "url": "https://www.maritimegateway.com/dugarajapatnam-cleared-for-%E2%82%B929253-crore-mega-shipbuilding-cluster-via-new-ap-vpa-spv/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 197863,
+  "text": 4874
+ },
+ {
+  "n": 6,
+  "url": "https://thesouthfirst.com/andhrapradesh/andhra-plans-rs-500-crore-ntr-statue-at-neerukonda-amid-fiscal-strain/",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 129519,
+  "text": 5782
+ },
+ {
+  "n": 7,
+  "url": "https://www.thehansindia.com/andhra-pradesh/new-plans-for-water-storage-on-krishna-river-gain-importance--556408",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 911173,
+  "text": 5292
+ },
+ {
+  "n": 8,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/18-solar-plants-to-supply-daytime-power-to-farmers-in-markapuram-2017671",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 366655,
+  "text": 2818
+ },
+ {
+  "n": 9,
+  "url": "https://cea.nic.in/wp-content/uploads/comm_transmission/2024/11/Agenda_25th_NCT.pdf",
+  "error": "http 404"
+ },
+ {
+  "n": 10,
+  "url": "https://spsnellore.ap.gov.in/sangam-barrage-sangam/",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 11,
+  "url": "https://swarajyamag.com/news-brief/andhra-pradesh-clears-450-acres-for-coromandels-rs-2250-crore-chemical-plant",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 271030,
+  "text": 3073
+ }
+]
