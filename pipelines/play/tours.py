@@ -15,7 +15,7 @@ from tools.check_common import Labels, sources  # noqa: E402
 
 OUT = HERE.parents[2] / "out"
 LAYERS = ("projects", "projects-capital", "problems", "base-names", "base-places", "towns-buildings")
-GIS, SES, MO, CROP = "src:apcrda-gis", "src:ap-ses-2024-25", "src:mospi-2026-10", "src:des-crops-2025"
+GIS, SES, MO, CROP = "src:apcrda-gis", "src:ap-ses-2024-25", "src:mospi-2026-11", "src:des-crops-2025"
 ABS, WIKI, IGC, CENSUS, DDP = "src:des-abstract-2024", "src:wikipedia", "src:crda-igc-2016", "src:census-2011", "src:des-ddp-2025"
 
 

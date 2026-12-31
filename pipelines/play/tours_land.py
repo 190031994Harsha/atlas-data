@@ -30,8 +30,8 @@ godavari = tour("godavari", ("Down the Godavari", "గోదావరి వె�
          ("The Godavari begins only 80 km from the Arabian Sea, yet it runs 1,465 km to the other side of India. Where does it end?",
           "గోదావరి పుట్టిన చోటు నుంచి అరేబియా సముద్రం 80 కిలోమీటర్లే, కానీ నది 1,465 కిలోమీటర్లు ప్రవహించి దేశం అవతలి వైపుకు వెళ్తుంది. అది ఎక్కడ ముగుస్తుంది?"), [WIKI], spot="o:r9282307"),
     step([81.65, 17.275], 13, 50, -10, ("A dam grows", "డ్యామ్ కడుతున్నారు"),
-         (f"Polavaram dam is under construction. The central report says {percent('polavaram', '2026-10', MO)}% done in October 2026; the state counted land and new homes too and said 53.47% in December 2024.",
-          f"పోలవరం డ్యామ్ నిర్మాణంలో ఉంది. కేంద్ర నివేదిక: 2026 అక్టోబర్‌కు {percent('polavaram', '2026-10', MO)}%; భూమి, పునరావాసం కూడా లెక్కించిన రాష్ట్ర సర్వే: 2024 డిసెంబర్‌కు 53.47%."), [MO, SES], ["projects"], "p:polavaram"),
+         (f"Polavaram dam is under construction. The central report says {percent('polavaram', '2026-11', MO)}% done in November 2026; the state's survey said 53.47% overall in December 2024: 77% for the works alone, 23% for land and new homes.",
+          f"పోలవరం డ్యామ్ నిర్మాణంలో ఉంది. కేంద్ర నివేదిక: 2026 నవంబర్‌కు {percent('polavaram', '2026-11', MO)}%; రాష్ట్ర సర్వే ప్రకారం 2024 డిసెంబర్‌కు మొత్తం 53.47%: పనులు మాత్రమే 77%, భూసేకరణ, పునరావాసం 23%."), [MO, SES], ["projects"], "p:polavaram"),
     step([81.635, 17.2177], 13.6, 40, 0, ("A temple midstream", "నది మధ్యలో గుడి"),
          ("Find the tiny island in the blue-green water. A temple of Veerabhadra stands on it; the place is called Pattiseema.",
           "నీలి ఆకుపచ్చ నీళ్లలో ఉన్న చిన్న దీవిని కనుక్కోండి. దానిపై వీరభద్ర స్వామి ఆలయం ఉంది; ఆ చోటి పేరు పట్టిసీమ."), [WIKI], spot="o:n4294978201"),
@@ -68,7 +68,7 @@ coast = tour("coast", ("A coast that moves", "కదిలే తీరం"), ("
           f"లేదు, కదులుతుంది: 1990 నుంచి 2021 వరకు {lost} కిలోమీటర్లు కోతకు గురైంది, {gained} కిలోమీటర్లు పెరిగింది, {same} కిలోమీటర్లు మాత్రమే మారలేదు. మీరు పెద్దయ్యాక ఈ గీత ఎలా ఉంటుంది?"), [SES], ["problems"]))
 assert item("juvvaladinne-fishing-harbour")["target"]["first_target"] == "2023-03"
 
-rail = percent("kottavalasa-koraput-doubling", "2026-10", MO)
+rail = percent("kottavalasa-koraput-doubling", "2026-11", MO)
 assert item("kottavalasa-koraput-doubling")["target"]["first_target"] == "2022-03"
 wood, wood_all = district("Alluri Sitharama Raju", "forest_share", year24), figure("state/28", "forest_share", year24)
 ghats = tour("ghats", ("Up into the Ghats", "తూర్పు కనుమల పైకి"), ("Caves, coffee, forest and a cold morning.", "గుహలు, కాఫీ, అడవి, ఒక చల్లని ఉదయం."),
@@ -79,8 +79,8 @@ ghats = tour("ghats", ("Up into the Ghats", "తూర్పు కనుమల 
          ("Water made the Borra caves under these hills, drop by drop. Some stone icicles hang 3.5 m down, twice as long as a grown person.",
           "ఈ కొండల కింద బొర్రా గుహలను నీళ్లు చుక్క చుక్కగా చేశాయి. కొన్ని రాతి ఊడలు 3.5 మీటర్లు వేలాడుతాయి, పెద్ద మనిషికి రెండింతలు."), [WIKI], spot="o:n11392493324"),
     step([82.95, 18.25], 11.3, 55, 30, ("Trains climb too", "రైలు కూడా ఎక్కుతుంది"),
-         (f"A railway climbs these hills, and it is getting a second track, 189 km long. First promised for March 2022, it was {rail}% ready in October 2026.",
-          f"ఈ కొండల మీదికి రైలు మార్గం ఉంది; దానికి 189 కిలోమీటర్ల రెండో లైన్ వేస్తున్నారు. మొదటి గడువు 2022 మార్చి; 2026 అక్టోబర్‌కు {rail}% పూర్తయింది."), [MO, WIKI], spot="p:kottavalasa-koraput-doubling"),
+         (f"A railway climbs these hills, and it is getting a second track, 189 km long. First promised for March 2022, it was {rail}% ready in November 2026.",
+          f"ఈ కొండల మీదికి రైలు మార్గం ఉంది; దానికి 189 కిలోమీటర్ల రెండో లైన్ వేస్తున్నారు. మొదటి గడువు 2022 మార్చి; 2026 నవంబర్‌కు {rail}% పూర్తయింది."), [MO, WIKI], spot="p:kottavalasa-koraput-doubling"),
     step([82.87, 18.33], 11.7, 50, 0, ("The coffee valley", "కాఫీ లోయ"),
          ("Find the light valley floor between dark green hills: this is Araku. Coffee grows in the gardens here.",
           "ముదురు ఆకుపచ్చ కొండల మధ్య లేత రంగు లోయను కనుక్కోండి: ఇదే అరకు. ఇక్కడి తోటల్లో కాఫీ పండుతుంది."), [WIKI], spot="wd:Q3536505"),
@@ -111,8 +111,8 @@ amaravati = tour("amaravati", ("Amaravati, today and planned", "అమరావ�
          (f"Nine theme cities are planned, with {jobs:.2f} lakh jobs. That is more than all the people Vijayawada had in 2011, but it is a plan, not a count.",
           f"తొమ్మిది థీమ్ నగరాలు, {jobs:.2f} లక్షల ఉద్యోగాలు ప్రణాళికలో ఉన్నాయి. ఇది 2011లో విజయవాడ మొత్తం జనాభా కంటే ఎక్కువ; కానీ ఇది ప్రణాళిక, లెక్కించిన సంఖ్య కాదు."), [GIS, CENSUS], ["projects-capital"], year=2035),
     step(line["at"], 10.6, 35, 0, ("Rails not laid yet", "ఇంకా వేయని పట్టాలు"),
-         (f"A new railway of 57 km to Amaravati is approved. The report of October 2026 gives {percent('amaravati-railway', '2026-10', MO)}% physical progress, so do not look for the rails yet.",
-          f"అమరావతికి 57 కిలోమీటర్ల కొత్త రైలు మార్గానికి ఆమోదం ఉంది. 2026 అక్టోబర్ నివేదికలో భౌతిక పని {percent('amaravati-railway', '2026-10', MO)}%; కాబట్టి ఇప్పుడే పట్టాల కోసం వెతకకండి."), [MO], ["projects"], "p:amaravati-railway"),
+         (f"A new railway of 57 km to Amaravati is approved. The report of November 2026 gives {percent('amaravati-railway', '2026-11', MO)}% physical progress, so do not look for the rails yet.",
+          f"అమరావతికి 57 కిలోమీటర్ల కొత్త రైలు మార్గానికి ఆమోదం ఉంది. 2026 నవంబర్ నివేదికలో భౌతిక పని {percent('amaravati-railway', '2026-11', MO)}%; కాబట్టి ఇప్పుడే పట్టాల కోసం వెతకకండి."), [MO], ["projects"], "p:amaravati-railway"),
     step([80.53, 16.51], 11.6, 55, -40, ("Three different things", "మూడు వేర్వేరు విషయాలు"),
          ("So a growing capital is three things at once: some of it in use, some approved, some only planned. Which two of them are easy to mix up?",
           "అంటే పెరుగుతున్న రాజధానిలో ఒకేసారి మూడు ఉంటాయి: కొన్ని వాడుకలో, కొన్ని ఆమోదం పొందినవి, కొన్ని ప్రణాళికలోనే. వీటిలో ఏ రెండిటిని సులభంగా కలగలిపేస్తాం?"), [GIS, MO]))
