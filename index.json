@@ -1,0 +1,55 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.greentribunal.gov.in/sites/default/files/news_updates/OA%2061%20of%202026%20Report%20filed%20by%20SEIAA%20AP%20R3.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 3332234,
+  "text": 75508
+ },
+ {
+  "n": 1,
+  "url": "https://www.cmch-vellore.edu/cmc-vellore-to-set-up-a-new-medical-college-at-chittoor",
+  "status": 200,
+  "type": "text/html",
+  "bytes": 51881,
+  "text": 6080
+ },
+ {
+  "n": 2,
+  "url": "https://medicaldialogues.in/news/education/medical-colleges/cmc-vellore-gets-rs-500-crore-grant-from-azim-premji-foundation-to-set-up-a-new-medical-college-at-chittoor-136205",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 466097,
+  "text": 9333
+ },
+ {
+  "n": 3,
+  "url": "https://www.cmch-vellore.edu/Sites/Common/Chittoor%20Campus,%20CMC%20Vellore.pdf",
+  "error": "http 404"
+ },
+ {
+  "n": 4,
+  "url": "https://aiib.org/en/projects/details/2025/_download/India/Final-ESIA-Report_SAEL_300-MW-Solar-Power-Plant_AP_v08_19-March-2025.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 25477804,
+  "text": 1419314
+ },
+ {
+  "n": 5,
+  "url": "https://www.icra.in/Rating/GetRationalReportFilePdf?id=133803",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 579795,
+  "text": 18302
+ },
+ {
+  "n": 6,
+  "url": "https://www.seci.co.in/uploads/news/1782810315_NIT_for_Package_2_Wind.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 106286,
+  "text": 2246
+ }
+]
