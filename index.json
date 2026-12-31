@@ -1,0 +1,83 @@
+[
+ {
+  "n": 0,
+  "url": "https://en.wikipedia.org/wiki/Venkateswara_Temple,_Tenali",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 156625,
+  "text": 9915
+ },
+ {
+  "n": 1,
+  "url": "https://te.wikipedia.org/wiki/%E0%B0%A4%E0%B1%86%E0%B0%A8%E0%B0%BE%E0%B0%B2%E0%B0%BF",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 220992,
+  "text": 15408
+ },
+ {
+  "n": 2,
+  "url": "https://vsrnvr.ac.in/vnvr/founder.php",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 61231,
+  "text": 11227
+ },
+ {
+  "n": 3,
+  "url": "https://vsrnvr.ac.in/vnvr/building.php",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 86179,
+  "text": 13789
+ },
+ {
+  "n": 4,
+  "url": "https://en.wikipedia.org/wiki/Nandi_Natakotsavam",
+  "error": "http 404"
+ },
+ {
+  "n": 5,
+  "url": "https://en.wikipedia.org/wiki/Andhra_Nataka_Kala_Parishad",
+  "error": "http 404"
+ },
+ {
+  "n": 6,
+  "url": "https://www.deccanherald.com/features/showing-his-mettle-scrap-metal-2174570",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 1333081,
+  "text": 4586
+ },
+ {
+  "n": 7,
+  "url": "https://assets.thehansindia.com/andhra-pradesh/guntur-railway-passengers-panel-pats-tenali-sculptors-706787",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 904824,
+  "text": 4109
+ },
+ {
+  "n": 8,
+  "url": "https://web.archive.org/web/2020/http://tenali.cdma.ap.gov.in/en/about-municipality",
+  "error": "http 404"
+ },
+ {
+  "n": 9,
+  "url": "https://web.archive.org/web/2025/https://cdma.ap.gov.in/en/node/774",
+  "error": "http 404"
+ },
+ {
+  "n": 10,
+  "url": "https://en.wikipedia.org/wiki/Tenali_bus_station",
+  "error": "http 404"
+ },
+ {
+  "n": 11,
+  "url": "https://en.wikipedia.org/wiki/Krishna_Delta",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 369304,
+  "text": 35822
+ }
+]
