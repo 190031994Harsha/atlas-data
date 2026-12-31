@@ -1,0 +1,23 @@
+[
+ {
+  "n": 0,
+  "url": "https://mospi.gov.in/sites/default/files/publication_reports/AnnualReport_PLFS2023-24L.pdf",
+  "error": "http 404"
+ },
+ {
+  "n": 1,
+  "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/sep/doc_10025_20260929_11124401.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 2964877,
+  "text": 15109
+ },
+ {
+  "n": 2,
+  "url": "https://www.mospi.gov.in/uploads/latestReleases/latest_release_1774607827733_3e8964a9-268b-4cc9-ad65-cfc8a9e32f08_Press_note_AR_PLFS_2025_23032025_V2.1_26032026_final.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 408592,
+  "text": 35408
+ }
+]
