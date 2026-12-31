@@ -89,7 +89,8 @@
     80.84301,
     16.78144
    ],
-   "by": "t3"
+   "by": "t3",
+   "checked_by": "t1"
   },
   {
    "id": "c:nuzvid-fort-gate",
@@ -105,7 +106,8 @@
     "te": "కోట ఉత్తర, దక్షిణ ద్వారాలు రాష్ట్ర రక్షిత కట్టడాలు."
    },
    "page": 5,
-   "by": "t3"
+   "by": "t3",
+   "checked_by": "t1"
   }
  ],
  "quarters": [
@@ -219,7 +221,8 @@
    "as_of": "2021",
    "kind": "reported",
    "page": 4,
-   "by": "t3"
+   "by": "t3",
+   "checked_by": "t1"
   }
  ],
  "tour": [

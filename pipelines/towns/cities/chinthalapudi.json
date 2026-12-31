@@ -138,7 +138,8 @@
    "as_of": "2026",
    "kind": "reported",
    "page": 0,
-   "by": "t3"
+   "by": "t3",
+   "checked_by": "t1"
   },
   {
    "en": "In February 2020 the area of the same scheme was given as 4.80 lakh acres, in 410 villages.",
@@ -146,7 +147,8 @@
    "as_of": "2020",
    "kind": "reported",
    "page": 2,
-   "by": "t3"
+   "by": "t3",
+   "checked_by": "t1"
   },
   {
    "en": "Eluru, the nearest city, is 47 km away. Buses also run to Jangareddygudem, Nuzvid and Sattupalli.",
@@ -311,7 +313,8 @@
  },
  "read": {
   "tour": {
-   "by": "a5"
+   "by": "a5",
+   "checked_by": "t1"
   },
   "ride": {
    "by": "a5",

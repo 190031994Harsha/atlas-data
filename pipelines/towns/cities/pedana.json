@@ -45,7 +45,8 @@
     81.14308,
     16.26359
    ],
-   "by": "t3"
+   "by": "t3",
+   "checked_by": "t1"
   }
  ],
  "quarters": [
@@ -103,7 +104,8 @@
    "as_of": "2013",
    "kind": "reported",
    "page": 2,
-   "by": "t3"
+   "by": "t3",
+   "checked_by": "t1"
   }
  ],
  "ride": {

@@ -174,7 +174,8 @@
     82.4955,
     17.3758
    ],
-   "by": "lead"
+   "by": "lead",
+   "checked_by": "t1"
   }
  ],
  "quarters": [
@@ -261,7 +262,8 @@
    "as_of": "2026",
    "kind": "reported",
    "page": 4,
-   "by": "t3"
+   "by": "t3",
+   "checked_by": "t1"
   }
  ],
  "projects": [
