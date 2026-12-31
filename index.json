@@ -1,0 +1,92 @@
+[
+ {
+  "n": 0,
+  "url": "https://en.wikipedia.org/wiki/1864_Machilipatnam_cyclone",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 109831,
+  "text": 6791
+ },
+ {
+  "n": 1,
+  "url": "https://wikiwand.com/en/Noble_College,_Machilipatnam",
+  "error": "http 403"
+ },
+ {
+  "n": 2,
+  "url": "https://en.wikipedia.org/wiki/Noble_College",
+  "error": "http 404"
+ },
+ {
+  "n": 3,
+  "url": "https://www.thehansindia.com/andhra-pradesh/gandhiji-leaves-many-imprints-in-andhra-pradesh-569338",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 911257,
+  "text": 6136
+ },
+ {
+  "n": 4,
+  "url": "https://ajcollegeofedu.web.app/founder",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 119686,
+  "text": 10899
+ },
+ {
+  "n": 5,
+  "url": "https://en.wikipedia.org/wiki/National_Highway_65_(India)",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 294237,
+  "text": 18859
+ },
+ {
+  "n": 6,
+  "url": "https://en.wikipedia.org/wiki/Machilipatnam_Lighthouse",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 89546,
+  "text": 5498
+ },
+ {
+  "n": 7,
+  "url": "https://thehansindia.com/andhra-pradesh/machilipatnam-hindu-college-properties-are-ready-for-sale-769048",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 904481,
+  "text": 4790
+ },
+ {
+  "n": 8,
+  "url": "https://web.archive.org/web/2025/https://krishna.ap.gov.in/tourist-places/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 155372,
+  "text": 5114
+ },
+ {
+  "n": 9,
+  "url": "https://web.archive.org/web/2025/https://krishna.ap.gov.in/religious-tourism/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 134437,
+  "text": 6870
+ },
+ {
+  "n": 10,
+  "url": "https://livehistoryindia.com/story/religious-places/machilipatnam-port-with-the-midas-touch",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 449449,
+  "text": 8188
+ },
+ {
+  "n": 11,
+  "url": "https://en.wikipedia.org/wiki/Pedana",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 179383,
+  "text": 14983
+ }
+]
