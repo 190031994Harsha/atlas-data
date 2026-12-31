@@ -21,6 +21,7 @@ import shapely
 from shapely.geometry import mapping
 from pipelines.base.fold import fold
 from pipelines.base.telugu_names import names as more_telugu
+from pipelines.names.apply import names as joined_telugu
 
 W, OUT = Path(sys.argv[1]), Path(__file__).resolve().parents[2] / "out/units"
 AS_OF = "2026-12-08"
@@ -190,6 +191,7 @@ drawn = {c: shapely.union_all(list(g)) for c, g in t[t.code.isin(V)].groupby("co
 area_v = dict(zip(drawn, km2(drawn.values())))
 # numbers, second names and the words for a bird sanctuary or a dig that stand in the name of the place on the map
 NOT_THE_VILLAGE = re.compile(r"\s*(?:@.*|[-–]?\s*\d+|పక్షుల సంరక్షణ కేంద్రం|పురాతత్వ స్థలం)\s*$")
+read_names, wrong_names = joined_telugu()      # joined and read on 2026-12-31: they win
 villages, stat, more = [], Counter(), more_telugu()      # more: names from Wikidata, only where the two sources here have none
 for c, r in V.items():
     m = r["Sub-District Code"]; g = drawn.get(c); wide = fine[group.get(m, m)]
@@ -201,6 +203,8 @@ for c, r in V.items():
     te = NOT_THE_VILLAGE.sub("", te or "").strip() or None
     name = text(tidy(r["Village Name (In English)"]), re.sub(r"\s+", " ", te) if te else None)
     if "te" not in name and f"v:{c}" in more: name["te"] = more[f"v:{c}"]; stat["of these from Wikidata"] += 1
+    if f"v:{c}" in read_names: name["te"] = read_names[f"v:{c}"]; stat["of these from pipelines/names"] += 1
+    elif f"v:{c}" in wrong_names: name.pop("te", None)
     u = {"id": f"v:{c}", "name": name, "parent": f"m:{m}"}
     if s: u["centre"] = [round(s["at"].x, 5), round(s["at"].y, 5)]
     elif g is not None: u["centre"] = inner(g)
