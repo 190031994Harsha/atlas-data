@@ -229,6 +229,9 @@ assert not wrong, wrong
 for k, s in place.items():
     assert k in item and item[k]["kind"] not in sites.LINES, k
     assert not sites.MAPS.search(sites.urlsplit(s["url"]).netloc), k
+    if (item[k].get("site") or {}).get("result") != s["result"]:
+        assert item[k]["at"] and (s["result"] in ("village", "town", "area") or item[k]["position"] == "exact"), k  # the older mark is at least as near
+        continue
     if s["result"] == "area":
         assert item[k]["at"] is None and item[k]["position"] == "district" and "pin" not in item[k], k
         continue
@@ -237,6 +240,8 @@ for k, s in place.items():
     assert row[k]["at"] == item[k]["at"], k
 assert sites.plain("Atchuthapuram") == sites.plain("Achutapuram") or sites.plain("Tutipala") == sites.plain("Thootipala")
 assert sites.village("Regulapadu", "d:743")[0] is None and sites.village("Thullur", "d:506", "Thullur")[0]  # a name that repeats needs its mandal
+assert sites.village("Neradi", "d:519", "Bhamini")[0] is None  # the other village of this name, in another mandal
+assert sites.look({"id": "p:x", "result": "village", "how": "named_place_only", "village": "Neradi", "mandal": "Bhamini", "url": "https://paper.test/x"}, {"id": "p:x", "kind": "dam", "district": "d:519"})[1]["district"] == "d:743"  # old border
 probe = {"id": "p:x", "result": "site", "at": [79.9, 14.4], "how": "paper_coordinates", "radius_m": 200, "url": "https://paper.test/x", "publisher": "x", "kind": "company"}
 own_ = lambda **k: sites.look({**probe, **k}, {"id": "p:x", "kind": "industry", "district": "d:515"})  # noqa: E731
 assert own_()[0] == ["place missing"] and own_(place="Plant")[1]["position"] == "exact" and own_(place="Plant", kind="press")[1]["position"] == "approximate" and own_(place="Plant", radius_m=900)[1]["position"] == "approximate"

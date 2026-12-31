@@ -27,7 +27,7 @@ import rules  # noqa: E402
 from pipelines.common.no_label import NoLabel  # noqa: E402
 
 LINES = {"road", "rail", "canal", "metro"}
-MOVED = {"d:517": ["d:790"], "d:745": ["d:791"], "d:753": ["d:504", "d:752"], "d:503": ["d:753"], "d:752": ["d:515"], "d:515": ["d:517"], "d:750": ["d:517"], "d:747": ["d:505"]}  # papers of 2025 name the old district (borders of 31 December 2025)
+MOVED = {"d:517": ["d:790"], "d:745": ["d:791"], "d:753": ["d:504", "d:752"], "d:503": ["d:753"], "d:752": ["d:515"], "d:515": ["d:517"], "d:750": ["d:517"], "d:747": ["d:505"], "d:519": ["d:743"], "d:521": ["d:743"]}  # papers of 2025 name the old district (borders of April 2022 and of 31 December 2025)
 RESULT, HOW = {"site", "estate", "village", "town", "area", "not_found"}, {"paper_coordinates", "osm_object", "open_dataset", "named_place_only"}
 MAPS = re.compile(r"(?:^|\.)(?:google\.|goo\.gl|bing\.|apple\.|waze\.|here\.com)|maps\.app", re.I)
 PLOT = re.compile(r"\b(?:sy|survey|r\.?s|l\.?p)\.?\s*(?:no|number)s?\b", re.I)
@@ -130,6 +130,9 @@ def village(name, d, mandal=None, level="village"):
         hit = [p for p in own if p["key"] == k]
         hit += [p for p in osm if p["key"] == k and all(metres(p["at"], q["at"]) > 3000 for q in hit)]
         hit = hit or [p for p in seats if p["key"] == k]
+        if mandal:  # spelt differently or with another border, but then the seat of the mandal is near
+            named = [p for p in places() if p["level"] == "mandal" and (p["key"] == plain(mandal) or len(plain(mandal)) > 4 and p["key"].startswith(plain(mandal)))]
+            hit = [p for p in hit if any(metres(p["at"], q["at"]) < 15_000 for q in named)]
         if len(hit) > 1:
             return None, f"{name!r} occurs {len(hit)} times" + (f", none in mandal {mandal!r}" if mandal else ": name the mandal")
     if not hit:
@@ -407,29 +410,37 @@ def check(path):
 
 
 # --- protected areas: in memory only ------------------------------------------------------------------------------------------------
-def protected(files):
+def _part(job):
+    """The areas in one part of a file."""
     import pyarrow.parquet as pq, shapely
-    from pipelines.common.osm_filter import Areas, BUFFER_M, DEFAULT_BUFFER_M
-    no, out = NoLabel(), []
-    for path in files:
-        t = pq.read_table(path).to_pydict()
-        for i, g in enumerate(t["geometry"]):
-            tags = dict((t.get("source_tags") or [None] * (i + 1))[i] or [])
-            names = (t["names"][i] or {})
-            if names.get("primary"):
-                tags.setdefault("name", names["primary"])
-            for k, v in (names.get("common") or []):
-                tags.setdefault("name:" + k, v)
-            if t["subtype"][i] == "military" or t["class"][i] in ("military", "airfield", "naval_base", "range", "barracks", "base"):
-                tags.setdefault("landuse", "military")
-            if not tags:
-                continue
-            v = no.verdict(tags)
-            if v.drop:
-                shape = shapely.make_valid(shapely.from_wkb(g))
-                wide = max([BUFFER_M.get(x, DEFAULT_BUFFER_M) for x in v.groups] or [DEFAULT_BUFFER_M])
-                out.append(shape.buffer((wide + 100) / 109_000))  # 100 m more: "at the edge"
-    return Areas(out)
+    from pipelines.common.osm_filter import BUFFER_M, DEFAULT_BUFFER_M
+    path, k, n = job
+    no, out, table = NoLabel(), [], pq.read_table(path)
+    size = table.num_rows // n + 1
+    t = table.slice(k * size, size).to_pydict()
+    for i, g in enumerate(t["geometry"]):
+        tags = dict((t.get("source_tags") or [None] * (i + 1))[i] or [])
+        names = (t["names"][i] or {})
+        if names.get("primary"):
+            tags.setdefault("name", names["primary"])
+        for key, v in (names.get("common") or []):
+            tags.setdefault("name:" + key, v)
+        if t["subtype"][i] == "military" or t["class"][i] in ("military", "airfield", "naval_base", "range", "barracks", "base"):
+            tags.setdefault("landuse", "military")
+        if not tags:
+            continue
+        v = no.verdict(tags)
+        if v.drop:
+            wide = max([BUFFER_M.get(x, DEFAULT_BUFFER_M) for x in v.groups] or [DEFAULT_BUFFER_M])
+            out.append(shapely.to_wkb(shapely.make_valid(shapely.from_wkb(g)).buffer((wide + 100) / 109_000)))  # 100 m more: "at the edge"
+    return out
+
+
+def protected(files):
+    import multiprocessing, shapely
+    from pipelines.common.osm_filter import Areas
+    with multiprocessing.Pool(4) as pool:
+        return Areas([shapely.from_wkb(g) for part in pool.map(_part, [(f, k, 6) for f in files for k in range(6)], chunksize=1) for g in part])
 
 
 def date_of(r):
@@ -529,8 +540,10 @@ def apply(items, *_):
         s = sites.get(e["id"])
         if not s or e.get("position") == "exact" and s.get("position") != "exact":
             continue
-        src = of(s["url"], s.get("publisher"), s.get("page_date"))
-        e["site"] = {"result": s["result"], "source": src, **{k: s[k] for k in ("how", "radius_m", "reported") if s.get(k)}}
+        if e.get("at") and s["result"] in ("village", "town", "area") and (s["result"] == "area" or metres(e["at"], s["at"]) < 5000):
+            continue  # the mark we have is at least as near
+        src = of(s["url"], s.get("publisher"), s.get("page_date")) if s.get("url") else None
+        e["site"] = {"result": s["result"], **({"source": src} if src else {}), **{k: s[k] for k in ("how", "radius_m", "reported") if s.get(k)}}
         if s["result"] == "area":
             e.update(at=None, position="district")
             e.pop("pin", None); e.pop("pin_source", None)
