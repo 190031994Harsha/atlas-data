@@ -1,0 +1,307 @@
+{
+ "places": [
+  {
+   "id": "o:n6120517290",
+   "en": "Kalyandurg railway station",
+   "te": "కళ్యాణదుర్గం రైల్వే స్టేషన్",
+   "k": "rail",
+   "at": [
+    77.11948,
+    14.5692
+   ],
+   "by": "b6",
+   "checked_by": "c1"
+  },
+  {
+   "id": "o:n10833345561",
+   "en": "APSRTC bus stand",
+   "te": "కళ్యాణదుర్గం ఆర్టీసీ బస్టాండ్",
+   "k": "bus",
+   "at": [
+    77.11206,
+    14.54512
+   ],
+   "by": "b6",
+   "checked_by": "c1"
+  },
+  {
+   "id": "o:w961235695",
+   "en": "Government Degree College",
+   "te": "ప్రభుత్వ డిగ్రీ కళాశాల",
+   "k": "learn",
+   "at": [
+    77.11399,
+    14.55746
+   ],
+   "by": "b6",
+   "checked_by": "c1"
+  },
+  {
+   "id": "o:n7810296697",
+   "en": "RDT Hospital",
+   "k": "health",
+   "at": [
+    77.10897,
+    14.55943
+   ],
+   "by": "b6",
+   "checked_by": "c1"
+  },
+  {
+   "id": "o:w445662516",
+   "en": "Akkamma Temple",
+   "k": "worship",
+   "at": [
+    77.12413,
+    14.56305
+   ],
+   "by": "b6",
+   "checked_by": "c1"
+  },
+  {
+   "id": "o:n7113926778",
+   "en": "Community Health Centre",
+   "te": "కళ్యాణదుర్గం సామాజిక ఆరోగ్య కేంద్రం",
+   "k": "health",
+   "at": [
+    77.11129,
+    14.55541
+   ],
+   "by": "lead-b",
+   "checked_by": "t1"
+  },
+  {
+   "id": "ov:bfb8f8a0-fd0d-44bb-8cba-cf3c1a7623d4",
+   "en": "Shirdi Sai Baba Temple",
+   "k": "worship",
+   "at": [
+    77.11543,
+    14.55679
+   ],
+   "by": "d1",
+   "checked_by": "t1"
+  }
+ ],
+ "quarters": [],
+ "tall": [],
+ "facts": [
+  {
+   "en": "The British formed Kalyandurg taluk in December 1893 from parts of the Dharmavaram and Rayadurg taluks.",
+   "te": "ధర్మవరం, రాయదుర్గం తాలూకాల్లోని కొన్ని భాగాలతో బ్రిటిష్ ప్రభుత్వం 1893 డిసెంబరులో కళ్యాణదుర్గం తాలూకాను ఏర్పాటు చేసింది.",
+   "as_of": "1893",
+   "kind": "reported",
+   "page": 0,
+   "by": "b6",
+   "checked_by": "c1"
+  },
+  {
+   "en": "Several hundred megalithic monuments, among them stone chambers and circles of stones, stand at the foot and on the slopes of the Akkamma hills near the town.",
+   "te": "పట్టణ సమీపంలోని అక్కమ్మ కొండల దిగువన, వాలుల్లో కొన్ని వందల బృహత్ శిలాయుగ కట్టడాలు ఉన్నాయి. వాటిలో రాతి గదులు, రాళ్ల వలయాలు ఉన్నాయి.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 0,
+   "by": "b6",
+   "checked_by": "c1"
+  },
+  {
+   "en": "Kimberlite, the rock that can carry diamonds, has been found in the Kalyandurg area.",
+   "te": "వజ్రాలు ఉండే అవకాశమున్న కింబర్లైట్ రాయిని కళ్యాణదుర్గం ప్రాంతంలో కనుగొన్నారు.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 0,
+   "by": "b6",
+   "checked_by": "c1"
+  },
+  {
+   "en": "Kalyandurg became a municipality in March 2012.",
+   "te": "కళ్యాణదుర్గం 2012 మార్చిలో మున్సిపాలిటీ అయింది.",
+   "as_of": "2012",
+   "kind": "reported",
+   "page": 0,
+   "by": "b6",
+   "checked_by": "c1"
+  }
+ ],
+ "projects": [],
+ "tour": [
+  {
+   "title": {
+    "en": "Where the roads part",
+    "te": "రోడ్లు చీలే చోటు"
+   },
+   "text": {
+    "en": "Which road goes where? From the middle of the town main roads run towards Anantapur, Rayadurg and Madakasira.",
+    "te": "ఏ రోడ్డు ఎటు వెళ్తోంది? ఊరి మధ్య నుంచి అనంతపురం, రాయదుర్గం, మడకశిర వైపు ప్రధాన రోడ్లు వెళ్తాయి."
+   },
+   "at": [
+    77.11069,
+    14.55192
+   ],
+   "zoom": 15.4,
+   "pitch": 50,
+   "bearing": 0,
+   "pages": [
+    "src:osm"
+   ]
+  },
+  {
+   "title": {
+    "en": "The degree college",
+    "te": "డిగ్రీ కళాశాల"
+   },
+   "text": {
+    "en": "Look for the grounds of the Government Degree College north of the centre. Kalyandurg taluk was formed in 1893; the town became a municipality in 2012.",
+    "te": "ఊరి మధ్య భాగానికి ఉత్తరాన ప్రభుత్వ డిగ్రీ కళాశాల ప్రాంగణాన్ని చూడండి. కళ్యాణదుర్గం తాలూకా 1893లో ఏర్పడింది; పట్టణం 2012లో మున్సిపాలిటీ అయింది."
+   },
+   "at": [
+    77.11399,
+    14.55746
+   ],
+   "zoom": 15.9,
+   "pitch": 54,
+   "bearing": 20,
+   "pages": [
+    "src:osm",
+    0
+   ],
+   "spot": "o:w961235695"
+  },
+  {
+   "title": {
+    "en": "Akkamma and the old stones",
+    "te": "అక్కమ్మ గుడి, పాత రాళ్లు"
+   },
+   "text": {
+    "en": "This temple bears the name of Akkamma. So do hills near the town: several hundred megalithic monuments stand at their foot and on their slopes.",
+    "te": "ఇది అక్కమ్మ గుడి. పట్టణ సమీపంలోని కొండలకూ అదే పేరు. ఆ కొండల దిగువన, వాలుల్లో కొన్ని వందల బృహత్ శిలాయుగ కట్టడాలు ఉన్నాయి."
+   },
+   "at": [
+    77.12413,
+    14.56305
+   ],
+   "zoom": 15.6,
+   "pitch": 56,
+   "bearing": 40,
+   "pages": [
+    "src:osm",
+    0
+   ],
+   "spot": "o:w445662516"
+  },
+  {
+   "title": {
+    "en": "The station outside the town",
+    "te": "ఊరి బయట స్టేషన్"
+   },
+   "text": {
+    "en": "Can you find the railway station? It lies north of the town, beyond the national highway. It belongs to the Bengaluru railway division.",
+    "te": "రైల్వే స్టేషన్ ఎక్కడుందో కనిపెట్టగలరా? పట్టణానికి ఉత్తరాన, జాతీయ రహదారి అవతల ఉంది. ఇది బెంగళూరు రైల్వే డివిజన్‌లోకి వస్తుంది."
+   },
+   "at": [
+    77.11948,
+    14.5692
+   ],
+   "zoom": 15.0,
+   "pitch": 50,
+   "bearing": 0,
+   "pages": [
+    "src:osm",
+    0
+   ],
+   "spot": "o:n6120517290"
+  }
+ ],
+ "ride": {
+  "via": [
+   [
+    77.11158,
+    14.5446
+   ],
+   [
+    77.11069,
+    14.55192
+   ],
+   [
+    77.11731,
+    14.55748
+   ],
+   [
+    77.12453,
+    14.56633
+   ],
+   [
+    77.11974,
+    14.56586
+   ]
+  ],
+  "say": [
+   {
+    "at": [
+     77.11158,
+     14.5446
+    ],
+    "en": "APSRTC bus stand area",
+    "te": "ఆర్టీసీ బస్టాండ్ ప్రాంతం"
+   },
+   {
+    "at": [
+     77.11069,
+     14.55192
+    ],
+    "en": "The road to Rayadurg turns off",
+    "te": "రాయదుర్గం రోడ్డు ఇక్కడ మొదలు"
+   },
+   {
+    "at": [
+     77.1155,
+     14.5562
+    ],
+    "en": "Government Degree College, to the west",
+    "te": "పడమర ప్రభుత్వ డిగ్రీ కళాశాల"
+   },
+   {
+    "at": [
+     77.1222,
+     14.563
+    ],
+    "en": "Akkamma Temple, to the east",
+    "te": "తూర్పున అక్కమ్మ గుడి"
+   },
+   {
+    "at": [
+     77.12453,
+     14.56633
+    ],
+    "en": "National Highway 544DD",
+    "te": "జాతీయ రహదారి 544డీడీ"
+   },
+   {
+    "at": [
+     77.11974,
+     14.56586
+    ],
+    "en": "The railway station lies to the north",
+    "te": "ఉత్తరాన రైల్వే స్టేషన్"
+   }
+  ]
+ },
+ "pages": [
+  {
+   "title": "Kalyandurg",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Kalyandurg",
+   "opened": "2026-12-31"
+  }
+ ],
+ "mistakes": [],
+ "read": {
+  "tour": {
+   "by": "b6",
+   "checked_by": "c1"
+  },
+  "ride": {
+   "by": "b6",
+   "checked_by": "c1"
+  }
+ }
+}

@@ -1,0 +1,420 @@
+{
+ "places": [
+  {
+   "id": "o:n11501956264",
+   "en": "APSRTC bus stand",
+   "te": "అద్దంకి ఆర్టీసీ బస్ స్టేషన్",
+   "k": "bus",
+   "at": [
+    79.97549,
+    15.80958
+   ],
+   "by": "b1",
+   "checked_by": "c2"
+  },
+  {
+   "id": "o:n13341738193",
+   "en": "Veyi Stambhala Gudi (Thousand Pillar Temple)",
+   "te": "వేయి స్తంభాల గుడి",
+   "k": "worship",
+   "at": [
+    79.97127,
+    15.81514
+   ],
+   "about": {
+    "en": "An early Telugu verse inscription was found near this temple.",
+    "te": "తొలినాటి తెలుగు పద్య శాసనం ఈ గుడి దగ్గరే దొరికింది."
+   },
+   "page": 1,
+   "by": "b1",
+   "checked_by": "c2"
+  },
+  {
+   "id": "o:n5356441149",
+   "en": "Bhavani Centre",
+   "te": "భవానీ సెంటర్",
+   "te_page": 1,
+   "k": "circle",
+   "at": [
+    79.97127,
+    15.81477
+   ],
+   "by": "b1",
+   "checked_by": "c2"
+  },
+  {
+   "id": "o:n6884663258",
+   "en": "Narasimha Swamy Temple, Singarakonda",
+   "te": "నరసింహస్వామి ఆలయం",
+   "k": "worship",
+   "at": [
+    79.9591,
+    15.8528
+   ],
+   "by": "b1",
+   "checked_by": "c2"
+  },
+  {
+   "id": "o:n11019037765",
+   "en": "Abhaya Anjaneya Swamy statue",
+   "te": "అభయాంజనేయస్వామి విగ్రహం",
+   "te_page": 2,
+   "k": "sight",
+   "at": [
+    79.96704,
+    15.84504
+   ],
+   "about": {
+    "en": "The statue is 99 feet high and was unveiled in 2014.",
+    "te": "ఈ విగ్రహం ఎత్తు 99 అడుగులు. దీన్ని 2014లో ఆవిష్కరించారు."
+   },
+   "page": 1,
+   "by": "b1",
+   "checked_by": "c2"
+  },
+  {
+   "id": "o:n7116063085",
+   "en": "Community Health Centre",
+   "te": "అద్దంకి సామాజిక ఆరోగ్య కేంద్రం",
+   "k": "health",
+   "at": [
+    79.97068,
+    15.81059
+   ],
+   "by": "lead-b",
+   "checked_by": "t1"
+  }
+ ],
+ "quarters": [
+  {
+   "id": "o:n13055717423",
+   "en": "Abhyudaya Nagar",
+   "at": [
+    79.97633,
+    15.81426
+   ],
+   "by": "b1",
+   "checked_by": "c2"
+  },
+  {
+   "id": "o:n13055714929",
+   "en": "Indira Nagar",
+   "at": [
+    79.96789,
+    15.81135
+   ],
+   "by": "b1",
+   "checked_by": "c2"
+  },
+  {
+   "id": "o:n13055714928",
+   "en": "Kotikalapudi",
+   "te": "కొటికలపూడి",
+   "at": [
+    79.9688,
+    15.81423
+   ],
+   "by": "b1",
+   "checked_by": "c2"
+  },
+  {
+   "id": "o:n11501956263",
+   "en": "Dama Vari Palem",
+   "at": [
+    79.96764,
+    15.81617
+   ],
+   "by": "b1",
+   "checked_by": "c2"
+  },
+  {
+   "id": "o:n11501956262",
+   "en": "Kakanipalem",
+   "at": [
+    79.97485,
+    15.81808
+   ],
+   "by": "b1",
+   "checked_by": "c2"
+  },
+  {
+   "id": "o:n13055677465",
+   "en": "Ram Nagar",
+   "at": [
+    79.97875,
+    15.80539
+   ],
+   "by": "b1",
+   "checked_by": "c2"
+  },
+  {
+   "id": "o:n13055717424",
+   "en": "Sri Nagar Colony",
+   "at": [
+    79.97408,
+    15.80435
+   ],
+   "by": "b1",
+   "checked_by": "c2"
+  }
+ ],
+ "tall": [],
+ "facts": [
+  {
+   "en": "Addanki was the first capital of the Reddi kings in the 14th century, under Prolaya Vema Reddy. Later the capital moved to Kondaveedu.",
+   "te": "14వ శతాబ్దంలో ప్రోలయ వేమారెడ్డి కాలంలో అద్దంకి రెడ్డిరాజుల తొలి రాజధాని. తర్వాత రాజధాని కొండవీడుకు మారింది.",
+   "as_of": "1324",
+   "kind": "reported",
+   "page": 1,
+   "by": "b1",
+   "checked_by": "c2"
+  },
+  {
+   "en": "A stone inscription in Telugu verse, set up by Panduranga and dated to the 9th century, came to light at Addanki. It is counted among the earliest of its kind.",
+   "te": "పాండురంగడు వేయించిన తెలుగు పద్య శాసనం అద్దంకిలో బయటపడింది. ఇది 9వ శతాబ్దానిదని చెబుతారు. తొలి తెలుగు పద్య శాసనాల్లో దీన్ని ఒకటిగా లెక్కిస్తారు.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 1,
+   "by": "b1",
+   "checked_by": "c2"
+  },
+  {
+   "en": "The poet Errapragada, of the court of Prolaya Vema Reddy, completed the Telugu Mahabharata here, by Telugu Wikipedia's account.",
+   "te": "ప్రోలయ వేమారెడ్డి ఆస్థాన కవి ఎర్రాప్రగడ తెలుగు మహాభారతాన్ని ఇక్కడే పూర్తి చేశారని తెలుగు వికీపీడియా చెబుతోంది.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 1,
+   "by": "b1",
+   "checked_by": "c2"
+  },
+  {
+   "en": "The town stands on the bank of the Gundlakamma. The river is its main source of drinking water.",
+   "te": "ఊరు గుండ్లకమ్మ నది ఒడ్డున ఉంది. ఊరికి తాగునీరు ప్రధానంగా ఈ నది నుంచే వస్తుంది.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 0,
+   "by": "b1",
+   "checked_by": "c2"
+  }
+ ],
+ "projects": [],
+ "tour": [
+  {
+   "title": {
+    "en": "A capital of old",
+    "te": "ఒకప్పటి రాజధాని"
+   },
+   "text": {
+    "en": "In the 14th century the Reddi kings ruled from Addanki before they moved to Kondaveedu. Can you find the highway that runs through the town from north to south?",
+    "te": "14వ శతాబ్దంలో రెడ్డిరాజులు అద్దంకి నుంచే పాలించారు. తర్వాత కొండవీడుకు మారారు. ఊరి మధ్య ఉత్తరం నుంచి దక్షిణానికి వెళ్లే హైవే కనిపిస్తోందా?"
+   },
+   "at": [
+    79.9738,
+    15.811
+   ],
+   "zoom": 13.8,
+   "pitch": 45,
+   "bearing": 0,
+   "pages": [
+    0,
+    "src:osm"
+   ]
+  },
+  {
+   "title": {
+    "en": "Where a verse was cut in stone",
+    "te": "రాతిపై పద్యం"
+   },
+   "text": {
+    "en": "Near Bhavani Centre is the Veyi Stambhala Gudi, the 'temple of a thousand pillars'. An inscription in Telugu verse, dated to the 9th century, was found close by.",
+    "te": "భవానీ సెంటర్ దగ్గర వేయి స్తంభాల గుడి ఉంది. 9వ శతాబ్దానిదని చెప్పే తెలుగు పద్య శాసనం ఈ గుడి దగ్గరే దొరికింది."
+   },
+   "at": [
+    79.9713,
+    15.815
+   ],
+   "zoom": 16.3,
+   "pitch": 55,
+   "bearing": 20,
+   "pages": [
+    1,
+    "src:osm"
+   ],
+   "spot": "o:n13341738193"
+  },
+  {
+   "title": {
+    "en": "The bus stand",
+    "te": "బస్టాండ్"
+   },
+   "text": {
+    "en": "The APSRTC bus stand lies beside the main highway. By road it is about 36 km to Ongole. Which way would you go?",
+    "te": "ఆర్టీసీ బస్టాండ్ ప్రధాన రహదారి పక్కనే ఉంది. ఇక్కడి నుంచి ఒంగోలు సుమారు 36 కి.మీ. ఎటు వెళ్లాలో చెప్పగలరా?"
+   },
+   "at": [
+    79.9754,
+    15.8095
+   ],
+   "zoom": 16.2,
+   "pitch": 55,
+   "bearing": 0,
+   "pages": [
+    0,
+    "src:osm"
+   ],
+   "spot": "o:n11501956264"
+  },
+  {
+   "title": {
+    "en": "The long bridge",
+    "te": "పొడవాటి వంతెన"
+   },
+   "text": {
+    "en": "West of the town Addanki Road crosses a bridge about 357 m long. The town stands on the bank of the Gundlakamma.",
+    "te": "ఊరికి పడమర అద్దంకి రోడ్డులో సుమారు 357 మీటర్ల పొడవైన వంతెన ఉంది. ఊరు గుండ్లకమ్మ నది ఒడ్డున ఉంది."
+   },
+   "at": [
+    79.9615,
+    15.8113
+   ],
+   "zoom": 15.6,
+   "pitch": 55,
+   "bearing": -60,
+   "pages": [
+    "src:osm",
+    0
+   ]
+  },
+  {
+   "title": {
+    "en": "Singarakonda",
+    "te": "సింగరకొండ"
+   },
+   "text": {
+    "en": "North of the town are Singarakonda and its Narasimha Swamy temple. The Anjaneya statue beside the road is 99 feet high. Can you find the small hills?",
+    "te": "ఊరికి ఉత్తరాన సింగరకొండ, అక్కడ నరసింహస్వామి ఆలయం ఉన్నాయి. రోడ్డు పక్కన ఆంజనేయస్వామి విగ్రహం ఎత్తు 99 అడుగులు. చిన్న కొండలు కనిపిస్తున్నాయా?"
+   },
+   "at": [
+    79.9625,
+    15.849
+   ],
+   "zoom": 14.6,
+   "pitch": 52,
+   "bearing": -20,
+   "pages": [
+    1,
+    2,
+    3,
+    "src:osm"
+   ],
+   "spot": "o:n6884663258"
+  }
+ ],
+ "ride": {
+  "via": [
+   [
+    79.977543,
+    15.802785
+   ],
+   [
+    79.975137,
+    15.809248
+   ],
+   [
+    79.971366,
+    15.814853
+   ],
+   [
+    79.966791,
+    15.815537
+   ],
+   [
+    79.963041,
+    15.811997
+   ],
+   [
+    79.958525,
+    15.810077
+   ]
+  ],
+  "say": [
+   {
+    "at": [
+     79.9773,
+     15.8034
+    ],
+    "en": "Main highway, towards the town",
+    "te": "ప్రధాన రహదారి, ఊళ్లోకి"
+   },
+   {
+    "at": [
+     79.97549,
+     15.80958
+    ],
+    "en": "APSRTC bus stand",
+    "te": "ఆర్టీసీ బస్టాండ్"
+   },
+   {
+    "at": [
+     79.97127,
+     15.81477
+    ],
+    "en": "Bhavani Centre, near the Thousand Pillar Temple",
+    "te": "భవానీ సెంటర్, వేయి స్తంభాల గుడి దగ్గర"
+   },
+   {
+    "at": [
+     79.9676,
+     15.8156
+    ],
+    "en": "Kotikalapudi",
+    "te": "కొటికలపూడి"
+   },
+   {
+    "at": [
+     79.963,
+     15.8119
+    ],
+    "en": "Long bridge west of the town",
+    "te": "ఊరికి పడమర పొడవాటి వంతెన"
+   }
+  ]
+ },
+ "pages": [
+  {
+   "title": "Addanki",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Addanki",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "అద్దంకి",
+   "publisher": "Wikimedia contributors",
+   "url": "https://te.wikipedia.org/wiki/%E0%B0%85%E0%B0%A6%E0%B1%8D%E0%B0%A6%E0%B0%82%E0%B0%95%E0%B0%BF",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "సింగరకొండ",
+   "publisher": "Wikimedia contributors",
+   "url": "https://te.wikipedia.org/wiki/%E0%B0%B8%E0%B0%BF%E0%B0%82%E0%B0%97%E0%B0%B0%E0%B0%95%E0%B1%8A%E0%B0%82%E0%B0%A1",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Singarakonda Temple",
+   "publisher": "Bapatla District, Government of Andhra Pradesh",
+   "url": "https://bapatla.ap.gov.in/?p=27926",
+   "opened": "2026-12-31"
+  }
+ ],
+ "mistakes": [],
+ "read": {
+  "tour": {
+   "by": "b1",
+   "checked_by": "c2"
+  },
+  "ride": {
+   "by": "b1",
+   "checked_by": "c2"
+  }
+ }
+}

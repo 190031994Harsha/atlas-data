@@ -1,0 +1,332 @@
+{
+ "places": [
+  {
+   "id": "l:yerraguntla-junction",
+   "en": "Yerraguntla Junction railway station",
+   "te": "యర్రగుంట్ల రైల్వే స్టేషన్",
+   "k": "rail",
+   "at": [
+    78.53382,
+    14.64357
+   ],
+   "by": "b4",
+   "checked_by": "c6"
+  },
+  {
+   "id": "o:n10833452432",
+   "en": "APSRTC bus stand",
+   "te": "యర్రగుంట్ల ఆర్టీసీ బస్ స్టేషన్",
+   "k": "bus",
+   "at": [
+    78.54077,
+    14.63702
+   ],
+   "by": "b4",
+   "checked_by": "c6"
+  },
+  {
+   "id": "o:n12710217041",
+   "en": "Sri Rama Temple",
+   "te": "రామాలయం",
+   "k": "worship",
+   "at": [
+    78.53947,
+    14.63875
+   ],
+   "by": "b4",
+   "checked_by": "c6"
+  },
+  {
+   "id": "o:n12697057666",
+   "en": "Ankamma Temple",
+   "k": "worship",
+   "at": [
+    78.54,
+    14.64009
+   ],
+   "by": "b4",
+   "checked_by": "c6"
+  },
+  {
+   "id": "o:n12710217042",
+   "en": "Church",
+   "te": "చర్చి",
+   "k": "worship",
+   "at": [
+    78.54085,
+    14.64018
+   ],
+   "by": "b4",
+   "checked_by": "c6"
+  },
+  {
+   "id": "o:n7113914007",
+   "en": "Primary Health Centre",
+   "te": "యర్రగుంట్ల ప్రాథమిక ఆరోగ్య కేంద్రం",
+   "k": "health",
+   "at": [
+    78.53583,
+    14.64373
+   ],
+   "by": "lead-b",
+   "checked_by": "t1"
+  }
+ ],
+ "quarters": [
+  {
+   "id": "o:n13503664013",
+   "en": "ICL Colony",
+   "at": [
+    78.53195,
+    14.63944
+   ],
+   "by": "b4",
+   "checked_by": "c6"
+  },
+  {
+   "id": "o:n13503664012",
+   "en": "Maheshwara Nagar",
+   "at": [
+    78.54491,
+    14.63548
+   ],
+   "by": "b4",
+   "checked_by": "c6"
+  }
+ ],
+ "tall": [],
+ "facts": [
+  {
+   "en": "Yerraguntla is an industrial town of YSR Kadapa district. Its nagar panchayat was formed in 2012.",
+   "te": "యర్రగుంట్ల వైఎస్సార్ కడప జిల్లాలోని పారిశ్రామిక పట్టణం. ఇక్కడి నగర పంచాయతీ 2012లో ఏర్పాటైంది.",
+   "as_of": "2012",
+   "kind": "reported",
+   "page": 0,
+   "by": "b4",
+   "checked_by": "c6"
+  },
+  {
+   "en": "India Cements bought a cement plant at Yerraguntla from the Cement Corporation of India in 1998. UltraTech took over India Cements in December 2024.",
+   "te": "యర్రగుంట్లలోని ఒక సిమెంట్ కర్మాగారాన్ని ఇండియా సిమెంట్స్ 1998లో సిమెంట్ కార్పొరేషన్ ఆఫ్ ఇండియా నుంచి కొన్నది. 2024 డిసెంబర్‌లో ఇండియా సిమెంట్స్‌ను అల్ట్రాటెక్ తీసుకుంది.",
+   "as_of": "2024-12",
+   "kind": "reported",
+   "page": 1,
+   "by": "b4",
+   "checked_by": "c6"
+  },
+  {
+   "en": "Zuari Cement's Yerraguntla plant dates from 1985. Its capacity is given as 4.6 million tonnes a year.",
+   "te": "జువారీ సిమెంట్ యర్రగుంట్ల కర్మాగారం 1985 నాటిది. దాని సామర్థ్యం ఏడాదికి 4.6 మిలియన్ టన్నులని నమోదైంది.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 2,
+   "by": "b4",
+   "checked_by": "c6"
+  },
+  {
+   "en": "The railway to Nandyal leaves the line from Guntakal to Chennai here.",
+   "te": "గుంతకల్లు–చెన్నై రైలు మార్గం నుంచి నంద్యాల మార్గం ఇక్కడే విడిపోతుంది.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 0,
+   "by": "b4",
+   "checked_by": "c6"
+  }
+ ],
+ "projects": [],
+ "tour": [
+  {
+   "title": {
+    "en": "Where the lines part",
+    "te": "రైలు మార్గాలు విడిపోయే చోటు"
+   },
+   "text": {
+    "en": "Yerraguntla is a junction: the railway to Nandyal leaves the line from Guntakal to Chennai here. Can you see where the tracks part?",
+    "te": "యర్రగుంట్ల ఒక జంక్షన్. గుంతకల్లు–చెన్నై మార్గం నుంచి నంద్యాల మార్గం ఇక్కడ విడిపోతుంది. పట్టాలు ఎక్కడ విడిపోతున్నాయో కనిపిస్తోందా?"
+   },
+   "at": [
+    78.53382,
+    14.64357
+   ],
+   "zoom": 15.2,
+   "pitch": 52,
+   "bearing": -40,
+   "pages": [
+    "src:osm",
+    0
+   ],
+   "spot": "l:yerraguntla-junction"
+  },
+  {
+   "title": {
+    "en": "The crossing by the bus stand",
+    "te": "బస్టాండ్ దగ్గర కూడలి"
+   },
+   "text": {
+    "en": "The highways 67, 544F and 716 meet beside the bus stand. Find the road that runs south to Vempalle.",
+    "te": "67, 544F, 716 నంబర్ల హైవేలు బస్టాండ్ పక్కనే కలుస్తాయి. దక్షిణాన వేంపల్లెకు వెళ్లే రోడ్డును కనిపెట్టండి."
+   },
+   "at": [
+    78.54077,
+    14.63745
+   ],
+   "zoom": 16.3,
+   "pitch": 55,
+   "bearing": 0,
+   "pages": [
+    "src:osm"
+   ],
+   "spot": "o:n10833452432"
+  },
+  {
+   "title": {
+    "en": "Two temples and a church",
+    "te": "రెండు గుళ్లు, ఒక చర్చి"
+   },
+   "text": {
+    "en": "The Rama temple, the Ankamma temple and a church stand within 250 metres. Can you find all three?",
+    "te": "రామాలయం, అంకమ్మ గుడి, చర్చి 250 మీటర్ల లోపే ఉన్నాయి. మూడింటినీ కనిపెట్టగలరా?"
+   },
+   "at": [
+    78.54015,
+    14.6396
+   ],
+   "zoom": 16.5,
+   "pitch": 55,
+   "bearing": 15,
+   "pages": [
+    "src:osm"
+   ],
+   "spot": "o:n12710217041"
+  },
+  {
+   "title": {
+    "en": "Town of cement",
+    "te": "సిమెంట్ ఊరు"
+   },
+   "text": {
+    "en": "Cement is made at Yerraguntla. One plant came to India Cements in 1998; UltraTech took over that company in December 2024.",
+    "te": "యర్రగుంట్లలో సిమెంట్ తయారవుతుంది. ఒక కర్మాగారం 1998లో ఇండియా సిమెంట్స్ చేతికి వచ్చింది. ఆ కంపెనీని 2024 డిసెంబర్‌లో అల్ట్రాటెక్ తీసుకుంది."
+   },
+   "at": [
+    78.535,
+    14.638
+   ],
+   "zoom": 14,
+   "pitch": 48,
+   "bearing": -60,
+   "pages": [
+    1
+   ]
+  }
+ ],
+ "ride": {
+  "via": [
+   [
+    78.525551,
+    14.640838
+   ],
+   [
+    78.534577,
+    14.640194
+   ],
+   [
+    78.54065,
+    14.637559
+   ],
+   [
+    78.541289,
+    14.64062
+   ],
+   [
+    78.544088,
+    14.643677
+   ],
+   [
+    78.546535,
+    14.649661
+   ]
+  ],
+  "say": [
+   {
+    "at": [
+     78.53195,
+     14.6404
+    ],
+    "en": "ICL Colony on the right",
+    "te": "కుడి వైపు ఐసీఎల్ కాలనీ"
+   },
+   {
+    "at": [
+     78.5365,
+     14.6393
+    ],
+    "en": "Highway 67 takes us into the centre.",
+    "te": "67వ నంబర్ హైవే ఊరి మధ్యకు తీసుకెళ్తోంది."
+   },
+   {
+    "at": [
+     78.54077,
+     14.63745
+    ],
+    "en": "Main crossing and bus stand",
+    "te": "ప్రధాన కూడలి, బస్టాండ్"
+   },
+   {
+    "at": [
+     78.54085,
+     14.64018
+    ],
+    "en": "Church on the left",
+    "te": "ఎడమ వైపు చర్చి"
+   },
+   {
+    "at": [
+     78.543,
+     14.6427
+    ],
+    "en": "Over the highway bridge",
+    "te": "హైవే వంతెన మీదుగా"
+   },
+   {
+    "at": [
+     78.546535,
+     14.649661
+    ],
+    "en": "On the road to Proddatur the ride ends.",
+    "te": "ప్రొద్దుటూరు రోడ్డు మీద ప్రయాణం ముగుస్తుంది."
+   }
+  ]
+ },
+ "pages": [
+  {
+   "title": "Yerraguntla (Wikipedia)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Yerraguntla",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "India Cements Yerraguntla Cement Plant",
+   "publisher": "Global Energy Monitor",
+   "url": "https://www.gem.wiki/India_Cements_Yerraguntla_Cement_Plant",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Zuari Cement Yerraguntla Cement Plant",
+   "publisher": "Global Energy Monitor",
+   "url": "https://gem.wiki/Zuari_Cement_Yerraguntla_Cement_Plant",
+   "opened": "2026-12-31"
+  }
+ ],
+ "mistakes": [],
+ "read": {
+  "tour": {
+   "by": "b4",
+   "checked_by": "c6"
+  },
+  "ride": {
+   "by": "b4",
+   "checked_by": "c6"
+  }
+ }
+}

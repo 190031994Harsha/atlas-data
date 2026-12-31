@@ -1,0 +1,349 @@
+{
+ "places": [
+  {
+   "id": "o:n10833489351",
+   "en": "APSRTC bus stand",
+   "te": "ఆర్టీసీ బస్టాండ్",
+   "k": "bus",
+   "at": [
+    79.62177,
+    14.62494
+   ],
+   "by": "b2",
+   "checked_by": "c4"
+  },
+  {
+   "id": "o:n7803454506",
+   "en": "Area Hospital",
+   "te": "ఆత్మకూరు ఏరియా ఆసుపత్రి",
+   "k": "health",
+   "at": [
+    79.62203,
+    14.63325
+   ],
+   "by": "b2",
+   "checked_by": "c4"
+  },
+  {
+   "id": "o:n12696068181",
+   "en": "Venkateswara Swamy Temple",
+   "te": "వెంకటేశ్వర స్వామి ఆలయం",
+   "k": "worship",
+   "at": [
+    79.62461,
+    14.62014
+   ],
+   "by": "b2",
+   "checked_by": "c4"
+  },
+  {
+   "id": "o:n12696085641",
+   "en": "SV Degree College",
+   "k": "learn",
+   "at": [
+    79.62531,
+    14.62505
+   ],
+   "by": "c4",
+   "checked_by": "t1"
+  },
+  {
+   "id": "o:n12696085646",
+   "en": "St Mary's School",
+   "k": "learn",
+   "at": [
+    79.62124,
+    14.63134
+   ],
+   "by": "b2",
+   "checked_by": "c4"
+  },
+  {
+   "id": "o:n12696102525",
+   "en": "Nalanda High School",
+   "k": "learn",
+   "at": [
+    79.62719,
+    14.6226
+   ],
+   "by": "b2",
+   "checked_by": "c4"
+  },
+  {
+   "id": "o:n11030764647",
+   "en": "Highway bus stop",
+   "k": "bus",
+   "at": [
+    79.61727,
+    14.64552
+   ],
+   "by": "b2",
+   "checked_by": "c4"
+  }
+ ],
+ "quarters": [
+  {
+   "id": "o:n13475853695",
+   "en": "J R Peta",
+   "at": [
+    79.62382,
+    14.62368
+   ],
+   "by": "b2",
+   "checked_by": "c4"
+  },
+  {
+   "id": "o:n13475853696",
+   "en": "L R Palli",
+   "at": [
+    79.62254,
+    14.61346
+   ],
+   "by": "b2",
+   "checked_by": "c4"
+  }
+ ],
+ "tall": [],
+ "facts": [
+  {
+   "en": "Atmakur became the seat of a revenue division on 25 June 2013. Since 4 April 2022 it covers 9 mandals.",
+   "te": "ఆత్మకూరు 2013 జూన్ 25న రెవెన్యూ డివిజన్ కేంద్రం అయింది. 2022 ఏప్రిల్ 4 నుంచి ఇందులో 9 మండలాలు ఉన్నాయి.",
+   "as_of": "2022-04-04",
+   "kind": "reported",
+   "page": 0,
+   "by": "b2",
+   "checked_by": "c4"
+  },
+  {
+   "en": "Children from the villages around come to school here. Atmakur has about 50 schools, anganwadis included.",
+   "te": "చుట్టుపక్కల ఊళ్ల పిల్లలు చదువుకోవడానికి ఇక్కడికి వస్తారు. అంగన్‌వాడీలతో కలిపి ఆత్మకూరులో సుమారు 50 బడులు ఉన్నాయి.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 1,
+   "by": "b2",
+   "checked_by": "c4"
+  },
+  {
+   "en": "The Somasila dam on the Penna lies in Nellore district. It forms the largest reservoir in the Penna basin.",
+   "te": "పెన్నా నదిపై ఉన్న సోమశిల డ్యామ్ నెల్లూరు జిల్లాలోనే ఉంది. పెన్నా పరీవాహక ప్రాంతంలో ఇదే అతి పెద్ద జలాశయం.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 2,
+   "by": "b2",
+   "checked_by": "c4"
+  }
+ ],
+ "projects": [],
+ "tour": [
+  {
+   "title": {
+    "en": "Where roads part",
+    "te": "రోడ్లు చీలే ఊరు"
+   },
+   "text": {
+    "en": "One road goes north to the highway, another west towards Somasila and its dam on the Penna. Can you find where they meet?",
+    "te": "ఒక రోడ్డు ఉత్తరాన హైవేకి, ఇంకోటి పడమర సోమశిల వైపు వెళ్తుంది. అక్కడ పెన్నాపై డ్యామ్ ఉంది. ఆ రెండు రోడ్లు ఎక్కడ కలుస్తున్నాయి?"
+   },
+   "at": [
+    79.6232,
+    14.6209
+   ],
+   "zoom": 14,
+   "pitch": 45,
+   "bearing": 0,
+   "pages": [
+    2,
+    "src:osm"
+   ]
+  },
+  {
+   "title": {
+    "en": "The Venkateswara temple",
+    "te": "వెంకటేశ్వర స్వామి గుడి"
+   },
+   "text": {
+    "en": "The temple of Venkateswara Swamy stands less than 200 m from the main road. Can you find it among the houses?",
+    "te": "వెంకటేశ్వర స్వామి గుడి ప్రధాన రహదారికి 200 మీటర్ల లోపే ఉంది. ఇళ్ల మధ్య అది ఎక్కడుందో కనిపించిందా?"
+   },
+   "at": [
+    79.62461,
+    14.62014
+   ],
+   "zoom": 16.4,
+   "pitch": 55,
+   "bearing": 0,
+   "pages": [
+    "src:osm"
+   ],
+   "spot": "o:n12696068181"
+  },
+  {
+   "title": {
+    "en": "Area hospital",
+    "te": "ఏరియా ఆసుపత్రి"
+   },
+   "text": {
+    "en": "The area hospital lies in the north of the town, near the main road to the highway. Atmakur is the seat of a revenue division of 9 mandals.",
+    "te": "ఏరియా ఆసుపత్రి ఊరికి ఉత్తరాన, హైవేకి వెళ్లే ప్రధాన రహదారి దగ్గర ఉంది. 9 మండలాల రెవెన్యూ డివిజన్‌కు ఆత్మకూరు కేంద్రం."
+   },
+   "at": [
+    79.62203,
+    14.63325
+   ],
+   "zoom": 16,
+   "pitch": 55,
+   "bearing": 0,
+   "pages": [
+    0,
+    "src:osm"
+   ],
+   "spot": "o:n7803454506"
+  },
+  {
+   "title": {
+    "en": "The highway at Nellorepalem",
+    "te": "నెల్లూరుపాలెం దగ్గర హైవే"
+   },
+   "text": {
+    "en": "At Nellorepalem the main road of the town meets the highway NH67. Can you find the crossing?",
+    "te": "నెల్లూరుపాలెం దగ్గర ఊరి ప్రధాన రహదారి ఎన్‌హెచ్67 హైవేని కలుస్తుంది. ఆ కూడలి ఎక్కడుందో చూడండి."
+   },
+   "at": [
+    79.6172,
+    14.6454
+   ],
+   "zoom": 15.8,
+   "pitch": 52,
+   "bearing": 0,
+   "pages": [
+    "src:osm"
+   ],
+   "spot": "o:n11030764647"
+  },
+  {
+   "title": {
+    "en": "The bridge in the south",
+    "te": "దక్షిణాన వంతెన"
+   },
+   "text": {
+    "en": "A bridge of about 280 m carries the road out of the town to the south. Can you see what it crosses?",
+    "te": "ఊరికి దక్షిణంగా వెళ్లే రోడ్డు మీద సుమారు 280 మీటర్ల వంతెన ఉంది. అది దేని మీదుగా వెళ్తుందో చూడండి."
+   },
+   "at": [
+    79.61684,
+    14.60217
+   ],
+   "zoom": 15.8,
+   "pitch": 55,
+   "bearing": 0,
+   "pages": [
+    "src:osm"
+   ]
+  }
+ ],
+ "ride": {
+  "via": [
+   [
+    79.6261,
+    14.6183
+   ],
+   [
+    79.6232,
+    14.6209
+   ],
+   [
+    79.6225,
+    14.6256
+   ],
+   [
+    79.6214,
+    14.633
+   ],
+   [
+    79.6172,
+    14.6454
+   ]
+  ],
+  "say": [
+   {
+    "at": [
+     79.62603,
+     14.61867
+    ],
+    "en": "We set off into the town",
+    "te": "ఊళ్లోకి బయల్దేరుతున్నాం"
+   },
+   {
+    "at": [
+     79.6232,
+     14.6209
+    ],
+    "en": "The Somasila road turns off to the west",
+    "te": "సోమశిల రోడ్డు పడమరకు చీలుతుంది"
+   },
+   {
+    "at": [
+     79.62177,
+     14.62494
+    ],
+    "en": "The APSRTC bus stand",
+    "te": "ఆర్టీసీ బస్టాండ్"
+   },
+   {
+    "at": [
+     79.62124,
+     14.63134
+    ],
+    "en": "St Mary's School",
+    "te": "సెయింట్ మేరీస్ స్కూల్"
+   },
+   {
+    "at": [
+     79.6212,
+     14.6345
+    ],
+    "en": "Behind us on the right: the area hospital",
+    "te": "వెనక కుడి వైపు ఏరియా ఆసుపత్రి"
+   },
+   {
+    "at": [
+     79.6172,
+     14.6454
+    ],
+    "en": "The highway NH67 at Nellorepalem",
+    "te": "నెల్లూరుపాలెం దగ్గర ఎన్‌హెచ్67 హైవే"
+   }
+  ]
+ },
+ "pages": [
+  {
+   "title": "Atmakur revenue division, Nellore district",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Atmakur_revenue_division,_Nellore_district",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Atmakur, Nellore district",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Atmakur,_Nellore_district",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Somasila Dam",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Somasila_Dam",
+   "opened": "2026-12-31"
+  }
+ ],
+ "mistakes": [],
+ "read": {
+  "tour": {
+   "by": "b2",
+   "checked_by": "c4"
+  },
+  "ride": {
+   "by": "b2",
+   "checked_by": "c4"
+  }
+ }
+}

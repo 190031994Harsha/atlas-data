@@ -1,0 +1,514 @@
+{
+ "places": [
+  {
+   "id": "o:n2967372688",
+   "en": "Kavali railway station",
+   "te": "కావలి రైల్వే స్టేషన్",
+   "k": "rail",
+   "at": [
+    79.98897,
+    14.91553
+   ],
+   "by": "b3",
+   "checked_by": "c3"
+  },
+  {
+   "id": "o:n10833634115",
+   "en": "APSRTC bus station",
+   "te": "కావలి ఆర్టీసీ బస్ స్టేషన్",
+   "k": "bus",
+   "at": [
+    79.9935,
+    14.91048
+   ],
+   "by": "b3",
+   "checked_by": "c3"
+  },
+  {
+   "id": "o:n7116149241",
+   "en": "Government Hospital",
+   "te": "కావలి ప్రభుత్వ ఆసుపత్రి",
+   "k": "health",
+   "at": [
+    79.99829,
+    14.91666
+   ],
+   "by": "b3",
+   "checked_by": "c3"
+  },
+  {
+   "id": "o:n12024780027",
+   "en": "Jawahar Bharati College",
+   "te": "జవహర్ భారతి కళాశాల",
+   "k": "learn",
+   "at": [
+    79.98546,
+    14.91905
+   ],
+   "te_page": 2,
+   "about": {
+    "en": "Started in 1951 as Kavali College.",
+    "te": "1951లో కావలి కళాశాలగా మొదలైంది."
+   },
+   "page": 0,
+   "by": "b3",
+   "checked_by": "c3"
+  },
+  {
+   "id": "o:w1297901221",
+   "en": "Visvodaya Engineering College",
+   "k": "learn",
+   "at": [
+    79.98515,
+    14.91386
+   ],
+   "by": "b3",
+   "checked_by": "c3"
+  },
+  {
+   "id": "o:n12024780029",
+   "en": "Zilla Parishad Boys High School",
+   "k": "learn",
+   "at": [
+    79.99608,
+    14.91324
+   ],
+   "by": "b3",
+   "checked_by": "c3"
+  },
+  {
+   "id": "o:n4797198411",
+   "en": "TTD Kalyana Mandapam",
+   "te": "టీటీడీ కళ్యాణ మండపం",
+   "k": "hall",
+   "at": [
+    79.9924,
+    14.91243
+   ],
+   "by": "b3",
+   "checked_by": "c3"
+  },
+  {
+   "id": "l:kavali-shiva-temple",
+   "en": "Shivalayam",
+   "te": "శివాలయం",
+   "k": "worship",
+   "at": [
+    79.99547,
+    14.91449
+   ],
+   "by": "b3",
+   "checked_by": "c3"
+  },
+  {
+   "id": "o:n4797198334",
+   "en": "Sri Venkateswara Swami Temple",
+   "te": "వేంకటేశ్వరస్వామి గుడి",
+   "k": "worship",
+   "at": [
+    79.99492,
+    14.89852
+   ],
+   "by": "b3",
+   "checked_by": "c3"
+  },
+  {
+   "id": "o:n12024802899",
+   "en": "Central Telugu Baptist Church",
+   "k": "worship",
+   "at": [
+    79.99156,
+    14.90993
+   ],
+   "by": "b3",
+   "checked_by": "c3"
+  },
+  {
+   "id": "o:n4797198343",
+   "en": "Eidgah",
+   "te": "ఈద్గా",
+   "k": "worship",
+   "at": [
+    79.98227,
+    14.90484
+   ],
+   "by": "b3",
+   "checked_by": "c3"
+  },
+  {
+   "id": "o:w867614914",
+   "en": "Public park",
+   "te": "పార్కు",
+   "k": "park",
+   "at": [
+    79.99603,
+    14.91606
+   ],
+   "by": "b3",
+   "checked_by": "c3"
+  },
+  {
+   "id": "o:w487209068",
+   "en": "Papi Reddy Cheruvu",
+   "k": "water",
+   "at": [
+    79.99825,
+    14.90265
+   ],
+   "by": "b3",
+   "checked_by": "c3"
+  },
+  {
+   "id": "o:w487209046",
+   "en": "Musunuru Cheruvu",
+   "te": "ముసునూరు చెరువు",
+   "k": "water",
+   "at": [
+    79.9889,
+    14.89552
+   ],
+   "by": "b3",
+   "checked_by": "c3"
+  },
+  {
+   "id": "o:n12024796639",
+   "en": "Latha Hall",
+   "k": "hall",
+   "at": [
+    79.99143,
+    14.91987
+   ],
+   "by": "b3",
+   "checked_by": "c3"
+  }
+ ],
+ "quarters": [
+  {
+   "id": "o:n13190223997",
+   "en": "Vykuntapuram",
+   "te": "వైకుంఠపురం",
+   "at": [
+    79.99194,
+    14.92234
+   ],
+   "by": "b3",
+   "checked_by": "c3"
+  },
+  {
+   "id": "o:n13190223978",
+   "en": "Rajiv Nagar",
+   "at": [
+    79.99603,
+    14.92162
+   ],
+   "by": "b3",
+   "checked_by": "c3"
+  },
+  {
+   "id": "o:n13190223977",
+   "en": "Rama Murthy Peta",
+   "at": [
+    79.9868,
+    14.91747
+   ],
+   "by": "b3",
+   "checked_by": "c3"
+  },
+  {
+   "id": "o:n13190140837",
+   "en": "Vengal Rao Nagar",
+   "at": [
+    79.98298,
+    14.90942
+   ],
+   "by": "b3",
+   "checked_by": "c3"
+  },
+  {
+   "id": "o:n13190140840",
+   "en": "Kacherimitta",
+   "at": [
+    79.9905,
+    14.90884
+   ],
+   "by": "b3",
+   "checked_by": "c3"
+  },
+  {
+   "id": "o:n13190223975",
+   "en": "Pulla Reddy Nagar",
+   "at": [
+    79.99303,
+    14.90431
+   ],
+   "by": "b3",
+   "checked_by": "c3"
+  },
+  {
+   "id": "o:n13190223973",
+   "en": "Auto Nagar",
+   "te": "ఆటోనగర్",
+   "at": [
+    79.99116,
+    14.89126
+   ],
+   "by": "b3",
+   "checked_by": "c3"
+  }
+ ],
+ "tall": [],
+ "facts": [
+  {
+   "en": "Kavali College was started in 1951 by the Visvodaya society. Today it is called Jawahar Bharati.",
+   "te": "కావలి కళాశాలను 1951లో విశ్వోదయ సంస్థ ప్రారంభించింది. ఇప్పుడు దాని పేరు జవహర్ భారతి.",
+   "as_of": "1951",
+   "kind": "reported",
+   "page": 0,
+   "by": "b3",
+   "checked_by": "c3"
+  },
+  {
+   "en": "Kavali became a municipality on 1 April 1967.",
+   "te": "కావలి 1967 ఏప్రిల్ 1న మున్సిపాలిటీ అయింది.",
+   "as_of": "1967",
+   "kind": "reported",
+   "page": 3,
+   "by": "b3",
+   "checked_by": "c3"
+  },
+  {
+   "en": "Kavali is a town of the stage: around the Sankranti festival plays are performed here.",
+   "te": "కావలి నాటకాల ఊరు. సంక్రాంతి పండుగకు ఇక్కడ నాటక ప్రదర్శనలు జరుగుతాయి.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 2,
+   "by": "b3",
+   "checked_by": "c3"
+  },
+  {
+   "en": "National Highway 16 bypasses the town; National Highway 167BG ends here.",
+   "te": "జాతీయ రహదారి 16 ఊరి బయట నుంచి వెళ్తుంది. జాతీయ రహదారి 167BG ఇక్కడ ముగుస్తుంది.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 1,
+   "by": "b3",
+   "checked_by": "c3"
+  }
+ ],
+ "projects": [],
+ "tour": [
+  {
+   "title": {
+    "en": "Kavali from above",
+    "te": "పై నుంచి కావలి"
+   },
+   "text": {
+    "en": "The railway runs through the town from north to south, and the Trunk Road beside it. Can you find both lines?",
+    "te": "రైలు మార్గం ఊరి మధ్యలో ఉత్తరం నుంచి దక్షిణానికి వెళ్తుంది. దాని పక్కనే ట్రంక్ రోడ్డు ఉంది. రెండూ కనిపిస్తున్నాయా?"
+   },
+   "at": [
+    79.991,
+    14.911
+   ],
+   "zoom": 13.7,
+   "pitch": 46,
+   "bearing": 0,
+   "pages": [
+    "src:osm"
+   ]
+  },
+  {
+   "title": {
+    "en": "The long flyover",
+    "te": "పొడవైన ఫ్లైఓవర్"
+   },
+   "text": {
+    "en": "Highway NH-167BG crosses the railway on a bridge south of the station. On the map it is about 740 metres long. Do you see where it comes down?",
+    "te": "స్టేషన్‌కు దక్షిణాన జాతీయ రహదారి 167BG వంతెన మీదుగా పట్టాలు దాటుతుంది. మ్యాప్ ప్రకారం పొడవు సుమారు 740 మీటర్లు. అది ఎక్కడ దిగుతుందో చూడండి."
+   },
+   "at": [
+    79.9895,
+    14.9135
+   ],
+   "zoom": 15.7,
+   "pitch": 55,
+   "bearing": -15,
+   "pages": [
+    "src:osm"
+   ],
+   "spot": "o:n2967372688"
+  },
+  {
+   "title": {
+    "en": "A town of colleges",
+    "te": "కళాశాలల ఊరు"
+   },
+   "text": {
+    "en": "West of the railway lie Jawahar Bharati College, started in 1951, and the Visvodaya engineering college. Can you find their open grounds?",
+    "te": "రైలు మార్గానికి పడమరన 1951లో మొదలైన జవహర్ భారతి కళాశాల, విశ్వోదయ ఇంజనీరింగ్ కళాశాల ఉన్నాయి. వాటి మైదానాలు కనిపిస్తున్నాయా?"
+   },
+   "at": [
+    79.985,
+    14.9158
+   ],
+   "zoom": 15.6,
+   "pitch": 52,
+   "bearing": 0,
+   "pages": [
+    0,
+    "src:osm"
+   ],
+   "spot": "o:n12024780027"
+  },
+  {
+   "title": {
+    "en": "Temple and pond",
+    "te": "గుడి, కోనేరు"
+   },
+   "text": {
+    "en": "A pond lies beside the Shivalayam, and next to it are two high schools. Can you find the water between the houses?",
+    "te": "శివాలయం పక్కనే ఒక కోనేరు ఉంది. దగ్గర్లోనే రెండు ఉన్నత పాఠశాలలు ఉన్నాయి. ఇళ్ల మధ్య నీళ్లు కనిపిస్తున్నాయా?"
+   },
+   "at": [
+    79.9954,
+    14.9142
+   ],
+   "zoom": 16.4,
+   "pitch": 52,
+   "bearing": 0,
+   "pages": [
+    "src:osm"
+   ],
+   "spot": "l:kavali-shiva-temple"
+  },
+  {
+   "title": {
+    "en": "Two tanks",
+    "te": "రెండు చెరువులు"
+   },
+   "text": {
+    "en": "South of the town centre lie two large tanks: Papi Reddy Cheruvu in the east and the Musunuru tank in the west. Which looks longer to you?",
+    "te": "ఊరికి దక్షిణాన రెండు పెద్ద చెరువులు ఉన్నాయి: ఒకటి తూర్పున, మరొకటి పడమర. పడమరది ముసునూరు చెరువు. మీకు ఏది పొడవుగా కనిపిస్తోంది?"
+   },
+   "at": [
+    79.9938,
+    14.899
+   ],
+   "zoom": 14.6,
+   "pitch": 48,
+   "bearing": 0,
+   "pages": [
+    "src:osm"
+   ],
+   "spot": "o:w487209068"
+  }
+ ],
+ "ride": {
+  "via": [
+   [
+    79.9921,
+    14.8987
+   ],
+   [
+    79.9929,
+    14.9114
+   ],
+   [
+    79.993,
+    14.9132
+   ],
+   [
+    79.9934,
+    14.9173
+   ],
+   [
+    79.9949,
+    14.9255
+   ]
+  ],
+  "say": [
+   {
+    "at": [
+     79.9921,
+     14.899
+    ],
+    "en": "Vinayaka Temple",
+    "te": "వినాయకుడి గుడి"
+   },
+   {
+    "at": [
+     79.9926,
+     14.9043
+    ],
+    "en": "Pulla Reddy Nagar"
+   },
+   {
+    "at": [
+     79.993,
+     14.9104
+    ],
+    "en": "APSRTC bus station",
+    "te": "ఆర్టీసీ బస్ స్టేషన్"
+   },
+   {
+    "at": [
+     79.993,
+     14.9134
+    ],
+    "en": "Highway NH-167BG ends here",
+    "te": "జాతీయ రహదారి 167BG ఇక్కడ ముగుస్తుంది"
+   },
+   {
+    "at": [
+     79.9934,
+     14.9173
+    ],
+    "en": "Road to Peddapavani"
+   },
+   {
+    "at": [
+     79.9945,
+     14.9216
+    ],
+    "en": "Rajiv Nagar"
+   }
+  ]
+ },
+ "pages": [
+  {
+   "title": "About Institution",
+   "publisher": "Jawahar Bharati Degree College",
+   "url": "https://jbdc.co.in/institution.html",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Kavali",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Kavali",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Kavali (Telugu)",
+   "publisher": "Wikimedia contributors",
+   "url": "https://te.wikipedia.org/wiki/%E0%B0%95%E0%B0%BE%E0%B0%B5%E0%B0%B2%E0%B0%BF",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Kavali Municipal Council",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Kavali_Municipal_Council",
+   "opened": "2026-12-31"
+  }
+ ],
+ "mistakes": [],
+ "read": {
+  "tour": {
+   "by": "b3",
+   "checked_by": "c3"
+  },
+  "ride": {
+   "by": "b3",
+   "checked_by": "c3"
+  }
+ }
+}

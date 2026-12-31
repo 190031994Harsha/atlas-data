@@ -1,0 +1,330 @@
+{
+ "places": [
+  {
+   "id": "o:n10817780779",
+   "en": "APSRTC bus stand",
+   "te": "కనిగిరి ఆర్టీసీ బస్టాండ్",
+   "k": "bus",
+   "at": [
+    79.50988,
+    15.40009
+   ],
+   "by": "b5",
+   "checked_by": "c5"
+  },
+  {
+   "id": "o:n11780003753",
+   "en": "Ongole bus stand",
+   "k": "bus",
+   "at": [
+    79.50127,
+    15.40696
+   ],
+   "by": "b5",
+   "checked_by": "c5"
+  },
+  {
+   "id": "o:n11780003754",
+   "en": "Pamuru bus stand",
+   "k": "bus",
+   "at": [
+    79.50427,
+    15.40379
+   ],
+   "by": "b5",
+   "checked_by": "c5"
+  },
+  {
+   "id": "o:n7116063016",
+   "en": "Government Hospital",
+   "te": "కనిగిరి ప్రభుత్వ ఆసుపత్రి",
+   "k": "health",
+   "at": [
+    79.50453,
+    15.40299
+   ],
+   "by": "b5",
+   "checked_by": "c5"
+  },
+  {
+   "id": "o:n12578773808",
+   "en": "Government High School",
+   "te": "కనిగిరి ప్రభుత్వ ఉన్నత పాఠశాల",
+   "k": "learn",
+   "at": [
+    79.50733,
+    15.40098
+   ],
+   "by": "b5",
+   "checked_by": "c5"
+  },
+  {
+   "id": "o:w1551218163",
+   "en": "Anna Canteen",
+   "te": "అన్న క్యాంటీన్",
+   "k": "market",
+   "at": [
+    79.50618,
+    15.40403
+   ],
+   "by": "b5",
+   "checked_by": "c5"
+  }
+ ],
+ "quarters": [
+  {
+   "id": "o:n13475785452",
+   "en": "Kothapeta",
+   "at": [
+    79.51086,
+    15.40683
+   ],
+   "by": "b5",
+   "checked_by": "c5"
+  },
+  {
+   "id": "o:n5479596241",
+   "en": "Kotturu",
+   "at": [
+    79.49762,
+    15.39301
+   ],
+   "by": "b5",
+   "checked_by": "c5"
+  }
+ ],
+ "tall": [],
+ "facts": [
+  {
+   "en": "The name comes from Kanakagiri: kanaka means gold, giri means hill.",
+   "te": "కనిగిరి పేరు కనకగిరి నుంచి వచ్చింది. కనకం అంటే బంగారం, గిరి అంటే కొండ.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 0,
+   "by": "b5",
+   "checked_by": "c5"
+  },
+  {
+   "en": "Kanigiri hill stands on the northern edge of the town. Its top is 380 metres above sea level.",
+   "te": "ఊరికి ఉత్తరం అంచున కనిగిరి కొండ ఉంది. దాని శిఖరం సముద్ర మట్టానికి 380 మీటర్ల ఎత్తులో ఉంది.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 0,
+   "by": "b5",
+   "checked_by": "c5"
+  },
+  {
+   "en": "The old Kanigiri fort and its wells are on the hill.",
+   "te": "పాత కనిగిరి కోట, బావులు కొండపై ఉన్నాయి.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 1,
+   "by": "b5",
+   "checked_by": "c5"
+  },
+  {
+   "en": "The new railway from Nadikudi to Srikalahasti reaches Kanigiri: the 79 km section from Gundlakamma has been commissioned. Beyond Kanigiri, 184 km to Venkatagiri are at the stage of land acquisition.",
+   "te": "నడికుడి–శ్రీకాళహస్తి కొత్త రైలు మార్గం కనిగిరి వరకు వచ్చింది. గుండ్లకమ్మ–కనిగిరి మధ్య 79 కి.మీ. భాగం ప్రారంభమైంది. కనిగిరి నుంచి వెంకటగిరి వరకు 184 కి.మీ.కు భూసేకరణ దశ నడుస్తోంది.",
+   "as_of": "2026-07-22",
+   "kind": "official",
+   "page": 2,
+   "by": "b5",
+   "checked_by": "t1"
+  }
+ ],
+ "projects": [],
+ "tour": [
+  {
+   "title": {
+    "en": "Hill of gold",
+    "te": "బంగారు కొండ"
+   },
+   "text": {
+    "en": "What does Kanigiri mean? The name comes from Kanakagiri, the hill of gold. You are looking north: Kanigiri hill is on that edge of the town.",
+    "te": "కనిగిరి అంటే ఏమిటి? బంగారు కొండ అనే అర్థం ఉన్న కనకగిరి నుంచి ఈ పేరు వచ్చింది. మీరు ఉత్తరం వైపు చూస్తున్నారు. కనిగిరి కొండ ఊరికి ఆ అంచునే ఉంది."
+   },
+   "at": [
+    79.5067,
+    15.4085
+   ],
+   "zoom": 13.6,
+   "pitch": 58,
+   "bearing": 0,
+   "pages": [
+    0
+   ]
+  },
+  {
+   "title": {
+    "en": "Three bus stands",
+    "te": "మూడు బస్టాండ్లు"
+   },
+   "text": {
+    "en": "How many bus stands has this town? The map shows three: the APSRTC one, the Ongole one and the Pamuru one.",
+    "te": "ఈ ఊళ్లో ఎన్ని బస్టాండ్లు ఉన్నాయి? మ్యాప్‌లో మూడు కనిపిస్తాయి: ఆర్టీసీ, ఒంగోలు, పామూరు బస్టాండ్లు."
+   },
+   "at": [
+    79.5053,
+    15.4035
+   ],
+   "zoom": 15,
+   "pitch": 50,
+   "bearing": 0,
+   "spot": "o:n11780003754",
+   "pages": [
+    "src:osm"
+   ]
+  },
+  {
+   "title": {
+    "en": "The high school",
+    "te": "ప్రభుత్వ ఉన్నత పాఠశాల"
+   },
+   "text": {
+    "en": "The Government High School has its own ground. Can you find the open space beside it?",
+    "te": "ప్రభుత్వ ఉన్నత పాఠశాలకు సొంత మైదానం ఉంది. పక్కనే ఉన్న ఖాళీ స్థలం కనిపిస్తోందా?"
+   },
+   "at": [
+    79.50733,
+    15.40098
+   ],
+   "zoom": 16.4,
+   "pitch": 52,
+   "bearing": 0,
+   "spot": "o:n12578773808",
+   "pages": [
+    "src:osm"
+   ]
+  },
+  {
+   "title": {
+    "en": "Road to Hyderabad and Tirupati",
+    "te": "హైదరాబాద్, తిరుపతి రోడ్డు"
+   },
+   "text": {
+    "en": "Highway NH565 passes the west side of the town. North it leads towards Hyderabad, south towards Tirupati.",
+    "te": "ఎన్‌హెచ్565 హైవే ఊరికి పడమర వైపు నుంచి వెళ్తుంది. ఉత్తరానికి వెళ్తే హైదరాబాద్ వైపు, దక్షిణానికి వెళ్తే తిరుపతి వైపు."
+   },
+   "at": [
+    79.5,
+    15.4025
+   ],
+   "zoom": 14.8,
+   "pitch": 50,
+   "bearing": 0,
+   "pages": [
+    0,
+    "src:osm"
+   ]
+  }
+ ],
+ "ride": {
+  "via": [
+   [
+    79.4975,
+    15.4123
+   ],
+   [
+    79.4985,
+    15.4102
+   ],
+   [
+    79.501,
+    15.4074
+   ],
+   [
+    79.5044,
+    15.4038
+   ],
+   [
+    79.5121,
+    15.3975
+   ],
+   [
+    79.5189,
+    15.3943
+   ]
+  ],
+  "say": [
+   {
+    "at": [
+     79.4985,
+     15.4102
+    ],
+    "en": "Kanigiri Main Road",
+    "te": "కనిగిరి మెయిన్ రోడ్డు"
+   },
+   {
+    "at": [
+     79.50127,
+     15.40696
+    ],
+    "en": "Ongole bus stand",
+    "te": "ఒంగోలు బస్టాండ్"
+   },
+   {
+    "at": [
+     79.50427,
+     15.40379
+    ],
+    "en": "Pamuru bus stand and Government Hospital",
+    "te": "పామూరు బస్టాండ్, ప్రభుత్వ ఆసుపత్రి"
+   },
+   {
+    "at": [
+     79.50733,
+     15.40098
+    ],
+    "en": "Government High School",
+    "te": "ప్రభుత్వ ఉన్నత పాఠశాల"
+   },
+   {
+    "at": [
+     79.50988,
+     15.40009
+    ],
+    "en": "APSRTC bus stand",
+    "te": "ఆర్టీసీ బస్టాండ్"
+   },
+   {
+    "at": [
+     79.5189,
+     15.3943
+    ],
+    "en": "Road towards Kandukur",
+    "te": "కందుకూరు వైపు రోడ్డు"
+   }
+  ]
+ },
+ "pages": [
+  {
+   "title": "Kanigiri",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Kanigiri",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "కనిగిరి",
+   "publisher": "Wikimedia contributors",
+   "url": "https://te.wikipedia.org/wiki/కనిగిరి",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Lok Sabha, starred question 45, Ministry of Railways, 22 July 2026",
+   "publisher": "Lok Sabha",
+   "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AS45_mfFCQ3.pdf",
+   "opened": "2026-12-31"
+  }
+ ],
+ "mistakes": [],
+ "read": {
+  "tour": {
+   "by": "b5",
+   "checked_by": "c5"
+  },
+  "ride": {
+   "by": "b5",
+   "checked_by": "c5"
+  }
+ }
+}

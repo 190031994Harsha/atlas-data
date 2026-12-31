@@ -1,0 +1,388 @@
+{
+ "places": [
+  {
+   "id": "o:n603465385",
+   "en": "Gooty Junction",
+   "te": "గుత్తి జంక్షన్",
+   "k": "rail",
+   "at": [
+    77.62524,
+    15.14955
+   ],
+   "by": "b6",
+   "about": {
+    "en": "Four railway lines meet here.",
+    "te": "ఇక్కడ నాలుగు రైలు మార్గాలు కలుస్తాయి."
+   },
+   "page": 2,
+   "checked_by": "c1"
+  },
+  {
+   "id": "o:n13363042513",
+   "en": "Gooty Fort railway station",
+   "te": "గుత్తి కోట రైల్వే స్టేషన్",
+   "k": "rail",
+   "at": [
+    77.64726,
+    15.13925
+   ],
+   "by": "b6",
+   "checked_by": "c1"
+  },
+  {
+   "id": "o:n10833345570",
+   "en": "APSRTC bus stand",
+   "te": "గుత్తి ఆర్టీసీ బస్టాండ్",
+   "k": "bus",
+   "at": [
+    77.6364,
+    15.11323
+   ],
+   "by": "b6",
+   "checked_by": "c1"
+  },
+  {
+   "id": "l:gooty-fort",
+   "en": "Gooty Fort",
+   "te": "గుత్తి కోట",
+   "k": "sight",
+   "at": [
+    77.65093,
+    15.11368
+   ],
+   "by": "b6",
+   "about": {
+    "en": "The hills of the fort rise to 680 m above sea level.",
+    "te": "కోట ఉన్న కొండల ఎత్తు సముద్ర మట్టం నుంచి 680 మీటర్ల వరకు ఉంది."
+   },
+   "page": 1,
+   "checked_by": "c1"
+  },
+  {
+   "id": "o:n7113926673",
+   "en": "Government Community Hospital",
+   "te": "ప్రభుత్వ ఆసుపత్రి",
+   "k": "health",
+   "at": [
+    77.63444,
+    15.12337
+   ],
+   "by": "b6",
+   "checked_by": "c1"
+  },
+  {
+   "id": "o:w1448362260",
+   "en": "AP Model School and Junior College",
+   "te": "గుత్తి ఏపీ మోడల్ స్కూల్, జూనియర్ కళాశాల",
+   "k": "learn",
+   "at": [
+    77.63887,
+    15.1286
+   ],
+   "by": "b6",
+   "checked_by": "c1"
+  },
+  {
+   "id": "o:n14174496224",
+   "en": "APIIC Industrial Estate",
+   "k": "work",
+   "at": [
+    77.62663,
+    15.13366
+   ],
+   "by": "b6",
+   "checked_by": "c1"
+  }
+ ],
+ "quarters": [
+  {
+   "id": "o:n14067588413",
+   "en": "Main Bazar",
+   "te": "మెయిన్ బజార్",
+   "at": [
+    77.62458,
+    15.14533
+   ],
+   "by": "b6",
+   "checked_by": "c1"
+  },
+  {
+   "id": "o:n1184174142",
+   "en": "Railway Colony",
+   "te": "రైల్వే కాలనీ",
+   "at": [
+    77.62697,
+    15.14701
+   ],
+   "by": "b6",
+   "checked_by": "c1"
+  },
+  {
+   "id": "o:n14174496223",
+   "en": "Jangala Colony",
+   "at": [
+    77.6386,
+    15.11108
+   ],
+   "by": "b6",
+   "checked_by": "c1"
+  },
+  {
+   "id": "o:n14174496222",
+   "en": "Sai Nagar",
+   "at": [
+    77.638,
+    15.10262
+   ],
+   "by": "b6",
+   "checked_by": "c1"
+  },
+  {
+   "id": "o:n14067588412",
+   "en": "Surasingana Palli",
+   "at": [
+    77.62401,
+    15.14162
+   ],
+   "by": "b6",
+   "checked_by": "c1"
+  }
+ ],
+ "tall": [],
+ "facts": [
+  {
+   "en": "In 1775 Hyder Ali of Mysore besieged Gooty Fort. After two months Murari Rao gave up because the water had run out.",
+   "te": "1775లో మైసూరు పాలకుడు హైదర్ అలీ గుత్తి కోటను ముట్టడించాడు. నీళ్లు అయిపోవడంతో రెండు నెలల తర్వాత మురారి రావు లొంగిపోయాడు.",
+   "as_of": "1775",
+   "kind": "reported",
+   "page": 1,
+   "by": "b6",
+   "checked_by": "c1"
+  },
+  {
+   "en": "108 wells were dug within the walls of the fort, and basins cut into the rock caught the rain.",
+   "te": "కోట గోడల లోపల 108 బావులు తవ్వారు. రాతిలో తొలిచిన తొట్లలో వాన నీరు నిల్వ చేసేవారు.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 1,
+   "by": "b6",
+   "checked_by": "c1"
+  },
+  {
+   "en": "Lines towards Guntakal, Dhone, Renigunta and Dharmavaram meet at Gooty Junction. The town also has a diesel loco shed.",
+   "te": "గుంతకల్లు, డోన్, రేణిగుంట, ధర్మవరం వైపు వెళ్లే రైలు మార్గాలు గుత్తి జంక్షన్‌లో కలుస్తాయి. ఇక్కడ డీజిల్ లోకో షెడ్ కూడా ఉంది.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 2,
+   "by": "b6",
+   "checked_by": "c1"
+  },
+  {
+   "en": "A bypass line of 3.2 km was opened in 2022, so that trains between Dharmavaram and Renigunta need not turn round at Gooty.",
+   "te": "ధర్మవరం, రేణిగుంట మధ్య రైళ్లు గుత్తిలో దిశ మార్చుకోకుండా వెళ్లేందుకు 3.2 కి.మీ. బైపాస్ రైలు మార్గాన్ని 2022లో ప్రారంభించారు.",
+   "as_of": "2022",
+   "kind": "reported",
+   "page": 2,
+   "by": "b6",
+   "checked_by": "c1"
+  }
+ ],
+ "projects": [],
+ "tour": [
+  {
+   "title": {
+    "en": "The fort on the hills",
+    "te": "కొండ మీద కోట"
+   },
+   "text": {
+    "en": "Can you find the citadel of the fort? It stands on the westernmost hill. The hills rise to 680 m above sea level.",
+    "te": "కోటలోని ప్రధాన దుర్గం ఎక్కడుందో కనిపెట్టగలరా? అది పడమటి చివరన ఉన్న కొండపై ఉంది. ఈ కొండల ఎత్తు సముద్ర మట్టం నుంచి 680 మీటర్ల వరకు ఉంది."
+   },
+   "at": [
+    77.65078,
+    15.11366
+   ],
+   "zoom": 14.8,
+   "pitch": 58,
+   "bearing": -30,
+   "pages": [
+    1
+   ],
+   "spot": "l:gooty-fort"
+  },
+  {
+   "title": {
+    "en": "108 wells for water",
+    "te": "నీటి కోసం 108 బావులు"
+   },
+   "text": {
+    "en": "How does a fort on a rock get water? 108 wells were dug inside the walls. Yet in 1775, after a siege of two months, the water ran out and the fort was given up.",
+    "te": "రాతి కొండ మీద నీళ్లు ఎలా? గోడల లోపల 108 బావులు తవ్వారు. అయినా 1775లో రెండు నెలల ముట్టడి తర్వాత నీళ్లు అయిపోయి కోటను అప్పగించారు."
+   },
+   "at": [
+    77.6525,
+    15.115
+   ],
+   "zoom": 15.6,
+   "pitch": 56,
+   "bearing": 60,
+   "pages": [
+    1
+   ]
+  },
+  {
+   "title": {
+    "en": "A junction of four lines",
+    "te": "నాలుగు దారుల జంక్షన్"
+   },
+   "text": {
+    "en": "Follow the tracks: which way would you go? Lines towards Guntakal, Dhone, Renigunta and Dharmavaram meet here.",
+    "te": "పట్టాల వెంట చూడండి: మీరు ఎటు వెళ్తారు? గుంతకల్లు, డోన్, రేణిగుంట, ధర్మవరం వైపు వెళ్లే మార్గాలు ఇక్కడ కలుస్తాయి."
+   },
+   "at": [
+    77.6258,
+    15.1492
+   ],
+   "zoom": 15.2,
+   "pitch": 52,
+   "bearing": 40,
+   "pages": [
+    2
+   ],
+   "spot": "o:n603465385"
+  },
+  {
+   "title": {
+    "en": "A town with two ends",
+    "te": "రెండు చివరల ఊరు"
+   },
+   "text": {
+    "en": "Can you see the two parts of Gooty? The bus stand is in the south and the railway junction in the north, about 4 km apart.",
+    "te": "గుత్తిలో రెండు భాగాలు కనిపిస్తున్నాయా? దక్షిణాన బస్టాండ్, ఉత్తరాన రైల్వే జంక్షన్. రెండింటి మధ్య దూరం సుమారు 4 కి.మీ."
+   },
+   "at": [
+    77.6375,
+    15.123
+   ],
+   "zoom": 13.3,
+   "pitch": 45,
+   "bearing": 0,
+   "pages": [
+    "src:osm"
+   ]
+  }
+ ],
+ "ride": {
+  "via": [
+   [
+    77.63656,
+    15.11494
+   ],
+   [
+    77.63577,
+    15.11771
+   ],
+   [
+    77.63443,
+    15.12215
+   ],
+   [
+    77.62677,
+    15.13571
+   ],
+   [
+    77.62529,
+    15.14056
+   ],
+   [
+    77.624,
+    15.14306
+   ],
+   [
+    77.62419,
+    15.14926
+   ]
+  ],
+  "say": [
+   {
+    "at": [
+     77.63656,
+     15.11494
+    ],
+    "en": "APSRTC bus stand area",
+    "te": "ఆర్టీసీ బస్టాండ్ ప్రాంతం"
+   },
+   {
+    "at": [
+     77.63443,
+     15.12215
+    ],
+    "en": "Government hospital",
+    "te": "ప్రభుత్వ ఆసుపత్రి"
+   },
+   {
+    "at": [
+     77.6317,
+     15.12692
+    ],
+    "en": "Gooty–Kalaburagi road",
+    "te": "గుత్తి–కలబురగి రోడ్డు"
+   },
+   {
+    "at": [
+     77.62677,
+     15.13571
+    ],
+    "en": "Industrial estate",
+    "te": "పారిశ్రామిక వాడ"
+   },
+   {
+    "at": [
+     77.624,
+     15.14306
+    ],
+    "en": "Railway Station Road",
+    "te": "రైల్వే స్టేషన్ రోడ్డు"
+   },
+   {
+    "at": [
+     77.62419,
+     15.14926
+    ],
+    "en": "Gooty Junction",
+    "te": "గుత్తి జంక్షన్"
+   }
+  ]
+ },
+ "pages": [
+  {
+   "title": "Gooty",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Gooty",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Gooty Fort",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Gooty_Fort",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Gooty Junction railway station",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Gooty_Junction_railway_station",
+   "opened": "2026-12-31"
+  }
+ ],
+ "mistakes": [],
+ "read": {
+  "tour": {
+   "by": "b6",
+   "checked_by": "c1"
+  },
+  "ride": {
+   "by": "b6",
+   "checked_by": "c1"
+  }
+ }
+}

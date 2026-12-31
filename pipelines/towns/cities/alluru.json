@@ -1,0 +1,198 @@
+{
+ "places": [
+  {
+   "id": "o:n13577107162",
+   "en": "Alluru bus stop",
+   "te": "అల్లూరు బస్ స్టాప్",
+   "k": "bus",
+   "at": [
+    80.05389,
+    14.68642
+   ],
+   "by": "b2",
+   "checked_by": "c4"
+  },
+  {
+   "id": "o:n11794952306",
+   "en": "Indupuru bus stop",
+   "te": "ఇందుపూరు బస్ స్టాప్",
+   "k": "bus",
+   "at": [
+    80.06641,
+    14.65721
+   ],
+   "by": "b2",
+   "checked_by": "c4"
+  },
+  {
+   "id": "o:n7803454565",
+   "en": "Community Health Centre",
+   "te": "సామాజిక ఆరోగ్య కేంద్రం",
+   "k": "health",
+   "at": [
+    80.04897,
+    14.6813
+   ],
+   "by": "lead-b",
+   "checked_by": "t1"
+  },
+  {
+   "id": "l:allur-poleramma",
+   "en": "Poleramma Temple, Allur Pet",
+   "k": "worship",
+   "at": [
+    80.05279,
+    14.68845
+   ],
+   "by": "d1",
+   "checked_by": "t1"
+  }
+ ],
+ "quarters": [
+  {
+   "id": "o:n3996292668",
+   "en": "Patha Peta",
+   "at": [
+    80.0529,
+    14.69104
+   ],
+   "by": "b2",
+   "checked_by": "c4"
+  },
+  {
+   "id": "o:n13509752622",
+   "en": "Perantala Topu",
+   "at": [
+    80.05605,
+    14.69608
+   ],
+   "by": "b2",
+   "checked_by": "c4"
+  }
+ ],
+ "tall": [],
+ "facts": [
+  {
+   "en": "Alluru is known for its farming. Rice from the town and the villages around it goes to Tamil Nadu and Karnataka.",
+   "te": "అల్లూరు వ్యవసాయానికి పేరున్న ఊరు. ఇక్కడి, చుట్టుపక్కల ఊళ్ల బియ్యం తమిళనాడు, కర్ణాటకలకు వెళ్తుంది.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 0,
+   "by": "b2",
+   "checked_by": "c4"
+  },
+  {
+   "en": "Canals from the Penna water part of the fields; rain-fed tanks water the rest.",
+   "te": "కొన్ని పొలాలకు పెన్నా కాలువల నుంచి, మిగతా వాటికి వాన నీటి చెరువుల నుంచి నీరు అందుతుంది.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 0,
+   "by": "b2",
+   "checked_by": "c4"
+  },
+  {
+   "en": "A government secondary school opened here in 1868, and a dispensary in 1872.",
+   "te": "ఇక్కడ ప్రభుత్వ ఉన్నత పాఠశాల 1868లో, వైద్యశాల 1872లో ప్రారంభమయ్యాయి.",
+   "as_of": "1872",
+   "kind": "reported",
+   "page": 0,
+   "by": "b2",
+   "checked_by": "c4"
+  },
+  {
+   "en": "The town has two old temples, of Siddeshwara and of Gopalaswamy. Both have inscriptions in stone.",
+   "te": "ఊళ్లో సిద్ధేశ్వర, గోపాలస్వామి ఆలయాలనే రెండు పాత గుళ్లు ఉన్నాయి. రెండింటిలోనూ శాసనాలు ఉన్నాయి.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 0,
+   "by": "b2",
+   "checked_by": "c4"
+  }
+ ],
+ "projects": [],
+ "ride": {
+  "via": [
+   [
+    80.0482,
+    14.6777
+   ],
+   [
+    80.054005,
+    14.686297
+   ],
+   [
+    80.0541,
+    14.6923
+   ],
+   [
+    80.0584,
+    14.6954
+   ]
+  ],
+  "say": [
+   {
+    "at": [
+     80.0482,
+     14.6777
+    ],
+    "en": "In from the Nellore side",
+    "te": "నెల్లూరు వైపు నుంచి ఊళ్లోకి"
+   },
+   {
+    "at": [
+     80.0505,
+     14.6816
+    ],
+    "en": "On the main road",
+    "te": "ప్రధాన రహదారి మీద"
+   },
+   {
+    "at": [
+     80.05389,
+     14.68642
+    ],
+    "en": "The bus stop, where the road from the east comes in",
+    "te": "తూర్పు నుంచి వచ్చే రోడ్డు కలిసే చోట బస్ స్టాప్"
+   },
+   {
+    "at": [
+     80.0529,
+     14.69104
+    ],
+    "en": "On the left: Patha Peta",
+    "te": "ఎడమ వైపు పాత పేట"
+   },
+   {
+    "at": [
+     80.0541,
+     14.6937
+    ],
+    "en": "A road leads north from here",
+    "te": "ఇక్కడి నుంచి ఉత్తరానికి ఒక రోడ్డు వెళ్తుంది"
+   },
+   {
+    "at": [
+     80.0584,
+     14.6954
+    ],
+    "en": "Out of the town",
+    "te": "ఊరి బయటికి"
+   }
+  ]
+ },
+ "pages": [
+  {
+   "title": "Allur, Nellore district",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Allur,_Nellore_district",
+   "opened": "2026-12-31"
+  }
+ ],
+ "mistakes": [],
+ "read": {
+  "ride": {
+   "by": "b2",
+   "checked_by": "c4"
+  }
+ }
+}

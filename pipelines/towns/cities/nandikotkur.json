@@ -1,0 +1,331 @@
+{
+ "places": [
+  {
+   "id": "o:n10833452416",
+   "en": "APSRTC bus stand",
+   "te": "ఆర్టీసీ బస్టాండ్",
+   "k": "bus",
+   "at": [
+    78.261,
+    15.85588
+   ],
+   "by": "b2",
+   "checked_by": "c4"
+  },
+  {
+   "id": "o:n14220026453",
+   "en": "Sree Krishna Theatre",
+   "k": "hall",
+   "at": [
+    78.26144,
+    15.85392
+   ],
+   "by": "b2",
+   "checked_by": "c4"
+  },
+  {
+   "id": "o:n14220026452",
+   "en": "Sri Rama Theatre",
+   "k": "hall",
+   "at": [
+    78.26157,
+    15.85392
+   ],
+   "by": "b2",
+   "checked_by": "c4"
+  },
+  {
+   "id": "o:n14220026451",
+   "en": "Shanti Theatre",
+   "k": "hall",
+   "at": [
+    78.26801,
+    15.85932
+   ],
+   "by": "b2",
+   "checked_by": "c4"
+  },
+  {
+   "id": "o:n7812993700",
+   "en": "Community Health Centre",
+   "te": "సామాజిక ఆరోగ్య కేంద్రం",
+   "k": "health",
+   "at": [
+    78.25957,
+    15.84476
+   ],
+   "by": "lead-b",
+   "checked_by": "t1"
+  }
+ ],
+ "quarters": [
+  {
+   "id": "o:n14220026454",
+   "en": "ABM Palem",
+   "at": [
+    78.26258,
+    15.86374
+   ],
+   "by": "b2",
+   "checked_by": "c4"
+  },
+  {
+   "id": "o:n14220026446",
+   "en": "BBR Nagar",
+   "at": [
+    78.26172,
+    15.85892
+   ],
+   "by": "b2",
+   "checked_by": "c4"
+  },
+  {
+   "id": "o:n14220026450",
+   "en": "Byreddy Nagar",
+   "at": [
+    78.27644,
+    15.86388
+   ],
+   "by": "b2",
+   "checked_by": "c4"
+  },
+  {
+   "id": "o:n14220026448",
+   "en": "Saibaba Peta",
+   "at": [
+    78.26637,
+    15.84995
+   ],
+   "by": "b2",
+   "checked_by": "c4"
+  },
+  {
+   "id": "o:n14220026449",
+   "en": "Subbarao Peta",
+   "te": "సుబ్బారావుపేట",
+   "at": [
+    78.2668,
+    15.85377
+   ],
+   "by": "b2",
+   "checked_by": "c4"
+  }
+ ],
+ "tall": [],
+ "facts": [
+  {
+   "en": "Tradition says nine Nandi statues stand around the town. That is why it was first called Nava Nandikotkur.",
+   "te": "ఊరి చుట్టూ తొమ్మిది నంది విగ్రహాలు ఉన్నాయని చెబుతారు. అందుకే మొదట దీన్ని నవ నందికొట్కూరు అనేవారు.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 1,
+   "by": "b2",
+   "checked_by": "c4"
+  },
+  {
+   "en": "The town lies 27 km from Kurnool. The road from Kurnool to Srisailam passes through it.",
+   "te": "ఈ ఊరు కర్నూలుకు 27 కి.మీ. దూరంలో ఉంది. కర్నూలు నుంచి శ్రీశైలం వెళ్లే దారి ఇటుగా పోతుంది.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 0,
+   "by": "b2",
+   "checked_by": "c4"
+  },
+  {
+   "en": "The widened Handri-Neeva canal starts at the Malyala pumping station in Nandikotkur mandal. Water was released into it on 17 July 2025.",
+   "te": "వెడల్పు చేసిన హంద్రీ-నీవా కాలువ నందికొట్కూరు మండలంలోని మల్యాల పంపింగ్ స్టేషన్ దగ్గర మొదలవుతుంది. 2025 జూలై 17న అందులోకి నీరు వదిలారు.",
+   "as_of": "2025-07-17",
+   "kind": "reported",
+   "page": 2,
+   "by": "b2",
+   "checked_by": "c4"
+  }
+ ],
+ "projects": [],
+ "tour": [
+  {
+   "title": {
+    "en": "On the road to Srisailam",
+    "te": "శ్రీశైలం దారిలో"
+   },
+   "text": {
+    "en": "The road from Kurnool to Srisailam comes by here. Kurnool is 27 km away. Can you find the highway in the south of the town?",
+    "te": "కర్నూలు నుంచి శ్రీశైలం వెళ్లే దారి ఇటుగా పోతుంది. కర్నూలు 27 కి.మీ. దూరం. ఊరికి దక్షిణాన ఉన్న హైవే కనిపించిందా?"
+   },
+   "at": [
+    78.2685,
+    15.853
+   ],
+   "zoom": 13.7,
+   "pitch": 45,
+   "bearing": 0,
+   "pages": [
+    0,
+    "src:osm"
+   ]
+  },
+  {
+   "title": {
+    "en": "The bus stand",
+    "te": "బస్టాండ్"
+   },
+   "text": {
+    "en": "The bus stand lies at the western end of the main street. Follow the street east from here: how far does the town go?",
+    "te": "ప్రధాన వీధికి పడమటి చివర బస్టాండ్ ఉంది. ఇక్కడి నుంచి తూర్పుకు వీధి వెంట చూడండి: ఊరు ఎంత దూరం వరకు ఉంది?"
+   },
+   "at": [
+    78.261,
+    15.85588
+   ],
+   "zoom": 16,
+   "pitch": 55,
+   "bearing": 0,
+   "pages": [
+    "src:osm"
+   ],
+   "spot": "o:n10833452416"
+  },
+  {
+   "title": {
+    "en": "Two cinemas side by side",
+    "te": "పక్కపక్కనే రెండు సినిమా హాళ్లు"
+   },
+   "text": {
+    "en": "South of the bus stand the map shows two cinemas next to each other, named after Krishna and Rama. Can you find the two halls?",
+    "te": "బస్టాండ్‌కు దక్షిణాన మ్యాప్‌లో పక్కపక్కనే రెండు సినిమా హాళ్లు ఉన్నాయి: ఒకటి కృష్ణుడి పేరుతో, ఇంకోటి రాముడి పేరుతో. కనిపించాయా?"
+   },
+   "at": [
+    78.2615,
+    15.85392
+   ],
+   "zoom": 16.5,
+   "pitch": 55,
+   "bearing": 0,
+   "pages": [
+    "src:osm"
+   ],
+   "spot": "o:n14220026453"
+  },
+  {
+   "title": {
+    "en": "Around the town",
+    "te": "ఊరి చుట్టూ హైవే"
+   },
+   "text": {
+    "en": "The highway NH340C does not go through the streets: it bends around the south and east of the town. Where does the main street meet it?",
+    "te": "ఎన్‌హెచ్340సీ హైవే వీధుల్లోంచి వెళ్లదు: ఊరికి దక్షిణం, తూర్పు వైపుల నుంచి తిరిగి వెళ్తుంది. ప్రధాన వీధి దాన్ని ఎక్కడ కలుస్తుంది?"
+   },
+   "at": [
+    78.2835,
+    15.8545
+   ],
+   "zoom": 14.8,
+   "pitch": 50,
+   "bearing": 0,
+   "pages": [
+    "src:osm"
+   ]
+  }
+ ],
+ "ride": {
+  "via": [
+   [
+    78.2863,
+    15.8561
+   ],
+   [
+    78.2778,
+    15.8559
+   ],
+   [
+    78.2635,
+    15.8556
+   ],
+   [
+    78.261435,
+    15.856173
+   ]
+  ],
+  "say": [
+   {
+    "at": [
+     78.2863,
+     15.8561
+    ],
+    "en": "In from the highway",
+    "te": "హైవే నుంచి ఊళ్లోకి"
+   },
+   {
+    "at": [
+     78.2805,
+     15.856
+    ],
+    "en": "Nandikotkur Main Road",
+    "te": "నందికొట్కూరు ప్రధాన రహదారి"
+   },
+   {
+    "at": [
+     78.2735,
+     15.8559
+    ],
+    "en": "West, towards the bus stand",
+    "te": "పడమరకు, బస్టాండ్ వైపు"
+   },
+   {
+    "at": [
+     78.2678,
+     15.8557
+    ],
+    "en": "On the left: Subbarao Peta",
+    "te": "ఎడమ వైపు సుబ్బారావుపేట"
+   },
+   {
+    "at": [
+     78.2649,
+     15.8556
+    ],
+    "en": "The road to Nandyal turns south",
+    "te": "నంద్యాల రోడ్డు దక్షిణానికి తిరుగుతుంది"
+   },
+   {
+    "at": [
+     78.261,
+     15.85588
+    ],
+    "en": "The bus stand",
+    "te": "బస్టాండ్"
+   }
+  ]
+ },
+ "pages": [
+  {
+   "title": "Nandikotkur",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Nandikotkur",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "నందికొట్కూరు",
+   "publisher": "Wikipedia (Telugu)",
+   "url": "https://te.wikipedia.org/wiki/%E0%B0%A8%E0%B0%82%E0%B0%A6%E0%B0%BF%E0%B0%95%E0%B1%8A%E0%B0%9F%E0%B1%8D%E0%B0%95%E0%B1%82%E0%B0%B0%E0%B1%81",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Handri-Neeva canal works",
+   "publisher": "The South First",
+   "url": "https://thesouthfirst.com/news/in-renewed-push-to-drought-proof-rayalaseema-andhra-cm-naidu-commissions-handri-neeva-canal-works",
+   "opened": "2026-12-31"
+  }
+ ],
+ "mistakes": [],
+ "read": {
+  "tour": {
+   "by": "b2",
+   "checked_by": "c4"
+  },
+  "ride": {
+   "by": "b2",
+   "checked_by": "c4"
+  }
+ }
+}

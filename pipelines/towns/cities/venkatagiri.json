@@ -1,0 +1,408 @@
+{
+ "places": [
+  {
+   "id": "o:n1844931498",
+   "en": "Venkatagiri railway station",
+   "te": "వెంకటగిరి రైల్వే స్టేషన్",
+   "k": "rail",
+   "at": [
+    79.60449,
+    13.94425
+   ],
+   "by": "b8",
+   "checked_by": "c8"
+  },
+  {
+   "id": "o:n10833403781",
+   "en": "APSRTC bus stand",
+   "te": "ఆర్టీసీ బస్టాండ్",
+   "k": "bus",
+   "at": [
+    79.58534,
+    13.95041
+   ],
+   "by": "b8",
+   "checked_by": "c8"
+  },
+  {
+   "id": "o:n4317755593",
+   "en": "State Bank of India",
+   "te": "స్టేట్ బ్యాంక్ ఆఫ్ ఇండియా",
+   "k": "office",
+   "at": [
+    79.58064,
+    13.95909
+   ],
+   "by": "b8",
+   "checked_by": "c8"
+  },
+  {
+   "id": "o:w1419601723",
+   "en": "Andhra Pradesh Residential School",
+   "k": "learn",
+   "at": [
+    79.59558,
+    13.9466
+   ],
+   "by": "b8",
+   "checked_by": "c8"
+  },
+  {
+   "id": "o:n11665393870",
+   "en": "A.P. Model School",
+   "te": "వెంకటగిరి ఏపీ మోడల్ స్కూల్",
+   "k": "learn",
+   "at": [
+    79.60647,
+    13.94591
+   ],
+   "by": "b8",
+   "checked_by": "c8"
+  },
+  {
+   "id": "o:w325449364",
+   "en": "Telugu Ganga",
+   "te": "తెలుగు గంగ",
+   "k": "water",
+   "at": [
+    79.59759,
+    13.97475
+   ],
+   "by": "b8",
+   "checked_by": "c8"
+  },
+  {
+   "id": "o:n7116149221",
+   "en": "Community Health Centre",
+   "te": "వెంకటగిరి సామాజిక ఆరోగ్య కేంద్రం",
+   "k": "health",
+   "at": [
+    79.57879,
+    13.95404
+   ],
+   "by": "lead-b",
+   "checked_by": "t1"
+  }
+ ],
+ "quarters": [
+  {
+   "id": "o:n4383674194",
+   "en": "Kasipet",
+   "at": [
+    79.57992,
+    13.95579
+   ],
+   "by": "b8",
+   "checked_by": "c8"
+  },
+  {
+   "id": "o:n13475882581",
+   "en": "Anandhapuram",
+   "at": [
+    79.57841,
+    13.95193
+   ],
+   "by": "b8",
+   "checked_by": "c8"
+  },
+  {
+   "id": "o:n13475882580",
+   "en": "Kanakamma Street",
+   "at": [
+    79.5791,
+    13.95602
+   ],
+   "by": "b8",
+   "checked_by": "c8"
+  },
+  {
+   "id": "o:n5609849250",
+   "en": "Kammapalem",
+   "at": [
+    79.58378,
+    13.9654
+   ],
+   "by": "b8",
+   "checked_by": "c8"
+  },
+  {
+   "id": "o:n5609849254",
+   "en": "Ranipeta",
+   "at": [
+    79.58844,
+    13.9483
+   ],
+   "by": "b8",
+   "checked_by": "c8"
+  },
+  {
+   "id": "o:n5609849252",
+   "en": "Gandhinagar",
+   "at": [
+    79.5984,
+    13.95918
+   ],
+   "by": "b8",
+   "checked_by": "c8"
+  },
+  {
+   "id": "o:n5609849255",
+   "en": "Dommaripalem",
+   "at": [
+    79.59663,
+    13.95039
+   ],
+   "by": "b8",
+   "checked_by": "c8"
+  },
+  {
+   "id": "o:n13475882582",
+   "en": "Teachers Colony",
+   "te": "టీచర్స్ కాలనీ",
+   "at": [
+    79.59149,
+    13.9473
+   ],
+   "by": "b8",
+   "checked_by": "c8"
+  }
+ ],
+ "tall": [],
+ "facts": [
+  {
+   "en": "Venkatagiri sarees carry the name of the town. They are registered as a geographical indication; the certificate is dated 11 May 2011.",
+   "te": "వెంకటగిరి చీరలకు ఈ ఊరి పేరే ఉంది. వీటికి భౌగోళిక గుర్తింపు (జీఐ) ఉంది. ధ్రువపత్రం తేదీ 2011 మే 11.",
+   "as_of": "2011-05-11",
+   "kind": "official",
+   "page": 3,
+   "by": "c8",
+   "checked_by": "t1"
+  },
+  {
+   "en": "The railway station is on the branch line between Gudur and Katpadi.",
+   "te": "ఇక్కడి రైల్వే స్టేషన్ గూడూరు-కాట్పాడి బ్రాంచ్ మార్గంలో ఉంది.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 0,
+   "by": "b8",
+   "checked_by": "c8"
+  }
+ ],
+ "projects": [],
+ "tour": [
+  {
+   "title": {
+    "en": "Town of the Venkatagiri saree",
+    "te": "వెంకటగిరి చీరల ఊరు"
+   },
+   "text": {
+    "en": "The saree woven here carries the name of the town and is registered as a geographical indication. Can you follow the main road through the middle?",
+    "te": "ఇక్కడ నేసే చీరకు ఊరి పేరే ఉంది. దానికి భౌగోళిక గుర్తింపు కూడా ఉంది. ఊరి మధ్యలోంచి వెళ్లే మెయిన్ రోడ్డును గుర్తుపట్టగలరా?"
+   },
+   "at": [
+    79.5809,
+    13.9585
+   ],
+   "zoom": 14.8,
+   "pitch": 50,
+   "bearing": 0,
+   "pages": [
+    1
+   ]
+  },
+  {
+   "title": {
+    "en": "Bus stand and bridge",
+    "te": "బస్టాండ్, వంతెన"
+   },
+   "text": {
+    "en": "The state road crosses a bridge south of the centre and then passes the APSRTC bus stand. Can you find both?",
+    "te": "ఊరి నడుమ నుంచి దక్షిణంగా వచ్చే రోడ్డు వంతెన దాటి ఆర్టీసీ బస్టాండ్ పక్క నుంచి వెళ్తుంది. రెండూ కనిపిస్తున్నాయా?"
+   },
+   "at": [
+    79.5833,
+    13.9518
+   ],
+   "zoom": 16,
+   "pitch": 55,
+   "bearing": -30,
+   "pages": [
+    "src:osm"
+   ],
+   "spot": "o:n10833403781"
+  },
+  {
+   "title": {
+    "en": "The railway station",
+    "te": "రైల్వే స్టేషన్"
+   },
+   "text": {
+    "en": "The station lies about 2 km from the bus stand, on the branch line between Gudur and Katpadi.",
+    "te": "బస్టాండ్ నుంచి సుమారు 2 కి.మీ. దూరంలో స్టేషన్ ఉంది. ఇది గూడూరు-కాట్పాడి బ్రాంచ్ మార్గంలో ఉంది."
+   },
+   "at": [
+    79.6043,
+    13.9446
+   ],
+   "zoom": 15.6,
+   "pitch": 52,
+   "bearing": 20,
+   "pages": [
+    0,
+    "src:osm"
+   ],
+   "spot": "o:n1844931498"
+  },
+  {
+   "title": {
+    "en": "Telugu Ganga",
+    "te": "తెలుగు గంగ"
+   },
+   "text": {
+    "en": "North-east of the town the map names this water Telugu Ganga. Can you follow it with your eyes?",
+    "te": "ఊరికి ఈశాన్యంలో ఉన్న ఈ నీటి మార్గాన్ని మ్యాప్ తెలుగు గంగ అని చూపిస్తోంది. అది ఎటు వెళ్తుందో చూడండి."
+   },
+   "at": [
+    79.5976,
+    13.9747
+   ],
+   "zoom": 15.2,
+   "pitch": 50,
+   "bearing": 0,
+   "pages": [
+    "src:osm"
+   ],
+   "spot": "o:w325449364"
+  }
+ ],
+ "ride": {
+  "via": [
+   [
+    79.5827,
+    13.9651
+   ],
+   [
+    79.581,
+    13.962
+   ],
+   [
+    79.5808,
+    13.9591
+   ],
+   [
+    79.58,
+    13.955
+   ],
+   [
+    79.5818,
+    13.9529
+   ],
+   [
+    79.5837,
+    13.951
+   ],
+   [
+    79.5944,
+    13.9482
+   ],
+   [
+    79.6044,
+    13.9456
+   ]
+  ],
+  "say": [
+   {
+    "at": [
+     79.5827,
+     13.9651
+    ],
+    "en": "Kammapalem",
+    "te": "కమ్మపాలెం"
+   },
+   {
+    "at": [
+     79.5808,
+     13.9591
+    ],
+    "en": "State Bank of India",
+    "te": "స్టేట్ బ్యాంక్ ఆఫ్ ఇండియా"
+   },
+   {
+    "at": [
+     79.58,
+     13.9555
+    ],
+    "en": "Kasipet"
+   },
+   {
+    "at": [
+     79.5813,
+     13.9533
+    ],
+    "en": "Bridge in the town",
+    "te": "ఊరి మధ్య వంతెన"
+   },
+   {
+    "at": [
+     79.585,
+     13.9506
+    ],
+    "en": "APSRTC bus stand",
+    "te": "ఆర్టీసీ బస్టాండ్"
+   },
+   {
+    "at": [
+     79.5944,
+     13.9482
+    ],
+    "en": "Crossing with the Yerpedu road",
+    "te": "ఏర్పేడు రోడ్డు కూడలి"
+   },
+   {
+    "at": [
+     79.604,
+     13.9456
+    ],
+    "en": "Venkatagiri railway station",
+    "te": "వెంకటగిరి రైల్వే స్టేషన్"
+   }
+  ]
+ },
+ "pages": [
+  {
+   "title": "Venkatagiri",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Venkatagiri",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Venkatagiri sari",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Venkatagiri_sari",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Gudur–Katpadi branch line",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Gudur%E2%80%93Katpadi_branch_line",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "GI register, application 189: Venkatagiri Sarees",
+   "publisher": "Geographical Indications Registry, Government of India",
+   "url": "https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/189",
+   "opened": "2026-12-31"
+  }
+ ],
+ "mistakes": [],
+ "read": {
+  "tour": {
+   "by": "b8",
+   "checked_by": "c8"
+  },
+  "ride": {
+   "by": "b8",
+   "checked_by": "c8"
+  }
+ }
+}

@@ -1,0 +1,380 @@
+{
+ "places": [
+  {
+   "id": "o:n10833318522",
+   "en": "APSRTC bus stand",
+   "te": "ఆర్టీసీ బస్టాండ్",
+   "k": "bus",
+   "at": [
+    78.74444,
+    13.20204
+   ],
+   "by": "b7",
+   "checked_by": "c7"
+  },
+  {
+   "id": "o:w829070611",
+   "en": "Palamaner Hospital",
+   "te": "పలమనేరు ఆసుపత్రి",
+   "k": "health",
+   "at": [
+    78.74847,
+    13.19819
+   ],
+   "by": "b7",
+   "checked_by": "c7"
+  },
+  {
+   "id": "o:n7808878962",
+   "en": "Government Hospital, Gangavaram",
+   "te": "గంగవరం ప్రభుత్వ ఆసుపత్రి",
+   "k": "health",
+   "at": [
+    78.73195,
+    13.21785
+   ],
+   "by": "b7",
+   "checked_by": "c7"
+  },
+  {
+   "id": "o:w1486461985",
+   "en": "Government Polytechnic for Women",
+   "k": "learn",
+   "at": [
+    78.73,
+    13.20418
+   ],
+   "by": "b7",
+   "checked_by": "c7"
+  },
+  {
+   "id": "o:w1486461987",
+   "en": "APSWREIS School",
+   "k": "learn",
+   "at": [
+    78.72659,
+    13.20356
+   ],
+   "by": "b7",
+   "checked_by": "c7"
+  },
+  {
+   "id": "ov:589767f5-9d50-4c0d-aac9-5ab3785eafb5",
+   "en": "MVR Degree College",
+   "k": "learn",
+   "at": [
+    78.7403,
+    13.213
+   ],
+   "by": "b7",
+   "checked_by": "c7"
+  },
+  {
+   "id": "o:w527933634",
+   "en": "Kaundinya River",
+   "k": "water",
+   "at": [
+    78.71875,
+    13.20218
+   ],
+   "by": "c7",
+   "checked_by": "lead-b"
+  }
+ ],
+ "quarters": [
+  {
+   "id": "o:n5130998900",
+   "en": "Gangavaram",
+   "te": "గంగవరం",
+   "at": [
+    78.73817,
+    13.21938
+   ],
+   "by": "b7",
+   "checked_by": "c7"
+  },
+  {
+   "id": "o:n5884490681",
+   "en": "Gunturu",
+   "at": [
+    78.76219,
+    13.1978
+   ],
+   "by": "b7",
+   "checked_by": "c7"
+  },
+  {
+   "id": "o:n5884490680",
+   "en": "Gobbilikottur",
+   "at": [
+    78.75905,
+    13.19272
+   ],
+   "by": "b7",
+   "checked_by": "c7"
+  },
+  {
+   "id": "o:n5884490809",
+   "en": "Nallagantlapalle",
+   "at": [
+    78.72853,
+    13.19675
+   ],
+   "by": "b7",
+   "checked_by": "c7"
+  },
+  {
+   "id": "o:n5884490812",
+   "en": "Bommadaddi",
+   "at": [
+    78.72985,
+    13.19346
+   ],
+   "by": "b7",
+   "checked_by": "c7"
+  },
+  {
+   "id": "o:n5130998902",
+   "en": "Ratlagunta",
+   "at": [
+    78.74579,
+    13.21734
+   ],
+   "by": "b7",
+   "checked_by": "c7"
+  }
+ ],
+ "tall": [],
+ "facts": [
+  {
+   "en": "Palamaner lies at an average height of 683 metres, near the borders of Karnataka and Tamil Nadu.",
+   "te": "పలమనేరు సగటున 683 మీటర్ల ఎత్తులో, కర్ణాటక, తమిళనాడు సరిహద్దులకు దగ్గరగా ఉంది.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 0,
+   "by": "b7",
+   "checked_by": "c7"
+  },
+  {
+   "en": "Potters here make terracotta: pots, vessels, elephants and horses. In 2017 they were selling them along the highways.",
+   "te": "ఇక్కడి కుమ్మరులు టెర్రకోట వస్తువులు చేస్తారు: కుండలు, పాత్రలు, ఏనుగులు, గుర్రాలు. 2017లో వాటిని హైవేల పక్కన అమ్మేవారు.",
+   "as_of": "2017",
+   "kind": "reported",
+   "page": 1,
+   "by": "b7",
+   "checked_by": "c7"
+  },
+  {
+   "en": "In July 2017 the foundation stone of a common workshop centre for terracotta was laid at Palamaner; its cost was given as Rs 2 crore.",
+   "te": "2017 జులైలో పలమనేరులో టెర్రకోట కళాకారుల ఉమ్మడి కేంద్రానికి శంకుస్థాపన జరిగింది; ఖర్చు రూ.2 కోట్లని చెప్పారు.",
+   "as_of": "2017",
+   "kind": "reported",
+   "page": 1,
+   "by": "b7",
+   "checked_by": "c7"
+  },
+  {
+   "en": "Two waterfalls of the Koundinya wildlife sanctuary can be reached from Palamaner: Kalyana Revu, 10 km away, and Kaigal, 28 km away.",
+   "te": "కౌండిన్య అభయారణ్యంలోని రెండు జలపాతాలకు పలమనేరు నుంచి వెళ్లొచ్చు: కల్యాణ రేవు 10 కి.మీ., కైగల్ 28 కి.మీ. దూరం.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 2,
+   "by": "b7",
+   "checked_by": "c7"
+  }
+ ],
+ "projects": [],
+ "tour": [
+  {
+   "title": {
+    "en": "High up, near two borders",
+    "te": "ఎత్తున, రెండు సరిహద్దుల దగ్గర"
+   },
+   "text": {
+    "en": "Palamaner lies at about 683 metres, near Karnataka and Tamil Nadu. A bypass now leads around the town. Can you follow it with your eye?",
+    "te": "పలమనేరు సుమారు 683 మీటర్ల ఎత్తులో, కర్ణాటక, తమిళనాడు దగ్గర ఉంది. ఊరి చుట్టూ బైపాస్ ఉంది. అది ఎటు వెళ్తుందో చూడగలరా?"
+   },
+   "at": [
+    78.745,
+    13.206
+   ],
+   "zoom": 13.6,
+   "pitch": 46,
+   "bearing": 0,
+   "pages": [
+    0,
+    "src:osm"
+   ]
+  },
+  {
+   "title": {
+    "en": "On the Old Madras Road",
+    "te": "పాత మద్రాసు రోడ్డుపై"
+   },
+   "text": {
+    "en": "The bus stand is in the middle of the town, close to the Old Madras Road. Which roads lead away from here?",
+    "te": "బస్టాండ్ ఊరి మధ్యలో, పాత మద్రాసు రోడ్డు దగ్గర ఉంది. ఇక్కడి నుంచి ఏయే రోడ్లు వెళ్తున్నాయో చూడండి."
+   },
+   "at": [
+    78.74444,
+    13.2016
+   ],
+   "zoom": 16.2,
+   "pitch": 55,
+   "bearing": 20,
+   "pages": [
+    "src:osm"
+   ],
+   "spot": "o:n10833318522"
+  },
+  {
+   "title": {
+    "en": "Learning at the western edge",
+    "te": "పడమటి అంచున చదువులు"
+   },
+   "text": {
+    "en": "The polytechnic for women and a residential school are neighbours at the western edge of the town. Can you find their grounds?",
+    "te": "మహిళల పాలిటెక్నిక్, ఒక గురుకుల పాఠశాల ఊరి పడమటి అంచున పక్కపక్కనే ఉన్నాయి. వాటి ఆవరణలు కనిపిస్తున్నాయా?"
+   },
+   "at": [
+    78.7285,
+    13.2039
+   ],
+   "zoom": 15.9,
+   "pitch": 54,
+   "bearing": -20,
+   "pages": [
+    "src:osm"
+   ],
+   "spot": "o:w1486461985"
+  },
+  {
+   "title": {
+    "en": "Gangavaram and the crossing",
+    "te": "గంగవరం, కూడలి"
+   },
+   "text": {
+    "en": "North-west of Palamaner, at Gangavaram, the bypass meets the highway from Krishnagiri to Anantapur. Can you trace the two roads?",
+    "te": "పలమనేరుకు వాయవ్యాన, గంగవరం దగ్గర బైపాస్, కృష్ణగిరి–అనంతపురం హైవే కలుస్తాయి. ఆ రెండు రోడ్లు గుర్తుపట్టగలరా?"
+   },
+   "at": [
+    78.7345,
+    13.2205
+   ],
+   "zoom": 15.2,
+   "pitch": 50,
+   "bearing": 0,
+   "pages": [
+    "src:osm"
+   ]
+  }
+ ],
+ "ride": {
+  "via": [
+   [
+    78.7236,
+    13.2
+   ],
+   [
+    78.7308,
+    13.2022
+   ],
+   [
+    78.7373,
+    13.2032
+   ],
+   [
+    78.7434,
+    13.201
+   ],
+   [
+    78.744,
+    13.2008
+   ],
+   [
+    78.7573,
+    13.2023
+   ]
+  ],
+  "say": [
+   {
+    "at": [
+     78.7236,
+     13.2
+    ],
+    "en": "Old Madras Road",
+    "te": "పాత మద్రాసు రోడ్డు"
+   },
+   {
+    "at": [
+     78.7295,
+     13.202
+    ],
+    "en": "Government Polytechnic for Women"
+   },
+   {
+    "at": [
+     78.7373,
+     13.2032
+    ],
+    "en": "Towards the centre",
+    "te": "ఊరి మధ్యకు"
+   },
+   {
+    "at": [
+     78.744,
+     13.2009
+    ],
+    "en": "APSRTC bus stand",
+    "te": "ఆర్టీసీ బస్టాండ్"
+   },
+   {
+    "at": [
+     78.7485,
+     13.2012
+    ],
+    "en": "Palamaner Hospital",
+    "te": "పలమనేరు ఆసుపత్రి"
+   },
+   {
+    "at": [
+     78.7573,
+     13.2023
+    ],
+    "en": "The eastern side of the town",
+    "te": "ఊరి తూర్పు వైపు"
+   }
+  ]
+ },
+ "pages": [
+  {
+   "title": "Palamaner",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Palamaner",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Terracotta crafts centre to come up in Palamaner, says Minister",
+   "publisher": "The Hans India",
+   "url": "https://www.thehansindia.com/posts/index/Andhra-Pradesh/2017-07-17/Terracotta-crafts-centre-to-come-up-in-Palamaner-says-Minister/312781",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Koundinya Wildlife Sanctuary",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Koundinya_Wildlife_Sanctuary",
+   "opened": "2026-12-31"
+  }
+ ],
+ "mistakes": [],
+ "read": {
+  "tour": {
+   "by": "b7",
+   "checked_by": "c7"
+  },
+  "ride": {
+   "by": "b7",
+   "checked_by": "c7"
+  }
+ }
+}

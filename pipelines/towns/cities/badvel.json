@@ -1,0 +1,351 @@
+{
+ "places": [
+  {
+   "id": "o:n10833342544",
+   "en": "APSRTC bus station",
+   "te": "బద్వేలు ఆర్టీసీ బస్ స్టేషన్",
+   "k": "bus",
+   "at": [
+    79.06098,
+    14.73633
+   ],
+   "by": "b3",
+   "checked_by": "c3"
+  },
+  {
+   "id": "o:n7113914051",
+   "en": "Government Hospital",
+   "te": "బద్వేలు ప్రభుత్వ ఆసుపత్రి",
+   "k": "health",
+   "at": [
+    79.05796,
+    14.73374
+   ],
+   "by": "b3",
+   "checked_by": "c3"
+  },
+  {
+   "id": "ov:b88b734b-891a-483b-946a-8c5ba09fe3d7",
+   "en": "SBVR Degree College",
+   "k": "learn",
+   "at": [
+    79.0525,
+    14.7352
+   ],
+   "by": "c3",
+   "checked_by": "t1"
+  },
+  {
+   "id": "ov:6ec96643-4980-4d76-bc74-8d0ebfd1e787",
+   "en": "Our Lady of Fatima Shrine",
+   "k": "worship",
+   "at": [
+    79.06389,
+    14.73977
+   ],
+   "by": "d1",
+   "checked_by": "t1"
+  },
+  {
+   "id": "l:badvel-ambedkar",
+   "en": "Ambedkar statue",
+   "te": "అంబేడ్కర్ విగ్రహం",
+   "k": "sight",
+   "at": [
+    79.063489,
+    14.739875
+   ],
+   "by": "landmarks2",
+   "checked_by": "lead-b"
+  }
+ ],
+ "quarters": [
+  {
+   "id": "o:n13190072864",
+   "en": "Gandhi Nagar",
+   "at": [
+    79.05731,
+    14.73102
+   ],
+   "by": "b3",
+   "checked_by": "c3"
+  },
+  {
+   "id": "o:n13190072863",
+   "en": "Sriram Nagar",
+   "te": "శ్రీరాంనగర్",
+   "at": [
+    79.05185,
+    14.73023
+   ],
+   "by": "b3",
+   "checked_by": "c3"
+  },
+  {
+   "id": "o:n13190072879",
+   "en": "Sivanagar",
+   "at": [
+    79.06291,
+    14.73604
+   ],
+   "by": "b3",
+   "checked_by": "c3"
+  },
+  {
+   "id": "o:n13190072878",
+   "en": "Sumitra Nagar",
+   "at": [
+    79.06146,
+    14.73474
+   ],
+   "by": "b3",
+   "checked_by": "c3"
+  },
+  {
+   "id": "o:n13190072880",
+   "en": "Chinthaputhayapalli",
+   "at": [
+    79.07421,
+    14.73826
+   ],
+   "by": "b3",
+   "checked_by": "c3"
+  },
+  {
+   "id": "o:n5941188840",
+   "en": "Guntapalle",
+   "te": "గుంతపల్లె",
+   "at": [
+    79.04497,
+    14.73328
+   ],
+   "by": "b3",
+   "checked_by": "c3"
+  }
+ ],
+ "tall": [],
+ "facts": [
+  {
+   "en": "By one account Badvel began as the village Bhadrapalle, where three streams meet; a large tank was built there.",
+   "te": "ఒక కథనం ప్రకారం, మూడు వాగులు కలిసే చోట ఉన్న భద్రపల్లె అనే ఊరే బద్వేలుగా మారింది. అక్కడ ఒక పెద్ద చెరువు కూడా కట్టారు.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 0,
+   "by": "b3",
+   "checked_by": "c3"
+  },
+  {
+   "en": "Badvel has been the headquarters of a revenue division since 2021.",
+   "te": "2021 నుంచి బద్వేలు ఒక రెవెన్యూ డివిజన్‌కు కేంద్రంగా ఉంది.",
+   "as_of": "2021",
+   "kind": "reported",
+   "page": 1,
+   "by": "b3",
+   "checked_by": "c3"
+  },
+  {
+   "en": "A factory for wood panels opened at Badvel in December 2023.",
+   "te": "బద్వేలులో 2023 డిసెంబరులో చెక్క ప్యానెళ్ల ఫ్యాక్టరీ ప్రారంభమైంది.",
+   "as_of": "2023",
+   "kind": "reported",
+   "page": 2,
+   "by": "b3",
+   "checked_by": "c3"
+  }
+ ],
+ "projects": [],
+ "tour": [
+  {
+   "title": {
+    "en": "Badvel from above",
+    "te": "పై నుంచి బద్వేలు"
+   },
+   "text": {
+    "en": "The town belongs to two mandals, Badvel and Gopavaram. Can you see how the houses follow the main roads?",
+    "te": "ఈ ఊరు బద్వేలు, గోపవరం అనే రెండు మండలాల్లో ఉంది. రోడ్ల వెంబడి ఇళ్లు ఎలా పెరిగాయో చూడండి."
+   },
+   "at": [
+    79.061,
+    14.7415
+   ],
+   "zoom": 13.8,
+   "pitch": 46,
+   "bearing": 0,
+   "pages": [
+    3,
+    "src:osm"
+   ]
+  },
+  {
+   "title": {
+    "en": "The main crossing",
+    "te": "ప్రధాన కూడలి"
+   },
+   "text": {
+    "en": "Here the road from Kadapa to Porumamilla meets Badvel's main road. Can you find where the four ways come together?",
+    "te": "కడప-పోరుమామిళ్ల రోడ్డు, బద్వేలు మెయిన్ రోడ్డు ఇక్కడే కలుస్తాయి. నాలుగు దారులు కలిసే చోటు కనిపిస్తోందా?"
+   },
+   "at": [
+    79.0615,
+    14.7396
+   ],
+   "zoom": 16,
+   "pitch": 55,
+   "bearing": 0,
+   "pages": [
+    "src:osm"
+   ]
+  },
+  {
+   "title": {
+    "en": "Bus station and hospital",
+    "te": "బస్ స్టేషన్, ఆసుపత్రి"
+   },
+   "text": {
+    "en": "The APSRTC bus station stands on the Kadapa road. The Government Hospital is a few hundred metres to the south-west.",
+    "te": "ఆర్టీసీ బస్ స్టేషన్ కడప రోడ్డు మీద ఉంది. ప్రభుత్వ ఆసుపత్రి అక్కడి నుంచి నైరుతి దిక్కున కొన్ని వందల మీటర్ల దూరంలోనే ఉంది."
+   },
+   "at": [
+    79.0596,
+    14.735
+   ],
+   "zoom": 16.2,
+   "pitch": 55,
+   "bearing": 0,
+   "pages": [
+    "src:osm"
+   ],
+   "spot": "o:n10833342544"
+  },
+  {
+   "title": {
+    "en": "The road around the town",
+    "te": "ఊరి చుట్టూ రోడ్డు"
+   },
+   "text": {
+    "en": "Highway NH-67 curves around the town in the north. Can you find the bridges where it passes over other roads?",
+    "te": "జాతీయ రహదారి 67 ఊరికి ఉత్తరం వైపు నుంచి వంపు తిరిగి వెళ్తుంది. దాని వంతెనలు ఎక్కడ ఉన్నాయో కనిపెట్టగలరా?"
+   },
+   "at": [
+    79.0665,
+    14.7535
+   ],
+   "zoom": 15.2,
+   "pitch": 52,
+   "bearing": 10,
+   "pages": [
+    "src:osm"
+   ]
+  }
+ ],
+ "ride": {
+  "via": [
+   [
+    79.0598,
+    14.7299
+   ],
+   [
+    79.0597,
+    14.731
+   ],
+   [
+    79.062,
+    14.7413
+   ],
+   [
+    79.064,
+    14.7481
+   ],
+   [
+    79.0676,
+    14.7535
+   ]
+  ],
+  "say": [
+   {
+    "at": [
+     79.0598,
+     14.7302
+    ],
+    "en": "Gandhi Nagar"
+   },
+   {
+    "at": [
+     79.0602,
+     14.7336
+    ],
+    "en": "Government Hospital",
+    "te": "ప్రభుత్వ ఆసుపత్రి"
+   },
+   {
+    "at": [
+     79.0609,
+     14.7366
+    ],
+    "en": "APSRTC bus station",
+    "te": "ఆర్టీసీ బస్ స్టేషన్"
+   },
+   {
+    "at": [
+     79.0615,
+     14.7396
+    ],
+    "en": "The main crossing",
+    "te": "ప్రధాన కూడలి"
+   },
+   {
+    "at": [
+     79.0635,
+     14.7465
+    ],
+    "en": "Road to Porumamilla",
+    "te": "పోరుమామిళ్ల రోడ్డు"
+   },
+   {
+    "at": [
+     79.0675,
+     14.7533
+    ],
+    "en": "NH-67 bypass",
+    "te": "జాతీయ రహదారి 67 బైపాస్"
+   }
+  ]
+ },
+ "pages": [
+  {
+   "title": "Badvel (Telugu)",
+   "publisher": "Wikimedia contributors",
+   "url": "https://te.wikipedia.org/wiki/%E0%B0%AC%E0%B0%A6%E0%B1%8D%E0%B0%B5%E0%B1%87%E0%B0%B2%E0%B1%81",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Badvel revenue division",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Badvel_revenue_division",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "CenturyPly's largest plant inaugurated in Andhra Pradesh",
+   "publisher": "The Siasat Daily",
+   "url": "https://www.siasat.com/centuryplys-largest-plant-inaugurated-in-andhra-pradesh-2940362",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Badvel",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Badvel",
+   "opened": "2026-12-31"
+  }
+ ],
+ "mistakes": [],
+ "read": {
+  "tour": {
+   "by": "b3",
+   "checked_by": "c3"
+  },
+  "ride": {
+   "by": "b3",
+   "checked_by": "c3"
+  }
+ }
+}

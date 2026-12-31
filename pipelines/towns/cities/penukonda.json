@@ -1,0 +1,340 @@
+{
+ "places": [
+  {
+   "id": "o:n12483070267",
+   "en": "Penukonda Fort",
+   "te": "పెనుకొండ కోట",
+   "k": "sight",
+   "at": [
+    77.58345,
+    14.07045
+   ],
+   "by": "b5",
+   "checked_by": "c5"
+  },
+  {
+   "id": "o:n389475369",
+   "en": "Penukonda Junction",
+   "te": "పెనుకొండ జంక్షన్",
+   "k": "rail",
+   "at": [
+    77.59458,
+    14.10007
+   ],
+   "by": "b5",
+   "checked_by": "c5"
+  },
+  {
+   "id": "o:n10833319921",
+   "en": "APSRTC bus stand",
+   "te": "పెనుకొండ ఆర్టీసీ బస్టాండ్",
+   "k": "bus",
+   "at": [
+    77.59896,
+    14.08237
+   ],
+   "by": "b5",
+   "checked_by": "c5"
+  },
+  {
+   "id": "o:n12708118012",
+   "en": "Sri Kaleshwar Ashram",
+   "k": "worship",
+   "at": [
+    77.59443,
+    14.07825
+   ],
+   "by": "b5",
+   "checked_by": "c5"
+  },
+  {
+   "id": "o:n7113926820",
+   "en": "Community Health Centre",
+   "te": "పెనుకొండ సామాజిక ఆరోగ్య కేంద్రం",
+   "k": "health",
+   "at": [
+    77.59654,
+    14.08859
+   ],
+   "by": "lead-b",
+   "checked_by": "t1"
+  },
+  {
+   "id": "ov:981817ee-4caa-43f4-97f0-eb7fd0aa8e60",
+   "en": "Baba Fakhruddin Dargah",
+   "k": "worship",
+   "at": [
+    77.60043,
+    14.08337
+   ],
+   "by": "d1",
+   "checked_by": "t1"
+  },
+  {
+   "id": "ov:eab6f97b-6d74-46c7-b0c1-08e8eb304712",
+   "en": "Penukonda Lake",
+   "k": "water",
+   "at": [
+    77.5924,
+    14.0754
+   ],
+   "by": "d1",
+   "checked_by": "t1"
+  }
+ ],
+ "quarters": [
+  {
+   "id": "o:n5489232699",
+   "en": "Boyapalem",
+   "at": [
+    77.60187,
+    14.08755
+   ],
+   "by": "b5",
+   "checked_by": "c5"
+  }
+ ],
+ "tall": [],
+ "facts": [
+  {
+   "en": "After the Battle of Talikota in 1565, Penukonda was for a time the capital of the Vijayanagara empire.",
+   "te": "1565 తళ్ళికోట యుద్ధం తర్వాత పెనుకొండ కొంతకాలం విజయనగర సామ్రాజ్యానికి రాజధానిగా ఉంది.",
+   "as_of": "1565",
+   "kind": "reported",
+   "page": 5,
+   "by": "b5",
+   "checked_by": "t1"
+  },
+  {
+   "en": "The Gagan Mahal was the summer palace of the Vijayanagara rulers.",
+   "te": "గగన్ మహల్ విజయనగర పాలకుల వేసవి విడిది.",
+   "as_of": "2021",
+   "kind": "reported",
+   "page": 1,
+   "by": "b5",
+   "checked_by": "c5"
+  },
+  {
+   "en": "The car maker Kia has its Indian headquarters and a factory of 536 acres at Penukonda. Kia India was set up in 2017.",
+   "te": "కార్ల సంస్థ కియా భారత ప్రధాన కార్యాలయం, 536 ఎకరాల ఫ్యాక్టరీ పెనుకొండలో ఉన్నాయి. కియా ఇండియా 2017లో ఏర్పాటైంది.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 3,
+   "by": "b5",
+   "checked_by": "c5"
+  },
+  {
+   "en": "A tar road up the Penukonda hill was made in 2012.",
+   "te": "పెనుకొండ కొండ పైకి 2012లో తారు రోడ్డు వేశారు.",
+   "as_of": "2012",
+   "kind": "reported",
+   "page": 0,
+   "by": "b5",
+   "checked_by": "c5"
+  }
+ ],
+ "projects": [],
+ "tour": [
+  {
+   "title": {
+    "en": "Capital for a time",
+    "te": "కొంతకాలం రాజధాని"
+   },
+   "text": {
+    "en": "Did you know that this was once a capital? After the Battle of Talikota in 1565, Penukonda was for a time the seat of the Vijayanagara empire. The fort stands at the marked point.",
+    "te": "ఈ ఊరు ఒకప్పుడు రాజధాని అని తెలుసా? 1565 తళ్ళికోట యుద్ధం తర్వాత కొంతకాలం విజయనగర సామ్రాజ్యానికి పెనుకొండే రాజధాని. గుర్తు ఉన్న చోటే కోట ఉంది."
+   },
+   "at": [
+    77.58345,
+    14.07045
+   ],
+   "zoom": 14.6,
+   "pitch": 58,
+   "bearing": -30,
+   "spot": "o:n12483070267",
+   "pages": [
+    5,
+    "src:osm"
+   ]
+  },
+  {
+   "title": {
+    "en": "The road up the hill",
+    "te": "కొండ పైకి రోడ్డు"
+   },
+   "text": {
+    "en": "Can you follow the bends of the Fort Road? The tar road up the hill was made in 2012.",
+    "te": "కోట రోడ్డు మలుపులు చూడగలరా? కొండ పైకి ఈ తారు రోడ్డు 2012లో వేశారు."
+   },
+   "at": [
+    77.5915,
+    14.0705
+   ],
+   "zoom": 14.6,
+   "pitch": 58,
+   "bearing": -60,
+   "pages": [
+    0,
+    "src:osm"
+   ]
+  },
+  {
+   "title": {
+    "en": "The junction",
+    "te": "రైల్వే జంక్షన్"
+   },
+   "text": {
+    "en": "The station lies north of the town. The line from Puttaparthi and the line from Dharmavaram meet here.",
+    "te": "రైల్వే స్టేషన్ ఊరికి ఉత్తరాన ఉంది. పుట్టపర్తి నుంచి, ధర్మవరం నుంచి వచ్చే మార్గాలు ఇక్కడ కలుస్తాయి."
+   },
+   "at": [
+    77.59458,
+    14.10007
+   ],
+   "zoom": 15.2,
+   "pitch": 50,
+   "bearing": 0,
+   "spot": "o:n389475369",
+   "pages": [
+    2,
+    4,
+    "src:osm"
+   ]
+  },
+  {
+   "title": {
+    "en": "Beside the highway",
+    "te": "హైవే పక్కన"
+   },
+   "text": {
+    "en": "The road between Bengaluru and Hyderabad passes east of the town. Can you find where the town road leaves it?",
+    "te": "బెంగళూరు–హైదరాబాద్ హైవే ఊరికి తూర్పున వెళ్తుంది. అక్కడి నుంచి ఊళ్లోకి వచ్చే రోడ్డు ఎక్కడ మొదలవుతుందో కనిపిస్తోందా?"
+   },
+   "at": [
+    77.6056,
+    14.0725
+   ],
+   "zoom": 15.6,
+   "pitch": 50,
+   "bearing": 0,
+   "pages": [
+    "src:osm"
+   ]
+  }
+ ],
+ "ride": {
+  "via": [
+   [
+    77.5983,
+    14.101
+   ],
+   [
+    77.5961,
+    14.0891
+   ],
+   [
+    77.5973,
+    14.0844
+   ],
+   [
+    77.6005,
+    14.0784
+   ],
+   [
+    77.6054,
+    14.0716
+   ]
+  ],
+  "say": [
+   {
+    "at": [
+     77.5975,
+     14.0995
+    ],
+    "en": "Penukonda Junction lies to the west",
+    "te": "పడమర వైపు పెనుకొండ జంక్షన్"
+   },
+   {
+    "at": [
+     77.5961,
+     14.0891
+    ],
+    "en": "Into the town",
+    "te": "ఊళ్లోకి"
+   },
+   {
+    "at": [
+     77.59896,
+     14.08237
+    ],
+    "en": "Bus stand",
+    "te": "బస్టాండ్"
+   },
+   {
+    "at": [
+     77.6007,
+     14.0778
+    ],
+    "en": "Fort Road turns off here",
+    "te": "కోట రోడ్డు మలుపు"
+   },
+   {
+    "at": [
+     77.6054,
+     14.0716
+    ],
+    "en": "Towards the highway",
+    "te": "హైవే వైపు"
+   }
+  ]
+ },
+ "pages": [
+  {
+   "title": "పెనుకొండ",
+   "publisher": "Wikimedia contributors",
+   "url": "https://te.wikipedia.org/wiki/పెనుకొండ",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Pondering over Penukonda",
+   "publisher": "Deccan Herald",
+   "url": "https://www.deccanherald.com/features/pondering-over-penukonda-1056869.html",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Penukonda Junction railway station",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Penukonda_Junction_railway_station",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Kia India",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Kia_India",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Dharmavaram Junction railway station",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Dharmavaram_Junction_railway_station",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Vijayanagara Empire",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Vijayanagara_Empire",
+   "opened": "2026-12-31"
+  }
+ ],
+ "mistakes": [],
+ "read": {
+  "ride": {
+   "by": "b5",
+   "checked_by": "c5"
+  },
+  "tour": {
+   "by": "b5",
+   "checked_by": "t1"
+  }
+ }
+}

@@ -1,0 +1,310 @@
+{
+ "places": [
+  {
+   "id": "l:madakasira-fort",
+   "en": "Madakasira Hill Fort",
+   "te": "మడకశిర కోట",
+   "k": "sight",
+   "at": [
+    77.26866,
+    13.94401
+   ],
+   "by": "b5",
+   "checked_by": "c5"
+  },
+  {
+   "id": "o:n10833345559",
+   "en": "APSRTC bus stand",
+   "te": "మడకశిర ఆర్టీసీ బస్టాండ్",
+   "k": "bus",
+   "at": [
+    77.27725,
+    13.94465
+   ],
+   "by": "b5",
+   "checked_by": "c5"
+  },
+  {
+   "id": "o:n13503248843",
+   "en": "Madakasira X Roads bus stop",
+   "te": "మడకశిర క్రాస్ రోడ్స్ బస్ స్టాప్",
+   "k": "circle",
+   "at": [
+    77.27624,
+    13.94154
+   ],
+   "by": "b5",
+   "checked_by": "c5"
+  },
+  {
+   "id": "o:n11966785038",
+   "en": "SNK AH Polytechnic College",
+   "k": "learn",
+   "at": [
+    77.26261,
+    13.92106
+   ],
+   "by": "b5",
+   "checked_by": "c5"
+  },
+  {
+   "id": "o:n7113926668",
+   "en": "Community Health Centre",
+   "te": "మడకశిర సామాజిక ఆరోగ్య కేంద్రం",
+   "k": "health",
+   "at": [
+    77.26493,
+    13.94105
+   ],
+   "by": "lead-b",
+   "checked_by": "t1"
+  }
+ ],
+ "quarters": [
+  {
+   "id": "o:n5474944061",
+   "en": "Vaddarapalem",
+   "at": [
+    77.26948,
+    13.93182
+   ],
+   "by": "b5",
+   "checked_by": "c5"
+  },
+  {
+   "id": "o:n5474944062",
+   "en": "Chipaloti",
+   "at": [
+    77.28265,
+    13.93716
+   ],
+   "by": "b5",
+   "checked_by": "c5"
+  },
+  {
+   "id": "o:n5474944063",
+   "en": "Chautipalli",
+   "at": [
+    77.28641,
+    13.94259
+   ],
+   "by": "b5",
+   "checked_by": "c5"
+  }
+ ],
+ "tall": [],
+ "facts": [
+  {
+   "en": "The Madakasira hill fort is a protected monument of national importance.",
+   "te": "మడకశిర కొండ కోట జాతీయ ప్రాముఖ్యత ఉన్న రక్షిత కట్టడం.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 0,
+   "by": "b5",
+   "checked_by": "c5"
+  },
+  {
+   "en": "The fort has seven gates, caves, temples and a well. Its other name is Simhagiri.",
+   "te": "కోటకు ఏడు ద్వారాలు ఉన్నాయి. గుహలు, ఆలయాలు, బావి కూడా ఉన్నాయి. దీనికి సింహగిరి అనే మరో పేరు ఉంది.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 0,
+   "by": "b5",
+   "checked_by": "c5"
+  },
+  {
+   "en": "Hyder Ali of Mysore took the fort in 1762 after a siege of 4 days.",
+   "te": "మైసూరు పాలకుడు హైదర్ అలీ 1762లో 4 రోజుల ముట్టడి తర్వాత ఈ కోటను స్వాధీనం చేసుకున్నాడు.",
+   "as_of": "1762",
+   "kind": "reported",
+   "page": 0,
+   "by": "b5",
+   "checked_by": "c5"
+  }
+ ],
+ "projects": [],
+ "tour": [
+  {
+   "title": {
+    "en": "The fort above the town",
+    "te": "ఊరి పైన కోట"
+   },
+   "text": {
+    "en": "Can you see the hill beside the town? The Madakasira fort stands on it. It has seven gates.",
+    "te": "ఊరి పక్కన కొండ కనిపిస్తోందా? దానిపైనే మడకశిర కోట ఉంది. కోటకు ఏడు ద్వారాలు ఉన్నాయి."
+   },
+   "at": [
+    77.26866,
+    13.94401
+   ],
+   "zoom": 15.2,
+   "pitch": 58,
+   "bearing": 0,
+   "spot": "l:madakasira-fort",
+   "pages": [
+    0
+   ]
+  },
+  {
+   "title": {
+    "en": "Why Simhagiri?",
+    "te": "సింహగిరి ఎందుకు?"
+   },
+   "text": {
+    "en": "The hill is also called Simhagiri, the lion hill. From one side it is said to look like a lion. Can you find that side?",
+    "te": "ఈ కొండకు సింహగిరి అనే పేరు కూడా ఉంది. ఒక వైపు నుంచి సింహంలా కనిపిస్తుందట. ఆ వైపు ఏదో కనిపెట్టగలరా?"
+   },
+   "at": [
+    77.2687,
+    13.9425
+   ],
+   "zoom": 14.6,
+   "pitch": 58,
+   "bearing": 120,
+   "spot": "l:madakasira-fort",
+   "pages": [
+    0,
+    1
+   ]
+  },
+  {
+   "title": {
+    "en": "The cross roads",
+    "te": "క్రాస్ రోడ్స్"
+   },
+   "text": {
+    "en": "Roads from Penukonda and Kalyandurg meet at this bus stop. The road to Amarapuram begins a short way to the south-west. Which one would you take?",
+    "te": "పెనుకొండ, కళ్యాణదుర్గం రోడ్లు ఈ బస్ స్టాప్ దగ్గర కలుస్తాయి. కొంచెం నైరుతి వైపు అమరాపురం రోడ్డు మొదలవుతుంది. మీరు ఏ దారిలో వెళ్తారు?"
+   },
+   "at": [
+    77.27624,
+    13.94154
+   ],
+   "zoom": 16,
+   "pitch": 50,
+   "bearing": 0,
+   "spot": "o:n13503248843",
+   "pages": [
+    "src:osm"
+   ]
+  },
+  {
+   "title": {
+    "en": "The highway outside",
+    "te": "ఊరి బయట హైవే"
+   },
+   "text": {
+    "en": "Highway NH544E does not go through the middle of the town. It passes on the south-east side.",
+    "te": "ఎన్‌హెచ్544ఈ హైవే ఊరి మధ్య నుంచి వెళ్లదు. ఆగ్నేయం వైపు నుంచి సాగుతుంది."
+   },
+   "at": [
+    77.2775,
+    13.9335
+   ],
+   "zoom": 14.6,
+   "pitch": 50,
+   "bearing": 0,
+   "pages": [
+    "src:osm"
+   ]
+  }
+ ],
+ "ride": {
+  "via": [
+   [
+    77.2616,
+    13.919
+   ],
+   [
+    77.2648,
+    13.9249
+   ],
+   [
+    77.271,
+    13.9319
+   ],
+   [
+    77.2733,
+    13.9391
+   ],
+   [
+    77.2752,
+    13.9407
+   ],
+   [
+    77.2763,
+    13.9418
+   ],
+   [
+    77.2769,
+    13.9439
+   ]
+  ],
+  "say": [
+   {
+    "at": [
+     77.26261,
+     13.92106
+    ],
+    "en": "Polytechnic College",
+    "te": "పాలిటెక్నిక్ కళాశాల"
+   },
+   {
+    "at": [
+     77.2678,
+     13.928
+    ],
+    "en": "Madakasira Main Road",
+    "te": "మడకశిర మెయిన్ రోడ్డు"
+   },
+   {
+    "at": [
+     77.26948,
+     13.93182
+    ],
+    "en": "Vaddarapalem"
+   },
+   {
+    "at": [
+     77.2733,
+     13.9385
+    ],
+    "en": "Fort hill to the north-west",
+    "te": "వాయవ్యం వైపు కోట ఉన్న కొండ"
+   },
+   {
+    "at": [
+     77.27725,
+     13.94465
+    ],
+    "en": "Bus stand",
+    "te": "బస్టాండ్"
+   }
+  ]
+ },
+ "pages": [
+  {
+   "title": "Madakasira Fort",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Madakasira_Fort",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Madakasira",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Madakasira",
+   "opened": "2026-12-31"
+  }
+ ],
+ "mistakes": [],
+ "read": {
+  "ride": {
+   "by": "b5",
+   "checked_by": "c5"
+  },
+  "tour": {
+   "by": "b5",
+   "checked_by": "c5"
+  }
+ }
+}

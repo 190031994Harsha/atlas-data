@@ -1,0 +1,478 @@
+{
+ "places": [
+  {
+   "id": "l:kadiri-narasimha",
+   "en": "Sri Kadiri Lakshmi Narasimha Swamy Temple",
+   "te": "కదిరి లక్ష్మీ నరసింహ స్వామి ఆలయం",
+   "k": "worship",
+   "at": [
+    78.15528,
+    14.10959
+   ],
+   "by": "c5",
+   "checked_by": "t1"
+  },
+  {
+   "id": "o:r5503206",
+   "en": "Koneru (temple tank)",
+   "te": "కోనేరు",
+   "k": "water",
+   "at": [
+    78.15376,
+    14.10943
+   ],
+   "by": "b5",
+   "checked_by": "c5"
+  },
+  {
+   "id": "o:n735126605",
+   "en": "Kadiri railway station",
+   "te": "కదిరి రైల్వే స్టేషన్",
+   "k": "rail",
+   "at": [
+    78.1654,
+    14.11461
+   ],
+   "by": "b5",
+   "checked_by": "c5"
+  },
+  {
+   "id": "o:n11782419860",
+   "en": "APSRTC bus stand",
+   "te": "కదిరి ఆర్టీసీ బస్టాండ్",
+   "k": "bus",
+   "at": [
+    78.16112,
+    14.11564
+   ],
+   "by": "b5",
+   "checked_by": "c5"
+  },
+  {
+   "id": "o:n2418717505",
+   "en": "Vemareddy Circle",
+   "k": "circle",
+   "at": [
+    78.15634,
+    14.11751
+   ],
+   "by": "b5",
+   "checked_by": "c5"
+  },
+  {
+   "id": "o:n7113926753",
+   "en": "Government Hospital",
+   "te": "కదిరి ప్రభుత్వ ఆసుపత్రి",
+   "k": "health",
+   "at": [
+    78.15748,
+    14.11311
+   ],
+   "by": "b5",
+   "checked_by": "c5"
+  },
+  {
+   "id": "o:w1495382077",
+   "en": "Market",
+   "te": "మార్కెట్",
+   "k": "market",
+   "at": [
+    78.16395,
+    14.1105
+   ],
+   "by": "b5",
+   "checked_by": "c5"
+  },
+  {
+   "id": "o:w1292348841",
+   "en": "Shivalayam",
+   "te": "శివాలయం",
+   "k": "worship",
+   "at": [
+    78.15554,
+    14.10853
+   ],
+   "by": "b5",
+   "checked_by": "c5"
+  },
+  {
+   "id": "o:w1292157172",
+   "en": "Panchamukha Anjaneya Swamy Temple",
+   "k": "worship",
+   "at": [
+    78.155,
+    14.11395
+   ],
+   "by": "b5",
+   "checked_by": "c5"
+  },
+  {
+   "id": "o:w1292350350",
+   "en": "Sri Vasavi Kanyaka Parameshwari Temple",
+   "k": "worship",
+   "at": [
+    78.15693,
+    14.1088
+   ],
+   "by": "b5",
+   "checked_by": "c5"
+  },
+  {
+   "id": "ov:129b1eac-d489-483e-a49a-cdcd558c1d71",
+   "en": "STSN Government Degree College",
+   "k": "learn",
+   "at": [
+    78.1541,
+    14.1316
+   ],
+   "by": "b5",
+   "checked_by": "c5"
+  },
+  {
+   "id": "o:w1292052841",
+   "en": "Poura Library",
+   "k": "learn",
+   "at": [
+    78.15985,
+    14.11238
+   ],
+   "by": "b5",
+   "checked_by": "c5"
+  },
+  {
+   "id": "o:w1292057718",
+   "en": "KVP Indoor Stadium",
+   "k": "stadium",
+   "at": [
+    78.15915,
+    14.11328
+   ],
+   "by": "b5",
+   "checked_by": "c5"
+  },
+  {
+   "id": "o:w1292168478",
+   "en": "Fire station",
+   "te": "అగ్నిమాపక కేంద్రం",
+   "k": "office",
+   "at": [
+    78.15745,
+    14.11811
+   ],
+   "by": "b5",
+   "checked_by": "c5"
+  },
+  {
+   "id": "o:w1264208177",
+   "en": "Itikirathi cheruvu",
+   "k": "water",
+   "at": [
+    78.18944,
+    14.10749
+   ],
+   "by": "b5",
+   "checked_by": "c5"
+  }
+ ],
+ "quarters": [
+  {
+   "id": "o:n12483833569",
+   "en": "Poola Bazar",
+   "at": [
+    78.15847,
+    14.10802
+   ],
+   "by": "b5",
+   "checked_by": "c5"
+  },
+  {
+   "id": "o:n12483833571",
+   "en": "Devara Street",
+   "at": [
+    78.16073,
+    14.10683
+   ],
+   "by": "b5",
+   "checked_by": "c5"
+  },
+  {
+   "id": "o:n5414290848",
+   "en": "Saidapuram",
+   "te": "సైదాపురం",
+   "at": [
+    78.15643,
+    14.12576
+   ],
+   "by": "b5",
+   "checked_by": "c5"
+  },
+  {
+   "id": "o:n5414290854",
+   "en": "Gajjalareddipalle",
+   "at": [
+    78.16418,
+    14.10315
+   ],
+   "by": "b5",
+   "checked_by": "c5"
+  },
+  {
+   "id": "o:n5414290853",
+   "en": "Murtipalle",
+   "at": [
+    78.15379,
+    14.1214
+   ],
+   "by": "b5",
+   "checked_by": "c5"
+  },
+  {
+   "id": "o:n5414290846",
+   "en": "Kummaravandlapalle",
+   "at": [
+    78.17278,
+    14.11007
+   ],
+   "by": "b5",
+   "checked_by": "c5"
+  }
+ ],
+ "tall": [],
+ "facts": [
+  {
+   "en": "Kadiri is known for the temple of Lakshmi Narasimha. Its Brahmotsavam festival is held every year.",
+   "te": "కదిరి లక్ష్మీ నరసింహ స్వామి ఆలయానికి పేరు పొందింది. ఇక్కడ ఏటా బ్రహ్మోత్సవాలు జరుగుతాయి.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 1,
+   "by": "b5",
+   "checked_by": "c5"
+  },
+  {
+   "en": "The agricultural research station at Kadiri is one of the five lead centres of groundnut research in India.",
+   "te": "కదిరి వ్యవసాయ పరిశోధనా స్థానం దేశంలోని ఐదు ప్రధాన వేరుశనగ పరిశోధనా కేంద్రాల్లో ఒకటి.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 0,
+   "by": "b5",
+   "checked_by": "c5"
+  },
+  {
+   "en": "Kadiri became a municipality in 1964.",
+   "te": "కదిరి 1964లో మున్సిపాలిటీ అయింది.",
+   "as_of": "1964",
+   "kind": "reported",
+   "page": 0,
+   "by": "b5",
+   "checked_by": "c5"
+  },
+  {
+   "en": "The railway station opened in 1892. It lies on the line from Dharmavaram to Pakala.",
+   "te": "రైల్వే స్టేషన్ 1892లో ప్రారంభమైంది. ఇది ధర్మవరం–పాకాల మార్గంలో ఉంది.",
+   "as_of": "1892",
+   "kind": "reported",
+   "page": 2,
+   "by": "b5",
+   "checked_by": "c5"
+  }
+ ],
+ "projects": [],
+ "tour": [
+  {
+   "title": {
+    "en": "Temple of Narasimha",
+    "te": "నరసింహ స్వామి ఆలయం"
+   },
+   "text": {
+    "en": "Can you find the large temple compound? It is the temple of Lakshmi Narasimha, about 145 metres long on the map.",
+    "te": "పెద్ద ఆలయ ప్రాంగణం కనిపిస్తోందా? అదే లక్ష్మీ నరసింహ స్వామి ఆలయం. మ్యాప్‌లో పొడవు సుమారు 145 మీటర్లు."
+   },
+   "at": [
+    78.15528,
+    14.10959
+   ],
+   "zoom": 16.5,
+   "pitch": 55,
+   "bearing": 0,
+   "spot": "l:kadiri-narasimha",
+   "pages": [
+    1,
+    "src:osm"
+   ]
+  },
+  {
+   "title": {
+    "en": "The temple tank",
+    "te": "ఆలయ కోనేరు"
+   },
+   "text": {
+    "en": "Just west of the temple lies its tank, the koneru. Can you find it? It is about 80 metres long.",
+    "te": "ఆలయానికి పడమర పక్కనే కోనేరు ఉంది. అది కనిపిస్తోందా? పొడవు సుమారు 80 మీటర్లు."
+   },
+   "at": [
+    78.15376,
+    14.10943
+   ],
+   "zoom": 16.5,
+   "pitch": 50,
+   "bearing": 0,
+   "spot": "o:r5503206",
+   "pages": [
+    "src:osm"
+   ]
+  },
+  {
+   "title": {
+    "en": "A station of 1892",
+    "te": "1892 నాటి స్టేషన్"
+   },
+   "text": {
+    "en": "The railway came through Kadiri long ago: the station opened in 1892. The line links Dharmavaram with Pakala.",
+    "te": "కదిరికి రైలు ఎప్పుడో వచ్చింది. ఈ స్టేషన్ 1892లో ప్రారంభమైంది. ఈ మార్గం ధర్మవరాన్ని పాకాలతో కలుపుతుంది."
+   },
+   "at": [
+    78.1654,
+    14.11461
+   ],
+   "zoom": 15.8,
+   "pitch": 52,
+   "bearing": 0,
+   "spot": "o:n735126605",
+   "pages": [
+    2,
+    "src:osm"
+   ]
+  },
+  {
+   "title": {
+    "en": "Road around the town",
+    "te": "ఊరి చుట్టూ రోడ్డు"
+   },
+   "text": {
+    "en": "The highway from Krishnagiri to Anantapur goes around the town. Can you find its long bridge in the south? It measures about 960 metres.",
+    "te": "కృష్ణగిరి–అనంతపురం హైవే ఊరి బయటి నుంచి వెళ్తుంది. దక్షిణాన దాని పొడవైన వంతెన కనిపిస్తోందా? పొడవు సుమారు 960 మీటర్లు."
+   },
+   "at": [
+    78.1673,
+    14.0807
+   ],
+   "zoom": 15.2,
+   "pitch": 52,
+   "bearing": 0,
+   "pages": [
+    "src:osm"
+   ]
+  }
+ ],
+ "ride": {
+  "via": [
+   [
+    78.1563,
+    14.1175
+   ],
+   [
+    78.1612,
+    14.115
+   ],
+   [
+    78.1618,
+    14.113
+   ],
+   [
+    78.1621,
+    14.1091
+   ],
+   [
+    78.1586,
+    14.1086
+   ],
+   [
+    78.1543,
+    14.1095
+   ],
+   [
+    78.1521,
+    14.1108
+   ]
+  ],
+  "say": [
+   {
+    "at": [
+     78.15634,
+     14.11751
+    ],
+    "en": "Vemareddy Circle"
+   },
+   {
+    "at": [
+     78.16112,
+     14.11564
+    ],
+    "en": "Bus stand",
+    "te": "బస్టాండ్"
+   },
+   {
+    "at": [
+     78.1618,
+     14.113
+    ],
+    "en": "Main road, theatres",
+    "te": "మెయిన్ రోడ్డు, థియేటర్లు"
+   },
+   {
+    "at": [
+     78.1621,
+     14.1091
+    ],
+    "en": "Rayachoti road turns off",
+    "te": "రాయచోటి రోడ్డు మలుపు"
+   },
+   {
+    "at": [
+     78.1584,
+     14.1086
+    ],
+    "en": "Poola Bazar"
+   },
+   {
+    "at": [
+     78.15528,
+     14.10959
+    ],
+    "en": "Narasimha temple",
+    "te": "నరసింహ స్వామి ఆలయం"
+   }
+  ]
+ },
+ "pages": [
+  {
+   "title": "Kadiri",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Kadiri",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "కదిరి",
+   "publisher": "Wikimedia contributors",
+   "url": "https://te.wikipedia.org/wiki/కదిరి",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Kadiri railway station",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Kadiri_railway_station",
+   "opened": "2026-12-31"
+  }
+ ],
+ "mistakes": [],
+ "read": {
+  "tour": {
+   "by": "b5",
+   "checked_by": "c5"
+  },
+  "ride": {
+   "by": "b5",
+   "checked_by": "c5"
+  }
+ }
+}

@@ -1,0 +1,481 @@
+{
+ "places": [
+  {
+   "id": "o:n248543645",
+   "en": "Kuppam railway station",
+   "te": "కుప్పం రైల్వే స్టేషన్",
+   "k": "rail",
+   "at": [
+    78.34036,
+    12.74728
+   ],
+   "by": "b7",
+   "about": {
+    "en": "On the line from Chennai to Bengaluru.",
+    "te": "చెన్నై–బెంగళూరు రైలు మార్గంలో ఉంది."
+   },
+   "page": 1,
+   "checked_by": "c7"
+  },
+  {
+   "id": "o:n10833384871",
+   "en": "APSRTC bus stand",
+   "te": "ఆర్టీసీ బస్టాండ్",
+   "k": "bus",
+   "at": [
+    78.34553,
+    12.74891
+   ],
+   "by": "b7",
+   "checked_by": "c7"
+  },
+  {
+   "id": "o:n7113926842",
+   "en": "Government General Hospital",
+   "te": "ప్రభుత్వ జనరల్ ఆసుపత్రి",
+   "k": "health",
+   "at": [
+    78.34958,
+    12.76515
+   ],
+   "by": "c7",
+   "checked_by": "t1"
+  },
+  {
+   "id": "o:w1483677674",
+   "en": "Kuppam Central Park",
+   "k": "park",
+   "at": [
+    78.34474,
+    12.7496
+   ],
+   "by": "b7",
+   "checked_by": "c7"
+  },
+  {
+   "id": "l:kuppam-palace",
+   "en": "Kuppam Palace",
+   "k": "sight",
+   "at": [
+    78.33978,
+    12.75041
+   ],
+   "by": "b7",
+   "checked_by": "c7"
+  },
+  {
+   "id": "o:w1031494604",
+   "en": "Kuppam Engineering College",
+   "te": "కుప్పం ఇంజినీరింగ్ కళాశాల",
+   "k": "learn",
+   "at": [
+    78.36044,
+    12.72256
+   ],
+   "by": "b7",
+   "about": {
+    "en": "Established in 2001.",
+    "te": "2001లో ఏర్పాటైంది."
+   },
+   "page": 0,
+   "checked_by": "c7"
+  },
+  {
+   "id": "o:n13459509809",
+   "en": "Kuppam Degree College",
+   "te": "కుప్పం డిగ్రీ కళాశాల",
+   "k": "learn",
+   "at": [
+    78.35976,
+    12.72374
+   ],
+   "by": "b7",
+   "checked_by": "c7"
+  },
+  {
+   "id": "o:w1414836337",
+   "en": "Montfort Centenary School",
+   "k": "learn",
+   "at": [
+    78.31835,
+    12.74449
+   ],
+   "by": "b7",
+   "checked_by": "c7"
+  },
+  {
+   "id": "o:n2961090433",
+   "en": "Taylor High School",
+   "k": "learn",
+   "at": [
+    78.33963,
+    12.74896
+   ],
+   "by": "b7",
+   "checked_by": "c7"
+  },
+  {
+   "id": "o:n2961083534",
+   "en": "Kuppam Public School",
+   "k": "learn",
+   "at": [
+    78.33584,
+    12.75041
+   ],
+   "by": "b7",
+   "checked_by": "c7"
+  },
+  {
+   "id": "o:w1476361822",
+   "en": "Veerabhadra Swamy Temple",
+   "te": "వీరభద్ర స్వామి దేవాలయం",
+   "k": "worship",
+   "at": [
+    78.3285,
+    12.71679
+   ],
+   "by": "b7",
+   "checked_by": "c7"
+  },
+  {
+   "id": "o:w1031494606",
+   "en": "Hindalco Industries",
+   "k": "work",
+   "at": [
+    78.35647,
+    12.72765
+   ],
+   "by": "b7",
+   "checked_by": "c7"
+  },
+  {
+   "id": "o:w1483677936",
+   "en": "MFC Government Junior College",
+   "k": "learn",
+   "at": [
+    78.33861,
+    12.7458
+   ],
+   "by": "c7",
+   "checked_by": "t1"
+  }
+ ],
+ "quarters": [
+  {
+   "id": "o:n5493388710",
+   "en": "Pathapeta",
+   "at": [
+    78.34787,
+    12.7528
+   ],
+   "by": "b7",
+   "checked_by": "c7"
+  },
+  {
+   "id": "o:n13001195849",
+   "en": "Old Pet",
+   "at": [
+    78.34274,
+    12.75126
+   ],
+   "by": "b7",
+   "checked_by": "c7"
+  },
+  {
+   "id": "o:n5493388711",
+   "en": "Kottapeta",
+   "te": "కొత్తపేట",
+   "at": [
+    78.34003,
+    12.74433
+   ],
+   "by": "b7",
+   "checked_by": "c7"
+  },
+  {
+   "id": "o:n13001195848",
+   "en": "RS Pet",
+   "at": [
+    78.34237,
+    12.74838
+   ],
+   "by": "b7",
+   "checked_by": "c7"
+  },
+  {
+   "id": "o:n13001189696",
+   "en": "Model Colony",
+   "at": [
+    78.32109,
+    12.74418
+   ],
+   "by": "b7",
+   "checked_by": "c7"
+  }
+ ],
+ "tall": [],
+ "facts": [
+  {
+   "en": "Kuppam is known for granite quarries and factories. A green granite, 'Kuppam Green', carries the name of the town.",
+   "te": "కుప్పం గ్రానైట్ క్వారీలకు, ఫ్యాక్టరీలకు పేరున్న ఊరు. 'కుప్పం గ్రీన్' అనే ఆకుపచ్చ గ్రానైట్‌కు ఈ ఊరి పేరే పెట్టారు.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 0,
+   "by": "b7",
+   "checked_by": "c7"
+  },
+  {
+   "en": "Dravidian University was established at Kuppam in 1997 to promote Dravidian languages, history and culture.",
+   "te": "ద్రావిడ భాషలు, చరిత్ర, సంస్కృతిని ప్రోత్సహించేందుకు కుప్పంలో 1997లో ద్రావిడ విశ్వవిద్యాలయం ఏర్పాటైంది.",
+   "as_of": "1997",
+   "kind": "official",
+   "page": 2,
+   "by": "b7",
+   "checked_by": "c7"
+  },
+  {
+   "en": "The P.E.S. Institute of Medical Sciences and Research and the Kuppam Engineering College were both established in 2001.",
+   "te": "పీఈఎస్ వైద్య కళాశాల, కుప్పం ఇంజినీరింగ్ కళాశాల రెండూ 2001లో ఏర్పాటయ్యాయి.",
+   "as_of": "2001",
+   "kind": "reported",
+   "page": 0,
+   "by": "b7",
+   "checked_by": "c7"
+  },
+  {
+   "en": "The railway from Chennai to Bengaluru passes through Kuppam. The station belongs to the Bengaluru division of the South Western Railway.",
+   "te": "చెన్నై–బెంగళూరు రైలు మార్గం కుప్పం మీదుగా వెళ్తుంది. ఈ స్టేషన్ నైరుతి రైల్వే బెంగళూరు డివిజన్‌లో ఉంది.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 0,
+   "by": "b7",
+   "checked_by": "c7"
+  }
+ ],
+ "projects": [],
+ "tour": [
+  {
+   "title": {
+    "en": "On the line to Bengaluru",
+    "te": "బెంగళూరు రైలు దారిలో"
+   },
+   "text": {
+    "en": "Kuppam lies on the railway from Chennai to Bengaluru. Can you find the tracks, with the town on both sides of them?",
+    "te": "కుప్పం చెన్నై–బెంగళూరు రైలు మార్గంలో ఉంది. పట్టాలు కనిపిస్తున్నాయా? వాటికి రెండు వైపులా ఊరు ఉంది."
+   },
+   "at": [
+    78.3425,
+    12.7475
+   ],
+   "zoom": 14.2,
+   "pitch": 46,
+   "bearing": 0,
+   "pages": [
+    0,
+    "src:osm"
+   ],
+   "spot": "o:n248543645"
+  },
+  {
+   "title": {
+    "en": "Centre of the town",
+    "te": "ఊరి నడిబొడ్డు"
+   },
+   "text": {
+    "en": "The bus stand and Kuppam Central Park are close together, a little over 100 m apart. Which of the two lies further north?",
+    "te": "బస్టాండ్, కుప్పం సెంట్రల్ పార్క్ పక్కపక్కనే, 100 మీటర్లకు కాస్త ఎక్కువ దూరంలో ఉన్నాయి. రెండింటిలో ఉత్తరం వైపు ఉన్నది ఏది?"
+   },
+   "at": [
+    78.3451,
+    12.7493
+   ],
+   "zoom": 16.4,
+   "pitch": 54,
+   "bearing": 20,
+   "pages": [
+    "src:osm"
+   ],
+   "spot": "o:w1483677674"
+  },
+  {
+   "title": {
+    "en": "Kuppam Palace",
+    "te": "కుప్పం ప్యాలెస్"
+   },
+   "text": {
+    "en": "The map marks Kuppam Palace here, about 350 m north of the railway station. Can you find your way from the station to it?",
+    "te": "రైల్వే స్టేషన్‌కు ఉత్తరంగా సుమారు 350 మీటర్ల దూరంలో కుప్పం ప్యాలెస్ ఉన్నట్లు మ్యాప్ చూపిస్తోంది. స్టేషన్ నుంచి అక్కడికి దారి కనిపిస్తోందా?"
+   },
+   "at": [
+    78.33978,
+    12.75041
+   ],
+   "zoom": 16.4,
+   "pitch": 54,
+   "bearing": -20,
+   "pages": [
+    "src:osm"
+   ],
+   "spot": "l:kuppam-palace"
+  },
+  {
+   "title": {
+    "en": "Engineering college",
+    "te": "ఇంజినీరింగ్ కళాశాల"
+   },
+   "text": {
+    "en": "South-east of the town stands the Kuppam Engineering College, established in 2001. How many large buildings can you count?",
+    "te": "ఊరికి ఆగ్నేయాన 2001లో ఏర్పాటైన కుప్పం ఇంజినీరింగ్ కళాశాల ఉంది. ఎన్ని పెద్ద భవనాలు లెక్కపెట్టగలరు?"
+   },
+   "at": [
+    78.36044,
+    12.72256
+   ],
+   "zoom": 15.7,
+   "pitch": 54,
+   "bearing": 0,
+   "pages": [
+    0,
+    "src:osm"
+   ],
+   "spot": "o:w1031494604"
+  },
+  {
+   "title": {
+    "en": "A factory outside the town",
+    "te": "ఊరి బయట ఫ్యాక్టరీ"
+   },
+   "text": {
+    "en": "Not far from the college is the Hindalco site. Compare its roofs with the houses of the villages around it.",
+    "te": "కళాశాలకు కొద్ది దూరంలో హిండాల్కో ఫ్యాక్టరీ స్థలం ఉంది. దాని పైకప్పులను చుట్టుపక్కల ఊళ్ల ఇళ్లతో పోల్చి చూడండి."
+   },
+   "at": [
+    78.35647,
+    12.72765
+   ],
+   "zoom": 15.6,
+   "pitch": 54,
+   "bearing": 30,
+   "pages": [
+    "src:osm"
+   ],
+   "spot": "o:w1031494606"
+  }
+ ],
+ "ride": {
+  "via": [
+   [
+    78.3428,
+    12.7469
+   ],
+   [
+    78.3454,
+    12.7449
+   ],
+   [
+    78.3475,
+    12.7473
+   ],
+   [
+    78.3457,
+    12.749
+   ],
+   [
+    78.3465,
+    12.7515
+   ],
+   [
+    78.3477,
+    12.754
+   ],
+   [
+    78.3482,
+    12.7572
+   ],
+   [
+    78.3415,
+    12.759
+   ]
+  ],
+  "say": [
+   {
+    "at": [
+     78.3428,
+     12.7469
+    ],
+    "en": "Near the railway station",
+    "te": "రైల్వే స్టేషన్ దగ్గర"
+   },
+   {
+    "at": [
+     78.3475,
+     12.7473
+    ],
+    "en": "Bus Stand Road",
+    "te": "బస్టాండ్ రోడ్డు"
+   },
+   {
+    "at": [
+     78.3457,
+     12.749
+    ],
+    "en": "Bus stand and Central Park",
+    "te": "బస్టాండ్, సెంట్రల్ పార్క్"
+   },
+   {
+    "at": [
+     78.3473,
+     12.7531
+    ],
+    "en": "Pathapeta"
+   },
+   {
+    "at": [
+     78.3482,
+     12.7572
+    ],
+    "en": "The northern edge of the town",
+    "te": "ఊరి ఉత్తరపు అంచు"
+   },
+   {
+    "at": [
+     78.3415,
+     12.759
+    ],
+    "en": "Towards Gudipalli",
+    "te": "గుడిపల్లి వైపు"
+   }
+  ]
+ },
+ "pages": [
+  {
+   "title": "Kuppam",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Kuppam",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Kuppam railway station",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Kuppam_railway_station",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Dravidian University, Kuppam",
+   "publisher": "Dravidian University",
+   "url": "https://www.dravidianuniversity.ac.in/",
+   "opened": "2026-12-31"
+  }
+ ],
+ "mistakes": [],
+ "read": {
+  "tour": {
+   "by": "b7",
+   "checked_by": "c7"
+  },
+  "ride": {
+   "by": "b7",
+   "checked_by": "c7"
+  }
+ }
+}

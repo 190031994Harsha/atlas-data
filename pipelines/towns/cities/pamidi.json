@@ -1,0 +1,285 @@
+{
+ "places": [
+  {
+   "id": "o:n10833345568",
+   "en": "APSRTC bus stand",
+   "te": "పామిడి ఆర్టీసీ బస్టాండ్",
+   "k": "bus",
+   "at": [
+    77.59306,
+    14.94991
+   ],
+   "by": "b6",
+   "checked_by": "c1"
+  },
+  {
+   "id": "o:n7113926835",
+   "en": "Government Hospital",
+   "te": "పామిడి ప్రభుత్వ ఆసుపత్రి",
+   "k": "health",
+   "at": [
+    77.58971,
+    14.94439
+   ],
+   "by": "b6",
+   "checked_by": "c1"
+  },
+  {
+   "id": "o:n737723661",
+   "en": "Kalluru Junction",
+   "te": "కల్లూరు జంక్షన్",
+   "k": "rail",
+   "at": [
+    77.58154,
+    14.92502
+   ],
+   "by": "b6",
+   "checked_by": "c1"
+  },
+  {
+   "id": "o:n4447080747",
+   "en": "S.F.S. English Medium High School",
+   "k": "learn",
+   "at": [
+    77.58647,
+    14.946
+   ],
+   "by": "b6",
+   "checked_by": "c1"
+  },
+  {
+   "id": "o:n1825047241",
+   "en": "RVM School",
+   "k": "learn",
+   "at": [
+    77.59768,
+    14.96284
+   ],
+   "by": "b6",
+   "checked_by": "c1"
+  }
+ ],
+ "quarters": [],
+ "tall": [],
+ "facts": [
+  {
+   "en": "Pamidi is a wholesale market for clothes and textiles with around 140 showrooms. Shopkeepers from neighbouring states buy here.",
+   "te": "పామిడి దుస్తులు, వస్త్రాల టోకు మార్కెట్. ఇక్కడ సుమారు 140 షోరూములు ఉన్నాయి. పొరుగు రాష్ట్రాల వ్యాపారులు ఇక్కడ కొంటారు.",
+   "as_of": "2018-03",
+   "kind": "reported",
+   "page": 0,
+   "by": "b6",
+   "checked_by": "c1"
+  },
+  {
+   "en": "At least 40 percent of the families were in the clothes trade, a newspaper wrote in 2018.",
+   "te": "కనీసం 40 శాతం కుటుంబాలు దుస్తుల వ్యాపారంలో ఉన్నాయని 2018లో ఒక పత్రిక రాసింది.",
+   "as_of": "2018-03",
+   "kind": "reported",
+   "page": 0,
+   "by": "b6",
+   "checked_by": "c1"
+  },
+  {
+   "en": "The Bhogeswara Swamy temple stands on the Penna. The legend tells of a Shiva lingam with a serpent found under an anthill; the old name of the town, Pamumudi, comes from it.",
+   "te": "భోగేశ్వరస్వామి ఆలయం పెన్నా ఒడ్డున ఉంది. పుట్ట కింద పాము చుట్టుకున్న శివలింగం దొరికిందని స్థలపురాణం. ఊరి పాత పేరు పాముముడి దాని నుంచే వచ్చింది.",
+   "as_of": "2026",
+   "kind": "official",
+   "page": 1,
+   "by": "b6",
+   "checked_by": "c1"
+  }
+ ],
+ "projects": [],
+ "tour": [
+  {
+   "title": {
+    "en": "The highway over the Penna",
+    "te": "పెన్నా మీద రహదారి"
+   },
+   "text": {
+    "en": "How long is the bridge? National Highway 44 crosses the Penna here on two bridges side by side, each about 530 m on the map.",
+    "te": "వంతెన ఎంత పొడవుందో చూడండి. జాతీయ రహదారి 44 ఇక్కడ పెన్నాను పక్కపక్కనే ఉన్న రెండు వంతెనలపై దాటుతుంది. మ్యాప్‌లో ఒక్కోటి సుమారు 530 మీటర్లు."
+   },
+   "at": [
+    77.5977,
+    14.9405
+   ],
+   "zoom": 15.2,
+   "pitch": 55,
+   "bearing": 60,
+   "pages": [
+    "src:osm"
+   ]
+  },
+  {
+   "title": {
+    "en": "A town of clothes shops",
+    "te": "బట్టల మార్కెట్"
+   },
+   "text": {
+    "en": "Where do shopkeepers buy their stock? In 2018 Pamidi had around 140 clothes and textile showrooms, and buyers came from neighbouring states.",
+    "te": "దుకాణదారులు సరుకు ఎక్కడ కొంటారు? 2018లో పామిడిలో సుమారు 140 వస్త్ర షోరూములు ఉండేవి. పొరుగు రాష్ట్రాల నుంచీ కొనేందుకు వచ్చేవారు."
+   },
+   "at": [
+    77.5928,
+    14.949
+   ],
+   "zoom": 15.7,
+   "pitch": 54,
+   "bearing": 0,
+   "pages": [
+    0
+   ],
+   "spot": "o:n10833345568"
+  },
+  {
+   "title": {
+    "en": "A town by the river",
+    "te": "నది ఒడ్డున ఊరు"
+   },
+   "text": {
+    "en": "Follow the main road south: where does it meet the river? The town lies on the north bank of the Penna, the village of Kalluru south of it.",
+    "te": "మెయిన్ రోడ్డు వెంట దక్షిణానికి వెళ్లండి: నది ఎక్కడ తగులుతుంది? పెన్నాకు ఉత్తర ఒడ్డున పామిడి, దక్షిణాన కల్లూరు ఊరు."
+   },
+   "at": [
+    77.5883,
+    14.94
+   ],
+   "zoom": 14.6,
+   "pitch": 50,
+   "bearing": 20,
+   "pages": [
+    "src:osm"
+   ]
+  },
+  {
+   "title": {
+    "en": "The station across the river",
+    "te": "నది అవతల స్టేషన్"
+   },
+   "text": {
+    "en": "Can you find the railway bridges over the Penna? The nearest station on the map, Kalluru Junction, lies south of the river.",
+    "te": "పెన్నా మీద రైలు వంతెనలు కనిపిస్తున్నాయా? మ్యాప్‌లో దగ్గరి స్టేషన్ కల్లూరు జంక్షన్ నదికి దక్షిణాన ఉంది."
+   },
+   "at": [
+    77.58154,
+    14.92502
+   ],
+   "zoom": 14.7,
+   "pitch": 52,
+   "bearing": -10,
+   "pages": [
+    "src:osm"
+   ],
+   "spot": "o:n737723661"
+  }
+ ],
+ "ride": {
+  "via": [
+   [
+    77.58487,
+    14.92121
+   ],
+   [
+    77.5863,
+    14.9326
+   ],
+   [
+    77.58814,
+    14.93824
+   ],
+   [
+    77.59021,
+    14.9442
+   ],
+   [
+    77.59105,
+    14.94673
+   ],
+   [
+    77.59337,
+    14.95202
+   ],
+   [
+    77.59663,
+    14.95926
+   ]
+  ],
+  "say": [
+   {
+    "at": [
+     77.58487,
+     14.92121
+    ],
+    "en": "Kalluru",
+    "te": "కల్లూరు"
+   },
+   {
+    "at": [
+     77.58518,
+     14.92564
+    ],
+    "en": "Kalluru Junction, to the west",
+    "te": "పడమర కల్లూరు జంక్షన్"
+   },
+   {
+    "at": [
+     77.58818,
+     14.93834
+    ],
+    "en": "Across the Penna",
+    "te": "పెన్నా నది"
+   },
+   {
+    "at": [
+     77.59,
+     14.9441
+    ],
+    "en": "Government Hospital",
+    "te": "ప్రభుత్వ ఆసుపత్రి"
+   },
+   {
+    "at": [
+     77.5926,
+     14.9502
+    ],
+    "en": "APSRTC bus stand",
+    "te": "ఆర్టీసీ బస్టాండ్"
+   },
+   {
+    "at": [
+     77.59663,
+     14.95926
+    ],
+    "en": "National Highway 44",
+    "te": "జాతీయ రహదారి 44"
+   }
+  ]
+ },
+ "pages": [
+  {
+   "title": "Pamidi wholesale market capable of dressing up all",
+   "publisher": "Deccan Chronicle",
+   "url": "https://www.deccanchronicle.com/nation/current-affairs/230318/pamidi-wholesale-market-capable-of-dressing-up-all.html",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Ananthapuramu Cluster",
+   "publisher": "Ananthapuramu district, Government of Andhra Pradesh",
+   "url": "https://ananthapuramu.ap.gov.in/?p=36476",
+   "opened": "2026-12-31"
+  }
+ ],
+ "mistakes": [],
+ "read": {
+  "tour": {
+   "by": "b6",
+   "checked_by": "c1"
+  },
+  "ride": {
+   "by": "b6",
+   "checked_by": "c1"
+  }
+ }
+}

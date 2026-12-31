@@ -1,0 +1,347 @@
+{
+ "places": [
+  {
+   "id": "o:n5090393473",
+   "en": "Dharmavaram Junction",
+   "te": "ధర్మవరం జంక్షన్",
+   "k": "rail",
+   "at": [
+    77.71523,
+    14.42606
+   ],
+   "by": "b5",
+   "checked_by": "c5"
+  },
+  {
+   "id": "o:n10833343365",
+   "en": "APSRTC bus stand",
+   "te": "ధర్మవరం ఆర్టీసీ బస్టాండ్",
+   "k": "bus",
+   "at": [
+    77.71512,
+    14.40965
+   ],
+   "by": "b5",
+   "checked_by": "c5"
+  },
+  {
+   "id": "o:n4488085186",
+   "en": "Vegetable market",
+   "te": "కూరగాయల మార్కెట్",
+   "k": "market",
+   "at": [
+    77.71396,
+    14.41213
+   ],
+   "by": "b5",
+   "checked_by": "c5"
+  },
+  {
+   "id": "o:n7113926726",
+   "en": "Government Hospital, Sivanagar",
+   "k": "health",
+   "at": [
+    77.73176,
+    14.42532
+   ],
+   "by": "b5",
+   "checked_by": "c5"
+  },
+  {
+   "id": "o:w1493556727",
+   "en": "AP Model School",
+   "te": "ధర్మవరం ఏపీ మోడల్ స్కూల్",
+   "k": "learn",
+   "at": [
+    77.70733,
+    14.42988
+   ],
+   "by": "b5",
+   "checked_by": "c5"
+  },
+  {
+   "id": "o:w1174305730",
+   "en": "Jeevan Jyothi School",
+   "k": "learn",
+   "at": [
+    77.71313,
+    14.41229
+   ],
+   "by": "b5",
+   "checked_by": "c5"
+  },
+  {
+   "id": "o:w599840231",
+   "en": "BSNL telephone office",
+   "k": "office",
+   "at": [
+    77.71324,
+    14.42175
+   ],
+   "by": "b5",
+   "checked_by": "c5"
+  }
+ ],
+ "quarters": [
+  {
+   "id": "o:n5411389540",
+   "en": "Guttakindapalli",
+   "at": [
+    77.70567,
+    14.43242
+   ],
+   "by": "b5",
+   "checked_by": "c5"
+  },
+  {
+   "id": "o:n5411385706",
+   "en": "Upparavandlakottalu",
+   "at": [
+    77.69965,
+    14.39198
+   ],
+   "by": "b5",
+   "checked_by": "c5"
+  },
+  {
+   "id": "o:n5411385691",
+   "en": "Potukunta",
+   "at": [
+    77.69539,
+    14.42247
+   ],
+   "by": "b5",
+   "checked_by": "c5"
+  }
+ ],
+ "tall": [],
+ "facts": [
+  {
+   "en": "By the 19th century, weaving silk on handlooms had become the main occupation here.",
+   "te": "19వ శతాబ్దం నాటికే చేనేత మగ్గాలపై పట్టు నేయడం ఇక్కడ ప్రధాన వృత్తిగా మారింది.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 1,
+   "by": "b5",
+   "checked_by": "t1"
+  },
+  {
+   "en": "Dharmavaram silk saris are woven by hand from mulberry silk and zari. They are registered as a geographical indication.",
+   "te": "ధర్మవరం పట్టు చీరలను మల్బరీ పట్టు, జరీతో చేతితో నేస్తారు. వీటికి భౌగోళిక గుర్తింపు (జీఐ) ఉంది.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 1,
+   "by": "b5",
+   "checked_by": "c5"
+  },
+  {
+   "en": "Dharmavaram became a municipality on 1 April 1964.",
+   "te": "ధర్మవరం 1964 ఏప్రిల్ 1న మున్సిపాలిటీ అయింది.",
+   "as_of": "1964",
+   "kind": "reported",
+   "page": 0,
+   "by": "b5",
+   "checked_by": "c5"
+  },
+  {
+   "en": "Dharmavaram Junction has 5 platforms. The line to Pakala branches off here from the Guntakal–Bengaluru line.",
+   "te": "ధర్మవరం జంక్షన్‌లో 5 ప్లాట్‌ఫారాలు ఉన్నాయి. గుంతకల్లు–బెంగళూరు మార్గం నుంచి పాకాల వైపు రైలు మార్గం ఇక్కడే విడిపోతుంది.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 2,
+   "by": "b5",
+   "checked_by": "c5"
+  }
+ ],
+ "projects": [],
+ "tour": [
+  {
+   "title": {
+    "en": "Town of silk",
+    "te": "పట్టు చీరల ఊరు"
+   },
+   "text": {
+    "en": "What is made in this town? Silk saris. They are woven by hand from mulberry silk and zari.",
+    "te": "ఈ ఊళ్లో ఏం తయారవుతుంది? పట్టు చీరలు. మల్బరీ పట్టు, జరీతో చేతితో నేస్తారు."
+   },
+   "at": [
+    77.7185,
+    14.4135
+   ],
+   "zoom": 14.4,
+   "pitch": 48,
+   "bearing": 0,
+   "pages": [
+    0,
+    1
+   ]
+  },
+  {
+   "title": {
+    "en": "The junction",
+    "te": "రైల్వే జంక్షన్"
+   },
+   "text": {
+    "en": "Can you find the place where the railway lines meet? The station has 5 platforms. One line goes from here to Pakala.",
+    "te": "రైలు మార్గాలు కలిసే చోటు కనిపిస్తోందా? ఈ స్టేషన్‌లో 5 ప్లాట్‌ఫారాలు ఉన్నాయి. ఇక్కడి నుంచి ఒక మార్గం పాకాల వెళ్తుంది."
+   },
+   "at": [
+    77.71523,
+    14.42606
+   ],
+   "zoom": 15.6,
+   "pitch": 52,
+   "bearing": 0,
+   "spot": "o:n5090393473",
+   "pages": [
+    2,
+    "src:osm"
+   ]
+  },
+  {
+   "title": {
+    "en": "The long bridge",
+    "te": "పొడవైన వంతెన"
+   },
+   "text": {
+    "en": "The road to Kalyandurg runs over a long bridge. On the map it measures about 800 metres. Can you follow it from end to end?",
+    "te": "కళ్యాణదుర్గం రోడ్డు పొడవైన వంతెన మీదుగా వెళ్తుంది. మ్యాప్‌లో దీని పొడవు సుమారు 800 మీటర్లు. ఈ చివరి నుంచి ఆ చివరి వరకు చూడగలరా?"
+   },
+   "at": [
+    77.7139,
+    14.4129
+   ],
+   "zoom": 15.6,
+   "pitch": 55,
+   "bearing": 0,
+   "pages": [
+    "src:osm"
+   ]
+  },
+  {
+   "title": {
+    "en": "Market and bus stand",
+    "te": "మార్కెట్, బస్టాండ్"
+   },
+   "text": {
+    "en": "The vegetable market lies south of the long bridge. The bus stand is a short way farther south.",
+    "te": "పొడవైన వంతెనకు దక్షిణాన కూరగాయల మార్కెట్ ఉంది. ఇంకొంచెం దక్షిణంగా వెళ్తే బస్టాండ్ వస్తుంది."
+   },
+   "at": [
+    77.7146,
+    14.411
+   ],
+   "zoom": 16.2,
+   "pitch": 52,
+   "bearing": 0,
+   "spot": "o:n4488085186",
+   "pages": [
+    "src:osm"
+   ]
+  }
+ ],
+ "ride": {
+  "via": [
+   [
+    77.71448,
+    14.42418
+   ],
+   [
+    77.7192,
+    14.4194
+   ],
+   [
+    77.7213,
+    14.4185
+   ],
+   [
+    77.7215,
+    14.4161
+   ],
+   [
+    77.7202,
+    14.4125
+   ],
+   [
+    77.7185,
+    14.4123
+   ],
+   [
+    77.7155,
+    14.4095
+   ]
+  ],
+  "say": [
+   {
+    "at": [
+     77.71523,
+     14.42606
+    ],
+    "en": "Dharmavaram Junction",
+    "te": "ధర్మవరం జంక్షన్"
+   },
+   {
+    "at": [
+     77.7192,
+     14.4194
+    ],
+    "en": "From the station into the town",
+    "te": "స్టేషన్ నుంచి ఊళ్లోకి"
+   },
+   {
+    "at": [
+     77.7214,
+     14.4172
+    ],
+    "en": "Sridevi Theatre Road"
+   },
+   {
+    "at": [
+     77.7185,
+     14.4124
+    ],
+    "en": "Kalyandurg road turns off",
+    "te": "కళ్యాణదుర్గం రోడ్డు మలుపు"
+   },
+   {
+    "at": [
+     77.7165,
+     14.4105
+    ],
+    "en": "Towards the bus stand",
+    "te": "బస్టాండ్ వైపు"
+   }
+  ]
+ },
+ "pages": [
+  {
+   "title": "Dharmavaram, Sri Sathya Sai district",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Dharmavaram,_Sri_Sathya_Sai_district",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Dharmavaram silk sari",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Dharmavaram_silk_sari",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Dharmavaram Junction railway station",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Dharmavaram_Junction_railway_station",
+   "opened": "2026-12-31"
+  }
+ ],
+ "mistakes": [],
+ "read": {
+  "tour": {
+   "by": "b5",
+   "checked_by": "c5"
+  },
+  "ride": {
+   "by": "b5",
+   "checked_by": "t1"
+  }
+ }
+}

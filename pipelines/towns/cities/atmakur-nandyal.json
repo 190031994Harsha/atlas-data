@@ -1,0 +1,419 @@
+{
+ "places": [
+  {
+   "id": "o:n10833452419",
+   "en": "APSRTC bus stand",
+   "te": "ఆర్టీసీ బస్టాండ్",
+   "k": "bus",
+   "at": [
+    78.58272,
+    15.87755
+   ],
+   "by": "b1",
+   "checked_by": "c2"
+  },
+  {
+   "id": "o:n7116149257",
+   "en": "Government Hospital",
+   "te": "ఆత్మకూరు ప్రభుత్వ ఆసుపత్రి",
+   "k": "health",
+   "at": [
+    78.5755,
+    15.87634
+   ],
+   "by": "b1",
+   "checked_by": "c2"
+  },
+  {
+   "id": "o:w356964996",
+   "en": "Market Yard",
+   "te": "మార్కెట్ యార్డ్",
+   "k": "market",
+   "at": [
+    78.57856,
+    15.87277
+   ],
+   "by": "b1",
+   "checked_by": "c2"
+  },
+  {
+   "id": "o:w1562570574",
+   "en": "Government High School",
+   "te": "ప్రభుత్వ ఉన్నత పాఠశాల",
+   "k": "learn",
+   "at": [
+    78.58203,
+    15.8803
+   ],
+   "by": "b1",
+   "checked_by": "c2"
+  },
+  {
+   "id": "o:w1562570573",
+   "en": "High School Ground",
+   "te": "ఉన్నత పాఠశాల మైదానం",
+   "k": "stadium",
+   "at": [
+    78.58092,
+    15.8807
+   ],
+   "by": "b1",
+   "checked_by": "c2"
+  },
+  {
+   "id": "o:w1562570576",
+   "en": "Indoor Stadium",
+   "te": "ఇండోర్ స్టేడియం",
+   "k": "stadium",
+   "at": [
+    78.57995,
+    15.88119
+   ],
+   "by": "b1",
+   "checked_by": "c2"
+  },
+  {
+   "id": "o:w1562570569",
+   "en": "Z.P. Urdu High School",
+   "k": "learn",
+   "at": [
+    78.58955,
+    15.87056
+   ],
+   "by": "b1",
+   "checked_by": "c2"
+  },
+  {
+   "id": "o:w1562570571",
+   "en": "Senior Civil Judge's Court",
+   "te": "కోర్టు",
+   "k": "office",
+   "at": [
+    78.57297,
+    15.87659
+   ],
+   "by": "b1",
+   "checked_by": "c2"
+  },
+  {
+   "id": "o:w1562572311",
+   "en": "Sri Venkateswara Swamy Temple",
+   "te": "శ్రీ వెంకటేశ్వర స్వామి ఆలయం",
+   "k": "worship",
+   "at": [
+    78.577,
+    15.87412
+   ],
+   "by": "b1",
+   "checked_by": "c2"
+  },
+  {
+   "id": "o:w1562570568",
+   "en": "Koneru (temple tank)",
+   "te": "కోనేరు",
+   "k": "water",
+   "at": [
+    78.59039,
+    15.87958
+   ],
+   "by": "b1",
+   "checked_by": "c2"
+  }
+ ],
+ "quarters": [
+  {
+   "id": "o:n14220044473",
+   "en": "Kappalakunta",
+   "at": [
+    78.58534,
+    15.88006
+   ],
+   "by": "b1",
+   "checked_by": "c2"
+  },
+  {
+   "id": "o:n14220032280",
+   "en": "Akkiraju Colony",
+   "at": [
+    78.58806,
+    15.87817
+   ],
+   "by": "b1",
+   "checked_by": "c2"
+  },
+  {
+   "id": "o:n14220032279",
+   "en": "Gareebnagar",
+   "at": [
+    78.57789,
+    15.87866
+   ],
+   "by": "b1",
+   "checked_by": "c2"
+  },
+  {
+   "id": "o:n14220032278",
+   "en": "Indira Nagar",
+   "at": [
+    78.57574,
+    15.87173
+   ],
+   "by": "b1",
+   "checked_by": "c2"
+  },
+  {
+   "id": "o:n12078105503",
+   "en": "SPG Palem",
+   "at": [
+    78.59053,
+    15.88457
+   ],
+   "by": "b1",
+   "checked_by": "c2"
+  },
+  {
+   "id": "o:n12078105502",
+   "en": "Vaddla Peta",
+   "at": [
+    78.58728,
+    15.88141
+   ],
+   "by": "b1",
+   "checked_by": "c2"
+  }
+ ],
+ "tall": [],
+ "facts": [
+  {
+   "en": "The road from Kurnool and Nandyal to Srisailam runs through Atmakur.",
+   "te": "కర్నూలు, నంద్యాల నుంచి శ్రీశైలం వెళ్లే దారి ఆత్మకూరు మీదుగానే ఉంది.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 0,
+   "by": "b1",
+   "checked_by": "c2"
+  },
+  {
+   "en": "The Nallamala forest is close by: the road to Velugodu runs through it, about 7 km from the town.",
+   "te": "నల్లమల అడవి దగ్గర్లోనే ఉంది. ఊరికి సుమారు 7 కి.మీ. దూరంలో వెలుగోడు రోడ్డు ఈ అడవి గుండా వెళ్తుంది.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 2,
+   "by": "c2",
+   "checked_by": "t1"
+  },
+  {
+   "en": "Atmakur became the seat of a revenue division on 4 April 2022, when Nandyal district was formed. The division has 10 mandals.",
+   "te": "2022 ఏప్రిల్ 4న నంద్యాల జిల్లా ఏర్పడినప్పుడు ఆత్మకూరు రెవెన్యూ డివిజన్ కేంద్రం అయింది. ఈ డివిజన్‌లో 10 మండలాలు ఉన్నాయి.",
+   "as_of": "2022-04-04",
+   "kind": "reported",
+   "page": 1,
+   "by": "b1",
+   "checked_by": "c2"
+  }
+ ],
+ "projects": [],
+ "tour": [
+  {
+   "title": {
+    "en": "On the way to Srisailam",
+    "te": "శ్రీశైలం దారిలో"
+   },
+   "text": {
+    "en": "Travellers from Kurnool and Nandyal pass Atmakur on the way to Srisailam. Can you find the highway that runs south of the town?",
+    "te": "కర్నూలు, నంద్యాల నుంచి శ్రీశైలం వెళ్లేవారు ఆత్మకూరు మీదుగా వెళ్తారు. ఊరికి దక్షిణాన ఉన్న హైవే కనిపిస్తోందా?"
+   },
+   "at": [
+    78.582,
+    15.877
+   ],
+   "zoom": 13.8,
+   "pitch": 45,
+   "bearing": 0,
+   "pages": [
+    0,
+    "src:osm"
+   ]
+  },
+  {
+   "title": {
+    "en": "The bus stand",
+    "te": "బస్టాండ్"
+   },
+   "text": {
+    "en": "The APSRTC bus stand is beside Atmakur Main Road, in the middle of the town.",
+    "te": "ఆర్టీసీ బస్టాండ్ ఊరి మధ్యలో, ఆత్మకూరు మెయిన్ రోడ్డు పక్కనే ఉంది."
+   },
+   "at": [
+    78.5826,
+    15.8777
+   ],
+   "zoom": 16.3,
+   "pitch": 55,
+   "bearing": 0,
+   "pages": [
+    "src:osm"
+   ],
+   "spot": "o:n10833452419"
+  },
+  {
+   "title": {
+    "en": "School and playground",
+    "te": "పాఠశాల, మైదానం"
+   },
+   "text": {
+    "en": "Can you find the large open ground? It belongs to the Government High School. An indoor stadium stands at its edge.",
+    "te": "పెద్ద ఖాళీ మైదానం కనిపిస్తోందా? అది ప్రభుత్వ ఉన్నత పాఠశాల మైదానం. దాని అంచున ఇండోర్ స్టేడియం ఉంది."
+   },
+   "at": [
+    78.5809,
+    15.8807
+   ],
+   "zoom": 16.3,
+   "pitch": 52,
+   "bearing": 0,
+   "pages": [
+    "src:osm"
+   ],
+   "spot": "o:w1562570573"
+  },
+  {
+   "title": {
+    "en": "Market Yard",
+    "te": "మార్కెట్ యార్డ్"
+   },
+   "text": {
+    "en": "In the south-west of the town are the Market Yard and, near by, a temple of Sri Venkateswara Swamy.",
+    "te": "ఊరికి నైరుతి వైపు మార్కెట్ యార్డ్ ఉంది. దాని దగ్గరే శ్రీ వెంకటేశ్వర స్వామి ఆలయం ఉంది."
+   },
+   "at": [
+    78.578,
+    15.8734
+   ],
+   "zoom": 16.2,
+   "pitch": 55,
+   "bearing": -20,
+   "pages": [
+    "src:osm"
+   ],
+   "spot": "o:w356964996"
+  },
+  {
+   "title": {
+    "en": "The koneru",
+    "te": "కోనేరు"
+   },
+   "text": {
+    "en": "A koneru is a temple tank. This one lies in the east of the town, near Atmakur Main Road. Can you find it?",
+    "te": "ఊరికి తూర్పున, ఆత్మకూరు మెయిన్ రోడ్డు దగ్గర ఈ కోనేరు ఉంది. కనిపెట్టగలరా?"
+   },
+   "at": [
+    78.5904,
+    15.8796
+   ],
+   "zoom": 16.5,
+   "pitch": 50,
+   "bearing": 0,
+   "pages": [
+    "src:osm"
+   ],
+   "spot": "o:w1562570568"
+  }
+ ],
+ "ride": {
+  "via": [
+   [
+    78.573033,
+    15.870651
+   ],
+   [
+    78.576238,
+    15.873081
+   ],
+   [
+    78.580213,
+    15.87622
+   ],
+   [
+    78.584477,
+    15.87901
+   ],
+   [
+    78.590064,
+    15.880129
+   ]
+  ],
+  "say": [
+   {
+    "at": [
+     78.5731,
+     15.8707
+    ],
+    "en": "Atmakur Main Road, from the south-west",
+    "te": "ఆత్మకూరు మెయిన్ రోడ్, నైరుతి నుంచి"
+   },
+   {
+    "at": [
+     78.5768,
+     15.8736
+    ],
+    "en": "Venkateswara Swamy Temple and Market Yard",
+    "te": "వెంకటేశ్వర స్వామి ఆలయం, మార్కెట్ యార్డ్"
+   },
+   {
+    "at": [
+     78.5825,
+     15.8778
+    ],
+    "en": "APSRTC bus stand",
+    "te": "ఆర్టీసీ బస్టాండ్"
+   },
+   {
+    "at": [
+     78.585,
+     15.8793
+    ],
+    "en": "Kappalakunta"
+   },
+   {
+    "at": [
+     78.59,
+     15.88
+    ],
+    "en": "Koneru, the temple tank",
+    "te": "కోనేరు"
+   }
+  ]
+ },
+ "pages": [
+  {
+   "title": "Atmakur, Nandyal district",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Atmakur,_Nandyal_district",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Atmakur revenue division, Nandyal district",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Atmakur_revenue_division,_Nandyal_district",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "ఆత్మకూరు (నంద్యాల జిల్లా)",
+   "publisher": "Wikimedia contributors",
+   "url": "https://te.wikipedia.org/wiki/%E0%B0%86%E0%B0%A4%E0%B1%8D%E0%B0%AE%E0%B0%95%E0%B1%82%E0%B0%B0%E0%B1%81_%28%E0%B0%A8%E0%B0%82%E0%B0%A6%E0%B1%8D%E0%B0%AF%E0%B0%BE%E0%B0%B2_%E0%B0%9C%E0%B0%BF%E0%B0%B2%E0%B1%8D%E0%B0%B2%E0%B0%BE%29",
+   "opened": "2026-12-31"
+  }
+ ],
+ "mistakes": [],
+ "read": {
+  "tour": {
+   "by": "b1",
+   "checked_by": "c2"
+  },
+  "ride": {
+   "by": "b1",
+   "checked_by": "c2"
+  }
+ }
+}

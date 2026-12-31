@@ -1,0 +1,395 @@
+{
+ "places": [
+  {
+   "id": "o:n13476006467",
+   "en": "Old Bus Stand Circle",
+   "te": "పులివెందుల పాత బస్టాండ్ సర్కిల్",
+   "k": "circle",
+   "at": [
+    78.22553,
+    14.41502
+   ],
+   "by": "b4",
+   "checked_by": "c6"
+  },
+  {
+   "id": "o:n10833452427",
+   "en": "New bus stand (APSRTC)",
+   "te": "కొత్త బస్టాండ్",
+   "k": "bus",
+   "at": [
+    78.23234,
+    14.43398
+   ],
+   "by": "b4",
+   "checked_by": "c6"
+  },
+  {
+   "id": "o:n7113914083",
+   "en": "Area Hospital",
+   "te": "పులివెందుల ఏరియా ఆసుపత్రి",
+   "k": "health",
+   "at": [
+    78.23166,
+    14.4254
+   ],
+   "by": "b4",
+   "checked_by": "c6"
+  },
+  {
+   "id": "o:n10836276677",
+   "en": "Venkateswara Swamy Temple",
+   "te": "వేంకటేశ్వరస్వామి గుడి",
+   "k": "worship",
+   "at": [
+    78.22571,
+    14.4206
+   ],
+   "by": "b4",
+   "checked_by": "c6"
+  },
+  {
+   "id": "o:w1435589294",
+   "en": "JNTUA College of Engineering",
+   "k": "learn",
+   "at": [
+    78.23664,
+    14.44951
+   ],
+   "by": "b4",
+   "checked_by": "c6"
+  },
+  {
+   "id": "o:w1471596494",
+   "en": "Loyola Degree College",
+   "k": "learn",
+   "at": [
+    78.23295,
+    14.4172
+   ],
+   "by": "b4",
+   "checked_by": "c6"
+  },
+  {
+   "id": "o:w1263277674",
+   "en": "College of Food Science and Technology (agricultural university)",
+   "k": "learn",
+   "at": [
+    78.20127,
+    14.43195
+   ],
+   "by": "b4",
+   "checked_by": "c6"
+  },
+  {
+   "id": "o:w1152231852",
+   "en": "Indira Gandhi Centre for Advanced Research on Livestock",
+   "k": "work",
+   "at": [
+    78.21857,
+    14.46356
+   ],
+   "by": "b4",
+   "checked_by": "c6"
+  },
+  {
+   "id": "o:n10836276631",
+   "en": "Sujatha Theatre",
+   "k": "hall",
+   "at": [
+    78.22407,
+    14.41757
+   ],
+   "by": "b4",
+   "checked_by": "c6"
+  }
+ ],
+ "quarters": [
+  {
+   "id": "o:n13503683771",
+   "en": "Bakarapuram",
+   "te": "బాకరాపురం",
+   "at": [
+    78.23319,
+    14.41043
+   ],
+   "by": "b4",
+   "checked_by": "c6"
+  },
+  {
+   "id": "o:n13503683772",
+   "en": "Islampuram",
+   "at": [
+    78.22646,
+    14.41722
+   ],
+   "by": "b4",
+   "checked_by": "c6"
+  },
+  {
+   "id": "o:n13503683773",
+   "en": "Rishi Colony",
+   "at": [
+    78.21917,
+    14.42364
+   ],
+   "by": "b4",
+   "checked_by": "c6"
+  },
+  {
+   "id": "o:n13503683761",
+   "en": "Rotarypuram",
+   "at": [
+    78.23798,
+    14.42269
+   ],
+   "by": "b4",
+   "checked_by": "c6"
+  }
+ ],
+ "tall": [],
+ "facts": [
+  {
+   "en": "Pulivendula became a municipality in 2008; before that it was a nagar panchayat.",
+   "te": "పులివెందుల 2008లో మున్సిపాలిటీ అయింది. అంతకు ముందు నగర పంచాయతీగా ఉండేది.",
+   "as_of": "2008",
+   "kind": "reported",
+   "page": 0,
+   "by": "b4",
+   "checked_by": "c6"
+  },
+  {
+   "en": "The town is the headquarters of its mandal and of the Pulivendula revenue division in YSR Kadapa district.",
+   "te": "వైఎస్సార్ కడప జిల్లాలో పులివెందుల మండలానికి, రెవెన్యూ డివిజన్‌కు ఈ ఊరే కేంద్రం.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 0,
+   "by": "b4",
+   "checked_by": "c6"
+  },
+  {
+   "en": "The Indira Gandhi livestock research centre stands here. A newspaper wrote in 2016 that research had begun, five years after the centre was set up.",
+   "te": "ఇందిరా గాంధీ పశు పరిశోధన కేంద్రం ఇక్కడే ఉంది. ఏర్పాటైన ఐదేళ్లకు అక్కడ పరిశోధన మొదలైందని 2016లో ఒక పత్రిక రాసింది.",
+   "as_of": "2016",
+   "kind": "reported",
+   "page": 1,
+   "by": "b4",
+   "checked_by": "c6"
+  }
+ ],
+ "projects": [],
+ "tour": [
+  {
+   "title": {
+    "en": "Old Bus Stand Circle",
+    "te": "పాత బస్టాండ్ సర్కిల్"
+   },
+   "text": {
+    "en": "Start at the Old Bus Stand Circle. The road from Kadiri to Jammalamadugu runs through here. Can you follow it north through the town?",
+    "te": "పాత బస్టాండ్ సర్కిల్ నుంచి బయలుదేరదాం. కదిరి నుంచి జమ్మలమడుగు వెళ్లే రోడ్డు ఇటుగానే పోతుంది. ఊరి మీదుగా ఉత్తరానికి ఎలా వెళ్తుందో చూడండి."
+   },
+   "at": [
+    78.22553,
+    14.41502
+   ],
+   "zoom": 16,
+   "pitch": 55,
+   "bearing": 0,
+   "pages": [
+    "src:osm"
+   ],
+   "spot": "o:n13476006467"
+  },
+  {
+   "title": {
+    "en": "Temple on the main road",
+    "te": "మెయిన్ రోడ్డు పక్కన గుడి"
+   },
+   "text": {
+    "en": "The Venkateswara Swamy temple stands beside the same road, north of the circle. Can you find where the road to Parnapalle turns off to the west?",
+    "te": "అదే రోడ్డు పక్కన, సర్కిల్‌కు ఉత్తరాన వేంకటేశ్వరస్వామి గుడి ఉంది. పార్ణపల్లె రోడ్డు పడమరకు ఎక్కడ మలుపు తిరుగుతుందో కనిపెట్టగలరా?"
+   },
+   "at": [
+    78.22571,
+    14.4206
+   ],
+   "zoom": 16,
+   "pitch": 55,
+   "bearing": 10,
+   "pages": [
+    "src:osm"
+   ],
+   "spot": "o:n10836276677"
+  },
+  {
+   "title": {
+    "en": "Hospital and new bus stand",
+    "te": "ఆసుపత్రి, కొత్త బస్టాండ్"
+   },
+   "text": {
+    "en": "The Area Hospital comes first, the new bus stand lies farther north. Just beyond it the road meets highway 716G.",
+    "te": "ముందు ఏరియా ఆసుపత్రి, ఇంకా ఉత్తరాన కొత్త బస్టాండ్ ఉన్నాయి. దాన్ని దాటగానే ఈ రోడ్డు 716G హైవేను కలుస్తుంది."
+   },
+   "at": [
+    78.232,
+    14.43
+   ],
+   "zoom": 15,
+   "pitch": 52,
+   "bearing": 0,
+   "pages": [
+    "src:osm"
+   ],
+   "spot": "o:n10833452427"
+  },
+  {
+   "title": {
+    "en": "Engineering college",
+    "te": "ఇంజినీరింగ్ కళాశాల"
+   },
+   "text": {
+    "en": "North of the highway spreads the campus of the JNTUA College of Engineering. Its computer science department dates from 2006.",
+    "te": "హైవేకు ఉత్తరాన జేఎన్‌టీయూఏ ఇంజినీరింగ్ కళాశాల ఆవరణ ఉంది. ఇక్కడి కంప్యూటర్ సైన్స్ విభాగం 2006లో ఏర్పాటైంది."
+   },
+   "at": [
+    78.23664,
+    14.44951
+   ],
+   "zoom": 15,
+   "pitch": 52,
+   "bearing": 0,
+   "pages": [
+    "src:osm",
+    2
+   ],
+   "spot": "o:w1435589294"
+  },
+  {
+   "title": {
+    "en": "Research on livestock",
+    "te": "పశు పరిశోధన"
+   },
+   "text": {
+    "en": "A long campus north-west of the college: the Indira Gandhi research centre for livestock. In 2016 a newspaper reported that research had begun.",
+    "te": "కళాశాలకు వాయవ్యంలో పొడవైన ఆవరణ: ఇందిరా గాంధీ పశు పరిశోధన కేంద్రం. పరిశోధన మొదలైందని 2016లో ఒక పత్రిక రాసింది."
+   },
+   "at": [
+    78.21857,
+    14.46356
+   ],
+   "zoom": 14,
+   "pitch": 50,
+   "bearing": -20,
+   "pages": [
+    "src:osm",
+    1
+   ],
+   "spot": "o:w1152231852"
+  }
+ ],
+ "ride": {
+  "via": [
+   [
+    78.2317,
+    14.405979
+   ],
+   [
+    78.227216,
+    14.411825
+   ],
+   [
+    78.225581,
+    14.415099
+   ],
+   [
+    78.225777,
+    14.419829
+   ],
+   [
+    78.226602,
+    14.422541
+   ],
+   [
+    78.231869,
+    14.428388
+   ],
+   [
+    78.231781,
+    14.433375
+   ]
+  ],
+  "say": [
+   {
+    "at": [
+     78.2305,
+     14.4075
+    ],
+    "en": "We come in on the road from Kadapa.",
+    "te": "కడప రోడ్డు మీదుగా ఊళ్లోకి వస్తున్నాం."
+   },
+   {
+    "at": [
+     78.22553,
+     14.41502
+    ],
+    "en": "Old Bus Stand Circle",
+    "te": "పాత బస్టాండ్ సర్కిల్"
+   },
+   {
+    "at": [
+     78.22571,
+     14.4206
+    ],
+    "en": "Venkateswara Swamy Temple",
+    "te": "వేంకటేశ్వరస్వామి గుడి"
+   },
+   {
+    "at": [
+     78.23166,
+     14.4254
+    ],
+    "en": "Area Hospital on the right",
+    "te": "కుడి వైపు ఏరియా ఆసుపత్రి"
+   },
+   {
+    "at": [
+     78.23234,
+     14.43398
+    ],
+    "en": "New bus stand: end of the ride",
+    "te": "కొత్త బస్టాండ్: ఇక్కడితో ప్రయాణం ముగిసింది"
+   }
+  ]
+ },
+ "pages": [
+  {
+   "title": "Pulivendula (Wikipedia)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Pulivendula",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Research starts off at IGCARL on dairy cattle",
+   "publisher": "Deccan Chronicle",
+   "url": "https://www.deccanchronicle.com/nation/current-affairs/261116/research-starts-off-at-igcarl-on-dairy-cattle.html",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Department of Computer Science and Engineering",
+   "publisher": "JNTUA College of Engineering Pulivendula",
+   "url": "https://jntuacep.ac.in/departments/dept-of-cse/",
+   "opened": "2026-12-31"
+  }
+ ],
+ "mistakes": [],
+ "read": {
+  "tour": {
+   "by": "b4",
+   "checked_by": "c6"
+  },
+  "ride": {
+   "by": "b4",
+   "checked_by": "c6"
+  }
+ }
+}

@@ -1,0 +1,319 @@
+{
+ "places": [
+  {
+   "id": "l:dhone-junction",
+   "en": "Dhone Junction",
+   "te": "డోన్ జంక్షన్",
+   "k": "rail",
+   "at": [
+    77.86807,
+    15.39533
+   ],
+   "by": "b2",
+   "checked_by": "c4"
+  },
+  {
+   "id": "o:n10833449004",
+   "en": "APSRTC bus stand",
+   "te": "ఆర్టీసీ బస్టాండ్",
+   "k": "bus",
+   "at": [
+    77.87593,
+    15.40369
+   ],
+   "by": "b2",
+   "checked_by": "c4"
+  },
+  {
+   "id": "o:n7813417210",
+   "en": "Government General Hospital",
+   "te": "ప్రభుత్వ జనరల్ ఆసుపత్రి",
+   "k": "health",
+   "at": [
+    77.8734,
+    15.39324
+   ],
+   "by": "b2",
+   "checked_by": "c4"
+  },
+  {
+   "id": "o:w1254895995",
+   "en": "AP Model School and Junior College",
+   "te": "డోన్ ఏపీ మోడల్ స్కూల్, జూనియర్ కళాశాల",
+   "k": "learn",
+   "at": [
+    77.88916,
+    15.42063
+   ],
+   "by": "b2",
+   "checked_by": "c4"
+  },
+  {
+   "id": "o:w1254895993",
+   "en": "Social Welfare Residential School",
+   "k": "learn",
+   "at": [
+    77.8859,
+    15.41659
+   ],
+   "by": "b2",
+   "checked_by": "c4"
+  }
+ ],
+ "quarters": [
+  {
+   "id": "o:n5475497926",
+   "en": "Dronachalam",
+   "te": "ద్రోణాచలం",
+   "te_page": 1,
+   "at": [
+    77.86739,
+    15.39232
+   ],
+   "by": "b2",
+   "checked_by": "c4"
+  }
+ ],
+ "tall": [],
+ "facts": [
+  {
+   "en": "Dhone used to be called Dronachalam. Local tradition links the name with Drona, the teacher in the Mahabharata.",
+   "te": "డోన్ పాత పేరు ద్రోణాచలం. మహాభారతంలోని గురువు ద్రోణాచార్యుడి వల్లే ఈ పేరు వచ్చిందని స్థానికులు చెబుతారు.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 0,
+   "by": "b2",
+   "checked_by": "c4"
+  },
+  {
+   "en": "The British laid the railway through Dhone in 1870. Today the Guntur–Guntakal and Kacheguda–Guntakal routes pass through its junction.",
+   "te": "డోన్ మీదుగా వెళ్లే రైలు మార్గాన్ని బ్రిటిష్ వారు 1870లో నిర్మించారు. గుంటూరు–గుంతకల్లు, కాచిగూడ–గుంతకల్లు మార్గాలు ఈ జంక్షన్ మీదుగా వెళ్తాయి.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 1,
+   "by": "b2",
+   "checked_by": "c4"
+  },
+  {
+   "en": "There are limestone and granite quarries around the town. Works that use the stone, and cement, give many people their living.",
+   "te": "ఊరి చుట్టూ సున్నపురాయి, గ్రానైట్ గనులు ఉన్నాయి. వాటిపై ఆధారపడ్డ పరిశ్రమలు, సిమెంట్ పరిశ్రమ చాలా మందికి ఉపాధినిస్తున్నాయి.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 1,
+   "by": "b2",
+   "checked_by": "c4"
+  },
+  {
+   "en": "Dhone became a municipality in 2005.",
+   "te": "డోన్ 2005లో మున్సిపాలిటీ అయింది.",
+   "as_of": "2005",
+   "kind": "reported",
+   "page": 0,
+   "by": "b2",
+   "checked_by": "c4"
+  }
+ ],
+ "projects": [],
+ "tour": [
+  {
+   "title": {
+    "en": "Railway and highway",
+    "te": "రైలు మార్గం, హైవే"
+   },
+   "text": {
+    "en": "The railway runs through the town, and NH44 between Hyderabad and Bengaluru bends around its north-west side. Can you find both?",
+    "te": "రైలు మార్గం ఊరి మధ్య నుంచి, హైదరాబాద్–బెంగళూరు ఎన్‌హెచ్44 వాయవ్యం వైపు నుంచి వెళ్తాయి. రెండూ కనిపించాయా?"
+   },
+   "at": [
+    77.8715,
+    15.4005
+   ],
+   "zoom": 13.6,
+   "pitch": 45,
+   "bearing": 0,
+   "pages": [
+    1,
+    "src:osm"
+   ]
+  },
+  {
+   "title": {
+    "en": "Dhone Junction",
+    "te": "డోన్ జంక్షన్"
+   },
+   "text": {
+    "en": "The British laid the line through the town in 1870. Now trains between Guntur, Kacheguda and Guntakal pass here. How many tracks can you count?",
+    "te": "ఈ మార్గాన్ని బ్రిటిష్ వారు 1870లో నిర్మించారు. ఇప్పుడు గుంటూరు, కాచిగూడ, గుంతకల్లు రైళ్లు ఇటుగా వెళ్తాయి. ఎన్ని పట్టాలు లెక్కపెట్టగలరు?"
+   },
+   "at": [
+    77.86807,
+    15.39533
+   ],
+   "zoom": 16,
+   "pitch": 55,
+   "bearing": 0,
+   "pages": [
+    1
+   ],
+   "spot": "l:dhone-junction"
+  },
+  {
+   "title": {
+    "en": "The old name",
+    "te": "పాత పేరు"
+   },
+   "text": {
+    "en": "Near the station the map still shows the name Dronachalam. That is what the town was called before it became Dhone.",
+    "te": "స్టేషన్ దగ్గర మ్యాప్‌లో ఇప్పటికీ ద్రోణాచలం అనే పేరు ఉంది. డోన్ అనక ముందు ఊరి పేరు అదే."
+   },
+   "at": [
+    77.8683,
+    15.393
+   ],
+   "zoom": 15.5,
+   "pitch": 50,
+   "bearing": 0,
+   "pages": [
+    0,
+    "src:osm"
+   ]
+  },
+  {
+   "title": {
+    "en": "Main road and bus stand",
+    "te": "ప్రధాన రహదారి, బస్టాండ్"
+   },
+   "text": {
+    "en": "The bus stand lies on the main road, on the way from the station side to the highway. Can you trace the road between them?",
+    "te": "స్టేషన్ వైపు నుంచి హైవేకి వెళ్లే ప్రధాన రహదారి మీద బస్టాండ్ ఉంది. ఆ దారి ఎటు వెళ్తుందో చూడండి."
+   },
+   "at": [
+    77.87593,
+    15.40369
+   ],
+   "zoom": 16,
+   "pitch": 55,
+   "bearing": 0,
+   "pages": [
+    "src:osm"
+   ],
+   "spot": "o:n10833449004"
+  },
+  {
+   "title": {
+    "en": "Two school grounds",
+    "te": "రెండు బడి ఆవరణలు"
+   },
+   "text": {
+    "en": "North-east of the town two large school grounds lie close together: a residential school and the AP Model School. Can you find both?",
+    "te": "ఊరికి ఈశాన్యంగా రెండు పెద్ద బడి ఆవరణలు పక్కపక్కన ఉన్నాయి: ఒకటి గురుకులం, మరొకటి ఏపీ మోడల్ స్కూల్. రెండూ కనిపించాయా?"
+   },
+   "at": [
+    77.8876,
+    15.4187
+   ],
+   "zoom": 15.6,
+   "pitch": 52,
+   "bearing": 0,
+   "pages": [
+    "src:osm"
+   ],
+   "spot": "o:w1254895995"
+  }
+ ],
+ "ride": {
+  "via": [
+   [
+    77.8693,
+    15.3936
+   ],
+   [
+    77.8754,
+    15.4007
+   ],
+   [
+    77.8787,
+    15.4096
+   ],
+   [
+    77.8769,
+    15.4126
+   ]
+  ],
+  "say": [
+   {
+    "at": [
+     77.8693,
+     15.3936
+    ],
+    "en": "The railway station is close by",
+    "te": "రైల్వే స్టేషన్ ఇక్కడికి దగ్గరే"
+   },
+   {
+    "at": [
+     77.8734,
+     15.39324
+    ],
+    "en": "To the right: the government hospital",
+    "te": "కుడి వైపు ప్రభుత్వ ఆసుపత్రి"
+   },
+   {
+    "at": [
+     77.8743,
+     15.3974
+    ],
+    "en": "Dhone Main Road goes on north",
+    "te": "ఉత్తరం వైపు సాగే డోన్ ప్రధాన రహదారి"
+   },
+   {
+    "at": [
+     77.87593,
+     15.40369
+    ],
+    "en": "The bus stand",
+    "te": "బస్టాండ్"
+   },
+   {
+    "at": [
+     77.8787,
+     15.4096
+    ],
+    "en": "Towards the edge of the town",
+    "te": "ఊరి శివారు వైపు"
+   },
+   {
+    "at": [
+     77.8769,
+     15.4126
+    ],
+    "en": "NH44: Hyderabad one way, Bengaluru the other",
+    "te": "ఎన్‌హెచ్44: ఒక వైపు హైదరాబాద్, మరో వైపు బెంగళూరు"
+   }
+  ]
+ },
+ "pages": [
+  {
+   "title": "Dhone",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Dhone",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "డోన్",
+   "publisher": "Wikipedia (Telugu)",
+   "url": "https://te.wikipedia.org/wiki/%E0%B0%A1%E0%B1%8B%E0%B0%A8%E0%B1%8D",
+   "opened": "2026-12-31"
+  }
+ ],
+ "mistakes": [],
+ "read": {
+  "tour": {
+   "by": "b2",
+   "checked_by": "c4"
+  },
+  "ride": {
+   "by": "b2",
+   "checked_by": "c4"
+  }
+ }
+}

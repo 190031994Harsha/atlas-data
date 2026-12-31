@@ -1,0 +1,417 @@
+{
+ "places": [
+  {
+   "id": "o:n706944499",
+   "en": "Rajampet railway station",
+   "te": "రాజంపేట రైల్వే స్టేషన్",
+   "k": "rail",
+   "at": [
+    79.1523,
+    14.18565
+   ],
+   "by": "b4",
+   "checked_by": "c6"
+  },
+  {
+   "id": "o:n10603586322",
+   "en": "APSRTC bus stand",
+   "te": "రాజంపేట ఆర్టీసీ బస్ స్టేషన్",
+   "k": "bus",
+   "at": [
+    79.15501,
+    14.20005
+   ],
+   "by": "b4",
+   "checked_by": "c6"
+  },
+  {
+   "id": "o:n7113913911",
+   "en": "Government Hospital",
+   "te": "ప్రభుత్వ ఆసుపత్రి",
+   "k": "health",
+   "at": [
+    79.15695,
+    14.20012
+   ],
+   "by": "b4",
+   "checked_by": "c6"
+  },
+  {
+   "id": "o:n12059429571",
+   "en": "Sai Baba Temple",
+   "te": "సాయిబాబా గుడి",
+   "k": "worship",
+   "at": [
+    79.15318,
+    14.20023
+   ],
+   "by": "b4",
+   "checked_by": "c6"
+  },
+  {
+   "id": "o:w1563023489",
+   "en": "Annamacharya University",
+   "k": "learn",
+   "at": [
+    79.1385,
+    14.22588
+   ],
+   "about": {
+    "en": "The engineering institute here started in 1998.",
+    "te": "ఇక్కడి ఇంజినీరింగ్ సంస్థ 1998లో మొదలైంది."
+   },
+   "page": 2,
+   "by": "b4",
+   "checked_by": "c6"
+  },
+  {
+   "id": "o:w680574942",
+   "en": "Annamayya Park",
+   "k": "park",
+   "at": [
+    79.13968,
+    14.21773
+   ],
+   "by": "b4",
+   "checked_by": "c6"
+  },
+  {
+   "id": "o:n10833403783",
+   "en": "Old bus stand",
+   "te": "రాజంపేట పాత బస్టాండ్",
+   "k": "bus",
+   "at": [
+    79.1631,
+    14.19497
+   ],
+   "by": "lead-b",
+   "checked_by": "t1"
+  },
+  {
+   "id": "l:rajampet-annamayya",
+   "en": "Annamayya statue, Tallapaka",
+   "te": "అన్నమయ్య విగ్రహం, తాళ్ళపాక",
+   "k": "sight",
+   "at": [
+    79.140562,
+    14.218309
+   ],
+   "by": "landmarks2",
+   "checked_by": "lead-b"
+  }
+ ],
+ "quarters": [
+  {
+   "id": "o:n5763073176",
+   "en": "Mannur",
+   "te": "మన్నూరు",
+   "at": [
+    79.14946,
+    14.20468
+   ],
+   "by": "b4",
+   "checked_by": "c6"
+  },
+  {
+   "id": "o:n5763073178",
+   "en": "Ramanagar",
+   "at": [
+    79.16739,
+    14.19647
+   ],
+   "by": "b4",
+   "checked_by": "c6"
+  },
+  {
+   "id": "o:n5763073185",
+   "en": "Balijapalle",
+   "at": [
+    79.15388,
+    14.18716
+   ],
+   "by": "b4",
+   "checked_by": "c6"
+  },
+  {
+   "id": "o:n5763073186",
+   "en": "Tummala Agraharam",
+   "at": [
+    79.15108,
+    14.18462
+   ],
+   "by": "b4",
+   "checked_by": "c6"
+  },
+  {
+   "id": "o:n5763073177",
+   "en": "Basinagaripalle",
+   "at": [
+    79.16463,
+    14.18707
+   ],
+   "by": "b4",
+   "checked_by": "c6"
+  },
+  {
+   "id": "o:n5763073180",
+   "en": "Narapareddipalle",
+   "at": [
+    79.14794,
+    14.19523
+   ],
+   "by": "b4",
+   "checked_by": "c6"
+  },
+  {
+   "id": "o:n5763073183",
+   "en": "Upparapalle",
+   "te": "ఉప్పరపల్లె",
+   "at": [
+    79.14575,
+    14.19283
+   ],
+   "by": "b4",
+   "checked_by": "c6"
+  }
+ ],
+ "tall": [],
+ "facts": [
+  {
+   "en": "Rajampet was a gram panchayat until 2005. It became a nagar panchayat on 2 April 2005 and a municipality in 2017.",
+   "te": "2005 వరకు రాజంపేట గ్రామ పంచాయతీ. 2005 ఏప్రిల్ 2న నగర పంచాయతీ, 2017లో మున్సిపాలిటీ అయింది.",
+   "as_of": "2017",
+   "kind": "reported",
+   "page": 0,
+   "by": "b4",
+   "checked_by": "c6"
+  },
+  {
+   "en": "Tallapaka in Rajampet mandal is the birthplace of the poet and singer Annamacharya. His statue there is 108 feet high.",
+   "te": "రాజంపేట మండలంలోని తాళ్ళపాక వాగ్గేయకారుడు అన్నమాచార్యుల జన్మస్థలం. అక్కడి ఆయన విగ్రహం ఎత్తు 108 అడుగులు.",
+   "as_of": "2022",
+   "kind": "reported",
+   "page": 1,
+   "by": "b4",
+   "checked_by": "c6"
+  },
+  {
+   "en": "The railway station lies on the line from Guntakal to Renigunta.",
+   "te": "ఇక్కడి రైల్వే స్టేషన్ గుంతకల్లు–రేణిగుంట మార్గంలో ఉంది.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 0,
+   "by": "b4",
+   "checked_by": "c6"
+  },
+  {
+   "en": "The Annamacharya Institute of Technology and Sciences started in 1998, on a campus of 30 acres near Tallapaka.",
+   "te": "అన్నమాచార్య ఇన్‌స్టిట్యూట్ ఆఫ్ టెక్నాలజీ అండ్ సైన్సెస్ 1998లో తాళ్ళపాక దగ్గర 30 ఎకరాల ఆవరణలో మొదలైంది.",
+   "as_of": "1998",
+   "kind": "reported",
+   "page": 2,
+   "by": "b4",
+   "checked_by": "c6"
+  }
+ ],
+ "projects": [],
+ "tour": [
+  {
+   "title": {
+    "en": "Station and bridge",
+    "te": "స్టేషన్, వంతెన"
+   },
+   "text": {
+    "en": "The station lies on the line from Guntakal to Renigunta. Can you find the long bridge on the Rayachoti road close by? It measures 555 metres.",
+    "te": "ఈ స్టేషన్ గుంతకల్లు–రేణిగుంట మార్గంలో ఉంది. పక్కనే రాయచోటి రోడ్డు మీద పొడవైన వంతెన కనిపించిందా? దాని పొడవు 555 మీటర్లు."
+   },
+   "at": [
+    79.1524,
+    14.185
+   ],
+   "zoom": 16,
+   "pitch": 55,
+   "bearing": 20,
+   "pages": [
+    "src:osm",
+    0
+   ],
+   "spot": "o:n706944499"
+  },
+  {
+   "title": {
+    "en": "Hospital and bus stand",
+    "te": "ఆసుపత్రి, బస్టాండ్"
+   },
+   "text": {
+    "en": "Government Hospital, bus stand and Sai Baba temple stand close together in the north of the town. Can you find all three?",
+    "te": "ఊరికి ఉత్తరాన ప్రభుత్వ ఆసుపత్రి, బస్టాండ్, సాయిబాబా గుడి దగ్గర దగ్గరగా ఉన్నాయి. మూడింటినీ కనిపెట్టగలరా?"
+   },
+   "at": [
+    79.1551,
+    14.2002
+   ],
+   "zoom": 16.3,
+   "pitch": 55,
+   "bearing": 0,
+   "pages": [
+    "src:osm"
+   ],
+   "spot": "o:n10603586322"
+  },
+  {
+   "title": {
+    "en": "The campus in the north-west",
+    "te": "వాయవ్యంలో విద్యాలయం"
+   },
+   "text": {
+    "en": "North-west of the town lies the Annamacharya campus. The engineering institute started here in 1998.",
+    "te": "ఊరికి వాయవ్యంలో అన్నమాచార్య విద్యాసంస్థల ఆవరణ ఉంది. ఇంజినీరింగ్ సంస్థ 1998లో మొదలైంది."
+   },
+   "at": [
+    79.1385,
+    14.2255
+   ],
+   "zoom": 15.5,
+   "pitch": 55,
+   "bearing": -30,
+   "pages": [
+    "src:osm",
+    2
+   ],
+   "spot": "o:w1563023489"
+  },
+  {
+   "title": {
+    "en": "Land of Annamacharya",
+    "te": "అన్నమాచార్యుల నేల"
+   },
+   "text": {
+    "en": "Annamacharya was born in Tallapaka, a village of Rajampet mandal. A statue of him, 108 feet high, stands there.",
+    "te": "అన్నమాచార్యులు రాజంపేట మండలంలోని తాళ్ళపాకలో పుట్టారు. అక్కడ ఆయన విగ్రహం ఉంది. దాని ఎత్తు 108 అడుగులు."
+   },
+   "at": [
+    79.15,
+    14.205
+   ],
+   "zoom": 13.5,
+   "pitch": 48,
+   "bearing": -20,
+   "pages": [
+    1
+   ]
+  }
+ ],
+ "ride": {
+  "via": [
+   [
+    79.151123,
+    14.183012
+   ],
+   [
+    79.154615,
+    14.185732
+   ],
+   [
+    79.158948,
+    14.192495
+   ],
+   [
+    79.161716,
+    14.195009
+   ],
+   [
+    79.160222,
+    14.197342
+   ],
+   [
+    79.15501,
+    14.2009
+   ],
+   [
+    79.14819,
+    14.204254
+   ]
+  ],
+  "say": [
+   {
+    "at": [
+     79.1523,
+     14.18565
+    ],
+    "en": "Railway station on the left",
+    "te": "ఎడమ వైపు రైల్వే స్టేషన్"
+   },
+   {
+    "at": [
+     79.155635,
+     14.187236
+    ],
+    "en": "The road from Rayachoti leads into the town.",
+    "te": "రాయచోటి రోడ్డు ఊళ్లోకి తీసుకెళ్తోంది."
+   },
+   {
+    "at": [
+     79.161716,
+     14.195009
+    ],
+    "en": "Now towards the main road",
+    "te": "ఇప్పుడు మెయిన్ రోడ్డు వైపు"
+   },
+   {
+    "at": [
+     79.15695,
+     14.20012
+    ],
+    "en": "Government Hospital",
+    "te": "ప్రభుత్వ ఆసుపత్రి"
+   },
+   {
+    "at": [
+     79.1532,
+     14.201
+    ],
+    "en": "Bus stand and Sai Baba temple",
+    "te": "బస్టాండ్, సాయిబాబా గుడి"
+   },
+   {
+    "at": [
+     79.14946,
+     14.20468
+    ],
+    "en": "Mannur: end of the ride",
+    "te": "మన్నూరు: ఇక్కడితో ప్రయాణం ముగిసింది"
+   }
+  ]
+ },
+ "pages": [
+  {
+   "title": "Rajampet (Wikipedia)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Rajampet",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Tallapaka to be developed with all amenities: TTD Chairman",
+   "publisher": "The Hans India",
+   "url": "https://www.thehansindia.com/andhra-pradesh/tallapaka-to-be-developed-with-all-amenities-ttd-chairman-736169",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "About the institute",
+   "publisher": "Annamacharya Institute of Technology and Sciences, Rajampet",
+   "url": "https://aitsrajampet.ac.in/about",
+   "opened": "2026-12-31"
+  }
+ ],
+ "mistakes": [],
+ "read": {
+  "tour": {
+   "by": "b4",
+   "checked_by": "c6"
+  },
+  "ride": {
+   "by": "b4",
+   "checked_by": "c6"
+  }
+ }
+}

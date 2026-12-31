@@ -1,0 +1,310 @@
+{
+ "places": [
+  {
+   "id": "o:n10833512347",
+   "en": "APSRTC bus stand",
+   "te": "చీమకుర్తి ఆర్టీసీ బస్ స్టేషన్",
+   "k": "bus",
+   "at": [
+    79.86275,
+    15.58633
+   ],
+   "by": "b1",
+   "checked_by": "c2"
+  },
+  {
+   "id": "o:n2332927438",
+   "en": "Rachamitta Centre",
+   "k": "circle",
+   "at": [
+    79.86755,
+    15.58763
+   ],
+   "by": "b1",
+   "checked_by": "c2"
+  },
+  {
+   "id": "o:n2392802984",
+   "en": "Sai Baba Temple",
+   "te": "సాయిబాబా గుడి",
+   "k": "worship",
+   "at": [
+    79.86684,
+    15.58806
+   ],
+   "by": "b1",
+   "checked_by": "c2"
+  },
+  {
+   "id": "o:n2392801481",
+   "en": "Hari Hara Kshetram",
+   "k": "worship",
+   "at": [
+    79.87908,
+    15.58122
+   ],
+   "by": "b1",
+   "checked_by": "c2"
+  },
+  {
+   "id": "o:n2332962422",
+   "en": "BVSR Engineering College",
+   "k": "learn",
+   "at": [
+    79.87935,
+    15.57899
+   ],
+   "by": "b1",
+   "checked_by": "c2"
+  },
+  {
+   "id": "o:n2332922518",
+   "en": "Sri Sai High School",
+   "k": "learn",
+   "at": [
+    79.86748,
+    15.58599
+   ],
+   "by": "b1",
+   "checked_by": "c2"
+  },
+  {
+   "id": "o:n7116063076",
+   "en": "Community Health Centre",
+   "te": "చీమకుర్తి సామాజిక ఆరోగ్య కేంద్రం",
+   "k": "health",
+   "at": [
+    79.87418,
+    15.5843
+   ],
+   "by": "lead-b",
+   "checked_by": "t1"
+  },
+  {
+   "id": "o:n10833620053",
+   "en": "Old bus stand",
+   "te": "చీమకుర్తి పాత బస్టాండ్",
+   "k": "bus",
+   "at": [
+    79.86887,
+    15.58524
+   ],
+   "by": "lead-b",
+   "checked_by": "t1"
+  }
+ ],
+ "quarters": [],
+ "tall": [],
+ "facts": [
+  {
+   "en": "Chimakurthy mandal is known for Black Galaxy granite, a black stone with gold-coloured specks. The district names it as its 'one district, one product'.",
+   "te": "చీమకుర్తి మండలం బ్లాక్ గెలాక్సీ గ్రానైట్‌కు పేరు పొందింది. నల్లటి ఈ రాతిలో బంగారు రంగు చుక్కలు ఉంటాయి. 'ఒక జిల్లా ఒక ఉత్పత్తి' కింద జిల్లా దీన్నే ఎంచుకుంది.",
+   "as_of": "2026",
+   "kind": "official",
+   "page": 0,
+   "by": "b1",
+   "checked_by": "c2"
+  },
+  {
+   "en": "Quarrying of the Galaxy granite started in 1987, by the district's account. The deposit lies in Chimakurthy, R.L.Puram, Budawada and Devarapalem.",
+   "te": "గెలాక్సీ గ్రానైట్ తవ్వకం 1987లో మొదలైందని జిల్లా వెబ్‌సైట్ చెబుతోంది. ఈ రాయి చీమకుర్తి, ఆర్.ఎల్.పురం, బూదవాడ, దేవరపాలెం గ్రామాల్లో ఉంది.",
+   "as_of": "1987",
+   "kind": "official",
+   "page": 0,
+   "by": "b1",
+   "checked_by": "c2"
+  },
+  {
+   "en": "Much of the granite produced here is exported.",
+   "te": "ఇక్కడ తీసిన గ్రానైట్‌లో చాలా భాగం విదేశాలకు వెళ్తుంది.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 1,
+   "by": "b1",
+   "checked_by": "c2"
+  }
+ ],
+ "projects": [],
+ "tour": [
+  {
+   "title": {
+    "en": "The granite town",
+    "te": "గ్రానైట్ ఊరు"
+   },
+   "text": {
+    "en": "Black Galaxy granite, a black stone with gold-coloured specks, comes from Chimakurthy mandal. Can you find the main road to Ongole?",
+    "te": "నల్లటి రాతిలో బంగారు చుక్కలుండే బ్లాక్ గెలాక్సీ గ్రానైట్ చీమకుర్తి మండలంలో దొరుకుతుంది. ఒంగోలు వెళ్లే ప్రధాన రోడ్డు కనిపిస్తోందా?"
+   },
+   "at": [
+    79.8664,
+    15.5851
+   ],
+   "zoom": 13.8,
+   "pitch": 45,
+   "bearing": 0,
+   "pages": [
+    0,
+    "src:osm"
+   ]
+  },
+  {
+   "title": {
+    "en": "The bus stand",
+    "te": "బస్టాండ్"
+   },
+   "text": {
+    "en": "The APSRTC bus stand is on the Ongole - Nandyal Road. The town lies 23 km north-west of Ongole.",
+    "te": "ఆర్టీసీ బస్టాండ్ ఒంగోలు - నంద్యాల రోడ్డులో ఉంది. ఊరు ఒంగోలుకు వాయవ్యంగా 23 కి.మీ. దూరంలో ఉంది."
+   },
+   "at": [
+    79.8628,
+    15.5864
+   ],
+   "zoom": 16.2,
+   "pitch": 55,
+   "bearing": 0,
+   "pages": [
+    1,
+    "src:osm"
+   ],
+   "spot": "o:n10833512347"
+  },
+  {
+   "title": {
+    "en": "Where the Darsi road begins",
+    "te": "దర్శి రోడ్డు మొదలయ్యే చోటు"
+   },
+   "text": {
+    "en": "Near this corner the road to Darsi leaves the main road. Rachamitta Centre and the Sai Baba Temple are a short walk away.",
+    "te": "ఇక్కడికి దగ్గర్లోనే ప్రధాన రోడ్డు నుంచి దర్శి రోడ్డు చీలుతుంది. సాయిబాబా గుడి ఇక్కడికి దగ్గరే, నడిచి వెళ్లొచ్చు."
+   },
+   "at": [
+    79.8674,
+    15.587
+   ],
+   "zoom": 16.3,
+   "pitch": 55,
+   "bearing": 10,
+   "pages": [
+    "src:osm"
+   ],
+   "spot": "o:n2332927438"
+  },
+  {
+   "title": {
+    "en": "Temple and college",
+    "te": "గుడి, కళాశాల"
+   },
+   "text": {
+    "en": "On the Ongole side of the town the map shows the Hari Hara Kshetram temple and, south of the road, an engineering college.",
+    "te": "ఊరికి ఒంగోలు వైపున రోడ్డు దగ్గర ఒక గుడి ఉంది. రోడ్డుకు దక్షిణాన ఇంజినీరింగ్ కళాశాల ఉంది. రెండూ కనిపిస్తున్నాయా?"
+   },
+   "at": [
+    79.8792,
+    15.5802
+   ],
+   "zoom": 15.8,
+   "pitch": 55,
+   "bearing": 0,
+   "pages": [
+    "src:osm"
+   ],
+   "spot": "o:n2392801481"
+  }
+ ],
+ "ride": {
+  "via": [
+   [
+    79.857,
+    15.5876
+   ],
+   [
+    79.862656,
+    15.586643
+   ],
+   [
+    79.867547,
+    15.58564
+   ],
+   [
+    79.87397,
+    15.582892
+   ],
+   [
+    79.879907,
+    15.580481
+   ],
+   [
+    79.8845,
+    15.5787
+   ]
+  ],
+  "say": [
+   {
+    "at": [
+     79.8572,
+     15.5876
+    ],
+    "en": "Ongole - Nandyal Road",
+    "te": "ఒంగోలు - నంద్యాల రోడ్డు"
+   },
+   {
+    "at": [
+     79.86275,
+     15.58633
+    ],
+    "en": "APSRTC bus stand",
+    "te": "ఆర్టీసీ బస్టాండ్"
+   },
+   {
+    "at": [
+     79.8675,
+     15.5857
+    ],
+    "en": "Corner of the road to Darsi",
+    "te": "దర్శి రోడ్డు మలుపు"
+   },
+   {
+    "at": [
+     79.8738,
+     15.583
+    ],
+    "en": "Main road towards Ongole",
+    "te": "ఒంగోలు వైపు ప్రధాన రోడ్డు"
+   },
+   {
+    "at": [
+     79.8791,
+     15.5812
+    ],
+    "en": "Engineering college south of the road",
+    "te": "రోడ్డుకు దక్షిణాన ఇంజినీరింగ్ కళాశాల"
+   }
+  ]
+ },
+ "pages": [
+  {
+   "title": "One District One Product: Granite Black Galaxy (Prakasam District)",
+   "publisher": "Prakasam District, Government of Andhra Pradesh",
+   "url": "https://prakasam.ap.gov.in/granite-black-galaxy-odop/",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "చీమకుర్తి",
+   "publisher": "Wikimedia contributors",
+   "url": "https://te.wikipedia.org/wiki/%E0%B0%9A%E0%B1%80%E0%B0%AE%E0%B0%95%E0%B1%81%E0%B0%B0%E0%B1%8D%E0%B0%A4%E0%B0%BF",
+   "opened": "2026-12-31"
+  }
+ ],
+ "mistakes": [],
+ "read": {
+  "tour": {
+   "by": "b1",
+   "checked_by": "c2"
+  },
+  "ride": {
+   "by": "b1",
+   "checked_by": "c2"
+  }
+ }
+}

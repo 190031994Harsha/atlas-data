@@ -1,0 +1,530 @@
+{
+ "places": [
+  {
+   "id": "l:gudur-station",
+   "en": "Gudur Junction",
+   "te": "గూడూరు జంక్షన్",
+   "k": "rail",
+   "at": [
+    79.84558,
+    14.1484
+   ],
+   "about": {
+    "en": "Branch lines to Arakkonam and Katpadi leave the main line here.",
+    "te": "అరక్కోణం, కాట్పాడి వైపు వెళ్లే రైలు మార్గాలు ఇక్కడే ప్రధాన మార్గం నుంచి విడిపోతాయి."
+   },
+   "page": 0,
+   "by": "b3",
+   "checked_by": "c3"
+  },
+  {
+   "id": "o:n2913493814",
+   "en": "APSRTC bus station",
+   "te": "గూడూరు ఆర్టీసీ బస్ స్టేషన్",
+   "k": "bus",
+   "at": [
+    79.85525,
+    14.1444
+   ],
+   "by": "b3",
+   "checked_by": "c3"
+  },
+  {
+   "id": "o:w1362529239",
+   "en": "Gudur old bus stand",
+   "te": "గూడూరు పాత బస్టాండ్",
+   "k": "bus",
+   "at": [
+    79.84764,
+    14.14695
+   ],
+   "by": "b3",
+   "checked_by": "c3"
+  },
+  {
+   "id": "o:n7805630936",
+   "en": "Area Hospital",
+   "te": "ఏరియా ఆసుపత్రి",
+   "k": "health",
+   "at": [
+    79.84857,
+    14.14661
+   ],
+   "by": "b3",
+   "checked_by": "c3"
+  },
+  {
+   "id": "o:n2913497216",
+   "en": "Gudur Market",
+   "te": "గూడూరు మార్కెట్",
+   "k": "market",
+   "at": [
+    79.85004,
+    14.14588
+   ],
+   "by": "b3",
+   "checked_by": "c3"
+  },
+  {
+   "id": "o:w1362529226",
+   "en": "Gudur Lemon Market",
+   "k": "market",
+   "at": [
+    79.83359,
+    14.15286
+   ],
+   "by": "b3",
+   "checked_by": "c3"
+  },
+  {
+   "id": "o:w1486463200",
+   "en": "Government Institute of Ceramic Technology",
+   "k": "learn",
+   "at": [
+    79.83975,
+    14.13963
+   ],
+   "by": "b3",
+   "checked_by": "c3"
+  },
+  {
+   "id": "o:w1486457539",
+   "en": "Government Polytechnic",
+   "te": "ప్రభుత్వ పాలిటెక్నిక్",
+   "k": "learn",
+   "at": [
+    79.83714,
+    14.13841
+   ],
+   "by": "b3",
+   "checked_by": "c3"
+  },
+  {
+   "id": "o:w1486457540",
+   "en": "S.K.R. Government Junior College",
+   "k": "learn",
+   "at": [
+    79.83532,
+    14.13645
+   ],
+   "by": "b3",
+   "checked_by": "c3"
+  },
+  {
+   "id": "o:n2913491207",
+   "en": "Narayana Engineering College",
+   "te": "నారాయణ ఇంజనీరింగ్ కళాశాల",
+   "k": "learn",
+   "at": [
+    79.85659,
+    14.15775
+   ],
+   "te_page": 3,
+   "by": "b3",
+   "checked_by": "c3"
+  },
+  {
+   "id": "o:w1559831836",
+   "en": "Audisankara Engineering College",
+   "te": "ఆదిశంకర ఇంజనీరింగ్ కళాశాల",
+   "k": "learn",
+   "at": [
+    79.86025,
+    14.16733
+   ],
+   "te_page": 3,
+   "by": "b3",
+   "checked_by": "c3"
+  },
+  {
+   "id": "o:n2913478591",
+   "en": "Vinayaka Temple",
+   "te": "వినాయకుడి గుడి",
+   "k": "worship",
+   "at": [
+    79.84443,
+    14.14115
+   ],
+   "by": "b3",
+   "checked_by": "c3"
+  },
+  {
+   "id": "o:w1425331440",
+   "en": "Masjid-e-Abubakar",
+   "k": "worship",
+   "at": [
+    79.83998,
+    14.12944
+   ],
+   "by": "b3",
+   "checked_by": "c3"
+  },
+  {
+   "id": "o:n2913514100",
+   "en": "Cine Complex",
+   "k": "hall",
+   "at": [
+    79.84687,
+    14.14945
+   ],
+   "by": "b3",
+   "checked_by": "c3"
+  },
+  {
+   "id": "o:n11063687812",
+   "en": "Gudur Bypass bus stop",
+   "te": "గూడూరు బైపాస్ బస్ స్టాప్",
+   "k": "bus",
+   "at": [
+    79.86353,
+    14.1384
+   ],
+   "by": "b3",
+   "checked_by": "c3"
+  }
+ ],
+ "quarters": [
+  {
+   "id": "o:n13096710283",
+   "en": "Ashok Nagar",
+   "at": [
+    79.84931,
+    14.15458
+   ],
+   "by": "b3",
+   "checked_by": "c3"
+  },
+  {
+   "id": "o:n13096710285",
+   "en": "Dhoorjat Nagar",
+   "at": [
+    79.85454,
+    14.15752
+   ],
+   "by": "b3",
+   "checked_by": "c3"
+  },
+  {
+   "id": "o:n13096710281",
+   "en": "Gandhi Nagar",
+   "at": [
+    79.82985,
+    14.13029
+   ],
+   "by": "b3",
+   "checked_by": "c3"
+  },
+  {
+   "id": "o:n13096710280",
+   "en": "M.V. Nagar",
+   "at": [
+    79.84151,
+    14.14536
+   ],
+   "by": "b3",
+   "checked_by": "c3"
+  },
+  {
+   "id": "o:n13096710282",
+   "en": "Narasimharaopeta",
+   "at": [
+    79.84491,
+    14.15319
+   ],
+   "by": "b3",
+   "checked_by": "c3"
+  },
+  {
+   "id": "o:n13109947235",
+   "en": "New Balaji Nagar",
+   "at": [
+    79.85701,
+    14.14818
+   ],
+   "by": "b3",
+   "checked_by": "c3"
+  },
+  {
+   "id": "o:n13096710284",
+   "en": "Swarna Bharathi Nagar",
+   "at": [
+    79.84774,
+    14.15055
+   ],
+   "by": "b3",
+   "checked_by": "c3"
+  }
+ ],
+ "tall": [],
+ "facts": [
+  {
+   "en": "Gudur is known for limes. A magazine called its market yard the biggest for limes in Asia; normally 40 to 50 vehicles bring them in.",
+   "te": "గూడూరు అంటే నిమ్మకాయలు. ఇక్కడి నిమ్మ మార్కెట్ యార్డు ఆసియాలోనే అతిపెద్దదని ఒక పత్రిక రాసింది. మామూలుగా 40 నుంచి 50 వాహనాల సరుకు వస్తుంది.",
+   "as_of": "2022",
+   "kind": "reported",
+   "page": 1,
+   "by": "b3",
+   "checked_by": "c3"
+  },
+  {
+   "en": "The belts of mica around Gudur are described as the second largest in India. Mica mining is one of the town's trades.",
+   "te": "గూడూరు చుట్టుపక్కల ఉన్న మైకా (అభ్రకం) నిక్షేపాలు దేశంలో రెండో అతిపెద్దవని చెబుతారు. మైకా తవ్వకం ఇక్కడి వ్యాపారాల్లో ఒకటి.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 2,
+   "by": "b3",
+   "checked_by": "c3"
+  },
+  {
+   "en": "A state institute in Gudur teaches ceramic technology. Its diploma includes one year of training in a factory.",
+   "te": "గూడూరులోని ప్రభుత్వ సంస్థలో సిరామిక్ టెక్నాలజీ నేర్పుతారు. ఈ డిప్లొమాలో ఒక ఏడాది పరిశ్రమలో శిక్షణ ఉంటుంది.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 4,
+   "by": "b3",
+   "checked_by": "c3"
+  },
+  {
+   "en": "The railway link between Vijayawada and Chennai, on which Gudur lies, was established in 1899.",
+   "te": "గూడూరు మీదుగా వెళ్లే విజయవాడ-చెన్నై రైలు మార్గం 1899లో ఏర్పడింది.",
+   "as_of": "1899",
+   "kind": "reported",
+   "page": 0,
+   "by": "b3",
+   "checked_by": "c3"
+  }
+ ],
+ "projects": [],
+ "tour": [
+  {
+   "title": {
+    "en": "Where the lines part",
+    "te": "రైలు మార్గాలు విడిపోయే చోటు"
+   },
+   "text": {
+    "en": "Gudur is a railway junction: from the main line to Chennai, branches leave for Arakkonam and Katpadi. Can you find where the tracks part?",
+    "te": "గూడూరు ఒక రైల్వే జంక్షన్. చెన్నై ప్రధాన మార్గం నుంచి అరక్కోణం, కాట్పాడి వైపు మార్గాలు విడిపోతాయి. పట్టాలు ఎక్కడ విడిపోతున్నాయో కనిపెట్టగలరా?"
+   },
+   "at": [
+    79.8453,
+    14.1475
+   ],
+   "zoom": 14.6,
+   "pitch": 50,
+   "bearing": 0,
+   "pages": [
+    0,
+    "src:osm"
+   ],
+   "spot": "l:gudur-station"
+  },
+  {
+   "title": {
+    "en": "Two bus stands",
+    "te": "రెండు బస్టాండ్లు"
+   },
+   "text": {
+    "en": "The old bus stand lies near the station, the APSRTC bus station further east. Hospital Road runs between them. Can you follow it?",
+    "te": "పాత బస్టాండ్ రైల్వే స్టేషన్ దగ్గర, ఆర్టీసీ బస్ స్టేషన్ ఇంకొంచెం తూర్పున ఉన్నాయి. వాటి మధ్య ఉన్న హాస్పిటల్ రోడ్డు కనిపిస్తోందా?"
+   },
+   "at": [
+    79.8512,
+    14.1459
+   ],
+   "zoom": 15.7,
+   "pitch": 52,
+   "bearing": 0,
+   "pages": [
+    "src:osm"
+   ],
+   "spot": "o:w1362529239"
+  },
+  {
+   "title": {
+    "en": "The lime market",
+    "te": "నిమ్మ మార్కెట్"
+   },
+   "text": {
+    "en": "West of the railway lies the lime market. Normally 40 to 50 vehicles of limes come to Gudur's yard, a magazine reported in 2022.",
+    "te": "రైలు మార్గానికి పడమరన నిమ్మ మార్కెట్ ఉంది. మామూలుగా గూడూరు యార్డుకు 40 నుంచి 50 వాహనాల నిమ్మకాయలు వస్తాయని 2022లో ఒక పత్రిక రాసింది."
+   },
+   "at": [
+    79.8336,
+    14.1529
+   ],
+   "zoom": 16,
+   "pitch": 52,
+   "bearing": 20,
+   "pages": [
+    1,
+    "src:osm"
+   ],
+   "spot": "o:w1362529226"
+  },
+  {
+   "title": {
+    "en": "Colleges side by side",
+    "te": "పక్కపక్కనే కళాశాలలు"
+   },
+   "text": {
+    "en": "South-west of the station lie the ceramic institute, the polytechnic and the government junior college, one after another. Can you find the three grounds?",
+    "te": "స్టేషన్‌కు నైరుతిలో సిరామిక్ సంస్థ, పాలిటెక్నిక్, ప్రభుత్వ జూనియర్ కళాశాల వరుసగా ఉన్నాయి. మూడు ప్రాంగణాలు కనిపిస్తున్నాయా?"
+   },
+   "at": [
+    79.8375,
+    14.1382
+   ],
+   "zoom": 15.6,
+   "pitch": 52,
+   "bearing": -20,
+   "pages": [
+    "src:osm"
+   ],
+   "spot": "o:w1486463200"
+  },
+  {
+   "title": {
+    "en": "The bypass",
+    "te": "బైపాస్"
+   },
+   "text": {
+    "en": "The highway NH-16 passes the town on its east side. Can you find its long bridge here?",
+    "te": "జాతీయ రహదారి 16 ఊరికి తూర్పు వైపు నుంచి వెళ్తుంది. ఇక్కడ దాని పొడవైన వంతెన కనిపిస్తోందా?"
+   },
+   "at": [
+    79.8642,
+    14.155
+   ],
+   "zoom": 15,
+   "pitch": 55,
+   "bearing": 10,
+   "pages": [
+    "src:osm"
+   ]
+  }
+ ],
+ "ride": {
+  "via": [
+   [
+    79.848,
+    14.1533
+   ],
+   [
+    79.8467,
+    14.15
+   ],
+   [
+    79.8461,
+    14.1477
+   ],
+   [
+    79.8504,
+    14.1463
+   ],
+   [
+    79.8533,
+    14.1459
+   ],
+   [
+    79.8571,
+    14.1426
+   ],
+   [
+    79.8634,
+    14.1381
+   ]
+  ],
+  "say": [
+   {
+    "at": [
+     79.848,
+     14.153
+    ],
+    "en": "Sundarmahal Road"
+   },
+   {
+    "at": [
+     79.8461,
+     14.1479
+    ],
+    "en": "Gudur Junction",
+    "te": "గూడూరు జంక్షన్"
+   },
+   {
+    "at": [
+     79.8486,
+     14.1469
+    ],
+    "en": "Area Hospital",
+    "te": "ఏరియా ఆసుపత్రి"
+   },
+   {
+    "at": [
+     79.8512,
+     14.1462
+    ],
+    "en": "Gudur Market",
+    "te": "గూడూరు మార్కెట్"
+   },
+   {
+    "at": [
+     79.8555,
+     14.1441
+    ],
+    "en": "APSRTC bus station",
+    "te": "ఆర్టీసీ బస్ స్టేషన్"
+   },
+   {
+    "at": [
+     79.8632,
+     14.1383
+    ],
+    "en": "NH-16 bypass",
+    "te": "జాతీయ రహదారి 16 బైపాస్"
+   }
+  ]
+ },
+ "pages": [
+  {
+   "title": "Gudur Junction railway station",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Gudur_Junction_railway_station",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Excess rainfall in Nov-Dec, early heat: Why lime production was hit in Andhra, India's largest producer",
+   "publisher": "Down To Earth",
+   "url": "https://www.downtoearth.org.in/agriculture/excess-rainfall-in-nov-dec-early-heat-why-lime-production-was-hit-in-andhra-india-s-largest-producer-82399",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Gudur, Nellore district",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Gudur,_Nellore_district",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Gudur (Telugu)",
+   "publisher": "Wikimedia contributors",
+   "url": "https://te.wikipedia.org/wiki/%E0%B0%97%E0%B1%82%E0%B0%A1%E0%B1%82%E0%B0%B0%E0%B1%81_%28%E0%B0%A8%E0%B1%86%E0%B0%B2%E0%B1%8D%E0%B0%B2%E0%B1%82%E0%B0%B0%E0%B1%81_%E0%B0%9C%E0%B0%BF%E0%B0%B2%E0%B1%8D%E0%B0%B2%E0%B0%BE%29",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Government Institute of Ceramic Technology",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Government_Institute_of_Ceramic_Technology",
+   "opened": "2026-12-31"
+  }
+ ],
+ "mistakes": [],
+ "read": {
+  "tour": {
+   "by": "b3",
+   "checked_by": "c3"
+  },
+  "ride": {
+   "by": "b3",
+   "checked_by": "c3"
+  }
+ }
+}

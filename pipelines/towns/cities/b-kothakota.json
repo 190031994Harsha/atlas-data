@@ -1,0 +1,239 @@
+{
+ "places": [
+  {
+   "id": "o:w1435294029",
+   "en": "AP Model School and Junior College",
+   "te": "బి.కొత్తకోట ఏపీ మోడల్ స్కూల్, జూనియర్ కళాశాల",
+   "k": "learn",
+   "at": [
+    78.25379,
+    13.63719
+   ],
+   "by": "b4",
+   "checked_by": "c6"
+  },
+  {
+   "id": "o:w1435294030",
+   "en": "AP Model School hostel",
+   "k": "learn",
+   "at": [
+    78.25281,
+    13.63612
+   ],
+   "by": "b4",
+   "checked_by": "c6"
+  },
+  {
+   "id": "o:n7113926706",
+   "en": "Primary Health Centre",
+   "te": "బీ.కొత్తకోట ప్రాథమిక ఆరోగ్య కేంద్రం",
+   "k": "health",
+   "at": [
+    78.25847,
+    13.65961
+   ],
+   "by": "lead-b",
+   "checked_by": "t1"
+  }
+ ],
+ "quarters": [],
+ "tall": [],
+ "facts": [
+  {
+   "en": "B. Kothakota is short for Beerangi Kothakota. The town is a nagar panchayat of Annamayya district.",
+   "te": "బి.కొత్తకోట అంటే బీరంగి కొత్తకోట. ఇది అన్నమయ్య జిల్లాలోని నగర పంచాయతీ.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 0,
+   "by": "b4",
+   "checked_by": "c6"
+  },
+  {
+   "en": "The town lies about 716 metres above the sea, near the border with Karnataka.",
+   "te": "ఈ ఊరు సముద్ర మట్టానికి సుమారు 716 మీటర్ల ఎత్తులో, కర్ణాటక సరిహద్దు దగ్గర ఉంది.",
+   "as_of": "2023",
+   "kind": "reported",
+   "page": 0,
+   "by": "b4",
+   "checked_by": "c6"
+  }
+ ],
+ "projects": [],
+ "tour": [
+  {
+   "title": {
+    "en": "Beerangi Kothakota",
+    "te": "బీరంగి కొత్తకోట"
+   },
+   "text": {
+    "en": "What does the B stand for? Beerangi. The town lies about 716 metres above the sea, near the border with Karnataka.",
+    "te": "బి అంటే ఏమిటి? బీరంగి. ఈ ఊరు సముద్ర మట్టానికి సుమారు 716 మీటర్ల ఎత్తులో, కర్ణాటక సరిహద్దు దగ్గర ఉంది."
+   },
+   "at": [
+    78.2622,
+    13.6591
+   ],
+   "zoom": 14.2,
+   "pitch": 48,
+   "bearing": 0,
+   "pages": [
+    0
+   ]
+  },
+  {
+   "title": {
+    "en": "Where the roads meet",
+    "te": "రోడ్లు కలిసే చోటు"
+   },
+   "text": {
+    "en": "Bangalore Road from the south and Rangasamudram road from the north meet the main road here. Can you find both?",
+    "te": "దక్షిణం నుంచి బెంగళూరు రోడ్డు, ఉత్తరం నుంచి రంగసముద్రం రోడ్డు ఇక్కడ మెయిన్ రోడ్డును కలుస్తాయి. రెండింటినీ కనిపెట్టగలరా?"
+   },
+   "at": [
+    78.26255,
+    13.65755
+   ],
+   "zoom": 16.3,
+   "pitch": 55,
+   "bearing": 0,
+   "pages": [
+    "src:osm"
+   ]
+  },
+  {
+   "title": {
+    "en": "Bridge in the north-west",
+    "te": "వాయవ్యాన వంతెన"
+   },
+   "text": {
+    "en": "The road to Mulakalacheruvu leaves the town over this bridge, 67 metres long.",
+    "te": "ములకలచెరువు వెళ్లే రోడ్డు ఈ వంతెన మీదుగా ఊరు దాటుతుంది. దీని పొడవు 67 మీటర్లు."
+   },
+   "at": [
+    78.25207,
+    13.66461
+   ],
+   "zoom": 16,
+   "pitch": 55,
+   "bearing": -50,
+   "pages": [
+    "src:osm"
+   ]
+  },
+  {
+   "title": {
+    "en": "Look east to the hills",
+    "te": "తూర్పున కొండలు"
+   },
+   "text": {
+    "en": "Turn to the east: Horsley Hills, about 1,265 to 1,290 metres high. How much higher is that than the town?",
+    "te": "తూర్పు వైపు చూడండి: హార్సిలీ హిల్స్, ఎత్తు సుమారు 1,265 నుంచి 1,290 మీటర్లు. ఊరి కంటే ఎంత ఎత్తులో ఉన్నాయి?"
+   },
+   "at": [
+    78.3,
+    13.66
+   ],
+   "zoom": 13,
+   "pitch": 58,
+   "bearing": 90,
+   "pages": [
+    1
+   ]
+  }
+ ],
+ "ride": {
+  "via": [
+   [
+    78.257993,
+    13.647269
+   ],
+   [
+    78.260957,
+    13.653265
+   ],
+   [
+    78.262368,
+    13.657604
+   ],
+   [
+    78.256243,
+    13.661961
+   ],
+   [
+    78.252293,
+    13.664398
+   ],
+   [
+    78.245395,
+    13.667024
+   ]
+  ],
+  "say": [
+   {
+    "at": [
+     78.257993,
+     13.647269
+    ],
+    "en": "We come from the south on Bangalore Road.",
+    "te": "దక్షిణం నుంచి బెంగళూరు రోడ్డు మీదుగా వస్తున్నాం."
+   },
+   {
+    "at": [
+     78.260957,
+     13.653265
+    ],
+    "en": "The first streets of the town",
+    "te": "ఊరి మొదటి వీధులు"
+   },
+   {
+    "at": [
+     78.26255,
+     13.65755
+    ],
+    "en": "Main crossing: we turn to the west.",
+    "te": "ప్రధాన కూడలి: ఇక్కడ పడమరకు తిరుగుతున్నాం."
+   },
+   {
+    "at": [
+     78.25207,
+     13.66461
+    ],
+    "en": "Bridge on the Mulakalacheruvu road",
+    "te": "ములకలచెరువు రోడ్డు వంతెన"
+   },
+   {
+    "at": [
+     78.245395,
+     13.667024
+    ],
+    "en": "End of the ride",
+    "te": "ఇక్కడితో ప్రయాణం ముగిసింది"
+   }
+  ]
+ },
+ "pages": [
+  {
+   "title": "B. Kothakota (Wikipedia)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/B._Kothakota",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Horsley Hills (Wikipedia)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Horsley_Hills",
+   "opened": "2026-12-31"
+  }
+ ],
+ "mistakes": [],
+ "read": {
+  "tour": {
+   "by": "b4",
+   "checked_by": "c6"
+  },
+  "ride": {
+   "by": "b4",
+   "checked_by": "c6"
+  }
+ }
+}
