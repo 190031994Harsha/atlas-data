@@ -1,0 +1,34 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/kuppam-airport-gets-centres-site-clearance-2002425",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 366727,
+  "text": 3277
+ },
+ {
+  "n": 1,
+  "url": "https://www.lokmattimes.com/national/andhra-investment-board-clears-projects-worth-over-rs-39000-crore/amp",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 79036,
+  "text": 6342
+ },
+ {
+  "n": 2,
+  "url": "https://theprint.in/india/andhra-govt-approves-investment-proposals-worth-rs-2-lakh-crore/2923913/",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 1853,
+  "text": 84
+ },
+ {
+  "n": 3,
+  "url": "https://apiic.in/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 238336,
+  "text": 14283
+ }
+]
