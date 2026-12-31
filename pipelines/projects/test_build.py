@@ -160,6 +160,25 @@ assert not any(v["topic"]["en"] not in derive.ORIGINAL and len({opened.who(s["so
 names = [(e["district"], e["name"]["en"].lower()) for e in item.values() if e["sec"] == "list"]
 assert len(names) == len(set(names))  # the paper's rows of one company in one district can be told apart
 
+# 8. Words: Telugu for every visible text of an important project, Indian grouping of figures, dates that are over, parts and wholes
+import telugu  # noqa: E402
+NO_TELUGU = set()  # (id, English) of important projects that may stay without
+bare = [(e["id"], p, t["en"]) for e in item.values() for p, t in telugu.texts(e) if not t.get("te")]
+assert not [b for b in bare if item[b[0]].get("flag") and (b[0], b[2]) not in NO_TELUGU], [b for b in bare if item[b[0]].get("flag")]
+assert not [t["en"] for e in item.values() for _, t in telugu.texts(e) if t["en"] != telugu.indian(t["en"])]
+assert telugu.indian("150,000 and 1,234 and 12,345,678.5 of 4,447") == "1,50,000 and 1,234 and 1,23,45,678.5 of 4,447" and telugu.indian("1,50,000") == "1,50,000"
+assert not [e["id"] for e in item.values() if e["sec"] == "list" and e["district"] and any(f["value"] == "several districts" for f in e["facts"])]
+assert not [e["id"] for e in item.values() if not e.get("today") and e["status"] not in ("operating", "cancelled") and (e.get("target") or {}).get("source") == derive.SES and e["target"]["date"] < derive.AS_OF[:4]]
+x = {"status": "construction", "status_as_of": "2026-10", "future": {"en": "The company plans trials for October 2026 and sales for May 2028.", "te": "తెలుగు."}}
+for _ in range(2):
+    derive.lapsed(x)
+assert x["future"]["en"].count("the plan for October 2026 was met") == 1 and "2028 మే" not in x["future"]["te"]
+x = {"timeline": [{"date": "1996-03", "type": "milestone", "text": {"en": "Foundation stone."}}, {"date": "2026-02", "type": "started", "text": {"en": "Stone for the lining of the feeder canal."}}]}
+derive.begun(x)
+assert x["timeline"][1]["type"] == "milestone"
+if bare:
+    print("without Telugu:", len(bare), sorted({(b[1], b[2]) for b in bare})[:20])
+
 
 def reading():
     """An invented reading round, in memory."""

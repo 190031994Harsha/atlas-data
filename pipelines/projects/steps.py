@@ -71,7 +71,7 @@ OWN = {
     "reliance-industries": [("2028-10", "phase", "The first 500 MW.", "తొలి 500 మెగావాట్లు."), ("2030", "phase", "The second large phase.", "రెండో పెద్ద దశ.")],
     "royal-enfield": [("2029", "phase", "First phase.", "తొలి దశ."), ("2032", "phase", "Second phase.", "రెండో దశ.")],
     "shree-cement": [("2030-04", "phase", "First phase.", "తొలి దశ."), ("2033-04", "phase", "Second phase.", "రెండో దశ.")],
-    "sri-city": [("2029", "phase", "The operator aims for 500 companies and 150,000 direct jobs.", "500 కంపెనీలు, 1.5 లక్షల ప్రత్యక్ష ఉద్యోగాలు నిర్వాహకుల లక్ష్యం.")],
+    "sri-city": [("2029", "phase", "The operator aims for 500 companies and 1,50,000 direct jobs.", "500 కంపెనీలు, 1.5 లక్షల ప్రత్యక్ష ఉద్యోగాలు నిర్వాహకుల లక్ష్యం.")],
     "steel-exchange-india": [("2028-03", "phase", "First stage of production.", "ఉత్పత్తి తొలి దశ."), ("2029-03", "phase", "Second stage of production.", "ఉత్పత్తి రెండో దశ."), ("2031-03", "phase", "Third stage of production.", "ఉత్పత్తి మూడో దశ.")],
     "syrma-sgs-technology": [("2027-04", "open", "Commercial production is to begin.", "వాణిజ్య ఉత్పత్తి మొదలు కావాలి.")],
     "tata-consultancy-services-2": [("2027-12", "open", "The permanent campus is to be fully in use.", "శాశ్వత ప్రాంగణం పూర్తిగా వినియోగంలోకి రావాలి.")],

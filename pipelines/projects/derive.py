@@ -7,6 +7,7 @@ DATA = Path(__file__).parent / "data"
 TODAY = "2026-12-23"
 FALL, JUMP, STILL, YEAR = 1, 15, 5, 12  # a percent that falls by more than FALL or rises by more than JUMP points between neighbouring reports is a restated figure
 LAST = max(s[0] for r in json.loads((DATA / "mospi_ap.json").read_text("utf-8")) for s in r["series"])  # newest report of the ministry that has been read
+SES = "src:ap-ses-2024-25"
 ST, MO, POP = "src:ap-projects-2026-11", f"src:mospi-{LAST}", "src:des-ddp-2025"
 SHOWN = {"en": "687 of the 714 rows of the state's list are shown; 27 were left out by the rules of this atlas or as a double.", "te": "ప్రభుత్వ జాబితాలోని 714 వరుసల్లో 687 ఇక్కడ ఉన్నాయి; 27 ఈ అట్లాస్ నియమాల వల్ల లేదా రెండుసార్లు రావడం వల్ల చూపలేదు."}
 EN = "January February March April May June July August September October November December".split()
@@ -226,7 +227,93 @@ def press_only(e):
     return bool(found) and all(PRESS.search(s) for s in found)
 
 
+PART = re.compile(r"\b(?:lining|feeder|branch|phase|stage|package|section|second|one of|part of)\b", re.I)
+EARLY = re.compile(r"\bfoundation stone\b|\bwork(?:s)? (?:began|begins|starts?)\b|\bconstruction (?:began|begins|starts?)\b", re.I)
+CITY = {"d:520": ("Visakhapatnam", "విశాఖపట్నం")}  # district -> its city, where a text says only "in the city"
+AS_OF = "2026-12-31"  # last day of reading
+WHEN = r"((?:\d{1,2} )?(?:" + "|".join(EN) + r") 20\d\d)"
+DUE = re.compile(rf"\b(?:for|by|names?|named) {WHEN}|\bIn {WHEN} [^.]*\b(?:was|were) due\b")
+TOLD = re.compile(r"\bno (?:newer |later )?(?:report|page|date)\b|\bfound\b|\bconfirms?\b", re.I)
+
+
+def several(items):
+    """The state's paper prints "Multi District": such a sum is never counted in one district, wherever a first plant stands."""
+    for e in items:
+        if e.get("sec") == "list" and any(f["key"] == "area" and f["value"] == "several districts" for f in e.get("facts") or []):
+            e["district"] = None
+            e.pop("districts", None)
+
+
+def begun(e):
+    """A later stone for a part is no start of the whole when an earlier start is known."""
+    rows = e.get("timeline") or []
+    for t in rows:
+        if t["type"] == "started" and PART.search(t["text"]["en"]) and any(x["date"] < t["date"][:len(x["date"])] and (x["type"] == "started" or EARLY.search(x["text"]["en"])) for x in rows):
+            t["type"] = "milestone"
+
+
+def add_text(e, key, en, te):
+    old = e.get(key) or {}
+    if en not in old.get("en", ""):
+        e[key] = {**old, "en": " ".join(x for x in (old.get("en"), en) if x), "te": " ".join(x for x in (old.get("te"), te) if x)}
+
+
+def little_spent(e):
+    """Listed as completed although under half of the cost is spent: the figures stand side by side, without a guess at the reason."""
+    c, s, t = cost_of(e, ("revised", "sanctioned")), newest(e, "spent"), e.get("target") or {}
+    if not (e.get("completed") and c and s and s["crore"] < c["crore"] / 2):
+        return
+    later = t.get("first_target") and months(e.get("completed_on") or e["completed"], t["first_target"]) > 0
+    d = said(t["first_target"][:7]) if later else None
+    add_text(e, "today", f"The same report gives ₹{grouped(s['crore'])} crore spent of a cost of ₹{grouped(c['crore'])} crore" + (f", and {d[0]} as the original completion date." if later else "."),
+             f"అదే నివేదికలో ₹{grouped(c['crore'])} కోట్ల వ్యయంలో ₹{grouped(s['crore'])} కోట్లు ఖర్చయినట్లు ఉంది" + (f"; అసలు గడువు {d[1]}." if later else "."))
+
+
+def lapsed(e):
+    """What was planned for a day that is over, and the survey's year of completion when it is over."""
+    if e["status"] in ("operating", "cancelled"):
+        return
+    text = (e.get("future") or {}).get("en", "")
+    if text and not TOLD.search(text):
+        for m in DUE.finditer(text):
+            *day, month, year = (m[1] or m[2]).split()
+            when = f"{year}-{EN.index(month) + 1:02d}"
+            if when <= AS_OF[:7] and not (day and f"{when}-{int(day[0]):02d}" >= AS_OF):
+                en, te = said(when)
+                end = said(AS_OF[:7])
+                n = int(AS_OF[8:])
+                add_text(e, "future", f"No report was found by {n} {end[0]} that the plan for {en} was met.", f"{te} నాటికి అనుకున్నది జరిగినట్లు {end[1]} {n} వరకు నివేదిక దొరకలేదు.")
+                break
+    t, pr = e.get("target") or {}, [p for p in e.get("progress") or [] if not p.get("what")]
+    if not e.get("today") and t.get("source") == SES and len(t["date"]) == 4 and t["date"] < AS_OF[:4]:
+        done = pr[-1]["percent"] if pr else None
+        en, te = said(e["status_as_of"][:7])
+        e["today"] = {"en": f"The state's survey ({en}) gives " + (f"{done:g}% of the work done and " if done is not None else "") + f"{t['date']} as the completion year. That year has passed; we have no newer report.",
+                      "te": f"రాష్ట్ర సర్వే ({te}) ప్రకారం " + (f"{done:g}% పని పూర్తయింది; " if done is not None else "") + f"పూర్తి కావాల్సిన సంవత్సరం {t['date']}. ఆ గడువు దాటిపోయింది; కొత్త నివేదిక మా దగ్గర లేదు."}
+
+
+def named_city(e):
+    city = CITY.get(e.get("district"))
+    for k in ("today", "future"):
+        t = e.get(k)
+        if city and t and re.search(r"\bin the city\b", t["en"]) and city[0] not in t["en"]:
+            e[k] = {**t, "en": re.sub(r"\bin the city\b", "in " + city[0], t["en"], count=1), "te": re.sub(r"\bనగరంలో", city[1] + "లో", t.get("te", ""), count=1)}
+
+
+def survey_percent(e):
+    """A percent alone says neither of what nor when."""
+    for t in e.get("timeline") or []:
+        m = re.fullmatch(r"The state's survey gives ([\d.]+)%", t["text"]["en"])
+        if m:
+            en, te = said(t["date"][:7])
+            t["text"] = {"en": f"The state's survey gives {m[1]}% of the work done ({en})", "te": f"రాష్ట్ర సర్వే ప్రకారం {m[1]}% పని పూర్తి ({te})"}
+
+
 def run(items, who):
+    several(items)
+    for e in items:
+        for step in (begun, little_spent, lapsed, named_city, survey_percent):
+            step(e)
     for e in items:
         if e.get("confidence") == "high" and press_only(e):
             e["confidence"] = "medium"

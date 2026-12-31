@@ -98,7 +98,8 @@
     "enum": [
      "open",
      "easing",
-     "solved"
+     "solved",
+     "unclear"
     ]
    },
    "facts": {

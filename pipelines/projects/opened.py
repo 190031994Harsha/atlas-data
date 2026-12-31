@@ -47,7 +47,7 @@ ALSO = {"reliance-data-centre-bhogapuram": ["Reliance", "రిలయన్స�
         "visakhapatnam-steel-plant": ["Vizag Steel", "RINL", "వైజాగ్ స్టీల్", "ఉక్కు కర్మాగారం"], "bhogapuram-airport": ["Bhogapuram airport", "Vizag airport", "భోగాపురం విమానాశ్రయం"], "tcs-campus-rushikonda": ["TCS", "టీసీఎస్"]}
 
 # status that the second reader found better supported; None = keep what we have (only text and facts are added)
-STATUS = {"bits-pilani-amaravati": "announced", "reliance-compressed-biogas-andhra-pradesh": "preparation", "premier-energies-naidupeta": "construction", "maf-clothing-kuppam": None, "nakkapalli-bulk-drug-park": None, "biyyaputhippa-fishing-harbour": None, "handri-neeva-hnss": "construction"}
+STATUS = {"bits-pilani-amaravati": "announced", "reliance-compressed-biogas-andhra-pradesh": "announced", "premier-energies-naidupeta": "construction", "maf-clothing-kuppam": None, "nakkapalli-bulk-drug-park": None, "biyyaputhippa-fishing-harbour": None, "handri-neeva-hnss": "construction"}
 AS_OF = {"tirupati-railway-station": "2025-10-13"}
 # facts (key, value) and timeline dates that stayed unclear, were not opened again, or are wrong
 DROP = {

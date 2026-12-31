@@ -360,18 +360,18 @@
    "place": "Srikakulam town",
    "status": "easing",
    "status_as_of": "2026-02-24",
-   "today_en": "In February 2026 at least 76 people in several parts of the town fell ill. The health department spoke of two deaths, the District Collector of one. Unclean drinking water is suspected.",
-   "today_te": "2026 ఫిబ్రవరిలో పట్టణంలోని పలు ప్రాంతాల్లో కనీసం 76 మంది అస్వస్థతకు గురయ్యారు. వైద్య శాఖ రెండు మరణాలు, జిల్లా కలెక్టర్ ఒక మరణం అని చెప్పారు. కలుషిత తాగునీరే కారణమని అనుమానం.",
+   "today_en": "In February 2026 158 people in several parts of the town fell ill. The health department spoke of two deaths, the District Collector of one. E. coli germs were found in the drinking water at 11 places.",
+   "today_te": "2026 ఫిబ్రవరిలో పట్టణంలోని పలు ప్రాంతాల్లో 158 మంది అస్వస్థతకు గురయ్యారు. వైద్య శాఖ రెండు మరణాలు, జిల్లా కలెక్టర్ ఒక మరణం అని చెప్పారు. 11 చోట్ల తాగునీటిలో ఇ-కోలి క్రిములు కనిపించాయి.",
    "confidence": "medium",
    "facts": [
     {
      "key": "cases",
-     "value": 76,
+     "value": 158,
      "unit": "people",
-     "as_of": "2026-02-24",
-     "text": "People ill with diarrhoea by the evening of 24 February 2026.",
-     "text_te": "2026 ఫిబ్రవరి 24 సాయంత్రానికి అతిసారం బారిన పడినవారు.",
-     "source_url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/19-fall-ill-in-suspected-diarrhoea-outbreak-in-srikakulam-1939457"
+     "as_of": "2026-02-27",
+     "text": "People ill with diarrhoea by 27 February 2026, by the count of the health commissioner; 47 of them were home again.",
+     "text_te": "2026 ఫిబ్రవరి 27 వరకు అతిసారం బారిన పడినవారు (ఆరోగ్య శాఖ కమిషనర్ లెక్క); వీరిలో 47 మంది ఇంటికి వెళ్లారు.",
+     "source_url": "https://deccanchronicle.com/southern-states/andhra-pradesh/e-coli-found-in-drinking-water-158-diarrhoea-cases-reported-in-srikakulam-1940415"
     },
     {
      "key": "deaths",
@@ -400,6 +400,18 @@
      "url": "https://telanganatoday.com/one-dead-over-70-hospitalised-due-to-water-contamination-in-srikakulam",
      "publisher": "Telangana Today (PTI)",
      "date": "2026-02-25",
+     "type": "press"
+    },
+    {
+     "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ram-mohan-promises-aid-to-families-hit-by-diarrhoea-1940145",
+     "publisher": "Deccan Chronicle",
+     "date": "2026-02-26",
+     "type": "press"
+    },
+    {
+     "url": "https://deccanchronicle.com/southern-states/andhra-pradesh/e-coli-found-in-drinking-water-158-diarrhoea-cases-reported-in-srikakulam-1940415",
+     "publisher": "Deccan Chronicle",
+     "date": "2026-02-28",
      "type": "press"
     }
    ]
@@ -830,6 +842,12 @@
      "url": "https://telanganatoday.com/andhra-cyclone-murasu-claimed-eight-lives-caused-rs-1918-crore-loss",
      "publisher": "Telangana Today (IANS)",
      "date": "2026-11-06",
+     "type": "press"
+    },
+    {
+     "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/union-minister-assures-maximum-aid-for-aps-farmers-hit-by-cyclones-2001848",
+     "publisher": "Deccan Chronicle",
+     "date": "2026-11-05",
      "type": "press"
     }
    ]

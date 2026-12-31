@@ -9,7 +9,7 @@ from pathlib import Path
 HERE = Path(__file__).parent
 ROOT = HERE.parents[1]
 sys.path.insert(0, str(HERE))
-import derive, own, rules  # noqa: E402
+import derive, own, rules, telugu  # noqa: E402
 from derive import late, months, said  # noqa: E402,F401
 
 OUT, TODAY = ROOT / "out/projects", "2026-12-23"
@@ -135,7 +135,7 @@ for r in data("mospi_ap.json"):
         n = months(first, target) if first else 0
         if n > 0 or changes:
             head = (f"The date in the {said(last)[0]} report is {n} months later than the earliest date in the reports" if n > 0 else "The date is not later than the earliest date in the reports") if first else "Promised date"
-            head_te = (f"నివేదికల్లోని తొలి గడువు కంటే {n} నెలలు ఆలస్యం" if n > 0 else "నివేదికల్లోని తొలి గడువు కంటే ఆలస్యం లేదు") if first else "గడువు"
+            head_te = (f"{said(last)[1]} నివేదికలోని గడువు, నివేదికల్లోని తొలి గడువు కంటే {n} నెలలు ఆలస్యం" if n > 0 else "నివేదికల్లోని తొలి గడువు కంటే ఆలస్యం లేదు") if first else "గడువు"
             k = len(changes)
             e["timeline"].append({"date": changes[-1]["date"] if k else last, "type": "delayed" if n > 0 else "other", "source": changes[-1]["source"] if k else mo,
                                   "text": {"en": head + (f"; changed {'once' if k == 1 else f'{k} times'} in the reports since July 2025" if k else ""), "te": head_te + (f"; 2025 జూలై నుంచి {'ఒకసారి' if k == 1 else f'{k} సార్లు'} మారింది" if k else "")}})
@@ -216,7 +216,7 @@ for slug, en, te, kind, dist, pct, mark, acres in own.IRRIGATION:
         early = status == "stalled"  # the survey says only that the contract was closed: the words shown to people say no more
         e["today"] = {"en": text + (" (survey, December 2024)" if early else " (December 2024)"), **({"te": TE_REMARK[mark] + (" (సర్వే, డిసెంబర్ 2024)" if early else " (డిసెంబర్ 2024)")} if mark in TE_REMARK else {})}
     if acres:
-        e["future"] = {"en": f"Water for {derive.grouped(acres)} acres: new or stabilised irrigation.", "te": f"{derive.grouped(acres)} ఎకరాలకు సాగునీరు (కొత్తది లేదా స్థిరీకరణ).", "source": SES}
+        e["future"] = {"en": f"Planned: water for {derive.grouped(acres)} acres, new or stabilised irrigation.", "te": f"ప్రణాళిక: {derive.grouped(acres)} ఎకరాలకు సాగునీరు (కొత్తది లేదా స్థిరీకరణ).", "source": SES}
     add(e)
 
 # 3. Highway contracts that MoSPI does not list ------------------------------------------------------------------------------------
@@ -290,10 +290,14 @@ def plug(name, *args):
 
 if __name__ == "__main__":
     plug("opened", sys.modules[__name__])
+    own.rename(items)
     plug("telugu")
     ids.settle(items)
     derive.tell_apart(items)
+    telugu.words(items)
     derive.run(items, importlib.import_module("opened").who)
+    own.clearer(items)
+    telugu.finish(items)
     # Write ----------------------------------------------------------------------------------------------------------------------------
     bad = [1 for e in items if not rules.ok(" ".join([*e["name"].values(), e.get("official_name", ""), *e.get("also", [])]))]
     if bad:
