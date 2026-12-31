@@ -4,7 +4,7 @@ set -euo pipefail
 sudo apt-get install -y -qq osmium-tool >/dev/null
 mkdir -p work/raw work/out && cd work/raw
 OUT="${OUT:-../out}" # graph.sh sets another folder, so that only its own files are handed over
-AGENT="bharat-atlas-travel/0.1"
+AGENT="map-data-build/1.0"
 for s in andhra_pradesh telangana odisha chhattisgarh karnataka tamil_nadu; do
   curl -fsSL --retry 3 --max-time 900 -A "$AGENT" -o $s.osm.pbf "https://download.openstreetmap.fr/extracts/asia/india/$s-latest.osm.pbf"
   ls -la $s.osm.pbf; osmium fileinfo $s.osm.pbf | grep -i -E "timestamp|bounds" || true

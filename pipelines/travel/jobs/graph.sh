@@ -3,7 +3,7 @@
 # Hands over roads-*.bin; streets.pmtiles goes into the release `tiles`.
 set -euo pipefail
 mkdir -p work/osm work/dem work/wc work/out
-AGENT="bharat-atlas-travel/0.1"
+AGENT="map-data-build/1.0"
 get() { curl -sS --retry 3 --max-time 600 -A "$AGENT" -w '%{http_code}\n' -o "$2.part" "$1" | tail -1 | { read -r code; case "$code" in 200) mv "$2.part" "$2" ;; 404) rm -f "$2.part" ;; *) echo "failed: $1 $code"; exit 1 ;; esac; }; }
 ( for la in 12 13 14 15 16 17 18 19; do for lo in 076 077 078 079 080 081 082 083 084 085; do   # 404 = only sea
     n="Copernicus_DSM_COG_10_N${la}_00_E${lo}_00_DEM"; get "https://copernicus-dem-30m.s3.amazonaws.com/$n/$n.tif" "work/dem/$n.tif"

@@ -1,10 +1,11 @@
 """Goes over the names of the released streets.pmtiles again with today's rules, without a new build: a landmark or a line of the search with such a name goes, a street keeps its way and loses its name.
     gh workflow run build-travel.yml --ref BRANCH -f task=clean_streets.py          (here: python pipelines/travel/jobs/clean_streets.py IN OUT)
 Prints and hands over numbers only."""
-import gzip, json, os, subprocess, sys, urllib.request
+import gzip, json, os, site, subprocess, sys, urllib.request
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[3]))
 if len(sys.argv) < 3: subprocess.run([sys.executable, "-m", "pip", "install", "-q", "pmtiles", "pyyaml", "numpy", "osmium", "shapely", "scipy", "zopfli"], check=True)
+site.addsitedir(site.getusersitepackages())      # made by pip only now, after Python had started
 from pmtiles.reader import MmapSource, Reader, all_tiles
 from pmtiles.tile import zxy_to_tileid
 from pmtiles.writer import Writer
