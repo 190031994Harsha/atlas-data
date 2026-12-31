@@ -1,0 +1,359 @@
+{
+ "places": [
+  {
+   "id": "o:n9884544844",
+   "en": "Bus shelter",
+   "te": "బస్ షెల్టర్",
+   "k": "bus",
+   "at": [
+    81.9273,
+    16.86754
+   ],
+   "by": "a8"
+  },
+  {
+   "id": "o:n6353960863",
+   "en": "Rajaratna Centre",
+   "k": "circle",
+   "at": [
+    81.9278,
+    16.8693
+   ],
+   "by": "a8"
+  },
+  {
+   "id": "o:n4208628511",
+   "en": "Municipal office",
+   "te": "మున్సిపల్ కార్యాలయం",
+   "k": "office",
+   "at": [
+    81.92585,
+    16.86272
+   ],
+   "by": "a8"
+  },
+  {
+   "id": "o:n12070121736",
+   "en": "Durgamma Temple",
+   "te": "దుర్గమ్మ గుడి",
+   "k": "worship",
+   "at": [
+    81.93296,
+    16.86293
+   ],
+   "by": "a8"
+  },
+  {
+   "id": "o:w1493368422",
+   "en": "Hanuman Temple",
+   "te": "ఆంజనేయస్వామి గుడి",
+   "k": "worship",
+   "at": [
+    81.9279,
+    16.86907
+   ],
+   "by": "a8"
+  },
+  {
+   "id": "o:n13088464966",
+   "en": "Seventh-day Adventist Church",
+   "k": "worship",
+   "at": [
+    81.9303,
+    16.86593
+   ],
+   "by": "a8"
+  },
+  {
+   "id": "o:n9884454257",
+   "en": "Buragunta Cheruvu Park",
+   "k": "park",
+   "at": [
+    81.92905,
+    16.86416
+   ],
+   "by": "a8"
+  },
+  {
+   "id": "o:w1472638874",
+   "en": "New Colony Park",
+   "te": "న్యూ కాలనీ పార్కు",
+   "k": "park",
+   "at": [
+    81.93594,
+    16.86414
+   ],
+   "by": "a8"
+  },
+  {
+   "id": "o:w1472641903",
+   "en": "Community Hall",
+   "te": "కమ్యూనిటీ హాల్",
+   "k": "hall",
+   "at": [
+    81.93487,
+    16.86422
+   ],
+   "by": "a8"
+  },
+  {
+   "id": "o:n13088464965",
+   "en": "ZP Girls High School",
+   "te": "జడ్పీ బాలికల ఉన్నత పాఠశాల",
+   "k": "learn",
+   "at": [
+    81.92972,
+    16.86545
+   ],
+   "by": "a8"
+  },
+  {
+   "id": "o:n9884490451",
+   "en": "Rajaratna Theatre",
+   "k": "hall",
+   "at": [
+    81.92875,
+    16.86926
+   ],
+   "by": "a8"
+  },
+  {
+   "id": "o:n9884491796",
+   "en": "Ambica and Satyasri Theatres",
+   "k": "hall",
+   "at": [
+    81.92537,
+    16.87074
+   ],
+   "by": "a8"
+  }
+ ],
+ "quarters": [
+  {
+   "en": "Arthamuru",
+   "te": "అర్థమూరు",
+   "at": [
+    81.9421,
+    16.89067
+   ],
+   "by": "a8"
+  },
+  {
+   "en": "Kotturu",
+   "at": [
+    81.90498,
+    16.87017
+   ],
+   "by": "a8"
+  },
+  {
+   "en": "Maredubaka",
+   "te": "మారేడుబాక",
+   "at": [
+    81.9496,
+    16.86634
+   ],
+   "by": "a8"
+  },
+  {
+   "en": "Nelaturu",
+   "te": "నేలటూరు",
+   "at": [
+    81.94201,
+    16.84431
+   ],
+   "by": "a8"
+  }
+ ],
+ "facts": [
+  {
+   "en": "Mandapeta is known for its rice mills.",
+   "te": "మండపేట బియ్యం మిల్లులకు పేరు పొందింది.",
+   "as_of": "2020",
+   "kind": "reported",
+   "page": 1,
+   "by": "a8"
+  },
+  {
+   "en": "The old name is Mandavyapuram, after a sage.",
+   "te": "పాత పేరు మాండవ్యపురం. ఇది ఒక ముని పేరు మీద వచ్చింది.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 0,
+   "by": "a8"
+  },
+  {
+   "en": "The municipality was established on 1 October 1958.",
+   "te": "పురపాలక సంఘం 1958 అక్టోబర్ 1న ఏర్పడింది.",
+   "as_of": "1958",
+   "kind": "reported",
+   "page": 0,
+   "by": "a8"
+  },
+  {
+   "en": "Oil and natural gas have been found in the rock layers named after Mandapeta.",
+   "te": "మండపేట పేరుతో పిలిచే రాతి పొరల్లో చమురు, సహజ వాయువు దొరికాయి.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 0,
+   "by": "a8"
+  }
+ ],
+ "tour": [
+  {
+   "title": {
+    "en": "Town of rice mills",
+    "te": "బియ్యం మిల్లుల ఊరు"
+   },
+   "text": {
+    "en": "What is this town in the Godavari delta known for? Rice mills. Paddy fields lie all around it.",
+    "te": "గోదావరి డెల్టాలోని ఈ ఊరు దేనికి పేరు పొందింది? బియ్యం మిల్లులకు. చుట్టూ వరి పొలాలు ఉన్నాయి."
+   },
+   "at": [
+    81.9301,
+    16.865
+   ],
+   "zoom": 13.6,
+   "pitch": 45,
+   "bearing": 0,
+   "pages": [
+    1
+   ]
+  },
+  {
+   "title": {
+    "en": "Municipal office",
+    "te": "మున్సిపల్ కార్యాలయం"
+   },
+   "text": {
+    "en": "The municipality was established on 1 October 1958. The old name of the town is Mandavyapuram.",
+    "te": "పురపాలక సంఘం 1958 అక్టోబర్ 1న ఏర్పడింది. ఊరి పాత పేరు మాండవ్యపురం."
+   },
+   "at": [
+    81.92585,
+    16.86272
+   ],
+   "zoom": 16.4,
+   "pitch": 55,
+   "bearing": 0,
+   "pages": [
+    0,
+    "src:osm"
+   ],
+   "spot": "o:n4208628511"
+  },
+  {
+   "title": {
+    "en": "Bus shelter",
+    "te": "బస్ షెల్టర్"
+   },
+   "text": {
+    "en": "The bus shelter stands on the road towards Jonnada. There it meets National Highway 16.",
+    "te": "బస్ షెల్టర్ జొన్నాడ వైపు వెళ్లే రోడ్డు మీద ఉంది. ఆ రోడ్డు అక్కడ జాతీయ రహదారి 16ను కలుస్తుంది."
+   },
+   "at": [
+    81.9273,
+    16.86754
+   ],
+   "zoom": 16.3,
+   "pitch": 55,
+   "bearing": 0,
+   "pages": [
+    0,
+    "src:osm"
+   ],
+   "spot": "o:n9884544844"
+  },
+  {
+   "title": {
+    "en": "Cinemas around a crossing",
+    "te": "కూడలి చుట్టూ సినిమా హాళ్లు"
+   },
+   "text": {
+    "en": "Around this crossing the map shows several cinemas. How many can you find?",
+    "te": "ఈ కూడలి చుట్టూ మ్యాప్‌లో చాలా సినిమా హాళ్లు ఉన్నాయి. మీకు ఎన్ని కనిపిస్తున్నాయి?"
+   },
+   "at": [
+    81.9278,
+    16.8693
+   ],
+   "zoom": 16.2,
+   "pitch": 55,
+   "bearing": 0,
+   "pages": [
+    "src:osm"
+   ],
+   "spot": "o:n6353960863"
+  }
+ ],
+ "ride": {
+  "via": [
+   [
+    81.9258,
+    16.8597
+   ],
+   [
+    81.9279,
+    16.8693
+   ],
+   [
+    81.9287,
+    16.875
+   ]
+  ],
+  "say": [
+   {
+    "at": [
+     81.92585,
+     16.86272
+    ],
+    "en": "Municipal office",
+    "te": "మున్సిపల్ కార్యాలయం"
+   },
+   {
+    "at": [
+     81.9273,
+     16.86754
+    ],
+    "en": "Bus shelter",
+    "te": "బస్ షెల్టర్"
+   },
+   {
+    "at": [
+     81.9278,
+     16.8693
+    ],
+    "en": "Rajaratna Centre"
+   },
+   {
+    "at": [
+     81.9276,
+     16.87044
+    ],
+    "en": "Vijaya Mahal Theatre"
+   }
+  ]
+ },
+ "read": {
+  "tour": {
+   "by": "a8"
+  },
+  "ride": {
+   "by": "a8"
+  }
+ },
+ "pages": [
+  {
+   "title": "Mandapeta",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Mandapeta",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Shit Flow Diagram (SFD), Mandapeta",
+   "publisher": "Centre for Science and Environment",
+   "url": "https://cseindia.org/shit-flow-diagram-sfd-mandapeta-10441",
+   "opened": "2026-12-31"
+  }
+ ]
+}

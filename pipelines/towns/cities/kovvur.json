@@ -1,0 +1,395 @@
+{
+ "places": [
+  {
+   "id": "o:n708920980",
+   "en": "Kovvur railway station",
+   "te": "కొవ్వూరు రైల్వే స్టేషన్",
+   "k": "rail",
+   "at": [
+    81.7277,
+    17.00753
+   ],
+   "by": "a8"
+  },
+  {
+   "id": "o:n10834383324",
+   "en": "APSRTC bus stand",
+   "te": "ఆర్టీసీ బస్టాండ్",
+   "k": "bus",
+   "at": [
+    81.72654,
+    17.01779
+   ],
+   "by": "a8"
+  },
+  {
+   "id": "o:n7791668604",
+   "en": "Government Hospital",
+   "te": "ప్రభుత్వ ఆసుపత్రి",
+   "k": "health",
+   "at": [
+    81.73358,
+    17.01508
+   ],
+   "by": "a8"
+  },
+  {
+   "id": "o:r9436271",
+   "en": "Goshpada Kshetram",
+   "te": "గోష్పాద క్షేత్రం",
+   "k": "worship",
+   "at": [
+    81.7378,
+    17.0161
+   ],
+   "by": "a8"
+  },
+  {
+   "id": "o:w378604918",
+   "en": "Godavari Bridge",
+   "te": "గోదావరి వంతెన",
+   "k": "water",
+   "at": [
+    81.75578,
+    16.99766
+   ],
+   "about": {
+    "en": "Road and railway bridge, opened on 16 August 1974.",
+    "te": "రోడ్డు, రైలు వంతెన. 1974 ఆగస్టు 16న ప్రారంభమైంది."
+   },
+   "page": 1,
+   "by": "a8"
+  },
+  {
+   "id": "o:w663864630",
+   "en": "Andhra Sugars factory",
+   "k": "work",
+   "at": [
+    81.73741,
+    17.01251
+   ],
+   "by": "a8"
+  },
+  {
+   "id": "o:w585315039",
+   "en": "Government Junior College",
+   "te": "ప్రభుత్వ జూనియర్ కళాశాల",
+   "k": "learn",
+   "at": [
+    81.72976,
+    17.01721
+   ],
+   "by": "a8"
+  },
+  {
+   "id": "o:n12252240398",
+   "en": "Sri Venkateswara Swamy Temple",
+   "te": "వేంకటేశ్వరస్వామి గుడి",
+   "k": "worship",
+   "at": [
+    81.74137,
+    17.00366
+   ],
+   "by": "a8"
+  },
+  {
+   "id": "o:w1324033306",
+   "en": "TTD Kalyana Mandapam",
+   "te": "టీటీడీ కళ్యాణ మండపం",
+   "k": "hall",
+   "at": [
+    81.74083,
+    17.00334
+   ],
+   "by": "a8"
+  },
+  {
+   "id": "o:w1315031446",
+   "en": "NTR Play Grounds",
+   "k": "stadium",
+   "at": [
+    81.72684,
+    17.01209
+   ],
+   "by": "a8"
+  },
+  {
+   "id": "o:n1128750968",
+   "en": "Merakaveedhi Junction",
+   "k": "circle",
+   "at": [
+    81.72829,
+    17.02248
+   ],
+   "by": "a8"
+  },
+  {
+   "id": "o:n1128722517",
+   "en": "Swamy Vivekananda Junction",
+   "te": "స్వామి వివేకానంద జంక్షన్",
+   "k": "circle",
+   "at": [
+    81.74191,
+    17.00278
+   ],
+   "by": "a8"
+  },
+  {
+   "id": "o:n12171616032",
+   "en": "Lutheran Church",
+   "te": "లూథరన్ చర్చి",
+   "k": "worship",
+   "at": [
+    81.72785,
+    17.02272
+   ],
+   "by": "a8"
+  }
+ ],
+ "quarters": [
+  {
+   "en": "Bridgepeta",
+   "at": [
+    81.74027,
+    17.00396
+   ],
+   "by": "a8"
+  }
+ ],
+ "facts": [
+  {
+   "en": "Kovvur lies on the west bank of the Godavari, across the river from Rajahmundry.",
+   "te": "కొవ్వూరు గోదావరి పడమటి ఒడ్డున, రాజమహేంద్రవరానికి ఎదురుగా ఉంది.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 0,
+   "by": "a8"
+  },
+  {
+   "en": "The Godavari Bridge to Rajahmundry carries a road and a railway. It opened on 16 August 1974 and is 4.1 km long.",
+   "te": "రాజమహేంద్రవరానికి వెళ్లే గోదావరి వంతెనపై రోడ్డు, రైలు మార్గం రెండూ ఉన్నాయి. ఇది 1974 ఆగస్టు 16న ప్రారంభమైంది. పొడవు 4.1 కి.మీ.",
+   "as_of": "1974",
+   "kind": "reported",
+   "page": 1,
+   "by": "a8"
+  },
+  {
+   "en": "Goshpada Kshetram is a sacred place that people visit during the Godavari Pushkaram.",
+   "te": "గోష్పాద క్షేత్రం ఒక పుణ్యక్షేత్రం. గోదావరి పుష్కరాల సమయంలో ఇక్కడికి వస్తారు.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 0,
+   "by": "a8"
+  },
+  {
+   "en": "The Andhra Sugars Limited names Kovvur as one of its production sites.",
+   "te": "ది ఆంధ్రా షుగర్స్ లిమిటెడ్ తన ఉత్పత్తి కేంద్రాల్లో కొవ్వూరు ఒకటని చెబుతోంది.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 2,
+   "by": "a8"
+  }
+ ],
+ "tour": [
+  {
+   "title": {
+    "en": "Across from Rajahmundry",
+    "te": "రాజమహేంద్రవరానికి ఎదురుగా"
+   },
+   "text": {
+    "en": "Which town lies across the river? Rajahmundry. Kovvur stands on the west bank of the Godavari.",
+    "te": "నదికి అవతల ఉన్న ఊరు ఏది? రాజమహేంద్రవరం. కొవ్వూరు గోదావరి పడమటి ఒడ్డున ఉంది."
+   },
+   "at": [
+    81.735,
+    17.012
+   ],
+   "zoom": 13.6,
+   "pitch": 45,
+   "bearing": 0,
+   "pages": [
+    0
+   ]
+  },
+  {
+   "title": {
+    "en": "Goshpada Kshetram",
+    "te": "గోష్పాద క్షేత్రం"
+   },
+   "text": {
+    "en": "A legend tells of the sage Gautama and a cow that died here. From it comes the old name Govuru, later Kovvuru. People visit during the Pushkaram.",
+    "te": "గౌతమ మహర్షి, ఇక్కడ చనిపోయిన ఆవు గురించి ఒక పురాణ కథ ఉంది. దాని నుంచే గోవూరు అనే పాత పేరు వచ్చింది, తర్వాత కొవ్వూరు అయింది. పుష్కరాల సమయంలో ఇక్కడికి వస్తారు."
+   },
+   "at": [
+    81.7378,
+    17.0161
+   ],
+   "zoom": 16.4,
+   "pitch": 55,
+   "bearing": 0,
+   "pages": [
+    0
+   ],
+   "spot": "o:r9436271"
+  },
+  {
+   "title": {
+    "en": "Factory by the river",
+    "te": "నది దగ్గర కర్మాగారం"
+   },
+   "text": {
+    "en": "This is the Andhra Sugars site. The company makes sugar, chemicals and other goods at several places. Kovvur is one of them.",
+    "te": "ఇది ఆంధ్రా షుగర్స్ కర్మాగారం. ఈ సంస్థ పలు చోట్ల చక్కెర, రసాయనాలు, ఇతర వస్తువులు తయారు చేస్తుంది. వాటిలో కొవ్వూరు ఒకటి."
+   },
+   "at": [
+    81.7374,
+    17.0125
+   ],
+   "zoom": 15.8,
+   "pitch": 55,
+   "bearing": 0,
+   "pages": [
+    2,
+    "src:osm"
+   ],
+   "spot": "o:w663864630"
+  },
+  {
+   "title": {
+    "en": "Road above, railway below",
+    "te": "పైన రోడ్డు, కింద రైలు"
+   },
+   "text": {
+    "en": "The Godavari Bridge opened on 16 August 1974. It is 4.1 km long. The road runs on the upper deck, above the railway.",
+    "te": "గోదావరి వంతెన 1974 ఆగస్టు 16న ప్రారంభమైంది. పొడవు 4.1 కి.మీ. పైన రోడ్డు, కింద రైలు మార్గం ఉన్నాయి."
+   },
+   "at": [
+    81.7455,
+    16.9992
+   ],
+   "zoom": 15.5,
+   "pitch": 55,
+   "bearing": 90,
+   "pages": [
+    1,
+    4
+   ],
+   "spot": "o:w378604918"
+  },
+  {
+   "title": {
+    "en": "On the line to Chennai",
+    "te": "చెన్నై మార్గంలో"
+   },
+   "text": {
+    "en": "Kovvur station lies on the main line between Howrah and Chennai.",
+    "te": "కొవ్వూరు స్టేషన్ హౌరా, చెన్నై ప్రధాన రైలు మార్గంలో ఉంది."
+   },
+   "at": [
+    81.7277,
+    17.0075
+   ],
+   "zoom": 16.2,
+   "pitch": 55,
+   "bearing": 0,
+   "pages": [
+    3
+   ],
+   "spot": "o:n708920980"
+  }
+ ],
+ "ride": {
+  "via": [
+   [
+    81.72654,
+    17.01779
+   ],
+   [
+    81.7278,
+    17.0179
+   ],
+   [
+    81.7336,
+    17.0151
+   ],
+   [
+    81.7373,
+    17.0163
+   ]
+  ],
+  "say": [
+   {
+    "at": [
+     81.72654,
+     17.01779
+    ],
+    "en": "APSRTC bus stand",
+    "te": "ఆర్టీసీ బస్టాండ్"
+   },
+   {
+    "at": [
+     81.72976,
+     17.01721
+    ],
+    "en": "Government Junior College",
+    "te": "ప్రభుత్వ జూనియర్ కళాశాల"
+   },
+   {
+    "at": [
+     81.73358,
+     17.01508
+    ],
+    "en": "Government Hospital",
+    "te": "ప్రభుత్వ ఆసుపత్రి"
+   },
+   {
+    "at": [
+     81.7373,
+     17.0163
+    ],
+    "en": "Goshpada Kshetram",
+    "te": "గోష్పాద క్షేత్రం"
+   }
+  ]
+ },
+ "read": {
+  "tour": {
+   "by": "a8"
+  },
+  "ride": {
+   "by": "a8"
+  }
+ },
+ "pages": [
+  {
+   "title": "Kovvur",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Kovvur",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Godavari Bridge",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Godavari_Bridge",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "About us",
+   "publisher": "The Andhra Sugars Limited",
+   "url": "https://theandhrasugars.com/about-us/",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Kovvur railway station",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Kovvur_railway_station",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Rail-cum-road bridge on Godavari River completes 50 years",
+   "publisher": "Deccan Chronicle",
+   "url": "https://deccanchronicle.com/southern-states/andhra-pradesh/rail-cum-road-bridge-on-godavari-river-completes-50-years-1840959",
+   "opened": "2026-12-31"
+  }
+ ]
+}
