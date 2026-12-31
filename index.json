@@ -1,0 +1,89 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.businessworld.in/article/bpcl-clears-rs-1-27-lakh-cr-refinery-petrochemical-project-in-andhra-pradesh-635698",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 150040,
+  "text": 9138
+ },
+ {
+  "n": 1,
+  "url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/bpcls-rs-103-lakh-crore-refinery-gets-environmental-clearance-2000028",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 74301,
+  "text": 3029
+ },
+ {
+  "n": 2,
+  "url": "https://swarajyamag.com/infrastructure/bpcl-clears-rs-127-lakh-crore-greenfield-refinery-and-petrochemical-complex-in-andhra-pradesh-targets-july-2032-operations",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 275601,
+  "text": 3315
+ },
+ {
+  "n": 3,
+  "url": "https://www.indianchemicalnews.com/petro-chemical/bpcl-board-clears-rs-126656-crore-ramayapatnam-refinery-and-petrochemical-complex-32834",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 126395,
+  "text": 15900
+ },
+ {
+  "n": 4,
+  "url": "https://www.greentribunal.gov.in/sites/default/files/news_updates/OA%2028%20of%202026%20Reply%20Affidavit%20filed%20by%20R4.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 80000000,
+  "text": 0
+ },
+ {
+  "n": 5,
+  "url": "https://www.angelone.in/news/market-updates/am-green-s-10-billion-kakinada-green-ammonia-project-reaches-equipment-installation-stage",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 244765,
+  "text": 18203
+ },
+ {
+  "n": 6,
+  "url": "https://www.spglobal.com/energy/en/news-research/latest-news/energy-transition/062326-interview-germany-hydrogen-rules-japan-auctions-to-spur-ammonia-trade-am-green-ammonia-ceo",
+  "error": "http 403"
+ },
+ {
+  "n": 7,
+  "url": "https://www.spglobal.com/energy/en/news-research/latest-news/energy-transition/102726-interview-am-green-eyes-more-deals-for-3-mil-mty-renewable-ammonia-goal",
+  "error": "http 403"
+ },
+ {
+  "n": 8,
+  "url": "https://ammoniaenergy.org/articles/am-green-production-nears-at-indias-first-renewable-ammonia-mega-project",
+  "status": 200,
+  "type": "text/html",
+  "bytes": 95970,
+  "text": 10214
+ },
+ {
+  "n": 9,
+  "url": "https://thesouthfirst.com/andhrapradesh/after-years-of-losses-centres-support-returns-vizag-steel-plant-to-profitability",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 134859,
+  "text": 7983
+ },
+ {
+  "n": 10,
+  "url": "https://www.business-standard.com/companies/news/ongc-kg-basin-crude-output-decline-peak-gas-mid-2026-125111301990_1.html",
+  "error": "http 403"
+ },
+ {
+  "n": 11,
+  "url": "https://indianpsu.com/bpcl-andhra-pradesh-refinery-petrochemical-complex/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 149269,
+  "text": 6563
+ }
+]
