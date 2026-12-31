@@ -1,0 +1,356 @@
+[
+ {
+  "id": "data:out/projects/item/amaravati-ngo-towers.json#facts[0].note.te",
+  "was": "2026 మార్చి చివరికి హామీ ఇచ్చిన రాష్ట్ర అధికారులు, సిబ్బంది గృహాలు.",
+  "te": "2026 మార్చి చివరికి ఇస్తామని హామీ ఇచ్చిన ఇళ్లు: రాష్ట్ర అధికారులు, సిబ్బందికి.",
+  "why": "read as \"promised officers\""
+ },
+ {
+  "id": "data:out/projects/item/amaravati-outer-ring-road.json#facts[5].note.te",
+  "was": "NHAI కొనాలని ప్రతిపాదిస్తున్న భూమి; నివేదికలో కొద్దిగా పెంచి గుండ్రంగా ఇచ్చారు.",
+  "te": "NHAI కొనాలని ప్రతిపాదిస్తున్న భూమి; నివేదికలో కొద్దిగా పై సంఖ్యకు రౌండ్ చేశారు.",
+  "why": "గుండ్రంగా means circular"
+ },
+ {
+  "id": "data:out/projects/item/amaravati-railway.json#facts[5].note.te",
+  "was": "ఆ మూడు గ్రామాల్లో యజమానులు సంతకంతో సమ్మతి ఇచ్చిన భూమి; ఇది సమ్మతి మాత్రమే, సేకరణ పూర్తి కాలేదు.",
+  "te": "ఆ మూడు గ్రామాల్లో యజమానులు సంతకం చేసి అంగీకరించిన భూమి; ఇది అంగీకారం మాత్రమే, సేకరణ పూర్తి కాలేదు.",
+  "why": "glossary: consent = అంగీకారం"
+ },
+ {
+  "id": "data:out/projects/item/amaravati-railway.json#facts[8].note.te",
+  "was": "కృష్ణా వంతెన, దాని చేరువ మార్గాల వ్యయం మాత్రమే.",
+  "te": "కృష్ణా వంతెన, దాని అనుసంధాన మార్గాలకు మాత్రమే అయ్యే వ్యయం.",
+  "why": "\"only\" stood with cost"
+ },
+ {
+  "id": "data:out/projects/item/amaravati-railway.json#facts[9].note.te",
+  "was": "వడ్డమాను-నంబూరు భాగం టెండర్ అంచనా విలువ మాత్రమే.",
+  "te": "వడ్డమాను-నంబూరు భాగానికి మాత్రమే టెండర్ అంచనా విలువ.",
+  "why": "\"only\" stood with value"
+ },
+ {
+  "id": "data:out/projects/item/amaravati-railway.json#facts[20].note.te",
+  "was": "మొత్తంలో ఒక భాగం: కృష్ణా నదిపై వంతెన, దాని అనుసంధాన రోడ్లు.",
+  "te": "మొత్తంలో ఒక భాగం: కృష్ణా నదిపై వంతెన, దాని అనుసంధాన మార్గాలు.",
+  "why": "railway approaches, not roads"
+ },
+ {
+  "id": "data:out/projects/item/amaravati-railway.json#problems[2].text.te",
+  "was": "2026 అక్టోబర్‌లో వేగం పెంచాలని ప్రధానమంత్రి రాష్ట్రాన్ని కోరినప్పటికీ భూమి పూర్తిగా సిద్ధం కాలేదు.",
+  "te": "2026 అక్టోబర్‌లో వేగం పెంచాలని ప్రధానమంత్రి రాష్ట్రాన్ని కోరే నాటికి భూమి ఇంకా పూర్తిగా సిద్ధం కాలేదు.",
+  "why": "said \"although he asked\""
+ },
+ {
+  "id": "data:out/projects/item/amaravati-second-land-pooling.json#timeline[1].text.te",
+  "was": "పరిహారం ఇచ్చే భవనాలు, చెట్లకు అన్ని గ్రామాలకూ ఇప్పుడు వర్తించే గడువు తేదీ.",
+  "te": "పరిహారం ఇచ్చే భవనాలు, చెట్లకు అన్ని గ్రామాలకూ ఇప్పుడు వర్తించే కటాఫ్ తేదీ.",
+  "why": "cut-off date, not deadline"
+ },
+ {
+  "id": "data:out/projects/item/amaravati-second-land-pooling.json#timeline[2].text.te",
+  "was": "మోతడకలో 2,344 ఎకరాలకు సమ్మతి వచ్చినట్లు రాజధాని అథారిటీ చెబుతోంది.",
+  "te": "2,344 ఎకరాలకు మోతడక అంగీకారం తెలిపినట్లు రాజధాని అథారిటీ చెబుతోంది.",
+  "why": "glossary: consent = అంగీకారం"
+ },
+ {
+  "id": "data:out/projects/item/amaravati-second-land-pooling.json#timeline[4].text.te",
+  "was": "పన్నెండు మంది రైతులు 18.141 ఎకరాలకు సమ్మతి పత్రాలు ఇచ్చారు.",
+  "te": "పన్నెండు మంది రైతులు 18.141 ఎకరాలకు అంగీకార పత్రాలు ఇచ్చారు.",
+  "why": "glossary: consent = అంగీకారం"
+ },
+ {
+  "id": "data:out/projects/item/amaravati-second-land-pooling.json#facts[0].note.te",
+  "was": "ఏడు గ్రామాల్లో సమీకరించడానికి మంత్రివర్గం అథారిటీని అనుమతించిన భూమి: వైకుంఠపురం, పెద్దమద్దూరు, ఎండ్రాయి, కర్లపూడి, వడ్డమాను, హరిశ్చంద్రపురం, పెదపరిమి.",
+  "te": "ఏడు గ్రామాల్లో సమీకరించడానికి మంత్రివర్గం అథారిటీని అనుమతించిన భూమి: వైకుంఠపురం, పెద్ద మద్దూరు, ఎండ్రాయి, కర్లపూడి, వడ్డమాను, హరిశ్చంద్రపురం, పెదపరిమి.",
+  "why": "village name as in our units"
+ },
+ {
+  "id": "data:out/projects/item/amaravati-second-land-pooling.json#facts[5].note.te",
+  "was": "తాడికొండ, వడ్డమాను, మోతడకలో 12 మంది రైతులు ఒకే రోజు సమ్మతి ఇచ్చిన భూమి.",
+  "te": "తాడికొండ, వడ్డమాను, మోతడకలో 12 మంది రైతులు ఒకే రోజు అంగీకారం తెలిపిన భూమి.",
+  "why": "glossary: consent = అంగీకారం"
+ },
+ {
+  "id": "data:out/projects/item/amaravati-second-land-pooling.json#facts[6].note.te",
+  "was": "ఎండ్రాయి, కార్లపూడి, పెదమద్దూరు, వైకుంఠపురంలో సంస్థ సమీకరించాలనుకుంటున్న భూమి; ఇప్పటివరకు ఎంత ఇచ్చారో పేజీలో లేదు.",
+  "te": "ఎండ్రాయి, కర్లపూడి, పెద్ద మద్దూరు, వైకుంఠపురంలో సంస్థ సమీకరించాలనుకుంటున్న భూమి; ఇప్పటివరకు ఎంత ఇచ్చారో పేజీలో లేదు.",
+  "why": "village names as in our units"
+ },
+ {
+  "id": "data:out/projects/item/amaravati-second-land-pooling.json#facts[10].note.te",
+  "was": "పరిష్కార విధానం ఇప్పుడు వర్తించే రాజధాని ప్రాంతం; రాజధాని నగరం ఒక్కటే కాదు.",
+  "te": "చర్చలతో పరిష్కరించుకునే విధానం ఇప్పుడు వర్తించే రాజధాని ప్రాంతం; రాజధాని నగరం ఒక్కటే కాదు.",
+  "why": "\"negotiated\" was missing"
+ },
+ {
+  "id": "data:out/projects/item/amaravati-seed-access-road.json#timeline[0].text.te",
+  "was": "రెండో భాగం, రెండు ఉక్కు వంతెనల ప్రారంభం ఈ రోజు అని ప్రకటించారు.",
+  "te": "రెండో భాగం, రెండు ఉక్కు వంతెనల ప్రారంభం ఈ తేదీన అని ప్రకటించారు.",
+  "why": "said \"today\", date is past"
+ },
+ {
+  "id": "data:out/projects/item/ap-tidco-houses.json#timeline[1].text.te",
+  "was": "అన్ని ఫ్లాట్లకూ వచ్చే జూన్ గడువని మంత్రి చెప్పారు.",
+  "te": "అన్ని ఫ్లాట్లకూ ఆ తర్వాతి జూన్ గడువని మంత్రి చెప్పారు.",
+  "why": "\"coming June\" reads as 2027"
+ },
+ {
+  "id": "data:out/projects/item/aptransco-battery-storage-phase-1.json#facts[0].note.te",
+  "was": "అన్ని బ్యాటరీల సామర్థ్యం కలిపి.",
+  "te": "అన్ని బ్యాటరీల మొత్తం సామర్థ్యం.",
+  "why": "English word order"
+ },
+ {
+  "id": "data:out/projects/item/arcelormittal-nippon-steel-plant.json#timeline[5].text.te",
+  "was": "ఉక్కు ఉత్పత్తి ప్రారంభం: 2028 డిసెంబర్: 2026 మార్చి కార్యక్రమంలో ముఖ్యమంత్రి.",
+  "te": "ఉక్కు ఉత్పత్తి ప్రారంభం: 2028 డిసెంబర్ అని 2026 మార్చి కార్యక్రమంలో ముఖ్యమంత్రి చెప్పారు.",
+  "why": "two colons, no verb"
+ },
+ {
+  "id": "data:out/projects/item/bits-pilani-amaravati.json#today.te",
+  "was": "రాజధాని ప్రాంతంలో సుమారు 70 ఎకరాల్లో భారత్‌లో తన నాలుగో క్యాంపస్‌ను ప్రైవేటు విశ్వవిద్యాలయం ప్రణాళిక వేస్తోంది. అక్కడ ప్రతి ఇంజినీరింగ్ విద్యార్థికీ కృత్రిమ మేధ ప్రధాన అంశంగా ఉంటుంది.",
+  "te": "ఈ ప్రైవేటు విశ్వవిద్యాలయం రాజధాని ప్రాంతంలో సుమారు 70 ఎకరాల్లో క్యాంపస్‌కు ప్రణాళిక వేస్తోంది; భారత్‌లో ఇది దాని నాలుగో క్యాంపస్. అక్కడ ప్రతి ఇంజినీరింగ్ విద్యార్థికీ కృత్రిమ మేధ ప్రధాన అంశంగా ఉంటుంది.",
+  "why": "English order, broken grammar"
+ },
+ {
+  "id": "data:out/projects/item/bits-pilani-amaravati.json#future.te",
+  "was": "శంకుస్థాపన 2027 జనవరి 28న; 2027 ప్రవేశ పరీక్ష ద్వారా 2027-28కి తొలి విద్యార్థులను చేర్చుకుంటారు. క్యాంపస్‌ను సుమారు 10,000 మంది విద్యార్థుల కోసం ప్రణాళిక వేశారు.",
+  "te": "శంకుస్థాపన 2027 జనవరి 28న జరగాల్సి ఉంది; 2027 ప్రవేశ పరీక్ష ద్వారా 2027-28కి తొలి విద్యార్థులను చేర్చుకుంటారు. క్యాంపస్ ప్రణాళిక సుమారు 10,000 మంది విద్యార్థులకు.",
+  "why": "\"due\" missing, broken grammar"
+ },
+ {
+  "id": "data:out/projects/item/budagatlapalem-fishing-harbour.json#timeline[2].text.te",
+  "was": "కొత్త వ్యయం ఆమోదం పొందింది; బిడ్ల ఆహ్వానం జారీ అయింది.",
+  "te": "కొత్త వ్యయాన్ని ఆమోదించారు; బిడ్లు పిలిచారు.",
+  "why": "glossary: approved; plainer"
+ },
+ {
+  "id": "data:out/projects/item/bulk-drug-park.json#problems[0].text.te",
+  "was": "సమీప గ్రామాల మత్స్యకారులు జీవనోపాధి పోతుందని భయపడుతున్నారు; పార్కును పూర్తిగా రద్దు చేయాలని కోరారు.",
+  "te": "దగ్గరి గ్రామాల మత్స్యకారులు జీవనోపాధి పోతుందని భయపడుతున్నారు; పార్కును పూర్తిగా రద్దు చేయాలని కోరారు.",
+  "why": "glossary: nearby"
+ },
+ {
+  "id": "data:out/projects/item/carbon-cosmo-advanced.json#today.te",
+  "was": "లిథియం ఐరన్ ఫాస్ఫేట్ బ్యాటరీల లోపలి పదార్థాల ఫ్యాక్టరీని ఒక భారత, ఒక దక్షిణ కొరియా కంపెనీ ప్రణాళిక వేస్తున్నాయి. రాష్ట్ర మంత్రివర్గం 2026 నవంబర్‌లో ఆమోదించింది.",
+  "te": "లిథియం ఐరన్ ఫాస్ఫేట్ బ్యాటరీల లోపలి పదార్థాల ఫ్యాక్టరీకి ఒక భారత కంపెనీ, ఒక దక్షిణ కొరియా కంపెనీ ప్రణాళిక వేస్తున్నాయి. రాష్ట్ర మంత్రివర్గం 2026 నవంబర్‌లో ఆమోదించింది.",
+  "why": "wrong case ending"
+ },
+ {
+  "id": "data:out/projects/item/chintalapudi-lift.json#facts[10].note.te",
+  "was": "పథకం ప్రయోజనం పొందాల్సిన పొలాలు (దాదాపు ఇంత).",
+  "te": "పథకం వల్ల ప్రయోజనం పొందాల్సిన పొలాలు (దాదాపు ఇంత).",
+  "why": "read as \"scheme benefits\""
+ },
+ {
+  "id": "data:out/projects/item/chitravathi-pumped-storage-adani.json#timeline[2].text.te",
+  "was": "లక్ష్యం 2027 ఫిబ్రవరి అని విద్యుత్ శాఖ చెప్పింది.",
+  "te": "లక్ష్యం 2027 ఫిబ్రవరి అని విద్యుత్ మంత్రిత్వ శాఖ చెప్పింది.",
+  "why": "ministry, not state department"
+ },
+ {
+  "id": "data:out/projects/item/chitravathi-pumped-storage-adani.json#future.te",
+  "was": "2027 ఫిబ్రవరిలో ప్లాంటు పని మొదలవుతుందని విద్యుత్ శాఖ చెప్పింది.",
+  "te": "2027 ఫిబ్రవరిలో ప్లాంటు పని మొదలవుతుందని విద్యుత్ మంత్రిత్వ శాఖ చెప్పింది.",
+  "why": "ministry, not state department"
+ },
+ {
+  "id": "data:out/projects/item/cognizant-technology-solutions-india.json#today.te",
+  "was": "8,000 సీట్ల క్యాంపస్‌కు Cognizant 2025 డిసెంబర్‌లో భూమిపూజ చేసింది. అదే రోజు విశాఖపట్నంలో 1,000 మందికి పైగా సిబ్బందికి సరిపోయే తాత్కాలిక కార్యాలయాన్ని ప్రారంభించింది. ఇప్పుడు అక్కడ ఎంతమంది పనిచేస్తున్నారో దొరకలేదు.",
+  "te": "8,000 సీట్ల క్యాంపస్‌కు Cognizant 2025 డిసెంబర్‌లో భూమిపూజ చేసింది. అదే రోజు విశాఖపట్నంలో 1,000 మందికి పైగా సిబ్బందికి సరిపోయే తాత్కాలిక కార్యాలయాన్ని ప్రారంభించింది. ఇప్పుడు అక్కడ ఎంతమంది పనిచేస్తున్నారనే సమాచారం దొరకలేదు.",
+  "why": "last sentence lacked its subject"
+ },
+ {
+  "id": "data:out/projects/item/dalmia-cement-bharat-expansion-2.json#facts[3].note.te",
+  "was": "యూనిట్‌కు ఇచ్చిన సిమెంటు సామర్థ్యం.",
+  "te": "యూనిట్‌కు పేర్కొన్న సిమెంటు సామర్థ్యం.",
+  "why": "\"given\" = stated, not handed"
+ },
+ {
+  "id": "data:out/projects/item/dalmia-cement-bharat-expansion-2.json#facts[4].note.te",
+  "was": "సిమెంటు ముడి ఉత్పత్తి అయిన క్లింకర్‌కు ఇచ్చిన సామర్థ్యం.",
+  "te": "సిమెంటు ముడి ఉత్పత్తి అయిన క్లింకర్‌కు పేర్కొన్న సామర్థ్యం.",
+  "why": "\"given\" = stated, not handed"
+ },
+ {
+  "id": "data:out/projects/item/eastman-exports-tenebanda.json#today.te",
+  "was": "చిత్తూరు జిల్లా తెనెబండలో దుస్తుల ఫ్యాక్టరీ పెట్టాలని కంపెనీ ప్రణాళిక. రాష్ట్రం 2026 నవంబర్‌లో ఆమోదించింది.",
+  "te": "చిత్తూరు జిల్లా తేనెబండలో దుస్తుల ఫ్యాక్టరీ పెట్టాలని కంపెనీ ప్రణాళిక. రాష్ట్రం 2026 నవంబర్‌లో ఆమోదించింది.",
+  "why": "village name as in our units"
+ },
+ {
+  "id": "data:out/projects/item/edt-india-sri-city.json#timeline[1].text.te",
+  "was": "భారీ స్థాయి ఉత్పత్తికి అనుకున్న ప్రారంభం.",
+  "te": "భారీ స్థాయి ఉత్పత్తి ప్రారంభానికి అనుకున్న తేదీ.",
+  "why": "word-for-word order"
+ },
+ {
+  "id": "data:out/projects/item/gandikota-pumped-storage-adani-1000mw.json#timeline[0].text.te",
+  "was": "ఈ ప్లాంటు నిర్మాణంలో ఉందని, గడువు 2029 మార్చి అని విద్యుత్ శాఖ జాబితాలో ఉంది.",
+  "te": "ఈ ప్లాంటు నిర్మాణంలో ఉందని, గడువు 2029 మార్చి అని విద్యుత్ మంత్రిత్వ శాఖ జాబితాలో ఉంది.",
+  "why": "ministry, not state department"
+ },
+ {
+  "id": "data:out/projects/item/gandikota-pumped-storage-adani-1000mw.json#future.te",
+  "was": "2029 మార్చిలో ప్లాంటు పని మొదలవుతుందని విద్యుత్ శాఖ చెప్పింది.",
+  "te": "2029 మార్చిలో ప్లాంటు పని మొదలవుతుందని విద్యుత్ మంత్రిత్వ శాఖ చెప్పింది.",
+  "why": "ministry, not state department"
+ },
+ {
+  "id": "data:out/projects/item/godavari-pushkaralu-2027.json#future.te",
+  "was": "పనులు 2027 మార్చికి, బ్యారేజీ మరమ్మతులు, 78 రహదారి ప్రాజెక్టులు 2027 ఏప్రిల్‌కు పూర్తి కావాలని ముఖ్యమంత్రి కోరుతున్నారు. ప్రారంభ కార్యక్రమాలు ఫిబ్రవరి 25 నుంచి, 25,000 మందితో ఊరేగింపు 2027 జూన్ 11న ప్రణాళిక.",
+  "te": "పనులు 2027 మార్చికి, బ్యారేజీ మరమ్మతులు, 78 రహదారి ప్రాజెక్టులు 2027 ఏప్రిల్‌కు పూర్తి కావాలని ముఖ్యమంత్రి కోరుతున్నారు. ప్రారంభ కార్యక్రమాలు ఫిబ్రవరి 25 నుంచి, 25,000 మందితో ఊరేగింపు 2027 జూన్ 11న జరపాలని ప్రణాళిక.",
+  "why": "last sentence without verb"
+ },
+ {
+  "id": "data:out/projects/item/godavari-pushkaralu-2027.json#facts[26].note.te",
+  "was": "రైల్వేలు ప్రణాళిక వేసిన ప్రత్యేక రైళ్లు.",
+  "te": "రైల్వే నడపాలనుకుంటున్న ప్రత్యేక రైళ్లు.",
+  "why": "word-for-word, wrong case"
+ },
+ {
+  "id": "data:out/projects/item/greengen-wind-800mw-anantapur.json#facts[0].note.te",
+  "was": "మూడు ప్రాజెక్టుల ప్రణాళిక సామర్థ్యం కలిపి.",
+  "te": "మూడు ప్రాజెక్టులు కలిపి ప్రణాళిక సామర్థ్యం.",
+  "why": "English word order"
+ },
+ {
+  "id": "data:out/projects/item/gv-estates.json#today.te",
+  "was": "మొదటి ప్లాటును ఎకరా ₹1.5 కోట్ల చొప్పున పూర్తి హక్కులతో ఇచ్చారు. 2026 మేలో వేరే స్థలం ఆమోదం పొందింది.",
+  "te": "మొదటి ప్లాటును ఎకరా ₹1.5 కోట్ల చొప్పున పూర్తి హక్కులతో ఇచ్చారు. 2026 మేలో వేరే స్థలాన్ని ఆమోదించారు.",
+  "why": "glossary: approved"
+ },
+ {
+  "id": "data:out/projects/item/handri-neeva-2.json#pin.te",
+  "was": "మాల్యాల (మొదటి పంపింగ్ స్టేషన్)",
+  "te": "మల్యాల (మొదటి పంపింగ్ స్టేషన్)",
+  "why": "village name as in our units"
+ },
+ {
+  "id": "data:out/projects/item/hyderabad-amaravati-expressway.json#facts[2].note.te",
+  "was": "హైదరాబాద్ సమీపంలోని ఫ్యూచర్ సిటీ నుంచి అమరావతికి దూరం; ఇప్పటి మార్గం కంటే 57 కి.మీ. తక్కువ.",
+  "te": "హైదరాబాద్ దగ్గరి ఫ్యూచర్ సిటీ నుంచి అమరావతికి దూరం; ఇప్పటి మార్గం కంటే 57 కి.మీ. తక్కువ.",
+  "why": "glossary: near"
+ },
+ {
+  "id": "data:out/projects/item/jal-jeevan-mission-2-ap.json#timeline[0].text.te",
+  "was": "ప్రొద్దుటూరు సమీపంలో ప్రారంభం.",
+  "te": "ప్రొద్దుటూరు దగ్గర ప్రారంభం.",
+  "why": "glossary: near"
+ },
+ {
+  "id": "data:out/projects/item/jal-jeevan-mission-2-ap.json#pin.te",
+  "was": "ప్రొద్దుటూరు సమీపంలోని కొత్తపల్లి (ప్రారంభ స్థలం; గుర్తు ప్రొద్దుటూరుపై ఉంది)",
+  "te": "ప్రొద్దుటూరు దగ్గరి కొత్తపల్లి (ప్రారంభ స్థలం; గుర్తు ప్రొద్దుటూరుపై ఉంది)",
+  "why": "glossary: near"
+ },
+ {
+  "id": "data:out/projects/item/jal-jeevan-mission-2-ap.json#facts[6].note.te",
+  "was": "చేపట్టిన మొత్తం ఒక్కో గ్రామం నీటి పథకాలు.",
+  "te": "ఒకే గ్రామానికి నీరిచ్చే పథకాలు, చేపట్టినవి మొత్తం.",
+  "why": "clumsy \"each one village\""
+ },
+ {
+  "id": "data:out/projects/item/jal-jeevan-mission-2-ap.json#facts[7].note.te",
+  "was": "పూర్తయిన ఒక్కో గ్రామం పథకాలు; మిగతా 5,560 నిర్మాణంలో ఉన్నాయి.",
+  "te": "ఒకే గ్రామానికి నీరిచ్చే పథకాల్లో పూర్తయినవి; మిగతా 5,560 నిర్మాణంలో ఉన్నాయి.",
+  "why": "clumsy \"each one village\""
+ },
+ {
+  "id": "data:out/projects/item/jal-jeevan-mission-2-ap.json#facts[12].note.te",
+  "was": "ఒక్కోటి ₹100 కోట్లలోపు, పలు గ్రామాల పథకాలు; రెండు పూర్తయ్యాయి, ఆరు 2027 మార్చికి రావాలి.",
+  "te": "పలు గ్రామాల పథకాలు, ఒక్కోటి ₹100 కోట్లలోపు; రెండు పూర్తయ్యాయి, ఆరు 2027 మార్చికి పూర్తి కావాలి.",
+  "why": "limit stood apart from schemes"
+ },
+ {
+  "id": "data:out/projects/item/jal-jeevan-mission-2-ap.json#problems[0].text.te",
+  "was": "పలు గ్రామాల మరో పది పథకాలకు ఇంకా నిధులు వెతుకుతున్నారు.",
+  "te": "పలు గ్రామాల మరో పది పథకాలకు నిధుల కోసం ఇంకా ప్రయత్నిస్తున్నారు.",
+  "why": "\"searching money\" word for word"
+ },
+ {
+  "id": "data:out/projects/item/juvvaladinne-fishing-harbour.json#facts[4].note.te",
+  "was": "పత్రిక నివేదికలో ఉన్న హార్బర్ వ్యయం.",
+  "te": "వార్తా కథనంలో ఉన్న హార్బర్ వ్యయం.",
+  "why": "glossary: press report"
+ },
+ {
+  "id": "data:out/projects/item/kazipet-vijayawada-third-line.json#timeline[5].text.te",
+  "was": "పరీక్షా పరుగులు జరిగినట్లు నివేదిక.",
+  "te": "రైలు ట్రయల్ రన్‌లు జరిగినట్లు నివేదిక.",
+  "why": "read as foot-race runs"
+ },
+ {
+  "id": "data:out/projects/item/kazipet-vijayawada-third-line.json#facts[0].note.te",
+  "was": "కాజీపేట, విజయవాడ మధ్య మూడో మార్గం పొడవు (ముందటి నివేదిక 220 కి.మీ.గా గుండ్రంగా ఇచ్చింది).",
+  "te": "కాజీపేట, విజయవాడ మధ్య మూడో లైను పొడవు (ముందటి నివేదిక 220 కి.మీ.కి రౌండ్ చేసింది).",
+  "why": "గుండ్రంగా means circular; third line"
+ },
+ {
+  "id": "data:out/projects/item/kia-penukonda.json#timeline[1].text.te",
+  "was": "వరుస ఉత్పత్తి మొదలైంది.",
+  "te": "భారీ స్థాయి ఉత్పత్తి మొదలైంది.",
+  "why": "\"serial\" word for word"
+ },
+ {
+  "id": "data:out/projects/item/kopparthi-node.json#disagree[0].views[0].text.te",
+  "was": "సుమారు 12% (పత్రికా నివేదిక, 2026 నవంబర్)",
+  "te": "సుమారు 12% (వార్తా కథనం, 2026 నవంబర్)",
+  "why": "glossary: press report"
+ },
+ {
+  "id": "data:out/projects/item/kotipalli-narsapur-line.json#problems[2].text.te",
+  "was": "కొన్ని గ్రామాల ప్రజలు భూమి ఇవ్వడానికి అభ్యంతరం చెబుతున్నారు.",
+  "te": "పలు గ్రామాల ప్రజలు భూమి ఇవ్వడానికి అభ్యంతరం చెబుతున్నారు.",
+  "why": "several, not \"some\""
+ },
+ {
+  "id": "data:out/projects/item/kuppam-airport.json#facts[4].note.te",
+  "was": "రెండు దశల అంచనా వ్యయం కలిపి; మొదటి దశ ఒక్కటే ₹734 కోట్లు.",
+  "te": "రెండు దశలూ కలిపి అంచనా వ్యయం; మొదటి దశ ఒక్కటే ₹734 కోట్లు.",
+  "why": "English word order"
+ },
+ {
+  "id": "data:out/projects/item/machilipatnam-fishing-harbour.json#facts[3].note.te",
+  "was": "హార్బర్‌ను ఇన్ని పడవల కోసం ప్రణాళిక చేశారు.",
+  "te": "హార్బర్‌కు అనుకున్న పడవల సంఖ్య.",
+  "why": "broken grammar"
+ },
+ {
+  "id": "data:out/projects/item/machilipatnam-port.json#problems[0].text.te",
+  "was": "మొత్తం పురోగతి 2026 జూన్‌లో 57.78 శాతం నుంచి నవంబర్‌లో సుమారు 59 శాతానికే పెరిగింది; గడువు 2026 నవంబర్ నుంచి 2027 చివరికి జరిగింది.",
+  "te": "మొత్తం పురోగతి 2026 జూన్‌లో 57.78 శాతం నుంచి నవంబర్‌లో సుమారు 59 శాతానికే పెరిగింది; గడువు 2026 నవంబర్ నుంచి 2027 చివరికి మారింది.",
+  "why": "glossary: date postponed"
+ },
+ {
+  "id": "data:out/projects/item/mulapeta-port.json#facts[3].note.te",
+  "was": "భవన కాంట్రాక్టు విలువ; మొత్తం వ్యయంలో ఒక భాగం.",
+  "te": "నిర్మాణ కాంట్రాక్టు విలువ; మొత్తం వ్యయంలో ఒక భాగం.",
+  "why": "construction, not a house (port)"
+ },
+ {
+  "id": "data:out/projects/item/mulapeta-port.json#problems[2].text.te",
+  "was": "2025లో గడువు పొడిగింపునకు వాతావరణం, తుపానులు, చిన్న ఖనిజాలపై పరిమితులు, భూమి ఆలస్యంగా అప్పగించడం కారణాలుగా చెప్పారు.",
+  "te": "2025లో గడువు పొడిగింపునకు వాతావరణం అనుకూలించకపోవడం, తుఫానులు, చిన్న ఖనిజాలపై పరిమితులు, భూమి ఆలస్యంగా అప్పగించడం కారణాలుగా చెప్పారు.",
+  "why": "\"bad\" weather missing; glossary తుఫాను"
+ },
+ {
+  "id": "data:out/projects/item/nan-magnetech.json#today.te",
+  "was": "ఎలక్ట్రిక్ మోటార్లలో వాడే బలమైన అయస్కాంతాలను అరుదైన లోహాలతో ఈ ఫ్యాక్టరీ తయారు చేయాలి. భూమి కేటాయించారు, కానీ డబ్బు చెల్లించలేదు. కేంద్ర ప్రోత్సాహక పథకానికి ఎంపికైతేనే చెల్లిస్తామని కంపెనీ చెబుతోంది.",
+  "te": "ఎలక్ట్రిక్ మోటార్లలో వాడే బలమైన అయస్కాంతాలను రేర్ ఎర్త్ లోహాలతో ఈ ఫ్యాక్టరీ తయారు చేయాలి. భూమి కేటాయించారు, కానీ డబ్బు చెల్లించలేదు. కేంద్ర ప్రోత్సాహక పథకానికి ఎంపికైతేనే చెల్లిస్తామని కంపెనీ చెబుతోంది.",
+  "why": "rare earth, not \"rare\""
+ },
+ {
+  "id": "data:out/projects/item/nan-silox-greenmet.json#timeline[1].text.te",
+  "was": "₹1,800 కోట్లకు పైగా మరో ఒప్పందం నివేదించారు.",
+  "te": "₹1,800 కోట్లకు మరో ఒప్పందం కుదిరినట్లు నివేదిక.",
+  "why": "sum is 1,800, not more than"
+ },
+ {
+  "id": "data:out/projects/item/nan-magnetech.json#future.te",
+  "was": "2028 మొదటి త్రైమాసికంలో ఉత్పత్తి మొదలుపెట్టాలని కంపెనీ కోరుతోంది.",
+  "te": "2028 మొదటి త్రైమాసికంలో ఉత్పత్తి మొదలుపెట్టాలని కంపెనీ అనుకుంటోంది.",
+  "why": "wants to, not demands"
+ }
+]

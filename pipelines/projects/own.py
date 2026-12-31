@@ -155,7 +155,7 @@ OWN = [
       today=L("The plan has 152 plots on 6.77 km² with a fixed floor-space index.",
               "ప్రణాళికలో 6.77 చ.కి.మీ.లో 152 ప్లాట్లు ఉన్నాయి; ఎఫ్‌ఎస్‌ఐ (FSI) ఎంతో ముందే నిర్ణయించారు."),
       future={**L("Plots for mixed use, culture, education, health, housing and special purposes with a floor-space index between 3 and 15. In the future view the plots show the possible volume by the rules, not a design.",
-                  "కార్యాలయాలు, న్యాయస్థానాలు, శాసనసభ, సంస్కృతి, విద్య, ఆరోగ్య ప్లాట్లు; అంతస్తుల సూచిక 3 నుంచి 15 వరకు. భవిష్యత్ దృశ్యంలో ఇవి నిబంధనల ప్రకారం సాధ్యమయ్యే పరిమాణాలు, డిజైన్ కాదు."), "source": GIS}),
+                  "మిశ్రమ వినియోగం, సంస్కృతి, విద్య, ఆరోగ్యం, గృహాలు, ప్రత్యేక అవసరాల కోసం ప్లాట్లు; ఎఫ్‌ఎస్‌ఐ (FSI) 3 నుంచి 15 వరకు. భవిష్యత్ దృశ్యంలో ఇవి నిబంధనల ప్రకారం సాధ్యమయ్యే పరిమాణాలు, డిజైన్ కాదు."), "source": GIS}),
     P("amaravati-seed-area", "Amaravati start-up (seed) area", "అమరావతి సీడ్ రాజధాని ప్రాంతం", "city", "Guntur", "=seed", "exact", "preparation", "2026-12-23", promoter="Capital Region Development Authority (APCRDA)",
       today=L("6.84 km² by the river, 51 plots in the plan.", "నది పక్కన 6.84 చ.కి.మీ.; ప్రణాళికలో 51 ప్లాట్లు."), future={**L("Business district, town centre, education and housing plots."), "source": GIS}),
     P("amaravati-capital-city", "Amaravati capital city", "అమరావతి రాజధాని నగరం", "city", "Guntur", "=capital", "exact", "preparation", "2026-12-23", promoter="Capital Region Development Authority (APCRDA)",
