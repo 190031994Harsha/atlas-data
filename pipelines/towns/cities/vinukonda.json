@@ -71,6 +71,17 @@
    ],
    "by": "a5",
    "checked_by": "a4"
+  },
+  {
+   "id": "o:n7113913939",
+   "en": "Community Health Centre",
+   "te": "సామాజిక ఆరోగ్య కేంద్రం",
+   "k": "health",
+   "at": [
+    79.73984,
+    16.05035
+   ],
+   "by": "t3"
   }
  ],
  "quarters": [
@@ -184,6 +195,14 @@
    "page": 3,
    "by": "a5",
    "checked_by": "a4"
+  },
+  {
+   "en": "The Telugu poet Gurram Jashuva (1895–1971) came from here. Telugu Wikipedia names Chatragaddapadu in Vinukonda mandal as his birthplace, English Wikipedia the town itself.",
+   "te": "తెలుగు కవి గుర్రం జాషువా (1895–1971) ఈ ప్రాంతం వారే. ఆయన వినుకొండ మండలం చాట్రగడ్డపాడులో జన్మించారని తెలుగు వికీపీడియా, వినుకొండలోనే అని ఇంగ్లిష్ వికీపీడియా చెబుతున్నాయి.",
+   "as_of": "2026",
+   "kind": "reported",
+   "page": 4,
+   "by": "t3"
   }
  ],
  "tour": [
@@ -384,6 +403,18 @@
    "title": "Nadikudi–Srikalahasti section",
    "publisher": "Wikimedia contributors",
    "url": "https://en.wikipedia.org/wiki/Nadikudi%E2%80%93Srikalahasti_section",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "జాషువా (Telugu Wikipedia)",
+   "publisher": "Wikimedia contributors",
+   "url": "https://te.wikipedia.org/wiki/%E0%B0%97%E0%B1%81%E0%B0%B0%E0%B1%8D%E0%B0%B0%E0%B0%82_%E0%B0%9C%E0%B0%BE%E0%B0%B7%E0%B1%81%E0%B0%B5%E0%B0%BE",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Gurram Jashuva",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/Gurram_Jashuva",
    "opened": "2026-12-31"
   }
  ]

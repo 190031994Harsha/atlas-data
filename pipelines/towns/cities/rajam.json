@@ -262,7 +262,8 @@
    "as_of": "1757",
    "kind": "reported",
    "page": 0,
-   "by": "t1"
+   "by": "t1",
+   "checked_by": "t2"
   },
   {
    "en": "GMR Institute of Technology was set up here in 1997 by the GMR Varalakshmi Foundation.",

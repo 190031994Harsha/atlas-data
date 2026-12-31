@@ -427,7 +427,8 @@
  },
  "read": {
   "tour": {
-   "by": "a1"
+   "by": "a1",
+   "checked_by": "t2"
   },
   "ride": {
    "by": "a1",

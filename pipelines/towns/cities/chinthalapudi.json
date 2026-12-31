@@ -133,13 +133,20 @@
  ],
  "facts": [
   {
-   "en": "The Chintalapudi Lift Irrigation Scheme is meant to bring Godavari water to 2.1 lakh acres. It is not finished yet.",
-   "te": "చింతలపూడి ఎత్తిపోతల పథకం లక్ష్యం గోదావరి నీటిని 2.1 లక్షల ఎకరాలకు అందించడం. అది ఇంకా పూర్తి కాలేదు.",
+   "en": "The Chintalapudi lift irrigation scheme is meant to bring Godavari water to 2.1 lakh acres, said a report of July 2026. It is not finished yet.",
+   "te": "చింతలపూడి ఎత్తిపోతల పథకం లక్ష్యం గోదావరి నీటిని 2.1 లక్షల ఎకరాలకు అందించడమని 2026 జూలై నాటి వార్త చెబుతోంది. అది ఇంకా పూర్తి కాలేదు.",
    "as_of": "2026",
    "kind": "reported",
    "page": 0,
-   "by": "a5",
-   "checked_by": "a4"
+   "by": "t3"
+  },
+  {
+   "en": "In February 2020 the area of the same scheme was given as 4.80 lakh acres, in 410 villages.",
+   "te": "ఇదే పథకం కింద 410 గ్రామాల్లో 4.80 లక్షల ఎకరాలకు నీరందుతుందని 2020 ఫిబ్రవరిలో పేర్కొన్నారు.",
+   "as_of": "2020",
+   "kind": "reported",
+   "page": 2,
+   "by": "t3"
   },
   {
    "en": "Eluru, the nearest city, is 47 km away. Buses also run to Jangareddygudem, Nuzvid and Sattupalli.",
@@ -323,6 +330,12 @@
    "title": "Chintalapudi, Eluru district",
    "publisher": "Wikimedia contributors",
    "url": "https://en.wikipedia.org/wiki/Chintalapudi,_Eluru_district",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "NABARD sanctions Rs 1931 crore loan to APWRDC to complete Chintalapudi lift irrigation project",
+   "publisher": "The Hans India",
+   "url": "https://www.thehansindia.com/amp/andhra-pradesh/nabard-sanctions-rs1931-crore-loan-to-apwrdc-to-complete-chintalapudi-lift-irrigation-project-606192",
    "opened": "2026-12-31"
   }
  ]

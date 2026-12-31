@@ -151,6 +151,22 @@
    ],
    "by": "a7",
    "checked_by": "a3"
+  },
+  {
+   "id": "c:gudivada-buddhist-mound",
+   "en": "Buddhist mound",
+   "te": "బౌద్ధ అవశేషాల దిబ్బ",
+   "k": "sight",
+   "at": [
+    81.00311,
+    16.43231
+   ],
+   "about": {
+    "en": "On the list of the Archaeological Survey of India: a mound with Buddhist remains and an ancient village site.",
+    "te": "బౌద్ధ అవశేషాలు, పురాతన గ్రామ స్థలం ఉన్న దిబ్బగా భారత పురావస్తు సర్వేక్షణ సంస్థ జాబితాలో ఉంది."
+   },
+   "page": 3,
+   "by": "t3"
   }
  ],
  "quarters": [
@@ -455,6 +471,12 @@
    "title": "గుడివాడ",
    "publisher": "Wikimedia contributors",
    "url": "https://te.wikipedia.org/wiki/%E0%B0%97%E0%B1%81%E0%B0%A1%E0%B0%BF%E0%B0%B5%E0%B0%BE%E0%B0%A1",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "List of Monuments of National Importance in Andhra Pradesh",
+   "publisher": "Wikimedia contributors",
+   "url": "https://en.wikipedia.org/wiki/List_of_Monuments_of_National_Importance_in_Andhra_Pradesh",
    "opened": "2026-12-31"
   }
  ]

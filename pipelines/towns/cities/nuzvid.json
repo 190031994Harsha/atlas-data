@@ -79,6 +79,17 @@
    ],
    "by": "a5",
    "checked_by": "a4"
+  },
+  {
+   "id": "o:n8775125986",
+   "en": "Primary Health Centre",
+   "te": "ప్రాథమిక ఆరోగ్య కేంద్రం",
+   "k": "health",
+   "at": [
+    80.84301,
+    16.78144
+   ],
+   "by": "t3"
   }
  ],
  "quarters": [
@@ -194,6 +205,14 @@
    "page": 0,
    "by": "a5",
    "checked_by": "a4"
+  },
+  {
+   "en": "Nuzvid has a mango research centre. In March 2021 it taught farmers to spray their trees with drones.",
+   "te": "నూజివీడులో మామిడి పరిశోధన కేంద్రం ఉంది. 2021 మార్చిలో డ్రోన్లతో చెట్లకు మందు పిచికారీ చేయడంపై అక్కడ రైతులకు శిక్షణ ఇచ్చారు.",
+   "as_of": "2021",
+   "kind": "reported",
+   "page": 4,
+   "by": "t3"
   }
  ],
  "tour": [
@@ -377,6 +396,12 @@
    "title": "Nuzvid Estate",
    "publisher": "Wikimedia contributors",
    "url": "https://en.wikipedia.org/wiki/Nuzvid_Estate",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Vijayawada: Mango farmers learn to use of drones for spraying pesticide",
+   "publisher": "The Hans India",
+   "url": "https://thehansindia.com/andhra-pradesh/vijayawada-mango-farmers-learn-to-use-of-drones-for-spraying-pesticide-678100",
    "opened": "2026-12-31"
   }
  ]

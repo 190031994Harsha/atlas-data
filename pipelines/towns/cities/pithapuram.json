@@ -63,6 +63,7 @@
   {
    "id": "o:w1525661556",
    "en": "Padagaya pond",
+   "te": "పాదగయ",
    "k": "water",
    "at": [
     82.24589,
@@ -74,6 +75,7 @@
   {
    "id": "o:w1525661561",
    "en": "Kunti Madhava Swamy Temple",
+   "te": "కుంతి మాధవస్వామి ఆలయం",
    "k": "worship",
    "at": [
     82.25038,
@@ -96,6 +98,7 @@
   {
    "id": "o:w1525661554",
    "en": "Sripada Srivallabha Anagha Datta temple",
+   "te": "శ్రీపాద వల్లభ అనఘా దత్త పీఠం",
    "k": "worship",
    "at": [
     82.25871,
@@ -394,6 +397,18 @@
    "title": "Pithapuram railway station",
    "publisher": "Wikimedia contributors",
    "url": "https://en.wikipedia.org/wiki/Pithapuram_railway_station",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "పిఠాపురం (Telugu Wikipedia)",
+   "publisher": "Wikimedia contributors",
+   "url": "https://te.wikipedia.org/wiki/%E0%B0%AA%E0%B0%BF%E0%B0%A0%E0%B0%BE%E0%B0%AA%E0%B1%81%E0%B0%B0%E0%B0%82",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "పర్యాటక (Tourism, Telugu)",
+   "publisher": "District Administration, Kakinada",
+   "url": "https://kakinada.ap.gov.in/te/%E0%B0%AA%E0%B0%B0%E0%B1%8D%E0%B0%AF%E0%B0%BE%E0%B0%9F%E0%B0%95/",
    "opened": "2026-12-31"
   }
  ]

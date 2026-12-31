@@ -35,6 +35,17 @@
    ],
    "by": "a7",
    "checked_by": "a3"
+  },
+  {
+   "id": "o:n7116293215",
+   "en": "Primary Health Centre",
+   "te": "ప్రాథమిక ఆరోగ్య కేంద్రం",
+   "k": "health",
+   "at": [
+    81.14308,
+    16.26359
+   ],
+   "by": "t3"
   }
  ],
  "quarters": [
@@ -85,6 +96,14 @@
    "page": 0,
    "by": "a7",
    "checked_by": "a3"
+  },
+  {
+   "en": "In 2013 a report counted 12 kalamkari production units in Pedana and over 1,000 artisan families living from the craft.",
+   "te": "పెడనలో 12 కలంకారీ తయారీ యూనిట్లు ఉన్నాయని, 1,000కి పైగా కళాకారుల కుటుంబాలు ఈ వృత్తిపై ఆధారపడ్డాయని 2013 నాటి వార్త పేర్కొంది.",
+   "as_of": "2013",
+   "kind": "reported",
+   "page": 2,
+   "by": "t3"
   }
  ],
  "ride": {
@@ -162,6 +181,12 @@
    "title": "Pedana kalamkari",
    "publisher": "Wikimedia contributors",
    "url": "https://en.wikipedia.org/wiki/Pedana_kalamkari",
+   "opened": "2026-12-31"
+  },
+  {
+   "title": "Pedana Kalamkari made of natural colours gets GI tag",
+   "publisher": "Deccan Herald",
+   "url": "https://www.deccanherald.com/content/368021/pedana-kalamkari-made-natural-colours.html",
    "opened": "2026-12-31"
   }
  ]
