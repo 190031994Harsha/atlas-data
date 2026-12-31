@@ -35,6 +35,8 @@ def group(t):
     if a == "bus_station" or t.get("public_transport") == "station" and t.get("bus") == "yes": return "bus stand"
     if a == "place_of_worship": return {"hindu": "temple", "muslim": "mosque", "christian": "church"}.get(t.get("religion", ""), "worship, other")
     if a in ("hospital",): return "hospital"
+    if t.get("healthcare") in ("centre", "hospital") or a == "clinic" and t.get("operator:type") in ("government", "public"): return "health centre"
+    if t.get("highway") == "bus_stop": return "bus stop"
     if a in ("university", "college"): return "university, college"
     if l in ("stadium", "sports_centre") or b == "stadium": return "stadium"
     if a in ("theatre", "cinema", "arts_centre", "library", "community_centre", "conference_centre"): return "theatre, cinema, library, hall"
