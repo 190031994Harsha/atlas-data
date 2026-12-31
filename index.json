@@ -1,0 +1,49 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.wikiwand.com/en/articles/Akividu",
+  "error": "http 403"
+ },
+ {
+  "n": 1,
+  "url": "https://www.etvbharat.com/en/state/black-dried-fish-bring-recognition-for-kolleru-lake-enn25122703479",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 198400,
+  "text": 4895
+ },
+ {
+  "n": 2,
+  "url": "https://dakshin.org/wp-content/uploads/2026/06/Andhras-Aquaculture-Sector-Scoping-Report.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 1343639,
+  "text": 31565
+ },
+ {
+  "n": 3,
+  "url": "https://core.ac.uk/download/33014001.pdf",
+  "error": "http 403"
+ },
+ {
+  "n": 4,
+  "url": "https://core.ac.uk/download/33018441.pdf",
+  "error": "http 403"
+ },
+ {
+  "n": 5,
+  "url": "https://en.wikipedia.org/wiki/Kolleru_Lake",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 221308,
+  "text": 19462
+ },
+ {
+  "n": 6,
+  "url": "https://www.inkl.com/news/fish-back-in-demand-as-poultry-meat-prices-soar-in-andhra-pradesh",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 65498,
+  "text": 6460
+ }
+]
