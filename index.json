@@ -1,0 +1,89 @@
+[
+ {
+  "n": 0,
+  "url": "https://utsav.gov.in/view-event/maridamma-ammavari-ashadamasam-jathara-mahostavalu-peddapuram-kakinada-district-andhra-pradesh-pincode-533437-1",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 35741,
+  "text": 5579
+ },
+ {
+  "n": 1,
+  "url": "https://www.manavoice.in/news/peddapuram-maridamma-temple-guide-andhra-pradesh",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 48095,
+  "text": 6893
+ },
+ {
+  "n": 2,
+  "url": "https://eastgodavari.ap.gov.in/?p=7243",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 3,
+  "url": "https://cdma.ap.gov.in/en/about-peddapuram-municipality",
+  "error": "http 404"
+ },
+ {
+  "n": 4,
+  "url": "https://www.thehansindia.com/news/cities/rajahmundry/alliance-sweeps-municipal-polls-across-godavari-districts-1138998",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 922070,
+  "text": 9605
+ },
+ {
+  "n": 5,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/godavari-districts-prepare-for-municipal-vote-counting-2001267",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 370157,
+  "text": 4550
+ },
+ {
+  "n": 6,
+  "url": "https://en.wikipedia.org/wiki/Tiruvuru",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 162230,
+  "text": 13770
+ },
+ {
+  "n": 7,
+  "url": "https://www.thehansindia.com/posts/index/Andhra-Pradesh/2017-09-07/Chief-Minister-lays-foundation-for-Chintalapudi-II-phase-works/324891",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 916108,
+  "text": 6145
+ },
+ {
+  "n": 8,
+  "url": "https://drysrhu.ap.gov.in/Profile.html",
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "n": 9,
+  "url": "https://en.wikipedia.org/wiki/Nuzvid_Estate",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 83373,
+  "text": 5080
+ },
+ {
+  "n": 10,
+  "url": "https://commons.wikimedia.org/wiki/File:Sri_Maridamma_Temple_in_Peddapuram.jpg",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 110567,
+  "text": 5894
+ },
+ {
+  "n": 11,
+  "url": "https://utsav.gov.in/view-event/thalupulamma-thalli-lova-ammavari-ashadamasam-jathara-mahostavalu-kakinada-district-1",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 37423,
+  "text": 6691
+ }
+]
