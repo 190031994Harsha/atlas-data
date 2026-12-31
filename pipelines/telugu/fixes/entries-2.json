@@ -1,0 +1,86 @@
+[
+ {
+  "en": "An earlier answer gave the same totals for the 42 projects; it still listed the Kazipet-Vijayawada third line among works taken up.",
+  "was": "అంతకుముందు సమాధానం కూడా 42 ప్రాజెక్టులకు ఇవే మొత్తాలు ఇచ్చింది; కాజీపేట–విజయవాడ మూడో లైన్‌ను అప్పటికి చేపట్టిన పనుల్లోనే చూపింది.",
+  "te": "అంతకుముందు సమాధానం కూడా 42 ప్రాజెక్టులకు ఇవే మొత్తాలు ఇచ్చింది; కాజీపేట–విజయవాడ మూడో లైన్‌ను మాత్రం అది ఇంకా చేపట్టిన పనుల జాబితాలోనే చూపింది.",
+  "why": "'అప్పటికి చేపట్టిన' reads as 'taken up by then'; 'still listed' was lost"
+ },
+ {
+  "en": "Start of the Tyagaraja Aradhana music celebrations; the place is not given.",
+  "was": "త్యాగరాజ ఆరాధన సంగీత ఉత్సవాల ప్రారంభం; ఎక్కడో చెప్పలేదు.",
+  "te": "త్యాగరాజ ఆరాధన సంగీత ఉత్సవాల ప్రారంభం; ఎక్కడ జరుగుతాయో చెప్పలేదు.",
+  "why": "'ఎక్కడో చెప్పలేదు' can be read as 'not said somewhere'"
+ },
+ {
+  "en": "Young Chef Olympiad event, until 1 February; the place is not given.",
+  "was": "యంగ్ చెఫ్ ఒలింపియాడ్ కార్యక్రమం, 1 ఫిబ్రవరి వరకు; ఎక్కడో చెప్పలేదు.",
+  "te": "యంగ్ చెఫ్ ఒలింపియాడ్ కార్యక్రమం, 1 ఫిబ్రవరి వరకు; ఎక్కడ జరుగుతుందో చెప్పలేదు.",
+  "why": "same as the line before: ఎక్కడో is ambiguous"
+ },
+ {
+  "en": "Many of the fish tanks removed in 2006 were later restored, and there is no working check against it.",
+  "was": "2006లో తొలగించిన చేపల చెరువుల్లో చాలా వాటిని తర్వాత మళ్లీ వేశారు; దాన్ని అడ్డుకునే తనిఖీ వ్యవస్థ పనిచేయడం లేదు.",
+  "te": "2006లో తొలగించిన చేపల చెరువుల్లో చాలా వాటిని తర్వాత మళ్లీ తవ్వారు; దాన్ని ఆపే తనిఖీ ఏదీ సరిగా లేదు.",
+  "why": "a tank is dug (తవ్వారు), not వేశారు; the English says no working check exists, not that a system is out of order"
+ },
+ {
+  "en": "First report of about 10,000 families gone; the number could rise to 50,000 according to unnamed reports.",
+  "was": "సుమారు 10,000 కుటుంబాలు వెళ్లిపోయాయని మొదటి వార్తా కథనం; పేరు చెప్పని నివేదికల ప్రకారం ఈ సంఖ్య 50,000కు పెరగవచ్చు.",
+  "te": "సుమారు 10,000 కుటుంబాలు వెళ్లిపోయాయని మొదటి వార్తా కథనం; ఎవరివో చెప్పని కథనాల ప్రకారం ఈ సంఖ్య 50,000కు పెరగవచ్చు.",
+  "why": "నివేదిక is the official paper; unnamed reports must not get that weight"
+ },
+ {
+  "en": "The new cut-off wall was finished; filling of the main dam followed.",
+  "was": "కొత్త కటాఫ్ గోడ పూర్తయింది; తర్వాత ప్రధాన ఆనకట్ట కట్ట వేయడం మొదలైంది.",
+  "te": "కొత్త కటాఫ్ గోడ పూర్తయింది; తర్వాత ప్రధాన ఆనకట్టలో మట్టి, రాళ్లు నింపే పని మొదలైంది.",
+  "why": "'ఆనకట్ట కట్ట వేయడం' is unclear; filling of the earth-and-rock dam"
+ },
+ {
+  "en": "Telangana says the plan breaks the Godavari award of 1980 and the state reorganisation act of 2014. Andhra Pradesh says that, as the last state on the river, it may use water that would otherwise reach the sea.",
+  "was": "ఈ ప్రణాళిక 1980 గోదావరి తీర్పును, 2014 రాష్ట్ర పునర్విభజన చట్టాన్ని ఉల్లంఘిస్తోందని తెలంగాణ అంటోంది. నదిపై చివరి రాష్ట్రంగా, లేకపోతే సముద్రంలో కలిసే నీటిని తాము వాడుకోవచ్చని ఆంధ్రప్రదేశ్ అంటోంది.",
+  "te": "ఈ ప్రణాళిక 1980 గోదావరి తీర్పును, 2014 రాష్ట్ర పునర్విభజన చట్టాన్ని ఉల్లంఘిస్తోందని తెలంగాణ అంటోంది. తాము నదిపై చివరి రాష్ట్రమని, వాడకపోతే సముద్రంలో కలిసిపోయే నీటిని వాడుకోవచ్చని ఆంధ్రప్రదేశ్ అంటోంది.",
+  "why": "'లేకపోతే సముద్రంలో కలిసే' is English word order; not clear what 'otherwise' refers to"
+ },
+ {
+  "en": "The states along the route do not agree on the starting point or on the shares.",
+  "was": "కాలువ వెళ్లే దారిలోని రాష్ట్రాలు మొదలయ్యే చోటుపై గానీ వాటాలపై గానీ ఏకాభిప్రాయానికి రాలేదు.",
+  "te": "కాలువ ఎక్కడ మొదలవ్వాలో గానీ, ఎవరి వాటా ఎంతో గానీ కాలువ దారిలోని రాష్ట్రాలు ఒక మాటకు రాలేదు.",
+  "why": "'రాష్ట్రాలు మొదలయ్యే చోటు' reads as the place where the states begin"
+ },
+ {
+  "en": "Cabinet clears the land.",
+  "was": "భూమిని మంత్రివర్గం ఆమోదించింది.",
+  "te": "భూమి ఇవ్వడాన్ని మంత్రివర్గం ఆమోదించింది.",
+  "why": "'approved the land' says nothing in Telugu; as in the other cabinet lines"
+ },
+ {
+  "en": "Cabinet clears land and changed support.",
+  "was": "భూమిని, మార్చిన ప్రోత్సాహకాలను మంత్రివర్గం ఆమోదించింది.",
+  "te": "భూమి ఇవ్వడాన్ని, మార్చిన ప్రోత్సాహకాలను మంత్రివర్గం ఆమోదించింది.",
+  "why": "same: భూమిని ఆమోదించింది is unclear"
+ },
+ {
+  "en": "An IBM vice-president names March 2026 as the aim for the opening, then with a 156-qubit processor.",
+  "was": "ప్రారంభ లక్ష్యం 2026 మార్చి అని, అప్పుడు 156 క్యూబిట్ల ప్రాసెసర్‌తో అని IBM వైస్ ప్రెసిడెంట్ ఒకరు చెప్పారు.",
+  "te": "2026 మార్చిలో ప్రారంభించాలన్నది లక్ష్యమని, మొదట 156 క్యూబిట్ల ప్రాసెసర్ ఉంటుందని IBM వైస్ ప్రెసిడెంట్ ఒకరు చెప్పారు.",
+  "why": "stiff, English order ('అని, అప్పుడు ... తో అని')"
+ },
+ {
+  "en": "In February 2026 the company expected its first electrolysers to start only in the first quarter of 2027.",
+  "was": "తన మొదటి ఎలక్ట్రోలైజర్లు 2027 మొదటి త్రైమాసికంలోనే మొదలవుతాయని కంపెనీ 2026 ఫిబ్రవరిలో భావించింది.",
+  "te": "తన మొదటి ఎలక్ట్రోలైజర్లు 2027 మొదటి త్రైమాసికం కంటే ముందు మొదలుకావని కంపెనీ 2026 ఫిబ్రవరిలో అంచనా వేసింది.",
+  "why": "'త్రైమాసికంలోనే' means 'already in the quarter', the opposite tone of 'only in' (not earlier)"
+ },
+ {
+  "en": "A data review of the cabinet meeting found no published government order with the detailed terms by 25 December 2026, so figures may still change.",
+  "was": "మంత్రివర్గ సమావేశంపై చేసిన ఒక సమీక్షకు 25 డిసెంబర్ 2026 నాటికి వివరమైన నిబంధనలతో ప్రభుత్వ ఉత్తర్వు ఏదీ దొరకలేదు; అందువల్ల లెక్కలు ఇంకా మారవచ్చు.",
+  "te": "మంత్రివర్గ సమావేశ నిర్ణయాలను పరిశీలించిన ఒక సమీక్షలో, 25 డిసెంబర్ 2026 నాటికి వివరమైన నిబంధనలతో ప్రచురించిన ప్రభుత్వ ఉత్తర్వు ఏదీ కనిపించలేదు; అందువల్ల లెక్కలు ఇంకా మారవచ్చు.",
+  "why": "'సమీక్షకు దొరకలేదు' is stiff; 'published' was missing"
+ },
+ {
+  "en": "Cut-off date that now applies to all villages for buildings and trees that are paid for.",
+  "was": "డబ్బు చెల్లించే భవనాలు, చెట్లకు ఇప్పుడు అన్ని గ్రామాలకూ వర్తించే కటాఫ్ తేదీ.",
+  "te": "ఏ భవనాలకు, చెట్లకు డబ్బు చెల్లిస్తారో తేల్చే కటాఫ్ తేదీ; ఇప్పుడు ఇది అన్ని గ్రామాలకూ వర్తిస్తుంది.",
+  "why": "hard to follow in one clause; a land owner must understand this line at once"
+ }
+]
