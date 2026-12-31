@@ -1,0 +1,89 @@
+[
+ {
+  "n": 0,
+  "url": "https://en.wikipedia.org/wiki/Fire_Station_Junction",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 109486,
+  "text": 5661
+ },
+ {
+  "n": 1,
+  "url": "https://en.wikipedia.org/wiki/Powerpet",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 127177,
+  "text": 7192
+ },
+ {
+  "n": 2,
+  "url": "https://en.wikipedia.org/wiki/National_Waterway_4",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 335904,
+  "text": 27135
+ },
+ {
+  "n": 3,
+  "url": "https://krishna.ap.gov.in/irrigation-circle/",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 4,
+  "url": "https://en.wikipedia.org/wiki/Tammileru",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 107776,
+  "text": 6059
+ },
+ {
+  "n": 5,
+  "url": "https://www.thehansindia.com/posts/index/Andhra-Pradesh/2016-06-09/Gloom-looms-large/233755",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 920509,
+  "text": 9991
+ },
+ {
+  "n": 6,
+  "url": "https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/2081",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 34320,
+  "text": 1827
+ },
+ {
+  "n": 7,
+  "url": "https://en.wikipedia.org/wiki/St._Theresa%27s_College_for_Women",
+  "error": "http 404"
+ },
+ {
+  "n": 8,
+  "url": "https://en.wikipedia.org/wiki/Eluru_railway_station",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 326065,
+  "text": 16179
+ },
+ {
+  "n": 9,
+  "url": "https://en.wikipedia.org/wiki/Alluri_Sitarama_Raju_Academy_of_Medical_Sciences",
+  "error": "http 404"
+ },
+ {
+  "n": 10,
+  "url": "https://en.wikivoyage.org/wiki/Eluru",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 137767,
+  "text": 8593
+ },
+ {
+  "n": 11,
+  "url": "https://www.thehansindia.com/posts/index/Andhra-Pradesh/2015-10-11/Traffic-gridlock-hits-Eluru-hard-/180259",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 916924,
+  "text": 7013
+ }
+]
