@@ -1,0 +1,54 @@
+[
+ {
+  "n": 0,
+  "url": "https://cea.nic.in/wp-content/uploads/ptcc_route_app/2026/05/AND_785.pdf",
+  "error": "http 404"
+ },
+ {
+  "n": 1,
+  "url": "https://web.archive.org/web/2026id_/https://cea.nic.in/wp-content/uploads/ptcc_route_app/2026/05/AND_785.pdf",
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "n": 2,
+  "url": "https://web.archive.org/web/2025id_/https://cea.nic.in/wp-content/uploads/ptcc_route_app/2025/08/AND_779.pdf",
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "n": 3,
+  "url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/lokesh-to-lay-foundation-for-5350-crore-tata-power-renewable-projects-in-rayalaseema-1975081",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 76602,
+  "text": 3729
+ },
+ {
+  "n": 4,
+  "url": "https://mercomindia.com/ampin-secures-195-million-for-100-mw-wind-solar-storage-project",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 68217,
+  "text": 3787
+ },
+ {
+  "n": 5,
+  "url": "https://renewablewatch.in/2026/08/21/ampin-secures-195-million-for-100-mw-hybrid-project-in-andhra-pradesh/",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 229242,
+  "text": 3562
+ },
+ {
+  "n": 6,
+  "url": "https://test.uniindia.com/suzlon-secures-order-from-ampin-for-170-1-mw-project-to-be-developed-in-ap/south/news/3496851.html",
+  "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+ },
+ {
+  "n": 7,
+  "url": "https://www.mercomindia.com/suzlon-bags-170-mw-wind-turbine-order-from-ampin-energy",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 65616,
+  "text": 3710
+ }
+]
