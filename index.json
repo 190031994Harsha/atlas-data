@@ -1,0 +1,52 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.coromandel.biz/wp-content/uploads/2026/05/2-EC_-10.08.2025.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 298967,
+  "text": 80227
+ },
+ {
+  "n": 1,
+  "url": "https://tradebrains.in/fertilizer-stock-jumps-5-after-announcing-1539-cr-investment-for-plant-expansion/",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 228078,
+  "text": 6383
+ },
+ {
+  "n": 2,
+  "url": "https://parivesh.nic.in/certificates/MAA_MAHAMAYA_INDUSTRIES_LTD/38/66566749/IA_AP_IND1_472204_2024_66566758_-signed.pdf",
+  "error": "URLError: <urlopen error [Errno 111] Connection refused>"
+ },
+ {
+  "n": 3,
+  "url": "https://www.chettinadcement.com/wp-content/uploads/environment-reports/compliance-reports/datchepalli-works/EC-Compliance_Oct25-Mar26_Plant_Chettinad-Cement_Dachepalli_AP.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 7220082,
+  "text": 137958
+ },
+ {
+  "n": 4,
+  "url": "https://www.amns.in/storage/statutory-documents%5CNovember2025%5CHY_EC_Expansion_Apl_25_Sep25.pdf",
+  "error": "http 404"
+ },
+ {
+  "n": 5,
+  "url": "https://indiaprojectsnews.com/?p=32516",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 136722,
+  "text": 5218
+ },
+ {
+  "n": 6,
+  "url": "https://www.steelorbis.com/steel-news/latest-news/indias-amns-to-build-new-pellet-plant-at-visakhapatnam-site-1334852.htm",
+  "status": 200,
+  "type": "text/html;charset=UTF-8",
+  "bytes": 71708,
+  "text": 5127
+ }
+]
