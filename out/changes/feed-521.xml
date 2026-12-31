@@ -9,6 +9,16 @@
  <link rel="self" type="application/atom+xml" href="feed-521.xml" />
  <link rel="alternate" type="text/html" href="../../#s=d:521" />
  <entry>
+  <id>urn:bharat-atlas:change:steel-exchange-india:status:2026-12-31</id>
+  <title>Steel Exchange India: approved → preparation | Steel Exchange India: పరిశ్రమల రంగం: ఆమోదించారు → సన్నాహాలు</title>
+  <updated>2026-12-31T00:00:00+05:30</updated>
+  <category term="status" />
+  <link rel="alternate" type="text/html" href="../../#s=p:steel-exchange-india" />
+  <link rel="via" href="https://www.thehansindia.com/news/cities/visakhapatnam/cm-naidu-lays-stone-for-steel-plant-in-vizianagaram-says-beginning-of-industrial-growth-1154869" title="The Hans India, 23 December 2026" />
+  <content type="text">December 2026: approved → preparation. Compared with December 2026. Source: The Hans India, 23 December 2026, The Hans India.
+2026 డిసెంబర్: ఆమోదించారు → సన్నాహాలు. పోల్చినది: 2026 డిసెంబర్. మూలం: The Hans India, 23 December 2026, The Hans India.</content>
+ </entry>
+ <entry>
   <id>urn:bharat-atlas:change:raipur-vizag-2:finished:2026-11</id>
   <title>Raipur–Visakhapatnam highway, package 2 (Jakkuva to Korlam): listed as completed, completion date October 2026 | రాయ్‌పూర్–విశాఖపట్నం రహదారి, ప్యాకేజీ 2: పూర్తయినట్లు నివేదికలో నమోదైంది, పూర్తి తేదీ 2026 అక్టోబర్</title>
   <updated>2026-12-31T00:00:00+05:30</updated>
@@ -497,15 +507,5 @@
   <link rel="via" href="https://paimana-proj.mospi.gov.in/ReportPage/ViewPdf?id=1314&amp;path=Content%5CArchiveReport%5Cflash%5C2025-26%5CFlashReport_December_2025.pdf" title="Flash report on central sector projects, December 2025" />
   <content type="text">December 2025: work 32% → 38%. Compared with November 2025. Source: Flash report on central sector projects, December 2025, Ministry of Statistics and Programme Implementation.
 2025 డిసెంబర్: పని 32% → 38%. పోల్చినది: 2025 నవంబర్. మూలం: Flash report on central sector projects, December 2025, Ministry of Statistics and Programme Implementation.</content>
- </entry>
- <entry>
-  <id>urn:bharat-atlas:change:vizianagaram-titlagarh-third-line:moved_on:2025-12</id>
-  <title>Vizianagaram to Titlagarh: third track, 265 km: work 89% → 94% | విజయనగరం–టిట్లాగఢ్ మూడో రైలు మార్గం, 265 కి.మీ.: పని 89% → 94%</title>
-  <updated>2026-12-23T00:00:00+05:30</updated>
-  <category term="moved_on" />
-  <link rel="alternate" type="text/html" href="../../#s=p:vizianagaram-titlagarh-third-line" />
-  <link rel="via" href="https://paimana-proj.mospi.gov.in/ReportPage/ViewPdf?id=1314&amp;path=Content%5CArchiveReport%5Cflash%5C2025-26%5CFlashReport_December_2025.pdf" title="Flash report on central sector projects, December 2025" />
-  <content type="text">December 2025: work 89% → 94%. Compared with November 2025. Source: Flash report on central sector projects, December 2025, Ministry of Statistics and Programme Implementation.
-2025 డిసెంబర్: పని 89% → 94%. పోల్చినది: 2025 నవంబర్. మూలం: Flash report on central sector projects, December 2025, Ministry of Statistics and Programme Implementation.</content>
  </entry>
 </feed>

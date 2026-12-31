@@ -1,6 +1,6 @@
 {
  "collected": "2026-12-31",
- "how": "Pages opened on a GitHub machine (workflow facts.yml, runs facts3-r3-1 to -15) and local papers under raw/. Only what was read there is written here.",
+ "how": "Pages opened on a GitHub machine (workflow facts.yml, runs facts3-r3-1 to -15) and local papers under raw/. Only what was read there is written here. Dates of press and ministry pages are the dates printed on them.",
  "entries": [
   {
    "id": "p:polavaram",
@@ -117,11 +117,6 @@
        "text": "1.03 lakh acres, of which 97,000 are bought (24 December 2026).",
        "text_te": "1.03 లక్షల ఎకరాలు; 97,000 ఎకరాలు సేకరించారు (2026 డిసెంబర్ 24).",
        "source_url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/polavaram-targeted-for-completion-by-2027-godavari-pushkarams-2017228"
-      },
-      {
-       "text": "1,79,770 acres (report of the state auditor).",
-       "text_te": "1,79,770 ఎకరాలు (కాగ్ నివేదిక).",
-       "source_url": "https://cag.gov.in/uploads/download_audit_report/2025/Executive-Summary-069aaedf1de49b8.07470831.pdf"
       }
      ]
     }
@@ -130,13 +125,13 @@
     {
      "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/60-of-polavaram-ecrf-dam-work-completed-centre-2017234",
      "publisher": "Deccan Chronicle",
-     "date": "2026-12-24",
+     "date": "2026-12-25",
      "type": "press"
     },
     {
      "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/polavaram-targeted-for-completion-by-2027-godavari-pushkarams-2017228",
      "publisher": "Deccan Chronicle",
-     "date": "2026-12-24",
+     "date": "2026-12-25",
      "type": "press"
     },
     {
@@ -150,12 +145,6 @@
      "publisher": "Swarajya",
      "date": "2026-10-15",
      "type": "press"
-    },
-    {
-     "url": "https://cag.gov.in/uploads/download_audit_report/2025/Executive-Summary-069aaedf1de49b8.07470831.pdf",
-     "publisher": "Comptroller and Auditor General of India",
-     "date": "2025",
-     "type": "official"
     },
     {
      "url": "https://mospi.gov.in/uploads/publications_reports/publications_reports1795599340535_d31dd174-d306-4bed-af38-0f3cfb1750aa_FlashReport_October_2026_%281%29_.pdf",
@@ -186,7 +175,7 @@
     {
      "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/polavaram-targeted-for-completion-by-2027-godavari-pushkarams-2017228",
      "publisher": "Deccan Chronicle",
-     "date": "2026-12-24",
+     "date": "2026-12-25",
      "type": "press"
     },
     {
@@ -212,7 +201,6 @@
     {
      "url": "https://d1iqs11s118g8j.cloudfront.net/uploads/index-docs/AP_Socio_Economic_Survey_2024_25.pdf",
      "publisher": "Planning Department, Government of Andhra Pradesh",
-     "date": "2025",
      "type": "official",
      "page": 411
     }
@@ -229,12 +217,6 @@
      "date": "2026-10",
      "type": "official",
      "page": 71
-    },
-    {
-     "url": "https://www.ctuap.ac.in/wp-content/uploads/2025/12/Annual-Report-A.Y-2024-25-English.pdf",
-     "publisher": "Central Tribal University of Andhra Pradesh",
-     "date": "2025-12",
-     "type": "official"
     }
    ]
   },
@@ -259,9 +241,9 @@
    "type": "project",
    "status": "partly_operating",
    "status_as_of": "2026-05-18",
-   "status_reason": "The survey of December 2024 lists the first contract as closed early. In 2026 the widening of the canal is reported 92 percent done, and tanks are being filled from it.",
-   "today_en": "The first contract was closed before the work was complete (survey of December 2024). Since then the canal has been widened: 92 percent of that work was reported done in 2026, and hundreds of tanks were filled from the canal.",
-   "today_te": "పనులు పూర్తికాకముందే తొలి కాంట్రాక్టు ముగిసింది (2024 డిసెంబర్ సర్వే). తర్వాత కాలువను వెడల్పు చేస్తున్నారు; 2026లో ఆ పనిలో 92 శాతం పూర్తయిందని అధికారులు చెప్పారు. కాలువ నీటితో వందల చెరువులు నింపారు.",
+   "status_reason": "The state survey 2024-25 lists the first contract as closed early. In 2026 the widening of the canal is reported 92 percent done, and tanks are being filled from it.",
+   "today_en": "The first contract was closed before the work was complete (state survey 2024-25). Since then the canal has been widened: 92 percent of that work was reported done in 2026, and hundreds of tanks were filled from the canal.",
+   "today_te": "పనులు పూర్తికాకముందే తొలి కాంట్రాక్టు ముగిసింది (2024-25 రాష్ట్ర సర్వే). తర్వాత కాలువను వెడల్పు చేస్తున్నారు; 2026లో ఆ పనిలో 92 శాతం పూర్తయిందని అధికారులు చెప్పారు. కాలువ నీటితో వందల చెరువులు నింపారు.",
    "facts": [
     {
      "key": "widening",
@@ -280,15 +262,6 @@
      "text": "Put into both phases of Handri-Neeva within the past year, as the Chief Minister said; another ₹3,145 crore is set aside for stronger canals.",
      "text_te": "గత ఏడాదిలో హంద్రీ-నీవా రెండు దశలకు పెట్టిన నిధులు (ముఖ్యమంత్రి); కాలువల పటిష్ఠానికి మరో రూ.3,145 కోట్లు.",
      "source_url": "https://telanganatoday.com/andhra-pradesh-implementing-rs-20884-crore-irrigation-projects-in-rayalaseema"
-    }
-   ],
-   "timeline": [
-    {
-     "date": "2025-07-17",
-     "type": "milestone",
-     "text_en": "Water is released through the widened main canal.",
-     "text_te": "వెడల్పు చేసిన ప్రధాన కాలువలో నీటిని విడుదల చేశారు.",
-     "source_url": "https://images.assettype.com/outlookindia/2026-12-14/wgw0qbu6/AP_Agriculture_OLE.pdf"
     }
    ],
    "sources": [
@@ -311,15 +284,8 @@
      "type": "press"
     },
     {
-     "url": "https://images.assettype.com/outlookindia/2026-12-14/wgw0qbu6/AP_Agriculture_OLE.pdf",
-     "publisher": "Outlook (paper of the state government)",
-     "date": "2026-12-14",
-     "type": "press"
-    },
-    {
      "url": "https://d1iqs11s118g8j.cloudfront.net/uploads/index-docs/AP_Socio_Economic_Survey_2024_25.pdf",
      "publisher": "Planning Department, Government of Andhra Pradesh",
-     "date": "2025",
      "type": "official",
      "page": 411
     }
@@ -362,7 +328,6 @@
     {
      "url": "https://d1iqs11s118g8j.cloudfront.net/uploads/index-docs/AP_Socio_Economic_Survey_2024_25.pdf",
      "publisher": "Planning Department, Government of Andhra Pradesh",
-     "date": "2025",
      "type": "official",
      "page": 411
     }
@@ -390,13 +355,12 @@
     {
      "url": "https://thesouthfirst.com/andhrapradesh/andhras-veligonda-project-remains-incomplete-even-30-years-after-foundation-stone",
      "publisher": "The South First",
-     "date": "2026",
+     "date": "2026-03-06",
      "type": "press"
     },
     {
      "url": "https://d1iqs11s118g8j.cloudfront.net/uploads/index-docs/AP_Socio_Economic_Survey_2024_25.pdf",
      "publisher": "Planning Department, Government of Andhra Pradesh",
-     "date": "2025",
      "type": "official",
      "page": 411
     }
@@ -419,7 +383,7 @@
     {
      "url": "https://www.thenewsminute.com/amp/story/andhra-pradesh/sc-declines-telanganas-plea-asking-for-notice-to-be-issued-to-andhra-over-banakacherla-project",
      "publisher": "The News Minute",
-     "date": "2026-07-13",
+     "date": "2026-07-14",
      "type": "press"
     },
     {
@@ -431,7 +395,7 @@
     {
      "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/centre-returns-tor-of-polavaram-banakachela-project-seeks-clarifications-1977159",
      "publisher": "Deccan Chronicle",
-     "date": "2026",
+     "date": "2026-08-06",
      "type": "press"
     }
    ]
@@ -466,7 +430,6 @@
     {
      "url": "https://d1iqs11s118g8j.cloudfront.net/uploads/index-docs/AP_Socio_Economic_Survey_2024_25.pdf",
      "publisher": "Planning Department, Government of Andhra Pradesh",
-     "date": "2025",
      "type": "official",
      "page": 411
     },
@@ -687,7 +650,7 @@
     {
      "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/rs-641-crore-for-neradi-barrage-a-major-boost-for-srikakulam-1973864",
      "publisher": "Deccan Chronicle",
-     "date": "2026-07",
+     "date": "2026-07-25",
      "type": "press"
     }
    ]
@@ -713,8 +676,8 @@
      "value": 36884,
      "unit": "operations",
      "as_of": "2026-12-14",
-     "text": "Operations since the hospital opened.",
-     "text_te": "ఆసుపత్రి ప్రారంభం నుంచి చేసిన శస్త్రచికిత్సలు.",
+     "text": "Operations recorded so far.",
+     "text_te": "ఇప్పటివరకు నమోదైన శస్త్రచికిత్సలు.",
      "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349562"
     }
    ],
@@ -727,6 +690,78 @@
     }
    ],
    "confidence": "high"
+  },
+  {
+   "id": "p:piduguralla-medical-college",
+   "type": "project",
+   "status": "operating",
+   "status_as_of": "2026-11-18",
+   "status_reason": "The first admissions were completed on 16 November 2026.",
+   "timeline": [
+    {
+     "date": "2026-11-16",
+     "type": "milestone",
+     "text_en": "The first admissions to the college are complete.",
+     "text_te": "కళాశాలలో తొలి ప్రవేశాలు పూర్తయ్యాయి.",
+     "source_url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/ap-fills-9988-of-mbbs-seats-for-2026-27-2005706"
+    }
+   ],
+   "disagree": [
+    {
+     "topic": "First-year places",
+     "topic_te": "మొదటి ఏడాది సీట్లు",
+     "views": [
+      {
+       "text": "100 allowed by the medical commission (July 2026).",
+       "text_te": "జాతీయ వైద్య కమిషన్ అనుమతించినవి 100 (2026 జూలై).",
+       "source_url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-gets-175-additional-ug-medical-seats-at-piduguralla-vijayawada-1970692"
+      },
+      {
+       "text": "50 at the end of the first admissions (November 2026).",
+       "text_te": "తొలి ప్రవేశాల ముగింపు నాటికి 50 (2026 నవంబర్).",
+       "source_url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/ap-fills-9988-of-mbbs-seats-for-2026-27-2005706"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/ap-fills-9988-of-mbbs-seats-for-2026-27-2005706",
+     "publisher": "Deccan Chronicle",
+     "date": "2026-11-18",
+     "type": "press"
+    },
+    {
+     "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-gets-175-additional-ug-medical-seats-at-piduguralla-vijayawada-1970692",
+     "publisher": "Deccan Chronicle",
+     "date": "2026-07-14",
+     "type": "press"
+    }
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "p:paderu-medical-college",
+   "type": "project",
+   "facts": [
+    {
+     "key": "new_seats",
+     "value": 50,
+     "unit": "MBBS seats",
+     "as_of": "2026-07-14",
+     "text": "Added at Paderu for 2026-27.",
+     "text_te": "2026-27కు పాడేరులో పెంచిన సీట్లు.",
+     "source_url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-gets-175-additional-ug-medical-seats-at-piduguralla-vijayawada-1970692"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-gets-175-additional-ug-medical-seats-at-piduguralla-vijayawada-1970692",
+     "publisher": "Deccan Chronicle",
+     "date": "2026-07-14",
+     "type": "press"
+    }
+   ]
   }
  ]
 }

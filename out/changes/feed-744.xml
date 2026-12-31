@@ -2,12 +2,32 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
  <id>urn:bharat-atlas:changes:744</id>
  <title>Bharat Atlas: what changed, Anakapalli | భారత్ అట్లాస్: ఏం మారింది, అనకాపల్లి</title>
- <updated>2026-12-23T00:00:00+05:30</updated>
+ <updated>2026-12-31T00:00:00+05:30</updated>
  <author>
   <name>Bharat Atlas</name>
  </author>
  <link rel="self" type="application/atom+xml" href="feed-744.xml" />
  <link rel="alternate" type="text/html" href="../../#s=d:744" />
+ <entry>
+  <id>urn:bharat-atlas:change:balaji-action-buildwell-action-tesa:status:2026-12-31</id>
+  <title>Balaji Action Buildwell (Action TESA): announced → partly working | Balaji Action Buildwell (Action TESA): పరిశ్రమల రంగం: ప్రకటించారు → పాక్షికంగా పనిచేస్తోంది</title>
+  <updated>2026-12-31T00:00:00+05:30</updated>
+  <category term="status" />
+  <link rel="alternate" type="text/html" href="../../#s=p:balaji-action-buildwell-action-tesa" />
+  <link rel="via" href="https://www.thehansindia.com/amp/news/cities/visakhapatnam/cm-naidu-inaugurates-action-tesas-integrated-manufacturing-facility-in-rambilli-1155033" title="The Hans India, 24 December 2026" />
+  <content type="text">December 2026: announced → partly working. Compared with December 2026. Source: The Hans India, 24 December 2026, The Hans India.
+2026 డిసెంబర్: ప్రకటించారు → పాక్షికంగా పనిచేస్తోంది. పోల్చినది: 2026 డిసెంబర్. మూలం: The Hans India, 24 December 2026, The Hans India.</content>
+ </entry>
+ <entry>
+  <id>urn:bharat-atlas:change:pudimadaka-fishing-harbour:status:2026-12-31</id>
+  <title>Pudimadaka fishing harbour: under construction → preparation | పూడిమడక ఫిషింగ్ హార్బర్: నిర్మాణంలో → సన్నాహాలు</title>
+  <updated>2026-12-31T00:00:00+05:30</updated>
+  <category term="status" />
+  <link rel="alternate" type="text/html" href="../../#s=p:pudimadaka-fishing-harbour" />
+  <link rel="via" href="https://www.deccanchronicle.com/southern-states/andhra-pradesh/sagarmala-pmmsy-propelling-modernisation-of-harbours-in-ap-minister-1937049" title="Deccan Chronicle, 13 February 2026" />
+  <content type="text">December 2026: under construction → preparation. Compared with December 2026. Source: Deccan Chronicle, 13 February 2026, Deccan Chronicle.
+2026 డిసెంబర్: నిర్మాణంలో → సన్నాహాలు. పోల్చినది: 2026 డిసెంబర్. మూలం: Deccan Chronicle, 13 February 2026, Deccan Chronicle.</content>
+ </entry>
  <entry>
   <id>urn:bharat-atlas:change:sabbavaram-sheelanagar-road:moved_on:2026-10</id>
   <title>Sabbavaram to Sheelanagar: six-lane port road, NH-516C: work 7.2% → 14% | సబ్బవరం–షీలానగర్: ఆరు వరుసల పోర్టు రహదారి, ఎన్‌హెచ్-516సీ: పని 7.2% → 14%</title>

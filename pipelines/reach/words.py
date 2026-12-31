@@ -21,6 +21,17 @@ SMALL = {"en": "By car, one way, dry road, to the nearest one known to our map. 
          "te": "కారులో, ఒక వైపు, పొడి రోడ్డు మీద, మా పటానికి తెలిసిన దగ్గరి చోటికి. అత్యవసరమైతే 108 లేదా 112కు ఫోన్ చేయండి."}
 
 
+MIDDLE = {"en": "Middle village: half of the villages are nearer, half farther. Towns are not counted.",
+          "te": "మధ్య గ్రామం: సగం గ్రామాలు ఇంతకంటే దగ్గర, సగం దూరం. పట్టణాలను లెక్కించలేదు."}
+DRIVE = {"en": "By car, one way, dry road, to the nearest one known to our map.", "te": "కారులో, ఒక వైపు, పొడి రోడ్డు మీద, మా పటానికి తెలిసిన దగ్గరి చోటికి."}
+
+
+def small(m):
+    """The note of a figure: minutes of a district or mandal are those of its middle village; the emergency numbers only where care is meant."""
+    base = SMALL if m["of"] in ("care", "hospital", "health_centre", "phc") or "health" in m["key"] or "care" in m["key"] else DRIVE
+    return {k: (MIDDLE[k] + " " if m["what"] == "median" else "") + base[k] for k in ("en", "te")}
+
+
 def _m(key, of, what, en, te, group): return {"key": key, "of": of, "what": what, "label": {"en": en, "te": te}, "group": group}
 METRICS = [
     _m("reach_care", "care", "median", "Minutes to a larger government hospital", "పెద్ద ప్రభుత్వ ఆసుపత్రికి నిమిషాలు", "health"),

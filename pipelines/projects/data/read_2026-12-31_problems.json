@@ -1,6 +1,6 @@
 {
  "collected": "2026-12-31",
- "how": "Pages opened on a GitHub machine (workflow facts.yml, runs facts3-r3-1 to -15) and local papers under raw/. Only what was read there is written here.",
+ "how": "Pages opened on a GitHub machine (workflow facts.yml, runs facts3-r3-1 to -15) and local papers under raw/. Only what was read there is written here. Dates of press and ministry pages are the dates printed on them.",
  "entries": [
   {
    "id": "x:road-deaths",
@@ -9,13 +9,13 @@
     {
      "url": "https://www.thehansindia.com/news/cities/amaravati/ap-crime-rate-falls-118-dgp-gupta-1152422",
      "publisher": "The Hans India",
-     "date": "2026-12-16",
+     "date": "2026-12-17",
      "type": "press"
     },
     {
      "url": "https://des.ap.gov.in/jsp/social/StatisticalAbstrct-2024.pdf",
      "publisher": "Directorate of Economics and Statistics, Government of Andhra Pradesh",
-     "date": "2024",
+     "date": "2025-08-21",
      "type": "official",
      "page": 335
     },
@@ -74,14 +74,13 @@
     {
      "url": "https://d1iqs11s118g8j.cloudfront.net/uploads/index-docs/AP_Socio_Economic_Survey_2024_25.pdf",
      "publisher": "Planning Department, Government of Andhra Pradesh",
-     "date": "2025",
      "type": "official",
      "page": 133
     },
     {
      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2206073",
      "publisher": "Press Information Bureau, Ministry of Jal Shakti",
-     "date": "2025-12",
+     "date": "2025-12-18",
      "type": "official"
     },
     {
@@ -226,13 +225,13 @@
     {
      "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-declares-388-mandals-in-21-districts-as-drought-hit-1992660",
      "publisher": "Deccan Chronicle",
-     "date": "2026-10",
+     "date": "2026-10-02",
      "type": "press"
     },
     {
      "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-declares-24-mandals-drought-affected-during-kharif-2026-2000725",
      "publisher": "Deccan Chronicle",
-     "date": "2026-10-31",
+     "date": "2026-11-01",
      "type": "press"
     },
     {
@@ -250,7 +249,6 @@
     {
      "url": "https://d1iqs11s118g8j.cloudfront.net/uploads/index-docs/AP_Socio_Economic_Survey_2024_25.pdf",
      "publisher": "Planning Department, Government of Andhra Pradesh",
-     "date": "2025",
      "type": "official",
      "page": 177
     },
@@ -265,6 +263,24 @@
   {
    "slug": "heat-2026",
    "type": "problem",
+   "disagree": [
+    {
+     "topic": "Deaths from the heat",
+     "topic_te": "వడదెబ్బ మరణాలు",
+     "views": [
+      {
+       "text": "None from 1 March to 19 May 2026, by the count of the health department.",
+       "text_te": "2026 మార్చి 1 నుంచి మే 19 వరకు ఒక్కటీ లేదు (ఆరోగ్య శాఖ లెక్క).",
+       "source_url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-records-325-suspected-heatstroke-cases-amid-severe-heatwave-1958037"
+      },
+      {
+       "text": "21 on one day, 22 May 2026, as reported by one news site.",
+       "text_te": "2026 మే 22న ఒక్క రోజులో 21 (ఒక వార్తా సంస్థ కథనం).",
+       "source_url": "https://www.etvbharat.com/en/state/andhra-pradesh-records-21-deaths-due-to-heatstroke-in-a-single-day-enn26052301981"
+      }
+     ]
+    }
+   ],
    "name_en": "Heat of summer 2026",
    "name_te": "2026 వేసవి ఎండలు",
    "kind": "heat",
@@ -293,28 +309,19 @@
      "text": "Suspected cases of heatstroke from 1 March to 19 May 2026; the health department had counted no deaths by then.",
      "text_te": "2026 మార్చి 1 నుంచి మే 19 వరకు వడదెబ్బ అనుమానిత కేసులు; అప్పటి వరకు మరణాలు లేవని ఆరోగ్య శాఖ తెలిపింది.",
      "source_url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-records-325-suspected-heatstroke-cases-amid-severe-heatwave-1958037"
-    },
-    {
-     "key": "deaths_one_day",
-     "value": 21,
-     "unit": "people",
-     "as_of": "2026-05-22",
-     "text": "Deaths put down to heatstroke on one day, 22 May 2026, as reported by one news site; ten of them in Vijayawada.",
-     "text_te": "2026 మే 22న ఒక్క రోజులో వడదెబ్బతో మరణించినవారు (ఒక వార్తా సంస్థ కథనం); వీరిలో పది మంది విజయవాడలో.",
-     "source_url": "https://www.etvbharat.com/en/state/andhra-pradesh-records-21-deaths-due-to-heatstroke-in-a-single-day-enn26052301981"
     }
    ],
    "sources": [
     {
      "url": "https://thesouthfirst.com/andhrapradesh/heatwave-tightens-grip-on-andhra-pradesh-as-temperatures-climb-beyond-48c/",
      "publisher": "The South First",
-     "date": "2026-05-21",
+     "date": "2026-05-22",
      "type": "press"
     },
     {
      "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-records-325-suspected-heatstroke-cases-amid-severe-heatwave-1958037",
      "publisher": "Deccan Chronicle",
-     "date": "2026-05",
+     "date": "2026-05-20",
      "type": "press"
     },
     {
@@ -386,13 +393,13 @@
     {
      "url": "https://www.thenewsminute.com/andhra-pradesh/andhra-srikakulam-municipal-commissioner-suspended-over-diarrhoea-outbreak",
      "publisher": "The News Minute",
-     "date": "2026-02-25",
+     "date": "2026-02-26",
      "type": "press"
     },
     {
      "url": "https://telanganatoday.com/one-dead-over-70-hospitalised-due-to-water-contamination-in-srikakulam",
      "publisher": "Telangana Today (PTI)",
-     "date": "2026-02",
+     "date": "2026-02-25",
      "type": "press"
     }
    ]
@@ -441,15 +448,6 @@
      "text": "Mean of fine dust (PM2.5) at the station of the city corporation in 2026; the yearly limit is 40. It was 45.14 in 2024.",
      "text_te": "2026లో నగర పాలక సంస్థ కేంద్రం వద్ద సూక్ష్మ ధూళి (PM2.5) సగటు; వార్షిక పరిమితి 40. 2024లో 45.14.",
      "source_url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/2026-data-shows-vizag-residents-exposed-to-unsafe-air-most-days-1959962"
-    },
-    {
-     "key": "aqi_december_2025",
-     "value": 255,
-     "unit": "index points",
-     "as_of": "2025-12",
-     "text": "Mean air quality index of December 2025; the highest day had 347 (19 December).",
-     "text_te": "2025 డిసెంబర్ సగటు వాయు నాణ్యత సూచీ; గరిష్ఠం 347 (డిసెంబర్ 19).",
-     "source_url": "https://news.hellovizag.in/visakhapatnams-air-quality-was-poor-or-worse-on-41-of-60-winter-days-data-show"
     }
    ],
    "sources": [
@@ -462,13 +460,7 @@
     {
      "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-air-quality-worsens-pm10-exceeds-national-standards-for-third-year-1959797",
      "publisher": "Deccan Chronicle",
-     "date": "2026-05",
-     "type": "press"
-    },
-    {
-     "url": "https://news.hellovizag.in/visakhapatnams-air-quality-was-poor-or-worse-on-41-of-60-winter-days-data-show",
-     "publisher": "Hello Vizag",
-     "date": "2026-10-11",
+     "date": "2026-05-29",
      "type": "press"
     }
    ]
@@ -482,7 +474,7 @@
    "district": null,
    "place": "Rayalaseema",
    "status": "open",
-   "status_as_of": "2026-04",
+   "status_as_of": "2026-04-12",
    "today_en": "In spring 2026 bananas fell to ₹3,000 per tonne and sweet lime to ₹15,000 in Rayalaseema. Onions were cheap as well, but by October 2026 they were scarce at Kurnool and cost about ₹70 per kg. No newer price for bananas was opened.",
    "today_te": "2026 వేసవి ఆరంభంలో రాయలసీమలో అరటి ధర టన్నుకు రూ.3,000కు, బత్తాయి ధర రూ.15,000కు పడిపోయింది. అప్పుడు ఉల్లి ధర కూడా తక్కువే; 2026 అక్టోబర్‌లో కర్నూలులో ఉల్లి కొరతతో కిలో సుమారు రూ.70కి చేరింది.",
    "confidence": "medium",
@@ -491,7 +483,7 @@
      "key": "banana_price",
      "value": 3000,
      "unit": "rupees per tonne",
-     "as_of": "2026-04",
+     "as_of": "2026-04-12",
      "text": "Lowest price for bananas in spring 2026; earlier it was close to ₹20,000.",
      "text_te": "2026 ఏప్రిల్‌లో అరటి కనిష్ఠ ధర; అంతకుముందు దాదాపు రూ.20,000.",
      "source_url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/crop-prices-crash-rayalaseema-farmers-hit-hard-1950059"
@@ -500,7 +492,7 @@
      "key": "sweet_lime_price",
      "value": 15000,
      "unit": "rupees per tonne",
-     "as_of": "2026-04",
+     "as_of": "2026-04-12",
      "text": "Price for sweet lime in spring 2026; in earlier years up to ₹30,000 in April and May.",
      "text_te": "2026 ఏప్రిల్‌లో బత్తాయి ధర; గతంలో ఏప్రిల్, మేలో రూ.30,000 వరకు.",
      "source_url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/crop-prices-crash-rayalaseema-farmers-hit-hard-1950059"
@@ -509,7 +501,7 @@
      "key": "onion_price",
      "value": 500,
      "unit": "rupees per quintal",
-     "as_of": "2026-04",
+     "as_of": "2026-04-12",
      "text": "Price for onions in the same report, after ₹1,200.",
      "text_te": "అదే కథనంలో ఉల్లి ధర; అంతకుముందు రూ.1,200.",
      "source_url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/crop-prices-crash-rayalaseema-farmers-hit-hard-1950059"
@@ -519,19 +511,19 @@
     {
      "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/crop-prices-crash-rayalaseema-farmers-hit-hard-1950059",
      "publisher": "Deccan Chronicle",
-     "date": "2026-04",
+     "date": "2026-04-12",
      "type": "press"
     },
     {
      "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/banana-prices-crash-again-rayalaseema-farmers-sink-into-distress-1940528",
      "publisher": "Deccan Chronicle",
-     "date": "2026-02",
+     "date": "2026-02-28",
      "type": "press"
     },
     {
      "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/onion-arrivals-at-kurnool-market-fall-sharply-as-prices-surge-1994936",
      "publisher": "Deccan Chronicle",
-     "date": "2026-10",
+     "date": "2026-10-11",
      "type": "press"
     }
    ]
@@ -575,7 +567,6 @@
     {
      "url": "https://www.greentribunal.gov.in/sites/default/files/news_updates/AFFIDAVIT%20BY%20GOVT.%20OF%20ANDHRA%20PRADESH%20IN%20OA%20NO.%20606%20of%202018%20(COMPLIANCE%20OF%20MSW%20MGT%20RULES,%202016%20AND%20OTHER%20ENVIRONMENTAL%20ISSUES).pdf",
      "publisher": "Government of Andhra Pradesh, affidavit to the National Green Tribunal",
-     "date": "2025-09",
      "type": "official"
     }
    ],
@@ -611,7 +602,6 @@
     {
      "url": "https://d1iqs11s118g8j.cloudfront.net/uploads/index-docs/AP_Socio_Economic_Survey_2024_25.pdf",
      "publisher": "Planning Department, Government of Andhra Pradesh",
-     "date": "2025",
      "type": "official",
      "page": 144
     }
@@ -625,7 +615,6 @@
     {
      "url": "https://d1iqs11s118g8j.cloudfront.net/uploads/index-docs/AP_Socio_Economic_Survey_2024_25.pdf",
      "publisher": "Planning Department, Government of Andhra Pradesh",
-     "date": "2025",
      "type": "official",
      "page": 144
     }
@@ -639,7 +628,6 @@
     {
      "url": "https://d1iqs11s118g8j.cloudfront.net/uploads/index-docs/AP_Socio_Economic_Survey_2024_25.pdf",
      "publisher": "Planning Department, Government of Andhra Pradesh",
-     "date": "2025",
      "type": "official",
      "page": 218
     }
@@ -928,6 +916,182 @@
      "url": "https://assets.thehansindia.com/andhra-pradesh/chilli-prices-stable-as-acreage-falls-atchanna-reviews-market-trends-1037513",
      "publisher": "The Hans India",
      "date": "2026-01-08",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "slug": "drinking-water-shortage-2026",
+   "type": "problem",
+   "name_en": "Drinking water shortage, 2026-27",
+   "name_te": "తాగునీటి కొరత, 2026-27",
+   "kind": "drought",
+   "district": null,
+   "place": "Andhra Pradesh",
+   "status": "open",
+   "status_as_of": "2026-12-23",
+   "districts": [
+    "Annamayya",
+    "Sri Sathya Sai",
+    "Anantapur",
+    "Kurnool",
+    "Markapuram",
+    "Prakasam"
+   ],
+   "today_en": "In December 2026 the state counted 5,402 habitations at high risk of running short of drinking water. Annamayya and Sri Sathya Sai districts have 2,387 of them.",
+   "today_te": "తాగునీటి కొరత ముప్పు ఎక్కువగా ఉన్న 5,402 ఊళ్లు, పల్లెలను 2026 డిసెంబర్‌లో ప్రభుత్వం గుర్తించింది. వీటిలో 2,387 అన్నమయ్య, శ్రీ సత్యసాయి జిల్లాల్లో ఉన్నాయి.",
+   "future_en": "The state plans to flush and deepen borewells and to bring water from other sources where the local ones are not enough.",
+   "future_te": "బోర్లను శుభ్రం చేసి, లోతు పెంచాలని, స్థానిక నీరు చాలని చోట వేరే వనరుల నుంచి నీరు అందించాలని ప్రభుత్వ ప్రణాళిక.",
+   "confidence": "medium",
+   "facts": [
+    {
+     "key": "places_at_risk",
+     "value": 5402,
+     "unit": "habitations",
+     "as_of": "2026-12-23",
+     "text": "Villages and hamlets that the state counts as highly at risk of a drinking water shortage.",
+     "text_te": "తాగునీటి కొరత ముప్పు ఎక్కువగా ఉందని ప్రభుత్వం గుర్తించిన ఊళ్లు, పల్లెలు.",
+     "source_url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/ap-draws-up-plan-to-avert-drinking-water-crisis-in-5402-habitations-2016888"
+    },
+    {
+     "key": "plan_cost",
+     "value": 270,
+     "unit": "crore rupees",
+     "as_of": "2026-12-23",
+     "text": "Estimated cost of the action plan, about.",
+     "text_te": "కార్యాచరణ ప్రణాళిక అంచనా వ్యయం (సుమారు).",
+     "source_url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/ap-draws-up-plan-to-avert-drinking-water-crisis-in-5402-habitations-2016888"
+    },
+    {
+     "key": "places_annamayya",
+     "value": 1195,
+     "unit": "habitations",
+     "as_of": "2026-12-23",
+     "text": "Annamayya district, the most of all; ₹38.32 crore is proposed.",
+     "text_te": "అన్నమయ్య జిల్లా, అన్నిటికంటే ఎక్కువ; రూ.38.32 కోట్లు ప్రతిపాదించారు.",
+     "source_url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/ap-draws-up-plan-to-avert-drinking-water-crisis-in-5402-habitations-2016888"
+    },
+    {
+     "key": "places_sri_sathya_sai",
+     "value": 1192,
+     "unit": "habitations",
+     "as_of": "2026-12-23",
+     "text": "Sri Sathya Sai district; ₹46.73 crore is proposed.",
+     "text_te": "శ్రీ సత్యసాయి జిల్లా; రూ.46.73 కోట్లు ప్రతిపాదించారు.",
+     "source_url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/ap-draws-up-plan-to-avert-drinking-water-crisis-in-5402-habitations-2016888"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/ap-draws-up-plan-to-avert-drinking-water-crisis-in-5402-habitations-2016888",
+     "publisher": "Deccan Chronicle",
+     "date": "2026-12-23",
+     "type": "press"
+    },
+    {
+     "url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/el-nio-poor-rainfall-affect-lakhs-of-borewells-in-rayalaseema-1976664",
+     "publisher": "Deccan Chronicle",
+     "date": "2026-08-04",
+     "type": "press"
+    },
+    {
+     "url": "https://www.thehansindia.com/news/cities/anantapur/ensure-fodder-water-for-summer-1155580",
+     "publisher": "The Hans India",
+     "date": "2026-12-25",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "slug": "fodder-shortage-2026",
+   "type": "problem",
+   "name_en": "Fodder shortage in Anantapur and Sri Sathya Sai",
+   "name_te": "అనంతపురం, శ్రీ సత్యసాయి జిల్లాల్లో పశుగ్రాసం కొరత",
+   "kind": "drought",
+   "district": null,
+   "place": "Anantapur and Sri Sathya Sai districts",
+   "status": "open",
+   "status_as_of": "2026-11-13",
+   "districts": [
+    "Anantapur",
+    "Sri Sathya Sai"
+   ],
+   "today_en": "An official review of November 2026 found 11.04 lakh tonnes of fodder missing for 90 days. The Chief Minister ordered fodder worth ₹1 crore to be sent.",
+   "today_te": "90 రోజులకు 11.04 లక్షల టన్నుల పశుగ్రాసం తక్కువగా ఉందని 2026 నవంబర్ అధికారిక సమీక్ష తేల్చింది. రూ.1 కోటి విలువైన గ్రాసం పంపాలని ముఖ్యమంత్రి ఆదేశించారు.",
+   "confidence": "medium",
+   "facts": [
+    {
+     "key": "fodder_shortfall",
+     "value": 11.04,
+     "unit": "lakh tonnes",
+     "as_of": "2026-11-13",
+     "text": "Fodder missing for 90 days in Anantapur and Sri Sathya Sai districts together.",
+     "text_te": "అనంతపురం, శ్రీ సత్యసాయి జిల్లాల్లో కలిపి 90 రోజులకు తగ్గిన పశుగ్రాసం.",
+     "source_url": "https://www.thehansindia.com/news/cities/amaravati/cm-naidu-orders-immediate-fodder-supply-to-anantapur-sri-sathya-sai-districts-1141609"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.thehansindia.com/news/cities/amaravati/cm-naidu-orders-immediate-fodder-supply-to-anantapur-sri-sathya-sai-districts-1141609",
+     "publisher": "The Hans India",
+     "date": "2026-11-13",
+     "type": "press"
+    },
+    {
+     "url": "https://www.thehansindia.com/news/cities/anantapur/ensure-fodder-water-for-summer-1155580",
+     "publisher": "The Hans India",
+     "date": "2026-12-25",
+     "type": "press"
+    }
+   ]
+  },
+  {
+   "slug": "malaria-dengue-2026",
+   "type": "problem",
+   "name_en": "Malaria and dengue, 2026",
+   "name_te": "మలేరియా, డెంగీ, 2026",
+   "kind": "health",
+   "district": null,
+   "place": "Andhra Pradesh",
+   "status": "open",
+   "status_as_of": "2026-08-30",
+   "today_en": "Up to 30 August 2026 the health department counted 7,895 malaria cases, 27.9 percent more than a year before. They rose in Alluri Sitharama Raju, Polavaram and Vizianagaram among others.",
+   "today_te": "2026 ఆగస్టు 30 వరకు 7,895 మలేరియా కేసులు నమోదయ్యాయని ఆరోగ్య శాఖ తెలిపింది; గత ఏడాది కంటే ఇది 27.9 శాతం ఎక్కువ. అల్లూరి సీతారామరాజు, పోలవరం, విజయనగరం తదితర ప్రాంతాల్లో కేసులు పెరిగాయి.",
+   "confidence": "medium",
+   "facts": [
+    {
+     "key": "malaria_cases",
+     "value": 7895,
+     "unit": "cases",
+     "as_of": "2026-08-30",
+     "text": "Malaria cases of 2026 up to 30 August, by the health department; 6,172 in the same months of 2025.",
+     "text_te": "2026లో ఆగస్టు 30 వరకు మలేరియా కేసులు (ఆరోగ్య శాఖ); 2025లో ఇదే కాలంలో 6,172.",
+     "source_url": "https://thesouthfirst.com/andhrapradesh/andhra-pradesh-malaria-cases-rise-27-9-as-rains-fuel-disease-concerns/"
+    },
+    {
+     "key": "dengue_cases",
+     "value": 1475,
+     "unit": "cases",
+     "as_of": "2026-08-30",
+     "text": "Dengue cases of 2026 up to 30 August; 1,410 in the same months of 2025.",
+     "text_te": "2026లో ఆగస్టు 30 వరకు డెంగీ కేసులు; 2025లో ఇదే కాలంలో 1,410.",
+     "source_url": "https://thesouthfirst.com/andhrapradesh/andhra-pradesh-malaria-cases-rise-27-9-as-rains-fuel-disease-concerns/"
+    },
+    {
+     "key": "scrub_typhus_cases",
+     "value": 941,
+     "unit": "cases",
+     "as_of": "2026-09-13",
+     "text": "Scrub typhus cases of 2026 so far, as reported on 13 September.",
+     "text_te": "2026లో ఇప్పటివరకు స్క్రబ్ టైఫస్ కేసులు (సెప్టెంబర్ 13 నాటి కథనం).",
+     "source_url": "https://thesouthfirst.com/andhrapradesh/andhra-pradesh-malaria-cases-rise-27-9-as-rains-fuel-disease-concerns/"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://thesouthfirst.com/andhrapradesh/andhra-pradesh-malaria-cases-rise-27-9-as-rains-fuel-disease-concerns/",
+     "publisher": "The South First",
+     "date": "2026-09-13",
      "type": "press"
     }
    ]

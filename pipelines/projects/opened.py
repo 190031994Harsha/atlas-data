@@ -167,6 +167,8 @@ def nice(day):
     if not found:
         return ""
     p = found.group().split("-")
+    if len(p) > 1 and not 1 <= int(p[1]) <= 12:  # a business year such as 2024-25
+        return found.group()
     return " ".join([str(int(p[2])) if len(p) > 2 else "", MONTH[int(p[1]) - 1] if len(p) > 1 else "", p[0]]).strip()
 
 
@@ -440,7 +442,29 @@ class Round:
             else:
                 yield r
 
+    def parts(self, e, x):
+        """A sum that is not the cost of the whole work (a section, a grant, land, another approval) becomes a fact with its own words; two sums of one kind in one entry: the larger is the whole."""
+        rows, facts = [], list(x.get("facts") or [])
+        whole = {}
+        for m in x.get("money") or []:
+            if isinstance(m.get("crore"), (int, float)):
+                whole[m.get("what")] = max(whole.get(m.get("what"), 0), m["crore"])
+        for m in x.get("money") or []:
+            if isinstance(m.get("crore"), (int, float)) and m["crore"] > 0 and m.get("text") and (m.get("what") == "approved" or m["crore"] < whole[m["what"]] or e.get("sec") == "central" and m.get("what") == "estimate"):  # the whole cost of a central project is the ministry's
+                facts.append({"key": "sum_of_part", "value": m["crore"], "unit": "crore rupees", "as_of": m["as_of"], "text": m["text"], "text_te": m.get("text_te"), "source_url": m["source_url"]})
+                self.count("sums told as a fact")
+            else:
+                rows.append(m)
+        return {**x, "money": rows, "facts": facts}
+
+    @staticmethod
+    def alike(a, b):
+        """Do two notes speak of the same thing? General keys (share, length, capacity) are used for different things."""
+        a, b = ({w[:6] for w in re.findall(r"[a-z]{4,}", (n or {}).get("en", "").lower())} for n in (a, b))
+        return bool(a and b) and len(a & b) / min(len(a), len(b)) >= 0.5
+
     def update(self, e, x):
+        x = self.parts(e, x)
         src, kinds = make_source(x, self.day), {s["url"]: s.get("type") for s in x["sources"]}
         for s in x["sources"]:
             src(s["url"])
@@ -567,7 +591,7 @@ class Round:
         for f in new:
             peers = [o for o in facts if (o["key"], o["unit"]) == (f["key"], f["unit"])]
             twin = next((o for o in peers if o["value"] == f["value"]), None)
-            single = twin or (peers[0] if len(peers) == 1 and f["key"] != "other" and sum((o["key"], o["unit"]) == (f["key"], f["unit"]) for o in new) == 1 and not peers[0]["source"].startswith(("src:ap-projects", "src:mospi", "src:nhai")) else None)
+            single = twin or (peers[0] if len(peers) == 1 and f["key"] not in ("other", "sum_of_part") and self.alike(peers[0].get("note"), f["note"]) and sum((o["key"], o["unit"]) == (f["key"], f["unit"]) for o in new) == 1 and not peers[0]["source"].startswith(("src:ap-projects", "src:mospi", "src:nhai")) else None)
             if single is None:
                 facts.append(f)
             elif before(f["as_of"], single["as_of"]):
