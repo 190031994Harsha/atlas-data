@@ -1,0 +1,82 @@
+[
+ {
+  "n": 0,
+  "url": "https://en.wikipedia.org/wiki/Lakshadweep",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 743581,
+  "text": 68779
+ },
+ {
+  "n": 1,
+  "url": "https://en.wikipedia.org/wiki/Nagaland",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 818249,
+  "text": 90223
+ },
+ {
+  "n": 2,
+  "url": "https://en.wikipedia.org/wiki/Ladakh",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 1092569,
+  "text": 126607
+ },
+ {
+  "n": 3,
+  "url": "https://en.wikipedia.org/wiki/Jharkhand",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 969023,
+  "text": 103393
+ },
+ {
+  "n": 4,
+  "url": "https://en.wikipedia.org/wiki/Delhi",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 1629013,
+  "text": 176230
+ },
+ {
+  "n": 5,
+  "url": "https://en.wikipedia.org/wiki/Languages_of_Jharkhand",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 969426,
+  "text": 103448
+ },
+ {
+  "n": 6,
+  "url": "https://en.wikipedia.org/wiki/Dadra_and_Nagar_Haveli_and_Daman_and_Diu",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 239246,
+  "text": 18576
+ },
+ {
+  "n": 7,
+  "url": "https://en.wikipedia.org/wiki/Leh",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 487140,
+  "text": 50394
+ },
+ {
+  "n": 8,
+  "url": "https://en.wikipedia.org/wiki/Kargil",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 435403,
+  "text": 39993
+ },
+ {
+  "n": 9,
+  "url": "https://byjusexamprep.com/upsc-exam/which-is-the-summer-capital-of-ladakh",
+  "status": 200,
+  "type": "text/html",
+  "bytes": 114,
+  "text": 1
+ }
+]
