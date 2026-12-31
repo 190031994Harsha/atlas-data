@@ -38,11 +38,11 @@ RIVERS = {
     "Krishna": ("Krishna", "కృష్ణా"), "Penna": ("Penna", "పెన్నా"), "Penna River": ("Penna", "పెన్నా"), "Tungabhadra": ("Tungabhadra", "తుంగభద్ర"),
     "Vamsadhara": ("Vamsadhara", "వంశధార"), "Nagavali": ("Nagavali", "నాగావళి"), "Handri": ("Handri", "హంద్రి"), "Chitravati": ("Chitravati", "చిత్రావతి"),
     "Papagni": ("Papagni", "పాపాగ్ని"), "Cheyyeru": ("Cheyyeru", "చెయ్యేరు"), "Cheyyeru River": ("Cheyyeru", "చెయ్యేరు"), "Kundu River": ("Kundu", "కుందూ"),
-    "Sagileru": ("Sagileru", "సగిలేరు"), "Swarnamukhi": ("Swarnamukhi", "స్వర్ణముఖి"), "Gundlakamma": ("Gundlakamma", "గుండ్లకమ్మ"), "Gosthani": ("Gosthani", "గోస్తని"),
+    "Sagileru": ("Sagileru", "సగిలేరు"), "Swarnamukhi": ("Swarnamukhi", "స్వర్ణముఖి"), "Gundlakamma": ("Gundlakamma", "గుండ్లకమ్మ"), "Gosthani": ("Gosthani", "గోస్తనీ"),
     "Champavathi": ("Champavathi", "చంపావతి"), "Vegavati": ("Vegavati", "వేగావతి"), "Suvarnamukhi": ("Suvarnamukhi", "సువర్ణముఖి"), "Sarada": ("Sarada", "శారద"),
     "Thandava": ("Thandava", "తాండవ"), "Tandava": ("Thandava", "తాండవ"), "Yerrakaluva": ("Yerrakaluva", "ఎర్రకాలువ"), "Tammileru": ("Tammileru", "తమ్మిలేరు"),
     "Budameru": ("Budameru", "బుడమేరు"), "Munneru River": ("Munneru", "మున్నేరు"), "Sabari River": ("Sabari", "శబరి"), "Palar": ("Palar", "పాలారు"),
-    "Vedavati": ("Vedavati", "వేదావతి"), "Kalangi": ("Kalangi", "కాళంగి"), "Moosy": ("Musi", "మూసీ"), "Bahuda River": ("Bahuda", "బాహుదా"), "Upputeru": ("Upputeru", "ఉప్పుటేరు"),
+    "Vedavati": ("Vedavati", "వేదవతి"), "Kalangi": ("Kalangi", "కాళంగి"), "Moosy": ("Musi", "మూసీ"), "Bahuda River": ("Bahuda", "బాహుదా"), "Upputeru": ("Upputeru", "ఉప్పుటేరు"),
 }
 
 
