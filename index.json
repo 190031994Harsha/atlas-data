@@ -1,0 +1,92 @@
+[
+ {
+  "n": 0,
+  "url": "https://ananthapuramu.ap.gov.in/heritage-tourism/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 144161,
+  "text": 8365
+ },
+ {
+  "n": 1,
+  "url": "https://ananthapuramu.ap.gov.in/history/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 137234,
+  "text": 3458
+ },
+ {
+  "n": 2,
+  "url": "https://web.archive.org/web/2025/https://ananthapuramu.ap.gov.in/history/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 118144,
+  "text": 3467
+ },
+ {
+  "n": 3,
+  "url": "https://ananthapuramu.ap.gov.in/about-district/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 139365,
+  "text": 4697
+ },
+ {
+  "n": 4,
+  "url": "https://en.wikipedia.org/wiki/Clock_Tower,_Anantapur",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 91522,
+  "text": 6501
+ },
+ {
+  "n": 5,
+  "url": "https://en.wikipedia.org/wiki/Anantapur",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 294097,
+  "text": 27981
+ },
+ {
+  "n": 6,
+  "url": "https://en.wikipedia.org/wiki/Anantapur_railway_station",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 174538,
+  "text": 12071
+ },
+ {
+  "n": 7,
+  "url": "https://en.wikipedia.org/wiki/Jawaharlal_Nehru_Technological_University,_Anantapur",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 156283,
+  "text": 16526
+ },
+ {
+  "n": 8,
+  "url": "https://en.wikipedia.org/wiki/Sri_Krishnadevaraya_University",
+  "error": "http 404"
+ },
+ {
+  "n": 9,
+  "url": "https://en.wikipedia.org/wiki/Government_Medical_College,_Anantapur",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 87079,
+  "text": 4089
+ },
+ {
+  "n": 10,
+  "url": "https://en.wikipedia.org/wiki/Government_Arts_College,_Anantapur",
+  "error": "http 404"
+ },
+ {
+  "n": 11,
+  "url": "https://templesinindiainfo.com/?p=18808",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 76105,
+  "text": 3563
+ }
+]
