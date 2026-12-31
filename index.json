@@ -1,0 +1,25 @@
+[
+ {
+  "n": 0,
+  "url": "https://cea.nic.in/wp-content/uploads/pumpedstorage/2025/03/ToR_granted_to_PSPs_since_2019.pdf",
+  "error": "http 404"
+ },
+ {
+  "n": 1,
+  "url": "https://cea.nic.in/wp-content/uploads/hpi/2026/05/PSP_Status_of_development-1.pdf",
+  "error": "http 404"
+ },
+ {
+  "n": 2,
+  "url": "https://cea.nic.in/wp-content/uploads/hpi/2024/08/PSPs_Development_in_the_country.pdf",
+  "error": "http 404"
+ },
+ {
+  "n": 3,
+  "url": "https://mercomindia.com/andhra-pradesh-invites-bids-for-turbines-for-950-mw-pumped-storage-project",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 63513,
+  "text": 2263
+ }
+]
