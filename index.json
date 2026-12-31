@@ -1,0 +1,92 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2207797",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 116113,
+  "text": 21293
+ },
+ {
+  "n": 1,
+  "url": "https://indianpsu.com/nhpc-subansiri-lower-project-unit-5-commercial-operation/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 144242,
+  "text": 4821
+ },
+ {
+  "n": 2,
+  "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc2026821966401.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 812278,
+  "text": 29521
+ },
+ {
+  "n": 3,
+  "url": "https://understandupsc.com/live/shorts/ken-betwa-link-project-rs-12594-crore-spent-of-rs-44605-crore-completion-target-2030/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 85660,
+  "text": 21189
+ },
+ {
+  "n": 4,
+  "url": "https://renewablewatch.in/2026/04/13/thdc-commissions-fourth-250-mw-unit-of-1-gw-tehri-psp/",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 225537,
+  "text": 3156
+ },
+ {
+  "n": 5,
+  "url": "https://thdc.co.in/en/node/6048",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
+ },
+ {
+  "n": 6,
+  "url": "https://www.thdc.co.in/en/node/1145",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
+ },
+ {
+  "n": 7,
+  "url": "https://www.gktoday.in/pakal-dul-and-kiru-hydropower-projects-rescheduled-for-2027/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 79210,
+  "text": 6794
+ },
+ {
+  "n": 8,
+  "url": "https://www.psuconnect.in/psu-news/nhpc-pakal-dul-hydro-project-achieves-major-milestone-as-unit-4-rotor-installation-completes",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 114448,
+  "text": 6225
+ },
+ {
+  "n": 9,
+  "url": "https://powerline.net.in/2026/06/30/ntpc-declares-commercial-operation-of-unit-2-of-pvunls-patratu-stpp-phase-i/",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 248974,
+  "text": 4792
+ },
+ {
+  "n": 10,
+  "url": "https://www.psuconnect.in/psu-news/nhpc-dibang-project-witnesses-major-progress-during-high-level-visit",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 106388,
+  "text": 5236
+ },
+ {
+  "n": 11,
+  "url": "https://indianinfrastructure.com/2024/03/20/prime-minister-inaugurates-2880-mw-dibang-multipurpose-hydroelectric-project-of-arunachal-pradesh-2/",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 224069,
+  "text": 3950
+ }
+]
