@@ -1,0 +1,31 @@
+[
+ {
+  "n": 0,
+  "url": "https://newsonair.gov.in/union-minister-shivraj-singh-chouhan-hands-over-first-instalment-for-3-lakh-pmay-g-2-0-houses-in-andhra-pradesh/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 80081,
+  "text": 4619
+ },
+ {
+  "n": 1,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/rammohan-naidu-launches-265-crore-water-scheme-in-srikakulam-1888164",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 366087,
+  "text": 3069
+ },
+ {
+  "n": 2,
+  "url": "https://en.channeliam.com/2026/01/27/lulu-group-india-retail-food-processing-expansion/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 175867,
+  "text": 6303
+ },
+ {
+  "n": 3,
+  "url": "https://analyticsindiamag.com/ai-news-updates/andhra-signs-rs15000-cr-mou-with-tillman-global-holdings-for-300-mw-data-centre-in-vizag",
+  "error": "http 403"
+ }
+]
