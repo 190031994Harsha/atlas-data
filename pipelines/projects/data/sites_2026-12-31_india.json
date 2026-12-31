@@ -340,6 +340,20 @@
    "opened": "2026-12-31"
   },
   {
+   "id": "p:amaravati-second-land-pooling",
+   "result": "area",
+   "how": "named_place_only",
+   "place": "Vaikuntapuram, Pedamadduru, Endrayi, Karlapudi, Vadlamanu, Harischandrapuram, Pedaparimi",
+   "mandal": "Amaravathi and Thullur",
+   "url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/ap-cabinet-approves-2nd-phase-of-land-pooling-1920382",
+   "url2": "https://www.siasat.com/andhra-pradesh-second-phase-of-land-pooling-begins-in-amaravati-3322408",
+   "publisher": "Deccan Chronicle",
+   "page_date": "2025-11-28",
+   "says": "The Cabinet approved pooling of 16,666.57 acres in seven named villages.",
+   "use": "keep",
+   "opened": "2026-12-31"
+  },
+  {
    "id": "p:amaravati-secretariat-towers",
    "result": "village",
    "how": "named_place_only",
@@ -352,6 +366,19 @@
    "says": "The raft foundation of the permanent Secretariat complex was laid at Kondamarajupalem.",
    "use": "look",
    "doubt": "village not in our list under this name",
+   "opened": "2026-12-31"
+  },
+  {
+   "id": "p:amaravati-sports-city",
+   "result": "area",
+   "how": "named_place_only",
+   "place": "Second land pooling area west of the Amaravati capital city (Thullur and Amaravati mandals)",
+   "url": "https://telanganatoday.com/phase-ii-of-land-pooling-for-amaravati-infrastructure-projects-begins",
+   "url2": "https://swarajyamag.com/amp/story/news-brief/andhra-pradesh-government-moves-ahead-with-amaravati-expansion-clears-16666-acres-land-pooling-for-ring-road-rail-infra-and-sports-city",
+   "publisher": "Telangana Today",
+   "page_date": "2026-01-07",
+   "says": "Land pooled in seven villages of Thullur and Amaravati mandals is to serve the sports city, a railway line and the ring road.",
+   "use": "keep",
    "opened": "2026-12-31"
   },
   {
