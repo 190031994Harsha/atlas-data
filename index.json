@@ -1,0 +1,54 @@
+[
+ {
+  "n": 0,
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&format=json&list=geosearch&gsradius=600&gslimit=50&gsnamespace=6&gscoord=14.2186%7C79.1404",
+  "error": "robots.txt says no"
+ },
+ {
+  "n": 1,
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&format=json&list=geosearch&gsradius=600&gslimit=50&gsnamespace=6&gscoord=14.7245%7C78.7335",
+  "error": "robots.txt says no"
+ },
+ {
+  "n": 2,
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&format=json&list=geosearch&gsradius=600&gslimit=50&gsnamespace=6&gscoord=13.8306%7C77.4928",
+  "error": "robots.txt says no"
+ },
+ {
+  "n": 3,
+  "url": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=30&gsrsearch=annamayya+statue&prop=coordinates%7Cimageinfo&iiprop=extmetadata",
+  "error": "robots.txt says no"
+ },
+ {
+  "n": 4,
+  "url": "https://en.wikipedia.org/wiki/Tallapaka,_Andhra_Pradesh",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 113820,
+  "text": 6979
+ },
+ {
+  "n": 5,
+  "url": "https://www.hinduismtoday.com/hpi/?p=6792",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 101145,
+  "text": 2565
+ },
+ {
+  "n": 6,
+  "url": "https://en.wikipedia.org/wiki/Hindupur",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 200145,
+  "text": 17447
+ },
+ {
+  "n": 7,
+  "url": "https://en.wikipedia.org/wiki/Rajampet",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 161344,
+  "text": 13301
+ }
+]
