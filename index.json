@@ -1,0 +1,71 @@
+[
+ {
+  "n": 0,
+  "url": "https://inkl.com/news/a-p-investment-board-gives-nod-for-projects-worth-rs-81-000-crore-mostly-in-green-energy-sector",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 66448,
+  "text": 6821
+ },
+ {
+  "n": 1,
+  "url": "https://parivesh.nic.in/utildoc/1222673788_1774507955334.pdf",
+  "error": "URLError: <urlopen error [Errno 111] Connection refused>"
+ },
+ {
+  "n": 2,
+  "url": "https://www.newprojectstracker.com/capex-news/astha-green-energy-invites-bids-for-veeraballi-psp-in-andhra-pradesh",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 3531158,
+  "text": 260179
+ },
+ {
+  "n": 3,
+  "url": "https://www.ngel.in/page/ap-ngel-harit-amrit-limited",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 1059088,
+  "text": 10345
+ },
+ {
+  "n": 4,
+  "url": "https://www.energetica-india.net/news/purvah-green-secures-government-order-for-350-mw-wind-project-in-andhra-pradesh",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 53686,
+  "text": 5208
+ },
+ {
+  "n": 5,
+  "url": "https://powerpeakdigest.com/adani-gandikota-pumped-storage-expansion-1800mw/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 207628,
+  "text": 9420
+ },
+ {
+  "n": 6,
+  "url": "https://www.adanigreenenergy.com/-/media/project/greenenergy/corporate-governance/others/gandikota-psp-ec.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 528814,
+  "text": 66029
+ },
+ {
+  "n": 7,
+  "url": "https://powerpeakdigest.com/essar-group-600-mw-renewable-andhra-pradesh/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 201428,
+  "text": 6877
+ },
+ {
+  "n": 8,
+  "url": "https://powerpeakdigest.com/bondada-to-develop-2000-mw-solar-project-in-andhra-pradesh/",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 197901,
+  "text": 7172
+ }
+]
