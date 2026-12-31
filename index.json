@@ -1,0 +1,77 @@
+[
+ {
+  "n": 0,
+  "url": "https://www.ixigo.com/hotels/manjeera-premier-in-rajahmundry-33688-d",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 766294,
+  "text": 19289
+ },
+ {
+  "n": 1,
+  "url": "https://www.sarovarhotels.com/manjeera-sarovar-premiere-rajahmundry",
+  "error": "http 404"
+ },
+ {
+  "n": 2,
+  "url": "https://en.wikipedia.org/wiki/Gowthami_Grandhalayam",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 129745,
+  "text": 9413
+ },
+ {
+  "n": 3,
+  "url": "https://chapter.intach.org/godavari-chapters/heritage1.html",
+  "status": 200,
+  "type": "text/html",
+  "bytes": 4635,
+  "text": 1805
+ },
+ {
+  "n": 4,
+  "url": "https://museumsofindia.org/museum/10053/damerla-rama-rao-art-gallery",
+  "error": "http 503"
+ },
+ {
+  "n": 5,
+  "url": "https://en.wikipedia.org/wiki/Rajahmundry_bus_station",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 128983,
+  "text": 7230
+ },
+ {
+  "n": 6,
+  "url": "https://museumsofindia.org/museum/10047/sir-arthur-cotton-museum",
+  "error": "http 503"
+ },
+ {
+  "n": 7,
+  "url": "https://en.wikipedia.org/wiki/Damerla_Rama_Rao",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 89551,
+  "text": 7502
+ },
+ {
+  "n": 8,
+  "url": "https://nativeplanet.com/rajahmundry/aanamkalakendram/photos/",
+  "error": "http 410"
+ },
+ {
+  "n": 9,
+  "url": "https://en.wikipedia.org/wiki/Kambala_Cheruvu",
+  "error": "http 404"
+ },
+ {
+  "n": 10,
+  "url": "https://en.wikipedia.org/wiki/Rallabandi_Subbarao_Government_Museum",
+  "error": "http 404"
+ },
+ {
+  "n": 11,
+  "url": "https://eastgodavari.ap.gov.in/tourist-place/rallabandi-subbarao-government-museum/",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ }
+]
