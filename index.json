@@ -1,0 +1,64 @@
+[
+ {
+  "n": 0,
+  "url": "https://cea.nic.in/wp-content/uploads/pumpedstorage/2026/09/PSP_Under_Construction_1.pdf",
+  "error": "http 404"
+ },
+ {
+  "n": 1,
+  "url": "https://cea.nic.in/wp-content/uploads/pumpedstorage/2026/09/PSP_In_Operation_2.pdf",
+  "error": "http 404"
+ },
+ {
+  "n": 2,
+  "url": "https://cea.nic.in/wp-content/uploads/pumpedstorage/2026/08/PSP_Potential_5-3.pdf",
+  "error": "http 404"
+ },
+ {
+  "n": 3,
+  "url": "https://cea.nic.in/wp-content/uploads/hpi/2026/08/PSP_Status_of_development.pdf",
+  "error": "http 404"
+ },
+ {
+  "n": 4,
+  "url": "https://cea.nic.in/wp-content/uploads/hpi/2026/07/PSP_Annex_VI_PSP_Status_of_development_3-1.pdf",
+  "error": "http 404"
+ },
+ {
+  "n": 5,
+  "url": "https://cea.nic.in/wp-content/uploads/hpi/2026/06/Status_of_PSP_Development_in_India.pdf",
+  "error": "http 404"
+ },
+ {
+  "n": 6,
+  "url": "https://renewablewatch.in/2026/02/27/apgenco-floats-equipment-tender-for-950-mw-psp/",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 227448,
+  "text": 3547
+ },
+ {
+  "n": 7,
+  "url": "https://mercomindia.com/andhra-pradesh-invites-bids-for-turbines-for-950-mw-pumped-storage-project",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 63513,
+  "text": 2263
+ },
+ {
+  "n": 8,
+  "url": "https://powerline.net.in/2025/01/27/nhpc-and-apgenco-form-jv-to-develop-5-07-gw-psp-projects-in-andhra-pradesh/",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 249728,
+  "text": 5230
+ },
+ {
+  "n": 9,
+  "url": "https://www.projectstoday.com/News/AP-Gencos-Upper-Sileru-pumped-storage-project-gets-environmental-nod-Rs-13000-cr-outlay",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 48471,
+  "text": 2786
+ }
+]
