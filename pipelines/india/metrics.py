@@ -24,8 +24,8 @@ METRICS = [
     metric("s_forest_tree", "land", "%", "2023", "src:in-isfr-2023", "none", "0.0",
            "Land under forest and trees", "అడవులు, చెట్లు ఉన్న భూమి వాటా",
            "India State of Forest Report 2023", "భారత అటవీ స్థితి నివేదిక 2023",
-           "Share of the area. Seen from satellites; plantations, orchards and trees outside forests count too.",
-           "మొత్తం విస్తీర్ణంలో వాటా. ఉపగ్రహ చిత్రాల ఆధారంగా; తోటలు, అడవుల బయట ఉన్న చెట్లు కూడా కలిపి."),
+           "Share of the area. Seen from satellites; plantations, orchards and trees outside forests count too. The report gives one share for Jammu and Kashmir and Ladakh together, 12.69 %, so both stay empty.",
+           "మొత్తం విస్తీర్ణంలో వాటా. ఉపగ్రహ చిత్రాల ఆధారంగా; తోటలు, అడవుల బయట ఉన్న చెట్లు కూడా కలిపి. జమ్మూ కాశ్మీర్, లడఖ్‌లకు కలిపి ఒకే వాటా (12.69 %) ఇచ్చారు, అందుకే రెండూ ఖాళీ."),
     metric("s_infant_deaths_2024", "health", "per 1,000 live births", "2024", "src:in-srs-bulletin-2024", "low", "0",
            "Babies who die before their first birthday, per 1,000", "1,000 జననాలకు శిశు మరణాలు",
            "2024, sample registration", "2024, నమూనా నమోదు",
@@ -64,8 +64,8 @@ METRICS = [
 CHECK = {
     "s_forest_tree": (25.17, 0, 100, "between", 0),
     "s_infant_deaths_2024": (24, 0, 60, "between", 0),
-    "s_life_expectancy": (70.3, 60, 80, "between", 0),
-    "s_highways_km": (146195 - 2741, 0, 30000, "sum", 1),
+    "s_life_expectancy": (70.3, 60, 80, "between", 0),  # SRS 2019-23
+    "s_highways_km": (146195 - 2741 - 60, 0, 30000, "sum", 1),  # one row for Jammu and Kashmir with Ladakh; 60 km of the total stand in no row of the paper
     "s_solar_mw": (174547.05 - 45.01, 0, 60000, "sum", .1),  # 45.01 MW stand in the row "Others"
     "s_tap_water": (81.37, 0, 100, "between", 0),
     "s_poverty_mpi": (14.96, 0, 100, "between", 0),
