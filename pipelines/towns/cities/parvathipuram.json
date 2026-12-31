@@ -9,7 +9,8 @@
     83.42716,
     18.7699
    ],
-   "by": "a9"
+   "by": "a9",
+   "checked_by": "a5"
   },
   {
    "id": "o:n2522658689",
@@ -20,7 +21,8 @@
     83.43414,
     18.78464
    ],
-   "by": "a9"
+   "by": "a9",
+   "checked_by": "a5"
   },
   {
    "id": "o:n8113887454",
@@ -31,7 +33,8 @@
     83.42296,
     18.77372
    ],
-   "by": "a9"
+   "by": "a9",
+   "checked_by": "a5"
   },
   {
    "id": "o:n7114008039",
@@ -42,7 +45,8 @@
     83.42435,
     18.77113
    ],
-   "by": "a9"
+   "by": "a9",
+   "checked_by": "a5"
   },
   {
    "id": "o:n13351720452",
@@ -53,7 +57,8 @@
     83.422,
     18.77148
    ],
-   "by": "a9"
+   "by": "a9",
+   "checked_by": "a5"
   },
   {
    "id": "o:n8120787714",
@@ -64,7 +69,8 @@
     83.42784,
     18.78387
    ],
-   "by": "a9"
+   "by": "a9",
+   "checked_by": "a5"
   },
   {
    "id": "o:n8120815789",
@@ -75,7 +81,8 @@
     83.42358,
     18.77212
    ],
-   "by": "a9"
+   "by": "a9",
+   "checked_by": "a5"
   },
   {
    "id": "o:n8120850581",
@@ -86,7 +93,8 @@
     83.42418,
     18.77268
    ],
-   "by": "a9"
+   "by": "a9",
+   "checked_by": "a5"
   },
   {
    "id": "o:w871875585",
@@ -97,7 +105,8 @@
     83.42313,
     18.76915
    ],
-   "by": "a9"
+   "by": "a9",
+   "checked_by": "a5"
   },
   {
    "id": "o:n8113850626",
@@ -107,7 +116,8 @@
     83.42184,
     18.7702
    ],
-   "by": "a9"
+   "by": "a9",
+   "checked_by": "a5"
   },
   {
    "id": "o:n8113930935",
@@ -118,7 +128,8 @@
     83.42858,
     18.77647
    ],
-   "by": "a9"
+   "by": "a9",
+   "checked_by": "a5"
   },
   {
    "id": "o:n8113830842",
@@ -129,7 +140,8 @@
     83.41778,
     18.7656
    ],
-   "by": "a9"
+   "by": "a9",
+   "checked_by": "a5"
   },
   {
    "id": "o:n8113795577",
@@ -140,7 +152,8 @@
     83.41699,
     18.76382
    ],
-   "by": "a9"
+   "by": "a9",
+   "checked_by": "a5"
   },
   {
    "id": "o:w1248270010",
@@ -151,7 +164,8 @@
     83.41876,
     18.78723
    ],
-   "by": "a9"
+   "by": "a9",
+   "checked_by": "a5"
   },
   {
    "id": "o:n8120632169",
@@ -162,7 +176,8 @@
     83.4312,
     18.7989
    ],
-   "by": "a9"
+   "by": "a9",
+   "checked_by": "a5"
   }
  ],
  "quarters": [
@@ -173,7 +188,8 @@
     83.41499,
     18.76049
    ],
-   "by": "a9"
+   "by": "a9",
+   "checked_by": "a5"
   },
   {
    "en": "Belagam Agraharam",
@@ -181,7 +197,8 @@
     83.42463,
     18.771
    ],
-   "by": "a9"
+   "by": "a9",
+   "checked_by": "a5"
   },
   {
    "en": "Balagudaba",
@@ -190,7 +207,8 @@
     83.43378,
     18.75131
    ],
-   "by": "a9"
+   "by": "a9",
+   "checked_by": "a5"
   },
   {
    "en": "Kottavalasa",
@@ -199,7 +217,8 @@
     83.44456,
     18.78059
    ],
-   "by": "a9"
+   "by": "a9",
+   "checked_by": "a5"
   },
   {
    "en": "Krishnapalli",
@@ -208,7 +227,8 @@
     83.41551,
     18.78973
    ],
-   "by": "a9"
+   "by": "a9",
+   "checked_by": "a5"
   },
   {
    "en": "Laxminarayanapuram",
@@ -216,7 +236,8 @@
     83.44509,
     18.78929
    ],
-   "by": "a9"
+   "by": "a9",
+   "checked_by": "a5"
   },
   {
    "en": "Sivini",
@@ -225,7 +246,8 @@
     83.43606,
     18.80267
    ],
-   "by": "a9"
+   "by": "a9",
+   "checked_by": "a5"
   },
   {
    "en": "Addapuseela",
@@ -234,7 +256,8 @@
     83.45371,
     18.7635
    ],
-   "by": "a9"
+   "by": "a9",
+   "checked_by": "a5"
   }
  ],
  "facts": [
@@ -244,7 +267,8 @@
    "as_of": "2022",
    "kind": "reported",
    "page": 0,
-   "by": "a9"
+   "by": "a9",
+   "checked_by": "a5"
   },
   {
    "en": "The municipality of Parvathipuram was formed in 1959.",
@@ -252,7 +276,8 @@
    "as_of": "1959",
    "kind": "reported",
    "page": 1,
-   "by": "a9"
+   "by": "a9",
+   "checked_by": "a5"
   },
   {
    "en": "The railway from Vizianagaram to Parvathipuram opened in 1908-09. The line on to Raipur was completed in 1931.",
@@ -260,7 +285,8 @@
    "as_of": "1931",
    "kind": "reported",
    "page": 2,
-   "by": "a9"
+   "by": "a9",
+   "checked_by": "a5"
   },
   {
    "en": "Farmers around the town mainly grow paddy, cashew and mangoes.",
@@ -268,7 +294,8 @@
    "as_of": "2026",
    "kind": "reported",
    "page": 3,
-   "by": "a9"
+   "by": "a9",
+   "checked_by": "a5"
   }
  ],
  "tour": [
@@ -447,10 +474,12 @@
  },
  "read": {
   "tour": {
-   "by": "a9"
+   "by": "a9",
+   "checked_by": "a5"
   },
   "ride": {
-   "by": "a9"
+   "by": "a9",
+   "checked_by": "a5"
   }
  },
  "pages": [
