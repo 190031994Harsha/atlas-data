@@ -1,0 +1,39 @@
+[
+ {
+  "n": 0,
+  "url": "https://d1iqs11s118g8j.cloudfront.net/uploads/index-docs/AP_Socio_Economic_Survey_2024_25.pdf",
+  "error": "http 403"
+ },
+ {
+  "n": 1,
+  "url": "https://ntpc.co.in/node/2044",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 44318,
+  "text": 5200
+ },
+ {
+  "n": 2,
+  "url": "https://crda.ap.gov.in/APCRDADOCS/GOSACTSRULES/Capital%20City/01~17232026MAUD_RT21_E.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 47986,
+  "text": 6274
+ },
+ {
+  "n": 3,
+  "url": "https://nhai.gov.in/nhai/sites/default/files/mix_file/Under_Implementation_01-Dec-2026.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 1110499,
+  "text": 811060
+ },
+ {
+  "n": 4,
+  "url": "https://apiic.in/wp-content/uploads/2026/11/Andhra-Pradesh-Investment-Progress-Report-2026.pdf",
+  "status": 200,
+  "type": "application/pdf",
+  "bytes": 3623030,
+  "text": 168082
+ }
+]
