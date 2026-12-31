@@ -1,0 +1,47 @@
+[
+ {
+  "n": 0,
+  "url": "https://te.wikipedia.org/wiki/%E0%B0%86%E0%B0%95%E0%B0%BF%E0%B0%B5%E0%B1%80%E0%B0%A1%E0%B1%81",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 186690,
+  "text": 10266
+ },
+ {
+  "n": 1,
+  "url": "https://en.wikipedia.org/wiki/Peddapuram",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 183540,
+  "text": 17463
+ },
+ {
+  "n": 2,
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/peddapuram-silk-products-shine-with-their-brand-image-1893720",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 370579,
+  "text": 4867
+ },
+ {
+  "n": 3,
+  "url": "https://en.wikipedia.org/wiki/Chirala_Municipality",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 115145,
+  "text": 7457
+ },
+ {
+  "n": 4,
+  "url": "https://te.wikipedia.org/wiki/%E0%B0%9A%E0%B1%80%E0%B0%B0%E0%B0%BE%E0%B0%B2-%E0%B0%AA%E0%B1%87%E0%B0%B0%E0%B0%BE%E0%B0%B2_%E0%B0%89%E0%B0%A6%E0%B1%8D%E0%B0%AF%E0%B0%AE%E0%B0%82",
+  "error": "http 404"
+ },
+ {
+  "n": 5,
+  "url": "https://te.wikipedia.org/wiki/%E0%B0%A6%E0%B1%81%E0%B0%97%E0%B1%8D%E0%B0%97%E0%B0%BF%E0%B0%B0%E0%B0%BE%E0%B0%B2_%E0%B0%97%E0%B1%8B%E0%B0%AA%E0%B0%BE%E0%B0%B2%E0%B0%95%E0%B1%83%E0%B0%B7%E0%B1%8D%E0%B0%A3%E0%B0%AF%E0%B1%8D%E0%B0%AF",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 113503,
+  "text": 5367
+ }
+]
