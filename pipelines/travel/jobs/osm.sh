@@ -40,6 +40,7 @@ fi
 osmium time-filter -F osh.pbf raw-all.osm.pbf -o newest.osm.pbf -f pbf && mv newest.osm.pbf raw-all.osm.pbf
 ls -la raw-all.osm.pbf
 cd ../.. && $PIP
+if [ -n "${STREETS:-}" ]; then python3 pipelines/travel/jobs/whole.py work/raw/raw-all.osm.pbf work/raw/whole.osm.pbf; mv work/raw/whole.osm.pbf work/raw/raw-all.osm.pbf; fi
 python3 -m pipelines.common.osm_filter work/raw/raw-all.osm.pbf work/raw/clean.osm.pbf
 cd work/raw && mv clean.osm.pbf all.osm.pbf
 osmium tags-filter all.osm.pbf w/highway=$R,$SMALL,pedestrian,construction,proposed w/construction n/barrier n/highway=toll_gantry,mountain_pass,crossing,traffic_signals n/railway=level_crossing r/type=restriction -o "$OUT"/roads.osm.pbf
