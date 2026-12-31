@@ -1,0 +1,82 @@
+[
+ {
+  "name": "vijayawada-tirupati",
+  "ready": true,
+  "readyMs": 4687,
+  "megabytes": 14.56,
+  "kilobytes": {
+   "localhost:4173": 10211,
+   "gibs.earthdata.nasa.gov": 135,
+   "tiles.maps.eox.at": 1445,
+   "thumb.wikimedia.org": 242,
+   "tiles.mapterhorn.com": 2528
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "home-araku",
+  "ready": true,
+  "readyMs": 3789,
+  "megabytes": 10.73,
+  "kilobytes": {
+   "localhost:4173": 7623,
+   "gibs.earthdata.nasa.gov": 899,
+   "tiles.maps.eox.at": 843,
+   "tiles.mapterhorn.com": 1311,
+   "thumb.wikimedia.org": 50
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "kurnool-vizag",
+  "ready": true,
+  "readyMs": 6657,
+  "megabytes": 12.29,
+  "kilobytes": {
+   "localhost:4173": 8731,
+   "gibs.earthdata.nasa.gov": 155,
+   "tiles.maps.eox.at": 1194,
+   "thumb.wikimedia.org": 145,
+   "tiles.mapterhorn.com": 2063
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "nellore-nandyal",
+  "ready": true,
+  "readyMs": 6615,
+  "megabytes": 10.07,
+  "kilobytes": {
+   "localhost:4173": 7125,
+   "gibs.earthdata.nasa.gov": 53,
+   "tiles.maps.eox.at": 1043,
+   "thumb.wikimedia.org": 48,
+   "tiles.mapterhorn.com": 1796
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "guntur-mangalagiri",
+  "ready": true,
+  "readyMs": 3625,
+  "megabytes": 9.27,
+  "kilobytes": {
+   "localhost:4173": 7489,
+   "gibs.earthdata.nasa.gov": 21,
+   "tiles.maps.eox.at": 901,
+   "thumb.wikimedia.org": 129,
+   "tiles.mapterhorn.com": 726
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ }
+]
