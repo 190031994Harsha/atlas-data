@@ -1,0 +1,98 @@
+[
+ {
+  "n": 0,
+  "url": "https://en.wikipedia.org/wiki/Andhra_Pradesh_High_Court",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 410474,
+  "text": 25276
+ },
+ {
+  "n": 1,
+  "url": "https://en.wikipedia.org/wiki/Andhra_Pradesh_Legislative_Assembly",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 493959,
+  "text": 37524
+ },
+ {
+  "n": 2,
+  "url": "https://en.wikipedia.org/wiki/Andhra_Pradesh_Secretariat",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 260498,
+  "text": 25085
+ },
+ {
+  "n": 3,
+  "url": "https://en.wikipedia.org/wiki/Statue_of_Social_Justice",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 199456,
+  "text": 14046
+ },
+ {
+  "n": 4,
+  "url": "https://en.wikipedia.org/wiki/Polavaram_Project",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 594132,
+  "text": 73988
+ },
+ {
+  "n": 5,
+  "url": "https://en.wikipedia.org/wiki/Jammalamadugu_railway_station",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 105699,
+  "text": 6111
+ },
+ {
+  "n": 6,
+  "url": "https://en.wikipedia.org/wiki/INS_Kursura_(S20)",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 240396,
+  "text": 17815
+ },
+ {
+  "n": 7,
+  "url": "https://en.wikipedia.org/wiki/Dhyana_Buddha_statue",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 141656,
+  "text": 9717
+ },
+ {
+  "n": 8,
+  "url": "https://en.wikipedia.org/wiki/Ramanarayanam",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 128803,
+  "text": 7748
+ },
+ {
+  "n": 9,
+  "url": "https://lighthouse.nic.in/lighthouses/vishakhapatnam/krishnapatnam-lighthouse",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 43712,
+  "text": 4131
+ },
+ {
+  "n": 10,
+  "url": "https://yovizag.com/submarine-museum-rkbeach-vizag",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 187659,
+  "text": 6552
+ },
+ {
+  "n": 11,
+  "url": "https://www.aphc.gov.in/docs/ANNUALREPORT/files/basic-html/page88.html",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 11980,
+  "text": 3858
+ }
+]
