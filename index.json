@@ -1,0 +1,86 @@
+[
+ {
+  "n": 0,
+  "url": "https://en.wikipedia.org/wiki/Tadepalligudem",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 175251,
+  "text": 15286
+ },
+ {
+  "n": 1,
+  "url": "https://cdma.ap.gov.in/en/node/100",
+  "error": "http 404"
+ },
+ {
+  "n": 2,
+  "url": "https://en.wikipedia.org/wiki/Amudalavalasa",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 174005,
+  "text": 13604
+ },
+ {
+  "n": 3,
+  "url": "https://en.wikipedia.org/wiki/Srikakulam_Road_railway_station",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 190981,
+  "text": 13394
+ },
+ {
+  "n": 4,
+  "url": "https://cdma.ap.gov.in/en/node/1419",
+  "error": "http 404"
+ },
+ {
+  "n": 5,
+  "url": "https://en.wikipedia.org/wiki/Akividu",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 121268,
+  "text": 8004
+ },
+ {
+  "n": 6,
+  "url": "https://westgodavari.ap.gov.in/fisheries/",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 7,
+  "url": "https://westgodavari.ap.gov.in/?p=35404",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ {
+  "n": 8,
+  "url": "https://en.wikipedia.org/wiki/Narasapuram",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 292948,
+  "text": 25703
+ },
+ {
+  "n": 9,
+  "url": "https://en.wikipedia.org/wiki/Palakollu",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 381016,
+  "text": 35158
+ },
+ {
+  "n": 10,
+  "url": "https://en.wikipedia.org/wiki/Ksheerarama",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 337211,
+  "text": 29870
+ },
+ {
+  "n": 11,
+  "url": "https://en.wikipedia.org/wiki/Tanuku",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 207713,
+  "text": 16549
+ }
+]
