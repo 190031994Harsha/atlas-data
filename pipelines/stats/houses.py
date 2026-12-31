@@ -38,8 +38,8 @@ BASE = {"unit": "%", "group": "people", "levels": LEVELS, "source": "src:google-
 METRICS = [
     BASE | {"key": "buildings_2023", "unit": "buildings", "format": "0", "label": {"en": "Buildings seen from space", "te": "ఉపగ్రహ చిత్రాల్లో కనిపించిన భవనాలు"},
             "period": {"en": "2023", "te": "2023"}, "method": "All roofs found in satellite pictures of 2023 were counted, sheds and shops too.",
-            "note": {"en": "Counted by a program in pictures of 2023. Not only homes: sheds, shops and schools count too.", "te": "2023 చిత్రాల్లో ప్రోగ్రామ్ లెక్కించినవి. ఇళ్లే కాదు; షెడ్లు, దుకాణాలు, బడులు కూడా ఉన్నాయి."}},
-    BASE | {"key": "buildings_change", "format": "0.0", "label": {"en": "More buildings than in 2016", "te": "2016 కంటే పెరిగిన భవనాలు"},
+            "note": {"en": "Counted by a program in pictures of 2023. Not only homes: sheds, shops and schools count too.", "te": "2023 నాటి చిత్రాల్లో కంప్యూటర్ ప్రోగ్రామ్ లెక్కించినవి. ఇళ్లే కాదు; షెడ్లు, దుకాణాలు, బడులు కూడా ఉన్నాయి."}},
+    BASE | {"key": "buildings_change", "format": "0.0", "label": {"en": "More buildings than in 2016", "te": "2016 తర్వాత పెరిగిన భవనాలు"},
             "period": {"en": "2016 to 2023", "te": "2016 నుంచి 2023 వరకు"},
             "method": "Buildings first seen in pictures after 2016, for every 100 buildings already seen in 2016. Buildings without a clear year are counted as old, so the true growth may be a little larger. Demolished buildings are missing.",
             "note": {"en": "First seen in satellite pictures after 2016; the year is not the year of building. Demolished houses are not counted.", "te": "2016 తర్వాత ఉపగ్రహ చిత్రాల్లో మొదటిసారి కనిపించినవి; కట్టిన సంవత్సరం కాదు. కూల్చిన ఇళ్లు లెక్కలో లేవు."}},

@@ -273,7 +273,7 @@ def T(en, te):
 def extra(by, people):
     list_p, mo_p = T("State's list, November 2026", "ప్రభుత్వ జాబితా, నవంబర్ 2026"), T("Central report, October 2026", "కేంద్ర నివేదిక, అక్టోబర్ 2026")
     whole = T("Announced; stage not checked. Projects of several districts are not counted here. " + SHOWN["en"], "ప్రకటించినవి; ఏ దశలో ఉన్నాయో పరిశీలించలేదు. పలు జిల్లాల ప్రాజెక్టులు ఇందులో లేవు. " + SHOWN["te"])
-    line = T("A line through several districts is counted in the district where its pin stands or that the report names first; projects without a district are left out.", "పలు జిల్లాల మీదుగా వెళ్లే మార్గం ఒక్క జిల్లాలోనే లెక్కించాం; జిల్లా తెలియనివి ఇందులో లేవు.")
+    line = T("A line through several districts is counted in the district where its pin stands or that the report names first; projects without a district are left out.", "పలు జిల్లాల మీదుగా వెళ్లే మార్గాన్ని, మ్యాప్‌లో దాని గుర్తు ఉన్న జిల్లాలో లేదా నివేదిక మొదట పేర్కొన్న జిల్లాలో లెక్కించాం; జిల్లా తెలియని ప్రాజెక్టులు ఇందులో లేవు.")
     base = {"group": "money", "levels": ["district"], "better": "none", "format": "0"}
     metrics = [
         {"key": "p_announced_crore", "label": T("Investment announced", "ప్రకటించిన పెట్టుబడి"), "unit": "crore INR", **base, "as_of": "2026-11", "source": ST, "kind": "estimated", "period": list_p, "note": whole,
@@ -282,10 +282,10 @@ def extra(by, people):
          "method": "Promised jobs of the entries shown here from the state's list in the district added up."},
         {"key": "p_announced_per_person", "label": T("Investment announced per person", "ఒక్కొక్కరికి ప్రకటించిన పెట్టుబడి"), "unit": "INR", **base, "format": "inr", "as_of": "2026-11", "source": ST, "kind": "estimated", "period": list_p, "note": whole,
          "method": "Announced amounts of the state's list in the district divided by the state's population projection of 1 October 2025."},
-        {"key": "p_central_cost", "label": T("Cost of ongoing central projects", "కొనసాగుతున్న కేంద్ర ప్రాజెక్టుల వ్యయం"), "unit": "crore INR", **base, "as_of": "2026-10", "source": MO, "kind": "estimated", "period": mo_p, "note": line,
+        {"key": "p_central_cost", "label": T("Cost of ongoing central projects", "కొనసాగుతున్న కేంద్ర ప్రాజెక్టుల అంచనా వ్యయం"), "unit": "crore INR", **base, "as_of": "2026-10", "source": MO, "kind": "estimated", "period": mo_p, "note": line,
          "method": "Present cost of the ongoing projects of the central report in the district added up."},
-        {"key": "p_central_spent", "label": T("Spent on these central projects so far", "ఈ కేంద్ర ప్రాజెక్టులపై ఇప్పటివరకు ఖర్చు"), "unit": "crore INR", **base, "as_of": "2026-10", "source": MO, "kind": "estimated", "period": mo_p,
-         "note": T("Belongs to the cost of the ongoing central projects of the same district. " + line["en"], "అదే జిల్లాలోని కేంద్ర ప్రాజెక్టుల వ్యయంతో కలిపి చదవాలి. " + line["te"]),
+        {"key": "p_central_spent", "label": T("Spent on these central projects so far", "ఈ కేంద్ర ప్రాజెక్టులపై ఇప్పటివరకు ఖర్చు చేసినది"), "unit": "crore INR", **base, "as_of": "2026-10", "source": MO, "kind": "estimated", "period": mo_p,
+         "note": T("Belongs to the cost of the ongoing central projects of the same district. " + line["en"], "అదే జిల్లాలో కొనసాగుతున్న కేంద్ర ప్రాజెక్టుల అంచనా వ్యయంతో కలిపి చూడాలి. " + line["te"]),
          "method": "Money spent on the ongoing projects of the central report in the district added up."}]
     units, values = [], []
     for d, x in by.items():
