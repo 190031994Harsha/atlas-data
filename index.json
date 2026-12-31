@@ -1,0 +1,58 @@
+[
+ {
+  "n": 0,
+  "url": "https://en.wikipedia.org/wiki/Krishnadevipeta",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 118808,
+  "text": 7410
+ },
+ {
+  "n": 1,
+  "url": "https://en.wikipedia.org/wiki/Nidadavolu",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 150782,
+  "text": 14158
+ },
+ {
+  "n": 2,
+  "url": "https://www.wisdomlib.org/hinduism/book/the-history-of-andhra-country/d/doc219875.html",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 26644,
+  "text": 5101
+ },
+ {
+  "n": 3,
+  "url": "https://en.wikipedia.org/wiki/Rudrama_Devi",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 318512,
+  "text": 37196
+ },
+ {
+  "n": 4,
+  "url": "https://te.wikipedia.org/wiki/%E0%B0%A8%E0%B0%BF%E0%B0%A1%E0%B0%A6%E0%B0%B5%E0%B1%8B%E0%B0%B2%E0%B1%81",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 181384,
+  "text": 12048
+ },
+ {
+  "n": 5,
+  "url": "https://en.wikipedia.org/wiki/Kotasattemma_Temple,_Nidadavolu",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 127518,
+  "text": 7591
+ },
+ {
+  "n": 6,
+  "url": "https://te.wikipedia.org/wiki/%E0%B0%A8%E0%B0%82%E0%B0%A6%E0%B0%BF%E0%B0%97%E0%B0%BE%E0%B0%AE",
+  "status": 200,
+  "type": "text/html; charset=UTF-8",
+  "bytes": 243159,
+  "text": 17917
+ }
+]
