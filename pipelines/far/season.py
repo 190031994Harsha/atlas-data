@@ -4,9 +4,9 @@ fetch DIR   pictures of the 16-day vegetation index of VIIRS on NOAA-20 (NASA GI
             the colour table is turned back into numbers; middle value (median) of the years, then the mean of each month: DIR/01.png ... 12.png
             (grey = NDVI * 200, 255 = no value). Runs on a GitHub machine: workflow spare-2 on the branch d/far-season -> branch try/season-ndvi.
 build DIR IMAGERY.pmtiles
-            out/season/01.webp ... 12.webp: the tint of each month, laid over the pictures by the app. It shows only the DIFFERENCE between the month
-            and January to March, when the scenes of our own picture were taken: green where the month is greener, straw where it is drier, nothing
-            where it is alike. out/season/own-edge.webp: soft edge for our own picture; out/season/around.webp: soft darkening around the state;
+            out/season/01.webp ... 12.webp: the tint of each month, laid over the pictures by the app. It shows mostly the DIFFERENCE between the month
+            and January to March, when the scenes of our own picture were taken (green where the month is greener, straw where it is drier), and a
+            little the greenness of the month itself. out/season/own-edge.webp: soft edge for our own picture; out/season/around.webp: soft darkening around the state;
             out/season/index.json: corners, years, source.
 """
 import io, json, re, sys, time, urllib.parse, urllib.request
@@ -143,16 +143,21 @@ def tints(src: Path, to: Path) -> None:
     a = np.stack([gaussian_filter(np.where(land, m, 0), 1.2) / np.maximum(w, 1e-3) for m in a])   # no bleeding of the sea into the land
     n = a.shape[1]; i = (np.arange(n) + 0.5) / n
     lon, lat = lonlat((X0 + i * (X1 - X0)) / 2 ** Z, (Y0 + i * (Y1 - Y0)) / 2 ** Z)
-    edge = np.minimum(step(np.minimum(lon - 76.5, 85.0 - lon), 0, 1)[None, :], step(np.minimum(lat - 12.4, 19.5 - lat), 0, 1)[:, None])
+    edge = np.minimum(step(np.minimum(lon - 75.95, 85.75 - lon), 0, 1.3)[None, :], step(np.minimum(lat - 11.2, 20.6 - lat), 0, 1.5)[:, None])
     shore = step(w, 0.45, 0.95) * edge
     ref = a[:3].mean(0)
     for m in range(12):
-        d = a[m] - ref
-        green, straw = 0.42 * step(d, 0.02, 0.32), 0.40 * step(-d, 0.02, 0.22)
-        rgb = np.stack([np.where(d >= 0, np.interp(a[m], GREEN[0], [c[k] for c in GREEN[1]]), np.interp(a[m], STRAW[0], [c[k] for c in STRAW[1]])) for k in range(3)], -1)
-        alpha = np.maximum(green, straw) * shore
-        im = Image.fromarray(np.dstack([np.rint(rgb), np.rint(alpha * 255)]).astype(np.uint8)).resize((1024, 1024), Image.LANCZOS)
-        im.save(to / f"{m + 1:02}.webp", quality=70, alpha_quality=80, method=6)
+        # Mostly the difference; a little for the month itself, so that ripe paddy and forest are green and bare fields pale where nothing changes.
+        v = (a[m] - ref) / 0.27 + 0.45 * step(a[m], 0.52, 0.8) - 0.45 * step(-a[m], -0.42, -0.26)
+        strength = step(np.abs(v), 0.04, 1.0)
+        rgb = np.stack([np.where(v >= 0, np.interp(a[m], GREEN[0], [c[k] for c in GREEN[1]]), np.interp(a[m], STRAW[0], [c[k] for c in STRAW[1]])) for k in range(3)], -1)
+        alpha = strength * np.where(v >= 0, 0.42, 0.40) * shore
+        # Colours are smoothed with their own strength as weight: small files, and no wrong colour shines through at the edges.
+        weight = gaussian_filter(alpha, 2) + 1e-4
+        rgb = np.stack([gaussian_filter(rgb[..., k] * (alpha + 1e-4), 2) / weight for k in range(3)], -1)
+        small = lambda c: np.asarray(Image.fromarray(c.astype(np.float32)).resize((768, 768), Image.BOX))
+        im = Image.fromarray(np.rint(np.dstack([*(small(rgb[..., k]) for k in range(3)), small(alpha) * 255])).clip(0, 255).astype(np.uint8))
+        im.save(to / f"{m + 1:02}.webp", quality=45, alpha_quality=45, method=6)
         print(f"{m + 1:02}", f"{(to / f'{m + 1:02}.webp').stat().st_size // 1024} KB, greenness of the land {a[m][land].mean():.2f}")
 
 
@@ -188,7 +193,7 @@ def around(to: Path) -> list:
     i = (np.arange(n) + 0.5) / n; e = step(np.minimum(i, 1 - i), 0, 0.16)
     alpha = step(km, 0, 55) * np.minimum(e[None, :], e[:, None])
     rgb = np.broadcast_to(np.array([10, 20, 32], np.uint8), (n, n, 3))
-    Image.fromarray(np.dstack([rgb, np.rint(alpha * 255).astype(np.uint8)])).save(to / "around.webp", quality=50, alpha_quality=60, method=6)
+    Image.fromarray(np.dstack([rgb, np.rint(alpha * 255).astype(np.uint8)])).save(to / "around.webp", quality=50, alpha_quality=90, method=6)
     return corners(x0, x1, y0, y1)
 
 
