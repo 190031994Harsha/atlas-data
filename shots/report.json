@@ -1,0 +1,186 @@
+[
+ {
+  "name": "01-station",
+  "ready": true,
+  "readyMs": 7765,
+  "megabytes": 11.47,
+  "kilobytes": {
+   "localhost:4173": 11299,
+   "tiles.mapterhorn.com": 126,
+   "gibs.earthdata.nasa.gov": 11,
+   "tiles.maps.eox.at": 19,
+   "thumb.wikimedia.org": 19
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "05-vizag-evening",
+  "ready": true,
+  "readyMs": 5537,
+  "megabytes": 10.16,
+  "kilobytes": {
+   "localhost:4173": 9861,
+   "tiles.mapterhorn.com": 227,
+   "gibs.earthdata.nasa.gov": 6,
+   "tiles.maps.eox.at": 31,
+   "thumb.wikimedia.org": 32
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "09-street",
+  "ready": true,
+  "readyMs": 15272,
+  "megabytes": 10.96,
+  "kilobytes": {
+   "localhost:4173": 10805,
+   "tiles.mapterhorn.com": 126,
+   "gibs.earthdata.nasa.gov": 11,
+   "tiles.maps.eox.at": 19
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "02-konaseema",
+  "ready": true,
+  "readyMs": 7635,
+  "megabytes": 6.83,
+  "kilobytes": {
+   "localhost:4173": 6638,
+   "gibs.earthdata.nasa.gov": 5,
+   "tiles.maps.eox.at": 32,
+   "tiles.mapterhorn.com": 152
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "06-durga-flyover",
+  "ready": true,
+  "readyMs": 5354,
+  "megabytes": 10.45,
+  "kilobytes": {
+   "localhost:4173": 10279,
+   "tiles.mapterhorn.com": 126,
+   "gibs.earthdata.nasa.gov": 11,
+   "tiles.maps.eox.at": 38
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "10-tirupati",
+  "ready": true,
+  "readyMs": 4380,
+  "megabytes": 9.32,
+  "kilobytes": {
+   "localhost:4173": 9101,
+   "tiles.mapterhorn.com": 178,
+   "gibs.earthdata.nasa.gov": 14,
+   "tiles.maps.eox.at": 29
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "03-rajahmundry-ghat",
+  "ready": true,
+  "readyMs": 20607,
+  "megabytes": 9.25,
+  "kilobytes": {
+   "localhost:4173": 9079,
+   "tiles.mapterhorn.com": 122,
+   "gibs.earthdata.nasa.gov": 14,
+   "tiles.maps.eox.at": 33
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "07-anantapur-town",
+  "ready": true,
+  "readyMs": 8507,
+  "megabytes": 8.67,
+  "kilobytes": {
+   "localhost:4173": 8520,
+   "gibs.earthdata.nasa.gov": 14,
+   "tiles.mapterhorn.com": 110,
+   "tiles.maps.eox.at": 24
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "11-night",
+  "ready": true,
+  "readyMs": 23999,
+  "megabytes": 10.69,
+  "kilobytes": {
+   "localhost:4173": 10503,
+   "tiles.mapterhorn.com": 125,
+   "gibs.earthdata.nasa.gov": 11,
+   "tiles.maps.eox.at": 28,
+   "thumb.wikimedia.org": 19
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "04-tiruchanur",
+  "ready": true,
+  "readyMs": 5624,
+  "megabytes": 8.05,
+  "kilobytes": {
+   "localhost:4173": 7667,
+   "tiles.mapterhorn.com": 306,
+   "gibs.earthdata.nasa.gov": 14,
+   "tiles.maps.eox.at": 30,
+   "thumb.wikimedia.org": 28
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "08-phone",
+  "ready": true,
+  "readyMs": 5619,
+  "megabytes": 7.69,
+  "kilobytes": {
+   "localhost:4173": 7538,
+   "tiles.mapterhorn.com": 126,
+   "gibs.earthdata.nasa.gov": 11,
+   "tiles.maps.eox.at": 20
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ },
+ {
+  "name": "12-phone-night",
+  "ready": true,
+  "readyMs": 5034,
+  "megabytes": 7.38,
+  "kilobytes": {
+   "localhost:4173": 7185,
+   "tiles.mapterhorn.com": 169,
+   "gibs.earthdata.nasa.gov": 11,
+   "tiles.maps.eox.at": 19
+  },
+  "errors": [
+   "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+ }
+]
